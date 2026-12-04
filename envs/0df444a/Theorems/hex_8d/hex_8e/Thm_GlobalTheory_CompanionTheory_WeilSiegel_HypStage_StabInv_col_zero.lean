@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8e.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_StabInv_col_zero
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.col_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:24:15.380408+00:00
 -- url     : https://prove2.me/theorems/8d8e694d-58dd-5999-909b-abfd3b3130f1

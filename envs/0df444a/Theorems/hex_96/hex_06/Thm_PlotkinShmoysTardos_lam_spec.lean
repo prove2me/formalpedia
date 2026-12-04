@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_06.Thm_PlotkinShmoysTardos_lam_spec
 -- name    : PlotkinShmoysTardos.lam_spec
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:51:47.730047+00:00
 -- url     : https://prove2.me/theorems/9606804a-d434-4894-adbb-10e50db41a7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9d.Thm_GlobalTheory_CompanionTheory_SW_QuadMaxIdeal_eq_span_of_factor
 -- name    : GlobalTheory.CompanionTheory.SW.QuadMaxIdeal.eq_span_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:07:00.412487+00:00
 -- url     : https://prove2.me/theorems/ce9d0b32-c0a3-5551-8278-87eca8f7f273

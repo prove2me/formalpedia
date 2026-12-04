@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0b.Thm_GlobalTheory_GraphShear_graph_shear
 -- name    : GlobalTheory.GraphShear.graph_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:21:06.244665+00:00
 -- url     : https://prove2.me/theorems/9c0b8a85-d831-56f9-a212-b6574e33be03

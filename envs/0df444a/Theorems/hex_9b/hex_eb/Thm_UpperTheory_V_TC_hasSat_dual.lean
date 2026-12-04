@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_eb.Thm_UpperTheory_V_TC_hasSat_dual
 -- name    : UpperTheory.V.TC.hasSat_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:47.366871+00:00
 -- url     : https://prove2.me/theorems/9beb42fc-c8a3-5b99-b963-9002fe37e627

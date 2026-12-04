@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a4.Thm_GlobalTheory_PureDS_finiteDimensional_homPi_of_le
 -- name    : GlobalTheory.PureDS.finiteDimensional_homPi_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:16:24.158556+00:00
 -- url     : https://prove2.me/theorems/fca43f7f-5099-5dd9-90dc-e4402a42955b

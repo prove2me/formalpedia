@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b0.Thm_GlobalTheory_FullRankCoinv_UnitMinor_smallF_lact
 -- name    : GlobalTheory.FullRankCoinv.UnitMinor.smallF_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:04.054017+00:00
 -- url     : https://prove2.me/theorems/94b0aedf-2fff-5b08-a029-bf893c8b9371

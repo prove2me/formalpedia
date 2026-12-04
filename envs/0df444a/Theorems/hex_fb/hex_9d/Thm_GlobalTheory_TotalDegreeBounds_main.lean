@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9d.Thm_GlobalTheory_TotalDegreeBounds_main
 -- name    : GlobalTheory.TotalDegreeBounds.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:48:21.090337+00:00
 -- url     : https://prove2.me/theorems/fb9db5d4-10ec-570e-acae-f27413235233

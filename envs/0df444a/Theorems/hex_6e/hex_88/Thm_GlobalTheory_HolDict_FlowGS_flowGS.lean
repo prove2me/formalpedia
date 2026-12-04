@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_88.Thm_GlobalTheory_HolDict_FlowGS_flowGS
 -- name    : GlobalTheory.HolDict.FlowGS.flowGS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:04:23.113238+00:00
 -- url     : https://prove2.me/theorems/6e88fecd-b636-5af1-9ee8-f2c5e885d676

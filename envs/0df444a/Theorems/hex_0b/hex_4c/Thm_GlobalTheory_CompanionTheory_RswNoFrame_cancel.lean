@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4c.Thm_GlobalTheory_CompanionTheory_RswNoFrame_cancel
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:49.253482+00:00
 -- url     : https://prove2.me/theorems/0b4c1e95-d511-5f63-8331-9b2f8a9ed21c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_be.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_transfer_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.transfer_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:59.920364+00:00
 -- url     : https://prove2.me/theorems/23bed06c-33e5-5b28-92e7-605586ef5c3d

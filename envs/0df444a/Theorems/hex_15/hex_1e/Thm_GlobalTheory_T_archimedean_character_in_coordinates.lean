@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1e.Thm_GlobalTheory_T_archimedean_character_in_coordinates
 -- name    : GlobalTheory.T.archimedean_character_in_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:00.572194+00:00
 -- url     : https://prove2.me/theorems/151e8689-df87-5ebd-b411-a19a30cf3d0c

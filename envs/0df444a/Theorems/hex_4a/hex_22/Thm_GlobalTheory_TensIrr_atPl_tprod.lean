@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_22.Thm_GlobalTheory_TensIrr_atPl_tprod
 -- name    : GlobalTheory.TensIrr.atPl_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:30:42.463696+00:00
 -- url     : https://prove2.me/theorems/4a225d1c-0bd0-5270-be36-76dd0f47ccb7

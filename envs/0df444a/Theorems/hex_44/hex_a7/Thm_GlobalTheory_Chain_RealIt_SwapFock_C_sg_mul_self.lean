@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a7.Thm_GlobalTheory_Chain_RealIt_SwapFock_C_sg_mul_self
 -- name    : GlobalTheory.Chain.RealIt.SwapFock.C_sg_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:39.055701+00:00
 -- url     : https://prove2.me/theorems/44a75fb7-a4bd-57ce-88e8-31ee863d2031

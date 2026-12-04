@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1a.Thm_GlobalTheory_T_heckeOperator_faceLevel_eq_principalLevel
 -- name    : GlobalTheory.T.heckeOperator_faceLevel_eq_principalLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:44:07.964571+00:00
 -- url     : https://prove2.me/theorems/0d1a1d8c-4910-5013-b96b-e181cd2cfe1b

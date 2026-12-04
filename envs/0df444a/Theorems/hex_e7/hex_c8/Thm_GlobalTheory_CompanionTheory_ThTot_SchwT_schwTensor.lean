@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c8.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_schwTensor
 -- name    : GlobalTheory.CompanionTheory.ThTot.SchwT.schwTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:38.471674+00:00
 -- url     : https://prove2.me/theorems/e7c89010-12fd-5586-ac4d-90de72a06c07

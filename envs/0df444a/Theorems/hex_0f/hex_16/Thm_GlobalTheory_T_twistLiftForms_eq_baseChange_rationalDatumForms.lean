@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_16.Thm_GlobalTheory_T_twistLiftForms_eq_baseChange_rationalDatumForms
 -- name    : GlobalTheory.T.twistLiftForms_eq_baseChange_rationalDatumForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:07:32.641072+00:00
 -- url     : https://prove2.me/theorems/0f160890-137c-5778-8f0c-5d77772cfdab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a5.Thm_GlobalTheory_CompanionTheory_ThTot_ProdMeasPf_mem_ratMx_iff
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProdMeasPf.mem_ratMx_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:32.89942+00:00
 -- url     : https://prove2.me/theorems/7ea5a0c4-90b4-5f25-bc47-60c664e1f8a1

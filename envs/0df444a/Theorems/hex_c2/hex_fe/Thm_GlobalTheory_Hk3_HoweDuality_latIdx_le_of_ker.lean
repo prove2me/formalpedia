@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fe.Thm_GlobalTheory_Hk3_HoweDuality_latIdx_le_of_ker
 -- name    : GlobalTheory.Hk3.HoweDuality.latIdx_le_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:21.919212+00:00
 -- url     : https://prove2.me/theorems/c2fe68f8-bf03-5217-b07e-920545de25da

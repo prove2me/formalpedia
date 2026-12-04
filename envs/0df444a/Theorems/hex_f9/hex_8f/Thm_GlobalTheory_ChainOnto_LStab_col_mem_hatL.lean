@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8f.Thm_GlobalTheory_ChainOnto_LStab_col_mem_hatL
 -- name    : GlobalTheory.ChainOnto.LStab.col_mem_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:59.885756+00:00
 -- url     : https://prove2.me/theorems/f98ff782-4e56-535f-90e4-5737979622b7

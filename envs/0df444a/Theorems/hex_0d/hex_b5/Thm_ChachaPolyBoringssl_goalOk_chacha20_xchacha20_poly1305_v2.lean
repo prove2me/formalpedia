@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b5.Thm_ChachaPolyBoringssl_goalOk_chacha20_xchacha20_poly1305_v2
 -- name    : ChachaPolyBoringssl.goalOk_chacha20_xchacha20_poly1305_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:28:11.2839+00:00
 -- url     : https://prove2.me/theorems/0db51ec4-4950-549e-95d9-f2f6ad88e5cf

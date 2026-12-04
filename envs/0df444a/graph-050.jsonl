@@ -47812,13 +47812,13 @@
 {"parent": "TractableDRO_Unified_Model", "child": "MomentDRO_Conf_Setting", "via": ["statement"]}
 {"parent": "TractableDRO_Unified_Model", "child": "TractableDRO_MeanCov_Model", "via": ["statement"]}
 {"parent": "TractableDRO_Unified_Model", "child": "TractableDRO_MeanSupport_Model", "via": ["statement"]}
-{"parent": "TradeAgentNV.equation_31", "child": "TradeAgentNV_expBenefit", "via": ["statement"]}
-{"parent": "TradeAgentNV.equation_31", "child": "TradeAgentNV_expProfit", "via": ["statement"]}
-{"parent": "TradeAgentNV.equation_31", "child": "TradeAgentNV_winProb", "via": ["statement"]}
-{"parent": "TradeAgentNV.equation_33", "child": "TradeAgentNV_Assumption1", "via": ["statement"]}
-{"parent": "TradeAgentNV.equation_33", "child": "TradeAgentNV_expBenefit", "via": ["statement"]}
-{"parent": "TradeAgentNV.equation_33", "child": "TradeAgentNV_expProfit", "via": ["statement"]}
-{"parent": "TradeAgentNV.equation_33", "child": "TradeAgentNV_winProb", "via": ["statement"]}
+{"parent": "TradeAgentNV.equation_31", "child": "TradeAgentNV_expBenefit", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equation_31", "child": "TradeAgentNV_expProfit", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equation_31", "child": "TradeAgentNV_winProb", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equation_33", "child": "TradeAgentNV_Assumption1", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equation_33", "child": "TradeAgentNV_expBenefit", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equation_33", "child": "TradeAgentNV_expProfit", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equation_33", "child": "TradeAgentNV_winProb", "via": ["solution", "statement"]}
 {"parent": "TradeAgentNV.equation_37", "child": "TradeAgentNV_rho", "via": ["solution", "statement"]}
 {"parent": "TradeAgentNV.equation_37", "child": "TradeAgentNV_salesSupplyRatio", "via": ["solution", "statement"]}
 {"parent": "TradeAgentNV.equation_4", "child": "TradeAgentNV_expBenefit", "via": ["solution", "statement"]}
@@ -47826,18 +47826,18 @@
 {"parent": "TradeAgentNV.equation_4", "child": "TradeAgentNV_winProb", "via": ["solution", "statement"]}
 {"parent": "TradeAgentNV.equation_8", "child": "TradeAgentNV_expBenefit", "via": ["solution", "statement"]}
 {"parent": "TradeAgentNV.equation_8", "child": "TradeAgentNV_salesSupplyRatio", "via": ["solution", "statement"]}
-{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_Assumption1", "via": ["statement"]}
-{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_expBenefit", "via": ["statement"]}
-{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_expProfit", "via": ["statement"]}
-{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_optimalBids", "via": ["statement"]}
-{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_winProb", "via": ["statement"]}
-{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_Assumption1", "via": ["statement"]}
-{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_Unimodal", "via": ["statement"]}
-{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_expBenefit", "via": ["statement"]}
-{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_expProfit", "via": ["statement"]}
-{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_optimalBids", "via": ["statement"]}
-{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_salesSupplyRatio", "via": ["statement"]}
-{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_winProb", "via": ["statement"]}
+{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_Assumption1", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_expBenefit", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_expProfit", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_optimalBids", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.equations_34_35", "child": "TradeAgentNV_winProb", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_Assumption1", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_Unimodal", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_expBenefit", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_expProfit", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_optimalBids", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_salesSupplyRatio", "via": ["solution", "statement"]}
+{"parent": "TradeAgentNV.theorem_1", "child": "TradeAgentNV_winProb", "via": ["solution", "statement"]}
 {"parent": "TradeAgentNV_expBenefit", "child": "TradeAgentNV_rho", "via": ["statement"]}
 {"parent": "TradeAgentNV_expProfit", "child": "TradeAgentNV_wonProfit", "via": ["statement"]}
 {"parent": "TradeCredit.Terms.corollary3_Q_monotone", "child": "TradeCredit_Terms_Model", "via": ["statement"]}
@@ -56552,18 +56552,18 @@
 {"parent": "TruncNewton.NegCurv.theorem_2_4", "child": "TruncNewton_NegCurv_Setting", "via": ["solution", "statement"]}
 {"parent": "TruncNewton.NegCurv.theorem_A_1_eps_zero", "child": "TruncNewton_NegCurv_Setting", "via": ["solution", "statement"]}
 {"parent": "TruncNewton.NegCurv.theorem_A_5", "child": "TruncNewton_NegCurv_Setting", "via": ["solution", "statement"]}
-{"parent": "TrustIPM.eq_21", "child": "TrustIPM_barrier", "via": ["statement"]}
-{"parent": "TrustIPM.lemma_10", "child": "TrustIPM_IsTakeStep", "via": ["statement"]}
-{"parent": "TrustIPM.lemma_11", "child": "TrustIPM_IsTakeStep", "via": ["statement"]}
+{"parent": "TrustIPM.eq_21", "child": "TrustIPM_barrier", "via": ["solution", "statement"]}
+{"parent": "TrustIPM.lemma_10", "child": "TrustIPM_IsTakeStep", "via": ["solution", "statement"]}
+{"parent": "TrustIPM.lemma_11", "child": "TrustIPM_IsTakeStep", "via": ["solution", "statement"]}
 {"parent": "TrustIPM.lemma_2", "child": "TrustIPM_HasLipDerivOn", "via": ["solution", "statement"]}
-{"parent": "TrustIPM.lemma_4", "child": "TrustIPM_HasLipDerivOn", "via": ["statement"]}
-{"parent": "TrustIPM.lemma_5", "child": "TrustIPM_barrier", "via": ["statement"]}
-{"parent": "TrustIPM.lemma_6", "child": "TrustIPM_barrier", "via": ["statement"]}
-{"parent": "TrustIPM.lemma_7", "child": "TrustIPM_barrier", "via": ["statement"]}
+{"parent": "TrustIPM.lemma_4", "child": "TrustIPM_HasLipDerivOn", "via": ["solution", "statement"]}
+{"parent": "TrustIPM.lemma_5", "child": "TrustIPM_barrier", "via": ["solution", "statement"]}
+{"parent": "TrustIPM.lemma_6", "child": "TrustIPM_barrier", "via": ["solution", "statement"]}
+{"parent": "TrustIPM.lemma_7", "child": "TrustIPM_barrier", "via": ["solution", "statement"]}
 {"parent": "TrustIPM.lemma_8", "child": "TrustIPM_trsModel", "via": ["solution", "statement"]}
 {"parent": "TrustIPM.lemma_9", "child": "TrustIPM_trsModel", "via": ["solution", "statement"]}
 {"parent": "TrustIPM.taylor_eq_4", "child": "TrustIPM_HasLipDerivOn", "via": ["solution", "statement"]}
-{"parent": "TrustIPM.theorem_1", "child": "TrustIPM_IsTakeStep", "via": ["statement"]}
+{"parent": "TrustIPM.theorem_1", "child": "TrustIPM_IsTakeStep", "via": ["solution", "statement"]}
 {"parent": "TrustIPM_IsTakeStep", "child": "TrustIPM_barrier", "via": ["statement"]}
 {"parent": "TrustIPM_barrier", "child": "TrustIPM_HasLipDerivOn", "via": ["statement"]}
 {"parent": "TrustIPM_barrier", "child": "TrustIPM_trsModel", "via": ["statement"]}
@@ -70075,7 +70075,7 @@
 {"parent": "TwoAgentSched_fComb", "child": "TwoAgentSched_Feasible", "via": ["statement"]}
 {"parent": "TwoAgentSched_lawler", "child": "TwoAgentSched_Timed", "via": ["statement"]}
 {"parent": "TwoAgentSched_sortC", "child": "TwoAgentSched_Timed", "via": ["statement"]}
-{"parent": "TwoAssumptions.prop12_poisson_jacobian", "child": "RelPartMech_coordinates", "via": ["statement"]}
+{"parent": "TwoAssumptions.prop12_poisson_jacobian", "child": "RelPartMech_coordinates", "via": ["solution", "statement"]}
 {"parent": "TwoBQO.comap", "child": "LeanPool_NashWilliams_Combinatorics_Ramsey_Infinite", "via": ["solution", "statement"]}
 {"parent": "TwoBQO.comap", "child": "LeanPool_NashWilliams_Order_TwoBQO", "via": ["solution", "statement"]}
 {"parent": "TwoBQO.comap", "child": "LeanPool_NashWilliams_Order_WellQuasiOrder_Regular", "via": ["solution", "statement"]}

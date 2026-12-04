@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_85.Thm_GlobalTheory_CompanionTheory_CuspTwist_conjChi_cap
 -- name    : GlobalTheory.CompanionTheory.CuspTwist.conjChi_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:42.804547+00:00
 -- url     : https://prove2.me/theorems/2b856256-4a39-5b8a-b009-48e625df0d33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d0.Thm_PositivityTheory_ResPlug_BlowupCentre_mem_primeIdealOf_of_mem_support_of_ideal_eq_span_singleton
 -- name    : PositivityTheory.ResPlug.BlowupCentre.mem_primeIdealOf_of_mem_support_of_ideal_eq_span_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:59:26.512761+00:00
 -- url     : https://prove2.me/theorems/d4d0e141-695b-51b4-85a5-7e43f4776f3c

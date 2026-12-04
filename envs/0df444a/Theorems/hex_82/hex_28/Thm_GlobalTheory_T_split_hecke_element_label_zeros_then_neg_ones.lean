@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_28.Thm_GlobalTheory_T_split_hecke_element_label_zeros_then_neg_ones
 -- name    : GlobalTheory.T.split_hecke_element_label_zeros_then_neg_ones
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:21.216727+00:00
 -- url     : https://prove2.me/theorems/82287e12-0749-590d-b1c4-6c5c5e60cf2a

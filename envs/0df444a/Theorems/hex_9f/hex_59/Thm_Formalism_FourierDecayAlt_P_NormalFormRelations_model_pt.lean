@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_59.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_model_pt
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.model_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:09:45.326246+00:00
 -- url     : https://prove2.me/theorems/9f592be6-aec5-556b-b118-1816bc18250f

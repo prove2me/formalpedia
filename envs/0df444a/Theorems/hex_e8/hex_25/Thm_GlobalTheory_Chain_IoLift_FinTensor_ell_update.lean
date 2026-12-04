@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_25.Thm_GlobalTheory_Chain_IoLift_FinTensor_ell_update
 -- name    : GlobalTheory.Chain.IoLift.FinTensor.ell_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:11.837622+00:00
 -- url     : https://prove2.me/theorems/e8256854-2dbe-5083-a4d3-758a614a10cb

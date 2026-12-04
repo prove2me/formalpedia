@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_cf.Thm_GlobalTheory_SignProj_sub_le_perp
 -- name    : GlobalTheory.SignProj.sub_le_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:00.021387+00:00
 -- url     : https://prove2.me/theorems/86cf4058-e126-5a96-9018-d1b47d697a38

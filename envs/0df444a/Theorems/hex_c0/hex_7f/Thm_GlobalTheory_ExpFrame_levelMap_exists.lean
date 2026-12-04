@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_7f.Thm_GlobalTheory_ExpFrame_levelMap_exists
 -- name    : GlobalTheory.ExpFrame.levelMap_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:09.864124+00:00
 -- url     : https://prove2.me/theorems/c07fe768-9198-5745-bfa0-fff615c99a5b

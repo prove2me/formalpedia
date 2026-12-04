@@ -756,10 +756,10 @@
 {"parent": "CompanionTheory.D.gk.RF.mat_extF", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_ModularCharacterEqOneOnExpHermitian", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.RF.mat_extF", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_RealParabolicDecomposition", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.RF.mat_extF", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_ShortIsot", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.admissible_cocycles_card_le_sum_dims", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleCocyclesCardLeSumDims", "via": ["statement"]}
-{"parent": "GlobalTheory.T.admissible_cocycles_card_le_sum_dims", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ResBound", "via": ["statement"]}
-{"parent": "GlobalTheory.T.admissible_cocycles_card_le_sum_dims", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleCocyclesCardLeSumDimsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.admissible_cocycles_card_le_sum_dims", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["statement"]}
+{"parent": "GlobalTheory.T.admissible_cocycles_card_le_sum_dims", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleCocyclesCardLeSumDims", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.admissible_cocycles_card_le_sum_dims", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ResBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.admissible_cocycles_card_le_sum_dims", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleCocyclesCardLeSumDimsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.admissible_cocycles_card_le_sum_dims", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.generator_ratio_unit_exists", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SqMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.generator_ratio_unit_exists", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GeneratorRatioUnitExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.generator_ratio_unit_exists", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GeneratorRatioUnitExistsStatement", "via": ["solution", "statement"]}

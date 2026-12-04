@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e4.Thm_Formalism_L2_KerInert_RepFrame_frameInt_of
 -- name    : Formalism.L2.KerInert.RepFrame.frameInt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:38.800058+00:00
 -- url     : https://prove2.me/theorems/33e4debf-c71e-5b14-ad80-69cd8009911b

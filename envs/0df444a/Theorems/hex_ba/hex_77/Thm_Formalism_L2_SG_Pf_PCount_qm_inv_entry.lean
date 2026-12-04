@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_77.Thm_Formalism_L2_SG_Pf_PCount_qm_inv_entry
 -- name    : Formalism.L2.SG.Pf.PCount.qm_inv_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:50:01.978245+00:00
 -- url     : https://prove2.me/theorems/ba777c83-5253-5694-b7e4-306209b0f3a9

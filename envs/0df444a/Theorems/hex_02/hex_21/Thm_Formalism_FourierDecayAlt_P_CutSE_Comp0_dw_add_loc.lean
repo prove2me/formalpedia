@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_21.Thm_Formalism_FourierDecayAlt_P_CutSE_Comp0_dw_add_loc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.Comp0.dw_add_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:12:12.083879+00:00
 -- url     : https://prove2.me/theorems/0221c22b-9076-519c-8e17-6aa106e889d4

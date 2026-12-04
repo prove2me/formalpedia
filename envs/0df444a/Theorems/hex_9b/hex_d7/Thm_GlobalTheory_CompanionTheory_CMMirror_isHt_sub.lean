@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d7.Thm_GlobalTheory_CompanionTheory_CMMirror_isHt_sub
 -- name    : GlobalTheory.CompanionTheory.CMMirror.isHt_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:31:05.428517+00:00
 -- url     : https://prove2.me/theorems/9bd77bbb-247a-5b37-b84a-92764c33b29a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_cb.Thm_GlobalTheory_GaugeEx_SdInf_trace_sigR
 -- name    : GlobalTheory.GaugeEx.SdInf.trace_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:12.843314+00:00
 -- url     : https://prove2.me/theorems/b4cb0250-f225-5f69-a6eb-02fdaebf801f

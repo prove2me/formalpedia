@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3a.Thm_GlobalTheory_RealLift_GenLift_admissible_traceCharacterGKModule
 -- name    : GlobalTheory.RealLift.GenLift.admissible_traceCharacterGKModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:33.844966+00:00
 -- url     : https://prove2.me/theorems/1d3a1b57-9d3c-5331-ae01-bc75ed5fde5f

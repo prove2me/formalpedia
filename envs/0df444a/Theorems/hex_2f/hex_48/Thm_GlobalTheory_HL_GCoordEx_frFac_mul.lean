@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_48.Thm_GlobalTheory_HL_GCoordEx_frFac_mul
 -- name    : GlobalTheory.HL.GCoordEx.frFac_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:03:17.488167+00:00
 -- url     : https://prove2.me/theorems/2f485839-c0b2-559b-b49a-f1dc20b22fc8

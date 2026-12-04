@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_90.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatB_pW_nf
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatB.pW_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:09.761118+00:00
 -- url     : https://prove2.me/theorems/c690702c-28e9-5ff5-8806-8dbcc8116f11

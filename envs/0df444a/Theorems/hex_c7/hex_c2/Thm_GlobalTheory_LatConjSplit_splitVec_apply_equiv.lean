@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c2.Thm_GlobalTheory_LatConjSplit_splitVec_apply_equiv
 -- name    : GlobalTheory.LatConjSplit.splitVec_apply_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:09:44.242859+00:00
 -- url     : https://prove2.me/theorems/c7c2576b-1830-5470-8f0c-afbc98517309

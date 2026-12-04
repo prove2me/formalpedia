@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_05.Thm_GlobalTheory_T_selfDualHermitianLattice_mass_of_trace
 -- name    : GlobalTheory.T.selfDualHermitianLattice_mass_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:29:10.489988+00:00
 -- url     : https://prove2.me/theorems/3b057a38-9424-58cd-bb43-29340aeb0472

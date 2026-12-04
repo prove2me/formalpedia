@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9d.Thm_GlobalTheory_HkIntegral_PullScalar_mem_range_of_reg
 -- name    : GlobalTheory.HkIntegral.PullScalar.mem_range_of_reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:46:37.420481+00:00
 -- url     : https://prove2.me/theorems/be9dfa66-d871-5e10-b4bb-1c67c04e7f75

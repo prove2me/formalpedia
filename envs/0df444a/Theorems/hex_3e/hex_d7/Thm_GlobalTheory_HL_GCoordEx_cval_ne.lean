@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d7.Thm_GlobalTheory_HL_GCoordEx_cval_ne
 -- name    : GlobalTheory.HL.GCoordEx.cval_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:03:13.780157+00:00
 -- url     : https://prove2.me/theorems/3ed7cfc7-2766-5098-9227-e3e801a93240

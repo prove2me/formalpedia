@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3c.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_norm_coord_le
 -- name    : GlobalTheory.CompanionTheory.ThTot.SchwT.norm_coord_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:19.118609+00:00
 -- url     : https://prove2.me/theorems/f73c3181-a996-55c7-a9f5-664978fed4fc

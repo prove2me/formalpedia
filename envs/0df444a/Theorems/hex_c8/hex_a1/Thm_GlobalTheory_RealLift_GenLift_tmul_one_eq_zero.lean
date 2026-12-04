@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a1.Thm_GlobalTheory_RealLift_GenLift_tmul_one_eq_zero
 -- name    : GlobalTheory.RealLift.GenLift.tmul_one_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:46.385485+00:00
 -- url     : https://prove2.me/theorems/c8a1b3b1-b9f4-5399-ae15-3730d52de3a9

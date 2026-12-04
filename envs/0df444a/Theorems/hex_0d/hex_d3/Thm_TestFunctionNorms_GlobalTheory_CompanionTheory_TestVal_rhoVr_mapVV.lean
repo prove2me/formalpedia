@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d3.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_rhoVr_mapVV
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.rhoVr_mapVV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:21.616099+00:00
 -- url     : https://prove2.me/theorems/0dd33d00-f108-582e-868d-d8100b212d04

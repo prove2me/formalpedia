@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_80.Thm_GlobalTheory_CompanionTheory_EisCovar_FieldGenPf_siegel_factor
 -- name    : GlobalTheory.CompanionTheory.EisCovar.FieldGenPf.siegel_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:17:27.417366+00:00
 -- url     : https://prove2.me/theorems/85808005-70fd-5b50-abd5-a10d863ebf5f

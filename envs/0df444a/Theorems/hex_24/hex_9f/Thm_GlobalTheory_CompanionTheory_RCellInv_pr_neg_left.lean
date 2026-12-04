@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9f.Thm_GlobalTheory_CompanionTheory_RCellInv_pr_neg_left
 -- name    : GlobalTheory.CompanionTheory.RCellInv.pr_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:47.23948+00:00
 -- url     : https://prove2.me/theorems/249fec52-026d-5523-a19e-23d4547e6dc9

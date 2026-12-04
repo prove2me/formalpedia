@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ad.Thm_GlobalTheory_TensIrr_prodForm_tprod
 -- name    : GlobalTheory.TensIrr.prodForm_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:22.754489+00:00
 -- url     : https://prove2.me/theorems/16ada9be-12fa-50c2-8e6f-9d7374e13ce7

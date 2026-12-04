@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1f.Thm_GlobalTheory_WtInterlaceC_good_pair
 -- name    : GlobalTheory.WtInterlaceC.good_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:55.201206+00:00
 -- url     : https://prove2.me/theorems/211fe383-9854-5d3b-a97e-433b35075ffe

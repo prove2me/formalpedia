@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c3.Thm_GlobalTheory_FockQuot_nontrivial_of_form
 -- name    : GlobalTheory.FockQuot.nontrivial_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:45.483766+00:00
 -- url     : https://prove2.me/theorems/eec36ffc-0205-5ff1-b1cd-a6d71ac7fa62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_fe.Thm_GlobalTheory_TypeSum_CoefLow_exists_map
 -- name    : GlobalTheory.TypeSum.CoefLow.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:55:00.608486+00:00
 -- url     : https://prove2.me/theorems/26fed0e3-5835-5608-87d8-fb80a580243a

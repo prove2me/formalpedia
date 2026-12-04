@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c2.Thm_GlobalTheory_FlipPaths_eq_of_arrows
 -- name    : GlobalTheory.FlipPaths.eq_of_arrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:04.506415+00:00
 -- url     : https://prove2.me/theorems/a7c25241-46f1-5910-8f30-2da3d3bd17c1

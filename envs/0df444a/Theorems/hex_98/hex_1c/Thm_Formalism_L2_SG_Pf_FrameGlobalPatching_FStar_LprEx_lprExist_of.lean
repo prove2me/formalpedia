@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1c.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LprEx_lprExist_of
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.LprEx.lprExist_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:11.897478+00:00
 -- url     : https://prove2.me/theorems/981c9062-7a39-5bf6-bdb9-29b99c82c04f

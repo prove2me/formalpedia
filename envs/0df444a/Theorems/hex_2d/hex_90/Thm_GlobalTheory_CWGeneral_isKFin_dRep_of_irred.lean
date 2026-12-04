@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_90.Thm_GlobalTheory_CWGeneral_isKFin_dRep_of_irred
 -- name    : GlobalTheory.CWGeneral.isKFin_dRep_of_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:14:39.839346+00:00
 -- url     : https://prove2.me/theorems/2d906555-8010-5905-9548-d147da1e315e

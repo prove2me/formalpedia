@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_7d.Thm_GlobalTheory_CompanionTheory_SW_Proper_compact_gram_fibre
 -- name    : GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T19:55:29.765199+00:00
 -- url     : https://prove2.me/theorems/a87da56e-f7f3-5b7f-af35-b4222e6e2b01

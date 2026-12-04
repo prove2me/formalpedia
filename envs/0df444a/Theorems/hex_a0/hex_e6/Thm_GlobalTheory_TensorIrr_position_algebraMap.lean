@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e6.Thm_GlobalTheory_TensorIrr_position_algebraMap
 -- name    : GlobalTheory.TensorIrr.position_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:54:55.845882+00:00
 -- url     : https://prove2.me/theorems/a0e6a0d6-9996-5863-b281-972712354872

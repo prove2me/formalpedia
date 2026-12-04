@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5c.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_singleTens_continuous
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.singleTens_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:45.616591+00:00
 -- url     : https://prove2.me/theorems/f15cd5b8-8d7a-5354-af0e-0223c358b967

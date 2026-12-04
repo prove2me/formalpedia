@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_82.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_finite_of_numberField
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.finite_of_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:32:35.696117+00:00
 -- url     : https://prove2.me/theorems/29823c27-96e1-5c20-afd7-cc93ad684c8b

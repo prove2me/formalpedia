@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_65.Thm_PositivityTheory_SiegelWeilFormula_KAway_eInf_mul_self
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.eInf_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:21:53.0139+00:00
 -- url     : https://prove2.me/theorems/ec650942-ef5b-5746-a26d-27fee094b22a

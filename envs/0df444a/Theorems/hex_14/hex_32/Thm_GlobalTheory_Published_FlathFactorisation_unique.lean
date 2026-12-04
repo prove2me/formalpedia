@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_32.Thm_GlobalTheory_Published_FlathFactorisation_unique
 -- name    : GlobalTheory.Published.FlathFactorisation.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:00:11.748282+00:00
 -- url     : https://prove2.me/theorems/14325b3c-1277-50f4-8734-6db0a70d705b

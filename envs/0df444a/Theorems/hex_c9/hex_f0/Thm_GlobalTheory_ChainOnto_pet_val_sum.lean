@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f0.Thm_GlobalTheory_ChainOnto_pet_val_sum
 -- name    : GlobalTheory.ChainOnto.pet_val_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:38.001708+00:00
 -- url     : https://prove2.me/theorems/c9f0782a-786e-57ab-9de2-25953a7f551b

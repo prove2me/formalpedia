@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_12.Thm_GlobalTheory_HL_ThetaG_inTh_lat_iff
 -- name    : GlobalTheory.HL.ThetaG.inTh_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:11.541817+00:00
 -- url     : https://prove2.me/theorems/54122d26-18d0-5c89-b8b8-360a0e04b238

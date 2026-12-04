@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6c.Thm_GlobalTheory_RealLift_OneParam_at_liftM
 -- name    : GlobalTheory.RealLift.OneParam.at_liftM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:33.540423+00:00
 -- url     : https://prove2.me/theorems/2b6c5589-e789-5623-b839-02952a84d154

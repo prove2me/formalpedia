@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f5.Thm_GlobalTheory_NL_AtZero_std_of_lower
 -- name    : GlobalTheory.NL.AtZero.std_of_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:03:22.506658+00:00
 -- url     : https://prove2.me/theorems/70f541b6-55e9-5abc-94a7-afc4e9979af4

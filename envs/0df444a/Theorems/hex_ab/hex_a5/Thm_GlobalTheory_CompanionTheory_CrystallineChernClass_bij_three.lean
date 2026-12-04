@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a5.Thm_GlobalTheory_CompanionTheory_CrystallineChernClass_bij_three
 -- name    : GlobalTheory.CompanionTheory.CrystallineChernClass.bij_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:54:32.98573+00:00
 -- url     : https://prove2.me/theorems/aba56258-3484-5f1d-b154-ecfa0257bb13

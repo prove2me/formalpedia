@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e8.Thm_GlobalTheory_FunObj_openBdd_pr
 -- name    : GlobalTheory.FunObj.openBdd_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:19:45.269632+00:00
 -- url     : https://prove2.me/theorems/ace82a10-9aee-594f-b7d0-f90e94696513

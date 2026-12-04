@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_06.Thm_GlobalTheory_CompanionTheory_CuspFinGL_Transl_rt_splitCentre_mem
 -- name    : GlobalTheory.CompanionTheory.CuspFinGL.Transl.rt_splitCentre_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:01:04.277923+00:00
 -- url     : https://prove2.me/theorems/1c067bd4-2eca-519d-aaa4-cc9a3cb13200

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_93.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_cross_transpose
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cross_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:15:54.773174+00:00
 -- url     : https://prove2.me/theorems/c99333f2-d33e-5796-ab09-5831af64e81d

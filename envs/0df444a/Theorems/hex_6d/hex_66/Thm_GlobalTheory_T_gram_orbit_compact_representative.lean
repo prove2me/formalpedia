@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_66.Thm_GlobalTheory_T_gram_orbit_compact_representative
 -- name    : GlobalTheory.T.gram_orbit_compact_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:59:25.186398+00:00
 -- url     : https://prove2.me/theorems/6d66fb4f-58da-5a81-9ed9-1cca1ca9705f

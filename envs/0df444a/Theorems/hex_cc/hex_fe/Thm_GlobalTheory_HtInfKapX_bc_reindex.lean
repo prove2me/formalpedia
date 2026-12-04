@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fe.Thm_GlobalTheory_HtInfKapX_bc_reindex
 -- name    : GlobalTheory.HtInfKapX.bc_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:31.309746+00:00
 -- url     : https://prove2.me/theorems/ccfe5f9b-dde5-5bbb-95d7-13b46e2d0ba1

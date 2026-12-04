@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_rho_projection_assembly
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.PRhoCut.rho_projection_assembly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:58.435713+00:00
 -- url     : https://prove2.me/theorems/514ff636-7499-5d31-bf58-c2d437dd0964

@@ -17000,8 +17000,8 @@
 {"parent": "YangMills.os_positivity_cauchy_schwarz", "child": "YangMills_Wilson_lattice", "via": ["solution", "statement"]}
 {"parent": "YangMills.strong_coupling_exponential_clustering", "child": "YangMills_Wilson_lattice", "via": ["solution", "statement"]}
 {"parent": "YangMills.strong_coupling_thermodynamic_limit", "child": "YangMills_Wilson_lattice", "via": ["solution", "statement"]}
-{"parent": "YangMills.suN_wilson_strong_coupling_area_law", "child": "YangMills_Wilson_lattice", "via": ["statement"]}
-{"parent": "YangMills.wilson_action_reflection_positivity", "child": "YangMills_Wilson_lattice", "via": ["statement"]}
+{"parent": "YangMills.suN_wilson_strong_coupling_area_law", "child": "YangMills_Wilson_lattice", "via": ["solution", "statement"]}
+{"parent": "YangMills.wilson_action_reflection_positivity", "child": "YangMills_Wilson_lattice", "via": ["solution", "statement"]}
 {"parent": "YangMills.yang_mills_existence_and_mass_gap", "child": "YangMills_Wilson_lattice", "via": ["statement"]}
 {"parent": "YangMillsMassGap.mass_gap_implies_clustering", "child": "YMMG_WightmanQFT", "via": ["statement"]}
 {"parent": "YangMillsMassGap.os_theorem_E_to_R", "child": "YMMG_WightmanAxioms", "via": ["statement"]}
@@ -96276,18 +96276,18 @@
 {"parent": "GlobalTheory.AbelianLocusCover.sec_of_coprime", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusCover.sec_of_coprime", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusCover.sec_of_coprime", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GeometricallyIntegralIffGeometricallyConnectedOf", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcSingleTypeBound", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcPropositionAlternative", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsExponentLeAndLiftsAtArc", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthTwoCaseDown", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthThreeCaseD", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism.MainNotions.LocalSituation.TBeAt.len", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThinLetterTypeBis", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthOneOrTwoCaseB", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsLiftsAtArcOfOfUpEqFalse", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthThreeCaseC", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthOneOrTwoCaseC", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcSingleTypeBound", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcPropositionAlternative", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsExponentLeAndLiftsAtArc", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthTwoCaseDown", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthThreeCaseD", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism.MainNotions.LocalSituation.TBeAt.len", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThinLetterTypeBis", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthOneOrTwoCaseB", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsLiftsAtArcOfOfUpEqFalse", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthThreeCaseC", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthOneOrTwoCaseC", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_KernelLattices_DeterminantCokernelCount_CokernelIndexFactors_ThirdMomentLaw", "child": "Formalism_LocalToGlobal_KernelLattices_DeterminantCokernelCount_CokernelIndexFactors_IdxSmith", "via": ["statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Dx1.LZ.ap_sum", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OrbitalIntegralAeConvergenceContinuity", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Dx1.LZ.ap_sum", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ComponentFamilySettingOfSetting", "via": ["solution", "statement"]}

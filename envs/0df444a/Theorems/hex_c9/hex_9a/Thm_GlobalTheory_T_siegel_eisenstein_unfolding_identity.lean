@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9a.Thm_GlobalTheory_T_siegel_eisenstein_unfolding_identity
 -- name    : GlobalTheory.T.siegel_eisenstein_unfolding_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:00:47.261118+00:00
 -- url     : https://prove2.me/theorems/c99aa8a4-6390-5b1e-b963-f43b17e98140

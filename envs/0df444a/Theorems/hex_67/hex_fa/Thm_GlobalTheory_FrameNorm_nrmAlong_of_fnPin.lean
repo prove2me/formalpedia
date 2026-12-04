@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fa.Thm_GlobalTheory_FrameNorm_nrmAlong_of_fnPin
 -- name    : GlobalTheory.FrameNorm.nrmAlong_of_fnPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:26:46.781481+00:00
 -- url     : https://prove2.me/theorems/67fa0181-3440-5502-a03a-e24a4333c7d1

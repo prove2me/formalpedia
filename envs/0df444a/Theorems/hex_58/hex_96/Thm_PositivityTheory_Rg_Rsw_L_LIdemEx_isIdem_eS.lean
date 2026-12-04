@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_96.Thm_PositivityTheory_Rg_Rsw_L_LIdemEx_isIdem_eS
 -- name    : PositivityTheory.Rg.Rsw.L.LIdemEx.isIdem_eS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:07.48715+00:00
 -- url     : https://prove2.me/theorems/5896ba89-9264-5aad-930b-e1d9e66ec232

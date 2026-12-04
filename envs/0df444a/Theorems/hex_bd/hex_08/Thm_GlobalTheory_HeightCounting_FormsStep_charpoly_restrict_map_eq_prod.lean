@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_08.Thm_GlobalTheory_HeightCounting_FormsStep_charpoly_restrict_map_eq_prod
 -- name    : GlobalTheory.HeightCounting.FormsStep.charpoly_restrict_map_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:43:43.12773+00:00
 -- url     : https://prove2.me/theorems/bd088d67-306c-58d6-9583-dc34d3f03f1a

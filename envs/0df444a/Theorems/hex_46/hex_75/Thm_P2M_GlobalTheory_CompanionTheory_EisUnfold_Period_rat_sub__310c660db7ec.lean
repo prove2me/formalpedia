@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_75.Thm_P2M_GlobalTheory_CompanionTheory_EisUnfold_Period_rat_sub__310c660db7ec
 -- name    : P2M_GlobalTheory_CompanionTheory_EisUnfold_Period_rat_sub__310c660db7ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:29.966899+00:00
 -- url     : https://prove2.me/theorems/4675e6d9-6a27-54b7-9977-ea1feef4bb12

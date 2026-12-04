@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b0.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypUnit_cvec_unitary
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypUnit.cvec_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:50.410956+00:00
 -- url     : https://prove2.me/theorems/3ab0b030-eeb0-51c2-b17e-83a6a6573d71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_28.Thm_GlobalTheory_RealLift_OneParam_eq_of_at
 -- name    : GlobalTheory.RealLift.OneParam.eq_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:55.496556+00:00
 -- url     : https://prove2.me/theorems/cb28f802-d08e-50a5-9235-04f4150ae807

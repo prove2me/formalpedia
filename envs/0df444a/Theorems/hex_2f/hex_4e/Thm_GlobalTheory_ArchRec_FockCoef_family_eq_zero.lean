@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4e.Thm_GlobalTheory_ArchRec_FockCoef_family_eq_zero
 -- name    : GlobalTheory.ArchRec.FockCoef.family_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:07.754729+00:00
 -- url     : https://prove2.me/theorems/2f4ed85f-5c6e-59d2-aa11-8e094b6b0365

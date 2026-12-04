@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_50.Thm_GlobalTheory_NodePar_goodPar_of_sigOK
 -- name    : GlobalTheory.NodePar.goodPar_of_sigOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:42:00.77149+00:00
 -- url     : https://prove2.me/theorems/f550d6ef-38a4-53ab-b343-05aae9b85ffe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3e.Thm_GlobalTheory_GamLoss_mk_pos
 -- name    : GlobalTheory.GamLoss.mk_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:13.011874+00:00
 -- url     : https://prove2.me/theorems/c93e570d-a866-58ef-a738-c77cca5b424e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2f.Thm_GlobalTheory_RegSW_HasIw_isIwasawa
 -- name    : GlobalTheory.RegSW.HasIw.isIwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:27:42.271941+00:00
 -- url     : https://prove2.me/theorems/922f8521-f19c-5c0a-bff0-3db0b1425091

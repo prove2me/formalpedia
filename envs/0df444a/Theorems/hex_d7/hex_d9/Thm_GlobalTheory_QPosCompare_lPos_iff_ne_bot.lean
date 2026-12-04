@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d9.Thm_GlobalTheory_QPosCompare_lPos_iff_ne_bot
 -- name    : GlobalTheory.QPosCompare.lPos_iff_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:28.247471+00:00
 -- url     : https://prove2.me/theorems/d7d9099b-8750-5c44-b989-1e95f0a07498

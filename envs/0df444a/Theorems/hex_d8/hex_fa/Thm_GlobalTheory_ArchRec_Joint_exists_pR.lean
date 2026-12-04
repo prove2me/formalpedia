@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fa.Thm_GlobalTheory_ArchRec_Joint_exists_pR
 -- name    : GlobalTheory.ArchRec.Joint.exists_pR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:11.510278+00:00
 -- url     : https://prove2.me/theorems/d8fad210-9333-5ef1-8284-893802b272c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4c.Thm_GlobalTheory_T_density_bound_from_box_volume_growth
 -- name    : GlobalTheory.T.density_bound_from_box_volume_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:23:54.154892+00:00
 -- url     : https://prove2.me/theorems/0d4c3bca-1314-5a86-87d3-2bce0d1fcd06

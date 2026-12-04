@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f2.Thm_Formalism_FourierDecayAlt_P_CutBP_TNM_HM_R_meas
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TNM.HM.R_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:56:01.004366+00:00
 -- url     : https://prove2.me/theorems/16f2607b-5494-5b84-b29c-46d0605c0fa7

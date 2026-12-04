@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_26.Thm_GlobalTheory_KerInert_npow_zpow
 -- name    : GlobalTheory.KerInert.npow_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:24.172481+00:00
 -- url     : https://prove2.me/theorems/3a26ed13-d915-5642-a140-e1e4bd7ff4c4

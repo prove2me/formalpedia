@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ae.Thm_GlobalTheory_ExpAct_evalAt_mem_adm
 -- name    : GlobalTheory.ExpAct.evalAt_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:04.865379+00:00
 -- url     : https://prove2.me/theorems/c4aebd21-8b38-5d76-835d-26c90fbe18e6

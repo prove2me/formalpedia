@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_81.Thm_GlobalTheory_Core_Rk_OrthIsom_swap_symm_mem_HR
 -- name    : GlobalTheory.Core.Rk.OrthIsom.swap_symm_mem_HR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:33:58.816866+00:00
 -- url     : https://prove2.me/theorems/958100ab-7bbb-55ad-bfc7-64c80723fd15

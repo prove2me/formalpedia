@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_81.Thm_GlobalTheory_BKLim_UnitFil_isUnit_of_congr_one
 -- name    : GlobalTheory.BKLim.UnitFil.isUnit_of_congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:43.614656+00:00
 -- url     : https://prove2.me/theorems/cb81d889-1b1d-52e9-ab9d-9faddcfeb572

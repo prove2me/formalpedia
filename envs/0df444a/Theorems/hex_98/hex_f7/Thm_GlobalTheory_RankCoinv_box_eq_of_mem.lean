@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f7.Thm_GlobalTheory_RankCoinv_box_eq_of_mem
 -- name    : GlobalTheory.RankCoinv.box_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:35:34.944622+00:00
 -- url     : https://prove2.me/theorems/98f7f795-0b83-5a13-81da-ccb06731e476

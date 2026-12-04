@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c2.Thm_GlobalTheory_CompanionTheory_Affgl_exists_monic_aeval_apply_eq_zero
 -- name    : GlobalTheory.CompanionTheory.Affgl.exists_monic_aeval_apply_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:01:32.393962+00:00
 -- url     : https://prove2.me/theorems/a6c28225-0fff-54a3-a36e-1bf7ccc94248

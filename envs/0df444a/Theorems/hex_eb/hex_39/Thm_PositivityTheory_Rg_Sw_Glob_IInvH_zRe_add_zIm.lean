@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_39.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_zRe_add_zIm
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.zRe_add_zIm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:34.641455+00:00
 -- url     : https://prove2.me/theorems/eb3969ca-f386-5239-aded-b4efc21b137d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_96.Thm_GlobalTheory_HeckeWeight_isLieImg_comb
 -- name    : GlobalTheory.HeckeWeight.isLieImg_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:01.784005+00:00
 -- url     : https://prove2.me/theorems/d296190d-2bff-5de1-abd6-4863db55a18c

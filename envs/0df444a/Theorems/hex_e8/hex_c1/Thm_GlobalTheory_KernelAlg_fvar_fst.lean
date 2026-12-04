@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c1.Thm_GlobalTheory_KernelAlg_fvar_fst
 -- name    : GlobalTheory.KernelAlg.fvar_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:49.650532+00:00
 -- url     : https://prove2.me/theorems/e8c1e56e-39ea-5252-b977-a21df0da2a9c

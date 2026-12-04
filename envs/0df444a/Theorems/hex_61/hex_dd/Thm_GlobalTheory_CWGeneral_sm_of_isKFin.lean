@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_dd.Thm_GlobalTheory_CWGeneral_sm_of_isKFin
 -- name    : GlobalTheory.CWGeneral.sm_of_isKFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:10.716529+00:00
 -- url     : https://prove2.me/theorems/61dd92b8-24f7-5637-b91f-7ca91af7de21

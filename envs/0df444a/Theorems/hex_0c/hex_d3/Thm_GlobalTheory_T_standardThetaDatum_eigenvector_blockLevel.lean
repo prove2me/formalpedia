@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d3.Thm_GlobalTheory_T_standardThetaDatum_eigenvector_blockLevel
 -- name    : GlobalTheory.T.standardThetaDatum_eigenvector_blockLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:49:04.495372+00:00
 -- url     : https://prove2.me/theorems/0cd318bc-1f86-53dc-8f95-0d039f672bfc

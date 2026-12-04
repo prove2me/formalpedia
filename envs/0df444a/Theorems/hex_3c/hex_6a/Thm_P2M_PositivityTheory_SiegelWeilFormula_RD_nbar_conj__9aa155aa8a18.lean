@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6a.Thm_P2M_PositivityTheory_SiegelWeilFormula_RD_nbar_conj__9aa155aa8a18
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_RD_nbar_conj__9aa155aa8a18
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:21:52.029719+00:00
 -- url     : https://prove2.me/theorems/3c6a13b9-76be-5cad-89a3-875fa72c15f7

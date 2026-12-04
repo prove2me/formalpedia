@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_62.Thm_GlobalTheory_LatAgree_latAt_le
 -- name    : GlobalTheory.LatAgree.latAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:43:30.999379+00:00
 -- url     : https://prove2.me/theorems/8b62e9a9-c86e-5715-bfb2-115db90e0637

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c1.Thm_GlobalTheory_HeckeExtend_exists_cong_ker
 -- name    : GlobalTheory.HeckeExtend.exists_cong_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:08.748637+00:00
 -- url     : https://prove2.me/theorems/fec1381d-5f28-5506-9fb5-e58425a8a34c

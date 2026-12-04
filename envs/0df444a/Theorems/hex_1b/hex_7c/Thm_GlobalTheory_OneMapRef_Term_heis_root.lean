@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7c.Thm_GlobalTheory_OneMapRef_Term_heis_root
 -- name    : GlobalTheory.OneMapRef.Term.heis_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:46:09.409319+00:00
 -- url     : https://prove2.me/theorems/1b7c1b7a-30f2-57d4-a449-20d317d9aead

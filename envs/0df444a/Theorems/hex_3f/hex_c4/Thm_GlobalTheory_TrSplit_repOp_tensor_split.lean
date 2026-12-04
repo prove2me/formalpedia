@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c4.Thm_GlobalTheory_TrSplit_repOp_tensor_split
 -- name    : GlobalTheory.TrSplit.repOp_tensor_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:41.135667+00:00
 -- url     : https://prove2.me/theorems/3fc4d586-d16a-508b-9288-3e0999459a5a

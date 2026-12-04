@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_59.Thm_GlobalTheory_CompanionTheory_WzFib_trace_bl
 -- name    : GlobalTheory.CompanionTheory.WzFib.trace_bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:12.930102+00:00
 -- url     : https://prove2.me/theorems/8a590c56-07a8-543c-bdf2-e0d0dfef94b7

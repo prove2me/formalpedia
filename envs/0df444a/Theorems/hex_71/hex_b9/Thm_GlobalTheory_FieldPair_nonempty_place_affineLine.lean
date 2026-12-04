@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b9.Thm_GlobalTheory_FieldPair_nonempty_place_affineLine
 -- name    : GlobalTheory.FieldPair.nonempty_place_affineLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:59.569735+00:00
 -- url     : https://prove2.me/theorems/71b97d69-4ecb-5e98-80fd-9cbf9440f5d2

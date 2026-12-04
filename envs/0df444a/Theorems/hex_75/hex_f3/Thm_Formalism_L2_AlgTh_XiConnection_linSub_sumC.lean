@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f3.Thm_Formalism_L2_AlgTh_XiConnection_linSub_sumC
 -- name    : Formalism.L2.AlgTh.XiConnection.linSub_sumC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:25.81736+00:00
 -- url     : https://prove2.me/theorems/75f3cd6f-686c-59bf-8c07-512c331ebafc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6e.Thm_GlobalTheory_ArchTens_absLe_prod
 -- name    : GlobalTheory.ArchTens.absLe_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:15.047758+00:00
 -- url     : https://prove2.me/theorems/a66ea51d-c94a-54cd-ba75-3fd947937f5d

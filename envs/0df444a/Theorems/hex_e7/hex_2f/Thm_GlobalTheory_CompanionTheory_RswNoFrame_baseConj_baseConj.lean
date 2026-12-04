@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2f.Thm_GlobalTheory_CompanionTheory_RswNoFrame_baseConj_baseConj
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.baseConj_baseConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:31:42.956353+00:00
 -- url     : https://prove2.me/theorems/e72fbc77-97c4-5fe4-af5e-19b8f72902d7

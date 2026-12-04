@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b5.Thm_GlobalTheory_PELOfUnif_exists_oAct_unif
 -- name    : GlobalTheory.PELOfUnif.exists_oAct_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:42:03.486444+00:00
 -- url     : https://prove2.me/theorems/3bb56df9-8d6b-582a-be4d-2e4096640467

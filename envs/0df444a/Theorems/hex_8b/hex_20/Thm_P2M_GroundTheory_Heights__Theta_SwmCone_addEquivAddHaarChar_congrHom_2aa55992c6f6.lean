@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_20.Thm_P2M_GroundTheory_Heights__Theta_SwmCone_addEquivAddHaarChar_congrHom_2aa55992c6f6
 -- name    : P2M_GroundTheory_Heights__Theta_SwmCone_addEquivAddHaarChar_congrHom_2aa55992c6f6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:21:30.042159+00:00
 -- url     : https://prove2.me/theorems/8b20a80f-a8ae-5030-9196-fdab309be127

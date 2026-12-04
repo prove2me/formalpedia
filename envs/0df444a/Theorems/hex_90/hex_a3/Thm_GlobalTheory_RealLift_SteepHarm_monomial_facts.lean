@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a3.Thm_GlobalTheory_RealLift_SteepHarm_monomial_facts
 -- name    : GlobalTheory.RealLift.SteepHarm.monomial_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:55.320483+00:00
 -- url     : https://prove2.me/theorems/90a31fb1-3287-513b-8656-edf76fd7ceda

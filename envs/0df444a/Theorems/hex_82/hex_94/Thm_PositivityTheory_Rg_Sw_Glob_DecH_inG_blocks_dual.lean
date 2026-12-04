@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_94.Thm_PositivityTheory_Rg_Sw_Glob_DecH_inG_blocks_dual
 -- name    : PositivityTheory.Rg.Sw.Glob.DecH.inG_blocks_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:07:45.704722+00:00
 -- url     : https://prove2.me/theorems/8294ca8c-dc39-5bb7-9f27-29efb8a4ed3f

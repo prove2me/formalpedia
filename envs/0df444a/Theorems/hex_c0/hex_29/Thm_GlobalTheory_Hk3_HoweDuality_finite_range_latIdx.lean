@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_29.Thm_GlobalTheory_Hk3_HoweDuality_finite_range_latIdx
 -- name    : GlobalTheory.Hk3.HoweDuality.finite_range_latIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:56:03.134877+00:00
 -- url     : https://prove2.me/theorems/c0293c9c-5e00-573e-8f50-96d16204cfbb

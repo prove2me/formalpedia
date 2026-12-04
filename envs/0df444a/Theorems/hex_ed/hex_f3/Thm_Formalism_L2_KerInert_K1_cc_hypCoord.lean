@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f3.Thm_Formalism_L2_KerInert_K1_cc_hypCoord
 -- name    : Formalism.L2.KerInert.K1.cc_hypCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:41:36.770486+00:00
 -- url     : https://prove2.me/theorems/edf3d540-bb5f-5740-b767-0a46bb1c37d6

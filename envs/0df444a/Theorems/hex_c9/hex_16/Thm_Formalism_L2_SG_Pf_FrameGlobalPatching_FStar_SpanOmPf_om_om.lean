@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_16.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_SpanOmPf_om_om
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.SpanOmPf.om_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:55:42.857922+00:00
 -- url     : https://prove2.me/theorems/c9168680-949c-558c-8ca3-571ab6ae4e60

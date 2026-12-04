@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b0.Thm_GlobalTheory_LeviSign_Eop_coordR
 -- name    : GlobalTheory.LeviSign.Eop_coordR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:15:34.036385+00:00
 -- url     : https://prove2.me/theorems/bdb04dbc-8967-5efb-882f-a98794d500ee

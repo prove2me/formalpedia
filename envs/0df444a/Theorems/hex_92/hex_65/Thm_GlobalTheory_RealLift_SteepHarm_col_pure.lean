@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_65.Thm_GlobalTheory_RealLift_SteepHarm_col_pure
 -- name    : GlobalTheory.RealLift.SteepHarm.col_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:04.634763+00:00
 -- url     : https://prove2.me/theorems/92655936-a014-52e1-80f9-42e53b3dc3d8

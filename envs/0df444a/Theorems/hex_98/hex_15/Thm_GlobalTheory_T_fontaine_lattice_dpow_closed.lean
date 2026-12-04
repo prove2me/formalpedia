@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_15.Thm_GlobalTheory_T_fontaine_lattice_dpow_closed
 -- name    : GlobalTheory.T.fontaine_lattice_dpow_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:47:30.010481+00:00
 -- url     : https://prove2.me/theorems/9815c23b-5ae5-562e-baec-749cf8f0b05f

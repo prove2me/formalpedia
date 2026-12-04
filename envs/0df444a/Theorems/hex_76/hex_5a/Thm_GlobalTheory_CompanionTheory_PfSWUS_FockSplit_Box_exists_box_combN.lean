@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5a.Thm_GlobalTheory_CompanionTheory_PfSWUS_FockSplit_Box_exists_box_combN
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.FockSplit.Box.exists_box_combN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:52:41.809191+00:00
 -- url     : https://prove2.me/theorems/765aa5ed-9105-5d90-b654-b17f83ea8220

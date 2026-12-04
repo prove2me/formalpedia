@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_36.Thm_GlobalTheory_HeightCounting_FormsStep_CoverPl_exists_setting_of_place
 -- name    : GlobalTheory.HeightCounting.FormsStep.CoverPl.exists_setting_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:43.231384+00:00
 -- url     : https://prove2.me/theorems/c0364273-acba-565f-9f37-dde52520d82c

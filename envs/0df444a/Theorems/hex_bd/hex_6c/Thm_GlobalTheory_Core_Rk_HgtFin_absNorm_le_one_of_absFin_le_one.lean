@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6c.Thm_GlobalTheory_Core_Rk_HgtFin_absNorm_le_one_of_absFin_le_one
 -- name    : GlobalTheory.Core.Rk.HgtFin.absNorm_le_one_of_absFin_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:55.073117+00:00
 -- url     : https://prove2.me/theorems/bd6c10f2-0f5c-5ff5-a798-f8390e1aa5ad

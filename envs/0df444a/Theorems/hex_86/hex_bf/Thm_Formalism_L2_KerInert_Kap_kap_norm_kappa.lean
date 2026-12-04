@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bf.Thm_Formalism_L2_KerInert_Kap_kap_norm_kappa
 -- name    : Formalism.L2.KerInert.Kap.kap_norm_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:43:21.833664+00:00
 -- url     : https://prove2.me/theorems/86bfaff1-ae1d-5ada-9aec-c0dd9df59044

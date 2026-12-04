@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_43.Thm_GlobalTheory_FunObj_rowId_ne_zero
 -- name    : GlobalTheory.FunObj.rowId_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:01:42.067529+00:00
 -- url     : https://prove2.me/theorems/9343bd4b-12d2-5fbc-b518-225c3742a3ee

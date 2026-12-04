@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dc.Thm_GlobalTheory_FlipRun_mem_support_tensT
 -- name    : GlobalTheory.FlipRun.mem_support_tensT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:13.469309+00:00
 -- url     : https://prove2.me/theorems/4bdc00f1-5391-55c7-9c85-9ed3af922e13

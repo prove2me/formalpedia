@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_01.Thm_GlobalTheory_HL_nmlOf_eq_iff_lin
 -- name    : GlobalTheory.HL.nmlOf_eq_iff_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:08:23.18139+00:00
 -- url     : https://prove2.me/theorems/69013305-4deb-5fdc-a4de-41b019a9c6c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4e.Thm_GlobalTheory_Core_Rk_RTr_cuspFormsArchimedeanKFinite_rightTranslate_finite
 -- name    : GlobalTheory.Core.Rk.RTr.cuspFormsArchimedeanKFinite_rightTranslate_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:08.371567+00:00
 -- url     : https://prove2.me/theorems/294ef8ad-6ab7-5baf-923d-0167b10102e7

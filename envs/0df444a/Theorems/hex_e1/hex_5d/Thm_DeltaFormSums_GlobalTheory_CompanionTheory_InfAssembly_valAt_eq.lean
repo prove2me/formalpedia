@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5d.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_valAt_eq
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.valAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:41:47.264232+00:00
 -- url     : https://prove2.me/theorems/e15dcb87-16e8-54f5-bf6c-121b5b32f607

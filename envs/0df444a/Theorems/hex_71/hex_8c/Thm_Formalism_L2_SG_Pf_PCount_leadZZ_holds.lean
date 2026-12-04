@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8c.Thm_Formalism_L2_SG_Pf_PCount_leadZZ_holds
 -- name    : Formalism.L2.SG.Pf.PCount.leadZZ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:19:41.484078+00:00
 -- url     : https://prove2.me/theorems/718cafa0-4589-596b-b038-9edd3d75a7f1

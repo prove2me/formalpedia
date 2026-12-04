@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5e.Thm_GlobalTheory_T_exists_reduced_effective_cartierDivisor_pullback
 -- name    : GlobalTheory.T.exists_reduced_effective_cartierDivisor_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:39:32.50552+00:00
 -- url     : https://prove2.me/theorems/265edf68-4d30-5686-8357-06e98ebe1642

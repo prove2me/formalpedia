@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_00.Thm_Formalism_L2_KerInert_WAP_locInt_of_tens
 -- name    : Formalism.L2.KerInert.WAP.locInt_of_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:22.7797+00:00
 -- url     : https://prove2.me/theorems/4700273e-9034-5451-9910-2ff1a166bb4a

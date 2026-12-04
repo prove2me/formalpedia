@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_37.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LprEx_scal_move
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.LprEx.scal_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:46.584545+00:00
 -- url     : https://prove2.me/theorems/e0372127-48a7-5665-92e7-1a14c762ddf2

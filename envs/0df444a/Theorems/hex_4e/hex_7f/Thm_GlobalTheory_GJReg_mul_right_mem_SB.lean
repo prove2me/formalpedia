@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7f.Thm_GlobalTheory_GJReg_mul_right_mem_SB
 -- name    : GlobalTheory.GJReg.mul_right_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:00.853158+00:00
 -- url     : https://prove2.me/theorems/4e7f4293-a8c6-5135-8c14-ac876224d390

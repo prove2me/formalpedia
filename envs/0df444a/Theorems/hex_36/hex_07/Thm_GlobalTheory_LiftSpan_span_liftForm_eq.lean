@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_07.Thm_GlobalTheory_LiftSpan_span_liftForm_eq
 -- name    : GlobalTheory.LiftSpan.span_liftForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:16:36.510379+00:00
 -- url     : https://prove2.me/theorems/3607b051-14b0-598b-87e0-d7ef21c05dea

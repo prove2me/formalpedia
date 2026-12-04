@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f1.Thm_GlobalTheory_SumSize_TopInt_kerLoss_nonneg
 -- name    : GlobalTheory.SumSize.TopInt.kerLoss_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:41.273221+00:00
 -- url     : https://prove2.me/theorems/eaf14a70-fc2c-5a6b-9e4e-a81a33a32adc

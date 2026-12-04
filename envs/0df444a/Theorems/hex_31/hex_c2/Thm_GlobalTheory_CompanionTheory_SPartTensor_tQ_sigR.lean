@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c2.Thm_GlobalTheory_CompanionTheory_SPartTensor_tQ_sigR
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.tQ_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:28.38362+00:00
 -- url     : https://prove2.me/theorems/31c21851-c88d-5d6a-bfe8-6a5b7691952b

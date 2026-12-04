@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5c.Thm_GlobalTheory_TensIrr_Jm_conjTranspose
 -- name    : GlobalTheory.TensIrr.Jm_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:21.149463+00:00
 -- url     : https://prove2.me/theorems/9f5c5478-19c1-56bd-b93a-f3bbd3105c52

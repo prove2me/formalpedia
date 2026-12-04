@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_90.Thm_GlobalTheory_CompanionTheory_BruhatCell_repMat_unitary
 -- name    : GlobalTheory.CompanionTheory.BruhatCell.repMat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:07:12.626322+00:00
 -- url     : https://prove2.me/theorems/d590f814-e29a-43e4-8f1a-8939b1491036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e2.Thm_GlobalTheory_HeightDefinite_Generic_pn_generic
 -- name    : GlobalTheory.HeightDefinite.Generic.pn_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:27:11.631558+00:00
 -- url     : https://prove2.me/theorems/30e2133d-f32c-579c-8e4e-94655060f142

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d7.Thm_GlobalTheory_T_schwartz_arch_continuous_integrable
 -- name    : GlobalTheory.T.schwartz_arch_continuous_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:21:23.253928+00:00
 -- url     : https://prove2.me/theorems/76d73f66-1f58-5a4f-bb7a-bf856b5a86fe

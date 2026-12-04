@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4c.Thm_GlobalTheory_CuspTraceSum_hasSum_multIn_repTrace
 -- name    : GlobalTheory.CuspTraceSum.hasSum_multIn_repTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:11.705383+00:00
 -- url     : https://prove2.me/theorems/a74c840d-e6b0-52e2-831e-dd1c1f080335

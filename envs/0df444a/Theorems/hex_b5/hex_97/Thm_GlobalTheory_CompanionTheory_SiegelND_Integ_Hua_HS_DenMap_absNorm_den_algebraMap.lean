@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_97.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_DenMap_absNorm_den_algebraMap
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.DenMap.absNorm_den_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:15.998928+00:00
 -- url     : https://prove2.me/theorems/b597bae5-335b-550a-8c74-77ffa1666551

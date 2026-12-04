@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4d.Thm_GlobalTheory_HarmLift_lemB
 -- name    : GlobalTheory.HarmLift.lemB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:12.584517+00:00
 -- url     : https://prove2.me/theorems/f04d4c5d-d86a-5a77-a168-c9920b6fd6ec

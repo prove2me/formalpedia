@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6a.Thm_GlobalTheory_ColApprox_exists_germ_close
 -- name    : GlobalTheory.ColApprox.exists_germ_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:02:34.837537+00:00
 -- url     : https://prove2.me/theorems/bb6a5fc1-c237-588e-9f58-bb5a02fe7ea6

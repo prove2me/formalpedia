@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8c.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_first_cons
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.first_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:19.573363+00:00
 -- url     : https://prove2.me/theorems/f68c0326-897d-520f-bd14-19f5d7e5f83c

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_extension_boundary_puncture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-03T11:42:42.382198+00:00
 -- url     : https://prove2.me/submissions/e204762e-7da3-4f27-98d4-01a4aaa93b3f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_da.hex_be.Thm_FiniteEnergyPlane_exists_norm_sub_one_mul_gradNorm_le_boundary_puncture

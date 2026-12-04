@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3a.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Basic_gact_mem_framesE
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Basic.gact_mem_framesE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:25:04.462479+00:00
 -- url     : https://prove2.me/theorems/773aa10b-e605-53e4-a5d2-859167eb99f8

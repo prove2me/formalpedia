@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0a.Thm_GlobalTheory_Hk3_ShiftPhase_shift
 -- name    : GlobalTheory.Hk3.ShiftPhase.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:31.904843+00:00
 -- url     : https://prove2.me/theorems/ea0a5999-5c47-5a65-b99f-5c4c595f2c9e

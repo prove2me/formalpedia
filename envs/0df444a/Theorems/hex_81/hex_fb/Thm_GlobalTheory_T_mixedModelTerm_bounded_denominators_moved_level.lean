@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fb.Thm_GlobalTheory_T_mixedModelTerm_bounded_denominators_moved_level
 -- name    : GlobalTheory.T.mixedModelTerm_bounded_denominators_moved_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:17:25.558479+00:00
 -- url     : https://prove2.me/theorems/81fb11cc-ef6e-53f0-9e5c-a4b2181f44a2

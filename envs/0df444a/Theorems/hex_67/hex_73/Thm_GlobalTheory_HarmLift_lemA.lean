@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_73.Thm_GlobalTheory_HarmLift_lemA
 -- name    : GlobalTheory.HarmLift.lemA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:07.516378+00:00
 -- url     : https://prove2.me/theorems/6773a2a7-2618-569a-9752-523566e7b9af

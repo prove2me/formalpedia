@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_82.Thm_Formalism_L2_KerInert_conjugation_extension_inert
 -- name    : Formalism.L2.KerInert.conjugation_extension_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:18:16.742486+00:00
 -- url     : https://prove2.me/theorems/1382bf65-cab7-53e7-933b-d1fcb086511e

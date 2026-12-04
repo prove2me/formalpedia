@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_36.Thm_GlobalTheory_DefLiftHecke_theta_form
 -- name    : GlobalTheory.DefLiftHecke.theta_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:38:08.356962+00:00
 -- url     : https://prove2.me/theorems/e1366aad-e869-56ab-8e2b-c73e0f48fe55

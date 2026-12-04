@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_bc.Thm_GlobalTheory_HeightCounting_FitTw_psiL_gal
 -- name    : GlobalTheory.HeightCounting.FitTw.psiL_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:42.123807+00:00
 -- url     : https://prove2.me/theorems/45bc4657-8b79-5dfc-bc45-b27d5ee9bd63

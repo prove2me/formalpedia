@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.JA.rho_projection_existence
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T18:52:09.744866+00:00
+-- url     : https://prove2.me/submissions/0df237f8-9aa4-4a26-a3dd-224a16a91cb5
+
+import Definitions.hex_63.hex_d9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJA
+import Definitions.hex_92.hex_68.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoAssembly
+import Definitions.hex_cd.hex_8d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoFrameLoc
+import Definitions.hex_32.hex_d7.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoCapSmooth
+import Definitions.hex_c3.hex_99.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoEigOrth
+import Definitions.hex_aa.hex_25.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoLagrange
+import Definitions.hex_e8.hex_f5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoExists
+import Theorems.hex_cb.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_FL_frame_locality_holds
+import Theorems.hex_b6.hex_2d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_capacity_smoothness_holds
+import Theorems.hex_d1.hex_5e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_eigenvector_orthogonality_holds
+import Theorems.hex_3f.hex_03.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_frame_locality_holds
+import Theorems.hex_42.hex_57.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_lagrange_annihilation
+import Theorems.hex_35.hex_30.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_pRhoExists_of_cut
+import Theorems.hex_51.hex_4f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_rho_projection_assembly
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.JA
+namespace Formalism.FourierDecayAlt.P.CutMP.JA
+theorem _root_.solution : PRho.PRhoExists :=
+  PRhoCut.pRhoExists_of_cut PRhoCut.rho_projection_assembly PRhoCut.frame_locality_holds PRhoCut.capacity_smoothness_holds
+    PRhoCut.eigenvector_orthogonality_holds PRhoCut.lagrange_annihilation
+end Formalism.FourierDecayAlt.P.CutMP.JA

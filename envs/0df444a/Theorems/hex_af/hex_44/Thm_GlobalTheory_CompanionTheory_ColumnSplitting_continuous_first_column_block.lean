@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_44.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_continuous_first_column_block
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.continuous_first_column_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:24.903356+00:00
 -- url     : https://prove2.me/theorems/af449df9-d6fd-5ca4-8c1a-4f11a610352c

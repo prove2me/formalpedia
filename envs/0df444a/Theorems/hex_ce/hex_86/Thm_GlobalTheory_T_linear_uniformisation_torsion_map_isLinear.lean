@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_86.Thm_GlobalTheory_T_linear_uniformisation_torsion_map_isLinear
 -- name    : GlobalTheory.T.linear_uniformisation_torsion_map_isLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:45.016649+00:00
 -- url     : https://prove2.me/theorems/ce861567-2f6c-5231-b655-0aeb68ec7f11

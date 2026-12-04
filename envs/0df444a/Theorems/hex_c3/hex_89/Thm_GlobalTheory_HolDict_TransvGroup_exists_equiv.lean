@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_89.Thm_GlobalTheory_HolDict_TransvGroup_exists_equiv
 -- name    : GlobalTheory.HolDict.TransvGroup.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:05:18.990178+00:00
 -- url     : https://prove2.me/theorems/c389245d-d4e8-5403-99fd-5a9a1f6d92d4

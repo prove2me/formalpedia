@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_40.Thm_GlobalTheory_ArchRec_EnumBlocks_parOf_eq
 -- name    : GlobalTheory.ArchRec.EnumBlocks.parOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:10.523852+00:00
 -- url     : https://prove2.me/theorems/c540e671-49dd-5fa4-844a-e2f479befc36

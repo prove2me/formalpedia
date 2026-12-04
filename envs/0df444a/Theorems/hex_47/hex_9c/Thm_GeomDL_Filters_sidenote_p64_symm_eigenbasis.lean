@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9c.Thm_GeomDL_Filters_sidenote_p64_symm_eigenbasis
 -- name    : GeomDL.Filters.sidenote_p64_symm_eigenbasis
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T18:14:24.996808+00:00
 -- url     : https://prove2.me/theorems/479c84f9-f1e7-49f4-b3f0-8c79e4fd0ba8

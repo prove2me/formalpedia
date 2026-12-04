@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_90.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_continuous_zp
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.continuous_zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:04.287052+00:00
 -- url     : https://prove2.me/theorems/d290dab9-2b35-571c-b775-69c0c4234918

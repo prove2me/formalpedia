@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_09.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_StageVal_stageInt_primV
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.StageVal.stageInt_primV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:22:16.359145+00:00
 -- url     : https://prove2.me/theorems/8e09c86f-9ff4-51c2-bdd0-9d0f1665d306

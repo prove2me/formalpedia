@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c0.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_continuous_mat2
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.continuous_mat2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:28:18.162183+00:00
 -- url     : https://prove2.me/theorems/40c061ab-da61-5b8b-b785-e298600e8543

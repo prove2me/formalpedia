@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a9.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_ContentScale_coordK_map_mul
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.ContentScale.coordK_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:23:09.050575+00:00
 -- url     : https://prove2.me/theorems/56a921db-1442-566b-b5d1-8126a1eb24da

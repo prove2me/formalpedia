@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9d.Thm_GlobalTheory_TraceSep_coeff_eq_zero_of_sum_trace_eq_zero
 -- name    : GlobalTheory.TraceSep.coeff_eq_zero_of_sum_trace_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:09:54.334834+00:00
 -- url     : https://prove2.me/theorems/4a9dc23c-bdb9-506d-80a9-e5c3d93351d1

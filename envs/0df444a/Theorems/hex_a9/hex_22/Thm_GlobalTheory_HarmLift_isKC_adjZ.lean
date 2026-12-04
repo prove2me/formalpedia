@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_22.Thm_GlobalTheory_HarmLift_isKC_adjZ
 -- name    : GlobalTheory.HarmLift.isKC_adjZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:58.223249+00:00
 -- url     : https://prove2.me/theorems/a9225e38-a1bd-514e-9946-381a7e0526a0

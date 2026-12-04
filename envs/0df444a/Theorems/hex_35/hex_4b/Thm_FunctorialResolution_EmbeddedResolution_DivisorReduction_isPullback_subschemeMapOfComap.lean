@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4b.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_isPullback_subschemeMapOfComap
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.isPullback_subschemeMapOfComap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:34:43.466578+00:00
 -- url     : https://prove2.me/theorems/354be883-bfe5-5966-a7c4-e6214c3431ff

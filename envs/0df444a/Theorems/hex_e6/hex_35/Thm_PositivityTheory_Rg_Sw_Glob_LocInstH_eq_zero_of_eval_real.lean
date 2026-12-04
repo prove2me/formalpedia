@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_35.Thm_PositivityTheory_Rg_Sw_Glob_LocInstH_eq_zero_of_eval_real
 -- name    : PositivityTheory.Rg.Sw.Glob.LocInstH.eq_zero_of_eval_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:10:46.317074+00:00
 -- url     : https://prove2.me/theorems/e635d5cd-6ea5-567e-8dec-e4be53900e61

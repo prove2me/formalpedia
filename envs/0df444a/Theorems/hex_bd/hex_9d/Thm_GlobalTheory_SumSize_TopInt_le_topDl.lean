@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_9d.Thm_GlobalTheory_SumSize_TopInt_le_topDl
 -- name    : GlobalTheory.SumSize.TopInt.le_topDl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:27.79435+00:00
 -- url     : https://prove2.me/theorems/bd9d014b-9525-51d8-83a2-7724b7fc9b50

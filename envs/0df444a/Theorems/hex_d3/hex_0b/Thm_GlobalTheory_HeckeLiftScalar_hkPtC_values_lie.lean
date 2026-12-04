@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_0b.Thm_GlobalTheory_HeckeLiftScalar_hkPtC_values_lie
 -- name    : GlobalTheory.HeckeLiftScalar.hkPtC_values_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:00:15.806638+00:00
 -- url     : https://prove2.me/theorems/d30bacb9-6a74-5402-a433-a662651f3217

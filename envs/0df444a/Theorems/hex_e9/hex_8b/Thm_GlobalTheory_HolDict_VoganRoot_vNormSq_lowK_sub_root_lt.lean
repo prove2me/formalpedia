@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8b.Thm_GlobalTheory_HolDict_VoganRoot_vNormSq_lowK_sub_root_lt
 -- name    : GlobalTheory.HolDict.VoganRoot.vNormSq_lowK_sub_root_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:13.552924+00:00
 -- url     : https://prove2.me/theorems/e98b47f4-e963-542d-a2f8-f5c861f69b6c

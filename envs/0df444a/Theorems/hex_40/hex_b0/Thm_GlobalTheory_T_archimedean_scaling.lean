@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b0.Thm_GlobalTheory_T_archimedean_scaling
 -- name    : GlobalTheory.T.archimedean_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:30:46.284219+00:00
 -- url     : https://prove2.me/theorems/40b033d9-1e7f-5b76-9f76-2c329ddecc33

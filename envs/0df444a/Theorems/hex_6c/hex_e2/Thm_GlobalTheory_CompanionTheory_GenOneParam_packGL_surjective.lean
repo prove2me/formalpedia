@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e2.Thm_GlobalTheory_CompanionTheory_GenOneParam_packGL_surjective
 -- name    : GlobalTheory.CompanionTheory.GenOneParam.packGL_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:41:25.688066+00:00
 -- url     : https://prove2.me/theorems/6ce2a2de-56ed-53a3-8cdd-415ce5dda545

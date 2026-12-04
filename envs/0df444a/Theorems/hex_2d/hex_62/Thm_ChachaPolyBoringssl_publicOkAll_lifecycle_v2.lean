@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_62.Thm_ChachaPolyBoringssl_publicOkAll_lifecycle_v2
 -- name    : ChachaPolyBoringssl.publicOkAll_lifecycle_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:27:25.953912+00:00
 -- url     : https://prove2.me/theorems/2d62bc6f-7219-54a9-bb49-2f21adbb9292

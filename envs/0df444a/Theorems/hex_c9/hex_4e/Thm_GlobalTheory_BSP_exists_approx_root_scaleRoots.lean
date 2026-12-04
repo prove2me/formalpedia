@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_4e.Thm_GlobalTheory_BSP_exists_approx_root_scaleRoots
 -- name    : GlobalTheory.BSP.exists_approx_root_scaleRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:36.437492+00:00
 -- url     : https://prove2.me/theorems/c94e1dea-f61d-5087-8879-d5ce7b7dfbd5

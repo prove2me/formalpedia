@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fd.Thm_GlobalTheory_HeisDer_hasDerivAt_of_bound
 -- name    : GlobalTheory.HeisDer.hasDerivAt_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:44:46.580923+00:00
 -- url     : https://prove2.me/theorems/27fd6fc8-48e3-53c7-8dbf-9a1907227f0c

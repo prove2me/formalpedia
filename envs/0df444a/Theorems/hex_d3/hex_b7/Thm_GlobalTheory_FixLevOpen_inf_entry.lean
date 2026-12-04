@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b7.Thm_GlobalTheory_FixLevOpen_inf_entry
 -- name    : GlobalTheory.FixLevOpen.inf_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:16.45848+00:00
 -- url     : https://prove2.me/theorems/d3b7252d-da20-5dc2-aba6-28b54bab67f1

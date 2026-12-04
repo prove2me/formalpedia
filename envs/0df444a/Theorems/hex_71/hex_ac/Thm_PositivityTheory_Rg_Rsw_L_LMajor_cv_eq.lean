@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ac.Thm_PositivityTheory_Rg_Rsw_L_LMajor_cv_eq
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.cv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:31:57.806244+00:00
 -- url     : https://prove2.me/theorems/71acd1be-23da-5c8f-a202-4ce52573d693

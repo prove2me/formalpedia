@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2e.Thm_KnillLaflammeQEC_eq_24_25
 -- name    : KnillLaflammeQEC.eq_24_25
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T15:21:19.543976+00:00
 -- url     : https://prove2.me/theorems/8d2e9415-7e5e-4413-bad0-0cc8ee9bad90

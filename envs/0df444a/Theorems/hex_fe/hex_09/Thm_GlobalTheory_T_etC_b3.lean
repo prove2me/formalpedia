@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_09.Thm_GlobalTheory_T_etC_b3
 -- name    : GlobalTheory.T.etC_b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:47:02.448855+00:00
 -- url     : https://prove2.me/theorems/fe09d00d-6907-54b2-a16f-4e2039bdc943

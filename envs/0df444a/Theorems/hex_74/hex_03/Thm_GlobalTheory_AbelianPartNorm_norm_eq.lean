@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_03.Thm_GlobalTheory_AbelianPartNorm_norm_eq
 -- name    : GlobalTheory.AbelianPartNorm.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:29:15.13304+00:00
 -- url     : https://prove2.me/theorems/74036a00-d20a-5bc7-889e-2f8bf5bd64f3

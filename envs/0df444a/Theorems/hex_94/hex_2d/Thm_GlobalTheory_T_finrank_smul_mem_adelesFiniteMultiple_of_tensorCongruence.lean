@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2d.Thm_GlobalTheory_T_finrank_smul_mem_adelesFiniteMultiple_of_tensorCongruence
 -- name    : GlobalTheory.T.finrank_smul_mem_adelesFiniteMultiple_of_tensorCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:53:04.756153+00:00
 -- url     : https://prove2.me/theorems/942dbd39-20be-5bf1-80ea-27f829a5bba2

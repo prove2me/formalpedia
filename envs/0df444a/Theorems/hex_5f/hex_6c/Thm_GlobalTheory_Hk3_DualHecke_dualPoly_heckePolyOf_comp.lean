@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_6c.Thm_GlobalTheory_Hk3_DualHecke_dualPoly_heckePolyOf_comp
 -- name    : GlobalTheory.Hk3.DualHecke.dualPoly_heckePolyOf_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:37.461318+00:00
 -- url     : https://prove2.me/theorems/5f6cf278-16a3-5a2a-9be1-65708d548684

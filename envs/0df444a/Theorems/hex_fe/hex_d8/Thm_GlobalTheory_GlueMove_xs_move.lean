@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d8.Thm_GlobalTheory_GlueMove_xs_move
 -- name    : GlobalTheory.GlueMove.xs_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:24.954047+00:00
 -- url     : https://prove2.me/theorems/fed87991-f2f5-5993-94b7-1f7e3cff8b06

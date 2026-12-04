@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_64.Thm_GlobalTheory_LeviVec_dbas_eq
 -- name    : GlobalTheory.LeviVec.dbas_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:54.134271+00:00
 -- url     : https://prove2.me/theorems/a964e8b2-3185-5551-9737-418005086ab1

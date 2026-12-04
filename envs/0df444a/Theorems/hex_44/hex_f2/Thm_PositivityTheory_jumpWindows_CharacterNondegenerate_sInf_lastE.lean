@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f2.Thm_PositivityTheory_jumpWindows_CharacterNondegenerate_sInf_lastE
 -- name    : PositivityTheory.jumpWindows.CharacterNondegenerate.sInf_lastE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:32.803381+00:00
 -- url     : https://prove2.me/theorems/44f2e3fb-8d0c-51f7-ab66-bdef1d67cb44

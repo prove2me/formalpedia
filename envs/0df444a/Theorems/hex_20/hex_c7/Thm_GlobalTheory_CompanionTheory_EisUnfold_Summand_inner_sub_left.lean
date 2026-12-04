@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c7.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_inner_sub_left
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.inner_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:01:31.635581+00:00
 -- url     : https://prove2.me/theorems/20c7ad89-a138-503a-a818-2a163048f8ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_aa.Thm_GlobalTheory_Core_Rk_IwSplit_keepsDiag_of_pairing
 -- name    : GlobalTheory.Core.Rk.IwSplit.keepsDiag_of_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:22.160591+00:00
 -- url     : https://prove2.me/theorems/b0aa86e1-fa36-580d-8733-89ba5f062e92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3a.Thm_GlobalTheory_NL_LatFil_crd_compKer
 -- name    : GlobalTheory.NL.LatFil.crd_compKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:06:31.569466+00:00
 -- url     : https://prove2.me/theorems/983ae52f-86fe-56b2-af2e-be9a3e358fcb

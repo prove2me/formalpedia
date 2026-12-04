@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_89.Thm_GlobalTheory_EtaleFrob_phi_basis
 -- name    : GlobalTheory.EtaleFrob.phi_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:18:04.253061+00:00
 -- url     : https://prove2.me/theorems/ac891733-eea2-5cde-99be-7fb5df3d1ea4

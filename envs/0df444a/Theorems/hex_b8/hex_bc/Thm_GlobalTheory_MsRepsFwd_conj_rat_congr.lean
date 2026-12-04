@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_bc.Thm_GlobalTheory_MsRepsFwd_conj_rat_congr
 -- name    : GlobalTheory.MsRepsFwd.conj_rat_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:56.265631+00:00
 -- url     : https://prove2.me/theorems/b8bcad6c-c142-5edc-b831-91762adc2317

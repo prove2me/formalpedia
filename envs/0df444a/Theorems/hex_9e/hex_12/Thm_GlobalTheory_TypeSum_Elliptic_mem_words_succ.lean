@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_12.Thm_GlobalTheory_TypeSum_Elliptic_mem_words_succ
 -- name    : GlobalTheory.TypeSum.Elliptic.mem_words_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:07.243478+00:00
 -- url     : https://prove2.me/theorems/9e12b141-7d8e-524d-8ae2-a4f7a9fe998c

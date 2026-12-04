@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ba.Thm_Formalism_L2_AlgTh_linScale
 -- name    : Formalism.L2.AlgTh.linScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:31.8441+00:00
 -- url     : https://prove2.me/theorems/aeba2ffd-c1e3-5e21-a16a-892af74dbdc4

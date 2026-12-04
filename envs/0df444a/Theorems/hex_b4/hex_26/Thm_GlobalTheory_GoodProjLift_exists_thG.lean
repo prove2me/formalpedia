@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_26.Thm_GlobalTheory_GoodProjLift_exists_thG
 -- name    : GlobalTheory.GoodProjLift.exists_thG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:02:29.971259+00:00
 -- url     : https://prove2.me/theorems/b4267c88-5898-5db1-889d-ae059f8088e8

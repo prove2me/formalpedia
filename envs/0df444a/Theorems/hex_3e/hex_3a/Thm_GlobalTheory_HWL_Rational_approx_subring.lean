@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3a.Thm_GlobalTheory_HWL_Rational_approx_subring
 -- name    : GlobalTheory.HWL.Rational.approx_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:09:16.332801+00:00
 -- url     : https://prove2.me/theorems/3e3a228d-0e66-5bad-9bb1-90502cf1e6ef

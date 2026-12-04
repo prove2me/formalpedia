@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_52.Thm_GlobalTheory_PosBaseChange_dim_eq
 -- name    : GlobalTheory.PosBaseChange.dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:37.897698+00:00
 -- url     : https://prove2.me/theorems/62521565-15b8-5056-8438-1d262f0dc895

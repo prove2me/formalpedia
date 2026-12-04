@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e2.Thm_GlobalTheory_CompanionTheory_SiegelDecay_ratio_le_all
 -- name    : GlobalTheory.CompanionTheory.SiegelDecay.ratio_le_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:09:58.718103+00:00
 -- url     : https://prove2.me/theorems/bae203c8-07f8-540a-8259-9e3f559beda9

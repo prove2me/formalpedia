@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_24.Thm_FunctorialResolution_EmbeddedResolution_eq_of_mem_closure_singleton_of_maximal_irreducible
 -- name    : FunctorialResolution.EmbeddedResolution.eq_of_mem_closure_singleton_of_maximal_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:49.011169+00:00
 -- url     : https://prove2.me/theorems/2324a1bb-6fd4-5f66-9297-a8be56210d94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_82.Thm_ChachaPolyBoringssl_exists_polyRep_internalOkAll_CRYPTO_poly1305_v2
 -- name    : ChachaPolyBoringssl.exists_polyRep_internalOkAll_CRYPTO_poly1305_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:23:10.134606+00:00
 -- url     : https://prove2.me/theorems/55828e8c-ad68-5bd2-87fc-229eab3d61d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1e.Thm_GlobalTheory_HkFam_KerSch_range_subset_iff
 -- name    : GlobalTheory.HkFam.KerSch.range_subset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:41.07326+00:00
 -- url     : https://prove2.me/theorems/c01e2587-1eb8-508b-b9eb-0ef8c1376260

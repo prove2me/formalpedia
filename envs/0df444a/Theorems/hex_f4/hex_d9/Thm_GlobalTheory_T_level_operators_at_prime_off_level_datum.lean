@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d9.Thm_GlobalTheory_T_level_operators_at_prime_off_level_datum
 -- name    : GlobalTheory.T.level_operators_at_prime_off_level_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:31:12.017058+00:00
 -- url     : https://prove2.me/theorems/f4d9d111-a577-553d-acd8-d3c60d722505

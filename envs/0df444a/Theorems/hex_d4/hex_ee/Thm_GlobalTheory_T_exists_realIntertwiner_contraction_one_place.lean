@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ee.Thm_GlobalTheory_T_exists_realIntertwiner_contraction_one_place
 -- name    : GlobalTheory.T.exists_realIntertwiner_contraction_one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:49:38.724957+00:00
 -- url     : https://prove2.me/theorems/d4ee80cf-e134-5a0f-b63e-11701192fdd5

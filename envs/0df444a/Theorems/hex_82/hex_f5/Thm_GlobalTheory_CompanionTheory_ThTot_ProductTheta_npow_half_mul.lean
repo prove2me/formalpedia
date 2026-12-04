@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f5.Thm_GlobalTheory_CompanionTheory_ThTot_ProductTheta_npow_half_mul
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProductTheta.npow_half_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:48.751352+00:00
 -- url     : https://prove2.me/theorems/82f50a82-c8f4-59bb-8d08-5d5b1da50982

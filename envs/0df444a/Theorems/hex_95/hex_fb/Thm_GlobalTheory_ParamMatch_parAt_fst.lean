@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_fb.Thm_GlobalTheory_ParamMatch_parAt_fst
 -- name    : GlobalTheory.ParamMatch.parAt_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:11:32.091975+00:00
 -- url     : https://prove2.me/theorems/95fb90aa-11d8-584f-bcdf-11a1d4318730

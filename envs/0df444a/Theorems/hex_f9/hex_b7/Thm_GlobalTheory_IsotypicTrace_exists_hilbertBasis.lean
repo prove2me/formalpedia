@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b7.Thm_GlobalTheory_IsotypicTrace_exists_hilbertBasis
 -- name    : GlobalTheory.IsotypicTrace.exists_hilbertBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:16:47.270704+00:00
 -- url     : https://prove2.me/theorems/f9b723b6-9135-5532-836c-998c2e9a6440

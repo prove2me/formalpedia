@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_15.hex_d0.Thm_GlobalTheory_HSNefAsymp_tendsto_log_nat_div
+-- name    : GlobalTheory.HSNefAsymp.tendsto_log_nat_div
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-04T18:54:38.671256+00:00
+-- url     : https://prove2.me/theorems/15d07725-3b57-57fb-9638-01fb996d1f34
+-- title:
+--   HSNef Asymp: tendsto log nat div
+-- statement:
+--   The HSNef Asymp construction uses the tendsto log nat div property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventuallyLeOfSmallSectionLogCountUpperBound.lean#L11-L14
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EventuallyLeOfSmallSectionLogCountUpperBound.lean#L11-L14
+
+import Mathlib
+import Definitions.hex_2f.hex_a2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SmallFam
+import Definitions.hex_10.hex_a2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SmallSecTensTriv_0eb743cfefdcebfb
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_a3.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallyLeOfSmallSectionLogCountUpperBound
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr GlobalTheory.HSNef
+open GlobalTheory GlobalTheory.HSNefAsymp
+
+theorem GlobalTheory.HSNefAsymp.tendsto_log_nat_div : Tendsto (fun m : ℕ => Real.log m / m) atTop (𝓝 0) := by sorry

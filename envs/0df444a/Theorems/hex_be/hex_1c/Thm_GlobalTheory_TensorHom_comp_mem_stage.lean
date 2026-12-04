@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1c.Thm_GlobalTheory_TensorHom_comp_mem_stage
 -- name    : GlobalTheory.TensorHom.comp_mem_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:27:29.662699+00:00
 -- url     : https://prove2.me/theorems/be1c8c79-92c9-5bd0-8d27-832374c8c3e3

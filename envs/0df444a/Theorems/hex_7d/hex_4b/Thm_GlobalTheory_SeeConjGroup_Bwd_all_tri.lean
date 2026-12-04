@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4b.Thm_GlobalTheory_SeeConjGroup_Bwd_all_tri
 -- name    : GlobalTheory.SeeConjGroup.Bwd.all_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:27.9566+00:00
 -- url     : https://prove2.me/theorems/7d4b2f0f-fe38-537e-8ac5-199c55fe4a93

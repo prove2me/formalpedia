@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_14.Thm_GlobalTheory_Chain_IoLift_CoverKernel_invRule_of_pair
 -- name    : GlobalTheory.Chain.IoLift.CoverKernel.invRule_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:01.027918+00:00
 -- url     : https://prove2.me/theorems/a8140661-360b-5089-a311-7caa50881b31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fb.Thm_Formalism_L2_KerInert_RepFrame_frameHyp_of_local
 -- name    : Formalism.L2.KerInert.RepFrame.frameHyp_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:59.128251+00:00
 -- url     : https://prove2.me/theorems/e4fb6a19-f18d-56c1-9f38-9c69d18f2bdd

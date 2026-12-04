@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_26.Thm_GlobalTheory_JetBlock_rowAct_pad
 -- name    : GlobalTheory.JetBlock.rowAct_pad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:22.686047+00:00
 -- url     : https://prove2.me/theorems/a1260883-1fb4-5e11-a67b-b34cd309efe5

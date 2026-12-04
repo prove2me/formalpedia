@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_aa.Thm_P2M_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_exists_summand__base_eq_cca2c54751b1
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_exists_summand__base_eq_cca2c54751b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:35:08.327965+00:00
 -- url     : https://prove2.me/theorems/72aafec5-b708-59af-85f5-e21649ff1f1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7e.Thm_GlobalTheory_InnerTwist_exists_fin
 -- name    : GlobalTheory.InnerTwist.exists_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:10:34.255058+00:00
 -- url     : https://prove2.me/theorems/757ec8f1-2855-5ba2-b970-dd4895adda20

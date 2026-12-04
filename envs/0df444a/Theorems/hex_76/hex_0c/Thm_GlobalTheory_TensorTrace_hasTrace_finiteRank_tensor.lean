@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0c.Thm_GlobalTheory_TensorTrace_hasTrace_finiteRank_tensor
 -- name    : GlobalTheory.TensorTrace.hasTrace_finiteRank_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:26:31.299814+00:00
 -- url     : https://prove2.me/theorems/760c9191-4e63-53fb-995e-1353e77c557d

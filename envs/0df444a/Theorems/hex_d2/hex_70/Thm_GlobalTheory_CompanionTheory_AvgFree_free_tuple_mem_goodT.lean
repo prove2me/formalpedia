@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_70.Thm_GlobalTheory_CompanionTheory_AvgFree_free_tuple_mem_goodT
 -- name    : GlobalTheory.CompanionTheory.AvgFree.free_tuple_mem_goodT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:03:20.139522+00:00
 -- url     : https://prove2.me/theorems/d2705f80-edda-55fe-8443-d97fadb94c80

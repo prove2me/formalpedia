@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_db.Thm_GlobalTheory_EtC_ClosedCover_tensorPow
 -- name    : GlobalTheory.EtC.ClosedCover.tensorPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:37:17.990355+00:00
 -- url     : https://prove2.me/theorems/46db3648-6ea4-5ddc-aa5c-8927cc081b7b

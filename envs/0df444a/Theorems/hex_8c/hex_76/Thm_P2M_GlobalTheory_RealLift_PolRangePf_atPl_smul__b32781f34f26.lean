@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_76.Thm_P2M_GlobalTheory_RealLift_PolRangePf_atPl_smul__b32781f34f26
 -- name    : P2M_GlobalTheory_RealLift_PolRangePf_atPl_smul__b32781f34f26
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:05.527631+00:00
 -- url     : https://prove2.me/theorems/8c76b929-a584-5f67-b993-42e277d4b500

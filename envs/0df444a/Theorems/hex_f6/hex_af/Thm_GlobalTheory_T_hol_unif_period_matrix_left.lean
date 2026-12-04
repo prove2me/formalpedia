@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_af.Thm_GlobalTheory_T_hol_unif_period_matrix_left
 -- name    : GlobalTheory.T.hol_unif_period_matrix_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:44:01.41563+00:00
 -- url     : https://prove2.me/theorems/f6afa7fd-3676-5e8f-89e2-18f6536b36e2

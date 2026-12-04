@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9c.Thm_GlobalTheory_ConjPlaceUnitary_cpt_conj_mem
 -- name    : GlobalTheory.ConjPlaceUnitary.cpt_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:19.725813+00:00
 -- url     : https://prove2.me/theorems/0a9c3cd5-0f06-52ba-9b9d-185b64397a58

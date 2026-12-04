@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4a.Thm_GlobalTheory_SgnIdent_lieAt_sgn
 -- name    : GlobalTheory.SgnIdent.lieAt_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:52:40.390321+00:00
 -- url     : https://prove2.me/theorems/2c4a1722-f353-5ba2-97c1-7144229ab4e4

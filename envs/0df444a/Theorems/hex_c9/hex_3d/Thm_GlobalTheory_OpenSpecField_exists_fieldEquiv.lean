@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3d.Thm_GlobalTheory_OpenSpecField_exists_fieldEquiv
 -- name    : GlobalTheory.OpenSpecField.exists_fieldEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:53:35.36851+00:00
 -- url     : https://prove2.me/theorems/c93d4fe9-14d5-59e1-b753-47bebdc2d5b6

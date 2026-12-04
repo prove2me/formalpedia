@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_24.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_sigmaFinite_parameter_product_measure
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.sigmaFinite_parameter_product_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:51.03338+00:00
 -- url     : https://prove2.me/theorems/dd244cf6-0b6f-52d9-9b71-00a7cbd25bd2

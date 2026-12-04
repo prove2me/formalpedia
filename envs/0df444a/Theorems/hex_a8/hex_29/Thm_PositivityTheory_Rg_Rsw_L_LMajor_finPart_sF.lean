@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_29.Thm_PositivityTheory_Rg_Rsw_L_LMajor_finPart_sF
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.finPart_sF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:24.050708+00:00
 -- url     : https://prove2.me/theorems/a8291678-7a8a-5ca5-8b1a-2a0043a2502f

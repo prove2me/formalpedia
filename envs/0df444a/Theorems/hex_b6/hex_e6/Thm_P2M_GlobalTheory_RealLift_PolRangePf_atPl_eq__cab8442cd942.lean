@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e6.Thm_P2M_GlobalTheory_RealLift_PolRangePf_atPl_eq__cab8442cd942
 -- name    : P2M_GlobalTheory_RealLift_PolRangePf_atPl_eq__cab8442cd942
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:09.781532+00:00
 -- url     : https://prove2.me/theorems/b6e6c53b-1299-5d09-a0c4-a37e9f5f17ed

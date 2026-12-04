@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_40.Thm_P2M_FunctorialResolution_EmbeddedResolution_range_discarded__eq_sUnion_discardedComponents_5a41a52f0d35
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_range_discarded__eq_sUnion_discardedComponents_5a41a52f0d35
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:09.0389+00:00
 -- url     : https://prove2.me/theorems/9640fa20-2302-514c-b70e-7c3da223abac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_36.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Period_psiFin_trivial
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Period.psiFin_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:54:54.723483+00:00
 -- url     : https://prove2.me/theorems/843631bd-b496-541b-ae8b-0b2aa23ef626

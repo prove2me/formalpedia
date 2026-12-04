@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a4.Thm_GlobalTheory_PairLift_isDS_flip
 -- name    : GlobalTheory.PairLift.isDS_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:06:53.911984+00:00
 -- url     : https://prove2.me/theorems/1ba49776-4fcd-56b6-b33d-f1349169b725

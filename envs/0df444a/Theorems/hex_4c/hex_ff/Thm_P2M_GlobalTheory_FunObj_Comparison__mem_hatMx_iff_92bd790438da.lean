@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ff.Thm_P2M_GlobalTheory_FunObj_Comparison__mem_hatMx_iff_92bd790438da
 -- name    : P2M_GlobalTheory_FunObj_Comparison__mem_hatMx_iff_92bd790438da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:52.447586+00:00
 -- url     : https://prove2.me/theorems/4cffceab-7bae-51d2-bf61-1feda572e260

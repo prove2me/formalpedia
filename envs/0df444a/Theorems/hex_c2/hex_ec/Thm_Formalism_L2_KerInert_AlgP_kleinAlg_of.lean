@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ec.Thm_Formalism_L2_KerInert_AlgP_kleinAlg_of
 -- name    : Formalism.L2.KerInert.AlgP.kleinAlg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:41:21.343019+00:00
 -- url     : https://prove2.me/theorems/c2ecf4fd-24f9-59f3-9a46-f43662c73bbf

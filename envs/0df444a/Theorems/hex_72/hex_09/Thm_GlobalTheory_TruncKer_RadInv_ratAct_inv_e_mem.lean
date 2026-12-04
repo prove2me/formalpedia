@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_09.Thm_GlobalTheory_TruncKer_RadInv_ratAct_inv_e_mem
 -- name    : GlobalTheory.TruncKer.RadInv.ratAct_inv_e_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:16:13.392428+00:00
 -- url     : https://prove2.me/theorems/72092aba-bdcf-5626-9501-8ab0685e179b

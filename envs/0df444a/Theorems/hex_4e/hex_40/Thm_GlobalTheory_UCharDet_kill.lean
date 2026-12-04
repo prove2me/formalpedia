@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_40.Thm_GlobalTheory_UCharDet_kill
 -- name    : GlobalTheory.UCharDet.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:57:21.035403+00:00
 -- url     : https://prove2.me/theorems/4e40ab1d-4f37-588b-b742-cc4bb3cbc991

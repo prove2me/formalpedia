@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_85.Thm_Formalism_L2_SG_Pf_AllRowsAdd_projT_holds
 -- name    : Formalism.L2.SG.Pf.AllRowsAdd.projT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:32:57.233484+00:00
 -- url     : https://prove2.me/theorems/958509d5-1b63-565e-8add-7382585aeeb0

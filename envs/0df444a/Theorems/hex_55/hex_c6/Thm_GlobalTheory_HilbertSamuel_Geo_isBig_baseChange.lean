@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c6.Thm_GlobalTheory_HilbertSamuel_Geo_isBig_baseChange
 -- name    : GlobalTheory.HilbertSamuel.Geo.isBig_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:26.303318+00:00
 -- url     : https://prove2.me/theorems/55c6c2ce-1690-5fa5-91cc-8733dac117de

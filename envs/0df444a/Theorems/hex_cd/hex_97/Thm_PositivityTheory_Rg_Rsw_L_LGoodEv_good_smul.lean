@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_97.Thm_PositivityTheory_Rg_Rsw_L_LGoodEv_good_smul
 -- name    : PositivityTheory.Rg.Rsw.L.LGoodEv.good_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:31:59.795504+00:00
 -- url     : https://prove2.me/theorems/cd97f851-87d4-54a3-9df7-835b6da1d757

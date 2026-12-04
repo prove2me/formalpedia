@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d9.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_DT_frame__exists_8f56a1d0d167
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_DT_frame__exists_8f56a1d0d167
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:48.615985+00:00
 -- url     : https://prove2.me/theorems/42d9eb36-9b4a-5274-8478-3d7943c126eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f1.Thm_GlobalTheory_CompanionTheory_TransDeriv_integrable_pair
 -- name    : GlobalTheory.CompanionTheory.TransDeriv.integrable_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:42:02.325785+00:00
 -- url     : https://prove2.me/theorems/20f175df-fdd9-5a04-bf20-5f0552c313f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f5.Thm_GlobalTheory_IsoPull_cAd_algebraMap
 -- name    : GlobalTheory.IsoPull.cAd_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:46:06.263276+00:00
 -- url     : https://prove2.me/theorems/75f5ba97-a848-5795-8587-b24376a27379

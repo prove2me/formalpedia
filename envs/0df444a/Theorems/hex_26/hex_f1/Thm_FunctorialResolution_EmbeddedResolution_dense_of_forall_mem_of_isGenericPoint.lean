@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f1.Thm_FunctorialResolution_EmbeddedResolution_dense_of_forall_mem_of_isGenericPoint
 -- name    : FunctorialResolution.EmbeddedResolution.dense_of_forall_mem_of_isGenericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:40:33.314691+00:00
 -- url     : https://prove2.me/theorems/26f1ad6d-6bb8-5815-bd16-df6a8ddd24ba

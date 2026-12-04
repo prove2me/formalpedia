@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0d.Thm_Formalism_L2_GlobalTheoryTheory_Br_hform_smul_leftB
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.hform_smul_leftB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:25:03.06786+00:00
 -- url     : https://prove2.me/theorems/cf0d0a85-baea-5959-bff4-97583824845f

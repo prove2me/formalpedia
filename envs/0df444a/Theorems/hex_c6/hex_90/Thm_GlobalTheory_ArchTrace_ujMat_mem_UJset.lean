@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_90.Thm_GlobalTheory_ArchTrace_ujMat_mem_UJset
 -- name    : GlobalTheory.ArchTrace.ujMat_mem_UJset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:59.379391+00:00
 -- url     : https://prove2.me/theorems/c6907664-b3bf-5099-8c4c-87b217e98a78

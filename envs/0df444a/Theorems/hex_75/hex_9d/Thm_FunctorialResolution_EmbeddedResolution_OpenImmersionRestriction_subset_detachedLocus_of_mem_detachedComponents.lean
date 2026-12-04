@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9d.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_subset_detachedLocus_of_mem_detachedComponents
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.subset_detachedLocus_of_mem_detachedComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:45:04.446882+00:00
 -- url     : https://prove2.me/theorems/759d96af-4b3b-535f-b279-ae43868ae475

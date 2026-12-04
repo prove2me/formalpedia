@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c1.Thm_GlobalTheory_CoverIndep_cover_rd_linearIndependent
 -- name    : GlobalTheory.CoverIndep.cover_rd_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:06.420264+00:00
 -- url     : https://prove2.me/theorems/95c1cdf6-3bed-5f33-96a1-24dcd39225c0

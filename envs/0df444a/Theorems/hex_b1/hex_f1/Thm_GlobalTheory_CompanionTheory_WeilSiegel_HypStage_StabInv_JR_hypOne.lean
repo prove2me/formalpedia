@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f1.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_StabInv_JR_hypOne
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.JR_hypOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:24:10.472175+00:00
 -- url     : https://prove2.me/theorems/b1f1769a-6ef8-5add-88fa-2d3606bf6d03

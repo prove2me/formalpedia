@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f9.Thm_GlobalTheory_AcrisDiscExt_norm_pow_mul_le
 -- name    : GlobalTheory.AcrisDiscExt.norm_pow_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:13:18.861613+00:00
 -- url     : https://prove2.me/theorems/84f90b72-13e1-5b4e-a5a2-658bc97a7f64

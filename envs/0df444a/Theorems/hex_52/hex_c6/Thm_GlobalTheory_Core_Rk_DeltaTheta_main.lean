@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c6.Thm_GlobalTheory_Core_Rk_DeltaTheta_main
 -- name    : GlobalTheory.Core.Rk.DeltaTheta.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:56.945564+00:00
 -- url     : https://prove2.me/theorems/52c6e385-5b9b-5460-a627-1e62bc09aa73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f2.Thm_GlobalTheory_InertIwasawa_fCol_map
 -- name    : GlobalTheory.InertIwasawa.fCol_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:46.967943+00:00
 -- url     : https://prove2.me/theorems/60f2cfbd-ac35-5f8b-bae7-998103af592c

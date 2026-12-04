@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4d.Thm_Formalism_L2_KerInert_K1_hasSubst_single_var_log
 -- name    : Formalism.L2.KerInert.K1.hasSubst_single_var_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:41:12.482981+00:00
 -- url     : https://prove2.me/theorems/5a4d1d8b-57f1-5c68-b090-2e53f93ea63f

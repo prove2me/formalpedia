@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_08.Thm_GlobalTheory_GlueMove_mmg_move
 -- name    : GlobalTheory.GlueMove.mmg_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:36:51.549971+00:00
 -- url     : https://prove2.me/theorems/ce081c13-5287-5644-b7f8-e706c1de7c0e

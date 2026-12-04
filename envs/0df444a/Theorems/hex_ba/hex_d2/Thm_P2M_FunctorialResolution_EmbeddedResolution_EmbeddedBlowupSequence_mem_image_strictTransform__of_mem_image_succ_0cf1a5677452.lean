@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d2.Thm_P2M_FunctorialResolution_EmbeddedResolution_EmbeddedBlowupSequence_mem_image_strictTransform__of_mem_image_succ_0cf1a5677452
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_EmbeddedBlowupSequence_mem_image_strictTransform__of_mem_image_succ_0cf1a5677452
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:50.485842+00:00
 -- url     : https://prove2.me/theorems/bad26c87-51cf-504f-a58d-155c61206cf5

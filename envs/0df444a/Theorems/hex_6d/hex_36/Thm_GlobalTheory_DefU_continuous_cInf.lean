@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_36.Thm_GlobalTheory_DefU_continuous_cInf
 -- name    : GlobalTheory.DefU.continuous_cInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:16.397934+00:00
 -- url     : https://prove2.me/theorems/6d368c64-59d0-5a90-bac7-9d912315d32f

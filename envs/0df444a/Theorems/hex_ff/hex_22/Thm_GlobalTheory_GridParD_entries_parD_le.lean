@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_22.Thm_GlobalTheory_GridParD_entries_parD_le
 -- name    : GlobalTheory.GridParD.entries_parD_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:49.482663+00:00
 -- url     : https://prove2.me/theorems/ff22b78d-ea68-5253-a744-0de0ce142c25

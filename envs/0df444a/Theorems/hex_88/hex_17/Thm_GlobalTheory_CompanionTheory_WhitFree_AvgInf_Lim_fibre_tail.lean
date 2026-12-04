@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_17.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_fibre_tail
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.fibre_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:06:58.295909+00:00
 -- url     : https://prove2.me/theorems/881711f0-d5eb-5bbd-838f-e1bcf798cf72

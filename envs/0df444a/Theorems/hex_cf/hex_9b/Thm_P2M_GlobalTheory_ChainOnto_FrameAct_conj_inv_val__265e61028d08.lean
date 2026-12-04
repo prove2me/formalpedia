@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9b.Thm_P2M_GlobalTheory_ChainOnto_FrameAct_conj_inv_val__265e61028d08
 -- name    : P2M_GlobalTheory_ChainOnto_FrameAct_conj_inv_val__265e61028d08
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:13.972363+00:00
 -- url     : https://prove2.me/theorems/cf9bb0a2-66a3-56c8-bbf6-f7b7f853d205

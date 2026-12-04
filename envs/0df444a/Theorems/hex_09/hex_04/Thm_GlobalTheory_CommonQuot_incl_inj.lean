@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_04.Thm_GlobalTheory_CommonQuot_incl_inj
 -- name    : GlobalTheory.CommonQuot.incl_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:51.634282+00:00
 -- url     : https://prove2.me/theorems/0904ee81-9d44-5234-a8a9-62c6540fb933

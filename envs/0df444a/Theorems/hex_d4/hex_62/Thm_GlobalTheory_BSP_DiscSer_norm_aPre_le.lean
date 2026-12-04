@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_62.Thm_GlobalTheory_BSP_DiscSer_norm_aPre_le
 -- name    : GlobalTheory.BSP.DiscSer.norm_aPre_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:15:38.559019+00:00
 -- url     : https://prove2.me/theorems/d46293ca-39d2-5c33-8271-7d9f04f0d116

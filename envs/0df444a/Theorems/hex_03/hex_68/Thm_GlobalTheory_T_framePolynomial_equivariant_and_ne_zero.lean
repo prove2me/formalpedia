@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_68.Thm_GlobalTheory_T_framePolynomial_equivariant_and_ne_zero
 -- name    : GlobalTheory.T.framePolynomial_equivariant_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:53:18.093036+00:00
 -- url     : https://prove2.me/theorems/03684fa2-9c08-5c17-a8c9-2c4bd1f62f75

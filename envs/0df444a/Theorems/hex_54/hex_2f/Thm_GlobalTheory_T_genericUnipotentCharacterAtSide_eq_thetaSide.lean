@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2f.Thm_GlobalTheory_T_genericUnipotentCharacterAtSide_eq_thetaSide
 -- name    : GlobalTheory.T.genericUnipotentCharacterAtSide_eq_thetaSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:42.134898+00:00
 -- url     : https://prove2.me/theorems/542f6963-69b2-55aa-b3af-906be2ffe590

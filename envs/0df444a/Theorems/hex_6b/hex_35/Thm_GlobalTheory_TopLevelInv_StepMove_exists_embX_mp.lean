@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_35.Thm_GlobalTheory_TopLevelInv_StepMove_exists_embX_mp
 -- name    : GlobalTheory.TopLevelInv.StepMove.exists_embX_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:42:36.17194+00:00
 -- url     : https://prove2.me/theorems/6b355696-1bc7-5ca8-b257-f7af71d29743

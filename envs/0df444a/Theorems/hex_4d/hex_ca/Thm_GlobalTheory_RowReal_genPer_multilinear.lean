@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ca.Thm_GlobalTheory_RowReal_genPer_multilinear
 -- name    : GlobalTheory.RowReal.genPer_multilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:12:24.248271+00:00
 -- url     : https://prove2.me/theorems/4dcae32a-9582-53a6-a491-dc626ae8e21a

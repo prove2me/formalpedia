@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_12.Thm_GlobalTheory_CompanionTheory_BruhatCell_factor_of_siegel
 -- name    : GlobalTheory.CompanionTheory.BruhatCell.factor_of_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:58:38.313015+00:00
 -- url     : https://prove2.me/theorems/511261c2-f4df-5a68-86d6-0d1b513fde5e

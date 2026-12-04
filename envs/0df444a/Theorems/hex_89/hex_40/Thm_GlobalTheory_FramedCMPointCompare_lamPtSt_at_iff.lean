@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_40.Thm_GlobalTheory_FramedCMPointCompare_lamPtSt_at_iff
 -- name    : GlobalTheory.FramedCMPointCompare.lamPtSt_at_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:46.600512+00:00
 -- url     : https://prove2.me/theorems/89406eae-de37-508d-9123-5f717801976b

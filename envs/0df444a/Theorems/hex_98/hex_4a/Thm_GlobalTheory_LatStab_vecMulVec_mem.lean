@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4a.Thm_GlobalTheory_LatStab_vecMulVec_mem
 -- name    : GlobalTheory.LatStab.vecMulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:44:13.447393+00:00
 -- url     : https://prove2.me/theorems/984a4595-4e67-509d-ae0e-a73a773273e4

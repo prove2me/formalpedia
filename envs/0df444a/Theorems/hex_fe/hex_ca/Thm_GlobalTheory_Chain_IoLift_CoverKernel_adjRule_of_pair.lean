@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ca.Thm_GlobalTheory_Chain_IoLift_CoverKernel_adjRule_of_pair
 -- name    : GlobalTheory.Chain.IoLift.CoverKernel.adjRule_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:26.003711+00:00
 -- url     : https://prove2.me/theorems/fecaf72e-f57e-52ac-a6f2-aa2a938cfed7

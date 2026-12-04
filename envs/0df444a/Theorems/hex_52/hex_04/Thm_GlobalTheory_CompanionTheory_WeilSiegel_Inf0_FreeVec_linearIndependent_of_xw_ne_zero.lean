@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_04.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Inf0_FreeVec_linearIndependent_of_xw_ne_zero
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Inf0.FreeVec.linearIndependent_of_xw_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:56.450146+00:00
 -- url     : https://prove2.me/theorems/5204c2a3-a70a-5537-a3cb-763e4c37dfa3

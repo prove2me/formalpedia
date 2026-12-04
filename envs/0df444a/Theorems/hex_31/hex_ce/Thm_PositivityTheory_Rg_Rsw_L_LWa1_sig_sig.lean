@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ce.Thm_PositivityTheory_Rg_Rsw_L_LWa1_sig_sig
 -- name    : PositivityTheory.Rg.Rsw.L.LWa1.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:24.388861+00:00
 -- url     : https://prove2.me/theorems/31ce3ca0-3499-5f33-af95-59fcc88da002

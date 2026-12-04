@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4a.Thm_GlobalTheory_T_local_lattice_volume_order_data
 -- name    : GlobalTheory.T.local_lattice_volume_order_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:05.199519+00:00
 -- url     : https://prove2.me/theorems/504ae237-9eec-5b0e-abbe-1ae51de7f3f0

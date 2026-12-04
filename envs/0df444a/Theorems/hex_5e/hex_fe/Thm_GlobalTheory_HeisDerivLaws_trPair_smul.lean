@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fe.Thm_GlobalTheory_HeisDerivLaws_trPair_smul
 -- name    : GlobalTheory.HeisDerivLaws.trPair_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:43:13.022202+00:00
 -- url     : https://prove2.me/theorems/5efe334b-4f5b-5ff0-aaa6-c27945691782

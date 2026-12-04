@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8e.Thm_GlobalTheory_InnerTwist_gfc_ext
 -- name    : GlobalTheory.InnerTwist.gfc_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:09:34.125129+00:00
 -- url     : https://prove2.me/theorems/d28e10b3-4d58-5511-8965-424bebac3c44

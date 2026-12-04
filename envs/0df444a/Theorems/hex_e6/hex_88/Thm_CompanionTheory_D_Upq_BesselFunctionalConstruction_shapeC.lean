@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_88.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_shapeC
 -- name    : CompanionTheory.D.Upq.BesselFunctionalConstruction.shapeC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:15:58.175214+00:00
 -- url     : https://prove2.me/theorems/e6881f10-b4ec-5036-bb12-210a2819eef3

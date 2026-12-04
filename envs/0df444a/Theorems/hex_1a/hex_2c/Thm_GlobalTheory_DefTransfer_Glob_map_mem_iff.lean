@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2c.Thm_GlobalTheory_DefTransfer_Glob_map_mem_iff
 -- name    : GlobalTheory.DefTransfer.Glob.map_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:20.316474+00:00
 -- url     : https://prove2.me/theorems/1a2c4d40-40e0-5206-8d8e-b4e2fd2585a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e5.Thm_GlobalTheory_T_uniformisation_adjoint_endomorphisms_commute
 -- name    : GlobalTheory.T.uniformisation_adjoint_endomorphisms_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:46:50.431433+00:00
 -- url     : https://prove2.me/theorems/7ce5077c-6ed8-5ca5-ae2b-d07bd55c8f79

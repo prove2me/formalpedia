@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1e.Thm_GlobalTheory_ConjSph_hkG_right
 -- name    : GlobalTheory.ConjSph.hkG_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:36:53.559085+00:00
 -- url     : https://prove2.me/theorems/3b1ecc84-682e-5324-aebb-dca06581243d

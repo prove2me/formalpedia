@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_86.Thm_GlobalTheory_SquareAgree_KapOnto_kapX_onto
 -- name    : GlobalTheory.SquareAgree.KapOnto.kapX_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:12.933868+00:00
 -- url     : https://prove2.me/theorems/f286b2fe-8089-5579-bee0-30b2f94a11a4

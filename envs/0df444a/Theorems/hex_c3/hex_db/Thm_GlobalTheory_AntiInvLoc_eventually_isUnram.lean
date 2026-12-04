@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_db.Thm_GlobalTheory_AntiInvLoc_eventually_isUnram
 -- name    : GlobalTheory.AntiInvLoc.eventually_isUnram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:39:25.504288+00:00
 -- url     : https://prove2.me/theorems/c3db75af-7371-54e3-933f-c799cab84831

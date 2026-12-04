@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_91.Thm_GlobalTheory_Chain_IoLift_FinTensor_derT_mapFactor
 -- name    : GlobalTheory.Chain.IoLift.FinTensor.derT_mapFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:05.184521+00:00
 -- url     : https://prove2.me/theorems/0c91b507-deec-5533-9720-2293f469945a

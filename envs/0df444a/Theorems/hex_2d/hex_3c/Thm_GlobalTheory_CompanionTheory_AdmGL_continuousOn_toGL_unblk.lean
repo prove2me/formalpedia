@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3c.Thm_GlobalTheory_CompanionTheory_AdmGL_continuousOn_toGL_unblk
 -- name    : GlobalTheory.CompanionTheory.AdmGL.continuousOn_toGL_unblk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:13.423004+00:00
 -- url     : https://prove2.me/theorems/2d3ceb80-58b9-544b-a84d-de0337b0366b

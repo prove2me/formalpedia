@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f8.Thm_Formalism_L2_AlgTh_XiConnection_trace_eq
 -- name    : Formalism.L2.AlgTh.XiConnection.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:15:21.338505+00:00
 -- url     : https://prove2.me/theorems/91f8a96f-c25e-5635-97eb-8c9f8c9e7f20

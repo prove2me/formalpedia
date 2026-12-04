@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c3.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_orderAtLeastLocus_inter_ker_support_eq_empty_of_comap
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.orderAtLeastLocus_inter_ker_support_eq_empty_of_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:34:56.485939+00:00
 -- url     : https://prove2.me/theorems/62c390dc-48b2-5035-902d-d84b7303ad23

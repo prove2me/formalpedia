@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_90.Thm_GlobalTheory_IdxDet_relIndex_mulVec
 -- name    : GlobalTheory.IdxDet.relIndex_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:16:33.990179+00:00
 -- url     : https://prove2.me/theorems/b790303e-75c0-5f3f-8207-f8be65167d66

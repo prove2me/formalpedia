@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f0.Thm_GlobalTheory_PathCut_onGrid_snoc
 -- name    : GlobalTheory.PathCut.onGrid_snoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:40:55.263522+00:00
 -- url     : https://prove2.me/theorems/9af0497a-a701-5613-8d8a-2bafbea1d65a

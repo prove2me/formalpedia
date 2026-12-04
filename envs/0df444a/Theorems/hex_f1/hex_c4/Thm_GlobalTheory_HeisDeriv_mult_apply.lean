@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c4.Thm_GlobalTheory_HeisDeriv_mult_apply
 -- name    : GlobalTheory.HeisDeriv.mult_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:44:22.203483+00:00
 -- url     : https://prove2.me/theorems/f1c4d51a-5eb0-5679-9f19-9b2db921f0b0

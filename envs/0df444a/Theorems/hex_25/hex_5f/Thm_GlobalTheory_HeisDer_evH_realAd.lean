@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5f.Thm_GlobalTheory_HeisDer_evH_realAd
 -- name    : GlobalTheory.HeisDer.evH_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:44:48.034636+00:00
 -- url     : https://prove2.me/theorems/255f72e9-a5ef-56a2-9eec-de56dab35718

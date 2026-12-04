@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d0.Thm_GlobalTheory_T_unit_scaling_compact_free_set
 -- name    : GlobalTheory.T.unit_scaling_compact_free_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:10:51.92572+00:00
 -- url     : https://prove2.me/theorems/53d0822d-5704-5478-8665-378a41818efe

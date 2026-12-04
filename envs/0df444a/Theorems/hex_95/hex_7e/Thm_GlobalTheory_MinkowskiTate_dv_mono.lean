@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_7e.Thm_GlobalTheory_MinkowskiTate_dv_mono
 -- name    : GlobalTheory.MinkowskiTate.dv_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:59.478482+00:00
 -- url     : https://prove2.me/theorems/957e98ff-1626-5de3-baef-5a0d3fd3d92d

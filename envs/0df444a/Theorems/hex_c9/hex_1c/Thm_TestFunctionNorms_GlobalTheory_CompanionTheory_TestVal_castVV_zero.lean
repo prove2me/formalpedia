@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1c.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_castVV_zero
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.castVV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:39:19.353407+00:00
 -- url     : https://prove2.me/theorems/c91c9521-9746-5db4-8cc5-3591b5d52314

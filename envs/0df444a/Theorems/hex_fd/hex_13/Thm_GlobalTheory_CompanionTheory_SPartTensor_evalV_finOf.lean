@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_13.Thm_GlobalTheory_CompanionTheory_SPartTensor_evalV_finOf
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.evalV_finOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:29:53.873405+00:00
 -- url     : https://prove2.me/theorems/fd131f09-58f1-547f-a82f-ca4b85be8daa

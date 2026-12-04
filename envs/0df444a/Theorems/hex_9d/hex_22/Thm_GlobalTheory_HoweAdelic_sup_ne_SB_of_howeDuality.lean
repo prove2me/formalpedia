@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_22.Thm_GlobalTheory_HoweAdelic_sup_ne_SB_of_howeDuality
 -- name    : GlobalTheory.HoweAdelic.sup_ne_SB_of_howeDuality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:54.536618+00:00
 -- url     : https://prove2.me/theorems/9d2202c3-7f0c-558b-b115-c89a1c4addfc

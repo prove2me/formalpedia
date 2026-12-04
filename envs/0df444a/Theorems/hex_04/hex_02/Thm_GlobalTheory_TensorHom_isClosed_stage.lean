@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_02.Thm_GlobalTheory_TensorHom_isClosed_stage
 -- name    : GlobalTheory.TensorHom.isClosed_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:37.017063+00:00
 -- url     : https://prove2.me/theorems/0402a079-14a3-5468-972b-a3490b712233

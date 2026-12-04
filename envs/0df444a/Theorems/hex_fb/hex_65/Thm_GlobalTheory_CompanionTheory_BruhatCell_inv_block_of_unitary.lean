@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_65.Thm_GlobalTheory_CompanionTheory_BruhatCell_inv_block_of_unitary
 -- name    : GlobalTheory.CompanionTheory.BruhatCell.inv_block_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:58:51.888278+00:00
 -- url     : https://prove2.me/theorems/fb656d6c-acb1-537a-b6fb-bd06d50500c7

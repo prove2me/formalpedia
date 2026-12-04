@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_64.Thm_GlobalTheory_ChainOnto_chainPar_inj
 -- name    : GlobalTheory.ChainOnto.chainPar_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:34:52.024459+00:00
 -- url     : https://prove2.me/theorems/246401ec-0a48-5437-9339-91b218e04e68

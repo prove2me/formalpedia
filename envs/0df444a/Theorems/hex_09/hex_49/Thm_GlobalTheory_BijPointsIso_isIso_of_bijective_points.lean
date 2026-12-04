@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_49.Thm_GlobalTheory_BijPointsIso_isIso_of_bijective_points
 -- name    : GlobalTheory.BijPointsIso.isIso_of_bijective_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:13.744588+00:00
 -- url     : https://prove2.me/theorems/09498bc9-f1e5-5e0a-90bd-288fb977795a

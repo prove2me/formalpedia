@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_95.Thm_GlobalTheory_AdelMatLat_exists_int_mulVec_mem
 -- name    : GlobalTheory.AdelMatLat.exists_int_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:38.884801+00:00
 -- url     : https://prove2.me/theorems/2395fb6c-8490-5b87-a58e-9d600156db1d

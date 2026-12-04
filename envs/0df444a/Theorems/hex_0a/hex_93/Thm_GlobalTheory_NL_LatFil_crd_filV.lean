@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_93.Thm_GlobalTheory_NL_LatFil_crd_filV
 -- name    : GlobalTheory.NL.LatFil.crd_filV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:06:07.254177+00:00
 -- url     : https://prove2.me/theorems/0a933a4c-aead-5011-914d-7352a8343c50

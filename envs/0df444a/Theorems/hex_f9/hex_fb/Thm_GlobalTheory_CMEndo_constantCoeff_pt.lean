@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fb.Thm_GlobalTheory_CMEndo_constantCoeff_pt
 -- name    : GlobalTheory.CMEndo.constantCoeff_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:09:59.945546+00:00
 -- url     : https://prove2.me/theorems/f9fbe99f-0e66-59e0-a4b2-e366096034ab

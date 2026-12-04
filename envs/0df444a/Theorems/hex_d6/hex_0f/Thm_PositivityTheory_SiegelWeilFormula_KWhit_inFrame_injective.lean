@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0f.Thm_PositivityTheory_SiegelWeilFormula_KWhit_inFrame_injective
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.inFrame_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:30.734399+00:00
 -- url     : https://prove2.me/theorems/d60f23dd-7820-57db-acdc-4c79d3417fbd

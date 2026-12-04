@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6e.Thm_GlobalTheory_AdelicCoordSupport_hasCompactSupport_finprod
 -- name    : GlobalTheory.AdelicCoordSupport.hasCompactSupport_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:32:09.67026+00:00
 -- url     : https://prove2.me/theorems/0c6e0101-b75c-573d-aa40-ccabc921cbe5

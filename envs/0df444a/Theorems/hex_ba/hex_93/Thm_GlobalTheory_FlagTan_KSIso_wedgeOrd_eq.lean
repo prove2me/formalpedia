@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_93.Thm_GlobalTheory_FlagTan_KSIso_wedgeOrd_eq
 -- name    : GlobalTheory.FlagTan.KSIso.wedgeOrd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:19:43.490055+00:00
 -- url     : https://prove2.me/theorems/ba93c844-ebf8-52dd-bd3e-b5a0ecaf2d43

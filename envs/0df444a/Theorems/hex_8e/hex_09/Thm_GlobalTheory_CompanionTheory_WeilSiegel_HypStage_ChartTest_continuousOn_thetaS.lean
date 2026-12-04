@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_09.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_ChartTest_continuousOn_thetaS
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.ChartTest.continuousOn_thetaS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:22:41.419954+00:00
 -- url     : https://prove2.me/theorems/8e0953dd-a165-5e13-ba70-db78ff905ae3

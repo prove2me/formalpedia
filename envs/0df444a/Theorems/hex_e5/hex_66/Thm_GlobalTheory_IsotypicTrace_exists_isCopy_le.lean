@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_66.Thm_GlobalTheory_IsotypicTrace_exists_isCopy_le
 -- name    : GlobalTheory.IsotypicTrace.exists_isCopy_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:18:06.742834+00:00
 -- url     : https://prove2.me/theorems/e566eeac-1787-5698-bd55-d8c01cf4a672

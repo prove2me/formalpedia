@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ea.Thm_GlobalTheory_ArchRec_JointTransfer_mem_hwSub
 -- name    : GlobalTheory.ArchRec.JointTransfer.mem_hwSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:01.795412+00:00
 -- url     : https://prove2.me/theorems/2fea9718-807d-59cd-8d62-de61f73c045f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_60.Thm_PositivityTheory_Rg_Rsw_L_LFixW_trace_eq_sum
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.trace_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:55.829585+00:00
 -- url     : https://prove2.me/theorems/fa608dae-e83e-55b7-ad3e-401b56336f01

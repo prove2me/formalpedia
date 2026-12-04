@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b6.Thm_PositivityTheory_SiegelWeilFormula_Gen_W_isSchwartzInf_zero
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.W.isSchwartzInf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:53.252809+00:00
 -- url     : https://prove2.me/theorems/dfb69f23-d388-5617-998d-d0d4ed16e465

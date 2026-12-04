@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f8.Thm_FunctorialResolution_EmbeddedResolution_isMarked_iff_of_pow_le_of_le_tunedSheaf
 -- name    : FunctorialResolution.EmbeddedResolution.isMarked_iff_of_pow_le_of_le_tunedSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:59:36.340449+00:00
 -- url     : https://prove2.me/theorems/21f86fb1-96ee-5e4a-934c-b0bfdf22645c

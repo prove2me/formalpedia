@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_87.Thm_GlobalTheory_Core_Rk_VacBox_symplOH_dbl
 -- name    : GlobalTheory.Core.Rk.VacBox.symplOH_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:19.843871+00:00
 -- url     : https://prove2.me/theorems/ed877f4c-5ae2-548a-a778-4645fa111909

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7f.Thm_GlobalTheory_HeightCounting_isCrys_iff
 -- name    : GlobalTheory.HeightCounting.isCrys_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:26:32.456884+00:00
 -- url     : https://prove2.me/theorems/e47f9c4a-c4df-58c8-94aa-ff145e5f2e78

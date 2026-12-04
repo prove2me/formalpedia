@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2a.Thm_GlobalTheory_FlagMove_nrat_conj_iff
 -- name    : GlobalTheory.FlagMove.nrat_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:13:33.000535+00:00
 -- url     : https://prove2.me/theorems/d82abad0-1c76-5d14-8f2e-c59f9a8e4859

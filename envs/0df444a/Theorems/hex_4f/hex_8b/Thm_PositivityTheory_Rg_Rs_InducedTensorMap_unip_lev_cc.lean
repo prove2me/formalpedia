@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8b.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_unip_lev_cc
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.unip_lev_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:08:34.629721+00:00
 -- url     : https://prove2.me/theorems/4f8b8120-4dc2-5d4f-ad45-985218f06164

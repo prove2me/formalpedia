@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8d.Thm_GlobalTheory_T_exists_baseFrame_selfDual_hermitianFrameLattice
 -- name    : GlobalTheory.T.exists_baseFrame_selfDual_hermitianFrameLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:12.626232+00:00
 -- url     : https://prove2.me/theorems/8f8d5555-0e11-5e74-afc3-543873f7dc27

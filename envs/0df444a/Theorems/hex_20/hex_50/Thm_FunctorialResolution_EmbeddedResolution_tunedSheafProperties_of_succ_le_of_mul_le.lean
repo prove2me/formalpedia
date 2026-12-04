@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_50.Thm_FunctorialResolution_EmbeddedResolution_tunedSheafProperties_of_succ_le_of_mul_le
 -- name    : FunctorialResolution.EmbeddedResolution.tunedSheafProperties_of_succ_le_of_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:59:08.975318+00:00
 -- url     : https://prove2.me/theorems/205019fb-21fe-58f6-b9a2-9d5886b998c9

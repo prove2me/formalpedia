@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bc.Thm_GlobalTheory_T_eisenstein_bruhat_decomposition
 -- name    : GlobalTheory.T.eisenstein_bruhat_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:47.863088+00:00
 -- url     : https://prove2.me/theorems/30bc8b86-e34f-5f02-9947-d7011c5fc571

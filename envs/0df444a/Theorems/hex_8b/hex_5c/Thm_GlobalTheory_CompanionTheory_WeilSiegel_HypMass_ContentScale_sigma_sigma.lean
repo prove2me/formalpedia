@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5c.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_ContentScale_sigma_sigma
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.ContentScale.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:24:01.991099+00:00
 -- url     : https://prove2.me/theorems/8b5c8aa9-529a-549c-99df-77471e96cd97

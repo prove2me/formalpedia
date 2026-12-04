@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_29.Thm_PositivityTheory_Lord_mem_fib
 -- name    : PositivityTheory.Lord.mem_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:24:53.851437+00:00
 -- url     : https://prove2.me/theorems/1c29fdc6-f00b-5dfc-8c32-82289776813e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutSE_Comp0_leib_loc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.Comp0.leib_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:14:13.188994+00:00
 -- url     : https://prove2.me/theorems/9b0d7b41-e609-554f-8806-8000c05e345d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_65.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_matrix_form_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.rotation_matrix_form_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:15.564584+00:00
 -- url     : https://prove2.me/theorems/04652881-7f09-5cf0-a009-ffeafefd65b5

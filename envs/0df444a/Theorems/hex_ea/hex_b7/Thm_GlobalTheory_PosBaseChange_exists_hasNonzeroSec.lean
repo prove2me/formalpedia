@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b7.Thm_GlobalTheory_PosBaseChange_exists_hasNonzeroSec
 -- name    : GlobalTheory.PosBaseChange.exists_hasNonzeroSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:39.482639+00:00
 -- url     : https://prove2.me/theorems/eab79348-7da1-5b90-947b-68975744d821

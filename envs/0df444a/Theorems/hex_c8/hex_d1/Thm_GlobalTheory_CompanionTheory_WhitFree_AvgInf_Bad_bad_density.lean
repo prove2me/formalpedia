@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d1.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Bad_bad_density
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Bad.bad_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:04:12.522691+00:00
 -- url     : https://prove2.me/theorems/c8d18abd-4d47-5803-a5ab-9db194e128e3

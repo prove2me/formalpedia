@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4c.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_classSum_lin
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.classSum_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:40:21.982483+00:00
 -- url     : https://prove2.me/theorems/b04c1b8c-156d-5b81-a54c-b0fd7fe7c1a9

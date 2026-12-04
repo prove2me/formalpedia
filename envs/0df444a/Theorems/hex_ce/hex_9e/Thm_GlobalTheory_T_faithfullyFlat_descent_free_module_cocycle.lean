@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9e.Thm_GlobalTheory_T_faithfullyFlat_descent_free_module_cocycle
 -- name    : GlobalTheory.T.faithfullyFlat_descent_free_module_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:57:31.972035+00:00
 -- url     : https://prove2.me/theorems/ce9e0280-afe1-5aae-8a73-4e10f93bb764

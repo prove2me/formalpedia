@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_81.Thm_GlobalTheory_T_dualPoly_twistedHeckePoly_eq_contragredient
 -- name    : GlobalTheory.T.dualPoly_twistedHeckePoly_eq_contragredient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:40:17.893046+00:00
 -- url     : https://prove2.me/theorems/d1819c70-d127-5bdd-b7af-ad72a90ce8cd

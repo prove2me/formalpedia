@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c4.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_B_lev_nc
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.B.lev_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:30.617368+00:00
 -- url     : https://prove2.me/theorems/c6c48a7f-5193-5837-aaa3-9430a89c2878

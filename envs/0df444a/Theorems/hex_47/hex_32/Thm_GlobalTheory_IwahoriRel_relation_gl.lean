@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_32.Thm_GlobalTheory_IwahoriRel_relation_gl
 -- name    : GlobalTheory.IwahoriRel.relation_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:11:49.373451+00:00
 -- url     : https://prove2.me/theorems/47325af9-04ef-55a0-9eac-0100872381d5

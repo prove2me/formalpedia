@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7a.Thm_PositivityTheory_jumpWindows_CharacterNondegenerate_chi_apply
 -- name    : PositivityTheory.jumpWindows.CharacterNondegenerate.chi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:43.833014+00:00
 -- url     : https://prove2.me/theorems/2f7a8771-41a0-52a5-9cef-4428510cd091

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d8.Thm_GlobalTheory_ArcInputCompare_exists_level_of_arcIn
 -- name    : GlobalTheory.ArcInputCompare.exists_level_of_arcIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:59.589508+00:00
 -- url     : https://prove2.me/theorems/79d85b8b-c6e8-513c-bfe5-c6549878e9f6

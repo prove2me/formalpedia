@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_24.Thm_UpperTheory_V_TC_hasFixed_KLev_dual
 -- name    : UpperTheory.V.TC.hasFixed_KLev_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:18:20.269252+00:00
 -- url     : https://prove2.me/theorems/f724d47c-e6a5-5104-9a19-5fbf1e907a0f

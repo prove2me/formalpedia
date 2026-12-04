@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_47.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Period_hasCO_herm
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Period.hasCO_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:55:51.055963+00:00
 -- url     : https://prove2.me/theorems/01474189-25c3-57c2-941f-4ce1f9560f1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fd.Thm_GlobalTheory_T_hecke_character_eta_condition
 -- name    : GlobalTheory.T.hecke_character_eta_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:47.281834+00:00
 -- url     : https://prove2.me/theorems/83fd5d71-ee24-58d5-a61d-63a697e57eee

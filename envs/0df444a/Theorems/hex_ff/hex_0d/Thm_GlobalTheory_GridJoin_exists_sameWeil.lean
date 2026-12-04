@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_0d.Thm_GlobalTheory_GridJoin_exists_sameWeil
 -- name    : GlobalTheory.GridJoin.exists_sameWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:08:43.74814+00:00
 -- url     : https://prove2.me/theorems/ff0de28c-31de-5b55-994f-7ff80cbbd99d

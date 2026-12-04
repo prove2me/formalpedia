@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f7.Thm_GlobalTheory_FockQuot_mk_fockFirstAction_eq_trace_smul
 -- name    : GlobalTheory.FockQuot.mk_fockFirstAction_eq_trace_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:35.978581+00:00
 -- url     : https://prove2.me/theorems/fdf72a5e-4cbf-52f4-962b-db7df83d430c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_61.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_inputs_holds
 -- name    : CompanionTheory.D.Upq.BesselFunctionalConstruction.inputs_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:00:23.103323+00:00
 -- url     : https://prove2.me/theorems/89612074-ac84-5830-9aab-77b157ca0e80

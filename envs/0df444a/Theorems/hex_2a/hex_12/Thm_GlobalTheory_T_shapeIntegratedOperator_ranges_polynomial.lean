@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_12.Thm_GlobalTheory_T_shapeIntegratedOperator_ranges_polynomial
 -- name    : GlobalTheory.T.shapeIntegratedOperator_ranges_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:14.431782+00:00
 -- url     : https://prove2.me/theorems/2a12eaa0-889a-5294-84a0-5bcc6f374173

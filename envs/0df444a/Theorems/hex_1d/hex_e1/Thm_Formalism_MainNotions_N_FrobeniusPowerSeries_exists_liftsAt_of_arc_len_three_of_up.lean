@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e1.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_exists_liftsAt_of_arc_len_three_of_up
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_of_arc_len_three_of_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:17:37.524807+00:00
 -- url     : https://prove2.me/theorems/1de1eef3-1ecd-56fd-945d-05cd2abbc2c3

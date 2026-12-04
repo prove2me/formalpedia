@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_58.Thm_GlobalTheory_T_besselDatum_adelicVector_decomposition
 -- name    : GlobalTheory.T.besselDatum_adelicVector_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:22:28.750832+00:00
 -- url     : https://prove2.me/theorems/d258ba2a-0f68-55b2-b443-f02c2ab46571

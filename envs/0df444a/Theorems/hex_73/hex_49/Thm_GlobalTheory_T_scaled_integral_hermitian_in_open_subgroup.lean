@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_49.Thm_GlobalTheory_T_scaled_integral_hermitian_in_open_subgroup
 -- name    : GlobalTheory.T.scaled_integral_hermitian_in_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:03:30.594477+00:00
 -- url     : https://prove2.me/theorems/73493d11-1f44-5868-b01e-ac64455ae561

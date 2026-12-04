@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_18.Thm_GlobalTheory_Hk3_GramSep_eint
 -- name    : GlobalTheory.Hk3.GramSep.eint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:27:54.321818+00:00
 -- url     : https://prove2.me/theorems/54189f28-a146-57bf-9049-70f0dc9a7d45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_aa.Thm_GlobalTheory_Core_Int_Model_fam_perGeOn
 -- name    : GlobalTheory.Core.Int.Model.fam_perGeOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:16:48.512689+00:00
 -- url     : https://prove2.me/theorems/d8aa7fb1-c5d7-56f4-8b3c-22a6e579c564

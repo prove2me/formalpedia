@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ee.Thm_GlobalTheory_HkPts_range_subset_iff
 -- name    : GlobalTheory.HkPts.range_subset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:26:20.963255+00:00
 -- url     : https://prove2.me/theorems/01ee9292-2840-55ba-aa47-76b880480b19

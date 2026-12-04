@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_aa.Thm_GlobalTheory_CommonQuot_hw_of_inj
 -- name    : GlobalTheory.CommonQuot.hw_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:42:31.871477+00:00
 -- url     : https://prove2.me/theorems/61aa5a4e-f3ad-5e62-a60d-d89a28226af8

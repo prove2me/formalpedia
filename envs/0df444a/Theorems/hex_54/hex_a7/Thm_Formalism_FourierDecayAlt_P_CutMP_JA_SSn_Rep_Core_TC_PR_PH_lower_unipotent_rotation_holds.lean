@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a7.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_PH_lower_unipotent_rotation_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.PH.lower_unipotent_rotation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:01:33.837508+00:00
 -- url     : https://prove2.me/theorems/54a7ff71-0a7a-5cb1-89a6-264c6d8cee52

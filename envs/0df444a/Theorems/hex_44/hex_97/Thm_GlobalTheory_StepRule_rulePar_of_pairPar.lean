@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_97.Thm_GlobalTheory_StepRule_rulePar_of_pairPar
 -- name    : GlobalTheory.StepRule.rulePar_of_pairPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:34:30.631477+00:00
 -- url     : https://prove2.me/theorems/4497f969-2f90-5363-87e9-5de9adb45b3c

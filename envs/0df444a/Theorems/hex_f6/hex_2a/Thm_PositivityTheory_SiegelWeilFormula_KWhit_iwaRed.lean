@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2a.Thm_PositivityTheory_SiegelWeilFormula_KWhit_iwaRed
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.iwaRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:25:08.108181+00:00
 -- url     : https://prove2.me/theorems/f62af03f-9e11-5f73-bdd4-ffe340f5272f

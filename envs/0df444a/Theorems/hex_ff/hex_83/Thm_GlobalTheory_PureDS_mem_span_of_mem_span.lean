@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_83.Thm_GlobalTheory_PureDS_mem_span_of_mem_span
 -- name    : GlobalTheory.PureDS.mem_span_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:14:49.417245+00:00
 -- url     : https://prove2.me/theorems/ff83f8ac-cbac-5941-9f86-cc45a0d58c8a

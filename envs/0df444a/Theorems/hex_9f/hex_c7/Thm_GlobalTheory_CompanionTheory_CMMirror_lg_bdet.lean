@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c7.Thm_GlobalTheory_CompanionTheory_CMMirror_lg_bdet
 -- name    : GlobalTheory.CompanionTheory.CMMirror.lg_bdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:43.77879+00:00
 -- url     : https://prove2.me/theorems/9fc7e4ae-04e8-5b5c-9c80-17489cfafca3

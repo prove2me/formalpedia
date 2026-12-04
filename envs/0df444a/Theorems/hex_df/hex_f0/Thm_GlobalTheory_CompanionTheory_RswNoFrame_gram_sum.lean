@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f0.Thm_GlobalTheory_CompanionTheory_RswNoFrame_gram_sum
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.gram_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:33:06.128229+00:00
 -- url     : https://prove2.me/theorems/dff0186b-7b85-5c80-b1f0-4c1d9d7b7afb

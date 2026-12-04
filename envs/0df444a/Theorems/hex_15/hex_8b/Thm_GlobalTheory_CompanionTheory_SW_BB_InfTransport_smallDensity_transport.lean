@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8b.Thm_GlobalTheory_CompanionTheory_SW_BB_InfTransport_smallDensity_transport
 -- name    : GlobalTheory.CompanionTheory.SW.BB.InfTransport.smallDensity_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:53:54.950482+00:00
 -- url     : https://prove2.me/theorems/158bf79b-93c0-5c3a-8108-aef25e3887ab

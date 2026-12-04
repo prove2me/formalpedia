@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2d.Thm_GlobalTheory_T_delta_conj_invariant
 -- name    : GlobalTheory.T.delta_conj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:05.556206+00:00
 -- url     : https://prove2.me/theorems/d52d91cd-7576-580b-92ec-b88e2656d98f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0b.Thm_GlobalTheory_CompanionTheory_SiegelDecay_rapid_decay_of_one_parabolic_bounds
 -- name    : GlobalTheory.CompanionTheory.SiegelDecay.rapid_decay_of_one_parabolic_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:10:09.585337+00:00
 -- url     : https://prove2.me/theorems/070b46ab-b09f-5cf8-bf07-79beee59cb68

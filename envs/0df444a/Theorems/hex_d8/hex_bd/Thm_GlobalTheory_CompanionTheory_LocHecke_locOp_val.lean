@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bd.Thm_GlobalTheory_CompanionTheory_LocHecke_locOp_val
 -- name    : GlobalTheory.CompanionTheory.LocHecke.locOp_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:01:48.30136+00:00
 -- url     : https://prove2.me/theorems/d8bd9033-15a2-5871-80a7-7c4ca1548ffe

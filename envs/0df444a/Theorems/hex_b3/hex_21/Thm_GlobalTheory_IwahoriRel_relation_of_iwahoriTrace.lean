@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_21.Thm_GlobalTheory_IwahoriRel_relation_of_iwahoriTrace
 -- name    : GlobalTheory.IwahoriRel.relation_of_iwahoriTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:13:41.173421+00:00
 -- url     : https://prove2.me/theorems/b321f7f9-4e21-5b0c-886e-e44e8c4fde10

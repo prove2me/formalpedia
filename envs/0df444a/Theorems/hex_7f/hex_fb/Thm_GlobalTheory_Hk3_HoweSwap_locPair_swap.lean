@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fb.Thm_GlobalTheory_Hk3_HoweSwap_locPair_swap
 -- name    : GlobalTheory.Hk3.HoweSwap.locPair_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:48:05.334063+00:00
 -- url     : https://prove2.me/theorems/7ffb9181-b5ee-55e5-8955-7e010ddbf357

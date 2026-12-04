@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2a.Thm_GlobalTheory_ExpFrame_CongrBlock_coeff_heckePolyOf
 -- name    : GlobalTheory.ExpFrame.CongrBlock.coeff_heckePolyOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:45.7504+00:00
 -- url     : https://prove2.me/theorems/072adee4-0475-506f-9a18-d5cbd427ef63

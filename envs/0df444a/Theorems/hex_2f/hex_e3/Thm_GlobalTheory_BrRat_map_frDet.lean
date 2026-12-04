@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e3.Thm_GlobalTheory_BrRat_map_frDet
 -- name    : GlobalTheory.BrRat.map_frDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:50.704033+00:00
 -- url     : https://prove2.me/theorems/2fe3e5c3-0cdd-59ae-a8dc-54e87180bf35

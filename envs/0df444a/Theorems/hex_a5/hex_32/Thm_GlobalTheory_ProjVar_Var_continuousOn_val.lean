@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_32.Thm_GlobalTheory_ProjVar_Var_continuousOn_val
 -- name    : GlobalTheory.ProjVar.Var.continuousOn_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:53:36.561483+00:00
 -- url     : https://prove2.me/theorems/a5324bf2-18f5-5658-93d8-86365468c4f0

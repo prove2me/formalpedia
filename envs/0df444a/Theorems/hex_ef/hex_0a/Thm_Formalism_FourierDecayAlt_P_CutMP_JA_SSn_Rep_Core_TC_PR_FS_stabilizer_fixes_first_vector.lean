@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_FS_stabilizer_fixes_first_vector
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.FS.stabilizer_fixes_first_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:24:38.509936+00:00
 -- url     : https://prove2.me/theorems/ef0afd82-b8ca-5ced-b49b-59af10671d96

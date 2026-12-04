@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c0.Thm_GlobalTheory_HolDict_GS_diag_pos
 -- name    : GlobalTheory.HolDict.GS.diag_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:49:06.130767+00:00
 -- url     : https://prove2.me/theorems/84c0c41f-6030-535d-a479-7961f40172a5

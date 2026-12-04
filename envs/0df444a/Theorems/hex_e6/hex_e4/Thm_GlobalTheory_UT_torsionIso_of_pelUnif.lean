@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e4.Thm_GlobalTheory_UT_torsionIso_of_pelUnif
 -- name    : GlobalTheory.UT.torsionIso_of_pelUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:29:11.160741+00:00
 -- url     : https://prove2.me/theorems/e6e40a47-eedd-5934-b54c-516224a999c7

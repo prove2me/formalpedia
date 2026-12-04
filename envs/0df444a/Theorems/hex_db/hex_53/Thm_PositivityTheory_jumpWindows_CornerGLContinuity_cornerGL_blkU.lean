@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_53.Thm_PositivityTheory_jumpWindows_CornerGLContinuity_cornerGL_blkU
 -- name    : PositivityTheory.jumpWindows.CornerGLContinuity.cornerGL_blkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:21:34.214171+00:00
 -- url     : https://prove2.me/theorems/db5398ce-d3c3-597c-849a-92f682c0320e

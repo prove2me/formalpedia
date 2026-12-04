@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f0.Thm_GlobalTheory_HeckeRatio_heckeRatioPos_of_partialContinuation
 -- name    : GlobalTheory.HeckeRatio.heckeRatioPos_of_partialContinuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:27:43.522527+00:00
 -- url     : https://prove2.me/theorems/09f02b05-7380-52df-a6a8-115e9598c36a

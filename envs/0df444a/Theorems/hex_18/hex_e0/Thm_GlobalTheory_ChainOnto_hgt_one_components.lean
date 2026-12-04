@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e0.Thm_GlobalTheory_ChainOnto_hgt_one_components
 -- name    : GlobalTheory.ChainOnto.hgt_one_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:14.712075+00:00
 -- url     : https://prove2.me/theorems/18e0d8e1-3578-5baf-b5b3-309ffee6d4a2

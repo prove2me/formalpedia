@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_99.Thm_GlobalTheory_T_iSup_finite_product_tail_limit
 -- name    : GlobalTheory.T.iSup_finite_product_tail_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:44.196592+00:00
 -- url     : https://prove2.me/theorems/d5996a99-301b-5a40-82fc-ec4d194f1485

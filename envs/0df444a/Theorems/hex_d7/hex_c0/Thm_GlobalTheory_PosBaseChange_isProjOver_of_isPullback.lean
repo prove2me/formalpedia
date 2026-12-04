@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c0.Thm_GlobalTheory_PosBaseChange_isProjOver_of_isPullback
 -- name    : GlobalTheory.PosBaseChange.isProjOver_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:33:06.061259+00:00
 -- url     : https://prove2.me/theorems/d7c05035-65c7-5f35-92a3-a960e3598728

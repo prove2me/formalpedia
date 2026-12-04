@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_62.Thm_GlobalTheory_FlagBundle_DivPull_exists_reduced_pullback
 -- name    : GlobalTheory.FlagBundle.DivPull.exists_reduced_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:24:39.713861+00:00
 -- url     : https://prove2.me/theorems/3e62c173-5844-5897-b958-3859217c97c9

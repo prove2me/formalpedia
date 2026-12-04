@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1a.Thm_GlobalTheory_ConjLiftHecke_theta_form_conj
 -- name    : GlobalTheory.ConjLiftHecke.theta_form_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:48:33.366895+00:00
 -- url     : https://prove2.me/theorems/931a740e-6a7a-50fc-8fcb-fac2387b8085

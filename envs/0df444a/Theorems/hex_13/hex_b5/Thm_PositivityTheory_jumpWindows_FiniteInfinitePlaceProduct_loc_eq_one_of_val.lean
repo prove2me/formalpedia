@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b5.Thm_PositivityTheory_jumpWindows_FiniteInfinitePlaceProduct_loc_eq_one_of_val
 -- name    : PositivityTheory.jumpWindows.FiniteInfinitePlaceProduct.loc_eq_one_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:22:37.230208+00:00
 -- url     : https://prove2.me/theorems/13b56145-c349-5f2a-8ca5-7e89495d3b17

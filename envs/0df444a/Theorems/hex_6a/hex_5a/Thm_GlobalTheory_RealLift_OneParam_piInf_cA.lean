@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5a.Thm_GlobalTheory_RealLift_OneParam_piInf_cA
 -- name    : GlobalTheory.RealLift.OneParam.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:44.374975+00:00
 -- url     : https://prove2.me/theorems/6a5acc0f-ca86-569f-ac30-72a784eb215c

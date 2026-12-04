@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_46.Thm_P2M_Formalism_MainStatements_RowRest_use__5fcfc5d4930c
 -- name    : P2M_Formalism_MainStatements_RowRest_use__5fcfc5d4930c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:56:06.510514+00:00
 -- url     : https://prove2.me/theorems/ea46b8b9-bb62-537c-a0c1-9a22c08b8112

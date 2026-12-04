@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_48.Thm_GlobalTheory_Core_Rk_IwSplit_isSelfDualAt_of_isSelfDualC
 -- name    : GlobalTheory.Core.Rk.IwSplit.isSelfDualAt_of_isSelfDualC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:26:54.351483+00:00
 -- url     : https://prove2.me/theorems/164896b8-3ad6-5d44-b33a-25b9106c7898

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_af.Thm_GlobalTheory_FlipPaths_given_opp_paths
 -- name    : GlobalTheory.FlipPaths.given_opp_paths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:09.633467+00:00
 -- url     : https://prove2.me/theorems/d0af29c4-a6c8-5d0a-b266-04ca9b2ecca1

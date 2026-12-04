@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0b.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_lprNondeg_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.lprNondeg_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:49:52.021459+00:00
 -- url     : https://prove2.me/theorems/b20b3460-3196-59ce-901d-118806ee0749

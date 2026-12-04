@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f0.Thm_GlobalTheory_GlueMove_upair_move
 -- name    : GlobalTheory.GlueMove.upair_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:20.968471+00:00
 -- url     : https://prove2.me/theorems/a4f0cc38-176d-5098-9ea2-052758078476

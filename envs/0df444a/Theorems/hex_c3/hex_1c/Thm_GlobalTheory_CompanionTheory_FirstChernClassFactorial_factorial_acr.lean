@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1c.Thm_GlobalTheory_CompanionTheory_FirstChernClassFactorial_factorial_acr
 -- name    : GlobalTheory.CompanionTheory.FirstChernClassFactorial.factorial_acr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:48.397022+00:00
 -- url     : https://prove2.me/theorems/c31c222b-8a8e-5cb1-b9c5-dd592f7f5018

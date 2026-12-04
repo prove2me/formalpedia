@@ -19990,7 +19990,7 @@
 {"parent": "QPVEntanglement_flaggedState", "child": "QPVEntanglement_bellOverlap", "via": ["statement"]}
 {"parent": "QPVEntanglement_gSafe", "child": "QAlgorithms_Papers_Independent_Dependency50_P19", "via": ["statement"]}
 {"parent": "QPVEntanglement_pairMarginal", "child": "QAlgorithms_Papers_Independent_Dependency50_P19", "via": ["statement"]}
-{"parent": "QPurityAmp.Choi.eq_S23", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
+{"parent": "QPurityAmp.Choi.eq_S23", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["solution", "statement"]}
 {"parent": "QPurityAmp.Choi.eq_S25", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
 {"parent": "QPurityAmp.Choi.eq_S26", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
 {"parent": "QPurityAmp.Choi.eq_S28", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
@@ -27219,7 +27219,7 @@
 {"parent": "QuantumPRC.corollary_7_5", "child": "QuantumPRC_ChScheme", "via": ["statement"]}
 {"parent": "QuantumPRC.lemma_3_15", "child": "QuantumPRC_graphUnitary", "via": ["statement"]}
 {"parent": "QuantumPRC.lemma_3_8", "child": "QuantumPRC_IsLocalNoise", "via": ["statement"]}
-{"parent": "QuantumPRC.lemma_7_10", "child": "QuantumPRC_pfIso", "via": ["statement"]}
+{"parent": "QuantumPRC.lemma_7_10", "child": "QuantumPRC_pfIso", "via": ["solution", "statement"]}
 {"parent": "QuantumPRC.lemma_7_11", "child": "QuantumPRC_C72", "via": ["statement"]}
 {"parent": "QuantumPRC.lemma_7_6", "child": "QuantumPRC_C72", "via": ["statement"]}
 {"parent": "QuantumPRC.lemma_8_8", "child": "QuantumPRC_recover", "via": ["statement"]}
@@ -33125,8 +33125,8 @@
 {"parent": "QubitPhaseEst.eq_21", "child": "QubitPhaseEst_optValue", "via": ["statement"]}
 {"parent": "QubitPhaseEst.eq_21", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
 {"parent": "QubitPhaseEst.eq_5", "child": "QubitPhaseEst_avgCost", "via": ["statement"]}
-{"parent": "QubitPhaseEst.eq_8", "child": "QubitPhaseEst_blochState", "via": ["statement"]}
-{"parent": "QubitPhaseEst.eq_8", "child": "QubitPhaseEst_infidCost", "via": ["statement"]}
+{"parent": "QubitPhaseEst.eq_8", "child": "QubitPhaseEst_blochState", "via": ["solution", "statement"]}
+{"parent": "QubitPhaseEst.eq_8", "child": "QubitPhaseEst_infidCost", "via": ["solution", "statement"]}
 {"parent": "QubitPhaseEst.isSeed_iff", "child": "QubitPhaseEst_IsSeed", "via": ["solution", "statement"]}
 {"parent": "QubitPhaseEst.optimal_phase_estimation", "child": "QubitPhaseEst_IsSeed", "via": ["statement"]}
 {"parent": "QubitPhaseEst.optimal_phase_estimation", "child": "QubitPhaseEst_avgCost", "via": ["statement"]}

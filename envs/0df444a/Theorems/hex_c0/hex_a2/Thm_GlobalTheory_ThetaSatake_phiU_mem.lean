@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a2.Thm_GlobalTheory_ThetaSatake_phiU_mem
 -- name    : GlobalTheory.ThetaSatake.phiU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:34:05.655107+00:00
 -- url     : https://prove2.me/theorems/c0a23792-7291-5fff-b83c-40e19c3828e9

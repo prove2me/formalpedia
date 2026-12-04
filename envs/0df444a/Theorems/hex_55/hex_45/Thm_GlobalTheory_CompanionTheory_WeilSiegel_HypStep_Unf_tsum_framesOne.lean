@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_45.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_tsum_framesOne
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.tsum_framesOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:24:31.464523+00:00
 -- url     : https://prove2.me/theorems/554516fe-a3b9-5b14-a4be-595f22e23b91

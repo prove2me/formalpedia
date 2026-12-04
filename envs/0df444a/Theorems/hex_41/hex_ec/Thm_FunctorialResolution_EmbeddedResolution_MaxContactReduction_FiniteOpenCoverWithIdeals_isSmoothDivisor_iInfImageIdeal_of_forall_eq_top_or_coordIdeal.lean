@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ec.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_isSmoothDivisor_iInfImageIdeal_of_forall_eq_top_or_coordIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactReduction.FiniteOpenCoverWithIdeals.isSmoothDivisor_iInfImageIdeal_of_forall_eq_top_or_coordIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:30.448864+00:00
 -- url     : https://prove2.me/theorems/41ec1143-65e3-5bf3-a246-811504bda229

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_84.Thm_GlobalTheory_BSP_DiscBasic_disc_basic
 -- name    : GlobalTheory.BSP.DiscBasic.disc_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:12.447191+00:00
 -- url     : https://prove2.me/theorems/c084e31b-ec66-578e-98d3-b5ae6fbde474

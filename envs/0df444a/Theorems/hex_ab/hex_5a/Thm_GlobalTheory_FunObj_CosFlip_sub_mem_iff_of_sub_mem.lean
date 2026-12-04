@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5a.Thm_GlobalTheory_FunObj_CosFlip_sub_mem_iff_of_sub_mem
 -- name    : GlobalTheory.FunObj.CosFlip.sub_mem_iff_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:04.71249+00:00
 -- url     : https://prove2.me/theorems/ab5a827f-44a8-5ad7-86ad-5bc342b2700a

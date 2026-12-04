@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_73.Thm_GlobalTheory_FrameTransfer_st_eq
 -- name    : GlobalTheory.FrameTransfer.st_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:57:19.591544+00:00
 -- url     : https://prove2.me/theorems/f173f397-619d-555e-98b0-b4b46e1c3479

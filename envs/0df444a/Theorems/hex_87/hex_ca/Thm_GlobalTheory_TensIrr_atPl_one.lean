@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ca.Thm_GlobalTheory_TensIrr_atPl_one
 -- name    : GlobalTheory.TensIrr.atPl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:31:18.809405+00:00
 -- url     : https://prove2.me/theorems/87cacb35-9749-5836-90e6-9e74d14732a9

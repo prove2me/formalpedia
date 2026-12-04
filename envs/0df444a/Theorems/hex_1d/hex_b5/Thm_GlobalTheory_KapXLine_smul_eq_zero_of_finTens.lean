@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b5.Thm_GlobalTheory_KapXLine_smul_eq_zero_of_finTens
 -- name    : GlobalTheory.KapXLine.smul_eq_zero_of_finTens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:40:19.945019+00:00
 -- url     : https://prove2.me/theorems/1db59c46-7a5f-5930-a994-3416bd6fed6e

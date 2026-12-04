@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_16.Thm_GlobalTheory_T_hermitian_archimedean_complex_coordinates
 -- name    : GlobalTheory.T.hermitian_archimedean_complex_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:16.296053+00:00
 -- url     : https://prove2.me/theorems/6616d34e-191c-5f28-af22-6fb735205f4d

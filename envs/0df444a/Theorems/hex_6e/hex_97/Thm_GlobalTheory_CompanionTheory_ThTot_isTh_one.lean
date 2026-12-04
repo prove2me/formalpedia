@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_97.Thm_GlobalTheory_CompanionTheory_ThTot_isTh_one
 -- name    : GlobalTheory.CompanionTheory.ThTot.isTh_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:20:50.625572+00:00
 -- url     : https://prove2.me/theorems/6e97df2c-cd23-5ba3-9943-1f4360f7ecbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3c.Thm_GlobalTheory_FlipPaths_downPath_arrows
 -- name    : GlobalTheory.FlipPaths.downPath_arrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:35:03.740098+00:00
 -- url     : https://prove2.me/theorems/873cb5f2-67c7-5b0b-b967-818f115e45cf

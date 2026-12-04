@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f7.Thm_GlobalTheory_HalfModTorus_halfMod_torus
 -- name    : GlobalTheory.HalfModTorus.halfMod_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:43:26.817117+00:00
 -- url     : https://prove2.me/theorems/9cf7b42f-2c2b-5605-b3c0-cc18327cfed1

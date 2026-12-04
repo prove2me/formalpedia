@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1d.Thm_GlobalTheory_RealLift_SteepHarm_alpha_beta_ge_one
 -- name    : GlobalTheory.RealLift.SteepHarm.alpha_beta_ge_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:51.40874+00:00
 -- url     : https://prove2.me/theorems/df1ddf50-4335-5c74-a68d-e183ab71f00b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6a.Thm_GlobalTheory_T_arithmeticGroup_conj_rational_principalCongruence
 -- name    : GlobalTheory.T.arithmeticGroup_conj_rational_principalCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:25:06.4216+00:00
 -- url     : https://prove2.me/theorems/8a6a557e-edea-5a9e-af32-cbd1e2d4e78b

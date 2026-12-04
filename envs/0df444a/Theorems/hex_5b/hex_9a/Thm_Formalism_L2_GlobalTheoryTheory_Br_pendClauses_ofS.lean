@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9a.Thm_Formalism_L2_GlobalTheoryTheory_Br_pendClauses_ofS
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.pendClauses_ofS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:08:22.868636+00:00
 -- url     : https://prove2.me/theorems/5b9aa383-5779-5908-92eb-c15ec9a603ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_59.Thm_TrustIPM_lemma_10
 -- name    : TrustIPM.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:19:00.333193+00:00
 -- url     : https://prove2.me/theorems/0759a37b-215e-4281-b2a8-6277ebc461a1

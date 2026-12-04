@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2f.Thm_GlobalTheory_LeviIntegral_cT_frameMat_mul
 -- name    : GlobalTheory.LeviIntegral.cT_frameMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:16:54.59754+00:00
 -- url     : https://prove2.me/theorems/be2fd640-92da-519e-a46a-8a643185f9d5

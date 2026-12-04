@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0e.Thm_PositivityTheory_SiegelWeilFormula_GReal_trace_add
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.trace_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:24.759621+00:00
 -- url     : https://prove2.me/theorems/660e3737-2576-561e-a907-257584bc38d9

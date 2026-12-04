@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cc.Thm_PositivityTheory_Rg_Rsw_L_LGenK_glue_mat
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.glue_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:15.947085+00:00
 -- url     : https://prove2.me/theorems/4fcc1508-05bc-5d48-9023-79cbacdf08e8

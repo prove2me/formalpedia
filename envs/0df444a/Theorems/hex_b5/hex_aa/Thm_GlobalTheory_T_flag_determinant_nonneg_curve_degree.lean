@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_aa.Thm_GlobalTheory_T_flag_determinant_nonneg_curve_degree
 -- name    : GlobalTheory.T.flag_determinant_nonneg_curve_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:54:02.635768+00:00
 -- url     : https://prove2.me/theorems/b5aad546-7da2-54d1-9a4b-b22465a12ed5

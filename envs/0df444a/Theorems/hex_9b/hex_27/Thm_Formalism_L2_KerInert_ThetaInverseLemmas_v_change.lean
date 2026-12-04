@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_27.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_v_change
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.v_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:35.574038+00:00
 -- url     : https://prove2.me/theorems/9b274876-c5c8-5654-92d0-92c23d9dbd7f

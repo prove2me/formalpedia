@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d3.Thm_P2M_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_comap_iInfImageIdeal_summand__1b30eceaaa2d
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_comap_iInfImageIdeal_summand__1b30eceaaa2d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:34:11.171833+00:00
 -- url     : https://prove2.me/theorems/5dd39262-6d2b-502b-88f8-26d55941f651

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_85.Thm_GlobalTheory_GaugeEx_SdInf_BR_nondeg
 -- name    : GlobalTheory.GaugeEx.SdInf.BR_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:09.530437+00:00
 -- url     : https://prove2.me/theorems/3d859a1d-20dd-5dad-9958-d04221c6b6e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e1.Thm_GlobalTheory_OffOp_isFinFamily_update
 -- name    : GlobalTheory.OffOp.isFinFamily_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:23.875573+00:00
 -- url     : https://prove2.me/theorems/a3e1f541-72a9-5960-8ef7-a8e7fa642b1c

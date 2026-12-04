@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1d.Thm_GlobalTheory_NL_AtZero_lower
 -- name    : GlobalTheory.NL.AtZero.lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:02:28.507812+00:00
 -- url     : https://prove2.me/theorems/361dc7a7-8b1b-5ccc-9f14-6902aaddeea4

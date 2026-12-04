@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c8.Thm_PositivityTheory_Rg_Sw_Glob_schFP
 -- name    : PositivityTheory.Rg.Sw.Glob.schFP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:07:14.726872+00:00
 -- url     : https://prove2.me/theorems/5ac8fdb8-21e3-562f-9833-e470690a922a

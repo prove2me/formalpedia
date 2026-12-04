@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8f.Thm_GlobalTheory_RealLift_OneParam_jm_mul_self
 -- name    : GlobalTheory.RealLift.OneParam.jm_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:45.586624+00:00
 -- url     : https://prove2.me/theorems/b28fbf35-5fe5-59e2-ab76-ab61d719cbce

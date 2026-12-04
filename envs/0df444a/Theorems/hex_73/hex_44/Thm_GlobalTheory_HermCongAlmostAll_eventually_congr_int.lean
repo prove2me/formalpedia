@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_44.Thm_GlobalTheory_HermCongAlmostAll_eventually_congr_int
 -- name    : GlobalTheory.HermCongAlmostAll.eventually_congr_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:37:42.122208+00:00
 -- url     : https://prove2.me/theorems/734478e3-5311-5a91-aaad-f297c6be4ec9

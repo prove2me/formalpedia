@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4f.Thm_GlobalTheory_CompanionTheory_RCellInv_conj_char
 -- name    : GlobalTheory.CompanionTheory.RCellInv.conj_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:31:28.778339+00:00
 -- url     : https://prove2.me/theorems/ef4fa7e0-692e-5038-9fec-e7c115e40ab6

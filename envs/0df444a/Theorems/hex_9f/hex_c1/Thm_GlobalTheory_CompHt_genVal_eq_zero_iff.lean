@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c1.Thm_GlobalTheory_CompHt_genVal_eq_zero_iff
 -- name    : GlobalTheory.CompHt.genVal_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:09:02.05013+00:00
 -- url     : https://prove2.me/theorems/9fc12f20-f79a-5858-a4fc-914b96c769ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_75.Thm_GlobalTheory_CompanionTheory_EisUnfold_Parts_eId_mul_extB
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Parts.eId_mul_extB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:00:56.232539+00:00
 -- url     : https://prove2.me/theorems/3a757fb8-aedb-50a0-a663-fccdfaaf71e9

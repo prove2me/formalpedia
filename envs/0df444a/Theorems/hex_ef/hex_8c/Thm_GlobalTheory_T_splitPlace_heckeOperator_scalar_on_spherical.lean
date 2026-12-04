@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8c.Thm_GlobalTheory_T_splitPlace_heckeOperator_scalar_on_spherical
 -- name    : GlobalTheory.T.splitPlace_heckeOperator_scalar_on_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:53:37.711571+00:00
 -- url     : https://prove2.me/theorems/ef8c5ecd-3ea5-5340-92a2-3e614d8b285e

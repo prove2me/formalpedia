@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c2.Thm_GlobalTheory_HalfSplit_relIndex_eq_kIdx
 -- name    : GlobalTheory.HalfSplit.relIndex_eq_kIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:44:38.631158+00:00
 -- url     : https://prove2.me/theorems/ffc2f375-78e8-5f46-8e91-f63ceb0b8ce1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fe.Thm_Formalism_L2_SG_Pf_LocOrbCut_orbitDecomposition_of_three
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.orbitDecomposition_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:00.757481+00:00
 -- url     : https://prove2.me/theorems/1cfe89de-e149-5211-9d08-ec6fcda03208

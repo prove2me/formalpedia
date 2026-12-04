@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_72.Thm_GlobalTheory_Core_Rk_Level_actO_mul_mt
 -- name    : GlobalTheory.Core.Rk.Level.actO_mul_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:53.213396+00:00
 -- url     : https://prove2.me/theorems/267288c5-00af-5d6e-b484-e244b5cccb66

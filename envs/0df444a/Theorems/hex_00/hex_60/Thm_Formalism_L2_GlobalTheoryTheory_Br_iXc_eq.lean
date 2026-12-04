@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_60.Thm_Formalism_L2_GlobalTheoryTheory_Br_iXc_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.iXc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:24:55.076991+00:00
 -- url     : https://prove2.me/theorems/00606183-55ce-5447-aae0-2a99793404c5

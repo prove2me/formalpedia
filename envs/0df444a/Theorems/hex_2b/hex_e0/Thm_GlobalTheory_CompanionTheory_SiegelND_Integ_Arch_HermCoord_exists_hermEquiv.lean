@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e0.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Arch_HermCoord_exists_hermEquiv
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Arch.HermCoord.exists_hermEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:00:10.063867+00:00
 -- url     : https://prove2.me/theorems/2be025fb-7c1e-5015-b7ff-e76d5d71168e

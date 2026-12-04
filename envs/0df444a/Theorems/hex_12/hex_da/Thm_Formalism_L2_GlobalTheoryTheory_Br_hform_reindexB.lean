@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_da.Thm_Formalism_L2_GlobalTheoryTheory_Br_hform_reindexB
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.hform_reindexB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:24:56.703023+00:00
 -- url     : https://prove2.me/theorems/12daccbf-9e94-550d-a12e-1d421ebe8262

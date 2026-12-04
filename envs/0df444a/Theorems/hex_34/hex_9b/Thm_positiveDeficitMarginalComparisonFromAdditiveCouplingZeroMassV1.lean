@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9b.Thm_positiveDeficitMarginalComparisonFromAdditiveCouplingZeroMassV1
 -- name    : positiveDeficitMarginalComparisonFromAdditiveCouplingZeroMassV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:20:43.335482+00:00
 -- url     : https://prove2.me/theorems/349b68bc-0479-5898-aff7-73798e1a37d3

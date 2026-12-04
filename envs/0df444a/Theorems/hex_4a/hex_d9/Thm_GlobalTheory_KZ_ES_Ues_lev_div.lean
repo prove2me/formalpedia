@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d9.Thm_GlobalTheory_KZ_ES_Ues_lev_div
 -- name    : GlobalTheory.KZ.ES.Ues.lev_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:44:41.670734+00:00
 -- url     : https://prove2.me/theorems/4ad942e0-d2dd-55e2-b56b-b4764952bf30

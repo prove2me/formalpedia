@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ae.Thm_GlobalTheory_CompanionTheory_AvgFree_coordW_dMat_scale
 -- name    : GlobalTheory.CompanionTheory.AvgFree.coordW_dMat_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:06:29.754633+00:00
 -- url     : https://prove2.me/theorems/c3ae813e-10b1-58ba-bdc3-5fde8caa9f99

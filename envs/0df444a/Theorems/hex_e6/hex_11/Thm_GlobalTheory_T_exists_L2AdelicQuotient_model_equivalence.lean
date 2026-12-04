@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_11.Thm_GlobalTheory_T_exists_L2AdelicQuotient_model_equivalence
 -- name    : GlobalTheory.T.exists_L2AdelicQuotient_model_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:02.968045+00:00
 -- url     : https://prove2.me/theorems/e6118d65-28b5-51b8-8b6d-e4398d1c8f3e

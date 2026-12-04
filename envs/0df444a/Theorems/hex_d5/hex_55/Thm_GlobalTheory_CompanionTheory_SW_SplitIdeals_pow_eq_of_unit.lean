@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_55.Thm_GlobalTheory_CompanionTheory_SW_SplitIdeals_pow_eq_of_unit
 -- name    : GlobalTheory.CompanionTheory.SW.SplitIdeals.pow_eq_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:15.188601+00:00
 -- url     : https://prove2.me/theorems/d5550913-f96f-5f00-bcb3-33337df49b96

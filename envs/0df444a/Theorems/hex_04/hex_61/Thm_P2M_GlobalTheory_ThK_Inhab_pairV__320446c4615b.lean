@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_61.Thm_P2M_GlobalTheory_ThK_Inhab_pairV__320446c4615b
 -- name    : P2M_GlobalTheory_ThK_Inhab_pairV__320446c4615b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:02:53.642722+00:00
 -- url     : https://prove2.me/theorems/04611735-3afa-5aab-a095-bf9cf7c81e7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d1.Thm_GlobalTheory_HeckeLocAct_actEx_of
 -- name    : GlobalTheory.HeckeLocAct.actEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:18:07.281958+00:00
 -- url     : https://prove2.me/theorems/ebd10b4b-6ddd-5a77-904a-7f176c47d81c

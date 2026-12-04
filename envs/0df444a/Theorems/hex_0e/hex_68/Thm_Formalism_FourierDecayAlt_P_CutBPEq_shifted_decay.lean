@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_68.Thm_Formalism_FourierDecayAlt_P_CutBPEq_shifted_decay
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.shifted_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:31:49.238585+00:00
 -- url     : https://prove2.me/theorems/0e68933c-d854-5114-a860-4a1fc69ae7aa

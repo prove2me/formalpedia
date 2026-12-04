@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fe.Thm_GlobalTheory_CompanionTheory_EisUnfold_NegStep_inner_neg_neg
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.NegStep.inner_neg_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:00:02.943547+00:00
 -- url     : https://prove2.me/theorems/38fe94a9-ce27-558c-95f2-b3a9186828b1

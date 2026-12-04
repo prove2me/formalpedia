@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9c.Thm_GlobalTheory_CompanionTheory_SW_QuadField_isField
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.isField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:23:36.424085+00:00
 -- url     : https://prove2.me/theorems/479c2f9e-3f1c-51f2-829f-ac52b3c12a55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_88.Thm_GlobalTheory_LeviShift_WeylDelta_hLin_act_left
 -- name    : GlobalTheory.LeviShift.WeylDelta.hLin_act_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:56.294567+00:00
 -- url     : https://prove2.me/theorems/3088e096-3354-5100-9c3a-e87df6aa6f20

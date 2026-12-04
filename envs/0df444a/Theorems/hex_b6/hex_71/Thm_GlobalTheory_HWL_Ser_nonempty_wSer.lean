@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_71.Thm_GlobalTheory_HWL_Ser_nonempty_wSer
 -- name    : GlobalTheory.HWL.Ser.nonempty_wSer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:09:46.286252+00:00
 -- url     : https://prove2.me/theorems/b671dfeb-d6a0-5b55-bfbc-7ba5045faa00

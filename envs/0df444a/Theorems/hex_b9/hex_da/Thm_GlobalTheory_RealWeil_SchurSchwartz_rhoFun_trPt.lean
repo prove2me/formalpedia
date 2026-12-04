@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_da.Thm_GlobalTheory_RealWeil_SchurSchwartz_rhoFun_trPt
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.rhoFun_trPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:25.8592+00:00
 -- url     : https://prove2.me/theorems/b9da5502-ed36-5e79-990f-193ac4840ce0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4a.Thm_P2M_PositivityTheory_Rg_Rsw_L_LIdemEx_repr_map__1d7d86024569
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LIdemEx_repr_map__1d7d86024569
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:27:38.901496+00:00
 -- url     : https://prove2.me/theorems/c34a8f18-1723-5dc6-8949-1df9e5de8c65

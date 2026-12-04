@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9a.Thm_GlobalTheory_HkLie_exists_coords
 -- name    : GlobalTheory.HkLie.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:06.255794+00:00
 -- url     : https://prove2.me/theorems/ae9a0224-7929-5b4a-88b3-5f4c47467033

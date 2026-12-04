@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8b.Thm_GlobalTheory_FieldSize_WeberUnram_of_algHom
 -- name    : GlobalTheory.FieldSize.WeberUnram.of_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:05.241151+00:00
 -- url     : https://prove2.me/theorems/7b8b1dad-2592-5331-a542-838403694ea9

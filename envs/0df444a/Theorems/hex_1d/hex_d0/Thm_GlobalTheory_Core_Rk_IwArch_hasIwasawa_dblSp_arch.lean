@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d0.Thm_GlobalTheory_Core_Rk_IwArch_hasIwasawa_dblSp_arch
 -- name    : GlobalTheory.Core.Rk.IwArch.hasIwasawa_dblSp_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:32:08.413483+00:00
 -- url     : https://prove2.me/theorems/1dd080d6-e340-500c-b4b9-549d009c8e79

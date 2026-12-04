@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_61.Thm_GlobalTheory_RowEx_Jet_places_congr
 -- name    : GlobalTheory.RowEx.Jet.places_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:39:43.394918+00:00
 -- url     : https://prove2.me/theorems/e26182a4-1c56-539e-a25b-cc8bca8b4414

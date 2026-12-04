@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5b.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_StabInv_mulVec_consA
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.mulVec_consA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:24:05.872534+00:00
 -- url     : https://prove2.me/theorems/c35b8b0b-5560-5c80-8621-8ca205b03623

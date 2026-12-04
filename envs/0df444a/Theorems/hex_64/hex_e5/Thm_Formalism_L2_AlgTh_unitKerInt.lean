@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e5.Thm_Formalism_L2_AlgTh_unitKerInt
 -- name    : Formalism.L2.AlgTh.unitKerInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:04.650482+00:00
 -- url     : https://prove2.me/theorems/64e57e53-c33e-5eda-97a2-4be460cc23a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_17.Thm_GlobalTheory_CommonQuot_notMem_sup
 -- name    : GlobalTheory.CommonQuot.notMem_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:43.936676+00:00
 -- url     : https://prove2.me/theorems/5017265c-4401-5873-95df-f68ecc08a206

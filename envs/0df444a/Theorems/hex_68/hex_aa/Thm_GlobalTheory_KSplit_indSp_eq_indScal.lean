@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_aa.Thm_GlobalTheory_KSplit_indSp_eq_indScal
 -- name    : GlobalTheory.KSplit.indSp_eq_indScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:40:01.490577+00:00
 -- url     : https://prove2.me/theorems/68aa9026-d94a-5687-a76b-cf11f2d75577

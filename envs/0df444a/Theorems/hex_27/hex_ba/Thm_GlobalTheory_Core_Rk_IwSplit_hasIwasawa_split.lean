@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ba.Thm_GlobalTheory_Core_Rk_IwSplit_hasIwasawa_split
 -- name    : GlobalTheory.Core.Rk.IwSplit.hasIwasawa_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:51.940047+00:00
 -- url     : https://prove2.me/theorems/27ba2fc8-2b12-5307-990c-1c325a7f0f73

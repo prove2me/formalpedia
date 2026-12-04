@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_aa.Thm_GlobalTheory_RealLift_KLineProof_piInf_cA
 -- name    : GlobalTheory.RealLift.KLineProof.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:28.174143+00:00
 -- url     : https://prove2.me/theorems/08aaec42-f1c5-51dd-b594-fb0e421bb090

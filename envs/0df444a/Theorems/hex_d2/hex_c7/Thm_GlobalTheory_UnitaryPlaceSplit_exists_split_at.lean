@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c7.Thm_GlobalTheory_UnitaryPlaceSplit_exists_split_at
 -- name    : GlobalTheory.UnitaryPlaceSplit.exists_split_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:46.519172+00:00
 -- url     : https://prove2.me/theorems/d2c73099-4715-50fa-b9d5-5d8c9a390bc0

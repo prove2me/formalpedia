@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ee.Thm_GlobalTheory_GenericFibreGeom_setOf_specializes_genericPoint
 -- name    : GlobalTheory.GenericFibreGeom.setOf_specializes_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:08.117753+00:00
 -- url     : https://prove2.me/theorems/e0ee71f4-1f72-5178-b26c-5e00df10328c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9b.Thm_GlobalTheory_CompanionTheory_SW_QuadField_exists_exp
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.exists_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:23:45.018377+00:00
 -- url     : https://prove2.me/theorems/3a9b14e3-c526-5215-b31b-77ca84fee4db

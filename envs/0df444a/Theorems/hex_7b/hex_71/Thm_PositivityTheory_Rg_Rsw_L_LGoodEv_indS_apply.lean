@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_71.Thm_PositivityTheory_Rg_Rsw_L_LGoodEv_indS_apply
 -- name    : PositivityTheory.Rg.Rsw.L.LGoodEv.indS_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:45.561273+00:00
 -- url     : https://prove2.me/theorems/7b716ef6-e9a0-5e03-9765-fca1193a8094

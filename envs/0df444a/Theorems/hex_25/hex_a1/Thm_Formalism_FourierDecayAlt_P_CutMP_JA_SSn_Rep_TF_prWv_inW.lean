@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a1.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_prWv_inW
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.prWv_inW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:06:26.901822+00:00
 -- url     : https://prove2.me/theorems/25a137cf-f86f-5427-9a67-458e86754be9

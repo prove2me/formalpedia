@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a6.Thm_HoltzRH_admissible_primes_count
 -- name    : HoltzRH.admissible_primes_count
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-04T13:08:11.925481+00:00
 -- url     : https://prove2.me/theorems/2ca692ba-70c0-5a8b-bc16-7da9f2851589

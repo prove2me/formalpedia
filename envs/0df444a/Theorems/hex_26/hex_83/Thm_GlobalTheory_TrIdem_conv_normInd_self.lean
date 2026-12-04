@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_83.Thm_GlobalTheory_TrIdem_conv_normInd_self
 -- name    : GlobalTheory.TrIdem.conv_normInd_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:02.901367+00:00
 -- url     : https://prove2.me/theorems/26830afc-f4a2-573b-a381-88557ed9a1e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0b.Thm_GlobalTheory_HtInfKapX_opNorm_reindex_le
 -- name    : GlobalTheory.HtInfKapX.opNorm_reindex_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:43:04.453413+00:00
 -- url     : https://prove2.me/theorems/7f0b7343-3e90-5036-b50b-98b0cfa824b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_09.Thm_GlobalTheory_InertUnitNorm_exists_integral_gen
 -- name    : GlobalTheory.InertUnitNorm.exists_integral_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:26.19571+00:00
 -- url     : https://prove2.me/theorems/b109b89d-cb0b-52f4-8e80-8b2948159236

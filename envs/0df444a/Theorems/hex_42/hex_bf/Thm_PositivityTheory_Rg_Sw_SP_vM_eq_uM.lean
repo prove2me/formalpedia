@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_bf.Thm_PositivityTheory_Rg_Sw_SP_vM_eq_uM
 -- name    : PositivityTheory.Rg.Sw.SP.vM_eq_uM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:25:43.234776+00:00
 -- url     : https://prove2.me/theorems/42bf2f50-0630-57f1-8bf2-e4aa39375302

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f8.Thm_PositivityTheory_SiegelWeilFormula_KWhit_T_sum
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.T_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:18.542488+00:00
 -- url     : https://prove2.me/theorems/3cf8c9d5-4717-5e62-aaff-e18fb08b49e0

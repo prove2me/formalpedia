@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_35.Thm_GlobalTheory_LineRealAd_infPart_smul
 -- name    : GlobalTheory.LineRealAd.infPart_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:58.822236+00:00
 -- url     : https://prove2.me/theorems/5b3564ba-2aa0-5661-9fad-62175e40d584

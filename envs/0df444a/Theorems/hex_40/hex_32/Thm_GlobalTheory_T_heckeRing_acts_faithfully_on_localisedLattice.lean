@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_32.Thm_GlobalTheory_T_heckeRing_acts_faithfully_on_localisedLattice
 -- name    : GlobalTheory.T.heckeRing_acts_faithfully_on_localisedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:20:24.282391+00:00
 -- url     : https://prove2.me/theorems/403261a9-25f1-58ca-a50d-3cd126a7f20a

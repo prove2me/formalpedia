@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6a.Thm_GlobalTheory_CompanionTheory_SplitHomeo_pFin_expIdele
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.pFin_expIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:44.64549+00:00
 -- url     : https://prove2.me/theorems/d26a9e6c-77ab-5010-9d27-1dae27432855

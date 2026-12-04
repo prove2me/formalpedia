@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b2.Thm_LocalDensityLSH_Count_median_fails_half_fail
 -- name    : LocalDensityLSH.Count.median_fails_half_fail
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:22:43.653804+00:00
 -- url     : https://prove2.me/theorems/d4b2be52-5c6f-4df8-a063-c378c85a3db3

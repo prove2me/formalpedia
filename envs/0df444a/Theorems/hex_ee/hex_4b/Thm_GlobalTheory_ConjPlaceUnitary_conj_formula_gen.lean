@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_4b.Thm_GlobalTheory_ConjPlaceUnitary_conj_formula_gen
 -- name    : GlobalTheory.ConjPlaceUnitary.conj_formula_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:33.983854+00:00
 -- url     : https://prove2.me/theorems/ee4be620-6b51-546c-8f14-afac5aed999c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_47.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_gramR_chartS
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.gramR_chartS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:05.848184+00:00
 -- url     : https://prove2.me/theorems/f0471415-5889-5fef-b389-35bb53795ed4

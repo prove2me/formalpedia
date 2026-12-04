@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1a.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BetaI_sendsB_add
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BetaI.sendsB_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:41.238258+00:00
 -- url     : https://prove2.me/theorems/3e1a9b0b-f450-5453-b4bd-478bbea01759

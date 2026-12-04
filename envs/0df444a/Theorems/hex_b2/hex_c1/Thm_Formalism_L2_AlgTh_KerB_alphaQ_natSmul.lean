@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c1.Thm_Formalism_L2_AlgTh_KerB_alphaQ_natSmul
 -- name    : Formalism.L2.AlgTh.KerB.alphaQ_natSmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:40:36.420038+00:00
 -- url     : https://prove2.me/theorems/b2c1aed1-b5b7-5276-86d2-9c3fd2fdc048

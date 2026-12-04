@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d2.Thm_GlobalTheory_CompanionTheory_LatCSig_gP_iota
 -- name    : GlobalTheory.CompanionTheory.LatCSig.gP_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:21:21.465008+00:00
 -- url     : https://prove2.me/theorems/5ad211bd-f9b5-5e3f-87a7-4cbe9229cd20

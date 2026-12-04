@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ce.Thm_GlobalTheory_TwistLocal_idem_conj_radical
 -- name    : GlobalTheory.TwistLocal.idem_conj_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:19.766666+00:00
 -- url     : https://prove2.me/theorems/4ece4394-d425-5852-a556-e6ba8af15ad6

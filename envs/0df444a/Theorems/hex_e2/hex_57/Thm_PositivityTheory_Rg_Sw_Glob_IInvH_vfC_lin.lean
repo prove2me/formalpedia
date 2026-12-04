@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_57.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_vfC_lin
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.vfC_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:40.698866+00:00
 -- url     : https://prove2.me/theorems/e2577e88-5f9c-56b1-af03-0c972bf41a11

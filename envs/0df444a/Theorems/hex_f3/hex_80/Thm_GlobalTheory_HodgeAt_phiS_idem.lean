@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_80.Thm_GlobalTheory_HodgeAt_phiS_idem
 -- name    : GlobalTheory.HodgeAt.phiS_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:50.471309+00:00
 -- url     : https://prove2.me/theorems/f380b2f8-91d8-5197-83b4-797a9a8c5543

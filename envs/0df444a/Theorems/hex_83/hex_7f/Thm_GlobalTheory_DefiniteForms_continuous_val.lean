@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7f.Thm_GlobalTheory_DefiniteForms_continuous_val
 -- name    : GlobalTheory.DefiniteForms.continuous_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:29:33.545483+00:00
 -- url     : https://prove2.me/theorems/837f15db-83b0-50cf-ace9-58ad476d6a4e

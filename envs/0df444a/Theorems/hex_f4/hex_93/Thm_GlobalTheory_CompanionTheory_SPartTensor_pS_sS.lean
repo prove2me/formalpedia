@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_93.Thm_GlobalTheory_CompanionTheory_SPartTensor_pS_sS
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.pS_sS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:04.196086+00:00
 -- url     : https://prove2.me/theorems/f493889c-b1c9-5e8d-87cd-be7b567dfeac

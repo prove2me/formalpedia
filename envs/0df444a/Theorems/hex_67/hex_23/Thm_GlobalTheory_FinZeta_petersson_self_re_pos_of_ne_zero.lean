@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_23.Thm_GlobalTheory_FinZeta_petersson_self_re_pos_of_ne_zero
 -- name    : GlobalTheory.FinZeta.petersson_self_re_pos_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:47.366932+00:00
 -- url     : https://prove2.me/theorems/6723406e-8d3d-5a5e-ac5a-a8ac3d429e16

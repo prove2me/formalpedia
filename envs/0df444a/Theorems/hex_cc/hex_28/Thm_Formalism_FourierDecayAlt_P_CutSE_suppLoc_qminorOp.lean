@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_28.Thm_Formalism_FourierDecayAlt_P_CutSE_suppLoc_qminorOp
 -- name    : Formalism.FourierDecayAlt.P.CutSE.suppLoc_qminorOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:55:22.232863+00:00
 -- url     : https://prove2.me/theorems/cc286774-e3d3-568c-be65-b43a8ae429f1

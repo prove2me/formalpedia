@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_45.Thm_PositivityTheory_Pf1_CLGD_K_iwahori_compatibility_of_chains
 -- name    : PositivityTheory.Pf1.CLGD.K.iwahori_compatibility_of_chains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:25.862064+00:00
 -- url     : https://prove2.me/theorems/5a4579b2-6052-5d15-a827-251c2baaac2a

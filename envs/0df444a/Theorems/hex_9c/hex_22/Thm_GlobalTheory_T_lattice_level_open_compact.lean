@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_22.Thm_GlobalTheory_T_lattice_level_open_compact
 -- name    : GlobalTheory.T.lattice_level_open_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:15.55965+00:00
 -- url     : https://prove2.me/theorems/9c221aba-5a55-56a7-8631-cf7f1dc31b34

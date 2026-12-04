@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_16.Thm_FunctorialResolution_EmbeddedResolution_orderAt_controlledTransform_le_of_forall_le
 -- name    : FunctorialResolution.EmbeddedResolution.orderAt_controlledTransform_le_of_forall_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:48:24.957849+00:00
 -- url     : https://prove2.me/theorems/9f164fbf-d865-54b4-9c58-08c40cd6d934

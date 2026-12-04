@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f8.Thm_GlobalTheory_T_uniformFiniteness_of_reproducingPolynomial_averaging
 -- name    : GlobalTheory.T.uniformFiniteness_of_reproducingPolynomial_averaging
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:48.431764+00:00
 -- url     : https://prove2.me/theorems/88f8361e-fb07-5e74-9772-8a6c6fb2f6c9

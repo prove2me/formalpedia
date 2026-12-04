@@ -511,7 +511,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_s18", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_s18", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4222", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s29", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s29", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_s67", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0820", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.pendantF_not_adj_center", "child": "GreedyUniformity_Counting", "via": ["solution", "statement"]}
@@ -45276,18 +45276,18 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.translate_zero_zeroModeLift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ColAbelB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.translate_zero_zeroModeLift", "child": "ReciprocityTheory.ChartRestriction.G.I2.dim", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.translate_zero_zeroModeLift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SupRatioLeOfPhaseZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportClosureRegularTraceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionIsotropicSplitAllPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportProductOverPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StrongApproxClosureMulStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CmExtensionImaginaryGeneratorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlanePropOfAllStrongApproxStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneApproxOfQuaternionApproxStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ClosureConjugationInvariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosureStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportClosureRegularTraceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionIsotropicSplitAllPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportProductOverPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StrongApproxClosureMulStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CmExtensionImaginaryGeneratorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlanePropOfAllStrongApproxStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneApproxOfQuaternionApproxStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ClosureConjugationInvariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.aniso", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosureStatement", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ComplexSets_LinearNoetherNormalization_exists_monic_of_prefix_49dffcfb16a8", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearNoetherNormalization", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ComplexSets_LinearNoetherNormalization_exists_monic_of_prefix_49dffcfb16a8", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Htat.hens_normal", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_HtatHens", "via": ["solution", "statement"]}
@@ -70455,9 +70455,9 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ArchimedeanActionOnLatticeVectorsStatement", "child": "GroundTheory_HeightsAndTheta_Heights_FiniteCovolume_StatementsProved", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ArchimedeanActionOnLatticeVectorsStatement", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsSheetCover", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ArchimedeanActionOnLatticeVectorsStatement", "child": "GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_Assembly", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_isEulerProd_of_invariant_of_fiber_supported", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilFormulaRange", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_isEulerProd_of_invariant_of_fiber_supported", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_isEulerProd_of_invariant_of_fiber_supported", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilFormulaRangeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_isEulerProd_of_invariant_of_fiber_supported", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilFormulaRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_isEulerProd_of_invariant_of_fiber_supported", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_isEulerProd_of_invariant_of_fiber_supported", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilFormulaRangeStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k1506", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k2921", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k1555", "child": "GoldbachSieve", "via": ["solution", "statement"]}

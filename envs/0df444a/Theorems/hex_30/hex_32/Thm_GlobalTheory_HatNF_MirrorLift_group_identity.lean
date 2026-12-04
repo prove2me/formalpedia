@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_32.Thm_GlobalTheory_HatNF_MirrorLift_group_identity
 -- name    : GlobalTheory.HatNF.MirrorLift.group_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:11:06.403707+00:00
 -- url     : https://prove2.me/theorems/3032a205-3b16-5469-bfa2-410b6dd08e8b

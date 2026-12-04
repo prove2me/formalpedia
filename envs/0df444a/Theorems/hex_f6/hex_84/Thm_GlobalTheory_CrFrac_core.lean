@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_84.Thm_GlobalTheory_CrFrac_core
 -- name    : GlobalTheory.CrFrac.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:36.412131+00:00
 -- url     : https://prove2.me/theorems/f6843055-4829-541b-a9d8-ae19ac0230de

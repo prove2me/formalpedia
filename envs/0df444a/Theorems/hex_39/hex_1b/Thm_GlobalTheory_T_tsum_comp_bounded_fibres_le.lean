@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_1b.Thm_GlobalTheory_T_tsum_comp_bounded_fibres_le
 -- name    : GlobalTheory.T.tsum_comp_bounded_fibres_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:21:11.511037+00:00
 -- url     : https://prove2.me/theorems/391b19bb-b900-5be3-ba8e-92e9eb792a73

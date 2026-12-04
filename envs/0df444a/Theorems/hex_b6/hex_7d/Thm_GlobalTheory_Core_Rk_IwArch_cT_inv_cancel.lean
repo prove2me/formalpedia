@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7d.Thm_GlobalTheory_Core_Rk_IwArch_cT_inv_cancel
 -- name    : GlobalTheory.Core.Rk.IwArch.cT_inv_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:09.292686+00:00
 -- url     : https://prove2.me/theorems/b67d6f59-dbb5-54db-a724-967943e7f3f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_93.Thm_GlobalTheory_RealAverage_continuous_infMat_atTau
 -- name    : GlobalTheory.RealAverage.continuous_infMat_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:30:15.128268+00:00
 -- url     : https://prove2.me/theorems/b193bb80-431f-57d9-8247-bdde20e4b98d

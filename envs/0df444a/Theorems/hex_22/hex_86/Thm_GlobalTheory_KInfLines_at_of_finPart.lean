@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_86.Thm_GlobalTheory_KInfLines_at_of_finPart
 -- name    : GlobalTheory.KInfLines.at_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:14.562136+00:00
 -- url     : https://prove2.me/theorems/22866661-5b4d-5e63-aebe-769cbdf71470

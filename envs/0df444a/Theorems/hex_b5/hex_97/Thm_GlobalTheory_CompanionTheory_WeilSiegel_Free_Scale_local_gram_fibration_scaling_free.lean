@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_97.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_Scale_local_gram_fibration_scaling_free
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.Scale.local_gram_fibration_scaling_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:52:38.545213+00:00
 -- url     : https://prove2.me/theorems/b597bec3-9bb9-5b21-a662-8ba288a34542

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_00.Thm_Formalism_L2_SG_Pf_CoefCCT_fcT_inCC
 -- name    : Formalism.L2.SG.Pf.CoefCCT.fcT_inCC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:34:08.031484+00:00
 -- url     : https://prove2.me/theorems/63000b5b-9b26-5b96-a3b3-523605af5266

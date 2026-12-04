@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9a.Thm_GlobalTheory_HTW_RecS_Model_exists_lattices
 -- name    : GlobalTheory.HTW.RecS.Model.exists_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:21:38.555356+00:00
 -- url     : https://prove2.me/theorems/be9acd5c-f8d4-5dde-ace9-926f065787b1

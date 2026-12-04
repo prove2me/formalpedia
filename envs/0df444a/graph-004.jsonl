@@ -80360,8 +80360,8 @@
 {"parent": "CrossLearnCB_UCB1CL_Supplement_FixedContextProtocol", "child": "CrossLearnCB_UCB1CL_Supplement_Protocol", "via": ["statement"]}
 {"parent": "CrossLearnCB_UCB1CL_Supplement_Protocol", "child": "CrossLearnCB_UCB1CL_Model", "via": ["statement"]}
 {"parent": "CrossLearnCB_UCB1CL_Supplement_RoundRegret", "child": "CrossLearnCB_UCB1CL_Supplement_Protocol", "via": ["statement"]}
-{"parent": "CrossLicensing.ExAnte.boundary_preference", "child": "CrossLicensing_ExAnte_Model", "via": ["statement"]}
-{"parent": "CrossLicensing.ExAnte.case_three_nonempty", "child": "CrossLicensing_ExAnte_Model", "via": ["statement"]}
+{"parent": "CrossLicensing.ExAnte.boundary_preference", "child": "CrossLicensing_ExAnte_Model", "via": ["solution", "statement"]}
+{"parent": "CrossLicensing.ExAnte.case_three_nonempty", "child": "CrossLicensing_ExAnte_Model", "via": ["solution", "statement"]}
 {"parent": "CrossLicensing.ExAnte.interior_profit_antitone", "child": "CrossLicensing_ExAnte_Model", "via": ["statement"]}
 {"parent": "CrossLicensing.ExAnte.khat2_decreasing", "child": "CrossLicensing_ExAnte_Model", "via": ["solution", "statement"]}
 {"parent": "CrossLicensing.ExAnte.proposition_4", "child": "CrossLicensing_ExAnte_Model", "via": ["solution", "statement"]}

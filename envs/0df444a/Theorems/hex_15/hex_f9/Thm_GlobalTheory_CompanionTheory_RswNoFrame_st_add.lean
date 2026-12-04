@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f9.Thm_GlobalTheory_CompanionTheory_RswNoFrame_st_add
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.st_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:48.348524+00:00
 -- url     : https://prove2.me/theorems/15f99812-4e45-5c62-a92e-0778c983736a

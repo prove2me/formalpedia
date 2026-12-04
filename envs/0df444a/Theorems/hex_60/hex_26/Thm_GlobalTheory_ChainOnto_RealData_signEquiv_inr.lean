@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_26.Thm_GlobalTheory_ChainOnto_RealData_signEquiv_inr
 -- name    : GlobalTheory.ChainOnto.RealData.signEquiv_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:40:52.366487+00:00
 -- url     : https://prove2.me/theorems/60262c43-d605-5b4f-ad3a-7d1e413fc2c7

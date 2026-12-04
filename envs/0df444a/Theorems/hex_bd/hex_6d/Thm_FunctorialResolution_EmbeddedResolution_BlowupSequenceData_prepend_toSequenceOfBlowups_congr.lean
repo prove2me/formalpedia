@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6d.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_toSequenceOfBlowups_congr
 -- name    : FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_toSequenceOfBlowups_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:31.190714+00:00
 -- url     : https://prove2.me/theorems/bd6d1715-d502-585d-b431-174dcc7518b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_cf.Thm_PositivityTheory_jumpWindows_CornerGLContinuity_map_pLoc_prod
 -- name    : PositivityTheory.jumpWindows.CornerGLContinuity.map_pLoc_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:21:39.600861+00:00
 -- url     : https://prove2.me/theorems/7ccfaaa6-2d71-5389-927d-d57e723c3b2e

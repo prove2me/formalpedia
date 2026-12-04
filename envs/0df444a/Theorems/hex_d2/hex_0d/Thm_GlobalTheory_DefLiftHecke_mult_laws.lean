@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0d.Thm_GlobalTheory_DefLiftHecke_mult_laws
 -- name    : GlobalTheory.DefLiftHecke.mult_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:32:49.853568+00:00
 -- url     : https://prove2.me/theorems/d20dc5f5-5fa8-5079-9904-07f62256285b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_0b.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_latN_small
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.latN_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:03:52.697434+00:00
 -- url     : https://prove2.me/theorems/200b1031-f13f-55d6-8bca-d2b4be44a879

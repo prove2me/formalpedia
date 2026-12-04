@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fe.Thm_GlobalTheory_T_exists_baseIdempotent_of_splitIdempotentSum
 -- name    : GlobalTheory.T.exists_baseIdempotent_of_splitIdempotentSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:08:27.856968+00:00
 -- url     : https://prove2.me/theorems/f4febb3f-8c65-5156-93bc-46f9ae83cc51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_78.Thm_GlobalTheory_RowEx_Jet_sub_congr
 -- name    : GlobalTheory.RowEx.Jet.sub_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:58.34707+00:00
 -- url     : https://prove2.me/theorems/1578a15b-5aba-597b-9ace-cbcc28f8efcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_00.Thm_GlobalTheory_IndSpK_eq_zero_of_KO_invariant_of_apply_one
 -- name    : GlobalTheory.IndSpK.eq_zero_of_KO_invariant_of_apply_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:43:36.385061+00:00
 -- url     : https://prove2.me/theorems/2a007cc3-491a-5660-b234-eba28e9da06e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d9.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_unip_lev_nn
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.unip_lev_nn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:04.057775+00:00
 -- url     : https://prove2.me/theorems/66d95f09-d196-5d6b-aff0-a163a0cd3ed9

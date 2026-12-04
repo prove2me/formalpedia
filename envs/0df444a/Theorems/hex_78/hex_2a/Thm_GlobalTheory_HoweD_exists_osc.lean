@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2a.Thm_GlobalTheory_HoweD_exists_osc
 -- name    : GlobalTheory.HoweD.exists_osc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:30.070343+00:00
 -- url     : https://prove2.me/theorems/782ada3d-d0b1-5da0-b970-45e803c4ef87

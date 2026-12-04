@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_48.Thm_PositivityTheory_jumpWindows_AdelicCharacterCondition_condAA
 -- name    : PositivityTheory.jumpWindows.AdelicCharacterCondition.condAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:40:30.924484+00:00
 -- url     : https://prove2.me/theorems/bc48b50f-328f-5b7e-bfd6-dc7a6cb82e01

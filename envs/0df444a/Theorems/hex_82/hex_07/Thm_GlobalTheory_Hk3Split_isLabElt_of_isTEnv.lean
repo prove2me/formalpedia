@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_07.Thm_GlobalTheory_Hk3Split_isLabElt_of_isTEnv
 -- name    : GlobalTheory.Hk3Split.isLabElt_of_isTEnv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:24.692156+00:00
 -- url     : https://prove2.me/theorems/8207597c-c6c8-5aba-a4d5-442ab9cb541f

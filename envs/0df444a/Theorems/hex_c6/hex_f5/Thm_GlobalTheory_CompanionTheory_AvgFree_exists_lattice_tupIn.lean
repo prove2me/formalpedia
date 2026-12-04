@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f5.Thm_GlobalTheory_CompanionTheory_AvgFree_exists_lattice_tupIn
 -- name    : GlobalTheory.CompanionTheory.AvgFree.exists_lattice_tupIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:03:53.935515+00:00
 -- url     : https://prove2.me/theorems/c6f50f1c-184f-5090-9516-9c3518f2d628

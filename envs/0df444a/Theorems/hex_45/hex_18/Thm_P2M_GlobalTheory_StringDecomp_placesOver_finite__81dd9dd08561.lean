@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_18.Thm_P2M_GlobalTheory_StringDecomp_placesOver_finite__81dd9dd08561
 -- name    : P2M_GlobalTheory_StringDecomp_placesOver_finite__81dd9dd08561
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:11.167798+00:00
 -- url     : https://prove2.me/theorems/4518b910-19b9-56bd-a6de-1b872fc225a1

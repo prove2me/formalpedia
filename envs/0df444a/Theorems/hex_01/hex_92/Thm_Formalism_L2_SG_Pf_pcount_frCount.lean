@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_92.Thm_Formalism_L2_SG_Pf_pcount_frCount
 -- name    : Formalism.L2.SG.Pf.pcount_frCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:15.494491+00:00
 -- url     : https://prove2.me/theorems/019268b4-3cba-57df-8f81-5418ec691918

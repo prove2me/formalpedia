@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4d.Thm_GlobalTheory_LineRealAd_continuous_mixedSpace_symm
 -- name    : GlobalTheory.LineRealAd.continuous_mixedSpace_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:01.470416+00:00
 -- url     : https://prove2.me/theorems/214db783-83db-5ffe-b5bb-af1669d49c5c

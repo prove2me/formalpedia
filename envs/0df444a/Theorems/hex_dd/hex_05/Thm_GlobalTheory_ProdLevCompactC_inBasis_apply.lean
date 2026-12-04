@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_05.Thm_GlobalTheory_ProdLevCompactC_inBasis_apply
 -- name    : GlobalTheory.ProdLevCompactC.inBasis_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:43.397782+00:00
 -- url     : https://prove2.me/theorems/dd059237-6ec7-598a-8fe3-8690a10e73b5

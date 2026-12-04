@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4b.Thm_GlobalTheory_CrFrac_main
 -- name    : GlobalTheory.CrFrac.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:10:08.621609+00:00
 -- url     : https://prove2.me/theorems/6a4b67ac-2dda-50d2-85be-1cf622cd5fb3

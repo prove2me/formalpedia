@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ab.Thm_GlobalTheory_Chain_IoLift_CoverKernel_contr_map_left
 -- name    : GlobalTheory.Chain.IoLift.CoverKernel.contr_map_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:27.958428+00:00
 -- url     : https://prove2.me/theorems/93abbb32-2df7-5585-bd73-9f01ff0faf14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_71.Thm_GlobalTheory_Vert_finiteLenTwists_of_support
 -- name    : GlobalTheory.Vert.finiteLenTwists_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:07.690535+00:00
 -- url     : https://prove2.me/theorems/ac71c89b-5819-55a7-80cc-52daf9e6379f

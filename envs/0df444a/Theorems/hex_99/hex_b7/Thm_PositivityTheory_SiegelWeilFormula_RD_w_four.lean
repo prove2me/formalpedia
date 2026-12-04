@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b7.Thm_PositivityTheory_SiegelWeilFormula_RD_w_four
 -- name    : PositivityTheory.SiegelWeilFormula.RD.w_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:21:42.023785+00:00
 -- url     : https://prove2.me/theorems/99b74b90-71f5-5e91-a0a7-24d1c8f7b2fe

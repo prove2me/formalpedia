@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_42.Thm_Formalism_L2_AlgTh_XiConnection_norm_phase
 -- name    : Formalism.L2.AlgTh.XiConnection.norm_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:15:25.778314+00:00
 -- url     : https://prove2.me/theorems/3f428274-d44c-5c35-8219-8fdf3a3d7503

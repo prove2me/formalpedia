@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8f.Thm_UpperTheory_V_Af_CuspFin_mem_cuspForms_of
 -- name    : UpperTheory.V.Af.CuspFin.mem_cuspForms_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:04.707419+00:00
 -- url     : https://prove2.me/theorems/808fafce-4f57-5dcd-b92f-e781b48b0b0a

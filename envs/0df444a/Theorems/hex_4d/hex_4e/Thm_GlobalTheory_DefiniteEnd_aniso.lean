@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4e.Thm_GlobalTheory_DefiniteEnd_aniso
 -- name    : GlobalTheory.DefiniteEnd.aniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:42.885517+00:00
 -- url     : https://prove2.me/theorems/4d4e3f5f-43cf-534c-a503-151e2ae5928e

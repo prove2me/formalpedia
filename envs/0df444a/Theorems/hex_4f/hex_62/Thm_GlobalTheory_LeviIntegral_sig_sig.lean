@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_62.Thm_GlobalTheory_LeviIntegral_sig_sig
 -- name    : GlobalTheory.LeviIntegral.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:18:10.489436+00:00
 -- url     : https://prove2.me/theorems/4f625cbf-f972-5dde-a127-4a77713977a3

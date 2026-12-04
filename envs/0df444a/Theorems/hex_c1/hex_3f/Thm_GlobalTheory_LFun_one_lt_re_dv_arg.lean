@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3f.Thm_GlobalTheory_LFun_one_lt_re_dv_arg
 -- name    : GlobalTheory.LFun.one_lt_re_dv_arg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:50.624893+00:00
 -- url     : https://prove2.me/theorems/c13f3b9c-6250-5144-bc04-7a9cc257426e

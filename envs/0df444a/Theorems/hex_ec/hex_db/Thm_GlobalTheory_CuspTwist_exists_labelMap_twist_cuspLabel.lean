@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_db.Thm_GlobalTheory_CuspTwist_exists_labelMap_twist_cuspLabel
 -- name    : GlobalTheory.CuspTwist.exists_labelMap_twist_cuspLabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:31:49.863487+00:00
 -- url     : https://prove2.me/theorems/ecdbae48-9c7d-5963-b7fd-567f09e973ca

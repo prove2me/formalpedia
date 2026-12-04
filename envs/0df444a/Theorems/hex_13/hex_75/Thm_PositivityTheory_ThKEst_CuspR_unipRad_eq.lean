@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_75.Thm_PositivityTheory_ThKEst_CuspR_unipRad_eq
 -- name    : PositivityTheory.ThKEst.CuspR.unipRad_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:05:27.910075+00:00
 -- url     : https://prove2.me/theorems/1375ddb3-8470-577e-a14b-ad4673930d62

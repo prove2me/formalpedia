@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e9.Thm_GlobalTheory_VacMoveLow_halfInd_isSBHalf
 -- name    : GlobalTheory.VacMoveLow.halfInd_isSBHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:23:57.931378+00:00
 -- url     : https://prove2.me/theorems/8ce9de55-f38c-5ab3-a580-ed29e508bb03

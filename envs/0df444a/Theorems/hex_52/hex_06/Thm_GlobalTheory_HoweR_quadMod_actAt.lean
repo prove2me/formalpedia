@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_06.Thm_GlobalTheory_HoweR_quadMod_actAt
 -- name    : GlobalTheory.HoweR.quadMod_actAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:53:55.599435+00:00
 -- url     : https://prove2.me/theorems/5206c99c-0a96-5c25-97d6-4ce25f55aed2

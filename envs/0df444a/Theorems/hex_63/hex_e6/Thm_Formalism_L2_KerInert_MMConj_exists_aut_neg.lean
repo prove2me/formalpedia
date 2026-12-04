@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e6.Thm_Formalism_L2_KerInert_MMConj_exists_aut_neg
 -- name    : Formalism.L2.KerInert.MMConj.exists_aut_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:16:02.914204+00:00
 -- url     : https://prove2.me/theorems/63e6bbb8-a31a-5090-9f0a-8b351ae345c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c5.Thm_GlobalTheory_HeightCounting_FormsSpan_eLop_comm
 -- name    : GlobalTheory.HeightCounting.FormsSpan.eLop_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:24:32.545475+00:00
 -- url     : https://prove2.me/theorems/dfc5dd8e-1cb3-53de-84cb-e83be087afe8

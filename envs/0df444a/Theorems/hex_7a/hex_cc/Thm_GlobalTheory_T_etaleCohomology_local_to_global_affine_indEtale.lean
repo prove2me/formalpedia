@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cc.Thm_GlobalTheory_T_etaleCohomology_local_to_global_affine_indEtale
 -- name    : GlobalTheory.T.etaleCohomology_local_to_global_affine_indEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:37:03.973141+00:00
 -- url     : https://prove2.me/theorems/7acc3920-4ee8-5ac2-b455-06d957b4138e

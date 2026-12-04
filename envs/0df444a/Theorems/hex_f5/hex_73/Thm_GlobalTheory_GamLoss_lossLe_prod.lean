@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_73.Thm_GlobalTheory_GamLoss_lossLe_prod
 -- name    : GlobalTheory.GamLoss.lossLe_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:43:12.081197+00:00
 -- url     : https://prove2.me/theorems/f573c8ed-55af-53bb-b779-ce91ea952499

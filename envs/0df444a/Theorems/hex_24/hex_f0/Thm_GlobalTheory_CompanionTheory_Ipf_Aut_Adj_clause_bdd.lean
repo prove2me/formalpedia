@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f0.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_clause_bdd
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.clause_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:15.34474+00:00
 -- url     : https://prove2.me/theorems/24f0ebf6-718c-5ce3-962b-811a8d054059

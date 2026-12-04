@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5f.Thm_PositivityTheory_SiegelWeilFormula_KSplit_I_S
 -- name    : PositivityTheory.SiegelWeilFormula.KSplit.I_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:34:40.284661+00:00
 -- url     : https://prove2.me/theorems/425f0c25-e6c5-5b45-860f-6837b1d83c2e

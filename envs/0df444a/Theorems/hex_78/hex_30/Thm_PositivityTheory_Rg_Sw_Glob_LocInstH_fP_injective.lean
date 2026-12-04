@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_30.Thm_PositivityTheory_Rg_Sw_Glob_LocInstH_fP_injective
 -- name    : PositivityTheory.Rg.Sw.Glob.LocInstH.fP_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:29.584478+00:00
 -- url     : https://prove2.me/theorems/78303df9-8cd1-5c5c-86de-4469f65937e1

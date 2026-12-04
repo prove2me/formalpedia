@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_25.Thm_GlobalTheory_TypeHypForms_noRadicalFixed_of_noFixed
 -- name    : GlobalTheory.TypeHypForms.noRadicalFixed_of_noFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:10:16.340413+00:00
 -- url     : https://prove2.me/theorems/2b258c43-7d3c-58a5-95ac-5006d69aed08

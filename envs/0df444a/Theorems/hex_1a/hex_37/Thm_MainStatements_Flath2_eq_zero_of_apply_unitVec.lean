@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_37.Thm_MainStatements_Flath2_eq_zero_of_apply_unitVec
 -- name    : MainStatements.Flath2.eq_zero_of_apply_unitVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:56.997432+00:00
 -- url     : https://prove2.me/theorems/1a37557d-48f3-597b-b5eb-a948dcbc981f

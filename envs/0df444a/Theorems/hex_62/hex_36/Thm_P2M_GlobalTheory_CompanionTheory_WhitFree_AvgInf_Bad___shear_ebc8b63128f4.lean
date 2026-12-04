@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_36.Thm_P2M_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Bad___shear_ebc8b63128f4
 -- name    : P2M_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Bad___shear_ebc8b63128f4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:04:15.269746+00:00
 -- url     : https://prove2.me/theorems/6236acc8-1892-535e-ac7c-7a7fcd33fc6d

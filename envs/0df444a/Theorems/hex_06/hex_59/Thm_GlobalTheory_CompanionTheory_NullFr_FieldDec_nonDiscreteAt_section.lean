@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_59.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_nonDiscreteAt_section
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.nonDiscreteAt_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:50.085533+00:00
 -- url     : https://prove2.me/theorems/0659c548-b820-506a-ba22-81f57c6980b3

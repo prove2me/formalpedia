@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_80.Thm_GlobalTheory_HilbertLevels_hermA
 -- name    : GlobalTheory.HilbertLevels.hermA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:20:06.219702+00:00
 -- url     : https://prove2.me/theorems/bb805b98-2ecd-579b-af82-cab65374818e

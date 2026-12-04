@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0a.Thm_GlobalTheory_RealLift_piInf_algebraMap
 -- name    : GlobalTheory.RealLift.piInf_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:35.607856+00:00
 -- url     : https://prove2.me/theorems/190a51f1-ff79-509c-a0fc-fe4b0c8a726f

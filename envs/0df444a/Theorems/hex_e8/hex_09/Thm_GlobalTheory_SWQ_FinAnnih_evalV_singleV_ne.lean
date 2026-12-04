@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_09.Thm_GlobalTheory_SWQ_FinAnnih_evalV_singleV_ne
 -- name    : GlobalTheory.SWQ.FinAnnih.evalV_singleV_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:34.160897+00:00
 -- url     : https://prove2.me/theorems/e809b0bd-1405-526e-a9c9-3e9bdac9c3c9

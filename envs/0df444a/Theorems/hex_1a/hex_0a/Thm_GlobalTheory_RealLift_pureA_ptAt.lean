@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0a.Thm_GlobalTheory_RealLift_pureA_ptAt
 -- name    : GlobalTheory.RealLift.pureA_ptAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:35:34.308202+00:00
 -- url     : https://prove2.me/theorems/1a0a4233-7eb1-56d9-9f51-48be843b8330

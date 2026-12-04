@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f1.Thm_GlobalTheory_CompanionTheory_LocHecke_levOp_conv
 -- name    : GlobalTheory.CompanionTheory.LocHecke.levOp_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:02:52.458208+00:00
 -- url     : https://prove2.me/theorems/6bf197cf-da95-5f7d-834a-667b2232b81b

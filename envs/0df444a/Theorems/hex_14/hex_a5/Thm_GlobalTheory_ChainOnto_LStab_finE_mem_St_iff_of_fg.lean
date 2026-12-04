@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a5.Thm_GlobalTheory_ChainOnto_LStab_finE_mem_St_iff_of_fg
 -- name    : GlobalTheory.ChainOnto.LStab.finE_mem_St_iff_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:36:58.758558+00:00
 -- url     : https://prove2.me/theorems/14a5515d-9b1e-5957-8f87-2ea45cc5e5a7

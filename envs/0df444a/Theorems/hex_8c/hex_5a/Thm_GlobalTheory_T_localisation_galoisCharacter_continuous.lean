@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5a.Thm_GlobalTheory_T_localisation_galoisCharacter_continuous
 -- name    : GlobalTheory.T.localisation_galoisCharacter_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:38:58.775728+00:00
 -- url     : https://prove2.me/theorems/8c5a4ec1-c728-5697-8c9e-9f6093d5a4a2

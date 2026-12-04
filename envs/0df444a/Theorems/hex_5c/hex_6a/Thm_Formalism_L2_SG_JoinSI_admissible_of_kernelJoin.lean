@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6a.Thm_Formalism_L2_SG_JoinSI_admissible_of_kernelJoin
 -- name    : Formalism.L2.SG.JoinSI.admissible_of_kernelJoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:04:08.368168+00:00
 -- url     : https://prove2.me/theorems/5c6a1ce4-cc1c-57f5-8599-01ab8abe59fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f5.Thm_GlobalTheory_ProductForm_comp_cancel
 -- name    : GlobalTheory.ProductForm.comp_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:58.354758+00:00
 -- url     : https://prove2.me/theorems/fff5ca05-068d-59ca-86dc-b7121f23c66d

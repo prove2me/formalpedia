@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_bc.Thm_GlobalTheory_T_pseudo_coefficient_regular_character
 -- name    : GlobalTheory.T.pseudo_coefficient_regular_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:24:57.19805+00:00
 -- url     : https://prove2.me/theorems/f2bc7dff-c6eb-51a1-b90e-d0c6d7607e51

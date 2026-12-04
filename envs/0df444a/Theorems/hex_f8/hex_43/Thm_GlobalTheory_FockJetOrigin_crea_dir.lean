@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_43.Thm_GlobalTheory_FockJetOrigin_crea_dir
 -- name    : GlobalTheory.FockJetOrigin.crea_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:49:26.543476+00:00
 -- url     : https://prove2.me/theorems/f8433070-d5fd-50f2-aadc-91abffe02d14

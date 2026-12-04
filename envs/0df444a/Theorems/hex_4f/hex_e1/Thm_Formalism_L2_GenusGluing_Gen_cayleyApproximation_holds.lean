@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e1.Thm_Formalism_L2_GenusGluing_Gen_cayleyApproximation_holds
 -- name    : Formalism.L2.GenusGluing.Gen.cayleyApproximation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:50:52.280485+00:00
 -- url     : https://prove2.me/theorems/4fe18029-6f91-5f79-a169-82d2a2083fbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_29.Thm_GlobalTheory_CompanionTheory_TransDeriv_sub_eq_integral
 -- name    : GlobalTheory.CompanionTheory.TransDeriv.sub_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:44:07.361039+00:00
 -- url     : https://prove2.me/theorems/db295845-ed6a-5beb-a636-27a74e136b65

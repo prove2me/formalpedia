@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4c.Thm_GlobalTheory_GalHyps_Model_isAlgPos_unique
 -- name    : GlobalTheory.GalHyps.Model.isAlgPos_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:33:46.227114+00:00
 -- url     : https://prove2.me/theorems/5d4cd9ad-0781-5f1a-b711-9c189aff2b4f

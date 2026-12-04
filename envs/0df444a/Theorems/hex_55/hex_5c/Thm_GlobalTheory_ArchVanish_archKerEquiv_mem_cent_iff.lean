@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5c.Thm_GlobalTheory_ArchVanish_archKerEquiv_mem_cent_iff
 -- name    : GlobalTheory.ArchVanish.archKerEquiv_mem_cent_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:16:26.638319+00:00
 -- url     : https://prove2.me/theorems/555cc235-a5ab-5e3f-8227-6e3bb4714b56

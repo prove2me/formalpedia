@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_33.Thm_GlobalTheory_HeckeExtend_AtInf_mem_CE_of_atInf
 -- name    : GlobalTheory.HeckeExtend.AtInf.mem_CE_of_atInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:41:29.80526+00:00
 -- url     : https://prove2.me/theorems/b83365e8-4e1a-5b38-9193-e5ff22d98f5d

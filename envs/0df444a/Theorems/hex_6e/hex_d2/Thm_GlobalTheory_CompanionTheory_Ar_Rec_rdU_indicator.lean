@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_Rec_rdU_indicator
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.rdU_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:52:27.020881+00:00
 -- url     : https://prove2.me/theorems/6ed29a8b-c084-55f2-baa2-e95fbc1842b9

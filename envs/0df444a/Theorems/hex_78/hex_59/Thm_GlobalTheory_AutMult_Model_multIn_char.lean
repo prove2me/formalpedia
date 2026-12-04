@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_59.Thm_GlobalTheory_AutMult_Model_multIn_char
 -- name    : GlobalTheory.AutMult.Model.multIn_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:58:38.043742+00:00
 -- url     : https://prove2.me/theorems/7859f8c8-4a5b-5f6d-9898-e88672a19f49

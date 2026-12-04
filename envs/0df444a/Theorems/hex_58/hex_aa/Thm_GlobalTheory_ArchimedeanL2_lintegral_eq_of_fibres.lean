@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_aa.Thm_GlobalTheory_ArchimedeanL2_lintegral_eq_of_fibres
 -- name    : GlobalTheory.ArchimedeanL2.lintegral_eq_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:21.772002+00:00
 -- url     : https://prove2.me/theorems/58aaafdf-5410-523d-a791-f304ccff9c37

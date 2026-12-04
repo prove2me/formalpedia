@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4f.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_hR_hypOne
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.hR_hypOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:25.168385+00:00
 -- url     : https://prove2.me/theorems/ca4fd25e-e38b-58aa-a472-fe60bf7114b9

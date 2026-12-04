@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_12.Thm_GlobalTheory_CMEndo_pt_lg
 -- name    : GlobalTheory.CMEndo.pt_lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:08:14.671182+00:00
 -- url     : https://prove2.me/theorems/5b12553a-a8e5-5c44-859d-4321ddc207f9

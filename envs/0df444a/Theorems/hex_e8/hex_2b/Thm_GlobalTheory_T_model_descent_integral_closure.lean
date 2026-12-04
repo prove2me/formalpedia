@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2b.Thm_GlobalTheory_T_model_descent_integral_closure
 -- name    : GlobalTheory.T.model_descent_integral_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:25:08.809898+00:00
 -- url     : https://prove2.me/theorems/e82b25eb-f2eb-552f-b291-ba81b23cb2ca

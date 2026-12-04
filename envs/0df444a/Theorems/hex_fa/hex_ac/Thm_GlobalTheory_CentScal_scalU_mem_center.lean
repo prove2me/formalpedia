@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ac.Thm_GlobalTheory_CentScal_scalU_mem_center
 -- name    : GlobalTheory.CentScal.scalU_mem_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:54.872331+00:00
 -- url     : https://prove2.me/theorems/faac4aa4-ee28-599f-b27c-cb95f753874b

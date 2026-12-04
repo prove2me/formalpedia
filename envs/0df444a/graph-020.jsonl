@@ -8935,7 +8935,7 @@
 {"parent": "LinParamBandits.PEGE.cycle_sum_regret", "child": "LinParamBandits_PEGE_Model", "via": ["statement"]}
 {"parent": "LinParamBandits.PEGE.greedy_regret_bound", "child": "LinParamBandits_PEGE_Model", "via": ["statement"]}
 {"parent": "LinParamBandits.PEGE.matching_upper_bounds", "child": "LinParamBandits_PEGE_Model", "via": ["statement"]}
-{"parent": "LinParamBandits.PEGE.normalized_vector_diff", "child": "LinParamBandits_PEGE_Model", "via": ["statement"]}
+{"parent": "LinParamBandits.PEGE.normalized_vector_diff", "child": "LinParamBandits_PEGE_Model", "via": ["solution", "statement"]}
 {"parent": "LinParamBandits.PEGE.pege_regret_bound", "child": "LinParamBandits_PEGE_Model", "via": ["solution", "statement"]}
 {"parent": "LinParamBandits.PEGE.small_mass_density", "child": "LinParamBandits_PEGE_Model", "via": ["statement"]}
 {"parent": "LinParamBandits.PEGE.small_mass_gaussian", "child": "LinParamBandits_PEGE_Model", "via": ["statement"]}
@@ -24043,8 +24043,8 @@
 {"parent": "LocalDensityLSH.Count.lemma_5", "child": "LocalDensityLSH_Count_Model", "via": ["statement"]}
 {"parent": "LocalDensityLSH.Count.lemma_6", "child": "LocalDensityLSH_Count_Estimator", "via": ["statement"]}
 {"parent": "LocalDensityLSH.Count.lemma_6", "child": "LocalDensityLSH_Count_Model", "via": ["statement"]}
-{"parent": "LocalDensityLSH.Count.median_fails_half_fail", "child": "LocalDensityLSH_Count_Estimator", "via": ["statement"]}
-{"parent": "LocalDensityLSH.Count.median_fails_half_fail", "child": "LocalDensityLSH_Count_Model", "via": ["statement"]}
+{"parent": "LocalDensityLSH.Count.median_fails_half_fail", "child": "LocalDensityLSH_Count_Estimator", "via": ["solution", "statement"]}
+{"parent": "LocalDensityLSH.Count.median_fails_half_fail", "child": "LocalDensityLSH_Count_Model", "via": ["solution", "statement"]}
 {"parent": "LocalDensityLSH.Count.single_estimator_failure", "child": "LocalDensityLSH_Count_Estimator", "via": ["statement"]}
 {"parent": "LocalDensityLSH.Count.single_estimator_failure", "child": "LocalDensityLSH_Count_Model", "via": ["statement"]}
 {"parent": "LocalDensityLSH.Count.theorem_1", "child": "LocalDensityLSH_Count_Estimator", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6e.Thm_GlobalTheory_T_good_set_compact_linearly_independent
 -- name    : GlobalTheory.T.good_set_compact_linearly_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:21:29.42249+00:00
 -- url     : https://prove2.me/theorems/ea6ef403-0584-5089-92ab-417c14a9218b

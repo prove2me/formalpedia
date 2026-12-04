@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fd.Thm_GlobalTheory_CompanionTheory_Ar_Giv_borel_word
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.borel_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:00:12.76841+00:00
 -- url     : https://prove2.me/theorems/a3fdd474-df43-59ce-941b-56a4fab43460

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e6.Thm_Formalism_L2_AlgTh_xiSwap
 -- name    : Formalism.L2.AlgTh.xiSwap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:35:57.329066+00:00
 -- url     : https://prove2.me/theorems/f1e6eac5-d92a-5d97-85c8-3374021e99de

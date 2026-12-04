@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_cc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_TW_section_embedding_mul_vec
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.TW.section_embedding_mul_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:17.05794+00:00
 -- url     : https://prove2.me/theorems/becc78c7-c0d1-5007-90ac-563d8db2bec2

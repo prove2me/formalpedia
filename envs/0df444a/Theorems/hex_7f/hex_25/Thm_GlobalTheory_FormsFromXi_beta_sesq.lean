@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_25.Thm_GlobalTheory_FormsFromXi_beta_sesq
 -- name    : GlobalTheory.FormsFromXi.beta_sesq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:24.964962+00:00
 -- url     : https://prove2.me/theorems/7f25e265-2ef2-5fd7-80e8-dd453b3828b9

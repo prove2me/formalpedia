@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_92.Thm_GlobalTheory_PMon_FrameChange_cont_of_frame
 -- name    : GlobalTheory.PMon.FrameChange.cont_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:41.633482+00:00
 -- url     : https://prove2.me/theorems/3792b0d0-44d1-589a-a0c1-8ade26624d2d

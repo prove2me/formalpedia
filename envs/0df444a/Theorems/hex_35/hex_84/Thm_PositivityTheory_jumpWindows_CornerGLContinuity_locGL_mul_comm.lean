@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_84.Thm_PositivityTheory_jumpWindows_CornerGLContinuity_locGL_mul_comm
 -- name    : PositivityTheory.jumpWindows.CornerGLContinuity.locGL_mul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:21:35.259125+00:00
 -- url     : https://prove2.me/theorems/3584b45c-288c-5707-9a2b-9720808d790f

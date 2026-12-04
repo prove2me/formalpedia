@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5f.Thm_GlobalTheory_ChainOnto_QuotL_isHecke
 -- name    : GlobalTheory.ChainOnto.QuotL.isHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:35:35.634743+00:00
 -- url     : https://prove2.me/theorems/d95f023e-3dee-5fc1-a689-1f639b38d03b

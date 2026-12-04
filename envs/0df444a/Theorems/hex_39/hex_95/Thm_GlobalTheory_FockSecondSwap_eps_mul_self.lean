@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_95.Thm_GlobalTheory_FockSecondSwap_eps_mul_self
 -- name    : GlobalTheory.FockSecondSwap.eps_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:42.82855+00:00
 -- url     : https://prove2.me/theorems/3995f97d-48a6-5273-aba2-ec562bd9e92f

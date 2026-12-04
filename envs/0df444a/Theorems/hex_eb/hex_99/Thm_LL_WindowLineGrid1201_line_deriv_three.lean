@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_99.Thm_LL_WindowLineGrid1201_line_deriv_three
 -- name    : LL_WindowLineGrid1201.line_deriv_three
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T05:55:00.848398+00:00
 -- url     : https://prove2.me/theorems/eb996e05-7b47-56d6-8a0f-4372210b4cc1

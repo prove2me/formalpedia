@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_31.Thm_GlobalTheory_RankCoinv_boxFn_mem_SB
 -- name    : GlobalTheory.RankCoinv.boxFn_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:35:27.838993+00:00
 -- url     : https://prove2.me/theorems/ea31ec60-2289-5a72-8deb-bd8c49c0f37e

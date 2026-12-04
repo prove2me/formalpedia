@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_24.Thm_GlobalTheory_ChainOnto_TameRes_valuation_eq_one_of_not_mem
 -- name    : GlobalTheory.ChainOnto.TameRes.valuation_eq_one_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:35:22.457681+00:00
 -- url     : https://prove2.me/theorems/e924895c-da24-5b94-9ada-e57a2e1fc308

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8f.Thm_GlobalTheory_Fc_LgModel_exBL_of_disjoint
 -- name    : GlobalTheory.Fc.LgModel.exBL_of_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:16:36.305117+00:00
 -- url     : https://prove2.me/theorems/978f2530-2a3d-5751-8c6e-4b25b571d1bc

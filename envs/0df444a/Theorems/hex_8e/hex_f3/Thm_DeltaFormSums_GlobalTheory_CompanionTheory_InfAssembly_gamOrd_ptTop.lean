@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f3.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_gamOrd_ptTop
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.gamOrd_ptTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:25.35541+00:00
 -- url     : https://prove2.me/theorems/8ef36fdf-5a84-52f1-9b60-3cd9bae8d6b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_15.Thm_GlobalTheory_T_denominator_norm_quadratic_extension
 -- name    : GlobalTheory.T.denominator_norm_quadratic_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:20:52.941972+00:00
 -- url     : https://prove2.me/theorems/9c15b610-e730-5917-8c98-10d905545103

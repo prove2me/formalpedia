@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_36.Thm_GlobalTheory_TestFnCusp_isCuspidalOp_tensor
 -- name    : GlobalTheory.TestFnCusp.isCuspidalOp_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:16:55.523945+00:00
 -- url     : https://prove2.me/theorems/b636a32a-3a8f-561b-9562-e8ff95c5f6a3

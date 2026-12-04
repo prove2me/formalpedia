@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_90.Thm_GlobalTheory_FunObj_count_AA_AAbar
 -- name    : GlobalTheory.FunObj.count_AA_AAbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:01:37.705457+00:00
 -- url     : https://prove2.me/theorems/65901b36-f933-595e-8f28-f04e2fb4efb5

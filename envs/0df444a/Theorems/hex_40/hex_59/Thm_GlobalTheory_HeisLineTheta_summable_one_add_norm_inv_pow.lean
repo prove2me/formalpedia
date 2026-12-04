@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_59.Thm_GlobalTheory_HeisLineTheta_summable_one_add_norm_inv_pow
 -- name    : GlobalTheory.HeisLineTheta.summable_one_add_norm_inv_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:35.913096+00:00
 -- url     : https://prove2.me/theorems/40595f22-fbdf-5a3f-9304-82a13de72f04

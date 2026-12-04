@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_36.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_FibN_family_core
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.FibN.family_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:53.707952+00:00
 -- url     : https://prove2.me/theorems/ce36498c-4f47-54da-abdc-ae98b61d978f

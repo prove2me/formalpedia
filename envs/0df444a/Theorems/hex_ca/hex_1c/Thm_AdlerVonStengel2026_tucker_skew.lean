@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1c.Thm_AdlerVonStengel2026_tucker_skew
 -- name    : AdlerVonStengel2026.tucker_skew
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:26:25.514427+00:00
 -- url     : https://prove2.me/theorems/ca1c6cf0-f17e-5f4e-be1e-c85e9a63c924

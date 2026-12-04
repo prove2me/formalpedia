@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_42.Thm_GlobalTheory_DecoClassCount_card_fibre_le
 -- name    : GlobalTheory.DecoClassCount.card_fibre_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:22:53.033369+00:00
 -- url     : https://prove2.me/theorems/7c42e153-4736-5ca0-9a14-6914bf6491fb

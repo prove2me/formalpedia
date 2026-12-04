@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cf.Thm_GlobalTheory_CuspRep_ConjZalg_conjBy_mem_Zalg
 -- name    : GlobalTheory.CuspRep.ConjZalg.conjBy_mem_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:23:26.44394+00:00
 -- url     : https://prove2.me/theorems/d6cf1793-2f97-5178-895d-c30ebb3c1cd6

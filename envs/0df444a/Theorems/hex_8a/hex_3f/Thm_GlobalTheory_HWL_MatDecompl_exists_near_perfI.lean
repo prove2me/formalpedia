@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3f.Thm_GlobalTheory_HWL_MatDecompl_exists_near_perfI
 -- name    : GlobalTheory.HWL.MatDecompl.exists_near_perfI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:37.150359+00:00
 -- url     : https://prove2.me/theorems/8a3fd7e7-cde0-518a-816c-08b9e45e39c7

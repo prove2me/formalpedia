@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_40.Thm_GlobalTheory_NL_IoXQ_main
 -- name    : GlobalTheory.NL.IoXQ.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:52:45.652478+00:00
 -- url     : https://prove2.me/theorems/b740f633-34a5-5a74-be50-c3ba934855fd

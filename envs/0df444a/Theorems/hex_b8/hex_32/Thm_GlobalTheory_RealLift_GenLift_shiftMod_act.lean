@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_32.Thm_GlobalTheory_RealLift_GenLift_shiftMod_act
 -- name    : GlobalTheory.RealLift.GenLift.shiftMod_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:44.806195+00:00
 -- url     : https://prove2.me/theorems/b8328cb3-1e7c-5ea1-8cf4-d123376315e3

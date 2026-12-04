@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b9.Thm_GlobalTheory_T_rowParts_full_spherical_algebra_stable_finiteGroup
 -- name    : GlobalTheory.T.rowParts_full_spherical_algebra_stable_finiteGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:45:53.44817+00:00
 -- url     : https://prove2.me/theorems/cbb995d1-054d-507b-8cfe-0b012d06f2ac

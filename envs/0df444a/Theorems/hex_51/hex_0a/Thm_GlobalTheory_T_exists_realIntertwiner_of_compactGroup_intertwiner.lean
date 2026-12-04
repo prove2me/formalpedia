@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0a.Thm_GlobalTheory_T_exists_realIntertwiner_of_compactGroup_intertwiner
 -- name    : GlobalTheory.T.exists_realIntertwiner_of_compactGroup_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:58:57.121616+00:00
 -- url     : https://prove2.me/theorems/510acce8-d6e1-537e-8b7b-668619d4ece0

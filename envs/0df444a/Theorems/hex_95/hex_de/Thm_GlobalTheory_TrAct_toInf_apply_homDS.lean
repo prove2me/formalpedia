@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_de.Thm_GlobalTheory_TrAct_toInf_apply_homDS
 -- name    : GlobalTheory.TrAct.toInf_apply_homDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:09:21.196736+00:00
 -- url     : https://prove2.me/theorems/95dea4ba-4019-5d0f-b7ab-f1ab78fbe0fc

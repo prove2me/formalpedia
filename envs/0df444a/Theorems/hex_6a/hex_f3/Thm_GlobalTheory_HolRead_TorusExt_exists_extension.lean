@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f3.Thm_GlobalTheory_HolRead_TorusExt_exists_extension
 -- name    : GlobalTheory.HolRead.TorusExt.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:48:09.382479+00:00
 -- url     : https://prove2.me/theorems/6af3d54e-00f2-5540-8eca-5079f25045ea

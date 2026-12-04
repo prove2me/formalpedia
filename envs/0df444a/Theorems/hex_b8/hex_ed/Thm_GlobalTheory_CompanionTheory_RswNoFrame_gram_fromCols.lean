@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ed.Thm_GlobalTheory_CompanionTheory_RswNoFrame_gram_fromCols
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.gram_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:56.015582+00:00
 -- url     : https://prove2.me/theorems/b8eda34d-ceb6-5b71-b389-f058dfabe353

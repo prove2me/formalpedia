@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1d.Thm_GlobalTheory_Core_Rk_HgtFin_absFin_le_one_of_pow_le
 -- name    : GlobalTheory.Core.Rk.HgtFin.absFin_le_one_of_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:29:51.539226+00:00
 -- url     : https://prove2.me/theorems/f41db356-fd61-5f30-a384-706cc8a10476

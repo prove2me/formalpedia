@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_84.Thm_GlobalTheory_T_etaleCohomology_local_to_global_ringMap_indEtale
 -- name    : GlobalTheory.T.etaleCohomology_local_to_global_ringMap_indEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:37:23.068814+00:00
 -- url     : https://prove2.me/theorems/ec8492c7-aacf-50b7-9ec2-00144f45d0c6

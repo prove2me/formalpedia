@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8d.Thm_GlobalTheory_Core_Int_Model_not_valGe_inv
 -- name    : GlobalTheory.Core.Int.Model.not_valGe_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:18:00.037432+00:00
 -- url     : https://prove2.me/theorems/658d8907-02b8-5e57-ad3e-12b4d07346c4

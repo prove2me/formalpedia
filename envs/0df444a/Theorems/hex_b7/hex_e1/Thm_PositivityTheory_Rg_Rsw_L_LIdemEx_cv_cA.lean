@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e1.Thm_PositivityTheory_Rg_Rsw_L_LIdemEx_cv_cA
 -- name    : PositivityTheory.Rg.Rsw.L.LIdemEx.cv_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:58.614485+00:00
 -- url     : https://prove2.me/theorems/b7e1c644-6688-55e0-aab9-35ce932b63a1

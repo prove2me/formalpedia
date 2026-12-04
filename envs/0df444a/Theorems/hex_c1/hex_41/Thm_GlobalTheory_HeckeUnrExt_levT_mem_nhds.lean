@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_41.Thm_GlobalTheory_HeckeUnrExt_levT_mem_nhds
 -- name    : GlobalTheory.HeckeUnrExt.levT_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:05:53.17589+00:00
 -- url     : https://prove2.me/theorems/c1414609-13c8-5d55-9ff1-9073f3b6b4fa

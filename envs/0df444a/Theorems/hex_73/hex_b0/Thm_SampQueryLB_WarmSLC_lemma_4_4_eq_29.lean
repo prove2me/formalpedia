@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b0.Thm_SampQueryLB_WarmSLC_lemma_4_4_eq_29
 -- name    : SampQueryLB.WarmSLC.lemma_4_4_eq_29
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-04T16:11:48.624413+00:00
 -- url     : https://prove2.me/theorems/73b022d6-784e-5834-8dd1-5eb9de9ff217

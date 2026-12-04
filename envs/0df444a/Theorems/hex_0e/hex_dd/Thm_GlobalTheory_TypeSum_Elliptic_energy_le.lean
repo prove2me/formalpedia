@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_dd.Thm_GlobalTheory_TypeSum_Elliptic_energy_le
 -- name    : GlobalTheory.TypeSum.Elliptic.energy_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:48.66931+00:00
 -- url     : https://prove2.me/theorems/0edd2437-1507-5e62-9327-a1cdea094963

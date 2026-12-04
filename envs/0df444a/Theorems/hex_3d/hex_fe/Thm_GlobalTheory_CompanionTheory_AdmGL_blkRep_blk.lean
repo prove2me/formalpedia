@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fe.Thm_GlobalTheory_CompanionTheory_AdmGL_blkRep_blk
 -- name    : GlobalTheory.CompanionTheory.AdmGL.blkRep_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:16.350565+00:00
 -- url     : https://prove2.me/theorems/3dfe0292-ec17-5730-9661-88d0ebb24d43

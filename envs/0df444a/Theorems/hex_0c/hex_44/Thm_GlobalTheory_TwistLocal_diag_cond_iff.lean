@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_44.Thm_GlobalTheory_TwistLocal_diag_cond_iff
 -- name    : GlobalTheory.TwistLocal.diag_cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:19.486119+00:00
 -- url     : https://prove2.me/theorems/0c443de0-1b75-5337-b299-1ff32e2e7cf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0f.Thm_GlobalTheory_GroupAverageProjection_mean_sub_mem
 -- name    : GlobalTheory.GroupAverageProjection.mean_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:44:43.616335+00:00
 -- url     : https://prove2.me/theorems/bd0f076c-3c4e-58c9-8995-7a07916c7b06

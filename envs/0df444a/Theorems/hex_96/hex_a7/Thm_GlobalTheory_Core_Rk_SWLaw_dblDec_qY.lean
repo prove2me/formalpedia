@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a7.Thm_GlobalTheory_Core_Rk_SWLaw_dblDec_qY
 -- name    : GlobalTheory.Core.Rk.SWLaw.dblDec_qY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:12.622486+00:00
 -- url     : https://prove2.me/theorems/96a707d9-314e-5b7a-9a73-cebed66a38da

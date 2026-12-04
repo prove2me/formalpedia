@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cc.Thm_GlobalTheory_IsoPull_cInf_symm
 -- name    : GlobalTheory.IsoPull.cInf_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:45:53.441539+00:00
 -- url     : https://prove2.me/theorems/59ccd442-4cd2-59ad-bcd2-38582b388e54

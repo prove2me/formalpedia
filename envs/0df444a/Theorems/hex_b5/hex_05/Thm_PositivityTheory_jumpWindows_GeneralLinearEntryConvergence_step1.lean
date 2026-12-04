@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_05.Thm_PositivityTheory_jumpWindows_GeneralLinearEntryConvergence_step1
 -- name    : PositivityTheory.jumpWindows.GeneralLinearEntryConvergence.step1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:21:36.734487+00:00
 -- url     : https://prove2.me/theorems/b505e231-2af0-5ddb-8dbe-8cd46de1661a

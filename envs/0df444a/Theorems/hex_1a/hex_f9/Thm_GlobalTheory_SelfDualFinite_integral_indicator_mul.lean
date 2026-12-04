@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f9.Thm_GlobalTheory_SelfDualFinite_integral_indicator_mul
 -- name    : GlobalTheory.SelfDualFinite.integral_indicator_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:27:35.724876+00:00
 -- url     : https://prove2.me/theorems/1af90339-4945-521d-a732-bee4b1532f67

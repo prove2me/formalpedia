@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6b.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_Fin_delta_pos_index
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.Fin.delta_pos_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:30.367355+00:00
 -- url     : https://prove2.me/theorems/446b132b-dcfd-5a5f-9fb8-a7643a025e81

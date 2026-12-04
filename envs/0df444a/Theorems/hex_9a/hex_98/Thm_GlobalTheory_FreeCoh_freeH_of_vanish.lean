@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_98.Thm_GlobalTheory_FreeCoh_freeH_of_vanish
 -- name    : GlobalTheory.FreeCoh.freeH_of_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:30:04.260723+00:00
 -- url     : https://prove2.me/theorems/9a983593-2643-5ad8-9f1b-01a8e210c05d

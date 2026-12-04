@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a3.Thm_GlobalTheory_NL_LatFil_crd_mulVR
 -- name    : GlobalTheory.NL.LatFil.crd_mulVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:06:33.907493+00:00
 -- url     : https://prove2.me/theorems/12a3ed9f-b211-57c8-bf3d-4ea9625f3dc8

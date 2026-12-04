@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_84.Thm_FunctorialResolution_EmbeddedResolution_affineSmoothLocusPreimageDenseInDetached
 -- name    : FunctorialResolution.EmbeddedResolution.affineSmoothLocusPreimageDenseInDetached
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:40:30.2653+00:00
 -- url     : https://prove2.me/theorems/20842eae-0c48-5b9e-a37c-26e08b23f91d

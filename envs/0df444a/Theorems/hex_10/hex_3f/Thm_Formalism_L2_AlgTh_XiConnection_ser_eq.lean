@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3f.Thm_Formalism_L2_AlgTh_XiConnection_ser_eq
 -- name    : Formalism.L2.AlgTh.XiConnection.ser_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:56.489903+00:00
 -- url     : https://prove2.me/theorems/103f9764-ba34-505d-921c-8aac9b5fda09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_8e.Thm_PositivityTheory_SiegelWeilFormula_KWhit_isPureT_of
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.isPureT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:01.889957+00:00
 -- url     : https://prove2.me/theorems/ff8ef6f6-7010-5b66-ae15-177193697998

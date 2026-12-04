@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a2.Thm_GlobalTheory_RootExch_ExStruct_mulVec_zero_of
 -- name    : GlobalTheory.RootExch.ExStruct.mulVec_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:06:21.189854+00:00
 -- url     : https://prove2.me/theorems/afa2e2e8-fcc5-5d8e-89d9-a5b282665dec

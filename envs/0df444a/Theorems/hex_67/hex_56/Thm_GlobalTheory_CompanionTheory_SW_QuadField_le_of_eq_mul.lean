@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_56.Thm_GlobalTheory_CompanionTheory_SW_QuadField_le_of_eq_mul
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.le_of_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:23:07.477983+00:00
 -- url     : https://prove2.me/theorems/67569882-aa2c-5208-b8b8-7fddc0011f2d

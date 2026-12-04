@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e9.Thm_FiniteEnergyPlane_exists_tendsto_boundary_puncture
 -- name    : FiniteEnergyPlane.exists_tendsto_boundary_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T11:41:41.468379+00:00
 -- url     : https://prove2.me/theorems/5ae9e81b-53c4-5814-b047-163e5049e7ba

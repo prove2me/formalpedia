@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6b.Thm_GlobalTheory_HeckeSemis_squarefree_minpoly
 -- name    : GlobalTheory.HeckeSemis.squarefree_minpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:24:11.206571+00:00
 -- url     : https://prove2.me/theorems/656b1512-81ee-51f2-90a4-304eb5a8d05c

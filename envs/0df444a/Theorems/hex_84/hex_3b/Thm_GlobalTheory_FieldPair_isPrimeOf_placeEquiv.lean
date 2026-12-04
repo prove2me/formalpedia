@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3b.Thm_GlobalTheory_FieldPair_isPrimeOf_placeEquiv
 -- name    : GlobalTheory.FieldPair.isPrimeOf_placeEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:34:33.251414+00:00
 -- url     : https://prove2.me/theorems/843b45d1-db16-543a-8eae-cf172c273c3e

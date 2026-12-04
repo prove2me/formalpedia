@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4c.Thm_MainStatements_Flath2_finiteDimensional_of_compact_bdd
 -- name    : MainStatements.Flath2.finiteDimensional_of_compact_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:06.142804+00:00
 -- url     : https://prove2.me/theorems/684cdd8d-67c8-55f8-ba6a-dd5bf0818a57

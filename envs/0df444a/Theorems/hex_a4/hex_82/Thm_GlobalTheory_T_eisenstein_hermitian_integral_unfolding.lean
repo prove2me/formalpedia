@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_82.Thm_GlobalTheory_T_eisenstein_hermitian_integral_unfolding
 -- name    : GlobalTheory.T.eisenstein_hermitian_integral_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:46.385805+00:00
 -- url     : https://prove2.me/theorems/a482544f-46dc-531f-b178-9828e2ba4641

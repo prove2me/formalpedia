@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_70.Thm_GlobalTheory_RealLift_exists_line_of_upq
 -- name    : GlobalTheory.RealLift.exists_line_of_upq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:50.19776+00:00
 -- url     : https://prove2.me/theorems/c770a194-c9e0-5c2f-954e-80838dcca737

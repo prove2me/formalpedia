@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_23.Thm_GlobalTheory_CompanionTheory_ThTot_EucT_real_zero
 -- name    : GlobalTheory.CompanionTheory.ThTot.EucT.real_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:21:11.564742+00:00
 -- url     : https://prove2.me/theorems/fe231fa1-8272-5481-9951-fdbb5ba77559

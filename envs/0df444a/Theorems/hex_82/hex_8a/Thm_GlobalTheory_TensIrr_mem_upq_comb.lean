@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8a.Thm_GlobalTheory_TensIrr_mem_upq_comb
 -- name    : GlobalTheory.TensIrr.mem_upq_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:27.191627+00:00
 -- url     : https://prove2.me/theorems/828a4655-3fa1-5414-970f-84c33bca6d58

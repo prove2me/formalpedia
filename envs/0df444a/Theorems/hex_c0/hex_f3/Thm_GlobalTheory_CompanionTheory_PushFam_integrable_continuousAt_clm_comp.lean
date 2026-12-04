@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f3.Thm_GlobalTheory_CompanionTheory_PushFam_integrable_continuousAt_clm_comp
 -- name    : GlobalTheory.CompanionTheory.PushFam.integrable_continuousAt_clm_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:09:35.654667+00:00
 -- url     : https://prove2.me/theorems/c0f3b685-dd5a-5c1b-b9ee-cb04a2e05b15

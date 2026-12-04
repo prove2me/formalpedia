@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_db.Thm_GlobalTheory_RingActData_exists_oAct
 -- name    : GlobalTheory.RingActData.exists_oAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:55:30.721775+00:00
 -- url     : https://prove2.me/theorems/c7db43b9-499c-5218-b424-a86c212a1c64

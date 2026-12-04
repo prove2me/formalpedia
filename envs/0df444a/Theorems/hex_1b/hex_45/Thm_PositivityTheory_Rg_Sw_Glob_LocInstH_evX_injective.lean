@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_45.Thm_PositivityTheory_Rg_Sw_Glob_LocInstH_evX_injective
 -- name    : PositivityTheory.Rg.Sw.Glob.LocInstH.evX_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:00.238007+00:00
 -- url     : https://prove2.me/theorems/1b454155-d367-5284-9775-a025e9e813fe

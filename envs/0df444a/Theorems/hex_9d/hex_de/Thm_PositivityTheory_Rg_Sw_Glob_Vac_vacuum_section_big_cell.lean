@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_de.Thm_PositivityTheory_Rg_Sw_Glob_Vac_vacuum_section_big_cell
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.vacuum_section_big_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:10:22.612421+00:00
 -- url     : https://prove2.me/theorems/9ddea470-519c-5f84-a849-9385b5964f55

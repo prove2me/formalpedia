@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_54.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_tht_phase
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.tht_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:07:43.040389+00:00
 -- url     : https://prove2.me/theorems/ed543d39-568b-5b0c-929e-5f4a94c31758

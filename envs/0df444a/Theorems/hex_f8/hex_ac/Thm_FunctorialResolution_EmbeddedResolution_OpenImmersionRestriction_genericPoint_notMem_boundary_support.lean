@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ac.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_genericPoint_notMem_boundary_support
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.genericPoint_notMem_boundary_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:38.412488+00:00
 -- url     : https://prove2.me/theorems/f8ace644-4411-5867-8458-c6d914abb120

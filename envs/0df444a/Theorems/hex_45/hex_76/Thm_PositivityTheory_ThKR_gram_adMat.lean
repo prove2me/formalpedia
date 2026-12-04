@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_76.Thm_PositivityTheory_ThKR_gram_adMat
 -- name    : PositivityTheory.ThKR.gram_adMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:17:00.295052+00:00
 -- url     : https://prove2.me/theorems/4576ce95-38a3-5408-940b-16d4fca76946

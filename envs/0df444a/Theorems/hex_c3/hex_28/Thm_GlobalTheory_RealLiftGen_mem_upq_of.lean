@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_28.Thm_GlobalTheory_RealLiftGen_mem_upq_of
 -- name    : GlobalTheory.RealLiftGen.mem_upq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:20.825127+00:00
 -- url     : https://prove2.me/theorems/c328b41f-8b3f-5038-bdc2-c64f4312038f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_95.Thm_Formalism_L2_AlgTh_KerB_alV_flat
 -- name    : Formalism.L2.AlgTh.KerB.alV_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:57.875171+00:00
 -- url     : https://prove2.me/theorems/c895af26-3a66-5d8f-a35c-c5ee9325ec91

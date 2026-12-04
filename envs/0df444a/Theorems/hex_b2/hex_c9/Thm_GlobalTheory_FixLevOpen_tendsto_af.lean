@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c9.Thm_GlobalTheory_FixLevOpen_tendsto_af
 -- name    : GlobalTheory.FixLevOpen.tendsto_af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:40.442854+00:00
 -- url     : https://prove2.me/theorems/b2c9d03e-ddff-59f3-9605-1daf3743e0c7

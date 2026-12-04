@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7f.Thm_GlobalTheory_FlagBundle_exists_projBundle
 -- name    : GlobalTheory.FlagBundle.exists_projBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:23:23.039846+00:00
 -- url     : https://prove2.me/theorems/3c7faa92-a3b6-5b22-82aa-02cf7a6d926f

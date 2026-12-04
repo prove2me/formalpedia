@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c0.Thm_GlobalTheory_InertIwasawa_keepsDiag_of_dCol
 -- name    : GlobalTheory.InertIwasawa.keepsDiag_of_dCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:14.584425+00:00
 -- url     : https://prove2.me/theorems/88c0e85e-ce3e-521d-b25e-4c8f21a39a50

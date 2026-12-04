@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a4.Thm_GlobalTheory_AdIsom_idem_mul_ne
 -- name    : GlobalTheory.AdIsom.idem_mul_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:31:13.122111+00:00
 -- url     : https://prove2.me/theorems/29a47d67-6538-54c8-98ed-5918eb70519b

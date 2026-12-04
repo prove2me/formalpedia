@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_11.Thm_GlobalTheory_CompanionTheory_EisUnfold_Period_psi_inner_rat
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Period.psi_inner_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:00:25.212592+00:00
 -- url     : https://prove2.me/theorems/8611a164-7a0e-5790-8b13-cd4356461c45

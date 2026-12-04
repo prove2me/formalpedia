@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1f.Thm_GlobalTheory_NL_LatFil_crd_sup
 -- name    : GlobalTheory.NL.LatFil.crd_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:06:34.859716+00:00
 -- url     : https://prove2.me/theorems/f71fa15f-1f7f-5f5f-8ad8-5f1c74cb52af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_64.Thm_BleedFeed_ControlLimit_remark_1
 -- name    : BleedFeed.ControlLimit.remark_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:37.88973+00:00
 -- url     : https://prove2.me/theorems/9e64fe60-01bc-4a6b-a1e2-b357f0bdfe0e

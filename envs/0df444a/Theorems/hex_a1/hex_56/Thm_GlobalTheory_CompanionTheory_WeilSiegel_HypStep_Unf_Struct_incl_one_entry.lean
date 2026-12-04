@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_56.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_incl_one_entry
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.incl_one_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:27:40.021754+00:00
 -- url     : https://prove2.me/theorems/a156d278-2fea-506d-b4be-45b48736ffd9

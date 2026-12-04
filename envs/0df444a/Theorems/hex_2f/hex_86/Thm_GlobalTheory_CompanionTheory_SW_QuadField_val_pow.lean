@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_86.Thm_GlobalTheory_CompanionTheory_SW_QuadField_val_pow
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.val_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:23:09.096977+00:00
 -- url     : https://prove2.me/theorems/2f8659b4-3a0c-547e-ba61-250e94733376

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2c.Thm_GlobalTheory_BKLim_isCrys_of_bcris_matrix
 -- name    : GlobalTheory.BKLim.isCrys_of_bcris_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:58.821563+00:00
 -- url     : https://prove2.me/theorems/a32c0aa0-a380-593d-b927-054076254bcd

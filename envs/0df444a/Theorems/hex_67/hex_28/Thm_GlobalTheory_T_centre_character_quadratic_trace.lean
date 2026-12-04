@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_28.Thm_GlobalTheory_T_centre_character_quadratic_trace
 -- name    : GlobalTheory.T.centre_character_quadratic_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:12.878939+00:00
 -- url     : https://prove2.me/theorems/67282fa1-d0ea-5eac-9b4f-89bc583d6f42

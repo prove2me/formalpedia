@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_84.Thm_GlobalTheory_HeisLineTheta_rho_line_add
 -- name    : GlobalTheory.HeisLineTheta.rho_line_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:42:59.326789+00:00
 -- url     : https://prove2.me/theorems/44844863-1d3c-5d2d-a0e0-71359733fc8a

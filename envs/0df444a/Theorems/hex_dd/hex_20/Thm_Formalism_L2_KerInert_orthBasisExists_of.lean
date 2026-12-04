@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_20.Thm_Formalism_L2_KerInert_orthBasisExists_of
 -- name    : Formalism.L2.KerInert.orthBasisExists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:14:29.363361+00:00
 -- url     : https://prove2.me/theorems/dd20eafa-1b20-5358-a107-c41728a59c30

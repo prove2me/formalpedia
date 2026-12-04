@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b0.Thm_P2M_GlobalTheory_KInfLines_conjU_one___6f3213a24836
 -- name    : P2M_GlobalTheory_KInfLines_conjU_one___6f3213a24836
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:35:06.377913+00:00
 -- url     : https://prove2.me/theorems/92b001c0-a2cf-51fc-9fd1-0ca2392570a9

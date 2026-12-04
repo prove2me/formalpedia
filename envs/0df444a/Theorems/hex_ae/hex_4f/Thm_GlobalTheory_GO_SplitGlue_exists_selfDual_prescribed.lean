@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4f.Thm_GlobalTheory_GO_SplitGlue_exists_selfDual_prescribed
 -- name    : GlobalTheory.GO.SplitGlue.exists_selfDual_prescribed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:56:34.843304+00:00
 -- url     : https://prove2.me/theorems/ae4f85d3-f1d6-593e-a0ea-0f190d3d80a7

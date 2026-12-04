@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5b.Thm_GlobalTheory_KZ_ES_Exact_fix_root
 -- name    : GlobalTheory.KZ.ES.Exact.fix_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:21:56.465071+00:00
 -- url     : https://prove2.me/theorems/855b15bd-c730-5e34-893f-9bd19e4309f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6d.Thm_GlobalTheory_HeisDer_derEx
 -- name    : GlobalTheory.HeisDer.derEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:44.411765+00:00
 -- url     : https://prove2.me/theorems/f96db87f-2335-5341-b14f-e95abfe894e2

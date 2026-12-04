@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_55.Thm_GlobalTheory_IsoTrace_trace_mul_isotypic
 -- name    : GlobalTheory.IsoTrace.trace_mul_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:12:07.88684+00:00
 -- url     : https://prove2.me/theorems/a655176d-c160-5e6e-984b-aa6b5bee13ae

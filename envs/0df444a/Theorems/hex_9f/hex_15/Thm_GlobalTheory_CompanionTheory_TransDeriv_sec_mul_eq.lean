@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_15.Thm_GlobalTheory_CompanionTheory_TransDeriv_sec_mul_eq
 -- name    : GlobalTheory.CompanionTheory.TransDeriv.sec_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:44:05.327462+00:00
 -- url     : https://prove2.me/theorems/9f15744b-a3ff-5b32-8a31-d6800d32f0ec

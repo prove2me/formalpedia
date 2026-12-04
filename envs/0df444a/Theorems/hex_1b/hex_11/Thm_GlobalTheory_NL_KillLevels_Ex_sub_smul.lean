@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_11.Thm_GlobalTheory_NL_KillLevels_Ex_sub_smul
 -- name    : GlobalTheory.NL.KillLevels.Ex_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:24.107233+00:00
 -- url     : https://prove2.me/theorems/1b118671-e4d5-56c3-8b46-85ee3301594d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_02.Thm_GlobalTheory_ThetaSatake_absNorm_cw
 -- name    : GlobalTheory.ThetaSatake.absNorm_cw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:33:58.136062+00:00
 -- url     : https://prove2.me/theorems/2d02baa3-65f4-5327-9fa5-4c62ca8ac65e

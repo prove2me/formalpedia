@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2c.Thm_GlobalTheory_TruncKerConst_integral_unipMeas_of_k_eq_zero
 -- name    : GlobalTheory.TruncKerConst.integral_unipMeas_of_k_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:17:41.856411+00:00
 -- url     : https://prove2.me/theorems/a02cf68b-9b0a-5d7b-aac0-84f541118f77

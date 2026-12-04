@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e0.Thm_GlobalTheory_FunObj_StdDatum_CapelliMinorMembership_stdSum_eig
 -- name    : GlobalTheory.FunObj.StdDatum.CapelliMinorMembership.stdSum_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:37:52.087842+00:00
 -- url     : https://prove2.me/theorems/4de0af82-7a8d-5e2b-8688-1614e9b0de52

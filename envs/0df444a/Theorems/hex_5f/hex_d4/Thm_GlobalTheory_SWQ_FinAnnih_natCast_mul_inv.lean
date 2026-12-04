@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d4.Thm_GlobalTheory_SWQ_FinAnnih_natCast_mul_inv
 -- name    : GlobalTheory.SWQ.FinAnnih.natCast_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:04.673886+00:00
 -- url     : https://prove2.me/theorems/5fd47ea0-58da-5977-a060-283a5cb37fbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3e.Thm_GlobalTheory_HWL_FixedBasis_main
 -- name    : GlobalTheory.HWL.FixedBasis.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:51:07.044486+00:00
 -- url     : https://prove2.me/theorems/da3e5428-4d95-5520-9bd0-53173142f24c

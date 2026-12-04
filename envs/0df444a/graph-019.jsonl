@@ -82987,8 +82987,8 @@
 {"parent": "LeakageRefresh.Continual.lemma_2_19", "child": "LeakageRefresh_Continual_Encoding", "via": ["statement"]}
 {"parent": "LeakageRefresh.Continual.lemma_2_20", "child": "LeakageRefresh_Continual_Encoding", "via": ["statement"]}
 {"parent": "LeakageRefresh.Continual.lemma_2_20", "child": "LeakageRefresh_Continual_Tables", "via": ["statement"]}
-{"parent": "LeakageRefresh.Continual.lemma_4_10", "child": "LeakageRefresh_Continual_Encoding", "via": ["statement"]}
-{"parent": "LeakageRefresh.Continual.lemma_4_10", "child": "LeakageRefresh_Continual_Tables", "via": ["statement"]}
+{"parent": "LeakageRefresh.Continual.lemma_4_10", "child": "LeakageRefresh_Continual_Encoding", "via": ["solution", "statement"]}
+{"parent": "LeakageRefresh.Continual.lemma_4_10", "child": "LeakageRefresh_Continual_Tables", "via": ["solution", "statement"]}
 {"parent": "LeakageRefresh.Continual.lemma_4_11", "child": "LeakageRefresh_Continual_Encoding", "via": ["statement"]}
 {"parent": "LeakageRefresh.Continual.lemma_4_12", "child": "LeakageRefresh_Continual_Encoding", "via": ["statement"]}
 {"parent": "LeakageRefresh.Continual.lemma_4_12", "child": "LeakageRefresh_Continual_LeakageModel", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c6.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_fibre_avg_tendsto
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.fibre_avg_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:22.563637+00:00
 -- url     : https://prove2.me/theorems/c5c67e9f-750d-5912-bf04-e95581adaaca

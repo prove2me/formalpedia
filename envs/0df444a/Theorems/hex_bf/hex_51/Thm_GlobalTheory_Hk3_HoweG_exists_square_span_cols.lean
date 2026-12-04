@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_51.Thm_GlobalTheory_Hk3_HoweG_exists_square_span_cols
 -- name    : GlobalTheory.Hk3.HoweG.exists_square_span_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:22.062213+00:00
 -- url     : https://prove2.me/theorems/bf510f6c-e7be-5088-8e47-22ffede4d0cb

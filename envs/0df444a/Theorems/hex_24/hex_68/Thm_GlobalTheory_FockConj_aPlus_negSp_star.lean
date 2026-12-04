@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_68.Thm_GlobalTheory_FockConj_aPlus_negSp_star
 -- name    : GlobalTheory.FockConj.aPlus_negSp_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:51:39.910621+00:00
 -- url     : https://prove2.me/theorems/2468931a-c1b6-52e8-9a1d-8364b8b952ae

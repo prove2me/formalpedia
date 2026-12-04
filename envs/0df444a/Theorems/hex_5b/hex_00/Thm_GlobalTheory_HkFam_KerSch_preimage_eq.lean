@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_00.Thm_GlobalTheory_HkFam_KerSch_preimage_eq
 -- name    : GlobalTheory.HkFam.KerSch.preimage_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:38.725434+00:00
 -- url     : https://prove2.me/theorems/5b00cca3-c42b-5cad-92b3-4030631e8f04

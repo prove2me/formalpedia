@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_25.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_nP_mem_ker
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.nP_mem_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:22.924634+00:00
 -- url     : https://prove2.me/theorems/31253e59-8aa7-556a-a6b9-c71b1bda0db6

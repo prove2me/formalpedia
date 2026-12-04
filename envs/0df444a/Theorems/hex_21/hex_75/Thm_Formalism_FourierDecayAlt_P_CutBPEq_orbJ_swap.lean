@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_75.Thm_Formalism_FourierDecayAlt_P_CutBPEq_orbJ_swap
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.orbJ_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:57.839024+00:00
 -- url     : https://prove2.me/theorems/21758d75-d321-56eb-9355-3e5f7fbf7ece

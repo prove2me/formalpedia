@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_bd.Thm_GlobalTheory_InfKill_smul_mat_kapX_sub_one
 -- name    : GlobalTheory.InfKill.smul_mat_kapX_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:46.214889+00:00
 -- url     : https://prove2.me/theorems/12bd7da9-b22f-5dd5-ac31-464e1bc9fd62

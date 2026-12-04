@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f1.Thm_GlobalTheory_GamLoss_dvd_mk
 -- name    : GlobalTheory.GamLoss.dvd_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:18.154105+00:00
 -- url     : https://prove2.me/theorems/30f1699f-e059-5cfa-8466-1e8b97582f04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_58.Thm_Formalism_FourierDecayAlt_P_CutBP_ckOn_comp
 -- name    : Formalism.FourierDecayAlt.P.CutBP.ckOn_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:27.925568+00:00
 -- url     : https://prove2.me/theorems/4458991e-b65c-5bff-86a9-0111e28010bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1a.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_measurable_pi
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.measurable_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:35.233041+00:00
 -- url     : https://prove2.me/theorems/cf1af834-7207-5d14-9fbc-555142814608

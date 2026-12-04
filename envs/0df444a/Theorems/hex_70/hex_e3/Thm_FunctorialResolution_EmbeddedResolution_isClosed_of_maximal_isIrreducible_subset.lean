@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e3.Thm_FunctorialResolution_EmbeddedResolution_isClosed_of_maximal_isIrreducible_subset
 -- name    : FunctorialResolution.EmbeddedResolution.isClosed_of_maximal_isIrreducible_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:36.807604+00:00
 -- url     : https://prove2.me/theorems/70e3e859-38a0-5fcf-b548-4f4440f703ec

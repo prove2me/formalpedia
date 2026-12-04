@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_25.Thm_GlobalTheory_TowerCT_cusp
 -- name    : GlobalTheory.TowerCT.cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:11:24.49937+00:00
 -- url     : https://prove2.me/theorems/0925133a-5994-526e-871d-8384ae155ca4

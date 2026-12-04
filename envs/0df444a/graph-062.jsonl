@@ -9021,9 +9021,9 @@
 {"parent": "GlobalTheory.T.wall_bound_of_poly_size", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WallBoundOfPolySize", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.wall_bound_of_poly_size", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WallBoundOfPolySizeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.wall_bound_of_poly_size", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ComponentMean", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hermitian_rank_one_local_volume", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolume", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_rank_one_local_volume", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolumeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_rank_one_local_volume", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitian_rank_one_local_volume", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolume", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_rank_one_local_volume", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolumeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_rank_one_local_volume", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_derivativeDiagonalSquareRoot_hasDerivAt_integral_convolution_right", "child": "LeanNct_Auto_Preliminaries_Gaussians", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_derivativeDiagonalSquareRoot_hasDerivAt_integral_convolution_right", "child": "LeanNct_Auto_Preliminaries_Notation", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_derivativeDiagonalSquareRoot_hasDerivAt_integral_convolution_right", "child": "LeanNct_Auto_Preliminaries_BumpsAndEstimates", "via": ["solution", "statement"]}
@@ -29830,9 +29830,9 @@
 {"parent": "GlobalTheory.T.degree_additive_sub_quotient", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DegreeAdditiveSubQuotientStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.degree_additive_sub_quotient", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GapCondExample", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.degree_additive_sub_quotient", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DegreeAdditiveSubQuotient", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.gram_orbit_compact_representative", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentativeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.gram_orbit_compact_representative", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentative", "via": ["statement"]}
-{"parent": "GlobalTheory.T.gram_orbit_compact_representative", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
+{"parent": "GlobalTheory.T.gram_orbit_compact_representative", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentativeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.gram_orbit_compact_representative", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentative", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.gram_orbit_compact_representative", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.SncBase.image_eq_of_regAt_eq", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PrimeChartExistsUniquePointStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.SncBase.image_eq_of_regAt_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.SncBase.image_eq_of_regAt_eq", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EmbedsGeneric", "via": ["solution", "statement"]}
@@ -67976,9 +67976,9 @@
 {"parent": "GlobalTheory.CompanionTheory.RealCount.SpinRel.spin_conjTranspose", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsCliff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RealCount.SpinRel.spin_conjTranspose", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SpinGlRelationsAdjoint", "via": ["solution", "statement"]}
 {"parent": "Hlawka375.b2r32", "child": "HlawkaSchatten_DiagonalCutoff4_Localization", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.mass_fibre_summable_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductLocalDensitiesConvergesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.mass_fibre_summable_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolume", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.mass_fibre_summable_one", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.mass_fibre_summable_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductLocalDensitiesConvergesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.mass_fibre_summable_one", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolume", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.mass_fibre_summable_one", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.ColumnFamilies.partialAction_X", "child": "Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_CardPathIndexWeightMemEqMulChoose", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.ColumnFamilies.partialAction_X", "child": "Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_RestSplit", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.AlgebraTools.chartGen_cotInd", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AlgebraTools_DetLocus", "via": ["solution", "statement"]}

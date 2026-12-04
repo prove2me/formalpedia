@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6f.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_opNormAt_pos
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.opNormAt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:38:48.175291+00:00
 -- url     : https://prove2.me/theorems/a86fa2b5-2d12-5717-a9c3-cc666ca41d71

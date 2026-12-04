@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b3.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_isStrictPullbackBlowupSeq_restrictToDivisor_of_eq_top
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.isStrictPullbackBlowupSeq_restrictToDivisor_of_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:02.561957+00:00
 -- url     : https://prove2.me/theorems/25b329b4-ffdf-54f9-a9d9-fa26edb8afc2

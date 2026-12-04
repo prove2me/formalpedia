@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f2.Thm_GlobalTheory_ArchTens_absLe_mul
 -- name    : GlobalTheory.ArchTens.absLe_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:33.500554+00:00
 -- url     : https://prove2.me/theorems/1ef2a6a9-b909-50f1-b524-53cd964ee75b

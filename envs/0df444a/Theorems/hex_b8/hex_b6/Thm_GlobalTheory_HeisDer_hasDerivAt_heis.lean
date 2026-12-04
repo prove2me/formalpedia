@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b6.Thm_GlobalTheory_HeisDer_hasDerivAt_heis
 -- name    : GlobalTheory.HeisDer.hasDerivAt_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:25.732134+00:00
 -- url     : https://prove2.me/theorems/b8b6d0aa-6231-5c13-bd08-32951f687749

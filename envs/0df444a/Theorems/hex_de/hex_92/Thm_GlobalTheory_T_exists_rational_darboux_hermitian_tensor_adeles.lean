@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_92.Thm_GlobalTheory_T_exists_rational_darboux_hermitian_tensor_adeles
 -- name    : GlobalTheory.T.exists_rational_darboux_hermitian_tensor_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:54:41.895029+00:00
 -- url     : https://prove2.me/theorems/de928361-1d74-5646-99d0-121d1d6bd084

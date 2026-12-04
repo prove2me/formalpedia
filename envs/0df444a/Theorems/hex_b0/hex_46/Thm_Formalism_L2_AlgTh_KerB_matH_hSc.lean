@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_46.Thm_Formalism_L2_AlgTh_KerB_matH_hSc
 -- name    : Formalism.L2.AlgTh.KerB.matH_hSc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:40:00.007421+00:00
 -- url     : https://prove2.me/theorems/b046a2f3-da69-54b0-9d6b-e46c01bfbc7d

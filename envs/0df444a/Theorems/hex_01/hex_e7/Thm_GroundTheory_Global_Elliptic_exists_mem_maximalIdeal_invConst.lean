@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e7.Thm_GroundTheory_Global_Elliptic_exists_mem_maximalIdeal_invConst
 -- name    : GroundTheory.Global.Elliptic.exists_mem_maximalIdeal_invConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:41.093597+00:00
 -- url     : https://prove2.me/theorems/01e73eef-8431-5f9b-b70c-4f3ea7b3c304

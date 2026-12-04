@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_56.Thm_GlobalTheory_CompanionTheory_Affgl_exists_monic_aeval_mem_of_le_sup
 -- name    : GlobalTheory.CompanionTheory.Affgl.exists_monic_aeval_mem_of_le_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:25.566776+00:00
 -- url     : https://prove2.me/theorems/0356cc05-7cf1-510b-9921-6ab87c6bee79

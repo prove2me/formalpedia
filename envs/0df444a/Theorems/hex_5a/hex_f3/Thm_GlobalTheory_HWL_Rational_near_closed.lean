@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f3.Thm_GlobalTheory_HWL_Rational_near_closed
 -- name    : GlobalTheory.HWL.Rational.near_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:27:00.949088+00:00
 -- url     : https://prove2.me/theorems/5af3a608-ef8d-5b17-a37c-c656056750b1

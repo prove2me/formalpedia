@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_66.Thm_Formalism_FourierDecayAlt_P_CutBP_TNM_typeNormMeas_of_typeComm_houseMeas
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TNM.typeNormMeas_of_typeComm_houseMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:09:50.168252+00:00
 -- url     : https://prove2.me/theorems/6466c105-0272-5a39-a295-1feaceb8b83f

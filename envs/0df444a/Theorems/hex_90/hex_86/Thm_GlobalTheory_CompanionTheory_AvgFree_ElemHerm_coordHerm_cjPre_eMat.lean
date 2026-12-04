@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_86.Thm_GlobalTheory_CompanionTheory_AvgFree_ElemHerm_coordHerm_cjPre_eMat
 -- name    : GlobalTheory.CompanionTheory.AvgFree.ElemHerm.coordHerm_cjPre_eMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:04:01.594661+00:00
 -- url     : https://prove2.me/theorems/9086ca9f-bffc-5fce-a50b-17eca319b9af

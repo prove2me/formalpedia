@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7e.Thm_PositivityTheory_ThKEnd_Grp_lineMove
 -- name    : PositivityTheory.ThKEnd.Grp.lineMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:49:48.270321+00:00
 -- url     : https://prove2.me/theorems/3f7e2443-f59a-5464-9538-d4e6221e5524

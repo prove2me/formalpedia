@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_83.Thm_BirkhoffGlobalSection_dynamically_convex_near_critical
 -- name    : BirkhoffGlobalSection.dynamically_convex_near_critical
--- status  : Open
+-- status  : Proved
 -- author  : @caleb
 -- created : 2026-09-28T00:46:30.427706+00:00
 -- url     : https://prove2.me/theorems/25833c39-d93e-4e28-a351-7a3022ecb651

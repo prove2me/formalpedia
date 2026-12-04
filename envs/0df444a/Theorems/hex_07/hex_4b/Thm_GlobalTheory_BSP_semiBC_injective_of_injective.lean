@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4b.Thm_GlobalTheory_BSP_semiBC_injective_of_injective
 -- name    : GlobalTheory.BSP.semiBC_injective_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:33:26.523564+00:00
 -- url     : https://prove2.me/theorems/074b69e9-7189-5416-8e40-2894d9e603d8

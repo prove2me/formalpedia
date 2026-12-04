@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_36.Thm_GlobalTheory_HatNF_MulRelActual_eq_of_inner
 -- name    : GlobalTheory.HatNF.MulRelActual.eq_of_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:24.123294+00:00
 -- url     : https://prove2.me/theorems/59361ec7-e1b4-5533-a247-705278b8f823

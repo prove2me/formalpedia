@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_dc.Thm_GlobalTheory_Core_Rk_IP_holValueAt_eq_div_mul
 -- name    : GlobalTheory.Core.Rk.IP.holValueAt_eq_div_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:12.694075+00:00
 -- url     : https://prove2.me/theorems/bedc8ea6-da5a-56f3-91b3-550cb9d8d4fa

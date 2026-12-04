@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6f.Thm_Formalism_L2_AlgTh_XiConnection_opU_smul_iso
 -- name    : Formalism.L2.AlgTh.XiConnection.opU_smul_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:14:57.637946+00:00
 -- url     : https://prove2.me/theorems/aa6f34eb-4a4c-58d5-b869-c22e0839d54b

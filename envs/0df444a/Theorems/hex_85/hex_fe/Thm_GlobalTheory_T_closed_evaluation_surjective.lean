@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fe.Thm_GlobalTheory_T_closed_evaluation_surjective
 -- name    : GlobalTheory.T.closed_evaluation_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:45:14.081075+00:00
 -- url     : https://prove2.me/theorems/85fecfa8-a471-5829-abfa-1f40b88ed8de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c7.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_smooth_comp_of_iso_hom_eq
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.smooth_comp_of_iso_hom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:32.015614+00:00
 -- url     : https://prove2.me/theorems/75c7c91b-cc60-5035-a9ac-df6817ddeeee

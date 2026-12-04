@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_17.Thm_GlobalTheory_T_filtration_eq_conj_nilpotent_integral
 -- name    : GlobalTheory.T.filtration_eq_conj_nilpotent_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:41:04.91985+00:00
 -- url     : https://prove2.me/theorems/2c177bae-8196-5596-96e5-4d38a752485d

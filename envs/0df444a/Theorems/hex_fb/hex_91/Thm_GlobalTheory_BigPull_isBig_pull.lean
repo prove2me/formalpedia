@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_91.Thm_GlobalTheory_BigPull_isBig_pull
 -- name    : GlobalTheory.BigPull.isBig_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:09:03.291647+00:00
 -- url     : https://prove2.me/theorems/fb91075c-7373-5c74-b3b7-a3b5bdb3e7ed

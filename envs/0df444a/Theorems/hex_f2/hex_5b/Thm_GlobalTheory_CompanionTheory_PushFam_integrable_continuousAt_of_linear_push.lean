@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5b.Thm_GlobalTheory_CompanionTheory_PushFam_integrable_continuousAt_of_linear_push
 -- name    : GlobalTheory.CompanionTheory.PushFam.integrable_continuousAt_of_linear_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:08:39.266914+00:00
 -- url     : https://prove2.me/theorems/f25b8f9d-15c1-58dc-8657-989746ccd15a

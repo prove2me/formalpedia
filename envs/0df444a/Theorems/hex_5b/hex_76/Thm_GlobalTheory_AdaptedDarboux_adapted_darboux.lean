@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_76.Thm_GlobalTheory_AdaptedDarboux_adapted_darboux
 -- name    : GlobalTheory.AdaptedDarboux.adapted_darboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:32:40.245027+00:00
 -- url     : https://prove2.me/theorems/5b76c5c1-ca99-519a-8c64-60b8beadd05f

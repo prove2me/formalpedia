@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5b.Thm_GlobalTheory_T_periodization_integral_unfolding
 -- name    : GlobalTheory.T.periodization_integral_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:32.920479+00:00
 -- url     : https://prove2.me/theorems/855bf4c1-6e7f-5af4-902b-e9c78be064eb

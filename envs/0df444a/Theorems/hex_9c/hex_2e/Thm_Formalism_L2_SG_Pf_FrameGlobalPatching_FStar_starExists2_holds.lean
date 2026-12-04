@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2e.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_starExists2_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.starExists2_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:54:10.57155+00:00
 -- url     : https://prove2.me/theorems/9c2e5820-442e-55bb-80a7-66be3183bcf2

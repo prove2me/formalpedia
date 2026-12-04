@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7a.Thm_GlobalTheory_PureDS_comb_inl_of_not
 -- name    : GlobalTheory.PureDS.comb_inl_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:45.413134+00:00
 -- url     : https://prove2.me/theorems/d57ac79f-a1c2-5ba3-897e-dfe85e2bf296

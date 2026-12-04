@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0f.Thm_GlobalTheory_LeviSign_span_coord
 -- name    : GlobalTheory.LeviSign.span_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:16:58.298154+00:00
 -- url     : https://prove2.me/theorems/d60fee39-3fca-525c-9425-d02ed99924f9

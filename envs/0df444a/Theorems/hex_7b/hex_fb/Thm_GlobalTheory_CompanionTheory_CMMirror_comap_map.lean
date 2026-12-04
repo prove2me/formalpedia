@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fb.Thm_GlobalTheory_CompanionTheory_CMMirror_comap_map
 -- name    : GlobalTheory.CompanionTheory.CMMirror.comap_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:21:48.757948+00:00
 -- url     : https://prove2.me/theorems/7bfbdb76-7ae9-565e-adae-0cf0961d3485

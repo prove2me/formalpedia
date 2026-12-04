@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_07.Thm_GlobalTheory_TopLevelInv_stepPt_mul_symN_embX
 -- name    : GlobalTheory.TopLevelInv.stepPt_mul_symN_embX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:44:51.135229+00:00
 -- url     : https://prove2.me/theorems/f20756f1-0184-514f-8317-b378e4054531

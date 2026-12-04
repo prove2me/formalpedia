@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ca.Thm_GlobalTheory_TypeSum_Elliptic_mem_lie_iff
 -- name    : GlobalTheory.TypeSum.Elliptic.mem_lie_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:08.51968+00:00
 -- url     : https://prove2.me/theorems/5fcab471-729d-53c3-b0b9-a44f6d8c0f74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_07.Thm_GlobalTheory_JSW_whit_mul_locGL_diagPow_of_fixed
 -- name    : GlobalTheory.JSW.whit_mul_locGL_diagPow_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:26.454693+00:00
 -- url     : https://prove2.me/theorems/8107d3bf-dce3-54ea-bb4c-c1c1f84868cf

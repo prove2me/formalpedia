@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1c.Thm_GlobalTheory_CompanionTheory_ThTot_ProductTheta_pr_split
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProductTheta.pr_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:59.242039+00:00
 -- url     : https://prove2.me/theorems/401ce9fd-68d2-5bba-a0b6-5a25efb1fcc5

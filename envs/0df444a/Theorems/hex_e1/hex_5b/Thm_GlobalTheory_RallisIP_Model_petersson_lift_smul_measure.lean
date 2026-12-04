@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5b.Thm_GlobalTheory_RallisIP_Model_petersson_lift_smul_measure
 -- name    : GlobalTheory.RallisIP.Model.petersson_lift_smul_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:17:01.678483+00:00
 -- url     : https://prove2.me/theorems/e15b15ed-d51f-5c2e-8ad4-e84656c6a578

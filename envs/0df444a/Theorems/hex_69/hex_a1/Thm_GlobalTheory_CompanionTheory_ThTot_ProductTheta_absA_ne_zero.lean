@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a1.Thm_GlobalTheory_CompanionTheory_ThTot_ProductTheta_absA_ne_zero
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProductTheta.absA_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:42.613272+00:00
 -- url     : https://prove2.me/theorems/69a1c60c-32fc-53b2-bb0b-d8eaa432e829

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8d.Thm_GlobalTheory_HeisDeriv_evI_sum
 -- name    : GlobalTheory.HeisDeriv.evI_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:41:41.852855+00:00
 -- url     : https://prove2.me/theorems/c08d54a3-4b9e-5633-b06e-98f15351d0f5

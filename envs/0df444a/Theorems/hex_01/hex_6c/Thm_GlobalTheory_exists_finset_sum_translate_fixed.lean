@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6c.Thm_GlobalTheory_exists_finset_sum_translate_fixed
 -- name    : GlobalTheory.exists_finset_sum_translate_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:02.29549+00:00
 -- url     : https://prove2.me/theorems/016cd173-16dd-52f2-86b2-3a10816ac293

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_69.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_continuous_fro
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.continuous_fro
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:41.11332+00:00
 -- url     : https://prove2.me/theorems/0969fcd9-09e3-5088-9dfe-9f4c742deaaa

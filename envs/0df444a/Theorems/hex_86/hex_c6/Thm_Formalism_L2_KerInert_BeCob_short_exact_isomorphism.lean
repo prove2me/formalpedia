@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c6.Thm_Formalism_L2_KerInert_BeCob_short_exact_isomorphism
 -- name    : Formalism.L2.KerInert.BeCob.short_exact_isomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:50:59.343018+00:00
 -- url     : https://prove2.me/theorems/86c6d744-00ad-5d5a-9c1d-4e6ce5674799

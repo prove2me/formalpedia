@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_59.Thm_GlobalTheory_LineRealAd_lineAt_realAd_smul
 -- name    : GlobalTheory.LineRealAd.lineAt_realAd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:34:00.683597+00:00
 -- url     : https://prove2.me/theorems/e859ce45-61ae-53e0-9c22-b61336e60a3b

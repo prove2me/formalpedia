@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c5.Thm_GlobalTheory_DefiniteForms_hasDerivAt_sm
 -- name    : GlobalTheory.DefiniteForms.hasDerivAt_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:07.442032+00:00
 -- url     : https://prove2.me/theorems/12c574e7-4a20-5daa-8cfb-52371afed229

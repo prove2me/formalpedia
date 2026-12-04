@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_57.Thm_GlobalTheory_K4_TopEta_spec_of_units
 -- name    : GlobalTheory.K4.TopEta.spec_of_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:46:13.159664+00:00
 -- url     : https://prove2.me/theorems/6f577a2c-4253-5664-b23c-c573ae7c0ec2

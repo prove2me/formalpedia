@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_58.Thm_PositivityTheory_Rg_Sw_Glob_Vac_automorphy_first_det_ne_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.automorphy_first_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:35.512234+00:00
 -- url     : https://prove2.me/theorems/f2586270-3320-5709-8c5e-501a3387c8bd

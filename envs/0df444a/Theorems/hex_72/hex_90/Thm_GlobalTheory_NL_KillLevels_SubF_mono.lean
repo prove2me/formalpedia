@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_90.Thm_GlobalTheory_NL_KillLevels_SubF_mono
 -- name    : GlobalTheory.NL.KillLevels.SubF_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:21.952178+00:00
 -- url     : https://prove2.me/theorems/72903def-c4a7-59b7-8672-06f8053e83aa

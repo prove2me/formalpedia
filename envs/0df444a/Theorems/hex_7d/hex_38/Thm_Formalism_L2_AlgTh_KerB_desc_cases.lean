@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_38.Thm_Formalism_L2_AlgTh_KerB_desc_cases
 -- name    : Formalism.L2.AlgTh.KerB.desc_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:26.66552+00:00
 -- url     : https://prove2.me/theorems/7d38eb79-2ad6-59a6-949f-8dd710dbeeb3

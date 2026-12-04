@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d5.Thm_GlobalTheory_SlopeRec_mapCo_toCo
 -- name    : GlobalTheory.SlopeRec.mapCo_toCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:08:46.16341+00:00
 -- url     : https://prove2.me/theorems/e7d58494-01e3-5d58-b775-c3572c096a3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_11.Thm_GlobalTheory_HodgeAt_exists_ext_fixing
 -- name    : GlobalTheory.HodgeAt.exists_ext_fixing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:53.160356+00:00
 -- url     : https://prove2.me/theorems/49115512-11cf-503b-9498-baaf3cdd5bc5

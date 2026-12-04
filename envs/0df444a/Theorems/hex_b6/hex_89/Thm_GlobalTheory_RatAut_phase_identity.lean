@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_89.Thm_GlobalTheory_RatAut_phase_identity
 -- name    : GlobalTheory.RatAut.phase_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:51.063233+00:00
 -- url     : https://prove2.me/theorems/b68925e4-a671-5f89-8207-ebcc4b0a52d5

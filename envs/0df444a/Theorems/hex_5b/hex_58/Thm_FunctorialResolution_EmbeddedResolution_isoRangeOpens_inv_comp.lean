@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_58.Thm_FunctorialResolution_EmbeddedResolution_isoRangeOpens_inv_comp
 -- name    : FunctorialResolution.EmbeddedResolution.isoRangeOpens_inv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:34:24.202815+00:00
 -- url     : https://prove2.me/theorems/5b588af4-9b59-5f98-8955-be30c0c65f66

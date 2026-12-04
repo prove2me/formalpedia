@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_34.Thm_GlobalTheory_CompanionTheory_NullFr_free_of_leftInv_orth
 -- name    : GlobalTheory.CompanionTheory.NullFr.free_of_leftInv_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:37.951681+00:00
 -- url     : https://prove2.me/theorems/d734475d-b174-58e0-81a7-77c51abd0fd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8f.Thm_GlobalTheory_LeviSign_hD_vecOf_dualOf
 -- name    : GlobalTheory.LeviSign.hD_vecOf_dualOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:17:22.33558+00:00
 -- url     : https://prove2.me/theorems/408fe428-5406-5aa6-9b36-31986a878b4b

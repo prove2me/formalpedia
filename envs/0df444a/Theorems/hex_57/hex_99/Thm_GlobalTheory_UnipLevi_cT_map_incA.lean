@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_99.Thm_GlobalTheory_UnipLevi_cT_map_incA
 -- name    : GlobalTheory.UnipLevi.cT_map_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:32:02.02914+00:00
 -- url     : https://prove2.me/theorems/5799a5b2-7db1-5039-8034-70146151e5af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_99.Thm_GlobalTheory_ProductForm_ev_comp_symm
 -- name    : GlobalTheory.ProductForm.ev_comp_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:44.44004+00:00
 -- url     : https://prove2.me/theorems/6a997ca5-f56b-5ced-910d-d08a5690ec2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2d.Thm_PositivityTheory_SiegelWeilFormula_RD_oppositeUnipotent_weylConj
 -- name    : PositivityTheory.SiegelWeilFormula.RD.oppositeUnipotent_weylConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:04:28.901699+00:00
 -- url     : https://prove2.me/theorems/b42d8b0a-efa5-5400-b051-3532be316768

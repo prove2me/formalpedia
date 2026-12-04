@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4a.Thm_GlobalTheory_LatAgree_exists_under_eq
 -- name    : GlobalTheory.LatAgree.exists_under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:43:11.982906+00:00
 -- url     : https://prove2.me/theorems/7d4ab955-e5a6-5435-9e6b-efe1fe486f70

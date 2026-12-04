@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_97.Thm_GlobalTheory_ChrWSmooth_isUnitaryChar_chrW
 -- name    : GlobalTheory.ChrWSmooth.isUnitaryChar_chrW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:42.772605+00:00
 -- url     : https://prove2.me/theorems/d597d2a6-4c43-5dc3-8ff9-7d5bcdc10ef0

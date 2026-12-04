@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a0.Thm_GlobalTheory_RegSW_sphericalSection_levi_mul
 -- name    : GlobalTheory.RegSW.sphericalSection_levi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:18.469722+00:00
 -- url     : https://prove2.me/theorems/e6a04a48-b95c-5d76-a196-229d8e0a6622

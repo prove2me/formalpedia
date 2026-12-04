@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_00.Thm_GlobalTheory_GenMass_Norms_one_le_nM
 -- name    : GlobalTheory.GenMass.Norms.one_le_nM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:14.098797+00:00
 -- url     : https://prove2.me/theorems/73009f00-67ba-5862-b4a8-34df83db4579

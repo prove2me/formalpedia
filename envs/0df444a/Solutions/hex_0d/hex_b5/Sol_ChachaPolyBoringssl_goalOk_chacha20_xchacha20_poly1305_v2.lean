@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyBoringssl.goalOk_chacha20_xchacha20_poly1305_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:45:38.509838+00:00
 -- url     : https://prove2.me/submissions/6d1da99e-dc0d-46d1-ba14-657f63b75743
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_63.hex_96.Thm_ChachaPolyBoringssl_nonVacuous_v2
 import Theorems.hex_71.hex_b6.Thm_ChachaPolyBoringssl_publicOkAll_ERR_get_error_clear_error_initOk_v2

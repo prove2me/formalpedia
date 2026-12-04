@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_92.Thm_GlobalTheory_CompanionTheory_HeckeJacquet_mem_unipRad_of_entries
 -- name    : GlobalTheory.CompanionTheory.HeckeJacquet.mem_unipRad_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:13:16.186631+00:00
 -- url     : https://prove2.me/theorems/cc9246aa-232d-519e-95f8-8987892b4b1d

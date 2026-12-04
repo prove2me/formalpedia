@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_57.Thm_GlobalTheory_MixedTerm_DerLaw_term_derAlong
 -- name    : GlobalTheory.MixedTerm.DerLaw.term_derAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:09:20.044643+00:00
 -- url     : https://prove2.me/theorems/0757c074-c851-5baa-953a-6f181e880a77

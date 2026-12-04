@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_98.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_Asm_frame_swap
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.PRhoCut.Asm.frame_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:56.938829+00:00
 -- url     : https://prove2.me/theorems/97989cdf-d895-5952-aa3f-bcc96d3dc6c6

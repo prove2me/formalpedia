@@ -15815,12 +15815,12 @@
 {"parent": "GlobalTheory.T.hermitianLattice_norm_one_of_norm_one_mod_prime", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HermitianLatticeNormOneOfNormOneModPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianLattice_norm_one_of_norm_one_mod_prime", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HermitianLatticeNormOneOfNormOneModPrimeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianLattice_norm_one_of_norm_one_mod_prime", "child": "GlobalTheory.exists_lattice_norm_one_of_norm_one_mod", "via": ["solution"]}
-{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianLocalSumsEqConstMulCoordinateSums", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianLocalSumsEqConstMulCoordinateSumsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianLocalSumsEqConstMulCoordinateSums", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianLocalSumsEqConstMulCoordinateSumsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianMass_eq_sum_frameClasses", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianMass_eq_sum_frameClasses", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianMass_eq_sum_frameClasses", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClasses", "via": ["solution", "statement"]}
@@ -15879,11 +15879,11 @@
 {"parent": "GlobalTheory.T.hermitianStabiliser_rational_unitriangular_pairs", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianStabiliserRationalUnitriangularPairsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianStabiliser_rational_unitriangular_pairs", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianStabiliser_rational_unitriangular_pairs", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLe", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianTermCount_frameClass_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianTerm_splits_unimodular_complement", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianTerm_splits_unimodular_complement", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianTerm_splits_unimodular_complement", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["solution", "statement"]}

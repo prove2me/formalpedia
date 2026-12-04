@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ad.Thm_GlobalTheory_T_density_bound_by_recursion
 -- name    : GlobalTheory.T.density_bound_by_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:22:38.104557+00:00
 -- url     : https://prove2.me/theorems/85ad3e50-2877-57ad-8d43-44296c57ca20

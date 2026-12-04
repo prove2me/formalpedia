@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0a.Thm_GlobalTheory_ArchLineAct_at_lin
 -- name    : GlobalTheory.ArchLineAct.at_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:23.250076+00:00
 -- url     : https://prove2.me/theorems/ec0abdba-7bde-51a4-8f92-0c5bd38cfbcf

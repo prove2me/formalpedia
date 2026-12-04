@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ce.Thm_GlobalTheory_IndefiniteRowSideFullHecke_FrameConstantVectors_const_iff_frame
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.FrameConstantVectors.const_iff_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:52.499516+00:00
 -- url     : https://prove2.me/theorems/c2ce5767-7ac3-578a-aff8-eadacbca810d

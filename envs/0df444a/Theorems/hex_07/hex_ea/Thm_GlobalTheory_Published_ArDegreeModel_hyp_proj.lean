@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ea.Thm_GlobalTheory_Published_ArDegreeModel_hyp_proj
 -- name    : GlobalTheory.Published.ArDegreeModel.hyp_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:29:30.241924+00:00
 -- url     : https://prove2.me/theorems/07ea5ed6-499c-51ec-ad7e-fda26c8aef32

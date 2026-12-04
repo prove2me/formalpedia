@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e3.Thm_BirkhoffGlobalSection_away_from_saddle_center_transverse_winding
 -- name    : BirkhoffGlobalSection.away_from_saddle_center_transverse_winding
--- status  : Open
+-- status  : Proved
 -- author  : @caleb
 -- created : 2026-09-28T00:47:02.999528+00:00
 -- url     : https://prove2.me/theorems/cee3ae42-499c-4be3-96df-83544563bbdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_19.Thm_GlobalTheory_CompanionTheory_SPartTensor_sS_mul
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.sS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:55.169675+00:00
 -- url     : https://prove2.me/theorems/78197e4e-6ad2-5468-af01-58ccb01dece4

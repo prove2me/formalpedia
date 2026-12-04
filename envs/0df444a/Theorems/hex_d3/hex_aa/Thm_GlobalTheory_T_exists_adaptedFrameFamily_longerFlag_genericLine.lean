@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_aa.Thm_GlobalTheory_T_exists_adaptedFrameFamily_longerFlag_genericLine
 -- name    : GlobalTheory.T.exists_adaptedFrameFamily_longerFlag_genericLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:28:53.06558+00:00
 -- url     : https://prove2.me/theorems/d3aa87bc-8689-52ae-938f-0a985d2111ae

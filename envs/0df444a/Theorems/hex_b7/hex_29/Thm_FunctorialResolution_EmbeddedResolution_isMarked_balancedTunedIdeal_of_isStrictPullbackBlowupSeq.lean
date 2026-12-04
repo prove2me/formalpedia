@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_29.Thm_FunctorialResolution_EmbeddedResolution_isMarked_balancedTunedIdeal_of_isStrictPullbackBlowupSeq
 -- name    : FunctorialResolution.EmbeddedResolution.isMarked_balancedTunedIdeal_of_isStrictPullbackBlowupSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:32:48.487453+00:00
 -- url     : https://prove2.me/theorems/b729e52a-ecc8-5dcc-9bc4-f0348d4c9982

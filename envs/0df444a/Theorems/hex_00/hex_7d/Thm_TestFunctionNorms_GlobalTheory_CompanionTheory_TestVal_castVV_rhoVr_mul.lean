@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7d.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_castVV_rhoVr_mul
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.castVV_rhoVr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:42:59.1416+00:00
 -- url     : https://prove2.me/theorems/007db604-a117-5025-9188-f82375e6e13b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a8.Thm_PositivityTheory_Rg_Sw_Glob_locOpEx_of_fact
 -- name    : PositivityTheory.Rg.Sw.Glob.locOpEx_of_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:55.758599+00:00
 -- url     : https://prove2.me/theorems/9ba8c7a5-0a05-553d-a78a-749c9fb62f3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b3.Thm_GlobalTheory_T_localBridges_at_placesOverResidueChar_of_large_coeff
 -- name    : GlobalTheory.T.localBridges_at_placesOverResidueChar_of_large_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:43:02.258597+00:00
 -- url     : https://prove2.me/theorems/f9b35698-957d-5726-b82d-5cd15d5685b8

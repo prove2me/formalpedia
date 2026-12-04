@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0f.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_tail_small_of_density
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.tail_small_of_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:44.525179+00:00
 -- url     : https://prove2.me/theorems/670fc3db-07f9-58d7-91fd-d10fa57a74bb

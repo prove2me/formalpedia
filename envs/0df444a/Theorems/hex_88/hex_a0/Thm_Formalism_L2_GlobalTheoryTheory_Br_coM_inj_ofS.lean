@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a0.Thm_Formalism_L2_GlobalTheoryTheory_Br_coM_inj_ofS
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.coM_inj_ofS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:54:33.019933+00:00
 -- url     : https://prove2.me/theorems/88a09653-48b7-5e7d-b89f-af0b9093a8af

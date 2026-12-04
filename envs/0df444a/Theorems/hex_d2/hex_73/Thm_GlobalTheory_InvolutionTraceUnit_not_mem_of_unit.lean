@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_73.Thm_GlobalTheory_InvolutionTraceUnit_not_mem_of_unit
 -- name    : GlobalTheory.InvolutionTraceUnit.not_mem_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:41.680336+00:00
 -- url     : https://prove2.me/theorems/d273b8a4-9cea-5027-aca8-2e32aec6f9b0

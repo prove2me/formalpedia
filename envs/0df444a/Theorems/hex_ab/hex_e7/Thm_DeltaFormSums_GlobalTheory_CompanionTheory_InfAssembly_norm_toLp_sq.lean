@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e7.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_norm_toLp_sq
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.norm_toLp_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:12.645771+00:00
 -- url     : https://prove2.me/theorems/abe7bcbe-19de-58d2-9353-8f8f98cc63a4

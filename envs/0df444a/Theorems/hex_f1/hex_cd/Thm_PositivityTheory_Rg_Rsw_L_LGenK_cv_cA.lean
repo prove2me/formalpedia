@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_cd.Thm_PositivityTheory_Rg_Rsw_L_LGenK_cv_cA
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.cv_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:12.567514+00:00
 -- url     : https://prove2.me/theorems/f1cd29cc-1579-5b2a-a3f1-50f21671caf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8c.Thm_Formalism_L2_DIV_C_X_gcm_inter_scale
 -- name    : Formalism.L2.DIV.C.X.gcm_inter_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:30.746656+00:00
 -- url     : https://prove2.me/theorems/5c8c8c9e-248a-51dd-9a01-c88202d0d3bd

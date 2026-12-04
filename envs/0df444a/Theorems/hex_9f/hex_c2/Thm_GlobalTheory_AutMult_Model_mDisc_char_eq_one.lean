@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c2.Thm_GlobalTheory_AutMult_Model_mDisc_char_eq_one
 -- name    : GlobalTheory.AutMult.Model.mDisc_char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:44.56682+00:00
 -- url     : https://prove2.me/theorems/9fc23da4-a15e-536f-ae0f-d0f1f2084385

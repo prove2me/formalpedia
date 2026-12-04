@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_92.Thm_Formalism_L2_SG_Pf_PCount_bridgeBA_of
 -- name    : Formalism.L2.SG.Pf.PCount.bridgeBA_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:51:23.690479+00:00
 -- url     : https://prove2.me/theorems/4892d3de-1424-5e91-b0c0-8c3a95c32dad

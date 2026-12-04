@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2e.Thm_GlobalTheory_T_local_dependent_set_null
 -- name    : GlobalTheory.T.local_dependent_set_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:41.929639+00:00
 -- url     : https://prove2.me/theorems/e82ed7af-6261-599a-bd89-fa8385060c6f

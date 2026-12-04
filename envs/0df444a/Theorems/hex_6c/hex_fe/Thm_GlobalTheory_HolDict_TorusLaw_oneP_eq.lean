@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fe.Thm_GlobalTheory_HolDict_TorusLaw_oneP_eq
 -- name    : GlobalTheory.HolDict.TorusLaw.oneP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:24.356274+00:00
 -- url     : https://prove2.me/theorems/6cfe2eac-a3ce-590b-97dc-80246d06c74d

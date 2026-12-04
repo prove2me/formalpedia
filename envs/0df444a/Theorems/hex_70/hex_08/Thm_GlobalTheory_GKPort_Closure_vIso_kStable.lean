@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_08.Thm_GlobalTheory_GKPort_Closure_vIso_kStable
 -- name    : GlobalTheory.GKPort.Closure.vIso_kStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:24.141057+00:00
 -- url     : https://prove2.me/theorems/7008fc68-a5a1-5a6c-a7eb-7b2a4e2162c6

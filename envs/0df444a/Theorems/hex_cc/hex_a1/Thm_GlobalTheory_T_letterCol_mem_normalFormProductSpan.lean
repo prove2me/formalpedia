@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a1.Thm_GlobalTheory_T_letterCol_mem_normalFormProductSpan
 -- name    : GlobalTheory.T.letterCol_mem_normalFormProductSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:43:00.438644+00:00
 -- url     : https://prove2.me/theorems/cca1cbb8-b873-58ee-8d24-cebd3ee94e5a

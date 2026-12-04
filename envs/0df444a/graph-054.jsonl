@@ -20581,13 +20581,13 @@
 {"parent": "Formalism.L2.SG.Pf.WFL.mem_UH_mul", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_NonemptyParameterModels_NumericSettingWithGapSatisfiable", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.WFL.mem_UH_mul", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_BesselFrame", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.WFL.mem_UH_mul", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_SettingBlocks", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["statement"]}
-{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HTBasis", "via": ["statement"]}
-{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCyclotomicTowerLevelGeneratorProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicCharacterPadicBasicProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["statement"]}
-{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HausdorffOfModuleTopologyFiniteDimensional", "via": ["statement"]}
-{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExpStar", "via": ["statement"]}
+{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HTBasis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCyclotomicTowerLevelGeneratorProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicCharacterPadicBasicProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HausdorffOfModuleTopologyFiniteDimensional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HerrNatural.clNat", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExpStar", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_PositionData_le_mxAll__5ed8326a5d5c", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemIntPts", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_PositionData_le_mxAll__5ed8326a5d5c", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JumpPositionConditionsAtLetter", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_PositionData_le_mxAll__5ed8326a5d5c", "child": "Formalism_SharpRestriction_LevelLetterCocycles_TableLineDegreeTwo", "via": ["solution", "statement"]}

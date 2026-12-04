@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c7.Thm_GlobalTheory_TopLevelInv_mu_detAt_eq_prod_loc
 -- name    : GlobalTheory.TopLevelInv.mu_detAt_eq_prod_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:38.477426+00:00
 -- url     : https://prove2.me/theorems/dcc76dc1-f040-5b6e-a2c7-e5b07608c042

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7b.Thm_GlobalTheory_FieldPair_exists_isLocModel_isPrimeOf
 -- name    : GlobalTheory.FieldPair.exists_isLocModel_isPrimeOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:03:38.210163+00:00
 -- url     : https://prove2.me/theorems/9e7baa49-32b2-5c27-8cff-51da5da7364d

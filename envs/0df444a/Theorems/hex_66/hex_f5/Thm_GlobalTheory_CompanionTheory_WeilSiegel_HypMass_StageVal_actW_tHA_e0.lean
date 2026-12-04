@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f5.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_StageVal_actW_tHA_e0
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.StageVal.actW_tHA_e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:22:41.993063+00:00
 -- url     : https://prove2.me/theorems/66f5c941-6bb5-5bbb-8190-f75639612eb2

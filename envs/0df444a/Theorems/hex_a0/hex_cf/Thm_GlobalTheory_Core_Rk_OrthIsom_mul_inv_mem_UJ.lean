@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_cf.Thm_GlobalTheory_Core_Rk_OrthIsom_mul_inv_mem_UJ
 -- name    : GlobalTheory.Core.Rk.OrthIsom.mul_inv_mem_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:33:39.778522+00:00
 -- url     : https://prove2.me/theorems/a0cfd467-c38d-54d7-a6c3-cf00e9f6456b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2b.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypUnit_hform_cvK
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypUnit.hform_cvK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:20:43.975305+00:00
 -- url     : https://prove2.me/theorems/2e2be304-f8d4-5a94-9aa5-9524eaa2b291

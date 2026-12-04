@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_92.Thm_GlobalTheory_BSP_HeightSInt_mem_of_l_mul_mem
 -- name    : GlobalTheory.BSP.HeightSInt.mem_of_l_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:19.546919+00:00
 -- url     : https://prove2.me/theorems/d092fed4-10b0-55fd-b8e2-da1c2a87d86d

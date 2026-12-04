@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3e.Thm_GlobalTheory_HeisCoord_coords_laws
 -- name    : GlobalTheory.HeisCoord.coords_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:14:27.383487+00:00
 -- url     : https://prove2.me/theorems/ed3ea153-1231-5e48-b122-27efec594c12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_38.Thm_Formalism_IndefR_RealT_rows_transport
 -- name    : Formalism.IndefR.RealT.rows_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:22.135058+00:00
 -- url     : https://prove2.me/theorems/ba38ded9-e7a3-57b7-902f-05b8c367209d

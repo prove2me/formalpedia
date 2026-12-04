@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_53.Thm_P2M_GlobalTheory_CommonQuot_mem_hwSub__e03945fbcba9
 -- name    : P2M_GlobalTheory_CommonQuot_mem_hwSub__e03945fbcba9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:41:17.196013+00:00
 -- url     : https://prove2.me/theorems/e8531d6e-d80b-5516-8de4-603c34d7320f

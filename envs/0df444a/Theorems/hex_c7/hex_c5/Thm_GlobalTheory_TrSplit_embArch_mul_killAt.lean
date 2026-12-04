@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c5.Thm_GlobalTheory_TrSplit_embArch_mul_killAt
 -- name    : GlobalTheory.TrSplit.embArch_mul_killAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:18.232263+00:00
 -- url     : https://prove2.me/theorems/c7c56664-7e63-5f57-ad71-b080d2249c25

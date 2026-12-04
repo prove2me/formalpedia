@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fd.Thm_GlobalTheory_T_goodProjector_unitaryFormsModel_laws
 -- name    : GlobalTheory.T.goodProjector_unitaryFormsModel_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:39:38.7895+00:00
 -- url     : https://prove2.me/theorems/28fd9954-4ee2-5fe5-ba3a-613b851486d4

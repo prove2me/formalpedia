@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1a.Thm_GlobalTheory_CompanionTheory_CellVal_adj_bl_unip_neg
 -- name    : GlobalTheory.CompanionTheory.CellVal.adj_bl_unip_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:39.793652+00:00
 -- url     : https://prove2.me/theorems/341a7b23-2158-56c4-b5f7-b838e30f470f

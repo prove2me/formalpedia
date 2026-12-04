@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_98.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_nP_mem_ratP
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.nP_mem_ratP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:03.33309+00:00
 -- url     : https://prove2.me/theorems/ca982a13-ac72-57e8-b2f8-fe4ba45b1470

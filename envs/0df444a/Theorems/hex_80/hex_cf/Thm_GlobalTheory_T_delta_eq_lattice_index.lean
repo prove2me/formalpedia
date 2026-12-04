@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_cf.Thm_GlobalTheory_T_delta_eq_lattice_index
 -- name    : GlobalTheory.T.delta_eq_lattice_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:03.636178+00:00
 -- url     : https://prove2.me/theorems/80cf036a-9186-5f57-b2bc-8945a293fedd

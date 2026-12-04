@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_25.Thm_Formalism_L2_AlgTh_XiConnection_not_dvd_trace
 -- name    : Formalism.L2.AlgTh.XiConnection.not_dvd_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:14:13.954749+00:00
 -- url     : https://prove2.me/theorems/c82596ae-6fa0-50d6-ad08-34dc111bb06a

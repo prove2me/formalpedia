@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c1.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_fibre_diff
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.fibre_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:06:54.525707+00:00
 -- url     : https://prove2.me/theorems/c6c1eb64-b9a2-5bf4-b31a-fd64cd0800d0

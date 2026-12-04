@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_5b.Thm_GlobalTheory_PairStep_discrep_sub_le_zero_of_isQCart
 -- name    : GlobalTheory.PairStep.discrep_sub_le_zero_of_isQCart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:06:33.910169+00:00
 -- url     : https://prove2.me/theorems/485b329a-712a-5bd0-8890-2578b68c0ade

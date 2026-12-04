@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_89.Thm_GlobalTheory_CompanionTheory_RswNoFrame_gram_herm
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.gram_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:51.300858+00:00
 -- url     : https://prove2.me/theorems/bb89f6ab-4f3b-588d-a12b-874568a790c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6f.Thm_PositivityTheory_ResPlug_BlowupCentre_mem_support_of_ideal_eq_span_singleton
 -- name    : PositivityTheory.ResPlug.BlowupCentre.mem_support_of_ideal_eq_span_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:59:45.476704+00:00
 -- url     : https://prove2.me/theorems/8c6f16a9-f292-58e8-bbdd-9a3a3f8cb10a

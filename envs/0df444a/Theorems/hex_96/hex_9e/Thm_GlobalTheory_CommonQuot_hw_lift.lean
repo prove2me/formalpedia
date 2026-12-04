@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9e.Thm_GlobalTheory_CommonQuot_hw_lift
 -- name    : GlobalTheory.CommonQuot.hw_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:42:05.349214+00:00
 -- url     : https://prove2.me/theorems/969efe17-90da-5b67-9116-a7fb2f69683d

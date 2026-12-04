@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_17.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_inner_neg_right
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.inner_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:01:39.351773+00:00
 -- url     : https://prove2.me/theorems/85178dd1-5a42-551e-9378-73e357d86da9

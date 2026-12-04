@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_33.Thm_Formalism_L2_GlobalTheoryTheory_Br_coM_mem_ofS
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.coM_mem_ofS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:54:32.917818+00:00
 -- url     : https://prove2.me/theorems/32330da2-0dfb-5f8e-a6de-63c7085e5a26

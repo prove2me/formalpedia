@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutBP.nfDomPtwS_of_open
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T18:29:09.398761+00:00
+-- url     : https://prove2.me/submissions/056c3d45-6468-4722-ad3b-a798239167c7
+
+import Definitions.hex_c4.hex_6b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFHypS
+import Definitions.hex_59.hex_0f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFTopDomPtwAsm
+import Definitions.hex_73.hex_e0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DominatedL2TruncationBoundHolds
+import Definitions.hex_ad.hex_fb.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFTopDomEmpty
+import Definitions.hex_1a.hex_50.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFTopDomVMul
+import Definitions.hex_b1.hex_41.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFCutSup
+import Definitions.hex_f1.hex_3b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DominatedL2OperatorBoundHolds
+import Definitions.hex_f2.hex_8d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutNFDomS
+import Theorems.hex_10.hex_e7.Thm_Formalism_FourierDecayAlt_P_CutBP_nfDomPtwS_of_cut
+import Theorems.hex_e6.hex_93.Thm_Formalism_FourierDecayAlt_P_CutBP_empty_operator_list_holds
+import Theorems.hex_20.hex_8e.Thm_Formalism_FourierDecayAlt_P_CutBP_truncated_supremum_bound_holds
+import Theorems.hex_31.hex_c5.Thm_Formalism_FourierDecayAlt_P_CutBP_unfolding_top_term_holds
+import Theorems.hex_cb.hex_c6.Thm_Formalism_FourierDecayAlt_P_CutBP_vector_multiplication_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutBP
+open Formalism.FourierDecayAlt Formalism.QuantumDeterminants Filter Topology MeasureTheory
+noncomputable section
+namespace Formalism.FourierDecayAlt.P.CutBP
+theorem _root_.solution (hL : NFLeibV) (hN : NFCoreNS) : NFDomPtwS :=
+  nfDomPtwS_of_cut unfolding_top_term_holds vector_multiplication_holds truncated_supremum_bound_holds hL hN empty_operator_list_holds
+end Formalism.FourierDecayAlt.P.CutBP

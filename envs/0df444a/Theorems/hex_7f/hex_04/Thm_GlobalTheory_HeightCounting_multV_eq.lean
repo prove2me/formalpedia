@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_04.Thm_GlobalTheory_HeightCounting_multV_eq
 -- name    : GlobalTheory.HeightCounting.multV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:36:53.499598+00:00
 -- url     : https://prove2.me/theorems/7f04d682-e23f-589a-ae2f-9e6ed2cae4ba

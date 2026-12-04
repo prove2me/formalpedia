@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_50.Thm_Formalism_L2_KerInert_Kap_kappa_K1_hypothesis
 -- name    : Formalism.L2.KerInert.Kap.kappa_K1_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:43:09.640938+00:00
 -- url     : https://prove2.me/theorems/ee50b29e-a88f-50b5-b148-71270e80f34d

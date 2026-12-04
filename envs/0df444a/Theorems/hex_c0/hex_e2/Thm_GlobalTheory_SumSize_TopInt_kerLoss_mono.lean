@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e2.Thm_GlobalTheory_SumSize_TopInt_kerLoss_mono
 -- name    : GlobalTheory.SumSize.TopInt.kerLoss_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:24.833289+00:00
 -- url     : https://prove2.me/theorems/c0e2589b-5252-5db7-89e1-51c44dcb4b9d

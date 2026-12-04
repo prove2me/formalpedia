@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_97.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_const_of_flatOnModel
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_const_of_flatOnModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:57:21.746507+00:00
 -- url     : https://prove2.me/theorems/3b97da91-85f8-583d-aac9-bd6470121e9c

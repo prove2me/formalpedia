@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5d.Thm_GlobalTheory_AdjLawPf_adj_act
 -- name    : GlobalTheory.AdjLawPf.adj_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:01.04049+00:00
 -- url     : https://prove2.me/theorems/c35dd024-49cc-57c8-af5a-e8f86ce18323

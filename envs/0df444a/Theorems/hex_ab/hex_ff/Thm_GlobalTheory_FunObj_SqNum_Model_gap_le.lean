@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ff.Thm_GlobalTheory_FunObj_SqNum_Model_gap_le
 -- name    : GlobalTheory.FunObj.SqNum.Model.gap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:15:18.775654+00:00
 -- url     : https://prove2.me/theorems/abffffa1-c26a-528f-805c-8fd053983aaf

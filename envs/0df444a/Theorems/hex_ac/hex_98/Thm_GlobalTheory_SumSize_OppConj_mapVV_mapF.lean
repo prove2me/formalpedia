@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_98.Thm_GlobalTheory_SumSize_OppConj_mapVV_mapF
 -- name    : GlobalTheory.SumSize.OppConj.mapVV_mapF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:39:14.129897+00:00
 -- url     : https://prove2.me/theorems/ac98bee7-4706-51e2-9492-9e4a97c5b286

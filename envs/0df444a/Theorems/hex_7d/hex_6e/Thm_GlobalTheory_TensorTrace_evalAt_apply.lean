@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6e.Thm_GlobalTheory_TensorTrace_evalAt_apply
 -- name    : GlobalTheory.TensorTrace.evalAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:08.129507+00:00
 -- url     : https://prove2.me/theorems/7d6edd17-a2ce-513d-ba0a-2eb933d2985e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_78.Thm_GlobalTheory_Chain_CuspGrowSpace_isCuspGrow_add
 -- name    : GlobalTheory.Chain.CuspGrowSpace.isCuspGrow_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:29:07.309391+00:00
 -- url     : https://prove2.me/theorems/df787bed-6434-5dfb-a247-5bb138ca297c

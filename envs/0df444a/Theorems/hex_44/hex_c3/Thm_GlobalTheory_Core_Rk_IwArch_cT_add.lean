@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c3.Thm_GlobalTheory_Core_Rk_IwArch_cT_add
 -- name    : GlobalTheory.Core.Rk.IwArch.cT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:01.909528+00:00
 -- url     : https://prove2.me/theorems/44c35edf-6fe2-5ab4-ba4c-f22915a0067e

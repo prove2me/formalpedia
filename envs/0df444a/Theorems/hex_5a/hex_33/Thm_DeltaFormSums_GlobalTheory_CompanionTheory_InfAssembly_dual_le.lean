@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_33.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_dual_le
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.dual_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:21.130839+00:00
 -- url     : https://prove2.me/theorems/5a3395a9-99e0-502e-b196-70bcd935cc38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_53.Thm_GlobalTheory_JSW_whit_mul_tl
 -- name    : GlobalTheory.JSW.whit_mul_tl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:51.962385+00:00
 -- url     : https://prove2.me/theorems/e853aef1-92b2-5311-8998-0671adfda484

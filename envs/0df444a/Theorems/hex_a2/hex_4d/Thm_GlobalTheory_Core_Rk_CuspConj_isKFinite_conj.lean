@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_4d.Thm_GlobalTheory_Core_Rk_CuspConj_isKFinite_conj
 -- name    : GlobalTheory.Core.Rk.CuspConj.isKFinite_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:34.775659+00:00
 -- url     : https://prove2.me/theorems/a24d9528-f98a-5c2a-a05f-b2ada86abcb9

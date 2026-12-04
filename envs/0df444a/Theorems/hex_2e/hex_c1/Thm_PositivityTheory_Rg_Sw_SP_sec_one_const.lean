@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c1.Thm_PositivityTheory_Rg_Sw_SP_sec_one_const
 -- name    : PositivityTheory.Rg.Sw.SP.sec_one_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:25:40.177225+00:00
 -- url     : https://prove2.me/theorems/2ec1912e-5c23-5e9c-b948-6cdec91fa464

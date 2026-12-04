@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_89.Thm_GroundTheory_Global_residue_j_eq_pow
 -- name    : GroundTheory.Global.residue_j_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:47:41.324106+00:00
 -- url     : https://prove2.me/theorems/bd89a776-9b61-5d60-9a8c-e8e93501015a

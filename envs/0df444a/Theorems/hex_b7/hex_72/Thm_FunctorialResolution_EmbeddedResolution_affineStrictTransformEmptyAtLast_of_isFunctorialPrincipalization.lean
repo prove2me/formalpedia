@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_72.Thm_FunctorialResolution_EmbeddedResolution_affineStrictTransformEmptyAtLast_of_isFunctorialPrincipalization
 -- name    : FunctorialResolution.EmbeddedResolution.affineStrictTransformEmptyAtLast_of_isFunctorialPrincipalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:59.087325+00:00
 -- url     : https://prove2.me/theorems/b77231de-30f7-51ab-9bac-9f50f9302144

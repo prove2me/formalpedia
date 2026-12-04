@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ca.Thm_GlobalTheory_RealQuot_rad_ne_top
 -- name    : GlobalTheory.RealQuot.rad_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:20.938485+00:00
 -- url     : https://prove2.me/theorems/f7ca8d2b-c275-59cf-bc0d-39e435027432

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_67.Thm_GlobalTheory_TwistLat_mem_latLoc_iff_comm_mem_locL
 -- name    : GlobalTheory.TwistLat.mem_latLoc_iff_comm_mem_locL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:15:29.479081+00:00
 -- url     : https://prove2.me/theorems/8d6789a7-80b5-5436-91f1-aff1faafed8d

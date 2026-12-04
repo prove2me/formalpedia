@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4f.Thm_GlobalTheory_T_complex_coordinates_exist_at_infinity
 -- name    : GlobalTheory.T.complex_coordinates_exist_at_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:12:00.090153+00:00
 -- url     : https://prove2.me/theorems/a64f2fd0-869d-5aca-aa8f-419cb6c0f1d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f4.Thm_PI_AprimeInfW_tuple_c1_of_kappa
 -- name    : PI.AprimeInfW.tuple_c1_of_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:52:24.043074+00:00
 -- url     : https://prove2.me/theorems/a3f47dc1-db3f-5c58-9a3f-5c310c6fb5c5

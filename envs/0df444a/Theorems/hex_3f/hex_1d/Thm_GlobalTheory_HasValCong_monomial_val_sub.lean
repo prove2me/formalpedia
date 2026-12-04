@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1d.Thm_GlobalTheory_HasValCong_monomial_val_sub
 -- name    : GlobalTheory.HasValCong.monomial_val_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:17:01.346492+00:00
 -- url     : https://prove2.me/theorems/3f1de398-a4b9-5458-bc27-218fc9b239c3

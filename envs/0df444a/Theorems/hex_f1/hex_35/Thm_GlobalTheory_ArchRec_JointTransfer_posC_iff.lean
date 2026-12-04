@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_35.Thm_GlobalTheory_ArchRec_JointTransfer_posC_iff
 -- name    : GlobalTheory.ArchRec.JointTransfer.posC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:08.580306+00:00
 -- url     : https://prove2.me/theorems/f135b38b-d411-552b-baf8-a3d39f09d778

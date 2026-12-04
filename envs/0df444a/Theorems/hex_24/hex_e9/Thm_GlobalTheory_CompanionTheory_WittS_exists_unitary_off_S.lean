@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e9.Thm_GlobalTheory_CompanionTheory_WittS_exists_unitary_off_S
 -- name    : GlobalTheory.CompanionTheory.WittS.exists_unitary_off_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:07.155394+00:00
 -- url     : https://prove2.me/theorems/24e978ef-54af-5cd2-b665-d596609069b4

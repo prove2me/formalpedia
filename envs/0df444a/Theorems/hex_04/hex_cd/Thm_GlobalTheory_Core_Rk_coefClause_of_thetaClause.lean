@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cd.Thm_GlobalTheory_Core_Rk_coefClause_of_thetaClause
 -- name    : GlobalTheory.Core.Rk.coefClause_of_thetaClause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:28.033435+00:00
 -- url     : https://prove2.me/theorems/04cd1fd2-3f2c-50c7-a033-4e05cff75aaf

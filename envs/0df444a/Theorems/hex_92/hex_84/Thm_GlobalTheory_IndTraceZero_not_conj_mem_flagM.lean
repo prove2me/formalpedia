@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_84.Thm_GlobalTheory_IndTraceZero_not_conj_mem_flagM
 -- name    : GlobalTheory.IndTraceZero.not_conj_mem_flagM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:17.308356+00:00
 -- url     : https://prove2.me/theorems/9284b628-9554-5c5c-aed6-bf1c7ac2e048

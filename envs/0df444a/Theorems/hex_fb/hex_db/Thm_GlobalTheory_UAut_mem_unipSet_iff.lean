@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_db.Thm_GlobalTheory_UAut_mem_unipSet_iff
 -- name    : GlobalTheory.UAut.mem_unipSet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:20:15.921155+00:00
 -- url     : https://prove2.me/theorems/fbdb652e-ee4e-580e-ad2a-0c0ab8d3f5ea

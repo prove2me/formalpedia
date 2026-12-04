@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_56.Thm_PositivityTheory_SiegelWeilFormula_RD_w_four_pf
 -- name    : PositivityTheory.SiegelWeilFormula.RD.w_four_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:05:14.684789+00:00
 -- url     : https://prove2.me/theorems/6b5634b4-4fb9-5e43-8812-bbbc77fd4a7c

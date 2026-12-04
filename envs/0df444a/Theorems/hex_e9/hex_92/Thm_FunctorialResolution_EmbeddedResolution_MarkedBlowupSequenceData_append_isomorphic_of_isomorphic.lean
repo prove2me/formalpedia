@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_92.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_append_isomorphic_of_isomorphic
 -- name    : FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.append_isomorphic_of_isomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:53:42.69282+00:00
 -- url     : https://prove2.me/theorems/e992918c-0d84-53fd-b7af-5ef6f9f54ea5

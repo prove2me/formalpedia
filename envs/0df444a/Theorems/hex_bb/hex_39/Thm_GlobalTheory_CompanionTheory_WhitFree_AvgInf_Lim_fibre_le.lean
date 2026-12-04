@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_39.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_fibre_le
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.fibre_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:06:20.779227+00:00
 -- url     : https://prove2.me/theorems/bb39b3c8-a69b-5254-9983-1c350e299c4f

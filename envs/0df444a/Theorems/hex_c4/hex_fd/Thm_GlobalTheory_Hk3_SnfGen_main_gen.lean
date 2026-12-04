@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fd.Thm_GlobalTheory_Hk3_SnfGen_main_gen
 -- name    : GlobalTheory.Hk3.SnfGen.main_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:27:49.599102+00:00
 -- url     : https://prove2.me/theorems/c4fd4c2b-5638-5a3a-a9e0-0079e8f7ba97

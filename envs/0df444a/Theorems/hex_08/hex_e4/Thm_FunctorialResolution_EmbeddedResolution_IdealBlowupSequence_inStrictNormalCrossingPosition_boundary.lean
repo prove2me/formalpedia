@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e4.Thm_FunctorialResolution_EmbeddedResolution_IdealBlowupSequence_inStrictNormalCrossingPosition_boundary
 -- name    : FunctorialResolution.EmbeddedResolution.IdealBlowupSequence.inStrictNormalCrossingPosition_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:50:58.788829+00:00
 -- url     : https://prove2.me/theorems/08e4771a-79e8-5f1b-a503-0c42189fa7ac

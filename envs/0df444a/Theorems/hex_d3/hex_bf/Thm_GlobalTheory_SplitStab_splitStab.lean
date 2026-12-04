@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bf.Thm_GlobalTheory_SplitStab_splitStab
 -- name    : GlobalTheory.SplitStab.splitStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:43:39.753495+00:00
 -- url     : https://prove2.me/theorems/d3bfb875-1db1-52ce-953d-b92a90cd979e

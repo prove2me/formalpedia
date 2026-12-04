@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d9.Thm_GlobalTheory_T_acris_mem_lattice_sub
 -- name    : GlobalTheory.T.acris_mem_lattice_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:37:24.348731+00:00
 -- url     : https://prove2.me/theorems/bcd98273-8f82-59d4-97bf-6ae735fbfdee

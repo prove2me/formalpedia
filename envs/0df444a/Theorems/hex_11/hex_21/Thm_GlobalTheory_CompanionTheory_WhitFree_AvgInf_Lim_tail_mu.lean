@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_21.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_tail_mu
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.tail_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:06:27.900289+00:00
 -- url     : https://prove2.me/theorems/11211069-5f2b-58ef-a2a8-7225cc184ded

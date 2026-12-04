@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e9.Thm_GlobalTheory_InertUnitNorm_algebraMap_mem_maximalIdeal_iff
 -- name    : GlobalTheory.InertUnitNorm.algebraMap_mem_maximalIdeal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:48.512545+00:00
 -- url     : https://prove2.me/theorems/4ee90baf-23c0-524b-9f5b-0673dc73a2d2

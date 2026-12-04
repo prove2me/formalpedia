@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ff.Thm_GlobalTheory_BSP_HeightSInt_reduction_decomposition
 -- name    : GlobalTheory.BSP.HeightSInt.reduction_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:09:44.490663+00:00
 -- url     : https://prove2.me/theorems/9fff2831-8507-51ee-b468-5e4086ceb2f5

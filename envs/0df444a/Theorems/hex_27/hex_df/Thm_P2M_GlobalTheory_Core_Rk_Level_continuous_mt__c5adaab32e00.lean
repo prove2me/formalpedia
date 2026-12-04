@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_df.Thm_P2M_GlobalTheory_Core_Rk_Level_continuous_mt__c5adaab32e00
 -- name    : P2M_GlobalTheory_Core_Rk_Level_continuous_mt__c5adaab32e00
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:25.453964+00:00
 -- url     : https://prove2.me/theorems/27df830b-aa26-52fc-97a2-f52c76ba9e24

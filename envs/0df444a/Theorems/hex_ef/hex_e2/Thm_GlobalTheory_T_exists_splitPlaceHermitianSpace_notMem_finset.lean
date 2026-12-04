@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e2.Thm_GlobalTheory_T_exists_splitPlaceHermitianSpace_notMem_finset
 -- name    : GlobalTheory.T.exists_splitPlaceHermitianSpace_notMem_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:32.178766+00:00
 -- url     : https://prove2.me/theorems/efe2d71c-033e-5596-8b74-2175d60ee997

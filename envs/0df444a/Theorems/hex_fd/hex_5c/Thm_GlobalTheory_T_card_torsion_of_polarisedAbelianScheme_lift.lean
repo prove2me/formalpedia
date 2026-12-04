@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5c.Thm_GlobalTheory_T_card_torsion_of_polarisedAbelianScheme_lift
 -- name    : GlobalTheory.T.card_torsion_of_polarisedAbelianScheme_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:09:18.026519+00:00
 -- url     : https://prove2.me/theorems/fd5cca3c-2a8c-54ca-acc7-9081babbb0e1

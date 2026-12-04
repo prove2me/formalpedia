@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_cd.Thm_GlobalTheory_FunObj_LevRowSucc_ent_of_KO
 -- name    : GlobalTheory.FunObj.LevRowSucc.ent_of_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:05.742575+00:00
 -- url     : https://prove2.me/theorems/40cda0cb-64b7-56b4-8319-d65f02ddbbc6

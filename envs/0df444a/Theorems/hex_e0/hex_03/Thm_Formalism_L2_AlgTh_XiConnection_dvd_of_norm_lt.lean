@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_03.Thm_Formalism_L2_AlgTh_XiConnection_dvd_of_norm_lt
 -- name    : Formalism.L2.AlgTh.XiConnection.dvd_of_norm_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:56.681675+00:00
 -- url     : https://prove2.me/theorems/e0039bc2-9819-5b1d-9a90-6942799cdca8

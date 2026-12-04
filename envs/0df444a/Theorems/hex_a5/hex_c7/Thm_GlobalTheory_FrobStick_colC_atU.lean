@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c7.Thm_GlobalTheory_FrobStick_colC_atU
 -- name    : GlobalTheory.FrobStick.colC_atU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:43.204666+00:00
 -- url     : https://prove2.me/theorems/a5c7261b-59cc-5bcd-92bb-91e8001adccd

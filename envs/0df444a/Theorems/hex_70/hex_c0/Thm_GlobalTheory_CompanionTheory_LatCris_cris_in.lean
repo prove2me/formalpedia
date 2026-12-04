@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c0.Thm_GlobalTheory_CompanionTheory_LatCris_cris_in
 -- name    : GlobalTheory.CompanionTheory.LatCris.cris_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:20:48.074754+00:00
 -- url     : https://prove2.me/theorems/70c06ad8-2cbe-5cf2-a0c5-247f1675ce05

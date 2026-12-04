@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6e.Thm_GlobalTheory_DualExact_shortExact_dual
 -- name    : GlobalTheory.DualExact.shortExact_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:23.850757+00:00
 -- url     : https://prove2.me/theorems/3b6e0bda-ff61-5a0c-ae36-bb22ae37ae90

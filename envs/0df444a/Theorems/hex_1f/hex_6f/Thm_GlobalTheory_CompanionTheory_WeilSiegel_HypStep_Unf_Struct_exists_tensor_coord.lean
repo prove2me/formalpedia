@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6f.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_exists_tensor_coord
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.exists_tensor_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:28:07.024421+00:00
 -- url     : https://prove2.me/theorems/1f6f35f0-e470-548f-9f1b-85c977552688

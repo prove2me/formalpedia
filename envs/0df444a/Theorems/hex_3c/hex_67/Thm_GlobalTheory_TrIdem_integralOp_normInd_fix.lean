@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_67.Thm_GlobalTheory_TrIdem_integralOp_normInd_fix
 -- name    : GlobalTheory.TrIdem.integralOp_normInd_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:35.443806+00:00
 -- url     : https://prove2.me/theorems/3c673db8-d75d-5e12-bb20-79164bb088fa

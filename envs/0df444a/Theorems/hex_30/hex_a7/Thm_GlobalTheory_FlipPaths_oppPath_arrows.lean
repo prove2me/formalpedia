@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a7.Thm_GlobalTheory_FlipPaths_oppPath_arrows
 -- name    : GlobalTheory.FlipPaths.oppPath_arrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:07.534724+00:00
 -- url     : https://prove2.me/theorems/30a7445d-2eb5-5893-af93-fdf2df864078

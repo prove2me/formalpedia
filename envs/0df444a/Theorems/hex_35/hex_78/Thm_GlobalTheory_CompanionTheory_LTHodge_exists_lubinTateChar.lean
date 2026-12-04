@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_78.Thm_GlobalTheory_CompanionTheory_LTHodge_exists_lubinTateChar
 -- name    : GlobalTheory.CompanionTheory.LTHodge.exists_lubinTateChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:32:26.158134+00:00
 -- url     : https://prove2.me/theorems/35787a1a-7876-5c02-ba8b-66521afca69d

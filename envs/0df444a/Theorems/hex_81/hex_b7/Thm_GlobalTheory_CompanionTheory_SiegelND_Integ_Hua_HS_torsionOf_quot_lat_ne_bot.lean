@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b7.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_torsionOf_quot_lat_ne_bot
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.torsionOf_quot_lat_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:57.6388+00:00
 -- url     : https://prove2.me/theorems/81b71bcc-432a-570a-a46f-0197ee49b6dd

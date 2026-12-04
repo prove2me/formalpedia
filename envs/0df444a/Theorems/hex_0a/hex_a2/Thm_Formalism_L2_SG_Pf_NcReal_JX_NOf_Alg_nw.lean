@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a2.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Alg_nw
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Alg.nw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:37:05.162481+00:00
 -- url     : https://prove2.me/theorems/0aa2e1fd-512a-5708-8a4c-684d88d55ca9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_92.Thm_GlobalTheory_BrRat_descend
 -- name    : GlobalTheory.BrRat.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:12.766755+00:00
 -- url     : https://prove2.me/theorems/d0927da0-b6bb-5d25-8d6f-89e4f7152c1e

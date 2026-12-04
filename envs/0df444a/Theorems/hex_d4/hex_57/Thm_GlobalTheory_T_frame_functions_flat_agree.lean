@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_57.Thm_GlobalTheory_T_frame_functions_flat_agree
 -- name    : GlobalTheory.T.frame_functions_flat_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:05.525644+00:00
 -- url     : https://prove2.me/theorems/d457098b-d661-53e2-b10e-0ef663f1b41c

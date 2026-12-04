@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_21.Thm_GlobalTheory_ExpFrame_CongrBlock_coeff_sub_eq_reverse
 -- name    : GlobalTheory.ExpFrame.CongrBlock.coeff_sub_eq_reverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:50.540548+00:00
 -- url     : https://prove2.me/theorems/a221b939-327e-5d98-a3a6-c7448295a51f

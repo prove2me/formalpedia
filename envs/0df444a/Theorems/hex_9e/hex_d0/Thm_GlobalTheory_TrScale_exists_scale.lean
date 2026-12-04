@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d0.Thm_GlobalTheory_TrScale_exists_scale
 -- name    : GlobalTheory.TrScale.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:22.520996+00:00
 -- url     : https://prove2.me/theorems/9ed014be-cd8e-5430-aa21-fae0aefc1f25

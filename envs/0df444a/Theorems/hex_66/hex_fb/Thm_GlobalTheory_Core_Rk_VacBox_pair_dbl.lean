@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_fb.Thm_GlobalTheory_Core_Rk_VacBox_pair_dbl
 -- name    : GlobalTheory.Core.Rk.VacBox.pair_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:36.724516+00:00
 -- url     : https://prove2.me/theorems/66fba866-470c-549d-ab01-c5a870d33dba

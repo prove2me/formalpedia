@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_0e.Thm_Formalism_L2_KerInert_K1_inParam_zero
 -- name    : Formalism.L2.KerInert.K1.inParam_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:41:54.850911+00:00
 -- url     : https://prove2.me/theorems/de0e453c-d21d-51b4-9318-b5a25a625460

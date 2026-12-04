@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d9.Thm_GlobalTheory_CompanionTheory_WhitFree_DecN_isCompact_isOpen_cosVN
 -- name    : GlobalTheory.CompanionTheory.WhitFree.DecN.isCompact_isOpen_cosVN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:52:13.16049+00:00
 -- url     : https://prove2.me/theorems/05d9f913-7791-5037-a437-ce13d52ca8bf

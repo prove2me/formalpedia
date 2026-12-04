@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_73.Thm_GlobalTheory_BoxPowerProbe_gm_pi_zpow_injective
 -- name    : GlobalTheory.BoxPowerProbe.gm_pi_zpow_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:23:23.152957+00:00
 -- url     : https://prove2.me/theorems/0f734ae2-a4b9-574b-9b9f-9ab9a7f08144

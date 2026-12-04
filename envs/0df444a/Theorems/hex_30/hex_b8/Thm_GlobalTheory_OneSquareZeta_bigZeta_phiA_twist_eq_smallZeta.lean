@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b8.Thm_GlobalTheory_OneSquareZeta_bigZeta_phiA_twist_eq_smallZeta
 -- name    : GlobalTheory.OneSquareZeta.bigZeta_phiA_twist_eq_smallZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:08:20.810426+00:00
 -- url     : https://prove2.me/theorems/30b8a894-17e0-5880-8310-96efb7da4940

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4b.Thm_GlobalTheory_Core_Rk_VacBox_symplOH_neg_neg
 -- name    : GlobalTheory.Core.Rk.VacBox.symplOH_neg_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:26.356499+00:00
 -- url     : https://prove2.me/theorems/a74bdbf4-da78-5491-b9c6-7fe5285b93c0

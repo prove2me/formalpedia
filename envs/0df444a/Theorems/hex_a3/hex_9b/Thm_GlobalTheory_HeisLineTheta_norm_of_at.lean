@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9b.Thm_GlobalTheory_HeisLineTheta_norm_of_at
 -- name    : GlobalTheory.HeisLineTheta.norm_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:44:45.756693+00:00
 -- url     : https://prove2.me/theorems/a39b7eb3-24d8-50e0-b87c-4456decb31ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_25.Thm_GlobalTheory_T_exists_open_subgroup_half_characters_separate
 -- name    : GlobalTheory.T.exists_open_subgroup_half_characters_separate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:12:05.039679+00:00
 -- url     : https://prove2.me/theorems/a8252335-abef-54bb-bc64-726a0191b982

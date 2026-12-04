@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ca.Thm_GlobalTheory_GroupAverageProjection_mean_of_fixed
 -- name    : GlobalTheory.GroupAverageProjection.mean_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:44:15.283477+00:00
 -- url     : https://prove2.me/theorems/c2ca7b90-f1b4-5c7b-b636-ebe012a0979a

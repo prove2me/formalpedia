@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_73.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_chiT_eq
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.chiT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:54:42.513128+00:00
 -- url     : https://prove2.me/theorems/5873cf1b-9fef-5d00-8ef0-6ab0994d9535

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_cd.Thm_GlobalTheory_CommonQuot_gen_le
 -- name    : GlobalTheory.CommonQuot.gen_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:41:57.717389+00:00
 -- url     : https://prove2.me/theorems/63cd6080-608c-5fa9-ad02-2724b6821c07

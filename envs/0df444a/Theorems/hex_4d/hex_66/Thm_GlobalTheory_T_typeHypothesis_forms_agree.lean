@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_66.Thm_GlobalTheory_T_typeHypothesis_forms_agree
 -- name    : GlobalTheory.T.typeHypothesis_forms_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:51.26933+00:00
 -- url     : https://prove2.me/theorems/4d66fa33-e7a2-58ff-a9fc-565458b6537d

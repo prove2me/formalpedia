@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a0.Thm_GlobalTheory_Core_Rk_IP_Cartan_cartan_dbl
 -- name    : GlobalTheory.Core.Rk.IP.Cartan.cartan_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:29:18.033022+00:00
 -- url     : https://prove2.me/theorems/cda03891-8d9d-50c0-a6db-68ebeb9a70a3

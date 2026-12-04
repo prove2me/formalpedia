@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_6e.Thm_Formalism_L2_KerInert_K1_inParam_expS
 -- name    : Formalism.L2.KerInert.K1.inParam_expS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:42:07.693147+00:00
 -- url     : https://prove2.me/theorems/2c6eb26c-0536-537f-9231-e48601c0a3a9

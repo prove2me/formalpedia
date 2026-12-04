@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ee.Thm_GlobalTheory_HkIntegral_PullScalar_exists_units_quot
 -- name    : GlobalTheory.HkIntegral.PullScalar.exists_units_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:46:12.243576+00:00
 -- url     : https://prove2.me/theorems/deee5139-f867-56d9-91a8-14b39addbc8e

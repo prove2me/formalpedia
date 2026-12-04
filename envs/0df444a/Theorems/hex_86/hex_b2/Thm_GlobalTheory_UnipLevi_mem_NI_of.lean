@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b2.Thm_GlobalTheory_UnipLevi_mem_NI_of
 -- name    : GlobalTheory.UnipLevi.mem_NI_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:59:16.166891+00:00
 -- url     : https://prove2.me/theorems/86b2740b-7b68-584e-836d-2a128a2d239f

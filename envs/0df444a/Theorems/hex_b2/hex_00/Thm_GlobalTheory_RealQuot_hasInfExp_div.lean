@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_00.Thm_GlobalTheory_RealQuot_hasInfExp_div
 -- name    : GlobalTheory.RealQuot.hasInfExp_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:34:58.510411+00:00
 -- url     : https://prove2.me/theorems/b200e954-4d5f-5bb3-8e68-624ff5bd79d7

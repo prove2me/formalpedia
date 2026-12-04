@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_09.Thm_Formalism_MainNotions_S_Pv_LemmaJ_amplitude_uniform_of_coefficients
 -- name    : Formalism.MainNotions.S.Pv.LemmaJ.amplitude_uniform_of_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:17.94118+00:00
 -- url     : https://prove2.me/theorems/5a09ddc5-dde8-586e-9c49-0fe44a2e8a02

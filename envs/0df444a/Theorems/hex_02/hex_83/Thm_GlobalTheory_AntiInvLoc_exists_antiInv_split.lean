@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_83.Thm_GlobalTheory_AntiInvLoc_exists_antiInv_split
 -- name    : GlobalTheory.AntiInvLoc.exists_antiInv_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:39:52.335+00:00
 -- url     : https://prove2.me/theorems/0283af07-7c30-50bf-8e8d-c68cf60d693b

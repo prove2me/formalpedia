@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bb.Thm_GlobalTheory_SwapSliceBij_sliceT_bijOn
 -- name    : GlobalTheory.SwapSliceBij.sliceT_bijOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:40:22.643168+00:00
 -- url     : https://prove2.me/theorems/17bbaf1c-846b-5c87-b9d2-b3f9f7844422

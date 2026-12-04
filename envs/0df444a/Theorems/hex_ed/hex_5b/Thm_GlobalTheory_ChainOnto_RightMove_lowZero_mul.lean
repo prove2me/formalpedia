@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5b.Thm_GlobalTheory_ChainOnto_RightMove_lowZero_mul
 -- name    : GlobalTheory.ChainOnto.RightMove.lowZero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:40:43.517432+00:00
 -- url     : https://prove2.me/theorems/ed5b5d4c-fc1e-5f7f-ba1a-7d6d7036907e

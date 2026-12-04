@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5f.Thm_GlobalTheory_T_fibre_volume_cover_countable
 -- name    : GlobalTheory.T.fibre_volume_cover_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:03:37.833595+00:00
 -- url     : https://prove2.me/theorems/955fb626-7020-5bcc-9b76-20b87d227d47

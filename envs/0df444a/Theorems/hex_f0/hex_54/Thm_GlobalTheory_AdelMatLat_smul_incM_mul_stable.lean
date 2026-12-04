@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_54.Thm_GlobalTheory_AdelMatLat_smul_incM_mul_stable
 -- name    : GlobalTheory.AdelMatLat.smul_incM_mul_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:32:35.444299+00:00
 -- url     : https://prove2.me/theorems/f054b9cd-3940-5a71-b9ff-5bebb502bb3f

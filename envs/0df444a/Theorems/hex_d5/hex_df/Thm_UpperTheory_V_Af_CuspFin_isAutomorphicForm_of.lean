@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_df.Thm_UpperTheory_V_Af_CuspFin_isAutomorphicForm_of
 -- name    : UpperTheory.V.Af.CuspFin.isAutomorphicForm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:21:22.49258+00:00
 -- url     : https://prove2.me/theorems/d5df7051-9658-5fef-b64e-ee6c2029e1d1

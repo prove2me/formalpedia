@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_41.Thm_GlobalTheory_Mem_DatHecke_chi_neg_one
 -- name    : GlobalTheory.Mem.DatHecke.chi_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:15.025724+00:00
 -- url     : https://prove2.me/theorems/cd411c94-8dc4-562b-9cbe-5001413103c3

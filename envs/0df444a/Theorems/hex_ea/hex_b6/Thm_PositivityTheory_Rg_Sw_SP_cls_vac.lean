@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b6.Thm_PositivityTheory_Rg_Sw_SP_cls_vac
 -- name    : PositivityTheory.Rg.Sw.SP.cls_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:27:08.61301+00:00
 -- url     : https://prove2.me/theorems/eab63672-48d0-576b-aa4b-0c5542b8c085

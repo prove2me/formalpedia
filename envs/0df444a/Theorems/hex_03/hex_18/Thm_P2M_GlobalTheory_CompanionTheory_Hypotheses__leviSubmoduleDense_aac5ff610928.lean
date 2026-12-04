@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_18.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__leviSubmoduleDense_aac5ff610928
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__leviSubmoduleDense_aac5ff610928
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:06:20.965928+00:00
 -- url     : https://prove2.me/theorems/03186fa0-6d8e-5a31-8aac-dd47cf589ceb

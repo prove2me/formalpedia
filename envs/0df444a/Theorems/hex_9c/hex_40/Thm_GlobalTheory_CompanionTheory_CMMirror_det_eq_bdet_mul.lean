@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_40.Thm_GlobalTheory_CompanionTheory_CMMirror_det_eq_bdet_mul
 -- name    : GlobalTheory.CompanionTheory.CMMirror.det_eq_bdet_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:32.504883+00:00
 -- url     : https://prove2.me/theorems/9c4013e0-a09f-5194-b587-51a35184f1e8

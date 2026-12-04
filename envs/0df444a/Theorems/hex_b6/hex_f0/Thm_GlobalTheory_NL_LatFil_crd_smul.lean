@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f0.Thm_GlobalTheory_NL_LatFil_crd_smul
 -- name    : GlobalTheory.NL.LatFil.crd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:06:31.285287+00:00
 -- url     : https://prove2.me/theorems/b6f03dda-943a-5c82-9538-5a1bf5a89786

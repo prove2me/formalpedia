@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9b.Thm_GlobalTheory_FiniteLiftNu_nuGe_famPull_iff
 -- name    : GlobalTheory.FiniteLiftNu.nuGe_famPull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:46:58.127597+00:00
 -- url     : https://prove2.me/theorems/7f9b9787-2490-5290-ba86-593aa55a44fa

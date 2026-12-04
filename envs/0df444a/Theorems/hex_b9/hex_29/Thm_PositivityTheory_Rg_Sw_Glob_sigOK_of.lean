@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_29.Thm_PositivityTheory_Rg_Sw_Glob_sigOK_of
 -- name    : PositivityTheory.Rg.Sw.Glob.sigOK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:09:58.18872+00:00
 -- url     : https://prove2.me/theorems/b929321d-6b97-559b-bf3a-5350aaf41bb6

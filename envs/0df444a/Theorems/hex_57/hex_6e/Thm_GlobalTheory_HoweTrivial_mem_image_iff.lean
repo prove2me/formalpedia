@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_6e.Thm_GlobalTheory_HoweTrivial_mem_image_iff
 -- name    : GlobalTheory.HoweTrivial.mem_image_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:56:53.560761+00:00
 -- url     : https://prove2.me/theorems/576ec815-ca96-5ad1-8145-af227a8a16f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_53.Thm_GlobalTheory_Eis_Model_exists_cosetSum_eq_one
 -- name    : GlobalTheory.Eis.Model.exists_cosetSum_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:32:28.804745+00:00
 -- url     : https://prove2.me/theorems/ea53f310-b89a-5861-a2e6-d5b36f77ce7a

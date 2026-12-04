@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_79.Thm_GlobalTheory_CompanionTheory_CMMirror_one_toIdele
 -- name    : GlobalTheory.CompanionTheory.CMMirror.one_toIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:33.097663+00:00
 -- url     : https://prove2.me/theorems/c5796f17-4efc-5b6c-927d-7216041f324b

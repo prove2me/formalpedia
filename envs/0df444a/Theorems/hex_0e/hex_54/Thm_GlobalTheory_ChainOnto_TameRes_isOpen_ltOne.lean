@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_54.Thm_GlobalTheory_ChainOnto_TameRes_isOpen_ltOne
 -- name    : GlobalTheory.ChainOnto.TameRes.isOpen_ltOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:17.956232+00:00
 -- url     : https://prove2.me/theorems/0e548955-fa2c-596c-8c90-d62cde358f0d

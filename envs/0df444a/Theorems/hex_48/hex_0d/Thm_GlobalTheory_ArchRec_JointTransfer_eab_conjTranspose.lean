@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0d.Thm_GlobalTheory_ArchRec_JointTransfer_eab_conjTranspose
 -- name    : GlobalTheory.ArchRec.JointTransfer.eab_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:17.435116+00:00
 -- url     : https://prove2.me/theorems/480d1abf-3f7b-5d6b-bf22-6f21e6d1ee18

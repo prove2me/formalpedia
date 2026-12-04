@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8f.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_avgV_tendsto
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.avgV_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:41:30.315506+00:00
 -- url     : https://prove2.me/theorems/bb8f4fce-3394-51c8-85da-2fd994711c11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_85.Thm_GlobalTheory_CompanionTheory_OrbUniq_mx_facts
 -- name    : GlobalTheory.CompanionTheory.OrbUniq.mx_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:26:59.579945+00:00
 -- url     : https://prove2.me/theorems/228589ee-9085-5868-b59c-9037ae647d05

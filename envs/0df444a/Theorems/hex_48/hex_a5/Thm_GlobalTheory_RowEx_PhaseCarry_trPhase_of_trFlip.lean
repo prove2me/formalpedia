@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a5.Thm_GlobalTheory_RowEx_PhaseCarry_trPhase_of_trFlip
 -- name    : GlobalTheory.RowEx.PhaseCarry.trPhase_of_trFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:39.205493+00:00
 -- url     : https://prove2.me/theorems/48a54f15-d1a8-5d16-b10a-78220cc3f852

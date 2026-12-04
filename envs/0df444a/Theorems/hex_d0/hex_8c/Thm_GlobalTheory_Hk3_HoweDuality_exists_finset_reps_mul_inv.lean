@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8c.Thm_GlobalTheory_Hk3_HoweDuality_exists_finset_reps_mul_inv
 -- name    : GlobalTheory.Hk3.HoweDuality.exists_finset_reps_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:03.865084+00:00
 -- url     : https://prove2.me/theorems/d08ca9d2-c09b-5773-91d4-1283207241b9

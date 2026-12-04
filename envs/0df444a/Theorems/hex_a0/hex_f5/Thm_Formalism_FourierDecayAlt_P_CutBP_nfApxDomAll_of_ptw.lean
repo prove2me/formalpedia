@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f5.Thm_Formalism_FourierDecayAlt_P_CutBP_nfApxDomAll_of_ptw
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nfApxDomAll_of_ptw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:43:44.56812+00:00
 -- url     : https://prove2.me/theorems/a0f58e8d-b276-54e4-9d7b-af3a64076a8d

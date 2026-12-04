@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d9.Thm_GlobalTheory_GamLoss_sig_nonneg
 -- name    : GlobalTheory.GamLoss.sig_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:43:18.562127+00:00
 -- url     : https://prove2.me/theorems/8cd9644b-b8aa-5ef7-a389-c4ad17c6225c

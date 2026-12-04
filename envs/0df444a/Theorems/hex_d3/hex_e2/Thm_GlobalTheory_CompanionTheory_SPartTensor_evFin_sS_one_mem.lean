@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e2.Thm_GlobalTheory_CompanionTheory_SPartTensor_evFin_sS_one_mem
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.evFin_sS_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:59.166865+00:00
 -- url     : https://prove2.me/theorems/d3e2d8e3-6ccb-5a0c-ad95-a5e4d982df04

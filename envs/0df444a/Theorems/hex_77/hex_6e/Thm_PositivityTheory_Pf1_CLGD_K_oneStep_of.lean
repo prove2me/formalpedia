@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6e.Thm_PositivityTheory_Pf1_CLGD_K_oneStep_of
 -- name    : PositivityTheory.Pf1.CLGD.K.oneStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:45.740989+00:00
 -- url     : https://prove2.me/theorems/776ed3ce-7cad-5c29-9692-10f2a650b9d7

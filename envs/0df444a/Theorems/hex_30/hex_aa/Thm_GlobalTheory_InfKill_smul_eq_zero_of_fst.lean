@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_aa.Thm_GlobalTheory_InfKill_smul_eq_zero_of_fst
 -- name    : GlobalTheory.InfKill.smul_eq_zero_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:44:21.016677+00:00
 -- url     : https://prove2.me/theorems/30aacc9a-f1e4-575b-a726-cfe089d6f12b

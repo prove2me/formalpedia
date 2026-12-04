@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_62.Thm_GlobalTheory_LeviAt_embAt_projAt_mem_levi
 -- name    : GlobalTheory.LeviAt.embAt_projAt_mem_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:16:32.328938+00:00
 -- url     : https://prove2.me/theorems/db628a03-2ae8-5a4f-8e54-9873ae74381e

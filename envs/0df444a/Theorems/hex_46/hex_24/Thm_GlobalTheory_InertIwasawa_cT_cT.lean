@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_24.Thm_GlobalTheory_InertIwasawa_cT_cT
 -- name    : GlobalTheory.InertIwasawa.cT_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:30:55.006623+00:00
 -- url     : https://prove2.me/theorems/462465c5-99ca-52e0-bf5c-ae1f8b2307f5

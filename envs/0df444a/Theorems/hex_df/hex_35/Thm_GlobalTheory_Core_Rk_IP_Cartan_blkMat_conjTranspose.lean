@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_35.Thm_GlobalTheory_Core_Rk_IP_Cartan_blkMat_conjTranspose
 -- name    : GlobalTheory.Core.Rk.IP.Cartan.blkMat_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:36.113942+00:00
 -- url     : https://prove2.me/theorems/df35e192-5ef4-59bd-88c6-89bd9e290411

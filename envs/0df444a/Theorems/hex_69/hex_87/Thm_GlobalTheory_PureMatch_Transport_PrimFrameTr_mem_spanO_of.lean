@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_87.Thm_GlobalTheory_PureMatch_Transport_PrimFrameTr_mem_spanO_of
 -- name    : GlobalTheory.PureMatch.Transport.PrimFrameTr.mem_spanO_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:52.414231+00:00
 -- url     : https://prove2.me/theorems/69873d7d-6650-552f-9718-f6314866c10b

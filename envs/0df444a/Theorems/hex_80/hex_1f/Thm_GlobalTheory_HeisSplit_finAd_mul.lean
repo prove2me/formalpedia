@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1f.Thm_GlobalTheory_HeisSplit_finAd_mul
 -- name    : GlobalTheory.HeisSplit.finAd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:22.182309+00:00
 -- url     : https://prove2.me/theorems/801fd802-0d7c-5efb-976e-f3f239024917

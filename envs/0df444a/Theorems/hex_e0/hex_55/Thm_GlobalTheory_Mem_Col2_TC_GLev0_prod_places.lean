@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_55.Thm_GlobalTheory_Mem_Col2_TC_GLev0_prod_places
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.prod_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:17:15.907203+00:00
 -- url     : https://prove2.me/theorems/e055d793-97d3-5e4d-94fc-f723ffac7947

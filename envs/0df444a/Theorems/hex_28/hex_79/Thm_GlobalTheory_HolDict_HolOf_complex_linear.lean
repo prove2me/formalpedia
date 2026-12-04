@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_79.Thm_GlobalTheory_HolDict_HolOf_complex_linear
 -- name    : GlobalTheory.HolDict.HolOf.complex_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:51:57.279815+00:00
 -- url     : https://prove2.me/theorems/287917ec-cc5d-58ce-859c-103fcfefe128

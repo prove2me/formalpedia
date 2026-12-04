@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d8.Thm_GlobalTheory_HolDict_Uniq_map_luMap
 -- name    : GlobalTheory.HolDict.Uniq.map_luMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:49.022534+00:00
 -- url     : https://prove2.me/theorems/76d884fe-0876-5f16-bdf8-9201b51ae088

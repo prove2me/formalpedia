@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_99.Thm_GlobalTheory_GroupAverageProjection_eq_top_of_stable
 -- name    : GlobalTheory.GroupAverageProjection.eq_top_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:42:54.150583+00:00
 -- url     : https://prove2.me/theorems/0e997fed-c116-5732-a2dc-6bb76b2368fc

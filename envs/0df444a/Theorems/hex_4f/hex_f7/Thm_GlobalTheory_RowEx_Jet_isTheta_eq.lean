@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f7.Thm_GlobalTheory_RowEx_Jet_isTheta_eq
 -- name    : GlobalTheory.RowEx.Jet.isTheta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:06.346015+00:00
 -- url     : https://prove2.me/theorems/4ff77a88-c23f-5092-af42-078b41d87e56

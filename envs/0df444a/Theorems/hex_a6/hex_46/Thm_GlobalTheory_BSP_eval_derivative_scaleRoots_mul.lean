@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_46.Thm_GlobalTheory_BSP_eval_derivative_scaleRoots_mul
 -- name    : GlobalTheory.BSP.eval_derivative_scaleRoots_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:12.257421+00:00
 -- url     : https://prove2.me/theorems/a646492e-f1e9-5787-8f92-95f7489ae81f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_38.Thm_GlobalTheory_LayerJumps_matRepL_apply
 -- name    : GlobalTheory.LayerJumps.matRepL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:31:23.457881+00:00
 -- url     : https://prove2.me/theorems/f738c538-82ca-58e0-8cc7-0a5989bb1b65

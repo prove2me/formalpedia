@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_89.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_pairAt_apply
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.pairAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:52.290831+00:00
 -- url     : https://prove2.me/theorems/d989d8fc-7409-5da1-9baf-d0a2362e3efe

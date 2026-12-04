@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_28.Thm_GlobalTheory_FockFiniteHeis_foldr_lin
 -- name    : GlobalTheory.FockFiniteHeis.foldr_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:34.016057+00:00
 -- url     : https://prove2.me/theorems/d228dee9-fd0c-5836-b6a2-f8c9909d4ebc

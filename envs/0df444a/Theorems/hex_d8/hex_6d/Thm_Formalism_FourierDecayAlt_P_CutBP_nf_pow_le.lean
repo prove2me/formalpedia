@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6d.Thm_Formalism_FourierDecayAlt_P_CutBP_nf_pow_le
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nf_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:57.986615+00:00
 -- url     : https://prove2.me/theorems/d86d4fd2-000e-5839-b9a5-a48fb0527861

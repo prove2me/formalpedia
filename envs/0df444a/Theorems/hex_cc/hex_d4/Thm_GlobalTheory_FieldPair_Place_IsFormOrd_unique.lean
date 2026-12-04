@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d4.Thm_GlobalTheory_FieldPair_Place_IsFormOrd_unique
 -- name    : GlobalTheory.FieldPair.Place.IsFormOrd.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:50.452999+00:00
 -- url     : https://prove2.me/theorems/ccd4eca4-89ab-5608-a1ea-c2320d511186

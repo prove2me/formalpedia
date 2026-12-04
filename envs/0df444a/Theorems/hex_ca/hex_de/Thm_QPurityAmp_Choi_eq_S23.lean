@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_de.Thm_QPurityAmp_Choi_eq_S23
 -- name    : QPurityAmp.Choi.eq_S23
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:31:35.772311+00:00
 -- url     : https://prove2.me/theorems/cade753e-02f4-485f-8b87-75e0f5005eab

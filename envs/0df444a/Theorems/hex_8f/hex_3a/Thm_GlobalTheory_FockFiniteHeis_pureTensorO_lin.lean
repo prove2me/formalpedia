@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3a.Thm_GlobalTheory_FockFiniteHeis_pureTensorO_lin
 -- name    : GlobalTheory.FockFiniteHeis.pureTensorO_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:51.194686+00:00
 -- url     : https://prove2.me/theorems/8f3a57e2-06d6-5979-b283-7f5c71ae6235

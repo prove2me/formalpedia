@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c2.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_lift_mem
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.lift_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:31:03.58722+00:00
 -- url     : https://prove2.me/theorems/28c292ae-4153-5d7f-aa08-e4a89afae0e8

@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_63.hex_df.Thm_GlobalTheory_WeylFour_IndOSelf_exists_selfDual
+-- name    : GlobalTheory.WeylFour.IndOSelf.exists_selfDual
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T19:18:17.487512+00:00
+-- url     : https://prove2.me/theorems/63dff0ac-b34c-5758-8c8a-885f1660ab11
+-- title:
+--   Ind OSelf: exists self Dual
+-- statement:
+--   The Ind OSelf construction uses the exists self Dual property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalLatticeIndicatorFourier.lean#L100-L104
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalLatticeIndicatorFourier.lean#L100-L104
+
+import Mathlib
+import Definitions.hex_72.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSelfDualFor
+import Definitions.hex_28.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIsSelfDualOfHasConductor
+import Definitions.hex_7b.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierTransformInversionLocalFieldPi
+import Definitions.hex_70.hex_db.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalLatticeIndicatorFourier
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK GlobalTheory.WeylFour
+open scoped GlobalTheory.VacAny
+noncomputable section
+open GlobalTheory GlobalTheory.WeylFour GlobalTheory.WeylFour.IndOSelf
+open ValuativeRel
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+variable {F : Type} [Field F] [NumberField F]
+attribute [local instance] GlobalTheory.WeylFour.IndOSelf.borelFvAt
+
+theorem GlobalTheory.WeylFour.IndOSelf.exists_selfDual (ψ : AddChar (AF F) ℂ) (v : Pl F) (hψ : PsiUnr ψ v) :
+    ∃ ν, IsSelfDualFor (GlobalTheory.LatVac.psiAt ψ v) ν := by sorry

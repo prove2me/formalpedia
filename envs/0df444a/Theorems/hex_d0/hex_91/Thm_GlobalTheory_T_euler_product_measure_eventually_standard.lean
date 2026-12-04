@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_91.Thm_GlobalTheory_T_euler_product_measure_eventually_standard
 -- name    : GlobalTheory.T.euler_product_measure_eventually_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:49.364078+00:00
 -- url     : https://prove2.me/theorems/d0917bb8-123a-51db-bbf8-8c8941fcb068

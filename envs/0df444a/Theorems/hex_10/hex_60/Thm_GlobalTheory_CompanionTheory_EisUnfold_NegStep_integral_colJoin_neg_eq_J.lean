@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_60.Thm_GlobalTheory_CompanionTheory_EisUnfold_NegStep_integral_colJoin_neg_eq_J
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.NegStep.integral_colJoin_neg_eq_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:58:57.098301+00:00
 -- url     : https://prove2.me/theorems/10602d5d-1fe5-5420-9be5-3a695506ec39

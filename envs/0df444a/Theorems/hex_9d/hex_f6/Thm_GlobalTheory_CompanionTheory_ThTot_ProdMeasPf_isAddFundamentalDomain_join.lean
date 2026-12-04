@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f6.Thm_GlobalTheory_CompanionTheory_ThTot_ProdMeasPf_isAddFundamentalDomain_join
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProdMeasPf.isAddFundamentalDomain_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:30.240062+00:00
 -- url     : https://prove2.me/theorems/9df6e169-2c79-5514-87ee-c70018fa711b

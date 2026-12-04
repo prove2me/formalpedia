@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_98.Thm_GlobalTheory_PrimFrameLeft_isPrimFrame_gl_mul_iff
 -- name    : GlobalTheory.PrimFrameLeft.isPrimFrame_gl_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:49:46.200658+00:00
 -- url     : https://prove2.me/theorems/c398b902-f998-5c8d-b949-1d545929301c

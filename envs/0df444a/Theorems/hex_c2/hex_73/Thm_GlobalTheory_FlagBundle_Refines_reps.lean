@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_73.Thm_GlobalTheory_FlagBundle_Refines_reps
 -- name    : GlobalTheory.FlagBundle.Refines.reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:27:48.410219+00:00
 -- url     : https://prove2.me/theorems/c2730695-6b17-5dea-b9a0-e1d846c747c6

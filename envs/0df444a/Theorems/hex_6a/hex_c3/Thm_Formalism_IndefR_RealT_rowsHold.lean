@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c3.Thm_Formalism_IndefR_RealT_rowsHold
 -- name    : Formalism.IndefR.RealT.rowsHold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:13:32.896485+00:00
 -- url     : https://prove2.me/theorems/6ac32316-a4b4-548b-a293-311f295a0e13

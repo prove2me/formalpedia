@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_31.Thm_GlobalTheory_TrConv_conv_finFn
 -- name    : GlobalTheory.TrConv.conv_finFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:09:39.876251+00:00
 -- url     : https://prove2.me/theorems/b031c13c-9006-5648-9649-28d1cf298f9c

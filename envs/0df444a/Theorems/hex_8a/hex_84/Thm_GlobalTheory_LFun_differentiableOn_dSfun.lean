@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_84.Thm_GlobalTheory_LFun_differentiableOn_dSfun
 -- name    : GlobalTheory.LFun.differentiableOn_dSfun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:18.446763+00:00
 -- url     : https://prove2.me/theorems/8a84201a-5b99-5b2e-921b-064c05ddb0a6

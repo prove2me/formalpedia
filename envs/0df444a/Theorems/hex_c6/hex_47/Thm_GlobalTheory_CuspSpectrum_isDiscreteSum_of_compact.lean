@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_47.Thm_GlobalTheory_CuspSpectrum_isDiscreteSum_of_compact
 -- name    : GlobalTheory.CuspSpectrum.isDiscreteSum_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:36:38.0636+00:00
 -- url     : https://prove2.me/theorems/c6476ce5-ffc3-5ffd-8c07-a194cf19756c

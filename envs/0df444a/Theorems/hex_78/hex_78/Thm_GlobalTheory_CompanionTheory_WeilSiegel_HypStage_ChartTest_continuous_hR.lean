@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_78.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_ChartTest_continuous_hR
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.ChartTest.continuous_hR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:22.887961+00:00
 -- url     : https://prove2.me/theorems/78782aad-cff9-5ce6-937b-63e6ed845b9f

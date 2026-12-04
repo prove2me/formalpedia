@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a5.Thm_GlobalTheory_Core_Rk_VacBox_sum_dbl_gram_inl
 -- name    : GlobalTheory.Core.Rk.VacBox.sum_dbl_gram_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:50.828808+00:00
 -- url     : https://prove2.me/theorems/28a5b151-75b5-58c7-bbec-a052910b7f5a

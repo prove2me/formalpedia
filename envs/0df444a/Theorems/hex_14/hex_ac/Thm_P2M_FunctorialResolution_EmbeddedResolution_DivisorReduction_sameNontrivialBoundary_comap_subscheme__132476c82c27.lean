@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ac.Thm_P2M_FunctorialResolution_EmbeddedResolution_DivisorReduction_sameNontrivialBoundary_comap_subscheme__132476c82c27
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_DivisorReduction_sameNontrivialBoundary_comap_subscheme__132476c82c27
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:17:18.443994+00:00
 -- url     : https://prove2.me/theorems/14acdff7-de14-55a5-a370-2cec470797ef

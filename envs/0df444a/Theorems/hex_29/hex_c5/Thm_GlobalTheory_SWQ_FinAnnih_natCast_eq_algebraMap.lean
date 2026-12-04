@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c5.Thm_GlobalTheory_SWQ_FinAnnih_natCast_eq_algebraMap
 -- name    : GlobalTheory.SWQ.FinAnnih.natCast_eq_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:38.67923+00:00
 -- url     : https://prove2.me/theorems/29c5057f-75b4-52ad-849d-8cc58f4eae89

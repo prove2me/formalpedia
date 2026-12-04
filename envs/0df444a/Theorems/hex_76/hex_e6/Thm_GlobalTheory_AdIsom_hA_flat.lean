@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e6.Thm_GlobalTheory_AdIsom_hA_flat
 -- name    : GlobalTheory.AdIsom.hA_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:56:47.853777+00:00
 -- url     : https://prove2.me/theorems/76e6a72f-7b27-5648-a268-a1ca72c910dd

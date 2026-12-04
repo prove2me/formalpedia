@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_69.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_chartIsolationHypotheses_reducedVanishingAssignment
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.chartIsolationHypotheses_reducedVanishingAssignment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:50.476103+00:00
 -- url     : https://prove2.me/theorems/3c697756-251a-5180-8530-07ca5887d7bb

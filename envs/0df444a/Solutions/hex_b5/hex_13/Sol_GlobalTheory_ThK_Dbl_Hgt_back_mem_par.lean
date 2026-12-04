@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for GlobalTheory.ThK.Dbl.Hgt.back_mem_par
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T18:47:53.539828+00:00
+-- url     : https://prove2.me/submissions/5a8043fa-e96e-423c-9904-c59bac9ff5d6
+
+import Mathlib
+import Definitions.hex_c2.hex_bf.Def_Development_WeilBound_ThetaLifts_LatticeBasics_PairsStable
+import Definitions.hex_0c.hex_22.Def_Development_WeilBound_ThetaLifts_LatticeBasics_HgtFin
+import Definitions.hex_1a.hex_d6.Def_Development_WeilBound_ThetaLifts_LatticeBasics_HgtArch
+import Definitions.hex_cd.hex_fb.Def_Development_WeilBound_CoreStatements_LocalThetaKernels_IwasAd
+import Definitions.hex_84.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsSiegelHProjArchEq
+import Definitions.hex_f5.hex_a4.Def_Development_WeilBound_ThetaLifts_LatticeBasics_HgtExA
+import Theorems.hex_08.hex_d0.Thm_Formalism_L2_Pj_OverLa_bc
+import Theorems.hex_65.hex_48.Thm_GlobalTheory_AutMult_IsIsotypicAlg_refl
+import Theorems.hex_16.hex_c7.Thm_GlobalTheory_CompanionTheory_FinHeis_Implements_refl
+import Theorems.hex_54.hex_6c.Thm_GlobalTheory_CuspMult_IsFinIso_refl
+import Theorems.hex_2a.hex_66.Thm_GlobalTheory_Doubling_IsMaj_dbl
+import Theorems.hex_e2.hex_72.Thm_GlobalTheory_Doubling_mem_siegelOf
+import Theorems.hex_d1.hex_18.Thm_GlobalTheory_FramedBaseChange_refl
+import Theorems.hex_92.hex_61.Thm_GlobalTheory_LocalQuad_HermClass_Congr_refl
+import Theorems.hex_cc.hex_19.Thm_GlobalTheory_LocalQuad_HermClass_Congr_submatrix
+import Theorems.hex_51.hex_79.Thm_GlobalTheory_SmGL_IsSubquotient_refl
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ThK GlobalTheory.ThK.Dbl GlobalTheory.ThK.Dbl.Hgt
+open scoped Matrix TensorProduct NNReal
+open NumberField IsDedekindDomain GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.Doubling GlobalTheory.CompanionTheory.IwaDbl GlobalTheory.WeilM
+open GlobalTheory.CompanionTheory.IwaDbl.FrameCore
+open Formalism.UG (cT bc)
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {σ : E →ₐ[F] E} {n : ℕ} {Y : Spc F E n}
+omit [NumberField E]
+namespace GlobalTheory.ThK.Dbl.Hgt
+theorem _root_.solution {ξ : E} (hξ : ξ ≠ 0) {p : GAd σ (dblGram finSumFinEquiv (ξ • Y.Jᵀ))} (hp : p ∈ siegelH (AF F) σ _) :
+    back σ Y hξ p ∈ siegelOf (Equiv.refl (Fin n ⊕ Fin n)) (UG (cA σ) (dbl (incM F Y.J))).subtype := by
+  have h : ∀ M : Matrix (Fin (n + n)) (Fin (n + n)) (AE F E), KeepsDiag finSumFinEquiv M →
+    KeepsDiag (Equiv.refl _) (M.submatrix finSumFinEquiv finSumFinEquiv) := fun _ h => h
+  rw [mem_siegelOf] at hp ⊢
+  exact h _ hp
+end GlobalTheory.ThK.Dbl.Hgt

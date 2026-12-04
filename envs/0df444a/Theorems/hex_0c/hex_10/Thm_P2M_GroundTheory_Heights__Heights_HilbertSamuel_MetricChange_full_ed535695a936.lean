@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_10.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_MetricChange_full_ed535695a936
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_MetricChange_full_ed535695a936
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:17:10.428425+00:00
 -- url     : https://prove2.me/theorems/0c105cb4-4eae-555d-a8ef-91b418a0bd47

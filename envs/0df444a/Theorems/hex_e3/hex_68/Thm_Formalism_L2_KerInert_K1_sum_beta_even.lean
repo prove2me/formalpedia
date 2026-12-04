@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_68.Thm_Formalism_L2_KerInert_K1_sum_beta_even
 -- name    : Formalism.L2.KerInert.K1.sum_beta_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:43:09.428018+00:00
 -- url     : https://prove2.me/theorems/e368e1be-da0c-5731-ad14-b58f8c6a268b

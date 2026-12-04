@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_68.Thm_GlobalTheory_HeightCounting_LabConjModel_exists_labTrue_labConj
 -- name    : GlobalTheory.HeightCounting.LabConjModel.exists_labTrue_labConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:16:14.601801+00:00
 -- url     : https://prove2.me/theorems/4468d386-7476-5552-a518-75da6215170e

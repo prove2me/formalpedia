@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_06.Thm_GlobalTheory_ProductForm_ev_tmul
 -- name    : GlobalTheory.ProductForm.ev_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:50.308633+00:00
 -- url     : https://prove2.me/theorems/b206f63c-9882-5d88-8c67-f5e4ca261f5d

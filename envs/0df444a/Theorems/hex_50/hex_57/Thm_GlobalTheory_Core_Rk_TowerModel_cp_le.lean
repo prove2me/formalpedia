@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_57.Thm_GlobalTheory_Core_Rk_TowerModel_cp_le
 -- name    : GlobalTheory.Core.Rk.TowerModel.cp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:56:56.951721+00:00
 -- url     : https://prove2.me/theorems/505704eb-3b26-5753-a69b-482a3d37d6bb

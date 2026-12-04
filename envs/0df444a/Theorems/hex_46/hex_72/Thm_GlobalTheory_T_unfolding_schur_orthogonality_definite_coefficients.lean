@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_72.Thm_GlobalTheory_T_unfolding_schur_orthogonality_definite_coefficients
 -- name    : GlobalTheory.T.unfolding_schur_orthogonality_definite_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:55:45.714937+00:00
 -- url     : https://prove2.me/theorems/46721ac4-48ad-5be6-b225-f49adb6642af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_85.Thm_GlobalTheory_T_cm_conjugation_properties
 -- name    : GlobalTheory.T.cm_conjugation_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:21:13.883875+00:00
 -- url     : https://prove2.me/theorems/7c85c5c0-5a91-5397-9122-65e06513ffff

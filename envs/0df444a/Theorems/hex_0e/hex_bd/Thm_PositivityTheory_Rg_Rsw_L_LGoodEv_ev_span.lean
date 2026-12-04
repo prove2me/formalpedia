@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_bd.Thm_PositivityTheory_Rg_Rsw_L_LGoodEv_ev_span
 -- name    : PositivityTheory.Rg.Rsw.L.LGoodEv.ev_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:48.954467+00:00
 -- url     : https://prove2.me/theorems/0ebdb341-0b24-57c6-85fe-cb583efa26d2

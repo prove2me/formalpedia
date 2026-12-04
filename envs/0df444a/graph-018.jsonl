@@ -21733,7 +21733,7 @@
 {"parent": "IActThereforeIAm.optimal_representation_uniform", "child": "IActThereforeIAm_Basic", "via": ["solution", "statement"]}
 {"parent": "IActThereforeIAm.optimal_solution", "child": "IActThereforeIAm_Basic", "via": ["solution", "statement"]}
 {"parent": "ICOTheory.Signaling.eq_25_alphaStar_mem_Ioo", "child": "ICOTheory_Signaling_alphaStar", "via": ["solution", "statement"]}
-{"parent": "ICOTheory.Signaling.proof_prop5_threshold_iff", "child": "ICOTheory_Signaling_alphaStar", "via": ["statement"]}
+{"parent": "ICOTheory.Signaling.proof_prop5_threshold_iff", "child": "ICOTheory_Signaling_alphaStar", "via": ["solution", "statement"]}
 {"parent": "ICOTheory.Signaling.proof_prop6_deriv_muL_pos", "child": "ICOTheory_Signaling_alphaStar", "via": ["solution", "statement"]}
 {"parent": "ICOTheory.Signaling.proof_prop6_deriv_sigma_pos", "child": "ICOTheory_Signaling_alphaStar", "via": ["solution", "statement"]}
 {"parent": "ICOTheory.Signaling.proposition_6_signaling_advantage_intervals", "child": "ICOTheory_Signaling_SignalingAdvantage", "via": ["solution", "statement"]}
@@ -53871,7 +53871,7 @@
 {"parent": "KaehlerDifferential.residue_tmul_D_mul_of_mem_maximalIdeal", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_AlgebraicPreliminaries_SpanSingletonProduct", "via": ["solution", "statement"]}
 {"parent": "KaehlerDifferential.span_D_eq_top_of_transcendental", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "KaelblingPOMDP.Witness.Q_function", "child": "KaelblingPOMDP_Witness_Useful", "via": ["statement"]}
-{"parent": "KaelblingPOMDP.Witness.belief_update", "child": "KaelblingPOMDP_Witness_Useful", "via": ["statement"]}
+{"parent": "KaelblingPOMDP.Witness.belief_update", "child": "KaelblingPOMDP_Witness_Useful", "via": ["solution", "statement"]}
 {"parent": "KaelblingPOMDP.Witness.optValue_convex", "child": "KaelblingPOMDP_Witness_Useful", "via": ["statement"]}
 {"parent": "KaelblingPOMDP.Witness.parsimonious_representation", "child": "KaelblingPOMDP_Witness_Useful", "via": ["statement"]}
 {"parent": "KaelblingPOMDP.Witness.subtree_swap", "child": "KaelblingPOMDP_Witness_Useful", "via": ["statement"]}
@@ -58351,19 +58351,19 @@
 {"parent": "KnillLaflammeLean_QuantumInfo_KnillLaflamme", "child": "KnillLaflammeLean_QuantumInfo_Channel", "via": ["statement"]}
 {"parent": "KnillLaflammeLean_QuantumInfo_KnillLaflamme", "child": "QuantumInfo.Channel.id_apply", "via": ["statement"]}
 {"parent": "KnillLaflammeLean_Solution_f680e2d", "child": "KnillLaflammeLean", "via": ["statement"]}
-{"parent": "KnillLaflammeQEC.eq_24_25", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
+{"parent": "KnillLaflammeQEC.eq_24_25", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "KnillLaflammeQEC.exists_unitary_of_inner_eq", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
-{"parent": "KnillLaflammeQEC.forward_computation", "child": "KnillLaflammeQEC_IsCorrecting", "via": ["statement"]}
+{"parent": "KnillLaflammeQEC.forward_computation", "child": "KnillLaflammeQEC_IsCorrecting", "via": ["solution", "statement"]}
 {"parent": "KnillLaflammeQEC.forward_computation", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "KnillLaflammeQEC.forward_computation", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
+{"parent": "KnillLaflammeQEC.forward_computation", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
 {"parent": "KnillLaflammeQEC.isKrausFamily_of_projections", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
-{"parent": "KnillLaflammeQEC.theorem_3_1", "child": "KnillLaflammeQEC_IsCorrecting", "via": ["statement"]}
+{"parent": "KnillLaflammeQEC.theorem_3_1", "child": "KnillLaflammeQEC_IsCorrecting", "via": ["solution", "statement"]}
 {"parent": "KnillLaflammeQEC.theorem_3_1", "child": "KnillLaflammeQEC_codeError", "via": ["statement"]}
-{"parent": "KnillLaflammeQEC.theorem_3_1", "child": "KnillLaflammeQEC_correctableSet", "via": ["statement"]}
+{"parent": "KnillLaflammeQEC.theorem_3_1", "child": "KnillLaflammeQEC_correctableSet", "via": ["solution", "statement"]}
 {"parent": "KnillLaflammeQEC.theorem_3_1", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "KnillLaflammeQEC.theorem_3_2", "child": "KnillLaflammeQEC_IsCorrecting", "via": ["statement"]}
+{"parent": "KnillLaflammeQEC.theorem_3_2", "child": "KnillLaflammeQEC_IsCorrecting", "via": ["solution", "statement"]}
 {"parent": "KnillLaflammeQEC.theorem_3_2", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "KnillLaflammeQEC.theorem_3_2", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
+{"parent": "KnillLaflammeQEC.theorem_3_2", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
 {"parent": "KnillLaflammeQEC_IsCorrecting", "child": "KnillLaflammeQEC_codeError", "via": ["statement"]}
 {"parent": "KnillLaflammeQEC_codeError", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "KnillLaflammeQEC_correctableSet", "child": "KnillLaflammeQEC_codeError", "via": ["statement"]}
@@ -68088,7 +68088,7 @@
 {"parent": "Kyprianou.Ch03.supInfDuality_of_dyadicPairLaws", "child": "LevyExtrema_SBA_runSup", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_orderedVectorLaw", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
 {"parent": "Kyprianou.Ch03.supInfDuality_pairLawOfVectorLaw", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch03.supInfDuality_uniformGridGeometry", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch03.supInfDuality_uniformGridGeometry", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDyadicExtremaAELimitsV1", "child": "Kyprianou.Ch03.supInfCadlagDyadicExtremaLimitsV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch03.supInfDyadicExtremaAELimitsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch03.supInfDyadicExtremaAELimitsV1", "child": "LevyExtrema_SBA_runSup", "via": ["solution", "statement"]}
@@ -77276,7 +77276,7 @@
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_factor", "child": "Kyprianou.Ch08.StageB.p2m810_scale_slope_nonnegative", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_factor", "child": "Kyprianou.Ch08.StageB.source_result81_upper_exit_ratio", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_factor", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_comparison", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_comparison", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_regeneration", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_exit_ratio", "child": "Kyprianou.Ch08.StageB.p2m810_inf_reset_ratio_limit", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_exit_ratio", "child": "Kyprianou.Ch08.StageB.p2m810_inf_reset_sandwich", "via": ["solution"]}

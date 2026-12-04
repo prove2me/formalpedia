@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a9.Thm_GlobalTheory_RealWeil_SchurSchwartz_pPart_trPt
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.pPart_trPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:46.494044+00:00
 -- url     : https://prove2.me/theorems/3aa93f1a-f167-5c76-8247-606f174ec115

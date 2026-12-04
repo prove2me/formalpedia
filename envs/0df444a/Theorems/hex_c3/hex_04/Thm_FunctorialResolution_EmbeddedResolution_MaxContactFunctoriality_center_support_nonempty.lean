@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_04.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_center_support_nonempty
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.center_support_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:02:02.267816+00:00
 -- url     : https://prove2.me/theorems/c3044f76-d47d-59e6-8646-ece956a36d2d

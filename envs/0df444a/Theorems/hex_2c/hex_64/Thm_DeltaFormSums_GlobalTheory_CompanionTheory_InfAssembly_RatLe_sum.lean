@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_64.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_RatLe_sum
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.RatLe.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:41:37.799526+00:00
 -- url     : https://prove2.me/theorems/2c64d0cb-89e1-5d0d-a1f3-13454356f415

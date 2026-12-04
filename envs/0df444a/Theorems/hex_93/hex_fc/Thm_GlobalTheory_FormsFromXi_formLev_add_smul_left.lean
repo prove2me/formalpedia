@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fc.Thm_GlobalTheory_FormsFromXi_formLev_add_smul_left
 -- name    : GlobalTheory.FormsFromXi.formLev_add_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:55:18.301076+00:00
 -- url     : https://prove2.me/theorems/93fcb65c-ed1a-50b0-a73d-a523c2d2eb7b

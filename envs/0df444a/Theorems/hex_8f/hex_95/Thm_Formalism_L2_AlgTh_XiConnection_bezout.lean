@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_95.Thm_Formalism_L2_AlgTh_XiConnection_bezout
 -- name    : Formalism.L2.AlgTh.XiConnection.bezout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:16:13.817815+00:00
 -- url     : https://prove2.me/theorems/8f95bc26-be99-5f89-b020-db66eaeeb403

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_85.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_exists_coord
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:28:46.677642+00:00
 -- url     : https://prove2.me/theorems/8785b65a-0282-5705-a61d-b6e06ed5b4d8

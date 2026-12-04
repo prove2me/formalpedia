@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e6.Thm_GlobalTheory_RowTest_bplusConv_add
 -- name    : GlobalTheory.RowTest.bplusConv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:38:32.893285+00:00
 -- url     : https://prove2.me/theorems/dde6e3f2-3f4b-5e5b-ad0d-fc14eb2905c1

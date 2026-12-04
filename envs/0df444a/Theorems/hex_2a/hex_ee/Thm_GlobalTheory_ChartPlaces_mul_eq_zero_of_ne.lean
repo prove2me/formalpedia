@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ee.Thm_GlobalTheory_ChartPlaces_mul_eq_zero_of_ne
 -- name    : GlobalTheory.ChartPlaces.mul_eq_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:59.273487+00:00
 -- url     : https://prove2.me/theorems/2aee226a-967b-563f-9237-5db91bab3fc6

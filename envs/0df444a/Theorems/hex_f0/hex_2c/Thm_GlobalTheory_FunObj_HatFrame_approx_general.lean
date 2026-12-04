@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2c.Thm_GlobalTheory_FunObj_HatFrame_approx_general
 -- name    : GlobalTheory.FunObj.HatFrame.approx_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:52:39.496578+00:00
 -- url     : https://prove2.me/theorems/f02cfda6-adde-5a95-806f-900de03196c1

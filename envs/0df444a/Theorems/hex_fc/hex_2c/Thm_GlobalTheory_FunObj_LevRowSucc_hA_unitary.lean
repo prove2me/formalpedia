@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2c.Thm_GlobalTheory_FunObj_LevRowSucc_hA_unitary
 -- name    : GlobalTheory.FunObj.LevRowSucc.hA_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:16.774561+00:00
 -- url     : https://prove2.me/theorems/fc2c95ad-745c-5b1f-ad67-86a8255eb6d5

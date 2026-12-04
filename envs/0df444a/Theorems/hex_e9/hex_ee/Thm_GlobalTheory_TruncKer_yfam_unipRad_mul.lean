@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ee.Thm_GlobalTheory_TruncKer_yfam_unipRad_mul
 -- name    : GlobalTheory.TruncKer.yfam_unipRad_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:17:15.721898+00:00
 -- url     : https://prove2.me/theorems/e9ee7ba2-c426-5a7c-a68e-996a7c3740f3

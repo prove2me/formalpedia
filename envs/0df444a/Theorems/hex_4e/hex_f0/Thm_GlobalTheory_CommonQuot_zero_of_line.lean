@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f0.Thm_GlobalTheory_CommonQuot_zero_of_line
 -- name    : GlobalTheory.CommonQuot.zero_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:52.689083+00:00
 -- url     : https://prove2.me/theorems/4ef0e185-7385-5e66-8f01-79769f2365c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a3.Thm_GlobalTheory_LocIwasawaGL_iwasawa_intLoc
 -- name    : GlobalTheory.LocIwasawaGL.iwasawa_intLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:40.055413+00:00
 -- url     : https://prove2.me/theorems/f0a3e802-10f3-56a3-88d9-ba6ffe92e0d6

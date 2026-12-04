@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_64.Thm_FunctorialResolution_EmbeddedResolution_map_powProd
 -- name    : FunctorialResolution.EmbeddedResolution.map_powProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:51.920629+00:00
 -- url     : https://prove2.me/theorems/0564c4bd-f5f9-5e89-9d45-71cbeb3c8435

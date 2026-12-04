@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f5.Thm_GlobalTheory_AutMult_Model_mDisc_char_eq_zero
 -- name    : GlobalTheory.AutMult.Model.mDisc_char_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:01:19.705882+00:00
 -- url     : https://prove2.me/theorems/51f5edd1-d48b-5c05-9c00-dab2199cbaac

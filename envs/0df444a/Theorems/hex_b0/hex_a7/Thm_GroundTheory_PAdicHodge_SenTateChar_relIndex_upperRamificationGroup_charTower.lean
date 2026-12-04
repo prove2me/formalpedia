@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a7.Thm_GroundTheory_PAdicHodge_SenTateChar_relIndex_upperRamificationGroup_charTower
 -- name    : GroundTheory.PAdicHodge.SenTateChar.relIndex_upperRamificationGroup_charTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:38:12.589799+00:00
 -- url     : https://prove2.me/theorems/b0a799b7-38ce-5137-9554-26a4ad14764e

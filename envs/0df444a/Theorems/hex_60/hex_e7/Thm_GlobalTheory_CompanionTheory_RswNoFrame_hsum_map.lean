@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e7.Thm_GlobalTheory_CompanionTheory_RswNoFrame_hsum_map
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.hsum_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:46.696157+00:00
 -- url     : https://prove2.me/theorems/60e75c7e-2fae-54ee-a593-6a5168109737

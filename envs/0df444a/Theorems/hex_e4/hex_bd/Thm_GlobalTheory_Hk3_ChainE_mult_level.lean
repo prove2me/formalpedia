@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bd.Thm_GlobalTheory_Hk3_ChainE_mult_level
 -- name    : GlobalTheory.Hk3.ChainE.mult_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:20:28.888812+00:00
 -- url     : https://prove2.me/theorems/e4bd5dde-c580-5298-a571-7ed2059c181e

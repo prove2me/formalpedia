@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_65.Thm_GlobalTheory_FrameNorm_abs_fn_generic
 -- name    : GlobalTheory.FrameNorm.abs_fn_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:57:09.013986+00:00
 -- url     : https://prove2.me/theorems/1d650917-a20a-5b12-9b95-36f2089285ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d8.Thm_GlobalTheory_CompanionTheory_LieCurve_continuous_exp_smul
 -- name    : GlobalTheory.CompanionTheory.LieCurve.continuous_exp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:23.545635+00:00
 -- url     : https://prove2.me/theorems/c5d8a69b-922b-5b9a-a1c4-583b58997120

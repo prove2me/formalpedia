@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f3.Thm_GlobalTheory_ArchRec_FockCoef_phiFr_lie
 -- name    : GlobalTheory.ArchRec.FockCoef.phiFr_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:13:44.79261+00:00
 -- url     : https://prove2.me/theorems/12f38b03-b8bb-5ff6-af34-b2884a12472f

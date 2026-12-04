@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_87.Thm_GlobalTheory_FunObj_exists_isSBArgs_flat
 -- name    : GlobalTheory.FunObj.exists_isSBArgs_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:18:55.654291+00:00
 -- url     : https://prove2.me/theorems/73875646-7783-5e16-97e4-6aa81f25de9d

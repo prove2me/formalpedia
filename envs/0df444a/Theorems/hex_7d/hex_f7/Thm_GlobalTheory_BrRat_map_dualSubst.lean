@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f7.Thm_GlobalTheory_BrRat_map_dualSubst
 -- name    : GlobalTheory.BrRat.map_dualSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:11.134697+00:00
 -- url     : https://prove2.me/theorems/7df7e858-b0be-50e5-af46-dc61fc12c042

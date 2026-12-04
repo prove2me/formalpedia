@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_32.Thm_GlobalTheory_TopLevelInv_colAt_movedPt_conj
 -- name    : GlobalTheory.TopLevelInv.colAt_movedPt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:44:11.723068+00:00
 -- url     : https://prove2.me/theorems/ce32a8d7-319a-5e77-b02c-816260f75944

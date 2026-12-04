@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_41.Thm_GlobalTheory_Core_Rk_IwSplit_pair_dblGram
 -- name    : GlobalTheory.Core.Rk.IwSplit.pair_dblGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:24.515724+00:00
 -- url     : https://prove2.me/theorems/4a4175ab-565d-540a-9351-437dd6ee8a65

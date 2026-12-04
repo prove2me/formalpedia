@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_bf.Thm_GlobalTheory_DerClosedSmooth_smFam_oneP
 -- name    : GlobalTheory.DerClosedSmooth.smFam_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:40.610244+00:00
 -- url     : https://prove2.me/theorems/51bf6127-f45a-5c78-8d96-8a7df0c720d8

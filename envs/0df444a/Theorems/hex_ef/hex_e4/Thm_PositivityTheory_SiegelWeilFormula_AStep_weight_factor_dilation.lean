@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e4.Thm_PositivityTheory_SiegelWeilFormula_AStep_weight_factor_dilation
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.weight_factor_dilation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:29.925286+00:00
 -- url     : https://prove2.me/theorems/efe436f6-d44f-56c9-96a8-fa84373337ae

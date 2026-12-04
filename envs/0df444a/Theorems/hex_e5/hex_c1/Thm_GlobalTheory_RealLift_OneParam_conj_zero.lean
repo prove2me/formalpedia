@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c1.Thm_GlobalTheory_RealLift_OneParam_conj_zero
 -- name    : GlobalTheory.RealLift.OneParam.conj_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:08.999836+00:00
 -- url     : https://prove2.me/theorems/e5c13a5d-f226-5ba4-8817-8b07d247e2a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b9.Thm_GlobalTheory_T_exists_variety_flagRefinementBundle_of_goodModel
 -- name    : GlobalTheory.T.exists_variety_flagRefinementBundle_of_goodModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:29:51.223327+00:00
 -- url     : https://prove2.me/theorems/45b93d93-a594-5aad-bc34-966d6a854f73

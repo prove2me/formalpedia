@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f4.Thm_GlobalTheory_Core_Rk_IwArch_exists_mul_inv_mem
 -- name    : GlobalTheory.Core.Rk.IwArch.exists_mul_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:30:41.330605+00:00
 -- url     : https://prove2.me/theorems/e0f4178d-6e38-5ab7-9672-8589062f1ab1

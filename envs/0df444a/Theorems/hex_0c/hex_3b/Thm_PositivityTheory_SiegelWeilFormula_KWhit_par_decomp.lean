@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3b.Thm_PositivityTheory_SiegelWeilFormula_KWhit_par_decomp
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.par_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:07.853928+00:00
 -- url     : https://prove2.me/theorems/0c3bf7d5-feaa-59b6-b238-0415c4ddb9da

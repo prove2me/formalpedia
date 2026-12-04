@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_74.Thm_GlobalTheory_ParamMatch_parA_fst
 -- name    : GlobalTheory.ParamMatch.parA_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:13:26.759679+00:00
 -- url     : https://prove2.me/theorems/c874ce47-daa2-59c4-a8a9-677e530e1eb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9a.Thm_GlobalTheory_T_level_lam_galois_equivariant
 -- name    : GlobalTheory.T.level_lam_galois_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:38:02.094608+00:00
 -- url     : https://prove2.me/theorems/a29ab65c-542a-5d9c-aa72-36e0de7512c7

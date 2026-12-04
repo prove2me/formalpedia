@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_67.Thm_GlobalTheory_WtInterlace_good_pair
 -- name    : GlobalTheory.WtInterlace.good_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:47.929666+00:00
 -- url     : https://prove2.me/theorems/2767ad85-bcad-5dda-b1da-e0ce1e699d73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_37.Thm_GlobalTheory_Chain_IoLift_CoverKernel_coverKer_of_down
 -- name    : GlobalTheory.Chain.IoLift.CoverKernel.coverKer_of_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:59.019269+00:00
 -- url     : https://prove2.me/theorems/a937aa08-3a00-5e74-8bc6-f35d50f995d7

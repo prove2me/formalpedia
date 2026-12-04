@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0f.Thm_GlobalTheory_T_lattice_sum_shift_invariant
 -- name    : GlobalTheory.T.lattice_sum_shift_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:55.086311+00:00
 -- url     : https://prove2.me/theorems/b50f3a9c-3f15-510b-89de-8fa99abf1266

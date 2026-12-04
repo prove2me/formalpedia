@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6f.Thm_GlobalTheory_PsCo_Pc3_uFin
 -- name    : GlobalTheory.PsCo.Pc3.uFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:38:44.541485+00:00
 -- url     : https://prove2.me/theorems/ff6f97f1-fdc2-5061-935b-43850b62f771

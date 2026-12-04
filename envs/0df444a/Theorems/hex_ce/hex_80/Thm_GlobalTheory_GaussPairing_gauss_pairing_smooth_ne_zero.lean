@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_80.Thm_GlobalTheory_GaussPairing_gauss_pairing_smooth_ne_zero
 -- name    : GlobalTheory.GaussPairing.gauss_pairing_smooth_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:06:34.350058+00:00
 -- url     : https://prove2.me/theorems/ce80fc64-002a-52e7-9513-282e3f24ce48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_52.Thm_GlobalTheory_ArchRec_FockCoef_coef_of_side
 -- name    : GlobalTheory.ArchRec.FockCoef.coef_of_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:08:57.996162+00:00
 -- url     : https://prove2.me/theorems/a5526337-ae1a-5d61-b3a5-92ac2a868f52

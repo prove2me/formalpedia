@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ae.Thm_GlobalTheory_Core_Rk_IwSplit_bc_shear
 -- name    : GlobalTheory.Core.Rk.IwSplit.bc_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:50.960382+00:00
 -- url     : https://prove2.me/theorems/a8aea34b-9bde-5c06-9d50-6975810ff4e6

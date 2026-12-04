@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c0.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_real_identity
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.real_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:06:18.027126+00:00
 -- url     : https://prove2.me/theorems/2cc0f521-5c73-5a5b-82a8-d53ab917b65e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3c.Thm_GlobalTheory_ThetaSatake_hasSatGL_of_invT
 -- name    : GlobalTheory.ThetaSatake.hasSatGL_of_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:33:33.033407+00:00
 -- url     : https://prove2.me/theorems/a13c82ac-1b86-5cc8-bf9c-0ff3e4940b1c

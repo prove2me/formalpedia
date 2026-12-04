@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_95.Thm_GlobalTheory_T_definiteThetaIntegral_integrable_continuous
 -- name    : GlobalTheory.T.definiteThetaIntegral_integrable_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:59:22.212597+00:00
 -- url     : https://prove2.me/theorems/c59511ac-8df4-5652-be71-369981d2fcd5

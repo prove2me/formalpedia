@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_64.Thm_GlobalTheory_Hk3_ResWitt_redL_ne_zero_of_v
 -- name    : GlobalTheory.Hk3.ResWitt.redL_ne_zero_of_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:06.953012+00:00
 -- url     : https://prove2.me/theorems/1264e63f-a3ae-5012-96cf-ac5cd6739fe4

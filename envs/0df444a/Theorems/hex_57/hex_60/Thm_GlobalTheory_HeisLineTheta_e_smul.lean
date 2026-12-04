@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_60.Thm_GlobalTheory_HeisLineTheta_e_smul
 -- name    : GlobalTheory.HeisLineTheta.e_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:07.684485+00:00
 -- url     : https://prove2.me/theorems/5760a4b5-2169-505f-a1c7-185b69ad483f

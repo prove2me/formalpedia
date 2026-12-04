@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_97.Thm_GlobalTheory_HkLie_mul_eq_one_of_pair
 -- name    : GlobalTheory.HkLie.mul_eq_one_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:10.191335+00:00
 -- url     : https://prove2.me/theorems/949784be-be2f-515e-8a1f-d6580be08129

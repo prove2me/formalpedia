@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_33.Thm_Formalism_L2_KerInert_K1_hasSubst_hypCoord
 -- name    : Formalism.L2.KerInert.K1.hasSubst_hypCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:41:33.760514+00:00
 -- url     : https://prove2.me/theorems/58336e02-e2ea-5927-bfc7-65c3ff8adb43

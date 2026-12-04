@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5c.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_piR_iotaR
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.piR_iotaR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:28:25.011677+00:00
 -- url     : https://prove2.me/theorems/495cf12a-bd4d-523e-8307-fcf21d6cdf82

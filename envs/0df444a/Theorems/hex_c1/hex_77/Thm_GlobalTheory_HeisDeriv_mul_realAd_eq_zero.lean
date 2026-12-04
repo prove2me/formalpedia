@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_77.Thm_GlobalTheory_HeisDeriv_mul_realAd_eq_zero
 -- name    : GlobalTheory.HeisDeriv.mul_realAd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:41:41.757626+00:00
 -- url     : https://prove2.me/theorems/c1775ae7-0d53-5642-ac2c-e4329d4b3de8

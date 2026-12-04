@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4d.Thm_GlobalTheory_TrSplit_map_update_prod_pi
 -- name    : GlobalTheory.TrSplit.map_update_prod_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:04.017042+00:00
 -- url     : https://prove2.me/theorems/3c4d6c0e-fdde-57c2-96a7-e0993cf3c83d

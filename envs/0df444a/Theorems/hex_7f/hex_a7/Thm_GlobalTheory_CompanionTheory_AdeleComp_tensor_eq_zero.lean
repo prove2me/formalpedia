@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a7.Thm_GlobalTheory_CompanionTheory_AdeleComp_tensor_eq_zero
 -- name    : GlobalTheory.CompanionTheory.AdeleComp.tensor_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:27:48.353282+00:00
 -- url     : https://prove2.me/theorems/7fa7ccda-ecd2-5b41-b0d0-40ad8ddd2cda

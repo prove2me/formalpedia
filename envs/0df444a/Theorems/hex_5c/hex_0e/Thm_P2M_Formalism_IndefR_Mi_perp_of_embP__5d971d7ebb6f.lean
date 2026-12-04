@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0e.Thm_P2M_Formalism_IndefR_Mi_perp_of_embP__5d971d7ebb6f
 -- name    : P2M_Formalism_IndefR_Mi_perp_of_embP__5d971d7ebb6f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:37.052165+00:00
 -- url     : https://prove2.me/theorems/5c0e7c74-a244-5e11-9eed-042ffdb93c4a

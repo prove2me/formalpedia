@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_89.Thm_FiniteEnergyPlane_energy_ge_of_mapsTo_ball_of_boundary_mem_of_not_subset
 -- name    : FiniteEnergyPlane.energy_ge_of_mapsTo_ball_of_boundary_mem_of_not_subset
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T13:18:12.702886+00:00
 -- url     : https://prove2.me/theorems/5e89d400-5fd8-5ac9-ac6a-7e1f784b63d5

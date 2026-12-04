@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_1d.Thm_GlobalTheory_ArchTens_absLe_rat
 -- name    : GlobalTheory.ArchTens.absLe_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:02.417954+00:00
 -- url     : https://prove2.me/theorems/611d7e5d-798f-50f3-a690-1bfcc021bf97

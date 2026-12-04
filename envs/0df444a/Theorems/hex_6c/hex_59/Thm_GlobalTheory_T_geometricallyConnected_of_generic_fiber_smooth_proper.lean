@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_59.Thm_GlobalTheory_T_geometricallyConnected_of_generic_fiber_smooth_proper
 -- name    : GlobalTheory.T.geometricallyConnected_of_generic_fiber_smooth_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:44:39.66656+00:00
 -- url     : https://prove2.me/theorems/6c5975e8-4bbd-52e9-9064-fe73d99d0a72

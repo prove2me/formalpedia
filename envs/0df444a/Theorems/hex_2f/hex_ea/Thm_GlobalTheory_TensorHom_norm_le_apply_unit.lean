@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ea.Thm_GlobalTheory_TensorHom_norm_le_apply_unit
 -- name    : GlobalTheory.TensorHom.norm_le_apply_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:19.394294+00:00
 -- url     : https://prove2.me/theorems/2fea5753-4111-58bf-8b52-64cd09aecaf5

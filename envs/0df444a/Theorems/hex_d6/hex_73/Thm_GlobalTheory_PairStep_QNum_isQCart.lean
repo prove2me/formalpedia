@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_73.Thm_GlobalTheory_PairStep_QNum_isQCart
 -- name    : GlobalTheory.PairStep.QNum.isQCart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:50.808314+00:00
 -- url     : https://prove2.me/theorems/d673c480-891b-557e-8f42-239d364aa87c

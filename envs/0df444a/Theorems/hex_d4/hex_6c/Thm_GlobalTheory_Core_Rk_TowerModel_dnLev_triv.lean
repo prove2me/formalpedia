@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6c.Thm_GlobalTheory_Core_Rk_TowerModel_dnLev_triv
 -- name    : GlobalTheory.Core.Rk.TowerModel.dnLev_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:57:06.498486+00:00
 -- url     : https://prove2.me/theorems/d46ca4c7-29cf-5f7e-b679-7b76d1a931a2

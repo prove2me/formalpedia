@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_aa.Thm_GlobalTheory_CompanionTheory_OrbUniq_isClosed_gS
 -- name    : GlobalTheory.CompanionTheory.OrbUniq.isClosed_gS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:27:34.427522+00:00
 -- url     : https://prove2.me/theorems/83aaaa36-8139-5426-8930-77ea39df9aac

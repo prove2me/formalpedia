@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ae.Thm_GlobalTheory_ChainOnto_chainPar_inj_at
 -- name    : GlobalTheory.ChainOnto.chainPar_inj_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:49.936201+00:00
 -- url     : https://prove2.me/theorems/b6ae2c1f-dab9-5320-be17-0661d27475cf

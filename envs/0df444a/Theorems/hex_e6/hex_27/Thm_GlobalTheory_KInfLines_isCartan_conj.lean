@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_27.Thm_GlobalTheory_KInfLines_isCartan_conj
 -- name    : GlobalTheory.KInfLines.isCartan_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:42.690424+00:00
 -- url     : https://prove2.me/theorems/e6279f76-2597-54bf-9f78-943ab5869132

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_25.Thm_GlobalTheory_T_eventually_exists_integral_charpoly_split_place
 -- name    : GlobalTheory.T.eventually_exists_integral_charpoly_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:40:58.168254+00:00
 -- url     : https://prove2.me/theorems/842569bc-ac19-5684-8767-08b5239a167c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fa.Thm_PositivityTheory_jumpWindows_GeneralLinearInduction_main
 -- name    : PositivityTheory.jumpWindows.GeneralLinearInduction.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:51.223867+00:00
 -- url     : https://prove2.me/theorems/9cfae3e7-0ca5-586b-91c0-662689ddeb4f

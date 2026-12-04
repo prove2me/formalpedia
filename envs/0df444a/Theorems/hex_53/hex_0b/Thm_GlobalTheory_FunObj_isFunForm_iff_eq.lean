@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0b.Thm_GlobalTheory_FunObj_isFunForm_iff_eq
 -- name    : GlobalTheory.FunObj.isFunForm_iff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:53:22.393553+00:00
 -- url     : https://prove2.me/theorems/530b9a8d-46e7-5fde-be9f-02386d3be888

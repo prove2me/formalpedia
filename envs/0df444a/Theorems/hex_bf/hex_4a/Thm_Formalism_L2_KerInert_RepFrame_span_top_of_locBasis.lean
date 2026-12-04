@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4a.Thm_Formalism_L2_KerInert_RepFrame_span_top_of_locBasis
 -- name    : Formalism.L2.KerInert.RepFrame.span_top_of_locBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:41:42.395685+00:00
 -- url     : https://prove2.me/theorems/bf4a0e4e-db18-55eb-8a4e-f453f937258a

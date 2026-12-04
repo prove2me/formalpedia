@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_14.Thm_GlobalTheory_WeilSobolev_sobO_om_le
 -- name    : GlobalTheory.WeilSobolev.sobO_om_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:15.864734+00:00
 -- url     : https://prove2.me/theorems/8414cc7d-f524-5c7d-a636-827676edf2db

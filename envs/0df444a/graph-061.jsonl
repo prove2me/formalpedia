@@ -9787,18 +9787,18 @@
 {"parent": "Nikodym.Scaffold.abs_prefixSum_le", "child": "Nikodym_Construction_Digits", "via": ["solution", "statement"]}
 {"parent": "Nikodym.Scaffold.abs_prefixSum_le", "child": "Nikodym_Construction_Fibers", "via": ["solution", "statement"]}
 {"parent": "Nikodym.Scaffold.abs_prefixSum_le", "child": "Nikodym_Construction_Parameters", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUniqueAlgEquivOfCompatibleQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardH1LocalEulerFormulaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPowSmulEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodCoefficientRingPadicIntegersFinExt", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DvrComplete", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdicallyCompleteLatticeReductionActionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeTwistExactSequenceCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ResBound", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsDiscreteValuationRingIntegralClosurePadicInt", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticePowSmulNhdsZeroBasisStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUniqueAlgEquivOfCompatibleQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardH1LocalEulerFormulaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPowSmulEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodCoefficientRingPadicIntegersFinExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DvrComplete", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdicallyCompleteLatticeReductionActionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeTwistExactSequenceCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ResBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsDiscreteValuationRingIntegralClosurePadicInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.freeH_of_vanish", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticePowSmulNhdsZeroBasisStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.RamifiedCoefficientChains.S9.coboundary_le_image", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LatticeFiniteCohomologyGeneratorBound", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.RamifiedCoefficientChains.S9.coboundary_le_image", "child": "Formalism_SharpRestriction_LevelLetterCocycles_CrystallineLiftingInputs", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.RamifiedCoefficientChains.S9.coboundary_le_image", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LatticeBoundsOfThreeParts", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_87.Thm_GlobalTheory_ProdLevCompactC_v_natCast_le
 -- name    : GlobalTheory.ProdLevCompactC.v_natCast_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:02.03604+00:00
 -- url     : https://prove2.me/theorems/d78774c9-81c0-5659-b921-4ff1d0c00025

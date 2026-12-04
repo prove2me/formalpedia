@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3a.Thm_GlobalTheory_NL_LatLow_tw_van
 -- name    : GlobalTheory.NL.LatLow.tw_van
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:41:59.049051+00:00
 -- url     : https://prove2.me/theorems/933ac511-28c9-5758-879a-f30213bb4673

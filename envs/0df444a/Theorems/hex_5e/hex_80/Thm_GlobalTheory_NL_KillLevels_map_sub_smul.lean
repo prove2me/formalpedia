@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_80.Thm_GlobalTheory_NL_KillLevels_map_sub_smul
 -- name    : GlobalTheory.NL.KillLevels.map_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:24:06.289083+00:00
 -- url     : https://prove2.me/theorems/5e8070fa-c851-5989-87b8-debb9dc9883e

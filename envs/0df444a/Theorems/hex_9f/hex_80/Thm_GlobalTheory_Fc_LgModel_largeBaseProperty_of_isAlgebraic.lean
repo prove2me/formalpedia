@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_80.Thm_GlobalTheory_Fc_LgModel_largeBaseProperty_of_isAlgebraic
 -- name    : GlobalTheory.Fc.LgModel.largeBaseProperty_of_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:19.773875+00:00
 -- url     : https://prove2.me/theorems/9f8002e7-22ac-526c-9dc6-55ce0e0cbc5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_71.Thm_GlobalTheory_HalfSep_sep
 -- name    : GlobalTheory.HalfSep.sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:18.492701+00:00
 -- url     : https://prove2.me/theorems/f27120f5-c5f3-5503-84bb-6758380ecf28

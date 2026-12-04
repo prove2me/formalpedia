@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1d.Thm_GlobalTheory_T_connected_fibers_stableUnderSpecialization
 -- name    : GlobalTheory.T.connected_fibers_stableUnderSpecialization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:38:21.433401+00:00
 -- url     : https://prove2.me/theorems/c51dcd54-6c8c-51cd-93bf-c55474991376

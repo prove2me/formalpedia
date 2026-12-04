@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ae.Thm_GlobalTheory_Hk3_eH_laws
 -- name    : GlobalTheory.Hk3.eH_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:45:55.195985+00:00
 -- url     : https://prove2.me/theorems/18ae3522-880d-59b1-a4b6-1a6a769de0fb

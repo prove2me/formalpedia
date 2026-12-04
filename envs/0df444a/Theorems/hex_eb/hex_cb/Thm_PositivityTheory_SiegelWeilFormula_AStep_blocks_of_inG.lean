@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cb.Thm_PositivityTheory_SiegelWeilFormula_AStep_blocks_of_inG
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.blocks_of_inG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:19.797302+00:00
 -- url     : https://prove2.me/theorems/ebcb9a63-0b81-5aa4-ac4f-156bbf592e38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3e.Thm_GlobalTheory_T_character_trace_pairing_eq_inner_psi
 -- name    : GlobalTheory.T.character_trace_pairing_eq_inner_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:01:53.01568+00:00
 -- url     : https://prove2.me/theorems/f53e71e9-57b7-50c8-889f-640efa4bac61

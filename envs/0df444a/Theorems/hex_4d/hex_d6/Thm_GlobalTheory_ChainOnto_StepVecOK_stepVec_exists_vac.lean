@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d6.Thm_GlobalTheory_ChainOnto_StepVecOK_stepVec_exists_vac
 -- name    : GlobalTheory.ChainOnto.StepVecOK.stepVec_exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:13.124839+00:00
 -- url     : https://prove2.me/theorems/4dd6af05-9252-58bc-af96-33d68633d903

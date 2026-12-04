@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_18.Thm_GlobalTheory_RealLift_KLineProof_piInf_tmul
 -- name    : GlobalTheory.RealLift.KLineProof.piInf_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:40:24.78846+00:00
 -- url     : https://prove2.me/theorems/36181fcb-b02b-517b-92d4-41baecfff7bb

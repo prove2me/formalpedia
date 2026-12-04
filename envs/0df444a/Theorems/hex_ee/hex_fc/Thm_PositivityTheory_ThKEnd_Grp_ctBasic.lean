@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fc.Thm_PositivityTheory_ThKEnd_Grp_ctBasic
 -- name    : PositivityTheory.ThKEnd.Grp.ctBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:49:30.391569+00:00
 -- url     : https://prove2.me/theorems/eefc3e20-87ac-57f8-9091-256b1f28916c

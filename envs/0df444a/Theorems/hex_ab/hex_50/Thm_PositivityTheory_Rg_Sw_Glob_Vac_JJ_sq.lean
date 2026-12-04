@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_50.Thm_PositivityTheory_Rg_Sw_Glob_Vac_JJ_sq
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.JJ_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:10:32.307484+00:00
 -- url     : https://prove2.me/theorems/ab505f54-ac76-521e-af65-38fbadbb4d57

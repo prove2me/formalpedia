@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_2f.Thm_GlobalTheory_LocIsoConj_exists_locIso
 -- name    : GlobalTheory.LocIsoConj.exists_locIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:09:42.291465+00:00
 -- url     : https://prove2.me/theorems/ee2fbff5-e17f-5d1d-8175-4c42dc2ceacd

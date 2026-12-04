@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e6.Thm_GlobalTheory_WittLevi_infEmb_realE
 -- name    : GlobalTheory.WittLevi.infEmb_realE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:32.592467+00:00
 -- url     : https://prove2.me/theorems/bae6f882-0792-510f-b28a-3255a6374048

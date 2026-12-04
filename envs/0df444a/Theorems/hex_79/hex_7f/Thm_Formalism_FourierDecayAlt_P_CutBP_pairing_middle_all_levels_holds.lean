@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7f.Thm_Formalism_FourierDecayAlt_P_CutBP_pairing_middle_all_levels_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.pairing_middle_all_levels_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:44:29.850621+00:00
 -- url     : https://prove2.me/theorems/797f4118-a8c7-5aad-bcb8-3a4b566f4551

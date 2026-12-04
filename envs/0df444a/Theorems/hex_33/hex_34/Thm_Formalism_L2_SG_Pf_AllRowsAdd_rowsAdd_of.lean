@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_34.Thm_Formalism_L2_SG_Pf_AllRowsAdd_rowsAdd_of
 -- name    : Formalism.L2.SG.Pf.AllRowsAdd.rowsAdd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:33:09.768043+00:00
 -- url     : https://prove2.me/theorems/3334dcff-f742-59ca-a10d-ef548f8fe668

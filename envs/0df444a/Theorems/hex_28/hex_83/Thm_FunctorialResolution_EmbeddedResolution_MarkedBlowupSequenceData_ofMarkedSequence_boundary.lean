@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_83.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_ofMarkedSequence_boundary
 -- name    : FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.ofMarkedSequence_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:12:08.73185+00:00
 -- url     : https://prove2.me/theorems/288303ba-c40e-5a1f-9492-568e6cc0a740

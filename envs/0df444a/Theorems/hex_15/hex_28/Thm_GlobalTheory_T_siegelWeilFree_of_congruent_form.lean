@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_28.Thm_GlobalTheory_T_siegelWeilFree_of_congruent_form
 -- name    : GlobalTheory.T.siegelWeilFree_of_congruent_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:04:06.629571+00:00
 -- url     : https://prove2.me/theorems/1528553d-c70f-544f-b5e1-a3bca9ca73f8

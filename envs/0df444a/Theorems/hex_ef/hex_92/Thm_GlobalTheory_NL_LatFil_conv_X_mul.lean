@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_92.Thm_GlobalTheory_NL_LatFil_conv_X_mul
 -- name    : GlobalTheory.NL.LatFil.conv_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:35.660344+00:00
 -- url     : https://prove2.me/theorems/ef92fda9-27c3-5772-aaf7-d0eafb317c64

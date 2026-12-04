@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_47.Thm_GlobalTheory_Hk3_Smith_exists_diag
 -- name    : GlobalTheory.Hk3.Smith.exists_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:40:48.969478+00:00
 -- url     : https://prove2.me/theorems/46478c9c-71b7-5d30-91b3-3d8c40015e55

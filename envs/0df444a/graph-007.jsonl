@@ -65505,7 +65505,7 @@
 {"parent": "FiniteEnergyPlane.exists_lintegral_le_rpow_of_energy_lt_top", "child": "FiniteEnergyPlane_Setting", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_lipschitzOnWith_reeb", "child": "FiniteEnergyPlane_Setting", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_lipschitzOnWith_reflect_of_norm_dbar_le", "child": "FiniteEnergyPlane_Setting", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_local_disk_family", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_local_disk_family", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_local_page_family", "child": "FiniteEnergyPlane.exists_eq_shiftA_comp_affine_of_isPageFamilyOn", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_local_page_family", "child": "FiniteEnergyPlane.exists_pageFamily_injective_fderiv", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_local_page_family", "child": "FiniteEnergyPlane.injOn_pageMap_of_isPageFamilyOn", "via": ["solution"]}

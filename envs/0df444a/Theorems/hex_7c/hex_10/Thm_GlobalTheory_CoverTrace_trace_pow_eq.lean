@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_10.Thm_GlobalTheory_CoverTrace_trace_pow_eq
 -- name    : GlobalTheory.CoverTrace.trace_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:38.390432+00:00
 -- url     : https://prove2.me/theorems/7c10ad08-cb27-59a8-af3e-b98e9291310f

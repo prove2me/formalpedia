@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7d.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_Lim_coefSN_tendsto
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.Lim.coefSN_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:48:24.21755+00:00
 -- url     : https://prove2.me/theorems/e17d7529-9527-558f-b3fc-dfa6829db17e

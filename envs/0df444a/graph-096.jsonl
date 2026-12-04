@@ -10181,7 +10181,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1723", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k4354", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3471", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "IspL2.onL2", "child": "IspL2_Statement", "via": ["statement"]}
+{"parent": "IspL2.onL2", "child": "IspL2_Statement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0931", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_CoreStatements_PluriharmonicCharts_XFlArith", "child": "GroundTheory.Automorphic.HermitianForm.restrict_apply", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_PluriharmonicCharts_XFlArith", "child": "GroundTheory.Global.IdeleGroup.coe_infiniteEmbedding", "via": ["statement"]}

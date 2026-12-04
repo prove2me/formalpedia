@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_10.Thm_RiskExposure_Complementarity_lemma_2
 -- name    : RiskExposure.Complementarity.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:12:51.453223+00:00
 -- url     : https://prove2.me/theorems/59104d2b-eca2-40c2-8a1b-927c285c3589

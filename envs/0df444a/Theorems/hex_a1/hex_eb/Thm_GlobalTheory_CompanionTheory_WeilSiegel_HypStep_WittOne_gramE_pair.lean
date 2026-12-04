@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_eb.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_WittOne_gramE_pair
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.WittOne.gramE_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:31.17555+00:00
 -- url     : https://prove2.me/theorems/a1ebe56f-71a4-5a0a-a56e-40318aa53639

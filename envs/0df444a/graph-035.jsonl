@@ -21920,7 +21920,7 @@
 {"parent": "ParallelLotteries.f_lt_two_sub", "child": "ParallelLotteries_hf", "via": ["statement"]}
 {"parent": "ParallelLotteries.gamma_eq_f", "child": "ParallelLotteries_hf", "via": ["solution", "statement"]}
 {"parent": "ParallelLotteries.lemma_7", "child": "ParallelLotteries_hf", "via": ["statement"]}
-{"parent": "ParallelLotteries.lemma_8", "child": "ParallelLotteries_hf", "via": ["statement"]}
+{"parent": "ParallelLotteries.lemma_8", "child": "ParallelLotteries_hf", "via": ["solution", "statement"]}
 {"parent": "ParallelLotteries.single_item_ratio_bound", "child": "ParallelLotteries_Budget", "via": ["statement"]}
 {"parent": "ParallelLotteries.single_item_ratio_bound", "child": "ParallelLotteries_Model", "via": ["statement"]}
 {"parent": "ParallelLotteries.theorem_2", "child": "ParallelLotteries_Model", "via": ["statement"]}
@@ -40391,7 +40391,7 @@
 {"parent": "PlatformEntry_Protective_Model", "child": "PlatformEntry_Regimes_Model", "via": ["statement"]}
 {"parent": "PlatformEntry_Regimes_Model", "child": "CompetingChains_Cournot_TwoPlayerGame", "via": ["statement"]}
 {"parent": "PlatformFinance.EndogRate.G1_nonneg_low_cost", "child": "PlatformFinance_EndogRate_Model", "via": ["solution", "statement"]}
-{"parent": "PlatformFinance.EndogRate.G1_sign_change_high_cost", "child": "PlatformFinance_EndogRate_Model", "via": ["statement"]}
+{"parent": "PlatformFinance.EndogRate.G1_sign_change_high_cost", "child": "PlatformFinance_EndogRate_Model", "via": ["solution", "statement"]}
 {"parent": "PlatformFinance.EndogRate.derivative_PiP0", "child": "PlatformFinance_EndogRate_Model", "via": ["solution", "statement"]}
 {"parent": "PlatformFinance.EndogRate.display_10", "child": "PlatformFinance_EndogRate_Model", "via": ["statement"]}
 {"parent": "PlatformFinance.EndogRate.lemma_2", "child": "PlatformFinance_EndogRate_Model", "via": ["statement"]}
@@ -40486,7 +40486,7 @@
 {"parent": "PlotkinShmoysTardos.general_relaxed_decision", "child": "PlotkinShmoysTardos_relaxedOptimality", "via": ["solution", "statement"]}
 {"parent": "PlotkinShmoysTardos.halving", "child": "PlotkinShmoysTardos_improveGeneral", "via": ["solution", "statement"]}
 {"parent": "PlotkinShmoysTardos.halving", "child": "PlotkinShmoysTardos_relaxedOptimality", "via": ["solution", "statement"]}
-{"parent": "PlotkinShmoysTardos.lam_spec", "child": "PlotkinShmoysTardos_relaxedOptimality", "via": ["statement"]}
+{"parent": "PlotkinShmoysTardos.lam_spec", "child": "PlotkinShmoysTardos_relaxedOptimality", "via": ["solution", "statement"]}
 {"parent": "PlotkinShmoysTardos.lemma_4_1", "child": "PlotkinShmoysTardos_General", "via": ["solution", "statement"]}
 {"parent": "PlotkinShmoysTardos.lemma_4_1", "child": "PlotkinShmoysTardos_relaxedOptimality", "via": ["solution", "statement"]}
 {"parent": "PlotkinShmoysTardos.potential_sandwich", "child": "PlotkinShmoysTardos_General", "via": ["solution", "statement"]}

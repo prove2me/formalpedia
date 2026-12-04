@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_59.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_toMatrix_basis
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.toMatrix_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:53.341407+00:00
 -- url     : https://prove2.me/theorems/1d590602-e0da-50d6-bd74-b7f04af1b862

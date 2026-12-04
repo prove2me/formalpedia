@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6d.Thm_GlobalTheory_CommonQuot_hw_sup
 -- name    : GlobalTheory.CommonQuot.hw_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:14.043329+00:00
 -- url     : https://prove2.me/theorems/296d3793-cc03-5ae3-817c-fb5ee4bbbdf6

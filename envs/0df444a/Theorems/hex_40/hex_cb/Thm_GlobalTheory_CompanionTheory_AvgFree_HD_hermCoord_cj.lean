@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_cb.Thm_GlobalTheory_CompanionTheory_AvgFree_HD_hermCoord_cj
 -- name    : GlobalTheory.CompanionTheory.AvgFree.HD.hermCoord_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:54.094605+00:00
 -- url     : https://prove2.me/theorems/40cb7002-e92f-5f52-85a2-2f3abf642290

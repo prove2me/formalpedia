@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_49.Thm_Formalism_L2_SG_Pf_CoefCCT_coefCC_carrierInTc
 -- name    : Formalism.L2.SG.Pf.CoefCCT.coefCC_carrierInTc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:34:31.652477+00:00
 -- url     : https://prove2.me/theorems/bf49dd57-35f5-5cd9-be4d-17b4e5446869

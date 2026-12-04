@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutSE.radDecay_of_spec
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T18:52:41.022891+00:00
+-- url     : https://prove2.me/submissions/135a588f-e8ff-4440-af2e-75f1ddde77d6
+
+import Definitions.hex_32.hex_67.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialIdentityOfQuadratic
+import Definitions.hex_9e.hex_78.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SiteZeroMatrixEntry
+import Definitions.hex_5a.hex_e9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDStartCoord
+import Definitions.hex_f7.hex_d3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDWaveRad
+import Definitions.hex_5a.hex_e7.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDResRad
+import Definitions.hex_47.hex_29.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDWaveFF
+import Definitions.hex_51.hex_af.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDOpFF
+import Definitions.hex_a3.hex_05.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDGqRes
+import Definitions.hex_2a.hex_04.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDJNice
+import Definitions.hex_a2.hex_4f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialWaveOrbital
+import Definitions.hex_af.hex_3f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialOperatorLocality
+import Definitions.hex_50.hex_4a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJALocToolsTheta
+import Definitions.hex_60.hex_19.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAFFStableAdjComm
+import Definitions.hex_68.hex_1d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HermMulVecMulVec
+import Definitions.hex_5c.hex_a3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialIdentityOfSpectralData
+import Theorems.hex_a1.hex_6b.Thm_Formalism_FourierDecayAlt_P_CutSE_radial_identity_of_spectral_data
+import Theorems.hex_74.hex_bf.Thm_Formalism_FourierDecayAlt_P_CutSE_rDIdentABQ_of_spec
+import Theorems.hex_24.hex_db.Thm_Formalism_FourierDecayAlt_P_CutSE_radDecay_of_ABQ
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutSE
+namespace Formalism.FourierDecayAlt.P.CutSE
+theorem _root_.solution (h : RDIdentSpec) : RadDecay :=
+  radDecay_of_ABQ (rDIdentABQ_of_spec h radial_identity_of_spectral_data)
+end Formalism.FourierDecayAlt.P.CutSE

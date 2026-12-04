@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f7.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_DetH_trB_expand
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.DetH.trB_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:48:21.189334+00:00
 -- url     : https://prove2.me/theorems/69f76e17-274b-57f4-b079-72bc16697257

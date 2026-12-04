@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_46.Thm_GlobalTheory_FockSecondSwap_swapM_kron
 -- name    : GlobalTheory.FockSecondSwap.swapM_kron
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:51.356391+00:00
 -- url     : https://prove2.me/theorems/e246d58a-2255-5078-915f-36a6bbc09e57

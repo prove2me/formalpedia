@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9a.Thm_GlobalTheory_TensorTrace_starProjection_eq_zero_tensor
 -- name    : GlobalTheory.TensorTrace.starProjection_eq_zero_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:41.01233+00:00
 -- url     : https://prove2.me/theorems/a99aa6be-4aaa-5160-bd81-6e4568f07dd3

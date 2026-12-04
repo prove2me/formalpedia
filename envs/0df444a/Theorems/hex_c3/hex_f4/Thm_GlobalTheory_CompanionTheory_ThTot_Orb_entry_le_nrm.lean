@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f4.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_entry_le_nrm
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.entry_le_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:49.901545+00:00
 -- url     : https://prove2.me/theorems/c3f448f3-943e-55c0-a610-14111f2b8d31

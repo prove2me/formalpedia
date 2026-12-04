@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_db.Thm_GlobalTheory_HeisDerivLaws_heis_deriv_laws
 -- name    : GlobalTheory.HeisDerivLaws.heis_deriv_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:40.826401+00:00
 -- url     : https://prove2.me/theorems/36dbc1a0-3b1a-5c47-a6a2-57f362484418

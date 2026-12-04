@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a5.Thm_PositivityTheory_SiegelWeilFormula_KAway_smul_split
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.smul_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:22:39.084663+00:00
 -- url     : https://prove2.me/theorems/8fa514b5-c5ce-510e-90af-8df7e3e9d7b7

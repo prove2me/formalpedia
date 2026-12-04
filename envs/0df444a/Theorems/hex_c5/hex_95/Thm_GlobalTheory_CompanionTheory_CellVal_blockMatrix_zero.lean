@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_95.Thm_GlobalTheory_CompanionTheory_CellVal_blockMatrix_zero
 -- name    : GlobalTheory.CompanionTheory.CellVal.blockMatrix_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:41.705815+00:00
 -- url     : https://prove2.me/theorems/c5958603-7fc7-59a8-86f4-c199cc55fea5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1c.Thm_GlobalTheory_CompanionTheory_TransDeriv_hasDerivAt_R
 -- name    : GlobalTheory.CompanionTheory.TransDeriv.hasDerivAt_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:42:01.851492+00:00
 -- url     : https://prove2.me/theorems/f91c7549-4d3f-5a59-8906-ecef95bffa1d

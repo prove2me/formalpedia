@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1d.Thm_GlobalTheory_UT_functorial_of_unif
 -- name    : GlobalTheory.UT.functorial_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:11:57.627682+00:00
 -- url     : https://prove2.me/theorems/831da9e3-6c7f-5eb4-ac92-d4f1d5c885b6

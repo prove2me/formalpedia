@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3f.Thm_GlobalTheory_BKFin_finite_witt_quot
 -- name    : GlobalTheory.BKFin.finite_witt_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:29:34.836746+00:00
 -- url     : https://prove2.me/theorems/b43fff68-9731-573c-8ed0-1303ea6f7f0e

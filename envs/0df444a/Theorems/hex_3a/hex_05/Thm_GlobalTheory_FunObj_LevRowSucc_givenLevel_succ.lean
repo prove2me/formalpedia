@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_05.Thm_GlobalTheory_FunObj_LevRowSucc_givenLevel_succ
 -- name    : GlobalTheory.FunObj.LevRowSucc.givenLevel_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:40.564556+00:00
 -- url     : https://prove2.me/theorems/3a05c9b5-b619-56bb-a36d-b47e5acebc3c

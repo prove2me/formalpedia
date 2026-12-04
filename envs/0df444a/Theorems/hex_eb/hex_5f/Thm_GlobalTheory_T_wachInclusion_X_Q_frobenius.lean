@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5f.Thm_GlobalTheory_T_wachInclusion_X_Q_frobenius
 -- name    : GlobalTheory.T.wachInclusion_X_Q_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:54.146514+00:00
 -- url     : https://prove2.me/theorems/eb5fc435-c737-5d59-9357-8d6a31358477

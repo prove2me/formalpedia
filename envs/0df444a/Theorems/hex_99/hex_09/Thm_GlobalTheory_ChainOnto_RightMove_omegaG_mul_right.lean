@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_09.Thm_GlobalTheory_ChainOnto_RightMove_omegaG_mul_right
 -- name    : GlobalTheory.ChainOnto.RightMove.omegaG_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:41:01.643005+00:00
 -- url     : https://prove2.me/theorems/990928f7-369c-5ab1-9a71-ca582328e948

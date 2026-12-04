@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_35.Thm_StabilizerBasis_GlobalTheory_CompanionTheory_StabBasis_mem_St_of_inBasis_mem_KO
 -- name    : StabilizerBasis.GlobalTheory.CompanionTheory.StabBasis.mem_St_of_inBasis_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:04:25.545724+00:00
 -- url     : https://prove2.me/theorems/52354087-3667-5371-9071-82a214b5b1ee

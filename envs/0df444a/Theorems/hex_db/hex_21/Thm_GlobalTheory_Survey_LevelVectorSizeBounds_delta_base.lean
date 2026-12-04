@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_21.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_delta_base
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.delta_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:39:20.086267+00:00
 -- url     : https://prove2.me/theorems/db21698b-ace6-5bb3-a998-b70ff6e421dc

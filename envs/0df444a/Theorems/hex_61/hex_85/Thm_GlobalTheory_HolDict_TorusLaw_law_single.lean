@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_85.Thm_GlobalTheory_HolDict_TorusLaw_law_single
 -- name    : GlobalTheory.HolDict.TorusLaw.law_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:19.421737+00:00
 -- url     : https://prove2.me/theorems/61858f02-185a-5b27-9216-10e67ee29f0a

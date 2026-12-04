@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_35.Thm_GlobalTheory_AdelMatLat_incM_zsmul
 -- name    : GlobalTheory.AdelMatLat.incM_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:49.786229+00:00
 -- url     : https://prove2.me/theorems/bd35d825-7ab5-52d1-b80b-3a200a168910

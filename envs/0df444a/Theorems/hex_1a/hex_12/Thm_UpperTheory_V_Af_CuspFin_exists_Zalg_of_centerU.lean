@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_12.Thm_UpperTheory_V_Af_CuspFin_exists_Zalg_of_centerU
 -- name    : UpperTheory.V.Af.CuspFin.exists_Zalg_of_centerU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:21:23.608873+00:00
 -- url     : https://prove2.me/theorems/1a1209dc-facb-526e-9fb1-36eaf38db6d9

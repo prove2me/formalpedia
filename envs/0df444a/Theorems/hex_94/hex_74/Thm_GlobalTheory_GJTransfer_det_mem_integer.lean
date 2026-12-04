@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_74.Thm_GlobalTheory_GJTransfer_det_mem_integer
 -- name    : GlobalTheory.GJTransfer.det_mem_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:12.902334+00:00
 -- url     : https://prove2.me/theorems/9474aaba-88fe-54e7-bd80-c20be43d15b8

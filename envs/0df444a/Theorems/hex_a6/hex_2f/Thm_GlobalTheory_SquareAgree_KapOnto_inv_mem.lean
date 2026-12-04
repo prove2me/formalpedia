@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2f.Thm_GlobalTheory_SquareAgree_KapOnto_inv_mem
 -- name    : GlobalTheory.SquareAgree.KapOnto.inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:51.108931+00:00
 -- url     : https://prove2.me/theorems/a62f0d13-e668-5126-b82d-32706f5961e4

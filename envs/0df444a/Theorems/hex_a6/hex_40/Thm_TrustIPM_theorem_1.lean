@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_40.Thm_TrustIPM_theorem_1
 -- name    : TrustIPM.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:18:40.971959+00:00
 -- url     : https://prove2.me/theorems/a6406de7-1341-44b7-96dc-affec888f1ae

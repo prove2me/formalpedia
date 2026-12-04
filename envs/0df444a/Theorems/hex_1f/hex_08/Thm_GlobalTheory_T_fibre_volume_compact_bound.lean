@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_08.Thm_GlobalTheory_T_fibre_volume_compact_bound
 -- name    : GlobalTheory.T.fibre_volume_compact_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:08:27.399025+00:00
 -- url     : https://prove2.me/theorems/1f08b42d-3f35-5a4d-9655-1e96156922de

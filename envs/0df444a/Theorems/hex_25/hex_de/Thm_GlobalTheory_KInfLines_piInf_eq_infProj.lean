@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_de.Thm_GlobalTheory_KInfLines_piInf_eq_infProj
 -- name    : GlobalTheory.KInfLines.piInf_eq_infProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:25.713568+00:00
 -- url     : https://prove2.me/theorems/25deece2-b303-557b-83ef-bec15b8af7ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f1.Thm_GlobalTheory_CompanionTheory_WzFib_trace_nzx
 -- name    : GlobalTheory.CompanionTheory.WzFib.trace_nzx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:21.583922+00:00
 -- url     : https://prove2.me/theorems/b1f14cf5-09cb-5208-8291-d8d8db29e0db

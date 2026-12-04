@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_37.Thm_P2M_PositivityTheory_Rg_Rsw_L_LGoodEv_repr_map__cd78a3e4b17c
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LGoodEv_repr_map__cd78a3e4b17c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:55.073553+00:00
 -- url     : https://prove2.me/theorems/a337254c-75a7-5dc8-8109-0a954f23a05d

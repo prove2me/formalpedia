@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_71.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_sgn_star
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.sgn_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:23:18.477056+00:00
 -- url     : https://prove2.me/theorems/f371f535-5aee-5b5c-98eb-a8730091fde4

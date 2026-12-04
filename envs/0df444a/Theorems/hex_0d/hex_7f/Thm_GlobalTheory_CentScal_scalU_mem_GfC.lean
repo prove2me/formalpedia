@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7f.Thm_GlobalTheory_CentScal_scalU_mem_GfC
 -- name    : GlobalTheory.CentScal.scalU_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:32.72248+00:00
 -- url     : https://prove2.me/theorems/0d7fbce5-c27c-50b3-9a87-21f1c5110553

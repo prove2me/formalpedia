@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_bc.Thm_PositivityTheory_Rg_Rsw_L_LMajor_rowSB
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.rowSB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:30:38.951705+00:00
 -- url     : https://prove2.me/theorems/d5bca7cd-0fd6-5d63-9b82-4d564ff1c9b7

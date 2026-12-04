@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_41.Thm_GlobalTheory_HeckeLocN_CondConj_cond_over_conj
 -- name    : GlobalTheory.HeckeLocN.CondConj.cond_over_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:31:04.894867+00:00
 -- url     : https://prove2.me/theorems/2c410a92-21bc-55d0-a6e3-f08180cb8b5e

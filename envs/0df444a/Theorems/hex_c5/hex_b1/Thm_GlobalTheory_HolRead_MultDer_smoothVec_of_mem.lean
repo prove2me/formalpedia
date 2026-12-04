@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b1.Thm_GlobalTheory_HolRead_MultDer_smoothVec_of_mem
 -- name    : GlobalTheory.HolRead.MultDer.smoothVec_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:33:02.714526+00:00
 -- url     : https://prove2.me/theorems/c5b1e4e6-9d5a-553d-9efc-a260fa3d56e9

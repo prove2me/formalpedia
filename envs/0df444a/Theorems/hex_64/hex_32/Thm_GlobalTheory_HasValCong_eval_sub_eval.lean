@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_32.Thm_GlobalTheory_HasValCong_eval_sub_eval
 -- name    : GlobalTheory.HasValCong.eval_sub_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:50.659228+00:00
 -- url     : https://prove2.me/theorems/6432d259-bbc7-55e5-9a7f-bb432249e7ef

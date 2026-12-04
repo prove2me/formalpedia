@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b1.Thm_GlobalTheory_Core_Rk_IP_Cartan_herm_of_isCartanInv
 -- name    : GlobalTheory.Core.Rk.IP.Cartan.herm_of_isCartanInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:32.949482+00:00
 -- url     : https://prove2.me/theorems/72b143e2-9998-5edc-8801-f40307f9842d

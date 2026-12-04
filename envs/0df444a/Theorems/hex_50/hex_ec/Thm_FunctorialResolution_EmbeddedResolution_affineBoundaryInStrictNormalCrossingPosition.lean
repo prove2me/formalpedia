@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ec.Thm_FunctorialResolution_EmbeddedResolution_affineBoundaryInStrictNormalCrossingPosition
 -- name    : FunctorialResolution.EmbeddedResolution.affineBoundaryInStrictNormalCrossingPosition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:51:49.672485+00:00
 -- url     : https://prove2.me/theorems/50ecfe32-9b91-59f7-8f0e-e7e6427833ca

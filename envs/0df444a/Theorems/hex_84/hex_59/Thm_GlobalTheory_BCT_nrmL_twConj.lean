@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_59.Thm_GlobalTheory_BCT_nrmL_twConj
 -- name    : GlobalTheory.BCT.nrmL_twConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:33:30.465863+00:00
 -- url     : https://prove2.me/theorems/845970ee-1547-5193-9d3e-ebbb1922b342

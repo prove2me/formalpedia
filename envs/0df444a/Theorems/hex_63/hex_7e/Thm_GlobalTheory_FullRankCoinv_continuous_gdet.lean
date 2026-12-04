@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7e.Thm_GlobalTheory_FullRankCoinv_continuous_gdet
 -- name    : GlobalTheory.FullRankCoinv.continuous_gdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:48.674842+00:00
 -- url     : https://prove2.me/theorems/637e2686-2582-5abe-9ca7-886edc67e3ae

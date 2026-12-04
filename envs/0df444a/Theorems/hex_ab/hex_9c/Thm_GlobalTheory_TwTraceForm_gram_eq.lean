@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9c.Thm_GlobalTheory_TwTraceForm_gram_eq
 -- name    : GlobalTheory.TwTraceForm.gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:14:50.057483+00:00
 -- url     : https://prove2.me/theorems/ab9c0616-f08a-578b-9dcd-fc0096694e12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_61.Thm_GlobalTheory_FrameSubst_vecMul_bound_iff
 -- name    : GlobalTheory.FrameSubst.vecMul_bound_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:54.884749+00:00
 -- url     : https://prove2.me/theorems/f261b757-71dd-583b-b82a-ca41bbcdfd76

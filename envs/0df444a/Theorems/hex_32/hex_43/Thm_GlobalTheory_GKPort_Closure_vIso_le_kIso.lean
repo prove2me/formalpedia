@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_43.Thm_GlobalTheory_GKPort_Closure_vIso_le_kIso
 -- name    : GlobalTheory.GKPort.Closure.vIso_le_kIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:15.406094+00:00
 -- url     : https://prove2.me/theorems/3243494f-c5c6-58ad-942f-af2b3f5cc9f1

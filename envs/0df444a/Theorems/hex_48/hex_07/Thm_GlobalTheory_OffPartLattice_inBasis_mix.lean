@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_07.Thm_GlobalTheory_OffPartLattice_inBasis_mix
 -- name    : GlobalTheory.OffPartLattice.inBasis_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:00:38.012546+00:00
 -- url     : https://prove2.me/theorems/4807500d-c563-54c0-8389-ee4666d3341c

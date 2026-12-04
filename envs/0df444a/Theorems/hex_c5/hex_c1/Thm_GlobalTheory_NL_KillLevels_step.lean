@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c1.Thm_GlobalTheory_NL_KillLevels_step
 -- name    : GlobalTheory.NL.KillLevels.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:44.782936+00:00
 -- url     : https://prove2.me/theorems/c5c15a2a-5a68-5dc7-a7ff-a65d9986bfda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_48.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_gram_inf_fin
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.gram_inf_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:23:09.055344+00:00
 -- url     : https://prove2.me/theorems/36480e66-20f3-5635-9b60-08a5089db038

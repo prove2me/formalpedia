@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_25.Thm_GlobalTheory_FullRankCoinv_continuous_of_mul_right_inv
 -- name    : GlobalTheory.FullRankCoinv.continuous_of_mul_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:39:18.333839+00:00
 -- url     : https://prove2.me/theorems/7425f437-67a7-5546-9ce5-2a044c4ef244

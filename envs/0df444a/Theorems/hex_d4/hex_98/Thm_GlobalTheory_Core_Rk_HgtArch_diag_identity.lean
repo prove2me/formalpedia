@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_98.Thm_GlobalTheory_Core_Rk_HgtArch_diag_identity
 -- name    : GlobalTheory.Core.Rk.HgtArch.diag_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:41.95995+00:00
 -- url     : https://prove2.me/theorems/d498a463-285e-52a5-af8c-4eddbfa6eb2c

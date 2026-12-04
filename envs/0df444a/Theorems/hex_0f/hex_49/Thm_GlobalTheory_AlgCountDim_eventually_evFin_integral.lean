@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_49.Thm_GlobalTheory_AlgCountDim_eventually_evFin_integral
 -- name    : GlobalTheory.AlgCountDim.eventually_evFin_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:36.226825+00:00
 -- url     : https://prove2.me/theorems/0f49306d-8bcd-5cfc-8d00-ff665122f1d6

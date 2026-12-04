@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_46.Thm_GlobalTheory_CompanionTheory_EisUnfold_Parts_xPart_zy_mul
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Parts.xPart_zy_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:59:00.813341+00:00
 -- url     : https://prove2.me/theorems/bc46e945-7e32-55d0-9512-ac94340f4ccb

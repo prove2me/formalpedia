@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_87.Thm_GlobalTheory_RealLift_KLineProof_Jm_map_star
 -- name    : GlobalTheory.RealLift.KLineProof.Jm_map_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:40:23.764595+00:00
 -- url     : https://prove2.me/theorems/db871b1b-610f-50ff-8cc7-fb792ebfcf07

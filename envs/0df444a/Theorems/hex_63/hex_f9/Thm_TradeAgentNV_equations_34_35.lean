@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f9.Thm_TradeAgentNV_equations_34_35
 -- name    : TradeAgentNV.equations_34_35
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T10:31:09.496064+00:00
 -- url     : https://prove2.me/theorems/63f9b93d-d975-4a75-8b02-3020287d45b5

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for FiniteEnergyPlane.exists_tendsto_boundary_puncture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-04T13:20:07.72858+00:00
 -- url     : https://prove2.me/submissions/4657aa41-e03d-41c1-a7be-008516c70715
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_53.hex_81.Thm_FiniteEnergyPlane_tendsto_norm_sub_one_mul_fderiv_boundary_puncture

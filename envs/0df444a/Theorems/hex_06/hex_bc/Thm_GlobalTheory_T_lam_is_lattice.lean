@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bc.Thm_GlobalTheory_T_lam_is_lattice
 -- name    : GlobalTheory.T.lam_is_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:22:46.343381+00:00
 -- url     : https://prove2.me/theorems/06bc7d80-d6dd-549f-a9f1-2fb7ac2086f3

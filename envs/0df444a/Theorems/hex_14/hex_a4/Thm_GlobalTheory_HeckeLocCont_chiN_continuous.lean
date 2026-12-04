@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a4.Thm_GlobalTheory_HeckeLocCont_chiN_continuous
 -- name    : GlobalTheory.HeckeLocCont.chiN_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:13.21426+00:00
 -- url     : https://prove2.me/theorems/14a44619-3ef5-5eaf-90c7-912a38c0d6d6

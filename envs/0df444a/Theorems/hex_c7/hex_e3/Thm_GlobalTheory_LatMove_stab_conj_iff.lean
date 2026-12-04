@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e3.Thm_GlobalTheory_LatMove_stab_conj_iff
 -- name    : GlobalTheory.LatMove.stab_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:45:17.547569+00:00
 -- url     : https://prove2.me/theorems/c7e33f6e-4045-511f-9155-4762f5d2edf1

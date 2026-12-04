@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_26.Thm_GlobalTheory_TrMult_OneLevel_isClosed_levelAd
 -- name    : GlobalTheory.TrMult.OneLevel.isClosed_levelAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:10:53.09379+00:00
 -- url     : https://prove2.me/theorems/022677a3-2bc1-5557-a207-ac2c4b625121

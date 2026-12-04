@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_78.Thm_PositivityTheory_Rg_Rsw_L_LWa1_sig_ne
 -- name    : PositivityTheory.Rg.Rsw.L.LWa1.sig_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:10.512757+00:00
 -- url     : https://prove2.me/theorems/7d785594-ccc3-544a-8824-2cb83503eb71

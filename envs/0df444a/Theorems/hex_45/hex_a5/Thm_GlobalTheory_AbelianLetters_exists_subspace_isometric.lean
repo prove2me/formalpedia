@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a5.Thm_GlobalTheory_AbelianLetters_exists_subspace_isometric
 -- name    : GlobalTheory.AbelianLetters.exists_subspace_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:47:34.050196+00:00
 -- url     : https://prove2.me/theorems/45a5f0b4-46fd-5c48-9edf-28e29ee15d66

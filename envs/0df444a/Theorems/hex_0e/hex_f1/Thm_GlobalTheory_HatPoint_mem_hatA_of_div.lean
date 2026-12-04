@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f1.Thm_GlobalTheory_HatPoint_mem_hatA_of_div
 -- name    : GlobalTheory.HatPoint.mem_hatA_of_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:11:26.715626+00:00
 -- url     : https://prove2.me/theorems/0ef11059-9b6f-5942-8c38-0bee1fc6cef1

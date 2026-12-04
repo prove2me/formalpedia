@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b6.Thm_GlobalTheory_T_inversePartialFourierSum_comp_fromBlocks
 -- name    : GlobalTheory.T.inversePartialFourierSum_comp_fromBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:17:54.161502+00:00
 -- url     : https://prove2.me/theorems/9fb66a4e-7bc9-5c83-ab89-ac6c41ca662b

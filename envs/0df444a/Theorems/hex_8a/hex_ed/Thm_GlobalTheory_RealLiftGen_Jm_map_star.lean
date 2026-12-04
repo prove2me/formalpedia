@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ed.Thm_GlobalTheory_RealLiftGen_Jm_map_star
 -- name    : GlobalTheory.RealLiftGen.Jm_map_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:40:45.541963+00:00
 -- url     : https://prove2.me/theorems/8aed7011-3d66-57a0-8a68-92bff55508b7

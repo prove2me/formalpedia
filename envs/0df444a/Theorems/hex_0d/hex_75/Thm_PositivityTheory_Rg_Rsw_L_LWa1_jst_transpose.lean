@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_75.Thm_PositivityTheory_Rg_Rsw_L_LWa1_jst_transpose
 -- name    : PositivityTheory.Rg.Rsw.L.LWa1.jst_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:42.825651+00:00
 -- url     : https://prove2.me/theorems/0d75b2d5-f64f-558c-a892-89f0fb2019c3

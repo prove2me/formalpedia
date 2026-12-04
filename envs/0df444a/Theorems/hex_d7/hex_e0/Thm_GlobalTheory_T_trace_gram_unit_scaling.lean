@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e0.Thm_GlobalTheory_T_trace_gram_unit_scaling
 -- name    : GlobalTheory.T.trace_gram_unit_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:11:28.845946+00:00
 -- url     : https://prove2.me/theorems/d7e041a7-a318-592c-a65e-cb68cbfd8d6d

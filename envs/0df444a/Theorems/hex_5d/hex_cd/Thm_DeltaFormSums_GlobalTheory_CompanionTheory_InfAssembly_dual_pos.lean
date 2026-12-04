@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cd.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_dual_pos
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.dual_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:03.058524+00:00
 -- url     : https://prove2.me/theorems/5dcd0882-71cc-52da-baae-d24963fdc7a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_eb.Thm_GlobalTheory_HalfSeparate_exists_open_separated
 -- name    : GlobalTheory.HalfSeparate.exists_open_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:04:33.777341+00:00
 -- url     : https://prove2.me/theorems/e1eb5a0d-5841-5457-888e-189041a44ba1

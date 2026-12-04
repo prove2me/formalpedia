@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e4.Thm_GlobalTheory_PureDS_comb_inl
 -- name    : GlobalTheory.PureDS.comb_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:14:39.924014+00:00
 -- url     : https://prove2.me/theorems/bce435af-e0d5-53d4-9a7a-a4bc409435c7

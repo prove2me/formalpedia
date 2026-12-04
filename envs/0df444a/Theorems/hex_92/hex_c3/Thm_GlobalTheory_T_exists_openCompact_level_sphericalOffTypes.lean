@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c3.Thm_GlobalTheory_T_exists_openCompact_level_sphericalOffTypes
 -- name    : GlobalTheory.T.exists_openCompact_level_sphericalOffTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:57.849798+00:00
 -- url     : https://prove2.me/theorems/92c31458-d585-5699-9946-34423df3e52c

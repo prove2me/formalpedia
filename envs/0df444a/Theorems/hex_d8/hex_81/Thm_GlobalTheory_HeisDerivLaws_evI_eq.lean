@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_81.Thm_GlobalTheory_HeisDerivLaws_evI_eq
 -- name    : GlobalTheory.HeisDerivLaws.evI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:41:12.978897+00:00
 -- url     : https://prove2.me/theorems/d881a059-c909-5085-988a-9bc2b8954eed

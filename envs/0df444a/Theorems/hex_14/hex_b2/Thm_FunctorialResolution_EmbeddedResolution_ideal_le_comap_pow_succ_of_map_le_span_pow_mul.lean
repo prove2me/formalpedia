@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b2.Thm_FunctorialResolution_EmbeddedResolution_ideal_le_comap_pow_succ_of_map_le_span_pow_mul
 -- name    : FunctorialResolution.EmbeddedResolution.ideal_le_comap_pow_succ_of_map_le_span_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:55.009002+00:00
 -- url     : https://prove2.me/theorems/14b22e35-b62b-5257-842b-6cf4cb9ba354

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_55.Thm_GlobalTheory_RealLiftGen_map_star_mul
 -- name    : GlobalTheory.RealLiftGen.map_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:36.030812+00:00
 -- url     : https://prove2.me/theorems/385535f8-9e9b-53fd-bcb2-891c417268e7

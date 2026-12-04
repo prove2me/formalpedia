@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_57.Thm_GlobalTheory_EtC_b5
 -- name    : GlobalTheory.EtC.b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:48:29.398129+00:00
 -- url     : https://prove2.me/theorems/8057edf2-b918-560c-bf3d-5c4ecb1a180e

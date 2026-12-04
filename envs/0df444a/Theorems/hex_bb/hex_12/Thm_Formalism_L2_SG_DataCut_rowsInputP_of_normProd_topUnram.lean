@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_12.Thm_Formalism_L2_SG_DataCut_rowsInputP_of_normProd_topUnram
 -- name    : Formalism.L2.SG.DataCut.rowsInputP_of_normProd_topUnram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:10.646485+00:00
 -- url     : https://prove2.me/theorems/bb124e07-66ed-5eac-8f1e-ec80882ea681

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1b.Thm_P2M_PositivityTheory_Rg_Sw_Glob_PlaceFactsH_compAt_mul__5f124fd42843
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_PlaceFactsH_compAt_mul__5f124fd42843
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:56:24.74718+00:00
 -- url     : https://prove2.me/theorems/b21b5446-2807-57ef-b864-d6c38e23eb30

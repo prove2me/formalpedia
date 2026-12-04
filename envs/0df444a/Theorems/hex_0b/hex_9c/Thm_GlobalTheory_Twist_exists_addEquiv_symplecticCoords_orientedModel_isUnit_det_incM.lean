@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9c.Thm_GlobalTheory_Twist_exists_addEquiv_symplecticCoords_orientedModel_isUnit_det_incM
 -- name    : GlobalTheory.Twist.exists_addEquiv_symplecticCoords_orientedModel.isUnit_det_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:44.954847+00:00
 -- url     : https://prove2.me/theorems/0b9cb84a-ea14-5971-ad3d-4e7216938b82

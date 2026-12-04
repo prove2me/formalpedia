@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_09.Thm_GlobalTheory_TopZeroFirst_colAt_firstPt
 -- name    : GlobalTheory.TopZeroFirst.colAt_firstPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:56:00.456854+00:00
 -- url     : https://prove2.me/theorems/ba0999d5-cb6e-5e39-8d1f-03db9856a67b

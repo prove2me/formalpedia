@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c1.Thm_GlobalTheory_HarmLift_isKC_Eab
 -- name    : GlobalTheory.HarmLift.isKC_Eab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:07.125701+00:00
 -- url     : https://prove2.me/theorems/4cc17c79-e6df-5f57-98b1-aa86dcafbca4

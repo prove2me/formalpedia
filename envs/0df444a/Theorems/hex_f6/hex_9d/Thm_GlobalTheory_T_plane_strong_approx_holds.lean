@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9d.Thm_GlobalTheory_T_plane_strong_approx_holds
 -- name    : GlobalTheory.T.plane_strong_approx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:31:03.533777+00:00
 -- url     : https://prove2.me/theorems/f69d09e9-f2c9-5d98-b741-6860ad43f3ae

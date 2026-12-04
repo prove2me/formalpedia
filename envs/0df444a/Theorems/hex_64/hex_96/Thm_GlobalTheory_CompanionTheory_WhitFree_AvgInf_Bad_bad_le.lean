@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_96.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Bad_bad_le
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Bad.bad_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:04:59.006132+00:00
 -- url     : https://prove2.me/theorems/6496db0c-cb66-5ee8-9171-4ef2c5588e05

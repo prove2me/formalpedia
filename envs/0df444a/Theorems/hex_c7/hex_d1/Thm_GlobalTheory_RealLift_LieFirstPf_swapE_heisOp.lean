@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d1.Thm_GlobalTheory_RealLift_LieFirstPf_swapE_heisOp
 -- name    : GlobalTheory.RealLift.LieFirstPf.swapE_heisOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:54.370304+00:00
 -- url     : https://prove2.me/theorems/c7d14a4b-e56e-51f3-973f-e3bc42fd9257

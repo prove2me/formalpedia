@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b0.Thm_GlobalTheory_Core_Rk_IP_dSfun_analytic_ne_zero
 -- name    : GlobalTheory.Core.Rk.IP.dSfun_analytic_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:14.463898+00:00
 -- url     : https://prove2.me/theorems/2ab018a9-be11-5dfe-8616-d90156141034

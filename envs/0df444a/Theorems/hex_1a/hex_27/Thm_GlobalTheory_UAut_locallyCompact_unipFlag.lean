@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_27.Thm_GlobalTheory_UAut_locallyCompact_unipFlag
 -- name    : GlobalTheory.UAut.locallyCompact_unipFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:20:17.880482+00:00
 -- url     : https://prove2.me/theorems/1a27a35f-aa9e-53e7-9b66-d8ab0d57b5b7

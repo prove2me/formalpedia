@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_bb.Thm_GlobalTheory_FlagChange_exists_chg
 -- name    : GlobalTheory.FlagChange.exists_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:12.808488+00:00
 -- url     : https://prove2.me/theorems/14bbde92-b101-5b54-97ba-d060fd254d2a

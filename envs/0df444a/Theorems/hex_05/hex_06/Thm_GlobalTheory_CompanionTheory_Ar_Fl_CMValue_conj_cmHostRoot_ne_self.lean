@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_Fl_CMValue_conj_cmHostRoot_ne_self
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.CMValue.conj_cmHostRoot_ne_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:29:08.171963+00:00
 -- url     : https://prove2.me/theorems/05061bd1-3c3c-5205-af5c-4d44aa01dfcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fb.Thm_GlobalTheory_SliceExt_exists_extend
 -- name    : GlobalTheory.SliceExt.exists_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:38:23.902497+00:00
 -- url     : https://prove2.me/theorems/89fbd263-3b30-540d-88e4-077805a5babf

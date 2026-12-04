@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_74.Thm_GlobalTheory_CompanionTheory_LieCurve_exists_curve
 -- name    : GlobalTheory.CompanionTheory.LieCurve.exists_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:58.040564+00:00
 -- url     : https://prove2.me/theorems/9674b042-a692-5e32-987c-6ef9474ca2a5

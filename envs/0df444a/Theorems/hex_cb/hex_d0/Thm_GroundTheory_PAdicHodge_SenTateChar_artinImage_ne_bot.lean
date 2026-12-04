@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d0.Thm_GroundTheory_PAdicHodge_SenTateChar_artinImage_ne_bot
 -- name    : GroundTheory.PAdicHodge.SenTateChar.artinImage_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:48:03.27221+00:00
 -- url     : https://prove2.me/theorems/cbd04b45-26e7-53e5-ab85-114706889df8

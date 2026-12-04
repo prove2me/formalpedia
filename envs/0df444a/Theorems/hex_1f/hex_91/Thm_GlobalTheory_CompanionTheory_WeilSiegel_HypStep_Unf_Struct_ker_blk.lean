@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_91.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_ker_blk
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.ker_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:28.062392+00:00
 -- url     : https://prove2.me/theorems/1f916fd1-6b7a-57d8-9baa-30e09d52bb0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_63.Thm_PositivityTheory_jumpWindows_CornerGLContinuity_gf_ext
 -- name    : PositivityTheory.jumpWindows.CornerGLContinuity.gf_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:15.415942+00:00
 -- url     : https://prove2.me/theorems/ad63be9d-8ff3-5d95-add2-e27ca1282072

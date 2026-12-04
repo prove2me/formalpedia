@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c5.Thm_GlobalTheory_CompanionTheory_CMMirror_bdet_val
 -- name    : GlobalTheory.CompanionTheory.CMMirror.bdet_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:46.641717+00:00
 -- url     : https://prove2.me/theorems/e5c564f3-eeaf-5d68-b5c0-0634c3cfedfd

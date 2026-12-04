@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_23.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_cplx_identity
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.cplx_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:23.826932+00:00
 -- url     : https://prove2.me/theorems/c523121c-5c12-58c9-8c0b-2b62d81568b3

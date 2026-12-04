@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6f.Thm_GlobalTheory_AdelMatLat_finite_bad_smul_incM
 -- name    : GlobalTheory.AdelMatLat.finite_bad_smul_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:32:10.736979+00:00
 -- url     : https://prove2.me/theorems/6c6f87ef-485a-52b0-9c42-895943e2af40

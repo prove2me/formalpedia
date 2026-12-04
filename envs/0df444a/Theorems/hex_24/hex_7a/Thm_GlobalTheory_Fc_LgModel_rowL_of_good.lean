@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_7a.Thm_GlobalTheory_Fc_LgModel_rowL_of_good
 -- name    : GlobalTheory.Fc.LgModel.rowL_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:10.433484+00:00
 -- url     : https://prove2.me/theorems/247af40d-cb9d-555a-80dc-8b9956abce43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fa.Thm_GlobalTheory_RealLift_OneParam_im_ne_zero
 -- name    : GlobalTheory.RealLift.OneParam.im_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:42.995952+00:00
 -- url     : https://prove2.me/theorems/bbfaf5e0-8f2a-59d1-9f5a-1d29020064d4

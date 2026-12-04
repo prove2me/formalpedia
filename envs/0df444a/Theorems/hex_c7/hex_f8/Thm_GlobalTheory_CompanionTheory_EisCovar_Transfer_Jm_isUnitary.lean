@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f8.Thm_GlobalTheory_CompanionTheory_EisCovar_Transfer_Jm_isUnitary
 -- name    : GlobalTheory.CompanionTheory.EisCovar.Transfer.Jm_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:42:53.889678+00:00
 -- url     : https://prove2.me/theorems/c7f8f5f6-1101-53ef-be25-90b232c914d1

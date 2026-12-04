@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bb.Thm_FunctorialResolution_EmbeddedResolution_mem_orderAtLeastLocus_base_of_mem_orderAtLeastLocus_transform
 -- name    : FunctorialResolution.EmbeddedResolution.mem_orderAtLeastLocus_base_of_mem_orderAtLeastLocus_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:57:18.90401+00:00
 -- url     : https://prove2.me/theorems/d2bb81e8-c032-5187-b896-df033d2c421c

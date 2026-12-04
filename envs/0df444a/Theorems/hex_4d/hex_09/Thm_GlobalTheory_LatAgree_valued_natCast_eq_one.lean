@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_09.Thm_GlobalTheory_LatAgree_valued_natCast_eq_one
 -- name    : GlobalTheory.LatAgree.valued_natCast_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:17.83708+00:00
 -- url     : https://prove2.me/theorems/4d093e94-60f2-5f4e-ad9f-28bb56cb1c0e

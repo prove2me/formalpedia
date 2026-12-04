@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_78.Thm_GlobalTheory_RealLift_HermitianFrameExistence_map_star_trip
 -- name    : GlobalTheory.RealLift.HermitianFrameExistence.map_star_trip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:06.893469+00:00
 -- url     : https://prove2.me/theorems/4578f735-1028-5207-8155-4b59682082e3

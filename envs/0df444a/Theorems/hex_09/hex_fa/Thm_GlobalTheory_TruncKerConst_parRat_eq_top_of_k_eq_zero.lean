@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_fa.Thm_GlobalTheory_TruncKerConst_parRat_eq_top_of_k_eq_zero
 -- name    : GlobalTheory.TruncKerConst.parRat_eq_top_of_k_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:19:23.297972+00:00
 -- url     : https://prove2.me/theorems/09fa880c-3e58-5497-afd5-46247e27216c

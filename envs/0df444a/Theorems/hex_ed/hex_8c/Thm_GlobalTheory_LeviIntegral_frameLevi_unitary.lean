@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8c.Thm_GlobalTheory_LeviIntegral_frameLevi_unitary
 -- name    : GlobalTheory.LeviIntegral.frameLevi_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:04.888853+00:00
 -- url     : https://prove2.me/theorems/ed8c2f04-a330-5310-a6b4-cb4dac23a681

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d3.Thm_PositivityTheory_Rg_Rsw_L_LWa1_jst_map
 -- name    : PositivityTheory.Rg.Rsw.L.LWa1.jst_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:41.239096+00:00
 -- url     : https://prove2.me/theorems/69d3a787-81fe-50cc-b894-3b431c4c87c6

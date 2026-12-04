@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9c.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Phase_adelic_phase_split
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Phase.adelic_phase_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:47:57.012736+00:00
 -- url     : https://prove2.me/theorems/469cc660-7122-53ae-ae2d-6efa291b006a

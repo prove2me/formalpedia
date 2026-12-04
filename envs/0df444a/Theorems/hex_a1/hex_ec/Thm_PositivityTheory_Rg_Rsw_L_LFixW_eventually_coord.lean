@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ec.Thm_PositivityTheory_Rg_Rsw_L_LFixW_eventually_coord
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.eventually_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:00.935488+00:00
 -- url     : https://prove2.me/theorems/a1ece6cb-bef5-58ed-a4e3-239cc9a55400

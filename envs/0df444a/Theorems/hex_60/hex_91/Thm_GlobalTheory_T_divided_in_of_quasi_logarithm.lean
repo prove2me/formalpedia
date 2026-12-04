@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_91.Thm_GlobalTheory_T_divided_in_of_quasi_logarithm
 -- name    : GlobalTheory.T.divided_in_of_quasi_logarithm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:13:44.486466+00:00
 -- url     : https://prove2.me/theorems/609146fb-7742-5fb2-bd1c-ec233e33ab8e

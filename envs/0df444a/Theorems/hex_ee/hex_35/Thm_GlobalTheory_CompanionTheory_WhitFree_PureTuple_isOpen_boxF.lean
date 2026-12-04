@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_35.Thm_GlobalTheory_CompanionTheory_WhitFree_PureTuple_isOpen_boxF
 -- name    : GlobalTheory.CompanionTheory.WhitFree.PureTuple.isOpen_boxF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:55:44.825739+00:00
 -- url     : https://prove2.me/theorems/ee35c437-aec1-594e-ba6a-e47c59af6b8c

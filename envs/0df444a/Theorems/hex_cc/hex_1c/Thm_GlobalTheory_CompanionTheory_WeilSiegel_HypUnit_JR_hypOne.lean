@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1c.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypUnit_JR_hypOne
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypUnit.JR_hypOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:20:26.847503+00:00
 -- url     : https://prove2.me/theorems/cc1c8d39-d075-5ca6-afcb-967a0250faf5

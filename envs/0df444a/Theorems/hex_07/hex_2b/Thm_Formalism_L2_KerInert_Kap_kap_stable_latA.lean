@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2b.Thm_Formalism_L2_KerInert_Kap_kap_stable_latA
 -- name    : Formalism.L2.KerInert.Kap.kap_stable_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:43:53.842135+00:00
 -- url     : https://prove2.me/theorems/072bb9ae-4620-5f87-b09a-82c67d46eff6

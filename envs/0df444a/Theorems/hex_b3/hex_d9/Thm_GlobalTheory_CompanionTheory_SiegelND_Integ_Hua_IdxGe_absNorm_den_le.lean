@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d9.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_IdxGe_absNorm_den_le
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.IdxGe.absNorm_den_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:07:29.842509+00:00
 -- url     : https://prove2.me/theorems/b3d90669-449e-59ec-bc2a-d423ab399b0a

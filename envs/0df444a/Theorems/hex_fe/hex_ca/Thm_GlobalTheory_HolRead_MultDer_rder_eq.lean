@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ca.Thm_GlobalTheory_HolRead_MultDer_rder_eq
 -- name    : GlobalTheory.HolRead.MultDer.rder_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:33:09.367821+00:00
 -- url     : https://prove2.me/theorems/feca9a26-425a-5d35-89a5-e772da13a25e

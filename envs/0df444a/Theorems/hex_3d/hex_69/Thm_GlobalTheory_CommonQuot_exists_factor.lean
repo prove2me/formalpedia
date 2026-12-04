@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_69.Thm_GlobalTheory_CommonQuot_exists_factor
 -- name    : GlobalTheory.CommonQuot.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:42:03.978079+00:00
 -- url     : https://prove2.me/theorems/3d69c228-1168-5bf9-abca-a3444e2ae6d5

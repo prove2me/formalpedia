@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9e.Thm_GlobalTheory_HolRead_Holo_differentiableAt_unit
 -- name    : GlobalTheory.HolRead.Holo.differentiableAt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:51:55.056308+00:00
 -- url     : https://prove2.me/theorems/859e9ef2-d021-5596-986f-54c8d1b6c5de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c6.Thm_Formalism_L2_KerInert_RepComb_laFacts_of_adm
 -- name    : Formalism.L2.KerInert.RepComb.laFacts_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:14:17.974806+00:00
 -- url     : https://prove2.me/theorems/24c65760-d680-5aa7-ab36-bf299f0ed967

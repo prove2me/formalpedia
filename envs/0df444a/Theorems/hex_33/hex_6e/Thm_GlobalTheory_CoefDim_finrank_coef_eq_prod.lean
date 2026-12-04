@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6e.Thm_GlobalTheory_CoefDim_finrank_coef_eq_prod
 -- name    : GlobalTheory.CoefDim.finrank_coef_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:42:51.994593+00:00
 -- url     : https://prove2.me/theorems/336e253f-1a7a-59b0-916a-a2b7bd0a301f

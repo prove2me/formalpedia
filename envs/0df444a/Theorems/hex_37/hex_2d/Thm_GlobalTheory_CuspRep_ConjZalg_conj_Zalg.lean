@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2d.Thm_GlobalTheory_CuspRep_ConjZalg_conj_Zalg
 -- name    : GlobalTheory.CuspRep.ConjZalg.conj_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:50.160731+00:00
 -- url     : https://prove2.me/theorems/372d06c0-7e86-5103-af17-56d98a886c2e

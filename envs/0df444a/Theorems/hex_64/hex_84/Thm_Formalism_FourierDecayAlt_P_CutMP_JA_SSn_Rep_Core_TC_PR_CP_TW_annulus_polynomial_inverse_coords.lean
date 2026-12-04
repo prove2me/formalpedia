@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_84.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_CP_TW_annulus_polynomial_inverse_coords
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.TW.annulus_polynomial_inverse_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:48:35.830596+00:00
 -- url     : https://prove2.me/theorems/648490c7-316d-56d7-b41b-ba304ebe78cf

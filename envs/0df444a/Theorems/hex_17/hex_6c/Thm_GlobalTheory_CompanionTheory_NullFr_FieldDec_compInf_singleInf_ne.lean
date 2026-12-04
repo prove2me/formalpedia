@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6c.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_compInf_singleInf_ne
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.compInf_singleInf_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:31.208422+00:00
 -- url     : https://prove2.me/theorems/176cd686-08b8-517c-a24c-55bbc7137754

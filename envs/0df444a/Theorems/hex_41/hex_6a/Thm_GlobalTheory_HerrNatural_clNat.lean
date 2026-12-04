@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6a.Thm_GlobalTheory_HerrNatural_clNat
 -- name    : GlobalTheory.HerrNatural.clNat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:14:07.600596+00:00
 -- url     : https://prove2.me/theorems/416aab38-3a46-484a-92ad-86cb51f86940

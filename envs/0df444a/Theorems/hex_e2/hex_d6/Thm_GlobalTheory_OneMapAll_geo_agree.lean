@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d6.Thm_GlobalTheory_OneMapAll_geo_agree
 -- name    : GlobalTheory.OneMapAll.geo_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:55:25.147935+00:00
 -- url     : https://prove2.me/theorems/e2d6f80b-692a-5755-84a6-6a5c07ddb303

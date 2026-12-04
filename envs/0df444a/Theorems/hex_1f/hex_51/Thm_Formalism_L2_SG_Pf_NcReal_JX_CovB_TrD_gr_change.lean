@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_51.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_gr_change
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.gr_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:16:14.652278+00:00
 -- url     : https://prove2.me/theorems/1f513ecf-32c3-5228-b3c4-64e0a03f3cbc

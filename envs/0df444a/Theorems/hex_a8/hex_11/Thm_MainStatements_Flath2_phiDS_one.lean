@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_11.Thm_MainStatements_Flath2_phiDS_one
 -- name    : MainStatements.Flath2.phiDS_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:31.12453+00:00
 -- url     : https://prove2.me/theorems/a811d267-d78a-5321-b246-82de345f59ac

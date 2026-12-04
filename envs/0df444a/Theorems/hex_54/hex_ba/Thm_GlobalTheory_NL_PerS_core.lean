@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ba.Thm_GlobalTheory_NL_PerS_core
 -- name    : GlobalTheory.NL.PerS.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:17:59.166914+00:00
 -- url     : https://prove2.me/theorems/54ba3f0c-bf59-5ea3-a9b2-533cc0da8d48

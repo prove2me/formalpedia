@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f0.Thm_GlobalTheory_SstPer_Cob_aDp_zA_ecoef
 -- name    : GlobalTheory.SstPer.Cob.aDp_zA_ecoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:31.597981+00:00
 -- url     : https://prove2.me/theorems/0df01cda-b2e6-50aa-af65-eb8c9cd94640

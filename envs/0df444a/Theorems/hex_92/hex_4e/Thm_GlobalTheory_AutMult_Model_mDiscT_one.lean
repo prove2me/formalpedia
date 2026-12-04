@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4e.Thm_GlobalTheory_AutMult_Model_mDiscT_one
 -- name    : GlobalTheory.AutMult.Model.mDiscT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:00:55.466034+00:00
 -- url     : https://prove2.me/theorems/924e7219-c793-56db-93bd-b2031ac27251

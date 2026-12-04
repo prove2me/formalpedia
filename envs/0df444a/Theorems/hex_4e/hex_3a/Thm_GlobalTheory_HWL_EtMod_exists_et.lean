@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3a.Thm_GlobalTheory_HWL_EtMod_exists_et
 -- name    : GlobalTheory.HWL.EtMod.exists_et
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:21:36.315376+00:00
 -- url     : https://prove2.me/theorems/4e3a3c09-f50e-58b6-a626-2af7051ba467

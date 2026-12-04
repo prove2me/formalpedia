@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cf.Thm_GlobalTheory_CompanionTheory_EpsteinThetaC_continuous_translatedIntegrand
 -- name    : GlobalTheory.CompanionTheory.EpsteinThetaC.continuous_translatedIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:03:27.778286+00:00
 -- url     : https://prove2.me/theorems/84cfe24b-ab3a-5940-8237-6f8e6de64391

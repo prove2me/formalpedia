@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_92.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_vfX_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.vfX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:29.190486+00:00
 -- url     : https://prove2.me/theorems/8b923143-1bd3-556f-b833-a20638e3f386

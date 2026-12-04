@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_72.Thm_P2M_GlobalTheory_CommonQuot_isKC_pos__16ffb3a07d0e
 -- name    : P2M_GlobalTheory_CommonQuot_isKC_pos__16ffb3a07d0e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:41:51.520197+00:00
 -- url     : https://prove2.me/theorems/4d72f447-1eb6-5794-b7ea-3cb362afbf5e

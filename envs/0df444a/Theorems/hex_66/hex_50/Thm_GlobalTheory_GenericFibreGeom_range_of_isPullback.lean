@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_50.Thm_GlobalTheory_GenericFibreGeom_range_of_isPullback
 -- name    : GlobalTheory.GenericFibreGeom.range_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:10.173157+00:00
 -- url     : https://prove2.me/theorems/66503e9f-8089-5761-8ad3-878420f06a26

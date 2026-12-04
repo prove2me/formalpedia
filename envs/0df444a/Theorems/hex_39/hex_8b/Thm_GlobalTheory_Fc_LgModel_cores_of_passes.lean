@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8b.Thm_GlobalTheory_Fc_LgModel_cores_of_passes
 -- name    : GlobalTheory.Fc.LgModel.cores_of_passes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:52.105479+00:00
 -- url     : https://prove2.me/theorems/398b17bd-894e-5d39-b87d-b6bec1ad5e80

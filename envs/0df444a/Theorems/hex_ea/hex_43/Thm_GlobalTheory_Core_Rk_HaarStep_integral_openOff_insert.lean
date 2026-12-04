@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_43.Thm_GlobalTheory_Core_Rk_HaarStep_integral_openOff_insert
 -- name    : GlobalTheory.Core.Rk.HaarStep.integral_openOff_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:03.978491+00:00
 -- url     : https://prove2.me/theorems/ea43872b-f35c-5843-8187-4644ea792501

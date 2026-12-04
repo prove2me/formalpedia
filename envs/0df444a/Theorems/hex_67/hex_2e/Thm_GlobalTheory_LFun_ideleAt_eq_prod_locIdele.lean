@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2e.Thm_GlobalTheory_LFun_ideleAt_eq_prod_locIdele
 -- name    : GlobalTheory.LFun.ideleAt_eq_prod_locIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:27:45.828012+00:00
 -- url     : https://prove2.me/theorems/672e7fa3-7fc2-5aba-9d21-4ac9cc12465e

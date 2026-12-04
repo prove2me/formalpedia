@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6f.Thm_GlobalTheory_ArchVanish_quotInt_cent_eq_zero_of_arch
 -- name    : GlobalTheory.ArchVanish.quotInt_cent_eq_zero_of_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:16:36.648795+00:00
 -- url     : https://prove2.me/theorems/476f89cd-749e-557d-ba81-7b25e071c73b

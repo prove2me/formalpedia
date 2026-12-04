@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b5.Thm_Formalism_L2_AlgTh_XiTorsion_q_int
 -- name    : Formalism.L2.AlgTh.XiTorsion.q_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:15:32.743314+00:00
 -- url     : https://prove2.me/theorems/83b517b3-22df-5d49-a98e-a869d4d6bbe6

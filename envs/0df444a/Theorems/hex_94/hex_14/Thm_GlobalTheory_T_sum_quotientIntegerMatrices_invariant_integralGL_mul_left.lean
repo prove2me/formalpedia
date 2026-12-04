@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_14.Thm_GlobalTheory_T_sum_quotientIntegerMatrices_invariant_integralGL_mul_left
 -- name    : GlobalTheory.T.sum_quotientIntegerMatrices_invariant_integralGL_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:01:33.229129+00:00
 -- url     : https://prove2.me/theorems/9414888f-0f7f-5821-a1d5-add6fd4b8ab5

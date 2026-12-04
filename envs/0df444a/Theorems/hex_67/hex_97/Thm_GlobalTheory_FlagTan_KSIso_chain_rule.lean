@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_97.Thm_GlobalTheory_FlagTan_KSIso_chain_rule
 -- name    : GlobalTheory.FlagTan.KSIso.chain_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:27.003853+00:00
 -- url     : https://prove2.me/theorems/67978789-c841-5211-a3d9-fa5f4c13b1d2

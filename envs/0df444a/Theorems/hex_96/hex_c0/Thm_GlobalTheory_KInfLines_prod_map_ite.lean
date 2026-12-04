@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c0.Thm_GlobalTheory_KInfLines_prod_map_ite
 -- name    : GlobalTheory.KInfLines.prod_map_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:06.054535+00:00
 -- url     : https://prove2.me/theorems/96c0f95c-37e6-5738-a82b-e676395eb3bd

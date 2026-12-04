@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_af.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_actW_iotaR
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.actW_iotaR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:38.52233+00:00
 -- url     : https://prove2.me/theorems/13af3b5d-066e-5b63-81b8-ef234ae0a6e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f7.Thm_GlobalTheory_RealPlaceCentraliser_isUnit_of_isIsom
 -- name    : GlobalTheory.RealPlaceCentraliser.isUnit_of_isIsom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:10:30.418672+00:00
 -- url     : https://prove2.me/theorems/7ff7d4af-acbf-50f6-a501-49b00d16a147

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_96.Thm_GlobalTheory_T_finite_part_open
 -- name    : GlobalTheory.T.finite_part_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:07.784661+00:00
 -- url     : https://prove2.me/theorems/6f963dd1-77bd-5867-a3fe-206cab413330

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_36.Thm_GlobalTheory_T_primitive_vector_extends_hyperbolic
 -- name    : GlobalTheory.T.primitive_vector_extends_hyperbolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:23:01.23574+00:00
 -- url     : https://prove2.me/theorems/7336bae1-ba6b-5a0a-af4d-33122f5fe670

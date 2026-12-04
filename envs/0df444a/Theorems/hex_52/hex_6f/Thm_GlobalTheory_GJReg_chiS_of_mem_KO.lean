@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6f.Thm_GlobalTheory_GJReg_chiS_of_mem_KO
 -- name    : GlobalTheory.GJReg.chiS_of_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:32.591587+00:00
 -- url     : https://prove2.me/theorems/526f43c5-e330-54da-97d0-230def9b83a4

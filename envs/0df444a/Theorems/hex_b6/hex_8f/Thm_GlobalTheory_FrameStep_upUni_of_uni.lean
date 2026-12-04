@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8f.Thm_GlobalTheory_FrameStep_upUni_of_uni
 -- name    : GlobalTheory.FrameStep.upUni_of_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:52.433108+00:00
 -- url     : https://prove2.me/theorems/b68f9949-a912-51a4-b65e-38875b0add1f

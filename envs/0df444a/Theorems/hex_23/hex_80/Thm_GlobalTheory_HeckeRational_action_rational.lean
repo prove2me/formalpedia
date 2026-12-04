@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_80.Thm_GlobalTheory_HeckeRational_action_rational
 -- name    : GlobalTheory.HeckeRational.action_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:41:18.188276+00:00
 -- url     : https://prove2.me/theorems/23807477-25e6-5644-a80e-d59322476ca0

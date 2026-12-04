@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_95.Thm_GlobalTheory_LeviSign_sign_ne_zero
 -- name    : GlobalTheory.LeviSign.sign_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:16:57.27115+00:00
 -- url     : https://prove2.me/theorems/7695103f-dbee-51f3-9eb5-2dd6a16ab069

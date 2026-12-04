@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_40.Thm_PositivityTheory_jumpWindows_AveragingProjection_P_zero
 -- name    : PositivityTheory.jumpWindows.AveragingProjection.P_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:21:01.232802+00:00
 -- url     : https://prove2.me/theorems/c4400973-26d8-59a2-924e-84cb24387951

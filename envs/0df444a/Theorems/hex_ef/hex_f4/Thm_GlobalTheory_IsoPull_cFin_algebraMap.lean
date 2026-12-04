@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f4.Thm_GlobalTheory_IsoPull_cFin_algebraMap
 -- name    : GlobalTheory.IsoPull.cFin_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:43.309583+00:00
 -- url     : https://prove2.me/theorems/eff49c3f-3316-57a6-b6b2-514e930b62e0

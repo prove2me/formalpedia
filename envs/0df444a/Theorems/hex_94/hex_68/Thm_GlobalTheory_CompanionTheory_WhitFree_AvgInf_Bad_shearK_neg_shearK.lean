@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_68.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Bad_shearK_neg_shearK
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Bad.shearK_neg_shearK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:05:08.023149+00:00
 -- url     : https://prove2.me/theorems/94686e1a-b1fd-5ae9-8dfa-15c049a32b3d

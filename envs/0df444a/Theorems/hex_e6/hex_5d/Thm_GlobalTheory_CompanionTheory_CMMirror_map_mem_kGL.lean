@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5d.Thm_GlobalTheory_CompanionTheory_CMMirror_map_mem_kGL
 -- name    : GlobalTheory.CompanionTheory.CMMirror.map_mem_kGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:52.245597+00:00
 -- url     : https://prove2.me/theorems/e65d0778-0216-509a-a466-a78926bad18e

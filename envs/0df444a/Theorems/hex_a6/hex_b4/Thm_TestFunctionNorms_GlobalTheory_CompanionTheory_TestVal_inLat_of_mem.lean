@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b4.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_inLat_of_mem
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.inLat_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:31.026697+00:00
 -- url     : https://prove2.me/theorems/a6b4262b-af3d-5e0a-bd5e-6ca8ccecec9b

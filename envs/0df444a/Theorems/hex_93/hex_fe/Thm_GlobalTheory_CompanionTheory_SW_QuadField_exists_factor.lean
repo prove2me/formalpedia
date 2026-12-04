@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fe.Thm_GlobalTheory_CompanionTheory_SW_QuadField_exists_factor
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:23:13.605501+00:00
 -- url     : https://prove2.me/theorems/93fe2d18-2fcb-593c-89ba-880666157117

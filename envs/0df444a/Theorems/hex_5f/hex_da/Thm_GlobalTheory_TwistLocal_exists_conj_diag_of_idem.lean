@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_da.Thm_GlobalTheory_TwistLocal_exists_conj_diag_of_idem
 -- name    : GlobalTheory.TwistLocal.exists_conj_diag_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:24.854901+00:00
 -- url     : https://prove2.me/theorems/5fdaca15-c1b8-5f89-ab48-961f5ddb3457

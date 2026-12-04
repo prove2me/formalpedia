@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_51.Thm_GlobalTheory_HalfSep_map_infPart_eq_zero
 -- name    : GlobalTheory.HalfSep.map_infPart_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:44:07.629499+00:00
 -- url     : https://prove2.me/theorems/9e51a4c4-1910-5a34-aee2-6d95f0c7de43

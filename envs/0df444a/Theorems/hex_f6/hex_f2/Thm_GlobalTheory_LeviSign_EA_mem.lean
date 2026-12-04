@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f2.Thm_GlobalTheory_LeviSign_EA_mem
 -- name    : GlobalTheory.LeviSign.EA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:43.610947+00:00
 -- url     : https://prove2.me/theorems/f6f22927-843e-54b1-a456-30003df91fa4

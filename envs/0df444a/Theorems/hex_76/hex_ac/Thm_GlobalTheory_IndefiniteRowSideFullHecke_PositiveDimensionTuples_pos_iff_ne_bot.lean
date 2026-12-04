@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ac.Thm_GlobalTheory_IndefiniteRowSideFullHecke_PositiveDimensionTuples_pos_iff_ne_bot
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.PositiveDimensionTuples.pos_iff_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:26:44.240512+00:00
 -- url     : https://prove2.me/theorems/76acf165-3713-57df-8cd2-38df1fad176d

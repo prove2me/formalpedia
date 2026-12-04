@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_64.Thm_GlobalTheory_T_abelian_scheme_iso_line_bundle_sections_transfer
 -- name    : GlobalTheory.T.abelian_scheme_iso_line_bundle_sections_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:45:22.485325+00:00
 -- url     : https://prove2.me/theorems/1564cb47-57e9-589d-b1c5-2359eec0661f

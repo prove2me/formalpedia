@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cb.Thm_GlobalTheory_LocFinComp_finE_locFin_map_prV_ne
 -- name    : GlobalTheory.LocFinComp.finE_locFin_map_prV_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:12:48.250407+00:00
 -- url     : https://prove2.me/theorems/85cb47d4-c4cf-57f3-8a0f-c4d61164d89b

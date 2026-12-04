@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d4.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_ChartTest_chartS_zero
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.ChartTest.chartS_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:01.891348+00:00
 -- url     : https://prove2.me/theorems/12d4731c-ddff-53da-aca4-f08aedfa08e1

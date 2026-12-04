@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b2.Thm_UpperTheory_exists_int_eq_prod_of_galois_permuted_integral
 -- name    : UpperTheory.exists_int_eq_prod_of_galois_permuted_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:11.506042+00:00
 -- url     : https://prove2.me/theorems/b6b2f72e-1413-5a5a-bf79-1220c071942b

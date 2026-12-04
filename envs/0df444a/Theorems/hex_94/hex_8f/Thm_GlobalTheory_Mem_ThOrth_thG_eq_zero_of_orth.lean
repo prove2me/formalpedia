@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8f.Thm_GlobalTheory_Mem_ThOrth_thG_eq_zero_of_orth
 -- name    : GlobalTheory.Mem.ThOrth.thG_eq_zero_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:36:09.219688+00:00
 -- url     : https://prove2.me/theorems/948f3ffb-02d9-5bb7-8187-7e094e96417d

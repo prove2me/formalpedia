@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ea.Thm_GlobalTheory_Chain_IoLift_FockOrbit_exists_coefFam
 -- name    : GlobalTheory.Chain.IoLift.FockOrbit.exists_coefFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:15.265589+00:00
 -- url     : https://prove2.me/theorems/cdeae863-f148-5c33-9843-752b206b17a0

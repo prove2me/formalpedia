@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f9.Thm_GlobalTheory_HoweR_mem_tensAll_of_killed
 -- name    : GlobalTheory.HoweR.mem_tensAll_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:00.639013+00:00
 -- url     : https://prove2.me/theorems/55f9afd9-d161-5960-b8b9-9b980012179f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e5.Thm_FunctorialResolution_EmbeddedResolution_orderAt_controlledTransform_le_of_not_succ_le
 -- name    : FunctorialResolution.EmbeddedResolution.orderAt_controlledTransform_le_of_not_succ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:48:39.093523+00:00
 -- url     : https://prove2.me/theorems/c7e5af18-8e1a-53e7-b826-a2cd400451bc

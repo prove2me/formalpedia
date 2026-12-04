@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4e.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_PairAdd_pairB_add
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.PairAdd.pairB_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:04:59.208593+00:00
 -- url     : https://prove2.me/theorems/e84ecac1-3965-588f-a253-1d957de3f4f2

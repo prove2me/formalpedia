@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_exists_pullAll
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.exists_pullAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:51.657778+00:00
 -- url     : https://prove2.me/theorems/3eb221eb-5522-5f7e-b933-506644106e2c

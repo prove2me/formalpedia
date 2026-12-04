@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_00.Thm_GlobalTheory_Chain_RealIt_SwapFock_swapHom_half
 -- name    : GlobalTheory.Chain.RealIt.SwapFock.swapHom_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:35:16.059609+00:00
 -- url     : https://prove2.me/theorems/870076fd-b71d-5da7-85f9-4d5b9b98f3e6

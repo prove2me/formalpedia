@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1b.Thm_GlobalTheory_TwistLocal_conj_cond
 -- name    : GlobalTheory.TwistLocal.conj_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:19.534656+00:00
 -- url     : https://prove2.me/theorems/1d1be991-ced6-519b-ad06-07422968a2ba

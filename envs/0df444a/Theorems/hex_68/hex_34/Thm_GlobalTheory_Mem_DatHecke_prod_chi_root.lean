@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_34.Thm_GlobalTheory_Mem_DatHecke_prod_chi_root
 -- name    : GlobalTheory.Mem.DatHecke.prod_chi_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:37.0664+00:00
 -- url     : https://prove2.me/theorems/6834be21-46b8-5029-bf31-d08c1bd0866a

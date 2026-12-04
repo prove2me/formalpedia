@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d2.Thm_GlobalTheory_GlueMove_e_move
 -- name    : GlobalTheory.GlueMove.e_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:35:42.407484+00:00
 -- url     : https://prove2.me/theorems/84d250a8-113f-5521-9535-e83f09e40ab4

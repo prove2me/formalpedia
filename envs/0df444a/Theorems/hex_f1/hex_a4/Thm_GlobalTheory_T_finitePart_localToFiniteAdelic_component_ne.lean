@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a4.Thm_GlobalTheory_T_finitePart_localToFiniteAdelic_component_ne
 -- name    : GlobalTheory.T.finitePart_localToFiniteAdelic_component_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:33:05.710138+00:00
 -- url     : https://prove2.me/theorems/f1a4ead1-bfc9-5741-8e6a-650d13bbcaf1

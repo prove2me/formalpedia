@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_07.Thm_GlobalTheory_CompanionTheory_SiegLoc_UnimodSeries_unrPoly
 -- name    : GlobalTheory.CompanionTheory.SiegLoc.UnimodSeries.unrPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:10:14.472502+00:00
 -- url     : https://prove2.me/theorems/3707390c-950b-58dd-baff-6aa3f9dc341e

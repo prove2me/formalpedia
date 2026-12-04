@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b6.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_sigR_tHalf
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.sigR_tHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:54.566838+00:00
 -- url     : https://prove2.me/theorems/a2b6bcbb-e8af-532c-8e4e-e7b52d8cfe09

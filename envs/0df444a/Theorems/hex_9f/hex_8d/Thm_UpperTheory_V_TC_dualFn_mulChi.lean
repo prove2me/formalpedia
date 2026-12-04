@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8d.Thm_UpperTheory_V_TC_dualFn_mulChi
 -- name    : UpperTheory.V.TC.dualFn_mulChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:36.27438+00:00
 -- url     : https://prove2.me/theorems/9f8d0868-0e6d-5f89-b0a0-f0426036cd50

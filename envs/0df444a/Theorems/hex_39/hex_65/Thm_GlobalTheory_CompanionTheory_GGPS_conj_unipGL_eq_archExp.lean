@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_65.Thm_GlobalTheory_CompanionTheory_GGPS_conj_unipGL_eq_archExp
 -- name    : GlobalTheory.CompanionTheory.GGPS.conj_unipGL_eq_archExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:47.247545+00:00
 -- url     : https://prove2.me/theorems/39652830-d92d-5c67-9fbb-7d8855cae8c1

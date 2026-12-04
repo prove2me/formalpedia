@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e9.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_inner_mul_right
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.inner_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:55.834911+00:00
 -- url     : https://prove2.me/theorems/0be96488-5fcf-53a8-b3a0-82b94529655e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1f.Thm_GlobalTheory_FlipPaths_map_edgeOf_inj
 -- name    : GlobalTheory.FlipPaths.map_edgeOf_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:50.468478+00:00
 -- url     : https://prove2.me/theorems/af1fbffd-bb81-5060-a6f1-2bfc96ad7686

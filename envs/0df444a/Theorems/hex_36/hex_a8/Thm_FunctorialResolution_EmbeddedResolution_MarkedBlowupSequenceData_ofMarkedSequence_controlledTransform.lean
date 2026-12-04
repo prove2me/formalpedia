@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a8.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_ofMarkedSequence_controlledTransform
 -- name    : FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.ofMarkedSequence_controlledTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:12:01.052903+00:00
 -- url     : https://prove2.me/theorems/36a85224-3ca2-594e-a588-2df65da6e9bf

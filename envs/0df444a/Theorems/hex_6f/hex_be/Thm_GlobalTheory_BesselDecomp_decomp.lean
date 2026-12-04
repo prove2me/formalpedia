@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_be.Thm_GlobalTheory_BesselDecomp_decomp
 -- name    : GlobalTheory.BesselDecomp.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:14:55.389772+00:00
 -- url     : https://prove2.me/theorems/6fbec0e6-d96b-5481-b67a-9ac45c8399cd

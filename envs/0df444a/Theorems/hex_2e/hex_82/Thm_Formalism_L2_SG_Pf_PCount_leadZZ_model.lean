@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_82.Thm_Formalism_L2_SG_Pf_PCount_leadZZ_model
 -- name    : Formalism.L2.SG.Pf.PCount.leadZZ_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:19:27.236788+00:00
 -- url     : https://prove2.me/theorems/2e82f647-3dc0-54de-b207-22d11898db8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d7.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_trace_inner_join
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.trace_inner_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:02:11.742909+00:00
 -- url     : https://prove2.me/theorems/aed7ebd4-b5cc-50e1-a82a-a739918d5350

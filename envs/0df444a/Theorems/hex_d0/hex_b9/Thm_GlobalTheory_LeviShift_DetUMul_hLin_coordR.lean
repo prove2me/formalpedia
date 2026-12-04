@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b9.Thm_GlobalTheory_LeviShift_DetUMul_hLin_coordR
 -- name    : GlobalTheory.LeviShift.DetUMul.hLin_coordR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:34.888917+00:00
 -- url     : https://prove2.me/theorems/d0b9c98b-d311-581e-9885-0191d4369407

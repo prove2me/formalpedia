@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ee.Thm_GlobalTheory_RealLift_HermitianFrameExistence_quad
 -- name    : GlobalTheory.RealLift.HermitianFrameExistence.quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:05.583486+00:00
 -- url     : https://prove2.me/theorems/eeeed389-6884-5177-8821-8644a19fac5d

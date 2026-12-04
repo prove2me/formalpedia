@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_99.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_datum_constancy_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.datum_constancy_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:10:12.628403+00:00
 -- url     : https://prove2.me/theorems/b199ce2a-3fdf-5de6-b9db-0730a865032d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b6.Thm_ChachaPolyBoringssl_publicOk_open_family_v2
 -- name    : ChachaPolyBoringssl.publicOk_open_family_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:27:51.086567+00:00
 -- url     : https://prove2.me/theorems/63b6368c-2907-5b6f-82d4-2eab3af1288b

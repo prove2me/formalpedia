@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_45.Thm_GlobalTheory_T_siegel_weil_stabilizer_integrable
 -- name    : GlobalTheory.T.siegel_weil_stabilizer_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:03:21.64932+00:00
 -- url     : https://prove2.me/theorems/c545f50e-fbb6-512a-9d1d-2ca48203c13b

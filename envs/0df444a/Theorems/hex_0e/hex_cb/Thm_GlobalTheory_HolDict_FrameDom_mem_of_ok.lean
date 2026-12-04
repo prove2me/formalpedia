@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cb.Thm_GlobalTheory_HolDict_FrameDom_mem_of_ok
 -- name    : GlobalTheory.HolDict.FrameDom.mem_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:48:28.541009+00:00
 -- url     : https://prove2.me/theorems/0ecb8b06-9a22-5c4a-814a-c0500078c640

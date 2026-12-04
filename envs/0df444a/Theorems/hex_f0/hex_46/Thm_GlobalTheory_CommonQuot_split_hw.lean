@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_46.Thm_GlobalTheory_CommonQuot_split_hw
 -- name    : GlobalTheory.CommonQuot.split_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:44:07.189228+00:00
 -- url     : https://prove2.me/theorems/f04645b3-24e1-5792-9257-d416bbabaa37

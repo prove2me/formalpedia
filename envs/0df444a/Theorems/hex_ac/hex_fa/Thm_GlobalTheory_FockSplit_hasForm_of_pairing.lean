@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fa.Thm_GlobalTheory_FockSplit_hasForm_of_pairing
 -- name    : GlobalTheory.FockSplit.hasForm_of_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:06:39.752265+00:00
 -- url     : https://prove2.me/theorems/acfafbb1-c510-5e34-bb58-3ad4733b85a6

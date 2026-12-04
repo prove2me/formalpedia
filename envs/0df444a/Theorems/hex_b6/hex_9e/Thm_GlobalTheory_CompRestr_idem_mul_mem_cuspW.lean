@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9e.Thm_GlobalTheory_CompRestr_idem_mul_mem_cuspW
 -- name    : GlobalTheory.CompRestr.idem_mul_mem_cuspW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:08:25.588924+00:00
 -- url     : https://prove2.me/theorems/b69e4ad0-db4f-5e92-b966-5e63fe1d6283

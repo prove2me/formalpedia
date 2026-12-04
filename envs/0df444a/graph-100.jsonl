@@ -78234,11 +78234,11 @@
 {"parent": "CrystallineSemistableComparison.D.incF_inj", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_Imports", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.D.incF_inj", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_WittExactSequences_ObFacts", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k1295", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["statement"]}
-{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachInclusionInjectiveSaturatedInter", "via": ["statement"]}
-{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsOfLayers", "via": ["statement"]}
-{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachInclusionInjectiveSaturatedInterStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachInclusionInjectiveSaturatedInter", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsOfLayers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.wachInclusion_injective_saturated_inter", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachInclusionInjectiveSaturatedInterStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.gaussian_independence", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_KroneckerEmbedMulApply", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.gaussian_independence", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HomogeneityNaturalDegree", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.gaussian_independence", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OrderChainWeights", "via": ["solution", "statement"]}
@@ -79288,14 +79288,14 @@
 {"parent": "Formalism.L2.Ker.xiS_lin_datum", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_LocalComponentGL", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.xiS_lin_datum", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_AlternatingFormStandardHermitian", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.xiS_lin_datum", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_MatrixFormFourfoldBlock", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_PureTensorLIntertwine", "via": ["statement"]}
-{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeisenbergOrientedFiniteFixesFockPolynomialVecto", "via": ["statement"]}
-{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsInverseChart", "via": ["statement"]}
-{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_PureTensorLIntertwine", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeisenbergOrientedFiniteFixesFockPolynomialVecto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsInverseChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Hk3.FiniteHeis.heisO_dRho", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Onto.EquivalenceOnIso.G_lift", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_HodgeSurjectivity_RelativeLiftCosieves_Faithful", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Onto.EquivalenceOnIso.G_lift", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_HodgeSurjectivity_CosieveBot", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Onto.EquivalenceOnIso.G_lift", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_Imports", "via": ["solution", "statement"]}

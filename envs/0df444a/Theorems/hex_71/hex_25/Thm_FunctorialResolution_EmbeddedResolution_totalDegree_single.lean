@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_25.Thm_FunctorialResolution_EmbeddedResolution_totalDegree_single
 -- name    : FunctorialResolution.EmbeddedResolution.totalDegree_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:25:33.693416+00:00
 -- url     : https://prove2.me/theorems/712579be-b756-548f-96e8-91fd5da27954

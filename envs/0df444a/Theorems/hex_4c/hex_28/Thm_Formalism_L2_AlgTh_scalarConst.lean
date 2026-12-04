@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_28.Thm_Formalism_L2_AlgTh_scalarConst
 -- name    : Formalism.L2.AlgTh.scalarConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:41.784849+00:00
 -- url     : https://prove2.me/theorems/4c28379d-9c28-5b16-b6ab-fe73cd887c74

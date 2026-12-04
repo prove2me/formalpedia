@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ab.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_IdxGe_absNorm_mul_den_le_idx
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.IdxGe.absNorm_mul_den_le_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:08:24.195633+00:00
 -- url     : https://prove2.me/theorems/b4ab36aa-8376-54f1-a76a-af9eab95b51e

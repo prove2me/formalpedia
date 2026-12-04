@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ca.Thm_GlobalTheory_Eis_Conv_red_gl
 -- name    : GlobalTheory.Eis.Conv.red_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:55.149015+00:00
 -- url     : https://prove2.me/theorems/f6ca3246-ea19-53d5-95fb-2be1b0ff4f98

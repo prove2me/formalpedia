@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e5.Thm_GlobalTheory_FunObj_StdDatum_HalfDiff_coprime_of_mod
 -- name    : GlobalTheory.FunObj.StdDatum.HalfDiff.coprime_of_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:02.875947+00:00
 -- url     : https://prove2.me/theorems/36e52885-9af3-5b4f-8962-568b9f09b42a

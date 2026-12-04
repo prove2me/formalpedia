@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6a.Thm_MainStatements_Flath2_finiteDimensional_of_bump
 -- name    : MainStatements.Flath2.finiteDimensional_of_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:59.390514+00:00
 -- url     : https://prove2.me/theorems/ae6ad6cf-be9d-511e-b62b-7f749917f6fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ba.Thm_GlobalTheory_RealAverage_continuous_adAt_atTau
 -- name    : GlobalTheory.RealAverage.continuous_adAt_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:30:12.767112+00:00
 -- url     : https://prove2.me/theorems/d7ba382e-2917-5ae7-9a30-10843c77746d

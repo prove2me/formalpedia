@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1e.Thm_GlobalTheory_SumSize_TopInt_primeUnder_mem
 -- name    : GlobalTheory.SumSize.TopInt.primeUnder_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:56.350496+00:00
 -- url     : https://prove2.me/theorems/851e9a6f-bf67-592c-84d2-0fc9a85a97d7

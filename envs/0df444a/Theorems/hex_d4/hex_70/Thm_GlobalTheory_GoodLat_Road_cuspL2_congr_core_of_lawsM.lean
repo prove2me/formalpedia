@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_70.Thm_GlobalTheory_GoodLat_Road_cuspL2_congr_core_of_lawsM
 -- name    : GlobalTheory.GoodLat.Road.cuspL2_congr_core_of_lawsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:06:25.849158+00:00
 -- url     : https://prove2.me/theorems/d47007b4-75bd-5de1-bd54-efe62a9f1595

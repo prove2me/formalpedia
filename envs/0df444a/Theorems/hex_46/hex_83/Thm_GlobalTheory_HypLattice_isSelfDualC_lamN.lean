@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_83.Thm_GlobalTheory_HypLattice_isSelfDualC_lamN
 -- name    : GlobalTheory.HypLattice.isSelfDualC_lamN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:38.854722+00:00
 -- url     : https://prove2.me/theorems/46831cea-5818-5592-9b53-6f218c1042a6

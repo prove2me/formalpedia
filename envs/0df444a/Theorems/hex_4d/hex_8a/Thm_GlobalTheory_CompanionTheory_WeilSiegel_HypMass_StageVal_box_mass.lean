@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8a.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_StageVal_box_mass
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.StageVal.box_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:22:17.462989+00:00
 -- url     : https://prove2.me/theorems/4d8a19f3-cf98-536b-b58c-eade2238238d

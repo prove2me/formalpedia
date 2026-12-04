@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ec.Thm_GlobalTheory_T_level_lattice_base
 -- name    : GlobalTheory.T.level_lattice_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:40:16.073433+00:00
 -- url     : https://prove2.me/theorems/93ec2b46-55d1-5fee-b567-5b41e2e37054

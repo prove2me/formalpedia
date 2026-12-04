@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d1.Thm_PositivityTheory_SiegelWeilFormula_GReal_sig_nt
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.sig_nt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:43.806758+00:00
 -- url     : https://prove2.me/theorems/d0d146c4-63a4-5565-97a8-d192bfd67123

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_64.Thm_GlobalTheory_HeckeLocN_nonempty_spec
 -- name    : GlobalTheory.HeckeLocN.nonempty_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:32:28.922321+00:00
 -- url     : https://prove2.me/theorems/1f64ac2b-9a8c-5ddc-ac78-3116f666a7fa

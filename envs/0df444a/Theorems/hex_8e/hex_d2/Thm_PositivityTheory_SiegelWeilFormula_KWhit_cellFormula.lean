@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d2.Thm_PositivityTheory_SiegelWeilFormula_KWhit_cellFormula
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.cellFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:27.800552+00:00
 -- url     : https://prove2.me/theorems/8ed2fd77-a2c5-565a-9b81-b8fe3d03c771

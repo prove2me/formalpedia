@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_12.Thm_Formalism_L2_AlgTh_KerA_card_SA_SB
 -- name    : Formalism.L2.AlgTh.KerA.card_SA_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:58.614223+00:00
 -- url     : https://prove2.me/theorems/60121d51-332e-583d-a2bf-472ef4709088

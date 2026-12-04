@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bb.Thm_GlobalTheory_HkFam_KerSch_range_subset_range
 -- name    : GlobalTheory.HkFam.KerSch.range_subset_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:11.374755+00:00
 -- url     : https://prove2.me/theorems/01bb87c2-5369-5503-acc7-e231e388faae

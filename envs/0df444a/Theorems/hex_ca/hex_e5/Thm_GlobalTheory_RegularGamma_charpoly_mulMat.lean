@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e5.Thm_GlobalTheory_RegularGamma_charpoly_mulMat
 -- name    : GlobalTheory.RegularGamma.charpoly_mulMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:14:42.834919+00:00
 -- url     : https://prove2.me/theorems/cae502c3-e0ad-5153-af85-e56a999105b9

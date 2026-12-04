@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b4.Thm_GlobalTheory_descent_free_cocycle
 -- name    : GlobalTheory.descent_free_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:08:38.529166+00:00
 -- url     : https://prove2.me/theorems/a7b4ca25-cff6-53f4-a8fd-b8ec5abdead9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_48.Thm_GlobalTheory_CompanionTheory_ThTot_ProductTheta_prodTh_of_schwTensor
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProductTheta.prodTh_of_schwTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:10.201177+00:00
 -- url     : https://prove2.me/theorems/5948c18b-a34b-5528-a41b-f2e36a005d98

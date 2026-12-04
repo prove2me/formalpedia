@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5a.Thm_GlobalTheory_LeviSign_dualOf_mem
 -- name    : GlobalTheory.LeviSign.dualOf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:06.904646+00:00
 -- url     : https://prove2.me/theorems/975a2c1e-ecc7-5d33-b353-d1ebcee7052a

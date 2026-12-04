@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_92.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_spanOm_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.spanOm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:06:48.454266+00:00
 -- url     : https://prove2.me/theorems/23924974-a7e8-5415-869a-5272f48a7b93

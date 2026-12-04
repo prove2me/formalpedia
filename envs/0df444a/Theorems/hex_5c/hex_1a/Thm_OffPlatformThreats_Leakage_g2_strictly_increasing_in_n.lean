@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1a.Thm_OffPlatformThreats_Leakage_g2_strictly_increasing_in_n
 -- name    : OffPlatformThreats.Leakage.g2_strictly_increasing_in_n
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:39:41.089569+00:00
 -- url     : https://prove2.me/theorems/5c1a9ccd-f512-4396-98ee-7a8a48b7e92b

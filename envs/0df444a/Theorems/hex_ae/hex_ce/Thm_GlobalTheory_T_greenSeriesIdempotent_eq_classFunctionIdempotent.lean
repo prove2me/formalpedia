@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ce.Thm_GlobalTheory_T_greenSeriesIdempotent_eq_classFunctionIdempotent
 -- name    : GlobalTheory.T.greenSeriesIdempotent_eq_classFunctionIdempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:58:44.442786+00:00
 -- url     : https://prove2.me/theorems/aecebf7b-d238-50c3-8ae4-f8310de00c8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4a.Thm_GlobalTheory_Core_Rk_TowerModel_exists_isDn
 -- name    : GlobalTheory.Core.Rk.TowerModel.exists_isDn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:13.203195+00:00
 -- url     : https://prove2.me/theorems/ff4a7d62-0e3d-566b-8b57-f45ef7692111

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e0.Thm_GlobalTheory_DefiniteMult_toMap_injective
 -- name    : GlobalTheory.DefiniteMult.toMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:37:10.541381+00:00
 -- url     : https://prove2.me/theorems/d0e0b069-eded-51c6-a71f-68d8a332c4ef

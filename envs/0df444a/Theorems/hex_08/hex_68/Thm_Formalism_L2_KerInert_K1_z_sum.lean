@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_68.Thm_Formalism_L2_KerInert_K1_z_sum
 -- name    : Formalism.L2.KerInert.K1.z_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:41:56.14575+00:00
 -- url     : https://prove2.me/theorems/0868cbcf-089e-5c08-b83e-428c2114483f

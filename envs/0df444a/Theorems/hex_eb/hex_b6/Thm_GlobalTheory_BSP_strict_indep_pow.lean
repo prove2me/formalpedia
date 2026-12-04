@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b6.Thm_GlobalTheory_BSP_strict_indep_pow
 -- name    : GlobalTheory.BSP.strict_indep_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:19:10.80059+00:00
 -- url     : https://prove2.me/theorems/ebb66d97-6083-5244-a684-96383987ffdd

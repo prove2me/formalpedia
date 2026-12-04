@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_4b.Thm_GlobalTheory_T_unramified_formula_polynomial_gen
 -- name    : GlobalTheory.T.unramified_formula_polynomial_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:15.314484+00:00
 -- url     : https://prove2.me/theorems/424b1fda-79b8-5a8f-a4f7-0d213ee5c403

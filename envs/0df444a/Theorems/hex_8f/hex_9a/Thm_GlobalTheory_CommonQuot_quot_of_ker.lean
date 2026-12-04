@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9a.Thm_GlobalTheory_CommonQuot_quot_of_ker
 -- name    : GlobalTheory.CommonQuot.quot_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:04.621488+00:00
 -- url     : https://prove2.me/theorems/8f9a51a3-9e2b-54ab-be38-3f7883d71bd8

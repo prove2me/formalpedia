@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_af.Thm_GlobalTheory_FiltrationJumpMultiplicity_exists_DdRE_le_filV
 -- name    : GlobalTheory.FiltrationJumpMultiplicity.exists_DdRE_le_filV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:49:21.542631+00:00
 -- url     : https://prove2.me/theorems/34af77fc-5ffa-5ae9-b5c4-c2361b643e3d

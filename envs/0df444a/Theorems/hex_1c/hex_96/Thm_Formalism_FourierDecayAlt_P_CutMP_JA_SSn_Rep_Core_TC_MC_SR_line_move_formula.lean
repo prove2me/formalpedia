@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_96.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_SR_line_move_formula
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.SR.line_move_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:40.785987+00:00
 -- url     : https://prove2.me/theorems/1c96773d-2966-5594-8069-8c0071e289fd

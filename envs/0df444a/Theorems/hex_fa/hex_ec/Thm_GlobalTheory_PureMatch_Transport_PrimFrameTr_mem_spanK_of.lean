@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ec.Thm_GlobalTheory_PureMatch_Transport_PrimFrameTr_mem_spanK_of
 -- name    : GlobalTheory.PureMatch.Transport.PrimFrameTr.mem_spanK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:33.676956+00:00
 -- url     : https://prove2.me/theorems/faec57dc-4a5d-575b-9a61-e222e58d8159

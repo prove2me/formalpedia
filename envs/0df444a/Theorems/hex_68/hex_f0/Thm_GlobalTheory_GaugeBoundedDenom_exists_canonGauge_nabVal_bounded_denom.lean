@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f0.Thm_GlobalTheory_GaugeBoundedDenom_exists_canonGauge_nabVal_bounded_denom
 -- name    : GlobalTheory.GaugeBoundedDenom.exists_canonGauge_nabVal_bounded_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:57:28.343477+00:00
 -- url     : https://prove2.me/theorems/68f005da-2533-5f35-be0b-92c6ea636521

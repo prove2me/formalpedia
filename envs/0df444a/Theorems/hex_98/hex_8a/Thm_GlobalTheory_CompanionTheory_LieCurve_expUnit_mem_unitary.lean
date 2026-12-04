@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8a.Thm_GlobalTheory_CompanionTheory_LieCurve_expUnit_mem_unitary
 -- name    : GlobalTheory.CompanionTheory.LieCurve.expUnit_mem_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:54.590464+00:00
 -- url     : https://prove2.me/theorems/988a3a01-79d2-5ebf-bec9-23391e3b3b9e

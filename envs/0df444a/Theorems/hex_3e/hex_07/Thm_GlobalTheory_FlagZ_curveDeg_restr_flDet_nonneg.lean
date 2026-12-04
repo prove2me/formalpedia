@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_07.Thm_GlobalTheory_FlagZ_curveDeg_restr_flDet_nonneg
 -- name    : GlobalTheory.FlagZ.curveDeg_restr_flDet_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:57:29.378481+00:00
 -- url     : https://prove2.me/theorems/3e07b208-ace0-5a0a-bf4c-5b5a7de570c1

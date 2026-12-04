@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_cd.Thm_PositivityTheory_jumpWindows_GoodInverseDenseRange_denseRange_mapGL
 -- name    : PositivityTheory.jumpWindows.GoodInverseDenseRange.denseRange_mapGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:22:00.40146+00:00
 -- url     : https://prove2.me/theorems/35cd3091-a29f-5de9-9a72-038b05ee5f47

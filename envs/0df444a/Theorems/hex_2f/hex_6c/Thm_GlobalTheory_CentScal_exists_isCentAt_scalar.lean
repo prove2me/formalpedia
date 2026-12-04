@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6c.Thm_GlobalTheory_CentScal_exists_isCentAt_scalar
 -- name    : GlobalTheory.CentScal.exists_isCentAt_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:19:45.404494+00:00
 -- url     : https://prove2.me/theorems/2f6c98bb-a49f-5ee1-8e91-2275934716b3

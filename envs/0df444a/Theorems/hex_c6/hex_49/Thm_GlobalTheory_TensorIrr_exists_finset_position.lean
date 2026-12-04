@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_49.Thm_GlobalTheory_TensorIrr_exists_finset_position
 -- name    : GlobalTheory.TensorIrr.exists_finset_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:57:24.083771+00:00
 -- url     : https://prove2.me/theorems/c6499e04-9253-52b5-870e-294414f72d04

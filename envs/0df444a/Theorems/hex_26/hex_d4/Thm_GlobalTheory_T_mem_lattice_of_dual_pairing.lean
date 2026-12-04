@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d4.Thm_GlobalTheory_T_mem_lattice_of_dual_pairing
 -- name    : GlobalTheory.T.mem_lattice_of_dual_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:22:18.58595+00:00
 -- url     : https://prove2.me/theorems/26d4d25f-7138-52f7-9d86-1d555b43fcf5

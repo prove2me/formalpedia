@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ab.Thm_GlobalTheory_CompanionTheory_SiegelDecay_one_le_weight
 -- name    : GlobalTheory.CompanionTheory.SiegelDecay.one_le_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:38.653162+00:00
 -- url     : https://prove2.me/theorems/6cab1721-1617-5a5f-9fa5-98ec89b43950

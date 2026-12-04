@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_83.Thm_GlobalTheory_HolDict_FdDom_dom_iff_frDoms
 -- name    : GlobalTheory.HolDict.FdDom.dom_iff_frDoms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:25:46.545167+00:00
 -- url     : https://prove2.me/theorems/1a83dd9c-03c4-5d36-8f02-aaac27d93858

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d2.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_DC_section_first_vector_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.DC.section_first_vector_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:23.592799+00:00
 -- url     : https://prove2.me/theorems/a2d2e5bf-ef3e-5197-8c9e-affd74016ebc

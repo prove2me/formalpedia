@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8c.Thm_GlobalTheory_PsCo_Pc3_rangeK
 -- name    : GlobalTheory.PsCo.Pc3.rangeK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:13.855485+00:00
 -- url     : https://prove2.me/theorems/688cdb35-9899-5cf8-9e25-e383383445a4

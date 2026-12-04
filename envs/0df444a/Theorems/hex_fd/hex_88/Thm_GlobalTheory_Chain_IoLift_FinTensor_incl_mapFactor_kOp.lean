@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_88.Thm_GlobalTheory_Chain_IoLift_FinTensor_incl_mapFactor_kOp
 -- name    : GlobalTheory.Chain.IoLift.FinTensor.incl_mapFactor_kOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:17.161329+00:00
 -- url     : https://prove2.me/theorems/fd889671-c7ba-5f9a-a210-35dc3f4927e5

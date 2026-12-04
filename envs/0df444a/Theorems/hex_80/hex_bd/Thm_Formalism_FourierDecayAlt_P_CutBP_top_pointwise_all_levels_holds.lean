@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_bd.Thm_Formalism_FourierDecayAlt_P_CutBP_top_pointwise_all_levels_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.top_pointwise_all_levels_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:21:39.076625+00:00
 -- url     : https://prove2.me/theorems/80bdb845-0628-58fe-ad58-44237e864a19

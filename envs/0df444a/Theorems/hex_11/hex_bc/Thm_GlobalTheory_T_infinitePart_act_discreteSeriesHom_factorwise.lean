@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_bc.Thm_GlobalTheory_T_infinitePart_act_discreteSeriesHom_factorwise
 -- name    : GlobalTheory.T.infinitePart_act_discreteSeriesHom_factorwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:25:02.696779+00:00
 -- url     : https://prove2.me/theorems/11bc20a2-1050-52a8-904f-63ad4fd341c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8e.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_StabInv_lowerB_isometry
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.lowerB_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:23:21.073259+00:00
 -- url     : https://prove2.me/theorems/9c8e32df-4d6b-50eb-b796-4e2bf6e73cdb

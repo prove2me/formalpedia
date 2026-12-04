@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d5.Thm_P2M_ChowFormHeightComparison__CF_V_mem_support_push_deb21e04135c
 -- name    : P2M_ChowFormHeightComparison__CF_V_mem_support_push_deb21e04135c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:52:16.531006+00:00
 -- url     : https://prove2.me/theorems/66d5cd74-6cf4-5b31-8918-553a6e4899e7

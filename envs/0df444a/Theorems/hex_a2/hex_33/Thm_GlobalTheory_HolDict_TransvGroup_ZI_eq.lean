@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_33.Thm_GlobalTheory_HolDict_TransvGroup_ZI_eq
 -- name    : GlobalTheory.HolDict.TransvGroup.ZI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:46:21.572754+00:00
 -- url     : https://prove2.me/theorems/a23303ff-c377-5c59-a155-c3c1145a9daa

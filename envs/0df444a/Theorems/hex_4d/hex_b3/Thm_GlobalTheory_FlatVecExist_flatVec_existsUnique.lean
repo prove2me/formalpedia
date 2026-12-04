@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b3.Thm_GlobalTheory_FlatVecExist_flatVec_existsUnique
 -- name    : GlobalTheory.FlatVecExist.flatVec_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:04:19.800533+00:00
 -- url     : https://prove2.me/theorems/4db38484-505d-552f-9f90-026aef0d0bae

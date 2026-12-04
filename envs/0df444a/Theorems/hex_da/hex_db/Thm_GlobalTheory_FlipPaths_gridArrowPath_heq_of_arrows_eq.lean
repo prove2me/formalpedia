@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_db.Thm_GlobalTheory_FlipPaths_gridArrowPath_heq_of_arrows_eq
 -- name    : GlobalTheory.FlipPaths.gridArrowPath_heq_of_arrows_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:19.855662+00:00
 -- url     : https://prove2.me/theorems/dadbc85e-e5be-5509-be43-1ee1b7d5cfdc

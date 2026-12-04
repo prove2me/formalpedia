@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c3.Thm_GlobalTheory_LeviSign_Ag_apply
 -- name    : GlobalTheory.LeviSign.Ag_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:17:50.507011+00:00
 -- url     : https://prove2.me/theorems/88c3e4b2-8e31-5ce4-80bb-4aa4fe8cbf8f

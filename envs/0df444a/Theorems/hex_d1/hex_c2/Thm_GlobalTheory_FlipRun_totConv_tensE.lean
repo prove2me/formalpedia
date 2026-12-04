@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c2.Thm_GlobalTheory_FlipRun_totConv_tensE
 -- name    : GlobalTheory.FlipRun.totConv_tensE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:50.271195+00:00
 -- url     : https://prove2.me/theorems/d1c2a101-5b7a-59ec-8d74-98d762146e3b

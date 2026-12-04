@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_fe.Thm_GlobalTheory_HypLattice_IsHyp_selfDual
 -- name    : GlobalTheory.HypLattice.IsHyp.selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:16:41.407142+00:00
 -- url     : https://prove2.me/theorems/1ffe59f6-e6ea-57cb-8daf-e67a8eb9ed8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4f.Thm_P2M_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_le_of_comap_summand__le_a69e564c5db9
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_le_of_comap_summand__le_a69e564c5db9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:35:32.05972+00:00
 -- url     : https://prove2.me/theorems/ec4f043a-f2b4-5f0a-85f8-73cc2562288c

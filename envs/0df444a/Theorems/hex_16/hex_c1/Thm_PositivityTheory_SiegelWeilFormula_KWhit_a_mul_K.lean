@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c1.Thm_PositivityTheory_SiegelWeilFormula_KWhit_a_mul_K
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.a_mul_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:24:34.116572+00:00
 -- url     : https://prove2.me/theorems/16c104ab-cc70-5a1e-8151-2ef0dc4a8fd8

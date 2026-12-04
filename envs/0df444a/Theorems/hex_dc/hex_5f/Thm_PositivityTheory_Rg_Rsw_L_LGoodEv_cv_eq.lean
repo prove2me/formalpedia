@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5f.Thm_PositivityTheory_Rg_Rsw_L_LGoodEv_cv_eq
 -- name    : PositivityTheory.Rg.Rsw.L.LGoodEv.cv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:19.789965+00:00
 -- url     : https://prove2.me/theorems/dc5f413b-9262-5675-a6bb-ac8fe9073205

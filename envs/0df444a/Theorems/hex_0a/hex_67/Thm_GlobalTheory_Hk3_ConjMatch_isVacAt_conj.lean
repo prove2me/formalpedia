@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_67.Thm_GlobalTheory_Hk3_ConjMatch_isVacAt_conj
 -- name    : GlobalTheory.Hk3.ConjMatch.isVacAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:55.293494+00:00
 -- url     : https://prove2.me/theorems/0a670140-9eff-5a4c-99e8-ab453c5f6c31

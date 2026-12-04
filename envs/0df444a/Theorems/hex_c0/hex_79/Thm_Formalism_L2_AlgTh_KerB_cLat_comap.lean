@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_79.Thm_Formalism_L2_AlgTh_KerB_cLat_comap
 -- name    : Formalism.L2.AlgTh.KerB.cLat_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:32.169806+00:00
 -- url     : https://prove2.me/theorems/c079b96d-57bd-5fb3-957e-2e055390017b

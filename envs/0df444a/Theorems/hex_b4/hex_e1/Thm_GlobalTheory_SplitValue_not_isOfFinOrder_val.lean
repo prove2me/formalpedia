@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e1.Thm_GlobalTheory_SplitValue_not_isOfFinOrder_val
 -- name    : GlobalTheory.SplitValue.not_isOfFinOrder_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:49:43.872321+00:00
 -- url     : https://prove2.me/theorems/b4e1696a-993d-562b-81e5-c7ddf91fd10f

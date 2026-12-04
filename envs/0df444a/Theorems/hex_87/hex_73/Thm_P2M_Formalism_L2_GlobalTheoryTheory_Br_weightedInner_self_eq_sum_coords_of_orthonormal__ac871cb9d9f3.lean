@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_73.Thm_P2M_Formalism_L2_GlobalTheoryTheory_Br_weightedInner_self_eq_sum_coords_of_orthonormal__ac871cb9d9f3
 -- name    : P2M_Formalism_L2_GlobalTheoryTheory_Br_weightedInner_self_eq_sum_coords_of_orthonormal__ac871cb9d9f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:08:10.360843+00:00
 -- url     : https://prove2.me/theorems/87735c8e-d2e5-5841-bfb7-04a234301d1d

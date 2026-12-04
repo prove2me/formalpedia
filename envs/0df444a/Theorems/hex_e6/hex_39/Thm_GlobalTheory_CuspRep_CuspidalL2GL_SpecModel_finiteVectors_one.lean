@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_39.Thm_GlobalTheory_CuspRep_CuspidalL2GL_SpecModel_finiteVectors_one
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.SpecModel.finiteVectors_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:16:31.993354+00:00
 -- url     : https://prove2.me/theorems/e639eeb7-636d-58e4-a67a-c4064c69d51f

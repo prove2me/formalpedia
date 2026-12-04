@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e4.Thm_GlobalTheory_HilbertSamuel_Geo_mulE_injective
 -- name    : GlobalTheory.HilbertSamuel.Geo.mulE_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:03:49.129096+00:00
 -- url     : https://prove2.me/theorems/d0e49986-6975-52d6-a9ed-db274a05af60

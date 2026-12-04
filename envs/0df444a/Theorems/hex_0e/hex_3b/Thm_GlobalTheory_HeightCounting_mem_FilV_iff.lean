@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3b.Thm_GlobalTheory_HeightCounting_mem_FilV_iff
 -- name    : GlobalTheory.HeightCounting.mem_FilV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:13.785576+00:00
 -- url     : https://prove2.me/theorems/0e3b3f6b-7a95-5a0c-b18d-a56327e1ec9f

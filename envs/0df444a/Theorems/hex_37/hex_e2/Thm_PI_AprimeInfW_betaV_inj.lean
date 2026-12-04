@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e2.Thm_PI_AprimeInfW_betaV_inj
 -- name    : PI.AprimeInfW.betaV_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:17:43.869399+00:00
 -- url     : https://prove2.me/theorems/37e28a03-0b2e-5b34-b4ab-68f70cb880d4

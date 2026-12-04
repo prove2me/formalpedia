@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_17.Thm_GlobalTheory_ExpFrame_CongrBlock_norm_sysOf_sub_lt
 -- name    : GlobalTheory.ExpFrame.CongrBlock.norm_sysOf_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:33.339351+00:00
 -- url     : https://prove2.me/theorems/8a17e0d7-b827-5e38-8d58-8966d3684355

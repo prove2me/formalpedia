@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_29.Thm_GlobalTheory_CompanionTheory_TransDeriv_descend_eq_sec
 -- name    : GlobalTheory.CompanionTheory.TransDeriv.descend_eq_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:42:26.353596+00:00
 -- url     : https://prove2.me/theorems/b4296349-40ea-59fd-8805-d09b431b1f46

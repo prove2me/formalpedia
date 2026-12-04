@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c5.Thm_FiniteEnergyPlane_exists_adaptedChart_of_isCompl_range_fderiv
 -- name    : FiniteEnergyPlane.exists_adaptedChart_of_isCompl_range_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T15:03:10.727346+00:00
 -- url     : https://prove2.me/theorems/41c56a7d-1328-53a4-bd4b-8baa04ac2015

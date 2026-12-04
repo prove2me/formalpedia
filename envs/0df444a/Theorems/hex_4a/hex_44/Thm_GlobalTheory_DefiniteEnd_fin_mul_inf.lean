@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_44.Thm_GlobalTheory_DefiniteEnd_fin_mul_inf
 -- name    : GlobalTheory.DefiniteEnd.fin_mul_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:47.970827+00:00
 -- url     : https://prove2.me/theorems/4a444f19-13c9-5305-aed5-7fa64b5c6ea0

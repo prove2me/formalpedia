@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0b.Thm_GlobalTheory_Mem_DatHecke_not_mem_vGs
 -- name    : GlobalTheory.Mem.DatHecke.not_mem_vGs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:36.195388+00:00
 -- url     : https://prove2.me/theorems/9d0b52bf-6e64-556b-a542-42e4d6d76c95

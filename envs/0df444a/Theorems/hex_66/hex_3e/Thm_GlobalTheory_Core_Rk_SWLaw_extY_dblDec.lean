@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3e.Thm_GlobalTheory_Core_Rk_SWLaw_extY_dblDec
 -- name    : GlobalTheory.Core.Rk.SWLaw.extY_dblDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:58.138261+00:00
 -- url     : https://prove2.me/theorems/663eae06-af3c-5a7f-b174-dfa8a636ed92

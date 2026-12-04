@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bb.Thm_GlobalTheory_GamLoss_lossLe_one
 -- name    : GlobalTheory.GamLoss.lossLe_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:43:02.38792+00:00
 -- url     : https://prove2.me/theorems/65bb5c76-b1d9-52bd-b745-5a492abf74fa

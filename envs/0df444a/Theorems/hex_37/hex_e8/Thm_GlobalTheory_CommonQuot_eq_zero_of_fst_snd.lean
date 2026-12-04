@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e8.Thm_GlobalTheory_CommonQuot_eq_zero_of_fst_snd
 -- name    : GlobalTheory.CommonQuot.eq_zero_of_fst_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:08.160953+00:00
 -- url     : https://prove2.me/theorems/37e84822-5835-5336-99ed-c2ba2b34851a

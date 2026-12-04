@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_83.Thm_GlobalTheory_HfCharProof_act_eq
 -- name    : GlobalTheory.HfCharProof.act_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:51:53.474084+00:00
 -- url     : https://prove2.me/theorems/d983f283-eaeb-508e-a51c-34dbdceee17d

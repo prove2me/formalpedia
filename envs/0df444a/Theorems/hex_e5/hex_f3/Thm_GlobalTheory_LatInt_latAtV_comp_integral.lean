@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f3.Thm_GlobalTheory_LatInt_latAtV_comp_integral
 -- name    : GlobalTheory.LatInt.latAtV_comp_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:44:22.175933+00:00
 -- url     : https://prove2.me/theorems/e5f33ffb-cbb9-5625-a8ac-e36ca5cd08cb

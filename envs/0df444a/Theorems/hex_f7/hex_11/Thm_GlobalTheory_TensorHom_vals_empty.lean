@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_11.Thm_GlobalTheory_TensorHom_vals_empty
 -- name    : GlobalTheory.TensorHom.vals_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:44.36184+00:00
 -- url     : https://prove2.me/theorems/f711f278-95cf-54a6-bb76-34d88df56d82

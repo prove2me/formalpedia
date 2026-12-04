@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_35.Thm_GlobalTheory_BesselMapOne_exists_chart
 -- name    : GlobalTheory.BesselMapOne.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:11:44.548492+00:00
 -- url     : https://prove2.me/theorems/4b359739-a5ff-5644-9a36-87fe016e0267

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e7.Thm_GlobalTheory_CompanionTheory_EisUnfold_Parts_block_matrix_map
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Parts.block_matrix_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:01:07.764438+00:00
 -- url     : https://prove2.me/theorems/03e7bcff-a7c8-55de-8885-0e76fe7c2a92

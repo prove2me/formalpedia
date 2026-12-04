@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3e.Thm_GlobalTheory_T_exists_finiteDim_stable_polyAverages_weights
 -- name    : GlobalTheory.T.exists_finiteDim_stable_polyAverages_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:18.599085+00:00
 -- url     : https://prove2.me/theorems/b83e7b4a-5ad6-52fc-8687-e9508aa71897

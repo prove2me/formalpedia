@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3d.Thm_PositivityTheory_UnitaryDecomposition_um_inv
 -- name    : PositivityTheory.UnitaryDecomposition.um_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:14.984738+00:00
 -- url     : https://prove2.me/theorems/703d09e6-4e77-5937-8b7c-123fc348c67f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_da.Thm_PositivityTheory_UnitaryDecomposition_emb_col
 -- name    : PositivityTheory.UnitaryDecomposition.emb_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:32:07.064063+00:00
 -- url     : https://prove2.me/theorems/dada57d9-4055-504d-acd0-12d476f54060

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_14.Thm_GlobalTheory_CompanionTheory_WittS_exists_lift
 -- name    : GlobalTheory.CompanionTheory.WittS.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:00.891372+00:00
 -- url     : https://prove2.me/theorems/6514e789-f811-5ede-a796-9fc86989278e

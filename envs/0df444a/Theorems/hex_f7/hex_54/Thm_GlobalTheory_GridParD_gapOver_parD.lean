@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_54.Thm_GlobalTheory_GridParD_gapOver_parD
 -- name    : GlobalTheory.GridParD.gapOver_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:24.486916+00:00
 -- url     : https://prove2.me/theorems/f7546c30-4d60-5f5e-b0d3-140d07a46eb8

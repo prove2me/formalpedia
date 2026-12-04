@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_03.Thm_GlobalTheory_Core_Rk_VacBox_heisO_delta
 -- name    : GlobalTheory.Core.Rk.VacBox.heisO_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:32:29.220098+00:00
 -- url     : https://prove2.me/theorems/6c036d8b-a671-5b81-bfa9-9bb2b585b2bc

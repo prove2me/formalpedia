@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ac.Thm_GlobalTheory_SignProj_rank_eps_pos
 -- name    : GlobalTheory.SignProj.rank_eps_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:47.313772+00:00
 -- url     : https://prove2.me/theorems/fbac4202-8a4e-5a5d-a082-a163cd81601d

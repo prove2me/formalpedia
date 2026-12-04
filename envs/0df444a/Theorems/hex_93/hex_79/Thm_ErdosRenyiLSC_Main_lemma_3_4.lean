@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_79.Thm_ErdosRenyiLSC_Main_lemma_3_4
 -- name    : ErdosRenyiLSC.Main.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T14:19:43.853988+00:00
 -- url     : https://prove2.me/theorems/9379b29e-e036-4a39-a1bc-6fa363bf55e0

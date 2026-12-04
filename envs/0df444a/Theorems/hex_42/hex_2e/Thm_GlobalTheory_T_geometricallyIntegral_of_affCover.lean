@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2e.Thm_GlobalTheory_T_geometricallyIntegral_of_affCover
 -- name    : GlobalTheory.T.geometricallyIntegral_of_affCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:31.135524+00:00
 -- url     : https://prove2.me/theorems/422e256d-6220-52f7-9313-bcf8d84b0453

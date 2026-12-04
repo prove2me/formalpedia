@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_39.Thm_GlobalTheory_CompanionTheory_SPartTensor_evFin_sS_one_not
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.evFin_sS_one_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:12.289262+00:00
 -- url     : https://prove2.me/theorems/38398834-f476-56c5-a830-2e9d519c986e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_78.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_continuous_piR
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.continuous_piR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:27.744269+00:00
 -- url     : https://prove2.me/theorems/7578a8b4-783e-5bbf-9ff4-3de125c36552

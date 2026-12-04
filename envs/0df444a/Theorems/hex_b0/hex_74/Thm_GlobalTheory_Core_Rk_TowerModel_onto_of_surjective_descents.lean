@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_74.Thm_GlobalTheory_Core_Rk_TowerModel_onto_of_surjective_descents
 -- name    : GlobalTheory.Core.Rk.TowerModel.onto_of_surjective_descents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:25.478331+00:00
 -- url     : https://prove2.me/theorems/b0741fdc-9473-55f2-bc95-d153d26541ee

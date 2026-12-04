@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8d.Thm_Formalism_L2_GlobalTheoryTheory_Br_hform_smul_rightB
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.hform_smul_rightB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:26:08.127861+00:00
 -- url     : https://prove2.me/theorems/8b8d7bf3-e727-556c-8625-7e100e030afa

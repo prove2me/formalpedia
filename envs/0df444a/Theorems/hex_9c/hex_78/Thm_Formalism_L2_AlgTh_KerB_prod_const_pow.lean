@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_78.Thm_Formalism_L2_AlgTh_KerB_prod_const_pow
 -- name    : Formalism.L2.AlgTh.KerB.prod_const_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:05.886184+00:00
 -- url     : https://prove2.me/theorems/9c785e85-4376-5b6b-8936-6299c7379d29

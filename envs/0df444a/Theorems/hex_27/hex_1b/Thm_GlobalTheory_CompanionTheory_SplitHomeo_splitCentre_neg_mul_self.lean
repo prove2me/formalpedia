@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1b.Thm_GlobalTheory_CompanionTheory_SplitHomeo_splitCentre_neg_mul_self
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.splitCentre_neg_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:41.458185+00:00
 -- url     : https://prove2.me/theorems/271b8825-15c5-5547-9bc1-cccb78d2a3a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0b.Thm_GlobalTheory_HeisLineTheta_embFin_natCast_mul
 -- name    : GlobalTheory.HeisLineTheta.embFin_natCast_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:42:29.13221+00:00
 -- url     : https://prove2.me/theorems/390b38e4-4e0b-574b-ad9c-07ab4cca48e0

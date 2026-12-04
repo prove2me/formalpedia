@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_89.Thm_GlobalTheory_CompanionTheory_FrameComplete_gam_det
 -- name    : GlobalTheory.CompanionTheory.FrameComplete.gam_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:30:02.347486+00:00
 -- url     : https://prove2.me/theorems/cc89edb9-3992-5df1-a646-08df464ebde6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8b.Thm_GlobalTheory_RealWeil_SchurSchwartz_coe_modS
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.coe_modS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:24.344948+00:00
 -- url     : https://prove2.me/theorems/a88b9968-ab99-5069-90be-06e1c6998e74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_62.Thm_GlobalTheory_TruncKerConst_NA_eq_bot_of_k_eq_zero
 -- name    : GlobalTheory.TruncKerConst.NA_eq_bot_of_k_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:12.780654+00:00
 -- url     : https://prove2.me/theorems/1f625761-2d51-5aaf-8863-40ef7f73ef7b

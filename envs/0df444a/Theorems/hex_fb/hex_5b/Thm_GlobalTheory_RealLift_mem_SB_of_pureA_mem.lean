@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5b.Thm_GlobalTheory_RealLift_mem_SB_of_pureA_mem
 -- name    : GlobalTheory.RealLift.mem_SB_of_pureA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:34:39.804905+00:00
 -- url     : https://prove2.me/theorems/fb5bcd56-7204-5113-98c0-0c44545b0d27

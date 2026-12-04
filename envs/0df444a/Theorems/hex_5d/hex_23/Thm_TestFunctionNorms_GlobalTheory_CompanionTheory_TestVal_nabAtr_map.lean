@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_23.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_nabAtr_map
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.nabAtr_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:13.560489+00:00
 -- url     : https://prove2.me/theorems/5d23c058-9aff-5427-9184-9aff54c84b93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e6.Thm_GlobalTheory_OneMapRef_chars_of_lift
 -- name    : GlobalTheory.OneMapRef.chars_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:17:03.83604+00:00
 -- url     : https://prove2.me/theorems/14e68329-3825-5c72-b698-943a8a60e2f6

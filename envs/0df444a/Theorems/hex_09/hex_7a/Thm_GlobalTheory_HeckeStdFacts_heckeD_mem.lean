@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7a.Thm_GlobalTheory_HeckeStdFacts_heckeD_mem
 -- name    : GlobalTheory.HeckeStdFacts.heckeD_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:50:41.455489+00:00
 -- url     : https://prove2.me/theorems/097a86ca-1547-524c-a5db-154c59990e4e

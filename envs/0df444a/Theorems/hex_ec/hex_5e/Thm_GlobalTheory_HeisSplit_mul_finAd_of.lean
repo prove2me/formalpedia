@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5e.Thm_GlobalTheory_HeisSplit_mul_finAd_of
 -- name    : GlobalTheory.HeisSplit.mul_finAd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:35.147242+00:00
 -- url     : https://prove2.me/theorems/ec5e1f15-41c1-502a-a0ca-d99a31421a4d

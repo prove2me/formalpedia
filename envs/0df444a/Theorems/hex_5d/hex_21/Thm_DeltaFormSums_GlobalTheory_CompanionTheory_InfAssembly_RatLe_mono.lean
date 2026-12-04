@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_21.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_RatLe_mono
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.RatLe.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:47.112109+00:00
 -- url     : https://prove2.me/theorems/5d211b7d-d2ef-5a1f-a9da-c3c0b0153604

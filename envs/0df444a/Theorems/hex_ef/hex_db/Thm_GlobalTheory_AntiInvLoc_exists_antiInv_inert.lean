@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_db.Thm_GlobalTheory_AntiInvLoc_exists_antiInv_inert
 -- name    : GlobalTheory.AntiInvLoc.exists_antiInv_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:39:30.473428+00:00
 -- url     : https://prove2.me/theorems/efdb3ea7-c5a8-5597-9707-fc4af65acd86

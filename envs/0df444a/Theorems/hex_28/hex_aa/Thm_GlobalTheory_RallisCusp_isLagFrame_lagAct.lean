@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_aa.Thm_GlobalTheory_RallisCusp_isLagFrame_lagAct
 -- name    : GlobalTheory.RallisCusp.isLagFrame_lagAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:05.296482+00:00
 -- url     : https://prove2.me/theorems/28aa7a2b-d076-5ca5-afbb-17bf89de7578

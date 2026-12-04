@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f4.Thm_GlobalTheory_T_rational_character_kernel_scaling
 -- name    : GlobalTheory.T.rational_character_kernel_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:21:14.705487+00:00
 -- url     : https://prove2.me/theorems/e8f47453-b037-5ffa-8c7a-314a58ec1163

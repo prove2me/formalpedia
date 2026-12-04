@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_76.Thm_Formalism_L2_AlgTh_etJetsSigma
 -- name    : Formalism.L2.AlgTh.etJetsSigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:01.927886+00:00
 -- url     : https://prove2.me/theorems/4776c440-08ac-5cb1-8344-4dcde939a632

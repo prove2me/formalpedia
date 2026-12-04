@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f5.Thm_GlobalTheory_HeckePointLawRing_exists_basis_image
 -- name    : GlobalTheory.HeckePointLawRing.exists_basis_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:37:44.813776+00:00
 -- url     : https://prove2.me/theorems/4bf51c4d-82a2-58d9-af2f-73873c0bc94c

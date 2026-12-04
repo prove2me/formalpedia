@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6e.Thm_GlobalTheory_CompanionTheory_LatCSig_galBdRHom_congr
 -- name    : GlobalTheory.CompanionTheory.LatCSig.galBdRHom_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:21:54.025599+00:00
 -- url     : https://prove2.me/theorems/0e6e4f2d-c68e-5e00-9cc9-a4e7a4b903c7

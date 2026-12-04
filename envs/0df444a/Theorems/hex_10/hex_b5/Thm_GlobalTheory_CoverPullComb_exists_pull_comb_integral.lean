@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b5.Thm_GlobalTheory_CoverPullComb_exists_pull_comb_integral
 -- name    : GlobalTheory.CoverPullComb.exists_pull_comb_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:25:04.42486+00:00
 -- url     : https://prove2.me/theorems/10b5f92f-d155-54e8-9a3c-12bb135cfcfd

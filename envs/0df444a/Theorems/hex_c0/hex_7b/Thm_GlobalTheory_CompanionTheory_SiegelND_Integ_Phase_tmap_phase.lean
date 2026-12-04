@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_7b.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Phase_tmap_phase
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Phase.tmap_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:46:42.918784+00:00
 -- url     : https://prove2.me/theorems/c07b168d-5d22-51aa-884b-a08959279823

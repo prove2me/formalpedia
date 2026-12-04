@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_05.Thm_GlobalTheory_HeightCounting_MtIndep_isoTyp_eq
 -- name    : GlobalTheory.HeightCounting.MtIndep.isoTyp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:47:30.781154+00:00
 -- url     : https://prove2.me/theorems/97052285-3e46-5c62-959c-150fd3bc52d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d2.Thm_GlobalTheory_T_gauss_sum_quadratic_character_bound
 -- name    : GlobalTheory.T.gauss_sum_quadratic_character_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:21:54.294653+00:00
 -- url     : https://prove2.me/theorems/ffd2506c-5338-50fd-9456-cf3131b38bd1

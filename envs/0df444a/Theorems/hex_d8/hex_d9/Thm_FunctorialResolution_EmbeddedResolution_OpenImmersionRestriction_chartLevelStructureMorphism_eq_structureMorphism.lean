@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d9.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_chartLevelStructureMorphism_eq_structureMorphism
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.chartLevelStructureMorphism_eq_structureMorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:18.659129+00:00
 -- url     : https://prove2.me/theorems/d8d9f498-0057-508d-a81f-4832a9631fd4

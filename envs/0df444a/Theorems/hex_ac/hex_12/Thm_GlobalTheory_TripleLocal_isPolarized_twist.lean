@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_12.Thm_GlobalTheory_TripleLocal_isPolarized_twist
 -- name    : GlobalTheory.TripleLocal.isPolarized_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:25:17.958843+00:00
 -- url     : https://prove2.me/theorems/ac1222bd-1925-5787-af06-ba810598a566

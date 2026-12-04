@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_74.Thm_GlobalTheory_RealAverage_integrable_avg
 -- name    : GlobalTheory.RealAverage.integrable_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:31:43.515429+00:00
 -- url     : https://prove2.me/theorems/4d74dd1b-8533-5737-92bf-82e787cc887a

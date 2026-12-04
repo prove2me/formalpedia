@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2a.Thm_FunctorialResolution_EmbeddedResolution_dim_restrictToBoundaryDivisor_lt
 -- name    : FunctorialResolution.EmbeddedResolution.dim_restrictToBoundaryDivisor_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:54:37.260893+00:00
 -- url     : https://prove2.me/theorems/262a8608-e8a7-4bc2-b752-1d7c1b29fb2d

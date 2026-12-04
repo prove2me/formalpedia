@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_be.Thm_Formalism_MainNotions_S_Pv_LemmaJ_ampNZ_of_parts
 -- name    : Formalism.MainNotions.S.Pv.LemmaJ.ampNZ_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:10:37.512154+00:00
 -- url     : https://prove2.me/theorems/efbe70a6-95b2-5ad7-8212-b25d36b07d94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f8.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_isResolution_of_orderAt_le_mult
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.isResolution_of_orderAt_le_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:02:05.930038+00:00
 -- url     : https://prove2.me/theorems/d5f866ad-638a-57e0-9514-da75ef927537

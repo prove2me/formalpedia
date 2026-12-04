@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e8.Thm_Formalism_L2_SG_Pf_LocOrbCut_mem_iff_orb
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.mem_iff_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:12.934679+00:00
 -- url     : https://prove2.me/theorems/1ae8fca5-a808-50a5-afd9-e73bffe0a64d

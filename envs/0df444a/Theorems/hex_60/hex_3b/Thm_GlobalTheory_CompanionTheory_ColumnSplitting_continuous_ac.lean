@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3b.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_continuous_ac
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.continuous_ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:12.767752+00:00
 -- url     : https://prove2.me/theorems/603b354a-ff38-5581-8c9c-f5003d52498a

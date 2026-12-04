@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e5.Thm_GlobalTheory_TwistLocal_haar_vanish_transfer
 -- name    : GlobalTheory.TwistLocal.haar_vanish_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:24.423311+00:00
 -- url     : https://prove2.me/theorems/d4e50e56-37ac-5d6d-aee5-a56e4a514493

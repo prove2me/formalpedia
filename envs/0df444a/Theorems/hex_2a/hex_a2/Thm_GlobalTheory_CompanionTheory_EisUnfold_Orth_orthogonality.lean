@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a2.Thm_GlobalTheory_CompanionTheory_EisUnfold_Orth_orthogonality
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Orth.orthogonality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:00:25.815465+00:00
 -- url     : https://prove2.me/theorems/2aa2e046-bfb8-57e0-984d-ce84845f194a

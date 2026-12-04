@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a0.Thm_GlobalTheory_KernelAlg_applyAt0_monomial_mem
 -- name    : GlobalTheory.KernelAlg.applyAt0_monomial_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:34:29.389942+00:00
 -- url     : https://prove2.me/theorems/92a0947e-aebf-5e4f-ae4f-15c2c1964570

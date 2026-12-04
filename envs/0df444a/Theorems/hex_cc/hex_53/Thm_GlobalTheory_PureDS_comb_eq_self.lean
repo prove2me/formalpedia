@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_53.Thm_GlobalTheory_PureDS_comb_eq_self
 -- name    : GlobalTheory.PureDS.comb_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:14:46.037002+00:00
 -- url     : https://prove2.me/theorems/cc531d3c-5a42-5c68-a937-2b0a4693e594

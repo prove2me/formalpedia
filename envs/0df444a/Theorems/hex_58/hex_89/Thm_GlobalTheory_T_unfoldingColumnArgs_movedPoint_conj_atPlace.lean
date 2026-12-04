@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_89.Thm_GlobalTheory_T_unfoldingColumnArgs_movedPoint_conj_atPlace
 -- name    : GlobalTheory.T.unfoldingColumnArgs_movedPoint_conj_atPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:57:41.732484+00:00
 -- url     : https://prove2.me/theorems/5889494f-505b-531f-b763-6749826356a9

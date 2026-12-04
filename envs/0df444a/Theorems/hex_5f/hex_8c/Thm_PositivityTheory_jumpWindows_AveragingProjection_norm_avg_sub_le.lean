@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8c.Thm_PositivityTheory_jumpWindows_AveragingProjection_norm_avg_sub_le
 -- name    : PositivityTheory.jumpWindows.AveragingProjection.norm_avg_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:22:21.837271+00:00
 -- url     : https://prove2.me/theorems/5f8ca9e4-587f-52d8-b16e-4993143a21f1

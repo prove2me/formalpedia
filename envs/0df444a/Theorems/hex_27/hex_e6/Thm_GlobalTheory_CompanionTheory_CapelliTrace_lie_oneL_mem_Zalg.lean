@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e6.Thm_GlobalTheory_CompanionTheory_CapelliTrace_lie_oneL_mem_Zalg
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.lie_oneL_mem_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:43.445764+00:00
 -- url     : https://prove2.me/theorems/27e6d235-c0f6-598d-9713-957c2de01575

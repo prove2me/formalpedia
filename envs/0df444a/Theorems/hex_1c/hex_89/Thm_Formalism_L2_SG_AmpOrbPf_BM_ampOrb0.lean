@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_89.Thm_Formalism_L2_SG_AmpOrbPf_BM_ampOrb0
 -- name    : Formalism.L2.SG.AmpOrbPf.BM.ampOrb0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:41:58.250693+00:00
 -- url     : https://prove2.me/theorems/1c8983d8-5715-5791-a299-788e68555270

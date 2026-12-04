@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c2.Thm_GlobalTheory_CommonQuot_max_spec
 -- name    : GlobalTheory.CommonQuot.max_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:46.605479+00:00
 -- url     : https://prove2.me/theorems/33c20a52-6153-526d-bc29-f06f78646695

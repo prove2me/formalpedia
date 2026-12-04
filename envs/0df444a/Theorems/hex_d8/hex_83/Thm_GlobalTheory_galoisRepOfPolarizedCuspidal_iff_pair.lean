@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_83.Thm_GlobalTheory_galoisRepOfPolarizedCuspidal_iff_pair
 -- name    : GlobalTheory.galoisRepOfPolarizedCuspidal_iff_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:20.357834+00:00
 -- url     : https://prove2.me/theorems/d88351c7-3c62-58f7-8f17-4d16dfa7fe41

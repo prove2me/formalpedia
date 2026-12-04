@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_41.Thm_GlobalTheory_DefLiftHecke_wall_laws
 -- name    : GlobalTheory.DefLiftHecke.wall_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:32:50.610337+00:00
 -- url     : https://prove2.me/theorems/73411c63-87d1-5316-8902-94d269b28423

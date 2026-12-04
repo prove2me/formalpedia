@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_67.Thm_GlobalTheory_LFun_dv_ne_zero_of_re_pos
 -- name    : GlobalTheory.LFun.dv_ne_zero_of_re_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:10.249331+00:00
 -- url     : https://prove2.me/theorems/19672eb7-6eba-5590-8138-45db2c4c3be9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2a.Thm_GlobalTheory_CompanionTheory_HeckeJacquet_conj_mem_Km
 -- name    : GlobalTheory.CompanionTheory.HeckeJacquet.conj_mem_Km
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:14:10.139799+00:00
 -- url     : https://prove2.me/theorems/532a1788-342b-5d44-a815-98c5277c5a25

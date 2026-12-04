@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_57.Thm_FunctorialResolution_EmbeddedResolution_smooth_projectionToBase_comp_and_orderAt_controlledTransform_le
 -- name    : FunctorialResolution.EmbeddedResolution.smooth_projectionToBase_comp_and_orderAt_controlledTransform_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:58:35.084796+00:00
 -- url     : https://prove2.me/theorems/88575837-1559-5b6d-aaa5-71292d445593

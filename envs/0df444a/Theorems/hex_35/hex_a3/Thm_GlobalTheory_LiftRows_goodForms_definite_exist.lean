@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a3.Thm_GlobalTheory_LiftRows_goodForms_definite_exist
 -- name    : GlobalTheory.LiftRows.goodForms_definite_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:02:20.289286+00:00
 -- url     : https://prove2.me/theorems/35a31d05-e446-5990-a9e2-754247ac673b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e6.Thm_GlobalTheory_T_exists_ext_pair_alt
 -- name    : GlobalTheory.T.exists_ext_pair_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:01:21.464979+00:00
 -- url     : https://prove2.me/theorems/6ee6ab2e-8bf6-5fd0-9a2f-41c72239edc7

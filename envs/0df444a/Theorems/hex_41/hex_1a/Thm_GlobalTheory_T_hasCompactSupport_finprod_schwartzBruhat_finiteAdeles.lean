@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1a.Thm_GlobalTheory_T_hasCompactSupport_finprod_schwartzBruhat_finiteAdeles
 -- name    : GlobalTheory.T.hasCompactSupport_finprod_schwartzBruhat_finiteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:56:00.59354+00:00
 -- url     : https://prove2.me/theorems/411a0177-addd-5917-a7ba-f3c958eb92f6

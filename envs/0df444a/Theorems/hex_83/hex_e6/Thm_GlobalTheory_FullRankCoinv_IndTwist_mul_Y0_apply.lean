@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e6.Thm_GlobalTheory_FullRankCoinv_IndTwist_mul_Y0_apply
 -- name    : GlobalTheory.FullRankCoinv.IndTwist.mul_Y0_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:47.390884+00:00
 -- url     : https://prove2.me/theorems/83e65a8a-c476-5abb-9c0e-044751fba7dc

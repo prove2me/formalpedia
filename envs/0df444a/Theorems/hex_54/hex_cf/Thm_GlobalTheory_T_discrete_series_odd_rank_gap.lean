@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cf.Thm_GlobalTheory_T_discrete_series_odd_rank_gap
 -- name    : GlobalTheory.T.discrete_series_odd_rank_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:52.568484+00:00
 -- url     : https://prove2.me/theorems/54cf456b-31e7-5d57-bd98-0fb9be0a9fc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_62.Thm_Formalism_L2_KerInert_AlgP_klein_forms_algebraic
 -- name    : Formalism.L2.KerInert.AlgP.klein_forms_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:41:26.027053+00:00
 -- url     : https://prove2.me/theorems/78625c39-87e7-5f6a-b560-0d037f06a891

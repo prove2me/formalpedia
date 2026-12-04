@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e4.Thm_GlobalTheory_FunObj_isFunForm_iff_rel
 -- name    : GlobalTheory.FunObj.isFunForm_iff_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:56.231908+00:00
 -- url     : https://prove2.me/theorems/f9e4f86e-eba6-5f3c-89ad-237ca0c35aaf

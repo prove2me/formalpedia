@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f1.Thm_GlobalTheory_Core_Rk_IwArch_swapMat_dblGram
 -- name    : GlobalTheory.Core.Rk.IwArch.swapMat_dblGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:31:46.986673+00:00
 -- url     : https://prove2.me/theorems/03f1809e-9213-5f0b-afc7-767467335428

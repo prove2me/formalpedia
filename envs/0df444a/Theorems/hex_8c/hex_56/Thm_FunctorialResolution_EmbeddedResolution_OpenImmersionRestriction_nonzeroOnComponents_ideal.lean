@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_56.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_nonzeroOnComponents_ideal
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.nonzeroOnComponents_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:14.035092+00:00
 -- url     : https://prove2.me/theorems/8c563db3-ea4a-5129-b8fc-af8e1ccaabe4

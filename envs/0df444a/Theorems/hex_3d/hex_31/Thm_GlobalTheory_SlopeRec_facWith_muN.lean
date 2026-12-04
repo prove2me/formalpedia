@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_31.Thm_GlobalTheory_SlopeRec_facWith_muN
 -- name    : GlobalTheory.SlopeRec.facWith_muN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:07:25.258212+00:00
 -- url     : https://prove2.me/theorems/3d31a7ce-0d8b-5b41-9b73-b9701e71fbae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_01.Thm_GlobalTheory_ParPairArrows_a_add_le
 -- name    : GlobalTheory.ParPairArrows.a_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:26.179464+00:00
 -- url     : https://prove2.me/theorems/4301ae67-02a1-5474-bfc4-67f7290bf708

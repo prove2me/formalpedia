@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0a.Thm_GlobalTheory_TrIdem_levelFam_open_le
 -- name    : GlobalTheory.TrIdem.levelFam_open_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:16.240262+00:00
 -- url     : https://prove2.me/theorems/5b0a54c1-ea9a-5ddb-bbf5-48f7f0fd0743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_2f.Thm_GlobalTheory_LeviShift_WeylDelta_bas_ne_zero
 -- name    : GlobalTheory.LeviShift.WeylDelta.bas_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:44:00.954495+00:00
 -- url     : https://prove2.me/theorems/cc2f5e95-f3e1-58ae-9004-df93cc4a6e16

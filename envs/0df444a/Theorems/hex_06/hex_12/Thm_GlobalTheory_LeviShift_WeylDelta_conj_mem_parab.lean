@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_12.Thm_GlobalTheory_LeviShift_WeylDelta_conj_mem_parab
 -- name    : GlobalTheory.LeviShift.WeylDelta.conj_mem_parab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:50.646361+00:00
 -- url     : https://prove2.me/theorems/06128ad4-d210-5959-9f65-77e4ddc77b17

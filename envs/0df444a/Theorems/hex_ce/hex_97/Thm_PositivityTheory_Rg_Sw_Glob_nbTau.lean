@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_97.Thm_PositivityTheory_Rg_Sw_Glob_nbTau
 -- name    : PositivityTheory.Rg.Sw.Glob.nbTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:12.49799+00:00
 -- url     : https://prove2.me/theorems/ce9735e8-9f1f-5eb0-8b42-331e328600b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_79.Thm_GlobalTheory_ChainOnto_TameRes_locK_eq_one
 -- name    : GlobalTheory.ChainOnto.TameRes.locK_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:25.088398+00:00
 -- url     : https://prove2.me/theorems/20796c60-28cf-5fac-b873-d9406a047e66

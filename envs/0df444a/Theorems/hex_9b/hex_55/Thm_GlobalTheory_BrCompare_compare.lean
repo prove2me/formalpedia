@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_55.Thm_GlobalTheory_BrCompare_compare
 -- name    : GlobalTheory.BrCompare.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:04:13.379653+00:00
 -- url     : https://prove2.me/theorems/9b5576e9-0d26-540f-aeed-b1224016469a

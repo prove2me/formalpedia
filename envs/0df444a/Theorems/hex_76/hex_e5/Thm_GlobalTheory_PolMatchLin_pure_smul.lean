@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e5.Thm_GlobalTheory_PolMatchLin_pure_smul
 -- name    : GlobalTheory.PolMatchLin.pure_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:42:01.38791+00:00
 -- url     : https://prove2.me/theorems/76e51999-89c0-5482-b0df-9fb1ee7b4f84

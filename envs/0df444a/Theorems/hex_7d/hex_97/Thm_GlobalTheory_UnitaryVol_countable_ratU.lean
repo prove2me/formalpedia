@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_97.Thm_GlobalTheory_UnitaryVol_countable_ratU
 -- name    : GlobalTheory.UnitaryVol.countable_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:34:38.411824+00:00
 -- url     : https://prove2.me/theorems/7d97cb48-0b5d-5145-9726-cf07618b6ae4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ce.Thm_GlobalTheory_Hk3_StepX_toMap_hkF
 -- name    : GlobalTheory.Hk3.StepX.toMap_hkF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:42:16.95906+00:00
 -- url     : https://prove2.me/theorems/f8ceed1f-92c6-5199-b86a-7596a14445f6

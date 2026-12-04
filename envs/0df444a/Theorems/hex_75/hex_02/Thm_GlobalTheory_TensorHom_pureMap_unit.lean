@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_02.Thm_GlobalTheory_TensorHom_pureMap_unit
 -- name    : GlobalTheory.TensorHom.pureMap_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:45.127351+00:00
 -- url     : https://prove2.me/theorems/75022bf1-7baf-51ee-b049-166d9af2e16f

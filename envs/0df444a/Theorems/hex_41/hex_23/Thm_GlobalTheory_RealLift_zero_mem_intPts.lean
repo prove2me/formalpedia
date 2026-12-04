@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_23.Thm_GlobalTheory_RealLift_zero_mem_intPts
 -- name    : GlobalTheory.RealLift.zero_mem_intPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:38:08.604482+00:00
 -- url     : https://prove2.me/theorems/41230d50-4e3c-560a-8fd5-da840969c982

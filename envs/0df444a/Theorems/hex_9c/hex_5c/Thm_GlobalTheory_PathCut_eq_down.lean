@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5c.Thm_GlobalTheory_PathCut_eq_down
 -- name    : GlobalTheory.PathCut.eq_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:39:34.444303+00:00
 -- url     : https://prove2.me/theorems/9c5c5587-599c-55c9-bd55-5d3d09b00167

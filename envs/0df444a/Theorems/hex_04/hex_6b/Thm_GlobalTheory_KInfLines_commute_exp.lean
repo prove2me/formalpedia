@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6b.Thm_GlobalTheory_KInfLines_commute_exp
 -- name    : GlobalTheory.KInfLines.commute_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:55.881554+00:00
 -- url     : https://prove2.me/theorems/046bdd49-75d3-5a56-998d-7d57d543fbc8

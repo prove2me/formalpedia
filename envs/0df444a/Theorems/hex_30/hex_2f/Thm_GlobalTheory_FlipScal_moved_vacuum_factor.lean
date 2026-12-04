@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2f.Thm_GlobalTheory_FlipScal_moved_vacuum_factor
 -- name    : GlobalTheory.FlipScal.moved_vacuum_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:38:02.78831+00:00
 -- url     : https://prove2.me/theorems/302ff3c1-fe38-5505-93d2-972a7ce9b430

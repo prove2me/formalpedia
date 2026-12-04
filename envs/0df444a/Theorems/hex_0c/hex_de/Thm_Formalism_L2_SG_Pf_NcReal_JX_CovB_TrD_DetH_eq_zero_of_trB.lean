@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_de.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_DetH_eq_zero_of_trB
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.DetH.eq_zero_of_trB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:48:27.103681+00:00
 -- url     : https://prove2.me/theorems/0cdefc2c-d228-542a-a455-c01803001e3b

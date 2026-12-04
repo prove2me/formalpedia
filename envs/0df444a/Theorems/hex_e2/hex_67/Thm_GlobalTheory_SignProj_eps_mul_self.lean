@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_67.Thm_GlobalTheory_SignProj_eps_mul_self
 -- name    : GlobalTheory.SignProj.eps_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:17:42.593622+00:00
 -- url     : https://prove2.me/theorems/e267bbb3-a881-5eb3-946e-cbb127f9628c

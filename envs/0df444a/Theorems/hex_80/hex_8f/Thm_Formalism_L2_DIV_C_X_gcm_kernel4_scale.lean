@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8f.Thm_Formalism_L2_DIV_C_X_gcm_kernel4_scale
 -- name    : Formalism.L2.DIV.C.X.gcm_kernel4_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:53.018093+00:00
 -- url     : https://prove2.me/theorems/808f296e-0260-5156-86f1-4860315c249e

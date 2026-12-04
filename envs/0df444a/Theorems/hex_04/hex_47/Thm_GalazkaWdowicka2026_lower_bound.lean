@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_47.Thm_GalazkaWdowicka2026_lower_bound
 -- name    : GalazkaWdowicka2026.lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T11:51:32.959225+00:00
 -- url     : https://prove2.me/theorems/04470bf2-5820-51c0-a9df-666368a789fc

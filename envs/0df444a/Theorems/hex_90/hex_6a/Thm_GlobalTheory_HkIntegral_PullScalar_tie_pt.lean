@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6a.Thm_GlobalTheory_HkIntegral_PullScalar_tie_pt
 -- name    : GlobalTheory.HkIntegral.PullScalar.tie_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:10.427023+00:00
 -- url     : https://prove2.me/theorems/906a9c1c-7401-51c4-a9aa-16a1589d2c1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_09.Thm_GlobalTheory_GroupAverageProjection_sum_out_comp
 -- name    : GlobalTheory.GroupAverageProjection.sum_out_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:26.690202+00:00
 -- url     : https://prove2.me/theorems/af098147-393a-570a-a1e6-d5cfe130d382

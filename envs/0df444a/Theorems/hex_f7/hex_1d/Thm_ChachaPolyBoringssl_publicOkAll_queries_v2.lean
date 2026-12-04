@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1d.Thm_ChachaPolyBoringssl_publicOkAll_queries_v2
 -- name    : ChachaPolyBoringssl.publicOkAll_queries_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:27:15.791982+00:00
 -- url     : https://prove2.me/theorems/f71d2ced-6c64-57cb-ba6a-d4dc403b8dbf

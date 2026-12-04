@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f7.Thm_GlobalTheory_CompanionTheory_AutCover_integrable_descend_of_cover
 -- name    : GlobalTheory.CompanionTheory.AutCover.integrable_descend_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:24:52.379688+00:00
 -- url     : https://prove2.me/theorems/30f7fe50-4a89-5390-ab1e-16e7ac65b2c7

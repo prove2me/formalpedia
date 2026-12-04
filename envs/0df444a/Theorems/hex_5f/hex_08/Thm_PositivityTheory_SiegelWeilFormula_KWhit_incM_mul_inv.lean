@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_08.Thm_PositivityTheory_SiegelWeilFormula_KWhit_incM_mul_inv
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.incM_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:24:30.053526+00:00
 -- url     : https://prove2.me/theorems/5f0815f4-44b2-556c-96f6-5eaa8fdfd668

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4e.Thm_GlobalTheory_CompanionTheory_RgCOBlock_L_core
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.L_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:19:43.745964+00:00
 -- url     : https://prove2.me/theorems/b04e3a33-ff9c-50b6-9048-e555b9d98637

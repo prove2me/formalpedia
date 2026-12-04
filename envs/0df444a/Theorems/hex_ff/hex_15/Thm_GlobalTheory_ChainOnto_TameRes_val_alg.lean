@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_15.Thm_GlobalTheory_ChainOnto_TameRes_val_alg
 -- name    : GlobalTheory.ChainOnto.TameRes.val_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:35:37.108016+00:00
 -- url     : https://prove2.me/theorems/ff154081-e91a-544d-bc0b-bb3e5cf04f9a

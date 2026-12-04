@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a9.Thm_GlobalTheory_LCIntegralField_integral_mem_range
 -- name    : GlobalTheory.LCIntegralField.integral_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:40:30.153873+00:00
 -- url     : https://prove2.me/theorems/c2a99fc3-feed-5582-b3d5-f98e6d2c15ee

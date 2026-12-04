@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_db.Thm_GlobalTheory_EtC_ClosedCover_main_step
 -- name    : GlobalTheory.EtC.ClosedCover.main_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:37:13.211689+00:00
 -- url     : https://prove2.me/theorems/0ddbf719-46d0-559f-bfbc-3430deaa84b7

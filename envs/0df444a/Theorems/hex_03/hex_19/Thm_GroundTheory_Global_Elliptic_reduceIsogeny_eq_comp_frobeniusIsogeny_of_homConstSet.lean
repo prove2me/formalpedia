@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_19.Thm_GroundTheory_Global_Elliptic_reduceIsogeny_eq_comp_frobeniusIsogeny_of_homConstSet
 -- name    : GroundTheory.Global.Elliptic.reduceIsogeny_eq_comp_frobeniusIsogeny_of_homConstSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:59:33.044524+00:00
 -- url     : https://prove2.me/theorems/0319e3d8-dfcf-504a-bc71-993690a65a0b

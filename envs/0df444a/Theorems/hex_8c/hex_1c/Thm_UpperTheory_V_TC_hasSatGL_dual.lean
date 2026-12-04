@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1c.Thm_UpperTheory_V_TC_hasSatGL_dual
 -- name    : UpperTheory.V.TC.hasSatGL_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:17:37.299483+00:00
 -- url     : https://prove2.me/theorems/8c1cd634-c1b4-51ef-aafc-eeccf109f05a

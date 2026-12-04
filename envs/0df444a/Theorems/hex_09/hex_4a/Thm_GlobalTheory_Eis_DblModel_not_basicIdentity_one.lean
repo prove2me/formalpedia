@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4a.Thm_GlobalTheory_Eis_DblModel_not_basicIdentity_one
 -- name    : GlobalTheory.Eis.DblModel.not_basicIdentity_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:48.562972+00:00
 -- url     : https://prove2.me/theorems/094ae2d4-beda-5417-aabf-3d4aaf5fe1a9

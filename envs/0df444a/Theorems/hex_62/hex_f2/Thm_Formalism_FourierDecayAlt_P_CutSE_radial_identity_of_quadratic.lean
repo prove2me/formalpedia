@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f2.Thm_Formalism_FourierDecayAlt_P_CutSE_radial_identity_of_quadratic
 -- name    : Formalism.FourierDecayAlt.P.CutSE.radial_identity_of_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:46:53.240482+00:00
 -- url     : https://prove2.me/theorems/62f2ee32-8aed-5413-b5ab-81009a6e7fc6

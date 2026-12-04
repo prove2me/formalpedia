@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_75.Thm_GlobalTheory_HeckeParts_exists_isMultIP
 -- name    : GlobalTheory.HeckeParts.exists_isMultIP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:31:11.795532+00:00
 -- url     : https://prove2.me/theorems/59757723-8633-50c1-a32a-ec995c3756cf

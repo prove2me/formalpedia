@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a3.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_norm_botL_le
 -- name    : GlobalTheory.CompanionTheory.ThTot.SchwT.norm_botL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:25.792008+00:00
 -- url     : https://prove2.me/theorems/fda382e1-0969-572e-aaaf-54c7ce44da8f

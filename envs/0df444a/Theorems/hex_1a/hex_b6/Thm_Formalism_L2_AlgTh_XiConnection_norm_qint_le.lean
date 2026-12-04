@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b6.Thm_Formalism_L2_AlgTh_XiConnection_norm_qint_le
 -- name    : Formalism.L2.AlgTh.XiConnection.norm_qint_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:49.254485+00:00
 -- url     : https://prove2.me/theorems/1ab628c4-a2b6-5a9f-832a-1abddeaa30c3

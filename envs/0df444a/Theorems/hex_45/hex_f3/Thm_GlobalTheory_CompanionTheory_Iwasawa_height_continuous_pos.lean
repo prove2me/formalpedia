@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f3.Thm_GlobalTheory_CompanionTheory_Iwasawa_height_continuous_pos
 -- name    : GlobalTheory.CompanionTheory.Iwasawa.height_continuous_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:58:21.746212+00:00
 -- url     : https://prove2.me/theorems/45f34726-4565-5a0e-81b9-93a301a7ff2e

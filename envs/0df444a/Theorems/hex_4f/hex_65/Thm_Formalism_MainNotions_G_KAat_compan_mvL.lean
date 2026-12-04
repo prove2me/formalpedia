@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_65.Thm_Formalism_MainNotions_G_KAat_compan_mvL
 -- name    : Formalism.MainNotions.G.KAat.compan_mvL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:45.684485+00:00
 -- url     : https://prove2.me/theorems/4f65baa1-f88b-559d-bb04-c35efa118744

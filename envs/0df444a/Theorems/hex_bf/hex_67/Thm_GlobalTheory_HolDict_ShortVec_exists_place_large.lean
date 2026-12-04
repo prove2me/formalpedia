@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_67.Thm_GlobalTheory_HolDict_ShortVec_exists_place_large
 -- name    : GlobalTheory.HolDict.ShortVec.exists_place_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:29:53.673468+00:00
 -- url     : https://prove2.me/theorems/bf67b8cf-b7a3-5583-a4ef-90b90f351914

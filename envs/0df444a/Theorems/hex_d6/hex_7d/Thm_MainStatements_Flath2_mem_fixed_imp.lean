@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7d.Thm_MainStatements_Flath2_mem_fixed_imp
 -- name    : MainStatements.Flath2.mem_fixed_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:02.822896+00:00
 -- url     : https://prove2.me/theorems/d67d2f85-0f63-5490-8fcf-50526a4b30c8

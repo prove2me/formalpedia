@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a3.Thm_GlobalTheory_CompanionTheory_AvgFree_goodT_compact_open
 -- name    : GlobalTheory.CompanionTheory.AvgFree.goodT_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:05:51.59308+00:00
 -- url     : https://prove2.me/theorems/b5a343cd-eeef-550e-a42c-6265ee9b27b2

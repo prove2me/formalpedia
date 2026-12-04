@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_81.Thm_GlobalTheory_LeviIntegral_frame_ef
 -- name    : GlobalTheory.LeviIntegral.frame_ef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:10.965574+00:00
 -- url     : https://prove2.me/theorems/bd81f3ec-5d0f-5017-8bc2-ff0c97cd58f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_82.Thm_GlobalTheory_FunObj_count_conj_smul
 -- name    : GlobalTheory.FunObj.count_conj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:01:40.81323+00:00
 -- url     : https://prove2.me/theorems/04827224-0677-5dce-a65d-9f05d2a1bfff

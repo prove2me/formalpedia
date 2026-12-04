@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9d.Thm_GlobalTheory_InertUnitNorm_exists_approx_mod
 -- name    : GlobalTheory.InertUnitNorm.exists_approx_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:56.040531+00:00
 -- url     : https://prove2.me/theorems/da9d8f14-1c43-5229-9142-f37523a647d3

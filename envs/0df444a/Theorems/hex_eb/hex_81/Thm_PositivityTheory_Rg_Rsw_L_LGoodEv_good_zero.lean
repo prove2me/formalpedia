@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_81.Thm_PositivityTheory_Rg_Rsw_L_LGoodEv_good_zero
 -- name    : PositivityTheory.Rg.Rsw.L.LGoodEv.good_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:37.482919+00:00
 -- url     : https://prove2.me/theorems/eb8144b5-7c01-5a6b-a5f1-3dbcc5ddd71b

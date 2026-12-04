@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7a.Thm_UpperTheory_Et_affine_proper_base_change
 -- name    : UpperTheory.Et.affine_proper_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:19:06.992914+00:00
 -- url     : https://prove2.me/theorems/c67a9999-a87b-5b7f-b465-c636b699b66c

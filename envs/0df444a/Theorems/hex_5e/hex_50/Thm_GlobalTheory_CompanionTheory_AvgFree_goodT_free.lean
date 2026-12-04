@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_50.Thm_GlobalTheory_CompanionTheory_AvgFree_goodT_free
 -- name    : GlobalTheory.CompanionTheory.AvgFree.goodT_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:12.967154+00:00
 -- url     : https://prove2.me/theorems/5e505df2-f67f-5a1e-9188-73f32e11c723

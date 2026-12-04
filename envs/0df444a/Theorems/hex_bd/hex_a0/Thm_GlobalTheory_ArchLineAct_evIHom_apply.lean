@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a0.Thm_GlobalTheory_ArchLineAct_evIHom_apply
 -- name    : GlobalTheory.ArchLineAct.evIHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:26.466104+00:00
 -- url     : https://prove2.me/theorems/bda0adcc-9c91-5609-8a57-531a8e6aa29a

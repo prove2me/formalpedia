@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_95.Thm_GlobalTheory_KapXLine_kapX_one
 -- name    : GlobalTheory.KapXLine.kapX_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:14.947609+00:00
 -- url     : https://prove2.me/theorems/5c958801-5b2f-5df0-84bb-5d6d2141d1d8

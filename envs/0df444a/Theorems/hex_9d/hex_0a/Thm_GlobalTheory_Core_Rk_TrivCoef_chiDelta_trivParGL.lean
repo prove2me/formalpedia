@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0a.Thm_GlobalTheory_Core_Rk_TrivCoef_chiDelta_trivParGL
 -- name    : GlobalTheory.Core.Rk.TrivCoef.chiDelta_trivParGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:30:31.914703+00:00
 -- url     : https://prove2.me/theorems/9d0a1bc1-bfdf-5394-92da-bd0e1f4f1449

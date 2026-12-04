@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_28.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_isAffineOpen_summandOpen
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactReduction.FiniteOpenCoverWithIdeals.isAffineOpen_summandOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:24.258621+00:00
 -- url     : https://prove2.me/theorems/7c28b7da-d1e3-5203-a433-cda5b45c46d0

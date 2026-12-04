@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7c.Thm_GlobalTheory_MoveUpLat_localization_dual_up_L
 -- name    : GlobalTheory.MoveUpLat.localization_dual_up_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:12:49.234367+00:00
 -- url     : https://prove2.me/theorems/d57c1869-3cd0-53aa-8f2d-ef39ae11a270

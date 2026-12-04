@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_2d.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_radical_ker_eq_ker
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.radical_ker_eq_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:31.707484+00:00
 -- url     : https://prove2.me/theorems/162d3f35-15bd-55a2-a7ad-412d84444bd2

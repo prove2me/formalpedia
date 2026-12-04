@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3a.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_PhaseAdd_gramR_add
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.PhaseAdd.gramR_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:28.360538+00:00
 -- url     : https://prove2.me/theorems/cb3a48e9-c91a-5c7a-9893-8085fc212246

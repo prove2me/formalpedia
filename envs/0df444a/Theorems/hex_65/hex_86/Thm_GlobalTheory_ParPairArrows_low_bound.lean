@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_86.Thm_GlobalTheory_ParPairArrows_low_bound
 -- name    : GlobalTheory.ParPairArrows.low_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:52.17141+00:00
 -- url     : https://prove2.me/theorems/6586aa23-f706-57e7-b039-656bcf81a7fd

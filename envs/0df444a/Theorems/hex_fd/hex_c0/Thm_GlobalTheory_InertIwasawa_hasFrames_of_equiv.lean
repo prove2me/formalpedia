@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c0.Thm_GlobalTheory_InertIwasawa_hasFrames_of_equiv
 -- name    : GlobalTheory.InertIwasawa.hasFrames_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:55.253558+00:00
 -- url     : https://prove2.me/theorems/fdc0cb26-28a8-56b6-8a55-afb81b6185dd

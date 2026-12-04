@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_19.Thm_GlobalTheory_GLFin_mem_typeOf
 -- name    : GlobalTheory.GLFin.mem_typeOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:24.55107+00:00
 -- url     : https://prove2.me/theorems/9619380c-f7fa-58a2-ac91-1d649c267eca

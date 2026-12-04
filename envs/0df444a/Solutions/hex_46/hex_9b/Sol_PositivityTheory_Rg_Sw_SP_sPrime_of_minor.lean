@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.SP.sPrime_of_minor
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T16:58:18.231061+00:00
+-- url     : https://prove2.me/submissions/3ed4b30d-84eb-4ba7-955f-62989aa39c6b
+
+import Definitions.hex_5e.hex_a3.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_SPrimeOfAlt
+import Definitions.hex_e9.hex_2f.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge
+import Definitions.hex_88.hex_2b.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDiv
+import Definitions.hex_51.hex_71.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_DerivationConstantVanishes
+import Definitions.hex_cf.hex_7f.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_DetEqZeroOfRankLt
+import Definitions.hex_63.hex_69.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_MinorZ
+import Definitions.hex_9c.hex_b0.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_SecOneConst
+import Definitions.hex_c1.hex_d0.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_SPrimeOfMinor
+import Theorems.hex_ec.hex_9c.Thm_P2M_PositivityTheory_Rg_Sw_SP_minorZ__of_5b1e138ee56d
+import Theorems.hex_0a.hex_75.Thm_PositivityTheory_Rg_Sw_SP_bridge
+import Theorems.hex_7e.hex_ca.Thm_PositivityTheory_Rg_Sw_SP_cayDiv_of
+import Theorems.hex_99.hex_98.Thm_PositivityTheory_Rg_Sw_SP_comm
+import Theorems.hex_7e.hex_79.Thm_PositivityTheory_Rg_Sw_SP_minorZ_of
+import Theorems.hex_e2.hex_69.Thm_PositivityTheory_Rg_Sw_SP_null
+import Theorems.hex_eb.hex_5f.Thm_PositivityTheory_Rg_Sw_SP_sPrime_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.SP
+namespace PositivityTheory.Rg.Sw.SP
+theorem _root_.solution (h : MinorFormula) : SPrime :=
+  sPrime_of bridge (cayDiv_of comm (minorZ_of h) (minorZ'_of h) null)
+end PositivityTheory.Rg.Sw.SP

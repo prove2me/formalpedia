@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2e.Thm_Formalism_L2_SG_Pf_Coef_wtL_good
 -- name    : Formalism.L2.SG.Pf.Coef.wtL_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:47.650576+00:00
 -- url     : https://prove2.me/theorems/e62e15a8-65e5-5409-8478-020befeed19b

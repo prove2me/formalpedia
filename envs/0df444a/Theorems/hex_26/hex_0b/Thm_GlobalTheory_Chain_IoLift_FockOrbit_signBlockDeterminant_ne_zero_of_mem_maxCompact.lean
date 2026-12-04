@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0b.Thm_GlobalTheory_Chain_IoLift_FockOrbit_signBlockDeterminant_ne_zero_of_mem_maxCompact
 -- name    : GlobalTheory.Chain.IoLift.FockOrbit.signBlockDeterminant_ne_zero_of_mem_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:58.754337+00:00
 -- url     : https://prove2.me/theorems/260b7b72-1ba8-5caf-a380-7b8db47767ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fb.Thm_GlobalTheory_GamLoss_exists_rat
 -- name    : GlobalTheory.GamLoss.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:32.906993+00:00
 -- url     : https://prove2.me/theorems/9dfb9b97-eb51-5d18-b26c-c32b3d9b4fe6

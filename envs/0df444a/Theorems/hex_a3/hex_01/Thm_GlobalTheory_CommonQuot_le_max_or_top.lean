@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_01.Thm_GlobalTheory_CommonQuot_le_max_or_top
 -- name    : GlobalTheory.CommonQuot.le_max_or_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:41.581668+00:00
 -- url     : https://prove2.me/theorems/a301d22a-00b6-5129-ba24-f97145df4800

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ee.Thm_GlobalTheory_TypeConstLoc_idemGL_eq
 -- name    : GlobalTheory.TypeConstLoc.idemGL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:59:54.207224+00:00
 -- url     : https://prove2.me/theorems/4aeea16e-9d18-5599-81e5-623f80f51fd9

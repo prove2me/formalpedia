@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_23.Thm_PositivityTheory_UnitaryDecomposition_continuous_emb
 -- name    : PositivityTheory.UnitaryDecomposition.continuous_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:58.085736+00:00
 -- url     : https://prove2.me/theorems/542323b7-bd28-5df4-86dc-78852018bec8

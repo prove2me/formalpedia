@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e8.Thm_GlobalTheory_FockBaseChange_pureTensorO_subst
 -- name    : GlobalTheory.FockBaseChange.pureTensorO_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:34:36.411224+00:00
 -- url     : https://prove2.me/theorems/a7e8d280-314f-53a8-88c9-77c93a23ba55

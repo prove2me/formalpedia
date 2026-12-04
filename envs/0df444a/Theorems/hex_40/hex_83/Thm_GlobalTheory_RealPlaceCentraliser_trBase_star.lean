@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_83.Thm_GlobalTheory_RealPlaceCentraliser_trBase_star
 -- name    : GlobalTheory.RealPlaceCentraliser.trBase_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:09:54.34789+00:00
 -- url     : https://prove2.me/theorems/40832117-899e-5547-9832-dafa62e4fbb8

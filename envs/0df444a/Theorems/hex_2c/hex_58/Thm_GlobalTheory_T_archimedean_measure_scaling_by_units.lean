@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_58.Thm_GlobalTheory_T_archimedean_measure_scaling_by_units
 -- name    : GlobalTheory.T.archimedean_measure_scaling_by_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:27:54.147112+00:00
 -- url     : https://prove2.me/theorems/2c58c726-fd68-52de-8fa4-2a44f8c8cbce

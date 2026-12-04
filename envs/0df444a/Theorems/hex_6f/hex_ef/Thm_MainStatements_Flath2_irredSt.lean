@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ef.Thm_MainStatements_Flath2_irredSt
 -- name    : MainStatements.Flath2.irredSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:14:30.637569+00:00
 -- url     : https://prove2.me/theorems/6fef27bc-0b5a-54e3-bb33-401bf1288748

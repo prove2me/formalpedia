@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_69.Thm_GlobalTheory_KSplitInd_omA_one_one
 -- name    : GlobalTheory.KSplitInd.omA_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:43:04.174952+00:00
 -- url     : https://prove2.me/theorems/826975a2-3789-52e4-a7e5-eff90f1b63a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_09.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_neBot_inf
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.neBot_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:08.644653+00:00
 -- url     : https://prove2.me/theorems/ba09a1a9-1512-539c-95d4-8c93f0532cf4

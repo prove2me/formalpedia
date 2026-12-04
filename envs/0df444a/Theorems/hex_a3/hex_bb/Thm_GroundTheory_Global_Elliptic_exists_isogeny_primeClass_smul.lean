@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_bb.Thm_GroundTheory_Global_Elliptic_exists_isogeny_primeClass_smul
 -- name    : GroundTheory.Global.Elliptic.exists_isogeny_primeClass_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:14.41805+00:00
 -- url     : https://prove2.me/theorems/a3bb0745-e7e3-5729-9909-0078a1031083

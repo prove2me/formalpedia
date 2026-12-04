@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9c.Thm_GlobalTheory_RealLift_OneParam_at_map_cA
 -- name    : GlobalTheory.RealLift.OneParam.at_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:45.059772+00:00
 -- url     : https://prove2.me/theorems/579c3e41-c153-5f69-be7d-d478ae9a000e

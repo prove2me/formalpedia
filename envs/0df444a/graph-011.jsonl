@@ -38067,7 +38067,7 @@
 {"parent": "GOSNIZK.CircuitSound.lemma_5", "child": "GOSNIZK_CircuitSound_Scheme", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.CircuitSound.lemma_7", "child": "GOSNIZK_CircuitSound_Protocol", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.CircuitSound.theorem_6", "child": "GOSNIZK_CircuitSound_Protocol", "via": ["solution", "statement"]}
-{"parent": "GOSNIZK.CircuitZK.gate_opening", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["statement"]}
+{"parent": "GOSNIZK.CircuitZK.gate_opening", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.CircuitZK.lemma_8", "child": "GOSNIZK_CircuitZK_ZKGame", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.CircuitZK.one_query", "child": "GOSNIZK_CircuitZK_Protocol", "via": ["statement"]}
 {"parent": "GOSNIZK.CircuitZK.trapdoor_opened_wires", "child": "GOSNIZK_CircuitZK_Circuit", "via": ["statement"]}
@@ -65417,7 +65417,7 @@
 {"parent": "GeomDL.Filters.eq_24_lap_mul_apply", "child": "GeomDL_Filters_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.Filters.eq_24_perm_equivariant", "child": "GeomDL_Filters_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.Filters.polynomial_filter_localised", "child": "GeomDL_Filters_Defs", "via": ["solution", "statement"]}
-{"parent": "GeomDL.Filters.sidenote_p64_symm_eigenbasis", "child": "GeomDL_Filters_Defs", "via": ["statement"]}
+{"parent": "GeomDL.Filters.sidenote_p64_symm_eigenbasis", "child": "GeomDL_Filters_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.Filters.spectral_eq_polynomial_filter", "child": "GeomDL_Filters_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.Grids.circulant_mulVec_eq_conv", "child": "GeomDL_Grids_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.Grids.commute_shift_iff_circulant", "child": "GeomDL_Grids_Defs", "via": ["solution", "statement"]}
@@ -67384,7 +67384,7 @@
 {"parent": "GivenDegreeSeq.Interior.mem_F_of_conditions", "child": "GivenDegreeSeq_Interior_ScalingLimit", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.Interior.mem_Icc_of_mem_F", "child": "GivenDegreeSeq_Interior_ScalingLimit", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.Interior.proposition_1_2", "child": "GivenDegreeSeq_Interior_ScalingLimit", "via": ["statement"]}
-{"parent": "GivenDegreeSeq.MLE.beta_model_formula", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MLE.beta_model_formula", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MLE.lemma_4_1", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MLE.lemma_4_2", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MLE.theorem_1_3", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
@@ -67395,7 +67395,7 @@
 {"parent": "GivenDegreeSeq.MeanPolytope.beta_model_prob", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.closure_R_subset_convexHull", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.expected_degree_eq_g", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
-{"parent": "GivenDegreeSeq.MeanPolytope.fy_hessian_bounded", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MeanPolytope.fy_hessian_bounded", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.fy_nonpos", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.gradient_fy", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.lemma_3_1", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}

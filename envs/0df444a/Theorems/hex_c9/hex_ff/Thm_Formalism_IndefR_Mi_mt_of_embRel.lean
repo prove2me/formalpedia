@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ff.Thm_Formalism_IndefR_Mi_mt_of_embRel
 -- name    : Formalism.IndefR.Mi.mt_of_embRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:07:05.924007+00:00
 -- url     : https://prove2.me/theorems/c9ffc6f0-d78c-590a-a672-75e2fbfb3002

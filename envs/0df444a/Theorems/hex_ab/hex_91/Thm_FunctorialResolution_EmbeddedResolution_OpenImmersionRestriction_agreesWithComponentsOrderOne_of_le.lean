@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_91.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_agreesWithComponentsOrderOne_of_le
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.agreesWithComponentsOrderOne_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:50.024171+00:00
 -- url     : https://prove2.me/theorems/ab914400-f63d-5a43-b897-d571a680211b

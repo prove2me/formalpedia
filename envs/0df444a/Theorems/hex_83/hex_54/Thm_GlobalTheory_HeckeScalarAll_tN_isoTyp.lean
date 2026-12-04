@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_54.Thm_GlobalTheory_HeckeScalarAll_tN_isoTyp
 -- name    : GlobalTheory.HeckeScalarAll.tN_isoTyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:17:58.858801+00:00
 -- url     : https://prove2.me/theorems/83541e25-ef5c-585a-8766-19490e132f01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_16.Thm_GlobalTheory_T_exists_extension_torusEquivariant_orthonormalFrames
 -- name    : GlobalTheory.T.exists_extension_torusEquivariant_orthonormalFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:00:22.507583+00:00
 -- url     : https://prove2.me/theorems/ba1640ce-c4e5-58c2-a434-e1c12f9c3ef4

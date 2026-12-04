@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fb.Thm_GlobalTheory_Core_Rk_HgtFin_absFin_det_le
 -- name    : GlobalTheory.Core.Rk.HgtFin.absFin_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:30:16.221479+00:00
 -- url     : https://prove2.me/theorems/25fb5312-9952-59bf-accf-4c112f8b0a78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3f.Thm_Formalism_L2_AlgTh_KerB_isReps_comap
 -- name    : Formalism.L2.AlgTh.KerB.isReps_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:35.20714+00:00
 -- url     : https://prove2.me/theorems/b13fb2d9-e391-55d4-aad0-75566471b0a0

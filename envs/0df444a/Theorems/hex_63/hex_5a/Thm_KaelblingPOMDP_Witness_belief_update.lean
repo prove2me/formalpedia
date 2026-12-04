@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5a.Thm_KaelblingPOMDP_Witness_belief_update
 -- name    : KaelblingPOMDP.Witness.belief_update
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:12:48.192992+00:00
 -- url     : https://prove2.me/theorems/635a88b5-8f9c-4563-b4b8-8a596d02a9e1

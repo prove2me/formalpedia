@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ef.Thm_GlobalTheory_ExpFrame_CongrBlock_continuous_character_of_rankOneRep_continuous
 -- name    : GlobalTheory.ExpFrame.CongrBlock.continuous_character_of_rankOneRep_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:31:07.864662+00:00
 -- url     : https://prove2.me/theorems/3fefd14d-65e1-5c2e-bab8-ba8aabaab116

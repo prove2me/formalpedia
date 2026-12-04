@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ba.Thm_GlobalTheory_Published_cuspDiscreteDecomposition_of_traceClass
 -- name    : GlobalTheory.Published.cuspDiscreteDecomposition_of_traceClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:35:46.381774+00:00
 -- url     : https://prove2.me/theorems/aebafc53-8a7b-5c32-bb4a-651815110de3

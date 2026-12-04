@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b8.Thm_Kyprianou_Ch07_actualUnkilledBoundedDualLadderTripletsV1
 -- name    : Kyprianou.Ch07.actualUnkilledBoundedDualLadderTripletsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T16:27:56.211802+00:00
 -- url     : https://prove2.me/theorems/78b88232-c0c6-52b7-9913-4dce8e602db3

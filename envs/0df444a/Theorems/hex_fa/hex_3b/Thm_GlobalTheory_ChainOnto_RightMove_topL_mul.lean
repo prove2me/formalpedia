@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3b.Thm_GlobalTheory_ChainOnto_RightMove_topL_mul
 -- name    : GlobalTheory.ChainOnto.RightMove.topL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:50.982405+00:00
 -- url     : https://prove2.me/theorems/fa3b0488-ec7f-5213-8b60-82e46c6add69

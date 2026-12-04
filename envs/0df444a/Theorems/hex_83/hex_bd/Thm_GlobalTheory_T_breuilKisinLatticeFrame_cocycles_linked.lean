@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_bd.Thm_GlobalTheory_T_breuilKisinLatticeFrame_cocycles_linked
 -- name    : GlobalTheory.T.breuilKisinLatticeFrame_cocycles_linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:40.539005+00:00
 -- url     : https://prove2.me/theorems/83bdefe9-071c-510a-888a-46652911dffb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_62.Thm_GlobalTheory_LeviShift_WeylDelta_bas_mem_sub
 -- name    : GlobalTheory.LeviShift.WeylDelta.bas_mem_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:37:14.859628+00:00
 -- url     : https://prove2.me/theorems/a362c8a9-def8-5a69-9c0a-94ec910df2d4

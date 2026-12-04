@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c7.Thm_P2M_FunctorialResolution_EmbeddedResolution_smooth_imageIdealSheaf_subscheme__comp_2b35116c76df
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_smooth_imageIdealSheaf_subscheme__comp_2b35116c76df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:16:13.523647+00:00
 -- url     : https://prove2.me/theorems/f1c7de6a-9789-57b6-984b-7661f1642b7a

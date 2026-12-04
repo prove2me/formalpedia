@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_71.Thm_PositivityTheory_Rg_Rsw_L_LGenK_crd_int_ev
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.crd_int_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:23.932713+00:00
 -- url     : https://prove2.me/theorems/0571790d-b9af-5189-a58b-9e830271d4ce

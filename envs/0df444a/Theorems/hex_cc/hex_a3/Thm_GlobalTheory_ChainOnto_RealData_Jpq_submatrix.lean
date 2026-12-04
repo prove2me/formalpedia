@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a3.Thm_GlobalTheory_ChainOnto_RealData_Jpq_submatrix
 -- name    : GlobalTheory.ChainOnto.RealData.Jpq_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:41.819667+00:00
 -- url     : https://prove2.me/theorems/cca3c4f2-5d7e-52fb-9b1b-ad8c164e854e

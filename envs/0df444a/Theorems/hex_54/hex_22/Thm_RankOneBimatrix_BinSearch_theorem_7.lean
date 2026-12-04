@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_22.Thm_RankOneBimatrix_BinSearch_theorem_7
 -- name    : RankOneBimatrix.BinSearch.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:34:11.074654+00:00
 -- url     : https://prove2.me/theorems/542269b6-0d59-4abe-a48f-b04f91ff7504

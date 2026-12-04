@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cf.Thm_GlobalTheory_CompanionTheory_AdeleComp_adele_eq_zero
 -- name    : GlobalTheory.CompanionTheory.AdeleComp.adele_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:01.549174+00:00
 -- url     : https://prove2.me/theorems/f2cfe43f-9c8e-5432-ab46-f073d6cd822d

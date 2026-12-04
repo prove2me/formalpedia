@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8d.Thm_Formalism_FourierDecayAlt_P_CutBP_nfLeibV_of
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nfLeibV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:57:26.894106+00:00
 -- url     : https://prove2.me/theorems/d28d07c4-8873-5265-a966-11e7b86a8c96

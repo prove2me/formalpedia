@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7b.Thm_GlobalTheory_T_pairing_on_rational_tuple_formula
 -- name    : GlobalTheory.T.pairing_on_rational_tuple_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:21:14.614112+00:00
 -- url     : https://prove2.me/theorems/4f7b082e-ed42-5643-833d-a3b70b2275ff

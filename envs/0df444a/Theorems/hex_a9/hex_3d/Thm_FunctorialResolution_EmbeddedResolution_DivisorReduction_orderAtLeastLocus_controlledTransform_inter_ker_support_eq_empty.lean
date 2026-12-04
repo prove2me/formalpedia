@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_3d.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_orderAtLeastLocus_controlledTransform_inter_ker_support_eq_empty
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.orderAtLeastLocus_controlledTransform_inter_ker_support_eq_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:46.188785+00:00
 -- url     : https://prove2.me/theorems/a93d3498-37e6-5dcc-91a8-8a2796a3d4b6

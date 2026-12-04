@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f8.Thm_GlobalTheory_Hk3_ChainE_thDn_eq
 -- name    : GlobalTheory.Hk3.ChainE.thDn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:19:12.417687+00:00
 -- url     : https://prove2.me/theorems/48f89958-115d-5757-b56a-82e65ed1738b

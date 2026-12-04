@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_82.Thm_GlobalTheory_ConjModelTr_mult_bw
 -- name    : GlobalTheory.ConjModelTr.mult_bw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:29.311636+00:00
 -- url     : https://prove2.me/theorems/2f82486e-ab2e-5c3c-bc3d-ae1c1f9150e0

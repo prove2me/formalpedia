@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_dc.Thm_GlobalTheory_KInfLines_conjU_prod
 -- name    : GlobalTheory.KInfLines.conjU_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:34:55.426291+00:00
 -- url     : https://prove2.me/theorems/41dc3b29-5d0a-5dde-aa43-5c34c0d98aa8

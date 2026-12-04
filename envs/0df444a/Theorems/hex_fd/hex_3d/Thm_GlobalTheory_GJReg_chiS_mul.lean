@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3d.Thm_GlobalTheory_GJReg_chiS_mul
 -- name    : GlobalTheory.GJReg.chiS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:03.068777+00:00
 -- url     : https://prove2.me/theorems/fd3d9ad4-3acf-56bc-ae7d-b64f2f62be38

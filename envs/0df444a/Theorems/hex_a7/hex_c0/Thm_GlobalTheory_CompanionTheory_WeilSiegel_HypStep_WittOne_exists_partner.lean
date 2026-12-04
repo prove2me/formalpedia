@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c0.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_WittOne_exists_partner
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.WittOne.exists_partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:26:06.0349+00:00
 -- url     : https://prove2.me/theorems/a7c04d7a-573a-57b2-93d3-0fa8dc40952c

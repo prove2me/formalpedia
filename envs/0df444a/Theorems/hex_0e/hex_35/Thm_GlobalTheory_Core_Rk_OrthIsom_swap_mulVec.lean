@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_35.Thm_GlobalTheory_Core_Rk_OrthIsom_swap_mulVec
 -- name    : GlobalTheory.Core.Rk.OrthIsom.swap_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:34:01.783487+00:00
 -- url     : https://prove2.me/theorems/0e35ac04-6822-5f22-b3be-5a7a38f2493b

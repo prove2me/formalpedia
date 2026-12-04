@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_19.Thm_GlobalTheory_RealLift_GenLift_hw_chMod
 -- name    : GlobalTheory.RealLift.GenLift.hw_chMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:31.40148+00:00
 -- url     : https://prove2.me/theorems/f419e70d-2f4f-522f-974d-aebe381af405

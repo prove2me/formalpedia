@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3e.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_fibre_integrable
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.fibre_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:06:57.607345+00:00
 -- url     : https://prove2.me/theorems/a73e106b-58d6-50a8-973c-20eea004424e

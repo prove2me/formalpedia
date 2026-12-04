@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0a.Thm_GlobalTheory_ThetaSatake_thetaGL_conj
 -- name    : GlobalTheory.ThetaSatake.thetaGL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:33:31.0459+00:00
 -- url     : https://prove2.me/theorems/590a83d9-1b92-51b6-924a-fa7f4b8d1e6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ec.Thm_GlobalTheory_HeckeValues_hkPtC_values
 -- name    : GlobalTheory.HeckeValues.hkPtC_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:25:13.955483+00:00
 -- url     : https://prove2.me/theorems/d8ec7aa2-2d7f-5a62-8f4c-25e51012e0ec

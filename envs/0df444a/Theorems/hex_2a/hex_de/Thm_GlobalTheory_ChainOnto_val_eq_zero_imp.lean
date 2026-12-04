@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_de.Thm_GlobalTheory_ChainOnto_val_eq_zero_imp
 -- name    : GlobalTheory.ChainOnto.val_eq_zero_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:05.749171+00:00
 -- url     : https://prove2.me/theorems/2ade7c14-4515-526e-ba0f-5a564dc2dca6

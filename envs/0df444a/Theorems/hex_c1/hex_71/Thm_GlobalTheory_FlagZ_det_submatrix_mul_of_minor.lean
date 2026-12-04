@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_71.Thm_GlobalTheory_FlagZ_det_submatrix_mul_of_minor
 -- name    : GlobalTheory.FlagZ.det_submatrix_mul_of_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:34.030127+00:00
 -- url     : https://prove2.me/theorems/c1715cd1-bcf9-5b51-b349-b3eb8f3d83a1

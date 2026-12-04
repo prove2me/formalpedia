@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_02.Thm_GlobalTheory_CompanionTheory_RCellInv_trace_adj_eq
 -- name    : GlobalTheory.CompanionTheory.RCellInv.trace_adj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:38.574282+00:00
 -- url     : https://prove2.me/theorems/4a0289d7-db92-5499-8a4c-5ced372f0578

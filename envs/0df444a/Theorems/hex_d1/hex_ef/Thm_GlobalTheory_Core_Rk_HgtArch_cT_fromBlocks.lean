@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ef.Thm_GlobalTheory_Core_Rk_HgtArch_cT_fromBlocks
 -- name    : GlobalTheory.Core.Rk.HgtArch.cT_fromBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:03.54833+00:00
 -- url     : https://prove2.me/theorems/d1efbbfa-d40c-54bc-a913-905d127fc373

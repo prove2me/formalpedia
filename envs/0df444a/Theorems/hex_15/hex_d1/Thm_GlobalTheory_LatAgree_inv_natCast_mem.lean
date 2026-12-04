@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d1.Thm_GlobalTheory_LatAgree_inv_natCast_mem
 -- name    : GlobalTheory.LatAgree.inv_natCast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:30.861379+00:00
 -- url     : https://prove2.me/theorems/15d12ce1-8b6e-5c86-84a5-e477d1618a00

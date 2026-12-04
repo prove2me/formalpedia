@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ba.Thm_GlobalTheory_ChainOnto_FrameAct_frMapO_actO_left
 -- name    : GlobalTheory.ChainOnto.FrameAct.frMapO_actO_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:09.890608+00:00
 -- url     : https://prove2.me/theorems/1dbaed89-9448-5cf0-b03c-1a101c5022cb

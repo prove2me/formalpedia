@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_95.Thm_GlobalTheory_IdentifiedValues_exists_iso_om
 -- name    : GlobalTheory.IdentifiedValues.exists_iso_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:15:48.8627+00:00
 -- url     : https://prove2.me/theorems/69959754-1fc3-520f-a80c-33dc047f154d

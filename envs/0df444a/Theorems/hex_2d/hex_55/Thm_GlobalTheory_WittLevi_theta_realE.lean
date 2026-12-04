@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_55.Thm_GlobalTheory_WittLevi_theta_realE
 -- name    : GlobalTheory.WittLevi.theta_realE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:58.559149+00:00
 -- url     : https://prove2.me/theorems/2d5570e3-e079-5336-ae16-cb594b24ca3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c1.Thm_GlobalTheory_KurValue_mem_range_of_isIntegral
 -- name    : GlobalTheory.KurValue.mem_range_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:31:27.405266+00:00
 -- url     : https://prove2.me/theorems/7dc13fdb-97d0-5d6b-99e2-5d48098fbf5c

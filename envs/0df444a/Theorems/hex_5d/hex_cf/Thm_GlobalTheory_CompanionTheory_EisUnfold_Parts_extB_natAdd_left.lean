@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cf.Thm_GlobalTheory_CompanionTheory_EisUnfold_Parts_extB_natAdd_left
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Parts.extB_natAdd_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:59:06.980068+00:00
 -- url     : https://prove2.me/theorems/5dcf1a38-022f-53ac-be5a-dc543891b0a2

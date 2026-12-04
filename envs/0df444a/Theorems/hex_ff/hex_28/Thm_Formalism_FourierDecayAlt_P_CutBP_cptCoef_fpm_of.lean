@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_28.Thm_Formalism_FourierDecayAlt_P_CutBP_cptCoef_fpm_of
 -- name    : Formalism.FourierDecayAlt.P.CutBP.cptCoef_fpm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:54.005535+00:00
 -- url     : https://prove2.me/theorems/ff28b149-bc49-5f89-96c0-3ebe8ee80d8e

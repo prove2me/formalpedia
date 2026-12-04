@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_73.Thm_GlobalTheory_SquareAgree_eq_smul_of_stable_graph
 -- name    : GlobalTheory.SquareAgree.eq_smul_of_stable_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:34:18.76656+00:00
 -- url     : https://prove2.me/theorems/84737290-dbc9-5d82-afeb-c652869b2a63

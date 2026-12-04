@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a8.Thm_P2M_Formalism_L2_KerInert_K1_simeq_refl__fef3435b132c
 -- name    : P2M_Formalism_L2_KerInert_K1_simeq_refl__fef3435b132c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:41:03.948711+00:00
 -- url     : https://prove2.me/theorems/06a8cfe7-661c-5d6e-bdbf-d5b694e2b02a

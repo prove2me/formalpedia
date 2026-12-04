@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_28.Thm_GlobalTheory_TruncKer_kT_eq_of_unipIntegralsVanish
 -- name    : GlobalTheory.TruncKer.kT_eq_of_unipIntegralsVanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:59.210409+00:00
 -- url     : https://prove2.me/theorems/e228040e-f484-5e56-b8a6-01287c68493d

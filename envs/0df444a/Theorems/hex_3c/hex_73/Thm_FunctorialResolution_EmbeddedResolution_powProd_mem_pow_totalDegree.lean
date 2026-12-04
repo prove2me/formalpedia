@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_73.Thm_FunctorialResolution_EmbeddedResolution_powProd_mem_pow_totalDegree
 -- name    : FunctorialResolution.EmbeddedResolution.powProd_mem_pow_totalDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:27:09.334807+00:00
 -- url     : https://prove2.me/theorems/3c737244-9496-557a-89ae-265c3a555ab0

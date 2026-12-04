@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_24.Thm_GlobalTheory_CompanionTheory_Relay_flagModel_resolution_integrability
 -- name    : GlobalTheory.CompanionTheory.Relay.flagModel_resolution_integrability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:26:55.22321+00:00
 -- url     : https://prove2.me/theorems/52247c35-7411-51eb-af97-f94b6f1f4a47

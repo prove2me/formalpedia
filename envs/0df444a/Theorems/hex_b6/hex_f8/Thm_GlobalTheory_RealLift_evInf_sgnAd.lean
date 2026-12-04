@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f8.Thm_GlobalTheory_RealLift_evInf_sgnAd
 -- name    : GlobalTheory.RealLift.evInf_sgnAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:59.839862+00:00
 -- url     : https://prove2.me/theorems/b6f84249-9bbd-565b-b8ee-6a895438b4b6

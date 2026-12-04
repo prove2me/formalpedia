@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_77.Thm_GlobalTheory_heckeKer_lattice_bounds
 -- name    : GlobalTheory.heckeKer_lattice_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:02:31.572713+00:00
 -- url     : https://prove2.me/theorems/3d77c056-d8b2-527d-9b95-1b4cc9acad74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a5.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_isFieldDec_section
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.isFieldDec_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:30.351783+00:00
 -- url     : https://prove2.me/theorems/23a57e04-e5a3-5793-99d6-1001eac2fa40

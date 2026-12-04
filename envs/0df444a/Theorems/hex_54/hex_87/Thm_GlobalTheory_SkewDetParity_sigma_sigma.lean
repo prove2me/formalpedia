@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_87.Thm_GlobalTheory_SkewDetParity_sigma_sigma
 -- name    : GlobalTheory.SkewDetParity.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:40:24.819557+00:00
 -- url     : https://prove2.me/theorems/54874a5b-5f25-5fcc-9382-850befcbd960

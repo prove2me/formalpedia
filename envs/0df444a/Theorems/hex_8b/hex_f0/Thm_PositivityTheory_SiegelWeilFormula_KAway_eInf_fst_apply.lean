@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f0.Thm_PositivityTheory_SiegelWeilFormula_KAway_eInf_fst_apply
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.eInf_fst_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:01.596494+00:00
 -- url     : https://prove2.me/theorems/8bf0111a-8df9-5794-a7e2-d132123ab793

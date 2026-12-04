@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_59.Thm_GlobalTheory_Core_Rk_AInt_det_mem_intLoc_of_mapsTo
 -- name    : GlobalTheory.Core.Rk.AInt.det_mem_intLoc_of_mapsTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:10.292516+00:00
 -- url     : https://prove2.me/theorems/0959f166-61ad-5a70-9989-b3623978c918

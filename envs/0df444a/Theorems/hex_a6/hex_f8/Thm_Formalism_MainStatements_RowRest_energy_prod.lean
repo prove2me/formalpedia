@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f8.Thm_Formalism_MainStatements_RowRest_energy_prod
 -- name    : Formalism.MainStatements.RowRest.energy_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:28:01.453673+00:00
 -- url     : https://prove2.me/theorems/a6f89102-f939-5bfb-bb07-0a1f096984d8

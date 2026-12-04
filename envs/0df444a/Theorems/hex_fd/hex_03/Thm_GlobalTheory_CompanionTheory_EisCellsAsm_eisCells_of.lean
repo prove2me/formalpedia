@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_03.Thm_GlobalTheory_CompanionTheory_EisCellsAsm_eisCells_of
 -- name    : GlobalTheory.CompanionTheory.EisCellsAsm.eisCells_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:46:46.571118+00:00
 -- url     : https://prove2.me/theorems/fd0376e9-9e9d-5ee6-af33-016eb90a1f4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e6.Thm_GlobalTheory_AdTh_GenConst_exists_anFib_trans
 -- name    : GlobalTheory.AdTh.GenConst.exists_anFib_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:45:25.55851+00:00
 -- url     : https://prove2.me/theorems/22e6a650-b970-5eb0-a0f6-283aebc80b59

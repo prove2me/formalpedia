@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_62.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_isPushforward_of_isSmoothDivisor
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.isPushforward_of_isSmoothDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:15.646109+00:00
 -- url     : https://prove2.me/theorems/43621d0c-e27b-5e15-8f4f-93deee244df6

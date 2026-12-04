@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fb.Thm_GlobalTheory_Core_Rk_Dich_exists_rat
 -- name    : GlobalTheory.Core.Rk.Dich.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:26:56.327722+00:00
 -- url     : https://prove2.me/theorems/acfb1e0b-43b9-5c29-9818-d7e28ddd1908

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_4a.Thm_GlobalTheory_RealLift_OneParam_piInf_liftC
 -- name    : GlobalTheory.RealLift.OneParam.piInf_liftC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:35:14.322548+00:00
 -- url     : https://prove2.me/theorems/8a4afbf8-71cc-5b0c-b65b-f6f68d26b1e4

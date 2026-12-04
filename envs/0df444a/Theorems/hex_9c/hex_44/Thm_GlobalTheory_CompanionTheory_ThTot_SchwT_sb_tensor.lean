@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_44.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_sb_tensor
 -- name    : GlobalTheory.CompanionTheory.ThTot.SchwT.sb_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:56.085752+00:00
 -- url     : https://prove2.me/theorems/9c44c51d-fab0-57e4-b803-94f50f9c668e

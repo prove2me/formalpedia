@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_34.Thm_GlobalTheory_Core_Rk_BdSplit_heckeVec_cosetInd
 -- name    : GlobalTheory.Core.Rk.BdSplit.heckeVec_cosetInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:20.287633+00:00
 -- url     : https://prove2.me/theorems/5c348936-40be-56a5-8625-a6179ed3fad7

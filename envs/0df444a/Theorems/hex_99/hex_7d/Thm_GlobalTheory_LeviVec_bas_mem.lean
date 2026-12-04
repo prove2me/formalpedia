@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7d.Thm_GlobalTheory_LeviVec_bas_mem
 -- name    : GlobalTheory.LeviVec.bas_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:58.00528+00:00
 -- url     : https://prove2.me/theorems/997d9956-e7a7-51ba-a6a4-a6ba76294429

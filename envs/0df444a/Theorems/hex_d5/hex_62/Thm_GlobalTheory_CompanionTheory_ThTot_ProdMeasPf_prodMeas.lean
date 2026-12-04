@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_62.Thm_GlobalTheory_CompanionTheory_ThTot_ProdMeasPf_prodMeas
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProdMeasPf.prodMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:19:47.526858+00:00
 -- url     : https://prove2.me/theorems/d5622c8d-56af-5cdc-9929-07517713a771

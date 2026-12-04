@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ff.Thm_GlobalTheory_BesselMapOne_isCharWith
 -- name    : GlobalTheory.BesselMapOne.isCharWith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:11:46.466941+00:00
 -- url     : https://prove2.me/theorems/7cff5be6-61f0-5679-bbe7-791d5dc216b3

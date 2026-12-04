@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_68.Thm_GlobalTheory_Core_Rk_IwArch_keepsDiag_swapMat
 -- name    : GlobalTheory.Core.Rk.IwArch.keepsDiag_swapMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:31:54.210687+00:00
 -- url     : https://prove2.me/theorems/f368f91d-b739-564c-9469-884349a9785e

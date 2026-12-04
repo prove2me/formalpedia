@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bc.Thm_GlobalTheory_T_thetaIntegral_definiteSource_converges_continuous_invariant
 -- name    : GlobalTheory.T.thetaIntegral_definiteSource_converges_continuous_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:20.722009+00:00
 -- url     : https://prove2.me/theorems/2ebce79b-1c82-5540-964e-95416059697a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_02.Thm_GlobalTheory_OneMapAll_cXiAt_covBC
 -- name    : GlobalTheory.OneMapAll.cXiAt_covBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:17:45.634657+00:00
 -- url     : https://prove2.me/theorems/4202260d-ef82-5377-90df-af89536de7dd

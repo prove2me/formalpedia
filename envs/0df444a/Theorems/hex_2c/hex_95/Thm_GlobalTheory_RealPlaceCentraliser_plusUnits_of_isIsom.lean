@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_95.Thm_GlobalTheory_RealPlaceCentraliser_plusUnits_of_isIsom
 -- name    : GlobalTheory.RealPlaceCentraliser.plusUnits_of_isIsom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:09:48.780518+00:00
 -- url     : https://prove2.me/theorems/2c959dd1-5e51-5938-91bf-a53abfd3292d

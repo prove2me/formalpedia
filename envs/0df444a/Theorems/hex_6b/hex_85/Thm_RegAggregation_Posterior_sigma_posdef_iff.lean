@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_85.Thm_RegAggregation_Posterior_sigma_posdef_iff
 -- name    : RegAggregation.Posterior.sigma_posdef_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T01:24:51.702115+00:00
 -- url     : https://prove2.me/theorems/6b85ac09-3afa-48f1-8c05-38450fc2c62f

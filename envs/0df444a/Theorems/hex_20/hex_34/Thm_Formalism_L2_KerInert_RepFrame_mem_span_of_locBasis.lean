@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_34.Thm_Formalism_L2_KerInert_RepFrame_mem_span_of_locBasis
 -- name    : Formalism.L2.KerInert.RepFrame.mem_span_of_locBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:16.993346+00:00
 -- url     : https://prove2.me/theorems/2034f764-9750-5c11-9893-92842cc831bb

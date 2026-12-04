@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_41.Thm_GlobalTheory_TensorHom_pureMap_apply
 -- name    : GlobalTheory.TensorHom.pureMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:27:22.494388+00:00
 -- url     : https://prove2.me/theorems/6b41b004-9873-58fe-bbac-4d2b34db874a

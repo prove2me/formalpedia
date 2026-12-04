@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9f.Thm_GlobalTheory_DerivativeDetermination_exists_cfOf_ne_zero
 -- name    : GlobalTheory.DerivativeDetermination.exists_cfOf_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:43.716838+00:00
 -- url     : https://prove2.me/theorems/a79f0ae5-ca5d-5068-8c25-1e6d7a681857

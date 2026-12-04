@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5a.Thm_GlobalTheory_T_partial_coefficient_rank_zero
 -- name    : GlobalTheory.T.partial_coefficient_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:34.781289+00:00
 -- url     : https://prove2.me/theorems/a15a346d-1b12-5b86-974e-2d94d526427f

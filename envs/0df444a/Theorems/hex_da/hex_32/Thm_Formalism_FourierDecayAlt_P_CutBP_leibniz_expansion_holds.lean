@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_32.Thm_Formalism_FourierDecayAlt_P_CutBP_leibniz_expansion_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.leibniz_expansion_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:56:45.748825+00:00
 -- url     : https://prove2.me/theorems/da32aca8-a858-5b6f-9571-c58ea3bab24f

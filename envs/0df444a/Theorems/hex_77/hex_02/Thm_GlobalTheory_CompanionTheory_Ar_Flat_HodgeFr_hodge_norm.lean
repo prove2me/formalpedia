@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_02.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HodgeFr_hodge_norm
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HodgeFr.hodge_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:17:46.118511+00:00
 -- url     : https://prove2.me/theorems/7702ce1c-b3e4-5448-af72-1cdf7481a2f4

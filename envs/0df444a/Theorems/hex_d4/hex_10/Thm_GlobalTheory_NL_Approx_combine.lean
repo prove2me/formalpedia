@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_10.Thm_GlobalTheory_NL_Approx_combine
 -- name    : GlobalTheory.NL.Approx.combine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:50:06.330687+00:00
 -- url     : https://prove2.me/theorems/d41049d0-cb47-57d3-920d-bf58f1287b96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_93.Thm_GlobalTheory_IndefiniteRowSideFullHecke_OrthogonalNormSquareSum_factor_sq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.OrthogonalNormSquareSum.factor_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:40.12948+00:00
 -- url     : https://prove2.me/theorems/c8934d04-ca16-546b-8671-8e900ecb187b

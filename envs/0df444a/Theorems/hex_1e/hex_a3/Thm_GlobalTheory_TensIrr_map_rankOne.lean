@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a3.Thm_GlobalTheory_TensIrr_map_rankOne
 -- name    : GlobalTheory.TensIrr.map_rankOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:33:10.677917+00:00
 -- url     : https://prove2.me/theorems/1ea344a2-bea7-5ad9-b264-baadc04a0a3c

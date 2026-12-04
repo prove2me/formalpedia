@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8d.Thm_GlobalTheory_HWL_Rational_phi_iter_eroot
 -- name    : GlobalTheory.HWL.Rational.phi_iter_eroot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:17:13.175496+00:00
 -- url     : https://prove2.me/theorems/4e8d3b2b-d20a-5c6d-a56e-f87de72df67c

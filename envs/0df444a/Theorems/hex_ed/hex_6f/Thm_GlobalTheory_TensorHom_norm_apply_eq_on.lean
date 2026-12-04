@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6f.Thm_GlobalTheory_TensorHom_norm_apply_eq_on
 -- name    : GlobalTheory.TensorHom.norm_apply_eq_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:32.282387+00:00
 -- url     : https://prove2.me/theorems/ed6fe348-fecf-5b3b-b77b-150e620fc364

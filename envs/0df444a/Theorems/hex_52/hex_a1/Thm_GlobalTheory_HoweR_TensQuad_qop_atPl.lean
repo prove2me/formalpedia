@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a1.Thm_GlobalTheory_HoweR_TensQuad_qop_atPl
 -- name    : GlobalTheory.HoweR.TensQuad.qop_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:34.869485+00:00
 -- url     : https://prove2.me/theorems/52a11901-fd15-50e0-bbd7-f4173628258c

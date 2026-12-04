@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_16.Thm_GlobalTheory_DefiniteEnd_swap_mem_int
 -- name    : GlobalTheory.DefiniteEnd.swap_mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:29:31.675523+00:00
 -- url     : https://prove2.me/theorems/7a1693e7-c8cf-55bd-ab92-ce52baa6f92d

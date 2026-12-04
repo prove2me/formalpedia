@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f6.Thm_GlobalTheory_T_lattice_quotient_torsion_nonzero
 -- name    : GlobalTheory.T.lattice_quotient_torsion_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:21:22.191781+00:00
 -- url     : https://prove2.me/theorems/c0f62d7a-723f-57d7-b7e4-da70d715a3c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f2.Thm_P2M_GlobalTheory_RealLift_PolRangePf_atPl_zero__790405071df8
 -- name    : P2M_GlobalTheory_RealLift_PolRangePf_atPl_zero__790405071df8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:40:38.146729+00:00
 -- url     : https://prove2.me/theorems/e6f2871d-c03b-58da-bf63-2ef76cbd9ca1

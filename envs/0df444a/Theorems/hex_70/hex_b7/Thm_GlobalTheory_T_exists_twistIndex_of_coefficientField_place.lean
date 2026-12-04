@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b7.Thm_GlobalTheory_T_exists_twistIndex_of_coefficientField_place
 -- name    : GlobalTheory.T.exists_twistIndex_of_coefficientField_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:07:02.456297+00:00
 -- url     : https://prove2.me/theorems/70b70f30-dc98-5d79-b8dd-46f89f35e7d6

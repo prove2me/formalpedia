@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ea.Thm_GlobalTheory_T_zetaIdentity_transport_localFieldIso
 -- name    : GlobalTheory.T.zetaIdentity_transport_localFieldIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:59:49.893967+00:00
 -- url     : https://prove2.me/theorems/79ea00d5-6db6-509a-a97d-662011cbcba0

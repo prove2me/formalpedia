@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_44.Thm_GlobalTheory_T_valuation_det_stageVariables_embedGL_eq_one
 -- name    : GlobalTheory.T.valuation_det_stageVariables_embedGL_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:14:57.880512+00:00
 -- url     : https://prove2.me/theorems/c6440e92-90a8-5802-ae76-91379f999227

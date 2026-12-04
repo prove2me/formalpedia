@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_59.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_continuous_joinR
 -- name    : GlobalTheory.CompanionTheory.ThTot.SchwT.continuous_joinR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:39.394355+00:00
 -- url     : https://prove2.me/theorems/c959bc05-6f1f-5a0b-9a5d-344458b5f9c3

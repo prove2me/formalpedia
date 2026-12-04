@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f5.Thm_GlobalTheory_HeightTop_Generic_pn_frBor
 -- name    : GlobalTheory.HeightTop.Generic.pn_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:02:41.263902+00:00
 -- url     : https://prove2.me/theorems/d5f58fe1-64f9-5865-ae9b-c3ca879a224a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bb.Thm_GlobalTheory_PrincipalDecomp_mult_le_of_parts
 -- name    : GlobalTheory.PrincipalDecomp.mult_le_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:26.456468+00:00
 -- url     : https://prove2.me/theorems/10bb8a14-18d2-5157-92ee-7183f079ce41

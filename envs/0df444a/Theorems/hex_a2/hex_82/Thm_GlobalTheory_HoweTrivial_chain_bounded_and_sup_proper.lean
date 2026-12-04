@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_82.Thm_GlobalTheory_HoweTrivial_chain_bounded_and_sup_proper
 -- name    : GlobalTheory.HoweTrivial.chain_bounded_and_sup_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:56:53.302639+00:00
 -- url     : https://prove2.me/theorems/a282021a-dceb-556a-ac63-83a904aac00f

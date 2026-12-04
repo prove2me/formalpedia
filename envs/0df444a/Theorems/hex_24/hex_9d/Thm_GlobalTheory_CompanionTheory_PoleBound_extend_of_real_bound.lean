@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9d.Thm_GlobalTheory_CompanionTheory_PoleBound_extend_of_real_bound
 -- name    : GlobalTheory.CompanionTheory.PoleBound.extend_of_real_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:14.185024+00:00
 -- url     : https://prove2.me/theorems/249d048b-d080-50ba-9d70-0a19b2c5b558

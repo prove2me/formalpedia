@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_47.Thm_GlobalTheory_CoeffRational_vecA_emb
 -- name    : GlobalTheory.CoeffRational.vecA_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:45.968884+00:00
 -- url     : https://prove2.me/theorems/49477c9f-b5d9-5dfb-9149-b288931d1aed

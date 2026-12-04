@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b4.Thm_GlobalTheory_T_exists_linearLift_additiveHolomorphic_abelian
 -- name    : GlobalTheory.T.exists_linearLift_additiveHolomorphic_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:27.260046+00:00
 -- url     : https://prove2.me/theorems/d7b4f687-edfb-58a8-b2e1-f5db022bc89b

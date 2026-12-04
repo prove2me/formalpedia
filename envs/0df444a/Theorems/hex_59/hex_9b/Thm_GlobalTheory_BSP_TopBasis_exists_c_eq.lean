@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9b.Thm_GlobalTheory_BSP_TopBasis_exists_c_eq
 -- name    : GlobalTheory.BSP.TopBasis.exists_c_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:43.194785+00:00
 -- url     : https://prove2.me/theorems/599b75eb-fe33-5026-a8f4-f85e02f06f83

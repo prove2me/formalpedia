@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cf.Thm_Formalism_L2_SG_Pf_AllRowsAdd_etConv_holds
 -- name    : Formalism.L2.SG.Pf.AllRowsAdd.etConv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:32:56.903327+00:00
 -- url     : https://prove2.me/theorems/85cf0aa6-3761-55ee-ba9b-3476cd4ea21b

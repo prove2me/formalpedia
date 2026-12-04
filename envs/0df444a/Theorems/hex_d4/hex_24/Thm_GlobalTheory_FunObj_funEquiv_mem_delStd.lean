@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_24.Thm_GlobalTheory_FunObj_funEquiv_mem_delStd
 -- name    : GlobalTheory.FunObj.funEquiv_mem_delStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:57:54.588501+00:00
 -- url     : https://prove2.me/theorems/d424c3af-168b-58ca-b12c-06b00bc82ab6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_97.Thm_GlobalTheory_HeisDeriv_exists_heisLine_deriv
 -- name    : GlobalTheory.HeisDeriv.exists_heisLine_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:14.054903+00:00
 -- url     : https://prove2.me/theorems/849726ad-fb29-52b5-89d3-505d82744e27

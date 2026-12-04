@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6f.Thm_P2M_GlobalTheory_T_height_function_continuous_pos__aaec7a0106ea
 -- name    : P2M_GlobalTheory_T_height_function_continuous_pos__aaec7a0106ea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:02.562794+00:00
 -- url     : https://prove2.me/theorems/076fd518-525e-52fd-8b8e-01ccc623a2c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b3.Thm_GlobalTheory_CompanionTheory_RCellInv_mat_mul_mat
 -- name    : GlobalTheory.CompanionTheory.RCellInv.mat_mul_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:36.914876+00:00
 -- url     : https://prove2.me/theorems/24b3f237-a62a-56e1-81dc-62a8e0bfa1d9

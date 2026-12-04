@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fb.Thm_GlobalTheory_CompanionTheory_Ar_Rec_indicator_at_field
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.indicator_at_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:51:51.460351+00:00
 -- url     : https://prove2.me/theorems/92fbf92e-5a8d-5f5f-80b5-1a05df3c5ef2

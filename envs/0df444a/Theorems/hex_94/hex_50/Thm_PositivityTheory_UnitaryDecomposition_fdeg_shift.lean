@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_50.Thm_PositivityTheory_UnitaryDecomposition_fdeg_shift
 -- name    : PositivityTheory.UnitaryDecomposition.fdeg_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:30:56.537519+00:00
 -- url     : https://prove2.me/theorems/94508c72-3a5b-54f2-897c-7e5e2ab1954a

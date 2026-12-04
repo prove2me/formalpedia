@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_91.Thm_GlobalTheory_LeviSign_EA_vecOf
 -- name    : GlobalTheory.LeviSign.EA_vecOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:35.229741+00:00
 -- url     : https://prove2.me/theorems/02913ed5-7612-57be-ab82-da4619ffe373

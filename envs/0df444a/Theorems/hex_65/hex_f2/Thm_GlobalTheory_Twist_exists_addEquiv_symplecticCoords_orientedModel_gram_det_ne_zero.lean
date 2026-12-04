@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f2.Thm_GlobalTheory_Twist_exists_addEquiv_symplecticCoords_orientedModel_gram_det_ne_zero
 -- name    : GlobalTheory.Twist.exists_addEquiv_symplecticCoords_orientedModel.gram_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:41:03.136437+00:00
 -- url     : https://prove2.me/theorems/65f2868a-c2f0-542d-93e2-bd6de10ad479

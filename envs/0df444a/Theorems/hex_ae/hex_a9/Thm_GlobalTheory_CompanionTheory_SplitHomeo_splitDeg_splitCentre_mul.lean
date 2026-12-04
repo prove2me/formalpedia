@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a9.Thm_GlobalTheory_CompanionTheory_SplitHomeo_splitDeg_splitCentre_mul
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.splitDeg_splitCentre_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:18.840615+00:00
 -- url     : https://prove2.me/theorems/aea98500-aa9b-5e1f-9fe7-ec09b69ffe17

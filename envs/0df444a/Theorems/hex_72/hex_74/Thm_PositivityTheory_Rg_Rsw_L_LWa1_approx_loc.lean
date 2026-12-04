@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_74.Thm_PositivityTheory_Rg_Rsw_L_LWa1_approx_loc
 -- name    : PositivityTheory.Rg.Rsw.L.LWa1.approx_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:39.155455+00:00
 -- url     : https://prove2.me/theorems/72744b7f-ca0c-55d5-89bd-2af63fc206c6

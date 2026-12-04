@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_46.Thm_Formalism_FourierDecayAlt_P_CutBP_nf_vExtract
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nf_vExtract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:00:01.645481+00:00
 -- url     : https://prove2.me/theorems/aa465d2c-20b8-5f65-b46d-c79af81f7a07

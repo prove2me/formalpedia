@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_38.Thm_PositivityTheory_Rg_Sw_Glob_locFact_of
 -- name    : PositivityTheory.Rg.Sw.Glob.locFact_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:18.220612+00:00
 -- url     : https://prove2.me/theorems/5e38902b-8190-5881-8627-ed87df86f72c

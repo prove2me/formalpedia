@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0f.Thm_GlobalTheory_Core_Rk_BdSplit_norm_le_of_isSatVecGL
 -- name    : GlobalTheory.Core.Rk.BdSplit.norm_le_of_isSatVecGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:35.150102+00:00
 -- url     : https://prove2.me/theorems/fc0fc95e-0478-5d57-a94e-50593d54241f

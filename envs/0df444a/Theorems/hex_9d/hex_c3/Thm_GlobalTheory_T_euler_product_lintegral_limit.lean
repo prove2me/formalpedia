@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c3.Thm_GlobalTheory_T_euler_product_lintegral_limit
 -- name    : GlobalTheory.T.euler_product_lintegral_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:05.685071+00:00
 -- url     : https://prove2.me/theorems/9dc3b468-0420-5dec-984c-d10d32f599a4

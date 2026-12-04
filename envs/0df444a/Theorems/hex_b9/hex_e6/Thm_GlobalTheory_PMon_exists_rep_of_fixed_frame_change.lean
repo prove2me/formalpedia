@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e6.Thm_GlobalTheory_PMon_exists_rep_of_fixed_frame_change
 -- name    : GlobalTheory.PMon.exists_rep_of_fixed_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:24.701482+00:00
 -- url     : https://prove2.me/theorems/b9e62b6d-5c5f-5567-a79b-a067e08428c1

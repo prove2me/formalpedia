@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_60.Thm_GlobalTheory_T_quadratic_extension_symplectic_coordinates
 -- name    : GlobalTheory.T.quadratic_extension_symplectic_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:03:16.022524+00:00
 -- url     : https://prove2.me/theorems/986097a1-51fb-55b4-9382-6811fa7be69b

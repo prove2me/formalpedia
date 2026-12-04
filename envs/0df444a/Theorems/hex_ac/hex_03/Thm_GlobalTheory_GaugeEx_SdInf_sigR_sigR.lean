@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_03.Thm_GlobalTheory_GaugeEx_SdInf_sigR_sigR
 -- name    : GlobalTheory.GaugeEx.SdInf.sigR_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:29.00493+00:00
 -- url     : https://prove2.me/theorems/ac030953-3f40-5188-9c42-568fb8747002

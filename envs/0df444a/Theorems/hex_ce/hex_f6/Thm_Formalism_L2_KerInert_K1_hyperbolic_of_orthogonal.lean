@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f6.Thm_Formalism_L2_KerInert_K1_hyperbolic_of_orthogonal
 -- name    : Formalism.L2.KerInert.K1.hyperbolic_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:41:04.689277+00:00
 -- url     : https://prove2.me/theorems/cef6b5a9-aa1b-5248-aaf3-461cf33ca66c

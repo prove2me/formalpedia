@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2a.Thm_GlobalTheory_FixedSpan_inner_eq_zero_of_fixed
 -- name    : GlobalTheory.FixedSpan.inner_eq_zero_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:21.404687+00:00
 -- url     : https://prove2.me/theorems/982ac0ed-5331-5a50-9279-9328b0c4eff9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b9.Thm_GlobalTheory_CentScal_mt_scalU
 -- name    : GlobalTheory.CentScal.mt_scalU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:24.818555+00:00
 -- url     : https://prove2.me/theorems/54b971c0-b60f-5725-8962-39d8dbe64013

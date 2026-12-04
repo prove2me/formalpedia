@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_16.Thm_GlobalTheory_CompanionTheory_Ar_Rec_rdU_indicator_const
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.rdU_indicator_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:53:25.885086+00:00
 -- url     : https://prove2.me/theorems/1016887e-2332-5a42-8378-d8a505f4ade0

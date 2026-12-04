@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5c.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_DeltaMap_delta_map
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.DeltaMap.delta_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:04:59.312254+00:00
 -- url     : https://prove2.me/theorems/285c505d-cf08-5fc5-bc59-f9d5b1cc69ed

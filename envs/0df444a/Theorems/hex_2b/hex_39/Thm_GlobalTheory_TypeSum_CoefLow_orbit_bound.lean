@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_39.Thm_GlobalTheory_TypeSum_CoefLow_orbit_bound
 -- name    : GlobalTheory.TypeSum.CoefLow.orbit_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:05:48.935485+00:00
 -- url     : https://prove2.me/theorems/2b39f1a1-29b3-5745-9116-70f01c4833d2

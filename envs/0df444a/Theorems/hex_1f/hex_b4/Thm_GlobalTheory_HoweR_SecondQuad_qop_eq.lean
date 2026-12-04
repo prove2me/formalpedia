@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b4.Thm_GlobalTheory_HoweR_SecondQuad_qop_eq
 -- name    : GlobalTheory.HoweR.SecondQuad.qop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:27.476704+00:00
 -- url     : https://prove2.me/theorems/1fb496fc-8590-5422-8f25-83c445c4344d

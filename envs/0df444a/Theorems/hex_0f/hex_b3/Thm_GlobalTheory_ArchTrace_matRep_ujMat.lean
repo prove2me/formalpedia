@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b3.Thm_GlobalTheory_ArchTrace_matRep_ujMat
 -- name    : GlobalTheory.ArchTrace.matRep_ujMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:53.923506+00:00
 -- url     : https://prove2.me/theorems/0fb35918-7413-5b99-90da-e21633b1c988

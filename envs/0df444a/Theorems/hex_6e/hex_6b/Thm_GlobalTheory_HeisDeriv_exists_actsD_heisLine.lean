@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6b.Thm_GlobalTheory_HeisDeriv_exists_actsD_heisLine
 -- name    : GlobalTheory.HeisDeriv.exists_actsD_heisLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:22.712208+00:00
 -- url     : https://prove2.me/theorems/6e6bbe0d-3ad1-5d20-a48e-1f466dcb2e1c

@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_9e.hex_de.Thm_GlobalTheory_PureTransc_isDomain_tensor
+-- name    : GlobalTheory.PureTransc.isDomain_tensor
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-04T19:05:29.901884+00:00
+-- url     : https://prove2.me/theorems/9ede50b5-46c2-5c79-82c7-510b297b92c2
+-- title:
+--   Pure Transc: is Domain tensor
+-- statement:
+--   The Pure Transc construction uses the is Domain tensor property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsIntegralBaseChangeRationalFunctionFieldFiniteV.lean#L14-L34
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsIntegralBaseChangeRationalFunctionFieldFiniteV.lean#L14-L34
+
+import Mathlib
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_07.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_SpanFinrankMaximalIdealLeNcardOfLeSupSq
+import Definitions.hex_99.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_GenericRegularity_MemRangeOfIsAlgebraicRatFun
+import Definitions.hex_bb.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIntegralBaseChangeRationalFunctionFieldFiniteV
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped TensorProduct
+open GlobalTheory GlobalTheory.PureTransc
+
+theorem GlobalTheory.PureTransc.isDomain_tensor (k : Type) [Field k] (σ : Type) (A : Type) [CommRing A] [IsDomain A]
+    [Algebra k A] : IsDomain (FractionRing (MvPolynomial σ k) ⊗[k] A) := by sorry

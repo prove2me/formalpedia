@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8b.Thm_GlobalTheory_SlopeRec_muDef_latCo
 -- name    : GlobalTheory.SlopeRec.muDef_latCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:40.720219+00:00
 -- url     : https://prove2.me/theorems/c68b6f1d-d4ad-56ce-a375-ae24141a39b4

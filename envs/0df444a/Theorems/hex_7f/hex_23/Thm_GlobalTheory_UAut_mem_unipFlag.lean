@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_23.Thm_GlobalTheory_UAut_mem_unipFlag
 -- name    : GlobalTheory.UAut.mem_unipFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:19:38.78151+00:00
 -- url     : https://prove2.me/theorems/7f235c85-4a16-5e01-a3c8-5677929668fd

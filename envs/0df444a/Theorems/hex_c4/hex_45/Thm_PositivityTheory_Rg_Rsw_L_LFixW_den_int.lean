@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_45.Thm_PositivityTheory_Rg_Rsw_L_LFixW_den_int
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.den_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:27:37.916621+00:00
 -- url     : https://prove2.me/theorems/c44533a0-222e-52d1-8d17-933ca59e111d

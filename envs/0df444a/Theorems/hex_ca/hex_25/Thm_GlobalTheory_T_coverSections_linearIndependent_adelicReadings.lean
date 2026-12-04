@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_25.Thm_GlobalTheory_T_coverSections_linearIndependent_adelicReadings
 -- name    : GlobalTheory.T.coverSections_linearIndependent_adelicReadings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:23.98878+00:00
 -- url     : https://prove2.me/theorems/ca251962-cad4-51ed-853d-a55f2ad72d63

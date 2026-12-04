@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_19.Thm_GlobalTheory_TensIrr_irr_of_stable
 -- name    : GlobalTheory.TensIrr.irr_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:35.590478+00:00
 -- url     : https://prove2.me/theorems/a3197233-0765-5e9d-87eb-8ad9dcbba9aa

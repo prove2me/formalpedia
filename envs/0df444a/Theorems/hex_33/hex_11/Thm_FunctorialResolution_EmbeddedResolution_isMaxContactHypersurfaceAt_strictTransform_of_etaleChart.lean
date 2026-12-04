@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_11.Thm_FunctorialResolution_EmbeddedResolution_isMaxContactHypersurfaceAt_strictTransform_of_etaleChart
 -- name    : FunctorialResolution.EmbeddedResolution.isMaxContactHypersurfaceAt_strictTransform_of_etaleChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:51.443419+00:00
 -- url     : https://prove2.me/theorems/3311d016-4e94-568e-82b6-e958060de9d8

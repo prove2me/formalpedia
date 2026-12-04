@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ac.Thm_GlobalTheory_IndefiniteRowSideFullHecke_PositiveDimensionTuples_qPos_of
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.PositiveDimensionTuples.qPos_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:16:38.40048+00:00
 -- url     : https://prove2.me/theorems/a8ac4799-236a-5849-b121-e7a4c60c21c8

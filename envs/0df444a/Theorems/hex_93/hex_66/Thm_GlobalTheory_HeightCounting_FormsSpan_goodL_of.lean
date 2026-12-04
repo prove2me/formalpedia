@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_66.Thm_GlobalTheory_HeightCounting_FormsSpan_goodL_of
 -- name    : GlobalTheory.HeightCounting.FormsSpan.goodL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:53:49.792297+00:00
 -- url     : https://prove2.me/theorems/9366c0ba-e786-505c-abac-2e0698bdfbe6

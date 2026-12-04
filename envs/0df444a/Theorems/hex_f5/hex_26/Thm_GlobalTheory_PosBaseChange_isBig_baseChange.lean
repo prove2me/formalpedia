@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_26.Thm_GlobalTheory_PosBaseChange_isBig_baseChange
 -- name    : GlobalTheory.PosBaseChange.isBig_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:44.043623+00:00
 -- url     : https://prove2.me/theorems/f526da1b-8011-5bc5-8eb4-36974b69f44f

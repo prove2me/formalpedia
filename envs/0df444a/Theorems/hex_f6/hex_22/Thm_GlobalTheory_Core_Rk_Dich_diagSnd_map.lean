@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_22.Thm_GlobalTheory_Core_Rk_Dich_diagSnd_map
 -- name    : GlobalTheory.Core.Rk.Dich.diagSnd_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:31.761909+00:00
 -- url     : https://prove2.me/theorems/f622c055-57fe-59f0-84c7-17123f262c53

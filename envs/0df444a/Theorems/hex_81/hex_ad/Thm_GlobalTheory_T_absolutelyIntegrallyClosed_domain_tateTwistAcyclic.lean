@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ad.Thm_GlobalTheory_T_absolutelyIntegrallyClosed_domain_tateTwistAcyclic
 -- name    : GlobalTheory.T.absolutelyIntegrallyClosed_domain_tateTwistAcyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:02:20.176667+00:00
 -- url     : https://prove2.me/theorems/81ad7c64-0535-5456-80fc-2e811f9b4b52

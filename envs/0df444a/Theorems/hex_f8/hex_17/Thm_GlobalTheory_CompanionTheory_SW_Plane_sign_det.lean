@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_17.Thm_GlobalTheory_CompanionTheory_SW_Plane_sign_det
 -- name    : GlobalTheory.CompanionTheory.SW.Plane.sign_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:11:00.031553+00:00
 -- url     : https://prove2.me/theorems/f8178995-176e-581a-aae0-4bd1a649a19c

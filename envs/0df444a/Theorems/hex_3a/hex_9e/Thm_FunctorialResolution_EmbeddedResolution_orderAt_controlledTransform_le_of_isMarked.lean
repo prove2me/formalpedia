@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9e.Thm_FunctorialResolution_EmbeddedResolution_orderAt_controlledTransform_le_of_isMarked
 -- name    : FunctorialResolution.EmbeddedResolution.orderAt_controlledTransform_le_of_isMarked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:58:34.839739+00:00
 -- url     : https://prove2.me/theorems/3a9e7900-8fb9-5389-a63d-65d0e0a524b8

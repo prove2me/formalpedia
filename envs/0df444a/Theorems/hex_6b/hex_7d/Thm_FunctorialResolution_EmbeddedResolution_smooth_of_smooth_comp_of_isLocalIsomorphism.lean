@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7d.Thm_FunctorialResolution_EmbeddedResolution_smooth_of_smooth_comp_of_isLocalIsomorphism
 -- name    : FunctorialResolution.EmbeddedResolution.smooth_of_smooth_comp_of_isLocalIsomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:34:06.270381+00:00
 -- url     : https://prove2.me/theorems/6b7d6455-5998-5f42-98f6-d3ddea5b3230

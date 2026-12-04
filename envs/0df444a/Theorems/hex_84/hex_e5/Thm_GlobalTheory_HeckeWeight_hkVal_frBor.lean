@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e5.Thm_GlobalTheory_HeckeWeight_hkVal_frBor
 -- name    : GlobalTheory.HeckeWeight.hkVal_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:08.978476+00:00
 -- url     : https://prove2.me/theorems/84e5e85c-c779-597f-b4e6-5b78feb662c0

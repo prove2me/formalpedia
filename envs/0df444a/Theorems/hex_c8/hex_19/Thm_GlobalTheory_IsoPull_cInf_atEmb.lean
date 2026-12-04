@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_19.Thm_GlobalTheory_IsoPull_cInf_atEmb
 -- name    : GlobalTheory.IsoPull.cInf_atEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:36.664484+00:00
 -- url     : https://prove2.me/theorems/c819c5ba-85e7-5f85-a22d-54105f365a70

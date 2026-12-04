@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_db.Thm_GlobalTheory_ChainOnto_MultRapid_multT_apply_rapidDec
 -- name    : GlobalTheory.ChainOnto.MultRapid.multT_apply_rapidDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:35:50.313581+00:00
 -- url     : https://prove2.me/theorems/82db091a-3802-5c15-95ef-b4f6d5c0dbd6

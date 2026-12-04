@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ff.Thm_GlobalTheory_CompanionTheory_LieCurve_continuous_expUnit
 -- name    : GlobalTheory.CompanionTheory.LieCurve.continuous_expUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:10.289574+00:00
 -- url     : https://prove2.me/theorems/05ff3d2d-0107-56ff-af82-4fcff43498c4

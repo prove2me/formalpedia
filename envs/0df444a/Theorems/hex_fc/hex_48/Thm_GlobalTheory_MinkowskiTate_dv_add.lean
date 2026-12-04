@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_48.Thm_GlobalTheory_MinkowskiTate_dv_add
 -- name    : GlobalTheory.MinkowskiTate.dv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:22.173428+00:00
 -- url     : https://prove2.me/theorems/fc48f3ae-f079-534d-9d57-8306ea474743

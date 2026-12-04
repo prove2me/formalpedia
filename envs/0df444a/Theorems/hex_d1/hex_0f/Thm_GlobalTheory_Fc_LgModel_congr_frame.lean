@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0f.Thm_GlobalTheory_Fc_LgModel_congr_frame
 -- name    : GlobalTheory.Fc.LgModel.congr_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:29:15.166895+00:00
 -- url     : https://prove2.me/theorems/d10f7a94-8564-5dfa-9fa2-cc942bb65ca6

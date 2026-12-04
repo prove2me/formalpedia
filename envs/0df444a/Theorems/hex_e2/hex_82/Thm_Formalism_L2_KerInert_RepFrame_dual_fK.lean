@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_82.Thm_Formalism_L2_KerInert_RepFrame_dual_fK
 -- name    : Formalism.L2.KerInert.RepFrame.dual_fK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:04.054479+00:00
 -- url     : https://prove2.me/theorems/e28216e0-062c-5bbb-882d-b39c0a1f7ceb

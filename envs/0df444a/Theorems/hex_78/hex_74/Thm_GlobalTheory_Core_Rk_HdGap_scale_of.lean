@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_74.Thm_GlobalTheory_Core_Rk_HdGap_scale_of
 -- name    : GlobalTheory.Core.Rk.HdGap.scale_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:35.445414+00:00
 -- url     : https://prove2.me/theorems/78741c27-ee28-5308-b155-54ce6ec29456

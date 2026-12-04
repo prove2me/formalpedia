@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_dc.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_cw_finOne
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.cw_finOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:22:41.014684+00:00
 -- url     : https://prove2.me/theorems/5bdc85d0-88f1-5c6a-80d1-59c3c09235b6

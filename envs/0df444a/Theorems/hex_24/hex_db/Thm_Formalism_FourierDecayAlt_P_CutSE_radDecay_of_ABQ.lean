@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_db.Thm_Formalism_FourierDecayAlt_P_CutSE_radDecay_of_ABQ
 -- name    : Formalism.FourierDecayAlt.P.CutSE.radDecay_of_ABQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:48:36.731243+00:00
 -- url     : https://prove2.me/theorems/24db3a26-2992-5488-a522-7ec6ad9cf2e5

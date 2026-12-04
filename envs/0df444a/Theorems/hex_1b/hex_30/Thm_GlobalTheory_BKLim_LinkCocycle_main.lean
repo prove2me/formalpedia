@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_30.Thm_GlobalTheory_BKLim_LinkCocycle_main
 -- name    : GlobalTheory.BKLim.LinkCocycle.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:03:37.722094+00:00
 -- url     : https://prove2.me/theorems/1b3096f2-b9f8-51dd-8f78-1671f67eea47

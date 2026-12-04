@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_19.Thm_GlobalTheory_T_typeIdempotent_unipotentIntegral_vanish_splitPlace
 -- name    : GlobalTheory.T.typeIdempotent_unipotentIntegral_vanish_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:20:52.263797+00:00
 -- url     : https://prove2.me/theorems/75195a84-0448-5ea7-8e40-c79f5263a864

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6c.Thm_PositivityTheory_SiegelWeilFormula_KWhit_matrix_eq_frame_conjugate
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.matrix_eq_frame_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:24:54.271176+00:00
 -- url     : https://prove2.me/theorems/f56c6424-51a1-560b-96c6-ba6a1127ebbb

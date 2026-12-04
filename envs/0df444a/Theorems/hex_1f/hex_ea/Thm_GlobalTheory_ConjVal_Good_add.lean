@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ea.Thm_GlobalTheory_ConjVal_Good_add
 -- name    : GlobalTheory.ConjVal.Good.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:31.318197+00:00
 -- url     : https://prove2.me/theorems/1fea8ae3-9c2a-57d3-928e-a18564838125

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b8.Thm_PositivityTheory_Rg_Rsw_L_LFixW_crd_tmul
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.crd_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:34.814842+00:00
 -- url     : https://prove2.me/theorems/7db8757d-d6b6-5abe-9854-971d9d108c99

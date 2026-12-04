@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5b.Thm_GlobalTheory_BrRat_projVV_of_mem
 -- name    : GlobalTheory.BrRat.projVV_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:29.079053+00:00
 -- url     : https://prove2.me/theorems/5d5bcf2b-4ad6-5cc8-b5c7-475997985bbd

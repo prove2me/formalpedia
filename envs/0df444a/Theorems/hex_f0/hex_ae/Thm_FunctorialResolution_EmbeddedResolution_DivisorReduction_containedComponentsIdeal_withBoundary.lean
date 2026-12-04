@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ae.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_containedComponentsIdeal_withBoundary
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.containedComponentsIdeal_withBoundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:02.060129+00:00
 -- url     : https://prove2.me/theorems/f0ae6889-a7ed-54ee-a1de-346cc2c1af73

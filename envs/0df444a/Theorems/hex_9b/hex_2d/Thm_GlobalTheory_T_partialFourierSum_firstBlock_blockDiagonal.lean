@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2d.Thm_GlobalTheory_T_partialFourierSum_firstBlock_blockDiagonal
 -- name    : GlobalTheory.T.partialFourierSum_firstBlock_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:16:06.874489+00:00
 -- url     : https://prove2.me/theorems/9b2dc900-a5c5-5935-a3a6-19e5a9e8e27d

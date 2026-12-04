@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5e.Thm_Formalism_FourierDecayAlt_P_CutBP_TDM_diff_operator_in_class_CC
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TDM.diff_operator_in_class_CC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:44:32.233473+00:00
 -- url     : https://prove2.me/theorems/c85e5c06-7a84-549a-b218-57b19b965253

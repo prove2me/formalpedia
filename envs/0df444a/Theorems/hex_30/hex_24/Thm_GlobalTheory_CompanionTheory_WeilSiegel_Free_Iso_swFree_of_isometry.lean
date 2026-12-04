@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_24.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_Iso_swFree_of_isometry
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.Iso.swFree_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:53:06.187114+00:00
 -- url     : https://prove2.me/theorems/302495fc-51e4-5b4f-8d90-5872ae7805ca

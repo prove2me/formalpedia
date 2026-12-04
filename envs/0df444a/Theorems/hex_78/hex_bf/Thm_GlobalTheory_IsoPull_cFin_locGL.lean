@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bf.Thm_GlobalTheory_IsoPull_cFin_locGL
 -- name    : GlobalTheory.IsoPull.cFin_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:47:02.579843+00:00
 -- url     : https://prove2.me/theorems/78bfe03d-3773-57eb-a3dc-0de7a0a51cec

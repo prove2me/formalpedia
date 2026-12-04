@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f2.Thm_PositivityTheory_Lord_cm_places
 -- name    : PositivityTheory.Lord.cm_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:24:25.085879+00:00
 -- url     : https://prove2.me/theorems/e2f2f2e9-dd34-5593-b3f5-86c10edae44e

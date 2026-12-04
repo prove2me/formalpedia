@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2c.Thm_GlobalTheory_HypLattice_isHyp_flatSp
 -- name    : GlobalTheory.HypLattice.isHyp_flatSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:53.774592+00:00
 -- url     : https://prove2.me/theorems/df2cbfbb-63e0-5946-9f66-86640dc83dd9

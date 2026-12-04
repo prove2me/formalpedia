@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_61.Thm_GlobalTheory_TrAct_partAt_insert
 -- name    : GlobalTheory.TrAct.partAt_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:09:40.749231+00:00
 -- url     : https://prove2.me/theorems/6f61f6fc-98b4-5f6a-bc29-f24c0e0d575e

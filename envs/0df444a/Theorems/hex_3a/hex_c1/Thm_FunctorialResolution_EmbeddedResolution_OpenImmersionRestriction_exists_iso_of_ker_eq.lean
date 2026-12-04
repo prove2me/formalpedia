@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c1.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_exists_iso_of_ker_eq
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.exists_iso_of_ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:20.850415+00:00
 -- url     : https://prove2.me/theorems/3ac1be4c-69b9-548b-a95f-7bfee1d6039d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_96.Thm_GlobalTheory_FullRankCoinv_IndTwist_detTw_mem_indScal
 -- name    : GlobalTheory.FullRankCoinv.IndTwist.detTw_mem_indScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:55.590082+00:00
 -- url     : https://prove2.me/theorems/4a9666cd-dd09-54d6-a4e2-7dca8b822872

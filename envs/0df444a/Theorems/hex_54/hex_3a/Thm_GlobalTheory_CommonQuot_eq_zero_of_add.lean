@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3a.Thm_GlobalTheory_CommonQuot_eq_zero_of_add
 -- name    : GlobalTheory.CommonQuot.eq_zero_of_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:40:53.525343+00:00
 -- url     : https://prove2.me/theorems/543a90e0-e66b-532b-8f68-1d57f4e658d9

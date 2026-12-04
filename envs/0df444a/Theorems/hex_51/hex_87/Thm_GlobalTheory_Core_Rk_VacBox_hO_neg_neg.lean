@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_87.Thm_GlobalTheory_Core_Rk_VacBox_hO_neg_neg
 -- name    : GlobalTheory.Core.Rk.VacBox.hO_neg_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:31:44.886242+00:00
 -- url     : https://prove2.me/theorems/5187be47-08ca-5efd-a461-e3705534d6ab

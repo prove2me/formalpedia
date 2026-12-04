@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e6.Thm_GlobalTheory_EulerTwSplit_theta_mem
 -- name    : GlobalTheory.EulerTwSplit.theta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:07:55.352434+00:00
 -- url     : https://prove2.me/theorems/a1e6dcfa-4204-5a1d-9fe4-55d60012e4af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c7.Thm_Formalism_L2_KerInert_K1_z_neg
 -- name    : Formalism.L2.KerInert.K1.z_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:41:54.170092+00:00
 -- url     : https://prove2.me/theorems/d1c7e96a-ac59-5d06-9311-3a778724b56f

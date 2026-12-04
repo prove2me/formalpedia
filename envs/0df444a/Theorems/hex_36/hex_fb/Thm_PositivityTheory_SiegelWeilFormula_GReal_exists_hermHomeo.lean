@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fb.Thm_PositivityTheory_SiegelWeilFormula_GReal_exists_hermHomeo
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.exists_hermHomeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:10:51.07061+00:00
 -- url     : https://prove2.me/theorems/36fb1792-228a-5db2-adcd-84ae03337021

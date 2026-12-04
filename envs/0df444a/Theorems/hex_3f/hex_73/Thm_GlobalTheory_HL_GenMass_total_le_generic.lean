@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_73.Thm_GlobalTheory_HL_GenMass_total_le_generic
 -- name    : GlobalTheory.HL.GenMass.total_le_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T12:30:39.59331+00:00
 -- url     : https://prove2.me/theorems/3f73a299-3900-5605-97e1-e0edede0576b

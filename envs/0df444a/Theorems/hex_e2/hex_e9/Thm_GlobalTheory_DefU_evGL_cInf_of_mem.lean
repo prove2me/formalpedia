@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e9.Thm_GlobalTheory_DefU_evGL_cInf_of_mem
 -- name    : GlobalTheory.DefU.evGL_cInf_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:49.023465+00:00
 -- url     : https://prove2.me/theorems/e2e9996d-9935-5e66-9e82-d4f75bf52be4

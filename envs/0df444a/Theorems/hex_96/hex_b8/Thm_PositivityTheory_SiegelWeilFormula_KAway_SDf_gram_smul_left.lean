@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b8.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_gram_smul_left
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.gram_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:22:19.656798+00:00
 -- url     : https://prove2.me/theorems/96b840fe-6df4-56a5-b711-689e9daf3fae

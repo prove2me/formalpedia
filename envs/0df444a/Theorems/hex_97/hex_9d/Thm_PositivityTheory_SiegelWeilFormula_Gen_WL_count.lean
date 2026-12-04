@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9d.Thm_PositivityTheory_SiegelWeilFormula_Gen_WL_count
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.WL.count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:00.039495+00:00
 -- url     : https://prove2.me/theorems/979d7762-19ee-58a2-a454-60bf64bd27cd

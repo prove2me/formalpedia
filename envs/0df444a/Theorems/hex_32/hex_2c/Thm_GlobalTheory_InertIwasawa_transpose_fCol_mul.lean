@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2c.Thm_GlobalTheory_InertIwasawa_transpose_fCol_mul
 -- name    : GlobalTheory.InertIwasawa.transpose_fCol_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:18.909172+00:00
 -- url     : https://prove2.me/theorems/322c6351-2a7c-501f-9c28-8637cc1c2f33

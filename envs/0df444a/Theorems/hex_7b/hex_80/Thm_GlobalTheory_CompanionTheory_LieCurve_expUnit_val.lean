@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_80.Thm_GlobalTheory_CompanionTheory_LieCurve_expUnit_val
 -- name    : GlobalTheory.CompanionTheory.LieCurve.expUnit_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:35:34.965085+00:00
 -- url     : https://prove2.me/theorems/7b804684-3ea4-5381-9da9-ad25d3dcc7cd

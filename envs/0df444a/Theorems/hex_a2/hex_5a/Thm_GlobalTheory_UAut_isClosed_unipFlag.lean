@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5a.Thm_GlobalTheory_UAut_isClosed_unipFlag
 -- name    : GlobalTheory.UAut.isClosed_unipFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:19:54.334543+00:00
 -- url     : https://prove2.me/theorems/a25a6637-48c1-5c8b-8bcf-3cfd877279f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5b.Thm_GlobalTheory_HilbertLevels_ccp_le
 -- name    : GlobalTheory.HilbertLevels.ccp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:17:39.13457+00:00
 -- url     : https://prove2.me/theorems/585bd6a5-bb1e-57b7-b24e-0d5b8aa8a375

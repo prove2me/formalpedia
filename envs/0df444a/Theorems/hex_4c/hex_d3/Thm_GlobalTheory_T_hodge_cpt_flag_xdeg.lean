@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d3.Thm_GlobalTheory_T_hodge_cpt_flag_xdeg
 -- name    : GlobalTheory.T.hodge_cpt_flag_xdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:03:04.670818+00:00
 -- url     : https://prove2.me/theorems/4cd37596-0bfe-5568-a459-641cc797711d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a6.Thm_GlobalTheory_T_disjoint_translates_volume_bound
 -- name    : GlobalTheory.T.disjoint_translates_volume_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:54.691946+00:00
 -- url     : https://prove2.me/theorems/b7a699aa-f8cc-55e5-b7e9-277829e38d41

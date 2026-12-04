@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4e.Thm_GlobalTheory_Chain_IoLift_FockOrbit_elt_mul
 -- name    : GlobalTheory.Chain.IoLift.FockOrbit.elt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:32.426528+00:00
 -- url     : https://prove2.me/theorems/a04ed03d-deb7-51e3-91ff-29e1532023c1

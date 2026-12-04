@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7a.Thm_GlobalTheory_CharPair_mat_eq_sum
 -- name    : GlobalTheory.CharPair.mat_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:38:08.7209+00:00
 -- url     : https://prove2.me/theorems/3d7a92f4-bbf5-5115-b7e1-c2d7cd6c8a64

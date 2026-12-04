@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5c.Thm_GivenDegreeSeq_MeanPolytope_fy_hessian_bounded
 -- name    : GivenDegreeSeq.MeanPolytope.fy_hessian_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:28.737671+00:00
 -- url     : https://prove2.me/theorems/0e5c8fc6-c8cb-4289-a32d-0305f8fc565e

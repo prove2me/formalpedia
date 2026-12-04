@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_dc.Thm_GlobalTheory_HarmLift_lemC
 -- name    : GlobalTheory.HarmLift.lemC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:20.607482+00:00
 -- url     : https://prove2.me/theorems/47dcb2c4-a537-5b4b-b5b1-6b7046f88d05

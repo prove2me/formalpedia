@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d5.Thm_GlobalTheory_CompanionTheory_CellVal_det_bl_unip
 -- name    : GlobalTheory.CompanionTheory.CellVal.det_bl_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:35.755334+00:00
 -- url     : https://prove2.me/theorems/add57554-aee4-55a0-933f-0d92db259483

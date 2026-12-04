@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_14.Thm_FunctorialResolution_EmbeddedResolution_ker_affineSpaceInrEmbedding_eq_comap
 -- name    : FunctorialResolution.EmbeddedResolution.ker_affineSpaceInrEmbedding_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:15:14.337506+00:00
 -- url     : https://prove2.me/theorems/3b141b1c-332d-5ce8-b6d9-b157aa3054a3

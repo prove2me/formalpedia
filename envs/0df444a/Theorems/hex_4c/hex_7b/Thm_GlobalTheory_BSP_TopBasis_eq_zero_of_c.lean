@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7b.Thm_GlobalTheory_BSP_TopBasis_eq_zero_of_c
 -- name    : GlobalTheory.BSP.TopBasis.eq_zero_of_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:23:39.553926+00:00
 -- url     : https://prove2.me/theorems/4c7bac4d-64c1-547b-b762-a23dcd093513

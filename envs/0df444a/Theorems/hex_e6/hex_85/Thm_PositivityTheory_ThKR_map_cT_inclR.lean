@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_85.Thm_PositivityTheory_ThKR_map_cT_inclR
 -- name    : PositivityTheory.ThKR.map_cT_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:33.084186+00:00
 -- url     : https://prove2.me/theorems/e685aec5-c04f-5bca-ae51-ff3ae40952fc

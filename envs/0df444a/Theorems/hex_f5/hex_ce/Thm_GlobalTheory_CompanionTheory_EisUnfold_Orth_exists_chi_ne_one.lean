@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ce.Thm_GlobalTheory_CompanionTheory_EisUnfold_Orth_exists_chi_ne_one
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Orth.exists_chi_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:59:01.253416+00:00
 -- url     : https://prove2.me/theorems/f5ce7213-813e-5dd0-8dc4-c75120352140

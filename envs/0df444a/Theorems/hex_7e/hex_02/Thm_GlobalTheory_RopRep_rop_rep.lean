@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_02.Thm_GlobalTheory_RopRep_rop_rep
 -- name    : GlobalTheory.RopRep.rop_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:18:20.948507+00:00
 -- url     : https://prove2.me/theorems/7e02feba-bfc4-5673-b10d-eafdca444508

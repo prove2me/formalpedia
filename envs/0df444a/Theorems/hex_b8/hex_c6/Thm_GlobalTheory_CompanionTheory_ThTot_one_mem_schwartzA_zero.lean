@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c6.Thm_GlobalTheory_CompanionTheory_ThTot_one_mem_schwartzA_zero
 -- name    : GlobalTheory.CompanionTheory.ThTot.one_mem_schwartzA_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:10.559898+00:00
 -- url     : https://prove2.me/theorems/b8c655ad-4170-57f7-9bb1-659ee4a6540c

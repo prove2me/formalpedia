@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cf.Thm_GlobalTheory_CompanionTheory_ThTot_EucT_pow_abs_le
 -- name    : GlobalTheory.CompanionTheory.ThTot.EucT.pow_abs_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:22:11.25149+00:00
 -- url     : https://prove2.me/theorems/67cf1903-e1a5-51c7-a2f3-2e901e31ea11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f4.Thm_GlobalTheory_HWL_Rational_eroot_mem
 -- name    : GlobalTheory.HWL.Rational.eroot_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:27:10.629489+00:00
 -- url     : https://prove2.me/theorems/46f4c505-5824-5c5d-b3a9-c8e510226b76

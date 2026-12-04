@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7a.Thm_FunctorialResolution_EmbeddedResolution_exceptionalQuotientEquivMvPolynomial_mk_coord
 -- name    : FunctorialResolution.EmbeddedResolution.exceptionalQuotientEquivMvPolynomial_mk_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:08:23.243018+00:00
 -- url     : https://prove2.me/theorems/b67ac397-2a49-5fb9-8ce0-cc0ffbb7bcdf

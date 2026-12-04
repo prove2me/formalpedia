@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ed.Thm_GlobalTheory_TensorHom_map_mem_vals
 -- name    : GlobalTheory.TensorHom.map_mem_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:26.639344+00:00
 -- url     : https://prove2.me/theorems/89ed6bcb-e9cf-5cf4-ace6-928c0b6a5887

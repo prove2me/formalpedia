@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_07.Thm_GlobalTheory_CocycleDescent_descent
 -- name    : GlobalTheory.CocycleDescent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:33.87611+00:00
 -- url     : https://prove2.me/theorems/6d076f25-1605-56a7-af62-7f40fe3f0898

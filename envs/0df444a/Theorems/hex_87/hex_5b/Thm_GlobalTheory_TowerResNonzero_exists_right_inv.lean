@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5b.Thm_GlobalTheory_TowerResNonzero_exists_right_inv
 -- name    : GlobalTheory.TowerResNonzero.exists_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:07.827497+00:00
 -- url     : https://prove2.me/theorems/875b3cb8-123f-54d9-869c-d42d99036590

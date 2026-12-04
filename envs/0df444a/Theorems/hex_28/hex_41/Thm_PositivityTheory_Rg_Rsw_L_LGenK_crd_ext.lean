@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_41.Thm_PositivityTheory_Rg_Rsw_L_LGenK_crd_ext
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.crd_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:40.304569+00:00
 -- url     : https://prove2.me/theorems/2841042c-3acc-54cb-ab85-0be93052915e

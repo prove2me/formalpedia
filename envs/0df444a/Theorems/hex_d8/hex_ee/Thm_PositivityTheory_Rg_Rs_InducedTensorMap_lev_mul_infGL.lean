@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ee.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_lev_mul_infGL
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.lev_mul_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:28.714485+00:00
 -- url     : https://prove2.me/theorems/d8eefae1-3fd6-5b73-bcad-b54df5969478

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_90.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatB_pW_nw
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatB.pW_nw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:24.012959+00:00
 -- url     : https://prove2.me/theorems/9d90c82c-e9e9-51de-83e6-25fecac2920a

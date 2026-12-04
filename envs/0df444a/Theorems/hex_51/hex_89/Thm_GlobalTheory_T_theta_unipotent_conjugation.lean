@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_89.Thm_GlobalTheory_T_theta_unipotent_conjugation
 -- name    : GlobalTheory.T.theta_unipotent_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:22:15.212629+00:00
 -- url     : https://prove2.me/theorems/51899e4a-a473-531d-b82c-7b953402021c

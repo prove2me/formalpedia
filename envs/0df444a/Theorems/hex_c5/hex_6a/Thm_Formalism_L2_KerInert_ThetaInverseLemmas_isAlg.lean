@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6a.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_isAlg
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.isAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:27:57.365862+00:00
 -- url     : https://prove2.me/theorems/c56a78f9-c78d-573c-9940-97eba5b42b10

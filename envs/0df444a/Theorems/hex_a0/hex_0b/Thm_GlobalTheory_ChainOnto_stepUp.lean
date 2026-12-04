@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0b.Thm_GlobalTheory_ChainOnto_stepUp
 -- name    : GlobalTheory.ChainOnto.stepUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:01.846837+00:00
 -- url     : https://prove2.me/theorems/a00b44af-39fe-59f6-988d-ef8d4a59eff8

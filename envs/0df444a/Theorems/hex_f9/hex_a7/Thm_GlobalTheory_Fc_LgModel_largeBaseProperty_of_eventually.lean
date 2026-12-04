@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a7.Thm_GlobalTheory_Fc_LgModel_largeBaseProperty_of_eventually
 -- name    : GlobalTheory.Fc.LgModel.largeBaseProperty_of_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:16.80487+00:00
 -- url     : https://prove2.me/theorems/f9a742f5-3970-54d2-82db-2ff6af2c0104

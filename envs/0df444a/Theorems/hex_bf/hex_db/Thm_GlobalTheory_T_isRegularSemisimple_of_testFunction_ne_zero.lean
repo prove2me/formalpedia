@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_db.Thm_GlobalTheory_T_isRegularSemisimple_of_testFunction_ne_zero
 -- name    : GlobalTheory.T.isRegularSemisimple_of_testFunction_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:53.729209+00:00
 -- url     : https://prove2.me/theorems/bfdb9ef6-d5cb-559c-aeb9-559bb177786b

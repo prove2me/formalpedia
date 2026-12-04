@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_09.Thm_GlobalTheory_RealLift_KLineProof_ext_star
 -- name    : GlobalTheory.RealLift.KLineProof.ext_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:15.380833+00:00
 -- url     : https://prove2.me/theorems/780945be-9d98-5656-a1ff-cc3a5243da38

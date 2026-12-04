@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d3.Thm_GlobalTheory_LatConjSplit_isSplitBasis_conj
 -- name    : GlobalTheory.LatConjSplit.isSplitBasis_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:09:46.937186+00:00
 -- url     : https://prove2.me/theorems/dad3b149-e709-56cd-83e8-4b36ecbb5b0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9c.Thm_GlobalTheory_CompanionTheory_OrbUniq_continuous_mt
 -- name    : GlobalTheory.CompanionTheory.OrbUniq.continuous_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:27:34.956767+00:00
 -- url     : https://prove2.me/theorems/b49c7792-be84-5ef9-b316-1414ce5400dd

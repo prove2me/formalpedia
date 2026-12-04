@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3a.Thm_GlobalTheory_HeightDefinite_Generic_pn_frBor
 -- name    : GlobalTheory.HeightDefinite.Generic.pn_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:00:41.062702+00:00
 -- url     : https://prove2.me/theorems/0b3a9012-8b18-5a7f-b05b-9af319203af5

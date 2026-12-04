@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e5.Thm_GlobalTheory_CompanionTheory_SW_Dil_coordW_map_units
 -- name    : GlobalTheory.CompanionTheory.SW.Dil.coordW_map_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:09:32.652811+00:00
 -- url     : https://prove2.me/theorems/cce5cd48-8f5f-5a5d-8e6e-8d00fced21b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ff.Thm_Formalism_L2_KerInert_K1_inParam_sgn
 -- name    : Formalism.L2.KerInert.K1.inParam_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:42:54.970578+00:00
 -- url     : https://prove2.me/theorems/e9ffdfa3-e47d-50e9-ae58-b2fbd5189891

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_91.Thm_GlobalTheory_LFun_charAt_eq_one_of_unrAt
 -- name    : GlobalTheory.LFun.charAt_eq_one_of_unrAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:26:59.400459+00:00
 -- url     : https://prove2.me/theorems/1a911159-a527-5d69-92d7-cb4f4994cab9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_38.Thm_GlobalTheory_Core_Rk_Level_exists_common_level
 -- name    : GlobalTheory.Core.Rk.Level.exists_common_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:19.470335+00:00
 -- url     : https://prove2.me/theorems/503867e9-448b-51ff-a6d0-59e52c0bf80f

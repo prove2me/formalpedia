@@ -31235,11 +31235,11 @@
 {"parent": "Formalism.MainNotions.BridgeLemma.tie_Gval_ne", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_SplittingAdmissibleOfTermData", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.tie_Gval_ne", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_LatticeGluingRadicals", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.tie_Gval_ne", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_OwnEvIntro", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesDefectOrderShareLe", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesDefectOrderShareLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesDefectOrderShareLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesDefectOrderShareLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_defectOrder_share_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SobOpsPf.Rd_translate", "child": "GlobalTheory.CompanionTheory.RCalc.Rd_smul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SobOpsPf.Rd_translate", "child": "GlobalTheory.CompanionTheory.SobSecK.Rw_smooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SobOpsPf.Rd_translate", "child": "GlobalTheory.CompanionTheory.RCalc.Rd_gel", "via": ["solution", "statement"]}
@@ -49981,19 +49981,19 @@
 {"parent": "IntConeFPT.gls_lex_controller_sep", "child": "OnlineCRS_Combine_encNat", "via": ["statement"]}
 {"parent": "IntConeFPT.gls_lex_controller_sep", "child": "IntConeFPT_Formulation", "via": ["statement"]}
 {"parent": "IntConeFPT.gls_lex_controller_sep", "child": "IntConeFPT_Machine", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUniqueAlgEquivOfCompatibleQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardH1LocalEulerFormulaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPowSmulEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodCoefficientRingPadicIntegersFinExt", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DvrComplete", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdicallyCompleteLatticeReductionActionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeTwistExactSequenceCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ResBound", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsDiscreteValuationRingIntegralClosurePadicInt", "via": ["statement"]}
-{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticePowSmulNhdsZeroBasisStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUniqueAlgEquivOfCompatibleQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardH1LocalEulerFormulaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPowSmulEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodCoefficientRingPadicIntegersFinExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DvrComplete", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdicallyCompleteLatticeReductionActionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeTwistExactSequenceCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ResBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsDiscreteValuationRingIntegralClosurePadicInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FreeCoh.free_and_tensIso_gal", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticePowSmulNhdsZeroBasisStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbFinAf.intFCoord_injective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FormalGroupActionRingHom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbFinAf.intFCoord_injective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIntVZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbFinAf.intFCoord_injective", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_HeightTheory_FiniteAlgebraLocalCompletion", "via": ["solution", "statement"]}
@@ -73636,14 +73636,14 @@
 {"parent": "Formalism.MainNotions.UnusedSlot80.InvCutPfL.invCutPf_mem_stab", "child": "Formalism_SharpRestriction_LevelLetterCocycles_IsUnitOfMk", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.InvCutPfL.invCutPf_mem_stab", "child": "Formalism_SharpRestriction_LevelLetterCocycles_InvLevCoreOfParts", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.InvCutPfL.invCutPf_mem_stab", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ReductionZeroOfPrincipalUnit", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentative", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRing", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RationalGramAdelicCompactFiniteStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CompactPartClosedOrbit", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_WittExtensionRationalToAdelicStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentative", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RationalGramAdelicCompactFiniteStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CompactPartClosedOrbit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Proper.compact_gram_fibre", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_WittExtensionRationalToAdelicStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.det_scaled", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_SupportG", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.det_scaled", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_SupportLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.FamEx.ringOfIntegers_hom_injective", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ExistsUniqueLeftBasisCoordsAdicCompletion", "via": ["solution", "statement"]}

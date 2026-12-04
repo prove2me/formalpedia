@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_da.Thm_GlobalTheory_ProdLevCompactC_BdAt_mul
 -- name    : GlobalTheory.ProdLevCompactC.BdAt.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:53.911885+00:00
 -- url     : https://prove2.me/theorems/86da1f7e-77df-5d2c-b5b8-880ec40c0aa2

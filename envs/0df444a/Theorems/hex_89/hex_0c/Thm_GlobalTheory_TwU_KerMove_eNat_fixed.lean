@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0c.Thm_GlobalTheory_TwU_KerMove_eNat_fixed
 -- name    : GlobalTheory.TwU.KerMove.eNat_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:14.456666+00:00
 -- url     : https://prove2.me/theorems/890c7617-6041-5635-b400-fa12f9152275

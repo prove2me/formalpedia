@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_94.Thm_GlobalTheory_FullRankCoinv_IndTwist_detTw_neg_detTw
 -- name    : GlobalTheory.FullRankCoinv.IndTwist.detTw_neg_detTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:49.201323+00:00
 -- url     : https://prove2.me/theorems/4d94da01-872a-5ffb-8287-d4419505e383

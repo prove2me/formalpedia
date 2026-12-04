@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_82.Thm_GlobalTheory_T_finiteAdelicUnitaryPoint_ext_localComponents
 -- name    : GlobalTheory.T.finiteAdelicUnitaryPoint_ext_localComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:58.804023+00:00
 -- url     : https://prove2.me/theorems/0b8239e0-5922-5927-b297-4f6a6c763f4a

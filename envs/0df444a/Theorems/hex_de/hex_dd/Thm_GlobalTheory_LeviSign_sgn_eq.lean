@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_dd.Thm_GlobalTheory_LeviSign_sgn_eq
 -- name    : GlobalTheory.LeviSign.sgn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:15:59.579498+00:00
 -- url     : https://prove2.me/theorems/deddc491-9183-540d-b508-85c4515f960d

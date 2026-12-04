@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f7.Thm_GlobalTheory_T_exists_projectiveBundleOfLattice_isProjOver
 -- name    : GlobalTheory.T.exists_projectiveBundleOfLattice_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:30:49.715172+00:00
 -- url     : https://prove2.me/theorems/b3f7efa9-93e2-5b68-ad4c-bc3cf3ce861e

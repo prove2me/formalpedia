@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_37.Thm_GlobalTheory_FieldPair_effAt_ring_iff
 -- name    : GlobalTheory.FieldPair.effAt_ring_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:09:10.403466+00:00
 -- url     : https://prove2.me/theorems/98378af6-7dc7-5fe7-90c7-a425e2ee492d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_33.Thm_FunctorialResolution_EmbeddedResolution_exceptionalQuotientEquiv_mk_appLE
 -- name    : FunctorialResolution.EmbeddedResolution.exceptionalQuotientEquiv_mk_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:08:11.471977+00:00
 -- url     : https://prove2.me/theorems/5c335a12-64a9-532a-9bd5-2c327297e6ee

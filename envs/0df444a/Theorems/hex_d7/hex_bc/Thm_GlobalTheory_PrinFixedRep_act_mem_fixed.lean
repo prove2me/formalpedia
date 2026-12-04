@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bc.Thm_GlobalTheory_PrinFixedRep_act_mem_fixed
 -- name    : GlobalTheory.PrinFixedRep.act_mem_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:09:14.873659+00:00
 -- url     : https://prove2.me/theorems/d7bc4ca3-ed31-5602-8a69-dcc9945e2fa2

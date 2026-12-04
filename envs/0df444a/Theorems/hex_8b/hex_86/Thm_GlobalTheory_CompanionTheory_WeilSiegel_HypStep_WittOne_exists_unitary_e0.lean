@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_86.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_WittOne_exists_unitary_e0
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.WittOne.exists_unitary_e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:25:43.749705+00:00
 -- url     : https://prove2.me/theorems/8b86637d-7847-5c48-9166-4bc0c3ca599f

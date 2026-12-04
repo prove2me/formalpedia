@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f3.Thm_GlobalTheory_CompanionTheory_WhitFree_schwartzBruhat_eq_sum_pureN
 -- name    : GlobalTheory.CompanionTheory.WhitFree.schwartzBruhat_eq_sum_pureN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:52:17.332228+00:00
 -- url     : https://prove2.me/theorems/00f35a9d-a7dc-5b8f-8e9c-3ac10553417e

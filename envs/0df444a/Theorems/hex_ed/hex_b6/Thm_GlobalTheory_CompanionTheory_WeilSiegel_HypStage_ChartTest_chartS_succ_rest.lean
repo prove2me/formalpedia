@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b6.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_ChartTest_chartS_succ_rest
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.ChartTest.chartS_succ_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:22:05.596841+00:00
 -- url     : https://prove2.me/theorems/edb699c2-4c79-59ba-850b-c9355072374f

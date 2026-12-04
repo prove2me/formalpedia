@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9e.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_B_unip_row
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.B.unip_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:39.714943+00:00
 -- url     : https://prove2.me/theorems/2c9eb6be-6dfb-570f-99dc-7409b9a16a0d

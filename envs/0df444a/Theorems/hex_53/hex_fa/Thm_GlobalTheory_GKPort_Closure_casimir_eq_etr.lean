@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_fa.Thm_GlobalTheory_GKPort_Closure_casimir_eq_etr
 -- name    : GlobalTheory.GKPort.Closure.casimir_eq_etr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:14.530111+00:00
 -- url     : https://prove2.me/theorems/53fa6285-95b8-5e49-9acf-306b4654c70e

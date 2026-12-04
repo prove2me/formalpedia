@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_09.Thm_GlobalTheory_CharPair_L_detS
 -- name    : GlobalTheory.CharPair.L_detS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:31.224904+00:00
 -- url     : https://prove2.me/theorems/97091fe5-3d86-51c5-95b9-0aa23076c17e

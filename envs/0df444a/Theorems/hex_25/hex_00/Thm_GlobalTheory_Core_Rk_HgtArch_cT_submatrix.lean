@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_00.Thm_GlobalTheory_Core_Rk_HgtArch_cT_submatrix
 -- name    : GlobalTheory.Core.Rk.HgtArch.cT_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:46.111762+00:00
 -- url     : https://prove2.me/theorems/250066c5-9fdf-5104-89c0-97199674f7e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_52.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_frame_trace
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.frame_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:06:46.832503+00:00
 -- url     : https://prove2.me/theorems/d552c14a-a78d-554f-af62-6e8bc9b9de6e

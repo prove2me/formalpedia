@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c3.Thm_GlobalTheory_T_root_origin_frame_section_bound
 -- name    : GlobalTheory.T.root_origin_frame_section_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:48:23.072725+00:00
 -- url     : https://prove2.me/theorems/7ec38fda-8fe1-5004-b2b5-25fa1a95a19b

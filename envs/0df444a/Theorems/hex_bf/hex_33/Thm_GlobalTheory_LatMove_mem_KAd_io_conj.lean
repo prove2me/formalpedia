@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_33.Thm_GlobalTheory_LatMove_mem_KAd_io_conj
 -- name    : GlobalTheory.LatMove.mem_KAd_io_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:43:34.842867+00:00
 -- url     : https://prove2.me/theorems/bf334287-792e-5279-aba4-5b9fd8c8a668

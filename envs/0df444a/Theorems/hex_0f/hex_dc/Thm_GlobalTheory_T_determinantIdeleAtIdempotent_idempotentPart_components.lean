@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_dc.Thm_GlobalTheory_T_determinantIdeleAtIdempotent_idempotentPart_components
 -- name    : GlobalTheory.T.determinantIdeleAtIdempotent_idempotentPart_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:58:12.303579+00:00
 -- url     : https://prove2.me/theorems/0fdcb07a-02e7-55e4-888f-87e6616424a2

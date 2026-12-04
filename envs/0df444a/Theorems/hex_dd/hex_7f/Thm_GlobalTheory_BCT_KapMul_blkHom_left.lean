@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7f.Thm_GlobalTheory_BCT_KapMul_blkHom_left
 -- name    : GlobalTheory.BCT.KapMul.blkHom_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:33.909698+00:00
 -- url     : https://prove2.me/theorems/dd7fcce7-35ce-5813-b6f6-7b568f0c6721

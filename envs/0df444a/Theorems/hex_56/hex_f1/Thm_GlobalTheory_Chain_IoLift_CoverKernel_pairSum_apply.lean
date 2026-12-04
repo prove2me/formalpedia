@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f1.Thm_GlobalTheory_Chain_IoLift_CoverKernel_pairSum_apply
 -- name    : GlobalTheory.Chain.IoLift.CoverKernel.pairSum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:44.954178+00:00
 -- url     : https://prove2.me/theorems/56f1ca87-3d45-5b6e-b5d0-e2c53a5eca9a

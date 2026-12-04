@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ff.Thm_GlobalTheory_RealLift_LieFirstPf_lieFirst_of_lieSecond
 -- name    : GlobalTheory.RealLift.LieFirstPf.lieFirst_of_lieSecond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:35:40.097846+00:00
 -- url     : https://prove2.me/theorems/edff2966-8a57-5165-970f-337f4c120f78

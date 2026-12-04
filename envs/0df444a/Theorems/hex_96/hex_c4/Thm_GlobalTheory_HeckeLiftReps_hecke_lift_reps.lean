@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c4.Thm_GlobalTheory_HeckeLiftReps_hecke_lift_reps
 -- name    : GlobalTheory.HeckeLiftReps.hecke_lift_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:29:08.771631+00:00
 -- url     : https://prove2.me/theorems/96c4c4bf-b81b-5ac4-bc7c-2152b095df24

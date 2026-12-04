@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4d.Thm_GlobalTheory_Core_Rk_IP_monotone_openOff
 -- name    : GlobalTheory.Core.Rk.IP.monotone_openOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:48.418795+00:00
 -- url     : https://prove2.me/theorems/3e4d3713-633b-5a02-acc1-5126fcca9841

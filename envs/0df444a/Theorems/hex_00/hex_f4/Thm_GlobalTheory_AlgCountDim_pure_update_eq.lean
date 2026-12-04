@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f4.Thm_GlobalTheory_AlgCountDim_pure_update_eq
 -- name    : GlobalTheory.AlgCountDim.pure_update_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:55.99616+00:00
 -- url     : https://prove2.me/theorems/00f45d34-49ac-512f-886c-967e2063f407

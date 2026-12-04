@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_continuous_psiV__1d938e3f4705
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T16:56:09.323585+00:00
+-- url     : https://prove2.me/submissions/d49f9c6b-0848-4cca-abe1-1f3a4b6ce18a
+
+import Definitions.hex_52.hex_71.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_ShellP
+import Definitions.hex_54.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_HermitianForms_AdelicCharacterLocalNontrivial
+import Definitions.hex_92.hex_14.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_NontrivialLocalCharacter_ExistsPsiVNeOne
+import Theorems.hex_8b.hex_c4.Thm_GlobalTheory_T_adelic_character_local_nontrivial
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.SwLocFin
+open HeckeCharacterZeroLocus.SiegelWeilU NumberField IsDedekindDomain
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+variable (v : HeightOneSpectrum (𝓞 F))
+variable {v}
+namespace PositivityTheory.SiegelWeilFormula.SwLocFin
+theorem _root_.solution {ψ : AddChar (AF F) ℂ} (hψ : IsCharAF F ψ) : Continuous (psiV F ψ v) :=
+  ((GlobalTheory.T.adelic_character_local_nontrivial F ψ hψ).1 v).1
+end PositivityTheory.SiegelWeilFormula.SwLocFin

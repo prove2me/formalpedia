@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_73.Thm_GlobalTheory_GamLoss_log_mk_le
 -- name    : GlobalTheory.GamLoss.log_mk_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:41:59.771116+00:00
 -- url     : https://prove2.me/theorems/07738949-86e7-5451-b9ea-ef14a6605ca0

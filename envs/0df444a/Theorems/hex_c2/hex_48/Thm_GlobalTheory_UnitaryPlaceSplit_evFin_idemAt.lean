@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_48.Thm_GlobalTheory_UnitaryPlaceSplit_evFin_idemAt
 -- name    : GlobalTheory.UnitaryPlaceSplit.evFin_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:56.973593+00:00
 -- url     : https://prove2.me/theorems/c2489fc0-0a22-5eb1-977c-6f438ead68f7

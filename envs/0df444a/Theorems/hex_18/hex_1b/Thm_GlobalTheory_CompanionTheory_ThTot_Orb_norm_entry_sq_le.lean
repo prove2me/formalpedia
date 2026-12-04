@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1b.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_norm_entry_sq_le
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.norm_entry_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:05.219487+00:00
 -- url     : https://prove2.me/theorems/181bbaa8-c9b1-5f77-8cce-8df144e682af

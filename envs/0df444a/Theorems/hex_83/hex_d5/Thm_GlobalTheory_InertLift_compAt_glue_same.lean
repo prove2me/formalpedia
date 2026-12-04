@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d5.Thm_GlobalTheory_InertLift_compAt_glue_same
 -- name    : GlobalTheory.InertLift.compAt_glue_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:10.665809+00:00
 -- url     : https://prove2.me/theorems/83d55867-67a0-5b38-a751-54d21bd4ad4e

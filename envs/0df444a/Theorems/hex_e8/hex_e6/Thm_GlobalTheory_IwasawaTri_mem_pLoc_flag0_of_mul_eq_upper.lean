@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e6.Thm_GlobalTheory_IwasawaTri_mem_pLoc_flag0_of_mul_eq_upper
 -- name    : GlobalTheory.IwasawaTri.mem_pLoc_flag0_of_mul_eq_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:56.698489+00:00
 -- url     : https://prove2.me/theorems/e8e6bf34-01e2-534a-8f1f-34ace66496d2

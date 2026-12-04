@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_95.Thm_GlobalTheory_DefiniteEnd_foldr_mem
 -- name    : GlobalTheory.DefiniteEnd.foldr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:19.479485+00:00
 -- url     : https://prove2.me/theorems/c49573c4-6d51-5c78-9cf1-480d4700854b

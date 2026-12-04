@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c4.Thm_PositivityTheory_SiegelWeilFormula_GReal_selfDual_const
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.selfDual_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:07:41.886751+00:00
 -- url     : https://prove2.me/theorems/8ec41563-3e2d-5329-8497-d830cf554301

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_62.Thm_GlobalTheory_CompanionTheory_ThTot_ProdMeasPf_rowJ_add
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProdMeasPf.rowJ_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:41.291992+00:00
 -- url     : https://prove2.me/theorems/69622b61-bf33-576a-a611-d68b981b1b02

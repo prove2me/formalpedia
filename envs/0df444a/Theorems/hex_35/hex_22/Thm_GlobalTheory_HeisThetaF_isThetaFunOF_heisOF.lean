@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_22.Thm_GlobalTheory_HeisThetaF_isThetaFunOF_heisOF
 -- name    : GlobalTheory.HeisThetaF.isThetaFunOF_heisOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:59:33.360345+00:00
 -- url     : https://prove2.me/theorems/3522bc72-a27b-5b7c-bdb1-bc8195522fd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d1.Thm_GlobalTheory_HolDict_flowInv_mem
 -- name    : GlobalTheory.HolDict.flowInv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:03.817617+00:00
 -- url     : https://prove2.me/theorems/99d111fb-bb7f-5f81-9476-9f5558c24b55

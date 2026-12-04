@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ec.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_DenMap_exists_bezout
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.DenMap.exists_bezout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:57.816513+00:00
 -- url     : https://prove2.me/theorems/83ecc571-8bf5-5758-a0f7-838c695f3a6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b9.Thm_GlobalTheory_ChainStab_comp_of_homZ
 -- name    : GlobalTheory.ChainStab.comp_of_homZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:20.581478+00:00
 -- url     : https://prove2.me/theorems/51b9ff93-7878-577b-a830-5d0d1eaffd7c

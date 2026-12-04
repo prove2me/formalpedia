@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_38.Thm_GlobalTheory_Core_Rk_MajFrame_exists_maj_cart
 -- name    : GlobalTheory.Core.Rk.MajFrame.exists_maj_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:35:22.37176+00:00
 -- url     : https://prove2.me/theorems/d8387cb1-4549-5993-806c-0a2ee4931d11

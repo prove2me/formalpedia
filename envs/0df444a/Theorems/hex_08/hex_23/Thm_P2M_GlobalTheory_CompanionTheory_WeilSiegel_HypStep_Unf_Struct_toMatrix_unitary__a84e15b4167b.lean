@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_23.Thm_P2M_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_toMatrix_unitary__a84e15b4167b
 -- name    : P2M_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_toMatrix_unitary__a84e15b4167b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:28:27.484925+00:00
 -- url     : https://prove2.me/theorems/0823e24e-853e-50c7-91fa-c447f7208ecd

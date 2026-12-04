@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ca.Thm_Formalism_L2_SG_Pf_Coef_wtL_eq_wtZ
 -- name    : Formalism.L2.SG.Pf.Coef.wtL_eq_wtZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:21.183493+00:00
 -- url     : https://prove2.me/theorems/f7ca3db4-467b-524f-afe4-3d55e16cb594

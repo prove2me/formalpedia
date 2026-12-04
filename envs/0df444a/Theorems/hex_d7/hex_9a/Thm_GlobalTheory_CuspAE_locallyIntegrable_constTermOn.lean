@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9a.Thm_GlobalTheory_CuspAE_locallyIntegrable_constTermOn
 -- name    : GlobalTheory.CuspAE.locallyIntegrable_constTermOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:05.775702+00:00
 -- url     : https://prove2.me/theorems/d79a363c-09f8-5b88-9a70-41920e3fce78

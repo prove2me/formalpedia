@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c6.Thm_PositivityTheory_Rg_Rsw_L_LFixW_mem_of_trace
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.mem_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:35.988748+00:00
 -- url     : https://prove2.me/theorems/63c63177-33ae-5329-80f0-f7180b76a73a

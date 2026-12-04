@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_78.Thm_GlobalTheory_T_shear_preserves_archimedean_haar
 -- name    : GlobalTheory.T.shear_preserves_archimedean_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:20:51.563636+00:00
 -- url     : https://prove2.me/theorems/bb78de41-39ec-51c2-bad4-86752bc683ef

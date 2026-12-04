@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5c.Thm_GlobalTheory_HalfModTorus_compFin_eq_one
 -- name    : GlobalTheory.HalfModTorus.compFin_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:42:03.539327+00:00
 -- url     : https://prove2.me/theorems/645c1908-e609-58cd-a001-0b94fe68f362

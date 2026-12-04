@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c7.Thm_GlobalTheory_HodgeCrysSeq_hodge_crystalline_sequences
 -- name    : GlobalTheory.HodgeCrysSeq.hodge_crystalline_sequences
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:25:43.115125+00:00
 -- url     : https://prove2.me/theorems/59c7a177-e947-592f-b3e1-6754cf36bf4c

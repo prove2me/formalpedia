@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_33.Thm_PositivityTheory_Rg_Rsw_L_LMajor_cv_congr
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.cv_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:10.657481+00:00
 -- url     : https://prove2.me/theorems/9233c93e-6770-5bb0-b178-bcfacbda3f01

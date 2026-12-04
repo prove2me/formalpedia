@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_06.Thm_GlobalTheory_RealLift_GenLift_fMap_eq_zero
 -- name    : GlobalTheory.RealLift.GenLift.fMap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:45.526438+00:00
 -- url     : https://prove2.me/theorems/3a06f8dd-923b-571b-aeec-3d935e064168

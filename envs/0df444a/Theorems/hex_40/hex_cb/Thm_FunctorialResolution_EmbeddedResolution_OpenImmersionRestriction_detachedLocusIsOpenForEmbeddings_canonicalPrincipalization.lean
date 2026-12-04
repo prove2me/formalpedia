@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_cb.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_detachedLocusIsOpenForEmbeddings_canonicalPrincipalization
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.detachedLocusIsOpenForEmbeddings_canonicalPrincipalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:51:52.129962+00:00
 -- url     : https://prove2.me/theorems/40cbd9a7-5609-536a-8b05-920713f1c334

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e0.Thm_GlobalTheory_HeightCounting_FormsStep_phiLop_eLop_piLop
 -- name    : GlobalTheory.HeightCounting.FormsStep.phiLop_eLop_piLop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:05.141554+00:00
 -- url     : https://prove2.me/theorems/49e039ff-5643-5bac-8612-64841fc84a96

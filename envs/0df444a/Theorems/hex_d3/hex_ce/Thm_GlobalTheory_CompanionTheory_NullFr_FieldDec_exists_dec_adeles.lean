@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ce.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_exists_dec_adeles
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.exists_dec_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:35.015371+00:00
 -- url     : https://prove2.me/theorems/d3ce8604-fd31-5805-8aa4-3a69620c08f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_18.Thm_GlobalTheory_T_local_fibre_measure_unramified_formula
 -- name    : GlobalTheory.T.local_fibre_measure_unramified_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:21:53.158335+00:00
 -- url     : https://prove2.me/theorems/4318e7dc-36a0-5837-ba94-b17adf9eea98

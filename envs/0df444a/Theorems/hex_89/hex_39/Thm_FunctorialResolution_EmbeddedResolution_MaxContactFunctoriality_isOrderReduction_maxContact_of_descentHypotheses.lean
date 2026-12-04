@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_39.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_isOrderReduction_maxContact_of_descentHypotheses
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.isOrderReduction_maxContact_of_descentHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:07.302483+00:00
 -- url     : https://prove2.me/theorems/89396a5a-a208-5641-981a-2c0af95c6340

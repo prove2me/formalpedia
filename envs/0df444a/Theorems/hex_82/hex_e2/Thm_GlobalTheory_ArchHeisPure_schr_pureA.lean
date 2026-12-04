@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e2.Thm_GlobalTheory_ArchHeisPure_schr_pureA
 -- name    : GlobalTheory.ArchHeisPure.schr_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:02.533777+00:00
 -- url     : https://prove2.me/theorems/82e24088-428e-552b-b4b1-8620d59cf599

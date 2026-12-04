@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_df.Thm_GlobalTheory_ChainOnto_LevelMove_restrictBlock_inv_mul_block_triangular_move
 -- name    : GlobalTheory.ChainOnto.LevelMove.restrictBlock_inv_mul_block_triangular_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:31.258266+00:00
 -- url     : https://prove2.me/theorems/21dfa785-a517-52d2-b542-6a895512d1ae

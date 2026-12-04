@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8f.Thm_GlobalTheory_T_exists_isEulerProd_of_invariant_of_fiber_supported
 -- name    : GlobalTheory.T.exists_isEulerProd_of_invariant_of_fiber_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T14:17:07.406056+00:00
 -- url     : https://prove2.me/theorems/5d8f5abe-ef65-5f08-bcff-bbd1c74ff763

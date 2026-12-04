@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f6.Thm_GlobalTheory_PolarSB_conj_mem
 -- name    : GlobalTheory.PolarSB.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:40:59.226413+00:00
 -- url     : https://prove2.me/theorems/f6f62feb-c1aa-53b9-8b97-646a7f79cf45

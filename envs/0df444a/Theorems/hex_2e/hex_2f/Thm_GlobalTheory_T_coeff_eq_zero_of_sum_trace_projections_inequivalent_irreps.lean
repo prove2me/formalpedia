@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2f.Thm_GlobalTheory_T_coeff_eq_zero_of_sum_trace_projections_inequivalent_irreps
 -- name    : GlobalTheory.T.coeff_eq_zero_of_sum_trace_projections_inequivalent_irreps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:40.587737+00:00
 -- url     : https://prove2.me/theorems/2e2fa15c-7c3b-5829-9fc0-8c73a49a3085

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2f.Thm_GlobalTheory_StabInt_mem_integralGL_of_mem_KGL
 -- name    : GlobalTheory.StabInt.mem_integralGL_of_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:27.484878+00:00
 -- url     : https://prove2.me/theorems/1a2f1e71-c4e9-51b1-b6aa-a8069903c2aa

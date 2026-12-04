@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6b.Thm_GlobalTheory_ArcInputCompare_goodBase_V
 -- name    : GlobalTheory.ArcInputCompare.goodBase_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:56.297479+00:00
 -- url     : https://prove2.me/theorems/f56b90a4-a8ab-5ade-8b4c-d3f74b950473

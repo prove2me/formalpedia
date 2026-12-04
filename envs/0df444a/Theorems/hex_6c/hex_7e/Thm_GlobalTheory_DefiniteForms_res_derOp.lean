@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_7e.Thm_GlobalTheory_DefiniteForms_res_derOp
 -- name    : GlobalTheory.DefiniteForms.res_derOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:31.413018+00:00
 -- url     : https://prove2.me/theorems/6c7e40da-9d43-550a-9c00-2556f046457e

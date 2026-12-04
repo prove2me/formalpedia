@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_30.Thm_GlobalTheory_BaseGoodPlace_psiUnr_of_not_le
 -- name    : GlobalTheory.BaseGoodPlace.psiUnr_of_not_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:32:54.038431+00:00
 -- url     : https://prove2.me/theorems/9030304d-7a24-5edb-9885-68669ceff4a6

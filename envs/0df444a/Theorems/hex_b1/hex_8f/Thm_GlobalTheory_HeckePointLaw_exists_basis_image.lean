@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8f.Thm_GlobalTheory_HeckePointLaw_exists_basis_image
 -- name    : GlobalTheory.HeckePointLaw.exists_basis_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:31:00.566854+00:00
 -- url     : https://prove2.me/theorems/b18f38c5-ca4d-5f56-8fd4-816d46b105f2

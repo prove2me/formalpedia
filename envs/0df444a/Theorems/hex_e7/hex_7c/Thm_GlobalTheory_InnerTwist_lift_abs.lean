@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7c.Thm_GlobalTheory_InnerTwist_lift_abs
 -- name    : GlobalTheory.InnerTwist.lift_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:10:41.825202+00:00
 -- url     : https://prove2.me/theorems/e77c0fc7-ccb9-5187-ad89-d0db2701cd47

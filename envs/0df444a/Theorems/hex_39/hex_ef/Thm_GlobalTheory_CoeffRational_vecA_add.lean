@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ef.Thm_GlobalTheory_CoeffRational_vecA_add
 -- name    : GlobalTheory.CoeffRational.vecA_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:54.554234+00:00
 -- url     : https://prove2.me/theorems/39efa9aa-3aaf-595e-a360-0657df6cc3b7

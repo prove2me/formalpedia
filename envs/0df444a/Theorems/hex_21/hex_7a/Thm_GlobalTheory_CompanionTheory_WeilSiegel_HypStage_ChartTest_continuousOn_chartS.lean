@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7a.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_ChartTest_continuousOn_chartS
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.ChartTest.continuousOn_chartS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:11.785983+00:00
 -- url     : https://prove2.me/theorems/217a3fd1-401f-5ab0-a03c-da782ee83e7f

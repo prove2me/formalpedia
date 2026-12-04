@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e1.Thm_GlobalTheory_HalfModTorus_compInf_eq
 -- name    : GlobalTheory.HalfModTorus.compInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:42.423312+00:00
 -- url     : https://prove2.me/theorems/87e13f25-c6ca-5cb1-aca9-dc02ae143593

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1a.Thm_PositivityTheory_Rg_Sw_Glob_wEx
 -- name    : PositivityTheory.Rg.Sw.Glob.wEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:08:39.761477+00:00
 -- url     : https://prove2.me/theorems/541a1ed7-1695-5fb4-bbc0-0ab11a5aecf0

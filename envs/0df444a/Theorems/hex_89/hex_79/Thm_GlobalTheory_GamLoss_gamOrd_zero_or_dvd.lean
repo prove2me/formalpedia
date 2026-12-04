@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_79.Thm_GlobalTheory_GamLoss_gamOrd_zero_or_dvd
 -- name    : GlobalTheory.GamLoss.gamOrd_zero_or_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:38:21.593464+00:00
 -- url     : https://prove2.me/theorems/897996cc-4063-58c3-95fd-8e1ace145df0

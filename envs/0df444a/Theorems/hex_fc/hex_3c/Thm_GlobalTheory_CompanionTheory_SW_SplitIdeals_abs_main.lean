@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3c.Thm_GlobalTheory_CompanionTheory_SW_SplitIdeals_abs_main
 -- name    : GlobalTheory.CompanionTheory.SW.SplitIdeals.abs_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:18.479495+00:00
 -- url     : https://prove2.me/theorems/fc3c005b-8efe-5704-a8ec-3b363eded331

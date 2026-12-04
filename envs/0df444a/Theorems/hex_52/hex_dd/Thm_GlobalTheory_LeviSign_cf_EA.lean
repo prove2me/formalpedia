@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dd.Thm_GlobalTheory_LeviSign_cf_EA
 -- name    : GlobalTheory.LeviSign.cf_EA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:34.351699+00:00
 -- url     : https://prove2.me/theorems/52dd8f53-31fc-5033-9e20-19aa61e9e8aa

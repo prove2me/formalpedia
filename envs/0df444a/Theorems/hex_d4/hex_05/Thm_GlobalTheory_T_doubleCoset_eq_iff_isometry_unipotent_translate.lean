@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_05.Thm_GlobalTheory_T_doubleCoset_eq_iff_isometry_unipotent_translate
 -- name    : GlobalTheory.T.doubleCoset_eq_iff_isometry_unipotent_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:57.476149+00:00
 -- url     : https://prove2.me/theorems/d405636c-eb4d-53f6-9f78-c71d513b0c91

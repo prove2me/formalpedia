@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2e.Thm_GlobalTheory_TensIrr_atPl_add
 -- name    : GlobalTheory.TensIrr.atPl_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:31:24.484296+00:00
 -- url     : https://prove2.me/theorems/d52e48df-3cb6-5ddb-929b-af1d6c9b435a

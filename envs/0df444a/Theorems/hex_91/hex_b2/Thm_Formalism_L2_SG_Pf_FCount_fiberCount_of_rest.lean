@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b2.Thm_Formalism_L2_SG_Pf_FCount_fiberCount_of_rest
 -- name    : Formalism.L2.SG.Pf.FCount.fiberCount_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:23.130481+00:00
 -- url     : https://prove2.me/theorems/91b2c3e6-1477-58bb-9175-69149827dc9c

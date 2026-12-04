@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d1.Thm_GlobalTheory_CommonQuot_incl_act
 -- name    : GlobalTheory.CommonQuot.incl_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:43:13.922861+00:00
 -- url     : https://prove2.me/theorems/56d1f7d2-bd9a-5ef4-b848-eda5199093bc

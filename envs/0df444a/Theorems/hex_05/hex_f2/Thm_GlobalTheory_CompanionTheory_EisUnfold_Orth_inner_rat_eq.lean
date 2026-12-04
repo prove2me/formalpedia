@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f2.Thm_GlobalTheory_CompanionTheory_EisUnfold_Orth_inner_rat_eq
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Orth.inner_rat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:22.569743+00:00
 -- url     : https://prove2.me/theorems/05f231b1-ed2b-5b76-993c-0c2f5f4dd820

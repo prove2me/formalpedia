@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c9.Thm_GlobalTheory_TensIrr_stable_map
 -- name    : GlobalTheory.TensIrr.stable_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:47.728561+00:00
 -- url     : https://prove2.me/theorems/02c92650-29b7-52a6-8dc6-7c58097cfd3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_12.Thm_GlobalTheory_BKLim_hodge_of_adapted
 -- name    : GlobalTheory.BKLim.hodge_of_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:37.081478+00:00
 -- url     : https://prove2.me/theorems/90124c3e-f1ae-5501-9be5-d642fcdb60f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d2.Thm_GlobalTheory_CompanionTheory_GGPS_continuous_of_rightInvariant
 -- name    : GlobalTheory.CompanionTheory.GGPS.continuous_of_rightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:49.746358+00:00
 -- url     : https://prove2.me/theorems/73d20d4f-b49c-5f60-8eeb-c40a83f43b69

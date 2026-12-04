@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_af.Thm_GlobalTheory_FinMeasEq_tensorFin_unitLoc
 -- name    : GlobalTheory.FinMeasEq.tensorFin_unitLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:29:00.744583+00:00
 -- url     : https://prove2.me/theorems/7caf80e7-87b4-51a4-a299-73c17dc4c5f1

@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_e7.hex_0b.Thm_GlobalTheory_KapLat_ExModel_stdH_single
+-- name    : GlobalTheory.KapLat.ExModel.stdH_single
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-04T18:03:58.436894+00:00
+-- url     : https://prove2.me/theorems/e70b28af-0f8b-5ad0-8dde-2561a510e1ac
+-- title:
+--   Ex Model: std H single
+-- statement:
+--   The Ex Model construction uses the std H single property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsHermitianMultiplicationModelNonsplit.lean#L36-L38
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsHermitianMultiplicationModelNonsplit.lean#L36-L38
+
+import Mathlib
+import Definitions.hex_31.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjRelEquiv
+import Definitions.hex_68.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LeftMulMatrixTransfer
+import Definitions.hex_e7.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ReducedFreeAlgebraTraceFormPerfect
+import Definitions.hex_a5.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHermitianMultiplicationModelNonsplit
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField GlobalTheory.UnitaryBC IsDedekindDomain Matrix Polynomial GlobalTheory.CuspRep Formalism.UG GlobalTheory.BCT GlobalTheory.KapLat
+open scoped Classical
+open GlobalTheory GlobalTheory.KapLat GlobalTheory.KapLat.ExModel
+variable {E : Type} [Field E] [NumberField E] [IsCMField E]
+variable (w : Pl E) {n : ℕ}
+
+theorem GlobalTheory.KapLat.ExModel.stdH_single (a : Fin n → w.adicCompletion E) (k : Fin n) :
+    stdH w a (Pi.single k 1) = a k := by sorry

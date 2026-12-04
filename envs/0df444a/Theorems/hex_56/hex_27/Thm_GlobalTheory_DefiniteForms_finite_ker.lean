@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_27.Thm_GlobalTheory_DefiniteForms_finite_ker
 -- name    : GlobalTheory.DefiniteForms.finite_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:06.923518+00:00
 -- url     : https://prove2.me/theorems/56277f0f-37d3-546b-8b12-d4bbc832a748

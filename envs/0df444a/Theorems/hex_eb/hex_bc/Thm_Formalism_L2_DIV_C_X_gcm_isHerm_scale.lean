@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_bc.Thm_Formalism_L2_DIV_C_X_gcm_isHerm_scale
 -- name    : Formalism.L2.DIV.C.X.gcm_isHerm_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:41.435919+00:00
 -- url     : https://prove2.me/theorems/ebbc80c9-2333-54e6-b8f8-20d483dd1052

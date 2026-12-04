@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3e.Thm_GlobalTheory_CartanFockDeg_om_annih_move
 -- name    : GlobalTheory.CartanFockDeg.om_annih_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:10.111482+00:00
 -- url     : https://prove2.me/theorems/2d3e2107-9c0d-5c1a-9bda-384127221d57

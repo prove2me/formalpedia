@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_4d.Thm_GlobalTheory_AdIsom_adelic_induction
 -- name    : GlobalTheory.AdIsom.adelic_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:55:32.369501+00:00
 -- url     : https://prove2.me/theorems/454d3bfa-de13-544a-b69c-59030af2d28b

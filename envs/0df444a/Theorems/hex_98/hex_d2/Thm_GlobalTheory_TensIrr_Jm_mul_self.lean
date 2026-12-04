@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d2.Thm_GlobalTheory_TensIrr_Jm_mul_self
 -- name    : GlobalTheory.TensIrr.Jm_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:27.791414+00:00
 -- url     : https://prove2.me/theorems/98d2363a-bd94-50d0-b2c6-e0c5d2a6e101

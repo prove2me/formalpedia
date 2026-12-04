@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e0.Thm_GlobalTheory_AcrisDiscExt_acris_disc_ext
 -- name    : GlobalTheory.AcrisDiscExt.acris_disc_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:13:18.26164+00:00
 -- url     : https://prove2.me/theorems/2ce04ebd-93a8-556f-8dd8-198cb1ca9dd8

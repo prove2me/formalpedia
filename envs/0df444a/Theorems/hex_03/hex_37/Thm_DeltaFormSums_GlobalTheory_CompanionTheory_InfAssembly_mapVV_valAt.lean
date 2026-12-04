@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_37.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_mapVV_valAt
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.mapVV_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:38:53.735156+00:00
 -- url     : https://prove2.me/theorems/0337979f-2037-5898-bcf7-6761057abe5d

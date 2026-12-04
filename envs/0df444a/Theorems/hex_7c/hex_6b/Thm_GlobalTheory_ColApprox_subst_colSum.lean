@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6b.Thm_GlobalTheory_ColApprox_subst_colSum
 -- name    : GlobalTheory.ColApprox.subst_colSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:11:31.869299+00:00
 -- url     : https://prove2.me/theorems/7c6bbc7d-ee5c-5eed-ac24-c433ec2d0c4f

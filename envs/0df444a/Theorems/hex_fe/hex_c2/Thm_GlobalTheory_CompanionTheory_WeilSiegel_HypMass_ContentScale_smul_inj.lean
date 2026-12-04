@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c2.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_ContentScale_smul_inj
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.ContentScale.smul_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:24:04.74763+00:00
 -- url     : https://prove2.me/theorems/fec2cfc4-d65a-5d7a-bf39-fc1183bdfae8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7c.Thm_GlobalTheory_HeckeMobius_sum_hecke_indicator_eq_prim
 -- name    : GlobalTheory.HeckeMobius.sum_hecke_indicator_eq_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:23:51.992195+00:00
 -- url     : https://prove2.me/theorems/c87c5906-c2a9-5a92-902d-2ecaa25eea50

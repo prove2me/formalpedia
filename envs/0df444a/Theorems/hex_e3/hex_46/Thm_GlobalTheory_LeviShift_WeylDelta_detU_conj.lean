@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_46.Thm_GlobalTheory_LeviShift_WeylDelta_detU_conj
 -- name    : GlobalTheory.LeviShift.WeylDelta.detU_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:44:18.90164+00:00
 -- url     : https://prove2.me/theorems/e3463014-03da-5d2d-b309-6f4aa72cdb10

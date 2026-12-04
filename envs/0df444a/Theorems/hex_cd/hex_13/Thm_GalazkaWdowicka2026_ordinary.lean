@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_13.Thm_GalazkaWdowicka2026_ordinary
 -- name    : GalazkaWdowicka2026.ordinary
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T12:17:38.523453+00:00
 -- url     : https://prove2.me/theorems/cd136236-fb42-5bcc-9e11-9c7a0cb04d64

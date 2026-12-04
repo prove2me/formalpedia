@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ae.Thm_GlobalTheory_BKLim_gal_tauPow_frame
 -- name    : GlobalTheory.BKLim.gal_tauPow_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:47.740743+00:00
 -- url     : https://prove2.me/theorems/4faed76f-382f-5af2-9ec8-53149dd188c7

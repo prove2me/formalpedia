@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_80.Thm_PositivityTheory_Rg_Rsw_L_LFixW_IsGood_half
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.IsGood.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:26:53.869054+00:00
 -- url     : https://prove2.me/theorems/12804e0b-ae9c-55bc-9e3a-b871c5901660

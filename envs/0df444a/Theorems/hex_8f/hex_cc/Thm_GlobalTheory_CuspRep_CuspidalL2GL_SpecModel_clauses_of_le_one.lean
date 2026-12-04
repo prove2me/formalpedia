@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cc.Thm_GlobalTheory_CuspRep_CuspidalL2GL_SpecModel_clauses_of_le_one
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.SpecModel.clauses_of_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:18:02.731119+00:00
 -- url     : https://prove2.me/theorems/8fcc0fbe-c80c-5635-9619-fb0258d40431

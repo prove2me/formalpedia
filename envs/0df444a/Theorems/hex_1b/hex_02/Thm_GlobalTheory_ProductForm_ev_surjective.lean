@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_02.Thm_GlobalTheory_ProductForm_ev_surjective
 -- name    : GlobalTheory.ProductForm.ev_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:50.065645+00:00
 -- url     : https://prove2.me/theorems/1b025daf-030d-5d7d-9458-54ee06febef9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_9e.Thm_PositivityTheory_SiegelWeilFormula_Gen_W_exists_finset_of_cofinite
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.W.exists_finset_of_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:25:35.521541+00:00
 -- url     : https://prove2.me/theorems/6d9e452a-6eff-5271-bf0f-785d4622fa26

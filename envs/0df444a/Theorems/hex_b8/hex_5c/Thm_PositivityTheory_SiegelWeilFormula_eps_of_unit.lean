@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5c.Thm_PositivityTheory_SiegelWeilFormula_eps_of_unit
 -- name    : PositivityTheory.SiegelWeilFormula.eps_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:08.245429+00:00
 -- url     : https://prove2.me/theorems/b85cbf77-ac06-515a-af09-1566dc1d8c18

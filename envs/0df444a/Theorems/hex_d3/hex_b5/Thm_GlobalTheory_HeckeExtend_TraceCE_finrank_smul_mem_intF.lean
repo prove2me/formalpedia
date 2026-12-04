@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b5.Thm_GlobalTheory_HeckeExtend_TraceCE_finrank_smul_mem_intF
 -- name    : GlobalTheory.HeckeExtend.TraceCE.finrank_smul_mem_intF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:14:44.292911+00:00
 -- url     : https://prove2.me/theorems/d3b52ee4-b058-5cf8-9704-5f16dc1c06ea

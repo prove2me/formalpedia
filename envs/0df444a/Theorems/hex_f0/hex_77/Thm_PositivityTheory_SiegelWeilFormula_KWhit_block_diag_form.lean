@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_77.Thm_PositivityTheory_SiegelWeilFormula_KWhit_block_diag_form
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.block_diag_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:25:34.132498+00:00
 -- url     : https://prove2.me/theorems/f077fa99-4014-5d76-9466-8370979c7613

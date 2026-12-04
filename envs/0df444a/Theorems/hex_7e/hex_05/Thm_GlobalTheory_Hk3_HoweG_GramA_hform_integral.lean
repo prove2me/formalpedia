@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_05.Thm_GlobalTheory_Hk3_HoweG_GramA_hform_integral
 -- name    : GlobalTheory.Hk3.HoweG.GramA.hform_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:17.996513+00:00
 -- url     : https://prove2.me/theorems/7e056a49-6241-53cc-8ea6-f599bf0afeeb

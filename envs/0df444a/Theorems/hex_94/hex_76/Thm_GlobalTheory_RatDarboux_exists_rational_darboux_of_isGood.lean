@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_76.Thm_GlobalTheory_RatDarboux_exists_rational_darboux_of_isGood
 -- name    : GlobalTheory.RatDarboux.exists_rational_darboux_of_isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:53:29.714763+00:00
 -- url     : https://prove2.me/theorems/94767931-e7e6-5db6-b7a2-29ba5e3f00ab

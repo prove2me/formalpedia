@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_99.Thm_GlobalTheory_Core_Rk_HdGap_bOne_eq
 -- name    : GlobalTheory.Core.Rk.HdGap.bOne_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:34:58.16729+00:00
 -- url     : https://prove2.me/theorems/2899206e-bfc9-5e4c-9a0e-0adab6137849

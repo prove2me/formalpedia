@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_87.Thm_FunctorialResolution_EmbeddedResolution_blowupLiftEqOnControlledTransform
 -- name    : FunctorialResolution.EmbeddedResolution.blowupLiftEqOnControlledTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:27:40.316793+00:00
 -- url     : https://prove2.me/theorems/708761a5-ca7d-5183-97d8-c07af3deb9e2

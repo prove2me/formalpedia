@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4f.Thm_GlobalTheory_PrinFixedRep_main
 -- name    : GlobalTheory.PrinFixedRep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:09:59.51103+00:00
 -- url     : https://prove2.me/theorems/0e4f374b-1ddb-5f6f-b3c0-494b3d9952ed

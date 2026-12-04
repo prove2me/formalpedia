@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ea.Thm_GlobalTheory_InertIwasawa_dCol_isotropic
 -- name    : GlobalTheory.InertIwasawa.dCol_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:13.355391+00:00
 -- url     : https://prove2.me/theorems/45ea12ff-ce8c-56e4-ab09-fb9bf5396317

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b5.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_clause_invg
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.clause_invg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:42.851422+00:00
 -- url     : https://prove2.me/theorems/36b5b839-068d-5ca6-b058-b765ca3f424e

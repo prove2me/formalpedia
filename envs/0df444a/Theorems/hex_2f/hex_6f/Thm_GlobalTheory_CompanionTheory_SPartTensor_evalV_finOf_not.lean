@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6f.Thm_GlobalTheory_CompanionTheory_SPartTensor_evalV_finOf_not
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.evalV_finOf_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:59.784395+00:00
 -- url     : https://prove2.me/theorems/2f6f9148-1849-5d93-84e0-db1b290cfe14

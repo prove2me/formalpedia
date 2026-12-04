@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a7.Thm_Formalism_L2_SG_Pf_NcReal_JX_refNBox_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.refNBox_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:19.508484+00:00
 -- url     : https://prove2.me/theorems/3ba7a9ae-f3c5-54ad-9920-4d3c77165e88

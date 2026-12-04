@@ -14630,7 +14630,7 @@
 {"parent": "BirkhoffGlobalSection.geometric_retrograde_elliptic_rational_disk", "child": "BirkhoffGlobalSection.geometric_retrograde_leviCivita_transverse_hopf", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.geometric_retrograde_elliptic_rational_disk", "child": "BirkhoffGlobalSection.transverse_hopf_isotopy_spans_elliptic_disk", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.geometric_retrograde_elliptic_rational_disk", "child": "BirkhoffGlobalSection_EllipticRationalDisk", "via": ["statement"]}
-{"parent": "BirkhoffGlobalSection.geometric_retrograde_leviCivita_transverse_hopf", "child": "BirkhoffGlobalSection_TransverseHopf", "via": ["statement"]}
+{"parent": "BirkhoffGlobalSection.geometric_retrograde_leviCivita_transverse_hopf", "child": "BirkhoffGlobalSection_TransverseHopf", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.geometric_retrograde_page_of_convex_regularization", "child": "BirkhoffGlobalSection.convex_model_geometric_retrograde_page", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.geometric_retrograde_page_of_convex_regularization", "child": "BirkhoffGlobalSection.convex_regularization_model_dynamics", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.geometric_retrograde_page_of_convex_regularization", "child": "BirkhoffGlobalSection.left_energy_component_geometry", "via": ["solution"]}
@@ -15126,8 +15126,8 @@
 {"parent": "BirkhoffGlobalSection.regularization_model_convex_away_from_saddle_center", "child": "BirkhoffGlobalSection_EHConvexPerturbation", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.regularization_model_convex_away_from_saddle_center", "child": "BirkhoffGlobalSection_EHRegularization_Map", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.regularization_model_convex_away_from_saddle_center", "child": "BirkhoffGlobalSection_RegularizationModel", "via": ["statement"]}
-{"parent": "BirkhoffGlobalSection.regularization_model_pulls_back_dynamical_convexity", "child": "BirkhoffGlobalSection_DynamicalConvexity", "via": ["statement"]}
-{"parent": "BirkhoffGlobalSection.regularization_model_pulls_back_dynamical_convexity", "child": "BirkhoffGlobalSection_RegularizationModel", "via": ["statement"]}
+{"parent": "BirkhoffGlobalSection.regularization_model_pulls_back_dynamical_convexity", "child": "BirkhoffGlobalSection_DynamicalConvexity", "via": ["solution", "statement"]}
+{"parent": "BirkhoffGlobalSection.regularization_model_pulls_back_dynamical_convexity", "child": "BirkhoffGlobalSection_RegularizationModel", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.regularization_model_transports_closed_orbit", "child": "BirkhoffGlobalSection_DynamicalConvexity", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.regularization_model_transports_closed_orbit", "child": "BirkhoffGlobalSection_RegularizationModel", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.regularized_ray_energy_continuous_on_segment", "child": "BirkhoffGlobalSection", "via": ["solution", "statement"]}
@@ -19939,7 +19939,7 @@
 {"parent": "BleedFeed.ControlLimit.proposition_4", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
 {"parent": "BleedFeed.ControlLimit.proposition_5", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
 {"parent": "BleedFeed.ControlLimit.proposition_6", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
-{"parent": "BleedFeed.ControlLimit.remark_1", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
+{"parent": "BleedFeed.ControlLimit.remark_1", "child": "BleedFeed_ControlLimit_Model", "via": ["solution", "statement"]}
 {"parent": "BleedFeed.ControlLimit.theorem_1", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
 {"parent": "BleedFeed.ControlLimit.theorem_2", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
 {"parent": "BleedFeed.ControlLimit.theorem_3", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}

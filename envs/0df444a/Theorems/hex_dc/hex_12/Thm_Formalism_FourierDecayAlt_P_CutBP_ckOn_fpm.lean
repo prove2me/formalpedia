@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_12.Thm_Formalism_FourierDecayAlt_P_CutBP_ckOn_fpm
 -- name    : Formalism.FourierDecayAlt.P.CutBP.ckOn_fpm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:59:15.014066+00:00
 -- url     : https://prove2.me/theorems/dc12f887-8877-51ef-a484-26b94b216491

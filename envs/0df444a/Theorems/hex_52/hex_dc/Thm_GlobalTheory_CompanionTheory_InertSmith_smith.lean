@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dc.Thm_GlobalTheory_CompanionTheory_InertSmith_smith
 -- name    : GlobalTheory.CompanionTheory.InertSmith.smith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:57:11.761701+00:00
 -- url     : https://prove2.me/theorems/52dc4d01-b65b-5e94-9bc8-52e7b0d69feb

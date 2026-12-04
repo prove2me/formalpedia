@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ef.Thm_P2M_PositivityTheory_SiegelWeilFormula_Gen_WL_hasProd_split__3d7b93b7757d
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Gen_WL_hasProd_split__3d7b93b7757d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:58.458494+00:00
 -- url     : https://prove2.me/theorems/56ef66e7-10ed-5e4e-8a47-1412c1188e34

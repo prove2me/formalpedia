@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_df.Thm_GlobalTheory_FunObj_isFunForm_funEquiv
 -- name    : GlobalTheory.FunObj.isFunForm_funEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:30.472989+00:00
 -- url     : https://prove2.me/theorems/51df5714-acac-59f1-b3eb-d5b3dd92fc1c

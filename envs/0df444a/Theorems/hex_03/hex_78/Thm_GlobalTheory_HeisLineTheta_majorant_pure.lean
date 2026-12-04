@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_78.Thm_GlobalTheory_HeisLineTheta_majorant_pure
 -- name    : GlobalTheory.HeisLineTheta.majorant_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:45:09.679582+00:00
 -- url     : https://prove2.me/theorems/0378d162-9125-5fde-af84-46f96a1f764c

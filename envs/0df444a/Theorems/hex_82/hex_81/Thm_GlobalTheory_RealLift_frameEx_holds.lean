@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_81.Thm_GlobalTheory_RealLift_frameEx_holds
 -- name    : GlobalTheory.RealLift.frameEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:55.266346+00:00
 -- url     : https://prove2.me/theorems/8281e59c-0c7b-5af2-bd4e-e0198215de49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_69.Thm_P2M_GlobalTheory_HeightCounting_FitTw_psiL_gal__0259e423b7f8
 -- name    : P2M_GlobalTheory_HeightCounting_FitTw_psiL_gal__0259e423b7f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:45:35.715918+00:00
 -- url     : https://prove2.me/theorems/4b69a3c6-8a43-54df-8784-d9c558c31177

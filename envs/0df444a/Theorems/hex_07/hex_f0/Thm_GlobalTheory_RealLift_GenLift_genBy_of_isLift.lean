@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f0.Thm_GlobalTheory_RealLift_GenLift_genBy_of_isLift
 -- name    : GlobalTheory.RealLift.GenLift.genBy_of_isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:32:11.00014+00:00
 -- url     : https://prove2.me/theorems/07f0fc5e-9669-5c19-b010-b83032d68512

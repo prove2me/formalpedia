@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_78.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_LocFrame_relIndex_map_of_integral
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.LocFrame.relIndex_map_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:19:02.13948+00:00
 -- url     : https://prove2.me/theorems/4e78d2c2-e167-5d7b-b747-b2a6b4d39bda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_54.Thm_GlobalTheory_RealLift_OneParam_continuous_liftM
 -- name    : GlobalTheory.RealLift.OneParam.continuous_liftM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:40:35.10942+00:00
 -- url     : https://prove2.me/theorems/a0541f2e-8a8c-5509-bcbd-ad71bbb2406b

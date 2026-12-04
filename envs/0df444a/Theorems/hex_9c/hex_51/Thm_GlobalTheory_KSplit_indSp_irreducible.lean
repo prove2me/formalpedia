@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_51.Thm_GlobalTheory_KSplit_indSp_irreducible
 -- name    : GlobalTheory.KSplit.indSp_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:40:51.169647+00:00
 -- url     : https://prove2.me/theorems/9c514da9-2e3c-5d69-a5b6-2a7f626cd6e7

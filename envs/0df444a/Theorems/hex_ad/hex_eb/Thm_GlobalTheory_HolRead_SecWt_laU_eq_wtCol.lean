@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_eb.Thm_GlobalTheory_HolRead_SecWt_laU_eq_wtCol
 -- name    : GlobalTheory.HolRead.SecWt.laU_eq_wtCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:24.072667+00:00
 -- url     : https://prove2.me/theorems/adeb071f-bf00-5d7f-9ad7-7509bad7a743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6f.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_xyC_single
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.xyC_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:42.55652+00:00
 -- url     : https://prove2.me/theorems/796fb898-d30c-521e-b354-3a4c33299d8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_38.Thm_ChachaPolyBoringssl_internalOkAll_OPENSSL_malloc_free_v2
 -- name    : ChachaPolyBoringssl.internalOkAll_OPENSSL_malloc_free_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:27:06.546619+00:00
 -- url     : https://prove2.me/theorems/ed384547-64af-526c-ad9d-4eb883f17765

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7e.Thm_GlobalTheory_HeisDeriv_trForm_apply
 -- name    : GlobalTheory.HeisDeriv.trForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:43:09.177146+00:00
 -- url     : https://prove2.me/theorems/917e365e-b98e-5717-a787-0f7c577cada0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9a.Thm_GlobalTheory_Core_Rk_IP_Cartan_frame_gram_eq
 -- name    : GlobalTheory.Core.Rk.IP.Cartan.frame_gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:50.826435+00:00
 -- url     : https://prove2.me/theorems/769a1801-01ad-554e-84f9-2d257e29030d

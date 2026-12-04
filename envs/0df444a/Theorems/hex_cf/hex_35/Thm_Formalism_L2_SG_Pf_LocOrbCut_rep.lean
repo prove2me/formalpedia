@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_35.Thm_Formalism_L2_SG_Pf_LocOrbCut_rep
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:14:07.772541+00:00
 -- url     : https://prove2.me/theorems/cf355461-6eff-588b-a09c-6bf7abc7e973

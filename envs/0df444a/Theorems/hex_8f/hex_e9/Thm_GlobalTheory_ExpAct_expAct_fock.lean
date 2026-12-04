@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e9.Thm_GlobalTheory_ExpAct_expAct_fock
 -- name    : GlobalTheory.ExpAct.expAct_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:16.595255+00:00
 -- url     : https://prove2.me/theorems/8fe9ccd2-b743-57ab-9203-8b64e527a764

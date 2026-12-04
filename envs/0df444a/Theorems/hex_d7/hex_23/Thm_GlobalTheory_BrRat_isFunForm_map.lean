@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_23.Thm_GlobalTheory_BrRat_isFunForm_map
 -- name    : GlobalTheory.BrRat.isFunForm_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:30.740561+00:00
 -- url     : https://prove2.me/theorems/d7235be5-109b-580f-b739-12505af75b6f

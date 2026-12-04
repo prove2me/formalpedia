@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_59.Thm_GlobalTheory_CompanionTheory_OrbUniq_exists_eq_smul_of_invariant
 -- name    : GlobalTheory.CompanionTheory.OrbUniq.exists_eq_smul_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:00.68694+00:00
 -- url     : https://prove2.me/theorems/e8597a66-0f26-5f93-a6e8-2216459bc10e

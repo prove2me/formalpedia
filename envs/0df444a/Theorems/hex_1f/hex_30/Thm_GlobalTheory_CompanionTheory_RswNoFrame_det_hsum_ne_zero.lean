@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_30.Thm_GlobalTheory_CompanionTheory_RswNoFrame_det_hsum_ne_zero
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.det_hsum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:32:52.663671+00:00
 -- url     : https://prove2.me/theorems/1f30445e-f35e-5f8c-8782-e54b32b9dc2a

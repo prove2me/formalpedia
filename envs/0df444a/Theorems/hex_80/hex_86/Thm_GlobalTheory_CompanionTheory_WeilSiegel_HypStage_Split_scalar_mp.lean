@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_86.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_Split_scalar_mp
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.Split.scalar_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:01.143507+00:00
 -- url     : https://prove2.me/theorems/80867d44-4102-5675-99cd-39dc1ea90d10

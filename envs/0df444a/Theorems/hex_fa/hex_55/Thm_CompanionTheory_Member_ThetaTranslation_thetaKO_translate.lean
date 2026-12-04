@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_55.Thm_CompanionTheory_Member_ThetaTranslation_thetaKO_translate
 -- name    : CompanionTheory.Member.ThetaTranslation.thetaKO_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:45.191641+00:00
 -- url     : https://prove2.me/theorems/fa555ffc-0079-5fe0-8388-6e87ced9cb26

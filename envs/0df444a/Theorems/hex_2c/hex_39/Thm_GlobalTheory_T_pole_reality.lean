@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_39.Thm_GlobalTheory_T_pole_reality
 -- name    : GlobalTheory.T.pole_reality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:40.031218+00:00
 -- url     : https://prove2.me/theorems/2c39f49e-ade6-5ffa-982e-596616ce7d65

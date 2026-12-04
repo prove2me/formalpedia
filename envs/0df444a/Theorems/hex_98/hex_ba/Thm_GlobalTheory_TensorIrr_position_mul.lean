@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ba.Thm_GlobalTheory_TensorIrr_position_mul
 -- name    : GlobalTheory.TensorIrr.position_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:55:17.279871+00:00
 -- url     : https://prove2.me/theorems/98ba4a81-ebda-5922-992e-0303734168de

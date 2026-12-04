@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3e.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_starN_mul_chiT
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.starN_mul_chiT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:55:53.393332+00:00
 -- url     : https://prove2.me/theorems/333eaf0f-7930-5fb1-a445-ca93267e76a6

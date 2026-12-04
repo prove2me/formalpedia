@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c4.Thm_GlobalTheory_FlagZ_Count_card_lt
 -- name    : GlobalTheory.FlagZ.Count.card_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:40.895076+00:00
 -- url     : https://prove2.me/theorems/67c476c5-5f42-526c-8974-5526e2aa6514

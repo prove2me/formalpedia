@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_42.Thm_GlobalTheory_TensorTrace_beta_eq
 -- name    : GlobalTheory.TensorTrace.beta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:26:57.186088+00:00
 -- url     : https://prove2.me/theorems/8042d0ab-29f4-52b2-b1ff-573fb0f3ab1c

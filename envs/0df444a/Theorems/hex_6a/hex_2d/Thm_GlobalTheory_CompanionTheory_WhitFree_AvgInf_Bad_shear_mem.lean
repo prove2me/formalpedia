@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2d.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Bad_shear_mem
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Bad.shear_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:04:15.117483+00:00
 -- url     : https://prove2.me/theorems/6a2d7704-3dd6-522a-a666-84d669c8d727

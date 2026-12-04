@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_19.Thm_GlobalTheory_Core_Rk_CuspConj_conj_comp_mem_A0
 -- name    : GlobalTheory.Core.Rk.CuspConj.conj_comp_mem_A0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:47.123782+00:00
 -- url     : https://prove2.me/theorems/2a19f5c6-b47f-5a24-8abb-168f066edb21

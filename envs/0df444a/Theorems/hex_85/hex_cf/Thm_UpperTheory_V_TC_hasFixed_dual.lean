@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cf.Thm_UpperTheory_V_TC_hasFixed_dual
 -- name    : UpperTheory.V.TC.hasFixed_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:17:46.66101+00:00
 -- url     : https://prove2.me/theorems/85cf5277-710c-5354-a7b3-d10a8ca41a19

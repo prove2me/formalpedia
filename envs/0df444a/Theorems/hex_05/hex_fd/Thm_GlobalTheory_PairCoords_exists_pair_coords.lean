@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fd.Thm_GlobalTheory_PairCoords_exists_pair_coords
 -- name    : GlobalTheory.PairCoords.exists_pair_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:51:19.474556+00:00
 -- url     : https://prove2.me/theorems/05fdb220-429d-5d90-93b0-412c20bcc760

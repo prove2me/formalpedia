@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e0.Thm_GlobalTheory_Chain_IoLift_FinTensor_incl_tprod_update
 -- name    : GlobalTheory.Chain.IoLift.FinTensor.incl_tprod_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:14:54.578969+00:00
 -- url     : https://prove2.me/theorems/60e061d3-2269-52ad-88f3-eb35db26febb

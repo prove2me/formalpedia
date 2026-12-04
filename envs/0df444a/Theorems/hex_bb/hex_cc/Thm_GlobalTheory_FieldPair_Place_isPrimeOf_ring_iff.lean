@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cc.Thm_GlobalTheory_FieldPair_Place_isPrimeOf_ring_iff
 -- name    : GlobalTheory.FieldPair.Place.isPrimeOf_ring_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:16.008187+00:00
 -- url     : https://prove2.me/theorems/bbcc6184-1c72-5143-9db0-9e8b4b934add

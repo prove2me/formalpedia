@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ba.Thm_GlobalTheory_HatNF_hatHyp_and_tie_of_isNF
 -- name    : GlobalTheory.HatNF.hatHyp_and_tie_of_isNF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:16:56.742462+00:00
 -- url     : https://prove2.me/theorems/e2ba29fb-77b7-5967-970f-b2cc1abc9827

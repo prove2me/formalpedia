@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6e.Thm_GlobalTheory_ChainOnto_RedOne_redFn_eq_one
 -- name    : GlobalTheory.ChainOnto.RedOne.redFn_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:15.297759+00:00
 -- url     : https://prove2.me/theorems/876ef852-71b3-5302-80f8-f306b0ffc7a4

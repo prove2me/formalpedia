@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b8.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_norm_le_max
 -- name    : GlobalTheory.CompanionTheory.ThTot.SchwT.norm_le_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:38.709509+00:00
 -- url     : https://prove2.me/theorems/69b8fd10-7f0a-5e17-ac43-d80611c1a90f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ba.Thm_GlobalTheory_LevOp_level_operators
 -- name    : GlobalTheory.LevOp.level_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:18:17.050087+00:00
 -- url     : https://prove2.me/theorems/1cba80a9-e88d-570e-956c-4b510cd02871

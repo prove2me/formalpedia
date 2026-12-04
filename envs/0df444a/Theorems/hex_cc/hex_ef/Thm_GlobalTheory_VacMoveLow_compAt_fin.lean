@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ef.Thm_GlobalTheory_VacMoveLow_compAt_fin
 -- name    : GlobalTheory.VacMoveLow.compAt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:28.076093+00:00
 -- url     : https://prove2.me/theorems/ccef91f4-dd09-5e27-b222-d33599363570

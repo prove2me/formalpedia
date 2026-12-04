@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7f.Thm_GlobalTheory_HeisSplit_schr_pureA
 -- name    : GlobalTheory.HeisSplit.schr_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:43:49.944204+00:00
 -- url     : https://prove2.me/theorems/cb7f013a-4fe4-518f-9532-1fc96d5f3f5d

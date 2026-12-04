@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e9.Thm_GlobalTheory_T_theta_pair_characters_at_level
 -- name    : GlobalTheory.T.theta_pair_characters_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:54.282094+00:00
 -- url     : https://prove2.me/theorems/5ee93ea0-a35e-54fb-ac3e-a0162f4c4a1f

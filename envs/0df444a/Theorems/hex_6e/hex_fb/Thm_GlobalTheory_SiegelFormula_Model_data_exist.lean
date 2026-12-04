@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fb.Thm_GlobalTheory_SiegelFormula_Model_data_exist
 -- name    : GlobalTheory.SiegelFormula.Model.data_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:32:37.603257+00:00
 -- url     : https://prove2.me/theorems/6efb04f2-05a8-523f-8a3a-379059373425

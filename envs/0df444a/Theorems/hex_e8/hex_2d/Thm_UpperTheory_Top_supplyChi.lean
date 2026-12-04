@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2d.Thm_UpperTheory_Top_supplyChi
 -- name    : UpperTheory.Top.supplyChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:09:31.135484+00:00
 -- url     : https://prove2.me/theorems/e82d376b-2018-5a1c-8cbb-89ba1d21d1df

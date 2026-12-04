@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ba.Thm_GlobalTheory_T_mem_tensorCongruence_of_supported_at_infinity
 -- name    : GlobalTheory.T.mem_tensorCongruence_of_supported_at_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:50.096589+00:00
 -- url     : https://prove2.me/theorems/1aba8857-e2ae-52f3-aba6-9b05a861c2e1

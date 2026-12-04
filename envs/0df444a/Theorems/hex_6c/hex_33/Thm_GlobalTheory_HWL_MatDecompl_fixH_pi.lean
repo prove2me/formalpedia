@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_33.Thm_GlobalTheory_HWL_MatDecompl_fixH_pi
 -- name    : GlobalTheory.HWL.MatDecompl.fixH_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:55:31.03017+00:00
 -- url     : https://prove2.me/theorems/6c3310e2-a5eb-5361-a1f8-53c40920a5c8

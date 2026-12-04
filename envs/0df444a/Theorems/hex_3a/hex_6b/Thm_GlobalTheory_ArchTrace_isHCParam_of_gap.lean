@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6b.Thm_GlobalTheory_ArchTrace_isHCParam_of_gap
 -- name    : GlobalTheory.ArchTrace.isHCParam_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:21:59.989854+00:00
 -- url     : https://prove2.me/theorems/3a6b2433-9b93-5952-a4a6-04bc811e67e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_74.Thm_GlobalTheory_BCT_CtLevel_lev_KGL_of_unram
 -- name    : GlobalTheory.BCT.CtLevel.lev_KGL_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:43.294647+00:00
 -- url     : https://prove2.me/theorems/617428b2-7ebd-566e-9b39-7ba04b39b86b

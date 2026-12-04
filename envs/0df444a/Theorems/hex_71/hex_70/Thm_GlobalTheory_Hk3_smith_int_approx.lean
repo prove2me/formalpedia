@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_70.Thm_GlobalTheory_Hk3_smith_int_approx
 -- name    : GlobalTheory.Hk3.smith_int_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:55:21.199152+00:00
 -- url     : https://prove2.me/theorems/71706fdc-c8de-54c6-819c-d0786b6f7622

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_62.Thm_GlobalTheory_T_flatFamilyZeta_convergence_holomorphy
 -- name    : GlobalTheory.T.flatFamilyZeta_convergence_holomorphy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:51.031556+00:00
 -- url     : https://prove2.me/theorems/6462b5d1-a99f-5fe9-b232-4033e0fa7337

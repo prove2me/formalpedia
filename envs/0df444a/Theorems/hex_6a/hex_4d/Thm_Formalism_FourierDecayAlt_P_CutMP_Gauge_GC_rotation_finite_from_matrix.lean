@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4d.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_finite_from_matrix
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.rotation_finite_from_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:04:47.81101+00:00
 -- url     : https://prove2.me/theorems/6a4dbe19-60e0-561b-996c-a30ad11bf44d

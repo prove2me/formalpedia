@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_01.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_fubini_starN_fouH
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.fubini_starN_fouH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:54:16.338246+00:00
 -- url     : https://prove2.me/theorems/db0127f5-04fa-5e13-941f-275c85902b4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2a.Thm_FiniteEnergyPlane_energy_ge_of_mapsTo_ball_of_boundary_mem_submodule
 -- name    : FiniteEnergyPlane.energy_ge_of_mapsTo_ball_of_boundary_mem_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T15:03:08.188005+00:00
 -- url     : https://prove2.me/theorems/f92a3a52-4cec-572d-a104-255268bd92af

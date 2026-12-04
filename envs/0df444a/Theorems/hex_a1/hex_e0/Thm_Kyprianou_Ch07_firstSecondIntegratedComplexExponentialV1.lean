@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e0.Thm_Kyprianou_Ch07_firstSecondIntegratedComplexExponentialV1
 -- name    : Kyprianou.Ch07.firstSecondIntegratedComplexExponentialV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T16:31:09.644922+00:00
 -- url     : https://prove2.me/theorems/a1e09bdf-4b60-5ab8-8fbb-c1c6ee8dfc8d

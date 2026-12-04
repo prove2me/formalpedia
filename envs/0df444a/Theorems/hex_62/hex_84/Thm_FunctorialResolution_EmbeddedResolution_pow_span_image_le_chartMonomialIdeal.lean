@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_84.Thm_FunctorialResolution_EmbeddedResolution_pow_span_image_le_chartMonomialIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.pow_span_image_le_chartMonomialIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:27:06.679207+00:00
 -- url     : https://prove2.me/theorems/6284b379-688c-5d68-a41a-b031045d24e9

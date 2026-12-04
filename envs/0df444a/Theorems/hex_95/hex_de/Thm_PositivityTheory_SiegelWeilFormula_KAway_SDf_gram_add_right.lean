@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_de.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_gram_add_right
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.gram_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:31.671152+00:00
 -- url     : https://prove2.me/theorems/95dece01-56b6-58a5-882b-47af51d2c163

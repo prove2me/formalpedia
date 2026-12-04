@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c5.Thm_GlobalTheory_CompanionTheory_FirstChernClassFactorial_pow_dvd_factorial_mul
 -- name    : GlobalTheory.CompanionTheory.FirstChernClassFactorial.pow_dvd_factorial_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:20:40.126053+00:00
 -- url     : https://prove2.me/theorems/99c5decb-c885-59b4-a022-0d3ae9547311

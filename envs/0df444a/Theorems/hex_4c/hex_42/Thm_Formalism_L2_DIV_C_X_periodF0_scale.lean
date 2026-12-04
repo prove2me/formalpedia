@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_42.Thm_Formalism_L2_DIV_C_X_periodF0_scale
 -- name    : Formalism.L2.DIV.C.X.periodF0_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:51.362041+00:00
 -- url     : https://prove2.me/theorems/4c426e89-25aa-5280-bb05-93c948fc2f0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b0.Thm_Formalism_L2_KerInert_Kap_K1_theta_inert_prime
 -- name    : Formalism.L2.KerInert.Kap.K1_theta_inert_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:43:15.965519+00:00
 -- url     : https://prove2.me/theorems/e8b037f0-24d3-5226-a08c-b0fcf536ca90

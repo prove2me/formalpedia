@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_67.Thm_Formalism_L2_GlobalTheoryTheory_Br_brExists_of_rest4S
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.brExists_of_rest4S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:35.438726+00:00
 -- url     : https://prove2.me/theorems/4267a3ca-5ce6-5a4b-8798-c79281ff751a

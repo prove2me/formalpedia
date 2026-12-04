@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c0.Thm_GlobalTheory_T_hecke_operator_jacquet_eigen_right
 -- name    : GlobalTheory.T.hecke_operator_jacquet_eigen_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:45.769357+00:00
 -- url     : https://prove2.me/theorems/b0c03379-a140-5d79-a89c-a23c6cc65456

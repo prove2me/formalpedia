@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c0.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_Commens_exists_smul_mem_open
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.Commens.exists_smul_mem_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:52:01.079352+00:00
 -- url     : https://prove2.me/theorems/11c0dc19-15e2-50cf-a1aa-035c293431dc

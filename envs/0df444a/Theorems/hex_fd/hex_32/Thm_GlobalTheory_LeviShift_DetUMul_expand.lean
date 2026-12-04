@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_32.Thm_GlobalTheory_LeviShift_DetUMul_expand
 -- name    : GlobalTheory.LeviShift.DetUMul.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:44:05.894794+00:00
 -- url     : https://prove2.me/theorems/fd3237d4-ab69-595f-8947-e329b650651b

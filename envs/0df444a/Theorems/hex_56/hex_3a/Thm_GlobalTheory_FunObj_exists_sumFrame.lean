@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_3a.Thm_GlobalTheory_FunObj_exists_sumFrame
 -- name    : GlobalTheory.FunObj.exists_sumFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:05.904874+00:00
 -- url     : https://prove2.me/theorems/563a0c2a-074a-51a6-96d1-393ee64fcd49

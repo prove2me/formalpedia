@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fc.Thm_GlobalTheory_CompanionTheory_PoleBound_poleReal
 -- name    : GlobalTheory.CompanionTheory.PoleBound.poleReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:06.858577+00:00
 -- url     : https://prove2.me/theorems/6bfc14b9-7d19-540f-b84e-9d0863152261

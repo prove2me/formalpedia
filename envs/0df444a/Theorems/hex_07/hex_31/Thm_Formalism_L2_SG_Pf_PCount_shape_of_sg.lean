@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_31.Thm_Formalism_L2_SG_Pf_PCount_shape_of_sg
 -- name    : Formalism.L2.SG.Pf.PCount.shape_of_sg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:29:52.533545+00:00
 -- url     : https://prove2.me/theorems/07317310-db28-5d87-832e-8ff484956b51

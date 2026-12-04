@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8d.Thm_GlobalTheory_TypeConstLoc_unipIntegral_vanish_splitAt
 -- name    : GlobalTheory.TypeConstLoc.unipIntegral_vanish_splitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:59:04.527143+00:00
 -- url     : https://prove2.me/theorems/5a8de62d-3743-5c07-908b-11bac0bc6bae

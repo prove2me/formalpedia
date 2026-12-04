@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_db.Thm_Formalism_L2_SG_Pf_LocOrbCut_isZO_eq
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.isZO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:18:53.983703+00:00
 -- url     : https://prove2.me/theorems/6ddbb5d6-61b8-5fa8-89cd-67fda0cdb1c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_63.Thm_GlobalTheory_Hk3_HoweDuality_ker_le_of_latIdx_eq
 -- name    : GlobalTheory.Hk3.HoweDuality.ker_le_of_latIdx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:50.701001+00:00
 -- url     : https://prove2.me/theorems/87637b04-2b86-58b2-9ee2-36eb773b5b9f

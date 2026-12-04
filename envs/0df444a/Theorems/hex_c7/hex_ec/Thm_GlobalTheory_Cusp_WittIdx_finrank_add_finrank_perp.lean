@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ec.Thm_GlobalTheory_Cusp_WittIdx_finrank_add_finrank_perp
 -- name    : GlobalTheory.Cusp.WittIdx.finrank_add_finrank_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:33.086665+00:00
 -- url     : https://prove2.me/theorems/c7ec2c7f-382e-5c02-a016-ab9841b5e1ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_84.Thm_GlobalTheory_HalfUnit_topL_redM
 -- name    : GlobalTheory.HalfUnit.topL_redM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:14:29.758222+00:00
 -- url     : https://prove2.me/theorems/12840786-eaf5-5d2a-b93d-0077854efc55

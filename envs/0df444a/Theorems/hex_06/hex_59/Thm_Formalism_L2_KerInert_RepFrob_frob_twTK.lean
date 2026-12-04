@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_59.Thm_Formalism_L2_KerInert_RepFrob_frob_twTK
 -- name    : Formalism.L2.KerInert.RepFrob.frob_twTK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:55:27.520473+00:00
 -- url     : https://prove2.me/theorems/06598e07-f6a6-59c8-a367-378792ad5a44

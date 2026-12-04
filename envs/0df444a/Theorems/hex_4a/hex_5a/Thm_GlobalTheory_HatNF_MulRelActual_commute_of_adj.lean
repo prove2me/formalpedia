@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5a.Thm_GlobalTheory_HatNF_MulRelActual_commute_of_adj
 -- name    : GlobalTheory.HatNF.MulRelActual.commute_of_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:20.014591+00:00
 -- url     : https://prove2.me/theorems/4a5abf74-7360-5dce-888d-9a13c6c70294

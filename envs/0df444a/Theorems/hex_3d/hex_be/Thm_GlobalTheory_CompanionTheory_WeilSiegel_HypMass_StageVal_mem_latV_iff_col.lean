@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_be.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_StageVal_mem_latV_iff_col
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.StageVal.mem_latV_iff_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:22:07.377026+00:00
 -- url     : https://prove2.me/theorems/3dbe7010-fbd7-5715-b403-49cfaa527de1

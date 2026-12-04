@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_cb.Thm_GroundTheory_PAdicHodge_SenTateChar_artinImage_le_of_conductor_le
 -- name    : GroundTheory.PAdicHodge.SenTateChar.artinImage_le_of_conductor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:22:02.755929+00:00
 -- url     : https://prove2.me/theorems/f3cb61e3-bfd6-5740-bb37-43e0ad08db5c

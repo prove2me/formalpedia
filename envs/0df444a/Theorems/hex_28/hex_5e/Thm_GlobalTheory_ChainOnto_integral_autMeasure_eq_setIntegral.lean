@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5e.Thm_GlobalTheory_ChainOnto_integral_autMeasure_eq_setIntegral
 -- name    : GlobalTheory.ChainOnto.integral_autMeasure_eq_setIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:38:52.214693+00:00
 -- url     : https://prove2.me/theorems/285e7aa3-d6da-573e-b1be-230b2d2ba196

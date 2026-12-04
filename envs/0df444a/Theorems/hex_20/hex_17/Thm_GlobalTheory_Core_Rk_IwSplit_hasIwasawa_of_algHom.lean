@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_17.Thm_GlobalTheory_Core_Rk_IwSplit_hasIwasawa_of_algHom
 -- name    : GlobalTheory.Core.Rk.IwSplit.hasIwasawa_of_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:14.533477+00:00
 -- url     : https://prove2.me/theorems/2017efea-c10d-50fc-8567-c23815d6ee1b

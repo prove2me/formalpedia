@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c6.Thm_GlobalTheory_FunObj_LevRowSucc_KO_of_St
 -- name    : GlobalTheory.FunObj.LevRowSucc.KO_of_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:09.34515+00:00
 -- url     : https://prove2.me/theorems/11c61b74-aab8-5c47-8efb-18cba3d13393

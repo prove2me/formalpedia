@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2d.Thm_GlobalTheory_LeviShift_WeylDelta_act_rat_coordR
 -- name    : GlobalTheory.LeviShift.WeylDelta.act_rat_coordR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:35:08.944019+00:00
 -- url     : https://prove2.me/theorems/c92deb3e-886d-517b-a7fb-bee9b2bde0f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3d.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_modMat_off
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.modMat_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:22.079483+00:00
 -- url     : https://prove2.me/theorems/353d4758-2a55-538e-a473-a7f4bb326456

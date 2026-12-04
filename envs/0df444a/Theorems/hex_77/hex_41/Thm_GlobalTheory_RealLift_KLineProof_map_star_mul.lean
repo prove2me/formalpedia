@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_41.Thm_GlobalTheory_RealLift_KLineProof_map_star_mul
 -- name    : GlobalTheory.RealLift.KLineProof.map_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:02.431189+00:00
 -- url     : https://prove2.me/theorems/774107d6-c9cf-5c31-8a6f-924953c95aa0

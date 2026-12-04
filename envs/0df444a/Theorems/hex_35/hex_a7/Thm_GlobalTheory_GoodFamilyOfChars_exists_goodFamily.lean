@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a7.Thm_GlobalTheory_GoodFamilyOfChars_exists_goodFamily
 -- name    : GlobalTheory.GoodFamilyOfChars.exists_goodFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:50:40.500479+00:00
 -- url     : https://prove2.me/theorems/35a75788-b8ab-5001-afc0-b54245183300

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_30.Thm_GlobalTheory_CompanionTheory_EisUnfold_NegStep_colJoin_zero_mul
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.NegStep.colJoin_zero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:00:06.614122+00:00
 -- url     : https://prove2.me/theorems/3e30de6e-788c-5805-9fb4-3f60da4fb592

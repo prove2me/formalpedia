@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1d.Thm_Formalism_L2_SG_Pf_ThSomePf_detL
 -- name    : Formalism.L2.SG.Pf.ThSomePf.detL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:36.436294+00:00
 -- url     : https://prove2.me/theorems/871d819c-c3dc-5353-9b15-3de60b077367

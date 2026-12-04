@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_55.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_SchwartzTuple_schwartzArch_facts
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.SchwartzTuple.schwartzArch_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:54.926954+00:00
 -- url     : https://prove2.me/theorems/5055dd16-b9f3-528a-a30a-ef13f9f16117

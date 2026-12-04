@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_aa.Thm_GlobalTheory_CompanionTheory_WittS_exists_mem_HR_of_gram
 -- name    : GlobalTheory.CompanionTheory.WittS.exists_mem_HR_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:30:01.897554+00:00
 -- url     : https://prove2.me/theorems/fdaa6e1f-c942-5838-ac3c-f5c2c889d452

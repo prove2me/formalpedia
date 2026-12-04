@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c8.Thm_GlobalTheory_GenMass_Norms_rd_pow_f
 -- name    : GlobalTheory.GenMass.Norms.rd_pow_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:30.233882+00:00
 -- url     : https://prove2.me/theorems/4fc854d5-29ac-5734-90e2-462e75faa917

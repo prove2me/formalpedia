@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ac.Thm_GlobalTheory_TrMult_OneLevel_isCompact_level
 -- name    : GlobalTheory.TrMult.OneLevel.isCompact_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:10:53.079509+00:00
 -- url     : https://prove2.me/theorems/afac9fcf-6f73-5903-a498-e12ebcd7e1f0

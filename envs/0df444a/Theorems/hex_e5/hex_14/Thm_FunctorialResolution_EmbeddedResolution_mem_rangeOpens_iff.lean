@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_14.Thm_FunctorialResolution_EmbeddedResolution_mem_rangeOpens_iff
 -- name    : FunctorialResolution.EmbeddedResolution.mem_rangeOpens_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:32:32.549003+00:00
 -- url     : https://prove2.me/theorems/e514a9c2-8a71-5d71-8937-655f60c3a4bb

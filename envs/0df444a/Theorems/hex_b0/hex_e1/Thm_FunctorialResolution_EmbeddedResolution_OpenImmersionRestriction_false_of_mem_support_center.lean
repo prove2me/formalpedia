@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e1.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_false_of_mem_support_center
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.false_of_mem_support_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:50.608343+00:00
 -- url     : https://prove2.me/theorems/b0e18cc4-691a-5f42-8306-e20440bc8720

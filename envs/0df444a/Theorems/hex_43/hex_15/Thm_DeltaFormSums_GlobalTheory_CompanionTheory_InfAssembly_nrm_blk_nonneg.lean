@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_15.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_nrm_blk_nonneg
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.nrm_blk_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:57.660834+00:00
 -- url     : https://prove2.me/theorems/431551b5-a5b5-5d83-ba81-6bd973a05c46

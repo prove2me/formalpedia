@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_41.Thm_GlobalTheory_CompanionTheory_TransDeriv_R_sub_eq_integral
 -- name    : GlobalTheory.CompanionTheory.TransDeriv.R_sub_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:56.342963+00:00
 -- url     : https://prove2.me/theorems/c34124c1-a6a3-54b4-8a35-0e6a3b67324c

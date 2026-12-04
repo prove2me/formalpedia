@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1b.Thm_PositivityTheory_Rg_Rsw_L_LWa1_jst_cases
 -- name    : PositivityTheory.Rg.Rsw.L.LWa1.jst_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:26:22.599505+00:00
 -- url     : https://prove2.me/theorems/121ba465-50fb-5bff-9225-d22ffe824af6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e2.Thm_ICOTheory_Signaling_proof_prop5_threshold_iff
 -- name    : ICOTheory.Signaling.proof_prop5_threshold_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:05:48.559924+00:00
 -- url     : https://prove2.me/theorems/39e2d08e-5cce-4b9d-9289-92fecdce85be

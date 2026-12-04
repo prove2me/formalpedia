@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c8.Thm_PositivityTheory_jumpWindows_GoodInverseDenseRange_goodInv_BS
 -- name    : PositivityTheory.jumpWindows.GoodInverseDenseRange.goodInv_BS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:21:57.334974+00:00
 -- url     : https://prove2.me/theorems/17c8d4f8-10d8-5c38-87ba-d958f33862fc

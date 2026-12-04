@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ee.Thm_GlobalTheory_TripleRead_toUX_val
 -- name    : GlobalTheory.TripleRead.toUX_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:06.903869+00:00
 -- url     : https://prove2.me/theorems/faeeb3ff-94e2-5a12-a88f-1bef5b6c89e2

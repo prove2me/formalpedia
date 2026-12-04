@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cd.Thm_GlobalTheory_CompanionTheory_LieCurve_toLieL_apply
 -- name    : GlobalTheory.CompanionTheory.LieCurve.toLieL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:13.501598+00:00
 -- url     : https://prove2.me/theorems/3fcddbe2-0a9b-5c4c-b181-7e86ecdae42e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6e.Thm_Formalism_FourierDecayAlt_P_CutBP_pairing_pointwise_all_levels_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.pairing_pointwise_all_levels_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:31:57.440637+00:00
 -- url     : https://prove2.me/theorems/416e75a1-dd13-58f7-84dc-0e315a3ae4a9

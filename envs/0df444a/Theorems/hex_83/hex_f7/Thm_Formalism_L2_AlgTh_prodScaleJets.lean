@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f7.Thm_Formalism_L2_AlgTh_prodScaleJets
 -- name    : Formalism.L2.AlgTh.prodScaleJets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:41.373057+00:00
 -- url     : https://prove2.me/theorems/83f7a404-8968-5080-9c0e-a7148440ebd5

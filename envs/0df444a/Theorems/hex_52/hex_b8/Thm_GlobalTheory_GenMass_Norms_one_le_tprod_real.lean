@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b8.Thm_GlobalTheory_GenMass_Norms_one_le_tprod_real
 -- name    : GlobalTheory.GenMass.Norms.one_le_tprod_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:15.752156+00:00
 -- url     : https://prove2.me/theorems/52b8dbd2-fd9a-5a9d-b5e8-2d174f2c8906

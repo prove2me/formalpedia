@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d7.Thm_GlobalTheory_ConjDesc_conj_desc
 -- name    : GlobalTheory.ConjDesc.conj_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:11:28.922527+00:00
 -- url     : https://prove2.me/theorems/b3d7d42a-f440-50d8-989a-8739ad246f2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fc.Thm_GlobalTheory_RealLift_KLineProof_exists_gen_at
 -- name    : GlobalTheory.RealLift.KLineProof.exists_gen_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:49.382833+00:00
 -- url     : https://prove2.me/theorems/bdfc7766-ed4f-5b87-9a1d-b42b2a5edad7

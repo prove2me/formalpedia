@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2f.Thm_Formalism_L2_SG_Pf_LocOrbCut_orbFin_of
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.orbFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:08.19963+00:00
 -- url     : https://prove2.me/theorems/052f2670-61cf-546c-ace2-4672f3c17870

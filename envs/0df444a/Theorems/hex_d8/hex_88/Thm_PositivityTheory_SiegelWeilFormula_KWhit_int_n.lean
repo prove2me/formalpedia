@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_88.Thm_PositivityTheory_SiegelWeilFormula_KWhit_int_n
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.int_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:25:28.631738+00:00
 -- url     : https://prove2.me/theorems/d8887f92-4c04-5568-9f6d-474df8cae3fa

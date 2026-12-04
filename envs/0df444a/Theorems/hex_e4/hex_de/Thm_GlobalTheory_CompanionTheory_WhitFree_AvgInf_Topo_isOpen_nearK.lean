@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_de.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Topo_isOpen_nearK
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Topo.isOpen_nearK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:03:34.388716+00:00
 -- url     : https://prove2.me/theorems/e4dee01f-093f-53b9-bd80-0ed623053535

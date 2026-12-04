@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c7.Thm_PositivityTheory_SiegelWeilFormula_Gen_W_hermOf_unit
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.W.hermOf_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:25:10.702425+00:00
 -- url     : https://prove2.me/theorems/87c74db1-b582-521c-93ad-459b18d2ef6a

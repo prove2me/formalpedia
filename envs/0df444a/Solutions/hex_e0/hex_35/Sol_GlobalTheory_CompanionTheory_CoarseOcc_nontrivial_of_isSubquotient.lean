@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.CoarseOcc.nontrivial_of_isSubquotient
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T18:42:37.868254+00:00
+-- url     : https://prove2.me/submissions/5a379317-2a75-4d91-9aa0-67769a4ba617
+
+import Mathlib
+import Definitions.hex_5e.hex_58.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ZelevinskyJacquet_FineJacquetModules_SegDefs
+import Definitions.hex_9f.hex_f1.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IrreducibleAdmissibleGL_69e19a0de021488a
+import Definitions.hex_bf.hex_78.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_SegmentRepresentation
+import Definitions.hex_f7.hex_d4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetMultiplicityConcat
+import Definitions.hex_4a.hex_5c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviIrreducibleTensorDecomposition
+import Definitions.hex_a4.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConcatenatedJacquetMultiplicityFactorization
+import Theorems.hex_2f.hex_e0.Thm_Formalism_L2_NT_IsTeich_map_zero
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_23.hex_3a.Thm_GlobalTheory_SmGL_Model_nontrivial_of_isIrreducible
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SplitWeil GlobalTheory.SmGL GlobalTheory.LocGL GlobalTheory.JHMult Zc Zc.Seg GlobalTheory.JacStages
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CoarseOcc
+namespace GlobalTheory.CompanionTheory.CoarseOcc
+theorem _root_.solution {G V W : Type} [Group G] [AddCommGroup V] [Module ℂ V] [AddCommGroup W]
+    [Module ℂ W] {ρ : Representation ℂ G V} {σ : Representation ℂ G W} (hσ : σ.IsIrreducible)
+    (h : IsSubquotient σ ρ) : Nontrivial V := by
+  obtain ⟨S, f, hf⟩ := h
+  haveI : Nontrivial W := Model.nontrivial_of_isIrreducible hσ
+  obtain ⟨u, hu⟩ := exists_ne (0 : W)
+  obtain ⟨v, rfl⟩ := hf u
+  refine ⟨(v : V), 0, fun h0 => hu ?_⟩
+  have hv0 : v = 0 := Subtype.ext h0
+  rw [hv0, map_zero]
+end GlobalTheory.CompanionTheory.CoarseOcc

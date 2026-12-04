@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1f.Thm_FunctorialResolution_EmbeddedResolution_exists_closure_singleton_eq_of_maximal_irreducible
 -- name    : FunctorialResolution.EmbeddedResolution.exists_closure_singleton_eq_of_maximal_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:49.341982+00:00
 -- url     : https://prove2.me/theorems/491f3812-bb04-54b6-9327-8c0ed09fde46

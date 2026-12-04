@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_95.Thm_GlobalTheory_LeviSign_EA_mul
 -- name    : GlobalTheory.LeviSign.EA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:45.943123+00:00
 -- url     : https://prove2.me/theorems/829532b1-70f3-5dd6-9b02-571685600d1b

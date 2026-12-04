@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e6.Thm_GlobalTheory_CMEndo_ex_l
 -- name    : GlobalTheory.CMEndo.ex_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:08:48.250485+00:00
 -- url     : https://prove2.me/theorems/fae630d5-1f1f-5b08-a0b5-a45d4ad023e2

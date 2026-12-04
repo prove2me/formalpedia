@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8e.Thm_GlobalTheory_BKLim_LinkCocycle_dvd_of_inclW
 -- name    : GlobalTheory.BKLim.LinkCocycle.dvd_of_inclW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:09.898001+00:00
 -- url     : https://prove2.me/theorems/4b8e994f-ec10-515a-91c9-aab85303f453

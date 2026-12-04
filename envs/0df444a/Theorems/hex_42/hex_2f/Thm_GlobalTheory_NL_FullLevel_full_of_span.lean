@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2f.Thm_GlobalTheory_NL_FullLevel_full_of_span
 -- name    : GlobalTheory.NL.FullLevel.full_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:40:45.136568+00:00
 -- url     : https://prove2.me/theorems/422ff9a4-2caa-5ec7-aac1-b50ca152377b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_41.Thm_GlobalTheory_FlipPaths_rowPath_arrows
 -- name    : GlobalTheory.FlipPaths.rowPath_arrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:35:19.299908+00:00
 -- url     : https://prove2.me/theorems/42412d5f-d8c2-57d4-8dc0-cb790abda4f8

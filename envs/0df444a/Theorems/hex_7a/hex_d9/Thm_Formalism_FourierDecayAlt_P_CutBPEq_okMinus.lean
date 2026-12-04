@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d9.Thm_Formalism_FourierDecayAlt_P_CutBPEq_okMinus
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.okMinus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:22:20.497566+00:00
 -- url     : https://prove2.me/theorems/7ad9f4a0-fd7e-50df-b715-2f8fb5bb3803

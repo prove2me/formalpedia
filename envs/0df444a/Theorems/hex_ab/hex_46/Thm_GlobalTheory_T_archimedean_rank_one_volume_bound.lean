@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_46.Thm_GlobalTheory_T_archimedean_rank_one_volume_bound
 -- name    : GlobalTheory.T.archimedean_rank_one_volume_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:06:30.768967+00:00
 -- url     : https://prove2.me/theorems/ab46e820-acfc-5045-8d85-8f73dbb9353f

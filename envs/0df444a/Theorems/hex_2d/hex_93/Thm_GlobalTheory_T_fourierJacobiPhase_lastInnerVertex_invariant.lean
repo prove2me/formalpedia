@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_93.Thm_GlobalTheory_T_fourierJacobiPhase_lastInnerVertex_invariant
 -- name    : GlobalTheory.T.fourierJacobiPhase_lastInnerVertex_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:58:40.931549+00:00
 -- url     : https://prove2.me/theorems/2d93fd24-9d83-5c8e-97dc-01f83ddbcd2f

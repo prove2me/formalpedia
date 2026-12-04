@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_aa.Thm_Formalism_L2_GlobalTheoryTheory_Br_til_eq_level
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.til_eq_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:21:08.937118+00:00
 -- url     : https://prove2.me/theorems/06aa3a84-f00c-5852-a71e-a83cbe1f280e

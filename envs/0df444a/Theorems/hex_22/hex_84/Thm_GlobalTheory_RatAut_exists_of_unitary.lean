@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_84.Thm_GlobalTheory_RatAut_exists_of_unitary
 -- name    : GlobalTheory.RatAut.exists_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:04.143488+00:00
 -- url     : https://prove2.me/theorems/22842586-c5f7-5562-b8bc-8b7b6479cb72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f2.Thm_GlobalTheory_CompHt_Test_not_isChowFormInt_line_zero
 -- name    : GlobalTheory.CompHt.Test.not_isChowFormInt_line_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:26.856956+00:00
 -- url     : https://prove2.me/theorems/0ef24f95-308a-5693-8294-291081b1117a

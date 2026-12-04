@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_93.Thm_FunctorialResolution_EmbeddedResolution_isMaxContactHypersurface_strictTransform_of_orderAt_le
 -- name    : FunctorialResolution.EmbeddedResolution.isMaxContactHypersurface_strictTransform_of_orderAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:41.769294+00:00
 -- url     : https://prove2.me/theorems/4893f9b1-ca51-567a-9898-ec9cc3a790ee

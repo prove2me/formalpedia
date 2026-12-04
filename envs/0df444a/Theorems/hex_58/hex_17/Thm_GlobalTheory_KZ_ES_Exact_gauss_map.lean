@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_17.Thm_GlobalTheory_KZ_ES_Exact_gauss_map
 -- name    : GlobalTheory.KZ.ES.Exact.gauss_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:58:20.574761+00:00
 -- url     : https://prove2.me/theorems/5817da7f-8d4d-50ff-b523-ed536c02ef1f

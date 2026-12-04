@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ea.Thm_LeakageRefresh_Continual_lemma_4_10
 -- name    : LeakageRefresh.Continual.lemma_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:09:08.511929+00:00
 -- url     : https://prove2.me/theorems/51ea8e41-42e6-49b4-963c-bb5731ba1d35

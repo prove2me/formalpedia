@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_58.Thm_GlobalTheory_BCT_exists_int_charpoly_atPl_split
 -- name    : GlobalTheory.BCT.exists_int_charpoly_atPl_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:45.908484+00:00
 -- url     : https://prove2.me/theorems/455889ca-053b-51f3-bf4a-ed3ea3e60b0d

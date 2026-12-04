@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_30.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Topo_boxK_goodK_topology
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Topo.boxK_goodK_topology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:04:09.862376+00:00
 -- url     : https://prove2.me/theorems/1130a53c-41f6-593f-a557-554b508c8c9d

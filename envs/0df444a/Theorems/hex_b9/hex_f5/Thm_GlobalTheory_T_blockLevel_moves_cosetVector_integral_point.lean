@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f5.Thm_GlobalTheory_T_blockLevel_moves_cosetVector_integral_point
 -- name    : GlobalTheory.T.blockLevel_moves_cosetVector_integral_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:24:03.288499+00:00
 -- url     : https://prove2.me/theorems/b9f5b9d8-e560-5f28-8d11-9196ac76ade5

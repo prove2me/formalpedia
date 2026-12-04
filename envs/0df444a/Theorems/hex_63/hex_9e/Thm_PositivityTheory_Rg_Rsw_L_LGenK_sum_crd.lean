@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9e.Thm_PositivityTheory_Rg_Rsw_L_LGenK_sum_crd
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.sum_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:39.735407+00:00
 -- url     : https://prove2.me/theorems/639ec61b-bc69-5d25-8588-4d0bcd11acfa

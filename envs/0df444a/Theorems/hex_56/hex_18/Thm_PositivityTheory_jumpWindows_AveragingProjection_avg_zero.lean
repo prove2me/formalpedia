@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_18.Thm_PositivityTheory_jumpWindows_AveragingProjection_avg_zero
 -- name    : PositivityTheory.jumpWindows.AveragingProjection.avg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:22:35.811912+00:00
 -- url     : https://prove2.me/theorems/5618c0fb-1fc4-538b-9bf6-88c89e9873b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_14.Thm_GlobalTheory_DefiniteMult_pair_tens
 -- name    : GlobalTheory.DefiniteMult.pair_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:31:43.44303+00:00
 -- url     : https://prove2.me/theorems/58141979-c02e-552a-a0d8-7ca013767a7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d0.Thm_GlobalTheory_HL_MassGlue_finite_orbits
 -- name    : GlobalTheory.HL.MassGlue.finite_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:03:50.538991+00:00
 -- url     : https://prove2.me/theorems/03d0dcb1-e32a-47fa-a7be-97274fd76565

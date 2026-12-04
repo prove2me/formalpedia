@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ce.Thm_GlobalTheory_T_periodStep_inv_mul_point_shape
 -- name    : GlobalTheory.T.periodStep_inv_mul_point_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:48.014898+00:00
 -- url     : https://prove2.me/theorems/d4ce80ff-5d50-5e96-b8be-58715d61766c

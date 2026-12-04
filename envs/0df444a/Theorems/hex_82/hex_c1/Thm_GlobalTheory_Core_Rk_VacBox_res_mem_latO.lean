@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c1.Thm_GlobalTheory_Core_Rk_VacBox_res_mem_latO
 -- name    : GlobalTheory.Core.Rk.VacBox.res_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:30:27.731551+00:00
 -- url     : https://prove2.me/theorems/82c1c9b4-8747-53ae-889a-6f6608a33fa2

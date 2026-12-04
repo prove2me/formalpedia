@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b8.Thm_GlobalTheory_Core_Rk_BdSplit_cosetInd_mem
 -- name    : GlobalTheory.Core.Rk.BdSplit.cosetInd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:11.604772+00:00
 -- url     : https://prove2.me/theorems/a3b89e79-02b6-5f52-b59c-f14209a3fcf5

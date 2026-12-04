@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_89.Thm_GlobalTheory_InertUnitNorm_exists_ne_of_isCMExt
 -- name    : GlobalTheory.InertUnitNorm.exists_ne_of_isCMExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:33:51.093478+00:00
 -- url     : https://prove2.me/theorems/2e89c4db-663e-5832-a69f-d9174b418877

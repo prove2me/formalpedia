@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_55.Thm_GlobalTheory_PureDS_exists_homDS_comb
 -- name    : GlobalTheory.PureDS.exists_homDS_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:16:06.293101+00:00
 -- url     : https://prove2.me/theorems/04553a8a-ed3f-5c1a-8745-0eeedd587f8f

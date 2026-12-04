@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e3.Thm_GlobalTheory_EtC_ClosedCover_closedCover
 -- name    : GlobalTheory.EtC.ClosedCover.closedCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:37:42.39919+00:00
 -- url     : https://prove2.me/theorems/0ae310c0-0f57-5a3c-8810-6c5f7adb94a8

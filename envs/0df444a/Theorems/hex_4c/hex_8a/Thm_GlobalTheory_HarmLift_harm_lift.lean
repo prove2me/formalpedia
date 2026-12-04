@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_8a.Thm_GlobalTheory_HarmLift_harm_lift
 -- name    : GlobalTheory.HarmLift.harm_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:43:56.399472+00:00
 -- url     : https://prove2.me/theorems/4c8a4716-1514-56f6-9102-8260b4de7d71

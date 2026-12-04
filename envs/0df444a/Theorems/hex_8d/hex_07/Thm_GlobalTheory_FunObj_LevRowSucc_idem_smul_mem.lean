@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_07.Thm_GlobalTheory_FunObj_LevRowSucc_idem_smul_mem
 -- name    : GlobalTheory.FunObj.LevRowSucc.idem_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:57.455707+00:00
 -- url     : https://prove2.me/theorems/8d076f65-1fee-51cd-b44b-8f8a02d8a907

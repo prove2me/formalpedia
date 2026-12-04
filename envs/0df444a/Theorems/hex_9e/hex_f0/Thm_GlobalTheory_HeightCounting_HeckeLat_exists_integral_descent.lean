@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f0.Thm_GlobalTheory_HeightCounting_HeckeLat_exists_integral_descent
 -- name    : GlobalTheory.HeightCounting.HeckeLat.exists_integral_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:50.048603+00:00
 -- url     : https://prove2.me/theorems/9ef06d16-22ef-5f29-849a-bf9c58bd6a4d

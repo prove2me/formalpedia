@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_68.Thm_GroundTheory_Global_Artin_artinL_leftRegular
 -- name    : GroundTheory.Global.Artin.artinL_leftRegular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:43:00.867899+00:00
 -- url     : https://prove2.me/theorems/7568d435-1bbb-53ec-ab75-f616e36eeb31

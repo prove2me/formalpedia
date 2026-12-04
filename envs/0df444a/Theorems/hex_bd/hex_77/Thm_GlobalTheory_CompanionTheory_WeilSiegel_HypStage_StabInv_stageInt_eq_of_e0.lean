@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_77.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_StabInv_stageInt_eq_of_e0
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.stageInt_eq_of_e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:24:17.418798+00:00
 -- url     : https://prove2.me/theorems/bd77d63f-dbf4-5a27-9c61-586646f50795

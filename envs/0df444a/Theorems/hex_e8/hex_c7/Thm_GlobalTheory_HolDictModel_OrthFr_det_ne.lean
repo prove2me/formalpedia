@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c7.Thm_GlobalTheory_HolDictModel_OrthFr_det_ne
 -- name    : GlobalTheory.HolDictModel.OrthFr.det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:11:23.076897+00:00
 -- url     : https://prove2.me/theorems/e8c7da67-677e-523b-b375-647d14073fd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_37.Thm_GlobalTheory_LevelSeries_SpanInt_eq_of_rd_eq
 -- name    : GlobalTheory.LevelSeries.SpanInt.eq_of_rd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:30:06.206484+00:00
 -- url     : https://prove2.me/theorems/a037711d-51be-542b-98b6-f6453c0f55ba

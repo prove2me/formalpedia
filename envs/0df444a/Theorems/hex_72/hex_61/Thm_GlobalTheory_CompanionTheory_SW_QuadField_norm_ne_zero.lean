@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_61.Thm_GlobalTheory_CompanionTheory_SW_QuadField_norm_ne_zero
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.norm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:44.896868+00:00
 -- url     : https://prove2.me/theorems/726120bf-8d98-5721-a944-227bb211a095

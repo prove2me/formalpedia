@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ec.Thm_GlobalTheory_FullRankCoinv_integrable_fibre
 -- name    : GlobalTheory.FullRankCoinv.integrable_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:19.319753+00:00
 -- url     : https://prove2.me/theorems/48ec6dd0-3061-5a57-a05f-2b50363d0bd6

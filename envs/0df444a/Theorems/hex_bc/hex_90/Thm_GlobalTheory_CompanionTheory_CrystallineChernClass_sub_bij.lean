@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_90.Thm_GlobalTheory_CompanionTheory_CrystallineChernClass_sub_bij
 -- name    : GlobalTheory.CompanionTheory.CrystallineChernClass.sub_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:54:04.198133+00:00
 -- url     : https://prove2.me/theorems/bc903de9-0126-50d2-83a6-191311e05077

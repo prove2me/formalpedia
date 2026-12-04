@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for GlobalTheory.FormsFromXi.formLev_add_smul_left
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T19:07:20.556035+00:00
+-- url     : https://prove2.me/submissions/bf300a3c-911c-42da-becd-535907a1f4f5
+
+import Mathlib
+import Definitions.hex_2d.hex_77.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExistsNormBoundThreeFamilies
+import Definitions.hex_1d.hex_1e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_MemLevelZeroOfMemGroup
+import Definitions.hex_bc.hex_16.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OnePointBasisFundamentalDomainVolume
+import Definitions.hex_20.hex_13.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StandardPairingOfHeads
+import Definitions.hex_c8.hex_74.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HeadGermSmoothExtension
+import Definitions.hex_25.hex_e9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialExhaustion
+import Definitions.hex_24.hex_70.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PBGWaveMain
+import Definitions.hex_88.hex_36.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegrableWeightNormSq
+import Theorems.hex_30.hex_c3.Thm_GlobalTheory_FormsFromXi_formLev_sesq
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.FormsFromXi
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+variable (hXi : B.XiExists)
+include hXi
+open Matrix Finset Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt.P.PBG
+open scoped ComplexConjugate
+variable {Wp Wq : Type} [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [NormedAddCommGroup Wq]
+  [InnerProductSpace ℂ Wq] [FiniteDimensional ℂ Wp] [FiniteDimensional ℂ Wq]
+  (P0 : M.Par) (T : D.LevTower P0.k P0.r Wp Wq) (s : ℂ) (j : Fin (P0.r + 1)) (w : List C.Letter)
+namespace GlobalTheory.FormsFromXi
+theorem _root_.solution (x₁ x₂ y : Wd.Ix (Fin w.length) → B.Mat P0.k (P0.r - j) → (Wq →L[ℂ] Wp)) (c : ℂ)
+    (h₁ : DecV x₁) (h₂ : DecV x₂) (hy : DecV y) :
+    D.formLev T s j w (x₁ + c • x₂) y = D.formLev T s j w x₁ y + c * D.formLev T s j w x₂ y :=
+  (formLev_sesq hXi P0 T s j w _ _ le_rfl le_rfl x₁ x₂ y c (fun a => h₁ a _ _)
+    (fun a => h₂ a _ _) (fun a => hy a _ _)).1
+end GlobalTheory.FormsFromXi

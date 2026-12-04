@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ca.Thm_GlobalTheory_KInfLines_prod_eq
 -- name    : GlobalTheory.KInfLines.prod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:44.395873+00:00
 -- url     : https://prove2.me/theorems/5bca7e57-fa25-5c78-9446-18b23cfd62b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_11.Thm_GlobalTheory_T_wachFreeLattice_eq_wachLattice_invert_X
 -- name    : GlobalTheory.T.wachFreeLattice_eq_wachLattice_invert_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:41.950481+00:00
 -- url     : https://prove2.me/theorems/1511411b-604b-500d-90ed-eece37e4a22f

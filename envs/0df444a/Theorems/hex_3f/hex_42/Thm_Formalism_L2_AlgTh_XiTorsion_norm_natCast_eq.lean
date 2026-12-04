@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_42.Thm_Formalism_L2_AlgTh_XiTorsion_norm_natCast_eq
 -- name    : Formalism.L2.AlgTh.XiTorsion.norm_natCast_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:14:51.283917+00:00
 -- url     : https://prove2.me/theorems/3f427487-f0fa-55bd-a069-1f6f49fd6bda

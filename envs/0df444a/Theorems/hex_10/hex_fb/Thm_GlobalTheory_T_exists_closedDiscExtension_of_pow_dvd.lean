@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_fb.Thm_GlobalTheory_T_exists_closedDiscExtension_of_pow_dvd
 -- name    : GlobalTheory.T.exists_closedDiscExtension_of_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:27:57.989917+00:00
 -- url     : https://prove2.me/theorems/10fb6f7e-0291-5400-9133-d0a4a41a120d

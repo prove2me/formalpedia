@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c6.Thm_GlobalTheory_BlockSubstFourier_invFourierSum_comp_fromBlocks
 -- name    : GlobalTheory.BlockSubstFourier.invFourierSum_comp_fromBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:59:20.051773+00:00
 -- url     : https://prove2.me/theorems/fac6b64e-3395-58dd-ad93-3105ea498fc3

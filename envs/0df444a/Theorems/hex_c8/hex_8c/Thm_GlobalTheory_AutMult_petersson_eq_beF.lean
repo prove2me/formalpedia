@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8c.Thm_GlobalTheory_AutMult_petersson_eq_beF
 -- name    : GlobalTheory.AutMult.petersson_eq_beF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:47:24.472335+00:00
 -- url     : https://prove2.me/theorems/c88c0735-cd3e-5830-84a5-2d9da7c8dbdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_PrimMeas_measurable_purePr
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.PrimMeas.measurable_purePr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:08:00.030283+00:00
 -- url     : https://prove2.me/theorems/98d8e8d6-3a07-5567-bc9d-73b3574319cc

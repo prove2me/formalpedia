@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_25.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_RatMem_exists_clear_family
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.RatMem.exists_clear_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:03:25.200965+00:00
 -- url     : https://prove2.me/theorems/882536c4-fb6d-5cd3-b42d-3691a6550cc1

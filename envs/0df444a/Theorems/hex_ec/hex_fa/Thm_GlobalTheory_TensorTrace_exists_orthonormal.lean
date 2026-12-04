@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fa.Thm_GlobalTheory_TensorTrace_exists_orthonormal
 -- name    : GlobalTheory.TensorTrace.exists_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:19.495413+00:00
 -- url     : https://prove2.me/theorems/ecfab136-c52d-57b4-8a3a-f8287d43afea

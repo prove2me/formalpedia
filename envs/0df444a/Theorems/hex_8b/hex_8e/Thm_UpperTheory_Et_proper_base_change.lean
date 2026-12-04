@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8e.Thm_UpperTheory_Et_proper_base_change
 -- name    : UpperTheory.Et.proper_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:19:38.150711+00:00
 -- url     : https://prove2.me/theorems/8b8ef5ba-07d8-5bf7-b5e3-072a7b3c9872

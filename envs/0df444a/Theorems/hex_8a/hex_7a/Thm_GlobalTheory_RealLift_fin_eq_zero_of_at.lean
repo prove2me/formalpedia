@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7a.Thm_GlobalTheory_RealLift_fin_eq_zero_of_at
 -- name    : GlobalTheory.RealLift.fin_eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:51.016039+00:00
 -- url     : https://prove2.me/theorems/8a7a95f4-e006-5c01-826b-7ed7965aca46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_28.Thm_GlobalTheory_T_twist_place_under_not_nonSplit
 -- name    : GlobalTheory.T.twist_place_under_not_nonSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:00:00.258346+00:00
 -- url     : https://prove2.me/theorems/be283188-c555-50e4-9147-d069e5da9df9

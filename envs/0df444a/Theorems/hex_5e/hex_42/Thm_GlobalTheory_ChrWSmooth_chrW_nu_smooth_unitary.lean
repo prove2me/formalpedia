@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_42.Thm_GlobalTheory_ChrWSmooth_chrW_nu_smooth_unitary
 -- name    : GlobalTheory.ChrWSmooth.chrW_nu_smooth_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:22.261103+00:00
 -- url     : https://prove2.me/theorems/5e42d3c7-8ef2-538e-bd07-c9c78c036a53

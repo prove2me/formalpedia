@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5e.Thm_PositivityTheory_SiegelWeilFormula_GReal_eq_of_box
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.eq_of_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:48.178525+00:00
 -- url     : https://prove2.me/theorems/195e21a8-9c22-5af9-9b68-aed338574338

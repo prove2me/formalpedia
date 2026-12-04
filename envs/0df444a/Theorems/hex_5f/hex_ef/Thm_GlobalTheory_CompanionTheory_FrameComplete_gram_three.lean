@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ef.Thm_GlobalTheory_CompanionTheory_FrameComplete_gram_three
 -- name    : GlobalTheory.CompanionTheory.FrameComplete.gram_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:30:01.858672+00:00
 -- url     : https://prove2.me/theorems/5feff8a7-64d5-5376-b42c-477956abf41f

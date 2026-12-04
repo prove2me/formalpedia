@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_Approx_geometricallyConnected_of_generic
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.geometricallyConnected_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:05:58.504113+00:00
 -- url     : https://prove2.me/theorems/9215c9da-457b-5938-91f0-54b5466cab3e

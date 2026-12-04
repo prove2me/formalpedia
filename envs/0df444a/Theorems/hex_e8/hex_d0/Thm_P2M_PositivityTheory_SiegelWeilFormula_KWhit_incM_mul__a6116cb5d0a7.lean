@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d0.Thm_P2M_PositivityTheory_SiegelWeilFormula_KWhit_incM_mul__a6116cb5d0a7
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_KWhit_incM_mul__a6116cb5d0a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:24:00.942298+00:00
 -- url     : https://prove2.me/theorems/e8d03c29-70aa-5f45-813d-e868b7ff1597

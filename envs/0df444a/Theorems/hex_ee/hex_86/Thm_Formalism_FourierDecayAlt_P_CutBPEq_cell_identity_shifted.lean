@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_86.Thm_Formalism_FourierDecayAlt_P_CutBPEq_cell_identity_shifted
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.cell_identity_shifted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:05:42.065742+00:00
 -- url     : https://prove2.me/theorems/ee86217f-84be-5c3e-adb0-42ebe1402004

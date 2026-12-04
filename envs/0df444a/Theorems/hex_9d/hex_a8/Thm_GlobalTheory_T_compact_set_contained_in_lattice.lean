@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a8.Thm_GlobalTheory_T_compact_set_contained_in_lattice
 -- name    : GlobalTheory.T.compact_set_contained_in_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:21:31.49602+00:00
 -- url     : https://prove2.me/theorems/9da89a6e-2309-537c-981d-605b4b3bb799

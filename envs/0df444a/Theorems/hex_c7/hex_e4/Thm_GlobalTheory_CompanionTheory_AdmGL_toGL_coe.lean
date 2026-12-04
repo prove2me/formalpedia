@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e4.Thm_GlobalTheory_CompanionTheory_AdmGL_toGL_coe
 -- name    : GlobalTheory.CompanionTheory.AdmGL.toGL_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:53.447585+00:00
 -- url     : https://prove2.me/theorems/c7e4a4fb-69c7-5592-ac1b-74114e1b56d9

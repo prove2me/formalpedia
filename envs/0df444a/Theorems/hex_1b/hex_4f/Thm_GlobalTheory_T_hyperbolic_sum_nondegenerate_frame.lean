@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4f.Thm_GlobalTheory_T_hyperbolic_sum_nondegenerate_frame
 -- name    : GlobalTheory.T.hyperbolic_sum_nondegenerate_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:25:42.85555+00:00
 -- url     : https://prove2.me/theorems/1b4f442c-db33-5a5b-82b2-32195ec64a0e

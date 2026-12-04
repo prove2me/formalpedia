@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_cc.Thm_GlobalTheory_exists_clopen_heckeKer_iff
 -- name    : GlobalTheory.exists_clopen_heckeKer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:12.279077+00:00
 -- url     : https://prove2.me/theorems/f6cc2e75-694d-5ad1-9519-f3eddccd68bd

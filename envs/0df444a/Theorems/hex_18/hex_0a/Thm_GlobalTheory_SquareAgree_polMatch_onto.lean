@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0a.Thm_GlobalTheory_SquareAgree_polMatch_onto
 -- name    : GlobalTheory.SquareAgree.polMatch_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:21.511379+00:00
 -- url     : https://prove2.me/theorems/180a1ce0-da46-5e0c-bb2e-f62005dbb0d9

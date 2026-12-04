@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_85.Thm_GlobalTheory_SerCmp_eSerC_eq_eSerO
 -- name    : GlobalTheory.SerCmp.eSerC_eq_eSerO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:47:58.023315+00:00
 -- url     : https://prove2.me/theorems/5585311e-2a0f-5894-a5e7-ef71592312ad

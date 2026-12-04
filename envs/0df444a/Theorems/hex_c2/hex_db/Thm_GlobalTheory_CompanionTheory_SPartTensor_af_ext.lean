@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_db.Thm_GlobalTheory_CompanionTheory_SPartTensor_af_ext
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.af_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:52.034185+00:00
 -- url     : https://prove2.me/theorems/c2dbaae8-0eb8-59f2-858d-ae1680f65a8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_42.Thm_GlobalTheory_ChainOnto_RightMove_cond_mul
 -- name    : GlobalTheory.ChainOnto.RightMove.cond_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:41:09.14986+00:00
 -- url     : https://prove2.me/theorems/7642b4ad-b235-5ef0-97cf-ff6f38de03db

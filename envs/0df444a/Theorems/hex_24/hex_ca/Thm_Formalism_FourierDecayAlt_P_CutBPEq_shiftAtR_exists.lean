@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ca.Thm_Formalism_FourierDecayAlt_P_CutBPEq_shiftAtR_exists
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.shiftAtR_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:09.369047+00:00
 -- url     : https://prove2.me/theorems/24ca47f9-1722-5a47-9157-226dd50971f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_30.Thm_PositivityTheory_SiegelWeilFormula_RD_isW_eps
 -- name    : PositivityTheory.SiegelWeilFormula.RD.isW_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:46.042491+00:00
 -- url     : https://prove2.me/theorems/1630cd85-a21a-5c7a-a272-0908f96c7065

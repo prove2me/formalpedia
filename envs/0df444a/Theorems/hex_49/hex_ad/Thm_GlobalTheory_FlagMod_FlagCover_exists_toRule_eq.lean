@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ad.Thm_GlobalTheory_FlagMod_FlagCover_exists_toRule_eq
 -- name    : GlobalTheory.FlagMod.FlagCover.exists_toRule_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:36:41.987906+00:00
 -- url     : https://prove2.me/theorems/49adc3b6-0767-5622-b238-82c1765f3f09

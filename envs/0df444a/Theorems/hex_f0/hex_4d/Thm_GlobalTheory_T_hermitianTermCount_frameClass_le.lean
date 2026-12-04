@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4d.Thm_GlobalTheory_T_hermitianTermCount_frameClass_le
 -- name    : GlobalTheory.T.hermitianTermCount_frameClass_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:47:06.067652+00:00
 -- url     : https://prove2.me/theorems/f04ddb7f-91b0-46d6-8746-fe7c172461cf

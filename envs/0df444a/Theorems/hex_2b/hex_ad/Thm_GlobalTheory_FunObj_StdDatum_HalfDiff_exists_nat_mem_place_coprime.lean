@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ad.Thm_GlobalTheory_FunObj_StdDatum_HalfDiff_exists_nat_mem_place_coprime
 -- name    : GlobalTheory.FunObj.StdDatum.HalfDiff.exists_nat_mem_place_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:11.635587+00:00
 -- url     : https://prove2.me/theorems/2badf53e-0880-5e98-bfc4-369394c67f3c

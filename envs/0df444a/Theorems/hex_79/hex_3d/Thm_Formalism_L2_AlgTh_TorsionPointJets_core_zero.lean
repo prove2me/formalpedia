@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3d.Thm_Formalism_L2_AlgTh_TorsionPointJets_core_zero
 -- name    : Formalism.L2.AlgTh.TorsionPointJets.core_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:42:12.14447+00:00
 -- url     : https://prove2.me/theorems/793d52e6-9e10-5624-88a9-8361ea4c3194

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e2.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_isFieldDec_sigma
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.isFieldDec_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:08.703075+00:00
 -- url     : https://prove2.me/theorems/e3e280ca-9574-53b3-bb35-8501cf6365d7

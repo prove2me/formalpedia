@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_87.Thm_GlobalTheory_SignProj_sub_proj_mem_perp
 -- name    : GlobalTheory.SignProj.sub_proj_mem_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:10.610291+00:00
 -- url     : https://prove2.me/theorems/fd87df3c-dd63-53e2-bf94-a23e423bfaed

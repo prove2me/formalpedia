@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ee.Thm_GlobalTheory_T_discreteSeries_gKMap_values_eq_generalisedCoefficients
 -- name    : GlobalTheory.T.discreteSeries_gKMap_values_eq_generalisedCoefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:47:02.84548+00:00
 -- url     : https://prove2.me/theorems/e0eea393-09c7-593d-84fe-8de5359d7297

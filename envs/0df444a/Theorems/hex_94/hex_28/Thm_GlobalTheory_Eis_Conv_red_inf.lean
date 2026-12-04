@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_28.Thm_GlobalTheory_Eis_Conv_red_inf
 -- name    : GlobalTheory.Eis.Conv.red_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:31:00.474196+00:00
 -- url     : https://prove2.me/theorems/942839bc-c966-57a0-8b7e-832eda57afc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c3.Thm_GlobalTheory_CompHt_Test_imageDeg_line_zero
 -- name    : GlobalTheory.CompHt.Test.imageDeg_line_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:18:14.692729+00:00
 -- url     : https://prove2.me/theorems/42c3a793-5a62-5aea-ab23-099cc7fd192d

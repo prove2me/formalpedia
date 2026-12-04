@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d5.Thm_PositivityTheory_jumpWindows_adelic_character_holds
 -- name    : PositivityTheory.jumpWindows.adelic_character_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:39:00.456636+00:00
 -- url     : https://prove2.me/theorems/cdd5def9-8d70-58b3-9304-efa6f4995c9a

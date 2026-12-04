@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e0.Thm_P2M_CompanionTheory_D_Upq_Coef_fdeg_gap__7aa53f0f013b
 -- name    : P2M_CompanionTheory_D_Upq_Coef_fdeg_gap__7aa53f0f013b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:13:18.865116+00:00
 -- url     : https://prove2.me/theorems/cfe0954c-2254-585c-ad7a-575dd4f3f797

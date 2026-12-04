@@ -22257,7 +22257,7 @@
 {"parent": "RankOneBimatrix.BinSearch.theorem_19", "child": "RankOneBimatrix.BinSearch.primal_extreme_exists", "via": ["solution"]}
 {"parent": "RankOneBimatrix.BinSearch.theorem_19", "child": "RankOneBimatrix.BinSearch.strong_duality", "via": ["solution"]}
 {"parent": "RankOneBimatrix.BinSearch.theorem_19", "child": "RankOneBimatrix_BinSearch_Algorithm", "via": ["solution", "statement"]}
-{"parent": "RankOneBimatrix.BinSearch.theorem_7", "child": "RankOneBimatrix_BinSearch_Setting", "via": ["statement"]}
+{"parent": "RankOneBimatrix.BinSearch.theorem_7", "child": "RankOneBimatrix_BinSearch_Setting", "via": ["solution", "statement"]}
 {"parent": "RankOneBimatrix_BinSearch_Algorithm", "child": "RankOneBimatrix_BinSearch_Setting", "via": ["statement"]}
 {"parent": "RankOneBimatrix_BinSearch_Setting", "child": "RankOneBimatrix_BinSearch_Game", "via": ["statement"]}
 {"parent": "RankOneSK.claim_2_12", "child": "RankOneSK_smallSumSq", "via": ["statement"]}

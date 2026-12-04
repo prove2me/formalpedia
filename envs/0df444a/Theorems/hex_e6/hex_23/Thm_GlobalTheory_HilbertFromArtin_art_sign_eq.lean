@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_23.Thm_GlobalTheory_HilbertFromArtin_art_sign_eq
 -- name    : GlobalTheory.HilbertFromArtin.art_sign_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:51:31.217854+00:00
 -- url     : https://prove2.me/theorems/e6235a30-71aa-5243-a90e-7a3f4192943d

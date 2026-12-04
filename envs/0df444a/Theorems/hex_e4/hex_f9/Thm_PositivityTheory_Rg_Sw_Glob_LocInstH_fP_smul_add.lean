@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f9.Thm_PositivityTheory_Rg_Sw_Glob_LocInstH_fP_smul_add
 -- name    : PositivityTheory.Rg.Sw.Glob.LocInstH.fP_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:00.395416+00:00
 -- url     : https://prove2.me/theorems/e4f92297-5946-5a8f-9249-58825a5e5524

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_20.Thm_GlobalTheory_OneMapAll_rdU_unfExt_smul_rulBC
 -- name    : GlobalTheory.OneMapAll.rdU_unfExt_smul_rulBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:13.815579+00:00
 -- url     : https://prove2.me/theorems/6b20b5b1-be8f-5ec3-aecd-0dbbda63ee99

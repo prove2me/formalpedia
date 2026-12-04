@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_46.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_isAffine_disjointUnion
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactReduction.FiniteOpenCoverWithIdeals.isAffine_disjointUnion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:45.855118+00:00
 -- url     : https://prove2.me/theorems/e54622be-6242-5ea9-bf5f-df996357dd1a

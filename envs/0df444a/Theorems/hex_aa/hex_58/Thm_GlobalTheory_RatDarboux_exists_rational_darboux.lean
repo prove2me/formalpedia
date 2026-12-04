@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_58.Thm_GlobalTheory_RatDarboux_exists_rational_darboux
 -- name    : GlobalTheory.RatDarboux.exists_rational_darboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:41:33.203014+00:00
 -- url     : https://prove2.me/theorems/aa58902f-90f5-5eef-bb91-e20eacbbbdf1

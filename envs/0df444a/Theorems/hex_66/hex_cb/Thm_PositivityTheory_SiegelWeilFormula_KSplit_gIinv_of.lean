@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_cb.Thm_PositivityTheory_SiegelWeilFormula_KSplit_gIinv_of
 -- name    : PositivityTheory.SiegelWeilFormula.KSplit.gIinv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:32:58.548264+00:00
 -- url     : https://prove2.me/theorems/66cb9c61-264f-58b1-8eef-6ef23c7c1bc4

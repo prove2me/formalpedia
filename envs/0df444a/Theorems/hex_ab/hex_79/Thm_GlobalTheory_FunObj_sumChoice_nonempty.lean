@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_79.Thm_GlobalTheory_FunObj_sumChoice_nonempty
 -- name    : GlobalTheory.FunObj.sumChoice_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:01:08.266637+00:00
 -- url     : https://prove2.me/theorems/ab79f438-791e-521f-95a4-c39400d6d2a6

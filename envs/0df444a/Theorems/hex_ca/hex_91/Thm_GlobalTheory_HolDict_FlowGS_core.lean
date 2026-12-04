@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_91.Thm_GlobalTheory_HolDict_FlowGS_core
 -- name    : GlobalTheory.HolDict.FlowGS.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:15:20.541698+00:00
 -- url     : https://prove2.me/theorems/ca915414-fa47-589f-9c23-be32d2269b90

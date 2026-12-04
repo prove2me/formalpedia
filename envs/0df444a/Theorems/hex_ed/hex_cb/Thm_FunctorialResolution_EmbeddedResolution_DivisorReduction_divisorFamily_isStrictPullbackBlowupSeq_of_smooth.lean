@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_cb.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_divisorFamily_isStrictPullbackBlowupSeq_of_smooth
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.divisorFamily_isStrictPullbackBlowupSeq_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:35.509314+00:00
 -- url     : https://prove2.me/theorems/edcbd6ed-24a2-5ae0-83d9-a6a2cb3a096e

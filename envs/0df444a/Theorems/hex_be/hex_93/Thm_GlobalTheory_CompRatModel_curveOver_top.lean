@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_93.Thm_GlobalTheory_CompRatModel_curveOver_top
 -- name    : GlobalTheory.CompRatModel.curveOver_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:21.771601+00:00
 -- url     : https://prove2.me/theorems/be934ba2-8f80-5285-a6fb-56a3164b9136

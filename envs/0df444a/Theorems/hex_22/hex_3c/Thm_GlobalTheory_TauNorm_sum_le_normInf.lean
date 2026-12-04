@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3c.Thm_GlobalTheory_TauNorm_sum_le_normInf
 -- name    : GlobalTheory.TauNorm.sum_le_normInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:09.669507+00:00
 -- url     : https://prove2.me/theorems/223cd026-dcbe-5fbc-bf5a-8ef4b4d0fbdd

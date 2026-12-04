@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d6.Thm_GlobalTheory_T_exists_lattice_dualBasisQuotientFrameBlock
 -- name    : GlobalTheory.T.exists_lattice_dualBasisQuotientFrameBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:28:53.285412+00:00
 -- url     : https://prove2.me/theorems/dcd63f89-8c6a-53d5-a609-785681c4a690

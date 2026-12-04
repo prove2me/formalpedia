@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_36.Thm_GlobalTheory_BCT_KapMul_normOne_blk
 -- name    : GlobalTheory.BCT.KapMul.normOne_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:17.460176+00:00
 -- url     : https://prove2.me/theorems/a136bdad-3020-5849-9e25-1a80a9e2266b

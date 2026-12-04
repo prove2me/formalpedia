@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_20.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_isAdmissible_restrictToDivisor
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.isAdmissible_restrictToDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:01:32.045434+00:00
 -- url     : https://prove2.me/theorems/8320b07e-8ce9-507d-97b4-c2bdcfebba12

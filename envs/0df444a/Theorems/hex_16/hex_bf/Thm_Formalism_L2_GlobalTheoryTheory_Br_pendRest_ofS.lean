@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bf.Thm_Formalism_L2_GlobalTheoryTheory_Br_pendRest_ofS
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.pendRest_ofS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:33.310487+00:00
 -- url     : https://prove2.me/theorems/16bfe53e-2ec6-5bcf-86ed-2dcd1319e523

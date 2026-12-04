@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8b.Thm_GlobalTheory_CompanionTheory_PcZero_pc_eq
 -- name    : GlobalTheory.CompanionTheory.PcZero.pc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:07:17.142122+00:00
 -- url     : https://prove2.me/theorems/a08b5cea-c862-5ebf-a7dd-4382b69defe0

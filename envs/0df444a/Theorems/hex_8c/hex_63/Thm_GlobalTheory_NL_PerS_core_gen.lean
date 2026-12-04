@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_63.Thm_GlobalTheory_NL_PerS_core_gen
 -- name    : GlobalTheory.NL.PerS.core_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:17:35.569724+00:00
 -- url     : https://prove2.me/theorems/8c63333d-ff2f-5a5d-b149-36309a18cb2b

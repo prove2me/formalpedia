@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6d.Thm_CompanionTheory_D_Upq_Coef_degree_bound_of_hc
 -- name    : CompanionTheory.D.Upq.Coef.degree_bound_of_hc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:13:36.086012+00:00
 -- url     : https://prove2.me/theorems/b06de594-e6d2-5871-be3b-3a30323f0e90

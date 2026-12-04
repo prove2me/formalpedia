@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d5.Thm_GlobalTheory_RealLift_KLineProof_frame_inv
 -- name    : GlobalTheory.RealLift.KLineProof.frame_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:34:13.015539+00:00
 -- url     : https://prove2.me/theorems/48d58656-5670-5829-8a54-fb625ed2295c

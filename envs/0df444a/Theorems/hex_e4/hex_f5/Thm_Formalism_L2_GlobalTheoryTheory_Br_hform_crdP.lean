@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f5.Thm_Formalism_L2_GlobalTheoryTheory_Br_hform_crdP
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.hform_crdP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:41.944367+00:00
 -- url     : https://prove2.me/theorems/e4f52794-b472-5b98-85d1-0fe3f1f2571b

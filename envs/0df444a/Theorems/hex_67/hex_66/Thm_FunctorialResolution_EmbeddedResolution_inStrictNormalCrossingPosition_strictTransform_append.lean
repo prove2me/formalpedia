@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_66.Thm_FunctorialResolution_EmbeddedResolution_inStrictNormalCrossingPosition_strictTransform_append
 -- name    : FunctorialResolution.EmbeddedResolution.inStrictNormalCrossingPosition_strictTransform_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:39:58.493762+00:00
 -- url     : https://prove2.me/theorems/67660df5-7449-5a95-90c0-5fc47acd98a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_30.Thm_GlobalTheory_HaarReal_ofFr_eqv
 -- name    : GlobalTheory.HaarReal.ofFr_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:31.750313+00:00
 -- url     : https://prove2.me/theorems/66308ac8-e0ac-5853-ae49-ed6ef29c8020

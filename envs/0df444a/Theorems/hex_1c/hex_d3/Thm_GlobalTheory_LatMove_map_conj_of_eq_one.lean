@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d3.Thm_GlobalTheory_LatMove_map_conj_of_eq_one
 -- name    : GlobalTheory.LatMove.map_conj_of_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:43:32.302305+00:00
 -- url     : https://prove2.me/theorems/1cd3badb-10aa-5673-8dd8-2422312fba25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_73.Thm_GlobalTheory_IsomPhi_map_isHaar_rightInv
 -- name    : GlobalTheory.IsomPhi.map_isHaar_rightInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:09:54.438607+00:00
 -- url     : https://prove2.me/theorems/2d73a96a-c956-5baa-b8e6-3bd2d4739877

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_47.Thm_GlobalTheory_GKPort_Closure_actM_vE
 -- name    : GlobalTheory.GKPort.Closure.actM_vE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:47.705025+00:00
 -- url     : https://prove2.me/theorems/7c474337-1c02-5943-9560-7cd831a67c39

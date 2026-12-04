@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_89.Thm_GlobalTheory_PureDS_comb_update
 -- name    : GlobalTheory.PureDS.comb_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:16:17.835431+00:00
 -- url     : https://prove2.me/theorems/8189319f-1b33-54d8-8c0b-7c5f58affbd7

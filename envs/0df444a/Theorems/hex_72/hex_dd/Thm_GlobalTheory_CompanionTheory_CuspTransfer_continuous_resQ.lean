@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_dd.Thm_GlobalTheory_CompanionTheory_CuspTransfer_continuous_resQ
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.continuous_resQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:41.378519+00:00
 -- url     : https://prove2.me/theorems/72dd42d3-7c07-5d70-970b-15879ac7e518

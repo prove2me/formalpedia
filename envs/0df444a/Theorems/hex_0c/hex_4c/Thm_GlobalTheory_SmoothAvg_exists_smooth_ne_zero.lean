@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4c.Thm_GlobalTheory_SmoothAvg_exists_smooth_ne_zero
 -- name    : GlobalTheory.SmoothAvg.exists_smooth_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:22.799484+00:00
 -- url     : https://prove2.me/theorems/0c4cd8f2-6a0d-5310-94af-ffef4f4fc7a3

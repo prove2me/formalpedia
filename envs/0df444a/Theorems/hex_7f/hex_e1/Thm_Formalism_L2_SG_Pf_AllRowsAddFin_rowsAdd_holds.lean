@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e1.Thm_Formalism_L2_SG_Pf_AllRowsAddFin_rowsAdd_holds
 -- name    : Formalism.L2.SG.Pf.AllRowsAddFin.rowsAdd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:45:55.746492+00:00
 -- url     : https://prove2.me/theorems/7fe126e5-d8ec-5e87-9664-8c30d2ec02df

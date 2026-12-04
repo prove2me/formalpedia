@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a4.Thm_GlobalTheory_Core_Rk_RowsInh_gap
 -- name    : GlobalTheory.Core.Rk.RowsInh.gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:51.108928+00:00
 -- url     : https://prove2.me/theorems/89a46b9f-19e9-5f85-a973-68ca53813e5b

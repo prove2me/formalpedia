@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_28.Thm_PositivityTheory_Rg_Sw_Glob_Vac_vec_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.vec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:10:34.468666+00:00
 -- url     : https://prove2.me/theorems/e228265d-306a-5fcd-aa33-53d6a0f193c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bb.Thm_GlobalTheory_FlipRun_pathConv_zip_fock
 -- name    : GlobalTheory.FlipRun.pathConv_zip_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:41.391089+00:00
 -- url     : https://prove2.me/theorems/25bba4c3-7924-5fb5-9b47-c28803a870e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_53.Thm_GlobalTheory_QuotFundDom_volQ_and_integrable_iff
 -- name    : GlobalTheory.QuotFundDom.volQ_and_integrable_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:41.286527+00:00
 -- url     : https://prove2.me/theorems/f65358be-03c5-52f0-af7c-f293ea2541f9

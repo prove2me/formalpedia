@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a5.Thm_GlobalTheory_T_local_lattice_quadratic_integral
 -- name    : GlobalTheory.T.local_lattice_quadratic_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:21:53.351535+00:00
 -- url     : https://prove2.me/theorems/1ca5ecad-d774-591e-a234-fedc681e5257

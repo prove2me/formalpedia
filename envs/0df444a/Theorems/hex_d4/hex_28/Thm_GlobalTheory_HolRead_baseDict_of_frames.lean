@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_28.Thm_GlobalTheory_HolRead_baseDict_of_frames
 -- name    : GlobalTheory.HolRead.baseDict_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:31.815252+00:00
 -- url     : https://prove2.me/theorems/d428e9a0-16ec-5bd2-9855-3df75dd88643

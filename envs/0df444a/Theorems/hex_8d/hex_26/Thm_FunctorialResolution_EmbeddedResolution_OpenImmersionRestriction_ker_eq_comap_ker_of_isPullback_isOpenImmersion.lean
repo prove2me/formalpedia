@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_26.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_ker_eq_comap_ker_of_isPullback_isOpenImmersion
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.ker_eq_comap_ker_of_isPullback_isOpenImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:45:01.115192+00:00
 -- url     : https://prove2.me/theorems/8d268bf2-d6db-5281-a1f8-557970dd4c42

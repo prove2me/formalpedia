@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_bd.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_lprPart_of__7b43665e05d6
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_lprPart_of__7b43665e05d6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:49:33.705458+00:00
 -- url     : https://prove2.me/theorems/41bd06c2-4c3e-56fa-aa23-42b10c3026fe

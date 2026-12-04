@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b2.Thm_GlobalTheory_KInfLines_cartan_data
 -- name    : GlobalTheory.KInfLines.cartan_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:59.529619+00:00
 -- url     : https://prove2.me/theorems/21b23a64-aae6-52c2-801e-37dad0b6b35a

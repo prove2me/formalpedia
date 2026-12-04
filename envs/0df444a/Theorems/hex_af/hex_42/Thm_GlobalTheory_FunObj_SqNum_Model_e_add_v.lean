@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_42.Thm_GlobalTheory_FunObj_SqNum_Model_e_add_v
 -- name    : GlobalTheory.FunObj.SqNum.Model.e_add_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:51.171746+00:00
 -- url     : https://prove2.me/theorems/af4201b5-2dcf-592f-88a2-34e4dd5459fe

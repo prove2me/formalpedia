@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2d.Thm_GlobalTheory_ArchLineAct_at_archLift
 -- name    : GlobalTheory.ArchLineAct.at_archLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:00.157697+00:00
 -- url     : https://prove2.me/theorems/512d9250-1ed1-5787-8c19-c4acd83276d7

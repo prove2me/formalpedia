@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_97.Thm_GlobalTheory_ArcCoeffAt_coeff_evR_eq_fj_anLie
 -- name    : GlobalTheory.ArcCoeffAt.coeff_evR_eq_fj_anLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:36:04.919764+00:00
 -- url     : https://prove2.me/theorems/3397cf47-83b2-510f-91aa-ae748ee0f7fe

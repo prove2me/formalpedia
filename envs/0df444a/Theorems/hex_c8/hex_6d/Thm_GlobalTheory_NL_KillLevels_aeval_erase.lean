@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6d.Thm_GlobalTheory_NL_KillLevels_aeval_erase
 -- name    : GlobalTheory.NL.KillLevels.aeval_erase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:24.958175+00:00
 -- url     : https://prove2.me/theorems/c86d3d32-0309-5670-9422-aea0e59dc151

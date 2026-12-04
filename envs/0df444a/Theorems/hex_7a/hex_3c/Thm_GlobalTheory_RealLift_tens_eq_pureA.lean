@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3c.Thm_GlobalTheory_RealLift_tens_eq_pureA
 -- name    : GlobalTheory.RealLift.tens_eq_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:58.351515+00:00
 -- url     : https://prove2.me/theorems/7a3c851e-bc3f-543e-8e3c-907706c37d5b

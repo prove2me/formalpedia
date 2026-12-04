@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8b.Thm_GlobalTheory_LCIntegralField_integral_eq_sum
 -- name    : GlobalTheory.LCIntegralField.integral_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:45:07.988461+00:00
 -- url     : https://prove2.me/theorems/048b7cf5-cba5-5442-a461-6bc27a2f0e93

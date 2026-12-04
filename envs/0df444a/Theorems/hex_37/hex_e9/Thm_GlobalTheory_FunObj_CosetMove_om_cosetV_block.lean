@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e9.Thm_GlobalTheory_FunObj_CosetMove_om_cosetV_block
 -- name    : GlobalTheory.FunObj.CosetMove.om_cosetV_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:14:19.815435+00:00
 -- url     : https://prove2.me/theorems/37e94795-4617-59ff-9b7f-be68a5acec8e

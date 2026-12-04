@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d2.Thm_GlobalTheory_FiltrationJumpMultiplicity_finsum_multV_neg
 -- name    : GlobalTheory.FiltrationJumpMultiplicity.finsum_multV_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:49:27.629952+00:00
 -- url     : https://prove2.me/theorems/23d2bcf0-744d-5041-9bfe-d31187b422ae

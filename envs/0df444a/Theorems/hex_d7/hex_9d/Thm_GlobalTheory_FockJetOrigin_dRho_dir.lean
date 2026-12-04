@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9d.Thm_GlobalTheory_FockJetOrigin_dRho_dir
 -- name    : GlobalTheory.FockJetOrigin.dRho_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:55:49.972184+00:00
 -- url     : https://prove2.me/theorems/d79db9d2-f076-522d-b4cf-1dbc09eec5b4

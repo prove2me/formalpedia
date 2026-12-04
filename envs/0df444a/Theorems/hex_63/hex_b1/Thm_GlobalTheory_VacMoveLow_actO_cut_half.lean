@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b1.Thm_GlobalTheory_VacMoveLow_actO_cut_half
 -- name    : GlobalTheory.VacMoveLow.actO_cut_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:44.774118+00:00
 -- url     : https://prove2.me/theorems/63b1ae72-4a82-5d30-b8ae-8580c6e8ffcc

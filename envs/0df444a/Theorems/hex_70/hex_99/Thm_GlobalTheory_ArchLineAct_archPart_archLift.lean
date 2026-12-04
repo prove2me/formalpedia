@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_99.Thm_GlobalTheory_ArchLineAct_archPart_archLift
 -- name    : GlobalTheory.ArchLineAct.archPart_archLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:08.406481+00:00
 -- url     : https://prove2.me/theorems/7099e94f-a9ef-51ff-bcbb-8896233089be

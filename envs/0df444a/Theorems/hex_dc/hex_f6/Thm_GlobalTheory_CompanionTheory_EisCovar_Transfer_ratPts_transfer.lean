@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f6.Thm_GlobalTheory_CompanionTheory_EisCovar_Transfer_ratPts_transfer
 -- name    : GlobalTheory.CompanionTheory.EisCovar.Transfer.ratPts_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:43:13.43378+00:00
 -- url     : https://prove2.me/theorems/dcf62fb2-aaa8-5297-8076-2695b3e36e02

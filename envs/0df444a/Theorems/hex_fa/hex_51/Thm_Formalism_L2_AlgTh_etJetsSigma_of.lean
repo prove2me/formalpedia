@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_51.Thm_Formalism_L2_AlgTh_etJetsSigma_of
 -- name    : Formalism.L2.AlgTh.etJetsSigma_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:42:09.344101+00:00
 -- url     : https://prove2.me/theorems/fa51cd61-a4b7-580c-9529-dcdd4e8ad902

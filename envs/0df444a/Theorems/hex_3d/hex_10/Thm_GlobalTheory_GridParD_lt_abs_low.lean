@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_10.Thm_GlobalTheory_GridParD_lt_abs_low
 -- name    : GlobalTheory.GridParD.lt_abs_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:26.304553+00:00
 -- url     : https://prove2.me/theorems/3d10d9df-483a-5338-ba61-412fef32beef

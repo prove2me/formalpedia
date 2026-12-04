@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_43.Thm_GlobalTheory_TensorTrace_inner_eq_zero_of_mem_closure_span
 -- name    : GlobalTheory.TensorTrace.inner_eq_zero_of_mem_closure_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:26:30.711108+00:00
 -- url     : https://prove2.me/theorems/d443ccd0-76e2-5b37-a81e-67aa019f0d8a

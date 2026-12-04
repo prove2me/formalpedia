@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_08.Thm_GlobalTheory_HeckeLiftN_tSet_eq_of_unif
 -- name    : GlobalTheory.HeckeLiftN.tSet_eq_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:29.749556+00:00
 -- url     : https://prove2.me/theorems/a40868cd-b4a3-5fe1-b29e-0d15ee5b1c31

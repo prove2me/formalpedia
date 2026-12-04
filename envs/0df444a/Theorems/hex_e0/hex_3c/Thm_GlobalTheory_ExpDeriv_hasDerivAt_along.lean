@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3c.Thm_GlobalTheory_ExpDeriv_hasDerivAt_along
 -- name    : GlobalTheory.ExpDeriv.hasDerivAt_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:46:38.062146+00:00
 -- url     : https://prove2.me/theorems/e03c3e34-09db-5521-9e8a-a6182302c38e

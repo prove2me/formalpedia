@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1b.Thm_GlobalTheory_ArchTens_sum_placeSz_le
 -- name    : GlobalTheory.ArchTens.sum_placeSz_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:09.344619+00:00
 -- url     : https://prove2.me/theorems/de1bf07d-88fe-5621-a085-737f618c2a8e

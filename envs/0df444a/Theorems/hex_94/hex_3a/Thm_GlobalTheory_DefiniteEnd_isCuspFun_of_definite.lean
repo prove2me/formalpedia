@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3a.Thm_GlobalTheory_DefiniteEnd_isCuspFun_of_definite
 -- name    : GlobalTheory.DefiniteEnd.isCuspFun_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:22.565494+00:00
 -- url     : https://prove2.me/theorems/943a51a3-6b7d-5277-bd51-c050faa54764

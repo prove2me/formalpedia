@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_69.Thm_GlobalTheory_FinMeasEq_locallyCompactSpace_GfC
 -- name    : GlobalTheory.FinMeasEq.locallyCompactSpace_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:29.492635+00:00
 -- url     : https://prove2.me/theorems/086956b0-1969-5dc5-bca5-a88550c0e9da

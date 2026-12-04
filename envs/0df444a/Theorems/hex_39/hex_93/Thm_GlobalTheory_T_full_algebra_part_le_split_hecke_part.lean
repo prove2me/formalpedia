@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_93.Thm_GlobalTheory_T_full_algebra_part_le_split_hecke_part
 -- name    : GlobalTheory.T.full_algebra_part_le_split_hecke_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:19:31.678952+00:00
 -- url     : https://prove2.me/theorems/3993725d-2cdd-5c78-91fa-51d50db4a42f

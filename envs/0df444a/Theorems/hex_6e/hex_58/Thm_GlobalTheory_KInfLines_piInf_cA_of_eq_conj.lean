@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_58.Thm_GlobalTheory_KInfLines_piInf_cA_of_eq_conj
 -- name    : GlobalTheory.KInfLines.piInf_cA_of_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:48.593186+00:00
 -- url     : https://prove2.me/theorems/6e585207-556d-5983-8c31-88db09bc5274

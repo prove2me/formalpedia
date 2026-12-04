@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7b.Thm_GlobalTheory_FlagZ_inv_mul_apply_eq_zero_of_minor
 -- name    : GlobalTheory.FlagZ.inv_mul_apply_eq_zero_of_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:34.875688+00:00
 -- url     : https://prove2.me/theorems/2b7b0779-76cd-5e0c-b701-9b5db1752f18

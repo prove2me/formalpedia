@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_2d.Thm_GlobalTheory_CompanionTheory_ThTot_ProductTheta_halfTr_add
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProductTheta.halfTr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:33.02551+00:00
 -- url     : https://prove2.me/theorems/e12d2b92-3b97-5912-b5ac-4ce64b54ff3c

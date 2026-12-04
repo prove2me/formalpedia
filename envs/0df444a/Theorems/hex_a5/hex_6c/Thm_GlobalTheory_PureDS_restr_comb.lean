@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6c.Thm_GlobalTheory_PureDS_restr_comb
 -- name    : GlobalTheory.PureDS.restr_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:16:22.99204+00:00
 -- url     : https://prove2.me/theorems/a56cb9c7-1537-5409-9169-3224cf606709

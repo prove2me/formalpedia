@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_00.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_z_half
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.z_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:14.292001+00:00
 -- url     : https://prove2.me/theorems/2a00d3dd-da2a-5f29-801c-a4b27db0e837

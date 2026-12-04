@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3b.Thm_CompanionTheory_D_Upq_Coef_fdegHpk_gap
 -- name    : CompanionTheory.D.Upq.Coef.fdegHpk_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:12:05.68007+00:00
 -- url     : https://prove2.me/theorems/033b9ece-da36-5f91-9fd6-9551eb7acf68

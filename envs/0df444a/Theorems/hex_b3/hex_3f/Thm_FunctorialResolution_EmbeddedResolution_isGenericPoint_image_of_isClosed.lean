@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3f.Thm_FunctorialResolution_EmbeddedResolution_isGenericPoint_image_of_isClosed
 -- name    : FunctorialResolution.EmbeddedResolution.isGenericPoint_image_of_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:40:45.217052+00:00
 -- url     : https://prove2.me/theorems/b33f2fa8-5682-5f71-9ae0-c614de7e844f

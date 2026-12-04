@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c8.Thm_GlobalTheory_FlipIntegrand_pde_ne_q_of_setting
 -- name    : GlobalTheory.FlipIntegrand.pde_ne_q_of_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:00.116809+00:00
 -- url     : https://prove2.me/theorems/fdc8840a-4c3b-5055-8dbf-b69020f1439d

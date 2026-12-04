@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_91.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_sigR_halfR
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.sigR_halfR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:03.839379+00:00
 -- url     : https://prove2.me/theorems/39911c49-f364-54fa-ba00-94740fe9bd4d

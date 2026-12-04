@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_88.Thm_GlobalTheory_H1fGeneratorsAlt_finite_Z1fT_of
 -- name    : GlobalTheory.H1fGeneratorsAlt.finite_Z1fT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:02:14.85935+00:00
 -- url     : https://prove2.me/theorems/428876cb-8b4c-5373-9218-58efd083a4df

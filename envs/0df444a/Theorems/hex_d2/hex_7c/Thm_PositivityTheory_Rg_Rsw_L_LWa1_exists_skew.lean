@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7c.Thm_PositivityTheory_Rg_Rsw_L_LWa1_exists_skew
 -- name    : PositivityTheory.Rg.Rsw.L.LWa1.exists_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:09.188132+00:00
 -- url     : https://prove2.me/theorems/d27c71c5-22a7-5261-bfe6-65b5817faa75

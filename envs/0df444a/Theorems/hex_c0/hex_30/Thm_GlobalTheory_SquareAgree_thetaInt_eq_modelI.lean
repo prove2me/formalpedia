@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_30.Thm_GlobalTheory_SquareAgree_thetaInt_eq_modelI
 -- name    : GlobalTheory.SquareAgree.thetaInt_eq_modelI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:44:07.375765+00:00
 -- url     : https://prove2.me/theorems/c030ad4b-a1b8-5552-91db-721b1ac09c39

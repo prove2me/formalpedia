@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LiftFormsMainTerm_lab_base
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LiftFormsMainTerm.lab_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:37:18.722565+00:00
 -- url     : https://prove2.me/theorems/dd7ee34a-1582-508e-b8f7-7bb5104cc455

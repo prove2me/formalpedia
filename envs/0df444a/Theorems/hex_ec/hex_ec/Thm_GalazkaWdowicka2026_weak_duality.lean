@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ec.Thm_GalazkaWdowicka2026_weak_duality
 -- name    : GalazkaWdowicka2026.weak_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T12:44:33.110056+00:00
 -- url     : https://prove2.me/theorems/ececaefe-0bc4-566f-9202-ade676fb8b71

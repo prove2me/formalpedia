@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_08.Thm_GlobalTheory_HeisSplit_schr_add_of_orth
 -- name    : GlobalTheory.HeisSplit.schr_add_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:37.11465+00:00
 -- url     : https://prove2.me/theorems/b808fa36-e9e3-51bf-897d-40f813113f13

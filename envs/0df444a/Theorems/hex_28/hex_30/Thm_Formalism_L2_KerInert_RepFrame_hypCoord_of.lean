@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_30.Thm_Formalism_L2_KerInert_RepFrame_hypCoord_of
 -- name    : Formalism.L2.KerInert.RepFrame.hypCoord_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:55.725282+00:00
 -- url     : https://prove2.me/theorems/28304e9f-40b6-5c45-be47-0b8ab7dc4f0e

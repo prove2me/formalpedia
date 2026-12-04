@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fd.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_det_gr_change
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.det_gr_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:13:31.71592+00:00
 -- url     : https://prove2.me/theorems/d1fd31c7-3047-532a-bcf0-ba9b414cc486

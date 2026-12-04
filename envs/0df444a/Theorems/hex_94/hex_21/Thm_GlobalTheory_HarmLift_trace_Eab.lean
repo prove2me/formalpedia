@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_21.Thm_GlobalTheory_HarmLift_trace_Eab
 -- name    : GlobalTheory.HarmLift.trace_Eab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:43:45.354538+00:00
 -- url     : https://prove2.me/theorems/9421c770-3e15-5f18-be69-60fd19da96e2

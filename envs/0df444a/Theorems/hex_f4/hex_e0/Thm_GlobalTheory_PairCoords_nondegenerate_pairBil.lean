@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e0.Thm_GlobalTheory_PairCoords_nondegenerate_pairBil
 -- name    : GlobalTheory.PairCoords.nondegenerate_pairBil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:51:18.581674+00:00
 -- url     : https://prove2.me/theorems/f4e0c09c-d6b8-5d1d-b588-e16e85828311

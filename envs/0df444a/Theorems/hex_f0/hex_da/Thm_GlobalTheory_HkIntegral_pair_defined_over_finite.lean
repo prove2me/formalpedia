@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_da.Thm_GlobalTheory_HkIntegral_pair_defined_over_finite
 -- name    : GlobalTheory.HkIntegral.pair_defined_over_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:34.068723+00:00
 -- url     : https://prove2.me/theorems/f0da5524-9e0c-587c-956e-bf8fc1c64d5c

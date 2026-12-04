@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5f.Thm_GlobalTheory_SWQ_FinAnnih_isCompact_intAd
 -- name    : GlobalTheory.SWQ.FinAnnih.isCompact_intAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:37.053468+00:00
 -- url     : https://prove2.me/theorems/cb5f1daa-b8c1-5fc4-a420-619dcd00a934

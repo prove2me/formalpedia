@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_19.Thm_PositivityTheory_SiegelWeilFormula_Gen_WL_det_mul_eq_zero_of_lt
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.WL.det_mul_eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:10.236483+00:00
 -- url     : https://prove2.me/theorems/95198e45-e04e-5372-a80c-c7f5dc6fb6c6

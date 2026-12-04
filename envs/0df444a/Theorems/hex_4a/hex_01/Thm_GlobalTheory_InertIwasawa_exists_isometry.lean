@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_01.Thm_GlobalTheory_InertIwasawa_exists_isometry
 -- name    : GlobalTheory.InertIwasawa.exists_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:13.229365+00:00
 -- url     : https://prove2.me/theorems/4a01a322-98d3-502e-950a-1884a0b2463f

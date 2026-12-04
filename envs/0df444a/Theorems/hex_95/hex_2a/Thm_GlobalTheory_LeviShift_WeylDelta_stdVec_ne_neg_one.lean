@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2a.Thm_GlobalTheory_LeviShift_WeylDelta_stdVec_ne_neg_one
 -- name    : GlobalTheory.LeviShift.WeylDelta.stdVec_ne_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:44:22.207013+00:00
 -- url     : https://prove2.me/theorems/952abbd2-4138-5d1e-902c-cab6a26826dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1c.Thm_GlobalTheory_CompanionTheory_OrbUniq_uniq_of_trans
 -- name    : GlobalTheory.CompanionTheory.OrbUniq.uniq_of_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:19.631029+00:00
 -- url     : https://prove2.me/theorems/ec1c31f5-8033-5ba9-ad33-175959cc0c59

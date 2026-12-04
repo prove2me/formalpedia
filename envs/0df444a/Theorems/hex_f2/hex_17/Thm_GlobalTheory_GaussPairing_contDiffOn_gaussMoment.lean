@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_17.Thm_GlobalTheory_GaussPairing_contDiffOn_gaussMoment
 -- name    : GlobalTheory.GaussPairing.contDiffOn_gaussMoment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:07:32.995681+00:00
 -- url     : https://prove2.me/theorems/f21785d3-4121-5e8a-a1df-d585a732c670

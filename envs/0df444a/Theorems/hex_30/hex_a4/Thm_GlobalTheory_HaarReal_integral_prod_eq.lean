@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a4.Thm_GlobalTheory_HaarReal_integral_prod_eq
 -- name    : GlobalTheory.HaarReal.integral_prod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:43:14.293955+00:00
 -- url     : https://prove2.me/theorems/30a42958-0ada-5738-b21a-fa9d13981ea2

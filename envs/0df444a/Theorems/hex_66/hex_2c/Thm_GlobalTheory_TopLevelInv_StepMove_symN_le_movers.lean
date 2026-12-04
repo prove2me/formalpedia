@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_2c.Thm_GlobalTheory_TopLevelInv_StepMove_symN_le_movers
 -- name    : GlobalTheory.TopLevelInv.StepMove.symN_le_movers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:42:10.603313+00:00
 -- url     : https://prove2.me/theorems/662cc05e-fcc6-5015-b8af-d9c588cbddbe

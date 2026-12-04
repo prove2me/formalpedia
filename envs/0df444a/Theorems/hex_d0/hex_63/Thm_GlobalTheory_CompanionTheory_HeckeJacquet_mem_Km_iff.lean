@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_63.Thm_GlobalTheory_CompanionTheory_HeckeJacquet_mem_Km_iff
 -- name    : GlobalTheory.CompanionTheory.HeckeJacquet.mem_Km_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:11:56.899479+00:00
 -- url     : https://prove2.me/theorems/d063a7e3-b233-5c11-b2fc-dd6e09eb2ace

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ef.Thm_GlobalTheory_HilbertLevels_aniso
 -- name    : GlobalTheory.HilbertLevels.aniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:29:40.530614+00:00
 -- url     : https://prove2.me/theorems/0eefa3c3-282e-55d5-ba01-dc0db82dee62

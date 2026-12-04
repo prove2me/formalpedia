@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_12.Thm_GlobalTheory_Hk3_HoweG_gramDiff_entry_int
 -- name    : GlobalTheory.Hk3.HoweG.gramDiff_entry_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:32.660684+00:00
 -- url     : https://prove2.me/theorems/45122bf0-b04d-5c17-a21f-37050b3957db

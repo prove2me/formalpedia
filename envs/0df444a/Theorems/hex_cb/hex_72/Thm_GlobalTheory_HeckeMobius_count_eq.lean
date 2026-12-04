@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_72.Thm_GlobalTheory_HeckeMobius_count_eq
 -- name    : GlobalTheory.HeckeMobius.count_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:24:09.899358+00:00
 -- url     : https://prove2.me/theorems/cb724ae6-3277-5a0d-8572-9f7019b4fe5b

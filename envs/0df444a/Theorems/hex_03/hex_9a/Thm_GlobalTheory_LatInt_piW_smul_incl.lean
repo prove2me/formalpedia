@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9a.Thm_GlobalTheory_LatInt_piW_smul_incl
 -- name    : GlobalTheory.LatInt.piW_smul_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:43:59.529483+00:00
 -- url     : https://prove2.me/theorems/039a09e2-64c2-5c89-b833-67a44d056e52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2d.Thm_Formalism_L2_SG_Pf_LocUnramB_kkOrb_eq
 -- name    : Formalism.L2.SG.Pf.LocUnramB.kkOrb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:32:58.223006+00:00
 -- url     : https://prove2.me/theorems/b42de0fc-5d66-5d12-8a34-6dc96dd3895d

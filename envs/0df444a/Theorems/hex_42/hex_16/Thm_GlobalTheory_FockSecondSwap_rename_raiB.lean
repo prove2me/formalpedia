@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_16.Thm_GlobalTheory_FockSecondSwap_rename_raiB
 -- name    : GlobalTheory.FockSecondSwap.rename_raiB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:37:59.352399+00:00
 -- url     : https://prove2.me/theorems/42167a3e-7bdd-552c-8b79-9c6e3b143367

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c3.Thm_GlobalTheory_NL_LatFil_crd_sum_tmul
 -- name    : GlobalTheory.NL.LatFil.crd_sum_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:41.801478+00:00
 -- url     : https://prove2.me/theorems/b9c33166-8c97-5edb-8c42-6876598fcbfe

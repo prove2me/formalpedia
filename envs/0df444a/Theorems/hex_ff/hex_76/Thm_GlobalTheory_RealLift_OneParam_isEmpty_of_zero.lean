@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_76.Thm_GlobalTheory_RealLift_OneParam_isEmpty_of_zero
 -- name    : GlobalTheory.RealLift.OneParam.isEmpty_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:46.073477+00:00
 -- url     : https://prove2.me/theorems/ff76f082-fdeb-5c2b-a812-f7ea76fdc085

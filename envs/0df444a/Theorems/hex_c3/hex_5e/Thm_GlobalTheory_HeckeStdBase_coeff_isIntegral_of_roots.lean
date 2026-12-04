@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5e.Thm_GlobalTheory_HeckeStdBase_coeff_isIntegral_of_roots
 -- name    : GlobalTheory.HeckeStdBase.coeff_isIntegral_of_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:37.692865+00:00
 -- url     : https://prove2.me/theorems/c35e2720-a9eb-58a0-bb54-f015e22de52d

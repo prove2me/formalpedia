@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8c.Thm_GlobalTheory_T_lattice_levels_neighbourhood_basis
 -- name    : GlobalTheory.T.lattice_levels_neighbourhood_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:33.755876+00:00
 -- url     : https://prove2.me/theorems/9e8c97e3-896a-548f-a165-976fc66476b0

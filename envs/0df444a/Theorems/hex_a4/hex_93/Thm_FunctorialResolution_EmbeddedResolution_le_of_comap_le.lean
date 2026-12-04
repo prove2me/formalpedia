@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_93.Thm_FunctorialResolution_EmbeddedResolution_le_of_comap_le
 -- name    : FunctorialResolution.EmbeddedResolution.le_of_comap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:33:48.858045+00:00
 -- url     : https://prove2.me/theorems/a49301b1-6da3-5b0e-8b22-89609208370e

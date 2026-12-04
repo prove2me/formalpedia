@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_37.Thm_GlobalTheory_DefU_Inert_locU_equiv
 -- name    : GlobalTheory.DefU.Inert.locU_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:35:17.365379+00:00
 -- url     : https://prove2.me/theorems/32375b84-36b6-5ed9-a0dc-a2786ecf9935

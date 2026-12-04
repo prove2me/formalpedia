@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d7.Thm_GlobalTheory_SmoothAverage_continuous_pr
 -- name    : GlobalTheory.SmoothAverage.continuous_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:16.3714+00:00
 -- url     : https://prove2.me/theorems/7fd799f7-5720-50cf-bc99-0c1c4321b09d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_db.Thm_GlobalTheory_HeisDer_evH_invOf_two
 -- name    : GlobalTheory.HeisDer.evH_invOf_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:44:39.496995+00:00
 -- url     : https://prove2.me/theorems/e8dbc819-5464-5e88-a24e-c1936541ed61

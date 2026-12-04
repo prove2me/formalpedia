@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_53.Thm_Formalism_L2_KerInert_WAP_local_step
 -- name    : Formalism.L2.KerInert.WAP.local_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:55:48.269478+00:00
 -- url     : https://prove2.me/theorems/9253ebb6-2a44-5beb-9630-21e9ef3ddacb

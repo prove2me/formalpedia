@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_49.Thm_PositivityTheory_Rg_Sw_Glob_splitTau
 -- name    : PositivityTheory.Rg.Sw.Glob.splitTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:09.794573+00:00
 -- url     : https://prove2.me/theorems/26494a12-a500-5dd6-a8b5-696b22745109

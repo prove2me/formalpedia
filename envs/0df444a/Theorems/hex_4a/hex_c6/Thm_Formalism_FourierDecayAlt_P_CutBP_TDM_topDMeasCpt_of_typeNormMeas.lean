@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c6.Thm_Formalism_FourierDecayAlt_P_CutBP_TDM_topDMeasCpt_of_typeNormMeas
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TDM.topDMeasCpt_of_typeNormMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:00:39.828803+00:00
 -- url     : https://prove2.me/theorems/4ac6e700-18af-5db8-83d0-8c9b63d7e721

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ae.Thm_GlobalTheory_T_frameNorms_continuousOn_smoothChart
 -- name    : GlobalTheory.T.frameNorms_continuousOn_smoothChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:16:14.788749+00:00
 -- url     : https://prove2.me/theorems/beaea993-05cd-541a-876d-6578105d2e8c

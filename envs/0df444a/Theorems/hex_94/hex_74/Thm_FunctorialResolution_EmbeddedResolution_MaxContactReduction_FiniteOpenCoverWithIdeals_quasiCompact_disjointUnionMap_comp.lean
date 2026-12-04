@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_74.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_quasiCompact_disjointUnionMap_comp
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactReduction.FiniteOpenCoverWithIdeals.quasiCompact_disjointUnionMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:41.978249+00:00
 -- url     : https://prove2.me/theorems/947481fb-9a40-57d6-8185-74a1d9c57c00

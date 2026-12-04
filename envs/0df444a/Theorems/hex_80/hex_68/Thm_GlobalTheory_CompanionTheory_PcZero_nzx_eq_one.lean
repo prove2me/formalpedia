@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_68.Thm_GlobalTheory_CompanionTheory_PcZero_nzx_eq_one
 -- name    : GlobalTheory.CompanionTheory.PcZero.nzx_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:07:02.070505+00:00
 -- url     : https://prove2.me/theorems/80680feb-c584-55d6-afa7-c2472a53c390

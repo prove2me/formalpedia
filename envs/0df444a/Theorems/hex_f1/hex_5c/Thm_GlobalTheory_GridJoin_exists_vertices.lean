@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5c.Thm_GlobalTheory_GridJoin_exists_vertices
 -- name    : GlobalTheory.GridJoin.exists_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:08:36.358571+00:00
 -- url     : https://prove2.me/theorems/f15c7b74-73d8-5456-a5ee-87e82f66fd05

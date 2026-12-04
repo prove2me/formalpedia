@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ac.Thm_GlobalTheory_IsotypicTrace_hasSum_copy
 -- name    : GlobalTheory.IsotypicTrace.hasSum_copy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:17:06.917888+00:00
 -- url     : https://prove2.me/theorems/26acb46f-e209-541e-9f8d-5476d71bb736

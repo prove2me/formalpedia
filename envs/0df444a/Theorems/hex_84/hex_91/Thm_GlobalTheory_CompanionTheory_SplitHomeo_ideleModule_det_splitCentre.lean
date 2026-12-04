@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_91.Thm_GlobalTheory_CompanionTheory_SplitHomeo_ideleModule_det_splitCentre
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.ideleModule_det_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:40:15.105817+00:00
 -- url     : https://prove2.me/theorems/8491028e-72a5-5c38-ac63-c9f71cb59a8e

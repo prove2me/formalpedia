@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_dc.Thm_GlobalTheory_CompanionTheory_LieCurve_hasDerivAt_exp
 -- name    : GlobalTheory.CompanionTheory.LieCurve.hasDerivAt_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:35:25.120324+00:00
 -- url     : https://prove2.me/theorems/d8dc7c8d-6c4f-5f12-892e-671bc3bd9297

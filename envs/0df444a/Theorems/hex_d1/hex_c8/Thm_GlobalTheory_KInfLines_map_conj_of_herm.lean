@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c8.Thm_GlobalTheory_KInfLines_map_conj_of_herm
 -- name    : GlobalTheory.KInfLines.map_conj_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:34:57.558487+00:00
 -- url     : https://prove2.me/theorems/d1c8a4d9-3419-5dbd-a5b5-99aa321c3ccd

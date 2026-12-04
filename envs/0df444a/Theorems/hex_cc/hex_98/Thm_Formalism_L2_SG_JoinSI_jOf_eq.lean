@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_98.Thm_Formalism_L2_SG_JoinSI_jOf_eq
 -- name    : Formalism.L2.SG.JoinSI.jOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:01:03.377158+00:00
 -- url     : https://prove2.me/theorems/cc981d21-b039-541f-b594-bfd8daa009f0

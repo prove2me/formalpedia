@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_85.Thm_GlobalTheory_CompanionTheory_SW_QuadMaxIdeal_map_mem
 -- name    : GlobalTheory.CompanionTheory.SW.QuadMaxIdeal.map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:06:09.915459+00:00
 -- url     : https://prove2.me/theorems/d985a9dd-0e88-5b05-b46b-f2c4233c9e75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0c.Thm_GlobalTheory_CompanionTheory_RswNoFrame_map_one_tmul
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.map_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:16.730561+00:00
 -- url     : https://prove2.me/theorems/be0c2093-46a5-5acc-8bc8-8ab4cdc6a5fc

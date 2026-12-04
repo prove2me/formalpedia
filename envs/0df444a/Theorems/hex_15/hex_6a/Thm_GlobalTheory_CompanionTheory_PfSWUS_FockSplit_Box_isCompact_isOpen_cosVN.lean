@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6a.Thm_GlobalTheory_CompanionTheory_PfSWUS_FockSplit_Box_isCompact_isOpen_cosVN
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.FockSplit.Box.isCompact_isOpen_cosVN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:52:39.385266+00:00
 -- url     : https://prove2.me/theorems/156aebbc-7e21-5a0d-a1c8-d1a0368882ef

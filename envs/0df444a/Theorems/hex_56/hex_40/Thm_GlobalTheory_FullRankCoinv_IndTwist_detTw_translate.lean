@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_40.Thm_GlobalTheory_FullRankCoinv_IndTwist_detTw_translate
 -- name    : GlobalTheory.FullRankCoinv.IndTwist.detTw_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:59.512643+00:00
 -- url     : https://prove2.me/theorems/56403a66-2a38-5207-8cd4-edd09cf8f74a

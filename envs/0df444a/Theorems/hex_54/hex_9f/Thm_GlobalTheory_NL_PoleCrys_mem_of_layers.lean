@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9f.Thm_GlobalTheory_NL_PoleCrys_mem_of_layers
 -- name    : GlobalTheory.NL.PoleCrys.mem_of_layers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:37:22.913687+00:00
 -- url     : https://prove2.me/theorems/549f1c2c-daa6-5bcb-a451-a7ad506697d8

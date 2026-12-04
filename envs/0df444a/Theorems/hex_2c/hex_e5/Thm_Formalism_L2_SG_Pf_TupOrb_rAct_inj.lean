@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e5.Thm_Formalism_L2_SG_Pf_TupOrb_rAct_inj
 -- name    : Formalism.L2.SG.Pf.TupOrb.rAct_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:04:58.981409+00:00
 -- url     : https://prove2.me/theorems/2ce5444e-b7d6-5a88-893d-f8728ae9bbc6

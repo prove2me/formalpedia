@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_56.Thm_GlobalTheory_RegularGamma_charpoly_mul_alpha
 -- name    : GlobalTheory.RegularGamma.charpoly_mul_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:14:45.068041+00:00
 -- url     : https://prove2.me/theorems/e456fc1a-5c69-5eaa-879e-f82362a4504f

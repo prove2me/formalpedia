@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_86.Thm_GlobalTheory_T_exists_clopen_locus_torsionSections_heckeKernel
 -- name    : GlobalTheory.T.exists_clopen_locus_torsionSections_heckeKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:19.461748+00:00
 -- url     : https://prove2.me/theorems/34867f64-cc3a-59af-8112-e9ad101d046b

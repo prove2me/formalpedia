@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d1.Thm_GlobalTheory_T_shear_pushforward_hermitian_measure
 -- name    : GlobalTheory.T.shear_pushforward_hermitian_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:19.375426+00:00
 -- url     : https://prove2.me/theorems/d6d12540-704e-5e9e-90d9-99404973b052

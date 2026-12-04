@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ab.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_trace_inner_mul
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.trace_inner_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:02:07.112482+00:00
 -- url     : https://prove2.me/theorems/4babf91b-91fe-5184-b8e4-44531c8c0449

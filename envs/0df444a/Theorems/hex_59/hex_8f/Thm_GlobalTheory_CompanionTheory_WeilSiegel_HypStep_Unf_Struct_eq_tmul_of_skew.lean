@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8f.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_eq_tmul_of_skew
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.eq_tmul_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:29:12.829707+00:00
 -- url     : https://prove2.me/theorems/598fe67f-6518-5493-a4a1-45c07fa36729

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c8.Thm_GlobalTheory_FunObj_count_rowId
 -- name    : GlobalTheory.FunObj.count_rowId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:03:08.579893+00:00
 -- url     : https://prove2.me/theorems/cfc82c23-d209-5a24-affb-4fa59afbbd81

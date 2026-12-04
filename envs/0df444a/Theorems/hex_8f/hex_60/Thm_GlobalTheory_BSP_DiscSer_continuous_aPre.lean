@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_60.Thm_GlobalTheory_BSP_DiscSer_continuous_aPre
 -- name    : GlobalTheory.BSP.DiscSer.continuous_aPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:37.450259+00:00
 -- url     : https://prove2.me/theorems/8f602941-b6fd-54ac-8377-b9d0cb2bc455

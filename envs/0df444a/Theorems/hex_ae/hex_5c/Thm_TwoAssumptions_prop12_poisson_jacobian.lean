@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5c.Thm_TwoAssumptions_prop12_poisson_jacobian
 -- name    : TwoAssumptions.prop12_poisson_jacobian
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-22T23:24:11.523887+00:00
 -- url     : https://prove2.me/theorems/ae5c8436-ead0-46f0-8274-491c5ea5b59b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_eb.Thm_P2M_CompanionTheory_Lime_BM_wuDecayOfGap_holds__2564b89370d7
 -- name    : P2M_CompanionTheory_Lime_BM_wuDecayOfGap_holds__2564b89370d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:22:31.357912+00:00
 -- url     : https://prove2.me/theorems/afebf89d-3bee-5822-b18a-64fcafb2084e

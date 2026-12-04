@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9b.Thm_GlobalTheory_T_phase_continuous_unitary
 -- name    : GlobalTheory.T.phase_continuous_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:21:54.35+00:00
 -- url     : https://prove2.me/theorems/119bd03f-3132-5d35-8e9b-80d25d0a3f38

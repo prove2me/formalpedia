@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_34.Thm_Formalism_L2_DIV_C_X_gcm_mem_map_smul
 -- name    : Formalism.L2.DIV.C.X.gcm_mem_map_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:38.202515+00:00
 -- url     : https://prove2.me/theorems/ba34bd47-45bc-53b2-85c1-3eb318bdd1b7

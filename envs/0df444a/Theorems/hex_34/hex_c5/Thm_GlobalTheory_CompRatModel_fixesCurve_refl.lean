@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c5.Thm_GlobalTheory_CompRatModel_fixesCurve_refl
 -- name    : GlobalTheory.CompRatModel.fixesCurve_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:28.808633+00:00
 -- url     : https://prove2.me/theorems/34c5ef55-9d32-518c-93c7-563096cd8180

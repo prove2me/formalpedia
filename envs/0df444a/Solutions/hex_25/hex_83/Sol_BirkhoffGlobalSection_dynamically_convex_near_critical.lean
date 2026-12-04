@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BirkhoffGlobalSection.dynamically_convex_near_critical
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @caleb
 -- created : 2026-09-28T00:47:50.383387+00:00
 -- url     : https://prove2.me/submissions/67fb0f22-49dd-4ea2-bdee-b3dac2db4916
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_c4.hex_43.Thm_BirkhoffGlobalSection_saddle_center_neighborhood_transverse_winding
 import Theorems.hex_ce.hex_e3.Thm_BirkhoffGlobalSection_away_from_saddle_center_transverse_winding

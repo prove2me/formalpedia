@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_aa.Thm_GlobalTheory_InertiaRestrict_exists_den_integral
 -- name    : GlobalTheory.InertiaRestrict.exists_den_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:15:23.160578+00:00
 -- url     : https://prove2.me/theorems/03aae738-cb53-5556-a334-6c27a43cfad0

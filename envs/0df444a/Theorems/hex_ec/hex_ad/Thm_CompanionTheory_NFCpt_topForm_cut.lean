@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ad.Thm_CompanionTheory_NFCpt_topForm_cut
 -- name    : CompanionTheory.NFCpt.topForm_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:42:35.890478+00:00
 -- url     : https://prove2.me/theorems/ecad6e0a-9ed8-529a-8e0d-f4f7c1c5a490

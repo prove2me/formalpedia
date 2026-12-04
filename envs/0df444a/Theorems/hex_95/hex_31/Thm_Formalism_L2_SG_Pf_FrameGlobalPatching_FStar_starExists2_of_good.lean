@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_31.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_starExists2_of_good
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.starExists2_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:54:43.458009+00:00
 -- url     : https://prove2.me/theorems/9531f0db-5bc4-55c8-b367-f6d616a8c80f

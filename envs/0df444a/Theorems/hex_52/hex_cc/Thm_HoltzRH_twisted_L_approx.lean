@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_cc.Thm_HoltzRH_twisted_L_approx
 -- name    : HoltzRH.twisted_L_approx
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-04T14:10:43.064429+00:00
 -- url     : https://prove2.me/theorems/52cc99f5-1439-5c43-83b1-58beb04b41e5

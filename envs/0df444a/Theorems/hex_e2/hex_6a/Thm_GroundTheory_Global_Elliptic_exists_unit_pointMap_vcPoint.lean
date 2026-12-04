@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6a.Thm_GroundTheory_Global_Elliptic_exists_unit_pointMap_vcPoint
 -- name    : GroundTheory.Global.Elliptic.exists_unit_pointMap_vcPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:15:08.389859+00:00
 -- url     : https://prove2.me/theorems/e26a4747-7a1e-5a44-b778-ec0971953271

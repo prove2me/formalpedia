@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_37.Thm_GlobalTheory_RealLift_SteepHarm_fockAct2_Eab_apply
 -- name    : GlobalTheory.RealLift.SteepHarm.fockAct2_Eab_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:40:16.751893+00:00
 -- url     : https://prove2.me/theorems/093730d5-fdb5-5029-91db-c53db6b2cf4f

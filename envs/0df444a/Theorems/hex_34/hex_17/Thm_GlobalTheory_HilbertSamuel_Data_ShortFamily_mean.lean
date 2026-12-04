@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_17.Thm_GlobalTheory_HilbertSamuel_Data_ShortFamily_mean
 -- name    : GlobalTheory.HilbertSamuel.Data.ShortFamily.mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:18:00.615651+00:00
 -- url     : https://prove2.me/theorems/34171103-165b-53da-a792-59f5eb6a7ca0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_87.Thm_Formalism_FourierDecayAlt_P_CutBPEq_inCC_compSh
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.inCC_compSh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:56:33.810118+00:00
 -- url     : https://prove2.me/theorems/f387b2ac-03a6-5e9e-8455-86a4a68e6648

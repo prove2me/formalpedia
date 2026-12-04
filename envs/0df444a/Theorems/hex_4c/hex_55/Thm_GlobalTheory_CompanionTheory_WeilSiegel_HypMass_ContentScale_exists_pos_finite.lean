@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_55.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_ContentScale_exists_pos_finite
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.ContentScale.exists_pos_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:23:36.561386+00:00
 -- url     : https://prove2.me/theorems/4c5576f0-a497-5554-91de-cbdb16af8ab8

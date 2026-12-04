@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_69.Thm_GlobalTheory_ClassRegroup_finCl_regroup_prod
 -- name    : GlobalTheory.ClassRegroup.finCl_regroup_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:14:36.104782+00:00
 -- url     : https://prove2.me/theorems/1a69f80b-d748-52b6-b123-b0439ebe19f0

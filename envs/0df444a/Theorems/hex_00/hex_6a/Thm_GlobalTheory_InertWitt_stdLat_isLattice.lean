@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6a.Thm_GlobalTheory_InertWitt_stdLat_isLattice
 -- name    : GlobalTheory.InertWitt.stdLat_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:43:47.638276+00:00
 -- url     : https://prove2.me/theorems/006a8e6d-4d3c-5564-886c-6aeb58d5280b

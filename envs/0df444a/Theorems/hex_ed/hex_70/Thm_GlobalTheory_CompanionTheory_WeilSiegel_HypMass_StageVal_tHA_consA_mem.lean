@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_70.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_StageVal_tHA_consA_mem
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.StageVal.tHA_consA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:22:55.29684+00:00
 -- url     : https://prove2.me/theorems/ed702f19-2c7d-5666-a1f4-e70f4b5e16d6

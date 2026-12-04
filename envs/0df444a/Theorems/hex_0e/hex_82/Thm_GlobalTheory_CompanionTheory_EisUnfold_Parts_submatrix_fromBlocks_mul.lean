@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_82.Thm_GlobalTheory_CompanionTheory_EisUnfold_Parts_submatrix_fromBlocks_mul
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Parts.submatrix_fromBlocks_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:59:58.252237+00:00
 -- url     : https://prove2.me/theorems/0e82e4f5-89a3-585c-93be-25e646fa3bec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_58.Thm_GlobalTheory_Mem_Col2_TC_dtTied_true
 -- name    : GlobalTheory.Mem.Col2.TC.dtTied_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:13.966598+00:00
 -- url     : https://prove2.me/theorems/2658e6fd-f805-519c-a7ed-f7ce90141172

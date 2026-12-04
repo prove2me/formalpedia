@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a8.Thm_GlobalTheory_CompanionTheory_RCellInv_adj_gram
 -- name    : GlobalTheory.CompanionTheory.RCellInv.adj_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:31:14.784089+00:00
 -- url     : https://prove2.me/theorems/eaa8f32b-d8b0-5f67-8207-5ed80e17a3e8

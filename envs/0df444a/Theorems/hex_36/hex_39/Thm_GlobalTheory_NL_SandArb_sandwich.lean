@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_39.Thm_GlobalTheory_NL_SandArb_sandwich
 -- name    : GlobalTheory.NL.SandArb.sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:11:25.449363+00:00
 -- url     : https://prove2.me/theorems/36390772-de59-552d-91b7-42717a46ee0f

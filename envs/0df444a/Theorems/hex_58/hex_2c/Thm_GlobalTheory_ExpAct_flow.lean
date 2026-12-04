@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2c.Thm_GlobalTheory_ExpAct_flow
 -- name    : GlobalTheory.ExpAct.flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:58.405511+00:00
 -- url     : https://prove2.me/theorems/582ce9b7-aacf-5fc3-89fe-1f717aaf69aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_41.Thm_FunctorialResolution_EmbeddedResolution_controlledTransform_not_subset_support
 -- name    : FunctorialResolution.EmbeddedResolution.controlledTransform_not_subset_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:48.799625+00:00
 -- url     : https://prove2.me/theorems/98412cde-21bf-53f9-b44d-3dd08448b9cd

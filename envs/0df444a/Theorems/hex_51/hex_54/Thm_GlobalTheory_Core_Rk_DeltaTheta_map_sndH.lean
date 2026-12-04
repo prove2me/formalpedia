@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_54.Thm_GlobalTheory_Core_Rk_DeltaTheta_map_sndH
 -- name    : GlobalTheory.Core.Rk.DeltaTheta.map_sndH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:11.836484+00:00
 -- url     : https://prove2.me/theorems/5154e922-7c23-5f14-b2cd-c7f3752ec655

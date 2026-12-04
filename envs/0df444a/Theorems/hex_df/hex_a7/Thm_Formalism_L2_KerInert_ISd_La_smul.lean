@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a7.Thm_Formalism_L2_KerInert_ISd_La_smul
 -- name    : Formalism.L2.KerInert.ISd.La_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:14.075279+00:00
 -- url     : https://prove2.me/theorems/dfa7883e-a389-5310-9194-319fac261cb7

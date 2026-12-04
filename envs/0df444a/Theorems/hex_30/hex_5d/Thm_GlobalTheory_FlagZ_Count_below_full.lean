@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5d.Thm_GlobalTheory_FlagZ_Count_below_full
 -- name    : GlobalTheory.FlagZ.Count.below_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:34.523192+00:00
 -- url     : https://prove2.me/theorems/305d6347-2cc8-5169-8e9d-295fdd3bd84f

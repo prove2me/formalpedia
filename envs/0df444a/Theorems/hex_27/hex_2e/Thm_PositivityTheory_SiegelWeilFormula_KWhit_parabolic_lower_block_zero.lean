@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2e.Thm_PositivityTheory_SiegelWeilFormula_KWhit_parabolic_lower_block_zero
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.parabolic_lower_block_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:25:43.544223+00:00
 -- url     : https://prove2.me/theorems/272e6a24-f6b1-53ae-b8ce-9bf9d3dad63f

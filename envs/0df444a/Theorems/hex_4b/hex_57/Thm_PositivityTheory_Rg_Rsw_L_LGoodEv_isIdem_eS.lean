@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_57.Thm_PositivityTheory_Rg_Rsw_L_LGoodEv_isIdem_eS
 -- name    : PositivityTheory.Rg.Rsw.L.LGoodEv.isIdem_eS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:30:28.313897+00:00
 -- url     : https://prove2.me/theorems/4b570584-7259-5a7b-842f-f18dfceb0f26

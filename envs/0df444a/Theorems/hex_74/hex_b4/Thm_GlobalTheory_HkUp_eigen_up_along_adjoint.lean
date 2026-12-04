@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b4.Thm_GlobalTheory_HkUp_eigen_up_along_adjoint
 -- name    : GlobalTheory.HkUp.eigen_up_along_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:29:25.273508+00:00
 -- url     : https://prove2.me/theorems/74b453ed-5c38-52eb-972c-720852e20e7e

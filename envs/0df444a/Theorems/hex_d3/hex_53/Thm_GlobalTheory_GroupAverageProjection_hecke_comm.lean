@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_53.Thm_GlobalTheory_GroupAverageProjection_hecke_comm
 -- name    : GlobalTheory.GroupAverageProjection.hecke_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:43:59.988241+00:00
 -- url     : https://prove2.me/theorems/d35345ac-2cca-5837-b1d8-4946191dd4a0

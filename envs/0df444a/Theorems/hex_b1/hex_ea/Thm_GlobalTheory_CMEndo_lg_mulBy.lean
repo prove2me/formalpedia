@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ea.Thm_GlobalTheory_CMEndo_lg_mulBy
 -- name    : GlobalTheory.CMEndo.lg_mulBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:09:01.212503+00:00
 -- url     : https://prove2.me/theorems/b1ea1c2b-bcdb-50bd-a7a5-9000bf4115ba

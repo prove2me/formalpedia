@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a1.Thm_GlobalTheory_Vert_diffVanish_chiLenPic
 -- name    : GlobalTheory.Vert.diffVanish_chiLenPic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:07.449429+00:00
 -- url     : https://prove2.me/theorems/cea1c036-58da-5a1d-a35c-056f62316fa2

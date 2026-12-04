@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a9.Thm_FunctorialResolution_EmbeddedResolution_isPrime_map_C
 -- name    : FunctorialResolution.EmbeddedResolution.isPrime_map_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:50.998048+00:00
 -- url     : https://prove2.me/theorems/e9a90959-355c-58e7-b52c-1900d90ba3b4

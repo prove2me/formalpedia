@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_23.Thm_GlobalTheory_BSP_DiscSer_norm_le_of_aPre
 -- name    : GlobalTheory.BSP.DiscSer.norm_le_of_aPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:57:48.647876+00:00
 -- url     : https://prove2.me/theorems/4323194d-b385-5460-92f1-5d18df029d68

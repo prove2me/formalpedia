@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_51.Thm_GlobalTheory_CompanionTheory_FrameComplete_exists_dual
 -- name    : GlobalTheory.CompanionTheory.FrameComplete.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:10.47234+00:00
 -- url     : https://prove2.me/theorems/0151d0a0-afec-584b-b9cf-bdcfa4b0b466

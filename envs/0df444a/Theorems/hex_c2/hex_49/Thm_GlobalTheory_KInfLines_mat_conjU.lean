@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_49.Thm_GlobalTheory_KInfLines_mat_conjU
 -- name    : GlobalTheory.KInfLines.mat_conjU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:11.752398+00:00
 -- url     : https://prove2.me/theorems/c249ca24-ac3d-5ba9-ab55-ee672890902e

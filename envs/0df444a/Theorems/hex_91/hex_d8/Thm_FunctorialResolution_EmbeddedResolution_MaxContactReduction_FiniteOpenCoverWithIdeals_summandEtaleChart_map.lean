@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d8.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_summandEtaleChart_map
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactReduction.FiniteOpenCoverWithIdeals.summandEtaleChart_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:52.898731+00:00
 -- url     : https://prove2.me/theorems/91d86ce1-3909-5ef7-94b4-01ec930f3efa

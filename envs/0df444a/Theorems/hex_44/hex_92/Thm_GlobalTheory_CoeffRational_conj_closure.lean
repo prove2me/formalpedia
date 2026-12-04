@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_92.Thm_GlobalTheory_CoeffRational_conj_closure
 -- name    : GlobalTheory.CoeffRational.conj_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:21.116135+00:00
 -- url     : https://prove2.me/theorems/44929200-c62b-5dd4-b6b5-4da3e4443815

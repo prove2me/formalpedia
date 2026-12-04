@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_51.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_DT_three_part_frame_last
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.DT.three_part_frame_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:31.473484+00:00
 -- url     : https://prove2.me/theorems/8e51b8f5-4488-5e18-9beb-e2b4221cbcbb

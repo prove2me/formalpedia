@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_56.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OrthogonalLocalComplement_baseChange_mem_W0
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OrthogonalLocalComplement.baseChange_mem_W0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:07:02.936851+00:00
 -- url     : https://prove2.me/theorems/4956a532-1ffc-511e-a58e-d5b904aed4e0

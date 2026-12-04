@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9e.Thm_GlobalTheory_T_exists_cyclotomicKernelFixedBasis_wittTensorLattice
 -- name    : GlobalTheory.T.exists_cyclotomicKernelFixedBasis_wittTensorLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:27.546691+00:00
 -- url     : https://prove2.me/theorems/209e3838-bd1b-53d7-b5e2-817e30d5118c

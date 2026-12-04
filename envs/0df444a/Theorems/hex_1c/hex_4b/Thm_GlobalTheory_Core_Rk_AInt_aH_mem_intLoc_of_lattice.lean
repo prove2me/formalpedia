@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_4b.Thm_GlobalTheory_Core_Rk_AInt_aH_mem_intLoc_of_lattice
 -- name    : GlobalTheory.Core.Rk.AInt.aH_mem_intLoc_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:49.923485+00:00
 -- url     : https://prove2.me/theorems/1c4b8e52-5d30-59c8-926b-12c10243e45f

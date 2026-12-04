@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8e.Thm_GlobalTheory_KInfLines_eq_conjU_famH
 -- name    : GlobalTheory.KInfLines.eq_conjU_famH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:33:08.359372+00:00
 -- url     : https://prove2.me/theorems/0d8e254a-2b52-5ae3-84ea-737679220a68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3e.Thm_GlobalTheory_CommonQuot_subset_gen
 -- name    : GlobalTheory.CommonQuot.subset_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:57.709726+00:00
 -- url     : https://prove2.me/theorems/573e98ff-3395-5336-9ef7-57494cbe1331

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f0.Thm_GlobalTheory_T_witt_extension_rational_to_adelic
 -- name    : GlobalTheory.T.witt_extension_rational_to_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:57:33.212134+00:00
 -- url     : https://prove2.me/theorems/1af0914f-9443-5115-b3d7-a82829e514f1

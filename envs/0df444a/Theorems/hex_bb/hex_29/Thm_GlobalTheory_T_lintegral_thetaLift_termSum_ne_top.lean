@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_29.Thm_GlobalTheory_T_lintegral_thetaLift_termSum_ne_top
 -- name    : GlobalTheory.T.lintegral_thetaLift_termSum_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:06:19.383292+00:00
 -- url     : https://prove2.me/theorems/bb293151-2377-5d95-ba46-5fa7db2a0db4

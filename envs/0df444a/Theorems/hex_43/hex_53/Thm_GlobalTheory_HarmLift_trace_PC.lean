@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_53.Thm_GlobalTheory_HarmLift_trace_PC
 -- name    : GlobalTheory.HarmLift.trace_PC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:12.40633+00:00
 -- url     : https://prove2.me/theorems/43537245-8351-5e7c-b6c8-94717d7b7881

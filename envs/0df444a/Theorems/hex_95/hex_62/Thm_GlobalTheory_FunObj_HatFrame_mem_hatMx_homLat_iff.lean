@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_62.Thm_GlobalTheory_FunObj_HatFrame_mem_hatMx_homLat_iff
 -- name    : GlobalTheory.FunObj.HatFrame.mem_hatMx_homLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:15:32.900819+00:00
 -- url     : https://prove2.me/theorems/95621c07-8610-5a35-8acd-7d43ab9b3967

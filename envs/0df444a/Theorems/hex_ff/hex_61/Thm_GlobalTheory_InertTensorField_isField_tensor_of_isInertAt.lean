@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_61.Thm_GlobalTheory_InertTensorField_isField_tensor_of_isInertAt
 -- name    : GlobalTheory.InertTensorField.isField_tensor_of_isInertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:41:24.348123+00:00
 -- url     : https://prove2.me/theorems/ff6127f0-b7a8-5cd8-9f17-b7b1a68c59af

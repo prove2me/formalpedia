@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7c.Thm_GlobalTheory_TensorHom_invariant_vals
 -- name    : GlobalTheory.TensorHom.invariant_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:30.829159+00:00
 -- url     : https://prove2.me/theorems/4c7c46e0-91f4-54ea-a576-a583d25029a0

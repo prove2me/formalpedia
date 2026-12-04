@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_60.Thm_CompanionTheory_D_Upq_Coef_normDegree_bound
 -- name    : CompanionTheory.D.Upq.Coef.normDegree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:00:10.00521+00:00
 -- url     : https://prove2.me/theorems/2f60981d-d2ac-5eeb-913e-968324b03339

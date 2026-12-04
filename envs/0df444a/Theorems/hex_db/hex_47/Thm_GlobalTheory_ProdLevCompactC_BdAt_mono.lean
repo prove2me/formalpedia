@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_47.Thm_GlobalTheory_ProdLevCompactC_BdAt_mono
 -- name    : GlobalTheory.ProdLevCompactC.BdAt.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:41.696424+00:00
 -- url     : https://prove2.me/theorems/db478b7b-4bd7-5b23-8b33-411063b553e3

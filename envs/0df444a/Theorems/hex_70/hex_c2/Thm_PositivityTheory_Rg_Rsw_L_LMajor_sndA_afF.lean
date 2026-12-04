@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c2.Thm_PositivityTheory_Rg_Rsw_L_LMajor_sndA_afF
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.sndA_afF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:13.0255+00:00
 -- url     : https://prove2.me/theorems/70c23e2f-134c-5654-b48e-fbe60106c81f

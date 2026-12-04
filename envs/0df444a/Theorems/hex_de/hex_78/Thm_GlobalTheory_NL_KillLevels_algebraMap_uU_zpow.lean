@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_78.Thm_GlobalTheory_NL_KillLevels_algebraMap_uU_zpow
 -- name    : GlobalTheory.NL.KillLevels.algebraMap_uU_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:22.481033+00:00
 -- url     : https://prove2.me/theorems/de7852b8-0188-5bc6-8761-eb9139f1c52e

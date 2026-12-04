@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2f.Thm_GlobalTheory_HtMahler_quotHeight_le_of_no_short
 -- name    : GlobalTheory.HtMahler.quotHeight_le_of_no_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:28.599485+00:00
 -- url     : https://prove2.me/theorems/382f6660-e165-53d6-93a9-518753c08ef7

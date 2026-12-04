@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_02.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_DeltaIndex_delta_index
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.DeltaIndex.delta_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:03:29.136313+00:00
 -- url     : https://prove2.me/theorems/f602fc54-eb87-58be-befa-3de11bc3883d

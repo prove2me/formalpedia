@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_46.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_nM_form
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.nM_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:11.908903+00:00
 -- url     : https://prove2.me/theorems/36469172-5503-5197-9973-8974d6630c57

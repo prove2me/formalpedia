@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_9d.Thm_GlobalTheory_T_centralFlip_splitPlaces_invariantForm_phase
 -- name    : GlobalTheory.T.centralFlip_splitPlaces_invariantForm_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:22:47.323957+00:00
 -- url     : https://prove2.me/theorems/2b9df8c5-43e6-5461-8f54-f81039d569a8

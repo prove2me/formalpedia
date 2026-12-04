@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e2.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_linearIndependent_gact
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.linearIndependent_gact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:24:19.799079+00:00
 -- url     : https://prove2.me/theorems/a4e236a4-f96d-5f44-899b-65b5ce0dfa0f

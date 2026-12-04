@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_61.Thm_GlobalTheory_PsCo_PcEF_UF_finDimStable_isSumOfKTypes
 -- name    : GlobalTheory.PsCo.PcEF.UF.finDimStable_isSumOfKTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:54:24.186893+00:00
 -- url     : https://prove2.me/theorems/1d615a1f-60c7-568c-bf4d-a3e30319fb94

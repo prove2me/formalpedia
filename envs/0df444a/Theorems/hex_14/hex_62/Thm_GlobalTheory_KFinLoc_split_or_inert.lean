@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_62.Thm_GlobalTheory_KFinLoc_split_or_inert
 -- name    : GlobalTheory.KFinLoc.split_or_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:36:41.51297+00:00
 -- url     : https://prove2.me/theorems/1462037c-60ca-517b-ba0a-1b79a2f648a2

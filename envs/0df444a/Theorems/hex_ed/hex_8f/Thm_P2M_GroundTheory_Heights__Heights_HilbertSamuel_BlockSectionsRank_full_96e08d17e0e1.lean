@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8f.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockSectionsRank_full_96e08d17e0e1
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockSectionsRank_full_96e08d17e0e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:46:34.116219+00:00
 -- url     : https://prove2.me/theorems/ed8ff8e7-5011-57ea-b315-d10c3ec2329e

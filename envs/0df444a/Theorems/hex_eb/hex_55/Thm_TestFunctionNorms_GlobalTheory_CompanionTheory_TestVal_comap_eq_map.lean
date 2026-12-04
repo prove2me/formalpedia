@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_55.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_comap_eq_map
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.comap_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:39:22.516321+00:00
 -- url     : https://prove2.me/theorems/eb5543f2-5e2c-55b8-ba9d-fe1a79b125a5

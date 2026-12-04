@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4b.Thm_GlobalTheory_ArchTrace_matRep_isURepOn
 -- name    : GlobalTheory.ArchTrace.matRep_isURepOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:21:31.003063+00:00
 -- url     : https://prove2.me/theorems/d04b32e6-b619-5341-92f5-b3652ac8a904

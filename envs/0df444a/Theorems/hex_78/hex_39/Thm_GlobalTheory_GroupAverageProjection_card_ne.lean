@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_39.Thm_GlobalTheory_GroupAverageProjection_card_ne
 -- name    : GlobalTheory.GroupAverageProjection.card_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:49.479199+00:00
 -- url     : https://prove2.me/theorems/7839273d-7eb5-52ed-a6e7-b602ca5560e3

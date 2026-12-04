@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_22.Thm_GlobalTheory_CompanionTheory_SW_QuadField_norm_val
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.norm_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:45.074482+00:00
 -- url     : https://prove2.me/theorems/a122ccb0-54f0-5af7-9e15-0202aed30c95

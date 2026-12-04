@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_19.Thm_GlobalTheory_TwistLocal_conj_map_facts
 -- name    : GlobalTheory.TwistLocal.conj_map_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:00.563207+00:00
 -- url     : https://prove2.me/theorems/98195381-b9c8-5991-9734-2c2ab8ad345b

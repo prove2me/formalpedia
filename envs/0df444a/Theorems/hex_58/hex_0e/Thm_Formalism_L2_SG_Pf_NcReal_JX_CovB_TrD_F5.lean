@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0e.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_F5
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.F5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:14:05.072344+00:00
 -- url     : https://prove2.me/theorems/580e2a2e-9d9c-5304-9480-8ced94959e3f

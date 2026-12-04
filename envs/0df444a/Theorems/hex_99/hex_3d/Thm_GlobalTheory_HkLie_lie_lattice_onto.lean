@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3d.Thm_GlobalTheory_HkLie_lie_lattice_onto
 -- name    : GlobalTheory.HkLie.lie_lattice_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:09.259526+00:00
 -- url     : https://prove2.me/theorems/993daa27-66b7-5447-a2d6-da54ed5d5184

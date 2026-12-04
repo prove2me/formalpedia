@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b7.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Period_starLoc_periodic
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Period.starLoc_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:55:02.580564+00:00
 -- url     : https://prove2.me/theorems/c0b77f44-7d9b-5fbd-89be-84e356924e5c

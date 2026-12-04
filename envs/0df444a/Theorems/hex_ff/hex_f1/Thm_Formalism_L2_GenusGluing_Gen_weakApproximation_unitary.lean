@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f1.Thm_Formalism_L2_GenusGluing_Gen_weakApproximation_unitary
 -- name    : Formalism.L2.GenusGluing.Gen.weakApproximation_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:51:05.036333+00:00
 -- url     : https://prove2.me/theorems/fff184a7-ef0a-50b7-b2c5-c582a08e162c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_71.Thm_GlobalTheory_T_denominator_index_bound
 -- name    : GlobalTheory.T.denominator_index_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:58.57756+00:00
 -- url     : https://prove2.me/theorems/2b712822-f6f9-5a5c-9078-4f77a09d75de

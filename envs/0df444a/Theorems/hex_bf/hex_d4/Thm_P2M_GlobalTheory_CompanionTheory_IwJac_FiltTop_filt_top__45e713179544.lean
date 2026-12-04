@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d4.Thm_P2M_GlobalTheory_CompanionTheory_IwJac_FiltTop_filt_top__45e713179544
 -- name    : P2M_GlobalTheory_CompanionTheory_IwJac_FiltTop_filt_top__45e713179544
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:38:31.009593+00:00
 -- url     : https://prove2.me/theorems/bfd442d0-9b20-537f-8fcc-c1c5ade260e1

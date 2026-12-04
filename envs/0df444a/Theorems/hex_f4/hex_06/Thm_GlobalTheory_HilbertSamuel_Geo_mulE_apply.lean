@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_06.Thm_GlobalTheory_HilbertSamuel_Geo_mulE_apply
 -- name    : GlobalTheory.HilbertSamuel.Geo.mulE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:09.366713+00:00
 -- url     : https://prove2.me/theorems/f4064e2e-9d8d-53ad-a334-c7da757fbb5f

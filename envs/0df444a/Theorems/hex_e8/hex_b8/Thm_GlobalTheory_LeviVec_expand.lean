@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b8.Thm_GlobalTheory_LeviVec_expand
 -- name    : GlobalTheory.LeviVec.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:39:52.309451+00:00
 -- url     : https://prove2.me/theorems/e8b8114f-4aa2-5fa0-a5e3-1bc493b108c8

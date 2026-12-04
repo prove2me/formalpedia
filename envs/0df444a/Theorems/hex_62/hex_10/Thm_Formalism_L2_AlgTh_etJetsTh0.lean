@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_10.Thm_Formalism_L2_AlgTh_etJetsTh0
 -- name    : Formalism.L2.AlgTh.etJetsTh0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:25.246612+00:00
 -- url     : https://prove2.me/theorems/62102f64-c1e1-547d-ad60-b1254d5b31bb

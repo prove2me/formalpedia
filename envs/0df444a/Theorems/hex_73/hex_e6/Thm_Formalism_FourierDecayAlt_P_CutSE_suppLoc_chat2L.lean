@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e6.Thm_Formalism_FourierDecayAlt_P_CutSE_suppLoc_chat2L
 -- name    : Formalism.FourierDecayAlt.P.CutSE.suppLoc_chat2L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:07.26215+00:00
 -- url     : https://prove2.me/theorems/73e6d66c-0ee8-5248-ab0e-a562e84711ea

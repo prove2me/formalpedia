@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4f.Thm_GlobalTheory_SignProj_sub_ne_bot
 -- name    : GlobalTheory.SignProj.sub_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:01.206109+00:00
 -- url     : https://prove2.me/theorems/c54fbd05-35e9-5180-9279-783d7cf57c72

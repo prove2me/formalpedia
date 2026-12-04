@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9b.Thm_GlobalTheory_PiTensorInner_ipT_pos
 -- name    : GlobalTheory.PiTensorInner.ipT_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:44.089065+00:00
 -- url     : https://prove2.me/theorems/ed9be02e-9941-528b-8e88-c6edeb6763c3

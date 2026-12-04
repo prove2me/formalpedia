@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b2.Thm_GlobalTheory_BSP_HeightSInt_dvd_of_reduction_eq_zero
 -- name    : GlobalTheory.BSP.HeightSInt.dvd_of_reduction_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:10:51.905555+00:00
 -- url     : https://prove2.me/theorems/b6b29ce0-61a3-56c3-84ac-b833dec9e354

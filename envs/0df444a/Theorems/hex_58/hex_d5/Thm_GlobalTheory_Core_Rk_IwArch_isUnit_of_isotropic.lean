@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d5.Thm_GlobalTheory_Core_Rk_IwArch_isUnit_of_isotropic
 -- name    : GlobalTheory.Core.Rk.IwArch.isUnit_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:32:07.499737+00:00
 -- url     : https://prove2.me/theorems/58d55c47-3de4-5e37-98f0-795908b30123

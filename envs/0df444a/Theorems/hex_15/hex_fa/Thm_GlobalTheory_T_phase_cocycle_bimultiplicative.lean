@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fa.Thm_GlobalTheory_T_phase_cocycle_bimultiplicative
 -- name    : GlobalTheory.T.phase_cocycle_bimultiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:22:35.121707+00:00
 -- url     : https://prove2.me/theorems/15fa1a79-65d7-5751-b4aa-382a7e1dbe74

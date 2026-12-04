@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ef.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_nfModelNFg_ok
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.nfModelNFg_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:09:52.556152+00:00
 -- url     : https://prove2.me/theorems/14ef595a-7e72-5b4f-8d08-071ba46b2262

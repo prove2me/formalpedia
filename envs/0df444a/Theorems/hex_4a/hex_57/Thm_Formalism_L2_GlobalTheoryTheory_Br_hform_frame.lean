@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_57.Thm_Formalism_L2_GlobalTheoryTheory_Br_hform_frame
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.hform_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:24:39.300611+00:00
 -- url     : https://prove2.me/theorems/4a577ea8-13d6-5dfc-81c4-29473cdbe77a

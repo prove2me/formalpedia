@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_63.Thm_GlobalTheory_T_euler_product_almost_all_standard
 -- name    : GlobalTheory.T.euler_product_almost_all_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:02:48.520778+00:00
 -- url     : https://prove2.me/theorems/d86308c8-cc0c-58fb-b4a9-623769532ab4

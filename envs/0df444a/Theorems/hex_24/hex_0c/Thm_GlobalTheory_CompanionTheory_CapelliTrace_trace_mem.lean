@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0c.Thm_GlobalTheory_CompanionTheory_CapelliTrace_trace_mem
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:44.551182+00:00
 -- url     : https://prove2.me/theorems/240c342d-a659-5676-b281-c49f11280340

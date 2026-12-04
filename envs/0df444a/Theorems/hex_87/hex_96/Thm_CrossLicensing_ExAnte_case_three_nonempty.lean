@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_96.Thm_CrossLicensing_ExAnte_case_three_nonempty
 -- name    : CrossLicensing.ExAnte.case_three_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T14:39:40.144827+00:00
 -- url     : https://prove2.me/theorems/8796a81b-9e4b-4111-ad34-2c5dbeeacc06

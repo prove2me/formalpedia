@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ad.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_denseRange_embedding
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.denseRange_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:25.560541+00:00
 -- url     : https://prove2.me/theorems/9dadc93c-3de8-5186-a6f3-f615488ce478

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f2.Thm_GlobalTheory_HtMahler_exists_vsize_le
 -- name    : GlobalTheory.HtMahler.exists_vsize_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:53.973574+00:00
 -- url     : https://prove2.me/theorems/daf2e6b8-d1e5-50b6-bd6d-1c8209a343d9

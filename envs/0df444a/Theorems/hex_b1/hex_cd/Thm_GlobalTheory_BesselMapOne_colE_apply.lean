@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_cd.Thm_GlobalTheory_BesselMapOne_colE_apply
 -- name    : GlobalTheory.BesselMapOne.colE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:12.758577+00:00
 -- url     : https://prove2.me/theorems/b1cd2651-0825-51f9-997d-34d9444d8786

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_bb.Thm_GlobalTheory_FunObj_StdDatum_HalfDiff_isCoprime_of_natCast_mem
 -- name    : GlobalTheory.FunObj.StdDatum.HalfDiff.isCoprime_of_natCast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:08.095756+00:00
 -- url     : https://prove2.me/theorems/51bbf406-dbcc-510d-b67b-7db9dcfd9167

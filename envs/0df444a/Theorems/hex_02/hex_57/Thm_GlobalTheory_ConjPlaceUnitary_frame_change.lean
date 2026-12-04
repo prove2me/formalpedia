@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_57.Thm_GlobalTheory_ConjPlaceUnitary_frame_change
 -- name    : GlobalTheory.ConjPlaceUnitary.frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:46.537533+00:00
 -- url     : https://prove2.me/theorems/0257bf50-e905-5bd9-8e91-313502fe8da6

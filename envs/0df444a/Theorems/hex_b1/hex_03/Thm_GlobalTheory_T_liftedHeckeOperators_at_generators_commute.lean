@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_03.Thm_GlobalTheory_T_liftedHeckeOperators_at_generators_commute
 -- name    : GlobalTheory.T.liftedHeckeOperators_at_generators_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:48:43.220068+00:00
 -- url     : https://prove2.me/theorems/b1039b63-7410-5baf-a07a-3e650c9a767d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7e.Thm_GlobalTheory_SumSize_OppConj_star_comp_star
 -- name    : GlobalTheory.SumSize.OppConj.star_comp_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:39:06.406492+00:00
 -- url     : https://prove2.me/theorems/257e88b1-1f47-5b2b-b48e-7c223b1b4e6e

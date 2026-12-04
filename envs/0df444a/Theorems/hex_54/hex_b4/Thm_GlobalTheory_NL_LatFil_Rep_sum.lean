@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b4.Thm_GlobalTheory_NL_LatFil_Rep_sum
 -- name    : GlobalTheory.NL.LatFil.Rep.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:06:38.748156+00:00
 -- url     : https://prove2.me/theorems/54b4af48-e59f-57a5-9638-db172873049f

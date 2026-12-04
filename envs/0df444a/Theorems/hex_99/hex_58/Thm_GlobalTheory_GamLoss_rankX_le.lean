@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_58.Thm_GlobalTheory_GamLoss_rankX_le
 -- name    : GlobalTheory.GamLoss.rankX_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:44:19.543836+00:00
 -- url     : https://prove2.me/theorems/99580250-49de-5ac2-8b39-44bd111a3231

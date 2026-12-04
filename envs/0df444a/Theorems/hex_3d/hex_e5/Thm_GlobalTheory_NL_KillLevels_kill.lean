@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e5.Thm_GlobalTheory_NL_KillLevels_kill
 -- name    : GlobalTheory.NL.KillLevels.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:23:13.553565+00:00
 -- url     : https://prove2.me/theorems/3de57146-d9b1-58b3-b1c0-1ff6f3054f8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8a.Thm_GlobalTheory_HeisDer_rho_pureA
 -- name    : GlobalTheory.HeisDer.rho_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:11.254003+00:00
 -- url     : https://prove2.me/theorems/8d8ae145-28af-579c-a2b3-ef40ffe75419

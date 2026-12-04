@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7c.Thm_GlobalTheory_TwistFactorCompare_constTwist_iff
 -- name    : GlobalTheory.TwistFactorCompare.constTwist_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:29:09.792633+00:00
 -- url     : https://prove2.me/theorems/137c5548-13db-5b41-91ab-614df8bd6213

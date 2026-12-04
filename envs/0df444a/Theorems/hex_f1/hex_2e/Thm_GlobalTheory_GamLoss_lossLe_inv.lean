@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2e.Thm_GlobalTheory_GamLoss_lossLe_inv
 -- name    : GlobalTheory.GamLoss.lossLe_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:42:45.566169+00:00
 -- url     : https://prove2.me/theorems/f12e2022-c82a-5b89-b706-44e6f2fc4e32

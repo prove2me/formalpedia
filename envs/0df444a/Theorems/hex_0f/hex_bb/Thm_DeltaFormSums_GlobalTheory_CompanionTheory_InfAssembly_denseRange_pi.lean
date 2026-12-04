@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bb.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_denseRange_pi
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.denseRange_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:07.407072+00:00
 -- url     : https://prove2.me/theorems/0fbbb735-fe50-5758-97d5-74f5054f37cb

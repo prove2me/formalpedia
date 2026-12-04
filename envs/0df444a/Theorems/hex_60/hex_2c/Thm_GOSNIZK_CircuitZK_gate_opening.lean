@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2c.Thm_GOSNIZK_CircuitZK_gate_opening
 -- name    : GOSNIZK.CircuitZK.gate_opening
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:24:30.426178+00:00
 -- url     : https://prove2.me/theorems/602c2817-055a-4e69-b1a7-6ae0d6fcd2f5

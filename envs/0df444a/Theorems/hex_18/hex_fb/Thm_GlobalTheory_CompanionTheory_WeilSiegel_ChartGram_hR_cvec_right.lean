@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_fb.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_hR_cvec_right
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.hR_cvec_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:26.346145+00:00
 -- url     : https://prove2.me/theorems/18fb4dcc-4a3c-5892-8d9d-a8f9012929b3

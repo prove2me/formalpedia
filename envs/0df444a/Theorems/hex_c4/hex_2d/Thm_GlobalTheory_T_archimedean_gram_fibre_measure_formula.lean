@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2d.Thm_GlobalTheory_T_archimedean_gram_fibre_measure_formula
 -- name    : GlobalTheory.T.archimedean_gram_fibre_measure_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:23:24.870781+00:00
 -- url     : https://prove2.me/theorems/c42d9fa8-3ba7-5257-8c13-163c2aa76195

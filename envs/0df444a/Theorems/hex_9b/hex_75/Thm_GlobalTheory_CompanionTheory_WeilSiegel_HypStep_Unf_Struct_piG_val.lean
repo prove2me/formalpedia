@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_75.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_piG_val
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.piG_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:25.096975+00:00
 -- url     : https://prove2.me/theorems/9b758785-78d1-509d-8676-1795d4fcde96

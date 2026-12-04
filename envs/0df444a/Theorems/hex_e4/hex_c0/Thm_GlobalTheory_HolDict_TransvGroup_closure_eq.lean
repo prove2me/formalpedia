@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c0.Thm_GlobalTheory_HolDict_TransvGroup_closure_eq
 -- name    : GlobalTheory.HolDict.TransvGroup.closure_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:46:25.76352+00:00
 -- url     : https://prove2.me/theorems/e4c02b17-0fbb-5423-9ec8-8a3adcaef049

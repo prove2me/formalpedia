@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ae.Thm_GlobalTheory_T_representation_transport_topGroupEquiv
 -- name    : GlobalTheory.T.representation_transport_topGroupEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:26.528973+00:00
 -- url     : https://prove2.me/theorems/43aec64f-a276-527c-87bc-263699b57365

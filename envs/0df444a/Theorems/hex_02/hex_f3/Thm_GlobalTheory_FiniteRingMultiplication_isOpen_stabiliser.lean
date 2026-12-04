@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f3.Thm_GlobalTheory_FiniteRingMultiplication_isOpen_stabiliser
 -- name    : GlobalTheory.FiniteRingMultiplication.isOpen_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:06:48.085366+00:00
 -- url     : https://prove2.me/theorems/02f3a823-c5cd-55fd-978f-7063bafb7b33

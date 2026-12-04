@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_93.Thm_GlobalTheory_homotopyInv_quot_iInf_ker_retractions
 -- name    : GlobalTheory.homotopyInv_quot_iInf_ker_retractions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:54:20.55743+00:00
 -- url     : https://prove2.me/theorems/1493883b-1177-5f95-99af-1a21b231ccf1

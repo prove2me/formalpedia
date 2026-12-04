@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7d.Thm_GlobalTheory_LatAgree_stabLoc_congr
 -- name    : GlobalTheory.LatAgree.stabLoc_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:47.374045+00:00
 -- url     : https://prove2.me/theorems/7f7dca4a-d9a1-5b67-9393-5ffaaa985bd7

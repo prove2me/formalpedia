@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bc.Thm_FunctorialResolution_EmbeddedResolution_affineSpaceInl_comp_projRight
 -- name    : FunctorialResolution.EmbeddedResolution.affineSpaceInl_comp_projRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:14.505484+00:00
 -- url     : https://prove2.me/theorems/e7bcec65-6815-516c-916d-91980a863aa2

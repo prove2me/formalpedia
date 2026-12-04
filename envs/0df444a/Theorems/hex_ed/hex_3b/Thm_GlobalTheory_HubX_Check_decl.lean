@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3b.Thm_GlobalTheory_HubX_Check_decl
 -- name    : GlobalTheory.HubX.Check.decl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:04.405619+00:00
 -- url     : https://prove2.me/theorems/ed3b48f5-f6c5-5c8b-ac08-448108b6e2d2

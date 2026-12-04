@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ff.Thm_GlobalTheory_T_abelianPart_sectionNormSq_eq_thetaData
 -- name    : GlobalTheory.T.abelianPart_sectionNormSq_eq_thetaData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:20.237322+00:00
 -- url     : https://prove2.me/theorems/02ffc7ba-376c-5632-99a0-8ad8e675173c

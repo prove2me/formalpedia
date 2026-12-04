@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b3.Thm_GlobalTheory_Core_Rk_hd_numbers
 -- name    : GlobalTheory.Core.Rk.hd_numbers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:46.692254+00:00
 -- url     : https://prove2.me/theorems/6cb32496-c56a-5d79-9eb7-52de3cb750b8

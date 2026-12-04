@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_65.Thm_FunctorialResolution_EmbeddedResolution_BlowupChart_restrictIdeal_strictTransform_coordIdeal_of_notMem
 -- name    : FunctorialResolution.EmbeddedResolution.BlowupChart.restrictIdeal_strictTransform_coordIdeal_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:29:52.184866+00:00
 -- url     : https://prove2.me/theorems/3b652b55-8dc7-556b-990c-e116d3e681f7

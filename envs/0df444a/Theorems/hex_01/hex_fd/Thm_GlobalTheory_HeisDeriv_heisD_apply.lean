@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fd.Thm_GlobalTheory_HeisDeriv_heisD_apply
 -- name    : GlobalTheory.HeisDeriv.heisD_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:43:10.95682+00:00
 -- url     : https://prove2.me/theorems/01fd38dd-c347-5d39-bea6-d666f9e73afa

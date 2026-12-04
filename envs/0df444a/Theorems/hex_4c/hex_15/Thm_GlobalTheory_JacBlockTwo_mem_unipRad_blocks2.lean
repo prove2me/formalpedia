@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_15.Thm_GlobalTheory_JacBlockTwo_mem_unipRad_blocks2
 -- name    : GlobalTheory.JacBlockTwo.mem_unipRad_blocks2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:51.011758+00:00
 -- url     : https://prove2.me/theorems/4c1584d1-77c0-5d16-8c78-8b7a3e11c4ff

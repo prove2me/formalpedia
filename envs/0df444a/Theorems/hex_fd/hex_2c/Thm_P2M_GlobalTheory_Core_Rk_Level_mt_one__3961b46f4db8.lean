@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_2c.Thm_P2M_GlobalTheory_Core_Rk_Level_mt_one__3961b46f4db8
 -- name    : P2M_GlobalTheory_Core_Rk_Level_mt_one__3961b46f4db8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:34.803517+00:00
 -- url     : https://prove2.me/theorems/fd2c7d8e-584c-55cf-95ea-add70d2891b4

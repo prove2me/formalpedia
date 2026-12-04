@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a1.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_TorCard_tor_card
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.TorCard.tor_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:24.77365+00:00
 -- url     : https://prove2.me/theorems/07a11ce4-d6ae-5268-b85b-de1fdf0b710e

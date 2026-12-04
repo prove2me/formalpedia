@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_36.Thm_GlobalTheory_TypeSum_Elliptic_exists_le_wordNorm
 -- name    : GlobalTheory.TypeSum.Elliptic.exists_le_wordNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:13.397482+00:00
 -- url     : https://prove2.me/theorems/ec36f88b-1e4a-5893-8dc5-3a0fc1666279

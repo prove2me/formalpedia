@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f7.Thm_GlobalTheory_ArchRec_Joint_minusPart_eq_zero_of_raise
 -- name    : GlobalTheory.ArchRec.Joint.minusPart_eq_zero_of_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:55.279645+00:00
 -- url     : https://prove2.me/theorems/62f78770-fdcc-5cba-b706-cb744c2ca92d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9d.Thm_GlobalTheory_CoeffRational_emb_move
 -- name    : GlobalTheory.CoeffRational.emb_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:51.015399+00:00
 -- url     : https://prove2.me/theorems/5b9d1f5a-0a1c-5d30-a0a6-63368998528f

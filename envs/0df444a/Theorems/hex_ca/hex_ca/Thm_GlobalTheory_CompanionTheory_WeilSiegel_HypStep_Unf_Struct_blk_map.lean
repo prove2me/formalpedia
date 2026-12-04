@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ca.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_blk_map
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.blk_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:12.809308+00:00
 -- url     : https://prove2.me/theorems/cacafa4e-0016-5c86-8ce5-6457637c3e1a

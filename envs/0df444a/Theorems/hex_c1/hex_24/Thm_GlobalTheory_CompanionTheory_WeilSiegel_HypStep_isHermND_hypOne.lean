@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_24.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_isHermND_hypOne
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.isHermND_hypOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:07:16.718687+00:00
 -- url     : https://prove2.me/theorems/c124d573-313d-5c66-941c-e62ba21ede0b

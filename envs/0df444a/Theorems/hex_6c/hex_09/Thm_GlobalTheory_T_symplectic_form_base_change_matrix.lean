@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_09.Thm_GlobalTheory_T_symplectic_form_base_change_matrix
 -- name    : GlobalTheory.T.symplectic_form_base_change_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:11:10.868257+00:00
 -- url     : https://prove2.me/theorems/6c09e83c-087a-5ec6-82d5-c07a0b8fc9dc

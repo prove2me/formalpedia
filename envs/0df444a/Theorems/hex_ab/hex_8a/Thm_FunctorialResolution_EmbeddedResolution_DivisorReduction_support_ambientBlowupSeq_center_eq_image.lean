@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8a.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_support_ambientBlowupSeq_center_eq_image
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.support_ambientBlowupSeq_center_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:16:03.546488+00:00
 -- url     : https://prove2.me/theorems/ab8a03a5-daf2-539c-9b62-de8d2c3abf28

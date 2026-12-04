@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5c.Thm_GlobalTheory_ArchRec_Joint_hc_mem_hwSub
 -- name    : GlobalTheory.ArchRec.Joint.hc_mem_hwSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:31.265172+00:00
 -- url     : https://prove2.me/theorems/c15cdf94-5abb-51b3-93ec-eaa171a4b59b

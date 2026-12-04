@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e8.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_hT_aaLb_mem
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.hT_aaLb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:08.518391+00:00
 -- url     : https://prove2.me/theorems/77e8ab1a-1a4d-5343-a858-09d74ddec91e

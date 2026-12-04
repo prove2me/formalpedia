@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ea.Thm_PositivityTheory_Rg_Sw_Glob_PlaceFactsH_tauComp
 -- name    : PositivityTheory.Rg.Sw.Glob.PlaceFactsH.tauComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:03.151625+00:00
 -- url     : https://prove2.me/theorems/c4eabac7-2502-5efc-9988-dfab5ba8e209

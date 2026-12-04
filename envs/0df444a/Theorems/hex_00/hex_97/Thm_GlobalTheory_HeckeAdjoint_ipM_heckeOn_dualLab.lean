@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_97.Thm_GlobalTheory_HeckeAdjoint_ipM_heckeOn_dualLab
 -- name    : GlobalTheory.HeckeAdjoint.ipM_heckeOn_dualLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:10:06.84382+00:00
 -- url     : https://prove2.me/theorems/0097d164-4fef-5c2c-a8bd-3db717b1c4bc

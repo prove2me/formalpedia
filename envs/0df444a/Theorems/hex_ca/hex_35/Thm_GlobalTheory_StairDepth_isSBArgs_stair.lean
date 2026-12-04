@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_35.Thm_GlobalTheory_StairDepth_isSBArgs_stair
 -- name    : GlobalTheory.StairDepth.isSBArgs_stair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:38:25.896713+00:00
 -- url     : https://prove2.me/theorems/ca3517c7-edcb-582e-946a-3305956abe3a

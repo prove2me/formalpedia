@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a4.Thm_GlobalTheory_GaugeEx_SdInf_exists_equiv_Ainf
 -- name    : GlobalTheory.GaugeEx.SdInf.exists_equiv_Ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:00.379485+00:00
 -- url     : https://prove2.me/theorems/65a4122b-987b-59f8-be5b-9d8453eaa804

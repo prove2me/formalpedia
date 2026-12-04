@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_62.Thm_GlobalTheory_CompanionTheory_AvgFree_HD_char_mulE_one
 -- name    : GlobalTheory.CompanionTheory.AvgFree.HD.char_mulE_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:09.459976+00:00
 -- url     : https://prove2.me/theorems/f662bad7-0094-51e1-bdf3-c36bf811bd2d

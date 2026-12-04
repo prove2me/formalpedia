@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_96.Thm_GlobalTheory_T_hermitian_scalar_sequence_tends_zero
 -- name    : GlobalTheory.T.hermitian_scalar_sequence_tends_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:43:24.411541+00:00
 -- url     : https://prove2.me/theorems/0696957b-d311-59ab-b8da-bf77416c3355

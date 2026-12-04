@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_74.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OrthogonalLocalComplement_hu_all
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OrthogonalLocalComplement.hu_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:24:14.709711+00:00
 -- url     : https://prove2.me/theorems/bf749914-dfca-5c53-b2c3-a19682977a71

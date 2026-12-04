@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_45.Thm_GlobalTheory_RowEx_exField_of_keyFin_exKey
 -- name    : GlobalTheory.RowEx.exField_of_keyFin_exKey
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:29.828326+00:00
 -- url     : https://prove2.me/theorems/9c4580f2-7ca2-5b5c-9416-9e78a22c88fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8f.Thm_GlobalTheory_FlagChange_flag_change
 -- name    : GlobalTheory.FlagChange.flag_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:56:04.113536+00:00
 -- url     : https://prove2.me/theorems/848f49cb-f3e8-59e8-9cf7-cb81cb82ba34

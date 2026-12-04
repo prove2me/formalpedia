@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e1.Thm_Formalism_FourierDecayAlt_P_CutBP_nf_norm_sum_sq
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nf_norm_sum_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:18.021836+00:00
 -- url     : https://prove2.me/theorems/b2e124bb-f731-5c82-95fb-4b5578cd5e37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_49.Thm_GlobalTheory_TrSplit_sigmaFinite_update
 -- name    : GlobalTheory.TrSplit.sigmaFinite_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:31.865424+00:00
 -- url     : https://prove2.me/theorems/5b495f29-5a8f-5622-b4d4-4f14f5eae2b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_44.Thm_GlobalTheory_T_character_integral_orthogonality
 -- name    : GlobalTheory.T.character_integral_orthogonality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:14:39.471738+00:00
 -- url     : https://prove2.me/theorems/b744599c-ae02-5583-a738-50cc868e127d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6c.Thm_GlobalTheory_T_rational_tuple_in_lattice_level
 -- name    : GlobalTheory.T.rational_tuple_in_lattice_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:38.505602+00:00
 -- url     : https://prove2.me/theorems/b06c5cf4-2c66-550a-86e9-98c036eda6a4

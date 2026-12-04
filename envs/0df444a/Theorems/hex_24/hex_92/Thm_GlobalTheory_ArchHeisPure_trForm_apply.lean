@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_92.Thm_GlobalTheory_ArchHeisPure_trForm_apply
 -- name    : GlobalTheory.ArchHeisPure.trForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:38:22.381948+00:00
 -- url     : https://prove2.me/theorems/2492ae58-466f-53da-ad0e-90b9e0c38cba

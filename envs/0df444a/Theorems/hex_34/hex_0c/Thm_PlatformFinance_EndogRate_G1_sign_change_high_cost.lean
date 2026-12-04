@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_0c.Thm_PlatformFinance_EndogRate_G1_sign_change_high_cost
 -- name    : PlatformFinance.EndogRate.G1_sign_change_high_cost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:09:37.879346+00:00
 -- url     : https://prove2.me/theorems/340cdde8-624a-416d-bd60-5ca4f136fa55

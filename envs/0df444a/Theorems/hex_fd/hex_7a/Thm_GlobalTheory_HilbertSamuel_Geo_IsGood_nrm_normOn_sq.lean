@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_7a.Thm_GlobalTheory_HilbertSamuel_Geo_IsGood_nrm_normOn_sq
 -- name    : GlobalTheory.HilbertSamuel.Geo.IsGood.nrm_normOn_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:13.829585+00:00
 -- url     : https://prove2.me/theorems/fd7a8039-52ae-54c4-9579-97bcf9725ebd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c9.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_StabInv_exists_HA
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.exists_HA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:23:57.355911+00:00
 -- url     : https://prove2.me/theorems/49c942f4-2c06-5652-97a5-cb9695a10033

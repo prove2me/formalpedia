@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f8.Thm_GlobalTheory_ChainStab_applyWord_homZ
 -- name    : GlobalTheory.ChainStab.applyWord_homZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:46.870702+00:00
 -- url     : https://prove2.me/theorems/e7f81759-7735-560d-a31d-fb8378acd82c

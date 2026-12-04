@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b7.Thm_GlobalTheory_T_exists_splitPlace_of_isSplitPlace_cmField
 -- name    : GlobalTheory.T.exists_splitPlace_of_isSplitPlace_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:38:27.177464+00:00
 -- url     : https://prove2.me/theorems/62b71d99-a922-5d67-8c7f-4fc32716f79b

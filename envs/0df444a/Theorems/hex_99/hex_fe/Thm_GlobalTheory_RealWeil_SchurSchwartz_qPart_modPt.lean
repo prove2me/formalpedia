@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fe.Thm_GlobalTheory_RealWeil_SchurSchwartz_qPart_modPt
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.qPart_modPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:28.154483+00:00
 -- url     : https://prove2.me/theorems/99fefd1a-d30b-562b-9176-9488db2cb27c

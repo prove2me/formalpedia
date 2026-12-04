@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_cf.Thm_GlobalTheory_HeisDeriv_evI_realAd
 -- name    : GlobalTheory.HeisDeriv.evI_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:43:37.391028+00:00
 -- url     : https://prove2.me/theorems/9fcffdb5-a6b1-5ddd-a55b-979a58338418

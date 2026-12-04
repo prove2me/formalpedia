@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_14.Thm_P2M_GlobalTheory_CoverOnto_exists_dict__comp_fb30991cdea5
 -- name    : P2M_GlobalTheory_CoverOnto_exists_dict__comp_fb30991cdea5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:15:35.105739+00:00
 -- url     : https://prove2.me/theorems/e9142bb1-5458-555f-ad40-d32303a27324

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0d.Thm_GlobalTheory_SumSize_TopInt_inLat_mono
 -- name    : GlobalTheory.SumSize.TopInt.inLat_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:37:18.354595+00:00
 -- url     : https://prove2.me/theorems/000d189c-4cab-5fc9-8ed7-e4d01c5eab1d

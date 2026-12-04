@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_68.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_trace_swap
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.trace_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:02:19.026307+00:00
 -- url     : https://prove2.me/theorems/a668e2fc-0b22-5061-9497-1fd5093ed8dd

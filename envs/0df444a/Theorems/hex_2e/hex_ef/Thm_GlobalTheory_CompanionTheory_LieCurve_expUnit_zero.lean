@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ef.Thm_GlobalTheory_CompanionTheory_LieCurve_expUnit_zero
 -- name    : GlobalTheory.CompanionTheory.LieCurve.expUnit_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:40:43.945655+00:00
 -- url     : https://prove2.me/theorems/2eef8cc7-d99e-56eb-aa5d-ad39216f6267

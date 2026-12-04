@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_20.Thm_GlobalTheory_ArchLineAct_mul_eq_zero_of
 -- name    : GlobalTheory.ArchLineAct.mul_eq_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:34:11.147572+00:00
 -- url     : https://prove2.me/theorems/b4201592-51f4-5a35-80fa-a7a3358ee92f

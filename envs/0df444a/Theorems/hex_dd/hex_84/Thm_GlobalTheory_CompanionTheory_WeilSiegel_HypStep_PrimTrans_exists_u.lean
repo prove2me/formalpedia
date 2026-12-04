@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_84.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_PrimTrans_exists_u
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.PrimTrans.exists_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:33.903657+00:00
 -- url     : https://prove2.me/theorems/dd8413d0-f244-5129-b100-d5970ac037fb

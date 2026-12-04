@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_40.Thm_GlobalTheory_AdelMatLat_finite_not_integral
 -- name    : GlobalTheory.AdelMatLat.finite_not_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:32:00.9978+00:00
 -- url     : https://prove2.me/theorems/8940c039-05cc-5376-98f8-a52af30d1af1

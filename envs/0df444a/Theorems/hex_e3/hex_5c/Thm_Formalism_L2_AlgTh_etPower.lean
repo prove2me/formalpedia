@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5c.Thm_Formalism_L2_AlgTh_etPower
 -- name    : Formalism.L2.AlgTh.etPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:06.75908+00:00
 -- url     : https://prove2.me/theorems/e35c509b-fb71-584d-a0d6-26a36e1d981b

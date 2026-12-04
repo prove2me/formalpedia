@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_23.Thm_GlobalTheory_RealLift_OneParam_exists_moved
 -- name    : GlobalTheory.RealLift.OneParam.exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:32.065183+00:00
 -- url     : https://prove2.me/theorems/55233fba-3af4-5fde-a71a-26e1ec7dd009

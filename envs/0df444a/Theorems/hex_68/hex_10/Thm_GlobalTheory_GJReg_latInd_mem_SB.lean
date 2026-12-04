@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_10.Thm_GlobalTheory_GJReg_latInd_mem_SB
 -- name    : GlobalTheory.GJReg.latInd_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:26.096823+00:00
 -- url     : https://prove2.me/theorems/68108a4b-15a2-53aa-b1e0-52497883b491

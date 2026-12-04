@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_61.Thm_FunctorialResolution_EmbeddedResolution_map_chartMonomial
 -- name    : FunctorialResolution.EmbeddedResolution.map_chartMonomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:54.325572+00:00
 -- url     : https://prove2.me/theorems/dd61178c-d4bb-5467-84b1-395c41cad57e

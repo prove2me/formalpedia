@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0a.Thm_GlobalTheory_Size_sobO_sum_le
 -- name    : GlobalTheory.Size.sobO_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:09:55.886911+00:00
 -- url     : https://prove2.me/theorems/070a23fe-3644-51b4-a16a-3252513db77f

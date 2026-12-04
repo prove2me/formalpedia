@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3f.Thm_ChachaPolyBoringssl_internalOkAll_poly1305_blocks_v2
 -- name    : ChachaPolyBoringssl.internalOkAll_poly1305_blocks_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T16:24:21.940796+00:00
 -- url     : https://prove2.me/theorems/a23fd916-801c-54cb-99a9-544ebe398b49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_56.Thm_GlobalTheory_KZ_ES_Ues_lev_gal
 -- name    : GlobalTheory.KZ.ES.Ues.lev_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:45:16.549038+00:00
 -- url     : https://prove2.me/theorems/db56c94b-ae9f-5d3b-a563-c64e76b5e205

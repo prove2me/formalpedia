@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_38.Thm_GlobalTheory_HoweR_QuadT_quad_main
 -- name    : GlobalTheory.HoweR.QuadT.quad_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:22:56.773024+00:00
 -- url     : https://prove2.me/theorems/3538fadc-422b-5666-b8cc-62490b5bd6b9

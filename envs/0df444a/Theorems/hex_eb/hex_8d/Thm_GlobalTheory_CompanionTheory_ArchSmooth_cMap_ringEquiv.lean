@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8d.Thm_GlobalTheory_CompanionTheory_ArchSmooth_cMap_ringEquiv
 -- name    : GlobalTheory.CompanionTheory.ArchSmooth.cMap_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:33.715674+00:00
 -- url     : https://prove2.me/theorems/eb8dbe39-2c14-5d3a-9354-ddba6c7b84e6

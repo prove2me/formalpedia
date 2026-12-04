@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e5.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_hOp_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.hOp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:55.763486+00:00
 -- url     : https://prove2.me/theorems/46e5563f-5dd9-5483-b859-c99fc9088132

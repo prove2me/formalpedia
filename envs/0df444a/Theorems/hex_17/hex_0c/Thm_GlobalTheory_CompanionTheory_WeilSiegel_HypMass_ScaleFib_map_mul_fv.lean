@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0c.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_ScaleFib_map_mul_fv
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.ScaleFib.map_mul_fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:23:42.054746+00:00
 -- url     : https://prove2.me/theorems/170c20ff-33e8-5715-adcc-64612c0fdbfd

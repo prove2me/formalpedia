@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ca.Thm_GlobalTheory_RealLift_PolRangePf_heisOp_zero
 -- name    : GlobalTheory.RealLift.PolRangePf.heisOp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:23.989487+00:00
 -- url     : https://prove2.me/theorems/91cacc1b-62fa-5c90-8fad-3df1b8e775f1

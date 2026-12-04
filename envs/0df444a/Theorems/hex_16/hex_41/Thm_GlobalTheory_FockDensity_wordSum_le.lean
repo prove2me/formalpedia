@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_41.Thm_GlobalTheory_FockDensity_wordSum_le
 -- name    : GlobalTheory.FockDensity.wordSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:26.705176+00:00
 -- url     : https://prove2.me/theorems/164182aa-62db-58ae-99ea-55a091c99b2a

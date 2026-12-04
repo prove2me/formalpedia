@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_37.Thm_GlobalTheory_T_laurentCoeff_sectionValue_arc_eq_fourierJacobi
 -- name    : GlobalTheory.T.laurentCoeff_sectionValue_arc_eq_fourierJacobi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:36:31.878921+00:00
 -- url     : https://prove2.me/theorems/2d37bd02-efec-54cc-817e-1fb90ff8ae00

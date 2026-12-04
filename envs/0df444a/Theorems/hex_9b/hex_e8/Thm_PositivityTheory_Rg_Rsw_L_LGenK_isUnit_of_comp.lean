@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e8.Thm_PositivityTheory_Rg_Rsw_L_LGenK_isUnit_of_comp
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.isUnit_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:31:41.077134+00:00
 -- url     : https://prove2.me/theorems/9be8298c-b235-5a89-b543-3280fbf9228e

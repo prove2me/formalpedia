@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_90.Thm_GlobalTheory_Chain_RealIt_SwapFock_locS_locT_exchange
 -- name    : GlobalTheory.Chain.RealIt.SwapFock.locS_locT_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:34.885604+00:00
 -- url     : https://prove2.me/theorems/41900c6b-394c-5e96-a5be-e36ad3145e2f

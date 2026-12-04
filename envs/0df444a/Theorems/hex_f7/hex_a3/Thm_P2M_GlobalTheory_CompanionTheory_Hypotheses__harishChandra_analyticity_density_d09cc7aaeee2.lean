@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a3.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__harishChandra_analyticity_density_d09cc7aaeee2
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__harishChandra_analyticity_density_d09cc7aaeee2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:06:18.102517+00:00
 -- url     : https://prove2.me/theorems/f7a31fa5-d4f1-5e56-8430-3761245d5517

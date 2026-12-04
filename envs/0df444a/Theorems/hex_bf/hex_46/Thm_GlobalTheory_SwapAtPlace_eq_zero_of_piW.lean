@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_46.Thm_GlobalTheory_SwapAtPlace_eq_zero_of_piW
 -- name    : GlobalTheory.SwapAtPlace.eq_zero_of_piW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:11.649484+00:00
 -- url     : https://prove2.me/theorems/bf467f54-da63-58db-88d5-521af190a1b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_78.Thm_PositivityTheory_SiegelWeilFormula_AStep_weight_factor_det_one
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.weight_factor_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:19:22.293051+00:00
 -- url     : https://prove2.me/theorems/fe781c7c-aee8-5011-be52-84296703ea34

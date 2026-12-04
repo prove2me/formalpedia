@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_78.Thm_GlobalTheory_CompRat_Inertia_fixesCurve_mul
 -- name    : GlobalTheory.CompRat.Inertia.fixesCurve_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:14:46.215315+00:00
 -- url     : https://prove2.me/theorems/98782fdf-e516-5cc4-abb4-55467819f362

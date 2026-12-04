@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_35.Thm_GlobalTheory_Core_Int_Model_mem_std
 -- name    : GlobalTheory.Core.Int.Model.mem_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:38.405507+00:00
 -- url     : https://prove2.me/theorems/f435a0f7-1c46-5e28-a95b-f6077ff77af4

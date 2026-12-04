@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_55.Thm_GlobalTheory_CharPair_act_sum
 -- name    : GlobalTheory.CharPair.act_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:53.12808+00:00
 -- url     : https://prove2.me/theorems/bd553d8a-e92f-58e7-a6ea-e70362b41d48

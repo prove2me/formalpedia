@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_91.Thm_PI_AprimeInfW_tupDet_of
 -- name    : PI.AprimeInfW.tupDet_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:52:26.089657+00:00
 -- url     : https://prove2.me/theorems/83916f3b-7c88-54a5-a970-56d5b4ce50b3

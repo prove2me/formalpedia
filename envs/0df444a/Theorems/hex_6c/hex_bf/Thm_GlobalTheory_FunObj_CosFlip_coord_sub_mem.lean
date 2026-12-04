@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bf.Thm_GlobalTheory_FunObj_CosFlip_coord_sub_mem
 -- name    : GlobalTheory.FunObj.CosFlip.coord_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:42:12.042875+00:00
 -- url     : https://prove2.me/theorems/6cbf4eca-f98e-50ad-ab8b-797ea9e37199

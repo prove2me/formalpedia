@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6f.Thm_GlobalTheory_T_theta_sum_invariant_unipotent_translate
 -- name    : GlobalTheory.T.theta_sum_invariant_unipotent_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:39:10.746484+00:00
 -- url     : https://prove2.me/theorems/a76fbe0b-124b-56a9-97bd-4ae91c53a3df

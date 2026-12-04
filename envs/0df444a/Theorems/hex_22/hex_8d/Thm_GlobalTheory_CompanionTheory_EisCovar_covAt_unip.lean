@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8d.Thm_GlobalTheory_CompanionTheory_EisCovar_covAt_unip
 -- name    : GlobalTheory.CompanionTheory.EisCovar.covAt_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:50:10.378561+00:00
 -- url     : https://prove2.me/theorems/228d45f5-492b-5df3-ad94-431f5d6f96d3

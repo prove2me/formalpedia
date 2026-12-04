@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_1c.Thm_GlobalTheory_T_exists_rational_darboux_coordinates_tensor_hermitian
 -- name    : GlobalTheory.T.exists_rational_darboux_coordinates_tensor_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:07:50.487995+00:00
 -- url     : https://prove2.me/theorems/bc1c73b0-6f83-5859-88be-063f51fa6a98

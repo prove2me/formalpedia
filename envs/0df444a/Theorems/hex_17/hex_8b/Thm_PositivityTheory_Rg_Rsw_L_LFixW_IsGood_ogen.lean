@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8b.Thm_PositivityTheory_Rg_Rsw_L_LFixW_IsGood_ogen
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.IsGood.ogen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:01.773118+00:00
 -- url     : https://prove2.me/theorems/178b565f-4bd7-5d2a-af89-b433ea81e491

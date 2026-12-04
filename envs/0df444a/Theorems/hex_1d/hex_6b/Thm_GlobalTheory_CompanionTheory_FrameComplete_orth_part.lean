@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6b.Thm_GlobalTheory_CompanionTheory_FrameComplete_orth_part
 -- name    : GlobalTheory.CompanionTheory.FrameComplete.orth_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:31:04.932966+00:00
 -- url     : https://prove2.me/theorems/1d6bb336-6597-5523-9fa5-da7d95d814d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_52.Thm_GlobalTheory_CentScal_scal_supp
 -- name    : GlobalTheory.CentScal.scal_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:30:33.264033+00:00
 -- url     : https://prove2.me/theorems/fb528814-c1a8-591e-8027-6db66b8fd95e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2a.Thm_Kyprianou_Ch07_inverseVigonUnitSupportFiniteHeightMomentV1
 -- name    : Kyprianou.Ch07.inverseVigonUnitSupportFiniteHeightMomentV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T16:22:11.307774+00:00
 -- url     : https://prove2.me/theorems/282adc6a-7235-530f-82d8-a02337f8011b

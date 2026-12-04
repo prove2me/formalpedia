@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_27.Thm_Formalism_L2_KerInert_K1_inParam_add
 -- name    : Formalism.L2.KerInert.K1.inParam_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:41:50.922911+00:00
 -- url     : https://prove2.me/theorems/2127f2a4-6340-5089-a415-41b9cf34fc11

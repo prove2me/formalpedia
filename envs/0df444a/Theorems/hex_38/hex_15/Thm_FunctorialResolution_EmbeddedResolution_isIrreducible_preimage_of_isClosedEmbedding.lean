@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_15.Thm_FunctorialResolution_EmbeddedResolution_isIrreducible_preimage_of_isClosedEmbedding
 -- name    : FunctorialResolution.EmbeddedResolution.isIrreducible_preimage_of_isClosedEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:18:57.44738+00:00
 -- url     : https://prove2.me/theorems/3815be7f-8de9-5af1-8daa-e1ee78471395

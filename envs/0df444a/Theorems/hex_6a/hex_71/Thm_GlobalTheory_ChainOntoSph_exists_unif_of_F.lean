@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_71.Thm_GlobalTheory_ChainOntoSph_exists_unif_of_F
 -- name    : GlobalTheory.ChainOntoSph.exists_unif_of_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:19.262422+00:00
 -- url     : https://prove2.me/theorems/6a71e18f-3575-5609-b74d-75a8046923aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d3.Thm_GlobalTheory_ThetaGLRank_IsSub_inf
 -- name    : GlobalTheory.ThetaGLRank.IsSub.inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:03.213225+00:00
 -- url     : https://prove2.me/theorems/0dd3565d-7102-5321-9dc5-51abecc77ce5

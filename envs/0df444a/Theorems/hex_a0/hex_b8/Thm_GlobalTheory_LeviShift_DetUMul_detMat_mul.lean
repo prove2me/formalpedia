@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b8.Thm_GlobalTheory_LeviShift_DetUMul_detMat_mul
 -- name    : GlobalTheory.LeviShift.DetUMul.detMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:26.354938+00:00
 -- url     : https://prove2.me/theorems/a0b8c9c1-d6d1-5351-b1c2-5cec74480a08

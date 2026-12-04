@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9a.Thm_GlobalTheory_CommonQuot_map_hw
 -- name    : GlobalTheory.CommonQuot.map_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:42:48.556294+00:00
 -- url     : https://prove2.me/theorems/499a3450-76a9-5adb-9883-933f91b9b0be

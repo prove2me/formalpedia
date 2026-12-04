@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4c.Thm_FunctorialResolution_EmbeddedResolution_isMarked_iff_balanced_tunedSheaf
 -- name    : FunctorialResolution.EmbeddedResolution.isMarked_iff_balanced_tunedSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:59:39.09762+00:00
 -- url     : https://prove2.me/theorems/164c4a53-32e2-527f-adbf-264a27725d69

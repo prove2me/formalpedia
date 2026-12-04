@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_09.Thm_GlobalTheory_RowEx_keyFin_holds
 -- name    : GlobalTheory.RowEx.keyFin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:57.419095+00:00
 -- url     : https://prove2.me/theorems/d509a99a-07fa-5af4-a3ff-1fd21d6b0730

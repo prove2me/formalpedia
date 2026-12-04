@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f9.Thm_GlobalTheory_Mem_DatHecke_g_mem_of_mem_vG
 -- name    : GlobalTheory.Mem.DatHecke.g_mem_of_mem_vG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:04:17.801152+00:00
 -- url     : https://prove2.me/theorems/f1f98f5d-9931-5567-ab36-18f731aa21cd

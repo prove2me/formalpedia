@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_95.Thm_GlobalTheory_CompanionTheory_FirstChernClassFactorial_isFirstChern_base_change
 -- name    : GlobalTheory.CompanionTheory.FirstChernClassFactorial.isFirstChern_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:23.009017+00:00
 -- url     : https://prove2.me/theorems/3d9538ae-1530-5b3a-b79e-c775a8ab8a73

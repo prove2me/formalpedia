@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ab.Thm_GlobalTheory_HeckeEx_QFin_finite_reps
 -- name    : GlobalTheory.HeckeEx.QFin.finite_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:18:13.495673+00:00
 -- url     : https://prove2.me/theorems/5aabd638-9c18-525f-97a1-d6c67eb14432

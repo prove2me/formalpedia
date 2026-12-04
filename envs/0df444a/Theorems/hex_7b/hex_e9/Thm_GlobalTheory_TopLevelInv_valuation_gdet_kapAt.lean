@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e9.Thm_GlobalTheory_TopLevelInv_valuation_gdet_kapAt
 -- name    : GlobalTheory.TopLevelInv.valuation_gdet_kapAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:32:45.919649+00:00
 -- url     : https://prove2.me/theorems/7be94527-1be0-51da-834e-8eb7e97cf53b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_be.Thm_P2M_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_toMatrix_mul__a833241942ac
 -- name    : P2M_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_toMatrix_mul__a833241942ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:28:18.413844+00:00
 -- url     : https://prove2.me/theorems/c8be4356-45af-5702-b5eb-91e745039b91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_76.Thm_GlobalTheory_BSP_BK_ev_injective
 -- name    : GlobalTheory.BSP.BK.ev_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:57:40.509042+00:00
 -- url     : https://prove2.me/theorems/3276907f-5909-5c7b-af51-b1e73be5a198

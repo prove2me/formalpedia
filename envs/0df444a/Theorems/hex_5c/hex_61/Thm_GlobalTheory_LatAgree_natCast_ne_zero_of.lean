@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_61.Thm_GlobalTheory_LatAgree_natCast_ne_zero_of
 -- name    : GlobalTheory.LatAgree.natCast_ne_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:15.458394+00:00
 -- url     : https://prove2.me/theorems/5c61f2eb-8d22-59a5-bc3e-79ac77d7de64

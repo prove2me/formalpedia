@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ce.Thm_GlobalTheory_CompanionTheory_WeilSiegel_NoFrame_Path_exists_herm_seq
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.NoFrame.Path.exists_herm_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:32:44.922616+00:00
 -- url     : https://prove2.me/theorems/dfce6aa5-485c-5203-ba3c-075d908bdae9

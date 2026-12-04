@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ef.Thm_GlobalTheory_Core_Rk_DeltaTheta_hO_dbl
 -- name    : GlobalTheory.Core.Rk.DeltaTheta.hO_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:10.11949+00:00
 -- url     : https://prove2.me/theorems/cfef923f-80cc-5959-b1cc-166c8edcb1c7

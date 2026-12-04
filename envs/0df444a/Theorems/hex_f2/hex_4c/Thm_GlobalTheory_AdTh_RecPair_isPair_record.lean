@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4c.Thm_GlobalTheory_AdTh_RecPair_isPair_record
 -- name    : GlobalTheory.AdTh.RecPair.isPair_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:12:52.718577+00:00
 -- url     : https://prove2.me/theorems/f24c03e7-d2bc-50fa-8ac4-b3072eccfc7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_06.Thm_GlobalTheory_BCT_mem_globLev_iff
 -- name    : GlobalTheory.BCT.mem_globLev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:33:40.216606+00:00
 -- url     : https://prove2.me/theorems/8f069e88-cde6-55b8-aae9-ac04050257a0

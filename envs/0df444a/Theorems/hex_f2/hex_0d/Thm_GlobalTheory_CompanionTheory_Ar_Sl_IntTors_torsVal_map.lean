@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0d.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_torsVal_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.torsVal_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:44.778576+00:00
 -- url     : https://prove2.me/theorems/f20dff90-ed19-5d19-96c8-ed6954d9ad3a

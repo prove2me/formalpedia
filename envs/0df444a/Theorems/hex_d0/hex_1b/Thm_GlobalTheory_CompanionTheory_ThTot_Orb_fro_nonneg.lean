@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1b.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_fro_nonneg
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.fro_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:48.509396+00:00
 -- url     : https://prove2.me/theorems/d01b615e-f66d-5c5e-8d28-dfaa157cfc40

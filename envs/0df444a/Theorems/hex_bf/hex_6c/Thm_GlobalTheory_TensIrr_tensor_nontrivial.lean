@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6c.Thm_GlobalTheory_TensIrr_tensor_nontrivial
 -- name    : GlobalTheory.TensIrr.tensor_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:19.134143+00:00
 -- url     : https://prove2.me/theorems/bf6c0103-3776-55e5-9a68-7db59028c408

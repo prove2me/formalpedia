@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_55.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_DT_three_part_frame_orthonormal
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.DT.three_part_frame_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:24:22.885494+00:00
 -- url     : https://prove2.me/theorems/7d55be20-9353-5a0e-b23e-0226dbb8200b

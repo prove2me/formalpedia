@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e5.Thm_GlobalTheory_CompanionTheory_AvgFree_nearNF_cover
 -- name    : GlobalTheory.CompanionTheory.AvgFree.nearNF_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:07:45.941322+00:00
 -- url     : https://prove2.me/theorems/dfe5aca3-32c2-5bd2-9b2a-7a49bc91f39e

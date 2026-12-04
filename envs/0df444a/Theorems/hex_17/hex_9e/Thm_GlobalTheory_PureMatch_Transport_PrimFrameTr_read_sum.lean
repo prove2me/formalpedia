@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9e.Thm_GlobalTheory_PureMatch_Transport_PrimFrameTr_read_sum
 -- name    : GlobalTheory.PureMatch.Transport.PrimFrameTr.read_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:10:25.903913+00:00
 -- url     : https://prove2.me/theorems/179e576b-ac97-5783-bc7e-0489890eafde

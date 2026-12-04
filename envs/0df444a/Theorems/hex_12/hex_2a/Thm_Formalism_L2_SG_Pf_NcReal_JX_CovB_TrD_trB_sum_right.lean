@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2a.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_trB_sum_right
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.trB_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:14:16.997365+00:00
 -- url     : https://prove2.me/theorems/122ace9d-0d06-52ae-a42d-b0c7c36719c1

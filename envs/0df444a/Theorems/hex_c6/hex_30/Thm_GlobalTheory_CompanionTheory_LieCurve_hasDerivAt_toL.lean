@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_30.Thm_GlobalTheory_CompanionTheory_LieCurve_hasDerivAt_toL
 -- name    : GlobalTheory.CompanionTheory.LieCurve.hasDerivAt_toL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:04.309033+00:00
 -- url     : https://prove2.me/theorems/c63086d5-0d4b-58a6-8e6d-2ec56bed2ea0

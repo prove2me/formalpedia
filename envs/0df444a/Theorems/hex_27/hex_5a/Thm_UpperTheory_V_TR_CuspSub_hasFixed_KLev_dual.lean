@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5a.Thm_UpperTheory_V_TR_CuspSub_hasFixed_KLev_dual
 -- name    : UpperTheory.V.TR.CuspSub.hasFixed_KLev_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:04.541632+00:00
 -- url     : https://prove2.me/theorems/275adfad-7a7b-59db-a385-bfd74322282f

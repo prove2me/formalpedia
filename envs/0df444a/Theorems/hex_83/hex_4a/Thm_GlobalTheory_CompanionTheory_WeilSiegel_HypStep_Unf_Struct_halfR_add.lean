@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4a.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_halfR_add
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.halfR_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:27:56.777293+00:00
 -- url     : https://prove2.me/theorems/834afbdf-700d-552f-b612-0a5a99a5f8f6

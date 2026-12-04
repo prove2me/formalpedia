@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_77.Thm_GlobalTheory_KurValue_exists_norm_eq_of_mem_closure
 -- name    : GlobalTheory.KurValue.exists_norm_eq_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:31:24.101717+00:00
 -- url     : https://prove2.me/theorems/ae77c865-27b0-54dd-8ec3-7bbebb7283f6

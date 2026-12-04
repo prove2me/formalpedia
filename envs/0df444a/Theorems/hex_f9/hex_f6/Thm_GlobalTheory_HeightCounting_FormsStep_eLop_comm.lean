@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f6.Thm_GlobalTheory_HeightCounting_FormsStep_eLop_comm
 -- name    : GlobalTheory.HeightCounting.FormsStep.eLop_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:20:20.29132+00:00
 -- url     : https://prove2.me/theorems/f9f6a782-cb7b-5256-a7e2-0eaa39237d0b

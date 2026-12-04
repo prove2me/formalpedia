@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b5.Thm_GlobalTheory_GenericFibreGeom_isIso_stalkMap_of_flat_of_isPreimmersion
 -- name    : GlobalTheory.GenericFibreGeom.isIso_stalkMap_of_flat_of_isPreimmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:19.756333+00:00
 -- url     : https://prove2.me/theorems/25b55bcf-b358-5788-b1b9-f41b37d30637

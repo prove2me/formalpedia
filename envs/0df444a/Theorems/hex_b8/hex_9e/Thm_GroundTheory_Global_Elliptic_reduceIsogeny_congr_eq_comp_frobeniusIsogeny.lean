@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9e.Thm_GroundTheory_Global_Elliptic_reduceIsogeny_congr_eq_comp_frobeniusIsogeny
 -- name    : GroundTheory.Global.Elliptic.reduceIsogeny_congr_eq_comp_frobeniusIsogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:59:36.361551+00:00
 -- url     : https://prove2.me/theorems/b89e11d1-5071-5e31-8764-953f701c2e3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_DC_section_embedding_eq_matrix
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.DC.section_embedding_eq_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:09:40.018745+00:00
 -- url     : https://prove2.me/theorems/857c1f63-175b-5c75-8c07-30ec0f5b30ee

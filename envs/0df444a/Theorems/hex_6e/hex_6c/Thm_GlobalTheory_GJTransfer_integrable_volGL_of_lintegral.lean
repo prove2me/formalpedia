@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6c.Thm_GlobalTheory_GJTransfer_integrable_volGL_of_lintegral
 -- name    : GlobalTheory.GJTransfer.integrable_volGL_of_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:24.710353+00:00
 -- url     : https://prove2.me/theorems/6e6cc690-d496-5cea-8753-0252b0310d9e

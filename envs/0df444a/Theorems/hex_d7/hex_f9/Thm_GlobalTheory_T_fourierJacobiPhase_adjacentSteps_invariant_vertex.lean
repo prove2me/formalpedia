@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f9.Thm_GlobalTheory_T_fourierJacobiPhase_adjacentSteps_invariant_vertex
 -- name    : GlobalTheory.T.fourierJacobiPhase_adjacentSteps_invariant_vertex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:56:07.769271+00:00
 -- url     : https://prove2.me/theorems/d7f91656-d179-5f35-8ebe-667e8d021aaa

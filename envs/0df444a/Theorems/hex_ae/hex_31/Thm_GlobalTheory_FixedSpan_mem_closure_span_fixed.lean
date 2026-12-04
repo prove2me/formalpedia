@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_31.Thm_GlobalTheory_FixedSpan_mem_closure_span_fixed
 -- name    : GlobalTheory.FixedSpan.mem_closure_span_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:13.452406+00:00
 -- url     : https://prove2.me/theorems/ae31314b-8acb-5a57-b1fb-5d7755e852e0

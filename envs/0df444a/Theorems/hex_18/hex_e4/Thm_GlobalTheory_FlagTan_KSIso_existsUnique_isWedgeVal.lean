@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e4.Thm_GlobalTheory_FlagTan_KSIso_existsUnique_isWedgeVal
 -- name    : GlobalTheory.FlagTan.KSIso.existsUnique_isWedgeVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:43.032184+00:00
 -- url     : https://prove2.me/theorems/18e411e5-c2d1-5809-a9af-a8af6be5cd6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7a.Thm_GlobalTheory_T_geometric_expansion_of_parts
 -- name    : GlobalTheory.T.geometric_expansion_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:26:02.443408+00:00
 -- url     : https://prove2.me/theorems/3f7a2218-c7b1-50e4-8ae5-6ecc555b9582

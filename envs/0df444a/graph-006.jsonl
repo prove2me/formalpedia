@@ -55537,7 +55537,7 @@
 {"parent": "DualityStability_StrongDuality_Supplement_StronglyConsistent", "child": "DualityStability_StrongDuality_Supplement_EffectiveDomains", "via": ["statement"]}
 {"parent": "DualityStability_WeakDuality_Problem", "child": "DualityStability_WeakDuality_ConvexFunctions", "via": ["statement"]}
 {"parent": "DualityStability_WeakDuality_Problem", "child": "DualityStability_WeakDuality_TopPairing", "via": ["statement"]}
-{"parent": "DuanCV.Gauss.eq17_implies_posSemidef", "child": "DuanCV_Gauss_standardFormII", "via": ["statement"]}
+{"parent": "DuanCV.Gauss.eq17_implies_posSemidef", "child": "DuanCV_Gauss_standardFormII", "via": ["solution", "statement"]}
 {"parent": "DuanCV.Gauss.gaussian_quadrature_variance", "child": "DuanCV_Gauss_quadVariance", "via": ["statement"]}
 {"parent": "DuanCV.Gauss.gaussian_quadrature_variance", "child": "QAlgorithms_Papers_Independent_Gap48_P47", "via": ["statement"]}
 {"parent": "DuanCV.Gauss.gaussian_separable_iff_epr_total_variance", "child": "DuanCV_Gauss_IsFormII", "via": ["statement"]}
@@ -92960,8 +92960,8 @@
 {"parent": "ErdosRenyiLSC.Main.lemma_3_10", "child": "ErdosRenyiLSC_Main_Resolvent", "via": ["statement"]}
 {"parent": "ErdosRenyiLSC.Main.lemma_3_10", "child": "ErdosRenyiLSC_Main_Setting", "via": ["statement"]}
 {"parent": "ErdosRenyiLSC.Main.lemma_3_2", "child": "ErdosRenyiLSC_Main_Setting", "via": ["statement"]}
-{"parent": "ErdosRenyiLSC.Main.lemma_3_4", "child": "ErdosRenyiLSC_Main_Resolvent", "via": ["statement"]}
-{"parent": "ErdosRenyiLSC.Main.lemma_3_4", "child": "ErdosRenyiLSC_Main_Setting", "via": ["statement"]}
+{"parent": "ErdosRenyiLSC.Main.lemma_3_4", "child": "ErdosRenyiLSC_Main_Resolvent", "via": ["solution", "statement"]}
+{"parent": "ErdosRenyiLSC.Main.lemma_3_4", "child": "ErdosRenyiLSC_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "ErdosRenyiLSC.Main.lemma_3_8", "child": "ErdosRenyiLSC_Main_Setting", "via": ["statement"]}
 {"parent": "ErdosRenyiLSC.Main.lemma_4_1", "child": "ErdosRenyiLSC_Main_Resolvent", "via": ["statement"]}
 {"parent": "ErdosRenyiLSC.Main.lemma_4_1", "child": "ErdosRenyiLSC_Main_Setting", "via": ["statement"]}

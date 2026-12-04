@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d0.Thm_GlobalTheory_BCT_exists_mat_charpoly
 -- name    : GlobalTheory.BCT.exists_mat_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:24.760592+00:00
 -- url     : https://prove2.me/theorems/a9d0d623-3db5-5ae3-810b-52a51e586bd0

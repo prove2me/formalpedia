@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_14.Thm_GlobalTheory_LeviSign_Eop_mul
 -- name    : GlobalTheory.LeviSign.Eop_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:16:58.469032+00:00
 -- url     : https://prove2.me/theorems/5c149549-8fe7-50af-875b-50407ddf7b88

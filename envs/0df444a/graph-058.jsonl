@@ -11021,21 +11021,21 @@
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DualNumberUnitMulDecomposition", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ExistsFix", "via": ["statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DualNumberUnitMulDecomposition", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_RadialIntegralUnitCircleEq", "via": ["statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DualNumberUnitMulDecomposition", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ConjNeOne", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_HermLat", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SelfDualHermitianLatticeMassOfTraceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassTermsLeOverlatticeMassesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TotalLeGeneric", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsPrincipalIdealRingOfHenselian", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolume", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDataMassEqSumFrameClassesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RmulMul", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SumClsLeEncard", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LatticeCountBoundFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBound", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_HermLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SelfDualHermitianLatticeMassOfTraceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassTermsLeOverlatticeMassesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TotalLeGeneric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsPrincipalIdealRingOfHenselian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolume", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDataMassEqSumFrameClassesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RmulMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SumClsLeEncard", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LatticeCountBoundFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.GenMass.total_le_generic", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBound", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CompletionComparisonAdmissibleEveryPlaceOver", "child": "Formalism_SharpRestriction_LevelLetterCocycles_DecompositionData", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CompletionComparisonAdmissibleEveryPlaceOver", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalFieldDegreeEqRamificationMulInertia", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CompletionComparisonAdmissibleEveryPlaceOver", "child": "Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_CoefficientCompatibilityOf", "via": ["statement"]}
@@ -23268,19 +23268,19 @@
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.gcL_bdd", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_MfacMapDomainAdd", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.gcL_bdd", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_BePhiSmulRight", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.gcL_bdd", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_BlockValuationZpOfLatticeInclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramFiberMeasuresContinuityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramMatrixLocalGlobalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicTupleProjectionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilOrbitalMeasureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductLocalDensitiesConvergesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteAdelesLocalRingTotallyRealStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CompletionIsLocalRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilFormulaRange", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductMeasureZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CoordinateHaarMeasureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteProductRenormalizationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramFiberMeasuresContinuityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramMatrixLocalGlobalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicTupleProjectionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilOrbitalMeasureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductLocalDensitiesConvergesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteAdelesLocalRingTotallyRealStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CompletionIsLocalRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilFormulaRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductMeasureZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CoordinateHaarMeasureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteProductRenormalizationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CardMulCardOrth", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SumCompSurjective", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CardMulCardOrth", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_AbsNormCmPrimeInertPrimeSignStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CardMulCardOrth", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IdxEqRelIndex", "via": ["statement"]}
@@ -65572,13 +65572,13 @@
 {"parent": "UpperTheory.Lit.Cusp.opLe_half", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_IsBand", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Lit.Cusp.opLe_half", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_Transl", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Lit.Cusp.opLe_half", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_OpLeHalf", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthFourDenominator", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsFractionInFrame", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism.MainNotions.LocalSituation.TBeAt.len", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThickLetterType", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThinLetterTypeBis", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsHorizontalLiftOfLenThreeOfUp", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthFourDenominator", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsFractionInFrame", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism.MainNotions.LocalSituation.TBeAt.len", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThickLetterType", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThinLetterTypeBis", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsHorizontalLiftOfLenThreeOfUp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RCalc.gel_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryMemGLs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RCalc.gel_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConjSingleApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipUnimod.bd_pow", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentUpperFacts", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ea.Thm_GlobalTheory_ProdMeas_exists_prod_of_haar
 -- name    : GlobalTheory.ProdMeas.exists_prod_of_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:09:54.518573+00:00
 -- url     : https://prove2.me/theorems/faea733f-a6f7-5bd5-b015-90f1023195a1

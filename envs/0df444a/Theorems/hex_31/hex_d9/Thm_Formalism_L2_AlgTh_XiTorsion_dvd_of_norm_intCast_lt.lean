@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d9.Thm_Formalism_L2_AlgTh_XiTorsion_dvd_of_norm_intCast_lt
 -- name    : Formalism.L2.AlgTh.XiTorsion.dvd_of_norm_intCast_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:01.367839+00:00
 -- url     : https://prove2.me/theorems/31d90317-6872-5d7d-bd41-214b5a444d73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_39.Thm_GlobalTheory_BSP_StrictIndep_step_three
 -- name    : GlobalTheory.BSP.StrictIndep.step_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:59.262199+00:00
 -- url     : https://prove2.me/theorems/4d39f6f1-6321-54e7-9703-5adb2479fe8a

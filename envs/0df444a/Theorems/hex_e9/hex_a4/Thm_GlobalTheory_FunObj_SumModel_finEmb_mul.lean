@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a4.Thm_GlobalTheory_FunObj_SumModel_finEmb_mul
 -- name    : GlobalTheory.FunObj.SumModel.finEmb_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:30.666478+00:00
 -- url     : https://prove2.me/theorems/e9a4ef79-b33e-5d25-bf50-12c9407df4b1

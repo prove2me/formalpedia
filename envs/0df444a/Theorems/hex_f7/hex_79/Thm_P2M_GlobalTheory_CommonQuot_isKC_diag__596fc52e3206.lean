@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_79.Thm_P2M_GlobalTheory_CommonQuot_isKC_diag__596fc52e3206
 -- name    : P2M_GlobalTheory_CommonQuot_isKC_diag__596fc52e3206
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:40:36.094613+00:00
 -- url     : https://prove2.me/theorems/f7797ded-1ca0-5187-9225-3ab14e283283

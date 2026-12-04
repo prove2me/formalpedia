@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f6.Thm_Formalism_L2_KerInert_RepRec_isSD_core
 -- name    : Formalism.L2.KerInert.RepRec.isSD_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:03:12.728082+00:00
 -- url     : https://prove2.me/theorems/c6f689e5-ea2b-5adf-9c96-c9d184ad4efc

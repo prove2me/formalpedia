@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a2.Thm_GlobalTheory_BrNormCompare_prod_factor_sq
 -- name    : GlobalTheory.BrNormCompare.prod_factor_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:43.691296+00:00
 -- url     : https://prove2.me/theorems/25a2d483-83a6-5093-b092-d215130fe174

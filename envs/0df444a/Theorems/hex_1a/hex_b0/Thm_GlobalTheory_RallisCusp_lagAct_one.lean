@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b0.Thm_GlobalTheory_RallisCusp_lagAct_one
 -- name    : GlobalTheory.RallisCusp.lagAct_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:30:06.233085+00:00
 -- url     : https://prove2.me/theorems/1ab0104b-1dae-526f-ad1a-0d6f541d1564

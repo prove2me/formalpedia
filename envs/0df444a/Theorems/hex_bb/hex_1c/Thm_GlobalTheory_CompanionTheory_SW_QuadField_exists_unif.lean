@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1c.Thm_GlobalTheory_CompanionTheory_SW_QuadField_exists_unif
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:22:55.438403+00:00
 -- url     : https://prove2.me/theorems/bb1ce784-b5ed-5f54-974f-7516e92103b0

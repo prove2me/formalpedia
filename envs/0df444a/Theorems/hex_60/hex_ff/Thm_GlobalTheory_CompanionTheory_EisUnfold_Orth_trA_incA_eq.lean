@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ff.Thm_GlobalTheory_CompanionTheory_EisUnfold_Orth_trA_incA_eq
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Orth.trA_incA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:59:00.806815+00:00
 -- url     : https://prove2.me/theorems/60ff5f8e-f01e-585e-ad71-e9d89aade252

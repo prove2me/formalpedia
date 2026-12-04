@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f9.Thm_P2M_FunctorialResolution_EmbeddedResolution_EmbeddedBlowupSequence_avoidsCenters_strictTransform__of_isGenericPoint_d2d275baf1a9
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_EmbeddedBlowupSequence_avoidsCenters_strictTransform__of_isGenericPoint_d2d275baf1a9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:45.468244+00:00
 -- url     : https://prove2.me/theorems/74f92da0-b958-5648-9320-5e764b75fb7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1e.Thm_GlobalTheory_ExpAct_eq_of_forms
 -- name    : GlobalTheory.ExpAct.eq_of_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:34:43.99279+00:00
 -- url     : https://prove2.me/theorems/fa1ed721-e279-577f-bf01-b6b74529afac

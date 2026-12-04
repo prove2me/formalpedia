@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c2.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_PhaseAdd_phaseB_add
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.PhaseAdd.phaseB_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:06:04.887717+00:00
 -- url     : https://prove2.me/theorems/19c22015-370d-5f28-8e1e-de49a175d41f

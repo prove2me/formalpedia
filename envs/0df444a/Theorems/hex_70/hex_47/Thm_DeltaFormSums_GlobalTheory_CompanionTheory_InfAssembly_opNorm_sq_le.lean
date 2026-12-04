@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_47.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_opNorm_sq_le
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.opNorm_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:14.487796+00:00
 -- url     : https://prove2.me/theorems/70479346-ff9c-5677-8b13-e0c99886c986

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1a.Thm_Formalism_L2_Forms_brExists_of_rest4
 -- name    : Formalism.L2.Forms.brExists_of_rest4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:03:02.640224+00:00
 -- url     : https://prove2.me/theorems/241a8160-f630-5b81-8e5f-86f1b70be83b

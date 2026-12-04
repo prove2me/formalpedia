@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0b.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Arch_exists_isCoord
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Arch.exists_isCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:00:08.546317+00:00
 -- url     : https://prove2.me/theorems/670be9c3-e396-5ae0-b10f-64532c6e7cc5

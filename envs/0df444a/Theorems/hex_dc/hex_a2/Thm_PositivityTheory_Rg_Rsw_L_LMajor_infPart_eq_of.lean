@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a2.Thm_PositivityTheory_Rg_Rsw_L_LMajor_infPart_eq_of
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.infPart_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:56.425941+00:00
 -- url     : https://prove2.me/theorems/dca28ccc-9b90-5c58-a322-38d412ce78da

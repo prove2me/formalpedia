@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_82.Thm_GlobalTheory_RealLift_OneParam_conj_add
 -- name    : GlobalTheory.RealLift.OneParam.conj_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:39.281109+00:00
 -- url     : https://prove2.me/theorems/8582a436-bbfe-5dcf-97ef-d005af1d977d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_cd.Thm_PositivityTheory_SiegelWeilFormula_KWhit_gram_zero_left
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.gram_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:12.543559+00:00
 -- url     : https://prove2.me/theorems/f8cd9c3e-cf11-5e8b-b308-a1f0fd3d2fcf

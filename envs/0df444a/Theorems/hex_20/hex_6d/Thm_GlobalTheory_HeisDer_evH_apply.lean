@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6d.Thm_GlobalTheory_HeisDer_evH_apply
 -- name    : GlobalTheory.HeisDer.evH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:43:52.575478+00:00
 -- url     : https://prove2.me/theorems/206dcaf4-2f6d-5a3a-97ef-60f1607a3ec4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_19.Thm_GlobalTheory_Chain_RealIt_SwapFock_swapHom_low
 -- name    : GlobalTheory.Chain.RealIt.SwapFock.swapHom_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:42.222028+00:00
 -- url     : https://prove2.me/theorems/e4193e13-8a61-5636-b2eb-40bf8dbe72fc

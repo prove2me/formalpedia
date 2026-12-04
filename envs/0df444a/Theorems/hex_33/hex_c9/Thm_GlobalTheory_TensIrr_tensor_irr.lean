@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c9.Thm_GlobalTheory_TensIrr_tensor_irr
 -- name    : GlobalTheory.TensIrr.tensor_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:52.378425+00:00
 -- url     : https://prove2.me/theorems/33c96e1c-570e-5658-88d4-dca2a7dbe2a6

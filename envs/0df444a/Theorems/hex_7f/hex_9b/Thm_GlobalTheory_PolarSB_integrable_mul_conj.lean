@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9b.Thm_GlobalTheory_PolarSB_integrable_mul_conj
 -- name    : GlobalTheory.PolarSB.integrable_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:58.351229+00:00
 -- url     : https://prove2.me/theorems/7f9b657b-5c3b-50ed-b045-a11e5fba514b

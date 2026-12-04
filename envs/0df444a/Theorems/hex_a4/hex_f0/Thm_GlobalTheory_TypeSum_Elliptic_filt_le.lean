@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f0.Thm_GlobalTheory_TypeSum_Elliptic_filt_le
 -- name    : GlobalTheory.TypeSum.Elliptic.filt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:16.178484+00:00
 -- url     : https://prove2.me/theorems/a4f05634-32b6-552b-b16a-a84c4f066fcb

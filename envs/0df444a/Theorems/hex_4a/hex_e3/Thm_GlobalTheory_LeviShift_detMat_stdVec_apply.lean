@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e3.Thm_GlobalTheory_LeviShift_detMat_stdVec_apply
 -- name    : GlobalTheory.LeviShift.detMat_stdVec_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:18.083316+00:00
 -- url     : https://prove2.me/theorems/4ae35c59-4ae4-5c71-8068-5878544418fa

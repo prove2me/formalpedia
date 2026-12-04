@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ba.Thm_MainStatements_Flath2_exists_irreducible_subrepresentation_bis
 -- name    : MainStatements.Flath2.exists_irreducible_subrepresentation_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:14:33.50184+00:00
 -- url     : https://prove2.me/theorems/79ba38d2-1992-5662-960f-5e668e16fa4c

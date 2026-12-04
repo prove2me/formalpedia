@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_14.Thm_Formalism_FourierDecayAlt_P_CutBP_LeibExp_exp_main
 -- name    : Formalism.FourierDecayAlt.P.CutBP.LeibExp.exp_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:56:23.516002+00:00
 -- url     : https://prove2.me/theorems/0f14ef1f-f3db-50fc-b375-66ee86df6635

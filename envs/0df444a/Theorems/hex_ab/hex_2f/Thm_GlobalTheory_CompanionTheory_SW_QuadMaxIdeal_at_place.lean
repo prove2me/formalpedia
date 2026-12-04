@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2f.Thm_GlobalTheory_CompanionTheory_SW_QuadMaxIdeal_at_place
 -- name    : GlobalTheory.CompanionTheory.SW.QuadMaxIdeal.at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:07:06.854094+00:00
 -- url     : https://prove2.me/theorems/ab2f2f57-2e80-5919-bf84-c1d997779ded

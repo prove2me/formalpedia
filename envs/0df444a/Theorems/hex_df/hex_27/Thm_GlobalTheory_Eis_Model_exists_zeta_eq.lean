@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_27.Thm_GlobalTheory_Eis_Model_exists_zeta_eq
 -- name    : GlobalTheory.Eis.Model.exists_zeta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:12.208141+00:00
 -- url     : https://prove2.me/theorems/df27b2cf-efe3-538a-a995-537ccee8f510

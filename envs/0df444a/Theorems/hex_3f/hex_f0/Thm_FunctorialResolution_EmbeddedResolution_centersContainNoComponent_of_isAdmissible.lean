@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f0.Thm_FunctorialResolution_EmbeddedResolution_centersContainNoComponent_of_isAdmissible
 -- name    : FunctorialResolution.EmbeddedResolution.centersContainNoComponent_of_isAdmissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:51:02.553475+00:00
 -- url     : https://prove2.me/theorems/3ff0c316-c9b7-5878-9d55-b256fc179c94

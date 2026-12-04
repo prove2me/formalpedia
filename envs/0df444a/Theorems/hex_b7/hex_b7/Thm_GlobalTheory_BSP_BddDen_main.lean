@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b7.Thm_GlobalTheory_BSP_BddDen_main
 -- name    : GlobalTheory.BSP.BddDen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:01:53.328375+00:00
 -- url     : https://prove2.me/theorems/b7b79c4b-26ae-5d4d-8c51-2230871b87b3

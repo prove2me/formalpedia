@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_52.Thm_GlobalTheory_CompanionTheory_PlaneSA_aniso
 -- name    : GlobalTheory.CompanionTheory.PlaneSA.aniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:29:27.209331+00:00
 -- url     : https://prove2.me/theorems/08524cb4-3439-5960-b05a-ae63f15f0615

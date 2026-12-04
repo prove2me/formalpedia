@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d3.Thm_GlobalTheory_FlagBundle_QuotDual_exists_lat_dualBlock
 -- name    : GlobalTheory.FlagBundle.QuotDual.exists_lat_dualBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:21:37.172485+00:00
 -- url     : https://prove2.me/theorems/52d31808-d597-5a19-8ef6-c1e7f05ce8f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_sandw_sum_left
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.sandw_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:07:23.904175+00:00
 -- url     : https://prove2.me/theorems/63bc4a83-9992-5404-bd02-600376e1edb0

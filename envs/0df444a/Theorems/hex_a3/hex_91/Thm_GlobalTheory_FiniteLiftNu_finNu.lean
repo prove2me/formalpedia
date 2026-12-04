@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_91.Thm_GlobalTheory_FiniteLiftNu_finNu
 -- name    : GlobalTheory.FiniteLiftNu.finNu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:51:29.479619+00:00
 -- url     : https://prove2.me/theorems/a39147ce-20ec-5da1-af69-f12d26467390

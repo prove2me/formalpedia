@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8a.Thm_GlobalTheory_T_wachInclusion_injective_saturated_inter
 -- name    : GlobalTheory.T.wachInclusion_injective_saturated_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:01:55.962695+00:00
 -- url     : https://prove2.me/theorems/408ab4e5-2722-5d8b-b065-0da3318858dc

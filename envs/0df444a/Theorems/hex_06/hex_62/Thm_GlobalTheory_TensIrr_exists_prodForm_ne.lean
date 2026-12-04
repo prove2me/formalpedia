@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_62.Thm_GlobalTheory_TensIrr_exists_prodForm_ne
 -- name    : GlobalTheory.TensIrr.exists_prodForm_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:32:57.684479+00:00
 -- url     : https://prove2.me/theorems/06620ceb-acf4-56ac-b651-9452b5a95706

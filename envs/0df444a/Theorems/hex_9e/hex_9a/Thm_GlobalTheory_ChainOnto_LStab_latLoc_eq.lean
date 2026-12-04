@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9a.Thm_GlobalTheory_ChainOnto_LStab_latLoc_eq
 -- name    : GlobalTheory.ChainOnto.LStab.latLoc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:11.518675+00:00
 -- url     : https://prove2.me/theorems/9e9aaa89-1e60-51e2-ae32-387ca78e8cb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f9.Thm_GlobalTheory_PlaceOrbit_good_aut
 -- name    : GlobalTheory.PlaceOrbit.good_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:09:04.020322+00:00
 -- url     : https://prove2.me/theorems/6ff992e8-63df-56d4-9911-6fc5811de0eb

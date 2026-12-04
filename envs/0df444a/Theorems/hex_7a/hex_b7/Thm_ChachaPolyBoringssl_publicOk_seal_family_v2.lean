@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b7.Thm_ChachaPolyBoringssl_publicOk_seal_family_v2
 -- name    : ChachaPolyBoringssl.publicOk_seal_family_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:27:36.01909+00:00
 -- url     : https://prove2.me/theorems/7ab7cb23-b652-56ef-aa5d-16b3e845a5f3

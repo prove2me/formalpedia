@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_63.Thm_GlobalTheory_HeckeStdBase_mem_range_of_roots
 -- name    : GlobalTheory.HeckeStdBase.mem_range_of_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:23:46.934297+00:00
 -- url     : https://prove2.me/theorems/df63ee8a-8456-5bb9-968d-b118a0e1bc3d

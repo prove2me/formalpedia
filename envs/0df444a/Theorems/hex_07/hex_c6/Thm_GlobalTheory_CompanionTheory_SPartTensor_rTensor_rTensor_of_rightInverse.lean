@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c6.Thm_GlobalTheory_CompanionTheory_SPartTensor_rTensor_rTensor_of_rightInverse
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.rTensor_rTensor_of_rightInverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:36.380553+00:00
 -- url     : https://prove2.me/theorems/07c61dd3-88d5-53ce-8d0c-709aea0beeca

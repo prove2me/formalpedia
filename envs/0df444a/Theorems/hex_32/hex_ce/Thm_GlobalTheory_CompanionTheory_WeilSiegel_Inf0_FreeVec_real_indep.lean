@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ce.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Inf0_FreeVec_real_indep
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Inf0.FreeVec.real_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:33.030494+00:00
 -- url     : https://prove2.me/theorems/32ce946d-60e4-5100-b8ee-f2bdb820e6af

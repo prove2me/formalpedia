@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_01.Thm_GlobalTheory_FockSecondSwap_trace_tJ
 -- name    : GlobalTheory.FockSecondSwap.trace_tJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:37:22.885494+00:00
 -- url     : https://prove2.me/theorems/85018eb9-90fe-5417-8ab2-be8f941bd1bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ae.Thm_CrossLicensing_ExAnte_boundary_preference
 -- name    : CrossLicensing.ExAnte.boundary_preference
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T14:39:39.788697+00:00
 -- url     : https://prove2.me/theorems/74ae86f3-2026-4fc5-90fe-dfbdebca8496

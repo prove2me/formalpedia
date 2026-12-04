@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_35.Thm_Formalism_FourierDecayAlt_P_CutBPEq_isNormCut_congr
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.isNormCut_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:06:21.952424+00:00
 -- url     : https://prove2.me/theorems/72351189-d5d4-5932-9cb8-3833f24c1c63

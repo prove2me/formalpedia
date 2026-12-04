@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f9.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_continuous_infJ
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.continuous_infJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:28.013318+00:00
 -- url     : https://prove2.me/theorems/3bf93357-79b9-5432-8af0-9c7675f65eb1

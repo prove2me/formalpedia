@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3a.Thm_Formalism_L2_DIV_C_X_blockFour_smul
 -- name    : Formalism.L2.DIV.C.X.blockFour_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:35:46.151027+00:00
 -- url     : https://prove2.me/theorems/aa3a0051-c568-565a-8357-726e824ad795

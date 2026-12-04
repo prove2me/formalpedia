@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ab.Thm_GlobalTheory_FockSecondSwap_rename_lowB
 -- name    : GlobalTheory.FockSecondSwap.rename_lowB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:45.314705+00:00
 -- url     : https://prove2.me/theorems/d5ab2606-7c0f-5257-9962-57758efe918a

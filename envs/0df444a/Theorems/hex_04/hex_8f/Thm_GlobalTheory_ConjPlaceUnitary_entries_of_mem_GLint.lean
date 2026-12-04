@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8f.Thm_GlobalTheory_ConjPlaceUnitary_entries_of_mem_GLint
 -- name    : GlobalTheory.ConjPlaceUnitary.entries_of_mem_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:22:12.916402+00:00
 -- url     : https://prove2.me/theorems/048fd475-f2d8-5fd2-88e4-8937946e947c

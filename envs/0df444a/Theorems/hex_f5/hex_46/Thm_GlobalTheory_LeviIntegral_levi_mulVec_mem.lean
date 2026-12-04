@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_46.Thm_GlobalTheory_LeviIntegral_levi_mulVec_mem
 -- name    : GlobalTheory.LeviIntegral.levi_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:17:18.007094+00:00
 -- url     : https://prove2.me/theorems/f546dcef-b3fb-5877-b5c3-8b80bed9c14a

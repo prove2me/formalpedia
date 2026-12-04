@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3e.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_exists_ratFin
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.exists_ratFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:41.050363+00:00
 -- url     : https://prove2.me/theorems/a73e90b3-34d2-512d-9879-eb80efa7a22e

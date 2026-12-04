@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a8.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_be_rank_one_scale
 -- name    : CompanionTheory.D.Upq.BesselFunctionalConstruction.be_rank_one_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:14:52.782811+00:00
 -- url     : https://prove2.me/theorems/92a8abfc-71d2-5503-8594-56d8e5caa9e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e7.Thm_GlobalTheory_Chain_RealIt_SwapFock_swapHom_smul
 -- name    : GlobalTheory.Chain.RealIt.SwapFock.swapHom_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:21.302488+00:00
 -- url     : https://prove2.me/theorems/1ce7c339-5128-5a5e-8dbd-97a7e2aae33c

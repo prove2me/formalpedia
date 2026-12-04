@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_28.Thm_PositivityTheory_Rg_Rsw_L_LMajor_prodSB
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.prodSB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:00.158578+00:00
 -- url     : https://prove2.me/theorems/4f28c826-774e-5afe-804f-43c9fd363c18

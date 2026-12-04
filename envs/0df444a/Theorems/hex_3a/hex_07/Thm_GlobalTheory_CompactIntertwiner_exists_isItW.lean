@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_07.Thm_GlobalTheory_CompactIntertwiner_exists_isItW
 -- name    : GlobalTheory.CompactIntertwiner.exists_isItW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:27:54.029207+00:00
 -- url     : https://prove2.me/theorems/3a0786bd-a23a-5c40-a727-dc8ab5733c7c

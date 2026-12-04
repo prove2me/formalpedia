@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8e.Thm_GlobalTheory_ArchHeisPure_exists_phase_translate
 -- name    : GlobalTheory.ArchHeisPure.exists_phase_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:38:17.95812+00:00
 -- url     : https://prove2.me/theorems/0a8e73bd-4152-58e1-8552-ee862b30d3eb

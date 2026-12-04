@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_41.Thm_GlobalTheory_UAut_unipFlag_le_parFlag
 -- name    : GlobalTheory.UAut.unipFlag_le_parFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:19:50.413628+00:00
 -- url     : https://prove2.me/theorems/c0419b8c-a711-5e1c-9bd0-c283b326cef3

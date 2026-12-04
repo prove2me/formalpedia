@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_46.Thm_Formalism_L2_SG_Pf_PCount_leadM_zero_row
 -- name    : Formalism.L2.SG.Pf.PCount.leadM_zero_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:18.943694+00:00
 -- url     : https://prove2.me/theorems/ce46f81d-ee72-5882-9932-70a7642ae1e5

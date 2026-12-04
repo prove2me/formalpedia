@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f4.Thm_GlobalTheory_RankCoinv_isCompact_box
 -- name    : GlobalTheory.RankCoinv.isCompact_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:34:20.979576+00:00
 -- url     : https://prove2.me/theorems/25f4b5fc-4aff-50ef-b146-9a256ff23c75

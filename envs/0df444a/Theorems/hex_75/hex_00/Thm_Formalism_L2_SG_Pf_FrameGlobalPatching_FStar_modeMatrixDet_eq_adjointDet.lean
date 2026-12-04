@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_00.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_modeMatrixDet_eq_adjointDet
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.modeMatrixDet_eq_adjointDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:48.102655+00:00
 -- url     : https://prove2.me/theorems/7500e524-7098-5f98-bf5d-db20c46e7dac

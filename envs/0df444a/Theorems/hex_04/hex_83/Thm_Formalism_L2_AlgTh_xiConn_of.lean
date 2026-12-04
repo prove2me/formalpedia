@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_83.Thm_Formalism_L2_AlgTh_xiConn_of
 -- name    : Formalism.L2.AlgTh.xiConn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:14:20.506128+00:00
 -- url     : https://prove2.me/theorems/04837f15-6f61-5098-9673-c0867a9da247

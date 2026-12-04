@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1b.Thm_GlobalTheory_HeightCounting_charpoly_coeff_congr_same_place
 -- name    : GlobalTheory.HeightCounting.charpoly_coeff_congr_same_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:26:50.328492+00:00
 -- url     : https://prove2.me/theorems/c31b2497-e323-5672-805f-09cddd3b8a32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8a.Thm_GlobalTheory_Core_Rk_IP_Cartan_compAt_blkGL
 -- name    : GlobalTheory.Core.Rk.IP.Cartan.compAt_blkGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:29.873579+00:00
 -- url     : https://prove2.me/theorems/808a0fae-a559-5384-9425-57b55eb2eaf3

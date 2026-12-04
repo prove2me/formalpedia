@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_15.Thm_GlobalTheory_Core_Rk_IwSplit_shear_mulVec
 -- name    : GlobalTheory.Core.Rk.IwSplit.shear_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:52.226409+00:00
 -- url     : https://prove2.me/theorems/2915bfc4-98fc-5717-accf-c149b156f0c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d3.Thm_GlobalTheory_SwapSliceBij_conj_mem_SB
 -- name    : GlobalTheory.SwapSliceBij.conj_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:34:59.16914+00:00
 -- url     : https://prove2.me/theorems/6ad3404a-a377-55fe-b4e6-590b164afba7

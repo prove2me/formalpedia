@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ea.Thm_GlobalTheory_TrMultTransport_transport
 -- name    : GlobalTheory.TrMultTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:09:42.2064+00:00
 -- url     : https://prove2.me/theorems/83ea4427-c406-5ff1-a36c-0a98a9f4229b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_25.Thm_PositivityTheory_SiegelWeilFormula_KWhit_T_eq_lin
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.T_eq_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:43.980267+00:00
 -- url     : https://prove2.me/theorems/0725d23e-672d-5665-b6e2-1256baf7fadd

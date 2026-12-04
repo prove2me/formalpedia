@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a9.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_exists_mem_summandOpen
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactReduction.FiniteOpenCoverWithIdeals.exists_mem_summandOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:58.231797+00:00
 -- url     : https://prove2.me/theorems/aaa90e74-c498-517b-a5fd-1dbd12357a07

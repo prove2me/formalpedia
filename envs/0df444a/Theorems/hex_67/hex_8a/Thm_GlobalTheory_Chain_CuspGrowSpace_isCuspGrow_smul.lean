@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8a.Thm_GlobalTheory_Chain_CuspGrowSpace_isCuspGrow_smul
 -- name    : GlobalTheory.Chain.CuspGrowSpace.isCuspGrow_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:23.235044+00:00
 -- url     : https://prove2.me/theorems/678ad490-3094-5de1-a694-335d82e13bcb

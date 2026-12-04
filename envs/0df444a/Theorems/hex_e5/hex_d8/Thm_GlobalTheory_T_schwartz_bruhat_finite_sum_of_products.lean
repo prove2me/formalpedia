@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d8.Thm_GlobalTheory_T_schwartz_bruhat_finite_sum_of_products
 -- name    : GlobalTheory.T.schwartz_bruhat_finite_sum_of_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:11.820311+00:00
 -- url     : https://prove2.me/theorems/e5d852c4-ea99-5339-8f1d-682daedc4bb0

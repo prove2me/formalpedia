@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f3.Thm_GlobalTheory_Core_Rk_GapOfNodes_harishChandraNodesFarApart_of_cubic_node_gap
 -- name    : GlobalTheory.Core.Rk.GapOfNodes.harishChandraNodesFarApart_of_cubic_node_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:34:04.385627+00:00
 -- url     : https://prove2.me/theorems/2ef3382b-9c61-5751-a08a-e9b95b8631ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_GlobalTheory_CMEndo_integral_mulBy_semiring
 -- name    : GlobalTheory.CMEndo.integral_mulBy_semiring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:09:15.51364+00:00
 -- url     : https://prove2.me/theorems/41265d34-313a-5028-9ec7-ed11e047677c

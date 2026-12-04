@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d4.Thm_GlobalTheory_NL_KillLevels_exists_jump
 -- name    : GlobalTheory.NL.KillLevels.exists_jump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:23.361355+00:00
 -- url     : https://prove2.me/theorems/2bd4348b-5c02-524c-aca0-08818f3aba4c

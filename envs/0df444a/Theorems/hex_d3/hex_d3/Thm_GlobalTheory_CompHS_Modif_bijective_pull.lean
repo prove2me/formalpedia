@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d3.Thm_GlobalTheory_CompHS_Modif_bijective_pull
 -- name    : GlobalTheory.CompHS.Modif.bijective_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:52:59.802742+00:00
 -- url     : https://prove2.me/theorems/d3d33de2-1475-5e7a-a1ea-b6bbc153f129

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b3.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_Compare_finite_hermO
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.Compare.finite_hermO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:55:25.944744+00:00
 -- url     : https://prove2.me/theorems/b1b3c207-63f6-5e81-a8c5-96e45c0c1e3f

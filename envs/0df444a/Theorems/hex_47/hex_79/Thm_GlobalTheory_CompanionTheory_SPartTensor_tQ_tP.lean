@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_79.Thm_GlobalTheory_CompanionTheory_SPartTensor_tQ_tP
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.tQ_tP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:54.502299+00:00
 -- url     : https://prove2.me/theorems/477928f4-57e9-5bbc-a1cd-b4f7a3bab982

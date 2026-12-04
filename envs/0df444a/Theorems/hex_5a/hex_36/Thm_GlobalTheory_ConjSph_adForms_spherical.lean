@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_36.Thm_GlobalTheory_ConjSph_adForms_spherical
 -- name    : GlobalTheory.ConjSph.adForms_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:31:29.819718+00:00
 -- url     : https://prove2.me/theorems/5a36fddf-02cd-55e1-bf69-8a7bceb06bed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b8.Thm_GlobalTheory_CompanionTheory_SPartTensor_sPartOf
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.sPartOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:20.982585+00:00
 -- url     : https://prove2.me/theorems/b4b84228-7d61-59d1-9800-5b49441912b2

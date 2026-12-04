@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_49.Thm_Formalism_L2_KerInert_RepFrame_frameHyp_of_std
 -- name    : Formalism.L2.KerInert.RepFrame.frameHyp_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:46.368996+00:00
 -- url     : https://prove2.me/theorems/f049b529-82e1-5e33-9b5e-7fa156902dfb

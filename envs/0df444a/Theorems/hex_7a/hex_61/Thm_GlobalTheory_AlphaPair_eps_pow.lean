@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_61.Thm_GlobalTheory_AlphaPair_eps_pow
 -- name    : GlobalTheory.AlphaPair.eps_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:29.016052+00:00
 -- url     : https://prove2.me/theorems/7a616b72-4d20-5c29-95e4-a9645517f0d1

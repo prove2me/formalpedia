@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_86.Thm_GlobalTheory_RegSW_Model_sphericalSection_of_mem_compact
 -- name    : GlobalTheory.RegSW.Model.sphericalSection_of_mem_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:41.234904+00:00
 -- url     : https://prove2.me/theorems/80865c0c-689b-59ff-8b31-3b6b272210af

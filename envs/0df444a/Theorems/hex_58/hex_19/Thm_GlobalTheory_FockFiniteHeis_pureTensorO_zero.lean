@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_19.Thm_GlobalTheory_FockFiniteHeis_pureTensorO_zero
 -- name    : GlobalTheory.FockFiniteHeis.pureTensorO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:08.51877+00:00
 -- url     : https://prove2.me/theorems/5819c9b1-cfa4-5f6b-9367-7ab9e4f942bc

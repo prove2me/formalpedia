@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ce.Thm_Formalism_L2_KerInert_K1_even3
 -- name    : Formalism.L2.KerInert.K1.even3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:41:33.724936+00:00
 -- url     : https://prove2.me/theorems/b4cefca1-8d7f-5677-9162-53295a077003

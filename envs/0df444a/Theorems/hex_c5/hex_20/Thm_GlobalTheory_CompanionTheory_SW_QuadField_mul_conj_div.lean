@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_20.Thm_GlobalTheory_CompanionTheory_SW_QuadField_mul_conj_div
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.mul_conj_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:54.565486+00:00
 -- url     : https://prove2.me/theorems/c520c444-112a-5be4-8732-c183f7a62af3

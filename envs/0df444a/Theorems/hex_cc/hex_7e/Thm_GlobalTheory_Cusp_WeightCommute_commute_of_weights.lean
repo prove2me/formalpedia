@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7e.Thm_GlobalTheory_Cusp_WeightCommute_commute_of_weights
 -- name    : GlobalTheory.Cusp.WeightCommute.commute_of_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:14:40.287429+00:00
 -- url     : https://prove2.me/theorems/cc7efa3a-9c9b-5a1c-aa80-abfaf64373e9

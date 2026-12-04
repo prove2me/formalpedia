@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d7.Thm_Formalism_L2_KerInert_RepFrame_iso_fK
 -- name    : Formalism.L2.KerInert.RepFrame.iso_fK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:35.597944+00:00
 -- url     : https://prove2.me/theorems/e6d7106a-db95-5ac4-b648-7d26ea39692b

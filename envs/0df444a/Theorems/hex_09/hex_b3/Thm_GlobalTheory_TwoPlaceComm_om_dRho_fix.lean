@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b3.Thm_GlobalTheory_TwoPlaceComm_om_dRho_fix
 -- name    : GlobalTheory.TwoPlaceComm.om_dRho_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:44.366028+00:00
 -- url     : https://prove2.me/theorems/09b326b8-f490-5c66-b837-7fd905b8477a

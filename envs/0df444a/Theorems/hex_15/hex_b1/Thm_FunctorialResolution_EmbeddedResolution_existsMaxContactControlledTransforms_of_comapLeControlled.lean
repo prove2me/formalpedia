@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b1.Thm_FunctorialResolution_EmbeddedResolution_existsMaxContactControlledTransforms_of_comapLeControlled
 -- name    : FunctorialResolution.EmbeddedResolution.existsMaxContactControlledTransforms_of_comapLeControlled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:04:14.943097+00:00
 -- url     : https://prove2.me/theorems/15b184fd-b526-5f81-8cd9-599b5334c9dc

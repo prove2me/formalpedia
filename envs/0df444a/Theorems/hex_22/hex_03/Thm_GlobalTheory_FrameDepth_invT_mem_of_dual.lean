@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_03.Thm_GlobalTheory_FrameDepth_invT_mem_of_dual
 -- name    : GlobalTheory.FrameDepth.invT_mem_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:07.479899+00:00
 -- url     : https://prove2.me/theorems/22036369-ab7b-59b0-8eeb-2c7969e2a79c

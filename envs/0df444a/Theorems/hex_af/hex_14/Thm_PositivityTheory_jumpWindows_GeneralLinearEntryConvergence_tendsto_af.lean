@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_14.Thm_PositivityTheory_jumpWindows_GeneralLinearEntryConvergence_tendsto_af
 -- name    : PositivityTheory.jumpWindows.GeneralLinearEntryConvergence.tendsto_af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:21:55.975434+00:00
 -- url     : https://prove2.me/theorems/af14b5e9-fd27-5171-a0b2-4b88aff1ac4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4b.Thm_GlobalTheory_IsotypicTrace_isCopy_of_isIrredSubrep
 -- name    : GlobalTheory.IsotypicTrace.isCopy_of_isIrredSubrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:15.998182+00:00
 -- url     : https://prove2.me/theorems/974b6ae8-eaab-5311-b60d-76ab55ad9b69

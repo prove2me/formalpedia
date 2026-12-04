@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_12.Thm_PositivityTheory_Rg_Rsw_L_LApproxId_haar_map_eq
 -- name    : PositivityTheory.Rg.Rsw.L.LApproxId.haar_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:27:36.156525+00:00
 -- url     : https://prove2.me/theorems/a5123d65-2a5b-5527-8fa5-874b8c44027d

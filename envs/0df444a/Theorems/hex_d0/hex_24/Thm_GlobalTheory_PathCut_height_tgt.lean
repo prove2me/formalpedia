@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_24.Thm_GlobalTheory_PathCut_height_tgt
 -- name    : GlobalTheory.PathCut.height_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:04.308911+00:00
 -- url     : https://prove2.me/theorems/d024e0c5-2eb5-5f8b-96cf-b6aeeaf57bdd

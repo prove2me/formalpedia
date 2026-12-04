@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8f.Thm_GroundTheory_Global_isogenyPullback_reduceIsogeny_eq_zero
 -- name    : GroundTheory.Global.isogenyPullback_reduceIsogeny_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:46:25.409277+00:00
 -- url     : https://prove2.me/theorems/c98f8336-68f1-5b31-981c-560e06e5bee8

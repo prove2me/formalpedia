@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f9.Thm_GlobalTheory_T_gauss_sum_finite_average_bound
 -- name    : GlobalTheory.T.gauss_sum_finite_average_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:21.659883+00:00
 -- url     : https://prove2.me/theorems/41f90e79-a732-5c4f-a2c2-9218903b7e48

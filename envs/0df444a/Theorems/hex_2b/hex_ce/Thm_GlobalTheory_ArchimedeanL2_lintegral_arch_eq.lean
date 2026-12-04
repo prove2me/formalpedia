@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ce.Thm_GlobalTheory_ArchimedeanL2_lintegral_arch_eq
 -- name    : GlobalTheory.ArchimedeanL2.lintegral_arch_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:02.891099+00:00
 -- url     : https://prove2.me/theorems/2bced0a2-bed8-5b8d-9c7f-5f53d15588e3

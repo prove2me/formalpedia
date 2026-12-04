@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8c.Thm_GlobalTheory_ProductForm_eval_injective
 -- name    : GlobalTheory.ProductForm.eval_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:03.257751+00:00
 -- url     : https://prove2.me/theorems/c28c7541-0dd4-5fdc-afaa-b204c5a04845

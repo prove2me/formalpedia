@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5b.Thm_GlobalTheory_CompPhase_CompFun_multMap
 -- name    : GlobalTheory.CompPhase.CompFun.multMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:16:13.205186+00:00
 -- url     : https://prove2.me/theorems/b25bae85-20ce-572a-83bb-fdad99454ab1

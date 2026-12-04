@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_22.Thm_GlobalTheory_HoweR_TensSup_main
 -- name    : GlobalTheory.HoweR.TensSup.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:37.547488+00:00
 -- url     : https://prove2.me/theorems/2a2297ef-0041-5327-b7bd-a62f36465254

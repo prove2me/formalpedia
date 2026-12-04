@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ee.Thm_P2M_PositivityTheory_Rg_Sw_Glob_PlaceFactsH_compAt_one__29fedf51b8b5
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_PlaceFactsH_compAt_one__29fedf51b8b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:57:29.754527+00:00
 -- url     : https://prove2.me/theorems/88ee3bac-1314-550c-a1d7-6f84f5c87657

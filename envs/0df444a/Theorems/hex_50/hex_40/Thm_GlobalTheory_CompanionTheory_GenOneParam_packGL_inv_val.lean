@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_40.Thm_GlobalTheory_CompanionTheory_GenOneParam_packGL_inv_val
 -- name    : GlobalTheory.CompanionTheory.GenOneParam.packGL_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:30.539908+00:00
 -- url     : https://prove2.me/theorems/50402bb6-3fd8-5227-b5fa-70b9753c519b

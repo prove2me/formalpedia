@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c7.Thm_Formalism_FourierDecayAlt_P_CutBP_TDM_cptCoef_inCC
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TDM.cptCoef_inCC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:47:43.332485+00:00
 -- url     : https://prove2.me/theorems/48c757af-4121-5d5a-b564-3aa5db5042d7

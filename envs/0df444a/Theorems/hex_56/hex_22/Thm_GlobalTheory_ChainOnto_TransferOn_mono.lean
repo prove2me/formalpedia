@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_22.Thm_GlobalTheory_ChainOnto_TransferOn_mono
 -- name    : GlobalTheory.ChainOnto.TransferOn.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:21.212302+00:00
 -- url     : https://prove2.me/theorems/56223ec4-8598-5f66-8f9b-4536453614ac

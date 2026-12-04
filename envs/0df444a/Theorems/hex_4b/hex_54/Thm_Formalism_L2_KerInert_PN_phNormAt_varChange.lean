@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_54.Thm_Formalism_L2_KerInert_PN_phNormAt_varChange
 -- name    : Formalism.L2.KerInert.PN.phNormAt_varChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:45:44.565382+00:00
 -- url     : https://prove2.me/theorems/4b547acc-4bb8-5557-90d7-e3dc1ff56332

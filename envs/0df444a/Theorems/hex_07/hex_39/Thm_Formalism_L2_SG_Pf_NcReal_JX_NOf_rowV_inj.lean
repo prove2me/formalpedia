@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_39.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_rowV_inj
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.rowV_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:13:48.611337+00:00
 -- url     : https://prove2.me/theorems/0739454e-3ded-582f-90fb-1bbdb462dc87

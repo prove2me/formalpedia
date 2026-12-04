@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_08.Thm_GlobalTheory_LatAtHLat_latAt_eq_hLat
 -- name    : GlobalTheory.LatAtHLat.latAt_eq_hLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:12:49.1358+00:00
 -- url     : https://prove2.me/theorems/1b081f73-9ff8-595f-bcb6-437f8c35d978

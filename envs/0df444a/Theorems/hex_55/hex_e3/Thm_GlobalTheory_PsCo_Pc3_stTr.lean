@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e3.Thm_GlobalTheory_PsCo_Pc3_stTr
 -- name    : GlobalTheory.PsCo.Pc3.stTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:43.0844+00:00
 -- url     : https://prove2.me/theorems/55e3b6c9-0f8b-511e-86ed-bcb7c1297f0c

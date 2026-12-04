@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_57.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_xyC_add_smul
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.xyC_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:30.858071+00:00
 -- url     : https://prove2.me/theorems/a457c7b8-fc3f-5d12-b652-a816b989e0dc

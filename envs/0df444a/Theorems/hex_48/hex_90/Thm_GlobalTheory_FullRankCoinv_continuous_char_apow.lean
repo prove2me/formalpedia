@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_90.Thm_GlobalTheory_FullRankCoinv_continuous_char_apow
 -- name    : GlobalTheory.FullRankCoinv.continuous_char_apow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:37:29.641152+00:00
 -- url     : https://prove2.me/theorems/48907947-9f91-5503-92db-12fcefd3c34b

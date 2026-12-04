@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1d.Thm_GlobalTheory_T_exists_localUnitaryGroupIso_conj_isometry
 -- name    : GlobalTheory.T.exists_localUnitaryGroupIso_conj_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:54.931809+00:00
 -- url     : https://prove2.me/theorems/c91d2dd6-3c02-5bf6-90ce-9662cd2aa222

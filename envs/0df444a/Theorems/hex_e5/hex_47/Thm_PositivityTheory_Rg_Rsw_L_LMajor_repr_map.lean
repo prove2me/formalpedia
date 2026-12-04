@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_47.Thm_PositivityTheory_Rg_Rsw_L_LMajor_repr_map
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.repr_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:13.41082+00:00
 -- url     : https://prove2.me/theorems/e547c19a-a6da-5090-bc1f-0fea5dc26388

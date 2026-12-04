@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a7.Thm_GlobalTheory_BSP_BK_dvd_of_dvd_ev
 -- name    : GlobalTheory.BSP.BK.dvd_of_dvd_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:15:31.030509+00:00
 -- url     : https://prove2.me/theorems/e6a726a5-2059-5647-ad93-7a8ebd5e58d3

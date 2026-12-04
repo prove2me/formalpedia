@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b1.Thm_GlobalTheory_NL_KillLevels_lev_algebraMap
 -- name    : GlobalTheory.NL.KillLevels.lev_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:44.059142+00:00
 -- url     : https://prove2.me/theorems/f9b1d0f9-b9b0-52c0-90e3-cf8f02671122

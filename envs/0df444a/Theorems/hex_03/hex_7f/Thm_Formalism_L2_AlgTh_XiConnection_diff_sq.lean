@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7f.Thm_Formalism_L2_AlgTh_XiConnection_diff_sq
 -- name    : Formalism.L2.AlgTh.XiConnection.diff_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:15:31.839503+00:00
 -- url     : https://prove2.me/theorems/037f7df4-f4ed-5bcc-b7a4-788d1c86c7eb

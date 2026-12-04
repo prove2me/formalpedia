@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5a.Thm_GlobalTheory_HatNF_radial_mulG
 -- name    : GlobalTheory.HatNF.radial_mulG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:21:16.399174+00:00
 -- url     : https://prove2.me/theorems/2c5a1e69-6b66-50e9-92f1-0f939ce4b854

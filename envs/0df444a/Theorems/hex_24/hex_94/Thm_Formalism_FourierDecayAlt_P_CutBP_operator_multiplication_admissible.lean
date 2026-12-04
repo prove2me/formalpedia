@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_94.Thm_Formalism_FourierDecayAlt_P_CutBP_operator_multiplication_admissible
 -- name    : Formalism.FourierDecayAlt.P.CutBP.operator_multiplication_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:58:03.552119+00:00
 -- url     : https://prove2.me/theorems/2494114e-fefa-5076-a12b-214df46da42c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ba.Thm_GlobalTheory_T_integral_finiteIndicator_smul_archFunction
 -- name    : GlobalTheory.T.integral_finiteIndicator_smul_archFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:22.124286+00:00
 -- url     : https://prove2.me/theorems/78ba4e56-39a5-5761-b32f-b17895139627

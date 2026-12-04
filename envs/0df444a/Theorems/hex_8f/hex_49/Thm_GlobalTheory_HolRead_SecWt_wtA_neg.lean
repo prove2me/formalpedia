@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_49.Thm_GlobalTheory_HolRead_SecWt_wtA_neg
 -- name    : GlobalTheory.HolRead.SecWt.wtA_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:08.976484+00:00
 -- url     : https://prove2.me/theorems/8f4942c4-20a7-5240-8b1d-a3b273eeb477

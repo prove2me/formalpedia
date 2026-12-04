@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_31.Thm_GlobalTheory_UnitaryVol_measure_dom_lt_top
 -- name    : GlobalTheory.UnitaryVol.measure_dom_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:34:57.129715+00:00
 -- url     : https://prove2.me/theorems/7531b967-d729-5f69-b308-99e4b39d7930

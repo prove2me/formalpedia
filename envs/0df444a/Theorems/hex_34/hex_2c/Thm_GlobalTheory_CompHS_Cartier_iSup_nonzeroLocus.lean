@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2c.Thm_GlobalTheory_CompHS_Cartier_iSup_nonzeroLocus
 -- name    : GlobalTheory.CompHS.Cartier.iSup_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:54:05.80407+00:00
 -- url     : https://prove2.me/theorems/342cbb67-efbd-5f9c-9e8a-32858614f30b

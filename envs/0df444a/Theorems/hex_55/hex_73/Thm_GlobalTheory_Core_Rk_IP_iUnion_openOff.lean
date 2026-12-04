@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_73.Thm_GlobalTheory_Core_Rk_IP_iUnion_openOff
 -- name    : GlobalTheory.Core.Rk.IP.iUnion_openOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:46.415602+00:00
 -- url     : https://prove2.me/theorems/5573f63b-6082-5c8a-87ad-35e4a73a201d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_33.Thm_P2M_GlobalTheory_FunObj_Comparison__mem_cosSet_iff_ec216230b376
 -- name    : P2M_GlobalTheory_FunObj_Comparison__mem_cosSet_iff_ec216230b376
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:56:17.616617+00:00
 -- url     : https://prove2.me/theorems/56333cca-75f5-5fd4-a444-615674bf1165

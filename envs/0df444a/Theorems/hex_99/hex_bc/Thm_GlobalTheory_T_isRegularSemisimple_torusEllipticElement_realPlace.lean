@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_bc.Thm_GlobalTheory_T_isRegularSemisimple_torusEllipticElement_realPlace
 -- name    : GlobalTheory.T.isRegularSemisimple_torusEllipticElement_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:50.70031+00:00
 -- url     : https://prove2.me/theorems/99bccfa3-2b48-5fbe-82f5-58474334e17c

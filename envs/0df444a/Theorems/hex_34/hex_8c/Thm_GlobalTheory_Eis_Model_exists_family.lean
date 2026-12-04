@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8c.Thm_GlobalTheory_Eis_Model_exists_family
 -- name    : GlobalTheory.Eis.Model.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:57.469984+00:00
 -- url     : https://prove2.me/theorems/348ce74d-3388-5579-a84e-2bb634380ece

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a7.Thm_Formalism_L2_KerInert_MMFour_isLocONB_blk
 -- name    : Formalism.L2.KerInert.MMFour.isLocONB_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:18:57.05353+00:00
 -- url     : https://prove2.me/theorems/8ca7776c-c867-5d2d-8220-ffbb3da42888

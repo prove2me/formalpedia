@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_1b.Thm_GlobalTheory_ThetaLiftBound_lintegral_ne_top
 -- name    : GlobalTheory.ThetaLiftBound.lintegral_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:00.985504+00:00
 -- url     : https://prove2.me/theorems/001b60ee-fb38-5aab-8740-de0869e0e1da

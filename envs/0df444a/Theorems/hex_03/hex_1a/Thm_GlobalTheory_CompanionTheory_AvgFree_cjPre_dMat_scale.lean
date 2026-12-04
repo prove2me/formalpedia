@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1a.Thm_GlobalTheory_CompanionTheory_AvgFree_cjPre_dMat_scale
 -- name    : GlobalTheory.CompanionTheory.AvgFree.cjPre_dMat_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:20.027284+00:00
 -- url     : https://prove2.me/theorems/031a8716-ae21-5afc-a8a8-a4ed38ed2a22

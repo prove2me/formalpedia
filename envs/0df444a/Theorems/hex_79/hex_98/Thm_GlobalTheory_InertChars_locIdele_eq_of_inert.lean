@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_98.Thm_GlobalTheory_InertChars_locIdele_eq_of_inert
 -- name    : GlobalTheory.InertChars.locIdele_eq_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:39:00.447903+00:00
 -- url     : https://prove2.me/theorems/79983608-2329-5f3d-9ae2-cfd134b2a9f2

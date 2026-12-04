@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ff.Thm_P2M_FunctorialResolution_EmbeddedResolution_smooth_subscheme__comp_of_smooth_comap_comp_1852f845a513
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_smooth_subscheme__comp_of_smooth_comap_comp_1852f845a513
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:44:27.502477+00:00
 -- url     : https://prove2.me/theorems/4eff487b-aa5f-5251-b368-f6a399c039bb

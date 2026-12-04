@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_Tr_fib_tr
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.Tr.fib_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:59:57.863122+00:00
 -- url     : https://prove2.me/theorems/d2f064ef-6a45-549c-bc6f-5aab06eaba93

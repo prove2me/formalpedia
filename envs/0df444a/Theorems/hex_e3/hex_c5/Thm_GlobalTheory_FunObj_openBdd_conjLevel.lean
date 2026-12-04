@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c5.Thm_GlobalTheory_FunObj_openBdd_conjLevel
 -- name    : GlobalTheory.FunObj.openBdd_conjLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:19:15.953815+00:00
 -- url     : https://prove2.me/theorems/e3c5738c-b341-54f8-a0b6-365ece418917

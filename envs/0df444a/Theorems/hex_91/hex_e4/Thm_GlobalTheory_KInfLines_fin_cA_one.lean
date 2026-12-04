@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e4.Thm_GlobalTheory_KInfLines_fin_cA_one
 -- name    : GlobalTheory.KInfLines.fin_cA_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:48.314523+00:00
 -- url     : https://prove2.me/theorems/91e4c0ae-90e1-53e3-a2c1-6bcba938c7fb

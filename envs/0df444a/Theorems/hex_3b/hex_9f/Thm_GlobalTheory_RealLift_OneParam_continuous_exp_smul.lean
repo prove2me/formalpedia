@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9f.Thm_GlobalTheory_RealLift_OneParam_continuous_exp_smul
 -- name    : GlobalTheory.RealLift.OneParam.continuous_exp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:43.645913+00:00
 -- url     : https://prove2.me/theorems/3b9f30cd-d370-5313-8272-ba4ccc7d4724

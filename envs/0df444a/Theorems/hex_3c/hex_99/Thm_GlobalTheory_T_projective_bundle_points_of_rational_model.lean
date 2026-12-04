@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_99.Thm_GlobalTheory_T_projective_bundle_points_of_rational_model
 -- name    : GlobalTheory.T.projective_bundle_points_of_rational_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:30:37.680314+00:00
 -- url     : https://prove2.me/theorems/3c993532-7515-5d4d-85b9-0d02a7b8d61e

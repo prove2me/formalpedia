@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_80.Thm_GlobalTheory_PathCut_eq_right
 -- name    : GlobalTheory.PathCut.eq_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:42:45.877288+00:00
 -- url     : https://prove2.me/theorems/3480440d-f0fb-554c-ad9a-8596f4b3a50f

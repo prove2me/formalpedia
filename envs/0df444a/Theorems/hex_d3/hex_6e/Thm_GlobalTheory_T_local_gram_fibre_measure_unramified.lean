@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6e.Thm_GlobalTheory_T_local_gram_fibre_measure_unramified
 -- name    : GlobalTheory.T.local_gram_fibre_measure_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:51:33.281654+00:00
 -- url     : https://prove2.me/theorems/d36edb46-ddbd-5572-8be9-008b25ede937

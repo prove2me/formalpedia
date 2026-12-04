@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6a.Thm_GlobalTheory_DefiniteForms_map_aeval
 -- name    : GlobalTheory.DefiniteForms.map_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:11.583561+00:00
 -- url     : https://prove2.me/theorems/a46a02d8-fa06-56bb-aa2c-321211a64d4e

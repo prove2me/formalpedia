@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_34.Thm_P2M_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_avoidsCenters_strictTransform__of_smooth_e49b5c8c1734
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_avoidsCenters_strictTransform__of_smooth_e49b5c8c1734
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:13.993823+00:00
 -- url     : https://prove2.me/theorems/f93459bf-f548-5c09-a24c-3b41b710630d

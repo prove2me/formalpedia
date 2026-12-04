@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e4.Thm_GlobalTheory_LeviSign_cf_Eop
 -- name    : GlobalTheory.LeviSign.cf_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:15:39.917464+00:00
 -- url     : https://prove2.me/theorems/21e4923e-ec11-5635-b8eb-50b2d4ec78b0

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for BirkhoffGlobalSection.away_from_saddle_center_transverse_winding
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @caleb
 -- created : 2026-09-29T23:40:44.762297+00:00
 -- url     : https://prove2.me/submissions/36bc6205-2c06-4a23-9d98-92b746568778
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d8.hex_58.Thm_BirkhoffGlobalSection_regularization_model_convex_away_from_saddle_center
 import Theorems.hex_0d.hex_d6.Thm_BirkhoffGlobalSection_dynamically_convex_on_strictly_convex_star_shaped_points

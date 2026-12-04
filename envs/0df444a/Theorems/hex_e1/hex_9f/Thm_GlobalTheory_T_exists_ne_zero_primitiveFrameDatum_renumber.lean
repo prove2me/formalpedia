@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9f.Thm_GlobalTheory_T_exists_ne_zero_primitiveFrameDatum_renumber
 -- name    : GlobalTheory.T.exists_ne_zero_primitiveFrameDatum_renumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:49:42.920784+00:00
 -- url     : https://prove2.me/theorems/e19f1c8f-9053-5720-9075-3de66df572b0

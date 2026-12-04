@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_68.Thm_GlobalTheory_UnitaryVol_isHermND_map
 -- name    : GlobalTheory.UnitaryVol.isHermND_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:54.851081+00:00
 -- url     : https://prove2.me/theorems/6368e8be-4685-5c67-a55d-35289fcbc985

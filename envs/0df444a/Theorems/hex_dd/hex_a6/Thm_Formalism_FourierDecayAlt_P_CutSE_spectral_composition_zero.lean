@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a6.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_composition_zero
 -- name    : Formalism.FourierDecayAlt.P.CutSE.spectral_composition_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:12:06.152475+00:00
 -- url     : https://prove2.me/theorems/dda6c85e-0545-5677-88b0-d79078f25ae4

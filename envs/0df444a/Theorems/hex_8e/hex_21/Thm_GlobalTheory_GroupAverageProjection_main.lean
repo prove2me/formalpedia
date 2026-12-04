@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_21.Thm_GlobalTheory_GroupAverageProjection_main
 -- name    : GlobalTheory.GroupAverageProjection.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:00.426957+00:00
 -- url     : https://prove2.me/theorems/8e2117d9-8031-5ebb-a52e-e1d46499eff7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d1.Thm_GlobalTheory_T_charZero_fractionRing_coefficientRing
 -- name    : GlobalTheory.T.charZero_fractionRing_coefficientRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:58:18.721484+00:00
 -- url     : https://prove2.me/theorems/97d18d69-ff5b-5307-8367-3714a666fe83

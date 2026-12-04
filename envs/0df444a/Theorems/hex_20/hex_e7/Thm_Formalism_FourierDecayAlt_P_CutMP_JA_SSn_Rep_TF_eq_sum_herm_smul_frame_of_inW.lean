@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e7.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_eq_sum_herm_smul_frame_of_inW
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.eq_sum_herm_smul_frame_of_inW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:07:16.988587+00:00
 -- url     : https://prove2.me/theorems/20e7d90c-324c-5388-b3d0-82ce550f0012

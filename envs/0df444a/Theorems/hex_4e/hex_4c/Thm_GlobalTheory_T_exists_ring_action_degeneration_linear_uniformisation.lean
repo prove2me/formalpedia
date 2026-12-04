@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4c.Thm_GlobalTheory_T_exists_ring_action_degeneration_linear_uniformisation
 -- name    : GlobalTheory.T.exists_ring_action_degeneration_linear_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:34.818082+00:00
 -- url     : https://prove2.me/theorems/4e4c73dc-9631-5f9f-ad45-f25fbd32ad1a

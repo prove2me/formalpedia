@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ac.Thm_GlobalTheory_T_topologicalBasis_basic_facts
 -- name    : GlobalTheory.T.topologicalBasis_basic_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:06:18.011436+00:00
 -- url     : https://prove2.me/theorems/69ac6a3f-f743-5022-858e-c4e478cef30d

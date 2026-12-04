@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_bf.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_artinian_tens
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.artinian_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:33.926663+00:00
 -- url     : https://prove2.me/theorems/15bf7248-cfe7-5597-997a-a85a4c32aa16

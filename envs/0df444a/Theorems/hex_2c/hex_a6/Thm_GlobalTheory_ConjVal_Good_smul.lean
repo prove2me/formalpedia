@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a6.Thm_GlobalTheory_ConjVal_Good_smul
 -- name    : GlobalTheory.ConjVal.Good.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:47.148393+00:00
 -- url     : https://prove2.me/theorems/2ca6e609-0b11-5416-aeb1-2ab0e4e201e7

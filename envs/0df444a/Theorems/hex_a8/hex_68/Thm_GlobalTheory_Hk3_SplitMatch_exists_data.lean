@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_68.Thm_GlobalTheory_Hk3_SplitMatch_exists_data
 -- name    : GlobalTheory.Hk3.SplitMatch.exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:34:25.055559+00:00
 -- url     : https://prove2.me/theorems/a868c3b3-5c1c-5d18-8002-8dcc88084130

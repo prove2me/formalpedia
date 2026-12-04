@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_13.Thm_GlobalTheory_BSP_CoordEx_main
 -- name    : GlobalTheory.BSP.CoordEx.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:19.739078+00:00
 -- url     : https://prove2.me/theorems/2913fa73-4aff-5417-9ed9-67c55d4ded46

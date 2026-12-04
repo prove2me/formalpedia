@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ec.Thm_GlobalTheory_CompanionTheory_EisCovar_FieldGenPf_Jm_mul_mA_neg
 -- name    : GlobalTheory.CompanionTheory.EisCovar.FieldGenPf.Jm_mul_mA_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:27.77476+00:00
 -- url     : https://prove2.me/theorems/8eecdd41-04f1-5980-8552-538afc2e0235

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b9.Thm_GlobalTheory_IsoPull_cFin_symm
 -- name    : GlobalTheory.IsoPull.cFin_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:47:01.013484+00:00
 -- url     : https://prove2.me/theorems/0fb9bd41-d0a4-5cf5-a13e-57c40fa8369e

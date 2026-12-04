@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4c.Thm_GlobalTheory_CompanionTheory_EisUnfold_Orth_chi_rat
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Orth.chi_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:59:27.697671+00:00
 -- url     : https://prove2.me/theorems/8c4c827d-4cc7-5ebc-88da-9b105e4d93ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_06.Thm_GlobalTheory_CompanionTheory_GGPS_rho_le_of_ratio_le
 -- name    : GlobalTheory.CompanionTheory.GGPS.rho_le_of_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:46.659727+00:00
 -- url     : https://prove2.me/theorems/4706eef1-3e89-5422-925c-03b31afb2c72

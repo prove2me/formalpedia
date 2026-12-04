@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_14.Thm_Formalism_L2_DIV_C_X_gcm_matH_scale
 -- name    : Formalism.L2.DIV.C.X.gcm_matH_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:34.492117+00:00
 -- url     : https://prove2.me/theorems/c7149d2b-7386-5453-b9a9-6e58f99dd735

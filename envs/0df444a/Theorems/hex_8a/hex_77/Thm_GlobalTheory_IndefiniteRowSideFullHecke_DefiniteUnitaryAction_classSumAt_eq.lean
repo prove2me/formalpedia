@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_77.Thm_GlobalTheory_IndefiniteRowSideFullHecke_DefiniteUnitaryAction_classSumAt_eq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.DefiniteUnitaryAction.classSumAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:39.421682+00:00
 -- url     : https://prove2.me/theorems/8a775fc7-9f10-5435-9d7d-54c6cd2cbf7d

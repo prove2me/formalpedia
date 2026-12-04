@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_dd.Thm_GlobalTheory_SignProj_eps_mulVec_of_mem
 -- name    : GlobalTheory.SignProj.eps_mulVec_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:17:27.720494+00:00
 -- url     : https://prove2.me/theorems/eddd72f5-753c-55c5-9fe9-abe624425d2d

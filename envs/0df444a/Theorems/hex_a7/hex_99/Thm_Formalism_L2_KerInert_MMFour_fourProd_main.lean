@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_99.Thm_Formalism_L2_KerInert_MMFour_fourProd_main
 -- name    : Formalism.L2.KerInert.MMFour.fourProd_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:18:53.166317+00:00
 -- url     : https://prove2.me/theorems/a799fd37-7ec3-56d6-b2f5-93ada289ff53

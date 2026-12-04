@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3f.Thm_GlobalTheory_Hk3_SquareDiag_square_diag
 -- name    : GlobalTheory.Hk3.SquareDiag.square_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:42.419633+00:00
 -- url     : https://prove2.me/theorems/183f1d44-8db6-5a19-a421-b005d830d3f0

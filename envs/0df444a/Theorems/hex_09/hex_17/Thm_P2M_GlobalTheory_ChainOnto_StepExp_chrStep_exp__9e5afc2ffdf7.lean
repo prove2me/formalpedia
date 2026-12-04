@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_17.Thm_P2M_GlobalTheory_ChainOnto_StepExp_chrStep_exp__9e5afc2ffdf7
 -- name    : P2M_GlobalTheory_ChainOnto_StepExp_chrStep_exp__9e5afc2ffdf7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:39:29.316917+00:00
 -- url     : https://prove2.me/theorems/09170e7f-f951-5d46-a1fa-a9a6cb3ddb0d

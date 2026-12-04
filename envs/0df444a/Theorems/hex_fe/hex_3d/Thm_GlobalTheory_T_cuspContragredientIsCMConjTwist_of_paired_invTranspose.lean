@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3d.Thm_GlobalTheory_T_cuspContragredientIsCMConjTwist_of_paired_invTranspose
 -- name    : GlobalTheory.T.cuspContragredientIsCMConjTwist_of_paired_invTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:46:31.189556+00:00
 -- url     : https://prove2.me/theorems/fe3d717b-7e96-5fa7-9ba3-91f8507d4468

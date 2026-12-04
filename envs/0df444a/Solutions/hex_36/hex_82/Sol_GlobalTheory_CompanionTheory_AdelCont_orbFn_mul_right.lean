@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.AdelCont.orbFn_mul_right
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T18:37:33.872719+00:00
+-- url     : https://prove2.me/submissions/a3d66e77-e319-44cb-989f-f0f40b9bae4c
+
+import Definitions.hex_93.hex_87.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_GlobalCharacterOfInputs
+import Definitions.hex_9d.hex_6b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousOfRightInvariant
+import Theorems.hex_92.hex_01.Thm_GlobalTheory_LFun_Converges_congr
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix MeasureTheory Polynomial Filter
+open GlobalTheory.CuspRep GlobalTheory.PRep Formalism.UG Formalism.BasicNotions GlobalTheory.UnitaryBC Formalism.L2.Host
+open GlobalTheory.BCT
+open PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.G8
+open scoped Classical
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.AdelCont
+open PositivityTheory.Rg.Tf.Loc (twConj)
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {a b : ℕ}
+namespace GlobalTheory.CompanionTheory.AdelCont
+theorem _root_.solution (S : Set (Pl E)) (φ₁ φ₂ : ∀ w : Pl E, GLw a w × GLw b w → ℂ)
+    (δ₁ : GL (Fin a) E) (δ₂ : GL (Fin b) E) (U : Subgroup (Gf E a b))
+    (hU : ∀ u ∈ U, ∀ y, finFn S φ₁ φ₂ (u⁻¹ * y * thP E a b u) = finFn S φ₁ φ₂ y)
+    (x u : Gf E a b) (hu : u ∈ U) : orbFn S φ₁ φ₂ δ₁ δ₂ (x * u) = orbFn S φ₁ φ₂ δ₁ δ₂ x := by
+  unfold orbFn
+  rw [← hU u hu (x⁻¹ * (ratF E a δ₁, ratF E b δ₂) * thP E a b x), map_mul]
+  congr 1
+  group
+end GlobalTheory.CompanionTheory.AdelCont

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3f.Thm_GlobalTheory_CompanionTheory_AvgFree_HD_scale_ring
 -- name    : GlobalTheory.CompanionTheory.AvgFree.HD.scale_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:25.154483+00:00
 -- url     : https://prove2.me/theorems/fd3f9372-d117-55d0-a913-04584b71e9b4

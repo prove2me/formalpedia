@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_38.Thm_GlobalTheory_ArchLineAct_evI_invTwo
 -- name    : GlobalTheory.ArchLineAct.evI_invTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:38.336479+00:00
 -- url     : https://prove2.me/theorems/cf386a5b-fc36-5ab6-895a-8934179dbbef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bf.Thm_GlobalTheory_GroupAverageProjection_mean_apply
 -- name    : GlobalTheory.GroupAverageProjection.mean_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:42.228996+00:00
 -- url     : https://prove2.me/theorems/1dbf271c-2e5d-5a61-866b-ebe0aa497073

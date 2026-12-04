@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_12.Thm_GlobalTheory_HatNF_RadBound_Bd_add
 -- name    : GlobalTheory.HatNF.RadBound.Bd.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:14:35.099782+00:00
 -- url     : https://prove2.me/theorems/4e128536-1791-5be1-b9f8-4f9ddd2a26b2

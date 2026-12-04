@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_Rec_sections_generic_indicators
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.sections_generic_indicators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:18:49.086018+00:00
 -- url     : https://prove2.me/theorems/6b415778-f8f6-5a2a-b476-4836085104d5

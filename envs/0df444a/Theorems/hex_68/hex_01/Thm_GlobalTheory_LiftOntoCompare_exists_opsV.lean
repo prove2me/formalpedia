@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_01.Thm_GlobalTheory_LiftOntoCompare_exists_opsV
 -- name    : GlobalTheory.LiftOntoCompare.exists_opsV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:38:01.032568+00:00
 -- url     : https://prove2.me/theorems/6801327b-04e4-5687-99b0-2b635ec7a5b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_55.Thm_Formalism_L2_SG_Pf_AllRowsAdd_reT_split
 -- name    : Formalism.L2.SG.Pf.AllRowsAdd.reT_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:32:47.281765+00:00
 -- url     : https://prove2.me/theorems/2e556415-6fe1-5059-af98-8afb75af3e96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9d.Thm_GlobalTheory_HoweD_QuadFockD_dual
 -- name    : GlobalTheory.HoweD.QuadFockD.dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:22:54.917519+00:00
 -- url     : https://prove2.me/theorems/589dd68a-a756-5f33-a916-382a10f76d46

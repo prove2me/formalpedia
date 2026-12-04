@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_55.Thm_GlobalTheory_Hk3_HoweDuality_latIdx_invariance
 -- name    : GlobalTheory.Hk3.HoweDuality.latIdx_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:11.119403+00:00
 -- url     : https://prove2.me/theorems/a755ba34-8c49-5223-972c-c3110c70930c

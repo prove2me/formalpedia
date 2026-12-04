@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_da.Thm_GlobalTheory_HeckeStdFacts_exists_pow_denom
 -- name    : GlobalTheory.HeckeStdFacts.exists_pow_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:23:34.03748+00:00
 -- url     : https://prove2.me/theorems/b9da47f0-500e-5cf1-92ef-20b27b8278a2

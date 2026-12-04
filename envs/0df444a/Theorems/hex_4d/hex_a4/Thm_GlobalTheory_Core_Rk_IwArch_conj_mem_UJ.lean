@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a4.Thm_GlobalTheory_Core_Rk_IwArch_conj_mem_UJ
 -- name    : GlobalTheory.Core.Rk.IwArch.conj_mem_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:30:52.359122+00:00
 -- url     : https://prove2.me/theorems/4da4c163-2cb9-5e7d-94e5-8d34257c95ac

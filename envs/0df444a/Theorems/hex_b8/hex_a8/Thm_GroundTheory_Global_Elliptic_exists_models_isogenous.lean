@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a8.Thm_GroundTheory_Global_Elliptic_exists_models_isogenous
 -- name    : GroundTheory.Global.Elliptic.exists_models_isogenous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:15:37.966323+00:00
 -- url     : https://prove2.me/theorems/b8a8ff84-058d-5e13-bd7a-e4d71e2a43f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_dc.Thm_PositivityTheory_Lord_eSp_zpow
 -- name    : PositivityTheory.Lord.eSp_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:15.114888+00:00
 -- url     : https://prove2.me/theorems/85dc20d9-5e93-5a9f-99de-4f4e3d34259b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_da.Thm_GlobalTheory_LeviVec_bas_eq
 -- name    : GlobalTheory.LeviVec.bas_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:40:18.048146+00:00
 -- url     : https://prove2.me/theorems/7dda9cdd-0fa2-5dbf-8150-4114b4740429

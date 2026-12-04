@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_f3.hex_68.Thm_Formalism_L2_GlobalTheoryTheory_Br_tf_star
+-- name    : Formalism.L2.GlobalTheoryTheory.Br.tf_star
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-04T18:45:00.703478+00:00
+-- url     : https://prove2.me/theorems/f368868d-c1f0-517b-98cc-4870bd056970
+-- title:
+--   Br: tf star
+-- statement:
+--   The Br construction uses the tf star property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GlobalTheory/BlockActions/BlkFockLe.lean#L68-L74
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GlobalTheory/BlockActions/BlkFockLe.lean#L68-L74
+
+import Definitions.hex_da.hex_f3.Def_Formalism_LocalToGlobal_GlobalTheory_BlockActions_NfAllBrTenLe
+import Definitions.hex_69.hex_ca.Def_Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe
+import Definitions.hex_39.hex_9d.Def_Formalism_LocalToGlobal_GlobalTheory_BlockActions_BlkFockLe
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.GlobalTheoryTheory Formalism.L2.GlobalTheoryTheory.Br
+open MvPolynomial Matrix
+open scoped ComplexOrder
+variable {σ : Type}
+
+theorem Formalism.L2.GlobalTheoryTheory.Br.tf_star (f g : MvPolynomial σ ℂ) : star (Formalism.REAL.fockF f g) = Formalism.REAL.fockF g f := by sorry

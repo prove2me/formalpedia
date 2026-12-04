@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a6.Thm_PositivityTheory_Rg_Rsw_L_cfInv
 -- name    : PositivityTheory.Rg.Rsw.L.cfInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:19.146484+00:00
 -- url     : https://prove2.me/theorems/5ca69406-11f4-55e7-add4-80bf681ea08c

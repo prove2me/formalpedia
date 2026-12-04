@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f6.Thm_GlobalTheory_HeckeAdjoint_realUnif
 -- name    : GlobalTheory.HeckeAdjoint.realUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:11:01.176484+00:00
 -- url     : https://prove2.me/theorems/43f68256-51fe-599d-895a-f052373b9adc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9d.Thm_GlobalTheory_HilbertSamuel_Geo_finrank_global
 -- name    : GlobalTheory.HilbertSamuel.Geo.finrank_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:08.387484+00:00
 -- url     : https://prove2.me/theorems/c49d7f0b-3cc9-5437-9cd1-77c8302520a7

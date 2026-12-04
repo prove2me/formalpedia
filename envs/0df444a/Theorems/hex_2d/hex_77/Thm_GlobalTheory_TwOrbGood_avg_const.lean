@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_77.Thm_GlobalTheory_TwOrbGood_avg_const
 -- name    : GlobalTheory.TwOrbGood.avg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:55.11449+00:00
 -- url     : https://prove2.me/theorems/2d77df63-e373-57dc-b5d3-29ec1e40e0bc

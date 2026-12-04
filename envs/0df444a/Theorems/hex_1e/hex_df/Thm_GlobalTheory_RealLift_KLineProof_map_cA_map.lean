@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_df.Thm_GlobalTheory_RealLift_KLineProof_map_cA_map
 -- name    : GlobalTheory.RealLift.KLineProof.map_cA_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:22.26168+00:00
 -- url     : https://prove2.me/theorems/1edf8069-b8b3-5d96-9621-b2018ea1ef26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e9.Thm_GlobalTheory_Hk3_FiniteHeis_heisO_pureTensorO_of_finite
 -- name    : GlobalTheory.Hk3.FiniteHeis.heisO_pureTensorO_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:58:08.349184+00:00
 -- url     : https://prove2.me/theorems/c5e93046-0e5d-5a62-9b09-5034f5fd887e

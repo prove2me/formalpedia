@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0d.Thm_Formalism_L2_AlgTh_KerB_opU_flat
 -- name    : Formalism.L2.AlgTh.KerB.opU_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:10.167198+00:00
 -- url     : https://prove2.me/theorems/780d4e3a-a819-5560-9d80-94413ac10498

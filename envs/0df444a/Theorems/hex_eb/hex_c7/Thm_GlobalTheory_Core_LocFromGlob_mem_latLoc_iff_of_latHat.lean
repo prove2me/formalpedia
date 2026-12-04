@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c7.Thm_GlobalTheory_Core_LocFromGlob_mem_latLoc_iff_of_latHat
 -- name    : GlobalTheory.Core.LocFromGlob.mem_latLoc_iff_of_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:30:21.014096+00:00
 -- url     : https://prove2.me/theorems/ebc702ac-bb9a-5aa9-9d1e-8bb6b54ab78c

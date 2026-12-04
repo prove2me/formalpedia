@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_26.Thm_GlobalTheory_Chain_IoLift_CoverKernel_contr_tmul
 -- name    : GlobalTheory.Chain.IoLift.CoverKernel.contr_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:58.648696+00:00
 -- url     : https://prove2.me/theorems/3f264480-3011-5c31-a352-bdd0f6e44a6c

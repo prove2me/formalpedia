@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_36.Thm_GlobalTheory_T_conjugate_definiteForms_descend_numberField
 -- name    : GlobalTheory.T.conjugate_definiteForms_descend_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:19:59.895137+00:00
 -- url     : https://prove2.me/theorems/59363fdd-0db0-530a-a338-b2b430c28912

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_60.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_hypOne_isHermND_and_e0_mem
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.hypOne_isHermND_and_e0_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:07:18.572481+00:00
 -- url     : https://prove2.me/theorems/db600f41-bbe9-5f21-88b3-c001310af03d

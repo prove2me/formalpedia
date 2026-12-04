@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_59.Thm_GlobalTheory_CommonQuot_genSub_stab
 -- name    : GlobalTheory.CommonQuot.genSub_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:42:19.10614+00:00
 -- url     : https://prove2.me/theorems/b859b620-19ea-5096-999e-457388f8d056

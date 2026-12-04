@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0c.Thm_FunctorialResolution_EmbeddedResolution_affineDetachedClopenInCenter
 -- name    : FunctorialResolution.EmbeddedResolution.affineDetachedClopenInCenter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:51.393999+00:00
 -- url     : https://prove2.me/theorems/210cbc86-a332-54c9-911c-03877fdc9f44

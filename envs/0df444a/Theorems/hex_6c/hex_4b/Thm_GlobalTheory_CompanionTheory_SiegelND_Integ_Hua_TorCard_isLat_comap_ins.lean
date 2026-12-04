@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4b.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_TorCard_isLat_comap_ins
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.TorCard.isLat_comap_ins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:04:17.725486+00:00
 -- url     : https://prove2.me/theorems/6c4b0e1e-73c6-52b6-80d7-ef801b0925aa

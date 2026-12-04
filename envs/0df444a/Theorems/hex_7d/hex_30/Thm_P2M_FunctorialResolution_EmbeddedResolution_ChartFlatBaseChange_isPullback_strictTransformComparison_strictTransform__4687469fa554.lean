@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_30.Thm_P2M_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isPullback_strictTransformComparison_strictTransform__4687469fa554
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isPullback_strictTransformComparison_strictTransform__4687469fa554
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:44.23472+00:00
 -- url     : https://prove2.me/theorems/7d30fd93-3910-5669-a713-3bd8b1f94ded

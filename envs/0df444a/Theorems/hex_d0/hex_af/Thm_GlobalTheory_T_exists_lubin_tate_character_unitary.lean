@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_af.Thm_GlobalTheory_T_exists_lubin_tate_character_unitary
 -- name    : GlobalTheory.T.exists_lubin_tate_character_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:40:43.684848+00:00
 -- url     : https://prove2.me/theorems/d0af7d5b-1a20-5d6a-9e51-cabbe4a0ada4

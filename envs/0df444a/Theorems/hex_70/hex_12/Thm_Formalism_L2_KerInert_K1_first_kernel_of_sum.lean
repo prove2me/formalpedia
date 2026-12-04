@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_12.Thm_Formalism_L2_KerInert_K1_first_kernel_of_sum
 -- name    : Formalism.L2.KerInert.K1.first_kernel_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:42:03.541489+00:00
 -- url     : https://prove2.me/theorems/7012b5e9-f0bc-58ef-a7c2-270ba6aea830

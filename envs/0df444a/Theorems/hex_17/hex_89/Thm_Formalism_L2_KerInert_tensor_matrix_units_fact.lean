@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_89.Thm_Formalism_L2_KerInert_tensor_matrix_units_fact
 -- name    : Formalism.L2.KerInert.tensor_matrix_units_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:36:57.034694+00:00
 -- url     : https://prove2.me/theorems/1789783d-0230-5df8-b25c-2621babbd46f

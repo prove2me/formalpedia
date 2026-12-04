@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d2.Thm_FunctorialResolution_EmbeddedResolution_isMaxContactHypersurfaceAt_strictTransform_of_notMem_support
 -- name    : FunctorialResolution.EmbeddedResolution.isMaxContactHypersurfaceAt_strictTransform_of_notMem_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:37.374697+00:00
 -- url     : https://prove2.me/theorems/b7d21cbc-b286-5a9b-bbc7-58bab773d454

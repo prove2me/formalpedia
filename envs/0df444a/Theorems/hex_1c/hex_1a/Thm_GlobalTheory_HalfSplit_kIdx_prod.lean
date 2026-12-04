@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1a.Thm_GlobalTheory_HalfSplit_kIdx_prod
 -- name    : GlobalTheory.HalfSplit.kIdx_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:43:34.843464+00:00
 -- url     : https://prove2.me/theorems/1c1a34f1-7b95-5e69-862a-b0ff32b82c78

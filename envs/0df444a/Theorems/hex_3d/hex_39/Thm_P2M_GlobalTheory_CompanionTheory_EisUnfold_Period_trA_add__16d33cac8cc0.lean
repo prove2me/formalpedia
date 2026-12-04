@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_39.Thm_P2M_GlobalTheory_CompanionTheory_EisUnfold_Period_trA_add__16d33cac8cc0
 -- name    : P2M_GlobalTheory_CompanionTheory_EisUnfold_Period_trA_add__16d33cac8cc0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:35.408841+00:00
 -- url     : https://prove2.me/theorems/3d39d27b-8b92-5716-9bed-ea1a96e1a8db

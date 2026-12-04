@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_27.Thm_GlobalTheory_LSD_hasProd_LvTw
 -- name    : GlobalTheory.LSD_hasProd_LvTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:27:44.508133+00:00
 -- url     : https://prove2.me/theorems/7c27686c-4add-55e9-b014-135b3a79c55a

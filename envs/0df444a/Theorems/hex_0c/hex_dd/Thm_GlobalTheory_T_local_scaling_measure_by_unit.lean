@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_dd.Thm_GlobalTheory_T_local_scaling_measure_by_unit
 -- name    : GlobalTheory.T.local_scaling_measure_by_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:21:25.782951+00:00
 -- url     : https://prove2.me/theorems/0cddc54f-dec2-5379-ab35-4cc332bc23e3

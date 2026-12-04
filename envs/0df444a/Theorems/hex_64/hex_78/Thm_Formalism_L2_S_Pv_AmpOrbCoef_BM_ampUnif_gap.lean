@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_78.Thm_Formalism_L2_S_Pv_AmpOrbCoef_BM_ampUnif_gap
 -- name    : Formalism.L2.S.Pv.AmpOrbCoef.BM.ampUnif_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:41:57.587477+00:00
 -- url     : https://prove2.me/theorems/64781d71-85cf-561b-b5f9-50a00def978f

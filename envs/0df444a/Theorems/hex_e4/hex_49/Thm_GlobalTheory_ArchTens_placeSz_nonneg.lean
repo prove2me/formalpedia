@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_49.Thm_GlobalTheory_ArchTens_placeSz_nonneg
 -- name    : GlobalTheory.ArchTens.placeSz_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:50.320976+00:00
 -- url     : https://prove2.me/theorems/e4498da7-4d58-547f-a9d8-b7fefbb514df

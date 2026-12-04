@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_21.Thm_GlobalTheory_T_eisenstein_cells_decomposition
 -- name    : GlobalTheory.T.eisenstein_cells_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:01:00.278488+00:00
 -- url     : https://prove2.me/theorems/832154c3-1e90-5cf9-83d1-6c4f0876a1f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_28.Thm_GlobalTheory_Eis_DblModel_exists_regular_one_not_zero
 -- name    : GlobalTheory.Eis.DblModel.exists_regular_one_not_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:19.50567+00:00
 -- url     : https://prove2.me/theorems/8628b989-70a5-5748-b5aa-a3c6980baa18

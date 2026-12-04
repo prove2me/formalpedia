@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c7.Thm_GlobalTheory_HilbertSamuel_Geo_IsGood_res_mulE
 -- name    : GlobalTheory.HilbertSamuel.Geo.IsGood.res_mulE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:35:57.576877+00:00
 -- url     : https://prove2.me/theorems/abc75797-2de0-569d-b448-5adf1be975d5

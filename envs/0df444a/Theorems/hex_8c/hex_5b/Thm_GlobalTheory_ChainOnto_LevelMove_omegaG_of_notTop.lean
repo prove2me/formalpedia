@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5b.Thm_GlobalTheory_ChainOnto_LevelMove_omegaG_of_notTop
 -- name    : GlobalTheory.ChainOnto.LevelMove.omegaG_of_notTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:22.741716+00:00
 -- url     : https://prove2.me/theorems/8c5b6e6b-6db0-50c3-aad4-9e16d31ab5d2

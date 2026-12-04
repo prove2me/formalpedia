@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_02.Thm_FunctorialResolution_EmbeddedResolution_isDerivBalanced_of_pow_mul
 -- name    : FunctorialResolution.EmbeddedResolution.isDerivBalanced_of_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:17:22.620825+00:00
 -- url     : https://prove2.me/theorems/03025a3c-87cf-5d12-8c74-c6fe4ea33eec

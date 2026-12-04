@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_54.Thm_GlobalTheory_TopLevelInv_chrEq_mu_succ_succ
 -- name    : GlobalTheory.TopLevelInv.chrEq_mu_succ_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:47.559622+00:00
 -- url     : https://prove2.me/theorems/1054cbca-9962-57db-a67b-a0f85c0be39d

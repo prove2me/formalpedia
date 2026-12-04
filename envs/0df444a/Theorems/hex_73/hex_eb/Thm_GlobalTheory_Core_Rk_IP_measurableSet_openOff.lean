@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_eb.Thm_GlobalTheory_Core_Rk_IP_measurableSet_openOff
 -- name    : GlobalTheory.Core.Rk.IP.measurableSet_openOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:58.873367+00:00
 -- url     : https://prove2.me/theorems/73eb830e-8d8f-5f97-8e5e-87732503b15c

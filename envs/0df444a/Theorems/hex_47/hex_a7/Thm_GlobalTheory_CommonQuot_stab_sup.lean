@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a7.Thm_GlobalTheory_CommonQuot_stab_sup
 -- name    : GlobalTheory.CommonQuot.stab_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:25.017491+00:00
 -- url     : https://prove2.me/theorems/47a72a38-a3e6-5a14-92dc-90521b8e9e4d

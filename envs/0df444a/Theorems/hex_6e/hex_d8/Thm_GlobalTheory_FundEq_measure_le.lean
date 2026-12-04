@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d8.Thm_GlobalTheory_FundEq_measure_le
 -- name    : GlobalTheory.FundEq.measure_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:56:13.784481+00:00
 -- url     : https://prove2.me/theorems/6ed827a4-5da1-5b04-bd89-c385eeb06999

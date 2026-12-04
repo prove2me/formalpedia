@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b0.Thm_GlobalTheory_TrMult_oneLevel
 -- name    : GlobalTheory.TrMult.oneLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:10:55.376018+00:00
 -- url     : https://prove2.me/theorems/edb0fe82-8af2-55ec-a9d9-fc398016ee0c

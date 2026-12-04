@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ad.Thm_GlobalTheory_CoefficientSpanFiniteDimensional_dual_apply_eq_sum
 -- name    : GlobalTheory.CoefficientSpanFiniteDimensional.dual_apply_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:41:07.880864+00:00
 -- url     : https://prove2.me/theorems/bfada69a-0157-5ed9-b01d-2baa556f6930

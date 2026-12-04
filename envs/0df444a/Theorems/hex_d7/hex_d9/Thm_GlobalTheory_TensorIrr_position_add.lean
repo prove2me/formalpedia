@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d9.Thm_GlobalTheory_TensorIrr_position_add
 -- name    : GlobalTheory.TensorIrr.position_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:56:20.086356+00:00
 -- url     : https://prove2.me/theorems/d7d92d11-96dc-58fd-a8a1-b55b1abff2d1

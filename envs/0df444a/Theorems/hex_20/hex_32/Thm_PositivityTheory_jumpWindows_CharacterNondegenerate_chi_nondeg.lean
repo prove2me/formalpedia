@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_32.Thm_PositivityTheory_jumpWindows_CharacterNondegenerate_chi_nondeg
 -- name    : PositivityTheory.jumpWindows.CharacterNondegenerate.chi_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:43.910172+00:00
 -- url     : https://prove2.me/theorems/2032a6e3-200e-5b93-99ef-01f870975d9a

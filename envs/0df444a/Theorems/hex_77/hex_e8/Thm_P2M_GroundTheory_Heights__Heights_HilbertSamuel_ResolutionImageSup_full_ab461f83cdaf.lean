@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResolutionImageSup_full_ab461f83cdaf
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResolutionImageSup_full_ab461f83cdaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:17:04.246341+00:00
 -- url     : https://prove2.me/theorems/77e85a10-51d3-5866-81d7-3f752addd674

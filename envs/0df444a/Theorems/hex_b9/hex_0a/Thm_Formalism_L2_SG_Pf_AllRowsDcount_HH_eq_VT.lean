@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0a.Thm_Formalism_L2_SG_Pf_AllRowsDcount_HH_eq_VT
 -- name    : Formalism.L2.SG.Pf.AllRowsDcount.HH_eq_VT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:57:59.916348+00:00
 -- url     : https://prove2.me/theorems/b90acfeb-25e0-54b1-9828-61c1ab861cf7

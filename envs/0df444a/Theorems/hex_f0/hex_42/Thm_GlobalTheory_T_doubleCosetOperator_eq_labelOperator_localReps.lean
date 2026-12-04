@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_42.Thm_GlobalTheory_T_doubleCosetOperator_eq_labelOperator_localReps
 -- name    : GlobalTheory.T.doubleCosetOperator_eq_labelOperator_localReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:45:36.190419+00:00
 -- url     : https://prove2.me/theorems/f042e7b3-2ba8-5d5b-9fc6-109e34dfb150

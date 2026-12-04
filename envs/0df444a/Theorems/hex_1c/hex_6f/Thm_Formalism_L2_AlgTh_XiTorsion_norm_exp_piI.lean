@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6f.Thm_Formalism_L2_AlgTh_XiTorsion_norm_exp_piI
 -- name    : Formalism.L2.AlgTh.XiTorsion.norm_exp_piI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:15:28.471703+00:00
 -- url     : https://prove2.me/theorems/1c6fcd7f-9c6a-5cdc-9a57-28dc9eacfff9

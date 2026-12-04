@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0a.Thm_GlobalTheory_PolMatchLin_polMatch_linear
 -- name    : GlobalTheory.PolMatchLin.polMatch_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:43:02.216182+00:00
 -- url     : https://prove2.me/theorems/5f0a880d-b8e0-5308-b8b8-7879cfacd187

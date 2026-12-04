@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_87.Thm_GlobalTheory_FullRankCoinv_indSp_irreducible
 -- name    : GlobalTheory.FullRankCoinv.indSp_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:19.966954+00:00
 -- url     : https://prove2.me/theorems/098726cc-bc18-5554-b428-66a49035f17d

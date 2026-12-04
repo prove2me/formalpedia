@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_55.Thm_GlobalTheory_LeviShift_WeylDelta_hD_ratAct_f
 -- name    : GlobalTheory.LeviShift.WeylDelta.hD_ratAct_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:52.28496+00:00
 -- url     : https://prove2.me/theorems/2a55dd5d-4c64-5aa9-a00f-68114148af5d

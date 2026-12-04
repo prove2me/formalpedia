@@ -1,0 +1,59 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.MahlerAdelic.degBasisG
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T17:22:20.874738+00:00
+-- url     : https://prove2.me/submissions/608a7ca8-7544-4f6b-a315-0985ce0412d9
+
+import Mathlib
+import Definitions.hex_e5.hex_f3.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IsotropicMahlerBounds_LogAbsoluteWedges_LogAbsBasic
+import Definitions.hex_03.hex_34.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MahlerBoundOfDegree
+import Definitions.hex_d2.hex_fd.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DegreeBoundedOfBasis
+import Definitions.hex_22.hex_f6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DegreeRationalSubspace
+import Definitions.hex_1f.hex_8d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DegreeBasisGeneral
+import Definitions.hex_2b.hex_40.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdelicDegreeFormula
+import Definitions.hex_72.hex_ea.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteSupportOfSize
+import Definitions.hex_84.hex_d2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SizeFinitePlaces
+import Definitions.hex_33.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LogAbsBasicFacts
+import Definitions.hex_7e.hex_51.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicativityFinitePlaces
+import Definitions.hex_8d.hex_50.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DeterminantMonotonicity
+import Definitions.hex_42.hex_87.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicativityInfinitePlaces
+import Definitions.hex_a2.hex_fc.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WedgeBoundFinitePlaces
+import Definitions.hex_e5.hex_28.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WedgeBoundInfinitePlaces
+import Definitions.hex_a3.hex_83.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdelicGLNormOneSplit
+import Definitions.hex_68.hex_ce.Def_GroundTheory_AutomorphicForms_ReductionMahler
+import Definitions.hex_50.hex_78.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockMahlerBound
+import Theorems.hex_cd.hex_d3.Thm_GlobalTheory_CompanionTheory_Dblock_SzFinProof_szFin
+import Theorems.hex_bf.hex_90.Thm_GlobalTheory_CompanionTheory_DegBasisGen_degBasisG_of
+import Theorems.hex_3f.hex_19.Thm_GlobalTheory_CompanionTheory_DetMonotone_detMono
+import Theorems.hex_d5.hex_6d.Thm_GlobalTheory_CompanionTheory_GramWedge_mulI_of_detMono
+import Theorems.hex_6a.hex_97.Thm_GlobalTheory_CompanionTheory_LogAbs_logAbsBasic
+import Theorems.hex_9a.hex_ec.Thm_GlobalTheory_CompanionTheory_WedgeMinor_mulF
+import Theorems.hex_75.hex_9d.Thm_GlobalTheory_CompanionTheory_WedgeSupport_finSupp_of_mul
+import Theorems.hex_1b.hex_f0.Thm_GlobalTheory_CompanionTheory_Wedge_wedgeF_of_mulF
+import Theorems.hex_22.hex_a8.Thm_GlobalTheory_CompanionTheory_Wedge_wedgeI_of_detMono_mulI
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix GlobalTheory.CuspRep GlobalTheory.UnitaryBC PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.D1
+open GroundTheory.Automorphic GroundTheory.Global
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.MahlerAdelic
+variable {E : Type} [Field E] [NumberField E] [IsTotallyComplex E] {n : ℕ}
+namespace GlobalTheory.CompanionTheory.MahlerAdelic
+theorem _root_.solution : DegBasisG :=
+  GlobalTheory.CompanionTheory.DegBasisGen.degBasisG_of
+    (GlobalTheory.CompanionTheory.Wedge.wedgeF_of_mulF GlobalTheory.CompanionTheory.WedgeMinor.mulF)
+    (GlobalTheory.CompanionTheory.Wedge.wedgeI_of_detMono_mulI GlobalTheory.CompanionTheory.DetMonotone.detMono
+      (GlobalTheory.CompanionTheory.GramWedge.mulI_of_detMono GlobalTheory.CompanionTheory.DetMonotone.detMono))
+    GlobalTheory.CompanionTheory.WedgeMinor.mulF (GlobalTheory.CompanionTheory.GramWedge.mulI_of_detMono GlobalTheory.CompanionTheory.DetMonotone.detMono)
+    GlobalTheory.CompanionTheory.LogAbs.logAbsBasic
+    (GlobalTheory.CompanionTheory.WedgeSupport.finSupp_of_mul GlobalTheory.CompanionTheory.WedgeMinor.mulF
+      (GlobalTheory.CompanionTheory.GramWedge.mulI_of_detMono GlobalTheory.CompanionTheory.DetMonotone.detMono) GlobalTheory.CompanionTheory.Dblock.SzFinProof.szFin)
+end GlobalTheory.CompanionTheory.MahlerAdelic

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_19.Thm_GlobalTheory_Core_Rk_IP_tendsto_setIntegral_openOff
 -- name    : GlobalTheory.Core.Rk.IP.tendsto_setIntegral_openOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:20.820056+00:00
 -- url     : https://prove2.me/theorems/cd19a04e-c4ae-5c0e-a1e3-4612cb622f8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_66.Thm_GlobalTheory_T_finsum_discreteSeriesCharacter_eq_weylCharacter
 -- name    : GlobalTheory.T.finsum_discreteSeriesCharacter_eq_weylCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:32:01.074086+00:00
 -- url     : https://prove2.me/theorems/00662c52-b138-5940-a5da-1d411c5b4ae4

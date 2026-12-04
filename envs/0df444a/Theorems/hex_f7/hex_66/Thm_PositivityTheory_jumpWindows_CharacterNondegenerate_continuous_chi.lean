@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_66.Thm_PositivityTheory_jumpWindows_CharacterNondegenerate_continuous_chi
 -- name    : PositivityTheory.jumpWindows.CharacterNondegenerate.continuous_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:37.012488+00:00
 -- url     : https://prove2.me/theorems/f766818d-6cc4-5780-8731-b9c62f572c98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8c.Thm_GlobalTheory_KInfLines_fin_one_of_mem
 -- name    : GlobalTheory.KInfLines.fin_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:08.857741+00:00
 -- url     : https://prove2.me/theorems/788c864b-3612-5e16-b4b4-14e6cf9bf894

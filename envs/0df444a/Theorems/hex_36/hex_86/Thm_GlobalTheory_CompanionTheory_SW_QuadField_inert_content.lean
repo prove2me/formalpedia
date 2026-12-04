@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_86.Thm_GlobalTheory_CompanionTheory_SW_QuadField_inert_content
 -- name    : GlobalTheory.CompanionTheory.SW.QuadField.inert_content
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:23:16.800526+00:00
 -- url     : https://prove2.me/theorems/36869851-b821-537c-97b1-fdb36a25362c

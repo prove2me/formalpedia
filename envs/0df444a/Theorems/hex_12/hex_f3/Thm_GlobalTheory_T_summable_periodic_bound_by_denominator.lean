@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f3.Thm_GlobalTheory_T_summable_periodic_bound_by_denominator
 -- name    : GlobalTheory.T.summable_periodic_bound_by_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:40.321187+00:00
 -- url     : https://prove2.me/theorems/12f3ea3e-d7fb-5e68-b37e-2158f6cf1dff

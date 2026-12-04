@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_32.Thm_GlobalTheory_MixedTerm_theta_derAlong
 -- name    : GlobalTheory.MixedTerm.theta_derAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:21:30.001121+00:00
 -- url     : https://prove2.me/theorems/2b32c9e3-2541-5991-87ae-034549aca346

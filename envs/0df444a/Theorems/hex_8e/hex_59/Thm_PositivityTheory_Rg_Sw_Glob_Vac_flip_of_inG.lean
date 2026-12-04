@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_59.Thm_PositivityTheory_Rg_Sw_Glob_Vac_flip_of_inG
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.flip_of_inG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:35.899948+00:00
 -- url     : https://prove2.me/theorems/8e59dfd4-1b38-525b-9193-a27c64d21d13

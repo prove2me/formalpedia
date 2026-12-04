@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a4.Thm_GlobalTheory_T_twistConductors_over_real_places_and_conj_stable
 -- name    : GlobalTheory.T.twistConductors_over_real_places_and_conj_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:40:40.847113+00:00
 -- url     : https://prove2.me/theorems/faa4d4fb-130c-5246-8abc-07b15222728e

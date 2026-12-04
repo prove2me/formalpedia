@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_88.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_norm_topL_le
 -- name    : GlobalTheory.CompanionTheory.ThTot.SchwT.norm_topL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:39.826452+00:00
 -- url     : https://prove2.me/theorems/f888c423-d96a-5f38-ac54-e0fcef8ed336

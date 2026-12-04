@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2e.Thm_GlobalTheory_OffOp_exists_op
 -- name    : GlobalTheory.OffOp.exists_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:27:18.675379+00:00
 -- url     : https://prove2.me/theorems/202e537f-3ad4-5806-a4ab-4409c848ef0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_85.Thm_PositivityTheory_jumpWindows_GoodInverseDenseRange_goodInv_pi
 -- name    : PositivityTheory.jumpWindows.GoodInverseDenseRange.goodInv_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:22:16.162121+00:00
 -- url     : https://prove2.me/theorems/79858e4b-a3f9-55c3-84c7-bfc729d823ce

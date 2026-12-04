@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_64.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OrthogonalLocalComplement_localSign_sq
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OrthogonalLocalComplement.localSign_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:24:32.805797+00:00
 -- url     : https://prove2.me/theorems/e764841c-87b5-574b-b763-aaed1590ad13

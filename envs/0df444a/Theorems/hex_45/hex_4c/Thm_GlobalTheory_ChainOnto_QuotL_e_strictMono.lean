@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_4c.Thm_GlobalTheory_ChainOnto_QuotL_e_strictMono
 -- name    : GlobalTheory.ChainOnto.QuotL.e_strictMono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:27.779962+00:00
 -- url     : https://prove2.me/theorems/454cadad-8494-5de8-93a3-41cc2b6df679

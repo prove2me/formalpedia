@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_29.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_reduced_tens
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.reduced_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:35.213481+00:00
 -- url     : https://prove2.me/theorems/7929a5d9-4f32-586e-bf94-d4de5023ac4a

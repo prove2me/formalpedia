@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2a.Thm_CompanionTheory_D_Upq_Coef_degree_hc_of_good_present_family
 -- name    : CompanionTheory.D.Upq.Coef.degree_hc_of_good_present_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:12:48.163482+00:00
 -- url     : https://prove2.me/theorems/e32abfc4-a894-5ae3-b95d-3d38e5e52a90

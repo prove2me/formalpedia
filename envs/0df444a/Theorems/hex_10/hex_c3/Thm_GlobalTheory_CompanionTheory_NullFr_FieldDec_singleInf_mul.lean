@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c3.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_singleInf_mul
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.singleInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:49.738611+00:00
 -- url     : https://prove2.me/theorems/10c3fc3f-adc9-5d2b-8670-18ee917ee307

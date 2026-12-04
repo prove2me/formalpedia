@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_0f.Thm_Formalism_FourierDecayAlt_P_CutBP_LimitNormalForms_normal_form_hat_product_bessel
 -- name    : Formalism.FourierDecayAlt.P.CutBP.LimitNormalForms.normal_form_hat_product_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:17:37.344668+00:00
 -- url     : https://prove2.me/theorems/2e0fd4a2-bd6f-5a0d-aa52-d44eef36f045

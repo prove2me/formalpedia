@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7a.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_Lim_measurableSet_latH
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.Lim.measurableSet_latH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:48:18.613203+00:00
 -- url     : https://prove2.me/theorems/ad7afe41-d650-517d-84d1-17a24a081975

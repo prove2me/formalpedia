@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fe.Thm_GlobalTheory_SmoothAvg_norm_apply_eq
 -- name    : GlobalTheory.SmoothAvg.norm_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:22.761802+00:00
 -- url     : https://prove2.me/theorems/50fe83bb-f11a-538e-bb6f-3dbc87fc3208

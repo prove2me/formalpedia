@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d4.Thm_GlobalTheory_NL_LatLow_conv_eq_sum
 -- name    : GlobalTheory.NL.LatLow.conv_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:02.459292+00:00
 -- url     : https://prove2.me/theorems/a3d4aae3-f6f4-586e-abcb-293b17681e6a

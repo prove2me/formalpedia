@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f9.Thm_GlobalTheory_T_zetaIntegral_twoSidedMovedDatum_eq_smallZeta
 -- name    : GlobalTheory.T.zetaIntegral_twoSidedMovedDatum_eq_smallZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:26.555624+00:00
 -- url     : https://prove2.me/theorems/91f9bfe0-d936-55f7-afa6-0b59c305b8ee

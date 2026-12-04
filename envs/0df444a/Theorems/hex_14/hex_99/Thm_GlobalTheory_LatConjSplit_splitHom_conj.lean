@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_99.Thm_GlobalTheory_LatConjSplit_splitHom_conj
 -- name    : GlobalTheory.LatConjSplit.splitHom_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:09:44.112634+00:00
 -- url     : https://prove2.me/theorems/14990308-a968-517d-b5b0-3071802e4d5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_14.Thm_GlobalTheory_FixLevOpen_isOpen_intAt
 -- name    : GlobalTheory.FixLevOpen.isOpen_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:28.262604+00:00
 -- url     : https://prove2.me/theorems/9414d4e3-adfd-5a9e-880e-a71d5ff87a1f

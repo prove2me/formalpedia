@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c7.Thm_Formalism_L2_KerInert_K1_z_sgn
 -- name    : Formalism.L2.KerInert.K1.z_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:40:22.675995+00:00
 -- url     : https://prove2.me/theorems/1cc76a27-6a62-5e79-84e3-604bbf9e7623

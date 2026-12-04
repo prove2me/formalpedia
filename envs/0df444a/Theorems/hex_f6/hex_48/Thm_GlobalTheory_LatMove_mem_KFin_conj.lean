@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_48.Thm_GlobalTheory_LatMove_mem_KFin_conj
 -- name    : GlobalTheory.LatMove.mem_KFin_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:43:36.804045+00:00
 -- url     : https://prove2.me/theorems/f6486b50-972e-57d2-803c-6444c5ef43bc

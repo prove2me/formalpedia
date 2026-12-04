@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_63.Thm_Formalism_FourierDecayAlt_P_CutSE_stepExp0_of_open
 -- name    : Formalism.FourierDecayAlt.P.CutSE.stepExp0_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:45:01.632091+00:00
 -- url     : https://prove2.me/theorems/016381e0-020f-5098-92cf-cbaf87a65729

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_53.Thm_GlobalTheory_T_movedVacuum_translateSum_flipScalar
 -- name    : GlobalTheory.T.movedVacuum_translateSum_flipScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:48:13.522735+00:00
 -- url     : https://prove2.me/theorems/98537a34-9533-51c3-aed9-75d480c08430

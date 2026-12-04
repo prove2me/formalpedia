@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_31.Thm_GlobalTheory_HWL_IoLayer_assemble
 -- name    : GlobalTheory.HWL.IoLayer.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:09:15.16294+00:00
 -- url     : https://prove2.me/theorems/463138e4-08d2-5a04-9d3c-b4f7c1a7c51c

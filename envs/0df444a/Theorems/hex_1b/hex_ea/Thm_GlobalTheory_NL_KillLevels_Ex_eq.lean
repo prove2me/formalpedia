@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ea.Thm_GlobalTheory_NL_KillLevels_Ex_eq
 -- name    : GlobalTheory.NL.KillLevels.Ex_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:23:18.424623+00:00
 -- url     : https://prove2.me/theorems/1beac230-c726-5802-ade1-fdb697d771a8

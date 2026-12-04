@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_30.Thm_GlobalTheory_BSP_HeightSInt_exists_reduction_of_flat_pow
 -- name    : GlobalTheory.BSP.HeightSInt.exists_reduction_of_flat_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:15.783388+00:00
 -- url     : https://prove2.me/theorems/cc305655-4b5a-5a2a-a07f-3ca6449a39b3

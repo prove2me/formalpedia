@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8c.Thm_GlobalTheory_GaugeEx_SdInf_trace_nondeg
 -- name    : GlobalTheory.GaugeEx.SdInf.trace_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:15.676828+00:00
 -- url     : https://prove2.me/theorems/ac8c6db1-106a-59e4-b4fc-dd6aa3d4980d

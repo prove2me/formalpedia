@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b9.Thm_GlobalTheory_LevelGrowth_level_poly
 -- name    : GlobalTheory.LevelGrowth.level_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:42:02.588214+00:00
 -- url     : https://prove2.me/theorems/adb97548-4b6e-5a70-8b7f-5c5450574368

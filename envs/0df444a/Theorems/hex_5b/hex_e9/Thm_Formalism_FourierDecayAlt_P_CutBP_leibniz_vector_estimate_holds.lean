@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e9.Thm_Formalism_FourierDecayAlt_P_CutBP_leibniz_vector_estimate_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.leibniz_vector_estimate_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:12:21.200976+00:00
 -- url     : https://prove2.me/theorems/5be91baa-e377-53f9-8ecb-7dc36c01bb64

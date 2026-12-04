@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_87.Thm_GlobalTheory_RealLiftGen_piInf_cA
 -- name    : GlobalTheory.RealLiftGen.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:33.590055+00:00
 -- url     : https://prove2.me/theorems/fe872fbd-f225-50ec-b1a8-1754e1da0f7d

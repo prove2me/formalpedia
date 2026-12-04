@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_77.Thm_GlobalTheory_ProlongConj_mem_of_isIntegral
 -- name    : GlobalTheory.ProlongConj.mem_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:12.51556+00:00
 -- url     : https://prove2.me/theorems/7c775176-782b-523a-bb36-20f1a47e1e1b

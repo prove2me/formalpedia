@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_90.Thm_GlobalTheory_VacMoveLow_cut_mul_cut
 -- name    : GlobalTheory.VacMoveLow.cut_mul_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:54.331361+00:00
 -- url     : https://prove2.me/theorems/4d90aabf-e5b4-534a-9fbe-9b0a424722be

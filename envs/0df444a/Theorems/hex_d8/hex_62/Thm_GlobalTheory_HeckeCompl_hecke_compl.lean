@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_62.Thm_GlobalTheory_HeckeCompl_hecke_compl
 -- name    : GlobalTheory.HeckeCompl.hecke_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:23.72617+00:00
 -- url     : https://prove2.me/theorems/d86256be-1172-5c3d-b0e7-56ae12280387

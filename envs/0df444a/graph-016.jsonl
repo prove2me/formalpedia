@@ -32548,7 +32548,7 @@
 {"parent": "GrigorchukPak.superpolynomial_and_subexponential_card_wordBall", "child": "Garrido_Grigorchuk", "via": ["solution", "statement"]}
 {"parent": "GrigorchukPak.superpolynomial_and_subexponential_card_wordBall", "child": "GrigorchukPak.superpolynomial_and_exp_rpow_le_card_wordBall", "via": ["solution"]}
 {"parent": "Grodin2026.Revised.theorem_5_7", "child": "Grodin2026_AARATypes", "via": ["statement"]}
-{"parent": "Grodin2026.Revised.theorem_5_8", "child": "Grodin2026_AARADerivations", "via": ["statement"]}
+{"parent": "Grodin2026.Revised.theorem_5_8", "child": "Grodin2026_AARADerivations", "via": ["solution", "statement"]}
 {"parent": "Grodin2026.lemma_2_13_to_theorem_2_15_computation_fracture_gluing", "child": "Grodin2026_Physicist", "via": ["solution", "statement"]}
 {"parent": "Grodin2026.lemma_2_22_corollary_2_23_and_lemma_3_5_potential_and_sealing", "child": "Grodin2026_Physicist", "via": ["solution", "statement"]}
 {"parent": "Grodin2026.lemma_5_1_and_theorem_5_7_giralf_and_aara_types", "child": "Grodin2026_Giralf", "via": ["solution", "statement"]}

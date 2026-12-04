@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d8.Thm_Formalism_L2_KerInert_BeCob_thetaTie_of
 -- name    : Formalism.L2.KerInert.BeCob.thetaTie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:50:45.476019+00:00
 -- url     : https://prove2.me/theorems/c7d836d7-de51-59d9-b2cc-92d6cdb21297

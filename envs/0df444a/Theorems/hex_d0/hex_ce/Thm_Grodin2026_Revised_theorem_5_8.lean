@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ce.Thm_Grodin2026_Revised_theorem_5_8
 -- name    : Grodin2026.Revised.theorem_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-20T19:14:33.683174+00:00
 -- url     : https://prove2.me/theorems/d0ced0c9-5e45-4409-861c-09799cfd521e

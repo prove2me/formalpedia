@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ae.Thm_GlobalTheory_HatNF_TodaLift_res_ap_torus
 -- name    : GlobalTheory.HatNF.TodaLift.res_ap_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:47:12.152089+00:00
 -- url     : https://prove2.me/theorems/09ae482b-7df7-5f60-a380-fd12b0f89657

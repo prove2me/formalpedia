@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b1.Thm_GlobalTheory_IsoPull_cAd_symm
 -- name    : GlobalTheory.IsoPull.cAd_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:46:04.289059+00:00
 -- url     : https://prove2.me/theorems/57b1cbd8-1bfc-5165-bdc7-c8ab57253d29

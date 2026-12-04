@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c3.Thm_GlobalTheory_T_block_weil_action_theta_unfolding
 -- name    : GlobalTheory.T.block_weil_action_theta_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:17.620619+00:00
 -- url     : https://prove2.me/theorems/58c3eeb4-1992-5cf9-95cc-df5d8a8afa32

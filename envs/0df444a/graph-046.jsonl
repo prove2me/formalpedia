@@ -27893,7 +27893,7 @@
 {"parent": "RegAggregation.Posterior.fisher_det", "child": "RegAggregation_Posterior_Model", "via": ["statement"]}
 {"parent": "RegAggregation.Posterior.inverse_gamma_integral", "child": "RegAggregation_Posterior_Model", "via": ["solution", "statement"]}
 {"parent": "RegAggregation.Posterior.quadratic_form", "child": "RegAggregation_Posterior_Model", "via": ["solution", "statement"]}
-{"parent": "RegAggregation.Posterior.sigma_posdef_iff", "child": "RegAggregation_Posterior_Model", "via": ["statement"]}
+{"parent": "RegAggregation.Posterior.sigma_posdef_iff", "child": "RegAggregation_Posterior_Model", "via": ["solution", "statement"]}
 {"parent": "RegAggregation.Posterior.theorem_2_1", "child": "RegAggregation_Posterior_Model", "via": ["solution", "statement"]}
 {"parent": "RegAggregation.Posterior.theorem_3_2", "child": "RegAggregation_Posterior_Model", "via": ["statement"]}
 {"parent": "RegAggregation.Posterior.theorem_3_3_i", "child": "RegAggregation_Posterior_Model", "via": ["statement"]}
@@ -39515,7 +39515,7 @@
 {"parent": "RiskExposure.Complementarity.eq_7_expected_profit", "child": "RiskExposure_Complementarity_Model", "via": ["statement"]}
 {"parent": "RiskExposure.Complementarity.eq_I4_distortion_increasing", "child": "RiskExposure_Complementarity_Model", "via": ["statement"]}
 {"parent": "RiskExposure.Complementarity.expected_profit_increasing_differences", "child": "RiskExposure_Complementarity_Model", "via": ["statement"]}
-{"parent": "RiskExposure.Complementarity.lemma_2", "child": "RiskExposure_Complementarity_Model", "via": ["statement"]}
+{"parent": "RiskExposure.Complementarity.lemma_2", "child": "RiskExposure_Complementarity_Model", "via": ["solution", "statement"]}
 {"parent": "RiskExposure.Complementarity.omega_fplus_full_payment", "child": "RiskExposure_Complementarity_Model", "via": ["statement"]}
 {"parent": "RiskExposure.Complementarity.proposition_1", "child": "RiskExposure_Complementarity_Model", "via": ["solution", "statement"]}
 {"parent": "RiskExposure.RingComplete.complete_payment_equilibrium", "child": "RiskExposure_RingComplete_Model", "via": ["statement"]}
@@ -42074,7 +42074,7 @@
 {"parent": "RobustSPA_Affiliated_Setting", "child": "RobustSPA_IID_Setting", "via": ["statement"]}
 {"parent": "RobustSPUA.equation_9", "child": "RobustSPUA_LP", "via": ["statement"]}
 {"parent": "RobustSPUA.equation_9", "child": "RobustSPUA_Model", "via": ["statement"]}
-{"parent": "RobustSPUA.partial_ranks_independent", "child": "RobustSPUA_Model", "via": ["statement"]}
+{"parent": "RobustSPUA.partial_ranks_independent", "child": "RobustSPUA_Model", "via": ["solution", "statement"]}
 {"parent": "RobustSPUA.proposition_5", "child": "RobustSPUA_LP", "via": ["statement"]}
 {"parent": "RobustSPUA.proposition_5", "child": "RobustSPUA_Model", "via": ["statement"]}
 {"parent": "RobustSPUA.proposition_6", "child": "RobustSPUA_LP", "via": ["statement"]}

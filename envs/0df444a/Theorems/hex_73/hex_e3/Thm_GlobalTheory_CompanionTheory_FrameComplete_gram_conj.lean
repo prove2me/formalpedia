@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e3.Thm_GlobalTheory_CompanionTheory_FrameComplete_gram_conj
 -- name    : GlobalTheory.CompanionTheory.FrameComplete.gram_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:57.358156+00:00
 -- url     : https://prove2.me/theorems/73e31c30-139c-542a-9c70-ff2e1865f7f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8d.Thm_GlobalTheory_KernelAlg_opp_isAlgebraic
 -- name    : GlobalTheory.KernelAlg.opp_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:25.499487+00:00
 -- url     : https://prove2.me/theorems/f18dd25d-159c-5141-9c1f-7f1da5bb3edf

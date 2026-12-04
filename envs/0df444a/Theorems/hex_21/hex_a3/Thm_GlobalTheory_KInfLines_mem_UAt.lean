@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a3.Thm_GlobalTheory_KInfLines_mem_UAt
 -- name    : GlobalTheory.KInfLines.mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:30.871098+00:00
 -- url     : https://prove2.me/theorems/21a32a4b-96f2-5ee9-9a95-8cdff5148dd5

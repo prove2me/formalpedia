@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_96.Thm_GlobalTheory_OneMapAll_oneMapOf_of_extends
 -- name    : GlobalTheory.OneMapAll.oneMapOf_of_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:21:39.177483+00:00
 -- url     : https://prove2.me/theorems/0c969ed0-c0ec-5e8a-9455-23842961f7c9

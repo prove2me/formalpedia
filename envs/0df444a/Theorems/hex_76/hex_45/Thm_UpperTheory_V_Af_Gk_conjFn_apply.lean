@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_45.Thm_UpperTheory_V_Af_Gk_conjFn_apply
 -- name    : UpperTheory.V.Af.Gk.conjFn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:58.803549+00:00
 -- url     : https://prove2.me/theorems/7645116c-ac22-5f61-aca7-79739acd0547

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_99.Thm_GlobalTheory_HeisLineTheta_embFin_add_neg
 -- name    : GlobalTheory.HeisLineTheta.embFin_add_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:42:18.991189+00:00
 -- url     : https://prove2.me/theorems/5499336d-985b-50da-8fb4-217322457040

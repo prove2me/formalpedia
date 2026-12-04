@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5b.Thm_GlobalTheory_CompanionTheory_WhitFree_CoefLim_eventually_mem_intH
 -- name    : GlobalTheory.CompanionTheory.WhitFree.CoefLim.eventually_mem_intH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:51:35.445811+00:00
 -- url     : https://prove2.me/theorems/7f5b7467-a704-5c73-902a-32d7fd837e3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_49.Thm_GlobalTheory_ArchTrace_ujMat_injective
 -- name    : GlobalTheory.ArchTrace.ujMat_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:43.749153+00:00
 -- url     : https://prove2.me/theorems/9c4922ee-4aec-5bf9-8a53-c592d0ed3d15

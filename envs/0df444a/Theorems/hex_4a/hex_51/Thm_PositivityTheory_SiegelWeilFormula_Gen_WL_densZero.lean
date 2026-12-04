@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_51.Thm_PositivityTheory_SiegelWeilFormula_Gen_WL_densZero
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.WL.densZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:37.789873+00:00
 -- url     : https://prove2.me/theorems/4a51e6ae-63ab-5c90-90dc-a8cfe98aeb9c

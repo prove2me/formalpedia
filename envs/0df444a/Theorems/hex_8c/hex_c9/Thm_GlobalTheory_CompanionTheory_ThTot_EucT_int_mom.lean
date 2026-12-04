@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c9.Thm_GlobalTheory_CompanionTheory_ThTot_EucT_int_mom
 -- name    : GlobalTheory.CompanionTheory.ThTot.EucT.int_mom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:15.289593+00:00
 -- url     : https://prove2.me/theorems/8cc90bdc-c31e-5299-ae13-660f17fb1c01

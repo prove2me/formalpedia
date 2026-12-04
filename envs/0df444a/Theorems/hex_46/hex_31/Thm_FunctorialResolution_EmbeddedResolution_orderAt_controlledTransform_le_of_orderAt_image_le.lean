@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_31.Thm_FunctorialResolution_EmbeddedResolution_orderAt_controlledTransform_le_of_orderAt_image_le
 -- name    : FunctorialResolution.EmbeddedResolution.orderAt_controlledTransform_le_of_orderAt_image_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:48:46.975677+00:00
 -- url     : https://prove2.me/theorems/4631bcf8-b375-5b56-8fd5-97a1e1583628

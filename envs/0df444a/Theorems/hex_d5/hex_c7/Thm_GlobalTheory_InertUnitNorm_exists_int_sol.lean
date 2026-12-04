@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c7.Thm_GlobalTheory_InertUnitNorm_exists_int_sol
 -- name    : GlobalTheory.InertUnitNorm.exists_int_sol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:16.500391+00:00
 -- url     : https://prove2.me/theorems/d5c7584a-91af-500f-9e7e-42f8ab6c6579

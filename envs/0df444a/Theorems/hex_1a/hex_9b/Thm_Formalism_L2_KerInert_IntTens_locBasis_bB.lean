@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9b.Thm_Formalism_L2_KerInert_IntTens_locBasis_bB
 -- name    : Formalism.L2.KerInert.IntTens.locBasis_bB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:36:57.122676+00:00
 -- url     : https://prove2.me/theorems/1a9be8b5-0902-5bb1-8e80-59cc02082b48

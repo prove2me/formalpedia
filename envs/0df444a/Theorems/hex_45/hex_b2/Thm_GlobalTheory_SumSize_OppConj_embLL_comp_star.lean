@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b2.Thm_GlobalTheory_SumSize_OppConj_embLL_comp_star
 -- name    : GlobalTheory.SumSize.OppConj.embLL_comp_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:14.944773+00:00
 -- url     : https://prove2.me/theorems/45b27626-aec7-51d0-a19d-9b077ac03800

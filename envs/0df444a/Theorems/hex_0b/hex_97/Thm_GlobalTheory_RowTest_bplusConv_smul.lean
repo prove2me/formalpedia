@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_97.Thm_GlobalTheory_RowTest_bplusConv_smul
 -- name    : GlobalTheory.RowTest.bplusConv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:38:52.770128+00:00
 -- url     : https://prove2.me/theorems/0b97cacb-ec67-5340-9ac4-1a72fb3a1bf0

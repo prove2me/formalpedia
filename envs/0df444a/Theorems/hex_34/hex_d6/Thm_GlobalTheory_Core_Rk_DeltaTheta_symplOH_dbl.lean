@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d6.Thm_GlobalTheory_Core_Rk_DeltaTheta_symplOH_dbl
 -- name    : GlobalTheory.Core.Rk.DeltaTheta.symplOH_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:42.388223+00:00
 -- url     : https://prove2.me/theorems/34d696d6-729b-57e4-96f5-5e4e86a720b4

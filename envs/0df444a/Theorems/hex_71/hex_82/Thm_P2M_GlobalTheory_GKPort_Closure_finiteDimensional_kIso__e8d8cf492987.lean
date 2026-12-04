@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_82.Thm_P2M_GlobalTheory_GKPort_Closure_finiteDimensional_kIso__e8d8cf492987
 -- name    : P2M_GlobalTheory_GKPort_Closure_finiteDimensional_kIso__e8d8cf492987
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:57:55.648991+00:00
 -- url     : https://prove2.me/theorems/71827977-fd1d-58a4-adb3-fdaf1a9cfb2b

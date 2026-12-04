@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_cb.Thm_GlobalTheory_Mem_Col2_RatMove_ufGL_eq
 -- name    : GlobalTheory.Mem.Col2.RatMove.ufGL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:15:13.639134+00:00
 -- url     : https://prove2.me/theorems/c1cb73d4-12a3-5047-a25a-7a6878438bb7

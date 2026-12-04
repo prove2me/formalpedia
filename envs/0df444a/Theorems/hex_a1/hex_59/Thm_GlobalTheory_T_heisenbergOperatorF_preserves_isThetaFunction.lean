@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_59.Thm_GlobalTheory_T_heisenbergOperatorF_preserves_isThetaFunction
 -- name    : GlobalTheory.T.heisenbergOperatorF_preserves_isThetaFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:52:41.170408+00:00
 -- url     : https://prove2.me/theorems/a1590e2e-97b6-56a5-a696-64271b51ead4

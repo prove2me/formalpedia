@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ae.Thm_GlobalTheory_Hk3_StepX_hyp_inv
 -- name    : GlobalTheory.Hk3.StepX.hyp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:42:24.289413+00:00
 -- url     : https://prove2.me/theorems/39ae2155-6ad1-5a21-9943-1531756a515c

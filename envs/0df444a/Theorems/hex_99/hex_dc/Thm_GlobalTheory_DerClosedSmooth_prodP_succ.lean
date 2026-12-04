@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_dc.Thm_GlobalTheory_DerClosedSmooth_prodP_succ
 -- name    : GlobalTheory.DerClosedSmooth.prodP_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:52.520128+00:00
 -- url     : https://prove2.me/theorems/99dc3994-5dfd-5018-bf82-fe2e33da85c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_4c.Thm_GlobalTheory_FieldPair_Place_IsFormOrd_formOrd_eq
 -- name    : GlobalTheory.FieldPair.Place.IsFormOrd.formOrd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:26.029955+00:00
 -- url     : https://prove2.me/theorems/fe4c7a62-22e2-5b40-98fa-6b87f11e85f1

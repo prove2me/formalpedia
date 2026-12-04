@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0f.Thm_GlobalTheory_PolMatchLin_transport
 -- name    : GlobalTheory.PolMatchLin.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:53.681922+00:00
 -- url     : https://prove2.me/theorems/370faa32-c53e-5e15-9cf8-46a5a4537e73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ab.Thm_GlobalTheory_CompanionTheory_EisCovar_FieldGenPf_wr_word
 -- name    : GlobalTheory.CompanionTheory.EisCovar.FieldGenPf.wr_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:10.663911+00:00
 -- url     : https://prove2.me/theorems/1fab5d4e-9a4b-5967-b421-1e54a6a9bbfb

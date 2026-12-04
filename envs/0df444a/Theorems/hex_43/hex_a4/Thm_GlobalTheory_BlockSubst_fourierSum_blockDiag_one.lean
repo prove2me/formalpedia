@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a4.Thm_GlobalTheory_BlockSubst_fourierSum_blockDiag_one
 -- name    : GlobalTheory.BlockSubst.fourierSum_blockDiag_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:59:08.333085+00:00
 -- url     : https://prove2.me/theorems/43a4db83-581f-590d-8fb5-16ddc837036e

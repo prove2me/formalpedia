@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_32.Thm_GlobalTheory_DefiniteMult_pair_bijective
 -- name    : GlobalTheory.DefiniteMult.pair_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:31:05.430489+00:00
 -- url     : https://prove2.me/theorems/5d320862-4191-581e-9337-b506c9adecb6

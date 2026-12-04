@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fe.Thm_GlobalTheory_RegularGamma_mul_vec
 -- name    : GlobalTheory.RegularGamma.mul_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:15:31.674566+00:00
 -- url     : https://prove2.me/theorems/81feb8ab-d7fc-5169-b224-6c60f85c9dba

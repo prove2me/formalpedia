@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_50.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_weyl_sq_compact_open
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.weyl_sq_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:20.174422+00:00
 -- url     : https://prove2.me/theorems/eb504404-febe-5923-9a9e-51c365aa9b65

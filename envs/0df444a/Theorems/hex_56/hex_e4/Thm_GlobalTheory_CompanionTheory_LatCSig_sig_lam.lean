@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e4.Thm_GlobalTheory_CompanionTheory_LatCSig_sig_lam
 -- name    : GlobalTheory.CompanionTheory.LatCSig.sig_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:21:55.143312+00:00
 -- url     : https://prove2.me/theorems/56e4447d-c2e4-5a8b-ac66-cf531e6801df

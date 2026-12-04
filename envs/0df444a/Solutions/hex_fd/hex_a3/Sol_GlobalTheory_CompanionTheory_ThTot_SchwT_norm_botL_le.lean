@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.ThTot.SchwT.norm_botL_le
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T16:52:16.934098+00:00
+-- url     : https://prove2.me/submissions/107f24be-aa14-4775-b179-8773654442ff
+
+import Mathlib
+import Definitions.hex_c7.hex_61.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockTranslateSchwartzMajorant
+import Definitions.hex_0d.hex_00.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzTensorDensity
+import Theorems.hex_f7.hex_3c.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_norm_coord_le
+import Theorems.hex_38.hex_e4.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_norm_le_of_coord
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.CompanionTheory.ThTot
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.ThTot GlobalTheory.CompanionTheory.ThTot.SchwT
+variable {T : Type*} [Fintype T] {r s p : ℕ}
+namespace GlobalTheory.CompanionTheory.ThTot.SchwT
+theorem _root_.solution : ‖botL T r s p‖ ≤ 1 :=
+  ContinuousLinearMap.opNorm_le_bound _ zero_le_one fun t => by
+    rw [one_mul]
+    exact norm_le_of_coord (norm_nonneg _) fun τ i j => norm_coord_le t τ _ j
+end GlobalTheory.CompanionTheory.ThTot.SchwT

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_12.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_PrimMeas_eventually_measurableSet_primV
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.PrimMeas.eventually_measurableSet_primV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:25:14.794904+00:00
 -- url     : https://prove2.me/theorems/c8121907-beb9-5e58-8e14-bfa44eab7498

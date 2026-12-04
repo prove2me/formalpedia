@@ -51502,8 +51502,6 @@
 {"parent": "GlobalTheory.FunObj.NormUniq.SplitDet.exists_splitComp_det", "child": "GlobalTheory.RatEqui.det_norm", "via": ["solution"]}
 {"parent": "GlobalTheory.FunObj.NormUniq.SplitDet.exists_splitComp_det", "child": "GlobalTheory.NormSum.VacMove.sgA_sgA", "via": ["solution"]}
 {"parent": "GlobalTheory.FunObj.NormUniq.SplitDet.exists_splitComp_det", "child": "GlobalTheory.FunObj.StdDatum.DetCong.det_sub_one_mem_hatId_of", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_ChaCha20_ctr32_nohw_v2", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_ChaCha20_ctr32_nohw_v2", "child": "ChachaPolyBoringssl_XChacha", "via": ["solution"]}
 {"parent": "GlobalTheory.MovedBound.val_unitsPow", "child": "Reformulated.AutPerF.Bst.map_algebraMap_padic", "via": ["solution"]}
 {"parent": "GlobalTheory.MovedBound.val_unitsPow", "child": "Reformulated.AutPerF.Bst.map_logFlat", "via": ["solution"]}
 {"parent": "GlobalTheory.MovedBound.val_unitsPow", "child": "GlobalTheory.locCubeMap_app_toLocCube", "via": ["solution"]}

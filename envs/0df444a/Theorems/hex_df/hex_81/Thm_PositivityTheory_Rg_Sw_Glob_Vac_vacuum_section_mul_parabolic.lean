@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_81.Thm_PositivityTheory_Rg_Sw_Glob_Vac_vacuum_section_mul_parabolic
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.vacuum_section_mul_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:09:58.780471+00:00
 -- url     : https://prove2.me/theorems/df81fd6a-b0f1-55f9-895e-c750a3280ef8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9b.Thm_P2M_GlobalTheory_FunObj_Comparison__cosetSet_of_notMem_3977f386d248
 -- name    : P2M_GlobalTheory_FunObj_Comparison__cosetSet_of_notMem_3977f386d248
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:50.90387+00:00
 -- url     : https://prove2.me/theorems/589bb130-73df-5a51-b82d-1f374704d189

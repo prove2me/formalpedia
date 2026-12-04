@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2e.Thm_GlobalTheory_HilbertFromArtin_mem_hilbertSubgroup
 -- name    : GlobalTheory.HilbertFromArtin.mem_hilbertSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:51:24.303484+00:00
 -- url     : https://prove2.me/theorems/972e8ae8-ff4b-5bd7-a954-843bed8fbae6

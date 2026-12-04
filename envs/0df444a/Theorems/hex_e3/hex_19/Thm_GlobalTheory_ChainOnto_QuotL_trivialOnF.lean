@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_19.Thm_GlobalTheory_ChainOnto_QuotL_trivialOnF
 -- name    : GlobalTheory.ChainOnto.QuotL.trivialOnF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:38:04.565242+00:00
 -- url     : https://prove2.me/theorems/e31925db-275b-50eb-a0a0-3b29f46d4efc

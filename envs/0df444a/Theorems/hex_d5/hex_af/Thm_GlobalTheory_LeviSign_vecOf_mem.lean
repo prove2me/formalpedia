@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_af.Thm_GlobalTheory_LeviSign_vecOf_mem
 -- name    : GlobalTheory.LeviSign.vecOf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:15:41.009648+00:00
 -- url     : https://prove2.me/theorems/d5af95e1-1527-5264-9d73-8e200f456131

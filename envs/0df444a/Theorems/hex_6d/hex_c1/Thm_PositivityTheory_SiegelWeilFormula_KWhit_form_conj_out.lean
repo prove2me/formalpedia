@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c1.Thm_PositivityTheory_SiegelWeilFormula_KWhit_form_conj_out
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.form_conj_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:24:35.132245+00:00
 -- url     : https://prove2.me/theorems/6dc15a54-8f65-5795-b79b-8215b7574288

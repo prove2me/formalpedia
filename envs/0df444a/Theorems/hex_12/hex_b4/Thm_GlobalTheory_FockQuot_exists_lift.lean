@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b4.Thm_GlobalTheory_FockQuot_exists_lift
 -- name    : GlobalTheory.FockQuot.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:30:55.327271+00:00
 -- url     : https://prove2.me/theorems/12b46ceb-2a01-54fe-ab5f-68a2246f118b

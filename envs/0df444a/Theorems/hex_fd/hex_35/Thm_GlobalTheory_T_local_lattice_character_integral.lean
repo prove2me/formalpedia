@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_35.Thm_GlobalTheory_T_local_lattice_character_integral
 -- name    : GlobalTheory.T.local_lattice_character_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:24:41.257727+00:00
 -- url     : https://prove2.me/theorems/fd35239a-fdb6-566e-8bd1-6a11f1b942fa

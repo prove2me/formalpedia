@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_56.Thm_GlobalTheory_RowPartStable_map_gE_le
 -- name    : GlobalTheory.RowPartStable.map_gE_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:31:16.975621+00:00
 -- url     : https://prove2.me/theorems/8d56dac5-390e-5184-9e6e-6f8349c77008

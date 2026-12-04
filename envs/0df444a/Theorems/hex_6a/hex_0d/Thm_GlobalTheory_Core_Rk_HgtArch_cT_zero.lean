@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0d.Thm_GlobalTheory_Core_Rk_HgtArch_cT_zero
 -- name    : GlobalTheory.Core.Rk.HgtArch.cT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:33.939087+00:00
 -- url     : https://prove2.me/theorems/6a0da68c-16d8-5ca5-917e-d5b09f79f2e3

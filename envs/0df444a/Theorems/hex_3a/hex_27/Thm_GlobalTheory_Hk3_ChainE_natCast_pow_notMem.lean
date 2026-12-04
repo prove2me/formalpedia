@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_27.Thm_GlobalTheory_Hk3_ChainE_natCast_pow_notMem
 -- name    : GlobalTheory.Hk3.ChainE.natCast_pow_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:19:41.294014+00:00
 -- url     : https://prove2.me/theorems/3a27943a-03cc-5918-87a1-72ecead0b6bc

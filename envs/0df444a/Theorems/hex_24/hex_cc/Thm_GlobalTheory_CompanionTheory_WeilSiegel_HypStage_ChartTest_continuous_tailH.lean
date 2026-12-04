@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cc.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_ChartTest_continuous_tailH
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.ChartTest.continuous_tailH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:22.42113+00:00
 -- url     : https://prove2.me/theorems/24cc2c87-5ed3-5206-8afa-e82f2ddf06a6

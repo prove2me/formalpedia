@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d5.Thm_GlobalTheory_BKLim_GalY_inclW_zA
 -- name    : GlobalTheory.BKLim.GalY.inclW_zA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:30:15.120623+00:00
 -- url     : https://prove2.me/theorems/34d53732-2462-5af7-8944-a5804e1ba839

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_95.Thm_GlobalTheory_HeightCounting_TrueConjLabels_exists_ext
 -- name    : GlobalTheory.HeightCounting.TrueConjLabels.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:04.951756+00:00
 -- url     : https://prove2.me/theorems/5a95302d-9191-53bc-9b88-c3eea8b298f3

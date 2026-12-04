@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_60.Thm_GlobalTheory_BSP_bijective_of_bijective_baseChange_quotient
 -- name    : GlobalTheory.BSP.bijective_of_bijective_baseChange_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:46.508342+00:00
 -- url     : https://prove2.me/theorems/4760bc90-7ad7-548c-8533-a805968dc760

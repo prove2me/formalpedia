@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7f.Thm_UpperTheory_ConvolutionTheory_Tf_tensMeas
 -- name    : UpperTheory.ConvolutionTheory.Tf.tensMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:56.958926+00:00
 -- url     : https://prove2.me/theorems/497f429d-3081-569f-8004-772120892cfa

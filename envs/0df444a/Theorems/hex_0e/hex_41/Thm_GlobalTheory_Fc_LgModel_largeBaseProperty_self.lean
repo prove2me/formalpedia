@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_41.Thm_GlobalTheory_Fc_LgModel_largeBaseProperty_self
 -- name    : GlobalTheory.Fc.LgModel.largeBaseProperty_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:03.587071+00:00
 -- url     : https://prove2.me/theorems/0e412547-80b8-5037-8838-a57125529969

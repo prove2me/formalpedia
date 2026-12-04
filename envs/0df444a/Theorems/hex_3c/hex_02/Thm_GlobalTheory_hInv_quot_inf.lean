@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_02.Thm_GlobalTheory_hInv_quot_inf
 -- name    : GlobalTheory.hInv_quot_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:54:42.819796+00:00
 -- url     : https://prove2.me/theorems/3c022ceb-0da2-5c57-8167-0d9a80fc4f8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8e.Thm_GlobalTheory_CompanionTheory_CellVal_trace_bl_last
 -- name    : GlobalTheory.CompanionTheory.CellVal.trace_bl_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:12.947339+00:00
 -- url     : https://prove2.me/theorems/7c8ef738-7a9b-517e-8bd2-6b1835ce68d3

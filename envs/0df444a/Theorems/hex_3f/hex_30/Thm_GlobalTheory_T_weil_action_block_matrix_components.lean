@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_30.Thm_GlobalTheory_T_weil_action_block_matrix_components
 -- name    : GlobalTheory.T.weil_action_block_matrix_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:12:55.446865+00:00
 -- url     : https://prove2.me/theorems/3f3034b6-6fab-5d52-9b7f-69c9c11cd70c

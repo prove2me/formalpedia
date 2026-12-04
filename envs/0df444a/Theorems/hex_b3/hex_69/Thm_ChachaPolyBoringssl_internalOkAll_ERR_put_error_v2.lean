@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_69.Thm_ChachaPolyBoringssl_internalOkAll_ERR_put_error_v2
 -- name    : ChachaPolyBoringssl.internalOkAll_ERR_put_error_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:26:48.481073+00:00
 -- url     : https://prove2.me/theorems/b36952c4-2ccc-5344-afe6-d45df474f1de

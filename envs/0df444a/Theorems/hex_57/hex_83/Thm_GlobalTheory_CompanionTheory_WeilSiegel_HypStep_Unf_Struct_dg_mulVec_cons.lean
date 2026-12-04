@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_83.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_dg_mulVec_cons
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.dg_mulVec_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:28:20.208571+00:00
 -- url     : https://prove2.me/theorems/57832173-ac59-5ad3-995b-728c7e225e44

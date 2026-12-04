@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_87.Thm_GlobalTheory_AdaptedDarboux_top_emb
 -- name    : GlobalTheory.AdaptedDarboux.top_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:32.347589+00:00
 -- url     : https://prove2.me/theorems/0c87eef2-077e-579f-bbad-8ac5af4bba2a

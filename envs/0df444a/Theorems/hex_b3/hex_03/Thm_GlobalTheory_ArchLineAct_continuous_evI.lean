@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_03.Thm_GlobalTheory_ArchLineAct_continuous_evI
 -- name    : GlobalTheory.ArchLineAct.continuous_evI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:08.813484+00:00
 -- url     : https://prove2.me/theorems/b3038885-e4a5-54b9-9c1a-4398fe7dbd6f

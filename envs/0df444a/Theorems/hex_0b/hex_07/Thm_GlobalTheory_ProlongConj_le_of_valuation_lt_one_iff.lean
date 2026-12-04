@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_07.Thm_GlobalTheory_ProlongConj_le_of_valuation_lt_one_iff
 -- name    : GlobalTheory.ProlongConj.le_of_valuation_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:28.385688+00:00
 -- url     : https://prove2.me/theorems/0b074286-882a-567a-b623-25fccaffddee

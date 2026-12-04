@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_57.Thm_GlobalTheory_Chain_IoLift_kMean_mem_kFin_of_coefFam
 -- name    : GlobalTheory.Chain.IoLift.kMean_mem_kFin_of_coefFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:21:38.992625+00:00
 -- url     : https://prove2.me/theorems/61574652-d1df-58f1-91e5-16b611b993ae

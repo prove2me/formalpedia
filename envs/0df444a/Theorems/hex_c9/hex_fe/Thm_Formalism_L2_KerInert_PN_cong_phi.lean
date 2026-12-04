@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_fe.Thm_Formalism_L2_KerInert_PN_cong_phi
 -- name    : Formalism.L2.KerInert.PN.cong_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:45:34.968329+00:00
 -- url     : https://prove2.me/theorems/c9fe8e63-633e-589f-b84b-043660402d61

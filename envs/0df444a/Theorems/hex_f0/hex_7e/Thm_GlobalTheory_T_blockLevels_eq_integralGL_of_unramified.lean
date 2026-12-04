@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7e.Thm_GlobalTheory_T_blockLevels_eq_integralGL_of_unramified
 -- name    : GlobalTheory.T.blockLevels_eq_integralGL_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:35.505302+00:00
 -- url     : https://prove2.me/theorems/f07ead01-c52c-5696-a09e-5d9184d5de14

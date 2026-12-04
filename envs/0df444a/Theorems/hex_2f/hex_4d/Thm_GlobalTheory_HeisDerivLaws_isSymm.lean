@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4d.Thm_GlobalTheory_HeisDerivLaws_isSymm
 -- name    : GlobalTheory.HeisDerivLaws.isSymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:44:12.571382+00:00
 -- url     : https://prove2.me/theorems/2f4d15cd-1302-5258-a555-43676c71d529

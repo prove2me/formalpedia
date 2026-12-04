@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_01.Thm_GlobalTheory_GoodLat_Road_fullLat_of_kappa
 -- name    : GlobalTheory.GoodLat.Road.fullLat_of_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:07:10.322959+00:00
 -- url     : https://prove2.me/theorems/1a010267-29ee-55f6-ad7b-90c52a801613

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f7.Thm_GlobalTheory_T_local_order_stable_integral_structure
 -- name    : GlobalTheory.T.local_order_stable_integral_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:22:33.390232+00:00
 -- url     : https://prove2.me/theorems/5df7c7e9-1cc7-5848-9f59-f3ab51638b55

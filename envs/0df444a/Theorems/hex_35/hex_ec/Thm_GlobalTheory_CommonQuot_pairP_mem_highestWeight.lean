@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ec.Thm_GlobalTheory_CommonQuot_pairP_mem_highestWeight
 -- name    : GlobalTheory.CommonQuot.pairP_mem_highestWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:49.537921+00:00
 -- url     : https://prove2.me/theorems/35ec9e8d-36a0-5da6-9dd5-ceef4766536e

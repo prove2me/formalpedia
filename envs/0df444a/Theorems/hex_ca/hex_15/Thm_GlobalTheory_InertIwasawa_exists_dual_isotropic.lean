@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_15.Thm_GlobalTheory_InertIwasawa_exists_dual_isotropic
 -- name    : GlobalTheory.InertIwasawa.exists_dual_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:41.043473+00:00
 -- url     : https://prove2.me/theorems/ca157e22-a0a1-5233-bb35-2ef553ddef7b

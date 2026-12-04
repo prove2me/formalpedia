@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b8.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_CP_TW_y_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.TW.y_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:47:29.684479+00:00
 -- url     : https://prove2.me/theorems/35b8ba2f-5509-59ae-b99b-5c238410176b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9e.Thm_GlobalTheory_KFinAvg_kDense
 -- name    : GlobalTheory.KFinAvg.kDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:58:55.06871+00:00
 -- url     : https://prove2.me/theorems/8c9e1f27-59aa-5616-8549-1b42d83748aa

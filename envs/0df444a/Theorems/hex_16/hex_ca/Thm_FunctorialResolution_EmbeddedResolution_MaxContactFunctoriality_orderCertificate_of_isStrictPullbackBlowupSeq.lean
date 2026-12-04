@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ca.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_orderCertificate_of_isStrictPullbackBlowupSeq
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.orderCertificate_of_isStrictPullbackBlowupSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:15:52.839163+00:00
 -- url     : https://prove2.me/theorems/16ca1d90-b520-5fb8-89c9-25fcc864a2f9

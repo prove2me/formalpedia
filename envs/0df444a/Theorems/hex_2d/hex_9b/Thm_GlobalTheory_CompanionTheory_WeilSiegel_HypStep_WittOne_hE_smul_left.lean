@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9b.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_WittOne_hE_smul_left
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.WittOne.hE_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:26:01.366627+00:00
 -- url     : https://prove2.me/theorems/2d9b9b59-09da-566e-972d-f8d57740521a

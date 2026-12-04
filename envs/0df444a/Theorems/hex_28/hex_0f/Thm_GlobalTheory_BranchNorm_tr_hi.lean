@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0f.Thm_GlobalTheory_BranchNorm_tr_hi
 -- name    : GlobalTheory.BranchNorm.tr_hi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:09:03.565827+00:00
 -- url     : https://prove2.me/theorems/280f3860-2c88-5a3f-b93e-16e51472f528

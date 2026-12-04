@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7d.Thm_GlobalTheory_SeeConjGroup_Bwd_ew_int
 -- name    : GlobalTheory.SeeConjGroup.Bwd.ew_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:48.299235+00:00
 -- url     : https://prove2.me/theorems/177dbc07-8c46-5018-b00a-cce5bb0b8d63

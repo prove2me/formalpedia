@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_02.Thm_GlobalTheory_HolDict_FrameDom_neg_gram_isHermitian
 -- name    : GlobalTheory.HolDict.FrameDom.neg_gram_isHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:29:58.390681+00:00
 -- url     : https://prove2.me/theorems/d702020a-630e-5902-8eea-f4b132b959a0

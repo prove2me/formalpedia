@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e4.Thm_GlobalTheory_RealLift_OneParam_inf_eq_zero
 -- name    : GlobalTheory.RealLift.OneParam.inf_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:12.218779+00:00
 -- url     : https://prove2.me/theorems/08e48781-0ff4-57a4-8b53-cb26c2f6bd04

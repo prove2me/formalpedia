@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2d.Thm_FunctorialResolution_EmbeddedResolution_affineDetachedComponentsNotInBoundary
 -- name    : FunctorialResolution.EmbeddedResolution.affineDetachedComponentsNotInBoundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:57.924054+00:00
 -- url     : https://prove2.me/theorems/9b2d3123-feca-5be3-ba42-ca3d04c55347

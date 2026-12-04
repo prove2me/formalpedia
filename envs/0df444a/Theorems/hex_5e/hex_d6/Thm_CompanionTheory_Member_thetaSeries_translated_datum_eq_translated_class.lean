@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d6.Thm_CompanionTheory_Member_thetaSeries_translated_datum_eq_translated_class
 -- name    : CompanionTheory.Member.thetaSeries_translated_datum_eq_translated_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:32.960407+00:00
 -- url     : https://prove2.me/theorems/5ed65b59-6941-59a8-b4d7-d969a274044c

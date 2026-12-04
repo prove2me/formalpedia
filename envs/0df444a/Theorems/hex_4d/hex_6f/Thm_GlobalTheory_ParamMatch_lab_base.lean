@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_6f.Thm_GlobalTheory_ParamMatch_lab_base
 -- name    : GlobalTheory.ParamMatch.lab_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:11:45.942749+00:00
 -- url     : https://prove2.me/theorems/4d6fc44f-6ecc-5367-9fe7-f2e247a7dea4

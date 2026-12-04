@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_95.Thm_GlobalTheory_RealPlaceCentraliser_zero_of_hx
 -- name    : GlobalTheory.RealPlaceCentraliser.zero_of_hx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:09:38.638466+00:00
 -- url     : https://prove2.me/theorems/0595c28c-c335-589e-a179-1f4f523de55b

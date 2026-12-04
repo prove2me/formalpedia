@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_13.Thm_GlobalTheory_UnitaryVol_det_ne_zero_of_isCartan
 -- name    : GlobalTheory.UnitaryVol.det_ne_zero_of_isCartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:03.197647+00:00
 -- url     : https://prove2.me/theorems/3a13a3b2-3204-57ce-bd4e-3f553f31f737

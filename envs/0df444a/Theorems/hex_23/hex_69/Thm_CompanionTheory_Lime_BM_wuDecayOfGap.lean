@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_69.Thm_CompanionTheory_Lime_BM_wuDecayOfGap
 -- name    : CompanionTheory.Lime.BM.wuDecayOfGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:16:07.478746+00:00
 -- url     : https://prove2.me/theorems/23690f16-62c1-5820-b317-239e4f528726

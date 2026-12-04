@@ -1,0 +1,67 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_CompanionTheory_Hypotheses__admissibleCoefficientsAnalytic_a9a58b51390e
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T16:47:08.245813+00:00
+-- url     : https://prove2.me/submissions/58899d6a-e7ff-426b-aef3-3fc37d7fc642
+
+import Mathlib
+import Definitions.hex_59.hex_d8.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleCoefficientsAnalytic
+import Definitions.hex_c2.hex_de.Def_P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Jets__IsPermissibleOfCentre_4e7783df260ef758
+import Definitions.hex_86.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LeviModulusOneLinearReductiveExpMulExp
+import Definitions.hex_fa.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdmissibleUnitaryKFinite
+import Definitions.hex_5c.hex_90.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LeviSubmoduleDense
+import Definitions.hex_ca.hex_ef.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsSmoothVec
+import Definitions.hex_56.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_ExistsIsotypicSum
+import Definitions.hex_db.hex_e4.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_SpecialLinearMulApplyZeroZero
+import Definitions.hex_4a.hex_01.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_PolyGrowthOfIsometricOnK
+import Definitions.hex_0e.hex_cd.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_RpowNegLeOfDichotomy
+import Definitions.hex_d4.hex_b1.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_AlmostIsomOfGrowth
+import Definitions.hex_49.hex_49.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_ExistsUnitaryIwasawaLeviOne
+import Definitions.hex_9c.hex_cc.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_SecondCountableGrp
+import Definitions.hex_15.hex_08.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_DerivedActionOfSmoothVector
+import Definitions.hex_fa.hex_46.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_DerivedActionAdditive
+import Definitions.hex_5b.hex_47.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_ExistsBasisLieOfOrthogonal
+import Definitions.hex_91.hex_25.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_SumSquaresComm
+import Definitions.hex_1c.hex_6a.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_WordBoundOfDelta
+import Definitions.hex_54.hex_6d.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_AnalyticOnUJOfWordBound
+import Definitions.hex_67.hex_79.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_IterateRealSmul
+import Definitions.hex_6b.hex_7a.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_AdmissibleOfIwasawaDecomposition
+import Theorems.hex_51.hex_aa.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_growth_2c0a1b075393
+import Theorems.hex_03.hex_c1.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_volume_22c58fed9585
+import Theorems.hex_f1.hex_b6.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_almost_of_growth_73478161e46d
+import Theorems.hex_6e.hex_01.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_analytic_uj_a8f9d1a86475
+import Theorems.hex_8a.hex_57.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_smooth_word_of_adm_791daad81f1e
+import Theorems.hex_b2.hex_83.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_isClosed_UJset_5b5dde6c06fd
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_c2.hex_72.Thm_GlobalTheory_HCUnitary_isAdmOn_iff
+import Theorems.hex_96.hex_94.Thm_GlobalTheory_HCUnitary_isKStable_iff
+import Theorems.hex_de.hex_eb.Thm_GlobalTheory_HCUnitary_isLinRed_UJset
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix Formalism.REAL Formalism.MainNotions.S Formalism.L2.Theta GlobalTheory.LinRed GlobalTheory.FlagMeas GlobalTheory.RealInd
+open scoped InnerProductSpace ContDiff
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Hypotheses₂
+open HCA
+namespace GlobalTheory.CompanionTheory.Hypotheses₂
+theorem _root_.solution : GlobalTheory.Published.AdmissibleCoefficientsAnalytic := by
+  intro n ε H _ _ _ π hπ v w hv _
+  have hG := GlobalTheory.HCUnitary.isLinRed_UJset ε
+  have hA : IsAdmOn (UJset ε) π := GlobalTheory.HCUnitary.isAdmOn_iff.2 hπ
+  have hQ : AlmostIsom (UJset ε) π :=
+    almost_of_growth hπ.1 hπ.2.1 (growth hπ.1 hπ.2.1 hπ.2.2.1) (volume ε)
+  have hv' : IsKFinOn (UJset ε) π v := by
+    obtain ⟨S, h1, h2, h3⟩ := hv
+    exact ⟨S, h1, h2, GlobalTheory.HCUnitary.isKStable_iff.2 h3⟩
+  obtain ⟨hs, hw⟩ := smooth_word_of_adm hG (isClosed_UJset ε) hA hQ hv'
+  exact analytic_uj hπ.1 hπ.2.1 hs hw w
+end GlobalTheory.CompanionTheory.Hypotheses₂

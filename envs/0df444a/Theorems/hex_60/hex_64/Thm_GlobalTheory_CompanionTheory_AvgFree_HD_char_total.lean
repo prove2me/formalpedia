@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_64.Thm_GlobalTheory_CompanionTheory_AvgFree_HD_char_total
 -- name    : GlobalTheory.CompanionTheory.AvgFree.HD.char_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:46.635497+00:00
 -- url     : https://prove2.me/theorems/606485e2-3235-50fc-b940-b81ad8c61654

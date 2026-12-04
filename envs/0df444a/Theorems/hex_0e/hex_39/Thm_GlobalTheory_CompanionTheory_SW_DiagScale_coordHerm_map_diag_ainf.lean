@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_39.Thm_GlobalTheory_CompanionTheory_SW_DiagScale_coordHerm_map_diag_ainf
 -- name    : GlobalTheory.CompanionTheory.SW.DiagScale.coordHerm_map_diag_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:59.987788+00:00
 -- url     : https://prove2.me/theorems/0e391654-6c54-50e0-aec6-dc03f8177d08

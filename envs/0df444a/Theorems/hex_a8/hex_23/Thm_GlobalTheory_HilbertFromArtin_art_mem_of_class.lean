@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_23.Thm_GlobalTheory_HilbertFromArtin_art_mem_of_class
 -- name    : GlobalTheory.HilbertFromArtin.art_mem_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:51:50.374569+00:00
 -- url     : https://prove2.me/theorems/a82308a7-c0de-5e59-b5c1-6b39a6883eed

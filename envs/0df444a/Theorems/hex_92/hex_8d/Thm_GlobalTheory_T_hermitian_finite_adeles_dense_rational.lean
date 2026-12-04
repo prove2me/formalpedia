@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8d.Thm_GlobalTheory_T_hermitian_finite_adeles_dense_rational
 -- name    : GlobalTheory.T.hermitian_finite_adeles_dense_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:02:40.249406+00:00
 -- url     : https://prove2.me/theorems/928df349-73a9-5e54-9542-e3383d45d8c1

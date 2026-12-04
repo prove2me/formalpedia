@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c2.Thm_GlobalTheory_InertChars_eq_mul_of_at
 -- name    : GlobalTheory.InertChars.eq_mul_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:45:01.916518+00:00
 -- url     : https://prove2.me/theorems/19c2c27f-6f66-5a78-bb5a-98b15d8f86e0

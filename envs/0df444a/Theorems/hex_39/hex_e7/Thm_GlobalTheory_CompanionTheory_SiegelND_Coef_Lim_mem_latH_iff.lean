@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e7.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_Lim_mem_latH_iff
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.Lim.mem_latH_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:47:06.815478+00:00
 -- url     : https://prove2.me/theorems/39e74b16-2409-5d76-a28f-a1db103c696c

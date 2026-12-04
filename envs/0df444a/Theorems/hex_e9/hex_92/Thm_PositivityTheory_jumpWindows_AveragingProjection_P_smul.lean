@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_92.Thm_PositivityTheory_jumpWindows_AveragingProjection_P_smul
 -- name    : PositivityTheory.jumpWindows.AveragingProjection.P_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:20:57.070537+00:00
 -- url     : https://prove2.me/theorems/e99207c6-f346-5db7-9b6f-3faf1e92a138

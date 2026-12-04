@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5a.Thm_GlobalTheory_T_matrixLatticeIndex_integral_translation_invariance
 -- name    : GlobalTheory.T.matrixLatticeIndex_integral_translation_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:44:52.323244+00:00
 -- url     : https://prove2.me/theorems/2c5af751-9f66-5b60-b72d-b9dfc88ab428

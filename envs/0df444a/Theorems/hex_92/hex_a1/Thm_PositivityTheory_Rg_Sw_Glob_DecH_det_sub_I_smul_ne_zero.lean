@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a1.Thm_PositivityTheory_Rg_Sw_Glob_DecH_det_sub_I_smul_ne_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.DecH.det_sub_I_smul_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:24:54.266235+00:00
 -- url     : https://prove2.me/theorems/92a162be-ebc0-59d8-87ad-2428d7a3a0a2

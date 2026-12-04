@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_39.Thm_Formalism_L2_KerInert_K1_M_eq
 -- name    : Formalism.L2.KerInert.K1.M_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:41:31.302194+00:00
 -- url     : https://prove2.me/theorems/8c3944d2-5722-56e2-b5e9-7cd060ab1cd9

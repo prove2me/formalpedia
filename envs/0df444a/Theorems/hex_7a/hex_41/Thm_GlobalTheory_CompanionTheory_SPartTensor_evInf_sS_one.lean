@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_41.Thm_GlobalTheory_CompanionTheory_SPartTensor_evInf_sS_one
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.evInf_sS_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:27.632531+00:00
 -- url     : https://prove2.me/theorems/7a41e9f7-f07a-5007-9b59-bdb5eb158cdc

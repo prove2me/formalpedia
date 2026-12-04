@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c7.Thm_PositivityTheory_Rg_Sw_Glob_DecH_exists_real_det_ne_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.DecH.exists_real_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:27.141937+00:00
 -- url     : https://prove2.me/theorems/34c7ccf3-9d2f-528b-9ff5-2d2e23f4aeff

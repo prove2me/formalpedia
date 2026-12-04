@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_53.Thm_GlobalTheory_CompanionTheory_PoleBound_moment_zero
 -- name    : GlobalTheory.CompanionTheory.PoleBound.moment_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:04:41.054312+00:00
 -- url     : https://prove2.me/theorems/8453c810-ac3c-5cba-81bd-0f74f83c0ae3

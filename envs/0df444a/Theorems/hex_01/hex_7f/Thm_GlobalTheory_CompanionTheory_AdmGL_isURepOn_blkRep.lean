@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7f.Thm_GlobalTheory_CompanionTheory_AdmGL_isURepOn_blkRep
 -- name    : GlobalTheory.CompanionTheory.AdmGL.isURepOn_blkRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:29.476472+00:00
 -- url     : https://prove2.me/theorems/017fb21b-3d26-5024-8f9d-171fd234c143

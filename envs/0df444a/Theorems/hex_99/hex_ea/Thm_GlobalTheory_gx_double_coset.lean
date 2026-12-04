@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ea.Thm_GlobalTheory_gx_double_coset
 -- name    : GlobalTheory.gx_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:18:56.600797+00:00
 -- url     : https://prove2.me/theorems/99ea0fa4-4955-56eb-a632-f91440340738

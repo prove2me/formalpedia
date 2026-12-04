@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d5.Thm_GlobalTheory_Core_Rk_OrthIsom_mem_iff_of_frames
 -- name    : GlobalTheory.Core.Rk.OrthIsom.mem_iff_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:33:27.871377+00:00
 -- url     : https://prove2.me/theorems/c5d5b547-6412-55ca-957d-e033244228a1

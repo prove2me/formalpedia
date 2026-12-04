@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_25.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_Split_hermSplit
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.Split.hermSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:58.111259+00:00
 -- url     : https://prove2.me/theorems/d3256694-b9ca-5868-a089-aa5768532462

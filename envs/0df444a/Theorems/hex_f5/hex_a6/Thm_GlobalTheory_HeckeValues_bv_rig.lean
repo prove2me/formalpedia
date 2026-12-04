@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a6.Thm_GlobalTheory_HeckeValues_bv_rig
 -- name    : GlobalTheory.HeckeValues.bv_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:11:23.089734+00:00
 -- url     : https://prove2.me/theorems/f5a6a221-3f29-52de-bf0c-af2f6683bbec

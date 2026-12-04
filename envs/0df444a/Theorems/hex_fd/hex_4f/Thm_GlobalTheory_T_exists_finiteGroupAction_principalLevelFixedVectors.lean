@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4f.Thm_GlobalTheory_T_exists_finiteGroupAction_principalLevelFixedVectors
 -- name    : GlobalTheory.T.exists_finiteGroupAction_principalLevelFixedVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:11.445793+00:00
 -- url     : https://prove2.me/theorems/fd4f6d39-0a8f-5733-abb5-afc8a9bf0119

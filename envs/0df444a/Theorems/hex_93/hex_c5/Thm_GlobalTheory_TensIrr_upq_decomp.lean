@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c5.Thm_GlobalTheory_TensIrr_upq_decomp
 -- name    : GlobalTheory.TensIrr.upq_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:27.699847+00:00
 -- url     : https://prove2.me/theorems/93c5f33d-a45b-57e9-98f2-6b3dbb8411fb

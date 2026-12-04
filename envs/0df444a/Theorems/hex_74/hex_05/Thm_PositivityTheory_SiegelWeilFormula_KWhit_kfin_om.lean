@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_05.Thm_PositivityTheory_SiegelWeilFormula_KWhit_kfin_om
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.kfin_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:25:10.981171+00:00
 -- url     : https://prove2.me/theorems/740595b9-c86f-5d6a-bf8e-2c413285a7ec

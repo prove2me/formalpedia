@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1a.Thm_GlobalTheory_CompanionTheory_RswNoFrame_map_baseConj
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.map_baseConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:16.534358+00:00
 -- url     : https://prove2.me/theorems/861adb36-a14c-5d8e-bcc8-eddcdf26d93d

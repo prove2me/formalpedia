@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_57.Thm_GlobalTheory_CompanionTheory_WeilSiegel_NoFrame_exists_obstruction
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.NoFrame.exists_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:34:02.929016+00:00
 -- url     : https://prove2.me/theorems/c1570fa9-7c3a-56a0-90b9-f8f633b466ed

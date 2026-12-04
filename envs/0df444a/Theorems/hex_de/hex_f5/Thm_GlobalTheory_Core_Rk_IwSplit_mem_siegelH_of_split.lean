@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f5.Thm_GlobalTheory_Core_Rk_IwSplit_mem_siegelH_of_split
 -- name    : GlobalTheory.Core.Rk.IwSplit.mem_siegelH_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:26:26.318486+00:00
 -- url     : https://prove2.me/theorems/def511b2-7053-58e4-9f5b-8ee35f77c722

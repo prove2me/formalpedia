@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3e.Thm_GlobalTheory_AlgCountDim_pure_mem_span_gens
 -- name    : GlobalTheory.AlgCountDim.pure_mem_span_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:01.654226+00:00
 -- url     : https://prove2.me/theorems/e83eedfd-a26a-5ebe-ab49-680302f90f74

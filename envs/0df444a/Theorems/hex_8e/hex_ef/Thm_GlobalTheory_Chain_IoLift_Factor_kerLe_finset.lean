@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ef.Thm_GlobalTheory_Chain_IoLift_Factor_kerLe_finset
 -- name    : GlobalTheory.Chain.IoLift.Factor.kerLe_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:55.804607+00:00
 -- url     : https://prove2.me/theorems/8eefb809-c9cc-5c5b-8fcc-82e6df7bf6fc

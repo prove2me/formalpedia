@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5b.Thm_GlobalTheory_ThK_Check_nonempty_model
 -- name    : GlobalTheory.ThK.Check.nonempty_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:51:57.358755+00:00
 -- url     : https://prove2.me/theorems/825b9fb3-e8db-5846-a8c7-43aa9692d542

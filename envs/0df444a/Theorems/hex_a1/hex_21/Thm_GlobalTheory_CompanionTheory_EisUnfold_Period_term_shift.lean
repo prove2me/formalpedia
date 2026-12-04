@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_21.Thm_GlobalTheory_CompanionTheory_EisUnfold_Period_term_shift
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Period.term_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:59:53.137535+00:00
 -- url     : https://prove2.me/theorems/a12180a9-a52d-56ad-b8ea-3dc539735ca6

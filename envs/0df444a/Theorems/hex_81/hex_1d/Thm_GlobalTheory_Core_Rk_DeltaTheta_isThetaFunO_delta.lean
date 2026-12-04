@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1d.Thm_GlobalTheory_Core_Rk_DeltaTheta_isThetaFunO_delta
 -- name    : GlobalTheory.Core.Rk.DeltaTheta.isThetaFunO_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:29.58713+00:00
 -- url     : https://prove2.me/theorems/811df2cb-c0a7-538d-a731-0e4ec360141a

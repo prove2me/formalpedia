@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6c.Thm_GlobalTheory_KFinDenseDS_kFin_dense
 -- name    : GlobalTheory.KFinDenseDS.kFin_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:10:18.53087+00:00
 -- url     : https://prove2.me/theorems/456ce654-b8f3-5667-aba4-272818c306af

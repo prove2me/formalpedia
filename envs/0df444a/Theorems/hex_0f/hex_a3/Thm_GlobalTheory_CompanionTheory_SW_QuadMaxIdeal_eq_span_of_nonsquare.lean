@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a3.Thm_GlobalTheory_CompanionTheory_SW_QuadMaxIdeal_eq_span_of_nonsquare
 -- name    : GlobalTheory.CompanionTheory.SW.QuadMaxIdeal.eq_span_of_nonsquare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:53.950071+00:00
 -- url     : https://prove2.me/theorems/0fa39de4-ffbb-59aa-b625-2c900cffe93c

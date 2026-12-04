@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5e.Thm_Formalism_FourierDecayAlt_P_CutSE_expansion_l2_of_open_estimates
 -- name    : Formalism.FourierDecayAlt.P.CutSE.expansion_l2_of_open_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:44:19.287412+00:00
 -- url     : https://prove2.me/theorems/015e2315-fd71-5ee0-99dd-668daf91352e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_19.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_levi_cf
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.levi_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:09:23.337651+00:00
 -- url     : https://prove2.me/theorems/09199d33-df97-582e-85db-7b49545cc66f

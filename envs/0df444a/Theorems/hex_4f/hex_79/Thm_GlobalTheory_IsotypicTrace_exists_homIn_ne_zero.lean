@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_79.Thm_GlobalTheory_IsotypicTrace_exists_homIn_ne_zero
 -- name    : GlobalTheory.IsotypicTrace.exists_homIn_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:15.496332+00:00
 -- url     : https://prove2.me/theorems/4f79020d-4dc4-5517-a959-974ab4c89d52

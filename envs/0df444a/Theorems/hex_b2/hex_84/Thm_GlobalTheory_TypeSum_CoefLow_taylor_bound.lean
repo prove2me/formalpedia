@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_84.Thm_GlobalTheory_TypeSum_CoefLow_taylor_bound
 -- name    : GlobalTheory.TypeSum.CoefLow.taylor_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:55:21.07848+00:00
 -- url     : https://prove2.me/theorems/b284c35a-b5d6-58a9-9aa5-a2278d785fed

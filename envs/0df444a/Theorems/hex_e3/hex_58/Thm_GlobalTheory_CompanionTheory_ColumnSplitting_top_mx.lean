@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_58.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_top_mx
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.top_mx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:30:54.028976+00:00
 -- url     : https://prove2.me/theorems/e3585e48-6586-58f7-be64-3884f13e8af3

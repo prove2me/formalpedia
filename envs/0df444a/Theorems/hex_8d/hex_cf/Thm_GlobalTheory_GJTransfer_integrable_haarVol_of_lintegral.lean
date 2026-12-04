@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cf.Thm_GlobalTheory_GJTransfer_integrable_haarVol_of_lintegral
 -- name    : GlobalTheory.GJTransfer.integrable_haarVol_of_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:03.888035+00:00
 -- url     : https://prove2.me/theorems/8dcf82bf-e2a4-52d8-bd84-695979fa7a21

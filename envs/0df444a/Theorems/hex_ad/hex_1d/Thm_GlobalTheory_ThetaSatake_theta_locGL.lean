@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1d.Thm_GlobalTheory_ThetaSatake_theta_locGL
 -- name    : GlobalTheory.ThetaSatake.theta_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:33:50.622037+00:00
 -- url     : https://prove2.me/theorems/ad1d7785-2679-5a39-ad28-081d0bcce2c3

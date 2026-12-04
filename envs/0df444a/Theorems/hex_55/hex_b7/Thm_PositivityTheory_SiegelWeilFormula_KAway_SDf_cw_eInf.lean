@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b7.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_cw_eInf
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.cw_eInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:23:09.739271+00:00
 -- url     : https://prove2.me/theorems/55b71958-0169-5660-8f53-93542295fde0

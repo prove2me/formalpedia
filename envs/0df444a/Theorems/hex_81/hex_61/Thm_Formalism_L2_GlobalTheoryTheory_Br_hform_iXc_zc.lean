@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_61.Thm_Formalism_L2_GlobalTheoryTheory_Br_hform_iXc_zc
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.hform_iXc_zc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:25:26.565608+00:00
 -- url     : https://prove2.me/theorems/8161a58f-7ca5-501b-ad81-e5063efa51f6

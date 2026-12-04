@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f2.Thm_GlobalTheory_ConjLiftHecke_gaL_hk_of_hyp
 -- name    : GlobalTheory.ConjLiftHecke.gaL_hk_of_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:49:00.963734+00:00
 -- url     : https://prove2.me/theorems/3ef2f4aa-c754-5736-8e80-38e7caeeca1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_49.Thm_GlobalTheory_CMEndo_mulBy_zero
 -- name    : GlobalTheory.CMEndo.mulBy_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:07:57.782172+00:00
 -- url     : https://prove2.me/theorems/6c49032d-f333-5f86-ac41-610cc348f7d9

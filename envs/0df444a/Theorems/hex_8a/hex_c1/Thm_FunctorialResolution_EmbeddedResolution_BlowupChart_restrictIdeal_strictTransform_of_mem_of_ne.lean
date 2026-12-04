@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c1.Thm_FunctorialResolution_EmbeddedResolution_BlowupChart_restrictIdeal_strictTransform_of_mem_of_ne
 -- name    : FunctorialResolution.EmbeddedResolution.BlowupChart.restrictIdeal_strictTransform_of_mem_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:29:52.435434+00:00
 -- url     : https://prove2.me/theorems/8ac1c798-1836-56e3-a76d-0d405fe0df2e

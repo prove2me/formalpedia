@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f9.Thm_GlobalTheory_GoodFamilyOfChars_irr_of_surj
 -- name    : GlobalTheory.GoodFamilyOfChars.irr_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:50:46.516251+00:00
 -- url     : https://prove2.me/theorems/2cf9cdac-3cf0-55b8-91a3-6b2f6433873e

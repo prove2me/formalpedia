@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_77.Thm_GlobalTheory_BSP_BK_mem_J_pow_of_X_pow_mul_mem
 -- name    : GlobalTheory.BSP.BK.mem_J_pow_of_X_pow_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:48.653782+00:00
 -- url     : https://prove2.me/theorems/0877d66f-0bff-5388-9af9-a6f07edcfb3c

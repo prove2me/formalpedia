@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_dd.Thm_GroundTheory_PAdicHodge_SenTateChar_le_herbrandPsi_div_ramificationIndex
 -- name    : GroundTheory.PAdicHodge.SenTateChar.le_herbrandPsi_div_ramificationIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:37:48.64193+00:00
 -- url     : https://prove2.me/theorems/badd16c8-12c6-5bf8-9ce0-6df755d3b13a

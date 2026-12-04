@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_de.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OrthogonalLocalComplement_frame_mem_UUE
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OrthogonalLocalComplement.frame_mem_UUE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:24:34.704502+00:00
 -- url     : https://prove2.me/theorems/8ede4f13-dc8d-5483-9721-4444cd82a325

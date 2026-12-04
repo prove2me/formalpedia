@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_14.Thm_GlobalTheory_FockSecondSwap_rename_omAct
 -- name    : GlobalTheory.FockSecondSwap.rename_omAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:37:31.644724+00:00
 -- url     : https://prove2.me/theorems/7514b328-3a03-5676-bb74-e0bfc63ce6d7

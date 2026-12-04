@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_54.Thm_GlobalTheory_FockFiniteHeis_heis_comb_pureTensorO
 -- name    : GlobalTheory.FockFiniteHeis.heis_comb_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:35.487185+00:00
 -- url     : https://prove2.me/theorems/f3547b91-f8a4-5503-a515-d0e8b81dee02

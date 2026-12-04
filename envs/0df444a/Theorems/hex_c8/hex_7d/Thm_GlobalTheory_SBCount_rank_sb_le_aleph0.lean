@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7d.Thm_GlobalTheory_SBCount_rank_sb_le_aleph0
 -- name    : GlobalTheory.SBCount.rank_sb_le_aleph0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:22.58142+00:00
 -- url     : https://prove2.me/theorems/c87dbc12-f79f-58a6-8e27-d935397241cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a6.Thm_PositivityTheory_Rg_Rsw_L_LFixW_mem_intLoc_iff
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.mem_intLoc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:26:32.892479+00:00
 -- url     : https://prove2.me/theorems/a8a6d838-f090-5bf0-b796-ac8e3c9061fa

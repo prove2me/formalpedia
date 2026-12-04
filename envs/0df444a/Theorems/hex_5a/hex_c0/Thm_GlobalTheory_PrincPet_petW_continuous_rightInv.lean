@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c0.Thm_GlobalTheory_PrincPet_petW_continuous_rightInv
 -- name    : GlobalTheory.PrincPet.petW_continuous_rightInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:25:58.780509+00:00
 -- url     : https://prove2.me/theorems/5ac00199-d3e2-5543-adab-c0bc054b2b00

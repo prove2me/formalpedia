@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_26.Thm_PositivityTheory_Rg_Rsw_L_LIdemEx_compInf_cA
 -- name    : PositivityTheory.Rg.Rsw.L.LIdemEx.compInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:27:21.632075+00:00
 -- url     : https://prove2.me/theorems/da2629f8-0a81-5374-8ac1-0a949dd0f2d4

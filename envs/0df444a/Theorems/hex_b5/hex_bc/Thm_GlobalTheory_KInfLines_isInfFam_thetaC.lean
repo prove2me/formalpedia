@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_bc.Thm_GlobalTheory_KInfLines_isInfFam_thetaC
 -- name    : GlobalTheory.KInfLines.isInfFam_thetaC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:13.153033+00:00
 -- url     : https://prove2.me/theorems/b5bc926d-0884-53f3-afeb-485fa8a96c84

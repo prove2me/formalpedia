@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e6.Thm_GlobalTheory_CompanionTheory_SplitHomeo_continuous_splitDeg
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.continuous_splitDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:40:24.788509+00:00
 -- url     : https://prove2.me/theorems/1ce6f97b-dcd4-5374-8b33-dc5568d0e768

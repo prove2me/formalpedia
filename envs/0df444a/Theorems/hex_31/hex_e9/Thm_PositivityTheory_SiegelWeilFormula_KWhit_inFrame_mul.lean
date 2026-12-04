@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e9.Thm_PositivityTheory_SiegelWeilFormula_KWhit_inFrame_mul
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.inFrame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:24:22.33458+00:00
 -- url     : https://prove2.me/theorems/31e9a236-c717-56bc-864b-38f54f0bdca8

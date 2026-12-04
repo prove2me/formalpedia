@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_79.Thm_GlobalTheory_Core_Rk_IwArch_exists_of_conj
 -- name    : GlobalTheory.Core.Rk.IwArch.exists_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:31:41.904484+00:00
 -- url     : https://prove2.me/theorems/3c791a8b-e0e0-51ed-8799-62b8b5dd88a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2e.Thm_PositivityTheory_Pf1_LDual2_isLSeg_dual
 -- name    : PositivityTheory.Pf1.LDual2.isLSeg_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:57:42.354469+00:00
 -- url     : https://prove2.me/theorems/412e1fc8-1874-53de-b922-918a933307d6

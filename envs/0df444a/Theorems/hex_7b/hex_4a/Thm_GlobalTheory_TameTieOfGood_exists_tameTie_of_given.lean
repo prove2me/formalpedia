@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4a.Thm_GlobalTheory_TameTieOfGood_exists_tameTie_of_given
 -- name    : GlobalTheory.TameTieOfGood.exists_tameTie_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:14:02.206044+00:00
 -- url     : https://prove2.me/theorems/7b4aec1c-ad08-5ce0-b3dd-991b4ca4cbb5

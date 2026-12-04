@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ce.Thm_Formalism_L2_DIV_C_X_gcm_reps_scale
 -- name    : Formalism.L2.DIV.C.X.gcm_reps_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:39.538159+00:00
 -- url     : https://prove2.me/theorems/adce6b13-7cc8-5f82-93dd-c2af35bf55d0

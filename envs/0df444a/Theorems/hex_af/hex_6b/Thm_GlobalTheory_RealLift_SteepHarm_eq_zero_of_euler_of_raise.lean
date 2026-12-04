@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6b.Thm_GlobalTheory_RealLift_SteepHarm_eq_zero_of_euler_of_raise
 -- name    : GlobalTheory.RealLift.SteepHarm.eq_zero_of_euler_of_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:14.593057+00:00
 -- url     : https://prove2.me/theorems/af6bb196-c676-5329-8549-2780485c28de

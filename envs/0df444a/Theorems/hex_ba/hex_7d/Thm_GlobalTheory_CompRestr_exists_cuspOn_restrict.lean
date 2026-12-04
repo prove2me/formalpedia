@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7d.Thm_GlobalTheory_CompRestr_exists_cuspOn_restrict
 -- name    : GlobalTheory.CompRestr.exists_cuspOn_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:12:51.538293+00:00
 -- url     : https://prove2.me/theorems/ba7de8a9-1d8a-588b-b037-2a4676803790

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9b.Thm_GlobalTheory_dsChar_finsum_eq_glChar
 -- name    : GlobalTheory.dsChar_finsum_eq_glChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:12:15.302834+00:00
 -- url     : https://prove2.me/theorems/959b0854-362b-59a9-b5e1-9a631dfa79a8

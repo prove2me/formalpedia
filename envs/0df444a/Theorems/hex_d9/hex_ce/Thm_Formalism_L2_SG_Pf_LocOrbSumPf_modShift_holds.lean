@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ce.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_modShift_holds
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.modShift_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:14:34.618578+00:00
 -- url     : https://prove2.me/theorems/d9cef321-5d03-548b-a710-237ad1ce3ea8

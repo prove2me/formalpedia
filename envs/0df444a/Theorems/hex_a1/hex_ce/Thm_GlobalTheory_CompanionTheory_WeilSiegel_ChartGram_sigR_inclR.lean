@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ce.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_sigR_inclR
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.sigR_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:42.064631+00:00
 -- url     : https://prove2.me/theorems/a1ce5aba-84b5-57e6-bbff-9c695e65d3ef

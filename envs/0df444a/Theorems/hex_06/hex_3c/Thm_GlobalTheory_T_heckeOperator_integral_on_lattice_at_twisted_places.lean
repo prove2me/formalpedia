@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3c.Thm_GlobalTheory_T_heckeOperator_integral_on_lattice_at_twisted_places
 -- name    : GlobalTheory.T.heckeOperator_integral_on_lattice_at_twisted_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:39:06.171898+00:00
 -- url     : https://prove2.me/theorems/063c9ef9-1cd8-52ed-8a67-436a415a402b

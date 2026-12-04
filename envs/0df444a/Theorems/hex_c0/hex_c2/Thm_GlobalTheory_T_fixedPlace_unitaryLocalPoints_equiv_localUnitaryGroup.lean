@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c2.Thm_GlobalTheory_T_fixedPlace_unitaryLocalPoints_equiv_localUnitaryGroup
 -- name    : GlobalTheory.T.fixedPlace_unitaryLocalPoints_equiv_localUnitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:56.942482+00:00
 -- url     : https://prove2.me/theorems/c0c29c58-c9e3-5f93-a4da-173225255936

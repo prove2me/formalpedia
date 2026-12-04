@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_66.Thm_GlobalTheory_AlgCountDim_rank_algD_le_aleph0
 -- name    : GlobalTheory.AlgCountDim.rank_algD_le_aleph0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:23.076319+00:00
 -- url     : https://prove2.me/theorems/d166949f-b16a-5903-9f95-acd1d7256453

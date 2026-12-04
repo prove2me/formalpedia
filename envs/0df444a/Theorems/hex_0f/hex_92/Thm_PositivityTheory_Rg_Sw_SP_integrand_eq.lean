@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_92.Thm_PositivityTheory_Rg_Sw_SP_integrand_eq
 -- name    : PositivityTheory.Rg.Sw.SP.integrand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:51.796195+00:00
 -- url     : https://prove2.me/theorems/0f926352-e4bc-52fd-adb9-31987a3e49a9

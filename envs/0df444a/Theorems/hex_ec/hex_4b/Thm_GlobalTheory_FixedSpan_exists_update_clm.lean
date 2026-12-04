@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4b.Thm_GlobalTheory_FixedSpan_exists_update_clm
 -- name    : GlobalTheory.FixedSpan.exists_update_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:18.538491+00:00
 -- url     : https://prove2.me/theorems/ec4bd064-b2a5-5bc9-9b35-7bfb509322d3

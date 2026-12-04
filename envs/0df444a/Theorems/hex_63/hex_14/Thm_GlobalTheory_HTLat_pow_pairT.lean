@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_14.Thm_GlobalTheory_HTLat_pow_pairT
 -- name    : GlobalTheory.HTLat.pow_pairT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:00.868236+00:00
 -- url     : https://prove2.me/theorems/631476b0-ba67-5263-a2ef-60ca0c2d0f87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e7.Thm_GlobalTheory_SignProj_rank_eps_lt
 -- name    : GlobalTheory.SignProj.rank_eps_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:39.167482+00:00
 -- url     : https://prove2.me/theorems/ece7ece7-b14a-51d2-8ba0-04148cf8627a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_72.Thm_PositivityTheory_ThKEst_CuspR_span_eq
 -- name    : PositivityTheory.ThKEst.CuspR.span_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:05:18.334753+00:00
 -- url     : https://prove2.me/theorems/9472e594-e092-5ad6-bfbe-06db5a4f3d2d

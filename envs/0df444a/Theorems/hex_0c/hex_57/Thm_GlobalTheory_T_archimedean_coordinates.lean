@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_57.Thm_GlobalTheory_T_archimedean_coordinates
 -- name    : GlobalTheory.T.archimedean_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:50.489823+00:00
 -- url     : https://prove2.me/theorems/0c570e07-b0c2-5b07-81d2-433db3a6381b

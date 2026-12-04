@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_37.Thm_GlobalTheory_SWQ_FinAnnih_mem_scaled
 -- name    : GlobalTheory.SWQ.FinAnnih.mem_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:23.241997+00:00
 -- url     : https://prove2.me/theorems/2f37138d-600d-5f09-86e5-0cf9900fecfb

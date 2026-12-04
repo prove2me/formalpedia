@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_80.Thm_LL_WindowLineGrid1201_line_grid_three
 -- name    : LL_WindowLineGrid1201.line_grid_three
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T05:54:50.527842+00:00
 -- url     : https://prove2.me/theorems/22800d92-3c05-57dd-935e-5f80c861e5f0

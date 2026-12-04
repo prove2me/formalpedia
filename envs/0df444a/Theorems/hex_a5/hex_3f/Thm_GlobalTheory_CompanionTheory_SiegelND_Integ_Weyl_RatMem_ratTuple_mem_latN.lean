@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3f.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_RatMem_ratTuple_mem_latN
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.RatMem.ratTuple_mem_latN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:03:16.5431+00:00
 -- url     : https://prove2.me/theorems/a53f8f04-5177-594f-af8e-1bc47e6377c4

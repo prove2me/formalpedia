@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_PH_phase_invariance_of_truncation
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.PH.phase_invariance_of_truncation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:55:19.31974+00:00
 -- url     : https://prove2.me/theorems/906e3668-5745-521a-8fb3-d8e60f195960

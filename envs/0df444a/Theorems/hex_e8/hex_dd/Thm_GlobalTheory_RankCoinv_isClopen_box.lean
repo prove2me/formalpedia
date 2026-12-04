@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_dd.Thm_GlobalTheory_RankCoinv_isClopen_box
 -- name    : GlobalTheory.RankCoinv.isClopen_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:22.874733+00:00
 -- url     : https://prove2.me/theorems/e8dd74ae-9630-59f4-ab3e-d48083c927b9

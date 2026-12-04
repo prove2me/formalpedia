@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ab.Thm_GlobalTheory_RegularGamma_isRegSS_gam
 -- name    : GlobalTheory.RegularGamma.isRegSS_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:15:30.739482+00:00
 -- url     : https://prove2.me/theorems/09abd182-74d4-58a8-976c-e510c7ec62d9

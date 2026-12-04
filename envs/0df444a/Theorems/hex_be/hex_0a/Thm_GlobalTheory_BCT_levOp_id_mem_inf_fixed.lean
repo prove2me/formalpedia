@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0a.Thm_GlobalTheory_BCT_levOp_id_mem_inf_fixed
 -- name    : GlobalTheory.BCT.levOp_id_mem_inf_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:34:14.28489+00:00
 -- url     : https://prove2.me/theorems/be0a360f-7532-5158-9686-b642d2f85d24

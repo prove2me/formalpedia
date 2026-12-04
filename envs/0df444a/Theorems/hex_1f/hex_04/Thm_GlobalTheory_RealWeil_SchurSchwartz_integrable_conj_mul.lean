@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_04.Thm_GlobalTheory_RealWeil_SchurSchwartz_integrable_conj_mul
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.integrable_conj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:08.024521+00:00
 -- url     : https://prove2.me/theorems/1f04b51e-56a4-5d71-b582-aa5523c18f2c

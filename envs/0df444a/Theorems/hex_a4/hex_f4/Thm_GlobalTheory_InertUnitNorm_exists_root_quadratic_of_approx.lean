@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f4.Thm_GlobalTheory_InertUnitNorm_exists_root_quadratic_of_approx
 -- name    : GlobalTheory.InertUnitNorm.exists_root_quadratic_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:09.229092+00:00
 -- url     : https://prove2.me/theorems/a4f447c6-015a-515c-9c03-275c081f0aec

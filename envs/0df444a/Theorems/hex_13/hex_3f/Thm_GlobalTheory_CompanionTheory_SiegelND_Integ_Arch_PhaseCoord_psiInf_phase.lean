@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3f.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Arch_PhaseCoord_psiInf_phase
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Arch.PhaseCoord.psiInf_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:00:55.379407+00:00
 -- url     : https://prove2.me/theorems/133f679c-0830-5370-9745-d95d5a3eb3f0

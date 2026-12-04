@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_52.Thm_GlobalTheory_T_finitePart_localToFiniteAdelic_component_self
 -- name    : GlobalTheory.T.finitePart_localToFiniteAdelic_component_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:54.975764+00:00
 -- url     : https://prove2.me/theorems/565259be-8c5d-5309-850c-e5c3af2e6925

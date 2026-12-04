@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d5.Thm_GlobalTheory_BesselMapOne_exists_ext_at
 -- name    : GlobalTheory.BesselMapOne.exists_ext_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:03.303555+00:00
 -- url     : https://prove2.me/theorems/dcd5b92f-47f9-5ea5-a28e-f537bd82cff8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_91.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_adj_inner
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.adj_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:34.302029+00:00
 -- url     : https://prove2.me/theorems/1f917eda-cdc6-519b-b871-4d2a5b8ea875

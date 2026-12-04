@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c5.Thm_Formalism_L2_GlobalTheoryTheory_Br_gram_bZ
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.gram_bZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:25:20.009482+00:00
 -- url     : https://prove2.me/theorems/54c5e8fa-549c-5c9c-b93d-fbb773f4ff7b

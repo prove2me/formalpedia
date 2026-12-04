@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a2.Thm_PositivityTheory_SiegelWeilFormula_Gen_WL_eSp_pow
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.WL.eSp_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:27:39.719481+00:00
 -- url     : https://prove2.me/theorems/cba22e62-37c0-5f41-82eb-c85a82267fa8

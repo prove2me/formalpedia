@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0f.Thm_GlobalTheory_CompanionTheory_GGPS_altSum_truncInf_eq_diffSum
 -- name    : GlobalTheory.CompanionTheory.GGPS.altSum_truncInf_eq_diffSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:37.620802+00:00
 -- url     : https://prove2.me/theorems/8b0f31db-737e-5a0c-954b-3d8c7f6f7571

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_24.Thm_GlobalTheory_HolDict_HolOf_decomp
 -- name    : GlobalTheory.HolDict.HolOf.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:22:30.728296+00:00
 -- url     : https://prove2.me/theorems/9b24befb-8f8e-5b21-83ef-c440077ebfc7

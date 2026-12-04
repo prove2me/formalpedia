@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4e.Thm_GlobalTheory_WtInterlace_min_weightX
 -- name    : GlobalTheory.WtInterlace.min_weightX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:57:30.093744+00:00
 -- url     : https://prove2.me/theorems/844e3e9e-7cc1-5916-a88b-2e97e3b29113

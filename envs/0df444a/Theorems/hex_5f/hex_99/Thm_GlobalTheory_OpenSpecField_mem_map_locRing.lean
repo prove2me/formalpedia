@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_99.Thm_GlobalTheory_OpenSpecField_mem_map_locRing
 -- name    : GlobalTheory.OpenSpecField.mem_map_locRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:53:29.785375+00:00
 -- url     : https://prove2.me/theorems/5f999b76-b889-5101-a1c5-94986975f93d

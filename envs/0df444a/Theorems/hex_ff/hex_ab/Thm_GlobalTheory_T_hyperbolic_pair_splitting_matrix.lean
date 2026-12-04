@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ab.Thm_GlobalTheory_T_hyperbolic_pair_splitting_matrix
 -- name    : GlobalTheory.T.hyperbolic_pair_splitting_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:07:01.185483+00:00
 -- url     : https://prove2.me/theorems/ffabc790-870b-53a1-93a0-38e76050df41

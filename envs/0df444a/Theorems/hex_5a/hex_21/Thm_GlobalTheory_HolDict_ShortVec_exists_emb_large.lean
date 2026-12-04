@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_21.Thm_GlobalTheory_HolDict_ShortVec_exists_emb_large
 -- name    : GlobalTheory.HolDict.ShortVec.exists_emb_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:38.175607+00:00
 -- url     : https://prove2.me/theorems/5a21778c-1aed-54a1-8f81-19f4ecb6fe22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0b.Thm_GlobalTheory_HolDictModel_OrthFr_mem
 -- name    : GlobalTheory.HolDictModel.OrthFr.mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:11:33.328528+00:00
 -- url     : https://prove2.me/theorems/140bc79f-bb14-5359-8f97-06309f9b0e7e

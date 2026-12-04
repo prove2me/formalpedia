@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fa.Thm_GlobalTheory_MinkowskiTate_dv_zero
 -- name    : GlobalTheory.MinkowskiTate.dv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:34.150075+00:00
 -- url     : https://prove2.me/theorems/8dfac407-1e72-50a9-a65a-4a397f0604b7

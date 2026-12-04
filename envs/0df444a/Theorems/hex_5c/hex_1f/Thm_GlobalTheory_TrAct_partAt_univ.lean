@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1f.Thm_GlobalTheory_TrAct_partAt_univ
 -- name    : GlobalTheory.TrAct.partAt_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:09:53.645519+00:00
 -- url     : https://prove2.me/theorems/5c1f2682-12c2-5851-ab6f-c9df5093e732

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e9.Thm_GlobalTheory_FixedSpan_isClosed_fixedSub
 -- name    : GlobalTheory.FixedSpan.isClosed_fixedSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:16.100066+00:00
 -- url     : https://prove2.me/theorems/75e9e577-fcab-577d-a958-e1a0b2b19f9c

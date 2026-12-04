@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_89.Thm_GlobalTheory_haar_exists_matrix_local_field
 -- name    : GlobalTheory.haar_exists_matrix_local_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:38:56.356013+00:00
 -- url     : https://prove2.me/theorems/ea892cd6-7cb1-521e-b333-b3cf34912a74

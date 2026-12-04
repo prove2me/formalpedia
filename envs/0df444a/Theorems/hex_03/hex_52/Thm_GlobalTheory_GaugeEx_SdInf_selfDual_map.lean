@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_52.Thm_GlobalTheory_GaugeEx_SdInf_selfDual_map
 -- name    : GlobalTheory.GaugeEx.SdInf.selfDual_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:12.478726+00:00
 -- url     : https://prove2.me/theorems/0352632e-cc9d-5fc4-b393-a2cba2d61695

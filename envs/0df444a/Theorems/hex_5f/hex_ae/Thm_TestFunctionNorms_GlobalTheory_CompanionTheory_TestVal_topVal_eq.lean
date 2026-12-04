@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ae.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_topVal_eq
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.topVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:40:18.732407+00:00
 -- url     : https://prove2.me/theorems/5faecb68-ec7a-5c77-8711-7eb7ff90e84c

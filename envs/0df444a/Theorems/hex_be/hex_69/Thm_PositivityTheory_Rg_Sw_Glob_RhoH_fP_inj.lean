@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_69.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_fP_inj
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.fP_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:58:49.624697+00:00
 -- url     : https://prove2.me/theorems/be6994fc-7a41-5756-8587-eb8b8c80523c

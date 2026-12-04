@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ac.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_delta_fin
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.delta_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:10.975381+00:00
 -- url     : https://prove2.me/theorems/d7aca53a-ee8c-54c7-bc22-71bb0a86e42b

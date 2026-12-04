@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f4.Thm_Formalism_FourierDecayAlt_P_CutBP_nFCoreNS_of_open
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nFCoreNS_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:40:44.149906+00:00
 -- url     : https://prove2.me/theorems/79f43cba-d1b6-5d9a-8d7a-3a0d741434e7

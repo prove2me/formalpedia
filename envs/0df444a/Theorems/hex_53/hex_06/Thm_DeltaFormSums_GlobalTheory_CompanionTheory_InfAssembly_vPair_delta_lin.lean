@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_06.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_vPair_delta_lin
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.vPair_delta_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:40:06.631268+00:00
 -- url     : https://prove2.me/theorems/5306fcc9-d3ff-580f-aad1-1d61cec9e4cb

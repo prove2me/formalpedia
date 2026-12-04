@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_16.Thm_GlobalTheory_ArchRec_FockCoef_ip_sq_le
 -- name    : GlobalTheory.ArchRec.FockCoef.ip_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:13:52.044744+00:00
 -- url     : https://prove2.me/theorems/a616c34b-ea65-5bd2-a5fc-6f18f1fe00c7

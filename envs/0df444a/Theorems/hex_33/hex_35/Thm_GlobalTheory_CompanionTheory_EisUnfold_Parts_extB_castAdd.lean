@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_35.Thm_GlobalTheory_CompanionTheory_EisUnfold_Parts_extB_castAdd
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Parts.extB_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:59:01.068982+00:00
 -- url     : https://prove2.me/theorems/3335c704-76c5-5af2-8143-98cf25901ac5

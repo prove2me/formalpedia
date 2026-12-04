@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7f.Thm_LinParamBandits_PEGE_normalized_vector_diff
 -- name    : LinParamBandits.PEGE.normalized_vector_diff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:21:29.756977+00:00
 -- url     : https://prove2.me/theorems/b87f1656-fbad-409a-a3e6-1a56e4966fbe

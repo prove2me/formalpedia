@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fd.Thm_GlobalTheory_T_polyLift_one_mono_mul
 -- name    : GlobalTheory.T.polyLift_one_mono_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:49:00.440167+00:00
 -- url     : https://prove2.me/theorems/ecfdd74d-ad6a-5ca3-94db-36a4fb00a555

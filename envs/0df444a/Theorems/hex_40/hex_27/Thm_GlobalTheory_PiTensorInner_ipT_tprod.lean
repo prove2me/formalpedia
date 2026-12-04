@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_27.Thm_GlobalTheory_PiTensorInner_ipT_tprod
 -- name    : GlobalTheory.PiTensorInner.ipT_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:40:45.782614+00:00
 -- url     : https://prove2.me/theorems/40270bb0-f5aa-5148-be99-ba312fa52dfc

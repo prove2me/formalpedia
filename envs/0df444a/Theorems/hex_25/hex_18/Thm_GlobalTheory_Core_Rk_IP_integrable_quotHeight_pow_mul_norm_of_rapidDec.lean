@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_18.Thm_GlobalTheory_Core_Rk_IP_integrable_quotHeight_pow_mul_norm_of_rapidDec
 -- name    : GlobalTheory.Core.Rk.IP.integrable_quotHeight_pow_mul_norm_of_rapidDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:33.349104+00:00
 -- url     : https://prove2.me/theorems/25180ee0-9f2a-5163-b0ab-992eb80142cb

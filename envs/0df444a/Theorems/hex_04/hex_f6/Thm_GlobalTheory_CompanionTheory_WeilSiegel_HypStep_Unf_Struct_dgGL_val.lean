@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f6.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_dgGL_val
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.dgGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:09.586238+00:00
 -- url     : https://prove2.me/theorems/04f60f67-5cc3-56d0-a7aa-3e13b98e1cac

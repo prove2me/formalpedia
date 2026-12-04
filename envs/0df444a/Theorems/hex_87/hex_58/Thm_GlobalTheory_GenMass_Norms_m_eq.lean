@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_58.Thm_GlobalTheory_GenMass_Norms_m_eq
 -- name    : GlobalTheory.GenMass.Norms.m_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:10.919392+00:00
 -- url     : https://prove2.me/theorems/87585965-9756-5d3c-b6e7-a3bb5f828a96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5c.Thm_GlobalTheory_CompanionTheory_AdeleComp_coord_zero
 -- name    : GlobalTheory.CompanionTheory.AdeleComp.coord_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:27.382682+00:00
 -- url     : https://prove2.me/theorems/b65c042b-25be-5c88-ab75-f2600c5f0327

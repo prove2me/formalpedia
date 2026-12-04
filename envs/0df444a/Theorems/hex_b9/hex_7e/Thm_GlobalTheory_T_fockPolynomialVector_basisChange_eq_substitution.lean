@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_7e.Thm_GlobalTheory_T_fockPolynomialVector_basisChange_eq_substitution
 -- name    : GlobalTheory.T.fockPolynomialVector_basisChange_eq_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:40:02.152864+00:00
 -- url     : https://prove2.me/theorems/b97ed9b7-a998-5b69-8d92-4421d691ce95

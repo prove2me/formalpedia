@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_96.Thm_GlobalTheory_CompanionTheory_AvgFree_goodT_isClopen
 -- name    : GlobalTheory.CompanionTheory.AvgFree.goodT_isClopen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:06:54.270283+00:00
 -- url     : https://prove2.me/theorems/1e96a56c-dea5-517d-9506-8a0b1ec43f37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e8.Thm_GlobalTheory_HkFam_range_subset_iff_of_charts
 -- name    : GlobalTheory.HkFam.range_subset_iff_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:23.533487+00:00
 -- url     : https://prove2.me/theorems/12e8a3db-52c3-5df2-9378-084407befbf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6c.Thm_Formalism_FourierDecayAlt_P_CutBP_top_middle_all_levels_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.top_middle_all_levels_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:41:48.681139+00:00
 -- url     : https://prove2.me/theorems/d76c869b-bb5e-5ce4-abf5-0ab6015353b5

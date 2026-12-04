@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_88.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_psi_combine
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.psi_combine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:01:10.203986+00:00
 -- url     : https://prove2.me/theorems/1488596b-0c6e-593e-8011-ced5101428ac

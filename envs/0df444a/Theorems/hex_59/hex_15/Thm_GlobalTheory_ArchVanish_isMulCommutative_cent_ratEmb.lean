@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_15.Thm_GlobalTheory_ArchVanish_isMulCommutative_cent_ratEmb
 -- name    : GlobalTheory.ArchVanish.isMulCommutative_cent_ratEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:17:11.213641+00:00
 -- url     : https://prove2.me/theorems/5915b24a-d22b-5a80-9283-cd344b01aa9a

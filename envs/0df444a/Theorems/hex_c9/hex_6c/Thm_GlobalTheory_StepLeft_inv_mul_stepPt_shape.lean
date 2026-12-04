@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6c.Thm_GlobalTheory_StepLeft_inv_mul_stepPt_shape
 -- name    : GlobalTheory.StepLeft.inv_mul_stepPt_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:55:54.210137+00:00
 -- url     : https://prove2.me/theorems/c96c8f19-4263-5957-bab9-40ad1b4ba5a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_cb.Thm_Formalism_L2_KerInert_K1_inParamK_map
 -- name    : Formalism.L2.KerInert.K1.inParamK_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:42:51.330478+00:00
 -- url     : https://prove2.me/theorems/a6cbd1d1-56cd-52d0-8a76-64a79162c78b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4f.Thm_UpperTheory_V_Af_Gk_act_conjFn
 -- name    : UpperTheory.V.Af.Gk.act_conjFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:41.409647+00:00
 -- url     : https://prove2.me/theorems/534f7d55-8561-5b89-b650-cfb49641dd1c

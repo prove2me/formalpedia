@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_31.Thm_GlobalTheory_K4_wkTop_spec
 -- name    : GlobalTheory.K4.wkTop_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:47:19.245178+00:00
 -- url     : https://prove2.me/theorems/9d3112f3-f1a2-543b-9b4b-ad72f88bb405

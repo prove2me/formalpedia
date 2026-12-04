@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a6.Thm_GlobalTheory_GroupAverageProjection_exists_projector
 -- name    : GlobalTheory.GroupAverageProjection.exists_projector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:44:11.294054+00:00
 -- url     : https://prove2.me/theorems/aea6ec2e-6907-520c-9e2f-52cc19189616

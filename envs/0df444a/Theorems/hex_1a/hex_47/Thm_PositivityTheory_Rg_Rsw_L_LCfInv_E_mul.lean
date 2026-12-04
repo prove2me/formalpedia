@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_47.Thm_PositivityTheory_Rg_Rsw_L_LCfInv_E_mul
 -- name    : PositivityTheory.Rg.Rsw.L.LCfInv.E_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:52.328203+00:00
 -- url     : https://prove2.me/theorems/1a47e089-7038-532d-bd9a-d9424c2cac52

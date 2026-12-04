@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_22.Thm_P2M_GlobalTheory_ChainOnto_FrameAct_mt_one__f1aa6823112d
 -- name    : P2M_GlobalTheory_ChainOnto_FrameAct_mt_one__f1aa6823112d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:39:33.416481+00:00
 -- url     : https://prove2.me/theorems/5822925d-0873-5cd4-9a2c-782f9eddabbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e6.Thm_GlobalTheory_T_hermitianLocalSums_eq_const_mul_coordinateSums
 -- name    : GlobalTheory.T.hermitianLocalSums_eq_const_mul_coordinateSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:33:37.289869+00:00
 -- url     : https://prove2.me/theorems/f7e68f1c-c95d-5ffa-b976-0a7675559fd4

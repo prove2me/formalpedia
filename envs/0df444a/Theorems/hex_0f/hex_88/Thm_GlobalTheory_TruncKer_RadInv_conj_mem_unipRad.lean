@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_88.Thm_GlobalTheory_TruncKer_RadInv_conj_mem_unipRad
 -- name    : GlobalTheory.TruncKer.RadInv.conj_mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:17:53.087693+00:00
 -- url     : https://prove2.me/theorems/0f88f094-4e9a-5894-8222-049dad0a707f

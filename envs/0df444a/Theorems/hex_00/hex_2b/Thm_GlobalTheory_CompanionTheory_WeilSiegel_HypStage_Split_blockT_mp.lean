@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2b.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_Split_blockT_mp
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.Split.blockT_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:20.12527+00:00
 -- url     : https://prove2.me/theorems/002b1b32-ad7a-5bd3-9e70-b9bd4c8c97ff

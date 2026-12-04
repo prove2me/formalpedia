@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2b.Thm_GlobalTheory_LeviShift_WeylDelta_exists_scalar
 -- name    : GlobalTheory.LeviShift.WeylDelta.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:44:14.822207+00:00
 -- url     : https://prove2.me/theorems/972b3534-8747-5bb7-8b55-b528b4e7e19f

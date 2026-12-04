@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_98.Thm_GlobalTheory_T_archimedean_family_continuity
 -- name    : GlobalTheory.T.archimedean_family_continuity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:44.298283+00:00
 -- url     : https://prove2.me/theorems/4798f0b5-3c6c-5691-b104-474837ce3c02

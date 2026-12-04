@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5f.Thm_GlobalTheory_KSplit_parChar_div_val
 -- name    : GlobalTheory.KSplit.parChar_div_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:43:26.917634+00:00
 -- url     : https://prove2.me/theorems/975fd1e9-48cb-51b6-8700-6fd7a7b71049

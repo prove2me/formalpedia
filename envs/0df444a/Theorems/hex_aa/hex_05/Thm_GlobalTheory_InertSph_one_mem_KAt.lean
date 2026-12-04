@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_05.Thm_GlobalTheory_InertSph_one_mem_KAt
 -- name    : GlobalTheory.InertSph.one_mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:58.968374+00:00
 -- url     : https://prove2.me/theorems/aa051267-254a-58d8-abdd-96ad596bc2cf

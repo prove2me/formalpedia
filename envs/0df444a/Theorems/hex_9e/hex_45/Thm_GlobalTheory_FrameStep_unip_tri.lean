@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_45.Thm_GlobalTheory_FrameStep_unip_tri
 -- name    : GlobalTheory.FrameStep.unip_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:59:11.491346+00:00
 -- url     : https://prove2.me/theorems/9e45d570-29b1-5f83-a988-c35cf82810d2

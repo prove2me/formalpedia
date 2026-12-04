@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a3.Thm_PositivityTheory_SiegelWeilFormula_KWhit_phase
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:24:09.410702+00:00
 -- url     : https://prove2.me/theorems/2fa369b7-e875-5c2f-9293-f351d4a60ebf

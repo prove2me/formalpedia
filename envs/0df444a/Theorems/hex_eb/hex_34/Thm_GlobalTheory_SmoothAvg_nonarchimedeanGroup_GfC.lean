@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_34.Thm_GlobalTheory_SmoothAvg_nonarchimedeanGroup_GfC
 -- name    : GlobalTheory.SmoothAvg.nonarchimedeanGroup_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:27.120954+00:00
 -- url     : https://prove2.me/theorems/eb344bf9-35f0-545c-bd71-c03a0e1cba11

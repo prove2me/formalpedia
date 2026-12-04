@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c8.Thm_Formalism_L2_KerInert_K1_param_hyp
 -- name    : Formalism.L2.KerInert.K1.param_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:41:46.338832+00:00
 -- url     : https://prove2.me/theorems/adc83ddd-76de-5377-8d88-ae1fe8b9aabf

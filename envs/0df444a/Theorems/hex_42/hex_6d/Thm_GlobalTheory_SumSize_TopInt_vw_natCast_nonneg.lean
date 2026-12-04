@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_6d.Thm_GlobalTheory_SumSize_TopInt_vw_natCast_nonneg
 -- name    : GlobalTheory.SumSize.TopInt.vw_natCast_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:41:52.134009+00:00
 -- url     : https://prove2.me/theorems/426d681a-d2e2-52b2-8b24-dd785dd5e047

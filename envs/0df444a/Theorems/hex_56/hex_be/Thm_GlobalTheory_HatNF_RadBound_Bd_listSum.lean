@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_be.Thm_GlobalTheory_HatNF_RadBound_Bd_listSum
 -- name    : GlobalTheory.HatNF.RadBound.Bd.listSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:17:59.905936+00:00
 -- url     : https://prove2.me/theorems/56be0f96-c139-5928-b1d8-4a3e972a31ea

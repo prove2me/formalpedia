@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_2f.Thm_GlobalTheory_HeckeStdFacts_eigen_integral
 -- name    : GlobalTheory.HeckeStdFacts.eigen_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:23:40.551383+00:00
 -- url     : https://prove2.me/theorems/232fcdd5-ad0f-53c8-9c82-bab9219f55e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b8.Thm_GlobalTheory_AdIsom_exists_GL_of_isVecBasisAt
 -- name    : GlobalTheory.AdIsom.exists_GL_of_isVecBasisAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:26:05.070706+00:00
 -- url     : https://prove2.me/theorems/3db8203a-350f-598d-bcde-f684703ab57f

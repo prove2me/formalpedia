@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_92.Thm_GlobalTheory_CompanionTheory_SW_Fact_exists_isEulerProd
 -- name    : GlobalTheory.CompanionTheory.SW.Fact.exists_isEulerProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:12:19.669803+00:00
 -- url     : https://prove2.me/theorems/2f92c736-07cf-5dd8-a28a-c8a2e8f69c9c

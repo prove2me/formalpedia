@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cf.Thm_GlobalTheory_CompanionTheory_BruhatCell_bruhat
 -- name    : GlobalTheory.CompanionTheory.BruhatCell.bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:59:03.436359+00:00
 -- url     : https://prove2.me/theorems/15cf8587-a7f8-55df-8bb4-85f15341ac14

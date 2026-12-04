@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_50.Thm_GlobalTheory_TrIdem_isFinFamily_fam
 -- name    : GlobalTheory.TrIdem.isFinFamily_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:09.273799+00:00
 -- url     : https://prove2.me/theorems/cf50f458-ff02-5444-b021-acb1bf35e290

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a7.Thm_GlobalTheory_UAut_cocompact_unipFlag
 -- name    : GlobalTheory.UAut.cocompact_unipFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:19:39.526485+00:00
 -- url     : https://prove2.me/theorems/caa7f287-42a6-56dd-b2c0-61342e729da1

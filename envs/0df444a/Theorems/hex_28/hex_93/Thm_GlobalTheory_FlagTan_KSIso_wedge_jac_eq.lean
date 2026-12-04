@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_93.Thm_GlobalTheory_FlagTan_KSIso_wedge_jac_eq
 -- name    : GlobalTheory.FlagTan.KSIso.wedge_jac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:58.069579+00:00
 -- url     : https://prove2.me/theorems/2893cfe1-9adf-5d49-b1bf-143f093b114e

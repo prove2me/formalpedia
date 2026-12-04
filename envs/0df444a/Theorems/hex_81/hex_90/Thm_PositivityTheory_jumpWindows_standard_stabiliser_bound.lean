@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_90.Thm_PositivityTheory_jumpWindows_standard_stabiliser_bound
 -- name    : PositivityTheory.jumpWindows.standard_stabiliser_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:21:01.468377+00:00
 -- url     : https://prove2.me/theorems/8190d5a2-2229-51a0-8469-f4b1363bee26

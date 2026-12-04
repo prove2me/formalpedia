@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_33.Thm_PositivityTheory_SiegelWeilFormula_KWhit_coreStep
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.coreStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:25:00.674379+00:00
 -- url     : https://prove2.me/theorems/4e334049-1d08-5304-8f6d-26512696c218

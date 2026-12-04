@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4d.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_star_coherence_of_gram
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.star_coherence_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:38:04.930941+00:00
 -- url     : https://prove2.me/theorems/f74d52fc-7ff2-5062-9182-3cd11bd1dff7

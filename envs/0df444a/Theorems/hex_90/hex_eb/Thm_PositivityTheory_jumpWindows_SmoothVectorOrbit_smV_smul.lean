@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_eb.Thm_PositivityTheory_jumpWindows_SmoothVectorOrbit_smV_smul
 -- name    : PositivityTheory.jumpWindows.SmoothVectorOrbit.smV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:22:37.006608+00:00
 -- url     : https://prove2.me/theorems/90eb9412-c7e3-5799-9615-155349a3903b

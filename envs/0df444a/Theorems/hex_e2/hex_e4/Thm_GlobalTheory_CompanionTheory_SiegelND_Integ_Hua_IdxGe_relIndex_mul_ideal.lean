@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e4.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_IdxGe_relIndex_mul_ideal
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.IdxGe.relIndex_mul_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:33.135415+00:00
 -- url     : https://prove2.me/theorems/e2e427f2-696a-50df-b92f-82ae8ba5c3fe

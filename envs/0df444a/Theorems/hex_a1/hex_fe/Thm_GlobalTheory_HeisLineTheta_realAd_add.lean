@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fe.Thm_GlobalTheory_HeisLineTheta_realAd_add
 -- name    : GlobalTheory.HeisLineTheta.realAd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:44:25.836284+00:00
 -- url     : https://prove2.me/theorems/a1fe0027-e6cb-5065-930f-2875013d97a1

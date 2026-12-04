@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_00.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_phaseB_pairB_props
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.phaseB_pairB_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:57.808087+00:00
 -- url     : https://prove2.me/theorems/2b00adc3-84be-54a1-adf6-2ebb0414cba5

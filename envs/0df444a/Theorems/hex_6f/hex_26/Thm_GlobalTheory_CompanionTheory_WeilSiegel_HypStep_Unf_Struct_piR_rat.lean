@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_26.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_piR_rat
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.piR_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:29:23.50322+00:00
 -- url     : https://prove2.me/theorems/6f26e60c-1658-5633-8f00-236acbe7d3e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b0.Thm_GlobalTheory_RealLift_KLineProof_Jm_conjTranspose
 -- name    : GlobalTheory.RealLift.KLineProof.Jm_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:12.984916+00:00
 -- url     : https://prove2.me/theorems/9eb0c194-5ff3-5e9d-b1dd-7e5e67b43efa

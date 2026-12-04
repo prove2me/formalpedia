@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_71.Thm_GlobalTheory_CompanionTheory_AdelicThetaSeries_ThcInt_thetaCInt_ltr_sub_thetaCConst
 -- name    : GlobalTheory.CompanionTheory.AdelicThetaSeries.ThcInt.thetaCInt_ltr_sub_thetaCConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:22:06.821838+00:00
 -- url     : https://prove2.me/theorems/fb71de49-8da6-5b25-915d-21a01cc6e00c

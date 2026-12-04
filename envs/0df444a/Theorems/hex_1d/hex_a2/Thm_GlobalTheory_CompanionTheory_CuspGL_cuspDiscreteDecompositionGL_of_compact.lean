@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a2.Thm_GlobalTheory_CompanionTheory_CuspGL_cuspDiscreteDecompositionGL_of_compact
 -- name    : GlobalTheory.CompanionTheory.CuspGL.cuspDiscreteDecompositionGL_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:32.895129+00:00
 -- url     : https://prove2.me/theorems/1da29638-6964-509d-97f0-ef1e8fbb0b73

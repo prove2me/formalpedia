@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c6.Thm_GlobalTheory_RealLift_sgnAd_mul_self
 -- name    : GlobalTheory.RealLift.sgnAd_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:21.859586+00:00
 -- url     : https://prove2.me/theorems/94c650c4-f533-53ae-9186-d2aa73b1ff9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_81.Thm_P2M_GlobalTheory_UnipLevi_map_form__6f1733b009a6
 -- name    : P2M_GlobalTheory_UnipLevi_map_form__6f1733b009a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:26:07.245103+00:00
 -- url     : https://prove2.me/theorems/558154e2-7e5f-5cea-ae5b-05577c8220b0

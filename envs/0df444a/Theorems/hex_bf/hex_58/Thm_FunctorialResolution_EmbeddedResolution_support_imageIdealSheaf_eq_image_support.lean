@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_58.Thm_FunctorialResolution_EmbeddedResolution_support_imageIdealSheaf_eq_image_support
 -- name    : FunctorialResolution.EmbeddedResolution.support_imageIdealSheaf_eq_image_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:15:33.955466+00:00
 -- url     : https://prove2.me/theorems/bf5848c0-1046-5bb3-83e1-6877524c6a27

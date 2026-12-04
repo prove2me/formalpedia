@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_71.Thm_Formalism_L2_KerInert_BeCob_v_integral
 -- name    : Formalism.L2.KerInert.BeCob.v_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:50:50.191607+00:00
 -- url     : https://prove2.me/theorems/d171bb9b-5f99-52cc-9419-f89079f89ecf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0a.Thm_GlobalTheory_CompanionTheory_AvgFree_isOpen_nearNF
 -- name    : GlobalTheory.CompanionTheory.AvgFree.isOpen_nearNF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:07:10.040326+00:00
 -- url     : https://prove2.me/theorems/870a3c3f-0c22-581d-a9b2-9063b8f73e7b

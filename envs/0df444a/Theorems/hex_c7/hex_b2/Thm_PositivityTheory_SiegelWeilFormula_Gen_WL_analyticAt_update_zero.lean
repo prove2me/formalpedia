@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b2.Thm_PositivityTheory_SiegelWeilFormula_Gen_WL_analyticAt_update_zero
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.WL.analyticAt_update_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:10.182538+00:00
 -- url     : https://prove2.me/theorems/c7b23f49-8af5-5d02-8bc0-f1a5c5b0758a

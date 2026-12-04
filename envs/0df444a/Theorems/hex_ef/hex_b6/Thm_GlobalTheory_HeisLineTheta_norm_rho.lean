@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b6.Thm_GlobalTheory_HeisLineTheta_norm_rho
 -- name    : GlobalTheory.HeisLineTheta.norm_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:44:25.827228+00:00
 -- url     : https://prove2.me/theorems/efb6aa7d-676b-5352-b6d2-3ae075d95009

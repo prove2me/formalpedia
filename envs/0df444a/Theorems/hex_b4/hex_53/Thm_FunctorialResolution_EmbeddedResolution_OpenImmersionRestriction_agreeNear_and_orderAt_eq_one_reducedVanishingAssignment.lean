@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_53.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_agreeNear_and_orderAt_eq_one_reducedVanishingAssignment
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.agreeNear_and_orderAt_eq_one_reducedVanishingAssignment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:47.243848+00:00
 -- url     : https://prove2.me/theorems/b453b91c-8b6d-5ecd-b515-aa6bd3fd691d

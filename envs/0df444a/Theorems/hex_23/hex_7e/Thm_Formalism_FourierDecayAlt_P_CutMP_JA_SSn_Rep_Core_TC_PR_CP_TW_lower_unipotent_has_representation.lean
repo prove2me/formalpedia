@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_CP_TW_lower_unipotent_has_representation
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.TW.lower_unipotent_has_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:48:09.366431+00:00
 -- url     : https://prove2.me/theorems/237e652d-16a7-574d-b7d4-0e0be70f0383

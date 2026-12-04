@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_PH_phase_section_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.PH.phase_section_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:01:52.521062+00:00
 -- url     : https://prove2.me/theorems/491a0706-cc5c-5b83-9f5b-14a4b2cd0866

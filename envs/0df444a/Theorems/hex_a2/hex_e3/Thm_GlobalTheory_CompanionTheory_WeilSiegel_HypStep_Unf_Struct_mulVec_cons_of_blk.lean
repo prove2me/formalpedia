@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e3.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_mulVec_cons_of_blk
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.mulVec_cons_of_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:28:33.848416+00:00
 -- url     : https://prove2.me/theorems/a2e3f436-0221-5235-9430-3805861952a0

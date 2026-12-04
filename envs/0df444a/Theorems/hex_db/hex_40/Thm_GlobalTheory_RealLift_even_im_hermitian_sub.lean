@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_40.Thm_GlobalTheory_RealLift_even_im_hermitian_sub
 -- name    : GlobalTheory.RealLift.even_im_hermitian_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:57.036359+00:00
 -- url     : https://prove2.me/theorems/db403748-a896-5d6c-9321-73ed8a47c8bf

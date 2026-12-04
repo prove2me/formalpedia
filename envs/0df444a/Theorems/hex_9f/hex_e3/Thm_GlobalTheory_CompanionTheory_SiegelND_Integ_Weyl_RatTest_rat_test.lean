@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e3.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_RatTest_rat_test
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.RatTest.rat_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:03:57.512522+00:00
 -- url     : https://prove2.me/theorems/9fe348b3-8f57-56f6-868a-5751b5f392e2

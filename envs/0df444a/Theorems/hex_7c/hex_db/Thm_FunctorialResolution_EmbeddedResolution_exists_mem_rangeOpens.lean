@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_db.Thm_FunctorialResolution_EmbeddedResolution_exists_mem_rangeOpens
 -- name    : FunctorialResolution.EmbeddedResolution.exists_mem_rangeOpens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:33:22.155052+00:00
 -- url     : https://prove2.me/theorems/7cdb29ea-e89a-5595-ac1f-018627aa1cd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_be.Thm_GlobalTheory_HeisLineTheta_realAd_zero
 -- name    : GlobalTheory.HeisLineTheta.realAd_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:12.524508+00:00
 -- url     : https://prove2.me/theorems/9abe6643-c9dc-5994-900f-cc477c6b14fe

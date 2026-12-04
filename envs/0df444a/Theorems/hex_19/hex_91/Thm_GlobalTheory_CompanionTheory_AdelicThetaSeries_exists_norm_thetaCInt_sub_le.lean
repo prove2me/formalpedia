@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_91.Thm_GlobalTheory_CompanionTheory_AdelicThetaSeries_exists_norm_thetaCInt_sub_le
 -- name    : GlobalTheory.CompanionTheory.AdelicThetaSeries.exists_norm_thetaCInt_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:48:47.113918+00:00
 -- url     : https://prove2.me/theorems/19918ad4-8c13-5981-a935-4e4fcfb388bb

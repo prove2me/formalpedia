@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_88.Thm_GlobalTheory_LeviIntegral_frame_fe
 -- name    : GlobalTheory.LeviIntegral.frame_fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:16:55.475643+00:00
 -- url     : https://prove2.me/theorems/70881e91-237d-5456-96f8-de5938606d81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_95.Thm_GlobalTheory_SplitDetValue_card_residue_eq
 -- name    : GlobalTheory.SplitDetValue.card_residue_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:31:07.863502+00:00
 -- url     : https://prove2.me/theorems/c695a6ca-08e9-53dd-afa8-5d9044b0b38e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e0.Thm_GlobalTheory_CompanionTheory_RCellInv_block_matrix_mul
 -- name    : GlobalTheory.CompanionTheory.RCellInv.block_matrix_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:34.562551+00:00
 -- url     : https://prove2.me/theorems/d0e0ae4f-1781-57ba-9561-7bbe9530c9e9

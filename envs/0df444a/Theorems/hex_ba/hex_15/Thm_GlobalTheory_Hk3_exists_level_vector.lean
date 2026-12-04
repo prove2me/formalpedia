@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_15.Thm_GlobalTheory_Hk3_exists_level_vector
 -- name    : GlobalTheory.Hk3.exists_level_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:03:26.217046+00:00
 -- url     : https://prove2.me/theorems/ba15ed8b-4f5a-52c9-ae67-c7c15cf9c847

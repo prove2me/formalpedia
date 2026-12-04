@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_75.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_crd_smul
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.crd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:13.675556+00:00
 -- url     : https://prove2.me/theorems/b375805e-d258-5684-a7fc-c2fede0bc1bf

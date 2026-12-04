@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_19.Thm_GlobalTheory_T_truncated_kernel_orbit_sum
 -- name    : GlobalTheory.T.truncated_kernel_orbit_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:43:58.686883+00:00
 -- url     : https://prove2.me/theorems/8c192581-0476-5c36-bd5f-2a42f9045e61

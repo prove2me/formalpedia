@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_00.Thm_GlobalTheory_HolDict_vNormSq_lowK_sub_noncompact_root_lt
 -- name    : GlobalTheory.HolDict.vNormSq_lowK_sub_noncompact_root_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:37.459037+00:00
 -- url     : https://prove2.me/theorems/2000c79f-592f-53c9-969b-f8f41753eaa3

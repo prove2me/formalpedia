@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3f.Thm_GlobalTheory_FunObj_CosFlip_v_le_cosExp
 -- name    : GlobalTheory.FunObj.CosFlip.v_le_cosExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:05.686485+00:00
 -- url     : https://prove2.me/theorems/ed3f57aa-2920-593e-9c18-a7b0aa5bf769

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0e.Thm_GlobalTheory_RealPlaceCentraliser_hform_herm
 -- name    : GlobalTheory.RealPlaceCentraliser.hform_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:09:51.869191+00:00
 -- url     : https://prove2.me/theorems/420ef87f-b884-5a2b-b925-83d781921973

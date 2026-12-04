@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_61.Thm_GlobalTheory_AmpNormal_isBesselMapSm_of
 -- name    : GlobalTheory.AmpNormal.isBesselMapSm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:59:13.24676+00:00
 -- url     : https://prove2.me/theorems/2e6141a6-b567-5b9b-8627-b0f3c27c0c76

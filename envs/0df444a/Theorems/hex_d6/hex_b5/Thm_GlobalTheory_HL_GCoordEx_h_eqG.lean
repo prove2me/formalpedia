@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b5.Thm_GlobalTheory_HL_GCoordEx_h_eqG
 -- name    : GlobalTheory.HL.GCoordEx.h_eqG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:02:40.575488+00:00
 -- url     : https://prove2.me/theorems/d6b581f5-183c-55cf-8d49-659a3753fc4a

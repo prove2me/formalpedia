@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_25.Thm_GlobalTheory_RankCoinv_box_eq_preimage
 -- name    : GlobalTheory.RankCoinv.box_eq_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:08.619572+00:00
 -- url     : https://prove2.me/theorems/5b256005-1a4a-5e65-a767-627d8bfdb8be

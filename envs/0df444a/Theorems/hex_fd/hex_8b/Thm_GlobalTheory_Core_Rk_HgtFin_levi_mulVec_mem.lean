@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8b.Thm_GlobalTheory_Core_Rk_HgtFin_levi_mulVec_mem
 -- name    : GlobalTheory.Core.Rk.HgtFin.levi_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:13.571215+00:00
 -- url     : https://prove2.me/theorems/fd8bbf03-352c-5b4b-88f8-e7a05ce60b1b

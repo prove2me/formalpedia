@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_77.Thm_GlobalTheory_AutMult_petersson_rTr_eq_beF
 -- name    : GlobalTheory.AutMult.petersson_rTr_eq_beF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:48:06.748454+00:00
 -- url     : https://prove2.me/theorems/91773849-fddc-538d-9bc3-0b94f37b8d80

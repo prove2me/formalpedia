@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6b.Thm_GlobalTheory_CompanionTheory_FreeFrames_isOpen_free_frame_pairs
 -- name    : GlobalTheory.CompanionTheory.FreeFrames.isOpen_free_frame_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:38.919993+00:00
 -- url     : https://prove2.me/theorems/a76b355f-e921-5872-ba5c-c2638548993d

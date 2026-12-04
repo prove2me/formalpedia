@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_eb.Thm_GlobalTheory_Core_Rk_HdGap_gap_of
 -- name    : GlobalTheory.Core.Rk.HdGap.gap_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:34:13.674513+00:00
 -- url     : https://prove2.me/theorems/b7eb7f26-6a70-5ce5-a494-adacce441093

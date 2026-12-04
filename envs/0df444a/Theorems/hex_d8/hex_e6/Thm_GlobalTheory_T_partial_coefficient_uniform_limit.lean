@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e6.Thm_GlobalTheory_T_partial_coefficient_uniform_limit
 -- name    : GlobalTheory.T.partial_coefficient_uniform_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:22:04.467244+00:00
 -- url     : https://prove2.me/theorems/d8e66f75-14ef-566f-960d-73f559da05d0

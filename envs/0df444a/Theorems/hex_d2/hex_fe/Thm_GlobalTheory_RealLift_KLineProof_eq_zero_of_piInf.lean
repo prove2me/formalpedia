@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fe.Thm_GlobalTheory_RealLift_KLineProof_eq_zero_of_piInf
 -- name    : GlobalTheory.RealLift.KLineProof.eq_zero_of_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:54.889825+00:00
 -- url     : https://prove2.me/theorems/d2fed205-4532-5de7-aded-f7fa5e071ba8

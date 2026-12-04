@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e4.Thm_GlobalTheory_CompanionTheory_TransDeriv_inner_toL2_eq_integral
 -- name    : GlobalTheory.CompanionTheory.TransDeriv.inner_toL2_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:43:54.125451+00:00
 -- url     : https://prove2.me/theorems/dce46041-a4d0-5728-9a42-158c0862ff49

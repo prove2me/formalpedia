@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8b.Thm_GlobalTheory_SignProj_hD_proj_f
 -- name    : GlobalTheory.SignProj.hD_proj_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:18:21.780728+00:00
 -- url     : https://prove2.me/theorems/e88b7abb-155a-5033-8ef5-3a20459ff319

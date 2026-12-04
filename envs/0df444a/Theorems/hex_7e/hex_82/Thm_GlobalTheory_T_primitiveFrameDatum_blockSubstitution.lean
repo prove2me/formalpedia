@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_82.Thm_GlobalTheory_T_primitiveFrameDatum_blockSubstitution
 -- name    : GlobalTheory.T.primitiveFrameDatum_blockSubstitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:09.619957+00:00
 -- url     : https://prove2.me/theorems/7e821152-63df-5fed-9156-5d1a958cb322

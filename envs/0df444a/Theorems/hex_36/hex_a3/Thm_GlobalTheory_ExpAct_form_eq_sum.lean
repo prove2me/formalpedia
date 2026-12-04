@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a3.Thm_GlobalTheory_ExpAct_form_eq_sum
 -- name    : GlobalTheory.ExpAct.form_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:54.633429+00:00
 -- url     : https://prove2.me/theorems/36a3f330-1b73-5077-b6fc-f6ae01da8218

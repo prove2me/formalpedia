@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_61.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_psi_halfTr_incA
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.psi_halfTr_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:47.061954+00:00
 -- url     : https://prove2.me/theorems/1c61ff91-6679-5c85-ae4a-bfe64b01a74a

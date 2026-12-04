@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_49.Thm_GlobalTheory_CompanLoc_compan_le_loc
 -- name    : GlobalTheory.CompanLoc.compan_le_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:34.458513+00:00
 -- url     : https://prove2.me/theorems/41498c52-1b48-509d-a1c4-8abe1d188b32

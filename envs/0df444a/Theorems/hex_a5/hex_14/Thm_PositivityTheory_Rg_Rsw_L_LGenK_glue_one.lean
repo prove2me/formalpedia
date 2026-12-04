@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_14.Thm_PositivityTheory_Rg_Rsw_L_LGenK_glue_one
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.glue_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:32:00.895385+00:00
 -- url     : https://prove2.me/theorems/a5140041-5c00-534c-b36f-b116f5c2bdf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e9.Thm_GlobalTheory_UnitaryVol_measure_fundDom_lt_top
 -- name    : GlobalTheory.UnitaryVol.measure_fundDom_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:33.920049+00:00
 -- url     : https://prove2.me/theorems/29e9016c-8bb4-5f92-a32d-4235cf801abc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_06.Thm_PositivityTheory_Rg_Rsw_L_LMajor_compAt_smul
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.compAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:31:45.588235+00:00
 -- url     : https://prove2.me/theorems/57065df6-5e49-5191-8f18-c0fd774416bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_93.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_prWv_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.prWv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:06:57.855699+00:00
 -- url     : https://prove2.me/theorems/0193a531-624a-5a72-b912-5f60a9aca13a

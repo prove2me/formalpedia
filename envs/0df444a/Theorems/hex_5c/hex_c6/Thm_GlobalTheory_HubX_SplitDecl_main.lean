@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c6.Thm_GlobalTheory_HubX_SplitDecl_main
 -- name    : GlobalTheory.HubX.SplitDecl.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:58:45.431981+00:00
 -- url     : https://prove2.me/theorems/5cc6346f-9826-5943-b6f8-e2dc51b18cc4

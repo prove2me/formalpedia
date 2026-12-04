@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b0.Thm_GlobalTheory_Core_Rk_IwArch_map_cT
 -- name    : GlobalTheory.Core.Rk.IwArch.map_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:44.877648+00:00
 -- url     : https://prove2.me/theorems/d9b02faf-1080-5b7b-876f-c2f6f6da1ec8

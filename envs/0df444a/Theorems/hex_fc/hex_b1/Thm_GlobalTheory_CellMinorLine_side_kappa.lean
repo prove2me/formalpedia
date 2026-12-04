@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b1.Thm_GlobalTheory_CellMinorLine_side_kappa
 -- name    : GlobalTheory.CellMinorLine.side_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:47:37.591823+00:00
 -- url     : https://prove2.me/theorems/fcb1ca4d-fb06-51db-be14-0187491e9a2b

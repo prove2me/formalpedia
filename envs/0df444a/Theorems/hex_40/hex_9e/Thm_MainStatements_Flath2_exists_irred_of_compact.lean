@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9e.Thm_MainStatements_Flath2_exists_irred_of_compact
 -- name    : MainStatements.Flath2.exists_irred_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:13:59.228934+00:00
 -- url     : https://prove2.me/theorems/409e74fd-c444-537f-a0c0-a70fffc6d945

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c2.Thm_GlobalTheory_T_liftGroupPoints_pair_trivial_shiftedTensorLattice
 -- name    : GlobalTheory.T.liftGroupPoints_pair_trivial_shiftedTensorLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:17:08.908364+00:00
 -- url     : https://prove2.me/theorems/88c2d132-2246-567f-a871-939f8c3376a1

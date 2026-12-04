@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6b.Thm_GlobalTheory_JSW_whit_mul_locGL_diagPow
 -- name    : GlobalTheory.JSW.whit_mul_locGL_diagPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:56:51.392555+00:00
 -- url     : https://prove2.me/theorems/3a6b6acf-ce07-5ad5-b379-37535e342a6f

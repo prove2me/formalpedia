@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_36.Thm_GlobalTheory_ArchHeisPure_evHom_apply
 -- name    : GlobalTheory.ArchHeisPure.evHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:40:35.648232+00:00
 -- url     : https://prove2.me/theorems/db3659b7-4299-5242-b056-0db8d90c8083

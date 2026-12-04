@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f3.Thm_GlobalTheory_CentScal_scal_norm_one
 -- name    : GlobalTheory.CentScal.scal_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:36:07.573452+00:00
 -- url     : https://prove2.me/theorems/1cf3dcc4-ba03-5912-9b8d-3da6764f5273

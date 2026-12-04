@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d0.Thm_FunctorialResolution_EmbeddedResolution_exists_iso_of_range_base_eq
 -- name    : FunctorialResolution.EmbeddedResolution.exists_iso_of_range_base_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:38.490491+00:00
 -- url     : https://prove2.me/theorems/1ad02612-c885-57e9-90b8-e1cb2e8c1f38

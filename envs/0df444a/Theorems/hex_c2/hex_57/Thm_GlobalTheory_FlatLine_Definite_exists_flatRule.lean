@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_57.Thm_GlobalTheory_FlatLine_Definite_exists_flatRule
 -- name    : GlobalTheory.FlatLine.Definite.exists_flatRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:17.966438+00:00
 -- url     : https://prove2.me/theorems/c2578abd-26ab-5f6e-8e0a-14728956fd2f

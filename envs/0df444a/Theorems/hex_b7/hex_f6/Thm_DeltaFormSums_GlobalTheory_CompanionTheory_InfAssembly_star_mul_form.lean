@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f6.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_star_mul_form
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.star_mul_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:02.671653+00:00
 -- url     : https://prove2.me/theorems/b7f63ccb-8384-5717-aefe-7bc1ac302d32

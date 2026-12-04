@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_48.Thm_GlobalTheory_T_schwartz_bruhat_factorizable_decomposition
 -- name    : GlobalTheory.T.schwartz_bruhat_factorizable_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:02:51.078033+00:00
 -- url     : https://prove2.me/theorems/d64871ac-1b3c-51f3-af5a-2a649b271639

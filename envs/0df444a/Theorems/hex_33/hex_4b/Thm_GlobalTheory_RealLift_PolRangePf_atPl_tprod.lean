@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4b.Thm_GlobalTheory_RealLift_PolRangePf_atPl_tprod
 -- name    : GlobalTheory.RealLift.PolRangePf.atPl_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:35:57.03125+00:00
 -- url     : https://prove2.me/theorems/334bf1f2-ae9e-50ab-a25e-b313860d7df0

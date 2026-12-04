@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_49.Thm_GlobalTheory_HeckeLatIndex_hgt_mul_index
 -- name    : GlobalTheory.HeckeLatIndex.hgt_mul_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:16:43.429361+00:00
 -- url     : https://prove2.me/theorems/d949f9d3-2230-58d0-b100-ef048266ae8d

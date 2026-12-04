@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bd.Thm_GlobalTheory_RealLift_OneParam_jm_transpose
 -- name    : GlobalTheory.RealLift.OneParam.jm_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:34.627682+00:00
 -- url     : https://prove2.me/theorems/9ebd2bc1-657a-580a-98e4-61dc764b4673

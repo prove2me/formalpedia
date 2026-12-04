@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_79.Thm_GlobalTheory_CompanionTheory_AdmGL_blk_coe_mem
 -- name    : GlobalTheory.CompanionTheory.AdmGL.blk_coe_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:39:08.981913+00:00
 -- url     : https://prove2.me/theorems/6879bfd2-0d66-5f8b-9109-987ac008bfa5

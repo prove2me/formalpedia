@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1c.Thm_GlobalTheory_FrameDepth_conj_mem_glLatCong
 -- name    : GlobalTheory.FrameDepth.conj_mem_glLatCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:24.314765+00:00
 -- url     : https://prove2.me/theorems/451c651e-69b0-54e1-a9ae-446c53df0fc0

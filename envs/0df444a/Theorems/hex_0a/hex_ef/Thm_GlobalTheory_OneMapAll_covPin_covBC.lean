@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ef.Thm_GlobalTheory_OneMapAll_covPin_covBC
 -- name    : GlobalTheory.OneMapAll.covPin_covBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:52.799487+00:00
 -- url     : https://prove2.me/theorems/0aefb9b5-0342-532a-8cfb-1754368d5e05

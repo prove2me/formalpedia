@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_05.Thm_GlobalTheory_Core_Rk_IwArch_exists_decomp_frame
 -- name    : GlobalTheory.Core.Rk.IwArch.exists_decomp_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:09.462984+00:00
 -- url     : https://prove2.me/theorems/1805457f-48bc-5850-acdd-3bf57caee103

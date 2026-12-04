@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5b.Thm_GlobalTheory_Core_Rk_OrthIsom_mem_latHat_iff_swap
 -- name    : GlobalTheory.Core.Rk.OrthIsom.mem_latHat_iff_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:34:01.280482+00:00
 -- url     : https://prove2.me/theorems/125bec23-39fa-59ed-8ea1-aebf1562a305

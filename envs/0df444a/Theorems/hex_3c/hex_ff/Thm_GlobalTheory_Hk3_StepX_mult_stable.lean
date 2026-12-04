@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ff.Thm_GlobalTheory_Hk3_StepX_mult_stable
 -- name    : GlobalTheory.Hk3.StepX.mult_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:42:11.145883+00:00
 -- url     : https://prove2.me/theorems/3cff759a-f947-52ee-bb3b-7539a36159f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6f.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_isSmoothDivisor_iInfImageIdeal_of_exists_etaleChart
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactReduction.FiniteOpenCoverWithIdeals.isSmoothDivisor_iInfImageIdeal_of_exists_etaleChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:17.396803+00:00
 -- url     : https://prove2.me/theorems/e26f150d-1283-51f7-bee0-c80491427f76

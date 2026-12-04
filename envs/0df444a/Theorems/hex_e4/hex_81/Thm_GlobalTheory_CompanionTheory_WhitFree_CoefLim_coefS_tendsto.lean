@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_81.Thm_GlobalTheory_CompanionTheory_WhitFree_CoefLim_coefS_tendsto
 -- name    : GlobalTheory.CompanionTheory.WhitFree.CoefLim.coefS_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:51:17.029344+00:00
 -- url     : https://prove2.me/theorems/e4816f05-cf38-50db-983c-3a2342973181

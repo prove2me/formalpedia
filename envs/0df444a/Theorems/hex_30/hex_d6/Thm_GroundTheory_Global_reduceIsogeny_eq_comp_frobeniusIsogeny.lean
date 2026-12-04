@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d6.Thm_GroundTheory_Global_reduceIsogeny_eq_comp_frobeniusIsogeny
 -- name    : GroundTheory.Global.reduceIsogeny_eq_comp_frobeniusIsogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:47:40.906255+00:00
 -- url     : https://prove2.me/theorems/30d643dc-9e38-5714-aeef-9c7357c6037d

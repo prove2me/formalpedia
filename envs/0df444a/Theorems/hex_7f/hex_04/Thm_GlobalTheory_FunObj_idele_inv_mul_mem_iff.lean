@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_04.Thm_GlobalTheory_FunObj_idele_inv_mul_mem_iff
 -- name    : GlobalTheory.FunObj.idele_inv_mul_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:01:39.845787+00:00
 -- url     : https://prove2.me/theorems/7f04f706-7a32-5dd8-b717-4f3ff9047e9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f0.Thm_GlobalTheory_CompanionTheory_ThTot_EucT_integrable_gauss
 -- name    : GlobalTheory.CompanionTheory.ThTot.EucT.integrable_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:19:31.934156+00:00
 -- url     : https://prove2.me/theorems/94f0c49c-786d-5f35-add7-c2f750721f14

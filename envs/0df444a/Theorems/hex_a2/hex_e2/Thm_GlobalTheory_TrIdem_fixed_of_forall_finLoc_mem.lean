@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e2.Thm_GlobalTheory_TrIdem_fixed_of_forall_finLoc_mem
 -- name    : GlobalTheory.TrIdem.fixed_of_forall_finLoc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:43.16582+00:00
 -- url     : https://prove2.me/theorems/a2e2da86-577e-518c-ab90-a9ca6a6289ec

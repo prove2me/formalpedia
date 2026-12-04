@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_41.Thm_GlobalTheory_CompanionTheory_ThTot_EucT_exp_bound
 -- name    : GlobalTheory.CompanionTheory.ThTot.EucT.exp_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:41.49294+00:00
 -- url     : https://prove2.me/theorems/8541b02d-c2e0-568f-b0ef-6909356093dd

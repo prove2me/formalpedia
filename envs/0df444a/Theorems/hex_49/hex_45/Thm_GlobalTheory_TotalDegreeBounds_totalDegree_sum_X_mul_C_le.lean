@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_45.Thm_GlobalTheory_TotalDegreeBounds_totalDegree_sum_X_mul_C_le
 -- name    : GlobalTheory.TotalDegreeBounds.totalDegree_sum_X_mul_C_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:03.372998+00:00
 -- url     : https://prove2.me/theorems/4945ee73-618d-5e2d-981c-5ed2f9526b38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_be.Thm_RomanivSagan2026_ureg_char
 -- name    : RomanivSagan2026.ureg_char
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T16:10:51.53389+00:00
 -- url     : https://prove2.me/theorems/dbbee68b-0f9a-5d7d-8797-a067fde73382

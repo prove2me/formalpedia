@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_95.Thm_GlobalTheory_T_existsUnique_projectiveBundle_flagRefinement
 -- name    : GlobalTheory.T.existsUnique_projectiveBundle_flagRefinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:37:56.55291+00:00
 -- url     : https://prove2.me/theorems/e8957883-362d-54f5-82f1-06736f258ef0

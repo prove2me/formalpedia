@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a3.Thm_GlobalTheory_Chain_FockTDec_term_mem
 -- name    : GlobalTheory.Chain.FockTDec.term_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:12.327341+00:00
 -- url     : https://prove2.me/theorems/fba3e0ac-1a0a-5967-be15-41df99c7f51e

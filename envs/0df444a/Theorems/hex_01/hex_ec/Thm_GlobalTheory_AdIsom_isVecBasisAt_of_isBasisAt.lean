@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ec.Thm_GlobalTheory_AdIsom_isVecBasisAt_of_isBasisAt
 -- name    : GlobalTheory.AdIsom.isVecBasisAt_of_isBasisAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:16.803752+00:00
 -- url     : https://prove2.me/theorems/01ec1992-7bda-52a3-8b7c-c7590fe838bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d5.Thm_Formalism_L2_AlgTh_etLoc_of
 -- name    : Formalism.L2.AlgTh.etLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:58:03.340817+00:00
 -- url     : https://prove2.me/theorems/e2d57e1c-3909-522f-b1d1-7cddd258b482

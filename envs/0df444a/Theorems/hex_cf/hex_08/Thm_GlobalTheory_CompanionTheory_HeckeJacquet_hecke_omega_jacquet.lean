@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_08.Thm_GlobalTheory_CompanionTheory_HeckeJacquet_hecke_omega_jacquet
 -- name    : GlobalTheory.CompanionTheory.HeckeJacquet.hecke_omega_jacquet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:13:12.329731+00:00
 -- url     : https://prove2.me/theorems/cf088d47-9d70-5eaa-b798-f0a0cc098aae

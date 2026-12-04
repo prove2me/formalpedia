@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_85.Thm_GlobalTheory_LatInt_map_piW_gen
 -- name    : GlobalTheory.LatInt.map_piW_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:44:14.782216+00:00
 -- url     : https://prove2.me/theorems/e48595a7-5145-5faa-88c5-8574a188e454

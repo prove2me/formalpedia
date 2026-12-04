@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_da.Thm_GlobalTheory_AlgCountDim_eventually_vac_eq_one
 -- name    : GlobalTheory.AlgCountDim.eventually_vac_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:38.657949+00:00
 -- url     : https://prove2.me/theorems/14da818c-47f1-5c7b-800d-677648d03225

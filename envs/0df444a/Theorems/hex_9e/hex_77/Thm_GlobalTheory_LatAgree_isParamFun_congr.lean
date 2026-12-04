@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_77.Thm_GlobalTheory_LatAgree_isParamFun_congr
 -- name    : GlobalTheory.LatAgree.isParamFun_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:45:11.164427+00:00
 -- url     : https://prove2.me/theorems/9e77af71-e62d-516b-84bb-88da7eb70965

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_62.Thm_GlobalTheory_Core_Rk_HgtArch_submatrix_mul_self_equiv
 -- name    : GlobalTheory.Core.Rk.HgtArch.submatrix_mul_self_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:44.619001+00:00
 -- url     : https://prove2.me/theorems/77622e14-1b28-5135-959e-b7554758177b

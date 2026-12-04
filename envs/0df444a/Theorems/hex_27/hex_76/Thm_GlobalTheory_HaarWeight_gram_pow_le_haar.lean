@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_76.Thm_GlobalTheory_HaarWeight_gram_pow_le_haar
 -- name    : GlobalTheory.HaarWeight.gram_pow_le_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:09:49.757397+00:00
 -- url     : https://prove2.me/theorems/2776ce76-c31c-57fb-b570-ce2d7a1527b1

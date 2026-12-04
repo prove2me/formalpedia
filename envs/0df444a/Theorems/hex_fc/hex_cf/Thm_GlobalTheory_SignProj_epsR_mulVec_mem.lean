@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cf.Thm_GlobalTheory_SignProj_epsR_mulVec_mem
 -- name    : GlobalTheory.SignProj.epsR_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:17:47.723622+00:00
 -- url     : https://prove2.me/theorems/fccfed3a-549f-5808-b8c9-2aa42ddecf21

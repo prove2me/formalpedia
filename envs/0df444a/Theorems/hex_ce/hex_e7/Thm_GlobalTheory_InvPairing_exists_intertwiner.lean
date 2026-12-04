@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e7.Thm_GlobalTheory_InvPairing_exists_intertwiner
 -- name    : GlobalTheory.InvPairing.exists_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:08:37.659416+00:00
 -- url     : https://prove2.me/theorems/cee786fb-5d85-5bce-ac0c-efb857c40a8c

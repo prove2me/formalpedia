@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2d.Thm_GlobalTheory_HoweD_quad_fockD
 -- name    : GlobalTheory.HoweD.quad_fockD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:52:49.426755+00:00
 -- url     : https://prove2.me/theorems/592d6f12-e977-5e68-8cfd-bf53ff6ea87f

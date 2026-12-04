@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1a.Thm_GlobalTheory_IwahoriRel_hasTrace_eq_zero
 -- name    : GlobalTheory.IwahoriRel.hasTrace_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:11:48.983071+00:00
 -- url     : https://prove2.me/theorems/3e1a0591-1f2d-5a38-862d-edafcf8f0d11

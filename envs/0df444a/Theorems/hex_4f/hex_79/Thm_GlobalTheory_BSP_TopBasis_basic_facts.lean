@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_79.Thm_GlobalTheory_BSP_TopBasis_basic_facts
 -- name    : GlobalTheory.BSP.TopBasis.basic_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:14.703566+00:00
 -- url     : https://prove2.me/theorems/4f795213-9742-53c0-bf41-9d58759feae2

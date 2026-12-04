@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0c.Thm_GlobalTheory_SumSize_BigC_and
 -- name    : GlobalTheory.SumSize.BigC.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:39:15.254332+00:00
 -- url     : https://prove2.me/theorems/530ce190-84bb-5a28-b4c9-92e807a0d035

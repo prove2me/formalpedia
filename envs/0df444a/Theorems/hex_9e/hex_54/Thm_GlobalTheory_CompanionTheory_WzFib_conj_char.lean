@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_54.Thm_GlobalTheory_CompanionTheory_WzFib_conj_char
 -- name    : GlobalTheory.CompanionTheory.WzFib.conj_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:28:08.749386+00:00
 -- url     : https://prove2.me/theorems/9e5452a5-cbfe-5d52-bb2e-bd1384b71679

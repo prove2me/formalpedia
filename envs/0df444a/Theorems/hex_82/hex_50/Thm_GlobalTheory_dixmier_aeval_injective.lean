@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_50.Thm_GlobalTheory_dixmier_aeval_injective
 -- name    : GlobalTheory.dixmier_aeval_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:26.193482+00:00
 -- url     : https://prove2.me/theorems/82504880-05bd-56b4-8a60-fc133b24bc91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9d.Thm_GlobalTheory_RealLift_at_algebraMap_sgnAd_sub_one
 -- name    : GlobalTheory.RealLift.at_algebraMap_sgnAd_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:21.264123+00:00
 -- url     : https://prove2.me/theorems/219d8ea4-7865-578e-9d09-aaeef1a7b64d

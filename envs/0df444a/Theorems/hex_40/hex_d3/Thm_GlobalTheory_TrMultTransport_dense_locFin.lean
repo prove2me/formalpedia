@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d3.Thm_GlobalTheory_TrMultTransport_dense_locFin
 -- name    : GlobalTheory.TrMultTransport.dense_locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:09:43.541818+00:00
 -- url     : https://prove2.me/theorems/40d34da8-a176-54ca-9e49-b97ed7fdbc3d

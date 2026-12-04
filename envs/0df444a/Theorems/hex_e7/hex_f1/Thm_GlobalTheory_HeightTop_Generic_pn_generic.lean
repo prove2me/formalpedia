@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f1.Thm_GlobalTheory_HeightTop_Generic_pn_generic
 -- name    : GlobalTheory.HeightTop.Generic.pn_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:26:22.988251+00:00
 -- url     : https://prove2.me/theorems/e7f19db4-fcda-54b6-aa9f-7350e7c571ff

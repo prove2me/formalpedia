@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_aa.Thm_Formalism_L2_KerInert_PN_phNormOKInert_of
 -- name    : Formalism.L2.KerInert.PN.phNormOKInert_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:45:26.814477+00:00
 -- url     : https://prove2.me/theorems/c4aac292-8437-52c8-80d6-ea034d4bf57a

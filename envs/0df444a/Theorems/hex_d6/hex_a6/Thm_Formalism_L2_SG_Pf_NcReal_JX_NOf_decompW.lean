@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a6.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_decompW
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.decompW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:54:22.743311+00:00
 -- url     : https://prove2.me/theorems/d6a6dd85-2595-5769-ad1b-7536b68dd1c2

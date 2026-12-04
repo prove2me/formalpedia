@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f6.Thm_GlobalTheory_T_finite_adelic_integral_invariant_open_subgroup
 -- name    : GlobalTheory.T.finite_adelic_integral_invariant_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:34.739577+00:00
 -- url     : https://prove2.me/theorems/fef6c08f-8e65-5149-8365-99f1d53123f5

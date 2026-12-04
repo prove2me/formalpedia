@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_df.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_frame_gram
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.frame_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:07:33.273553+00:00
 -- url     : https://prove2.me/theorems/c6df54e5-0ceb-5ca1-b0d6-02fcbb9259fc

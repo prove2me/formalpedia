@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fc.Thm_GroundTheory_PAdicHodge_SenTateChar_restrictNormalHom_mem_upperRamificationGroup_iff_level
 -- name    : GroundTheory.PAdicHodge.SenTateChar.restrictNormalHom_mem_upperRamificationGroup_iff_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:30:54.362328+00:00
 -- url     : https://prove2.me/theorems/7efcc092-46c1-5ba5-b4d1-158f5866185c

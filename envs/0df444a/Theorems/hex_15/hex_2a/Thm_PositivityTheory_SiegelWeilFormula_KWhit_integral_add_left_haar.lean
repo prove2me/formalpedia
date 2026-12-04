@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2a.Thm_PositivityTheory_SiegelWeilFormula_KWhit_integral_add_left_haar
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.integral_add_left_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:29.889627+00:00
 -- url     : https://prove2.me/theorems/152ac1a1-a5db-53a6-8ac0-a366f8692dc1

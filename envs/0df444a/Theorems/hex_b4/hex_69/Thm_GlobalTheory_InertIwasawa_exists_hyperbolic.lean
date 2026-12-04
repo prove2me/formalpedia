@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_69.Thm_GlobalTheory_InertIwasawa_exists_hyperbolic
 -- name    : GlobalTheory.InertIwasawa.exists_hyperbolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:07.81959+00:00
 -- url     : https://prove2.me/theorems/b469ab6c-7b40-54c2-99af-26ec4832e90e

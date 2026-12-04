@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_24.Thm_GlobalTheory_CoeffRational_emb_iA
 -- name    : GlobalTheory.CoeffRational.emb_iA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:43.291021+00:00
 -- url     : https://prove2.me/theorems/76246901-f1b9-5e06-8bf5-9809f3a2631b

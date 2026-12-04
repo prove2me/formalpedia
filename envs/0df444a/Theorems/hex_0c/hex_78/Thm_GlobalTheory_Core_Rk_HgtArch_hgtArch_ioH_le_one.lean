@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_78.Thm_GlobalTheory_Core_Rk_HgtArch_hgtArch_ioH_le_one
 -- name    : GlobalTheory.Core.Rk.HgtArch.hgtArch_ioH_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:37.794082+00:00
 -- url     : https://prove2.me/theorems/0c7840dc-fadd-518f-b882-1231601fcbaa

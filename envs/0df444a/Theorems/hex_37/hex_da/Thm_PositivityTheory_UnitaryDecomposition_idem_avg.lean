@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_da.Thm_PositivityTheory_UnitaryDecomposition_idem_avg
 -- name    : PositivityTheory.UnitaryDecomposition.idem_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:47.976876+00:00
 -- url     : https://prove2.me/theorems/37da2dc2-38e4-5609-b018-e50b933b1ec3

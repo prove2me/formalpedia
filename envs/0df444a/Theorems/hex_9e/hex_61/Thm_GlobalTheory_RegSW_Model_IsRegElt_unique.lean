@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_61.Thm_GlobalTheory_RegSW_Model_IsRegElt_unique
 -- name    : GlobalTheory.RegSW.Model.IsRegElt.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:19:02.029671+00:00
 -- url     : https://prove2.me/theorems/9e61f80c-1f4a-53fe-89d2-0189fa399e5e

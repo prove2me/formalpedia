@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_98.Thm_GlobalTheory_LeviShift_DetUMul_coordR_add
 -- name    : GlobalTheory.LeviShift.DetUMul.coordR_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:41:49.379004+00:00
 -- url     : https://prove2.me/theorems/4c98192a-f024-5697-b895-ae0692259754

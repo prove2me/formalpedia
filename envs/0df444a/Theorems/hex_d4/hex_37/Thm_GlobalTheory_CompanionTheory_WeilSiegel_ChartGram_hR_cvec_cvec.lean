@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_37.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_hR_cvec_cvec
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.hR_cvec_cvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:09.652005+00:00
 -- url     : https://prove2.me/theorems/d43730b6-70de-5066-aef9-84b92bf8113e

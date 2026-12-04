@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_79.Thm_P2M_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_mat_one__15f23690b4ae
 -- name    : P2M_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_mat_one__15f23690b4ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:58.301074+00:00
 -- url     : https://prove2.me/theorems/4d79c367-f539-5fdf-a36d-c1787814f322

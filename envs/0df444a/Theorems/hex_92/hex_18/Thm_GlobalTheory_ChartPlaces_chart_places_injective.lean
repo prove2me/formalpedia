@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_18.Thm_GlobalTheory_ChartPlaces_chart_places_injective
 -- name    : GlobalTheory.ChartPlaces.chart_places_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:07.581562+00:00
 -- url     : https://prove2.me/theorems/921811a2-497a-551b-abb7-a3c75a4ff096

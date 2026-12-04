@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3a.Thm_Formalism_FourierDecayAlt_P_CutBP_nfLeib_thChain_xD
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nfLeib_thChain_xD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:57:45.65187+00:00
 -- url     : https://prove2.me/theorems/1c3a6322-8828-51df-89ae-4cc03846c56a

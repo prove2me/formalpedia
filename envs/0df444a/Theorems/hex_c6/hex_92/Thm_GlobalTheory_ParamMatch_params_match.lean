@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_92.Thm_GlobalTheory_ParamMatch_params_match
 -- name    : GlobalTheory.ParamMatch.params_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:11:58.46557+00:00
 -- url     : https://prove2.me/theorems/c692da0d-8949-5ad0-8341-15bea65be48e

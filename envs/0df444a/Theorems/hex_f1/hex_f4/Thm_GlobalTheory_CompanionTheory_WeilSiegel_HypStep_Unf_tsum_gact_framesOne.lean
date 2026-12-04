@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f4.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_tsum_gact_framesOne
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.tsum_gact_framesOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:25:49.023683+00:00
 -- url     : https://prove2.me/theorems/f1f400ce-5f5e-53f7-bb5c-2da25a567fb7

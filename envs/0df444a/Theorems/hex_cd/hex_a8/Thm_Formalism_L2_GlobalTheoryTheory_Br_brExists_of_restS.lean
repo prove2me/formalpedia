@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a8.Thm_Formalism_L2_GlobalTheoryTheory_Br_brExists_of_restS
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.brExists_of_restS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:53:57.758757+00:00
 -- url     : https://prove2.me/theorems/cda8fe2d-a6d7-58a6-a159-64a656bd4f93

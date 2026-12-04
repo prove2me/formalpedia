@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4c.Thm_GlobalTheory_T_zetaIntegral_leftTranslate_primitiveFrames
 -- name    : GlobalTheory.T.zetaIntegral_leftTranslate_primitiveFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:56:18.499214+00:00
 -- url     : https://prove2.me/theorems/814c227f-0f34-500a-8ee7-4b8d0793dac0

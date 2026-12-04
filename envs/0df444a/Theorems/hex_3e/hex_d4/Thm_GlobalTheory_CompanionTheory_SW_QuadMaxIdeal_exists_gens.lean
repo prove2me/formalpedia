@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d4.Thm_GlobalTheory_CompanionTheory_SW_QuadMaxIdeal_exists_gens
 -- name    : GlobalTheory.CompanionTheory.SW.QuadMaxIdeal.exists_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:00.553254+00:00
 -- url     : https://prove2.me/theorems/3ed46a51-581d-57b1-921b-9a74de21d883

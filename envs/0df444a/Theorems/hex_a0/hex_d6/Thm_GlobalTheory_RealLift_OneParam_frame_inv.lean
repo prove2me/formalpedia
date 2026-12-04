@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d6.Thm_GlobalTheory_RealLift_OneParam_frame_inv
 -- name    : GlobalTheory.RealLift.OneParam.frame_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:11.551148+00:00
 -- url     : https://prove2.me/theorems/a0d6c219-7feb-50eb-974d-a06be077936c

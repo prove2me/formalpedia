@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9f.Thm_P2M_GlobalTheory_CompanionTheory_SPartTensor_rTensor_lTensor_comm__604bb3aeb445
 -- name    : P2M_GlobalTheory_CompanionTheory_SPartTensor_rTensor_lTensor_comm__604bb3aeb445
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:37.948482+00:00
 -- url     : https://prove2.me/theorems/639f7c96-0baa-55ab-b018-c5a3b6693415

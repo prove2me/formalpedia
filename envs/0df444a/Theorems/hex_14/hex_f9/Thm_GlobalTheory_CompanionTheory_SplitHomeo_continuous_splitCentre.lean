@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f9.Thm_GlobalTheory_CompanionTheory_SplitHomeo_continuous_splitCentre
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.continuous_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:40:57.537964+00:00
 -- url     : https://prove2.me/theorems/14f9d4e1-88c3-5f23-a159-bf4adaa5285c

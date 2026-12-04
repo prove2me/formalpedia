@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_01.Thm_Formalism_L2_SG_DataCut_rowsInputP_of_normProd
 -- name    : Formalism.L2.SG.DataCut.rowsInputP_of_normProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:09.653488+00:00
 -- url     : https://prove2.me/theorems/6a017960-502a-5bc0-9e77-ba80844ea793

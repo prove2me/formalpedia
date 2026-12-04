@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bd.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_coordW_map_shearK
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.coordW_map_shearK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:03:51.046705+00:00
 -- url     : https://prove2.me/theorems/f1bd5a31-c465-5395-82fb-11376b0c2585

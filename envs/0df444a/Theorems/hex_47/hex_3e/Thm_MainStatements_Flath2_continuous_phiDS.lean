@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3e.Thm_MainStatements_Flath2_continuous_phiDS
 -- name    : MainStatements.Flath2.continuous_phiDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:36.513482+00:00
 -- url     : https://prove2.me/theorems/473ee1ba-29b1-5667-ae32-996344a94cab

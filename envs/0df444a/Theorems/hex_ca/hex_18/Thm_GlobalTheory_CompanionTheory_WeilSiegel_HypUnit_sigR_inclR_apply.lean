@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_18.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypUnit_sigR_inclR_apply
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypUnit.sigR_inclR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:20:37.138992+00:00
 -- url     : https://prove2.me/theorems/ca18dfc6-8cd3-57b9-9a5e-29bf9177f1e6

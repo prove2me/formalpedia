@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_45.Thm_Formalism_L2_SG_Pf_FibQ_modeL
 -- name    : Formalism.L2.SG.Pf.FibQ.modeL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:59:19.09552+00:00
 -- url     : https://prove2.me/theorems/2745bd6c-3a0e-50b9-85ff-25f00c346d9b

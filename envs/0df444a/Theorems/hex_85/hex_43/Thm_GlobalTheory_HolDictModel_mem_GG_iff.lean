@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_43.Thm_GlobalTheory_HolDictModel_mem_GG_iff
 -- name    : GlobalTheory.HolDictModel.mem_GG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:10.402482+00:00
 -- url     : https://prove2.me/theorems/8543754a-73f6-5bab-b000-47be6963bb3f

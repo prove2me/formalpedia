@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_70.Thm_GlobalTheory_CompanionTheory_WhitFree_DecN_exists_box_combN
 -- name    : GlobalTheory.CompanionTheory.WhitFree.DecN.exists_box_combN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:52:44.883139+00:00
 -- url     : https://prove2.me/theorems/16704aff-34df-55ad-99f7-de819ce1266a

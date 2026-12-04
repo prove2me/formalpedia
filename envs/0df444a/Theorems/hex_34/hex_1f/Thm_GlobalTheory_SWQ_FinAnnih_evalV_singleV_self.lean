@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1f.Thm_GlobalTheory_SWQ_FinAnnih_evalV_singleV_self
 -- name    : GlobalTheory.SWQ.FinAnnih.evalV_singleV_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:42.924581+00:00
 -- url     : https://prove2.me/theorems/341f86e4-4689-510c-9727-ec09244131ef

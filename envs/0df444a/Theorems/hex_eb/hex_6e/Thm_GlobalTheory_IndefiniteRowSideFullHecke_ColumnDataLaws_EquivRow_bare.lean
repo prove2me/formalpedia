@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_6e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ColumnDataLaws_EquivRow_bare
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ColumnDataLaws.EquivRow.bare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:16:32.8275+00:00
 -- url     : https://prove2.me/theorems/eb6ecfd2-b303-5daa-a360-b3381fd3620d

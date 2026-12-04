@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e1.Thm_GlobalTheory_T_unitaryIdeleChar_eq_prod_loc_of_tameAt
 -- name    : GlobalTheory.T.unitaryIdeleChar_eq_prod_loc_of_tameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:03:42.528332+00:00
 -- url     : https://prove2.me/theorems/87e1ef32-3e41-591c-9ea9-110e1b03f491

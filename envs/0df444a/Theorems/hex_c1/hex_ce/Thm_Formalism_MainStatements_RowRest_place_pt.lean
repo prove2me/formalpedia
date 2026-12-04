@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ce.Thm_Formalism_MainStatements_RowRest_place_pt
 -- name    : Formalism.MainStatements.RowRest.place_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:32:00.59448+00:00
 -- url     : https://prove2.me/theorems/c1cea2c6-a5cf-5055-9d96-dcae6cc8f824

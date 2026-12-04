@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f2.Thm_GlobalTheory_ExpAct_exists_isExp
 -- name    : GlobalTheory.ExpAct.exists_isExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:33.827588+00:00
 -- url     : https://prove2.me/theorems/21f2418e-1a0a-57ae-932f-7e0d30c14e7a

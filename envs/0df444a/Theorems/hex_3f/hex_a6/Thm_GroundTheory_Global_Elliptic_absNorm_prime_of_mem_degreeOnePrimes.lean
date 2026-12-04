@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a6.Thm_GroundTheory_Global_Elliptic_absNorm_prime_of_mem_degreeOnePrimes
 -- name    : GroundTheory.Global.Elliptic.absNorm_prime_of_mem_degreeOnePrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:59:58.427222+00:00
 -- url     : https://prove2.me/theorems/3fa67dc2-733c-5f8c-bc3f-1a92b5379595

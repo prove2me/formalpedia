@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d3.Thm_GlobalTheory_ArchLineAct_snd_of_at
 -- name    : GlobalTheory.ArchLineAct.snd_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:18.421792+00:00
 -- url     : https://prove2.me/theorems/96d321e3-d1d8-5d8a-a4c9-8dd22c1aca11

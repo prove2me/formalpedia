@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e1.Thm_GlobalTheory_ChoiceSurjectivity_choice_phi_surj
 -- name    : GlobalTheory.ChoiceSurjectivity.choice_phi_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:14.649251+00:00
 -- url     : https://prove2.me/theorems/ace18336-9ffa-5499-8eba-9084d0a9bf28

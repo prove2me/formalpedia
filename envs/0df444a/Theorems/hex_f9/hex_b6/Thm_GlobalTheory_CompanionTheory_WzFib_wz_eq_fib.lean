@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b6.Thm_GlobalTheory_CompanionTheory_WzFib_wz_eq_fib
 -- name    : GlobalTheory.CompanionTheory.WzFib.wz_eq_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:29.357378+00:00
 -- url     : https://prove2.me/theorems/f9b6f16b-a118-5559-a223-5dc18b543cf1

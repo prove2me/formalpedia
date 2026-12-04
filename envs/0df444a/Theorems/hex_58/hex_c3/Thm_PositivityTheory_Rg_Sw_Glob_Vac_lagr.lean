@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c3.Thm_PositivityTheory_Rg_Sw_Glob_Vac_lagr
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:10:14.031481+00:00
 -- url     : https://prove2.me/theorems/58c34e93-4358-5cfc-9746-61dec137ca38

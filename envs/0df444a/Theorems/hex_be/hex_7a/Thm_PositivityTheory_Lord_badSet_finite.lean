@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7a.Thm_PositivityTheory_Lord_badSet_finite
 -- name    : PositivityTheory.Lord.badSet_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:25:27.926754+00:00
 -- url     : https://prove2.me/theorems/be7ae421-da98-5559-8ef9-529ca3f0c6df

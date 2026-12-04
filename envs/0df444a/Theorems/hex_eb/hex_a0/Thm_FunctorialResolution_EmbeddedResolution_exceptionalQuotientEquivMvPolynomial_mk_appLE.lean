@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a0.Thm_FunctorialResolution_EmbeddedResolution_exceptionalQuotientEquivMvPolynomial_mk_appLE
 -- name    : FunctorialResolution.EmbeddedResolution.exceptionalQuotientEquivMvPolynomial_mk_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:08:22.869885+00:00
 -- url     : https://prove2.me/theorems/eba0d9e1-b411-5984-b25b-fa5c619874a1

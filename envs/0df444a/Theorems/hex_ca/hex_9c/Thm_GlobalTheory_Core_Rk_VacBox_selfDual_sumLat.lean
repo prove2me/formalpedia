@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9c.Thm_GlobalTheory_Core_Rk_VacBox_selfDual_sumLat
 -- name    : GlobalTheory.Core.Rk.VacBox.selfDual_sumLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:30:31.042754+00:00
 -- url     : https://prove2.me/theorems/ca9c7cf9-54ea-50c5-b2ae-b6dbd92ddc64

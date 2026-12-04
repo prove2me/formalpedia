@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_eb.Thm_GlobalTheory_T_adelic_haar_splits_as_arch_times_finite
 -- name    : GlobalTheory.T.adelic_haar_splits_as_arch_times_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:00:39.017279+00:00
 -- url     : https://prove2.me/theorems/14ebc908-357b-524e-bc14-76fa0c812f2d

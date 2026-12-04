@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ac.Thm_GlobalTheory_PureMatch_Transport_PrimFrameTr_rank_map_equiv
 -- name    : GlobalTheory.PureMatch.Transport.PrimFrameTr.rank_map_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:52.932111+00:00
 -- url     : https://prove2.me/theorems/62ac4f1d-532d-526c-b6ac-34c35cb5c946

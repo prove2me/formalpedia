@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d2.Thm_GlobalTheory_BSP_HeightSInt_l_mul_cancel
 -- name    : GlobalTheory.BSP.HeightSInt.l_mul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:19.865493+00:00
 -- url     : https://prove2.me/theorems/48d207d4-a784-5731-b302-f91eefa99297

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f3.Thm_GlobalTheory_SquareLM_productForm
 -- name    : GlobalTheory.SquareLM.productForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:35.737165+00:00
 -- url     : https://prove2.me/theorems/daf3df6a-cf96-51e0-9d6f-9aa371f3a56f

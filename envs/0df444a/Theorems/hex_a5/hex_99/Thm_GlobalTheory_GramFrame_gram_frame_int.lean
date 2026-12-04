@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_99.Thm_GlobalTheory_GramFrame_gram_frame_int
 -- name    : GlobalTheory.GramFrame.gram_frame_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:09:06.777959+00:00
 -- url     : https://prove2.me/theorems/a5997cfc-c6af-54d5-94b6-fe11c4816159

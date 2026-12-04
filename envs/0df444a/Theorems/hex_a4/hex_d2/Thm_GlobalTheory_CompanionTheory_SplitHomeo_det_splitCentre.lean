@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d2.Thm_GlobalTheory_CompanionTheory_SplitHomeo_det_splitCentre
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.det_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:34:11.827854+00:00
 -- url     : https://prove2.me/theorems/a4d220de-33ad-5e10-b96e-269146d0ee2d

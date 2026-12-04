@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1e.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_Lim_measurableSet_intH
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.Lim.measurableSet_intH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:47:57.813862+00:00
 -- url     : https://prove2.me/theorems/791ed2d8-e8ce-5a34-b7c2-6a1d1cc83e89

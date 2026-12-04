@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c1.Thm_UpperTheory_V_TC_dual_twist
 -- name    : UpperTheory.V.TC.dual_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:18:09.902034+00:00
 -- url     : https://prove2.me/theorems/62c1a0fa-5901-53cc-8db9-c80696dfd8bb

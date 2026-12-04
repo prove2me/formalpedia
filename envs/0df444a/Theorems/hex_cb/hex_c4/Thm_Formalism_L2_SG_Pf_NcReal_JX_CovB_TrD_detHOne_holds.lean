@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c4.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_detHOne_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.detHOne_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:46:15.071482+00:00
 -- url     : https://prove2.me/theorems/cbc48871-df57-52d0-8ef1-a513f1e8c315

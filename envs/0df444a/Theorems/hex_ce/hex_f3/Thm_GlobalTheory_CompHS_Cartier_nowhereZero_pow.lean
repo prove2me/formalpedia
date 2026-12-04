@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f3.Thm_GlobalTheory_CompHS_Cartier_nowhereZero_pow
 -- name    : GlobalTheory.CompHS.Cartier.nowhereZero_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:52:26.253111+00:00
 -- url     : https://prove2.me/theorems/cef3f401-5b3b-5525-9eae-fef8475c7840

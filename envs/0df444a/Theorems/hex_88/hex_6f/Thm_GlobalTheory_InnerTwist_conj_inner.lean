@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6f.Thm_GlobalTheory_InnerTwist_conj_inner
 -- name    : GlobalTheory.InnerTwist.conj_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:09:31.181722+00:00
 -- url     : https://prove2.me/theorems/886f0b20-83e3-5a14-85ed-b0aeb14bf421

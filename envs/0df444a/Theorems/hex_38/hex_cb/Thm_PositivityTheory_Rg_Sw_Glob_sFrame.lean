@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cb.Thm_PositivityTheory_Rg_Sw_Glob_sFrame
 -- name    : PositivityTheory.Rg.Sw.Glob.sFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:58:20.449581+00:00
 -- url     : https://prove2.me/theorems/38cb188e-ef7e-5aaa-a5a7-7b3832113585

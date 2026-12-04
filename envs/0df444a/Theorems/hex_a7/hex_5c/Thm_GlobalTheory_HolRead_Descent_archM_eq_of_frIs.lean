@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5c.Thm_GlobalTheory_HolRead_Descent_archM_eq_of_frIs
 -- name    : GlobalTheory.HolRead.Descent.archM_eq_of_frIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:19.841152+00:00
 -- url     : https://prove2.me/theorems/a75ce6be-73a7-5db9-b138-8d3b70f7f519

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1c.Thm_FunctorialResolution_EmbeddedResolution_exists_isGenericPoint_image_of_isOpenEmbedding
 -- name    : FunctorialResolution.EmbeddedResolution.exists_isGenericPoint_image_of_isOpenEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:41:27.429571+00:00
 -- url     : https://prove2.me/theorems/7a1c0f25-ee57-5ee6-b1f2-7ef5349633ba

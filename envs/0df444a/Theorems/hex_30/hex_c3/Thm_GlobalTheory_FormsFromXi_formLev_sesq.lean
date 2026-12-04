@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c3.Thm_GlobalTheory_FormsFromXi_formLev_sesq
 -- name    : GlobalTheory.FormsFromXi.formLev_sesq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:55:06.949704+00:00
 -- url     : https://prove2.me/theorems/30c3dbd4-9ffc-5e05-884d-32da57bd3c1c

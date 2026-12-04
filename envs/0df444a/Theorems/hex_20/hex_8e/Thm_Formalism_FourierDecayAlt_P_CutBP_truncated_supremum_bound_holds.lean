@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8e.Thm_Formalism_FourierDecayAlt_P_CutBP_truncated_supremum_bound_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.truncated_supremum_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:47:39.730516+00:00
 -- url     : https://prove2.me/theorems/208e8c52-cc7f-5a70-88db-458843651e43

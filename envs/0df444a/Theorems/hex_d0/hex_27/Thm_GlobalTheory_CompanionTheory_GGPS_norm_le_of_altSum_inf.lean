@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_27.Thm_GlobalTheory_CompanionTheory_GGPS_norm_le_of_altSum_inf
 -- name    : GlobalTheory.CompanionTheory.GGPS.norm_le_of_altSum_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:55.618579+00:00
 -- url     : https://prove2.me/theorems/d0273893-8443-5e8e-b01a-037b5e3293f1

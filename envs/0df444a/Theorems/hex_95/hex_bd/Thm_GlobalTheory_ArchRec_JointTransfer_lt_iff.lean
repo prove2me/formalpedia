@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_bd.Thm_GlobalTheory_ArchRec_JointTransfer_lt_iff
 -- name    : GlobalTheory.ArchRec.JointTransfer.lt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:39.180624+00:00
 -- url     : https://prove2.me/theorems/95bd2571-170a-510e-8c64-63691c5e38d8

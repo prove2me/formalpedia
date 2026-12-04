@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_eb.Thm_GlobalTheory_Vert_bwdDiff_chiLenPic
 -- name    : GlobalTheory.Vert.bwdDiff_chiLenPic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:33:05.414004+00:00
 -- url     : https://prove2.me/theorems/84ebb20a-4270-5fa1-a92e-28c50820e320

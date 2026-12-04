@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_94.Thm_GlobalTheory_AdaptedDarboux_glue_apply
 -- name    : GlobalTheory.AdaptedDarboux.glue_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:34:11.754487+00:00
 -- url     : https://prove2.me/theorems/1294a7a8-ed64-595f-9a53-8d2191d2bb03

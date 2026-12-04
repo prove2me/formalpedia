@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2d.Thm_Formalism_L2_GenusGluing_Gen_weakApproximationAll_holds
 -- name    : Formalism.L2.GenusGluing.Gen.weakApproximationAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:50:33.125209+00:00
 -- url     : https://prove2.me/theorems/e42dbe2f-91d1-56fe-a509-5e0689730bee

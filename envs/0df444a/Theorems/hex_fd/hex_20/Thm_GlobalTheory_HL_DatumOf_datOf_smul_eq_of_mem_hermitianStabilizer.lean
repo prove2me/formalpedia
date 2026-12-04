@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_20.Thm_GlobalTheory_HL_DatumOf_datOf_smul_eq_of_mem_hermitianStabilizer
 -- name    : GlobalTheory.HL.DatumOf.datOf_smul_eq_of_mem_hermitianStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:10:21.763375+00:00
 -- url     : https://prove2.me/theorems/fd204ecd-6c3a-5bdf-a829-774657d98027

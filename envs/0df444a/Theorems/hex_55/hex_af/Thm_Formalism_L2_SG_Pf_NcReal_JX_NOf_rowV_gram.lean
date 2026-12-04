@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_af.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_rowV_gram
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.rowV_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:13:38.60257+00:00
 -- url     : https://prove2.me/theorems/55aff139-39c8-5392-8452-7479b1bc0c5b

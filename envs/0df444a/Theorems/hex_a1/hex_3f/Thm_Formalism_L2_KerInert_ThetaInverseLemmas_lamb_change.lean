@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3f.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_lamb_change
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.lamb_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:31:00.004262+00:00
 -- url     : https://prove2.me/theorems/a13f2a28-ab8e-55e2-8181-e90967001a8d

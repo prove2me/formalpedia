@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4c.Thm_GlobalTheory_ArchTrace_matRep_isIrredOn
 -- name    : GlobalTheory.ArchTrace.matRep_isIrredOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:40.526198+00:00
 -- url     : https://prove2.me/theorems/3e4cc3ba-a1f0-57f3-8948-ba806a579d7d

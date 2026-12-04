@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_67.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_compFin_singleInf
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.compFin_singleInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:58.577477+00:00
 -- url     : https://prove2.me/theorems/976723fd-c988-5ccf-ad21-ba867796fb15

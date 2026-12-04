@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_05.Thm_GlobalTheory_SignProj_proj_f_eq_zero
 -- name    : GlobalTheory.SignProj.proj_f_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:10.142491+00:00
 -- url     : https://prove2.me/theorems/f705020b-4a1a-5268-9d6e-6f23b7e95495

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1b.Thm_GlobalTheory_CompanionTheory_AvgFree_shear_measurePreserving
 -- name    : GlobalTheory.CompanionTheory.AvgFree.shear_measurePreserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:05:01.319745+00:00
 -- url     : https://prove2.me/theorems/a41bc441-0290-5ef7-9f83-7645bba552c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f1.Thm_PositivityTheory_Rg_Rsw_L_LFixW_IsGood_deninv
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.IsGood.deninv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:27:54.15846+00:00
 -- url     : https://prove2.me/theorems/f1f16c4d-b0fe-5a11-bde7-c177c5002bd1

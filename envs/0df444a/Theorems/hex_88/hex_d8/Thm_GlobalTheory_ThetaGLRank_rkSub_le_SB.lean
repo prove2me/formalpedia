@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d8.Thm_GlobalTheory_ThetaGLRank_rkSub_le_SB
 -- name    : GlobalTheory.ThetaGLRank.rkSub_le_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:40:05.645685+00:00
 -- url     : https://prove2.me/theorems/88d89199-29d5-5f42-a918-42c10ae94797

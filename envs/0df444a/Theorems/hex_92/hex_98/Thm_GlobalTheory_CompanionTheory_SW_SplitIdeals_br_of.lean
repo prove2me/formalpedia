@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_98.Thm_GlobalTheory_CompanionTheory_SW_SplitIdeals_br_of
 -- name    : GlobalTheory.CompanionTheory.SW.SplitIdeals.br_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:38.401581+00:00
 -- url     : https://prove2.me/theorems/92983457-ea6d-5642-a781-75864b006c1b

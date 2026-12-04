@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_94.Thm_GlobalTheory_CuspTraceSum_hasSum_mCusp_repTrace
 -- name    : GlobalTheory.CuspTraceSum.hasSum_mCusp_repTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:18:54.798016+00:00
 -- url     : https://prove2.me/theorems/e0948c0a-77cc-5dba-91f2-ff4f20fb4f48

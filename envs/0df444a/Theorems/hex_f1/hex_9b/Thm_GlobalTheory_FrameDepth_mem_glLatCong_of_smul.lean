@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9b.Thm_GlobalTheory_FrameDepth_mem_glLatCong_of_smul
 -- name    : GlobalTheory.FrameDepth.mem_glLatCong_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:33.946492+00:00
 -- url     : https://prove2.me/theorems/f19ba7b6-333e-5c4a-a76d-8748eb6575ef

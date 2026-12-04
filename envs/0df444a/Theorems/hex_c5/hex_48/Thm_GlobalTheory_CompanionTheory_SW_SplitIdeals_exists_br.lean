@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_48.Thm_GlobalTheory_CompanionTheory_SW_SplitIdeals_exists_br
 -- name    : GlobalTheory.CompanionTheory.SW.SplitIdeals.exists_br
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:59.911844+00:00
 -- url     : https://prove2.me/theorems/c548faa8-f481-5ac0-8b7f-8cbf8f8aa5ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_65.Thm_GlobalTheory_Core_Rk_IwArch_hasIwasawa_KArch
 -- name    : GlobalTheory.Core.Rk.IwArch.hasIwasawa_KArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:55.379794+00:00
 -- url     : https://prove2.me/theorems/d465ccf7-6400-5874-b9ef-825050bd5621

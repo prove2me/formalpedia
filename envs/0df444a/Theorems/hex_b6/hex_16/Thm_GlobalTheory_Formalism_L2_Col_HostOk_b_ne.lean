@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_16.Thm_GlobalTheory_Formalism_L2_Col_HostOk_b_ne
 -- name    : GlobalTheory.Formalism.L2.Col.HostOk.b_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:59:41.95595+00:00
 -- url     : https://prove2.me/theorems/b616981a-be44-5df9-a284-f92e50dc2523

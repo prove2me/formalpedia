@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_22.Thm_PositivityTheory_ThKCT_unipEx_of
 -- name    : PositivityTheory.ThKCT.unipEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:55:14.885811+00:00
 -- url     : https://prove2.me/theorems/002290ad-62dd-52eb-b2f2-ba27322ef756

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_54.Thm_GlobalTheory_Core_Rk_VacBox_hO_dbl
 -- name    : GlobalTheory.Core.Rk.VacBox.hO_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:31:01.595566+00:00
 -- url     : https://prove2.me/theorems/a654bb18-e7a9-5af7-b9e5-388c71e41087

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_da.Thm_GlobalTheory_AdIsom_hA_mA_mA
 -- name    : GlobalTheory.AdIsom.hA_mA_mA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:33.24019+00:00
 -- url     : https://prove2.me/theorems/d9dae46b-1c57-506b-970e-8ac1e2e3d8b0

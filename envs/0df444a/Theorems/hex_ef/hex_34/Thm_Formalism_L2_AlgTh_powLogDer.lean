@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_34.Thm_Formalism_L2_AlgTh_powLogDer
 -- name    : Formalism.L2.AlgTh.powLogDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:07.896893+00:00
 -- url     : https://prove2.me/theorems/ef348e9b-f168-5534-a769-878afd63c904

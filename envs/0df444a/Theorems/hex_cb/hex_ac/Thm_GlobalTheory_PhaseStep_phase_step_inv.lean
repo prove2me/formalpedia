@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ac.Thm_GlobalTheory_PhaseStep_phase_step_inv
 -- name    : GlobalTheory.PhaseStep.phase_step_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:42:27.291485+00:00
 -- url     : https://prove2.me/theorems/cbac5740-64d5-58f0-ba4a-4dfc50d6fa7d

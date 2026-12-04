@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_79.Thm_UpperTheory_V_TC_isLocComp_dual
 -- name    : UpperTheory.V.TC.isLocComp_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:18:26.392304+00:00
 -- url     : https://prove2.me/theorems/407919e1-b2e8-555b-b011-3de6b5714914

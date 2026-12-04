@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_58.Thm_GlobalTheory_HeisLineTheta_snd_add_realAd_mul
 -- name    : GlobalTheory.HeisLineTheta.snd_add_realAd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:42:02.766098+00:00
 -- url     : https://prove2.me/theorems/bb585585-13da-5e7a-b73d-3b8531d073f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_59.Thm_GlobalTheory_TensorTrace_starProjection_tensor
 -- name    : GlobalTheory.TensorTrace.starProjection_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:31.846177+00:00
 -- url     : https://prove2.me/theorems/90593db9-4402-531a-9e42-49f594f4b689

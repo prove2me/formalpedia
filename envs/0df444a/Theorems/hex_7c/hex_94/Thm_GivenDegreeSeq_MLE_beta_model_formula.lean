@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_94.Thm_GivenDegreeSeq_MLE_beta_model_formula
 -- name    : GivenDegreeSeq.MLE.beta_model_formula
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:44:20.980012+00:00
 -- url     : https://prove2.me/theorems/7c9421da-a4b4-4c44-acfa-e1d17edb1b0e

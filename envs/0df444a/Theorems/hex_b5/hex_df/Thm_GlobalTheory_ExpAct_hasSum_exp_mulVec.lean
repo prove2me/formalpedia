@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_df.Thm_GlobalTheory_ExpAct_hasSum_exp_mulVec
 -- name    : GlobalTheory.ExpAct.hasSum_exp_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:35.833241+00:00
 -- url     : https://prove2.me/theorems/b5df7091-78c6-595a-ba03-a25456237064

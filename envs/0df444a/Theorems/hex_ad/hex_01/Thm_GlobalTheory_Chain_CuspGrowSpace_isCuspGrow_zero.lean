@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_01.Thm_GlobalTheory_Chain_CuspGrowSpace_isCuspGrow_zero
 -- name    : GlobalTheory.Chain.CuspGrowSpace.isCuspGrow_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:57.906555+00:00
 -- url     : https://prove2.me/theorems/ad012c25-399b-583b-9425-65ef11f31b27

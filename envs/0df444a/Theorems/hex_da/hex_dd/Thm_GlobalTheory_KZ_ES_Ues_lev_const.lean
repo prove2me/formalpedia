@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_dd.Thm_GlobalTheory_KZ_ES_Ues_lev_const
 -- name    : GlobalTheory.KZ.ES.Ues.lev_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:44:25.002042+00:00
 -- url     : https://prove2.me/theorems/daddb8cf-be08-5394-a9bf-e858cce16f7a

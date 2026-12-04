@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_02.Thm_GlobalTheory_TypeSum_Elliptic_mul_mem_filt
 -- name    : GlobalTheory.TypeSum.Elliptic.mul_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:21.806005+00:00
 -- url     : https://prove2.me/theorems/2e020b01-15ee-528a-94a1-432609a78d0b

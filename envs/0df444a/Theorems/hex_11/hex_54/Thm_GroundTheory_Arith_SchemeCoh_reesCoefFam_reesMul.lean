@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_54.Thm_GroundTheory_Arith_SchemeCoh_reesCoefFam_reesMul
 -- name    : GroundTheory.Arith.SchemeCoh.reesCoefFam_reesMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:08:53.427474+00:00
 -- url     : https://prove2.me/theorems/11546302-95b5-5939-8325-353b1dcaaf53

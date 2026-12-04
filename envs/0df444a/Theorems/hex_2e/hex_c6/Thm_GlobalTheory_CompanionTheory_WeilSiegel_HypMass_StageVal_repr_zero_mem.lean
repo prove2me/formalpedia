@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c6.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_StageVal_repr_zero_mem
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.StageVal.repr_zero_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:22:22.833478+00:00
 -- url     : https://prove2.me/theorems/2ec61933-fb91-5a96-b28c-ee61ee3bb086

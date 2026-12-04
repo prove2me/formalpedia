@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7b.Thm_GlobalTheory_CompanionTheory_CellVal_weil_translate_frame
 -- name    : GlobalTheory.CompanionTheory.CellVal.weil_translate_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:34.397493+00:00
 -- url     : https://prove2.me/theorems/df7b7f8b-51b5-5b28-abd2-f1471ce96fd5

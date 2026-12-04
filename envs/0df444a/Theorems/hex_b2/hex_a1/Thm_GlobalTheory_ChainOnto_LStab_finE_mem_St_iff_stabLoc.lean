@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a1.Thm_GlobalTheory_ChainOnto_LStab_finE_mem_St_iff_stabLoc
 -- name    : GlobalTheory.ChainOnto.LStab.finE_mem_St_iff_stabLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:35:42.706591+00:00
 -- url     : https://prove2.me/theorems/b2a1d246-8c84-560a-b729-4672e406b08c

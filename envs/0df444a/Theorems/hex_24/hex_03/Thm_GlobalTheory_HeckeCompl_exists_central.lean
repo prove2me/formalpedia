@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_03.Thm_GlobalTheory_HeckeCompl_exists_central
 -- name    : GlobalTheory.HeckeCompl.exists_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:12:47.209486+00:00
 -- url     : https://prove2.me/theorems/240378cc-006b-5349-a91a-1626ec29383d

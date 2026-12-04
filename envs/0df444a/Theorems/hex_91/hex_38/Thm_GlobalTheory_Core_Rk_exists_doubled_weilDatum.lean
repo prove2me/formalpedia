@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_38.Thm_GlobalTheory_Core_Rk_exists_doubled_weilDatum
 -- name    : GlobalTheory.Core.Rk.exists_doubled_weilDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:29:07.252979+00:00
 -- url     : https://prove2.me/theorems/9138e8c9-2272-59f3-b579-680e8bcc74d0

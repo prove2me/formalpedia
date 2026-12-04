@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7b.Thm_P2M_GlobalTheory_Vert_FiniteLenTwists_of_shortExact__44f255135406
 -- name    : P2M_GlobalTheory_Vert_FiniteLenTwists_of_shortExact__44f255135406
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:33:18.919848+00:00
 -- url     : https://prove2.me/theorems/207b7cfd-52a2-5130-be80-02e8c73b4943

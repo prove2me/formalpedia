@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_63.Thm_FunctorialResolution_EmbeddedResolution_isOpenImmersion_strictTransformZeroToBase
 -- name    : FunctorialResolution.EmbeddedResolution.isOpenImmersion_strictTransformZeroToBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:44:07.104696+00:00
 -- url     : https://prove2.me/theorems/0963c7b3-210f-5e13-a031-872508e1c51d

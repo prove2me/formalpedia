@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ca.Thm_GlobalTheory_HeisThetaF_exists_openAddSubgroup_psi_fin
 -- name    : GlobalTheory.HeisThetaF.exists_openAddSubgroup_psi_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:59:15.868832+00:00
 -- url     : https://prove2.me/theorems/dbca0ace-5c16-598b-bc69-e783ac68d1cd

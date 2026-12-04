@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1a.Thm_GlobalTheory_CompanionTheory_RCellInv_absA_det_neg_one
 -- name    : GlobalTheory.CompanionTheory.RCellInv.absA_det_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:30.293368+00:00
 -- url     : https://prove2.me/theorems/8d1a42a8-6805-56f7-b408-f53978102900

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_aa.Thm_GlobalTheory_T_finiteAdelicGL_induction_over_places
 -- name    : GlobalTheory.T.finiteAdelicGL_induction_over_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:38:44.923836+00:00
 -- url     : https://prove2.me/theorems/70aaf70f-4097-51e5-ba59-cca50a325d32

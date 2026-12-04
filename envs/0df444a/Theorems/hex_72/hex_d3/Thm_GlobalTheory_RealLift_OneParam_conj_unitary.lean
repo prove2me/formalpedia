@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d3.Thm_GlobalTheory_RealLift_OneParam_conj_unitary
 -- name    : GlobalTheory.RealLift.OneParam.conj_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:39:23.674685+00:00
 -- url     : https://prove2.me/theorems/72d3b10f-562d-5831-9692-aae59198d0f8

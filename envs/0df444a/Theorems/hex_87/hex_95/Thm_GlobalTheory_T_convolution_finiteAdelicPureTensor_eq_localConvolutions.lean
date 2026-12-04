@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_95.Thm_GlobalTheory_T_convolution_finiteAdelicPureTensor_eq_localConvolutions
 -- name    : GlobalTheory.T.convolution_finiteAdelicPureTensor_eq_localConvolutions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:11.684805+00:00
 -- url     : https://prove2.me/theorems/87957871-1e4b-5abd-b826-d23da074663a

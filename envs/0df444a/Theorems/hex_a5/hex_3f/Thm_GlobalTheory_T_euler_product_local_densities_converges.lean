@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3f.Thm_GlobalTheory_T_euler_product_local_densities_converges
 -- name    : GlobalTheory.T.euler_product_local_densities_converges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:29:14.122327+00:00
 -- url     : https://prove2.me/theorems/a53ff136-cc11-52ee-9b8c-18b82f1c13ce

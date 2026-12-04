@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8a.Thm_GlobalTheory_CompanionTheory_ThTot_ProductTheta_rowB_mul
 -- name    : GlobalTheory.CompanionTheory.ThTot.ProductTheta.rowB_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:22:01.607853+00:00
 -- url     : https://prove2.me/theorems/fb8afba3-7f4b-5d06-b591-7fdd38ee0fb2

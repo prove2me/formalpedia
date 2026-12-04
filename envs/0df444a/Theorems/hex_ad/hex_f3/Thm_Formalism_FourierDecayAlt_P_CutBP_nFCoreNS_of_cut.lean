@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f3.Thm_Formalism_FourierDecayAlt_P_CutBP_nFCoreNS_of_cut
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nFCoreNS_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:40:57.354792+00:00
 -- url     : https://prove2.me/theorems/adf3787b-7cf6-526c-8d97-f86ca77d765e

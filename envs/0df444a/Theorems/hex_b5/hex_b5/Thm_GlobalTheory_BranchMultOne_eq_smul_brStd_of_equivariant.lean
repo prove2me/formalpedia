@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b5.Thm_GlobalTheory_BranchMultOne_eq_smul_brStd_of_equivariant
 -- name    : GlobalTheory.BranchMultOne.eq_smul_brStd_of_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:36.028205+00:00
 -- url     : https://prove2.me/theorems/b5b51545-9328-5c8b-8275-e6dd1b522453

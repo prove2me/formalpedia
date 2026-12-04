@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_29.Thm_GlobalTheory_T_zetaFunction_transport_localFieldIso
 -- name    : GlobalTheory.T.zetaFunction_transport_localFieldIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:59:07.442928+00:00
 -- url     : https://prove2.me/theorems/c329dd2e-25df-5aa4-8c60-10163602d7e7

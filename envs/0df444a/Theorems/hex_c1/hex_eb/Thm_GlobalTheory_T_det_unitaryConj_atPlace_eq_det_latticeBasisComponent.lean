@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_eb.Thm_GlobalTheory_T_det_unitaryConj_atPlace_eq_det_latticeBasisComponent
 -- name    : GlobalTheory.T.det_unitaryConj_atPlace_eq_det_latticeBasisComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:01:39.463156+00:00
 -- url     : https://prove2.me/theorems/c1ebc2c9-0fec-5188-b01c-dcd8320ca61c

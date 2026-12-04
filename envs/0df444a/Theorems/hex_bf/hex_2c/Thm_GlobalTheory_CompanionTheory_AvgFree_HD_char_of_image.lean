@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2c.Thm_GlobalTheory_CompanionTheory_AvgFree_HD_char_of_image
 -- name    : GlobalTheory.CompanionTheory.AvgFree.HD.char_of_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:31.343717+00:00
 -- url     : https://prove2.me/theorems/bf2ca51f-4c4e-5f87-b627-aea514c0021d

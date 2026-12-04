@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_95.Thm_PositivityTheory_SiegelWeilFormula_Gen_W_unr_prod
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.W.unr_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:08:21.937326+00:00
 -- url     : https://prove2.me/theorems/d395fb0f-bab7-5174-9714-9f110b5b9495

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_af.Thm_GlobalTheory_RealLift_LieFirstPf_swapT_sumPl
 -- name    : GlobalTheory.RealLift.LieFirstPf.swapT_sumPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:06.651936+00:00
 -- url     : https://prove2.me/theorems/0eaf5cff-167c-5859-9f1e-315fa5d800c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ca.Thm_GlobalTheory_ChainOnto_LStab_exists_fg_sub
 -- name    : GlobalTheory.ChainOnto.LStab.exists_fg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:35:50.347644+00:00
 -- url     : https://prove2.me/theorems/43cad822-7a61-51b9-8470-280aa2ababb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_92.Thm_GlobalTheory_PrinFixedRep_act_eq_of_lifts
 -- name    : GlobalTheory.PrinFixedRep.act_eq_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:09:30.661061+00:00
 -- url     : https://prove2.me/theorems/45927d8a-8fe3-5d2a-93eb-f896e3038376

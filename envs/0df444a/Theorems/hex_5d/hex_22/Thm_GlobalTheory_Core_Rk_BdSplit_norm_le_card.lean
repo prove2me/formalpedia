@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_22.Thm_GlobalTheory_Core_Rk_BdSplit_norm_le_card
 -- name    : GlobalTheory.Core.Rk.BdSplit.norm_le_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:37.499478+00:00
 -- url     : https://prove2.me/theorems/5d221460-6f79-5582-9fb4-12a140fae0e7

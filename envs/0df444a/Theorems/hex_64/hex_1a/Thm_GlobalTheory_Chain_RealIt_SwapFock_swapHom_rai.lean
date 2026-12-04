@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1a.Thm_GlobalTheory_Chain_RealIt_SwapFock_swapHom_rai
 -- name    : GlobalTheory.Chain.RealIt.SwapFock.swapHom_rai
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:54.802569+00:00
 -- url     : https://prove2.me/theorems/641a814d-192f-5a71-8de1-9d2e02863cc6

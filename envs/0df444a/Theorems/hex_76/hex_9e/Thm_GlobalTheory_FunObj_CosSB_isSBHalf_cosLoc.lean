@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9e.Thm_GlobalTheory_FunObj_CosSB_isSBHalf_cosLoc
 -- name    : GlobalTheory.FunObj.CosSB.isSBHalf_cosLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:27:22.156489+00:00
 -- url     : https://prove2.me/theorems/769e5c93-1e70-57b4-abfa-4e5ec6f4f621

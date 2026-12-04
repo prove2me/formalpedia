@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2b.Thm_Formalism_L2_AlgTh_XiConnection_isQInt_conj
 -- name    : Formalism.L2.AlgTh.XiConnection.isQInt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:15:13.319024+00:00
 -- url     : https://prove2.me/theorems/b22b4c59-fcb0-5477-b3dc-e71e017cf44c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3b.Thm_GlobalTheory_PsCo_Pc3_stTr_of_range_steps
 -- name    : GlobalTheory.PsCo.Pc3.stTr_of_range_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:03.725474+00:00
 -- url     : https://prove2.me/theorems/fa3be5dc-48cb-5a7a-a520-394ef6861541

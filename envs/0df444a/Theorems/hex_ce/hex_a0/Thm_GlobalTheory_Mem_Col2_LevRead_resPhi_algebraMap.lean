@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a0.Thm_GlobalTheory_Mem_Col2_LevRead_resPhi_algebraMap
 -- name    : GlobalTheory.Mem.Col2.LevRead.resPhi_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:16.597641+00:00
 -- url     : https://prove2.me/theorems/cea0446b-38bd-5c3a-a250-b7fb0c6c2381

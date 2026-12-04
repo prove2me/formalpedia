@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fa.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_smooth_ambientBlowupSeq_center_comp
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.smooth_ambientBlowupSeq_center_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:15:33.965488+00:00
 -- url     : https://prove2.me/theorems/47fa8871-af84-57a7-b5a8-8067d1102522

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_00.Thm_GlobalTheory_SignProj_eq_zero_of_mem
 -- name    : GlobalTheory.SignProj.eq_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:18:04.45131+00:00
 -- url     : https://prove2.me/theorems/00009f70-77b6-540f-af83-630ae69437de

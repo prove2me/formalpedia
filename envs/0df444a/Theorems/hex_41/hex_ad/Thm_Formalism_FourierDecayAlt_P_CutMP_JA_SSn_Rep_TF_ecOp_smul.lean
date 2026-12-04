@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ad.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_ecOp_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.ecOp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:07:28.124627+00:00
 -- url     : https://prove2.me/theorems/41ad0f88-1640-55fa-af92-71bf9256eadc

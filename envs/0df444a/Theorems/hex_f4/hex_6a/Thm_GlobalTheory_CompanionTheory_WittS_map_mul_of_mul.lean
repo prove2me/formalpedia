@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_6a.Thm_GlobalTheory_CompanionTheory_WittS_map_mul_of_mul
 -- name    : GlobalTheory.CompanionTheory.WittS.map_mul_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:30:20.338039+00:00
 -- url     : https://prove2.me/theorems/f46a7190-3bfe-5a34-90a5-d2768289448a

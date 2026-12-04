@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0f.Thm_GlobalTheory_ArchLineAct_fst_eq_zero
 -- name    : GlobalTheory.ArchLineAct.fst_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:34:13.165643+00:00
 -- url     : https://prove2.me/theorems/f20f42fd-b090-5d86-a3fe-793d94340855

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a9.Thm_GlobalTheory_OffOp_finite_mulSupport
 -- name    : GlobalTheory.OffOp.finite_mulSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:22.415898+00:00
 -- url     : https://prove2.me/theorems/19a974b5-2ff3-509d-9535-a34cf64e310a

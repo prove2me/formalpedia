@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9d.Thm_GlobalTheory_CompanionTheory_SPartTensor_tQ_mul
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.tQ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:37.067137+00:00
 -- url     : https://prove2.me/theorems/b49df9c5-63ba-506d-83f3-c03cdd55960c

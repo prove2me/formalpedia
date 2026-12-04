@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_83.Thm_GlobalTheory_T_right_identity_statement
 -- name    : GlobalTheory.T.right_identity_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:20:32.804555+00:00
 -- url     : https://prove2.me/theorems/f983dcc4-212a-5e39-931c-d4cab6383171

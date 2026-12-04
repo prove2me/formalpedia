@@ -81,14 +81,14 @@
 {"parent": "GlobalTheory.AutMult.isIrrUnitary_rep", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsArchEquivEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AutMult.isIrrUnitary_rep", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_MemL2OfBoundedContinuousInvariant", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k3652", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_PThIndep", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsInt", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_NormNatCoprime", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_PIopIso", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism.ELL.FormalGroupQuadraticJets.hb", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntStd", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_PHfGen", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_LinkThetaStatementFamily", "via": ["statement"]}
+{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_PThIndep", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsInt", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_NormNatCoprime", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_PIopIso", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism.ELL.FormalGroupQuadraticJets.hb", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntStd", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_PHfGen", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.ISd.La_smul", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_LinkThetaStatementFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Top.GroupRetwisting.ExportG.anti", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RecExGOfRecAtG", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Top.GroupRetwisting.ExportG.anti", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ToMapSurj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Top.GroupRetwisting.ExportG.anti", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SpreadLamOfLe", "via": ["solution", "statement"]}
@@ -281,12 +281,12 @@
 {"parent": "GroundTheory.Global.FiniteSubfield.exists_liesOver_prime", "child": "GroundTheory_GlobalFields_GlobalReciprocity_NormSquare", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.FiniteSubfield.exists_liesOver_prime", "child": "GroundTheory_GlobalFields_GlobalReciprocity_PrimesAbove", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.FiniteSubfield.exists_liesOver_prime", "child": "GroundTheory_GlobalFields_CyclotomicCharacters_DegreeDecomposition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsIsSplitChartOfBasis", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ContinuousMapGL", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_ClassNumberBounds_HeckeCharacterChoice_TendstoUnderCofinite", "via": ["statement"]}
-{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_RingEquivPlaceCorrespondencePlaceUnder", "via": ["statement"]}
+{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsIsSplitChartOfBasis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ContinuousMapGL", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_ClassNumberBounds_HeckeCharacterChoice_TendstoUnderCofinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IsoPull.cFin_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_RingEquivPlaceCorrespondencePlaceUnder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKLim.AdaptedHodge.xi_unit_fil", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocCoh", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKLim.AdaptedHodge.xi_unit_fil", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemFilPIffEvPt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKLim.AdaptedHodge.xi_unit_fil", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}

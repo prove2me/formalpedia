@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_29.Thm_GlobalTheory_RealLift_OneParam_piInf_tmul
 -- name    : GlobalTheory.RealLift.OneParam.piInf_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:38:02.932241+00:00
 -- url     : https://prove2.me/theorems/26297f30-191e-5f5e-9df1-a775c6cafb27

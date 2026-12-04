@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_57.Thm_GlobalTheory_RealLift_GenLift_intw_fMap
 -- name    : GlobalTheory.RealLift.GenLift.intw_fMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:53.135025+00:00
 -- url     : https://prove2.me/theorems/8b5729d9-a0eb-5628-ae1e-136fefb1cc5b

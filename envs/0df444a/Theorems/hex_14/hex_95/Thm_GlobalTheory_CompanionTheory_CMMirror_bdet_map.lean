@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_95.Thm_GlobalTheory_CompanionTheory_CMMirror_bdet_map
 -- name    : GlobalTheory.CompanionTheory.CMMirror.bdet_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:09.155641+00:00
 -- url     : https://prove2.me/theorems/14951d37-688a-521f-be62-0f6d8a7c8bd5

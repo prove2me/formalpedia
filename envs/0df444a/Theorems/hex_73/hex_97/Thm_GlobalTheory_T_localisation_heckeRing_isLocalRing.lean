@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_97.Thm_GlobalTheory_T_localisation_heckeRing_isLocalRing
 -- name    : GlobalTheory.T.localisation_heckeRing_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:52:45.483481+00:00
 -- url     : https://prove2.me/theorems/73972e59-687a-5eca-a246-cfc88f09f535

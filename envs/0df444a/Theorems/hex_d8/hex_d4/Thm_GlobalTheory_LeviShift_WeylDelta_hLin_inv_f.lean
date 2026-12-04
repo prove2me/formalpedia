@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d4.Thm_GlobalTheory_LeviShift_WeylDelta_hLin_inv_f
 -- name    : GlobalTheory.LeviShift.WeylDelta.hLin_inv_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:44:33.661063+00:00
 -- url     : https://prove2.me/theorems/d8d418ab-a267-564d-b095-b6372b0f85c1

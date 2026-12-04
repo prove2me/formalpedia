@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4d.Thm_GlobalTheory_CompanionTheory_EisUnfold_Period_tsum_cellTerm_add_rat
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Period.tsum_cellTerm_add_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:59:14.137488+00:00
 -- url     : https://prove2.me/theorems/2f4d623e-c393-57b7-bc85-9f4047ac8f2d

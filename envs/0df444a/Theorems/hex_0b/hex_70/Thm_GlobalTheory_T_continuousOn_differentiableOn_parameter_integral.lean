@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_70.Thm_GlobalTheory_T_continuousOn_differentiableOn_parameter_integral
 -- name    : GlobalTheory.T.continuousOn_differentiableOn_parameter_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:22:38.094617+00:00
 -- url     : https://prove2.me/theorems/0b70e3d5-6515-504c-afd8-b66baff14dd0

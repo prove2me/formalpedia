@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_60.Thm_GlobalTheory_Core_Rk_DeltaTheta_continuous_sndH
 -- name    : GlobalTheory.Core.Rk.DeltaTheta.continuous_sndH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:36.131741+00:00
 -- url     : https://prove2.me/theorems/1860f442-ba6c-52b4-8e17-af9caf5300e9

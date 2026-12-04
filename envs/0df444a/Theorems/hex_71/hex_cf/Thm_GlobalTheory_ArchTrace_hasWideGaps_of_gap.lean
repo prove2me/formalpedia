@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cf.Thm_GlobalTheory_ArchTrace_hasWideGaps_of_gap
 -- name    : GlobalTheory.ArchTrace.hasWideGaps_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:40.085881+00:00
 -- url     : https://prove2.me/theorems/71cf70e7-c593-55a7-b1e4-693e81509bb4

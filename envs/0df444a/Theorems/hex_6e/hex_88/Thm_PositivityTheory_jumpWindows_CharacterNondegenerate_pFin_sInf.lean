@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_88.Thm_PositivityTheory_jumpWindows_CharacterNondegenerate_pFin_sInf
 -- name    : PositivityTheory.jumpWindows.CharacterNondegenerate.pFin_sInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:33.819786+00:00
 -- url     : https://prove2.me/theorems/6e884aba-a2a0-573d-8eb6-0e37f7d198ee

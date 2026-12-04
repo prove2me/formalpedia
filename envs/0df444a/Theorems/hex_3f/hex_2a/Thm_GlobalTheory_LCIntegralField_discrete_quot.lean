@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2a.Thm_GlobalTheory_LCIntegralField_discrete_quot
 -- name    : GlobalTheory.LCIntegralField.discrete_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:41:30.253215+00:00
 -- url     : https://prove2.me/theorems/3f2a9e8e-59b4-51c7-a243-ba1c18f100eb

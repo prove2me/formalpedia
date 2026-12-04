@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_63.Thm_GlobalTheory_Core_Rk_SphCoef_isSphCoef_rcoef
 -- name    : GlobalTheory.Core.Rk.SphCoef.isSphCoef_rcoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:57.21557+00:00
 -- url     : https://prove2.me/theorems/ff63f4f2-ce02-5560-932c-36e842ab2056

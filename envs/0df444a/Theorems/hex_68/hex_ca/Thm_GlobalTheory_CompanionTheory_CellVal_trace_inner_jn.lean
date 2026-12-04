@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ca.Thm_GlobalTheory_CompanionTheory_CellVal_trace_inner_jn
 -- name    : GlobalTheory.CompanionTheory.CellVal.trace_inner_jn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:28.237593+00:00
 -- url     : https://prove2.me/theorems/68cae22f-7606-5b81-acd8-e00e33cf708c

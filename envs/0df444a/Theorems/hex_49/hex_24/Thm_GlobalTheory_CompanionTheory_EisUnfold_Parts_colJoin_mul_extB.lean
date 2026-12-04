@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_24.Thm_GlobalTheory_CompanionTheory_EisUnfold_Parts_colJoin_mul_extB
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Parts.colJoin_mul_extB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:59:35.753502+00:00
 -- url     : https://prove2.me/theorems/49240bb6-ee89-553e-ac0a-8cd12e45822d

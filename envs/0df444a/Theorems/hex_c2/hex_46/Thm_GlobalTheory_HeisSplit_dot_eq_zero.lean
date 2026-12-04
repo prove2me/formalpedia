@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_46.Thm_GlobalTheory_HeisSplit_dot_eq_zero
 -- name    : GlobalTheory.HeisSplit.dot_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:03.539418+00:00
 -- url     : https://prove2.me/theorems/c24600d4-e952-513f-840a-65ec668091cc

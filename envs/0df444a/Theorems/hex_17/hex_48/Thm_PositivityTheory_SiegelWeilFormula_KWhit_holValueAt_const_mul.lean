@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_48.Thm_PositivityTheory_SiegelWeilFormula_KWhit_holValueAt_const_mul
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.holValueAt_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:25:22.170487+00:00
 -- url     : https://prove2.me/theorems/1748a7a7-8485-5e9e-b715-bd7705df0114

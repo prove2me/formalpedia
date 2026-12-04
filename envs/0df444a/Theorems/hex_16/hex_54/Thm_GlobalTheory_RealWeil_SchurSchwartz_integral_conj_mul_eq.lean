@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_54.Thm_GlobalTheory_RealWeil_SchurSchwartz_integral_conj_mul_eq
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.integral_conj_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:30.79117+00:00
 -- url     : https://prove2.me/theorems/1654a772-9829-58b7-9e38-5e5a5b9852be

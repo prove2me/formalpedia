@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_47.Thm_GlobalTheory_DefiniteForms_foldr_mem
 -- name    : GlobalTheory.DefiniteForms.foldr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:07.439919+00:00
 -- url     : https://prove2.me/theorems/9b47e2c4-2b98-568a-8f5e-af2a05af342d

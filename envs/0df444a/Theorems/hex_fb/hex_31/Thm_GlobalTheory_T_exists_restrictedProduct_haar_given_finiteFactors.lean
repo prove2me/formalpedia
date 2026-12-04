@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_31.Thm_GlobalTheory_T_exists_restrictedProduct_haar_given_finiteFactors
 -- name    : GlobalTheory.T.exists_restrictedProduct_haar_given_finiteFactors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:02.278589+00:00
 -- url     : https://prove2.me/theorems/fb31c3f9-eb3d-5334-aa6b-191875db2dec

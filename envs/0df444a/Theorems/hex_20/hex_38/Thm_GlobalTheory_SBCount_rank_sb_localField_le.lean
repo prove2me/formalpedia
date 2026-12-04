@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_38.Thm_GlobalTheory_SBCount_rank_sb_localField_le
 -- name    : GlobalTheory.SBCount.rank_sb_localField_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:02.57185+00:00
 -- url     : https://prove2.me/theorems/20384436-e363-5926-ba0f-4402e83289f9

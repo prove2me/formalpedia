@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e1.Thm_GlobalTheory_HeisLineTheta_at_embInf
 -- name    : GlobalTheory.HeisLineTheta.at_embInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:44:27.429234+00:00
 -- url     : https://prove2.me/theorems/95e1f72c-eef8-5910-99ad-039b186d99eb

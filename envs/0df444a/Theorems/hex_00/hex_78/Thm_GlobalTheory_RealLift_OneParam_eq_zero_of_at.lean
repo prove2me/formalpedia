@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_78.Thm_GlobalTheory_RealLift_OneParam_eq_zero_of_at
 -- name    : GlobalTheory.RealLift.OneParam.eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:35:32.42755+00:00
 -- url     : https://prove2.me/theorems/00785a4c-d13e-5409-a723-a4d5b4628f90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1d.Thm_GlobalTheory_HkIntegral_exists_ext_pair
 -- name    : GlobalTheory.HkIntegral.exists_ext_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:16.055374+00:00
 -- url     : https://prove2.me/theorems/981da857-e561-5f85-a71d-7a253dc1081d

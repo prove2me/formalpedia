@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_8f.Thm_GlobalTheory_CompanionTheory_EisUnfold_Orth_trA_smul_half
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Orth.trA_smul_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:00:06.038589+00:00
 -- url     : https://prove2.me/theorems/d98f4627-9c74-5146-a22b-506bbc807923

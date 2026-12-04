@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f4.Thm_GlobalTheory_Core_Int_Model_fam_periodInt
 -- name    : GlobalTheory.Core.Int.Model.fam_periodInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:17:32.750483+00:00
 -- url     : https://prove2.me/theorems/06f44c0a-a2dd-51ba-920a-494a96ff0778

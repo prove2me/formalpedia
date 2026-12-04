@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ff.Thm_GlobalTheory_CompanionTheory_LocHecke_locOp_mapsTo
 -- name    : GlobalTheory.CompanionTheory.LocHecke.locOp_mapsTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:01:30.85828+00:00
 -- url     : https://prove2.me/theorems/b4fff9d3-82bc-59f6-b753-10a9d1d57a72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e7.Thm_GlobalTheory_StairDepth_flat_per
 -- name    : GlobalTheory.StairDepth.flat_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:37:53.991148+00:00
 -- url     : https://prove2.me/theorems/d4e7b477-548b-564b-9046-289b3729ccf7

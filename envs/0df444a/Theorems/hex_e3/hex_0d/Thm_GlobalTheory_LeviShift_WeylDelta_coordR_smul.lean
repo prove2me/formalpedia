@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0d.Thm_GlobalTheory_LeviShift_WeylDelta_coordR_smul
 -- name    : GlobalTheory.LeviShift.WeylDelta.coordR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:42:22.87419+00:00
 -- url     : https://prove2.me/theorems/e30dd684-dff2-5207-9a94-b2a1ddbcdea3

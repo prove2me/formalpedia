@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d5.Thm_GlobalTheory_HalfSplit_kIdx_subsingleton
 -- name    : GlobalTheory.HalfSplit.kIdx_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:44:36.637502+00:00
 -- url     : https://prove2.me/theorems/aad5a856-d6aa-53cc-8f7e-b6d0b1803456

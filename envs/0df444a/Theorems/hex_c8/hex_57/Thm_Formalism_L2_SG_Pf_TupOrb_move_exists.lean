@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_57.Thm_Formalism_L2_SG_Pf_TupOrb_move_exists
 -- name    : Formalism.L2.SG.Pf.TupOrb.move_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:44.730606+00:00
 -- url     : https://prove2.me/theorems/c8571e0b-9635-5ba7-8877-8dd51b5cbce2

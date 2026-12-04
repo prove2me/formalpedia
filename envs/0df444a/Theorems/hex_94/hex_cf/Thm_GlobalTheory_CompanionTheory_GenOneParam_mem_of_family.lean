@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_cf.Thm_GlobalTheory_CompanionTheory_GenOneParam_mem_of_family
 -- name    : GlobalTheory.CompanionTheory.GenOneParam.mem_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:44:05.736484+00:00
 -- url     : https://prove2.me/theorems/94cfdbfe-ef06-5915-8754-a56971be510b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_68.Thm_GlobalTheory_OffOp_finFn_update_mul
 -- name    : GlobalTheory.OffOp.finFn_update_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:33.206947+00:00
 -- url     : https://prove2.me/theorems/056803eb-bc38-593a-9ef0-2b37710e7488

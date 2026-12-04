@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_03.Thm_GlobalTheory_WeilExGen_exists_isWeil
 -- name    : GlobalTheory.WeilExGen.exists_isWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:55.700364+00:00
 -- url     : https://prove2.me/theorems/8b03b1c2-b094-5b2c-8fa7-7a13bd91c61a

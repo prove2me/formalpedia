@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_14.Thm_GlobalTheory_LevOpFace_heckeOp_face_to_principal
 -- name    : GlobalTheory.LevOpFace.heckeOp_face_to_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:37:08.943524+00:00
 -- url     : https://prove2.me/theorems/b31402e4-9efa-5f97-b988-33919a213e9b

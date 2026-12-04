@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_81.Thm_GlobalTheory_GeoLevel_LiftChar_det_int
 -- name    : GlobalTheory.GeoLevel.LiftChar.det_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:17:47.36653+00:00
 -- url     : https://prove2.me/theorems/a481f993-d3a3-5fef-b99f-0fb90d9edb2a

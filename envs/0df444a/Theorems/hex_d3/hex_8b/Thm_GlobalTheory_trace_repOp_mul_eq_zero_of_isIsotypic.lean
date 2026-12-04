@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8b.Thm_GlobalTheory_trace_repOp_mul_eq_zero_of_isIsotypic
 -- name    : GlobalTheory.trace_repOp_mul_eq_zero_of_isIsotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:10.695615+00:00
 -- url     : https://prove2.me/theorems/d38b43a2-3ba4-555e-90ed-7e79b28f6f63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8f.Thm_GlobalTheory_RealLift_GenLift_hw_chMod_eq
 -- name    : GlobalTheory.RealLift.GenLift.hw_chMod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:36.641427+00:00
 -- url     : https://prove2.me/theorems/868fce41-49bd-58d0-9ba3-cb4f4dfaaa51

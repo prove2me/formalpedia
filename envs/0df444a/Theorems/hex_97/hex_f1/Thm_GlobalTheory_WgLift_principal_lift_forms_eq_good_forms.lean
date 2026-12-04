@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f1.Thm_GlobalTheory_WgLift_principal_lift_forms_eq_good_forms
 -- name    : GlobalTheory.WgLift.principal_lift_forms_eq_good_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:24:23.517599+00:00
 -- url     : https://prove2.me/theorems/97f187bb-03b7-57f9-b1ef-e65a04187406

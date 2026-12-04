@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5f.Thm_GlobalTheory_DefTransfer_Glob_exists_matrix
 -- name    : GlobalTheory.DefTransfer.Glob.exists_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:00.499563+00:00
 -- url     : https://prove2.me/theorems/415f4179-b64d-5a4c-8c08-60026e3577ae

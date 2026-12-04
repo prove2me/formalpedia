@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f6.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_invInf_fcrd
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.invInf_fcrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:41.769761+00:00
 -- url     : https://prove2.me/theorems/52f6fa75-1690-5591-b344-f54865947bca

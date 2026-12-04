@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_de.Thm_GlobalTheory_CompanionTheory_SplitHomeo_exists_homeomorph
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.exists_homeomorph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:40:42.21735+00:00
 -- url     : https://prove2.me/theorems/2bdef081-c315-5af3-af51-b72d944dc932

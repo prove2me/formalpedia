@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a0.Thm_GlobalTheory_ThetaGLRank_om_mem_rkSub
 -- name    : GlobalTheory.ThetaGLRank.om_mem_rkSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:40:43.661317+00:00
 -- url     : https://prove2.me/theorems/93a05feb-cb7b-5fdb-9732-1bb568428b53

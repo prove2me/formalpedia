@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_98.Thm_GlobalTheory_FrameSubst_phiA_blockSubst
 -- name    : GlobalTheory.FrameSubst.phiA_blockSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:19.977527+00:00
 -- url     : https://prove2.me/theorems/27989a6f-0bfb-57f2-b8a3-d05dcafcd0a1

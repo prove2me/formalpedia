@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0a.Thm_GroundTheory_PAdicHodge_SenTateChar_upperRamificationGroup_charTower_eq_map
 -- name    : GroundTheory.PAdicHodge.SenTateChar.upperRamificationGroup_charTower_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:30:59.008023+00:00
 -- url     : https://prove2.me/theorems/b30ad3a7-54de-5fdb-aa26-80562bc1a8df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_47.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LiftFormsMainTerm_ofReal_is
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LiftFormsMainTerm.ofReal_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:15:24.410043+00:00
 -- url     : https://prove2.me/theorems/454728f8-04d8-52e1-941d-834ea371628d

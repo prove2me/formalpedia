@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8f.Thm_GlobalTheory_FlagZ_Count_card_block
 -- name    : GlobalTheory.FlagZ.Count.card_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:19.306801+00:00
 -- url     : https://prove2.me/theorems/ee8f895d-73a9-5e72-977f-a541f04e75f1

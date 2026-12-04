@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7f.Thm_GlobalTheory_GlueMove_card_stabFix_move
 -- name    : GlobalTheory.GlueMove.card_stabFix_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:29.514012+00:00
 -- url     : https://prove2.me/theorems/b27f774d-8d6a-5eba-a132-ae952c4d131d

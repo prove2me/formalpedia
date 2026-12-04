@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e1.Thm_GlobalTheory_CartanFockDeg_om_keeps_fockDeg
 -- name    : GlobalTheory.CartanFockDeg.om_keeps_fockDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:16.607554+00:00
 -- url     : https://prove2.me/theorems/d7e10b9f-7066-5a14-ac92-16ec7e4d2ab0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f2.Thm_PositivityTheory_SiegelWeilFormula_KWhit_orb_n
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.orb_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:24:55.647863+00:00
 -- url     : https://prove2.me/theorems/e0f29a4c-cd1b-5241-b6e3-9cd0b1dbb0f0

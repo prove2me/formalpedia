@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c8.Thm_GlobalTheory_NL_LatLow_conv_van
 -- name    : GlobalTheory.NL.LatLow.conv_van
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:41:58.856788+00:00
 -- url     : https://prove2.me/theorems/2bc8c2f2-1c87-5d63-aae5-0608f7036f44

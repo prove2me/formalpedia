@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_95.Thm_GlobalTheory_CompanionTheory_WeilSiegel_NoFrame_Path_tendsto_seqE
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.NoFrame.Path.tendsto_seqE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:33:42.220354+00:00
 -- url     : https://prove2.me/theorems/d195987e-5223-5373-b6f6-e83b4ce88cb1

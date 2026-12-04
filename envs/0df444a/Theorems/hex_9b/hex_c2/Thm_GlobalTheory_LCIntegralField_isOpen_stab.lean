@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c2.Thm_GlobalTheory_LCIntegralField_isOpen_stab
 -- name    : GlobalTheory.LCIntegralField.isOpen_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:35:44.640135+00:00
 -- url     : https://prove2.me/theorems/9bc259ec-5aba-5efa-a70e-c54cf7c3f771

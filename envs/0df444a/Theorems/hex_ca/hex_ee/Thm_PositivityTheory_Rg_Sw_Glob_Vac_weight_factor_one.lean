@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ee.Thm_PositivityTheory_Rg_Sw_Glob_Vac_weight_factor_one
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.weight_factor_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:09:56.551521+00:00
 -- url     : https://prove2.me/theorems/caee9cc4-2e42-54c3-b314-5787a27d241f

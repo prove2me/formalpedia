@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_80.Thm_GlobalTheory_HeisKeepF_isThetaFunOF_heisOF
 -- name    : GlobalTheory.HeisKeepF.isThetaFunOF_heisOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:26:18.678735+00:00
 -- url     : https://prove2.me/theorems/3580b9c4-db9a-5c66-a272-fd156fc75369

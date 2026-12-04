@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f7.Thm_GlobalTheory_SplitTwistPlaces_not_nonSplitAt
 -- name    : GlobalTheory.SplitTwistPlaces.not_nonSplitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:48:02.650894+00:00
 -- url     : https://prove2.me/theorems/33f70652-f63f-5070-aac9-73a22b69950f

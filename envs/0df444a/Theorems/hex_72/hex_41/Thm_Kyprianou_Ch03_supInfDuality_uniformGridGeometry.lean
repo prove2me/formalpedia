@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_41.Thm_Kyprianou_Ch03_supInfDuality_uniformGridGeometry
 -- name    : Kyprianou.Ch03.supInfDuality_uniformGridGeometry
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T11:02:16.572846+00:00
 -- url     : https://prove2.me/theorems/72412414-5c16-4fee-a6e5-770dfff2cdab

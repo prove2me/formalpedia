@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3a.Thm_P2M_FunctorialResolution_EmbeddedResolution_subscheme__comap___comp_eq_of_blowup_lifts_affine_9411165ad318
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_subscheme__comap___comp_eq_of_blowup_lifts_affine_9411165ad318
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:27:11.170084+00:00
 -- url     : https://prove2.me/theorems/853a7e8c-d95d-5a19-8987-bd6cfbd5ac12

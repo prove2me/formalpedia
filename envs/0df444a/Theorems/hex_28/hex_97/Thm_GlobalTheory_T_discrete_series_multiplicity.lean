@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_97.Thm_GlobalTheory_T_discrete_series_multiplicity
 -- name    : GlobalTheory.T.discrete_series_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:54.783306+00:00
 -- url     : https://prove2.me/theorems/2897e5e7-151e-5fea-968a-68d5903e3bf2

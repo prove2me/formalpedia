@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b0.Thm_GlobalTheory_SignProj_neg_eq_neg_one_iff
 -- name    : GlobalTheory.SignProj.neg_eq_neg_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:18:03.577573+00:00
 -- url     : https://prove2.me/theorems/67b08b07-c88f-5c8a-b4c0-ea771cd7f723

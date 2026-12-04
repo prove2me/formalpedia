@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d9.Thm_PositivityTheory_jumpWindows_whittaker_factorization_places
 -- name    : PositivityTheory.jumpWindows.whittaker_factorization_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:21:38.237523+00:00
 -- url     : https://prove2.me/theorems/b1d9a9be-ba22-5c25-963a-4d92891af577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_73.Thm_GlobalTheory_CompanionTheory_EisUnfold_Orth_chi_add
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Orth.chi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:00:37.024478+00:00
 -- url     : https://prove2.me/theorems/3073a209-c50d-50f9-86cd-e5506eedbec1

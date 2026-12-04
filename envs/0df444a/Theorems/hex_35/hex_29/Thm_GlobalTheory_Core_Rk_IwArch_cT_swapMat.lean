@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_29.Thm_GlobalTheory_Core_Rk_IwArch_cT_swapMat
 -- name    : GlobalTheory.Core.Rk.IwArch.cT_swapMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:59.123478+00:00
 -- url     : https://prove2.me/theorems/35299c4b-885b-5b93-8acc-5144964cf114

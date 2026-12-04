@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a4.Thm_GlobalTheory_T_stepPoint_mul_periodUnipotent_GL_measurePreserving
 -- name    : GlobalTheory.T.stepPoint_mul_periodUnipotent_GL_measurePreserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:56:13.608437+00:00
 -- url     : https://prove2.me/theorems/d4a4520c-7807-5938-a65d-2db41fe2eecc

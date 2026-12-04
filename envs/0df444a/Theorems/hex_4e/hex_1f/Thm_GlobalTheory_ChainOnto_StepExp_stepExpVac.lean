@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1f.Thm_GlobalTheory_ChainOnto_StepExp_stepExpVac
 -- name    : GlobalTheory.ChainOnto.StepExp.stepExpVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:45.776927+00:00
 -- url     : https://prove2.me/theorems/4e1f49ee-bfdf-526a-8423-b4d34f096099

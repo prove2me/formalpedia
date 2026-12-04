@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_94.Thm_GlobalTheory_GKPort_Closure_exists_kIso_ne_bot
 -- name    : GlobalTheory.GKPort.Closure.exists_kIso_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:40.262047+00:00
 -- url     : https://prove2.me/theorems/829490d7-f05e-5e19-97cd-653ebd301b17

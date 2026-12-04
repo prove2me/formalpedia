@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ae.Thm_GlobalTheory_PartDims_isOpen_stab
 -- name    : GlobalTheory.PartDims.isOpen_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:15:37.412181+00:00
 -- url     : https://prove2.me/theorems/f9aeeb66-a4c4-53a5-83f5-b59b5e04ea24

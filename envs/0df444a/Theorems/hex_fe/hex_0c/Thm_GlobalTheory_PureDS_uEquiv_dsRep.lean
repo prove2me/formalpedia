@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0c.Thm_GlobalTheory_PureDS_uEquiv_dsRep
 -- name    : GlobalTheory.PureDS.uEquiv_dsRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:15:00.135623+00:00
 -- url     : https://prove2.me/theorems/fe0c63d5-81c1-5e2b-a6d7-73282e68cb05

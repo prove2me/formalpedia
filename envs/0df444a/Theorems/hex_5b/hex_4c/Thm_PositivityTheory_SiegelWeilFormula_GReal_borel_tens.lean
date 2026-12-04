@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4c.Thm_PositivityTheory_SiegelWeilFormula_GReal_borel_tens
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.borel_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:25:59.398707+00:00
 -- url     : https://prove2.me/theorems/5b4c0c01-5ffd-5099-8e2f-ff6a5f3d12a7

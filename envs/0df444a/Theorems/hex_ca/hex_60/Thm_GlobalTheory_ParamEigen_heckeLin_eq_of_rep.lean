@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_60.Thm_GlobalTheory_ParamEigen_heckeLin_eq_of_rep
 -- name    : GlobalTheory.ParamEigen.heckeLin_eq_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:22.437724+00:00
 -- url     : https://prove2.me/theorems/ca6090ab-13c2-5ca2-8a02-f0964d87739f

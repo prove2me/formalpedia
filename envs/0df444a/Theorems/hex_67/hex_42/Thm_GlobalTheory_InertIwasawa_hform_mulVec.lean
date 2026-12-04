@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_42.Thm_GlobalTheory_InertIwasawa_hform_mulVec
 -- name    : GlobalTheory.InertIwasawa.hform_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:26.117996+00:00
 -- url     : https://prove2.me/theorems/674298ba-5bd1-5a9f-97ce-c43e602f8a07

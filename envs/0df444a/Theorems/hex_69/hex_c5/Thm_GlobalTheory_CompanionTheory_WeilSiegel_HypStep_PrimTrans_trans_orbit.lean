@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c5.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_PrimTrans_trans_orbit
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.PrimTrans.trans_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:06:09.987735+00:00
 -- url     : https://prove2.me/theorems/69c577c7-0866-5b49-9725-3e9881f06534

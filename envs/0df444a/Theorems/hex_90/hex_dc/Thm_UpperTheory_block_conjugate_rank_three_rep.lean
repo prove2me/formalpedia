@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_dc.Thm_UpperTheory_block_conjugate_rank_three_rep
 -- name    : UpperTheory.block_conjugate_rank_three_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:45.261482+00:00
 -- url     : https://prove2.me/theorems/90dc06e8-c95a-587b-a66f-160411646ee2

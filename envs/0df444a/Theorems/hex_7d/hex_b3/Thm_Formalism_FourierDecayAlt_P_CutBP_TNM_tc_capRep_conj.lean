@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b3.Thm_Formalism_FourierDecayAlt_P_CutBP_TNM_tc_capRep_conj
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TNM.tc_capRep_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:53:32.515605+00:00
 -- url     : https://prove2.me/theorems/7db3e66d-12ac-56da-904e-99d8faf61043

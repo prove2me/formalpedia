@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1c.Thm_GlobalTheory_CompanionTheory_EisUnfold_Parts_representation_matrix_block_form
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Parts.representation_matrix_block_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:00:43.686546+00:00
 -- url     : https://prove2.me/theorems/921c848f-da21-5dea-8b96-cbc51764d069

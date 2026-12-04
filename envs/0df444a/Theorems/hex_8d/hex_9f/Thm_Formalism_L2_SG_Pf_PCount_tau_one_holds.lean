@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_9f.Thm_Formalism_L2_SG_Pf_PCount_tau_one_holds
 -- name    : Formalism.L2.SG.Pf.PCount.tau_one_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:49:55.04924+00:00
 -- url     : https://prove2.me/theorems/8d9fc29a-9924-5b9a-b082-7be1b3579394

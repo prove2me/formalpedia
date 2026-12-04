@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_95.Thm_GlobalTheory_PsCo_Pc3_sum_inner_integral_eq
 -- name    : GlobalTheory.PsCo.Pc3.sum_inner_integral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:15.845461+00:00
 -- url     : https://prove2.me/theorems/9c956a38-bd9c-568d-ac49-db89a62e2948

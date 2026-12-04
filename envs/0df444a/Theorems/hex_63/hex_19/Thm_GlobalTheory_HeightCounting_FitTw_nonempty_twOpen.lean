@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_19.Thm_GlobalTheory_HeightCounting_FitTw_nonempty_twOpen
 -- name    : GlobalTheory.HeightCounting.FitTw.nonempty_twOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:10:36.212615+00:00
 -- url     : https://prove2.me/theorems/63195f27-cfcd-599c-b2ee-a82f585a5c78

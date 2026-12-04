@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9f.Thm_PositivityTheory_SiegelWeilFormula_KAway_eInf_mul_finOne
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.eInf_mul_finOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:22:00.904315+00:00
 -- url     : https://prove2.me/theorems/f59fcbf5-2b03-5740-ae43-bd6c9f2e15d0

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.energy_ge_of_mapsTo_ball_of_boundary_mem_of_not_subset
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-04T15:21:55.486602+00:00
 -- url     : https://prove2.me/submissions/2735eb55-ed41-4949-b3cf-082aef258666
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_f9.hex_2a.Thm_FiniteEnergyPlane_energy_ge_of_mapsTo_ball_of_boundary_mem_submodule

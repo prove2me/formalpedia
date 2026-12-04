@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ba.Thm_GlobalTheory_HL_MassGlue_mass_le
 -- name    : GlobalTheory.HL.MassGlue.mass_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:58:44.04665+00:00
 -- url     : https://prove2.me/theorems/0dba32ce-8925-4073-b968-3d8b1642b6b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0f.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_pow_dvd_of_norm
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.pow_dvd_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:21.915664+00:00
 -- url     : https://prove2.me/theorems/b20f6c2d-dca0-5ad9-8b36-bf5c204fdbd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ff.Thm_GlobalTheory_T_admissible_cocycles_card_le_sum_dims
 -- name    : GlobalTheory.T.admissible_cocycles_card_le_sum_dims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:16:53.121259+00:00
 -- url     : https://prove2.me/theorems/feff3b22-6913-5306-9bfe-ed97e28595ee

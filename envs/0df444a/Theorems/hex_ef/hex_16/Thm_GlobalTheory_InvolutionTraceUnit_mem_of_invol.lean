@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_16.Thm_GlobalTheory_InvolutionTraceUnit_mem_of_invol
 -- name    : GlobalTheory.InvolutionTraceUnit.mem_of_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:40.411543+00:00
 -- url     : https://prove2.me/theorems/ef16b12f-6846-5859-bbcc-68172bc32a53

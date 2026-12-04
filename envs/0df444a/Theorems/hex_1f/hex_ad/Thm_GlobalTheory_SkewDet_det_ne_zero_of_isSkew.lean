@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ad.Thm_GlobalTheory_SkewDet_det_ne_zero_of_isSkew
 -- name    : GlobalTheory.SkewDet.det_ne_zero_of_isSkew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:44:06.055857+00:00
 -- url     : https://prove2.me/theorems/1fade867-15f0-5227-9ebd-21ef5c57c55e

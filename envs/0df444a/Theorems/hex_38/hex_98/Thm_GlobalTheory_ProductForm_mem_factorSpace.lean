@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_98.Thm_GlobalTheory_ProductForm_mem_factorSpace
 -- name    : GlobalTheory.ProductForm.mem_factorSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:42.424511+00:00
 -- url     : https://prove2.me/theorems/38987fe8-8e55-5c75-b040-fe2de6606a0d

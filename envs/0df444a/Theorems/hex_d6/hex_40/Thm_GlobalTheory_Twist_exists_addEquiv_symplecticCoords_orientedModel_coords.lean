@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_40.Thm_GlobalTheory_Twist_exists_addEquiv_symplecticCoords_orientedModel_coords
 -- name    : GlobalTheory.Twist.exists_addEquiv_symplecticCoords_orientedModel.coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:08.658985+00:00
 -- url     : https://prove2.me/theorems/d640a37c-9c2e-5600-abf6-03aad3b5952f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_Formalism_L2_KerInert_IntTens_tensFact_of
 -- name    : Formalism.L2.KerInert.IntTens.tensFact_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:38:49.828223+00:00
 -- url     : https://prove2.me/theorems/00713fb8-cfc6-5905-a12b-f65001ec6163

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3d.Thm_GlobalTheory_Core_Rk_IP_Cartan_commute_of_mem_Kmax
 -- name    : GlobalTheory.Core.Rk.IP.Cartan.commute_of_mem_Kmax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:06.730847+00:00
 -- url     : https://prove2.me/theorems/683d6650-f77b-5e04-a2a8-1bb79c424c4c

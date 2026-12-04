@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c0.Thm_GlobalTheory_GamLoss_f_le_bigN
 -- name    : GlobalTheory.GamLoss.f_le_bigN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:37.1018+00:00
 -- url     : https://prove2.me/theorems/fbc04e71-a700-5fc1-89ae-fcf484d9063c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_42.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_Asm_sp_congr
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.PRhoCut.Asm.sp_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:13.201768+00:00
 -- url     : https://prove2.me/theorems/41421ef6-5693-5602-b9df-478692899eb0

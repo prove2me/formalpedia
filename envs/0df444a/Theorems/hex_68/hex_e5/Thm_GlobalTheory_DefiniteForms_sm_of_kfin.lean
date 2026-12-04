@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e5.Thm_GlobalTheory_DefiniteForms_sm_of_kfin
 -- name    : GlobalTheory.DefiniteForms.sm_of_kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:09.608293+00:00
 -- url     : https://prove2.me/theorems/68e5af43-f8e2-5cbd-8444-2563c0a93ca8

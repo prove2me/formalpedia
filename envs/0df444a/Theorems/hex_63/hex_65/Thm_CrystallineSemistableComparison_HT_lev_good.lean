@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_65.Thm_CrystallineSemistableComparison_HT_lev_good
 -- name    : CrystallineSemistableComparison.HT.lev_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:59:47.644056+00:00
 -- url     : https://prove2.me/theorems/6365ef4e-5d30-56d1-9366-ca1bd061268b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d6.Thm_GlobalTheory_CompanionTheory_ThTot_EucT_dual_mem
 -- name    : GlobalTheory.CompanionTheory.ThTot.EucT.dual_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:20:16.283301+00:00
 -- url     : https://prove2.me/theorems/20d69d4c-a50f-5c07-a66a-b66e242d4fee

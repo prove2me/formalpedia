@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_79.Thm_GlobalTheory_ParamMatch_tauE_inj
 -- name    : GlobalTheory.ParamMatch.tauE_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:13:34.157717+00:00
 -- url     : https://prove2.me/theorems/1279f85a-ef4e-5761-bd6e-bc742e8c7aed

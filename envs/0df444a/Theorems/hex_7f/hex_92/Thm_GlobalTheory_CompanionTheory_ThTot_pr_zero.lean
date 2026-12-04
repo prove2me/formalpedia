@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_92.Thm_GlobalTheory_CompanionTheory_ThTot_pr_zero
 -- name    : GlobalTheory.CompanionTheory.ThTot.pr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:20:05.522146+00:00
 -- url     : https://prove2.me/theorems/7f923fe3-19e2-528b-8ca6-951d98cbffab

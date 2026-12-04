@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ab.Thm_GlobalTheory_NL_LatFil_single_mem_iff
 -- name    : GlobalTheory.NL.LatFil.single_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:35.8333+00:00
 -- url     : https://prove2.me/theorems/91ab3a51-0454-5ee1-adda-119d4603d1ac

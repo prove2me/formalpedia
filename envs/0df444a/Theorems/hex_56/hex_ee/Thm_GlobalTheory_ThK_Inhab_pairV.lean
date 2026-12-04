@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ee.Thm_GlobalTheory_ThK_Inhab_pairV
 -- name    : GlobalTheory.ThK.Inhab.pairV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:03:17.928827+00:00
 -- url     : https://prove2.me/theorems/56ee5505-39a8-5360-b1fd-85997b88f683

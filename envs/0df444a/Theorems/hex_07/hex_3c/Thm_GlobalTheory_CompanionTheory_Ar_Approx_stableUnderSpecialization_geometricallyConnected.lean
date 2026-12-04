@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_Approx_stableUnderSpecialization_geometricallyConnected
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.stableUnderSpecialization_geometricallyConnected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:09:58.782231+00:00
 -- url     : https://prove2.me/theorems/073cc234-d8a1-53ef-a9ff-f506f5eb4a51

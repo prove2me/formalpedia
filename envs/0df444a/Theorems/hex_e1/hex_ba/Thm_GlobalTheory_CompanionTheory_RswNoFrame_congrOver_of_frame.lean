@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ba.Thm_GlobalTheory_CompanionTheory_RswNoFrame_congrOver_of_frame
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.congrOver_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:31:50.699993+00:00
 -- url     : https://prove2.me/theorems/e1ba2dcb-5861-597d-a821-eddafcd68553

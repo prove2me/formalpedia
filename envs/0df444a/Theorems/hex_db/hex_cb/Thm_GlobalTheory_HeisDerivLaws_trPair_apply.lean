@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cb.Thm_GlobalTheory_HeisDerivLaws_trPair_apply
 -- name    : GlobalTheory.HeisDerivLaws.trPair_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:52.648353+00:00
 -- url     : https://prove2.me/theorems/dbcb1f2f-820a-5f59-8c2f-aa70a5c0d3a8

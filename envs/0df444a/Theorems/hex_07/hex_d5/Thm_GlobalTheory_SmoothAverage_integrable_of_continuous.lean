@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d5.Thm_GlobalTheory_SmoothAverage_integrable_of_continuous
 -- name    : GlobalTheory.SmoothAverage.integrable_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:12.363013+00:00
 -- url     : https://prove2.me/theorems/07d5b7fb-b588-533b-bdea-5c0f94e65961

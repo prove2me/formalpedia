@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d8.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__admissibleCoefficientsAnalytic_a9a58b51390e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__admissibleCoefficientsAnalytic_a9a58b51390e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:07:00.496192+00:00
 -- url     : https://prove2.me/theorems/6cd80489-b6bb-52da-87a5-06bbf0033fa1

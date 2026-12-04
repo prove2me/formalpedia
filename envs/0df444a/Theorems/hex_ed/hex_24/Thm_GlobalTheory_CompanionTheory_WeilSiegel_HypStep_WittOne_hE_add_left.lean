@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_24.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_WittOne_hE_add_left
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.WittOne.hE_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:23:41.054379+00:00
 -- url     : https://prove2.me/theorems/ed247506-c1d3-57da-9611-d39221a0c470

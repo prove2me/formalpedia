@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a5.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_Split_pi_split
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.Split.pi_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:01.5754+00:00
 -- url     : https://prove2.me/theorems/75a5df1b-2bb7-5aff-9ba1-d6ce2b33bd3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_23.Thm_Formalism_L2_KerInert_phi_norm_inert_prime
 -- name    : Formalism.L2.KerInert.phi_norm_inert_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:44:33.676741+00:00
 -- url     : https://prove2.me/theorems/83234322-d1b5-579b-94ce-bcb5eec3d977

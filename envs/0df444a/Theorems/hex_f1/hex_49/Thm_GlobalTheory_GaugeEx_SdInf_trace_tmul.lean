@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_49.Thm_GlobalTheory_GaugeEx_SdInf_trace_tmul
 -- name    : GlobalTheory.GaugeEx.SdInf.trace_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:32:09.408025+00:00
 -- url     : https://prove2.me/theorems/f14977f9-b159-5271-8bff-203fcd61e96d

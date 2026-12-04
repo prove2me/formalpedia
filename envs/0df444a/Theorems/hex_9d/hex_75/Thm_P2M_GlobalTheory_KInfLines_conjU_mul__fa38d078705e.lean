@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_75.Thm_P2M_GlobalTheory_KInfLines_conjU_mul__fa38d078705e
 -- name    : P2M_GlobalTheory_KInfLines_conjU_mul__fa38d078705e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:50.661419+00:00
 -- url     : https://prove2.me/theorems/9d752e34-a09a-52f9-94ef-7f87506ee2e1

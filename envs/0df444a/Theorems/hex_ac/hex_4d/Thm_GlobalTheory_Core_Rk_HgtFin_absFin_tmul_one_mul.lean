@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4d.Thm_GlobalTheory_Core_Rk_HgtFin_absFin_tmul_one_mul
 -- name    : GlobalTheory.Core.Rk.HgtFin.absFin_tmul_one_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:30:56.994034+00:00
 -- url     : https://prove2.me/theorems/ac4d238e-edf8-55c6-a87c-856b304ee0cf

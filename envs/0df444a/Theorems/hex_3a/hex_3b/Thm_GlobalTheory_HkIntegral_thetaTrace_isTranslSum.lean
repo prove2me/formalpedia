@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3b.Thm_GlobalTheory_HkIntegral_thetaTrace_isTranslSum
 -- name    : GlobalTheory.HkIntegral.thetaTrace_isTranslSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:48.523957+00:00
 -- url     : https://prove2.me/theorems/3a3b8fd1-df9d-5368-b3a0-8f7503798c9e

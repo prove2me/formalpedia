@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_54.Thm_PositivityTheory_Rg_Rsw_L_LGenK_infPart_eq
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.infPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:34.309709+00:00
 -- url     : https://prove2.me/theorems/0654f36c-0b93-5923-b7e4-8be711fb3e80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_73.Thm_Formalism_L2_GenusGluing_Gen_genusToPoint_holds
 -- name    : Formalism.L2.GenusGluing.Gen.genusToPoint_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:22:02.181022+00:00
 -- url     : https://prove2.me/theorems/2d7315dc-b91e-5cbe-81c3-020905d8af43

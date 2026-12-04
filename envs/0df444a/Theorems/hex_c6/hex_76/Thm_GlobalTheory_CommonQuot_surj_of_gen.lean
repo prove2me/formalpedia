@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_76.Thm_GlobalTheory_CommonQuot_surj_of_gen
 -- name    : GlobalTheory.CommonQuot.surj_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:43:46.464839+00:00
 -- url     : https://prove2.me/theorems/c67614ff-4070-5c2d-9524-8ec19c752693

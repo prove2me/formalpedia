@@ -67097,9 +67097,9 @@
 {"parent": "AesGcmAllKenc256.Stage2Seg.out_v20_e256", "child": "AesGcmDebianAll_Spec", "via": ["solution", "statement"]}
 {"parent": "AesGcmAllKenc256.Stage2Seg.out_v20_e256", "child": "Kd256B001", "via": ["statement"]}
 {"parent": "AesGcmAllKenc256.Stage2Seg.out_v20_e256", "child": "Arm64_ISA_Semantics", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.plane_strong_approx_holds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.T.plane_strong_approx_holds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHoldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.plane_strong_approx_holds", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.plane_strong_approx_holds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.plane_strong_approx_holds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHoldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.plane_strong_approx_holds", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["solution", "statement"]}
 {"parent": "UnitaryProducts.Corrector.summable_centerEvenCoeff", "child": "UnitaryProducts_Corrector_PartialFractions", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k4058", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k1005", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -75836,18 +75836,18 @@
 {"parent": "GlobalTheory.CompanionTheory.EdgeProduct.etCup", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SecPairApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.EdgeProduct.etCup", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_FirstChernCompatibleSystem", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k2520", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportClosureRegularTraceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionIsotropicSplitAllPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportProductOverPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StrongApproxClosureMulStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CmExtensionImaginaryGeneratorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlanePropOfAllStrongApproxStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneApproxOfQuaternionApproxStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ClosureConjugationInvariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosureStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportClosureRegularTraceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionIsotropicSplitAllPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportProductOverPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StrongApproxClosureMulStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CmExtensionImaginaryGeneratorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlanePropOfAllStrongApproxStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneApproxOfQuaternionApproxStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ClosureConjugationInvariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.PlaneSA.plane", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosureStatement", "via": ["solution", "statement"]}
 {"parent": "GMCPBandit.Regret.whole_sample_score_bound", "child": "GMCPBandit_Regret_Algorithm", "via": ["solution", "statement"]}
 {"parent": "GMCPBandit.Regret.whole_sample_score_bound", "child": "GMCPBandit_Regret_Model", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleTrace.PrimSplit_of", "child": "Development_EtaleCohomology_EtaleTrace_TwZeroPfSplit", "via": ["solution", "statement"]}

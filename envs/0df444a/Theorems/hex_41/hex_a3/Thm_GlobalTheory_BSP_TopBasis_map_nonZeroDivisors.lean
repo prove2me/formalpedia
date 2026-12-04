@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a3.Thm_GlobalTheory_BSP_TopBasis_map_nonZeroDivisors
 -- name    : GlobalTheory.BSP.TopBasis.map_nonZeroDivisors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:45.900637+00:00
 -- url     : https://prove2.me/theorems/41a3f624-6518-511f-aceb-3e13dcf33c37

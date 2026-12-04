@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_28.Thm_Formalism_L2_SG_Pf_Coef_last_row
 -- name    : Formalism.L2.SG.Pf.Coef.last_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:17:01.341504+00:00
 -- url     : https://prove2.me/theorems/8228a754-b302-556c-9037-276b61df2c34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_df.Thm_Formalism_L2_KerInert_RepComb_lamK_eq
 -- name    : Formalism.L2.KerInert.RepComb.lamK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:14:15.502491+00:00
 -- url     : https://prove2.me/theorems/a7df6df9-f5b8-5a26-ae79-d49164345b83

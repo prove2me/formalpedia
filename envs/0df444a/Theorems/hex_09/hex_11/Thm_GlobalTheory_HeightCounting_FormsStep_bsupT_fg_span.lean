@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_11.Thm_GlobalTheory_HeightCounting_FormsStep_bsupT_fg_span
 -- name    : GlobalTheory.HeightCounting.FormsStep.bsupT_fg_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:20:19.218894+00:00
 -- url     : https://prove2.me/theorems/09119393-e456-54d3-98d0-30d65b60dbc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bb.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_measurable_zp
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.measurable_zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:33:14.462917+00:00
 -- url     : https://prove2.me/theorems/4ebbff8a-c531-578b-abdd-39ba1f3b0277

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_45.Thm_GlobalTheory_RealWeil_SchurSchwartz_coe_trS
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.coe_trS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:56.674488+00:00
 -- url     : https://prove2.me/theorems/3e45db41-1393-59da-ab3d-c071f28f8456

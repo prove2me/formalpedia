@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ac.Thm_GlobalTheory_HeckePointLawRing_zeroAt_scaleAt
 -- name    : GlobalTheory.HeckePointLawRing.zeroAt_scaleAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:48.669929+00:00
 -- url     : https://prove2.me/theorems/78acf2c5-6b97-5589-b297-8b3eae821e7d

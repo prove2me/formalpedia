@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_54.Thm_PositivityTheory_Rg_Sw_Glob_PlaceFactsH_nb_mul_comm
 -- name    : PositivityTheory.Rg.Sw.Glob.PlaceFactsH.nb_mul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:57:50.837503+00:00
 -- url     : https://prove2.me/theorems/0a540046-e216-5000-9141-1c9b16862cce

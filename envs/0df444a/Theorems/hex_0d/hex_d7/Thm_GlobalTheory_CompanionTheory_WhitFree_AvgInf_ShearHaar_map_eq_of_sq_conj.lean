@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d7.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_ShearHaar_map_eq_of_sq_conj
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.ShearHaar.map_eq_of_sq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:10:17.77507+00:00
 -- url     : https://prove2.me/theorems/0dd716d0-2e6c-588e-842b-b4ee7a7fc396

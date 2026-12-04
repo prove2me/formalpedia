@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_42.Thm_GlobalTheory_KernelAlg_coefIn_dict
 -- name    : GlobalTheory.KernelAlg.coefIn_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:34:48.344015+00:00
 -- url     : https://prove2.me/theorems/0f4279a4-15d9-5eb1-b792-90a4bb5611bf

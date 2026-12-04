@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3e.Thm_GlobalTheory_BrRat_exists_map_eq
 -- name    : GlobalTheory.BrRat.exists_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:35:51.864893+00:00
 -- url     : https://prove2.me/theorems/973eafea-d830-5e8d-b405-170188ac9241

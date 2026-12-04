@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_46.Thm_GlobalTheory_RealPlaceCentraliser_plusUnits_gen
 -- name    : GlobalTheory.RealPlaceCentraliser.plusUnits_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:40.660553+00:00
 -- url     : https://prove2.me/theorems/e24612d1-e4cf-5a97-ba2e-d4f49408ce32

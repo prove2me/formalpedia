@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_46.Thm_PositivityTheory_Rg_Rsw_L_LGoodEv_ae_ext
 -- name    : PositivityTheory.Rg.Rsw.L.LGoodEv.ae_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:39.979632+00:00
 -- url     : https://prove2.me/theorems/98467ad4-8d18-59b1-b244-ad099376f5f3

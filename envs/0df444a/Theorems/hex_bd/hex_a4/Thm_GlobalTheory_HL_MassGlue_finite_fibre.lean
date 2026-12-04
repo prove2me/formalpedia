@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a4.Thm_GlobalTheory_HL_MassGlue_finite_fibre
 -- name    : GlobalTheory.HL.MassGlue.finite_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:55:54.959224+00:00
 -- url     : https://prove2.me/theorems/bda4d264-792b-40f0-a2f8-a7d7c6648bfb

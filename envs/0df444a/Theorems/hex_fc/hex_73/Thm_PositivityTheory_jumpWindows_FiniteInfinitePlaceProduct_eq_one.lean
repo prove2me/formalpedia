@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_73.Thm_PositivityTheory_jumpWindows_FiniteInfinitePlaceProduct_eq_one
 -- name    : PositivityTheory.jumpWindows.FiniteInfinitePlaceProduct.eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:19:42.87925+00:00
 -- url     : https://prove2.me/theorems/fc73d27e-e5b0-5f37-99cb-ec7a352909c9

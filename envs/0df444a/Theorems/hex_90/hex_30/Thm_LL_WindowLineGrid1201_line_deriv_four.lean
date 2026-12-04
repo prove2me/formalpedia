@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_30.Thm_LL_WindowLineGrid1201_line_deriv_four
 -- name    : LL_WindowLineGrid1201.line_deriv_four
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T05:55:22.613157+00:00
 -- url     : https://prove2.me/theorems/903071e3-66d9-5b4e-9f5f-df7a50f4fbe2

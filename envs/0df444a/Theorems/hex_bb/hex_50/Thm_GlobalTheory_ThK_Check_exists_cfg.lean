@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_50.Thm_GlobalTheory_ThK_Check_exists_cfg
 -- name    : GlobalTheory.ThK.Check.exists_cfg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:52:19.774241+00:00
 -- url     : https://prove2.me/theorems/bb50dbc6-3530-52d4-aaf6-561904c5f0f4

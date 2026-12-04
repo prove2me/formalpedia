@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_65.Thm_GlobalTheory_CompanionTheory_HeckeJacquet_coe_diagPow_inv
 -- name    : GlobalTheory.CompanionTheory.HeckeJacquet.coe_diagPow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:11:57.600217+00:00
 -- url     : https://prove2.me/theorems/cd65e829-707b-5e3c-a370-7209a46c09df

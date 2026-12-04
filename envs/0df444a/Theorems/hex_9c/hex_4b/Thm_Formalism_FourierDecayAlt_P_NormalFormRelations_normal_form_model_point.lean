@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4b.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_normal_form_model_point
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.normal_form_model_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:09:50.134554+00:00
 -- url     : https://prove2.me/theorems/9c4b2960-afae-5520-9ee9-1bea42038b13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_27.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_ShearHaar_coordHerm_map_shear
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.ShearHaar.coordHerm_map_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:09:45.110137+00:00
 -- url     : https://prove2.me/theorems/722784f3-baf4-537b-8ac5-d0fed8a246b1

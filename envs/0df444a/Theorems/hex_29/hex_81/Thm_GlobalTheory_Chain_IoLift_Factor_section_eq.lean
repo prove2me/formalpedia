@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_81.Thm_GlobalTheory_Chain_IoLift_Factor_section_eq
 -- name    : GlobalTheory.Chain.IoLift.Factor.section_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:06.984394+00:00
 -- url     : https://prove2.me/theorems/29811c95-945a-5b5c-bef5-f56ce0b56340

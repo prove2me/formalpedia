@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ff.Thm_Formalism_L2_KerInert_K1_cc_inParam
 -- name    : Formalism.L2.KerInert.K1.cc_inParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:41:55.649371+00:00
 -- url     : https://prove2.me/theorems/ccfff856-d889-5e1c-bf49-b449c25dbf7d

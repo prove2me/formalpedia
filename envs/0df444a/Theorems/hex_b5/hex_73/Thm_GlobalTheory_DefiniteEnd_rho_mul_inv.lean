@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_73.Thm_GlobalTheory_DefiniteEnd_rho_mul_inv
 -- name    : GlobalTheory.DefiniteEnd.rho_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:12.340404+00:00
 -- url     : https://prove2.me/theorems/b5739942-e504-5bcc-83ba-558ff8a6ed12

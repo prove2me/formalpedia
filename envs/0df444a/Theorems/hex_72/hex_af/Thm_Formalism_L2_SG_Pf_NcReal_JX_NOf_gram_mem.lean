@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_af.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_gram_mem
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.gram_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:59:57.871351+00:00
 -- url     : https://prove2.me/theorems/72af5e5d-d2de-57fc-b2a6-7d2f63178b99

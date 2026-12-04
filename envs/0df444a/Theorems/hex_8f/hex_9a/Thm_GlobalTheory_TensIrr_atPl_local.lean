@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9a.Thm_GlobalTheory_TensIrr_atPl_local
 -- name    : GlobalTheory.TensIrr.atPl_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:05.650483+00:00
 -- url     : https://prove2.me/theorems/8f9a4492-7767-5cfc-b0a6-9c677ec04f4d

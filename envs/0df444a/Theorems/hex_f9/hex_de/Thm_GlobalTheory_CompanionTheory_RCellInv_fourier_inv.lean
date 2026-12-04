@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_de.Thm_GlobalTheory_CompanionTheory_RCellInv_fourier_inv
 -- name    : GlobalTheory.CompanionTheory.RCellInv.fourier_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:50.179675+00:00
 -- url     : https://prove2.me/theorems/f9de350c-3f4d-5271-8689-e80f9649437b

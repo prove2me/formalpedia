@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ea.Thm_GlobalTheory_T_hermitianFrames_defectOrder_share_le
 -- name    : GlobalTheory.T.hermitianFrames_defectOrder_share_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:51.575391+00:00
 -- url     : https://prove2.me/theorems/97eaf112-439a-575a-9771-fd7297367292

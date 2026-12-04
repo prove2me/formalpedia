@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_94.Thm_GlobalTheory_PureFactor_finprod_update
 -- name    : GlobalTheory.PureFactor.finprod_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:53.577903+00:00
 -- url     : https://prove2.me/theorems/3d9445be-9294-525d-877e-b731bf833280

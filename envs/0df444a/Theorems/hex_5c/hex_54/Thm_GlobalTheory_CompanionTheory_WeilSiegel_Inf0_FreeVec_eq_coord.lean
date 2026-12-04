@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_54.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Inf0_FreeVec_eq_coord
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Inf0.FreeVec.eq_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:13.479126+00:00
 -- url     : https://prove2.me/theorems/5c54b7a9-824e-5ee1-be93-a4eef57c68d1

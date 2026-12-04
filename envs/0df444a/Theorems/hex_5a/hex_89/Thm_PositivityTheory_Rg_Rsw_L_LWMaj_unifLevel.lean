@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_89.Thm_PositivityTheory_Rg_Rsw_L_LWMaj_unifLevel
 -- name    : PositivityTheory.Rg.Rsw.L.LWMaj.unifLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:50.947272+00:00
 -- url     : https://prove2.me/theorems/5a893fb9-91b7-5dd8-bb93-b295211cab72

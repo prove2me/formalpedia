@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_13.Thm_PositivityTheory_Rg_Sw_Glob_LocInstH_eq_map_re_add_im
 -- name    : PositivityTheory.Rg.Sw.Glob.LocInstH.eq_map_re_add_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:10:16.609746+00:00
 -- url     : https://prove2.me/theorems/831309cb-c192-5a09-b57d-176bb8e85a21

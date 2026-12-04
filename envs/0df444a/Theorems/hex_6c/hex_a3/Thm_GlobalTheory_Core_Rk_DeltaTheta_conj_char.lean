@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a3.Thm_GlobalTheory_Core_Rk_DeltaTheta_conj_char
 -- name    : GlobalTheory.Core.Rk.DeltaTheta.conj_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:58.090638+00:00
 -- url     : https://prove2.me/theorems/6ca3adee-8f13-5f3c-b932-42c352770260

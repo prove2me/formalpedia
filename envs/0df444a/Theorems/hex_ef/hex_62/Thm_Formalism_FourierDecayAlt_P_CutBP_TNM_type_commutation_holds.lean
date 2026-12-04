@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_62.Thm_Formalism_FourierDecayAlt_P_CutBP_TNM_type_commutation_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TNM.type_commutation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:53:41.660485+00:00
 -- url     : https://prove2.me/theorems/ef62c4b5-c698-57b4-9a2f-585905cf3379

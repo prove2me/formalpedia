@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e3.Thm_GlobalTheory_UCharDet_char_eq_det_zpow
 -- name    : GlobalTheory.UCharDet.char_eq_det_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:57:08.194974+00:00
 -- url     : https://prove2.me/theorems/bce3b2e0-8243-5826-9070-09091e27c980

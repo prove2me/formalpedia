@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8c.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ParabolicLeviDecomposition_exists_isLeviPart
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ParabolicLeviDecomposition.exists_isLeviPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:17:03.372572+00:00
 -- url     : https://prove2.me/theorems/318c86c0-91e5-5273-8387-82c13308197a

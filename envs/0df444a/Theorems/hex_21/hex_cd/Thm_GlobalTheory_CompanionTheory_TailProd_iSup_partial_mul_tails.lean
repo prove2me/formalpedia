@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cd.Thm_GlobalTheory_CompanionTheory_TailProd_iSup_partial_mul_tails
 -- name    : GlobalTheory.CompanionTheory.TailProd.iSup_partial_mul_tails
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:40.208498+00:00
 -- url     : https://prove2.me/theorems/21cde28b-c980-5339-a816-4f1ab5df2c46

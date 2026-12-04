@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ad.Thm_GlobalTheory_T_Ahatv_mul_and_R0v_mul_mem_nfSpan_hats
 -- name    : GlobalTheory.T.Ahatv_mul_and_R0v_mul_mem_nfSpan_hats
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:25.25558+00:00
 -- url     : https://prove2.me/theorems/ceadfa3d-ca5c-5daf-bcbf-fd2d302c1233

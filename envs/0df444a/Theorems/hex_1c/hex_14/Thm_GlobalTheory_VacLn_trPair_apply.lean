@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_14.Thm_GlobalTheory_VacLn_trPair_apply
 -- name    : GlobalTheory.VacLn.trPair_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:03.371599+00:00
 -- url     : https://prove2.me/theorems/1c140dc0-1608-5895-a3d3-990b66af332c

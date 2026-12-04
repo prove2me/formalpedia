@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_52.Thm_GlobalTheory_SlopeRec_dimFlag_eq
 -- name    : GlobalTheory.SlopeRec.dimFlag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:15.956221+00:00
 -- url     : https://prove2.me/theorems/7752cd5d-298c-5ac7-8159-f3a9a38a547f

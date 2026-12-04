@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_85.Thm_GlobalTheory_KInfLines_commute_map_conj_iff
 -- name    : GlobalTheory.KInfLines.commute_map_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:35:19.645231+00:00
 -- url     : https://prove2.me/theorems/2385f50f-40bf-54b3-be25-afa691ba5a1a

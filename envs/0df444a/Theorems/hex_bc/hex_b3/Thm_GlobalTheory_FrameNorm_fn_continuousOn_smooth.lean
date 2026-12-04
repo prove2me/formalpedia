@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b3.Thm_GlobalTheory_FrameNorm_fn_continuousOn_smooth
 -- name    : GlobalTheory.FrameNorm.fn_continuousOn_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:08:29.139608+00:00
 -- url     : https://prove2.me/theorems/bcb3d3f8-c85a-53dc-b811-c7cc078363ca

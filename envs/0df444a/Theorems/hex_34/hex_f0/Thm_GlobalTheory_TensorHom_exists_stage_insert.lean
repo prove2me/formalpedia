@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f0.Thm_GlobalTheory_TensorHom_exists_stage_insert
 -- name    : GlobalTheory.TensorHom.exists_stage_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:30.836357+00:00
 -- url     : https://prove2.me/theorems/34f0e948-9182-5201-935d-557d982203ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_98.Thm_PositivityTheory_Pf1_CLGD_K_ConjugatePlaceNorm_normV_conjSrc
 -- name    : PositivityTheory.Pf1.CLGD.K.ConjugatePlaceNorm.normV_conjSrc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:03:23.988+00:00
 -- url     : https://prove2.me/theorems/d498e2cb-e528-5beb-93c4-1ec707587f9e

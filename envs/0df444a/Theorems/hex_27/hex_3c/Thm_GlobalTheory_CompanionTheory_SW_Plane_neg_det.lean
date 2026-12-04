@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3c.Thm_GlobalTheory_CompanionTheory_SW_Plane_neg_det
 -- name    : GlobalTheory.CompanionTheory.SW.Plane.neg_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:11:04.849858+00:00
 -- url     : https://prove2.me/theorems/273c8052-d9a2-5082-a1ab-75607cf4f328

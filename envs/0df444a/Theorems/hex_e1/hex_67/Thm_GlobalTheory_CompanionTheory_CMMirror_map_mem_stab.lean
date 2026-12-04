@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_67.Thm_GlobalTheory_CompanionTheory_CMMirror_map_mem_stab
 -- name    : GlobalTheory.CompanionTheory.CMMirror.map_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:16.372695+00:00
 -- url     : https://prove2.me/theorems/e1679048-2627-510f-8905-6254b4c026ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_82.Thm_GlobalTheory_RealLift_GenLift_fMap_apply
 -- name    : GlobalTheory.RealLift.GenLift.fMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:31:37.665567+00:00
 -- url     : https://prove2.me/theorems/028261aa-ff97-5512-933d-6e8b411b7f2b

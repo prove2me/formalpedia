@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_25.Thm_GlobalTheory_Core_Rk_SphCoef_mem_l2_add
 -- name    : GlobalTheory.Core.Rk.SphCoef.mem_l2_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:26:23.937931+00:00
 -- url     : https://prove2.me/theorems/b825eb20-8f00-5556-abb7-b742bddb1905

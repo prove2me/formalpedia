@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e0.Thm_GlobalTheory_FinAdIdent_Link_sph_imp
 -- name    : GlobalTheory.FinAdIdent.Link.sph_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:45:18.929996+00:00
 -- url     : https://prove2.me/theorems/1ee0b821-27cc-5013-95ed-8f305e9931a0

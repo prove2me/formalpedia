@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c5.Thm_GlobalTheory_CuspTraceSum_hasSum_trace_restrict
 -- name    : GlobalTheory.CuspTraceSum.hasSum_trace_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:21.814371+00:00
 -- url     : https://prove2.me/theorems/a0c54dea-6a6c-59ac-a861-bb008155815f

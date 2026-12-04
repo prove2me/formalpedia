@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3c.Thm_GlobalTheory_FinLocSelf_finE_locFin_map_prV
 -- name    : GlobalTheory.FinLocSelf.finE_locFin_map_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:10:42.824103+00:00
 -- url     : https://prove2.me/theorems/8e3cd796-7038-54e1-a4b0-80412e19f50c

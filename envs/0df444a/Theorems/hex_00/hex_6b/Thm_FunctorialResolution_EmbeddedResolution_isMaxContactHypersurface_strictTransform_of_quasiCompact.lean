@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6b.Thm_FunctorialResolution_EmbeddedResolution_isMaxContactHypersurface_strictTransform_of_quasiCompact
 -- name    : FunctorialResolution.EmbeddedResolution.isMaxContactHypersurface_strictTransform_of_quasiCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:41.914828+00:00
 -- url     : https://prove2.me/theorems/006b09ea-b636-5abf-a430-de3d37fa7d63

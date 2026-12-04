@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d1.Thm_GlobalTheory_BesselMapOne_mem_Nset
 -- name    : GlobalTheory.BesselMapOne.mem_Nset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:06.241856+00:00
 -- url     : https://prove2.me/theorems/0cd12ea1-fb4c-51c6-9ded-8cc999c8c43c

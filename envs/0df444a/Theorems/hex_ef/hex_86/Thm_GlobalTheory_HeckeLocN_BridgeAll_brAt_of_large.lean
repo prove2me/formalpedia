@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_86.Thm_GlobalTheory_HeckeLocN_BridgeAll_brAt_of_large
 -- name    : GlobalTheory.HeckeLocN.BridgeAll.brAt_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:25:22.414439+00:00
 -- url     : https://prove2.me/theorems/ef865545-1f9e-5419-9e31-d0bf8bd8a77f

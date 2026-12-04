@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_86.Thm_GlobalTheory_AdelMatLat_almost_all_stable
 -- name    : GlobalTheory.AdelMatLat.almost_all_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:43.881138+00:00
 -- url     : https://prove2.me/theorems/0f86fbe5-0225-555d-b210-2c772caac346

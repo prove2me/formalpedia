@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_15.Thm_PositivityTheory_jumpWindows_CharacterNondegenerate_sInf_mul
 -- name    : PositivityTheory.jumpWindows.CharacterNondegenerate.sInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:22:50.359679+00:00
 -- url     : https://prove2.me/theorems/bd15fb9f-d36c-5e1f-afba-f08492b60289

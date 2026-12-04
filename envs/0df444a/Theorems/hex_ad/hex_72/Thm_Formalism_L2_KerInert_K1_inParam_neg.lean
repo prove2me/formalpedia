@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_72.Thm_Formalism_L2_KerInert_K1_inParam_neg
 -- name    : Formalism.L2.KerInert.K1.inParam_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:41:53.150851+00:00
 -- url     : https://prove2.me/theorems/ad7287ce-a885-5222-9bf7-c8154f8bfb85

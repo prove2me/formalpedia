@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_92.Thm_GlobalTheory_DefiniteEnd_rho_inv_cancel
 -- name    : GlobalTheory.DefiniteEnd.rho_inv_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:05.494789+00:00
 -- url     : https://prove2.me/theorems/c4921f26-9d98-5b28-bf05-2b3a239d3a62

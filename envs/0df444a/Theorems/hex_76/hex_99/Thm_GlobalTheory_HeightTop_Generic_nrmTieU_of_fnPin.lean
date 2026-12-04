@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_99.Thm_GlobalTheory_HeightTop_Generic_nrmTieU_of_fnPin
 -- name    : GlobalTheory.HeightTop.Generic.nrmTieU_of_fnPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:25:58.394946+00:00
 -- url     : https://prove2.me/theorems/76990002-55fa-54df-afd1-b966f4859aaa

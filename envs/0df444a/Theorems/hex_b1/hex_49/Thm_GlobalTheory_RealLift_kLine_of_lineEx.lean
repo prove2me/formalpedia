@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_49.Thm_GlobalTheory_RealLift_kLine_of_lineEx
 -- name    : GlobalTheory.RealLift.kLine_of_lineEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:02.639153+00:00
 -- url     : https://prove2.me/theorems/b14974af-b5fd-576a-bef1-de57c97a96a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_01.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Lim_lintegral_mul_base
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Lim.lintegral_mul_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:06:42.620983+00:00
 -- url     : https://prove2.me/theorems/cd01b33b-c098-5b91-b122-576102ae6d68

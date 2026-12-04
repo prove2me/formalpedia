@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_31.Thm_PositivityTheory_Lord_local_factor
 -- name    : PositivityTheory.Lord.local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:25:35.628462+00:00
 -- url     : https://prove2.me/theorems/15315a4c-deb7-553a-8cfa-f8958ea2ecb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b6.Thm_GlobalTheory_RealLift_KLineProof_exists_moved
 -- name    : GlobalTheory.RealLift.KLineProof.exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:09.144064+00:00
 -- url     : https://prove2.me/theorems/11b6a057-980b-5ea3-8c60-5813fab52a69

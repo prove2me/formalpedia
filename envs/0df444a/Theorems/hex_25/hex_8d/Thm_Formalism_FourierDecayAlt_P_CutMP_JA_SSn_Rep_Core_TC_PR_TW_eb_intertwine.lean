@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_8d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_TW_eb_intertwine
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.TW.eb_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:04.190463+00:00
 -- url     : https://prove2.me/theorems/258d9ac1-5d94-5b28-b1cf-a33c3cb9fef1

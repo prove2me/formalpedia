@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_80.Thm_GlobalTheory_OneFormTest_th_surjective
 -- name    : GlobalTheory.OneFormTest.th_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:54.24151+00:00
 -- url     : https://prove2.me/theorems/3380c4a8-379d-52ba-8b5b-19a7a7a3d00b

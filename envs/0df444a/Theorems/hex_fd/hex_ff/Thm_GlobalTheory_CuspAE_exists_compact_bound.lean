@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ff.Thm_GlobalTheory_CuspAE_exists_compact_bound
 -- name    : GlobalTheory.CuspAE.exists_compact_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:54.671482+00:00
 -- url     : https://prove2.me/theorems/fdff015f-e2c4-5b80-b456-20c8db6cb37d

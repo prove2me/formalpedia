@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_67.Thm_Formalism_L2_GlobalTheoryTheory_Br_zc_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.zc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:24:29.191709+00:00
 -- url     : https://prove2.me/theorems/eb6797b7-61ed-5c09-8be4-e2564946fa3d

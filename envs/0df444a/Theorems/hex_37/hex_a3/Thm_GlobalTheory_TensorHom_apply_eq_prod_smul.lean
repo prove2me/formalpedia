@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a3.Thm_GlobalTheory_TensorHom_apply_eq_prod_smul
 -- name    : GlobalTheory.TensorHom.apply_eq_prod_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:09.519678+00:00
 -- url     : https://prove2.me/theorems/37a3beae-8b96-555f-96ef-03eccc4d1071

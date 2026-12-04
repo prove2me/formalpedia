@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ec.Thm_GlobalTheory_AdTh_ShortSeriesTw_isPair_tw
 -- name    : GlobalTheory.AdTh.ShortSeriesTw.isPair_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:10:18.808462+00:00
 -- url     : https://prove2.me/theorems/c3ece3b4-bc8b-54f8-93c2-0ce78332ac35

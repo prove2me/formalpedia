@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0e.Thm_GlobalTheory_FlatTors_exists_tors_ext
 -- name    : GlobalTheory.FlatTors.exists_tors_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:49:18.936657+00:00
 -- url     : https://prove2.me/theorems/d10ed8bc-d567-5b8f-9a7b-a18dbb334c51

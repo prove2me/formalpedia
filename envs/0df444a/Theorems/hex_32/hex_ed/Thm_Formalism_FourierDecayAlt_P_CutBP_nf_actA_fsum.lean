@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ed.Thm_Formalism_FourierDecayAlt_P_CutBP_nf_actA_fsum
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nf_actA_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:29.564427+00:00
 -- url     : https://prove2.me/theorems/32ed3e50-60f5-5995-9465-477b618b1ccd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_11.Thm_GlobalTheory_HL_DefectShare_share_le
 -- name    : GlobalTheory.HL.DefectShare.share_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:52:27.447202+00:00
 -- url     : https://prove2.me/theorems/c21140b1-acea-5750-a5e0-4d6e822bdd39

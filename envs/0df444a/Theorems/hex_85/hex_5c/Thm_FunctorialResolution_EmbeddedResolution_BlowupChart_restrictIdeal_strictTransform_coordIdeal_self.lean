@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5c.Thm_FunctorialResolution_EmbeddedResolution_BlowupChart_restrictIdeal_strictTransform_coordIdeal_self
 -- name    : FunctorialResolution.EmbeddedResolution.BlowupChart.restrictIdeal_strictTransform_coordIdeal_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:29:55.83328+00:00
 -- url     : https://prove2.me/theorems/855cdd14-48f0-523b-b6c0-9243247b2708

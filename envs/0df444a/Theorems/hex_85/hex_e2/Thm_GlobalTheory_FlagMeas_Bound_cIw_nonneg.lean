@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e2.Thm_GlobalTheory_FlagMeas_Bound_cIw_nonneg
 -- name    : GlobalTheory.FlagMeas.Bound.cIw_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:58:45.219943+00:00
 -- url     : https://prove2.me/theorems/85e2a38c-e60c-5623-8938-a749b3c83053

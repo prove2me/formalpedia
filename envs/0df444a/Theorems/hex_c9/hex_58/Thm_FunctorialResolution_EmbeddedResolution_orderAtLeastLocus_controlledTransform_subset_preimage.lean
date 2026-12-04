@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_58.Thm_FunctorialResolution_EmbeddedResolution_orderAtLeastLocus_controlledTransform_subset_preimage
 -- name    : FunctorialResolution.EmbeddedResolution.orderAtLeastLocus_controlledTransform_subset_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:48:21.58251+00:00
 -- url     : https://prove2.me/theorems/c95883aa-2c92-573c-92fc-630d96337717

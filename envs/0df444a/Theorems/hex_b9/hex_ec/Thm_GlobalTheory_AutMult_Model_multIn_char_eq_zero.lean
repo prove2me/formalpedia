@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ec.Thm_GlobalTheory_AutMult_Model_multIn_char_eq_zero
 -- name    : GlobalTheory.AutMult.Model.multIn_char_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:26.58759+00:00
 -- url     : https://prove2.me/theorems/b9ecb2e7-3194-5a25-af3d-73e0640b47d0

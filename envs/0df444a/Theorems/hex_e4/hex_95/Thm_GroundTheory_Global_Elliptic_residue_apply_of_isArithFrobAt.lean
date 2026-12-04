@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_95.Thm_GroundTheory_Global_Elliptic_residue_apply_of_isArithFrobAt
 -- name    : GroundTheory.Global.Elliptic.residue_apply_of_isArithFrobAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:59:19.742214+00:00
 -- url     : https://prove2.me/theorems/e495ef43-d7b3-504e-8968-47c89c595f05

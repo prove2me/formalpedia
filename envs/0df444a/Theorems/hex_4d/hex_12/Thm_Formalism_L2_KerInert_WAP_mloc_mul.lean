@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_12.Thm_Formalism_L2_KerInert_WAP_mloc_mul
 -- name    : Formalism.L2.KerInert.WAP.mloc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:25:04.835687+00:00
 -- url     : https://prove2.me/theorems/4d12e100-60d7-5b59-bddb-db9c16fd363b

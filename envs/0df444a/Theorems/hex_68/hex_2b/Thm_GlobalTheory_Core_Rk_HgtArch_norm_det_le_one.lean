@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2b.Thm_GlobalTheory_Core_Rk_HgtArch_norm_det_le_one
 -- name    : GlobalTheory.Core.Rk.HgtArch.norm_det_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:05.885925+00:00
 -- url     : https://prove2.me/theorems/682bd797-2672-5f57-ac8d-7ee24fcabca6

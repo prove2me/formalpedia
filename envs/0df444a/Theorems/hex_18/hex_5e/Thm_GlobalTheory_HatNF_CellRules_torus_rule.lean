@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5e.Thm_GlobalTheory_HatNF_CellRules_torus_rule
 -- name    : GlobalTheory.HatNF.CellRules.torus_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:17.855401+00:00
 -- url     : https://prove2.me/theorems/185e96f0-1261-5a4c-9c0b-b69595ca546c

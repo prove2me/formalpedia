@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c3.Thm_GlobalTheory_T_exists_reproducingPolynomial_valueAtOne_maxCompact
 -- name    : GlobalTheory.T.exists_reproducingPolynomial_valueAtOne_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:21.71392+00:00
 -- url     : https://prove2.me/theorems/5dc34cb5-dc97-5765-b901-4e44200a8e10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b1.Thm_StandardModelLagrangian_mixing_matrix_unitary
 -- name    : StandardModelLagrangian.mixing_matrix_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T13:42:16.119618+00:00
 -- url     : https://prove2.me/theorems/c6b1a8de-179a-5846-a8e7-dd57c213164f

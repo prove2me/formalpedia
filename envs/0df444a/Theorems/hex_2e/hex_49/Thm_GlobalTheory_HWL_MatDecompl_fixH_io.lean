@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_49.Thm_GlobalTheory_HWL_MatDecompl_fixH_io
 -- name    : GlobalTheory.HWL.MatDecompl.fixH_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:55:15.12929+00:00
 -- url     : https://prove2.me/theorems/2e493c01-6c84-533e-af43-ddfaee62d101

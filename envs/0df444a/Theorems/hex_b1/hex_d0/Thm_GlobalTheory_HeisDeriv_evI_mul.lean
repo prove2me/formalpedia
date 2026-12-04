@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d0.Thm_GlobalTheory_HeisDeriv_evI_mul
 -- name    : GlobalTheory.HeisDeriv.evI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:44:09.144485+00:00
 -- url     : https://prove2.me/theorems/b1d0f78c-4cf5-59d6-8b2f-ecb8a2de465c

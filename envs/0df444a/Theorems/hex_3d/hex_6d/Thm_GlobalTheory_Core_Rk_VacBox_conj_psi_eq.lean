@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6d.Thm_GlobalTheory_Core_Rk_VacBox_conj_psi_eq
 -- name    : GlobalTheory.Core.Rk.VacBox.conj_psi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:32:32.157074+00:00
 -- url     : https://prove2.me/theorems/3d6d47cd-861b-5477-9778-85b390323719

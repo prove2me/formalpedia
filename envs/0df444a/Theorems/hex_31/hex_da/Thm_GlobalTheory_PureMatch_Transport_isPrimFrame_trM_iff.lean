@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_da.Thm_GlobalTheory_PureMatch_Transport_isPrimFrame_trM_iff
 -- name    : GlobalTheory.PureMatch.Transport.isPrimFrame_trM_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:09:10.107038+00:00
 -- url     : https://prove2.me/theorems/31da1ae2-8ca1-5dcd-bdd9-70283f2abb95

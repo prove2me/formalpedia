@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_16.Thm_P2M_Formalism_IndefR_Mi_embP__mul_aae19ed357c1
 -- name    : P2M_Formalism_IndefR_Mi_embP__mul_aae19ed357c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:20:29.448135+00:00
 -- url     : https://prove2.me/theorems/40168192-837f-5189-a062-25ac05521f86

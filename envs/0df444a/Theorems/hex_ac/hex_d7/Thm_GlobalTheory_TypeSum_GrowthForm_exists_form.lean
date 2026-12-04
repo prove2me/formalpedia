@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d7.Thm_GlobalTheory_TypeSum_GrowthForm_exists_form
 -- name    : GlobalTheory.TypeSum.GrowthForm.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:49:35.784181+00:00
 -- url     : https://prove2.me/theorems/acd744f3-492c-59c4-8800-d415f40cb983

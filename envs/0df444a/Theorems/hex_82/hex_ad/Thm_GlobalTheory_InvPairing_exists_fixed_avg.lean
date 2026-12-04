@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ad.Thm_GlobalTheory_InvPairing_exists_fixed_avg
 -- name    : GlobalTheory.InvPairing.exists_fixed_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:09:50.370092+00:00
 -- url     : https://prove2.me/theorems/82ad9822-9e49-5e5b-975d-6155c688c5b5

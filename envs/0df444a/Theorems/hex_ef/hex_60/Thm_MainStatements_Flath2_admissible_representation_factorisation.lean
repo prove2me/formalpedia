@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_60.Thm_MainStatements_Flath2_admissible_representation_factorisation
 -- name    : MainStatements.Flath2.admissible_representation_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:19.26514+00:00
 -- url     : https://prove2.me/theorems/ef60f2f8-c2fd-5e48-ba8a-232de455afd1

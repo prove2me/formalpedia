@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e1.Thm_GlobalTheory_ArchLineAct_archMap_apply
 -- name    : GlobalTheory.ArchLineAct.archMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:34:09.542594+00:00
 -- url     : https://prove2.me/theorems/5ee1cb20-47c2-5530-a23d-1e38ef2e0411

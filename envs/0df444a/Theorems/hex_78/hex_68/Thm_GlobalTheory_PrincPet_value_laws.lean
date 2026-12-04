@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_68.Thm_GlobalTheory_PrincPet_value_laws
 -- name    : GlobalTheory.PrincPet.value_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:26.509026+00:00
 -- url     : https://prove2.me/theorems/78682dd4-d118-51a4-8a18-38306a7489fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_16.Thm_GlobalTheory_RealLift_HermitianFrameExistence_star_form
 -- name    : GlobalTheory.RealLift.HermitianFrameExistence.star_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:56.440973+00:00
 -- url     : https://prove2.me/theorems/f516bbd6-b23b-585d-a8b7-344281549bb8

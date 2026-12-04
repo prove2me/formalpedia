@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b1.Thm_GlobalTheory_T_kernelLossBound_nonneg_and_level_card_le_exp
 -- name    : GlobalTheory.T.kernelLossBound_nonneg_and_level_card_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:41:53.314343+00:00
 -- url     : https://prove2.me/theorems/c2b19682-ac72-5d96-b74e-dad8740e4195

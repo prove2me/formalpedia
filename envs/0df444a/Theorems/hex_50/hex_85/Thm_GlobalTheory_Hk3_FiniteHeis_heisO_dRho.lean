@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_85.Thm_GlobalTheory_Hk3_FiniteHeis_heisO_dRho
 -- name    : GlobalTheory.Hk3.FiniteHeis.heisO_dRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:37:36.604866+00:00
 -- url     : https://prove2.me/theorems/50855633-47b3-5a94-a2f6-d71867fde5b5

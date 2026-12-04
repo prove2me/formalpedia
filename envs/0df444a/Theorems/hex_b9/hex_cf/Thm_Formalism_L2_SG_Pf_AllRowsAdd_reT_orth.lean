@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cf.Thm_Formalism_L2_SG_Pf_AllRowsAdd_reT_orth
 -- name    : Formalism.L2.SG.Pf.AllRowsAdd.reT_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:32:57.377322+00:00
 -- url     : https://prove2.me/theorems/b9cfb41a-8955-54ee-b45e-6aa8bcc8966f

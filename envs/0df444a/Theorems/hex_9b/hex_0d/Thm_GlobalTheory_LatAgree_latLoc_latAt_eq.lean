@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0d.Thm_GlobalTheory_LatAgree_latLoc_latAt_eq
 -- name    : GlobalTheory.LatAgree.latLoc_latAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:43:28.411519+00:00
 -- url     : https://prove2.me/theorems/9b0d9ff8-c89e-584a-b8ce-503d20e1bbe3

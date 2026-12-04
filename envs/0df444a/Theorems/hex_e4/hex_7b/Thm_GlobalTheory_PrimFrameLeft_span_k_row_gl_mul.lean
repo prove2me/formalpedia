@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7b.Thm_GlobalTheory_PrimFrameLeft_span_k_row_gl_mul
 -- name    : GlobalTheory.PrimFrameLeft.span_k_row_gl_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:49:22.047622+00:00
 -- url     : https://prove2.me/theorems/e47bf6f0-789c-5013-9095-5d7ede3d8251

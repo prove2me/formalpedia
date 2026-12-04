@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_29.Thm_GlobalTheory_T_pairing_biadditive
 -- name    : GlobalTheory.T.pairing_biadditive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:19:55.041243+00:00
 -- url     : https://prove2.me/theorems/1d29db5e-ff3c-55f9-b265-26aa4e249cb6

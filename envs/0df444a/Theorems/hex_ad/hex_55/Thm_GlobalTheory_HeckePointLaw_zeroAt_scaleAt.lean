@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_55.Thm_GlobalTheory_HeckePointLaw_zeroAt_scaleAt
 -- name    : GlobalTheory.HeckePointLaw.zeroAt_scaleAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:29:48.36095+00:00
 -- url     : https://prove2.me/theorems/ad557a12-2724-5e32-bb64-ae8b450a31a2

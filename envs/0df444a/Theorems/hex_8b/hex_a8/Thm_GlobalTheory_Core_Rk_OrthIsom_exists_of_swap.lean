@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a8.Thm_GlobalTheory_Core_Rk_OrthIsom_exists_of_swap
 -- name    : GlobalTheory.Core.Rk.OrthIsom.exists_of_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:34:00.991956+00:00
 -- url     : https://prove2.me/theorems/8ba84e36-3f1f-5357-9339-546c3581a36f

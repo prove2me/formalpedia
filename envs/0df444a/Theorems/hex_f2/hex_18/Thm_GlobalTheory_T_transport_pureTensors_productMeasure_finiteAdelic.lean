@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_18.Thm_GlobalTheory_T_transport_pureTensors_productMeasure_finiteAdelic
 -- name    : GlobalTheory.T.transport_pureTensors_productMeasure_finiteAdelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:27:07.013187+00:00
 -- url     : https://prove2.me/theorems/f218b457-1b56-5dd5-9f33-4ab890cfe031

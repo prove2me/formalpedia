@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1c.Thm_PositivityTheory_Lord_natCast_pow_cpow
 -- name    : PositivityTheory.Lord.natCast_pow_cpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:25:18.133325+00:00
 -- url     : https://prove2.me/theorems/ec1c2d39-0b96-5e80-8caa-e3a1a4c34163

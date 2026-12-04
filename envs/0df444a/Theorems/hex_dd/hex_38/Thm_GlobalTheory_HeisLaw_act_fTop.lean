@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_38.Thm_GlobalTheory_HeisLaw_act_fTop
 -- name    : GlobalTheory.HeisLaw.act_fTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:23:48.698905+00:00
 -- url     : https://prove2.me/theorems/dd3827f7-0bea-52ca-9c9a-bad337ecf28c

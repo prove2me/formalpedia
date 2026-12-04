@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_87.Thm_GlobalTheory_ConjPairLoc_conjFin_locGL
 -- name    : GlobalTheory.ConjPairLoc.conjFin_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:09:15.473229+00:00
 -- url     : https://prove2.me/theorems/848784ae-6d40-58c6-812a-f36783f054ec

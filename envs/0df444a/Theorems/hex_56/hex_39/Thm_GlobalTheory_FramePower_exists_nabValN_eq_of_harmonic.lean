@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_39.Thm_GlobalTheory_FramePower_exists_nabValN_eq_of_harmonic
 -- name    : GlobalTheory.FramePower.exists_nabValN_eq_of_harmonic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:00:13.189187+00:00
 -- url     : https://prove2.me/theorems/56398727-823d-53fa-84bc-080d2d104df7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ce.Thm_P2M_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_strictTransformComparison_comp_strictTransform__0c8f52f513fe
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_strictTransformComparison_comp_strictTransform__0c8f52f513fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:43.599772+00:00
 -- url     : https://prove2.me/theorems/dece6019-d029-56b5-a4be-4eb557f4581b

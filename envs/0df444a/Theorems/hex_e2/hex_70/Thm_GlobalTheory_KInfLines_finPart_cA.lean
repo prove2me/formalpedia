@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_70.Thm_GlobalTheory_KInfLines_finPart_cA
 -- name    : GlobalTheory.KInfLines.finPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:07.194233+00:00
 -- url     : https://prove2.me/theorems/e27038d9-a37d-562c-9727-f9ab27760905

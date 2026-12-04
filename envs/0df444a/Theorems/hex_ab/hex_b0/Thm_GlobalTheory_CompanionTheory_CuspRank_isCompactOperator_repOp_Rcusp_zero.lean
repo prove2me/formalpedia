@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b0.Thm_GlobalTheory_CompanionTheory_CuspRank_isCompactOperator_repOp_Rcusp_zero
 -- name    : GlobalTheory.CompanionTheory.CuspRank.isCompactOperator_repOp_Rcusp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:52.164474+00:00
 -- url     : https://prove2.me/theorems/abb01659-7ec9-5843-b501-c6a0be1f0d73

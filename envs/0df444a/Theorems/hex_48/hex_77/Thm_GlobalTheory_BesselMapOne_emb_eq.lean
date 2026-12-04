@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_77.Thm_GlobalTheory_BesselMapOne_emb_eq
 -- name    : GlobalTheory.BesselMapOne.emb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:12:06.880654+00:00
 -- url     : https://prove2.me/theorems/48776d8e-ecae-559d-884a-9911cfc36c69

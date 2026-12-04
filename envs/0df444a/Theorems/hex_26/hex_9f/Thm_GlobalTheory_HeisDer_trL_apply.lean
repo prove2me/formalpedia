@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9f.Thm_GlobalTheory_HeisDer_trL_apply
 -- name    : GlobalTheory.HeisDer.trL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:02.727653+00:00
 -- url     : https://prove2.me/theorems/269f3c90-88c9-5391-96f8-fb35eb0fab34

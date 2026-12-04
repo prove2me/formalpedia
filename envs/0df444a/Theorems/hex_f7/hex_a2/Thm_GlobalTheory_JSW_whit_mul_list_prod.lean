@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a2.Thm_GlobalTheory_JSW_whit_mul_list_prod
 -- name    : GlobalTheory.JSW.whit_mul_list_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:51.047285+00:00
 -- url     : https://prove2.me/theorems/f7a2c52e-1b1b-5160-8176-130fef1ca55b

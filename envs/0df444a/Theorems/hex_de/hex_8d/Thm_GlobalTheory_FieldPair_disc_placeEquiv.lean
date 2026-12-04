@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8d.Thm_GlobalTheory_FieldPair_disc_placeEquiv
 -- name    : GlobalTheory.FieldPair.disc_placeEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:12:22.647328+00:00
 -- url     : https://prove2.me/theorems/de8da34b-1bda-51cc-b87e-c36f93b981bb

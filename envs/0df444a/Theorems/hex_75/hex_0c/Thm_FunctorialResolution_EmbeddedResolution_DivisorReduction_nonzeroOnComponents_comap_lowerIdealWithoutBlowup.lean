@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0c.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_nonzeroOnComponents_comap_lowerIdealWithoutBlowup
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.nonzeroOnComponents_comap_lowerIdealWithoutBlowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:01:33.210483+00:00
 -- url     : https://prove2.me/theorems/750cfb26-73ad-5b5e-8331-3b80ac5feac3

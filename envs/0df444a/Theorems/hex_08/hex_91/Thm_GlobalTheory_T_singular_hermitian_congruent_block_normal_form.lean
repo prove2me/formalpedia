@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_91.Thm_GlobalTheory_T_singular_hermitian_congruent_block_normal_form
 -- name    : GlobalTheory.T.singular_hermitian_congruent_block_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:48:07.487555+00:00
 -- url     : https://prove2.me/theorems/089150ba-a9e8-57bd-8dcd-77cb1c110c57

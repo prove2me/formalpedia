@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_58.Thm_GlobalTheory_CommonQuot_qmap_act
 -- name    : GlobalTheory.CommonQuot.qmap_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:45:16.827978+00:00
 -- url     : https://prove2.me/theorems/c258b773-ab40-5c1d-aa4c-a832242464ec

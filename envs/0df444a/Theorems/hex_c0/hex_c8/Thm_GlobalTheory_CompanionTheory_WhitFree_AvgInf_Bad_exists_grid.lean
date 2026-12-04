@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c8.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Bad_exists_grid
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Bad.exists_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:05:06.431433+00:00
 -- url     : https://prove2.me/theorems/c0c8680a-16d3-5b43-b3fd-d8f4613e41b5

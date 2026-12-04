@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fb.Thm_GlobalTheory_TensIrr_stable_all
 -- name    : GlobalTheory.TensIrr.stable_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:24.929503+00:00
 -- url     : https://prove2.me/theorems/21fb78bb-7b4b-5077-bcdf-03aeda1273ae

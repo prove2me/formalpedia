@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_49.Thm_FunctorialResolution_EmbeddedResolution_isPushforwardBlowupSeq_divisorFamily_canonicalAlgorithmRules
 -- name    : FunctorialResolution.EmbeddedResolution.isPushforwardBlowupSeq_divisorFamily_canonicalAlgorithmRules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:01:41.272333+00:00
 -- url     : https://prove2.me/theorems/35497f3d-101e-50ec-b876-c3f4ac6cf6c4

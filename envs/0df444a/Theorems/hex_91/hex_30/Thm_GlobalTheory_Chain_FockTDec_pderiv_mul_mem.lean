@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_30.Thm_GlobalTheory_Chain_FockTDec_pderiv_mul_mem
 -- name    : GlobalTheory.Chain.FockTDec.pderiv_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:19:31.445728+00:00
 -- url     : https://prove2.me/theorems/913084c1-982e-5622-af32-d81ec7267557

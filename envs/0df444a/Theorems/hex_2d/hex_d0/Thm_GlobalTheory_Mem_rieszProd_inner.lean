@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d0.Thm_GlobalTheory_Mem_rieszProd_inner
 -- name    : GlobalTheory.Mem.rieszProd_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:43:02.797954+00:00
 -- url     : https://prove2.me/theorems/2dd059b8-57ea-57be-92c7-3dd6c70e2a16

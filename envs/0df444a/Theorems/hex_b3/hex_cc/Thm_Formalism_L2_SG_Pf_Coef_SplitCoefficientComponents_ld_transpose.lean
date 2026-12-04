@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cc.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_ld_transpose
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.ld_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:29:08.315672+00:00
 -- url     : https://prove2.me/theorems/b3ccb8c4-1a30-5899-93e9-904f1356b30b

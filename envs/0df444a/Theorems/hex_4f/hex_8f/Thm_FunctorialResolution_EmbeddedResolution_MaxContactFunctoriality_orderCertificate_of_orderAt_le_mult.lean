@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8f.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_orderCertificate_of_orderAt_le_mult
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.orderCertificate_of_orderAt_le_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:16:41.502684+00:00
 -- url     : https://prove2.me/theorems/4f8f372f-631a-5ae7-ad1f-b4d2408afdb3

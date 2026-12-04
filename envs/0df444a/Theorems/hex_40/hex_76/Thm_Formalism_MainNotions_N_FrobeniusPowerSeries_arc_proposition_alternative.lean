@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_76.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_proposition_alternative
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_proposition_alternative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:17:21.075178+00:00
 -- url     : https://prove2.me/theorems/4076c509-a063-57e1-9cea-8de2d1279e55

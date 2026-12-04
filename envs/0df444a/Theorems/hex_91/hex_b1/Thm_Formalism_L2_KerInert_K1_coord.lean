@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b1.Thm_Formalism_L2_KerInert_K1_coord
 -- name    : Formalism.L2.KerInert.K1.coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:41:55.473932+00:00
 -- url     : https://prove2.me/theorems/91b1b078-267e-5aab-885a-be5e21d9c0fd

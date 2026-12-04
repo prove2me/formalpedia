@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_97.Thm_GlobalTheory_SwapAtPlace_one_sub_smul
 -- name    : GlobalTheory.SwapAtPlace.one_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:48.052179+00:00
 -- url     : https://prove2.me/theorems/04974383-ad2c-5f18-aad5-ffd7705ab652

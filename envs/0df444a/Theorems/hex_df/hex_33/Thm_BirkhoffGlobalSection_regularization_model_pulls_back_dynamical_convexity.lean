@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_33.Thm_BirkhoffGlobalSection_regularization_model_pulls_back_dynamical_convexity
 -- name    : BirkhoffGlobalSection.regularization_model_pulls_back_dynamical_convexity
--- status  : Open
+-- status  : Proved
 -- author  : @caleb
 -- created : 2026-09-28T03:12:26.716233+00:00
 -- url     : https://prove2.me/theorems/df33f858-952d-440e-9144-fb5a14efc60e

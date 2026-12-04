@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_13.Thm_Formalism_L2_KerInert_PN_exp_rel
 -- name    : Formalism.L2.KerInert.PN.exp_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:45:34.169912+00:00
 -- url     : https://prove2.me/theorems/4913a00a-91b9-5822-bd45-e8e5ff0740ce

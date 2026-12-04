@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_26.Thm_GlobalTheory_T_wachEtaleModule_frobenius_basis
 -- name    : GlobalTheory.T.wachEtaleModule_frobenius_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:37:56.126573+00:00
 -- url     : https://prove2.me/theorems/b526a314-1a5c-56f6-9dee-3074bb4e1bae

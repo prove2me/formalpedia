@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_08.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LprEx_lprPart_of_iota
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.LprEx.lprPart_of_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:50.835556+00:00
 -- url     : https://prove2.me/theorems/6e088370-9369-5d09-b135-b854a92994f2

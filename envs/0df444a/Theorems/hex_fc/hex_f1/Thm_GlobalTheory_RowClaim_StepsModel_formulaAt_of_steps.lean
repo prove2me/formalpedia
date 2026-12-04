@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f1.Thm_GlobalTheory_RowClaim_StepsModel_formulaAt_of_steps
 -- name    : GlobalTheory.RowClaim.StepsModel.formulaAt_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:38:29.046481+00:00
 -- url     : https://prove2.me/theorems/fcf1d6e3-f667-52f7-b3f5-693c908ba454

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d6.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_sigR_halfR
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.sigR_halfR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:20:03.813577+00:00
 -- url     : https://prove2.me/theorems/15d6b54f-2977-55ee-8826-00dae98a23bd

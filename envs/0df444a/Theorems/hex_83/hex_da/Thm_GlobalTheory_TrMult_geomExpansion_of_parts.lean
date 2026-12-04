@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_da.Thm_GlobalTheory_TrMult_geomExpansion_of_parts
 -- name    : GlobalTheory.TrMult.geomExpansion_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:10:58.678482+00:00
 -- url     : https://prove2.me/theorems/83da17b6-cc6e-5936-89c4-8ed280893ead

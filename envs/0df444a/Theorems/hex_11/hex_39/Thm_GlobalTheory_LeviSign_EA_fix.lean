@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_39.Thm_GlobalTheory_LeviSign_EA_fix
 -- name    : GlobalTheory.LeviSign.EA_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:17:04.006737+00:00
 -- url     : https://prove2.me/theorems/11394e15-9a91-5fdd-b8cc-fd711e5f991b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8c.Thm_GlobalTheory_ArcCoeff_coeff_evR_eq_fj
 -- name    : GlobalTheory.ArcCoeff.coeff_evR_eq_fj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:35:54.214396+00:00
 -- url     : https://prove2.me/theorems/c18cdda1-8015-5d8d-90b3-c85d2158d9db

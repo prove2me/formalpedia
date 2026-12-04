@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f4.Thm_GlobalTheory_HolDict_Uniq_local_zero
 -- name    : GlobalTheory.HolDict.Uniq.local_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:02.008974+00:00
 -- url     : https://prove2.me/theorems/a9f40d65-30cb-56e0-9e6d-5739a31a1124

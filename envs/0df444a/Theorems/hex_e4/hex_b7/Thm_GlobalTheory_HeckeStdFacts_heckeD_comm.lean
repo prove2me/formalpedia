@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b7.Thm_GlobalTheory_HeckeStdFacts_heckeD_comm
 -- name    : GlobalTheory.HeckeStdFacts.heckeD_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:23:49.08933+00:00
 -- url     : https://prove2.me/theorems/e4b768a8-214f-5145-a724-3979a33228ea

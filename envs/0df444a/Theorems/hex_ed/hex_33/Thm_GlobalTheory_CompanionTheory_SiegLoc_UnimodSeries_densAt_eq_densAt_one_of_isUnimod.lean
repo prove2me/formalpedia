@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_33.Thm_GlobalTheory_CompanionTheory_SiegLoc_UnimodSeries_densAt_eq_densAt_one_of_isUnimod
 -- name    : GlobalTheory.CompanionTheory.SiegLoc.UnimodSeries.densAt_eq_densAt_one_of_isUnimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:08:41.748208+00:00
 -- url     : https://prove2.me/theorems/ed333e8e-6e9f-5cf4-8891-656ddfbeb86a

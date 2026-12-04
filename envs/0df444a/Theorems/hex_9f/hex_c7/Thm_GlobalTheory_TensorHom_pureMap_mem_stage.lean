@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c7.Thm_GlobalTheory_TensorHom_pureMap_mem_stage
 -- name    : GlobalTheory.TensorHom.pureMap_mem_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:22.89556+00:00
 -- url     : https://prove2.me/theorems/9fc77d49-7405-5f9e-895f-b4b72fee62a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_fd.Thm_Formalism_FourierDecayAlt_P_CutBP_TDM_scalar_point_measurability_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TDM.scalar_point_measurability_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:47:35.004398+00:00
 -- url     : https://prove2.me/theorems/f3fd6c6d-187e-5fad-9ac1-66a647531d61

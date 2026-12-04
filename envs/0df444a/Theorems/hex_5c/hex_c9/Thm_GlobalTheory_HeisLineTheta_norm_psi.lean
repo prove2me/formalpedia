@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c9.Thm_GlobalTheory_HeisLineTheta_norm_psi
 -- name    : GlobalTheory.HeisLineTheta.norm_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:35.575601+00:00
 -- url     : https://prove2.me/theorems/5cc903b1-343b-57c7-bfd5-daf37caf9d22

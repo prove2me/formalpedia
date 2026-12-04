@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_62.Thm_GlobalTheory_PureMatch_Transport_PrimFrameTr_memK_iff
 -- name    : GlobalTheory.PureMatch.Transport.PrimFrameTr.memK_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:54.552288+00:00
 -- url     : https://prove2.me/theorems/2c629543-b8c4-5bb5-8709-047ed1f061c7

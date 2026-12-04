@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_59.Thm_GlobalTheory_LeviShift_DetUMul_coordR_zero
 -- name    : GlobalTheory.LeviShift.DetUMul.coordR_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:48.900269+00:00
 -- url     : https://prove2.me/theorems/a6590139-1533-50fe-921b-2651299b31f1

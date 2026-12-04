@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ce.Thm_GlobalTheory_CompanionTheory_OrbUniq_act_act
 -- name    : GlobalTheory.CompanionTheory.OrbUniq.act_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:27:16.671606+00:00
 -- url     : https://prove2.me/theorems/accee7ff-85a0-5bc7-91ff-de1fdd551cb9

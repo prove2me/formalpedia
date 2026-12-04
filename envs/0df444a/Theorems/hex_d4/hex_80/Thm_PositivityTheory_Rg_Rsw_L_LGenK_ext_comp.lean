@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_80.Thm_PositivityTheory_Rg_Rsw_L_LGenK_ext_comp
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.ext_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:32:42.704927+00:00
 -- url     : https://prove2.me/theorems/d480ab07-9f34-5136-8bb7-93db897863bd

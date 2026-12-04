@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8d.Thm_Formalism_L2_DIV_C_X_gcm_stdH_scale
 -- name    : Formalism.L2.DIV.C.X.gcm_stdH_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:45.981278+00:00
 -- url     : https://prove2.me/theorems/fd8de3e6-1136-502d-8c90-db9b6083355b

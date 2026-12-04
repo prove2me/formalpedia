@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_42.Thm_GlobalTheory_TrSplit_commute_embArch_killAt
 -- name    : GlobalTheory.TrSplit.commute_embArch_killAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:18:11.018675+00:00
 -- url     : https://prove2.me/theorems/f04252dc-2f3a-5190-a39f-3d374eb3b491

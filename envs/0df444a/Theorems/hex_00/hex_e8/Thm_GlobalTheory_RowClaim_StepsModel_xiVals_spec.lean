@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e8.Thm_GlobalTheory_RowClaim_StepsModel_xiVals_spec
 -- name    : GlobalTheory.RowClaim.StepsModel.xiVals_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:38:37.087335+00:00
 -- url     : https://prove2.me/theorems/00e8bc87-ff62-5c24-a4eb-205b3e7290c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d1.Thm_Formalism_L2_KerInert_WAP_mloc_sub
 -- name    : Formalism.L2.KerInert.WAP.mloc_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:24:58.989277+00:00
 -- url     : https://prove2.me/theorems/34d1166b-7d1c-5eae-9c40-825fd23c5b57

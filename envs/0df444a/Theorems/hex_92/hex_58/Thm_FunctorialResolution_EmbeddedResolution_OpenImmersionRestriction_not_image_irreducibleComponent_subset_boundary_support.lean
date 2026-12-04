@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_58.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_not_image_irreducibleComponent_subset_boundary_support
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.not_image_irreducibleComponent_subset_boundary_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:38.801188+00:00
 -- url     : https://prove2.me/theorems/92584be7-6ded-543b-bb09-8b7eaab47863

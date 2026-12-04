@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_19.Thm_MainStatements_Flath2_continuous_cutFn
 -- name    : MainStatements.Flath2.continuous_cutFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:13:13.81964+00:00
 -- url     : https://prove2.me/theorems/15193357-3f4e-5dec-abfd-9079aa07a4b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_fe.Thm_GlobalTheory_SphSeg_len_eq_one_and_isUnramChar
 -- name    : GlobalTheory.SphSeg.len_eq_one_and_isUnramChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:26.258118+00:00
 -- url     : https://prove2.me/theorems/dcfe07d3-5e56-553b-a343-bdb8b8309cc0

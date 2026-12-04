@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_dd.Thm_GlobalTheory_SWQ_FinAnnih_norm_le_one_iff
 -- name    : GlobalTheory.SWQ.FinAnnih.norm_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:40.961108+00:00
 -- url     : https://prove2.me/theorems/d7ddec82-3970-5665-a2a9-e865015b9551

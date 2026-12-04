@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_86.Thm_Formalism_L2_KerInert_RepFrame_frameHyp_of_coord
 -- name    : Formalism.L2.KerInert.RepFrame.frameHyp_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:03:13.005612+00:00
 -- url     : https://prove2.me/theorems/db864528-131c-5903-ab75-5f2cfcac416d

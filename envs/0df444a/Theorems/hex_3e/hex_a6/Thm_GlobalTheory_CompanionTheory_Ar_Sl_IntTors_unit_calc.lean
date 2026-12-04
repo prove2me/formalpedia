@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a6.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_unit_calc
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.unit_calc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:34.42491+00:00
 -- url     : https://prove2.me/theorems/3ea67c23-33b3-5dc0-9d38-1390d0ff55e8

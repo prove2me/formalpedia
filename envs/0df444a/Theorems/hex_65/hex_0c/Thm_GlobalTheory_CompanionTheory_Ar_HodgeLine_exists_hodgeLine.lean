@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0c.Thm_GlobalTheory_CompanionTheory_Ar_HodgeLine_exists_hodgeLine
 -- name    : GlobalTheory.CompanionTheory.Ar.HodgeLine.exists_hodgeLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:48:09.78769+00:00
 -- url     : https://prove2.me/theorems/650c0b3c-aec9-5076-b1af-7de9e9b5cd89

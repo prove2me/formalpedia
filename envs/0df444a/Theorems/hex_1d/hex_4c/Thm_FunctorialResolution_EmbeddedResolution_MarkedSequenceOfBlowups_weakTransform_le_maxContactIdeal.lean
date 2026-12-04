@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4c.Thm_FunctorialResolution_EmbeddedResolution_MarkedSequenceOfBlowups_weakTransform_le_maxContactIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.weakTransform_le_maxContactIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:04:05.649517+00:00
 -- url     : https://prove2.me/theorems/1d4c9559-5f2a-5392-aab6-9fee9bc6aabc

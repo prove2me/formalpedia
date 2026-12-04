@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_27.Thm_GlobalTheory_FrameTransfer_st_le
 -- name    : GlobalTheory.FrameTransfer.st_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:57:47.461409+00:00
 -- url     : https://prove2.me/theorems/69274c9f-ef72-5b76-bd2d-c63719d20609

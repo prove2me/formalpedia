@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c0.Thm_GlobalTheory_HolRead_baseDict_core
 -- name    : GlobalTheory.HolRead.baseDict_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:46.905438+00:00
 -- url     : https://prove2.me/theorems/35c01877-cc71-5df2-bb67-eb40a4ecd85e

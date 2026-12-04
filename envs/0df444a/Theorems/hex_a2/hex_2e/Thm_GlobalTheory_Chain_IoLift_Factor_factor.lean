@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_2e.Thm_GlobalTheory_Chain_IoLift_Factor_factor
 -- name    : GlobalTheory.Chain.IoLift.Factor.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:47.736684+00:00
 -- url     : https://prove2.me/theorems/a22ed126-0f0b-5d4f-a193-c04b67b1994d

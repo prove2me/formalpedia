@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3a.Thm_GlobalTheory_FinAdIdent_inducedIso
 -- name    : GlobalTheory.FinAdIdent.inducedIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:50:56.536309+00:00
 -- url     : https://prove2.me/theorems/d83a7599-b59f-5d3d-bd98-7fd6330f6f69

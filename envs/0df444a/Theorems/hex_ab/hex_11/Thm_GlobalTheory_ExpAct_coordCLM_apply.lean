@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_11.Thm_GlobalTheory_ExpAct_coordCLM_apply
 -- name    : GlobalTheory.ExpAct.coordCLM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:24.943344+00:00
 -- url     : https://prove2.me/theorems/ab11b4e8-650a-5ad6-9b91-4317a309897f

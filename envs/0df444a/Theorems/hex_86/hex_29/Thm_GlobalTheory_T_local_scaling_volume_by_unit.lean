@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_29.Thm_GlobalTheory_T_local_scaling_volume_by_unit
 -- name    : GlobalTheory.T.local_scaling_volume_by_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:59.735232+00:00
 -- url     : https://prove2.me/theorems/86290b0b-07b5-53d6-bdc9-c2babad0ccd0

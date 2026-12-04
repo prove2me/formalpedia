@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a6.Thm_GlobalTheory_T_exists_padicFiniteExt_containing_all_hecke_eigenvalues
 -- name    : GlobalTheory.T.exists_padicFiniteExt_containing_all_hecke_eigenvalues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:43.241634+00:00
 -- url     : https://prove2.me/theorems/eaa659d0-2703-5f88-bd6d-a7f283216d2c

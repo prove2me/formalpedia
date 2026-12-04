@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b7.Thm_GlobalTheory_CompanionTheory_SPartTensor_rTensor_includeRight
 -- name    : GlobalTheory.CompanionTheory.SPartTensor.rTensor_includeRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:36.563578+00:00
 -- url     : https://prove2.me/theorems/3ab79569-079e-5bf6-aa9c-abc82490162a

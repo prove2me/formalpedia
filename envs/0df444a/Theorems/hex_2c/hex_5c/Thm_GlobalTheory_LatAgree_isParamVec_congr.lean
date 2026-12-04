@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5c.Thm_GlobalTheory_LatAgree_isParamVec_congr
 -- name    : GlobalTheory.LatAgree.isParamVec_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:42:05.92417+00:00
 -- url     : https://prove2.me/theorems/2c5c2ea2-59ce-5517-b741-4698f16d6d40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f5.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_Topo_isOpen_linIndep
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.Topo.isOpen_linIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:04:09.364481+00:00
 -- url     : https://prove2.me/theorems/bef59987-9ee1-5508-bd8f-92dcca0c9361

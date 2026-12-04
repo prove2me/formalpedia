@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_94.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypUnit_exists_unitary
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypUnit.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:45.35993+00:00
 -- url     : https://prove2.me/theorems/1d940f08-a1f6-55cf-87cf-284ed24f4f44

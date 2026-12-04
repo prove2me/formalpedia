@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e6.Thm_GlobalTheory_UnitaryPlaceSplit_mix_mul
 -- name    : GlobalTheory.UnitaryPlaceSplit.mix_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:00.138207+00:00
 -- url     : https://prove2.me/theorems/8fe6e948-c883-5661-826f-99f9c3799e50

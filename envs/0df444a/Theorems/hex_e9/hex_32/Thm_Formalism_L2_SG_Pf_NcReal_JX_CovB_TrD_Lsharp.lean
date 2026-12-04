@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_32.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_Lsharp
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.Lsharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:13:37.386026+00:00
 -- url     : https://prove2.me/theorems/e932beb6-6fb6-58ac-9815-95ad133ab5c3

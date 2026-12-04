@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a6.Thm_GlobalTheory_Core_Rk_SphCoef_mem_l2_smul
 -- name    : GlobalTheory.Core.Rk.SphCoef.mem_l2_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:26:11.027502+00:00
 -- url     : https://prove2.me/theorems/ffa6c8b7-42b4-5b76-97d8-e05acc08ad98

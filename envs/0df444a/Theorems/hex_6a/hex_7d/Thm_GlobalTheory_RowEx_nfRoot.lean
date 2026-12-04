@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7d.Thm_GlobalTheory_RowEx_nfRoot
 -- name    : GlobalTheory.RowEx.nfRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:58.370726+00:00
 -- url     : https://prove2.me/theorems/6a7ddc81-96f1-5d81-ae42-82be20133003

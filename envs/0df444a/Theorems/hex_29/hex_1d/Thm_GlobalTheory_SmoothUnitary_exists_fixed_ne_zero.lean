@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1d.Thm_GlobalTheory_SmoothUnitary_exists_fixed_ne_zero
 -- name    : GlobalTheory.SmoothUnitary.exists_fixed_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:22.923966+00:00
 -- url     : https://prove2.me/theorems/291dfbdf-2855-59cf-b55a-94498713d0e8

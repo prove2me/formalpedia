@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ce.Thm_GlobalTheory_BSP_semiBC_localized
 -- name    : GlobalTheory.BSP.semiBC_localized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:55:48.802518+00:00
 -- url     : https://prove2.me/theorems/7dce2078-ef9f-5be5-9c7d-7bbf8802541c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_31.Thm_PI_AprimeInfW_MuB_evInf_conj
 -- name    : PI.AprimeInfW.MuB.evInf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:43:29.435047+00:00
 -- url     : https://prove2.me/theorems/a531803c-d6b5-55bf-80dd-fb883b092193

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f5.Thm_GlobalTheory_LFun_charAt_eq_one_of_unrAt_datum
 -- name    : GlobalTheory.LFun.charAt_eq_one_of_unrAt_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:27:31.161435+00:00
 -- url     : https://prove2.me/theorems/8af50f3f-861d-5cc1-a0f6-e77757b1d7b4

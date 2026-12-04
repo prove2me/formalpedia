@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c7.Thm_GlobalTheory_ChainOnto_LevelMove_omegaG_of_top
 -- name    : GlobalTheory.ChainOnto.LevelMove.omegaG_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:30.370105+00:00
 -- url     : https://prove2.me/theorems/38c7215c-8ca1-5ca9-8db2-cbd14f28425e

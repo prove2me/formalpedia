@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f4.Thm_GlobalTheory_FunObj_exists_gen
 -- name    : GlobalTheory.FunObj.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:05:27.180368+00:00
 -- url     : https://prove2.me/theorems/23f49dec-0506-5bd4-bfa6-60b694557ed0

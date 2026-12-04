@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f5.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_FiniteOpenCoverWithIdeals_restrictIdeal_comap_disjointUnionMap_summandOpen
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactReduction.FiniteOpenCoverWithIdeals.restrictIdeal_comap_disjointUnionMap_summandOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:08.899991+00:00
 -- url     : https://prove2.me/theorems/5bf55e58-94c0-5e5a-b7a6-b2d6ea83f4b5

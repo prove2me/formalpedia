@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_21.Thm_GlobalTheory_Core_Rk_BdSplit_paramBound_split
 -- name    : GlobalTheory.Core.Rk.BdSplit.paramBound_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:26:27.709491+00:00
 -- url     : https://prove2.me/theorems/082136dc-debb-5b0b-bb0b-8a5e5697b267

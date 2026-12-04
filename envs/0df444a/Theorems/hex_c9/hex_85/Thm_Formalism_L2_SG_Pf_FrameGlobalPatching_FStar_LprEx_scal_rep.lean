@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_85.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LprEx_scal_rep
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.LprEx.scal_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:15.72252+00:00
 -- url     : https://prove2.me/theorems/c9858fdd-0f8c-5fdb-869b-64a41415df4d

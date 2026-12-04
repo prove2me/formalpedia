@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1c.Thm_GlobalTheory_CompanionTheory_EisCovar_Transfer_mA_isUnitary
 -- name    : GlobalTheory.CompanionTheory.EisCovar.Transfer.mA_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:42:07.552347+00:00
 -- url     : https://prove2.me/theorems/2d1cbd26-250e-54a4-ade9-129c94e863fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0c.Thm_GlobalTheory_HeckeExtend_CE_isOpen
 -- name    : GlobalTheory.HeckeExtend.CE_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:28.571784+00:00
 -- url     : https://prove2.me/theorems/560cd851-47d1-5f74-8831-1d7d0cad19b7

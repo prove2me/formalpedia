@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_11.Thm_GlobalTheory_CuspAE_integrable_prod
 -- name    : GlobalTheory.CuspAE.integrable_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:31:26.178787+00:00
 -- url     : https://prove2.me/theorems/801112b0-d88a-5fbc-93f8-7d0208ff7d2e

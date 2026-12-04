@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f3.Thm_Formalism_L2_AlgTh_KerB_posDef_hSc
 -- name    : Formalism.L2.AlgTh.KerB.posDef_hSc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:36:32.011134+00:00
 -- url     : https://prove2.me/theorems/7ff369c9-d126-57a6-af1a-7e917bf35149

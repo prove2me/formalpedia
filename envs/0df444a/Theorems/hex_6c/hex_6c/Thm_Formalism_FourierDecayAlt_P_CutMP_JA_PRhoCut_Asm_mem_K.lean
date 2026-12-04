@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_Asm_mem_K
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.PRhoCut.Asm.mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:26:24.947127+00:00
 -- url     : https://prove2.me/theorems/6c6cc7a7-f1b8-5075-bd1d-b1db699cfbac

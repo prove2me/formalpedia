@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_42.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_continuous_blk
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.continuous_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:51.067481+00:00
 -- url     : https://prove2.me/theorems/f042b19f-b5b8-53be-a565-d9e533cea4ed

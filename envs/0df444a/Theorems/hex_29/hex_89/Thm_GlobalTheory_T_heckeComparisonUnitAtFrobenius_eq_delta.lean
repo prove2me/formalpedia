@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_89.Thm_GlobalTheory_T_heckeComparisonUnitAtFrobenius_eq_delta
 -- name    : GlobalTheory.T.heckeComparisonUnitAtFrobenius_eq_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:28:30.27622+00:00
 -- url     : https://prove2.me/theorems/298969f3-3c52-5c15-a380-ff0826d6a5c8

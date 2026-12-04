@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_38.Thm_GlobalTheory_CompanionTheory_RgCOBlock_coBlock
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.coBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:19:47.297682+00:00
 -- url     : https://prove2.me/theorems/e238ff89-3470-53f2-9124-71d2d78eb6e5

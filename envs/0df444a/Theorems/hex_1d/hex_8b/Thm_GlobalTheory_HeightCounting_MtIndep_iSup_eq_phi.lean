@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8b.Thm_GlobalTheory_HeightCounting_MtIndep_iSup_eq_phi
 -- name    : GlobalTheory.HeightCounting.MtIndep.iSup_eq_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:38:04.920962+00:00
 -- url     : https://prove2.me/theorems/1d8b82fc-fe7c-5979-aa6a-2c2c5e3110b5

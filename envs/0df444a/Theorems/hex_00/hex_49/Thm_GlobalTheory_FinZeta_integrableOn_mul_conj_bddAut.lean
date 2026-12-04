@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_49.Thm_GlobalTheory_FinZeta_integrableOn_mul_conj_bddAut
 -- name    : GlobalTheory.FinZeta.integrableOn_mul_conj_bddAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:24.645208+00:00
 -- url     : https://prove2.me/theorems/00497595-c3a1-52ef-8d0a-04efd3ccbf85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_38.Thm_GlobalTheory_FormDict_RecTLaws_hasSatGL_rec
 -- name    : GlobalTheory.FormDict.RecTLaws.hasSatGL_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:50.932547+00:00
 -- url     : https://prove2.me/theorems/fc386603-b04f-5d70-a410-c3ff89ab379b

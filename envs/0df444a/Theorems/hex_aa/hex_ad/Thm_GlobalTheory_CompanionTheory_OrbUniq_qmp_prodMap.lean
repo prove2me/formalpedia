@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ad.Thm_GlobalTheory_CompanionTheory_OrbUniq_qmp_prodMap
 -- name    : GlobalTheory.CompanionTheory.OrbUniq.qmp_prodMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:27:39.615478+00:00
 -- url     : https://prove2.me/theorems/aaad6bd2-f4a7-5612-8ac2-0434c0e88852

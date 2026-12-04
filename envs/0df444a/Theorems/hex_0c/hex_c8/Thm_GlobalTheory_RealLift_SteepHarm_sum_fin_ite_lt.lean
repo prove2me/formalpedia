@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c8.Thm_GlobalTheory_RealLift_SteepHarm_sum_fin_ite_lt
 -- name    : GlobalTheory.RealLift.SteepHarm.sum_fin_ite_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:11.34185+00:00
 -- url     : https://prove2.me/theorems/0cc81fd7-6aca-5f64-b34d-c1059c775325

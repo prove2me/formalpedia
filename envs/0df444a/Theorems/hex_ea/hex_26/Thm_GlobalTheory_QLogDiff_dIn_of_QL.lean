@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_26.Thm_GlobalTheory_QLogDiff_dIn_of_QL
 -- name    : GlobalTheory.QLogDiff.dIn_of_QL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:05:08.404483+00:00
 -- url     : https://prove2.me/theorems/ea266c40-d4d8-575a-942c-434fba09f41c

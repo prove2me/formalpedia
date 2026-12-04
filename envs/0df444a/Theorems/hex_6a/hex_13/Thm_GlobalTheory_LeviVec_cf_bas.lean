@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_13.Thm_GlobalTheory_LeviVec_cf_bas
 -- name    : GlobalTheory.LeviVec.cf_bas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:50.465623+00:00
 -- url     : https://prove2.me/theorems/6a133321-85f3-56c2-9d5c-3ca4413e00ae

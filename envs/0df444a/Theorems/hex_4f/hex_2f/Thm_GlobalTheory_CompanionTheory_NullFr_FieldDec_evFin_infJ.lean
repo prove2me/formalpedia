@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2f.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_evFin_infJ
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.evFin_infJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:31:50.591629+00:00
 -- url     : https://prove2.me/theorems/4f2f37df-1088-597d-b676-8e5096540f98

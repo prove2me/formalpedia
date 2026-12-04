@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_02.Thm_GlobalTheory_HoweR_JointKer_atPl_eq_zero_of_common
 -- name    : GlobalTheory.HoweR.JointKer.atPl_eq_zero_of_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:52:59.678656+00:00
 -- url     : https://prove2.me/theorems/7802c84f-1e2b-5d82-b84f-95136f743c8f

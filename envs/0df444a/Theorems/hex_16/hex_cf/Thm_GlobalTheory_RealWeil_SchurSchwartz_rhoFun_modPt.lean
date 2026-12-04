@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cf.Thm_GlobalTheory_RealWeil_SchurSchwartz_rhoFun_modPt
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.rhoFun_modPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:57.790967+00:00
 -- url     : https://prove2.me/theorems/16cfae9b-030b-54f0-b79e-185799e994c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a7.Thm_Formalism_L2_AlgTh_XiConnection_conj_ne
 -- name    : Formalism.L2.AlgTh.XiConnection.conj_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:14:34.329215+00:00
 -- url     : https://prove2.me/theorems/20a74759-a735-5531-a279-d18d575403ee

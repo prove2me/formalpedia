@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0c.Thm_GlobalTheory_LeviIntegral_exists_mem_stabLoc_mul_frame
 -- name    : GlobalTheory.LeviIntegral.exists_mem_stabLoc_mul_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:10.862044+00:00
 -- url     : https://prove2.me/theorems/030cbde0-e035-5d1b-aac7-c43dfdd39163

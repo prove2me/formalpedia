@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c2.Thm_GlobalTheory_T_exists_congruence_kernel_ideleCharacter_trivialAtInfinity
 -- name    : GlobalTheory.T.exists_congruence_kernel_ideleCharacter_trivialAtInfinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:22:06.287286+00:00
 -- url     : https://prove2.me/theorems/f9c23b18-afc9-5dd6-ace1-f9aa8ba47160

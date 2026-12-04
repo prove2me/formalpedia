@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_09.Thm_GlobalTheory_KapXLine_exists_line
 -- name    : GlobalTheory.KapXLine.exists_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:15.598724+00:00
 -- url     : https://prove2.me/theorems/8c09035d-ba46-59f7-ba79-63ddce15d84e

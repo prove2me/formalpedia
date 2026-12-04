@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d6.Thm_GlobalTheory_GraphTr_map_X
 -- name    : GlobalTheory.GraphTr.map_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:51.150954+00:00
 -- url     : https://prove2.me/theorems/79d6248c-7435-5f7e-aba1-37f8bf0b420c

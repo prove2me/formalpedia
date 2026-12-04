@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2e.Thm_GlobalTheory_Chain_RealIt_SwapFock_swapEquiv_apply
 -- name    : GlobalTheory.Chain.RealIt.SwapFock.swapEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:45.935402+00:00
 -- url     : https://prove2.me/theorems/452efc3f-7c91-51ce-9b80-edaaa076bb3a

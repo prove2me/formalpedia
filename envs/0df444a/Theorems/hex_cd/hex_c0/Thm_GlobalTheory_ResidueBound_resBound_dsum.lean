@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c0.Thm_GlobalTheory_ResidueBound_resBound_dsum
 -- name    : GlobalTheory.ResidueBound.resBound_dsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:36:47.208159+00:00
 -- url     : https://prove2.me/theorems/cdc0e140-c1df-5745-a100-d11a97ae8ab3

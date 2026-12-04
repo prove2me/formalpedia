@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d8.Thm_GlobalTheory_Core_Rk_IwArch_swapGL_mem_UJ_one
 -- name    : GlobalTheory.Core.Rk.IwArch.swapGL_mem_UJ_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:30:45.387701+00:00
 -- url     : https://prove2.me/theorems/e8d8d619-5110-5675-977c-955a21e401a5

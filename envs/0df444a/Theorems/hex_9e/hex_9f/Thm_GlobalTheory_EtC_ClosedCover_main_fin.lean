@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9f.Thm_GlobalTheory_EtC_ClosedCover_main_fin
 -- name    : GlobalTheory.EtC.ClosedCover.main_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:37:13.178896+00:00
 -- url     : https://prove2.me/theorems/9e9ffa47-29b1-57e4-9aa8-846cc79af560

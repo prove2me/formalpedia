@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d7.Thm_PositivityTheory_Rg_Sw_Glob_LocInstH_evX_eq_eval_toRe
 -- name    : PositivityTheory.Rg.Sw.Glob.LocInstH.evX_eq_eval_toRe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:12.112154+00:00
 -- url     : https://prove2.me/theorems/ddd7b10c-770e-5b10-97ad-87aa15f4235f

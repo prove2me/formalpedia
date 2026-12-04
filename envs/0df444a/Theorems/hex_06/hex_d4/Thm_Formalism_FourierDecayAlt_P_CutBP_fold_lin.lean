@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d4.Thm_Formalism_FourierDecayAlt_P_CutBP_fold_lin
 -- name    : Formalism.FourierDecayAlt.P.CutBP.fold_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:44:27.113048+00:00
 -- url     : https://prove2.me/theorems/06d4c103-c579-5221-b129-01d71a206719

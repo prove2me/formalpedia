@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f1.Thm_PositivityTheory_SiegelWeilFormula_gram_loc
 -- name    : PositivityTheory.SiegelWeilFormula.gram_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:13.045947+00:00
 -- url     : https://prove2.me/theorems/faf147bd-819f-59e0-9470-f12d1ac91005

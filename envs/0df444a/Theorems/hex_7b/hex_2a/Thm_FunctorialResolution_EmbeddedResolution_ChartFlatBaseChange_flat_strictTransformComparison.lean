@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2a.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_flat_strictTransformComparison
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.flat_strictTransformComparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:32.143903+00:00
 -- url     : https://prove2.me/theorems/7b2abbb0-e5fd-59d9-ba6f-036df006b0ac

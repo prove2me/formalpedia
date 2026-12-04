@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d6.Thm_GlobalTheory_CompanionTheory_SplitHomeo_ideleModule_expIdele
 -- name    : GlobalTheory.CompanionTheory.SplitHomeo.ideleModule_expIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:06.778405+00:00
 -- url     : https://prove2.me/theorems/42d6b211-959b-5e0f-985b-2fc7c8434d18

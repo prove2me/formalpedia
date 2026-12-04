@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a6.Thm_PositivityTheory_Rg_Rsw_L_LGenK_dyadic_fin
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.dyadic_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:30.374612+00:00
 -- url     : https://prove2.me/theorems/f7a638f5-bf8d-563e-8126-b879fbff23af

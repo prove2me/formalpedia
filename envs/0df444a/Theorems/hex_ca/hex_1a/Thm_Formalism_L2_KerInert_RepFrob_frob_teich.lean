@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1a.Thm_Formalism_L2_KerInert_RepFrob_frob_teich
 -- name    : Formalism.L2.KerInert.RepFrob.frob_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:54:38.983584+00:00
 -- url     : https://prove2.me/theorems/ca1a8766-bbdb-5780-bfc7-30611ae72100

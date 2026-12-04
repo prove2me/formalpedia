@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_30.Thm_GlobalTheory_TopLevelInv_detAt_cutPart_parts
 -- name    : GlobalTheory.TopLevelInv.detAt_cutPart_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:45:17.308594+00:00
 -- url     : https://prove2.me/theorems/2630f971-95b5-5ca0-bc4b-dddc55bcc34e

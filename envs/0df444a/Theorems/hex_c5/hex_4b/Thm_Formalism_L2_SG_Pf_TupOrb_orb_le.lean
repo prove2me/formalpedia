@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4b.Thm_Formalism_L2_SG_Pf_TupOrb_orb_le
 -- name    : Formalism.L2.SG.Pf.TupOrb.orb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:13:45.631755+00:00
 -- url     : https://prove2.me/theorems/c54b2fce-bc0b-5319-a12c-dcf9bb7df766

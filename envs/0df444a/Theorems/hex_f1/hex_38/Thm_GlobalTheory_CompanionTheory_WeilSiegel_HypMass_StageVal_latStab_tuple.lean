@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_38.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_StageVal_latStab_tuple
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.StageVal.latStab_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:21:53.211389+00:00
 -- url     : https://prove2.me/theorems/f138ffcf-9dcc-5ea8-8978-a38e6c7df5ce

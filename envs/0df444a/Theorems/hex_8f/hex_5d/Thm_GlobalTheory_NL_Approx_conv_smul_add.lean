@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5d.Thm_GlobalTheory_NL_Approx_conv_smul_add
 -- name    : GlobalTheory.NL.Approx.conv_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:49:34.124463+00:00
 -- url     : https://prove2.me/theorems/8f5df05f-3abb-5d1a-b591-b6cb9e319d9c

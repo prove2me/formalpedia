@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_44.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_Commens_coords_den
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.Commens.coords_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:52:36.264497+00:00
 -- url     : https://prove2.me/theorems/e7448cc1-b0c8-5939-8c6e-ebda7000a5d4

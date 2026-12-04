@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b6.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RepScalar_exists_value_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RepScalar.exists_value_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:52.334664+00:00
 -- url     : https://prove2.me/theorems/45b6fb9d-2488-5099-ae9f-a5671917d54c

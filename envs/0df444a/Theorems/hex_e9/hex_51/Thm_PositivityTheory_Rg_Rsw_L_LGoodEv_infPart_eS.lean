@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_51.Thm_PositivityTheory_Rg_Rsw_L_LGoodEv_infPart_eS
 -- name    : PositivityTheory.Rg.Rsw.L.LGoodEv.infPart_eS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:47.043327+00:00
 -- url     : https://prove2.me/theorems/e951018c-3b3c-5542-8379-1b4bfe953be1

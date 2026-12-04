@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ce.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_star_coherence_of_good
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.star_coherence_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:19:15.994486+00:00
 -- url     : https://prove2.me/theorems/38cecab8-74e3-5433-a41f-4bc23ae0450b

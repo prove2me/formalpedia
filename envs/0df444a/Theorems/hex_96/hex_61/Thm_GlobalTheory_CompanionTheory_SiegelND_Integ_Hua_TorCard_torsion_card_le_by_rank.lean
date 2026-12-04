@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_61.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_TorCard_torsion_card_le_by_rank
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.TorCard.torsion_card_le_by_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:13.215735+00:00
 -- url     : https://prove2.me/theorems/96611f88-72e0-5799-9a95-41bb221f2f04

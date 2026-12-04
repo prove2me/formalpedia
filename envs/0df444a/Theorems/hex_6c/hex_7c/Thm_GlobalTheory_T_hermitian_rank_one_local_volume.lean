@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_7c.Thm_GlobalTheory_T_hermitian_rank_one_local_volume
 -- name    : GlobalTheory.T.hermitian_rank_one_local_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:38:34.515044+00:00
 -- url     : https://prove2.me/theorems/6c7cdad3-7057-5942-a568-583d72b68e01

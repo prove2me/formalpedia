@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e3.Thm_GlobalTheory_TrIdem_smoothOp_normInd_of_fixed
 -- name    : GlobalTheory.TrIdem.smoothOp_normInd_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:28:51.786484+00:00
 -- url     : https://prove2.me/theorems/8de3c65a-bec2-51a3-8752-25e4c6e9d247

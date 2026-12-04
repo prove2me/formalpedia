@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3e.Thm_GlobalTheory_SwapAtPlace_liftV_one_mul
 -- name    : GlobalTheory.SwapAtPlace.liftV_one_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:26.956298+00:00
 -- url     : https://prove2.me/theorems/2f3e4d9d-8878-57de-99ae-d3e1a0337666

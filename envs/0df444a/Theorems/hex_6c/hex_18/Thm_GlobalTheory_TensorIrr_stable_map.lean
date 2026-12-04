@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_18.Thm_GlobalTheory_TensorIrr_stable_map
 -- name    : GlobalTheory.TensorIrr.stable_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:55:53.454491+00:00
 -- url     : https://prove2.me/theorems/6c1812f4-b264-51eb-bf61-c3494a5c52da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4b.Thm_PositivityTheory_SiegelWeilFormula_RD_nbar_conj_pf
 -- name    : PositivityTheory.SiegelWeilFormula.RD.nbar_conj_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:04:56.611293+00:00
 -- url     : https://prove2.me/theorems/944beb55-2bcc-5845-af6e-60680ccc4afe

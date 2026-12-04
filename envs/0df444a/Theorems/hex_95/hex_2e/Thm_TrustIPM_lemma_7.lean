@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2e.Thm_TrustIPM_lemma_7
 -- name    : TrustIPM.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:18:07.145011+00:00
 -- url     : https://prove2.me/theorems/952e13c6-631d-4541-a0f1-cbbd1cf01a12

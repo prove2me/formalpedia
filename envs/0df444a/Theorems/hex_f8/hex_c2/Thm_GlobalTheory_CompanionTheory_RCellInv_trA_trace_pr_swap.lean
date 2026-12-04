@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c2.Thm_GlobalTheory_CompanionTheory_RCellInv_trA_trace_pr_swap
 -- name    : GlobalTheory.CompanionTheory.RCellInv.trA_trace_pr_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:50.094009+00:00
 -- url     : https://prove2.me/theorems/f8c26ef2-4bc3-5297-adbd-4af21a6fd02e

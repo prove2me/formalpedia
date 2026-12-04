@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3e.Thm_Formalism_L2_SG_Pf_AllRowsDcount_dcountEq_holds
 -- name    : Formalism.L2.SG.Pf.AllRowsDcount.dcountEq_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:57:04.584648+00:00
 -- url     : https://prove2.me/theorems/dd3eba11-a995-5780-8441-accff773f30a

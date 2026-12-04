@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c4.Thm_GlobalTheory_RealLiftGen_Jm_mul_Jm
 -- name    : GlobalTheory.RealLiftGen.Jm_mul_Jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:05.06669+00:00
 -- url     : https://prove2.me/theorems/6ac43079-38dc-543e-8cee-d5c3f7f6f39b

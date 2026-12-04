@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_11.Thm_GlobalTheory_HeightCounting_TrueConjLabels_exists_gamma
 -- name    : GlobalTheory.HeightCounting.TrueConjLabels.exists_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:02.456125+00:00
 -- url     : https://prove2.me/theorems/d9111fe2-f807-5eb4-af95-ea72e9c081d8

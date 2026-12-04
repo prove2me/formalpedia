@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ac.Thm_GlobalTheory_HeisDer_hasTemperateGrowth_phase
 -- name    : GlobalTheory.HeisDer.hasTemperateGrowth_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:37:21.661364+00:00
 -- url     : https://prove2.me/theorems/65ac8c95-eb05-5f26-b7fc-0d02b2af5f02

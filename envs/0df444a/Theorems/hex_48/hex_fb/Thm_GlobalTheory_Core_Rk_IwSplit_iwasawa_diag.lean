@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_fb.Thm_GlobalTheory_Core_Rk_IwSplit_iwasawa_diag
 -- name    : GlobalTheory.Core.Rk.IwSplit.iwasawa_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:34.433644+00:00
 -- url     : https://prove2.me/theorems/48fbaac8-2d6b-5694-8556-6275f5830b58

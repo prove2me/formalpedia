@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a4.Thm_GlobalTheory_HeightCounting_mem_maxUnramifiedSubfield_conj_iff
 -- name    : GlobalTheory.HeightCounting.mem_maxUnramifiedSubfield_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:15.227659+00:00
 -- url     : https://prove2.me/theorems/66a42928-412e-5c16-b010-30c03a001052

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c4.Thm_GlobalTheory_T_exists_tameCharacters_seriesIdempotentsTameLabelled
 -- name    : GlobalTheory.T.exists_tameCharacters_seriesIdempotentsTameLabelled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:35.289647+00:00
 -- url     : https://prove2.me/theorems/c8c4e6ba-f911-5cba-a2ee-9fafd9d1de1f

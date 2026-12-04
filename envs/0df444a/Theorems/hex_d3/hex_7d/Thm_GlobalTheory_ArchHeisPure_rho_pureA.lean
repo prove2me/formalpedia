@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7d.Thm_GlobalTheory_ArchHeisPure_rho_pureA
 -- name    : GlobalTheory.ArchHeisPure.rho_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:16.001487+00:00
 -- url     : https://prove2.me/theorems/d37d9feb-702a-5d0d-8c02-8b09d710e831

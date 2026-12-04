@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7b.Thm_PositivityTheory_SiegelWeilFormula_KWhit_section_mul_weil_action
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.section_mul_weil_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:25:36.185704+00:00
 -- url     : https://prove2.me/theorems/207b963e-f802-5780-a8b5-60b077627c3a

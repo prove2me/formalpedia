@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_03.Thm_GlobalTheory_FlagZ_IsHh_eq_hh
 -- name    : GlobalTheory.FlagZ.IsHh.eq_hh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:25:46.097663+00:00
 -- url     : https://prove2.me/theorems/f303b83d-762b-5725-adb3-3cde6c1f4034

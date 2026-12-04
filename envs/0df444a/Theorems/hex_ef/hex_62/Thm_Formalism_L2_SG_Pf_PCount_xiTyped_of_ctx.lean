@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_62.Thm_Formalism_L2_SG_Pf_PCount_xiTyped_of_ctx
 -- name    : Formalism.L2.SG.Pf.PCount.xiTyped_of_ctx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:49:47.192852+00:00
 -- url     : https://prove2.me/theorems/ef621920-0016-5297-a557-4769da4cec5b

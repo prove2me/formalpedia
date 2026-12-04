@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c9.Thm_GlobalTheory_BesselMapOne_smoothOnH_iff_mem
 -- name    : GlobalTheory.BesselMapOne.smoothOnH_iff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:11:14.959191+00:00
 -- url     : https://prove2.me/theorems/ffc94e01-9a4b-537d-9ef5-4064767c8ee3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_94.Thm_P2M_GlobalTheory_LatMove_map_conj__d4c0b47a21cc
 -- name    : P2M_GlobalTheory_LatMove_map_conj__d4c0b47a21cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:41:38.922863+00:00
 -- url     : https://prove2.me/theorems/d2942077-7004-5907-80c9-47100c5c89f7

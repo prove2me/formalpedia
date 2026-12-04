@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ef.Thm_Formalism_L2_AlgTh_XiTorsion_norm_intCast_le
 -- name    : Formalism.L2.AlgTh.XiTorsion.norm_intCast_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:15:07.616428+00:00
 -- url     : https://prove2.me/theorems/0cef2640-dc7c-51e2-ba06-d71156cfa742

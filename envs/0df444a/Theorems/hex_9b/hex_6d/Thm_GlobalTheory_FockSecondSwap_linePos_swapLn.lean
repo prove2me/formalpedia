@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6d.Thm_GlobalTheory_FockSecondSwap_linePos_swapLn
 -- name    : GlobalTheory.FockSecondSwap.linePos_swapLn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:07.887278+00:00
 -- url     : https://prove2.me/theorems/9b6d4fb0-bbd1-51ee-96e7-893d5aecc265

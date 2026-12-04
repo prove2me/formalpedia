@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_47.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_vH_one
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.vH_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:19:39.606868+00:00
 -- url     : https://prove2.me/theorems/9347f6cd-6194-57ef-81d6-3d2e2706e87a

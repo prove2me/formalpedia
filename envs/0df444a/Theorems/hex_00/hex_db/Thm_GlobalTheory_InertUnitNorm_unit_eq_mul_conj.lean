@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_db.Thm_GlobalTheory_InertUnitNorm_unit_eq_mul_conj
 -- name    : GlobalTheory.InertUnitNorm.unit_eq_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:33:17.093959+00:00
 -- url     : https://prove2.me/theorems/00dbe74e-4233-5b73-bb52-920406f43375

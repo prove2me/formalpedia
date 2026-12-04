@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ab.Thm_PositivityTheory_Rg_Rsw_L_LWa1_uj_smul
 -- name    : PositivityTheory.Rg.Rsw.L.LWa1.uj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:09.101523+00:00
 -- url     : https://prove2.me/theorems/7cabba93-a551-5162-875d-a26d991b01de

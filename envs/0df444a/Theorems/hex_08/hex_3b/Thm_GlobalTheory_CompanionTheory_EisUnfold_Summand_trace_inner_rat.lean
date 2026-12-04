@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_3b.Thm_GlobalTheory_CompanionTheory_EisUnfold_Summand_trace_inner_rat
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.Summand.trace_inner_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:01:34.157078+00:00
 -- url     : https://prove2.me/theorems/083befad-0156-5426-a250-f979ef2a58c8

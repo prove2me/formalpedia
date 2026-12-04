@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ff.Thm_GlobalTheory_CompanionTheory_CuspTransfer_resQ_mk
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.resQ_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:35:09.669403+00:00
 -- url     : https://prove2.me/theorems/1effc8f1-736d-53fa-bfa2-ac41d5846e2a

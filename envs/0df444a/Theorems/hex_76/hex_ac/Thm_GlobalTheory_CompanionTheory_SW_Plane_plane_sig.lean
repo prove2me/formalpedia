@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ac.Thm_GlobalTheory_CompanionTheory_SW_Plane_plane_sig
 -- name    : GlobalTheory.CompanionTheory.SW.Plane.plane_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:11:07.83148+00:00
 -- url     : https://prove2.me/theorems/76ac117e-671b-57b7-8128-bfa48f4cd44c

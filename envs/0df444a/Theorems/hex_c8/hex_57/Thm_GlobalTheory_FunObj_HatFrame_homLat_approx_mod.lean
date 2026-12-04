@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_57.Thm_GlobalTheory_FunObj_HatFrame_homLat_approx_mod
 -- name    : GlobalTheory.FunObj.HatFrame.homLat_approx_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:53.658629+00:00
 -- url     : https://prove2.me/theorems/c85713e3-d753-5c35-90b9-83b1b68de88b

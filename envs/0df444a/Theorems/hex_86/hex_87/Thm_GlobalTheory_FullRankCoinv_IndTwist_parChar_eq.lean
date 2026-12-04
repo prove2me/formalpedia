@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_87.Thm_GlobalTheory_FullRankCoinv_IndTwist_parChar_eq
 -- name    : GlobalTheory.FullRankCoinv.IndTwist.parChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:38.093856+00:00
 -- url     : https://prove2.me/theorems/8687142a-7978-58aa-8b36-64522b1fbce3

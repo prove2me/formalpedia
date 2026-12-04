@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c8.Thm_GlobalTheory_CompanionTheory_LieCurve_expUnit_inv_val
 -- name    : GlobalTheory.CompanionTheory.LieCurve.expUnit_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:40:35.626624+00:00
 -- url     : https://prove2.me/theorems/dbc89f05-9fe8-5a9a-98b8-57b0e68bbe76

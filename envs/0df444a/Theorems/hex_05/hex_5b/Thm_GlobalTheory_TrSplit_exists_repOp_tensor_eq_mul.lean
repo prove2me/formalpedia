@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5b.Thm_GlobalTheory_TrSplit_exists_repOp_tensor_eq_mul
 -- name    : GlobalTheory.TrSplit.exists_repOp_tensor_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:32.187158+00:00
 -- url     : https://prove2.me/theorems/055ba6c3-ee16-52f8-85c2-5cd1c163816c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_01.Thm_GlobalTheory_SWQ_FinAnnih_mem_intAd_iff
 -- name    : GlobalTheory.SWQ.FinAnnih.mem_intAd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:52.146611+00:00
 -- url     : https://prove2.me/theorems/e40181bd-0678-5d38-a933-502fa1709a6f

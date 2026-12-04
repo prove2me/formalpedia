@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7f.Thm_GlobalTheory_ProdLevCompactC_exists_nat_mul_le_one
 -- name    : GlobalTheory.ProdLevCompactC.exists_nat_mul_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:36.356146+00:00
 -- url     : https://prove2.me/theorems/647fe2eb-c6f8-589d-8f86-42d3737d61ec

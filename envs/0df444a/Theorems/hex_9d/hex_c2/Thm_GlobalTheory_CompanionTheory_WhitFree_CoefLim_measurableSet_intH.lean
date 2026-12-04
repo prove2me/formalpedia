@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c2.Thm_GlobalTheory_CompanionTheory_WhitFree_CoefLim_measurableSet_intH
 -- name    : GlobalTheory.CompanionTheory.WhitFree.CoefLim.measurableSet_intH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:51:38.683851+00:00
 -- url     : https://prove2.me/theorems/9dc2986a-0884-5b5d-b1ab-04a4b0d7390b

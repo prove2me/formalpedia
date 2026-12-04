@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7d.Thm_GlobalTheory_InertIwasawa_exists_gram
 -- name    : GlobalTheory.InertIwasawa.exists_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:36.461907+00:00
 -- url     : https://prove2.me/theorems/4c7d57c9-1c14-58a1-83f5-e0893dbc1dab

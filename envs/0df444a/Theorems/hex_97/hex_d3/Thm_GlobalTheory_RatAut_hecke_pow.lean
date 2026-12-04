@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d3.Thm_GlobalTheory_RatAut_hecke_pow
 -- name    : GlobalTheory.RatAut.hecke_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:25.863321+00:00
 -- url     : https://prove2.me/theorems/97d37bd2-5bfe-5baf-8dc1-c8ff9b502e3a

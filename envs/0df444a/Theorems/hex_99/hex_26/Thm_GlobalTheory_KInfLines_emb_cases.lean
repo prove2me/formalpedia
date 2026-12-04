@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_26.Thm_GlobalTheory_KInfLines_emb_cases
 -- name    : GlobalTheory.KInfLines.emb_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:37:18.830507+00:00
 -- url     : https://prove2.me/theorems/992617af-aca5-58d6-9d7d-099dff777142

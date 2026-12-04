@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8c.Thm_UpperTheory_V_TC_locRep_toDual
 -- name    : UpperTheory.V.TC.locRep_toDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:16.019935+00:00
 -- url     : https://prove2.me/theorems/5a8ca55a-4c9f-5a3b-8777-567c203f6a49

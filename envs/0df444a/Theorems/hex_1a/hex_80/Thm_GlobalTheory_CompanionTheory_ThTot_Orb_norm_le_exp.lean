@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_80.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_norm_le_exp
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.norm_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:11.803603+00:00
 -- url     : https://prove2.me/theorems/1a8031dd-281a-5595-ba99-4ee367b34c66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_97.Thm_GlobalTheory_RallisIP_lowerLiftsZero_of_wittIdx_eq_zero
 -- name    : GlobalTheory.RallisIP.lowerLiftsZero_of_wittIdx_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:04.323597+00:00
 -- url     : https://prove2.me/theorems/3f97828e-799a-50cb-976b-8867abddeac8

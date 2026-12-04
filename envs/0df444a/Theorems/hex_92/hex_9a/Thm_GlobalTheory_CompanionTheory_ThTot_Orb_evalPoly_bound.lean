@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_9a.Thm_GlobalTheory_CompanionTheory_ThTot_Orb_evalPoly_bound
 -- name    : GlobalTheory.CompanionTheory.ThTot.Orb.evalPoly_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:13.743168+00:00
 -- url     : https://prove2.me/theorems/929a531e-38fd-5860-8ae0-0d0c77f5ee35

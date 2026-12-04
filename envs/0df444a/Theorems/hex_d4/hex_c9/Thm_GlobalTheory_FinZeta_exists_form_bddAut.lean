@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c9.Thm_GlobalTheory_FinZeta_exists_form_bddAut
 -- name    : GlobalTheory.FinZeta.exists_form_bddAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:06.690304+00:00
 -- url     : https://prove2.me/theorems/d4c912f2-e1ad-59eb-9e75-f133c9d794d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6f.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_pairK_map_basis
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.pairK_map_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:37:00.284583+00:00
 -- url     : https://prove2.me/theorems/396ff885-1f36-5262-b942-eba31cfe57be

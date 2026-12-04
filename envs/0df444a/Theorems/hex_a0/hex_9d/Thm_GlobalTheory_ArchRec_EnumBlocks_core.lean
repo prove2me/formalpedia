@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9d.Thm_GlobalTheory_ArchRec_EnumBlocks_core
 -- name    : GlobalTheory.ArchRec.EnumBlocks.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:10:35.128173+00:00
 -- url     : https://prove2.me/theorems/a09dce0a-fe04-54af-99b2-e0e04e7d6f84

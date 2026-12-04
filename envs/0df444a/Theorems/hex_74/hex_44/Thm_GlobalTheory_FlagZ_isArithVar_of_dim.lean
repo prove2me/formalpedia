@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_44.Thm_GlobalTheory_FlagZ_isArithVar_of_dim
 -- name    : GlobalTheory.FlagZ.isArithVar_of_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:25:29.623676+00:00
 -- url     : https://prove2.me/theorems/7444ab98-0047-5277-a625-a4aaf50c068d

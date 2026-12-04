@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c5.Thm_GlobalTheory_TauNorm_uMat_ne_zero
 -- name    : GlobalTheory.TauNorm.uMat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:06.050225+00:00
 -- url     : https://prove2.me/theorems/69c5d36b-1c68-50aa-80e1-2a486eb4e9b5

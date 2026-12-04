@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f9.Thm_GlobalTheory_T_isCompact_standard_maximal
 -- name    : GlobalTheory.T.isCompact_standard_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:39.880507+00:00
 -- url     : https://prove2.me/theorems/d9f903d8-1405-5bde-b6f8-c5b3552d62cb

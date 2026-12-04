@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e3.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_ChartTest_continuous_tHalf
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.ChartTest.continuous_tHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:01.070579+00:00
 -- url     : https://prove2.me/theorems/3ae38592-04ac-550e-a614-0ab46f2de3b0

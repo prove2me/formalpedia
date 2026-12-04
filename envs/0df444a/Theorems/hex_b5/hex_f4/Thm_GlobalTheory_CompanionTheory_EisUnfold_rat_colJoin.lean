@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f4.Thm_GlobalTheory_CompanionTheory_EisUnfold_rat_colJoin
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.rat_colJoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:47:56.49105+00:00
 -- url     : https://prove2.me/theorems/b5f4be51-971a-5f59-b475-cfbb5cc869b9

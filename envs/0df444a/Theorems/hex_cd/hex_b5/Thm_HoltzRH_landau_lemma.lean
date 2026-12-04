@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b5.Thm_HoltzRH_landau_lemma
 -- name    : HoltzRH.landau_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-04T13:08:05.444194+00:00
 -- url     : https://prove2.me/theorems/cdb505fd-e3f5-5123-afe3-8e47a4b3fc89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ab.Thm_GlobalTheory_ExpAct_hasSum_emb
 -- name    : GlobalTheory.ExpAct.hasSum_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:35.504015+00:00
 -- url     : https://prove2.me/theorems/00ab8794-cc64-503b-a969-31b70e41555b

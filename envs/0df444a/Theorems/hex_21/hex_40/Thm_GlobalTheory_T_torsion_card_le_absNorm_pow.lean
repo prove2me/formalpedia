@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_40.Thm_GlobalTheory_T_torsion_card_le_absNorm_pow
 -- name    : GlobalTheory.T.torsion_card_le_absNorm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:21:08.72991+00:00
 -- url     : https://prove2.me/theorems/2140c6e7-a6df-5a8d-bb5e-3db0e172d486

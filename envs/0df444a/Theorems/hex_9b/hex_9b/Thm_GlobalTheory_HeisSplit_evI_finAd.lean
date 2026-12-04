@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9b.Thm_GlobalTheory_HeisSplit_evI_finAd
 -- name    : GlobalTheory.HeisSplit.evI_finAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:43:22.076531+00:00
 -- url     : https://prove2.me/theorems/9b9b41da-00ab-50fe-b463-80b579cfaa4e

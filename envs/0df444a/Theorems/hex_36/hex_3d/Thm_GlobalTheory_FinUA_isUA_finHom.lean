@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3d.Thm_GlobalTheory_FinUA_isUA_finHom
 -- name    : GlobalTheory.FinUA.isUA_finHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:15:35.961691+00:00
 -- url     : https://prove2.me/theorems/363ddd46-12ae-5831-8a0b-4ec5dafdc74d

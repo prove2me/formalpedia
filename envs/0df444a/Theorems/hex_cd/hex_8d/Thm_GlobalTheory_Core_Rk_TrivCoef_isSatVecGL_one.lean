@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8d.Thm_GlobalTheory_Core_Rk_TrivCoef_isSatVecGL_one
 -- name    : GlobalTheory.Core.Rk.TrivCoef.isSatVecGL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:30:14.487007+00:00
 -- url     : https://prove2.me/theorems/cd8d9097-e817-5244-b60b-96b74ca30bd8

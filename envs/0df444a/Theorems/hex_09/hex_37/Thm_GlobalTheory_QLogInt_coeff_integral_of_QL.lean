@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_37.Thm_GlobalTheory_QLogInt_coeff_integral_of_QL
 -- name    : GlobalTheory.QLogInt.coeff_integral_of_QL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:11.872538+00:00
 -- url     : https://prove2.me/theorems/093753a1-1e68-5eed-a67c-059b9858e37e

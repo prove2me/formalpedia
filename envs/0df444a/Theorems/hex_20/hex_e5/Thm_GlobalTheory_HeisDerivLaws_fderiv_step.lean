@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e5.Thm_GlobalTheory_HeisDerivLaws_fderiv_step
 -- name    : GlobalTheory.HeisDerivLaws.fderiv_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:12.984782+00:00
 -- url     : https://prove2.me/theorems/20e5fddf-d78f-58da-9741-31d1a23f0a62

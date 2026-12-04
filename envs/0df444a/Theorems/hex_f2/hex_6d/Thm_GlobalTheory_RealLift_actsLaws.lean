@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6d.Thm_GlobalTheory_RealLift_actsLaws
 -- name    : GlobalTheory.RealLift.actsLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:10.095259+00:00
 -- url     : https://prove2.me/theorems/f26dd517-779a-5854-a414-dd2865246f4b

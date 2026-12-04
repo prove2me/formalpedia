@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_60.Thm_GlobalTheory_HalfModTorus_absE_of_components
 -- name    : GlobalTheory.HalfModTorus.absE_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:43:18.148174+00:00
 -- url     : https://prove2.me/theorems/d96031e1-f421-5490-8e18-4a77cf742aeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_eb.Thm_GlobalTheory_GaugeShift_canon_sub_bilin
 -- name    : GlobalTheory.GaugeShift.canon_sub_bilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:10:31.006582+00:00
 -- url     : https://prove2.me/theorems/feebb1dc-0772-55d9-9bdb-90d78ee51a55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a7.Thm_GlobalTheory_T_gridSquare_skewSumSpace_isSkewHermitianSelfDual
 -- name    : GlobalTheory.T.gridSquare_skewSumSpace_isSkewHermitianSelfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:54:40.976892+00:00
 -- url     : https://prove2.me/theorems/1ca757a1-0637-51d8-bb70-c4db9c2db059

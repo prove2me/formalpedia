@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_88.Thm_GlobalTheory_AdaptedDarboux_comb_ext
 -- name    : GlobalTheory.AdaptedDarboux.comb_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:33:14.802114+00:00
 -- url     : https://prove2.me/theorems/0d88b9c8-5f32-5c92-ad1c-c167545aea20

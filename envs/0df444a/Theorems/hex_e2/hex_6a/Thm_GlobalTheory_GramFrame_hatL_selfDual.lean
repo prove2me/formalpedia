@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6a.Thm_GlobalTheory_GramFrame_hatL_selfDual
 -- name    : GlobalTheory.GramFrame.hatL_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:09:27.105912+00:00
 -- url     : https://prove2.me/theorems/e26a9e46-2b0e-55b1-8487-70b935bd07cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_aa.Thm_GlobalTheory_GoodLat_Road_cusp_l2_under_datum_change
 -- name    : GlobalTheory.GoodLat.Road.cusp_l2_under_datum_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:06:29.485185+00:00
 -- url     : https://prove2.me/theorems/01aab48a-e197-59a5-af8b-6d1f4ad401a9

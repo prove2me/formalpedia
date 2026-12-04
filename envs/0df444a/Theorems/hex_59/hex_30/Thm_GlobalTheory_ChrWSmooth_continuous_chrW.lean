@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_30.Thm_GlobalTheory_ChrWSmooth_continuous_chrW
 -- name    : GlobalTheory.ChrWSmooth.continuous_chrW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:26.549416+00:00
 -- url     : https://prove2.me/theorems/5930eb4e-e383-5542-8983-48384e40ea7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_63.Thm_GlobalTheory_ExpFrame_CongrBlock_norm_coeff_hecke_sub_lt
 -- name    : GlobalTheory.ExpFrame.CongrBlock.norm_coeff_hecke_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:41.476019+00:00
 -- url     : https://prove2.me/theorems/37637be6-7375-5c22-a154-6bb4e874fe97

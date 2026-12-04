@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fb.Thm_GlobalTheory_CompanionTheory_AvgFree_free_fibre_masses
 -- name    : GlobalTheory.CompanionTheory.AvgFree.free_fibre_masses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:03:58.98999+00:00
 -- url     : https://prove2.me/theorems/d9fb1960-cb64-5ae1-aeab-c537cbf7837e

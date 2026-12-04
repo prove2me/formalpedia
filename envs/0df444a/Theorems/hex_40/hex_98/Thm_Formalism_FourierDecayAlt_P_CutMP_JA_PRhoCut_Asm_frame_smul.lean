@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_98.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_Asm_frame_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.PRhoCut.Asm.frame_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:26:26.985485+00:00
 -- url     : https://prove2.me/theorems/40989b50-eaef-5c81-8deb-e52357e83355

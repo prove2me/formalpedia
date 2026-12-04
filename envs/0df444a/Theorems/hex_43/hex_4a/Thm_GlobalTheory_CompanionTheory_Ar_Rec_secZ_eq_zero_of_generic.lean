@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4a.Thm_GlobalTheory_CompanionTheory_Ar_Rec_secZ_eq_zero_of_generic
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.secZ_eq_zero_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:21:01.202577+00:00
 -- url     : https://prove2.me/theorems/434a35ff-1714-5fe2-af3e-6f09301621be

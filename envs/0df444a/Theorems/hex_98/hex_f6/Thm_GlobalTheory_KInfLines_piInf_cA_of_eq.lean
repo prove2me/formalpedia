@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f6.Thm_GlobalTheory_KInfLines_piInf_cA_of_eq
 -- name    : GlobalTheory.KInfLines.piInf_cA_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:03.132084+00:00
 -- url     : https://prove2.me/theorems/98f636be-22c9-5b3c-8477-931e89b76c14

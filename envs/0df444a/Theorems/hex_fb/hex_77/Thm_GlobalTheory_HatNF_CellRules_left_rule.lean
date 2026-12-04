@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_77.Thm_GlobalTheory_HatNF_CellRules_left_rule
 -- name    : GlobalTheory.HatNF.CellRules.left_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:15.854558+00:00
 -- url     : https://prove2.me/theorems/fb770afe-b58d-5d20-a19b-7f2efff5da75

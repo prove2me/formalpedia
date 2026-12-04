@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8b.Thm_PositivityTheory_jumpWindows_FiniteInfinitePlaceProduct_inf_eq_prod
 -- name    : PositivityTheory.jumpWindows.FiniteInfinitePlaceProduct.inf_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:22:40.734586+00:00
 -- url     : https://prove2.me/theorems/558bc3d5-cc81-512e-b6c7-91757655c231

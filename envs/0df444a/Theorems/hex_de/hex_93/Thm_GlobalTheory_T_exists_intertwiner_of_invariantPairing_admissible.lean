@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_93.Thm_GlobalTheory_T_exists_intertwiner_of_invariantPairing_admissible
 -- name    : GlobalTheory.T.exists_intertwiner_of_invariantPairing_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:54.79529+00:00
 -- url     : https://prove2.me/theorems/de934f9d-35bf-55f5-9a0d-8d2102000923

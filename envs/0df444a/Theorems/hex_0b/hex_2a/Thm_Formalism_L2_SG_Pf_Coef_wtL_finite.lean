@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2a.Thm_Formalism_L2_SG_Pf_Coef_wtL_finite
 -- name    : Formalism.L2.SG.Pf.Coef.wtL_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:50.911653+00:00
 -- url     : https://prove2.me/theorems/0b2a96d9-5f52-5ccc-8aa3-9d561770ef5d

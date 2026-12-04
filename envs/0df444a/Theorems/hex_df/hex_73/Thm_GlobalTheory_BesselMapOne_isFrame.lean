@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_73.Thm_GlobalTheory_BesselMapOne_isFrame
 -- name    : GlobalTheory.BesselMapOne.isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:12:14.615096+00:00
 -- url     : https://prove2.me/theorems/df73476f-131f-5353-a7c0-263cc3278eef

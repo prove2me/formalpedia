@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c4.Thm_GlobalTheory_RealLift_eval_mem_adm
 -- name    : GlobalTheory.RealLift.eval_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:21.021167+00:00
 -- url     : https://prove2.me/theorems/eac4f620-6616-5943-8504-55df64062f59

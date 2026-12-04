@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_67.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_step_conj
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.step_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:50.310114+00:00
 -- url     : https://prove2.me/theorems/c56771f3-1855-546c-a9e6-7d19dd0d4236

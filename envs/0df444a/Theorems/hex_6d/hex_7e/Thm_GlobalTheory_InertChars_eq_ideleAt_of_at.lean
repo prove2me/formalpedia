@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7e.Thm_GlobalTheory_InertChars_eq_ideleAt_of_at
 -- name    : GlobalTheory.InertChars.eq_ideleAt_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:40:57.783432+00:00
 -- url     : https://prove2.me/theorems/6d7eb279-c11c-5062-9ac2-88224391127b

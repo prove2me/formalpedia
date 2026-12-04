@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e3.Thm_Formalism_FourierDecayAlt_P_CutBP_TDM_empty_list_measurability_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TDM.empty_list_measurability_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:46:26.654523+00:00
 -- url     : https://prove2.me/theorems/abe3f9a8-b9f0-5f32-ad7c-048613b0bc11

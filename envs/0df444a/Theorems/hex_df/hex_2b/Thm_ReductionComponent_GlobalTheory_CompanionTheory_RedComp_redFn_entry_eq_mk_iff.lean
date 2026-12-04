@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2b.Thm_ReductionComponent_GlobalTheory_CompanionTheory_RedComp_redFn_entry_eq_mk_iff
 -- name    : ReductionComponent.GlobalTheory.CompanionTheory.RedComp.redFn_entry_eq_mk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:49:37.791502+00:00
 -- url     : https://prove2.me/theorems/df2b9bd8-4189-5735-a9ff-c81b6cee6ae0

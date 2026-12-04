@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_14.Thm_GlobalTheory_LineRealAd_theta_realAd
 -- name    : GlobalTheory.LineRealAd.theta_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:33:52.023905+00:00
 -- url     : https://prove2.me/theorems/e214b332-ab7b-52f8-a84c-e47a29e11e36

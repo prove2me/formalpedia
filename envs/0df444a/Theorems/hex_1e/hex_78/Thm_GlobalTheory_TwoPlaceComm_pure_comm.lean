@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_78.Thm_GlobalTheory_TwoPlaceComm_pure_comm
 -- name    : GlobalTheory.TwoPlaceComm.pure_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:46.504481+00:00
 -- url     : https://prove2.me/theorems/1e78091e-fd4d-5159-8d3b-3cad1d17a0ca

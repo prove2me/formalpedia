@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7f.Thm_GlobalTheory_Core_Rk_Dich_isotropic_diag
 -- name    : GlobalTheory.Core.Rk.Dich.isotropic_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:45.225689+00:00
 -- url     : https://prove2.me/theorems/387f2d87-5147-5ebe-8745-6d92be4a95dc

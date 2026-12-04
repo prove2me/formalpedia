@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ec.Thm_GlobalTheory_BSP_norm_toDisc_J_pow_small
 -- name    : GlobalTheory.BSP.norm_toDisc_J_pow_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:46.798339+00:00
 -- url     : https://prove2.me/theorems/baece7b3-79fa-5b9c-9ded-f61b52ac00ef

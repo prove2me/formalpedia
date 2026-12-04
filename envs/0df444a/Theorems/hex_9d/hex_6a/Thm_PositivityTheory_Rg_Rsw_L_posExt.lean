@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6a.Thm_PositivityTheory_Rg_Rsw_L_posExt
 -- name    : PositivityTheory.Rg.Rsw.L.posExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:30:00.382268+00:00
 -- url     : https://prove2.me/theorems/9d6aac43-40b5-5696-ad85-6d01424d6abe

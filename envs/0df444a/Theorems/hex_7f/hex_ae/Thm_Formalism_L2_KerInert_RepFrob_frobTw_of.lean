@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ae.Thm_Formalism_L2_KerInert_RepFrob_frobTw_of
 -- name    : Formalism.L2.KerInert.RepFrob.frobTw_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:54:00.393723+00:00
 -- url     : https://prove2.me/theorems/7faec361-d5f9-53b5-9888-75f3a639bdae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1c.Thm_GlobalTheory_FunObj_CosSB_isSmall_of_mem_hatMx
 -- name    : GlobalTheory.FunObj.CosSB.isSmall_of_mem_hatMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:26:53.812378+00:00
 -- url     : https://prove2.me/theorems/1a1c9510-1dec-598c-870a-5c628041c1b4

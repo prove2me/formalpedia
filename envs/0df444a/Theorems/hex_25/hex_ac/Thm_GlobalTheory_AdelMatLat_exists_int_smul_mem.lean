@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ac.Thm_GlobalTheory_AdelMatLat_exists_int_smul_mem
 -- name    : GlobalTheory.AdelMatLat.exists_int_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:31:36.236187+00:00
 -- url     : https://prove2.me/theorems/25ac4620-5795-5a59-9d73-122671194c94

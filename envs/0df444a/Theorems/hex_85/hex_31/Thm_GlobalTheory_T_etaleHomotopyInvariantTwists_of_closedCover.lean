@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_31.Thm_GlobalTheory_T_etaleHomotopyInvariantTwists_of_closedCover
 -- name    : GlobalTheory.T.etaleHomotopyInvariantTwists_of_closedCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:44:07.578327+00:00
 -- url     : https://prove2.me/theorems/85310f79-f999-5c16-a945-0f752918136d

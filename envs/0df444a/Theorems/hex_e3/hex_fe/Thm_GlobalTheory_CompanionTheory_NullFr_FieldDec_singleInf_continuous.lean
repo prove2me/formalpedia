@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_fe.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_singleInf_continuous
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.singleInf_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:15.938204+00:00
 -- url     : https://prove2.me/theorems/e3fe896e-bae7-5c8b-8941-ad35bd74fb13

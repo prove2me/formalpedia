@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1a.Thm_GlobalTheory_SWQ_FinAnnih_local_bound
 -- name    : GlobalTheory.SWQ.FinAnnih.local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:01.161569+00:00
 -- url     : https://prove2.me/theorems/261a92ce-1dd5-51b3-9480-fbc1754402c8

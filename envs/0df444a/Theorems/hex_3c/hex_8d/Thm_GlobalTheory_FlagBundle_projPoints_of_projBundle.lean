@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_8d.Thm_GlobalTheory_FlagBundle_projPoints_of_projBundle
 -- name    : GlobalTheory.FlagBundle.projPoints_of_projBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:21:52.705609+00:00
 -- url     : https://prove2.me/theorems/3c8ddf7f-7811-54ba-8bb4-bb9421cd03fe

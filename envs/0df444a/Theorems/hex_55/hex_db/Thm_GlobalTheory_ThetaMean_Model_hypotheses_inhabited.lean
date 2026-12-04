@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_db.Thm_GlobalTheory_ThetaMean_Model_hypotheses_inhabited
 -- name    : GlobalTheory.ThetaMean.Model.hypotheses_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:07.874973+00:00
 -- url     : https://prove2.me/theorems/55dbafc1-017a-58bb-bcc4-f2572f26ed3e

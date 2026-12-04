@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_31.Thm_GlobalTheory_Core_Rk_OrthIsom_exists_unitary_latHat
 -- name    : GlobalTheory.Core.Rk.OrthIsom.exists_unitary_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:33:36.150193+00:00
 -- url     : https://prove2.me/theorems/cf31eb6e-8869-509a-8e6a-7431e5fb6173

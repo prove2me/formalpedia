@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8e.Thm_Formalism_L2_DIV_C_X_gcm_scalePair_scalePair
 -- name    : Formalism.L2.DIV.C.X.gcm_scalePair_scalePair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:38:38.718484+00:00
 -- url     : https://prove2.me/theorems/3e8e597f-d419-5bef-8909-f1412b44d469

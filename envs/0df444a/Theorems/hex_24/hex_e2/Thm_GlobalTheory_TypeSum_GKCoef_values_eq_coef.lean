@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e2.Thm_GlobalTheory_TypeSum_GKCoef_values_eq_coef
 -- name    : GlobalTheory.TypeSum.GKCoef.values_eq_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:31:35.367606+00:00
 -- url     : https://prove2.me/theorems/24e2fde3-f17e-5af3-bb12-f60cd758882d

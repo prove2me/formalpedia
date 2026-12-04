@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_10.Thm_GlobalTheory_T_unitaryAdelicHeight_realFrameElement_le_hsPow
 -- name    : GlobalTheory.T.unitaryAdelicHeight_realFrameElement_le_hsPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:35:48.409925+00:00
 -- url     : https://prove2.me/theorems/1510ad0c-e135-5c2c-8383-cd68f08b4a1a

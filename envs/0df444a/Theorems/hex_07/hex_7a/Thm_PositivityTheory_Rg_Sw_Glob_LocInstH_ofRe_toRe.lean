@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7a.Thm_PositivityTheory_Rg_Sw_Glob_LocInstH_ofRe_toRe
 -- name    : PositivityTheory.Rg.Sw.Glob.LocInstH.ofRe_toRe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:29.912563+00:00
 -- url     : https://prove2.me/theorems/077a5b8f-521a-55c9-8b34-07ca569483dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2a.Thm_GlobalTheory_CompanionTheory_EisCovar_Unip_quad_shift
 -- name    : GlobalTheory.CompanionTheory.EisCovar.Unip.quad_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:49:37.003898+00:00
 -- url     : https://prove2.me/theorems/932af893-d1f9-5858-b495-73fd01315a65

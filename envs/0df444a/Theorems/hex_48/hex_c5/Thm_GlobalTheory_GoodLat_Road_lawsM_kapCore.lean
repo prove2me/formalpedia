@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c5.Thm_GlobalTheory_GoodLat_Road_lawsM_kapCore
 -- name    : GlobalTheory.GoodLat.Road.lawsM_kapCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:19.235118+00:00
 -- url     : https://prove2.me/theorems/48c53907-608f-5c5e-bee1-de29034ba25a

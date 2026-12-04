@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b7.Thm_GlobalTheory_Core_Rk_TowerModel_cxp_le
 -- name    : GlobalTheory.Core.Rk.TowerModel.cxp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:57:30.777762+00:00
 -- url     : https://prove2.me/theorems/8fb7f5b1-c816-53d4-a68b-51874b5fbd3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1e.Thm_GlobalTheory_RealLift_KLineProof_Jm_mul_Jm
 -- name    : GlobalTheory.RealLift.KLineProof.Jm_mul_Jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:35:40.949611+00:00
 -- url     : https://prove2.me/theorems/f21e77cc-7ce9-5cba-99d1-04be60dcec8a

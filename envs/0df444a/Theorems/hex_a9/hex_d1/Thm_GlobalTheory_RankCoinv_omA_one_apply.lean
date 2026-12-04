@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d1.Thm_GlobalTheory_RankCoinv_omA_one_apply
 -- name    : GlobalTheory.RankCoinv.omA_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:56.176688+00:00
 -- url     : https://prove2.me/theorems/a9d10420-55aa-5c2b-883e-3e0aefb758cf

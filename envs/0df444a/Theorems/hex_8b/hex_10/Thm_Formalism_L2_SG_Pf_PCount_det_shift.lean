@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_10.Thm_Formalism_L2_SG_Pf_PCount_det_shift
 -- name    : Formalism.L2.SG.Pf.PCount.det_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:51:07.889244+00:00
 -- url     : https://prove2.me/theorems/8b10d812-709a-5c1e-8429-98925752674b

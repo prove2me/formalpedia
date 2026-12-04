@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_10.Thm_GlobalTheory_CompanionTheory_RCellCont_continuity_characters_projection
 -- name    : GlobalTheory.CompanionTheory.RCellCont.continuity_characters_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:27.944474+00:00
 -- url     : https://prove2.me/theorems/6f10455f-2a08-5fb5-b188-3cdde2b91bb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_cb.Thm_GlobalTheory_FockSecondSwap_rename_omE
 -- name    : GlobalTheory.FockSecondSwap.rename_omE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:37:47.839006+00:00
 -- url     : https://prove2.me/theorems/07cbe6b2-6f06-54cd-a3b9-0b531ca83428

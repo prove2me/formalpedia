@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9e.Thm_GlobalTheory_PrincPet_levChi_triv
 -- name    : GlobalTheory.PrincPet.levChi_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:55.961146+00:00
 -- url     : https://prove2.me/theorems/179e8e23-a3da-5ecc-b2f1-3e14ced0a130

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_31.Thm_ChachaPolyBoringssl_internalOk_chacha20_poly1305_seal_v2
 -- name    : ChachaPolyBoringssl.internalOk_chacha20_poly1305_seal_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T15:07:19.527135+00:00
 -- url     : https://prove2.me/theorems/7f31ec99-d962-5f8e-964c-999d0e79d463

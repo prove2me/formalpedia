@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4d.Thm_GlobalTheory_CompanionTheory_AdmGL_finiteDimensional_isoPart_gl
 -- name    : GlobalTheory.CompanionTheory.AdmGL.finiteDimensional_isoPart_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:35:25.751399+00:00
 -- url     : https://prove2.me/theorems/ad4d4451-0e30-5e60-ad40-1c627eeb88f0

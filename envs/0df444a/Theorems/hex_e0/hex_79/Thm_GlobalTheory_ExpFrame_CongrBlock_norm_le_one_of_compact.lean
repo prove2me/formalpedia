@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_79.Thm_GlobalTheory_ExpFrame_CongrBlock_norm_le_one_of_compact
 -- name    : GlobalTheory.ExpFrame.CongrBlock.norm_le_one_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:25.466552+00:00
 -- url     : https://prove2.me/theorems/e07942bd-ea9b-54e6-9f5b-28112e1f1aaf

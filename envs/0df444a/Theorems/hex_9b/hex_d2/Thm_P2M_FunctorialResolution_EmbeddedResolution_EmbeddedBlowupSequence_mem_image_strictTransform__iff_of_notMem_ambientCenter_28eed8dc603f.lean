@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d2.Thm_P2M_FunctorialResolution_EmbeddedResolution_EmbeddedBlowupSequence_mem_image_strictTransform__iff_of_notMem_ambientCenter_28eed8dc603f
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_EmbeddedBlowupSequence_mem_image_strictTransform__iff_of_notMem_ambientCenter_28eed8dc603f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:43.807909+00:00
 -- url     : https://prove2.me/theorems/9bd2b530-1588-5227-ad09-b3d1b4445ba7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b3.Thm_MainStatements_Flath2_inner_apply_homDS
 -- name    : MainStatements.Flath2.inner_apply_homDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:11.411666+00:00
 -- url     : https://prove2.me/theorems/04b397f4-f2e6-58c9-af8a-cbb0d6295e81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5c.Thm_GlobalTheory_CompanionTheory_RswNoFrame_hyp_mul_self
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.hyp_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:00.092976+00:00
 -- url     : https://prove2.me/theorems/315c3ec8-2d7c-52f7-a5ba-525cc76f51f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8f.Thm_GlobalTheory_CompanionTheory_BruhatCell_isotropic_of_unitary
 -- name    : GlobalTheory.CompanionTheory.BruhatCell.isotropic_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:59:49.344792+00:00
 -- url     : https://prove2.me/theorems/bd8fd9bb-a909-5bd8-bdc5-2a0341945921

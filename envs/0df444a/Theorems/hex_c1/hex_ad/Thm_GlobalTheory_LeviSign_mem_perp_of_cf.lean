@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ad.Thm_GlobalTheory_LeviSign_mem_perp_of_cf
 -- name    : GlobalTheory.LeviSign.mem_perp_of_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:15:59.342658+00:00
 -- url     : https://prove2.me/theorems/c1ad0341-0f54-562a-9317-3abd9072b224

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e1.Thm_GlobalTheory_Core_Rk_VacBox_gram_dbl_inv
 -- name    : GlobalTheory.Core.Rk.VacBox.gram_dbl_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:32:30.762195+00:00
 -- url     : https://prove2.me/theorems/b6e1a822-84d2-578a-a581-eda0fbf7480e

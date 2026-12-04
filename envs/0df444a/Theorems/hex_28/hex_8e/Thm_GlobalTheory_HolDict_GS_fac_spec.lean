@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_8e.Thm_GlobalTheory_HolDict_GS_fac_spec
 -- name    : GlobalTheory.HolDict.GS.fac_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:43.554224+00:00
 -- url     : https://prove2.me/theorems/288e3de1-634e-5f3e-b28d-55ab8361541b

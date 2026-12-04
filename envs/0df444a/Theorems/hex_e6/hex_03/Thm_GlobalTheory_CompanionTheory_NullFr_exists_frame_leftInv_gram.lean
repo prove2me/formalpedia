@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_03.Thm_GlobalTheory_CompanionTheory_NullFr_exists_frame_leftInv_gram
 -- name    : GlobalTheory.CompanionTheory.NullFr.exists_frame_leftInv_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:37.518691+00:00
 -- url     : https://prove2.me/theorems/e603f36d-3201-56f6-a670-da4e465c360f

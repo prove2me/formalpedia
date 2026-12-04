@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9e.Thm_FunctorialResolution_EmbeddedResolution_krullDimSucc_le_of_blowup_strictNormalCrossings
 -- name    : FunctorialResolution.EmbeddedResolution.krullDimSucc_le_of_blowup_strictNormalCrossings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:50:24.97418+00:00
 -- url     : https://prove2.me/theorems/109e87a0-9d7f-5355-ac30-ca562f2782ad

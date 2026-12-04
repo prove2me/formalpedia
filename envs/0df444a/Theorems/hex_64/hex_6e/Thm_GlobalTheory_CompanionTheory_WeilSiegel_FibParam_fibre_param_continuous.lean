@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6e.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FibParam_fibre_param_continuous
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FibParam.fibre_param_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:39.627092+00:00
 -- url     : https://prove2.me/theorems/646e2534-bc91-5ac1-a0a2-7a336c68edbd

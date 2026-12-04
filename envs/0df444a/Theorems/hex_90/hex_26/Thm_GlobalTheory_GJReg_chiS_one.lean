@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_26.Thm_GlobalTheory_GJReg_chiS_one
 -- name    : GlobalTheory.GJReg.chiS_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:15.405114+00:00
 -- url     : https://prove2.me/theorems/9026d93e-12d5-52ee-aff1-debaa7221976

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d4.Thm_Formalism_L2_AlgTh_split_bound_of_xi_lemmas
 -- name    : Formalism.L2.AlgTh.split_bound_of_xi_lemmas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:14:18.515789+00:00
 -- url     : https://prove2.me/theorems/e8d467f7-032d-5c55-adbf-3a385bf05f4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bf.Thm_GlobalTheory_SlopeRec_psiOf_bijective
 -- name    : GlobalTheory.SlopeRec.psiOf_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:41.263845+00:00
 -- url     : https://prove2.me/theorems/56bfcbb7-ec1b-5dc3-874c-ae1275573e6c

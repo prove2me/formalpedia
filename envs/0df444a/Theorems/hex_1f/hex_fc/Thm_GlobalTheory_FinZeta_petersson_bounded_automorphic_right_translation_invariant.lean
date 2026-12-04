@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_fc.Thm_GlobalTheory_FinZeta_petersson_bounded_automorphic_right_translation_invariant
 -- name    : GlobalTheory.FinZeta.petersson_bounded_automorphic_right_translation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:38.574039+00:00
 -- url     : https://prove2.me/theorems/1ffc70cf-ba17-5ecd-be78-735c1f8355ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c1.Thm_GlobalTheory_LeviShift_DetUMul_hD_bas_dbas
 -- name    : GlobalTheory.LeviShift.DetUMul.hD_bas_dbas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:36:41.740626+00:00
 -- url     : https://prove2.me/theorems/85c1cd2d-939f-56a3-bc81-2f6ff447c68c

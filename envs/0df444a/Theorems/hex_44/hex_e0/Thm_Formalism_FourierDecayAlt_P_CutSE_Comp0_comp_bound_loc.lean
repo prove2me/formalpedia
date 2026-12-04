@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e0.Thm_Formalism_FourierDecayAlt_P_CutSE_Comp0_comp_bound_loc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.Comp0.comp_bound_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:12:13.242861+00:00
 -- url     : https://prove2.me/theorems/44e0e8bd-07d0-5f84-bcf0-28aeeb861013

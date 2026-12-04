@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_GlobalTheory_Core_Rk_HgtArch_det_one_add_ge
 -- name    : GlobalTheory.Core.Rk.HgtArch.det_one_add_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:59.670947+00:00
 -- url     : https://prove2.me/theorems/e71dfe12-69e6-5a6e-8a79-9a2085a2e38f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8a.Thm_GlobalTheory_CompanionTheory_WeilSiegel_ChartGram_vH_zero
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.ChartGram.vH_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:04.595617+00:00
 -- url     : https://prove2.me/theorems/268a1d66-3f5c-5ab3-9177-1d5995f14b05

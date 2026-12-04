@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fb.Thm_ChachaPolyBoringssl_internalOkAll_CRYPTO_poly1305_init_bsslPolyRep_v2
 -- name    : ChachaPolyBoringssl.internalOkAll_CRYPTO_poly1305_init_bsslPolyRep_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T16:24:21.509277+00:00
 -- url     : https://prove2.me/theorems/05fb6b72-74ac-5b1c-97a9-4934fd5808bc

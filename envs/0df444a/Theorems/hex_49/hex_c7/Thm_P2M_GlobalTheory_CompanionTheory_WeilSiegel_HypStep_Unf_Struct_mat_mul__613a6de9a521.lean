@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c7.Thm_P2M_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_mat_mul__613a6de9a521
 -- name    : P2M_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_mat_mul__613a6de9a521
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:31.887765+00:00
 -- url     : https://prove2.me/theorems/49c745ec-8238-5efe-a3da-31a693498980

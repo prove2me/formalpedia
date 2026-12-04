@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2e.Thm_GlobalTheory_BSP_EisImage_map_E_eq
 -- name    : GlobalTheory.BSP.EisImage.map_E_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:01.335539+00:00
 -- url     : https://prove2.me/theorems/f52ea761-6c9d-5b46-b27c-52ca9ee2e95b

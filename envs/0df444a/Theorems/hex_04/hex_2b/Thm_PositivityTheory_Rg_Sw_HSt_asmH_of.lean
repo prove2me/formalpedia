@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2b.Thm_PositivityTheory_Rg_Sw_HSt_asmH_of
 -- name    : PositivityTheory.Rg.Sw.HSt.asmH_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:49.159951+00:00
 -- url     : https://prove2.me/theorems/042b1eeb-58af-5311-90e7-7e9d10e41751

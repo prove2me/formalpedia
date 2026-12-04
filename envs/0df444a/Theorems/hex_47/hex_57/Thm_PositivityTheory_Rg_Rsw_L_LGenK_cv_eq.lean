@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_57.Thm_PositivityTheory_Rg_Rsw_L_LGenK_cv_eq
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.cv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:39.330423+00:00
 -- url     : https://prove2.me/theorems/4757a61c-2bde-5a23-9412-13ce62ec0ca1

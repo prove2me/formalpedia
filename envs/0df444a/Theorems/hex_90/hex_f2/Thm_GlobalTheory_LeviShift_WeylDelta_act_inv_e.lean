@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f2.Thm_GlobalTheory_LeviShift_WeylDelta_act_inv_e
 -- name    : GlobalTheory.LeviShift.WeylDelta.act_inv_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:43:51.291173+00:00
 -- url     : https://prove2.me/theorems/90f25916-5f37-5166-8773-0d69bba8c350

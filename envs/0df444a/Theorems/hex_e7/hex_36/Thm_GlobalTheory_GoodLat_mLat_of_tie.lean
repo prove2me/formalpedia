@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_36.Thm_GlobalTheory_GoodLat_mLat_of_tie
 -- name    : GlobalTheory.GoodLat.mLat_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:21:52.595126+00:00
 -- url     : https://prove2.me/theorems/e736f1f1-77a6-5800-8167-7dc80732a66f

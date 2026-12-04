@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e3.Thm_GlobalTheory_LeviIntegral_coef_mem
 -- name    : GlobalTheory.LeviIntegral.coef_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:17:16.242804+00:00
 -- url     : https://prove2.me/theorems/31e35aa6-00d7-54e1-a1ab-bb062deca63b

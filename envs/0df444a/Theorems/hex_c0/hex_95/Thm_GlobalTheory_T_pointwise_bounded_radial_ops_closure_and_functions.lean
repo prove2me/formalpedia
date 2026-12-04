@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_95.Thm_GlobalTheory_T_pointwise_bounded_radial_ops_closure_and_functions
 -- name    : GlobalTheory.T.pointwise_bounded_radial_ops_closure_and_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:07:48.023038+00:00
 -- url     : https://prove2.me/theorems/c0956efa-eb70-5fac-881e-2506dc035509

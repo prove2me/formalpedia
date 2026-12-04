@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7a.Thm_Formalism_FourierDecayAlt_P_CutBP_Jmu_NDG_beta_infinity_absolute_bound
 -- name    : Formalism.FourierDecayAlt.P.CutBP.Jmu.NDG.beta_infinity_absolute_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:21:26.011471+00:00
 -- url     : https://prove2.me/theorems/647a6346-a100-5859-bd84-50b18da4e509

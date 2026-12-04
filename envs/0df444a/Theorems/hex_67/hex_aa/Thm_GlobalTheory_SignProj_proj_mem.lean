@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_aa.Thm_GlobalTheory_SignProj_proj_mem
 -- name    : GlobalTheory.SignProj.proj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:41.384526+00:00
 -- url     : https://prove2.me/theorems/67aa877f-adcd-5f18-bbfd-25dbeb73dbb2

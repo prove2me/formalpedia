@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_6f.Thm_GlobalTheory_HatNF_hats_mul_bmon_mem_nfSpan
 -- name    : GlobalTheory.HatNF.hats_mul_bmon_mem_nfSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:16:27.259057+00:00
 -- url     : https://prove2.me/theorems/1b6fba78-2bbf-5294-81af-408e5e6c575f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1e.Thm_GlobalTheory_TrIdem_levelFam_open_compact
 -- name    : GlobalTheory.TrIdem.levelFam_open_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:27:46.91392+00:00
 -- url     : https://prove2.me/theorems/091ec282-2356-5f1f-8c64-207b946ff8d5

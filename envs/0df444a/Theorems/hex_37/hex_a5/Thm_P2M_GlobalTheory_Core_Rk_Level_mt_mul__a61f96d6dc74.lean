@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a5.Thm_P2M_GlobalTheory_Core_Rk_Level_mt_mul__a61f96d6dc74
 -- name    : P2M_GlobalTheory_Core_Rk_Level_mt_mul__a61f96d6dc74
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:59.964497+00:00
 -- url     : https://prove2.me/theorems/37a54871-1456-56c4-8ad3-f2ff04eabd22

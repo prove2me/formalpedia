@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e2.Thm_GlobalTheory_GamLoss_card_dvd_of_inj
 -- name    : GlobalTheory.GamLoss.card_dvd_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:13.283653+00:00
 -- url     : https://prove2.me/theorems/f0e2fb6e-0a29-5b87-9015-9f75c1d2f727

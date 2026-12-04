@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e8.Thm_GlobalTheory_BSP_BK_evW_isUnit_injective_dvd
 -- name    : GlobalTheory.BSP.BK.evW_isUnit_injective_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:21.282504+00:00
 -- url     : https://prove2.me/theorems/29e8613f-d5d9-5be6-94f1-6d1156eadb2a

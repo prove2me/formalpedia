@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fc.Thm_PositivityTheory_Rg_Rsw_L_LGenK_infPart_cA
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.infPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:31.447477+00:00
 -- url     : https://prove2.me/theorems/30fc1665-f325-511f-b230-eea68871e8e4

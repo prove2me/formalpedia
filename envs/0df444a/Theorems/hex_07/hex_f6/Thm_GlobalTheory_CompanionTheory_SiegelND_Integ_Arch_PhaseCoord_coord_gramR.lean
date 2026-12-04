@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f6.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Arch_PhaseCoord_coord_gramR
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Arch.PhaseCoord.coord_gramR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:58:22.579861+00:00
 -- url     : https://prove2.me/theorems/07f660a0-fda5-54f4-9d6b-2655a2795460

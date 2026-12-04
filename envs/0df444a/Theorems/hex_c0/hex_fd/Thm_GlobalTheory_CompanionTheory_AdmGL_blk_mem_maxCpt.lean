@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fd.Thm_GlobalTheory_CompanionTheory_AdmGL_blk_mem_maxCpt
 -- name    : GlobalTheory.CompanionTheory.AdmGL.blk_mem_maxCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:11.735771+00:00
 -- url     : https://prove2.me/theorems/c0fdc9c5-0ff2-594a-8c77-1f3b3be9c489

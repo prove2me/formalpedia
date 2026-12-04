@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_bc.Thm_GlobalTheory_Core_Rk_ramShare_of_freeT
 -- name    : GlobalTheory.Core.Rk.ramShare_of_freeT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:00.994261+00:00
 -- url     : https://prove2.me/theorems/3bbc8539-437d-5467-acbb-4a11c0f6df9e

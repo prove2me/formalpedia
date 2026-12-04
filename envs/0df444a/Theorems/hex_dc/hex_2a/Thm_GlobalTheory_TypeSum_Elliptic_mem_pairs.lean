@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_2a.Thm_GlobalTheory_TypeSum_Elliptic_mem_pairs
 -- name    : GlobalTheory.TypeSum.Elliptic.mem_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:19.705529+00:00
 -- url     : https://prove2.me/theorems/dc2ac41d-c841-5b50-83fd-9ca91e18fa02

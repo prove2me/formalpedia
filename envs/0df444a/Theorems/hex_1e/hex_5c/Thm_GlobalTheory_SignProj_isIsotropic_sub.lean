@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5c.Thm_GlobalTheory_SignProj_isIsotropic_sub
 -- name    : GlobalTheory.SignProj.isIsotropic_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:18:04.144284+00:00
 -- url     : https://prove2.me/theorems/1e5c8e6f-af19-5db4-a116-c37cf4341b35

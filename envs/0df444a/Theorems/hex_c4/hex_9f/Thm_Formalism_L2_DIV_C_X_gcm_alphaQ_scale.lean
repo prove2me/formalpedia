@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9f.Thm_Formalism_L2_DIV_C_X_gcm_alphaQ_scale
 -- name    : Formalism.L2.DIV.C.X.gcm_alphaQ_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:50.07804+00:00
 -- url     : https://prove2.me/theorems/c49f129a-b516-5cc0-bd18-2eadec53aeb6

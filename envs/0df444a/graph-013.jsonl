@@ -26997,42 +26997,42 @@
 {"parent": "GlobalTheory.HL.MassGlue.finite_cls", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.finite_cls", "child": "GlobalTheory.T.commonStabilizer_stabilizers_commensurable_volume", "via": ["solution"]}
 {"parent": "GlobalTheory.HL.MassGlue.finite_cls", "child": "GlobalTheory.T.hermitianFrameClasses_total_weight_le", "via": ["solution"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingImageCardPowLeDefectGroupCardStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassesTotalWeightLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClassesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingImageCardPowLeDefectGroupCardStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassesTotalWeightLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClassesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingImageCardPowLeDefectGroupCardStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassesTotalWeightLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClassesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingImageCardPowLeDefectGroupCardStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassesTotalWeightLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClassesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_fibre", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingImageCardPowLeDefectGroupCardStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassesTotalWeightLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClassesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.finite_orbits", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingImageCardPowLeDefectGroupCardStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassesTotalWeightLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClassesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["statement"]}

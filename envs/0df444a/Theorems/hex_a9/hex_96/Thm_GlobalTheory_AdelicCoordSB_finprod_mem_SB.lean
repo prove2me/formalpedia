@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_96.Thm_GlobalTheory_AdelicCoordSB_finprod_mem_SB
 -- name    : GlobalTheory.AdelicCoordSB.finprod_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:46:25.972487+00:00
 -- url     : https://prove2.me/theorems/a9962407-f360-5754-951e-ec1b495d0f66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_eb.Thm_GlobalTheory_VacMoveLow_exists_cut_pair
 -- name    : GlobalTheory.VacMoveLow.exists_cut_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:22:53.634798+00:00
 -- url     : https://prove2.me/theorems/61ebad49-7178-536e-89af-0c6fc3206a39

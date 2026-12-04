@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_99.Thm_GlobalTheory_InertWitt_mem_stdLat
 -- name    : GlobalTheory.InertWitt.mem_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:44:56.432852+00:00
 -- url     : https://prove2.me/theorems/a099806a-1451-56f9-b894-dbfbd8751503

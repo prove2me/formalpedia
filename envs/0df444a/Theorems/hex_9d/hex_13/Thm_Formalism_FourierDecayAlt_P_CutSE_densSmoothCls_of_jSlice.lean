@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_13.Thm_Formalism_FourierDecayAlt_P_CutSE_densSmoothCls_of_jSlice
 -- name    : Formalism.FourierDecayAlt.P.CutSE.densSmoothCls_of_jSlice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:25.092603+00:00
 -- url     : https://prove2.me/theorems/9d1363d3-8202-5304-8fef-aa63ebca9164

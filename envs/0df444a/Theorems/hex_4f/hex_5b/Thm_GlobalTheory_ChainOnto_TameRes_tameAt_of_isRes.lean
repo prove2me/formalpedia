@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_5b.Thm_GlobalTheory_ChainOnto_TameRes_tameAt_of_isRes
 -- name    : GlobalTheory.ChainOnto.TameRes.tameAt_of_isRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:49.650305+00:00
 -- url     : https://prove2.me/theorems/4f5b2bf4-a0de-5a15-9552-c7f7f40fdb1d

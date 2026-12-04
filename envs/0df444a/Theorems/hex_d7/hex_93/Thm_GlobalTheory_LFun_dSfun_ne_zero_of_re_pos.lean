@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_93.Thm_GlobalTheory_LFun_dSfun_ne_zero_of_re_pos
 -- name    : GlobalTheory.LFun.dSfun_ne_zero_of_re_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:55.78949+00:00
 -- url     : https://prove2.me/theorems/d79357bc-2cbc-5531-a20c-f67f845df103

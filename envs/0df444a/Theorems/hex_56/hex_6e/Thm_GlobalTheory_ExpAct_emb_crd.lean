@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6e.Thm_GlobalTheory_ExpAct_emb_crd
 -- name    : GlobalTheory.ExpAct.emb_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:35:34.976502+00:00
 -- url     : https://prove2.me/theorems/566e7369-e5dd-5ba6-bc3d-b355d95a5f7c

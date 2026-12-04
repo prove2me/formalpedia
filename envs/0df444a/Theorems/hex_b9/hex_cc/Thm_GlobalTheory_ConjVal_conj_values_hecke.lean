@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cc.Thm_GlobalTheory_ConjVal_conj_values_hecke
 -- name    : GlobalTheory.ConjVal.conj_values_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:34:30.235671+00:00
 -- url     : https://prove2.me/theorems/b9ccf4a8-600b-5efd-8137-be47dec6d93e

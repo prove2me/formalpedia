@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fe.Thm_GlobalTheory_CompanionTheory_NullFr_FieldDec_exists_dec_inf
 -- name    : GlobalTheory.CompanionTheory.NullFr.FieldDec.exists_dec_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:32:38.326046+00:00
 -- url     : https://prove2.me/theorems/12fe449e-907a-5fb7-a0b9-83742305cfd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_13.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_ebM_conj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.ebM_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:07:11.146491+00:00
 -- url     : https://prove2.me/theorems/4513d58f-a5e4-5577-ac8c-8b759bd9f816

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_06.Thm_GlobalTheory_AdTh_RecPairCore_isPair_record_core
 -- name    : GlobalTheory.AdTh.RecPairCore.isPair_record_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:54:39.347085+00:00
 -- url     : https://prove2.me/theorems/d806c854-6657-519d-91ba-60c4788d61b4

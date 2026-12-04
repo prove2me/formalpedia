@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f4.Thm_GlobalTheory_DerClosedSmooth_exists_coords
 -- name    : GlobalTheory.DerClosedSmooth.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:34.863362+00:00
 -- url     : https://prove2.me/theorems/85f47a6b-2798-51a6-a420-7ead9808d7b2

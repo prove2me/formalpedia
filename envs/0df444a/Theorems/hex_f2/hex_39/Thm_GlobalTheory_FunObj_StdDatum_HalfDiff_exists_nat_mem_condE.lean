@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_39.Thm_GlobalTheory_FunObj_StdDatum_HalfDiff_exists_nat_mem_condE
 -- name    : GlobalTheory.FunObj.StdDatum.HalfDiff.exists_nat_mem_condE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:23:00.559569+00:00
 -- url     : https://prove2.me/theorems/f239212c-9b36-5e9d-b82f-dcede5ccf0bd

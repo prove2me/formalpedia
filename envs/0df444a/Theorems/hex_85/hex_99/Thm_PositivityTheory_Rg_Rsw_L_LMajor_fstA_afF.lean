@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_99.Thm_PositivityTheory_Rg_Rsw_L_LMajor_fstA_afF
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.fstA_afF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:21.413479+00:00
 -- url     : https://prove2.me/theorems/859977d6-1cd3-5875-99cd-d9766d62c919

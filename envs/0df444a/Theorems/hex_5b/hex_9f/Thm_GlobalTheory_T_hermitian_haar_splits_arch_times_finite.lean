@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9f.Thm_GlobalTheory_T_hermitian_haar_splits_arch_times_finite
 -- name    : GlobalTheory.T.hermitian_haar_splits_arch_times_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:00:54.768619+00:00
 -- url     : https://prove2.me/theorems/5b9f7b43-19a6-5aa8-bb96-40cdbd54c1f0

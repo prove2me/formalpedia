@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_09.Thm_GlobalTheory_TrProdInt_integral_indicatorFin_smul_arch
 -- name    : GlobalTheory.TrProdInt.integral_indicatorFin_smul_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:09:43.54465+00:00
 -- url     : https://prove2.me/theorems/dc09378c-6a8d-5edb-83a1-c13d1d9a4412

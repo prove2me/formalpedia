@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_71.Thm_GlobalTheory_TensorHom_insertMap_mem_stage
 -- name    : GlobalTheory.TensorHom.insertMap_mem_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:30.919614+00:00
 -- url     : https://prove2.me/theorems/4771fcec-8fa9-5e22-abaf-0fad0062208b

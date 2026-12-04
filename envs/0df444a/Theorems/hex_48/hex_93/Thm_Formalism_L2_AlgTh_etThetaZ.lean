@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_93.Thm_Formalism_L2_AlgTh_etThetaZ
 -- name    : Formalism.L2.AlgTh.etThetaZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:38:12.641523+00:00
 -- url     : https://prove2.me/theorems/4893d855-219d-56d5-a7f5-61de82032b4e

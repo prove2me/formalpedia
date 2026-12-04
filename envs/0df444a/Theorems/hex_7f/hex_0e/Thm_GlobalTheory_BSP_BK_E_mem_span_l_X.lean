@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0e.Thm_GlobalTheory_BSP_BK_E_mem_span_l_X
 -- name    : GlobalTheory.BSP.BK.E_mem_span_l_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:04.971372+00:00
 -- url     : https://prove2.me/theorems/7f0eabd2-2b89-55d0-8648-d422ef8456af

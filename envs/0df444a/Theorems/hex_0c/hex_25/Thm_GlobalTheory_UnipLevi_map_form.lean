@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_25.Thm_GlobalTheory_UnipLevi_map_form
 -- name    : GlobalTheory.UnipLevi.map_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:10.624156+00:00
 -- url     : https://prove2.me/theorems/0c25cfa8-e6bf-58dd-a33e-abe90d58120d

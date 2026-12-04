@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_31.Thm_GlobalTheory_T_nonrepresented_signature_obstruction
 -- name    : GlobalTheory.T.nonrepresented_signature_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:48:55.32078+00:00
 -- url     : https://prove2.me/theorems/2a317b74-3ac0-50f4-8611-9edb96c6d40e

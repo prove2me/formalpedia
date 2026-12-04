@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_50.Thm_P2M_Formalism_L2_KerInert_RepFrame_iso_fK__9a85b7f7db52
 -- name    : P2M_Formalism_L2_KerInert_RepFrame_iso_fK__9a85b7f7db52
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:07.317622+00:00
 -- url     : https://prove2.me/theorems/c6509859-b048-55b5-9906-b26e4b70e69b

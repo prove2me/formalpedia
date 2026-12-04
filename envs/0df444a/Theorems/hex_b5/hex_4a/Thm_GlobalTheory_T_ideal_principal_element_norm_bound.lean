@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4a.Thm_GlobalTheory_T_ideal_principal_element_norm_bound
 -- name    : GlobalTheory.T.ideal_principal_element_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:19:57.644838+00:00
 -- url     : https://prove2.me/theorems/b54a688b-ec98-5e92-8f77-b0f21956b52f

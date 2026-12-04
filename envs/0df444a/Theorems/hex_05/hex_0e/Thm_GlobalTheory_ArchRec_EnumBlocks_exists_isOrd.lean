@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0e.Thm_GlobalTheory_ArchRec_EnumBlocks_exists_isOrd
 -- name    : GlobalTheory.ArchRec.EnumBlocks.exists_isOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:31.935487+00:00
 -- url     : https://prove2.me/theorems/050e6ae4-80e7-5a57-9739-ff80f8fee399

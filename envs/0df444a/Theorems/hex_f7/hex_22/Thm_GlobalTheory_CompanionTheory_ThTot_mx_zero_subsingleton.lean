@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_22.Thm_GlobalTheory_CompanionTheory_ThTot_mx_zero_subsingleton
 -- name    : GlobalTheory.CompanionTheory.ThTot.mx_zero_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:59.457675+00:00
 -- url     : https://prove2.me/theorems/f7223841-e52e-598a-b870-edfe8b560da5

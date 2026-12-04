@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_16.Thm_GlobalTheory_GKPort_smoothVec_of_smD
 -- name    : GlobalTheory.GKPort.smoothVec_of_smD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:54.296646+00:00
 -- url     : https://prove2.me/theorems/1616b7d0-3af1-5c4e-8f7e-5e071c1dbc8d

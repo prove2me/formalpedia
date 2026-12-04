@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_45.Thm_Formalism_MainNotions_G_KAat_latK_tr
 -- name    : Formalism.MainNotions.G.KAat.latK_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:53:40.104282+00:00
 -- url     : https://prove2.me/theorems/07454cc5-a169-5726-b85c-c4c38ebb5a51

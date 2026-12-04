@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_8b.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_PrimTrans_orbit_ring
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.PrimTrans.orbit_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:05:37.539486+00:00
 -- url     : https://prove2.me/theorems/ff8b315a-a4b4-517e-a329-ee9ab9619833

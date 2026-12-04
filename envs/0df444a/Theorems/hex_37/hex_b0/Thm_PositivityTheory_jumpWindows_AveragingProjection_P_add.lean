@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b0.Thm_PositivityTheory_jumpWindows_AveragingProjection_P_add
 -- name    : PositivityTheory.jumpWindows.AveragingProjection.P_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:23:10.077969+00:00
 -- url     : https://prove2.me/theorems/37b09414-924d-51b5-ae1b-0d691eaab24b

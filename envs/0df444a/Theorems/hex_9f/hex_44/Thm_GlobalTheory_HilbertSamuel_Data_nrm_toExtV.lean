@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_44.Thm_GlobalTheory_HilbertSamuel_Data_nrm_toExtV
 -- name    : GlobalTheory.HilbertSamuel.Data.nrm_toExtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:00.495923+00:00
 -- url     : https://prove2.me/theorems/9f441e8c-ae2d-59ff-84a5-b68a77ee89ab

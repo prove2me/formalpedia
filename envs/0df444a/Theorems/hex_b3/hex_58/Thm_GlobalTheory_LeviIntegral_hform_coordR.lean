@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_58.Thm_GlobalTheory_LeviIntegral_hform_coordR
 -- name    : GlobalTheory.LeviIntegral.hform_coordR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:31.279328+00:00
 -- url     : https://prove2.me/theorems/b3584722-5b55-5379-88f9-2410fc7f4deb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e1.Thm_GlobalTheory_FlipPaths_givenPath_arrows
 -- name    : GlobalTheory.FlipPaths.givenPath_arrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:50.961367+00:00
 -- url     : https://prove2.me/theorems/5ee18618-fbfe-5b1e-b7ca-493b440a9ce3

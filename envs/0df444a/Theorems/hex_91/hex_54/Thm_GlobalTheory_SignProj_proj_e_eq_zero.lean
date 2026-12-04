@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_54.Thm_GlobalTheory_SignProj_proj_e_eq_zero
 -- name    : GlobalTheory.SignProj.proj_e_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:38.224253+00:00
 -- url     : https://prove2.me/theorems/91546ad6-67fe-5589-92bc-f0b1460b4fcb

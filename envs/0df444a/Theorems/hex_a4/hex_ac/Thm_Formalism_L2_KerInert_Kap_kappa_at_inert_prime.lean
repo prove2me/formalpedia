@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ac.Thm_Formalism_L2_KerInert_Kap_kappa_at_inert_prime
 -- name    : Formalism.L2.KerInert.Kap.kappa_at_inert_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:43:39.220939+00:00
 -- url     : https://prove2.me/theorems/a4ac4ff5-9b68-52a3-a5e8-fd8263af63ea

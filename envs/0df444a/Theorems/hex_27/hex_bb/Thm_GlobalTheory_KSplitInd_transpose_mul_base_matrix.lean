@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bb.Thm_GlobalTheory_KSplitInd_transpose_mul_base_matrix
 -- name    : GlobalTheory.KSplitInd.transpose_mul_base_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:43:50.214319+00:00
 -- url     : https://prove2.me/theorems/27bb0b67-de64-5761-8516-798df564d1af

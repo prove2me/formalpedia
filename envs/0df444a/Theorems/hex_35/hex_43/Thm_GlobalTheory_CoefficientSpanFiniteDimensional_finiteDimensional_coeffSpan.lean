@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_43.Thm_GlobalTheory_CoefficientSpanFiniteDimensional_finiteDimensional_coeffSpan
 -- name    : GlobalTheory.CoefficientSpanFiniteDimensional.finiteDimensional_coeffSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:32.206423+00:00
 -- url     : https://prove2.me/theorems/3543d923-555a-5e61-910a-57b9e91d8f56

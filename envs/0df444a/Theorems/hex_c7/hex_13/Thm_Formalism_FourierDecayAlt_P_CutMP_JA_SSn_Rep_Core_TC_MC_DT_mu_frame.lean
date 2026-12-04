@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_13.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_DT_mu_frame
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.DT.mu_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:24:28.036929+00:00
 -- url     : https://prove2.me/theorems/c713ec68-0092-57aa-a096-6449854c09d7

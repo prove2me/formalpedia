@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_dd.Thm_GlobalTheory_CompanionTheory_GenOneParam_packGL_mulSingle_val
 -- name    : GlobalTheory.CompanionTheory.GenOneParam.packGL_mulSingle_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:46.710178+00:00
 -- url     : https://prove2.me/theorems/dbdd9422-2770-5c40-b426-c1a97039a5e0

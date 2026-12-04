@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ab.Thm_PositivityTheory_jumpWindows_InfiniteFiniteFactorization_stepFin
 -- name    : PositivityTheory.jumpWindows.InfiniteFiniteFactorization.stepFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:21:52.618977+00:00
 -- url     : https://prove2.me/theorems/aeabcfa2-4633-5a38-8b8a-dd8e9ede0c84

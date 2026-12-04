@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_79.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_meanInf_eq
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.meanInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:33.126297+00:00
 -- url     : https://prove2.me/theorems/2179b04d-9ad1-5cee-ad1e-59bc0b433c47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8e.Thm_GlobalTheory_HL_GCoordEx_cval_unitE
 -- name    : GlobalTheory.HL.GCoordEx.cval_unitE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:09:33.871991+00:00
 -- url     : https://prove2.me/theorems/418e6aea-955b-518f-88c1-0db82b76a7c5

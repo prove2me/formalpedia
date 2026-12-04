@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bf.Thm_GlobalTheory_FrobStick_SubstLog_subst_log_formula
 -- name    : GlobalTheory.FrobStick.SubstLog.subst_log_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:37.177755+00:00
 -- url     : https://prove2.me/theorems/6fbf645e-b527-50d5-bd4f-f4410d93526d

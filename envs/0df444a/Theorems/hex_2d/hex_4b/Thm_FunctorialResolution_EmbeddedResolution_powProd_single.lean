@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4b.Thm_FunctorialResolution_EmbeddedResolution_powProd_single
 -- name    : FunctorialResolution.EmbeddedResolution.powProd_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:25:07.53035+00:00
 -- url     : https://prove2.me/theorems/2d4b7410-d69a-51ad-ac41-335abbe00a1e

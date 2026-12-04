@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b6.Thm_GlobalTheory_PMon_FrameOne_frame_of_period_matrix
 -- name    : GlobalTheory.PMon.FrameOne.frame_of_period_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:18.93248+00:00
 -- url     : https://prove2.me/theorems/54b6e8df-d788-5fcd-8958-bc493e72b5ec

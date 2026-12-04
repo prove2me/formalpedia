@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_4d.Thm_GlobalTheory_T_exists_padicFiniteExt_containing_coeffField_and_numbers
 -- name    : GlobalTheory.T.exists_padicFiniteExt_containing_coeffField_and_numbers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:00:06.770271+00:00
 -- url     : https://prove2.me/theorems/d74d8a85-3dbb-51d6-8f59-08d8f01ef825

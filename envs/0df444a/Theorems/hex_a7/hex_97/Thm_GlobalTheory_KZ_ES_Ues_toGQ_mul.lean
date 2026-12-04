@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_97.Thm_GlobalTheory_KZ_ES_Ues_toGQ_mul
 -- name    : GlobalTheory.KZ.ES.Ues.toGQ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:44:35.799242+00:00
 -- url     : https://prove2.me/theorems/a797599f-7524-55c1-b413-7e9972529cba

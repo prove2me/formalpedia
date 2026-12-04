@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_71.Thm_GlobalTheory_HeisSplit_rho_split
 -- name    : GlobalTheory.HeisSplit.rho_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:38.031838+00:00
 -- url     : https://prove2.me/theorems/28717da2-c393-5ca4-b616-773528c4d458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e2.Thm_GlobalTheory_ArchRec_FockCoef_phiFr_exp
 -- name    : GlobalTheory.ArchRec.FockCoef.phiFr_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:14:16.734482+00:00
 -- url     : https://prove2.me/theorems/91e22a62-6bc2-569e-9bd2-11952d51e6b6

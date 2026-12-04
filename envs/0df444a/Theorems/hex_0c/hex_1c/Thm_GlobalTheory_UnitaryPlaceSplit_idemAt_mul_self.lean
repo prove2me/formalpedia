@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1c.Thm_GlobalTheory_UnitaryPlaceSplit_idemAt_mul_self
 -- name    : GlobalTheory.UnitaryPlaceSplit.idemAt_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:37:12.558598+00:00
 -- url     : https://prove2.me/theorems/0c1c8777-8b1d-553c-bbaf-1a1950327141

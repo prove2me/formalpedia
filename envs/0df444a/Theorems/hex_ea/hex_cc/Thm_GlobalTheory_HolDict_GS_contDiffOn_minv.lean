@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_cc.Thm_GlobalTheory_HolDict_GS_contDiffOn_minv
 -- name    : GlobalTheory.HolDict.GS.contDiffOn_minv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:40.818656+00:00
 -- url     : https://prove2.me/theorems/eacc6c95-e0b0-5e9f-a127-45401f879a3e

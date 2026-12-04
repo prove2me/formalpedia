@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f6.Thm_GlobalTheory_CompanionTheory_FirstChernClassFactorial_chern_class_reduction_compatible
 -- name    : GlobalTheory.CompanionTheory.FirstChernClassFactorial.chern_class_reduction_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:01.120873+00:00
 -- url     : https://prove2.me/theorems/96f69099-fa45-5458-91b4-b73a0dc8c708

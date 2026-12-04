@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6c.Thm_GlobalTheory_CompanionTheory_FirstChernClassFactorial_dlog_eq_of_factorial
 -- name    : GlobalTheory.CompanionTheory.FirstChernClassFactorial.dlog_eq_of_factorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:41.362356+00:00
 -- url     : https://prove2.me/theorems/cf6c88a5-fe92-5cbf-b00a-efbdcbb24b71

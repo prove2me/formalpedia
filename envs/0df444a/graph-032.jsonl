@@ -74972,8 +74972,8 @@
 {"parent": "OffPlatformThreats.Leakage.a9_ii_lower_endpoint", "child": "OffPlatformThreats_Leakage_aLeak", "via": ["statement"]}
 {"parent": "OffPlatformThreats.Leakage.a9_ii_lower_endpoint", "child": "OffPlatformThreats_Leakage_g1", "via": ["statement"]}
 {"parent": "OffPlatformThreats.Leakage.a9_ii_lower_endpoint", "child": "OffPlatformThreats_Leakage_g2", "via": ["statement"]}
-{"parent": "OffPlatformThreats.Leakage.g2_strictly_increasing_in_n", "child": "OffPlatformThreats_Leakage_Market", "via": ["statement"]}
-{"parent": "OffPlatformThreats.Leakage.g2_strictly_increasing_in_n", "child": "OffPlatformThreats_Leakage_g2", "via": ["statement"]}
+{"parent": "OffPlatformThreats.Leakage.g2_strictly_increasing_in_n", "child": "OffPlatformThreats_Leakage_Market", "via": ["solution", "statement"]}
+{"parent": "OffPlatformThreats.Leakage.g2_strictly_increasing_in_n", "child": "OffPlatformThreats_Leakage_g2", "via": ["solution", "statement"]}
 {"parent": "OffPlatformThreats.Leakage.proposition_1_participation", "child": "OffPlatformThreats_Leakage_IsParticipationEq", "via": ["statement"]}
 {"parent": "OffPlatformThreats.Leakage.proposition_1_participation", "child": "OffPlatformThreats_Leakage_Khat", "via": ["statement"]}
 {"parent": "OffPlatformThreats.Leakage.proposition_1_participation", "child": "OffPlatformThreats_Leakage_Market", "via": ["statement"]}
@@ -97416,14 +97416,14 @@
 {"parent": "P2M_FunctorialResolution_EmbeddedResolution_strictTransform_eq_ker_strictTransform__ddf54f1c1d60", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_StrictTransform", "via": ["solution", "statement"]}
 {"parent": "P2M_FunctorialResolution_EmbeddedResolution_strictTransform_eq_ker_strictTransform__ddf54f1c1d60", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["solution", "statement"]}
 {"parent": "P2M_FunctorialResolution_EmbeddedResolution_strictTransform_eq_ker_strictTransform__ddf54f1c1d60", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_SchemeMorphismProperties", "via": ["solution", "statement"]}
-{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BlowupChartCongruence", "via": ["statement"]}
-{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["statement"]}
-{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["statement"]}
-{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["statement"]}
-{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["statement"]}
-{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["statement"]}
-{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["statement"]}
-{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["statement"]}
+{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BlowupChartCongruence", "via": ["solution", "statement"]}
+{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["solution", "statement"]}
+{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
+{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
+{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
+{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
+{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
+{"parent": "P2M_FunctorialResolution_EmbeddedResolution_subscheme__comp_eq_of_affineBlowup_lifts_fac79384cd03", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
 {"parent": "P2M_GJKKL_Main_Regime___le_one_1ecfd2c91c46", "child": "GJKKL.Main.Regime.k_ge", "via": ["solution"]}
 {"parent": "P2M_GJKKL_Main_Regime___le_one_1ecfd2c91c46", "child": "GJKKL_Greedy_VertexCount", "via": ["solution", "statement"]}
 {"parent": "P2M_GJKKL_Main_Regime___le_one_1ecfd2c91c46", "child": "GJKKL_Main_Parameters", "via": ["solution", "statement"]}

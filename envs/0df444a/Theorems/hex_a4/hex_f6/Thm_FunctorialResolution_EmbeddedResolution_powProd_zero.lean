@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f6.Thm_FunctorialResolution_EmbeddedResolution_powProd_zero
 -- name    : FunctorialResolution.EmbeddedResolution.powProd_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:25:13.264989+00:00
 -- url     : https://prove2.me/theorems/a4f625f3-3164-5f96-ad88-bba6067a9a59

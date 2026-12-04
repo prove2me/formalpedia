@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a3.Thm_GlobalTheory_Hk3_IntWittMod_hform_unitary
 -- name    : GlobalTheory.Hk3.IntWittMod.hform_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:17.922064+00:00
 -- url     : https://prove2.me/theorems/01a33725-bcc3-5e86-8205-43b7e636a762

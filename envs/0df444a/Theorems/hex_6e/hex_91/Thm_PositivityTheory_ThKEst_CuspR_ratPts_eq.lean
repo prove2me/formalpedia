@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_91.Thm_PositivityTheory_ThKEst_CuspR_ratPts_eq
 -- name    : PositivityTheory.ThKEst.CuspR.ratPts_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:34.475057+00:00
 -- url     : https://prove2.me/theorems/6e919802-e273-5e0b-b7d3-165b72309f20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c5.Thm_GlobalTheory_Core_Rk_IwArch_swapGL_mem_stabGL
 -- name    : GlobalTheory.Core.Rk.IwArch.swapGL_mem_stabGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:30:50.411351+00:00
 -- url     : https://prove2.me/theorems/d8c56787-843d-5cd7-aef1-30505d623686

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_61.Thm_GlobalTheory_CuspRep_CuspidalL2GL_SpecModel_discrete_zero
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.SpecModel.discrete_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:16:20.428434+00:00
 -- url     : https://prove2.me/theorems/3661b938-d047-52ba-9043-3a51cb65aada

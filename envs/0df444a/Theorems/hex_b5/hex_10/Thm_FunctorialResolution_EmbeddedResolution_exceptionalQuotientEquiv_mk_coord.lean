@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_10.Thm_FunctorialResolution_EmbeddedResolution_exceptionalQuotientEquiv_mk_coord
 -- name    : FunctorialResolution.EmbeddedResolution.exceptionalQuotientEquiv_mk_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:08:34.923693+00:00
 -- url     : https://prove2.me/theorems/b510245c-74bc-57ad-901c-87fbd9625c52

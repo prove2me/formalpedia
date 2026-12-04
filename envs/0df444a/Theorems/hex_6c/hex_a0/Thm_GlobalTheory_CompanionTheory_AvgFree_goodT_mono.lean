@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a0.Thm_GlobalTheory_CompanionTheory_AvgFree_goodT_mono
 -- name    : GlobalTheory.CompanionTheory.AvgFree.goodT_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:50.54798+00:00
 -- url     : https://prove2.me/theorems/6ca0180f-d86e-5258-9612-44a2bf42d3bc

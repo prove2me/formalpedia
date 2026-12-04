@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cc.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_exists_liftsAt_le_of_len_three_of_up
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_le_of_len_three_of_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:52:55.914564+00:00
 -- url     : https://prove2.me/theorems/91cc9d5a-4813-56ec-923d-a97698ca017f

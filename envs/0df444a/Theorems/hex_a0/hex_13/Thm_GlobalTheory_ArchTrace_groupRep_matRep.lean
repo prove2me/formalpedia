@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_13.Thm_GlobalTheory_ArchTrace_groupRep_matRep
 -- name    : GlobalTheory.ArchTrace.groupRep_matRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:21:12.724239+00:00
 -- url     : https://prove2.me/theorems/a013cd14-0766-5c9c-8f07-6eeb9931b90b

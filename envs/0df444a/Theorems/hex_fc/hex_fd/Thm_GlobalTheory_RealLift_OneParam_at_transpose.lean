@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fd.Thm_GlobalTheory_RealLift_OneParam_at_transpose
 -- name    : GlobalTheory.RealLift.OneParam.at_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:42.104172+00:00
 -- url     : https://prove2.me/theorems/fcfda9b7-bab1-5c29-a1ae-88ea35ab0569

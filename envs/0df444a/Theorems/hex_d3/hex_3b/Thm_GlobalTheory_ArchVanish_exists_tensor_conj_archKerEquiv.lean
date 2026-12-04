@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3b.Thm_GlobalTheory_ArchVanish_exists_tensor_conj_archKerEquiv
 -- name    : GlobalTheory.ArchVanish.exists_tensor_conj_archKerEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:17:22.905478+00:00
 -- url     : https://prove2.me/theorems/d33b5d2e-33ba-58ae-aa04-a19400227e87

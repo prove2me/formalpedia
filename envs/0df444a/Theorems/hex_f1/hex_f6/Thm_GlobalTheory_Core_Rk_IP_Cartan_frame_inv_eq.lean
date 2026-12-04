@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f6.Thm_GlobalTheory_Core_Rk_IP_Cartan_frame_inv_eq
 -- name    : GlobalTheory.Core.Rk.IP.Cartan.frame_inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:12.289656+00:00
 -- url     : https://prove2.me/theorems/f1f66d7b-94c4-5623-811e-687f90d96ab7

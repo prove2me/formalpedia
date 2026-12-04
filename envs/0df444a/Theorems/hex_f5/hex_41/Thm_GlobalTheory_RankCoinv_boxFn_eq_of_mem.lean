@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_41.Thm_GlobalTheory_RankCoinv_boxFn_eq_of_mem
 -- name    : GlobalTheory.RankCoinv.boxFn_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:48.263322+00:00
 -- url     : https://prove2.me/theorems/f5412c1c-5bc7-52fd-b9a3-93f2c68065b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f5.Thm_GlobalTheory_CompanionTheory_SW_OneVector_mass_fibre_summable_one
 -- name    : GlobalTheory.CompanionTheory.SW.OneVector.mass_fibre_summable_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:12:40.774855+00:00
 -- url     : https://prove2.me/theorems/6ef5a5bb-6f67-561a-b7df-5e77f6b11179

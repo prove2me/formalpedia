@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f8.Thm_GlobalTheory_TotalDegreeBounds_totalDegree_aeval_le
 -- name    : GlobalTheory.TotalDegreeBounds.totalDegree_aeval_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:59.786641+00:00
 -- url     : https://prove2.me/theorems/f6f8920a-e34a-587b-909e-225ab711e8dc

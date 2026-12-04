@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_GlobalTheory_T_normalForm_actualOperators_algebraicHypotheses
 -- name    : GlobalTheory.T.normalForm_actualOperators_algebraicHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:25:29.22332+00:00
 -- url     : https://prove2.me/theorems/f0b36d2d-6eb1-5100-8f54-5dd02ec9136a

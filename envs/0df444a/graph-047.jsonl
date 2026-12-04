@@ -42082,7 +42082,7 @@
 {"parent": "SpikyCVP.lemma_2_1", "child": "DissolveCDF_sigmaMin", "via": ["solution", "statement"]}
 {"parent": "SpikyCVP.lemma_2_1", "child": "PNormReg_Norms", "via": ["solution", "statement"]}
 {"parent": "SpikyCVP.lemma_2_1", "child": "SpikyCVP_latt", "via": ["solution", "statement"]}
-{"parent": "SpikyCVP.lemma_2_2", "child": "SpikyCVP_Jtau", "via": ["statement"]}
+{"parent": "SpikyCVP.lemma_2_2", "child": "SpikyCVP_Jtau", "via": ["solution", "statement"]}
 {"parent": "SpikyCVP.lemma_2_5", "child": "SpikyCVP_gStable", "via": ["statement"]}
 {"parent": "SpikyCVP.lemma_4_2", "child": "SpikyCVP_Ymin", "via": ["statement"]}
 {"parent": "SpikyCVP.lemma_4_2", "child": "SpikyCVP_post", "via": ["statement"]}

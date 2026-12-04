@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9c.Thm_Formalism_L2_KerInert_AlgP_kv
 -- name    : Formalism.L2.KerInert.AlgP.kv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:41:04.908497+00:00
 -- url     : https://prove2.me/theorems/c99c9582-d381-56ed-9f7a-5100ebb125ab

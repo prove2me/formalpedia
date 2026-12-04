@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a2.Thm_GlobalTheory_CompanionTheory_BruhatCell_siegel_rep_iff
 -- name    : GlobalTheory.CompanionTheory.BruhatCell.siegel_rep_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:58:45.79248+00:00
 -- url     : https://prove2.me/theorems/22a2b008-3ef0-5b9c-873b-c3430fbde124

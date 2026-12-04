@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e4.Thm_GlobalTheory_CompanionTheory_ThTot_SchwT_norm_le_of_coord
 -- name    : GlobalTheory.CompanionTheory.ThTot.SchwT.norm_le_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:19:16.314318+00:00
 -- url     : https://prove2.me/theorems/38e4af4e-92c7-549c-b39f-128ded66efd8

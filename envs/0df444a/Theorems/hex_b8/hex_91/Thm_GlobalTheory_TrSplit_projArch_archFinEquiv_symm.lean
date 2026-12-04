@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_91.Thm_GlobalTheory_TrSplit_projArch_archFinEquiv_symm
 -- name    : GlobalTheory.TrSplit.projArch_archFinEquiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:32.029945+00:00
 -- url     : https://prove2.me/theorems/b891cc16-9e11-59fb-ba0a-45ced2178888

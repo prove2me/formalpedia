@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0d.Thm_GlobalTheory_Core_Rk_DeltaTheta_continuous_fstH
 -- name    : GlobalTheory.Core.Rk.DeltaTheta.continuous_fstH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:01.899405+00:00
 -- url     : https://prove2.me/theorems/c70d6749-c78c-54c1-8610-3dae4ea098a9

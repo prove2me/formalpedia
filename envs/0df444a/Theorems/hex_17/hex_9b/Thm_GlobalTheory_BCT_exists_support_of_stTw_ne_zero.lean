@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9b.Thm_GlobalTheory_BCT_exists_support_of_stTw_ne_zero
 -- name    : GlobalTheory.BCT.exists_support_of_stTw_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:33:37.410252+00:00
 -- url     : https://prove2.me/theorems/179b0fa1-ed57-54e3-899d-0c8c8012b646

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_77.Thm_P2M_RH_PositivityTheory_SiegelWeilFormula_KWhit_om_mem_sch_f5d71ae50713610d
 -- name    : P2M_RH_PositivityTheory_SiegelWeilFormula_KWhit_om_mem_sch_f5d71ae50713610d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:25:05.446732+00:00
 -- url     : https://prove2.me/theorems/007730a9-0b65-5b07-a8ce-070a3fd782be

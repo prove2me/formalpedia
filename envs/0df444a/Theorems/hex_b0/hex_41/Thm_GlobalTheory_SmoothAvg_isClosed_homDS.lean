@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_41.Thm_GlobalTheory_SmoothAvg_isClosed_homDS
 -- name    : GlobalTheory.SmoothAvg.isClosed_homDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:26:08.196011+00:00
 -- url     : https://prove2.me/theorems/b0410044-3e01-5a24-807b-3a28c702188b

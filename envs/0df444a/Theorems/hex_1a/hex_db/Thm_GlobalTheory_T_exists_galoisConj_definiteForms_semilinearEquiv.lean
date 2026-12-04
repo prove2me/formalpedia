@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_db.Thm_GlobalTheory_T_exists_galoisConj_definiteForms_semilinearEquiv
 -- name    : GlobalTheory.T.exists_galoisConj_definiteForms_semilinearEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:59:51.973589+00:00
 -- url     : https://prove2.me/theorems/1adb1b61-8434-535c-a8e6-8f20200264ec

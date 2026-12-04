@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e5.Thm_GlobalTheory_InertUnitNorm_mem_maximalIdeal_iff_valued_lt_one
 -- name    : GlobalTheory.InertUnitNorm.mem_maximalIdeal_iff_valued_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:07.593822+00:00
 -- url     : https://prove2.me/theorems/1de5c1d3-140a-5f27-b939-f68366a6e153

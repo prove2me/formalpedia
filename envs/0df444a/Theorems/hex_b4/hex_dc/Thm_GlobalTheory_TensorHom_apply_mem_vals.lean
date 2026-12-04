@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_dc.Thm_GlobalTheory_TensorHom_apply_mem_vals
 -- name    : GlobalTheory.TensorHom.apply_mem_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:50.977605+00:00
 -- url     : https://prove2.me/theorems/b4dc8402-5bfe-58a7-abe3-d03381540653

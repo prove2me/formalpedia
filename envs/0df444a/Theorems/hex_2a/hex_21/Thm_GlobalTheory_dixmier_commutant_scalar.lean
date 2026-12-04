@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_21.Thm_GlobalTheory_dixmier_commutant_scalar
 -- name    : GlobalTheory.dixmier_commutant_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:36.53505+00:00
 -- url     : https://prove2.me/theorems/2a211a2b-2596-57a6-b65d-414738ced0ae

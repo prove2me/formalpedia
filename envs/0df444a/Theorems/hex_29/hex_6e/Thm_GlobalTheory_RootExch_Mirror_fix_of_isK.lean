@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6e.Thm_GlobalTheory_RootExch_Mirror_fix_of_isK
 -- name    : GlobalTheory.RootExch.Mirror.fix_of_isK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:17:02.903393+00:00
 -- url     : https://prove2.me/theorems/296ef2b8-f10d-5639-8e80-d84e396f7772

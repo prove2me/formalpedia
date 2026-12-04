@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e5.Thm_PositivityTheory_SiegelWeilFormula_KAway_SDf_key_split
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.SDf.key_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:23:06.074101+00:00
 -- url     : https://prove2.me/theorems/4fe5f1cd-0f57-5780-82e0-9e3c2b010fb1

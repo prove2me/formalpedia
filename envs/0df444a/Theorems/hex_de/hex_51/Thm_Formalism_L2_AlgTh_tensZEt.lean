@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_51.Thm_Formalism_L2_AlgTh_tensZEt
 -- name    : Formalism.L2.AlgTh.tensZEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:34.472803+00:00
 -- url     : https://prove2.me/theorems/de519cd2-a8f8-5faf-9b48-a2dee15d470c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c6.Thm_UpperTheory_V_Af_sep_of_conj
 -- name    : UpperTheory.V.Af.sep_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:04:12.312398+00:00
 -- url     : https://prove2.me/theorems/09c6e527-7de6-5883-8fb9-821a2d3706f4

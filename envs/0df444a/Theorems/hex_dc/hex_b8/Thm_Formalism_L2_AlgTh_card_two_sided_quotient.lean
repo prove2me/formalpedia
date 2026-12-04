@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b8.Thm_Formalism_L2_AlgTh_card_two_sided_quotient
 -- name    : Formalism.L2.AlgTh.card_two_sided_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:47.649135+00:00
 -- url     : https://prove2.me/theorems/dcb87b49-783e-57ce-b1d6-6ae9351dd64b

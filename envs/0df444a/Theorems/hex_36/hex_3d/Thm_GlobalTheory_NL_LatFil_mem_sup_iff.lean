@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3d.Thm_GlobalTheory_NL_LatFil_mem_sup_iff
 -- name    : GlobalTheory.NL.LatFil.mem_sup_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:42.188153+00:00
 -- url     : https://prove2.me/theorems/363d3502-dc72-5ac0-a000-83696b283bc4

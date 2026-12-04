@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_cc.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_FibN_fibre_schwartzN
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.FibN.fibre_schwartzN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:52.564313+00:00
 -- url     : https://prove2.me/theorems/96cc6d43-2b1d-5524-9db0-b5e5cd367ecf

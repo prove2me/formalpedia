@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_66.Thm_GlobalTheory_LatInt_comp_mem_splitLat
 -- name    : GlobalTheory.LatInt.comp_mem_splitLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:42:59.710483+00:00
 -- url     : https://prove2.me/theorems/216667b2-c78b-5309-ac27-d4b8e7be58d4

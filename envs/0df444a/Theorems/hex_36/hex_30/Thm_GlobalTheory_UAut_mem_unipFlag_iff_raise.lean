@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_30.Thm_GlobalTheory_UAut_mem_unipFlag_iff_raise
 -- name    : GlobalTheory.UAut.mem_unipFlag_iff_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:20:24.970317+00:00
 -- url     : https://prove2.me/theorems/3630949d-15f4-5a31-8f48-75b518831f86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e8.Thm_GlobalTheory_CompanionTheory_GenOneParam_packGL_val
 -- name    : GlobalTheory.CompanionTheory.GenOneParam.packGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:41:24.734533+00:00
 -- url     : https://prove2.me/theorems/bbe80ffa-cd94-55cc-b13b-977420178b7f

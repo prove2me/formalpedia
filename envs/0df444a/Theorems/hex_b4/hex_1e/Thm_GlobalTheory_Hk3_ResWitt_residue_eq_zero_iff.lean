@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1e.Thm_GlobalTheory_Hk3_ResWitt_residue_eq_zero_iff
 -- name    : GlobalTheory.Hk3.ResWitt.residue_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:59:19.762673+00:00
 -- url     : https://prove2.me/theorems/b41ec663-a3ea-5db7-bc0d-081e24cc5451

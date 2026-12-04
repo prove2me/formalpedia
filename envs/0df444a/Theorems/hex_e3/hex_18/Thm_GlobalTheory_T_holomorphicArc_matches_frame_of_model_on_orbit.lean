@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_18.Thm_GlobalTheory_T_holomorphicArc_matches_frame_of_model_on_orbit
 -- name    : GlobalTheory.T.holomorphicArc_matches_frame_of_model_on_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:10.841487+00:00
 -- url     : https://prove2.me/theorems/e318e28c-af48-5c68-aaaa-b32427273a2d

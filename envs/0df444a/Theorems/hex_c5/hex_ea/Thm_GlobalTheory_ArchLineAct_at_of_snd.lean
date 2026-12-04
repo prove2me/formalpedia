@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ea.Thm_GlobalTheory_ArchLineAct_at_of_snd
 -- name    : GlobalTheory.ArchLineAct.at_of_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:32:35.081292+00:00
 -- url     : https://prove2.me/theorems/c5ea2de2-bac7-5688-861c-f09fc53aa94a

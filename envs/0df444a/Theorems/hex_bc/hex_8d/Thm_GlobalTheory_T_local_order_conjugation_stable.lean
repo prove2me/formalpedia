@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_8d.Thm_GlobalTheory_T_local_order_conjugation_stable
 -- name    : GlobalTheory.T.local_order_conjugation_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:20:53.268719+00:00
 -- url     : https://prove2.me/theorems/bc8d978c-21d9-5ec5-8d56-b2087e4b1829

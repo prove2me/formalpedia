@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9d.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_toMatrix_col
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.toMatrix_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:27:21.078246+00:00
 -- url     : https://prove2.me/theorems/3b9dbba4-be25-511a-95a3-5bd2cfd7797e

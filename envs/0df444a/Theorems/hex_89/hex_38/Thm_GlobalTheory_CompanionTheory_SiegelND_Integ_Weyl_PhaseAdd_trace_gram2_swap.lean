@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_38.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Weyl_PhaseAdd_trace_gram2_swap
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Weyl.PhaseAdd.trace_gram2_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:41.040335+00:00
 -- url     : https://prove2.me/theorems/89384814-6d32-5361-845e-7b1ccecf4251

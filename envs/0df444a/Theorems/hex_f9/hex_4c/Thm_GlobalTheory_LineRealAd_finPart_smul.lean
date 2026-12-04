@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4c.Thm_GlobalTheory_LineRealAd_finPart_smul
 -- name    : GlobalTheory.LineRealAd.finPart_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:34:43.929658+00:00
 -- url     : https://prove2.me/theorems/f94c2c6f-e74e-5016-b34b-816ecd9c56ae

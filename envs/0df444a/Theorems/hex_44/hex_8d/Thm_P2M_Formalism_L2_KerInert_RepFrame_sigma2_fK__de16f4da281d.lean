@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8d.Thm_P2M_Formalism_L2_KerInert_RepFrame_sigma2_fK__de16f4da281d
 -- name    : P2M_Formalism_L2_KerInert_RepFrame_sigma2_fK__de16f4da281d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:04.514915+00:00
 -- url     : https://prove2.me/theorems/448db7d1-8d35-515d-b3c7-99a2d7a1128e

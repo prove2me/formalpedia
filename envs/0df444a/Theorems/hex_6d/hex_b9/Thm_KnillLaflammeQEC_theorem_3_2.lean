@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b9.Thm_KnillLaflammeQEC_theorem_3_2
 -- name    : KnillLaflammeQEC.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T15:23:12.955185+00:00
 -- url     : https://prove2.me/theorems/6db9f6cc-250d-4cdd-b46d-e57d34dbf04e

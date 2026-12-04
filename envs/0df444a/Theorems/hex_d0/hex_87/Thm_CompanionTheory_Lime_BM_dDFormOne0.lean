@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_87.Thm_CompanionTheory_Lime_BM_dDFormOne0
 -- name    : CompanionTheory.Lime.BM.dDFormOne0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:14.766482+00:00
 -- url     : https://prove2.me/theorems/d0878359-bb30-5d45-be59-cddc98a587dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_09.Thm_GlobalTheory_FockConj_foldr_negSp_star
 -- name    : GlobalTheory.FockConj.foldr_negSp_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:51:30.717257+00:00
 -- url     : https://prove2.me/theorems/3e098a56-5930-56d2-8157-a732e5b25048

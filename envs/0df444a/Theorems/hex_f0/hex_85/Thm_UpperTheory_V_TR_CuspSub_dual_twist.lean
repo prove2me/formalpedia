@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_85.Thm_UpperTheory_V_TR_CuspSub_dual_twist
 -- name    : UpperTheory.V.TR.CuspSub.dual_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:14:54.508551+00:00
 -- url     : https://prove2.me/theorems/f085cb3c-4d1b-5a01-91d6-3cb353757ee2

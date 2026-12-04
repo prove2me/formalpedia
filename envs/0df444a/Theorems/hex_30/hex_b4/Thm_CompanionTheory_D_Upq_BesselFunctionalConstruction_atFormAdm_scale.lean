@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b4.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_atFormAdm_scale
 -- name    : CompanionTheory.D.Upq.BesselFunctionalConstruction.atFormAdm_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:15:36.992485+00:00
 -- url     : https://prove2.me/theorems/30b440af-a9f9-51d3-bd52-053b0471085c

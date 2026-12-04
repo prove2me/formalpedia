@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e2.Thm_GlobalTheory_T_archimedean_hermitian_scaling_by_units
 -- name    : GlobalTheory.T.archimedean_hermitian_scaling_by_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:21:19.797543+00:00
 -- url     : https://prove2.me/theorems/b0e22aa1-8b2d-53e6-97eb-ca10fb4a033a

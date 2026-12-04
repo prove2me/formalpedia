@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_40.Thm_GlobalTheory_NL_LatLow_tw_apply
 -- name    : GlobalTheory.NL.LatLow.tw_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:43:35.712773+00:00
 -- url     : https://prove2.me/theorems/5c406962-3729-5a2e-a13b-02b6a6d3c136

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5f.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_stabilizer_ext
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.stabilizer_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:43.860332+00:00
 -- url     : https://prove2.me/theorems/985f1af7-d68d-5098-ac30-89c10fd8e23d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d4.Thm_GlobalTheory_ProlongConj_exists_den
 -- name    : GlobalTheory.ProlongConj.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:09.341496+00:00
 -- url     : https://prove2.me/theorems/48d48806-ed71-53e7-8615-ae1a77d32d78

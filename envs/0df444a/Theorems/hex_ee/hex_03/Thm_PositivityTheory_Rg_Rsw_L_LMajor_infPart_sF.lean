@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_03.Thm_PositivityTheory_Rg_Rsw_L_LMajor_infPart_sF
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.infPart_sF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:33:37.123023+00:00
 -- url     : https://prove2.me/theorems/ee038df5-8d91-5f3d-b762-c3af79501abf

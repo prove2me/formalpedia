@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d7.Thm_GlobalTheory_T_base_level_adelic_type_implies_lift_law
 -- name    : GlobalTheory.T.base_level_adelic_type_implies_lift_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:54:39.442569+00:00
 -- url     : https://prove2.me/theorems/60d70df5-61c7-59fd-9080-c9a0d50a87c3

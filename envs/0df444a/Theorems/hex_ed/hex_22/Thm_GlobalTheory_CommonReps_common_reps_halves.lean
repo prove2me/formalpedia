@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_22.Thm_GlobalTheory_CommonReps_common_reps_halves
 -- name    : GlobalTheory.CommonReps.common_reps_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:06.111286+00:00
 -- url     : https://prove2.me/theorems/ed2211a5-0d54-5bb6-aee2-039081ba9c8b

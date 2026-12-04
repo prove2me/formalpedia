@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_6f.Thm_GlobalTheory_BSP_BK_exists_mul_sub_pow_dvd_of_dvd_sub
 -- name    : GlobalTheory.BSP.BK.exists_mul_sub_pow_dvd_of_dvd_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:49.640568+00:00
 -- url     : https://prove2.me/theorems/f46f9860-023e-5ed6-b603-f4ef287bd713

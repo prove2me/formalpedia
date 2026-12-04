@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_70.Thm_GlobalTheory_TypeHypForms_hypH_and_noRadicalFixed
 -- name    : GlobalTheory.TypeHypForms.hypH_and_noRadicalFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:11:01.025101+00:00
 -- url     : https://prove2.me/theorems/6d70df01-853a-5b53-9e5e-b1e5342db232

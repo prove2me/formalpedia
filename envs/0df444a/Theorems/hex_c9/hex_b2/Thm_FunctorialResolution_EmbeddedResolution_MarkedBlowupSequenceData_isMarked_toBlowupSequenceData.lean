@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b2.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_isMarked_toBlowupSequenceData
 -- name    : FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.isMarked_toBlowupSequenceData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:12:01.062669+00:00
 -- url     : https://prove2.me/theorems/c9b25265-f09b-52c9-943e-e028bf278b56

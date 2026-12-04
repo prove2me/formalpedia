@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_82.Thm_GlobalTheory_ChainOnto_isCompact_of_integral_open
 -- name    : GlobalTheory.ChainOnto.isCompact_of_integral_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:57.163539+00:00
 -- url     : https://prove2.me/theorems/3b82daab-15ed-5ab1-b74e-b8a107512a0a

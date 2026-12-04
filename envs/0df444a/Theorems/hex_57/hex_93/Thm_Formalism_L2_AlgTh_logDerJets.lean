@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_93.Thm_Formalism_L2_AlgTh_logDerJets
 -- name    : Formalism.L2.AlgTh.logDerJets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:05.697527+00:00
 -- url     : https://prove2.me/theorems/5793f30c-8576-54fc-b423-24b641c67f24

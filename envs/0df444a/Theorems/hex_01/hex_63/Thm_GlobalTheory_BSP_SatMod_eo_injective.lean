@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_63.Thm_GlobalTheory_BSP_SatMod_eo_injective
 -- name    : GlobalTheory.BSP.SatMod.eo_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:57:46.363576+00:00
 -- url     : https://prove2.me/theorems/01635c5e-ef9e-52dc-80e7-8b4d15386288

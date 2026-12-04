@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_45.Thm_GlobalTheory_QLogDiff_restr_inL_inR
 -- name    : GlobalTheory.QLogDiff.restr_inL_inR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:21.543482+00:00
 -- url     : https://prove2.me/theorems/5d45061e-2344-527a-9d50-5e4ed0ede8c7

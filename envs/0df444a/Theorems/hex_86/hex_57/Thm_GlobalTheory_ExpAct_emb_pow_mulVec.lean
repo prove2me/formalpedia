@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_57.Thm_GlobalTheory_ExpAct_emb_pow_mulVec
 -- name    : GlobalTheory.ExpAct.emb_pow_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:35:35.647392+00:00
 -- url     : https://prove2.me/theorems/86578288-a6f7-5f4a-9798-be16514b9db1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_0f.Thm_FiniteEnergyPlane_exists_extension_boundary_puncture
 -- name    : FiniteEnergyPlane.exists_extension_boundary_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-25T20:35:22.236667+00:00
 -- url     : https://prove2.me/theorems/350f20f2-6c52-5c29-b0f9-6a51697a8dbb

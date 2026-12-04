@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_17.Thm_GlobalTheory_ArchLineAct_at_vec_iff
 -- name    : GlobalTheory.ArchLineAct.at_vec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:32:33.719324+00:00
 -- url     : https://prove2.me/theorems/7017ce18-3ac4-5f8f-888e-0f29b0f505c3

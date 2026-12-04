@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5a.Thm_GlobalTheory_HTLat_pairT_act
 -- name    : GlobalTheory.HTLat.pairT_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:10.310974+00:00
 -- url     : https://prove2.me/theorems/495a26fa-1725-5bf2-94b4-83cc37001f57

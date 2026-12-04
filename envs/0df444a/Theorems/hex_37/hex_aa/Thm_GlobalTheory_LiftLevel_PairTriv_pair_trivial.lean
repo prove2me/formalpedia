@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_aa.Thm_GlobalTheory_LiftLevel_PairTriv_pair_trivial
 -- name    : GlobalTheory.LiftLevel.PairTriv.pair_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:59:30.90431+00:00
 -- url     : https://prove2.me/theorems/37aaba5f-4dd0-5662-a3bd-d2dc3eaae851

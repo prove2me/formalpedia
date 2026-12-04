@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_8f.Thm_GlobalTheory_GJReg_chiS_inv_mul
 -- name    : GlobalTheory.GJReg.chiS_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:34:10.239488+00:00
 -- url     : https://prove2.me/theorems/3b8f3745-1a7d-5f42-ba8e-f646605e5193

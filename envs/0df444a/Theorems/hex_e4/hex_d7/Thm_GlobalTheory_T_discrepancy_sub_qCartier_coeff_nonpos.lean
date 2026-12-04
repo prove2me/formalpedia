@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d7.Thm_GlobalTheory_T_discrepancy_sub_qCartier_coeff_nonpos
 -- name    : GlobalTheory.T.discrepancy_sub_qCartier_coeff_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:27:58.339481+00:00
 -- url     : https://prove2.me/theorems/e4d72a74-2c70-5693-b3ea-d4f1666e583a

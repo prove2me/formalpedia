@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_37.Thm_HoltzRH_fourth_power_quadrature
 -- name    : HoltzRH.fourth_power_quadrature
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-04T13:08:11.841568+00:00
 -- url     : https://prove2.me/theorems/c2375b35-d9d7-5d5e-9788-46eedbbf54be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a6.Thm_GlobalTheory_RealLift_indicator_intPts_mem_SB
 -- name    : GlobalTheory.RealLift.indicator_intPts_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:42.732318+00:00
 -- url     : https://prove2.me/theorems/e9a6b4b7-43ad-51ad-a300-1a5850b11f23

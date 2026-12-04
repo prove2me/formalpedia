@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ba.Thm_GlobalTheory_T_eisenstein_siegel_parabolic_invariance
 -- name    : GlobalTheory.T.eisenstein_siegel_parabolic_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:38:14.114754+00:00
 -- url     : https://prove2.me/theorems/8fba12b5-b2ba-5328-93f8-aeeb8d4ebd4f

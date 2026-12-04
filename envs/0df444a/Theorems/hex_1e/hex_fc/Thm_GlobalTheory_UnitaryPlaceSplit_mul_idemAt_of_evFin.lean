@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fc.Thm_GlobalTheory_UnitaryPlaceSplit_mul_idemAt_of_evFin
 -- name    : GlobalTheory.UnitaryPlaceSplit.mul_idemAt_of_evFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:18.99311+00:00
 -- url     : https://prove2.me/theorems/1efc587d-692c-5120-81dd-d8a1840a34f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bf.Thm_Formalism_L2_KerInert_RepRec_combAt_of_dataRec
 -- name    : Formalism.L2.KerInert.RepRec.combAt_of_dataRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:04:47.004856+00:00
 -- url     : https://prove2.me/theorems/c1bff322-9360-5b6c-8829-e5244b5cff84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b3.Thm_GlobalTheory_SumSize_OppConj_mapVV_mapVV
 -- name    : GlobalTheory.SumSize.OppConj.mapVV_mapVV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:39:44.360853+00:00
 -- url     : https://prove2.me/theorems/77b3d406-8c77-5a3b-b1b2-0fe18ff1f146

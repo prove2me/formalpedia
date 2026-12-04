@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_57.Thm_GlobalTheory_CompanionTheory_AdmGL_exists_gl_of_mem
 -- name    : GlobalTheory.CompanionTheory.AdmGL.exists_gl_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:46.447925+00:00
 -- url     : https://prove2.me/theorems/2857fad4-1a37-5664-91f7-223613c77cbd

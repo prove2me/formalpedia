@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ae.Thm_PositivityTheory_SiegelWeilFormula_trace_herm_real
 -- name    : PositivityTheory.SiegelWeilFormula.trace_herm_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:09.249215+00:00
 -- url     : https://prove2.me/theorems/ebae35f5-acfe-5a45-b531-5b03f6e62ef1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_af.Thm_PositivityTheory_Rg_Rsw_L_LApproxId_decomp
 -- name    : PositivityTheory.Rg.Rsw.L.LApproxId.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:28:37.647456+00:00
 -- url     : https://prove2.me/theorems/13af4169-8838-5010-b18a-1431db7b6959

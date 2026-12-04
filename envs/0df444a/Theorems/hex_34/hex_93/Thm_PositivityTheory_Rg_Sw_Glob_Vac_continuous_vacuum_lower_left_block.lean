@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_93.Thm_PositivityTheory_Rg_Sw_Glob_Vac_continuous_vacuum_lower_left_block
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.continuous_vacuum_lower_left_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:35.567238+00:00
 -- url     : https://prove2.me/theorems/34939550-26f7-50dc-a588-0a34ac2dcd70

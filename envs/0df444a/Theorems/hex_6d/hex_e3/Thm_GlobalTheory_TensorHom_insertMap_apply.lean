@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e3.Thm_GlobalTheory_TensorHom_insertMap_apply
 -- name    : GlobalTheory.TensorHom.insertMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:27:25.379365+00:00
 -- url     : https://prove2.me/theorems/6de34de7-5200-5bb9-8392-837f290f3eae

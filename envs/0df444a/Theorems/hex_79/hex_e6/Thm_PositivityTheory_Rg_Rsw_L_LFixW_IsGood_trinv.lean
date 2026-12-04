@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e6.Thm_PositivityTheory_Rg_Rsw_L_LFixW_IsGood_trinv
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.IsGood.trinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:29:09.009903+00:00
 -- url     : https://prove2.me/theorems/79e62caa-4e94-5f96-9a3f-e0c9367494eb

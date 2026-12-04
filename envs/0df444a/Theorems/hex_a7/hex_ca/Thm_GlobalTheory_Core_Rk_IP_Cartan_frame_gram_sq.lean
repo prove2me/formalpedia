@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ca.Thm_GlobalTheory_Core_Rk_IP_Cartan_frame_gram_sq
 -- name    : GlobalTheory.Core.Rk.IP.Cartan.frame_gram_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:29:29.15021+00:00
 -- url     : https://prove2.me/theorems/a7ca474f-98dc-5c3a-819f-2ecc502920f5

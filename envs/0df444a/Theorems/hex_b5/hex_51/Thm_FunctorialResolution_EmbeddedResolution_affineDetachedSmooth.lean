@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_51.Thm_FunctorialResolution_EmbeddedResolution_affineDetachedSmooth
 -- name    : FunctorialResolution.EmbeddedResolution.affineDetachedSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:19:35.623978+00:00
 -- url     : https://prove2.me/theorems/b551f422-16dc-58d5-bcd6-3cd2970352f2
