@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8b.Thm_GlobalTheory_Orb_eventually_isConj_UJ
 -- name    : GlobalTheory.Orb.eventually_isConj_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:12.908596+00:00
 -- url     : https://prove2.me/theorems/2d8bc84c-1c1c-52f0-b8f7-b67bc8829fc7

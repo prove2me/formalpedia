@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f3.Thm_Formalism_L2_Ker_OneAt_inv
 -- name    : Formalism.L2.Ker.OneAt.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:23.457694+00:00
 -- url     : https://prove2.me/theorems/83f360c0-13f8-590a-9cc6-4abc488eb638

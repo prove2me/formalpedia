@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b2.Thm_GlobalTheory_TUniq_ProjRep_eval_of_mem_idealOf
 -- name    : GlobalTheory.TUniq.ProjRep.eval_of_mem_idealOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:57.554888+00:00
 -- url     : https://prove2.me/theorems/07b23ca0-827b-59e1-93be-00aa76ba8b74

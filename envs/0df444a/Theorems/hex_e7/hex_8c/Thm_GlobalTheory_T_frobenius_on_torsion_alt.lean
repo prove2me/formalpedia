@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_8c.Thm_GlobalTheory_T_frobenius_on_torsion_alt
 -- name    : GlobalTheory.T.frobenius_on_torsion_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:47.933606+00:00
 -- url     : https://prove2.me/theorems/e78cdb07-0884-5c5a-ac64-f2b83672006a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8c.Thm_GlobalTheory_FockSubst_aPlus_dir_smul
 -- name    : GlobalTheory.FockSubst.aPlus_dir_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:34:30.691477+00:00
 -- url     : https://prove2.me/theorems/6d8c7a9c-7371-534c-88dd-2fd64da4b905

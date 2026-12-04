@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e0.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestA_sgStar_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestA.sgStar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:49:07.774615+00:00
 -- url     : https://prove2.me/theorems/c2e0da08-6b7b-5bfa-a9ff-fd2712f36a22

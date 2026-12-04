@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_dc.Thm_GlobalTheory_JSW_SphVec_exists_sphVec_of_hasSat
 -- name    : GlobalTheory.JSW.SphVec.exists_sphVec_of_hasSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:49:09.247924+00:00
 -- url     : https://prove2.me/theorems/55dc737d-c2f1-5eb7-8e8c-1f757875637b

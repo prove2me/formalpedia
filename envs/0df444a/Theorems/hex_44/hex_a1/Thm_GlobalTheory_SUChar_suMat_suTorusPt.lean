@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a1.Thm_GlobalTheory_SUChar_suMat_suTorusPt
 -- name    : GlobalTheory.SUChar.suMat_suTorusPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:54.898864+00:00
 -- url     : https://prove2.me/theorems/44a10018-9083-5ce2-be69-8a8ea095355c

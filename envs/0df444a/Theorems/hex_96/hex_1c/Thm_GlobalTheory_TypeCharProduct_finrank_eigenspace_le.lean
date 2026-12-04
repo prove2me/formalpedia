@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1c.Thm_GlobalTheory_TypeCharProduct_finrank_eigenspace_le
 -- name    : GlobalTheory.TypeCharProduct.finrank_eigenspace_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:43.903615+00:00
 -- url     : https://prove2.me/theorems/961cb184-3f32-5e13-8276-345d2c08e338

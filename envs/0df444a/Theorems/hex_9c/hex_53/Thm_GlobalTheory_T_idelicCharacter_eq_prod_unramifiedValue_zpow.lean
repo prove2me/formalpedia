@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_53.Thm_GlobalTheory_T_idelicCharacter_eq_prod_unramifiedValue_zpow
 -- name    : GlobalTheory.T.idelicCharacter_eq_prod_unramifiedValue_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:51.723056+00:00
 -- url     : https://prove2.me/theorems/9c5329ce-c5f7-5ece-a1a4-0a46eda395be

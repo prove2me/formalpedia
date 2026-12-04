@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_67.Thm_GlobalTheory_LFun_SatBoundGL_norm_le_of_hasSatGL
 -- name    : GlobalTheory.LFun.SatBoundGL.norm_le_of_hasSatGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:09.756339+00:00
 -- url     : https://prove2.me/theorems/2b6753d0-3bc1-5d1c-825b-6571b091975d

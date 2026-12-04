@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a7.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_exp_sign_conj_16bd90dd92e1
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_exp_sign_conj_16bd90dd92e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:44.180185+00:00
 -- url     : https://prove2.me/theorems/78a7ae7b-0694-5b91-99f3-bebd73b7a39c

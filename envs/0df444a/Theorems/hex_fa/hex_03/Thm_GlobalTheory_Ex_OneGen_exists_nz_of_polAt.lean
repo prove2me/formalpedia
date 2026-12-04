@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_03.Thm_GlobalTheory_Ex_OneGen_exists_nz_of_polAt
 -- name    : GlobalTheory.Ex.OneGen.exists_nz_of_polAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:46.338148+00:00
 -- url     : https://prove2.me/theorems/fa03e6da-61bd-50b2-b0e6-b5683584d926

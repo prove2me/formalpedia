@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e3.Thm_Formalism_L2_S_S7_ZsCovFin_mem_latHat_iff
 -- name    : Formalism.L2.S.S7.ZsCovFin.mem_latHat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:01:11.151975+00:00
 -- url     : https://prove2.me/theorems/29e309f8-c907-517c-962b-695d9439b065

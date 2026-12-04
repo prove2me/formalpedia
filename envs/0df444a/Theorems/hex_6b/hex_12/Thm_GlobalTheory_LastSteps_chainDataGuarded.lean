@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_12.Thm_GlobalTheory_LastSteps_chainDataGuarded
 -- name    : GlobalTheory.LastSteps.chainDataGuarded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:41.519668+00:00
 -- url     : https://prove2.me/theorems/6b122d12-521b-510d-aa3f-3148977452d9

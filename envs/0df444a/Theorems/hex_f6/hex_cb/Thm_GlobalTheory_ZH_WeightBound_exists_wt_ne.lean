@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_cb.Thm_GlobalTheory_ZH_WeightBound_exists_wt_ne
 -- name    : GlobalTheory.ZH.WeightBound.exists_wt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:12.691241+00:00
 -- url     : https://prove2.me/theorems/f6cbef4c-0cf2-5bbf-97fd-78162cb7cbc2

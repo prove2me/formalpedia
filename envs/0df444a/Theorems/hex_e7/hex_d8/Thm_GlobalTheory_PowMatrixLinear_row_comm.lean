@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d8.Thm_GlobalTheory_PowMatrixLinear_row_comm
 -- name    : GlobalTheory.PowMatrixLinear.row_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:27.046483+00:00
 -- url     : https://prove2.me/theorems/e7d8d2a6-cc82-5e4c-a3e0-cd35298f9951

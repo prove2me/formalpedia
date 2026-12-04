@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3e.Thm_Formalism_MainNotions_N_K_St_selmer_inequality_of_inputs
 -- name    : Formalism.MainNotions.N.K.St.selmer_inequality_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T19:05:16.845414+00:00
 -- url     : https://prove2.me/theorems/c03e7e77-4044-5fe9-b0fc-621241690608

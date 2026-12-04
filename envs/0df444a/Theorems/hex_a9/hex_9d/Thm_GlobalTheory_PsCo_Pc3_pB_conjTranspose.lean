@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9d.Thm_GlobalTheory_PsCo_Pc3_pB_conjTranspose
 -- name    : GlobalTheory.PsCo.Pc3.pB_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:46.281749+00:00
 -- url     : https://prove2.me/theorems/a99dd1c7-9756-5103-af34-dea81e6dfe7c

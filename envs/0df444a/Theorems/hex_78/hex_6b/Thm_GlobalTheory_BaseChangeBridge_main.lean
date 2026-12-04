@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6b.Thm_GlobalTheory_BaseChangeBridge_main
 -- name    : GlobalTheory.BaseChangeBridge.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:21:48.134895+00:00
 -- url     : https://prove2.me/theorems/786b1a17-4929-5a65-a24a-51ab8d11cbf0

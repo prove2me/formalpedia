@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_30.Thm_GlobalTheory_Hk3_HoweG_GramA_dot_mem
 -- name    : GlobalTheory.Hk3.HoweG.GramA.dot_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:38.999267+00:00
 -- url     : https://prove2.me/theorems/343078f3-79dd-5071-9357-aaee7f77dad8

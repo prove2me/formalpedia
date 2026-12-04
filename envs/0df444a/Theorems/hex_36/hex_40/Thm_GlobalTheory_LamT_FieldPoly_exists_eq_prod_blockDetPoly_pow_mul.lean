@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_40.Thm_GlobalTheory_LamT_FieldPoly_exists_eq_prod_blockDetPoly_pow_mul
 -- name    : GlobalTheory.LamT.FieldPoly.exists_eq_prod_blockDetPoly_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:14:47.835474+00:00
 -- url     : https://prove2.me/theorems/3640ebfb-d2b6-54bd-a2f7-160b95723e0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_51.Thm_Formalism_MainNotions_Gaps_CC_WA_wac_sm_neg
 -- name    : Formalism.MainNotions.Gaps.CC.WA.wac_sm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:16:08.250567+00:00
 -- url     : https://prove2.me/theorems/5351ae07-0899-5477-a708-095ebbba60eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ff.Thm_GlobalTheory_ZH_SecProp_fn_ext_valR
 -- name    : GlobalTheory.ZH.SecProp.fn_ext_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:35.110558+00:00
 -- url     : https://prove2.me/theorems/efffc135-7be5-5d88-a00a-ebd28c596734

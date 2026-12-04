@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f2.Thm_Formalism_L2_PairingIndexBounds_Xf_hfInt_of
 -- name    : Formalism.L2.PairingIndexBounds.Xf.hfInt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:06:48.324152+00:00
 -- url     : https://prove2.me/theorems/70f29a02-2e9c-5c62-8a26-e6c1827f1ffa

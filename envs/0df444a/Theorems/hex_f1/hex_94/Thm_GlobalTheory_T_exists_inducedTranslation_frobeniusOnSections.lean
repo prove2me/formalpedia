@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_94.Thm_GlobalTheory_T_exists_inducedTranslation_frobeniusOnSections
 -- name    : GlobalTheory.T.exists_inducedTranslation_frobeniusOnSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:40:06.38894+00:00
 -- url     : https://prove2.me/theorems/f1947ce7-c6d1-52c5-8ed5-5769bb77235c

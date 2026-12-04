@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3c.Thm_Formalism_MainNotions_G_GramWindowAlt_theorem_A_closed_form_holds
 -- name    : Formalism.MainNotions.G.GramWindowAlt.theorem_A_closed_form_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T13:11:45.086156+00:00
 -- url     : https://prove2.me/theorems/b53c119f-c8d6-504f-95de-9c9545588a76

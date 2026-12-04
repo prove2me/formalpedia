@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e3.Thm_GlobalTheory_RowClassSum_levEnv_ch
 -- name    : GlobalTheory.RowClassSum.levEnv_ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:06:11.525567+00:00
 -- url     : https://prove2.me/theorems/a9e3f12c-0e96-5a36-8434-ad1908d87a54

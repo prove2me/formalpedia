@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_aa.Thm_Formalism_MainNotions_N_Ln17_arc_gamma_lift
 -- name    : Formalism.MainNotions.N.Ln17.arc_gamma_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:05:24.094359+00:00
 -- url     : https://prove2.me/theorems/92aadcac-8020-5ceb-858d-d3be121f865b

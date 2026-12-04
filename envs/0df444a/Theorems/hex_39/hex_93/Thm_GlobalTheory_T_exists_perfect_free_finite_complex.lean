@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_93.Thm_GlobalTheory_T_exists_perfect_free_finite_complex
 -- name    : GlobalTheory.T.exists_perfect_free_finite_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:44.298922+00:00
 -- url     : https://prove2.me/theorems/39931f50-6171-537a-a7cd-25f4f2b06c7f

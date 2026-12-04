@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ab.Thm_GlobalTheory_CompanionTheory_Ar_Tw_Main_isSectionOn_twist
 -- name    : GlobalTheory.CompanionTheory.Ar.Tw.Main.isSectionOn_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:14.795268+00:00
 -- url     : https://prove2.me/theorems/e6ab3e90-f681-5928-8707-f9ea36326f33

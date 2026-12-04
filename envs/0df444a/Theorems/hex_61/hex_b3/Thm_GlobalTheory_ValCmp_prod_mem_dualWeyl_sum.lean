@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b3.Thm_GlobalTheory_ValCmp_prod_mem_dualWeyl_sum
 -- name    : GlobalTheory.ValCmp.prod_mem_dualWeyl_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:09.312961+00:00
 -- url     : https://prove2.me/theorems/61b3538c-1281-5e41-b757-9af0407afaf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_db.Thm_GlobalTheory_GalCentral_cast_res
 -- name    : GlobalTheory.GalCentral.cast_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:29.864189+00:00
 -- url     : https://prove2.me/theorems/7fdb036c-98f4-55b8-a5c7-1b4b82c4c436

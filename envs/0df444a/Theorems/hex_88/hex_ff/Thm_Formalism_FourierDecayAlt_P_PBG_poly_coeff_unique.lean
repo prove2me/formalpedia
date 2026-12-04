@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ff.Thm_Formalism_FourierDecayAlt_P_PBG_poly_coeff_unique
 -- name    : Formalism.FourierDecayAlt.P.PBG.poly_coeff_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:31.526062+00:00
 -- url     : https://prove2.me/theorems/88ffbd40-d6ad-5b1f-9748-ca548b69d994

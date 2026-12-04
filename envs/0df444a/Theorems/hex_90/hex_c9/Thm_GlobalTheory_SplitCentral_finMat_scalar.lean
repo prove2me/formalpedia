@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c9.Thm_GlobalTheory_SplitCentral_finMat_scalar
 -- name    : GlobalTheory.SplitCentral.finMat_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:34.652242+00:00
 -- url     : https://prove2.me/theorems/90c96a82-b706-5ef5-9a14-07c1256a0037

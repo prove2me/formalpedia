@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_08.Thm_Formalism_IndefR_Cx_PrincipalLevelLattice_jEE_basis
 -- name    : Formalism.IndefR.Cx.PrincipalLevelLattice.jEE_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:44:50.757781+00:00
 -- url     : https://prove2.me/theorems/a808180f-dafe-58fe-a37c-e3e83ceb5455

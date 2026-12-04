@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_87.Thm_GlobalTheory_CharVal_partA
 -- name    : GlobalTheory.CharVal.partA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:55:36.176803+00:00
 -- url     : https://prove2.me/theorems/d087123e-3cc5-5f0d-9cd4-21de1efd2ff2

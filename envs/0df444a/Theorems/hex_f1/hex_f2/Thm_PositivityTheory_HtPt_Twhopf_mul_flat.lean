@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f2.Thm_PositivityTheory_HtPt_Twhopf_mul_flat
 -- name    : PositivityTheory.HtPt.Twhopf.mul_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:43:30.179828+00:00
 -- url     : https://prove2.me/theorems/f1f2bac2-0665-5ba4-a23f-89b509d59773

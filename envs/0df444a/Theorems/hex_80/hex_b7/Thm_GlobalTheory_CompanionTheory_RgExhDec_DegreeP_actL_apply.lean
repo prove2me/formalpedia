@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b7.Thm_GlobalTheory_CompanionTheory_RgExhDec_DegreeP_actL_apply
 -- name    : GlobalTheory.CompanionTheory.RgExhDec.DegreeP.actL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:03.329971+00:00
 -- url     : https://prove2.me/theorems/80b7b6ab-fe37-51c9-adae-0ae5a899f7d0

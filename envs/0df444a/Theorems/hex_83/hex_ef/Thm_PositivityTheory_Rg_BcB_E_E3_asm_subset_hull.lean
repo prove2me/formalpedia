@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ef.Thm_PositivityTheory_Rg_BcB_E_E3_asm_subset_hull
 -- name    : PositivityTheory.Rg.BcB.E.E3.asm.subset_hull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:27.694859+00:00
 -- url     : https://prove2.me/theorems/83ef43a5-3e58-59cc-8d1f-00c897cd38b8

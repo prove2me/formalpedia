@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_rogozinStableActualOvershootViaSubordinatorV1
 -- name    : rogozinStableActualOvershootViaSubordinatorV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:35:35.389262+00:00
 -- url     : https://prove2.me/theorems/e2c442ad-d4ea-5e64-ae42-ee5a852864e4

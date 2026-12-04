@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e1.Thm_GlobalTheory_DepthBoundTest_dimY_eq_flag
 -- name    : GlobalTheory.DepthBoundTest.dimY_eq_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:57:20.058806+00:00
 -- url     : https://prove2.me/theorems/d4e1a4eb-21d1-56de-b342-bb2292c6542a

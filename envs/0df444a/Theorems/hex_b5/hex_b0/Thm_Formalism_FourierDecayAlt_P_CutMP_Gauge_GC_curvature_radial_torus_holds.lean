@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b0.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curvature_radial_torus_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curvature_radial_torus_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:48.064161+00:00
 -- url     : https://prove2.me/theorems/b5b0a2d9-8edb-58e1-b50a-846d41027d71

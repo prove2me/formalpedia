@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_27.Thm_GlobalTheory_SplitChart_comp_mem
 -- name    : GlobalTheory.SplitChart.comp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:03:07.572892+00:00
 -- url     : https://prove2.me/theorems/c027f3db-5b70-59e8-80bd-877b49a750bd

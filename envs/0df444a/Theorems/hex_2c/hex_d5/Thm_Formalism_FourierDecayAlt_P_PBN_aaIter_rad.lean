@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d5.Thm_Formalism_FourierDecayAlt_P_PBN_aaIter_rad
 -- name    : Formalism.FourierDecayAlt.P.PBN.aaIter_rad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:26.548906+00:00
 -- url     : https://prove2.me/theorems/2cd5df5d-f18a-54df-95a6-325dc17b1ec7

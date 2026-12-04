@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a1.Thm_Formalism_FourierDecayAlt_P_PTieH_glue_at
 -- name    : Formalism.FourierDecayAlt.P.PTieH.glue_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:04.057211+00:00
 -- url     : https://prove2.me/theorems/77a1852f-5bc4-5b7c-bf78-7e69ccf4a6ce

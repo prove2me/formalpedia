@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_14.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_GA_jAGroupAdj_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.GA.jAGroupAdj_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:52:01.961371+00:00
 -- url     : https://prove2.me/theorems/4c146bca-5011-526d-aa54-ddea02919968

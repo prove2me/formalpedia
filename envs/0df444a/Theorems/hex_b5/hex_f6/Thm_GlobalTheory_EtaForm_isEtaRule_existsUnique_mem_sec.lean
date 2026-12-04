@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f6.Thm_GlobalTheory_EtaForm_isEtaRule_existsUnique_mem_sec
 -- name    : GlobalTheory.EtaForm.isEtaRule_existsUnique_mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:03:28.881076+00:00
 -- url     : https://prove2.me/theorems/b5f6642c-8d2d-5053-84f9-843af7ddab23

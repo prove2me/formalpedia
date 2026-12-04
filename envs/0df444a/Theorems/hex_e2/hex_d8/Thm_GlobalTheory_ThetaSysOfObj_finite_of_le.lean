@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d8.Thm_GlobalTheory_ThetaSysOfObj_finite_of_le
 -- name    : GlobalTheory.ThetaSysOfObj.finite_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:50.663734+00:00
 -- url     : https://prove2.me/theorems/e2d8d9df-7ffe-5f83-938b-1241cbecb9e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a9.Thm_GlobalTheory_Contr_contrTensor
 -- name    : GlobalTheory.Contr.contrTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:53:34.096428+00:00
 -- url     : https://prove2.me/theorems/c4a90afa-dfbc-5c32-a1cc-e054b66377b9

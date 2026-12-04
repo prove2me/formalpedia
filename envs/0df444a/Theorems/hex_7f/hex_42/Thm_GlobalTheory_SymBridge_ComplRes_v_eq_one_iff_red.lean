@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_42.Thm_GlobalTheory_SymBridge_ComplRes_v_eq_one_iff_red
 -- name    : GlobalTheory.SymBridge.ComplRes.v_eq_one_iff_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:02:01.784159+00:00
 -- url     : https://prove2.me/theorems/7f42cb41-3c8b-5698-9ba2-b2b42eeb4f7c

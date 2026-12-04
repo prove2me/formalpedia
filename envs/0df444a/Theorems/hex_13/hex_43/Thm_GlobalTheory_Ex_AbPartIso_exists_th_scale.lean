@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_43.Thm_GlobalTheory_Ex_AbPartIso_exists_th_scale
 -- name    : GlobalTheory.Ex.AbPartIso.exists_th_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:45:31.539483+00:00
 -- url     : https://prove2.me/theorems/1343f34c-9075-5d7d-879f-108322538cfb

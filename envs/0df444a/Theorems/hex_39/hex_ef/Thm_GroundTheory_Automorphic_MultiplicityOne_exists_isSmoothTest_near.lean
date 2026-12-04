@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ef.Thm_GroundTheory_Automorphic_MultiplicityOne_exists_isSmoothTest_near
 -- name    : GroundTheory.Automorphic.MultiplicityOne.exists_isSmoothTest_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:17:51.807285+00:00
 -- url     : https://prove2.me/theorems/39efb42c-8087-5742-bbf8-7ad62a462bf6

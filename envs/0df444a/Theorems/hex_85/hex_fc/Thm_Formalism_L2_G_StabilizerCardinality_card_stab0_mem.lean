@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fc.Thm_Formalism_L2_G_StabilizerCardinality_card_stab0_mem
 -- name    : Formalism.L2.G.StabilizerCardinality.card_stab0_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:28:07.686142+00:00
 -- url     : https://prove2.me/theorems/85fc0531-3a98-53ff-8b22-8028b123a188

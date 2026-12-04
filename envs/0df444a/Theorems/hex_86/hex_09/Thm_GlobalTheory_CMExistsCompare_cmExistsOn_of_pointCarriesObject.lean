@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_09.Thm_GlobalTheory_CMExistsCompare_cmExistsOn_of_pointCarriesObject
 -- name    : GlobalTheory.CMExistsCompare.cmExistsOn_of_pointCarriesObject
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:05:33.816855+00:00
 -- url     : https://prove2.me/theorems/8609cf06-6751-5a98-90d3-e982c036df45

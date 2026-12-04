@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e0.Thm_GlobalTheory_TorsionCut_idealOf_comp
 -- name    : GlobalTheory.TorsionCut.idealOf_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:44.276454+00:00
 -- url     : https://prove2.me/theorems/bfe0501f-1704-5a83-95db-67ab2f40a86f

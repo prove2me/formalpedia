@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_89.Thm_UpperTheory_N_Num_cost_le
 -- name    : UpperTheory.N.Num.cost_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:27:31.889138+00:00
 -- url     : https://prove2.me/theorems/9f895cf0-16ed-5614-a610-49be490b53d3

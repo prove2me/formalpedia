@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_81.Thm_GlobalTheory_KTypeHighest_idxSum_sum
 -- name    : GlobalTheory.KTypeHighest.idxSum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:41.515596+00:00
 -- url     : https://prove2.me/theorems/17818f8a-4715-5247-a018-64aae1091b2b

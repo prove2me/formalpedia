@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c2.Thm_GlobalTheory_ColParam_be
 -- name    : GlobalTheory.ColParam.be
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:36.935154+00:00
 -- url     : https://prove2.me/theorems/fec2c193-18c4-576e-93d2-695ae96d4634

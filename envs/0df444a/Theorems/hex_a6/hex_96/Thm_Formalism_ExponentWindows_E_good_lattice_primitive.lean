@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_96.Thm_Formalism_ExponentWindows_E_good_lattice_primitive
 -- name    : Formalism.ExponentWindows.E.good_lattice_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:25:57.166655+00:00
 -- url     : https://prove2.me/theorems/a696bf42-242a-51a6-85d3-95646a97db35

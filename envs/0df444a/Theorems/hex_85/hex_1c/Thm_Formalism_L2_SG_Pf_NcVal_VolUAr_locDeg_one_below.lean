@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1c.Thm_Formalism_L2_SG_Pf_NcVal_VolUAr_locDeg_one_below
 -- name    : Formalism.L2.SG.Pf.NcVal.VolUAr.locDeg_one_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:57.644641+00:00
 -- url     : https://prove2.me/theorems/851c73aa-63cf-56b5-9452-2d851b9c9a86

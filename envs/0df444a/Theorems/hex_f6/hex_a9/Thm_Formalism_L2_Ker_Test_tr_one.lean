@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a9.Thm_Formalism_L2_Ker_Test_tr_one
 -- name    : Formalism.L2.Ker.Test.tr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:38:00.537312+00:00
 -- url     : https://prove2.me/theorems/f6a9c2d2-064f-5760-83be-1a6ef6b339f7

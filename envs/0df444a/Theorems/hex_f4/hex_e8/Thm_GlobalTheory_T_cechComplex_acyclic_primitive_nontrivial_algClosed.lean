@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e8.Thm_GlobalTheory_T_cechComplex_acyclic_primitive_nontrivial_algClosed
 -- name    : GlobalTheory.T.cechComplex_acyclic_primitive_nontrivial_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:28:13.232309+00:00
 -- url     : https://prove2.me/theorems/f4e8d52f-d680-5420-a92e-248037f56f2d

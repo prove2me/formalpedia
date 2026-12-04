@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_dd.Thm_GroundTheory_Automorphic_Parabolic_exists_embedding_leviParabolicInd
 -- name    : GroundTheory.Automorphic.Parabolic.exists_embedding_leviParabolicInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:14:44.832245+00:00
 -- url     : https://prove2.me/theorems/9ddde3b9-57be-525c-9386-9cd9ec51bd6a

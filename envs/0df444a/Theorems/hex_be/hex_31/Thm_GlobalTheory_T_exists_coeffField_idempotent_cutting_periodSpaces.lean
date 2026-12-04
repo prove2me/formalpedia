@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_31.Thm_GlobalTheory_T_exists_coeffField_idempotent_cutting_periodSpaces
 -- name    : GlobalTheory.T.exists_coeffField_idempotent_cutting_periodSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:21.943312+00:00
 -- url     : https://prove2.me/theorems/be3169c0-3f27-5047-834c-d2cd0471e283

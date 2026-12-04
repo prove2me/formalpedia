@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_26.Thm_GlobalTheory_Dict_ShortPoint_zCard_eq
 -- name    : GlobalTheory.Dict.ShortPoint.zCard_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:15.420637+00:00
 -- url     : https://prove2.me/theorems/e426a146-0ec6-5eef-877f-58f55158205f

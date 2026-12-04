@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b2.Thm_GlobalTheory_PeriodFormCompare_betaZ_eq
 -- name    : GlobalTheory.PeriodFormCompare.betaZ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:08:54.953968+00:00
 -- url     : https://prove2.me/theorems/f3b25b98-2902-5d59-98d1-dd6424d6c729

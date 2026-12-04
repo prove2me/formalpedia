@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d6.Thm_Formalism_CohomologicalDescent_LR_lrj_transpose_lift
 -- name    : Formalism.CohomologicalDescent.LR.lrj_transpose_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:43.463841+00:00
 -- url     : https://prove2.me/theorems/c4d62e93-3f46-50b9-9b85-93bc6937d231

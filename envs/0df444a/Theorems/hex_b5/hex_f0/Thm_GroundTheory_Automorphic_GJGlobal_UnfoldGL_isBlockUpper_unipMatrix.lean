@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f0.Thm_GroundTheory_Automorphic_GJGlobal_UnfoldGL_isBlockUpper_unipMatrix
 -- name    : GroundTheory.Automorphic.GJGlobal.UnfoldGL.isBlockUpper_unipMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:56.180102+00:00
 -- url     : https://prove2.me/theorems/b5f0859f-29fe-589b-8c53-67b2db8c6d99

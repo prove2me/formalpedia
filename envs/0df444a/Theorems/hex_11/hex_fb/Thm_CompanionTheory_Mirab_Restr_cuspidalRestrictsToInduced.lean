@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fb.Thm_CompanionTheory_Mirab_Restr_cuspidalRestrictsToInduced
 -- name    : CompanionTheory.Mirab.Restr.cuspidalRestrictsToInduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:54.39945+00:00
 -- url     : https://prove2.me/theorems/11fbce99-effa-51d6-91f2-38a181de43f7

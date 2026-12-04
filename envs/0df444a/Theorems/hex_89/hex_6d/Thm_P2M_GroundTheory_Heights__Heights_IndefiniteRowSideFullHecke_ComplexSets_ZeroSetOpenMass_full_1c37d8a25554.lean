@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_ZeroSetOpenMass_full_1c37d8a25554
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_ZeroSetOpenMass_full_1c37d8a25554
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:57.347545+00:00
 -- url     : https://prove2.me/theorems/896d3dce-dcd3-574e-a0d5-722c5f365289

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3e.Thm_GlobalTheory_LFun_SatCompare_exists_eigenvalue_GL
 -- name    : GlobalTheory.LFun.SatCompare.exists_eigenvalue_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:21:58.487147+00:00
 -- url     : https://prove2.me/theorems/393e6e53-44bf-5a8d-bdd8-ccaf2dd189e3

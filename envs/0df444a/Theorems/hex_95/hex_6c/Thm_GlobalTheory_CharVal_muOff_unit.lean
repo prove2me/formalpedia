@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6c.Thm_GlobalTheory_CharVal_muOff_unit
 -- name    : GlobalTheory.CharVal.muOff_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:08.396223+00:00
 -- url     : https://prove2.me/theorems/956c4114-c7a2-5f9f-9630-adc93b37b270

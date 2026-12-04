@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c9.Thm_GlobalTheory_RecT_isRecT_iff
 -- name    : GlobalTheory.RecT.isRecT_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:18.766146+00:00
 -- url     : https://prove2.me/theorems/a1c95048-7cb0-5ea0-abb3-8b06bdc37ee7

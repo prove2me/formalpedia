@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3b.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_gR_zero
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.gR_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:54:37.917141+00:00
 -- url     : https://prove2.me/theorems/cb3b00f2-8178-5cca-96ec-345107c93d28

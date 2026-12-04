@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_49.Thm_GlobalTheory_ShortBlock_notMem_range_col
 -- name    : GlobalTheory.ShortBlock.notMem_range_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:47:43.514238+00:00
 -- url     : https://prove2.me/theorems/f34911c1-734a-5b6d-8e57-7eba234efd20

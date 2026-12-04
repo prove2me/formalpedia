@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_48.Thm_GlobalTheory_TraceClassRank_thetaBase_fg
 -- name    : GlobalTheory.TraceClassRank.thetaBase_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:41:15.706373+00:00
 -- url     : https://prove2.me/theorems/3a48d83c-4376-5bf8-9e17-c3ea9ec52f2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_22.Thm_GlobalTheory_T_unitaryAdelicCharacter_trivial_of_local
 -- name    : GlobalTheory.T.unitaryAdelicCharacter_trivial_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:56.794959+00:00
 -- url     : https://prove2.me/theorems/e1225040-48bd-5aab-bae2-5f0b8e64ee4e

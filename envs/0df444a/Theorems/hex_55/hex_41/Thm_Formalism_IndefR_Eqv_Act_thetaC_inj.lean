@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_41.Thm_Formalism_IndefR_Eqv_Act_thetaC_inj
 -- name    : Formalism.IndefR.Eqv.Act.thetaC_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:51.883077+00:00
 -- url     : https://prove2.me/theorems/5541a1dc-e095-5de5-a175-617af919650c

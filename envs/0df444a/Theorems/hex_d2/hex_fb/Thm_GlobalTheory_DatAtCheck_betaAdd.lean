@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fb.Thm_GlobalTheory_DatAtCheck_betaAdd
 -- name    : GlobalTheory.DatAtCheck.betaAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:26.009917+00:00
 -- url     : https://prove2.me/theorems/d2fb98ef-f72a-5db8-9785-a8fd12151f50

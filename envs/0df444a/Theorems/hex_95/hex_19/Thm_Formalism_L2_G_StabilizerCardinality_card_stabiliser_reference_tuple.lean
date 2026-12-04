@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_19.Thm_Formalism_L2_G_StabilizerCardinality_card_stabiliser_reference_tuple
 -- name    : Formalism.L2.G.StabilizerCardinality.card_stabiliser_reference_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:58:18.45185+00:00
 -- url     : https://prove2.me/theorems/951966af-ce2c-51e8-a356-031d75d784e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_cd.Thm_AvramDividend_Classical_avram_f9_original_compact_terminal_integrable_infinite_cap
 -- name    : AvramDividend.Classical.avram_f9_original_compact_terminal_integrable_infinite_cap
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T07:33:32.122836+00:00
 -- url     : https://prove2.me/theorems/f6cdbf05-9dd0-4db7-9aeb-aeff96c4e391

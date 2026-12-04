@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0a.Thm_Formalism_L2_SG_Pf_topUnram_holds
 -- name    : Formalism.L2.SG.Pf.topUnram_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:26.099477+00:00
 -- url     : https://prove2.me/theorems/5c0a06ca-122b-5fd1-9787-7937f89d6b95

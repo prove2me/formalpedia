@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b5.Thm_Formalism_L2_SG_Pf_SatGramRep_iotaOf_of_mk
 -- name    : Formalism.L2.SG.Pf.SatGramRep.iotaOf_of_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:29.146239+00:00
 -- url     : https://prove2.me/theorems/79b5fd6c-8111-5230-b3b4-187e3019bb0d

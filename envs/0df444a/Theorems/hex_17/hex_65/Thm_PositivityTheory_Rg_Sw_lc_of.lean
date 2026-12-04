@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_65.Thm_PositivityTheory_Rg_Sw_lc_of
 -- name    : PositivityTheory.Rg.Sw.lc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T13:53:58.871007+00:00
 -- url     : https://prove2.me/theorems/17654376-a093-575c-97b4-ce2bfda47977

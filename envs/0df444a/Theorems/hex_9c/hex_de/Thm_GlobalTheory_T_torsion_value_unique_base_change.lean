@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_de.Thm_GlobalTheory_T_torsion_value_unique_base_change
 -- name    : GlobalTheory.T.torsion_value_unique_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:14.52192+00:00
 -- url     : https://prove2.me/theorems/9cde693a-e9c1-583a-b231-8a8d23ece8bb

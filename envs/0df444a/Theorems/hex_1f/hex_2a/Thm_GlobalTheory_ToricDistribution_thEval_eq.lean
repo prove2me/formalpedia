@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2a.Thm_GlobalTheory_ToricDistribution_thEval_eq
 -- name    : GlobalTheory.ToricDistribution.thEval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:46:32.730974+00:00
 -- url     : https://prove2.me/theorems/1f2a41cc-903a-5087-bc6b-63cc5c1c8185

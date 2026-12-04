@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_76.Thm_GlobalTheory_ZH_WeightZeroUnit_quadratic_nonneg
 -- name    : GlobalTheory.ZH.WeightZeroUnit.quadratic_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:36.765492+00:00
 -- url     : https://prove2.me/theorems/c276117e-16d0-54c7-9494-7d89b929c5eb

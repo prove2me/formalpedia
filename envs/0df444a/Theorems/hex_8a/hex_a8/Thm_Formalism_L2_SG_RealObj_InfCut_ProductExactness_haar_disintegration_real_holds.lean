@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a8.Thm_Formalism_L2_SG_RealObj_InfCut_ProductExactness_haar_disintegration_real_holds
 -- name    : Formalism.L2.SG.RealObj.InfCut.ProductExactness.haar_disintegration_real_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:33:01.678156+00:00
 -- url     : https://prove2.me/theorems/8aa879c8-fddf-5aa1-b875-007a4c8fc7df

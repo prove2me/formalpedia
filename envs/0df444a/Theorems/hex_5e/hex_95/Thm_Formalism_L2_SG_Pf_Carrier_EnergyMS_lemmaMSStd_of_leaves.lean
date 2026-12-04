@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_95.Thm_Formalism_L2_SG_Pf_Carrier_EnergyMS_lemmaMSStd_of_leaves
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyMS.lemmaMSStd_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:28.159209+00:00
 -- url     : https://prove2.me/theorems/5e957420-9d5d-50ea-bcd8-92c12ae35c83

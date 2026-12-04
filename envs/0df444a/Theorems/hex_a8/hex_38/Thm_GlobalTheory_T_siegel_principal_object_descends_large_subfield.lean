@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_38.Thm_GlobalTheory_T_siegel_principal_object_descends_large_subfield
 -- name    : GlobalTheory.T.siegel_principal_object_descends_large_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:06.115305+00:00
 -- url     : https://prove2.me/theorems/a83851ec-4b16-52d6-84d7-3cad66c69c52

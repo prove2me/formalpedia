@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ae.Thm_GlobalTheory_SiegelPower_two_smul_sharp
 -- name    : GlobalTheory.SiegelPower.two_smul_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:46.896254+00:00
 -- url     : https://prove2.me/theorems/7aaec50e-28c6-53eb-a6df-e398ce42a05b

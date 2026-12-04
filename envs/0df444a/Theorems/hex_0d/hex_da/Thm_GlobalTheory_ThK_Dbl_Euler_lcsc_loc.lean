@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_da.Thm_GlobalTheory_ThK_Dbl_Euler_lcsc_loc
 -- name    : GlobalTheory.ThK.Dbl.Euler.lcsc_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:30.593146+00:00
 -- url     : https://prove2.me/theorems/0ddaa35b-8c7f-5571-ac81-18d50279fb74

@@ -1,0 +1,44 @@
+-- Prove2me | solution 2 for Formalism.CohomologicalDescent.Symmetrization.lemma_d_skeleton_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-03T23:57:03.544915+00:00
+-- url     : https://prove2.me/submissions/fad5de95-f4a5-40e6-b8b7-7f4d4bcfed2a
+
+import Definitions.hex_27.hex_7d.Def_Formalism_PieriBlockIdeals_IntegralQuotient
+import Definitions.hex_f7.hex_99.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField
+import Definitions.hex_ef.hex_1b.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization
+import Theorems.hex_39.hex_41.Thm_Formalism_CohomologicalDescent_Symmetrization_integral_quotient_holds
+import Theorems.hex_36.hex_3b.Thm_Formalism_CohomologicalDescent_Symmetrization_coefficient_operators_hold
+import Theorems.hex_1e.hex_54.Thm_Formalism_CohomologicalDescent_Symmetrization_x_lattice_holds
+import Theorems.hex_d3.hex_02.Thm_Formalism_CohomologicalDescent_Symmetrization_beta_dominant_holds
+import Theorems.hex_92.hex_3e.Thm_Formalism_CohomologicalDescent_Symmetrization_iota_weight_holds
+import Theorems.hex_ed.hex_be.Thm_Formalism_CohomologicalDescent_Symmetrization_x_weight_holds
+import Theorems.hex_e3.hex_d5.Thm_Formalism_CohomologicalDescent_Symmetrization_LemmaDSkeleton_of
+import Theorems.hex_52.hex_94.Thm_Formalism_CohomologicalDescent_Symmetrization_action_on_symmetric_holds
+import Theorems.hex_4b.hex_ac.Thm_Formalism_CohomologicalDescent_Symmetrization_iota_symMap_holds
+import Theorems.hex_61.hex_11.Thm_Formalism_CohomologicalDescent_Symmetrization_action_lattice_holds
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Polynomial
+open Polynomial
+open Polynomial
+open Polynomial
+open Polynomial
+open Polynomial
+open Polynomial
+open Polynomial
+open Polynomial
+open Polynomial
+open Formalism Formalism.CohomologicalDescent Formalism.CohomologicalDescent.Symmetrization
+namespace Formalism.CohomologicalDescent.Symmetrization
+theorem _root_.solution : LemmaDSkeleton :=
+  LemmaDSkeleton_of coefficient_operators_hold x_lattice_holds x_weight_holds iota_weight_holds beta_dominant_holds action_lattice_holds
+    integral_quotient_holds iota_symMap_holds action_on_symmetric_holds
+end Formalism.CohomologicalDescent.Symmetrization

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5e.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idemSum_conj_orth
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idemSum_conj_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:47:33.056138+00:00
 -- url     : https://prove2.me/theorems/975e1311-7eb7-5aea-b136-e5df8dcfb828

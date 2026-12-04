@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f9.Thm_GlobalTheory_Proof_unfoldingCharacterArgument_comp_unipotentRadicals_atN_map
 -- name    : GlobalTheory.Proof.unfoldingCharacterArgument_comp_unipotentRadicals.atN_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:30.85945+00:00
 -- url     : https://prove2.me/theorems/43f9f399-cfe8-5326-ba4d-d5e11c6e39af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_60.Thm_Formalism_L2_SG_DataCut_localModelT_holds
 -- name    : Formalism.L2.SG.DataCut.localModelT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:56:40.308194+00:00
 -- url     : https://prove2.me/theorems/6460c652-0d03-5178-9da6-408cce6359c6

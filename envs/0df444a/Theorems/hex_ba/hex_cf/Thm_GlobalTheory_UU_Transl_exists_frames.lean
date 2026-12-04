@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_cf.Thm_GlobalTheory_UU_Transl_exists_frames
 -- name    : GlobalTheory.UU.Transl.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:10:21.504046+00:00
 -- url     : https://prove2.me/theorems/bacf752c-90b6-5209-94b8-8e346733f8f5

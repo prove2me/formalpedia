@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_cc.Thm_Formalism_FourierDecayAlt_P_PBG_letter_level_zero_eq
 -- name    : Formalism.FourierDecayAlt.P.PBG.letter_level_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:21.787559+00:00
 -- url     : https://prove2.me/theorems/eecc7ec8-c366-553d-b24d-7592374eb602

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ac.Thm_GroundTheory_Automorphic_GJGlobal_UnfoldGL_conj_unipOne
 -- name    : GroundTheory.Automorphic.GJGlobal.UnfoldGL.conj_unipOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:42.120745+00:00
 -- url     : https://prove2.me/theorems/b1ac478b-82b5-5794-a672-d40a4956bcd3

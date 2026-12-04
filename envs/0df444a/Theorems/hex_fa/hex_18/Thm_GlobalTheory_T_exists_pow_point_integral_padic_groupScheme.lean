@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_18.Thm_GlobalTheory_T_exists_pow_point_integral_padic_groupScheme
 -- name    : GlobalTheory.T.exists_pow_point_integral_padic_groupScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:47.418378+00:00
 -- url     : https://prove2.me/theorems/fa18ca1b-d9e5-51cf-97e4-9b643ac4b587

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_db.Thm_Formalism_L2_Ker_hh_perO_fg
 -- name    : Formalism.L2.Ker.hh_perO_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:58:04.078742+00:00
 -- url     : https://prove2.me/theorems/81db2da3-a6e3-51d5-bb0d-aefd6f96919c

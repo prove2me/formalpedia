@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_41.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_isInv
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_isInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:27:13.965822+00:00
 -- url     : https://prove2.me/theorems/ac417fce-7805-589d-b2bc-6dff0951781f

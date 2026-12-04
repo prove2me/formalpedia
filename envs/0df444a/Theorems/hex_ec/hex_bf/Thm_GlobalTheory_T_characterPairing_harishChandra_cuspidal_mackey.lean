@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_bf.Thm_GlobalTheory_T_characterPairing_harishChandra_cuspidal_mackey
 -- name    : GlobalTheory.T.characterPairing_harishChandra_cuspidal_mackey
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:30.251052+00:00
 -- url     : https://prove2.me/theorems/ecbf4013-b1d9-5cb4-bd1a-606fef449663

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ed.Thm_GlobalTheory_T_exists_generator_of_compatible_thickening_generators
 -- name    : GlobalTheory.T.exists_generator_of_compatible_thickening_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:50:06.850329+00:00
 -- url     : https://prove2.me/theorems/78ede687-dd0c-5afb-9b51-93f3202af604

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_96.Thm_GlobalTheory_T_torsion_weierstrassP_mem_valuationSubring
 -- name    : GlobalTheory.T.torsion_weierstrassP_mem_valuationSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:16:22.929754+00:00
 -- url     : https://prove2.me/theorems/9496673a-51a7-5b24-8b8a-01bb5c111486

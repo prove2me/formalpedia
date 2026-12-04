@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4d.Thm_GlobalTheory_Dieu_Base_verOp_F
 -- name    : GlobalTheory.Dieu.Base.verOp_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:21.940015+00:00
 -- url     : https://prove2.me/theorems/aa4d8bef-d363-57d4-acbf-a3d23bb338bf

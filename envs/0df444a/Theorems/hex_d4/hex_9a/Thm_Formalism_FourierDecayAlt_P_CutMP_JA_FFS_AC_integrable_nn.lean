@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_FFS_AC_integrable_nn
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.FFS.AC.integrable_nn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:28.975634+00:00
 -- url     : https://prove2.me/theorems/d49a7038-9bbe-573e-8855-3cac5a12c25b

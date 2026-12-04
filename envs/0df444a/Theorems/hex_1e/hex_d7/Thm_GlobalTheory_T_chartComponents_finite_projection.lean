@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d7.Thm_GlobalTheory_T_chartComponents_finite_projection
 -- name    : GlobalTheory.T.chartComponents_finite_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:24:40.475881+00:00
 -- url     : https://prove2.me/theorems/1ed762e4-da0d-50c0-9735-39591525fcc3

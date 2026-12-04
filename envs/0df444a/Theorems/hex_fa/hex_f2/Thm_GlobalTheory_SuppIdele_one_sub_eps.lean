@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f2.Thm_GlobalTheory_SuppIdele_one_sub_eps
 -- name    : GlobalTheory.SuppIdele.one_sub_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:46.693029+00:00
 -- url     : https://prove2.me/theorems/faf2027b-15d3-514c-9fcd-a5df7504a285

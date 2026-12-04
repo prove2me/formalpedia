@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_94.Thm_GlobalTheory_ThetaUnit_exists_theta_arc
 -- name    : GlobalTheory.ThetaUnit.exists_theta_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:36.83016+00:00
 -- url     : https://prove2.me/theorems/ff94b2d3-01d9-5b1b-aaa2-9b0428538d88

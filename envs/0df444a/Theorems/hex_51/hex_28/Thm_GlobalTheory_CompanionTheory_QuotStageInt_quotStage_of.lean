@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_28.Thm_GlobalTheory_CompanionTheory_QuotStageInt_quotStage_of
 -- name    : GlobalTheory.CompanionTheory.QuotStageInt.quotStage_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:19:43.727211+00:00
 -- url     : https://prove2.me/theorems/5128c81b-67fa-543c-a7c8-1816f834cd81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_7e.Thm_GlobalTheory_ColNorms_NumMean_log_le_mul
 -- name    : GlobalTheory.ColNorms.NumMean.log_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:29.482262+00:00
 -- url     : https://prove2.me/theorems/e67e170e-251d-57b5-93f8-030e763108cb

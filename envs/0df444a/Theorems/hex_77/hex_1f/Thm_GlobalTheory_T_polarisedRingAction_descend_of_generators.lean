@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1f.Thm_GlobalTheory_T_polarisedRingAction_descend_of_generators
 -- name    : GlobalTheory.T.polarisedRingAction_descend_of_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:12.143156+00:00
 -- url     : https://prove2.me/theorems/771f3280-d903-5d34-8d29-dba325bbcca3

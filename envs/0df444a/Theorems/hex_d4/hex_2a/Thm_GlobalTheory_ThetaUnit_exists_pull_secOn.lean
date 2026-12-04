@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2a.Thm_GlobalTheory_ThetaUnit_exists_pull_secOn
 -- name    : GlobalTheory.ThetaUnit.exists_pull_secOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:23.526769+00:00
 -- url     : https://prove2.me/theorems/d42a402c-b82f-5d90-b73a-425e8ed199ce

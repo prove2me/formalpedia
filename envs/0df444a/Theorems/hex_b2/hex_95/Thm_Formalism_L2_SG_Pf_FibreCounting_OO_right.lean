@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_95.Thm_Formalism_L2_SG_Pf_FibreCounting_OO_right
 -- name    : Formalism.L2.SG.Pf.FibreCounting.OO_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:15:03.975224+00:00
 -- url     : https://prove2.me/theorems/b2958fc3-7253-5bf9-a052-6b276549a714

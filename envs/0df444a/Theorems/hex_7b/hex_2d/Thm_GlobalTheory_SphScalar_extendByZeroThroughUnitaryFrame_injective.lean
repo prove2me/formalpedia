@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2d.Thm_GlobalTheory_SphScalar_extendByZeroThroughUnitaryFrame_injective
 -- name    : GlobalTheory.SphScalar.extendByZeroThroughUnitaryFrame_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:56.727147+00:00
 -- url     : https://prove2.me/theorems/7b2d4426-0fa0-5689-98fb-e6a0c0c21899

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f0.Thm_GlobalTheory_T_wedge_eigen_line_generator
 -- name    : GlobalTheory.T.wedge_eigen_line_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:49:24.052384+00:00
 -- url     : https://prove2.me/theorems/3ff06bab-1666-5911-a613-3e0f35ce849c

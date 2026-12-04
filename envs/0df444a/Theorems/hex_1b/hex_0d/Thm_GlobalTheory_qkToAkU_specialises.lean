@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0d.Thm_GlobalTheory_qkToAkU_specialises
 -- name    : GlobalTheory.qkToAkU_specialises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:13.878245+00:00
 -- url     : https://prove2.me/theorems/1b0dc0af-6706-58c1-af79-ac3a1e07a697

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e8.Thm_GlobalTheory_PhiRootVal_RootOrZero_prod
 -- name    : GlobalTheory.PhiRootVal.RootOrZero.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:51.515026+00:00
 -- url     : https://prove2.me/theorems/88e88df0-796a-594e-8c6f-e461dbb734d2

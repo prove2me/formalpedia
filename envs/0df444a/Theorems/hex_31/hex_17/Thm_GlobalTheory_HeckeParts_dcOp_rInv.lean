@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_17.Thm_GlobalTheory_HeckeParts_dcOp_rInv
 -- name    : GlobalTheory.HeckeParts.dcOp_rInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:48:07.182049+00:00
 -- url     : https://prove2.me/theorems/311717a0-ce57-5dae-9f83-c706d9394c86

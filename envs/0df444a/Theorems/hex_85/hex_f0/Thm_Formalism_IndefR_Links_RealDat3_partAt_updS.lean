@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f0.Thm_Formalism_IndefR_Links_RealDat3_partAt_updS
 -- name    : Formalism.IndefR.Links.RealDat3.partAt_updS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:15.00982+00:00
 -- url     : https://prove2.me/theorems/85f0d044-a61a-5ffb-a456-4ab2930231b5

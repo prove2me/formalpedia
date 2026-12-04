@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a5.Thm_GlobalTheory_QkPullEquiv_weilQkIs_of_pull
 -- name    : GlobalTheory.QkPullEquiv.weilQkIs_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:14.650567+00:00
 -- url     : https://prove2.me/theorems/96a58660-08a0-5af7-9485-5f4fbd2d9b68

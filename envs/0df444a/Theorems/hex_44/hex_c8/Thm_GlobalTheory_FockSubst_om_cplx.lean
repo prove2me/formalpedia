@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c8.Thm_GlobalTheory_FockSubst_om_cplx
 -- name    : GlobalTheory.FockSubst.om_cplx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:45.196729+00:00
 -- url     : https://prove2.me/theorems/44c83c51-7a34-527a-82d2-8ed4a0d2576e

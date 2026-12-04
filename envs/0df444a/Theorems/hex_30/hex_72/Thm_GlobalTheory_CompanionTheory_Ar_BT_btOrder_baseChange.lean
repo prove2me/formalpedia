@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_72.Thm_GlobalTheory_CompanionTheory_Ar_BT_btOrder_baseChange
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.btOrder_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:29:24.667344+00:00
 -- url     : https://prove2.me/theorems/3072a70f-ccfc-5ade-9c48-7e629a344fb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2d.Thm_GlobalTheory_SS_AmpCub_cube_model
 -- name    : GlobalTheory.SS.AmpCub.cube_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:06.334136+00:00
 -- url     : https://prove2.me/theorems/5b2daec7-91f5-57b1-b985-0ef204fe9146

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ec.Thm_GlobalTheory_TieLat_cwInv_smul
 -- name    : GlobalTheory.TieLat.cwInv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:35.966543+00:00
 -- url     : https://prove2.me/theorems/81ec820b-de94-58e1-938a-de38e30897bc

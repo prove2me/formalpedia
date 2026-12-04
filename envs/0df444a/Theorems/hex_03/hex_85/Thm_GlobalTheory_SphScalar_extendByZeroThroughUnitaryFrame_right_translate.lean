@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_85.Thm_GlobalTheory_SphScalar_extendByZeroThroughUnitaryFrame_right_translate
 -- name    : GlobalTheory.SphScalar.extendByZeroThroughUnitaryFrame_right_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:39.007039+00:00
 -- url     : https://prove2.me/theorems/0385654c-31b8-5eac-a679-c7b679b4d968

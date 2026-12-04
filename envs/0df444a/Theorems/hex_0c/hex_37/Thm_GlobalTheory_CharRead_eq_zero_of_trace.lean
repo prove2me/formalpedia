@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_37.Thm_GlobalTheory_CharRead_eq_zero_of_trace
 -- name    : GlobalTheory.CharRead.eq_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:22:42.936973+00:00
 -- url     : https://prove2.me/theorems/0c37fe5d-365f-5797-8be5-6b76c0249057

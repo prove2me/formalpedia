@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3d.Thm_GlobalTheory_FunObj_cong_of_conj_mem
 -- name    : GlobalTheory.FunObj.cong_of_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:56:04.849968+00:00
 -- url     : https://prove2.me/theorems/df3da799-405d-5ef1-99d2-c795dfc5ea60

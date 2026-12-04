@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cc.Thm_GlobalTheory_T_thetaConstants_unique_up_to_unit
 -- name    : GlobalTheory.T.thetaConstants_unique_up_to_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:09.076254+00:00
 -- url     : https://prove2.me/theorems/d4ccfab9-33f6-5ef5-ba80-b567ec526b47

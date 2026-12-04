@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_75.Thm_GlobalTheory_T_card_cosets_eq_subspaces_kernel_residue
 -- name    : GlobalTheory.T.card_cosets_eq_subspaces_kernel_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:24.739256+00:00
 -- url     : https://prove2.me/theorems/a3759d87-3d41-5c82-8d77-7b3132bab17a

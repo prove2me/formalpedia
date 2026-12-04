@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_GlobalTheory_T_finite_group_lifts_to_parahoric_level
 -- name    : GlobalTheory.T.finite_group_lifts_to_parahoric_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:54:23.404293+00:00
 -- url     : https://prove2.me/theorems/dd600f69-e162-5ba4-b7be-4fac6e8bf071

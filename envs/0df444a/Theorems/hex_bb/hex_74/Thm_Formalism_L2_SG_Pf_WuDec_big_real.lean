@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_74.Thm_Formalism_L2_SG_Pf_WuDec_big_real
 -- name    : Formalism.L2.SG.Pf.WuDec.big_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:16:19.472865+00:00
 -- url     : https://prove2.me/theorems/bb744905-f19e-5d8e-a8e8-4dccd71a1481

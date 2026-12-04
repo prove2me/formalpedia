@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4a.Thm_GlobalTheory_Orb_isMulCommutative_cent_HA
 -- name    : GlobalTheory.Orb.isMulCommutative_cent_HA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:23:15.008813+00:00
 -- url     : https://prove2.me/theorems/994a630c-e93a-5df6-89ac-96dfa5bb503d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f2.Thm_P2M_Formalism_L2_SG_Pf_BlockPermutation_conj__apply_44b357a32d79
 -- name    : P2M_Formalism_L2_SG_Pf_BlockPermutation_conj__apply_44b357a32d79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:35:41.965197+00:00
 -- url     : https://prove2.me/theorems/c6f232a4-cffc-5d40-877d-9551cc665b10

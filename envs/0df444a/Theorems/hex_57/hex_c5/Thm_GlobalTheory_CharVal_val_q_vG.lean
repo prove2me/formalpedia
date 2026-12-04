@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c5.Thm_GlobalTheory_CharVal_val_q_vG
 -- name    : GlobalTheory.CharVal.val_q_vG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:59.535815+00:00
 -- url     : https://prove2.me/theorems/57c53a34-4267-5ff3-92b8-bfc68c8bc82f

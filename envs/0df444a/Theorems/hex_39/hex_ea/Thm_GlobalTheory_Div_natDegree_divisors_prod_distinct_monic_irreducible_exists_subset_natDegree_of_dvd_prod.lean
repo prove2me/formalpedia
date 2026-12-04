@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ea.Thm_GlobalTheory_Div_natDegree_divisors_prod_distinct_monic_irreducible_exists_subset_natDegree_of_dvd_prod
 -- name    : GlobalTheory.Div.natDegree_divisors_prod_distinct_monic_irreducible.exists_subset_natDegree_of_dvd_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:44.114722+00:00
 -- url     : https://prove2.me/theorems/39ea9b01-1a06-53e3-9c2b-092b13c8f81c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_40.Thm_GlobalTheory_CompanionTheory_SW_FactS_local_pack
 -- name    : GlobalTheory.CompanionTheory.SW.FactS.local_pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:12:12.534043+00:00
 -- url     : https://prove2.me/theorems/d7406e6b-6ded-5928-a932-a82e73797f93

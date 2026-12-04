@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_83.Thm_GlobalTheory_IsoOverField_exists_iso_over_dvr
 -- name    : GlobalTheory.IsoOverField.exists_iso_over_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:44:43.829801+00:00
 -- url     : https://prove2.me/theorems/bd83809a-078f-5247-ba41-ed15e7e339dc

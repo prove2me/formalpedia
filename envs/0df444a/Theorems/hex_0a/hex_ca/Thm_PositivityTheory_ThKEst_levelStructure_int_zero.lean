@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ca.Thm_PositivityTheory_ThKEst_levelStructure_int_zero
 -- name    : PositivityTheory.ThKEst.levelStructure.int_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:02.409563+00:00
 -- url     : https://prove2.me/theorems/0acacaf1-0761-58a8-9eb7-523220ff7da9

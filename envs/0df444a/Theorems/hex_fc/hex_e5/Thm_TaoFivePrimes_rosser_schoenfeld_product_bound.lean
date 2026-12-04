@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e5.Thm_TaoFivePrimes_rosser_schoenfeld_product_bound
 -- name    : TaoFivePrimes.rosser_schoenfeld_product_bound
--- status  : Open
+-- status  : Proved
 -- author  : @andreaskapfer
 -- created : 2026-09-17T09:14:04.069094+00:00
 -- url     : https://prove2.me/theorems/fce5d444-3f09-4749-9b51-edde6aa4dae5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f4.Thm_GroundTheory_Automorphic_MultiplicityOne_continuous_lift
 -- name    : GroundTheory.Automorphic.MultiplicityOne.continuous_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:17:51.598529+00:00
 -- url     : https://prove2.me/theorems/fff4c163-3774-513f-a297-9b6087124d3e

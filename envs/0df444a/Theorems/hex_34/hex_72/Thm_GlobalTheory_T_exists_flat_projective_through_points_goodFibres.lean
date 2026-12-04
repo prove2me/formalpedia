@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_72.Thm_GlobalTheory_T_exists_flat_projective_through_points_goodFibres
 -- name    : GlobalTheory.T.exists_flat_projective_through_points_goodFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:32.991841+00:00
 -- url     : https://prove2.me/theorems/3472a7f8-7a4f-59ae-84e1-4c4d3af49a3b

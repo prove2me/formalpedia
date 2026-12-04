@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_81.Thm_GlobalTheory_ZM_isIso_of_closedPoint_mem_range
 -- name    : GlobalTheory.ZM.isIso_of_closedPoint_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:45.785981+00:00
 -- url     : https://prove2.me/theorems/1581b549-4cdf-505d-b9c0-2623a4a0ff99

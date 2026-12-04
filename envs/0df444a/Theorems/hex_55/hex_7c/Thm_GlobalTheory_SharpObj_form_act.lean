@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7c.Thm_GlobalTheory_SharpObj_form_act
 -- name    : GlobalTheory.SharpObj.form_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:27:25.361761+00:00
 -- url     : https://prove2.me/theorems/557c9c90-704b-516d-bd1f-cc19b833587f

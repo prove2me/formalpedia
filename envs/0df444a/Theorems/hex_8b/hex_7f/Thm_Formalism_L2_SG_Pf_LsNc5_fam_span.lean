@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7f.Thm_Formalism_L2_SG_Pf_LsNc5_fam_span
 -- name    : Formalism.L2.SG.Pf.LsNc5.fam_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:51:31.095993+00:00
 -- url     : https://prove2.me/theorems/8b7f2e5d-0073-5200-8f42-00560b24c7b7

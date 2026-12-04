@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f6.Thm_PositivityTheory_ThKF0_Grow_dS_apply
 -- name    : PositivityTheory.ThKF0.Grow.dS_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:36.445156+00:00
 -- url     : https://prove2.me/theorems/1ef6944d-b736-53e2-af2e-f7ce3077e5bd

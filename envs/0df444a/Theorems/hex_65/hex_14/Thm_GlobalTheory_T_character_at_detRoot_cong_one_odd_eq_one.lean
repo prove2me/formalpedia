@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_14.Thm_GlobalTheory_T_character_at_detRoot_cong_one_odd_eq_one
 -- name    : GlobalTheory.T.character_at_detRoot_cong_one_odd_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:38.098083+00:00
 -- url     : https://prove2.me/theorems/6514efba-395e-5033-af48-50b7cabe77c4

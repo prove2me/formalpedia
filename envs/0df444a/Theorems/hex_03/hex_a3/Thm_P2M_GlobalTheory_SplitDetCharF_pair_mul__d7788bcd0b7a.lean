@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a3.Thm_P2M_GlobalTheory_SplitDetCharF_pair_mul__d7788bcd0b7a
 -- name    : P2M_GlobalTheory_SplitDetCharF_pair_mul__d7788bcd0b7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:36.431277+00:00
 -- url     : https://prove2.me/theorems/03a3d3d2-111f-5387-8e0a-fcdec2d03566

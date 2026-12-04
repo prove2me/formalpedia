@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_49.Thm_GlobalTheory_T_exists_uniformisation_trivial_torus_abelianLocus
 -- name    : GlobalTheory.T.exists_uniformisation_trivial_torus_abelianLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:06.049652+00:00
 -- url     : https://prove2.me/theorems/3649965f-ae20-5ce1-880f-bd3daceb2a68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3f.Thm_Formalism_FourierDecayAlt_P_CutMP_jDAGrp_of_parts
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jDAGrp_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:21.781659+00:00
 -- url     : https://prove2.me/theorems/1e3f8aea-e362-54bb-b0cf-7f0ccfe91ab2

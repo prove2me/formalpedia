@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f3.Thm_GlobalTheory_SiegelPower_eq_one_of_det
 -- name    : GlobalTheory.SiegelPower.eq_one_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:42.657945+00:00
 -- url     : https://prove2.me/theorems/40f36f32-8082-57c5-9221-6dfe58227a08

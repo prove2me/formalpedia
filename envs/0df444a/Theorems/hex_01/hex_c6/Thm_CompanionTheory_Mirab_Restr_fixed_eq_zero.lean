@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c6.Thm_CompanionTheory_Mirab_Restr_fixed_eq_zero
 -- name    : CompanionTheory.Mirab.Restr.fixed_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:35.01805+00:00
 -- url     : https://prove2.me/theorems/01c6c2d7-e3c3-598c-809e-dac4b1b38c11

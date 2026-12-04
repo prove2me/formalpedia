@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7a.Thm_GroundTheory_LocalField_isCharacter_swanCharacter
 -- name    : GroundTheory.LocalField.isCharacter_swanCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:10:25.966282+00:00
 -- url     : https://prove2.me/theorems/717a3d75-61b5-5dbd-99ab-49cbb24d2884

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a0.Thm_Formalism_FourierDecayAlt_P_FormNormSumIdentities_bump_annulus
 -- name    : Formalism.FourierDecayAlt.P.FormNormSumIdentities.bump_annulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:09.312988+00:00
 -- url     : https://prove2.me/theorems/08a0c50e-01f0-508d-88d4-d0e280cf557a

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for rogozinActualCoupledSystemV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-03T19:37:15.090652+00:00
 -- url     : https://prove2.me/submissions/65885e42-abcd-4282-b3f4-31e133fb28fe
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e1.hex_30.Def_Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals

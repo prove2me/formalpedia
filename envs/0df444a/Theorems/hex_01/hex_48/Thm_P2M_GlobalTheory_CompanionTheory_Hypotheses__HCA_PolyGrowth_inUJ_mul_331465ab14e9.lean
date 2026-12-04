@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_48.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_inUJ_mul_331465ab14e9
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_inUJ_mul_331465ab14e9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:41.816535+00:00
 -- url     : https://prove2.me/theorems/01488b9c-ddfc-5464-8253-01b54c0d8338

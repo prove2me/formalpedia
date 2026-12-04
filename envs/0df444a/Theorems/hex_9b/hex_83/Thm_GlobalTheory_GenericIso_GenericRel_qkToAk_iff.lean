@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_83.Thm_GlobalTheory_GenericIso_GenericRel_qkToAk_iff
 -- name    : GlobalTheory.GenericIso.GenericRel.qkToAk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:46:07.055622+00:00
 -- url     : https://prove2.me/theorems/9b8365eb-c298-5c65-ae71-971c89de32a9

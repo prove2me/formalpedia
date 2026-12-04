@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6c.Thm_PositivityTheory_ThKF0_Lib_op_apply
 -- name    : PositivityTheory.ThKF0.Lib.op_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:41.265532+00:00
 -- url     : https://prove2.me/theorems/bc6c746a-0d9a-5895-87c7-a6ad3f5d08e5

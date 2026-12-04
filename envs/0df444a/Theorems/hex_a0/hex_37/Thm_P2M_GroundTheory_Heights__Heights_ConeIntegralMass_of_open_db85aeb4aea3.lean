@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_37.Thm_P2M_GroundTheory_Heights__Heights_ConeIntegralMass_of_open_db85aeb4aea3
 -- name    : P2M_GroundTheory_Heights__Heights_ConeIntegralMass_of_open_db85aeb4aea3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:41.018148+00:00
 -- url     : https://prove2.me/theorems/a0372dc3-1e35-5a85-893f-1ff73aaacfb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_fd.Thm_PositivityTheory_ThKW_SplitChar_cutA_mul
 -- name    : PositivityTheory.ThKW.SplitChar.cutA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:02.213081+00:00
 -- url     : https://prove2.me/theorems/dcfd0cdf-0be3-55fd-8849-05ef61c9cca1

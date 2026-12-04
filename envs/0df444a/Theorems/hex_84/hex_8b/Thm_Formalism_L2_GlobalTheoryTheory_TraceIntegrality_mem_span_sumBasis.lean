@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8b.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_mem_span_sumBasis
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.mem_span_sumBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:59:16.325252+00:00
 -- url     : https://prove2.me/theorems/848bc295-f990-56bf-9ad6-39884d48551e

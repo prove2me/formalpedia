@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_86.Thm_CompanionTheory_RgExh_Hk_infinitesimal_character_shift
 -- name    : CompanionTheory.RgExh.Hk.infinitesimal_character_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:14.672253+00:00
 -- url     : https://prove2.me/theorems/798643ea-8877-5713-9c36-710f1160c2bb

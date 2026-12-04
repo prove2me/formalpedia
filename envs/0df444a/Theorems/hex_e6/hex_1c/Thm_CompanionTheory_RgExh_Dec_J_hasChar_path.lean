@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_1c.Thm_CompanionTheory_RgExh_Dec_J_hasChar_path
 -- name    : CompanionTheory.RgExh.Dec.J.hasChar_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:44.723794+00:00
 -- url     : https://prove2.me/theorems/e61c58fc-2cb7-5b11-8a66-1411319e53a3

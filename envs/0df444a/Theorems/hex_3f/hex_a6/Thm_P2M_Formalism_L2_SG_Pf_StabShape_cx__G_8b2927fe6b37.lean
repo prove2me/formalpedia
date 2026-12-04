@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a6.Thm_P2M_Formalism_L2_SG_Pf_StabShape_cx__G_8b2927fe6b37
 -- name    : P2M_Formalism_L2_SG_Pf_StabShape_cx__G_8b2927fe6b37
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:41:34.696167+00:00
 -- url     : https://prove2.me/theorems/3fa60219-0d16-5b10-a419-bcf6fe542ec6

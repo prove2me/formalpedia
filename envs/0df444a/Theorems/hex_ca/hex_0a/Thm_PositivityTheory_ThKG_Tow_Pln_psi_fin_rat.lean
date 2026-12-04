@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0a.Thm_PositivityTheory_ThKG_Tow_Pln_psi_fin_rat
 -- name    : PositivityTheory.ThKG.Tow.Pln.psi_fin_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:44:35.570547+00:00
 -- url     : https://prove2.me/theorems/ca0ac33c-5c15-5ec2-8ac6-5b8a7eab67d1

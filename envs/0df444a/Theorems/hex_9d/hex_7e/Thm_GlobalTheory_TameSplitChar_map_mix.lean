@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7e.Thm_GlobalTheory_TameSplitChar_map_mix
 -- name    : GlobalTheory.TameSplitChar.map_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:40.281444+00:00
 -- url     : https://prove2.me/theorems/9d7e5b46-169d-57a0-9000-00e9fea139f5

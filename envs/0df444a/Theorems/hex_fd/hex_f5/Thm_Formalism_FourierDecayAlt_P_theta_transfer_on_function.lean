@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f5.Thm_Formalism_FourierDecayAlt_P_theta_transfer_on_function
 -- name    : Formalism.FourierDecayAlt.P.theta_transfer_on_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:51.503624+00:00
 -- url     : https://prove2.me/theorems/fdf503ab-a930-5ed2-a99a-f2120852db27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_89.Thm_GlobalTheory_RowPar_mtParTie
 -- name    : GlobalTheory.RowPar.mtParTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:50.342638+00:00
 -- url     : https://prove2.me/theorems/69896c24-6431-56f4-82d2-99ade6278bbd

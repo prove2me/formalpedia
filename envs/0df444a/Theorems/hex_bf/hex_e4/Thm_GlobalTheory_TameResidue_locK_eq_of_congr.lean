@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e4.Thm_GlobalTheory_TameResidue_locK_eq_of_congr
 -- name    : GlobalTheory.TameResidue.locK_eq_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:15.550398+00:00
 -- url     : https://prove2.me/theorems/bfe4521f-d080-58bc-8bd5-c7ea40b7fb63

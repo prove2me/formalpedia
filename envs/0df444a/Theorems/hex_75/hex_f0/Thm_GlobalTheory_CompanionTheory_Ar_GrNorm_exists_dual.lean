@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_exists_dual
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:17.915162+00:00
 -- url     : https://prove2.me/theorems/75f07251-7694-501f-91d2-726ca5658685

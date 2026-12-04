@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_60.Thm_GroundTheory_Automorphic_CuspidalSpectrum_encard_le_of_subset_biUnion
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.encard_le_of_subset_biUnion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:41.271346+00:00
 -- url     : https://prove2.me/theorems/1a60c79c-2321-5b89-afe3-06482d7432f6

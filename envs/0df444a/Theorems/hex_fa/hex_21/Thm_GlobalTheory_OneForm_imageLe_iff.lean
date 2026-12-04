@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_21.Thm_GlobalTheory_OneForm_imageLe_iff
 -- name    : GlobalTheory.OneForm.imageLe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:29.574331+00:00
 -- url     : https://prove2.me/theorems/fa210c39-97dc-5613-b499-80725bf9215a

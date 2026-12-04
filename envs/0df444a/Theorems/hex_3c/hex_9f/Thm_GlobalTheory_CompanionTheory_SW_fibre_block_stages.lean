@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9f.Thm_GlobalTheory_CompanionTheory_SW_fibre_block_stages
 -- name    : GlobalTheory.CompanionTheory.SW.fibre_block_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:13:04.615174+00:00
 -- url     : https://prove2.me/theorems/3c9ff110-5ef5-5038-b15f-fca6d91a6472

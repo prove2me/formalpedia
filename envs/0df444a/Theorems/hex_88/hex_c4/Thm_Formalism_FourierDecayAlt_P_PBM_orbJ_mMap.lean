@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c4.Thm_Formalism_FourierDecayAlt_P_PBM_orbJ_mMap
 -- name    : Formalism.FourierDecayAlt.P.PBM.orbJ_mMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:52:22.225532+00:00
 -- url     : https://prove2.me/theorems/88c4af5b-3146-5711-9658-59350813dbc6

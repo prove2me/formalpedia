@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.TermOp.Vanish.ratMem_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-03T22:28:28.793487+00:00
+-- url     : https://prove2.me/submissions/635e792a-e7ea-45fa-9781-767f53e08d6a
+
+import Mathlib
+import Definitions.hex_cc.hex_c6.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RCocompactPfMemSteps
+import Definitions.hex_21.hex_17.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RCocompactPfMemIsom
+import Definitions.hex_3c.hex_cf.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RCocompactPfMemFlag
+import Definitions.hex_a0.hex_6b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RCocompactPfMemLat
+import Definitions.hex_1e.hex_0c.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RCocompactPfMemConj
+import Definitions.hex_0d.hex_17.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RCocompactPfMemPt
+import Definitions.hex_77.hex_50.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RCocompactPfMem
+import Theorems.hex_3a.hex_97.Thm_Formalism_L2_SG_TermOp_Vanish_memConjOf_holds
+import Theorems.hex_f2.hex_af.Thm_Formalism_L2_SG_TermOp_Vanish_memFlagOf_holds
+import Theorems.hex_7d.hex_47.Thm_Formalism_L2_SG_TermOp_Vanish_memIsomOf_holds
+import Theorems.hex_37.hex_40.Thm_Formalism_L2_SG_TermOp_Vanish_memLatOf_holds
+import Theorems.hex_b4.hex_86.Thm_Formalism_L2_SG_TermOp_Vanish_memPtOf_holds
+import Theorems.hex_aa.hex_9c.Thm_Formalism_L2_SG_TermOp_Vanish_ratMem_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.TermOp Formalism.L2.SG.TermOp.Vanish
+namespace Formalism.L2.SG.TermOp.Vanish
+theorem _root_.solution : RatMem :=
+  ratMem_of memIsomOf_holds memFlagOf_holds memLatOf_holds memConjOf_holds memPtOf_holds
+end Formalism.L2.SG.TermOp.Vanish

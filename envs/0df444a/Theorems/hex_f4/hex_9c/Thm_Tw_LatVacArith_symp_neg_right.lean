@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9c.Thm_Tw_LatVacArith_symp_neg_right
 -- name    : Tw.LatVacArith.symp_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:59.343971+00:00
 -- url     : https://prove2.me/theorems/f49ce07b-91b6-5293-a571-59cb5ff56c0e

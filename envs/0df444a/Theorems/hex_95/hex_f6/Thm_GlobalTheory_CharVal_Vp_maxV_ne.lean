@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f6.Thm_GlobalTheory_CharVal_Vp_maxV_ne
 -- name    : GlobalTheory.CharVal.Vp.maxV_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:03.947498+00:00
 -- url     : https://prove2.me/theorems/95f6ac5c-e8d4-57c6-a5cb-9889556f3829

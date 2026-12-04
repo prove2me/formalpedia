@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a2.Thm_Formalism_L2_Ker_hypotheses_of_base_hypotheses
 -- name    : Formalism.L2.Ker.hypotheses_of_base_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:00:17.041158+00:00
 -- url     : https://prove2.me/theorems/78a2db36-b555-5b64-9ee3-eec9e6fcc52e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d9.Thm_GlobalTheory_SymSpread_lbIso_sym
 -- name    : GlobalTheory.SymSpread.lbIso_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:36.678916+00:00
 -- url     : https://prove2.me/theorems/09d91e33-1cb5-5fac-8ee1-4dccb4c7df63

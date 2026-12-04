@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_39.Thm_GlobalTheory_ZH_FibreImm_isClosedImmersion_of_crd
 -- name    : GlobalTheory.ZH.FibreImm.isClosedImmersion_of_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:24.325024+00:00
 -- url     : https://prove2.me/theorems/1b39dc31-56c1-5f35-8780-f2ffbcf228a3

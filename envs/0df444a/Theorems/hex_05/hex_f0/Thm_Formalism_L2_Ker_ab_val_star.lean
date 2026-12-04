@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f0.Thm_Formalism_L2_Ker_ab_val_star
 -- name    : Formalism.L2.Ker.ab_val_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:02.602687+00:00
 -- url     : https://prove2.me/theorems/05f097c4-8b2b-5d35-abd9-9f054dab1663

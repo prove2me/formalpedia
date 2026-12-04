@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8f.Thm_GlobalTheory_PlaceIdem_add_ap
 -- name    : GlobalTheory.PlaceIdem.add_ap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:47.045451+00:00
 -- url     : https://prove2.me/theorems/ec8f6095-a213-5bc3-806f-84316f0ece28

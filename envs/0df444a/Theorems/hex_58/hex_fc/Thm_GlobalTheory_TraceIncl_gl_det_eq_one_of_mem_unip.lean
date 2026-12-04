@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_fc.Thm_GlobalTheory_TraceIncl_gl_det_eq_one_of_mem_unip
 -- name    : GlobalTheory.TraceIncl.gl_det_eq_one_of_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:56:20.17324+00:00
 -- url     : https://prove2.me/theorems/58fc6284-e5c3-5086-a338-a90d7c15ea84

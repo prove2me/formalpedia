@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ba.Thm_Formalism_FourierDecayAlt_P_PBO_continuous_transform
 -- name    : Formalism.FourierDecayAlt.P.PBO.continuous_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:11.845973+00:00
 -- url     : https://prove2.me/theorems/beba5ffd-c900-57b1-9279-addf76cddfa3

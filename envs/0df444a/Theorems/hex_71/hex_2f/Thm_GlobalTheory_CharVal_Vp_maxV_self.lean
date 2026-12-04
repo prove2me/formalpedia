@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2f.Thm_GlobalTheory_CharVal_Vp_maxV_self
 -- name    : GlobalTheory.CharVal.Vp.maxV_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:03.720302+00:00
 -- url     : https://prove2.me/theorems/712fb70d-8872-545f-bb05-92f0b7d8f926

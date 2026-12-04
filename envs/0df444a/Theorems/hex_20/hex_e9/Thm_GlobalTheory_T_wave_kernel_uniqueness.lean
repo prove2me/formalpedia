@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e9.Thm_GlobalTheory_T_wave_kernel_uniqueness
 -- name    : GlobalTheory.T.wave_kernel_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:16.108139+00:00
 -- url     : https://prove2.me/theorems/20e9694c-3611-5d75-9a79-c148dbd29fa8

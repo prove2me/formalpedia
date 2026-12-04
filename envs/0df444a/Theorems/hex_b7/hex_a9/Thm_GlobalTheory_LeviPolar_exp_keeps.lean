@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a9.Thm_GlobalTheory_LeviPolar_exp_keeps
 -- name    : GlobalTheory.LeviPolar.exp_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:17:05.876624+00:00
 -- url     : https://prove2.me/theorems/b7a94614-eae8-5c35-a887-96ca66ddcb6d

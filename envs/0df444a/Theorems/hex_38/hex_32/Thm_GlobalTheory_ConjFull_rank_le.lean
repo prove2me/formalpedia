@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_32.Thm_GlobalTheory_ConjFull_rank_le
 -- name    : GlobalTheory.ConjFull.rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:57:29.408057+00:00
 -- url     : https://prove2.me/theorems/3832b428-58e2-52f3-9000-6c5d38719855

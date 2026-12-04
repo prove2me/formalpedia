@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_96.Thm_GroundTheory_Automorphic_GJGlobal_Twist_map_mul_left
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.map_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:58.695273+00:00
 -- url     : https://prove2.me/theorems/b4963c45-0575-57d2-9012-cc8ce097fb51

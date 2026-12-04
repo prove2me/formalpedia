@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_17.Thm_PositivityTheory_ThKCT_SchI_bd_D
 -- name    : PositivityTheory.ThKCT.SchI.bd_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:44.02178+00:00
 -- url     : https://prove2.me/theorems/1b17b0f0-4815-5909-8bc4-128880647a7f

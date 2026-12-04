@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f9.Thm_GlobalTheory_PELOfUnif_w0_mul_bar_w0_eq_d_add_one_div_four
 -- name    : GlobalTheory.PELOfUnif.w0_mul_bar_w0_eq_d_add_one_div_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:27.499547+00:00
 -- url     : https://prove2.me/theorems/7df9e87f-29c3-5fb6-9229-892117f49bde

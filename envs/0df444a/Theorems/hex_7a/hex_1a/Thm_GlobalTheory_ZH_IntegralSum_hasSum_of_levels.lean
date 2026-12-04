@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1a.Thm_GlobalTheory_ZH_IntegralSum_hasSum_of_levels
 -- name    : GlobalTheory.ZH.IntegralSum.hasSum_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:02.535422+00:00
 -- url     : https://prove2.me/theorems/7a1a00d1-5626-51ec-a4ea-c9d3b574bb91

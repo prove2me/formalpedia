@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_44.Thm_GlobalTheory_IwLevel_Chain_existsUnique_close
 -- name    : GlobalTheory.IwLevel.Chain.existsUnique_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:43.381316+00:00
 -- url     : https://prove2.me/theorems/6f44b309-53f6-5ce1-9396-27bce1712d50

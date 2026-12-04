@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e4.Thm_PositivityTheory_RL_exists_basis
 -- name    : PositivityTheory.RL.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:40.923653+00:00
 -- url     : https://prove2.me/theorems/d4e4b414-8c00-5c55-8671-c030161897bc

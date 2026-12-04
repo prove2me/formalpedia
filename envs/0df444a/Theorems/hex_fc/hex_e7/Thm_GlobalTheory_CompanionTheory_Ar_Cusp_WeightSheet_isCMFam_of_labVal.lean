@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e7.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_WeightSheet_isCMFam_of_labVal
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.WeightSheet.isCMFam_of_labVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:36:34.863281+00:00
 -- url     : https://prove2.me/theorems/fce7f47a-e3fb-5d0e-985b-ce924d607c64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d0.Thm_Formalism_IndefR_Eqv_KerDiag_approx_id
 -- name    : Formalism.IndefR.Eqv.KerDiag.approx_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:36.444264+00:00
 -- url     : https://prove2.me/theorems/2dd02125-d2cd-5ecc-8a69-fd248382a255

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c1.Thm_GlobalTheory_CompanionTheory_RgStepFam_inv_mul_of_inUJ
 -- name    : GlobalTheory.CompanionTheory.RgStepFam.inv_mul_of_inUJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:58:07.842084+00:00
 -- url     : https://prove2.me/theorems/2fc190a1-63b0-5c34-af06-abb834d4f7b5

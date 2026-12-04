@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7a.Thm_GlobalTheory_Frames_TestDescent_algHom_eq_of_spec
 -- name    : GlobalTheory.Frames.TestDescent.algHom_eq_of_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:42.410154+00:00
 -- url     : https://prove2.me/theorems/ba7aa498-b123-5e3e-b27f-4ae2d609c5e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c5.Thm_GlobalTheory_SS_SemiDivisible_pow_surj_abelian
 -- name    : GlobalTheory.SS.SemiDivisible.pow_surj_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:15:41.453812+00:00
 -- url     : https://prove2.me/theorems/61c55c92-7072-5e37-82a4-dcd4cd0d0929

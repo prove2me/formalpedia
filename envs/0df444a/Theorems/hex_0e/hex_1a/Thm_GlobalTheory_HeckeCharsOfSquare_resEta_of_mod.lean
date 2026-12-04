@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1a.Thm_GlobalTheory_HeckeCharsOfSquare_resEta_of_mod
 -- name    : GlobalTheory.HeckeCharsOfSquare.resEta_of_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:17.668949+00:00
 -- url     : https://prove2.me/theorems/0e1a1b9d-c80d-55d3-8cb7-389ffa5fe2a2

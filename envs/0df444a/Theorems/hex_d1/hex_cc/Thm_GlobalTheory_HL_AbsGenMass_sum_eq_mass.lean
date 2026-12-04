@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_cc.Thm_GlobalTheory_HL_AbsGenMass_sum_eq_mass
 -- name    : GlobalTheory.HL.AbsGenMass.sum_eq_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:42:55.736566+00:00
 -- url     : https://prove2.me/theorems/d1cc051b-1226-5618-ae6a-1bd72da5f9e7

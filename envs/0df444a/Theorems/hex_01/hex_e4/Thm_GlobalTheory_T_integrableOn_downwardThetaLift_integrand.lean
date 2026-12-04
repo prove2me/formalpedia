@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e4.Thm_GlobalTheory_T_integrableOn_downwardThetaLift_integrand
 -- name    : GlobalTheory.T.integrableOn_downwardThetaLift_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:32:02.735083+00:00
 -- url     : https://prove2.me/theorems/01e45607-5f10-5d95-bc55-bfa45c2fc287

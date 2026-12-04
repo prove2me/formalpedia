@@ -1,10 +1,8 @@
 -- Prove2me | solution 5 for AvramDividend.Classical.avram_p4_f4_original_stopped_terminal_integrable_natural_clock
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-19T22:35:24.771538+00:00
 -- url     : https://prove2.me/submissions/4377ff94-d007-4b54-95dc-0d9ff3282eab
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy

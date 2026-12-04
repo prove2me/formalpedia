@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d9.Thm_GlobalTheory_exists_sum_finite_subset_nonzeroLocus
 -- name    : GlobalTheory.exists_sum_finite_subset_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:52.561672+00:00
 -- url     : https://prove2.me/theorems/4cd9c207-3dcb-5c11-8064-c92b8ab7f686

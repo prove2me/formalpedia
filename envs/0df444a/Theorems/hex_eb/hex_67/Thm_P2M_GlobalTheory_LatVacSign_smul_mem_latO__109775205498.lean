@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_67.Thm_P2M_GlobalTheory_LatVacSign_smul_mem_latO__109775205498
 -- name    : P2M_GlobalTheory_LatVacSign_smul_mem_latO__109775205498
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:18.675761+00:00
 -- url     : https://prove2.me/theorems/eb679f28-35f6-55b0-8005-b7c3813ba866

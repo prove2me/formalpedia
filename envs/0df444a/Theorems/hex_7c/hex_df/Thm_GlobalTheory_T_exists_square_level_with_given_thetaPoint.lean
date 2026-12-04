@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_df.Thm_GlobalTheory_T_exists_square_level_with_given_thetaPoint
 -- name    : GlobalTheory.T.exists_square_level_with_given_thetaPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:33.856034+00:00
 -- url     : https://prove2.me/theorems/7cdf46aa-4405-5721-bd56-155d3c669922

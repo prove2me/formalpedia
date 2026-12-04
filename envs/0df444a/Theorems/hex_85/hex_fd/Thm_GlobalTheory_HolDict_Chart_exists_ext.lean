@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fd.Thm_GlobalTheory_HolDict_Chart_exists_ext
 -- name    : GlobalTheory.HolDict.Chart.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:02:56.527171+00:00
 -- url     : https://prove2.me/theorems/85fdc707-58e9-5e90-ac20-86e466517cb3

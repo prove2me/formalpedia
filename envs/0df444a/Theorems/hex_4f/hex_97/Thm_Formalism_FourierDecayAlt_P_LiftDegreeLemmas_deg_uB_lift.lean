@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_97.Thm_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_deg_uB_lift
 -- name    : Formalism.FourierDecayAlt.P.LiftDegreeLemmas.deg_uB_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:08.526347+00:00
 -- url     : https://prove2.me/theorems/4f978516-4ca5-5334-8903-d13bfdc14df7

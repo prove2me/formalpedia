@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_95.Thm_GlobalTheory_T_polarizedAbelian_ample_exists_positive_volume
 -- name    : GlobalTheory.T.polarizedAbelian_ample_exists_positive_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:53.127047+00:00
 -- url     : https://prove2.me/theorems/9d95a227-f32b-5359-abcc-4e8ce36d0302

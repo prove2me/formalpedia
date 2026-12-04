@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_19.Thm_GlobalTheory_T_twistPrimeDatum_integral_support_and_invariant
 -- name    : GlobalTheory.T.twistPrimeDatum_integral_support_and_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:34.819296+00:00
 -- url     : https://prove2.me/theorems/2e1971ac-e3f7-5883-a3f4-7b1e919fbf6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_32.Thm_Formalism_FourierDecayAlt_P_CutMP_CapInv_right_AAop
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapInv.right_AAop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:20.339523+00:00
 -- url     : https://prove2.me/theorems/2832bdf4-52cc-52e4-9ee5-a8881357df5b

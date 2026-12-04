@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_43.Thm_GlobalTheory_CompanionTheory_MemQ_rr_lat_of_rowSide
 -- name    : GlobalTheory.CompanionTheory.MemQ.rr_lat_of_rowSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:02.161904+00:00
 -- url     : https://prove2.me/theorems/c743a07e-4310-5ca2-a4fc-b77dff6a58de

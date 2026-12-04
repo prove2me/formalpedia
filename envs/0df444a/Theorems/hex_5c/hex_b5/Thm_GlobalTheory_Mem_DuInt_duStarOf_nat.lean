@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b5.Thm_GlobalTheory_Mem_DuInt_duStarOf_nat
 -- name    : GlobalTheory.Mem.DuInt.duStarOf_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:34:22.448446+00:00
 -- url     : https://prove2.me/theorems/5cb51459-638c-5be2-b3b4-e80cfb080945

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_10.Thm_GlobalTheory_RowPar_bcTie
 -- name    : GlobalTheory.RowPar.bcTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:40.154522+00:00
 -- url     : https://prove2.me/theorems/1110aace-30b8-58f6-b67e-c520d19618f0

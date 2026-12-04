@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_79.Thm_GlobalTheory_UU_AmpleZero_isField_quot
 -- name    : GlobalTheory.UU.AmpleZero.isField_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:43.556587+00:00
 -- url     : https://prove2.me/theorems/2779a4c9-86c0-5273-b103-36d7d55156c6

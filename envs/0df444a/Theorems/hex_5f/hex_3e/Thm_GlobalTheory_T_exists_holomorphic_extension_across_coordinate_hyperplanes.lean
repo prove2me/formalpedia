@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3e.Thm_GlobalTheory_T_exists_holomorphic_extension_across_coordinate_hyperplanes
 -- name    : GlobalTheory.T.exists_holomorphic_extension_across_coordinate_hyperplanes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:30:22.416707+00:00
 -- url     : https://prove2.me/theorems/5f3eaf54-fbe1-461f-afbe-c5ef6ef2c14c

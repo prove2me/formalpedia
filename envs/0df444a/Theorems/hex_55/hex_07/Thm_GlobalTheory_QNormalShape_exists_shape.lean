@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_07.Thm_GlobalTheory_QNormalShape_exists_shape
 -- name    : GlobalTheory.QNormalShape.exists_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:16:24.979565+00:00
 -- url     : https://prove2.me/theorems/55075ed4-e279-5e2c-9980-2807174953a4

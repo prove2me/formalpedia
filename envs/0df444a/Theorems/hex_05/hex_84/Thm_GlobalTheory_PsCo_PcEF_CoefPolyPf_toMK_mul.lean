@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_84.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_toMK_mul
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.toMK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:38.707529+00:00
 -- url     : https://prove2.me/theorems/0584f9ee-6a6c-5c2a-923b-ecd9f6eb97f1

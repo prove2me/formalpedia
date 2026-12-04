@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b2.Thm_GlobalTheory_SplitReps_exists_repsR_at
 -- name    : GlobalTheory.SplitReps.exists_repsR_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:16:02.659264+00:00
 -- url     : https://prove2.me/theorems/9db200d5-8781-517e-8571-1f1c063830c5

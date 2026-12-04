@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_21.Thm_GlobalTheory_KFinDual_finset_orth
 -- name    : GlobalTheory.KFinDual.finset_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:17:43.308655+00:00
 -- url     : https://prove2.me/theorems/00214e4b-1582-5093-92c9-ffa9c4a14c56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8f.Thm_Formalism_L2_SG_Pf_NcVal_VolUHm_volTW_meas
 -- name    : Formalism.L2.SG.Pf.NcVal.VolUHm.volTW_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:18.272154+00:00
 -- url     : https://prove2.me/theorems/ad8f87cc-3113-5d01-8cbb-e5a20c5f017a

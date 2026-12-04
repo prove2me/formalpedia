@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f3.Thm_GlobalTheory_TiedUnif_subsingleton_of_jTop
 -- name    : GlobalTheory.TiedUnif.subsingleton_of_jTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:09.709029+00:00
 -- url     : https://prove2.me/theorems/b2f32912-1eef-52b2-84da-1a0c9e0bcf7f

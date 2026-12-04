@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_07.Thm_Formalism_FourierDecayAlt_P_PBO_uInv_comp
 -- name    : Formalism.FourierDecayAlt.P.PBO.uInv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:29.876362+00:00
 -- url     : https://prove2.me/theorems/8007ad99-d2fc-5af9-ad6e-c2cb2a3a470c

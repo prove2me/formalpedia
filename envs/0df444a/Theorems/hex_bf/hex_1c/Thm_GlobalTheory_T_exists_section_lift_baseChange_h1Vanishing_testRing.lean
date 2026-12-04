@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1c.Thm_GlobalTheory_T_exists_section_lift_baseChange_h1Vanishing_testRing
 -- name    : GlobalTheory.T.exists_section_lift_baseChange_h1Vanishing_testRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:22.147175+00:00
 -- url     : https://prove2.me/theorems/bf1c9dcc-bb54-5c5b-95b0-db050f2cae40

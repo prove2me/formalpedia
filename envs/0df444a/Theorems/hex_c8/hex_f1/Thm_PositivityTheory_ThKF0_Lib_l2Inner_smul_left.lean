@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f1.Thm_PositivityTheory_ThKF0_Lib_l2Inner_smul_left
 -- name    : PositivityTheory.ThKF0.Lib.l2Inner_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:44.370148+00:00
 -- url     : https://prove2.me/theorems/c8f1da8b-e59e-5cb6-99bd-912e228e2d59

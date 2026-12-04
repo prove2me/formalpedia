@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bb.Thm_GlobalTheory_T_tensor_fundamental_exact_sequence_crystalline
 -- name    : GlobalTheory.T.tensor_fundamental_exact_sequence_crystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:10:57.962591+00:00
 -- url     : https://prove2.me/theorems/d8bb82bf-56e5-5dc9-9f91-1d1eb9254d49

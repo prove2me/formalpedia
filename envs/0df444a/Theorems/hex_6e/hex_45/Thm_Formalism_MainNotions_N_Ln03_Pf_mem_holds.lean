@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_45.Thm_Formalism_MainNotions_N_Ln03_Pf_mem_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.mem_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:57:57.051261+00:00
 -- url     : https://prove2.me/theorems/6e455ddc-9e1a-5a20-9b3b-44c3943508cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f2.Thm_GlobalTheory_UU_exists_formalTorus_points
 -- name    : GlobalTheory.UU.exists_formalTorus_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:42:44.193408+00:00
 -- url     : https://prove2.me/theorems/90f2a879-2b12-5dcc-a81c-db7235d0519e

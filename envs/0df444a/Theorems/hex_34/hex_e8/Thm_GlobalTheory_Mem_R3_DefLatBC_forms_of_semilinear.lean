@@ -1,0 +1,48 @@
+-- Prove2me | Theorems.hex_34.hex_e8.Thm_GlobalTheory_Mem_R3_DefLatBC_forms_of_semilinear
+-- name    : GlobalTheory.Mem.R3.DefLatBC.forms_of_semilinear
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-12-04T03:49:03.844329+00:00
+-- url     : https://prove2.me/theorems/34e8596a-ba0f-5db9-b8a8-7637679c4ec9
+-- title:
+--   Def Lat BC: forms of semilinear
+-- statement:
+--   The Def Lat BC construction uses the forms of semilinear property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FormsOfSemilinear.lean#L35-L141
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FormsOfSemilinear.lean#L35-L141
+
+import Mathlib
+import Definitions.hex_0d.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BlockBaseChange
+import Definitions.hex_98.hex_46.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FormsOfSemilinear
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Module NumberField Formalism.L2.DIV Formalism.DivisionValues
+open scoped Matrix
+noncomputable section
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.R3 GlobalTheory.Mem.R3.DefLatBC
+variable {K K' : Type} [Field K] [NumberField K] [StarRing K] [Field K'] [NumberField K'] [StarRing K']
+  {G G' : Type} [Group G] [Fintype G] [Group G'] [Fintype G'] {Pl0 Pl0' : Type}
+
+theorem GlobalTheory.Mem.R3.DefLatBC.forms_of_semilinear (φ : K →+* K') (e : G ≃* G') (B : BlockDat K G Pl0) (B' : BlockDat K' G' Pl0')
+    (Z : Submodule K B.S.Forms) (Z' : Submodule K' B'.S.Forms) (L : B.S.Forms →+ B'.S.Forms)
+    (hsm : ∀ (a : K) (f : B.S.Forms), L (a • f) = φ a • L f)
+    (hli : LinearIndependent K' (fun k => L (B.S.basis k)))
+    (hsp : ⊤ ≤ Submodule.span K' (Set.range fun k => L (B.S.basis k)))
+    (hcs : ∀ f g : B.S.Forms, B'.S.csum (L f : B'.S.Cl → B'.S.V) (L g) = φ (B.S.csum f g))
+    (hact : ∀ (g : G) (f : B.S.Forms), B'.r (e g) (L f) = L (B.r g f))
+    (hnab : ∀ f' : B'.S.Forms, (∀ c, (f' : B'.S.Cl → B'.S.V) c ∈ B'.S.Nab c) ↔
+      f' ∈ Submodule.span (𝓞 K') (L '' {f : B.S.Forms | ∀ c, (f : B.S.Cl → B.S.V) c ∈ B.S.Nab c}))
+    (hZ : Z' = Submodule.span K' (L '' (Z : Set B.S.Forms))) :
+    ∃ C : Matrix (Fin B'.S.dim) (Fin B.S.dim) K', Function.Bijective C.mulVec ∧
+      Cᴴ * B'.S.H * C = B.S.H.map φ ∧
+      (∀ g : G, B'.S.actMat B'.r (e g) * C = C * (B.S.actMat B.r g).map φ) ∧
+      B'.S.nabLat = Submodule.span (𝓞 K') ((fun x : Fin B.S.dim → K => C *ᵥ (fun k => φ (x k))) '' (B.S.nabLat : Set (Fin B.S.dim → K))) ∧
+      B'.coord Z' = Submodule.span K' ((fun x : Fin B.S.dim → K => C *ᵥ (fun k => φ (x k))) '' (B.coord Z : Set (Fin B.S.dim → K))) := by sorry

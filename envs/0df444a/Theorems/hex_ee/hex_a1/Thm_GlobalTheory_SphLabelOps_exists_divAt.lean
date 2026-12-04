@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a1.Thm_GlobalTheory_SphLabelOps_exists_divAt
 -- name    : GlobalTheory.SphLabelOps.exists_divAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T12:19:55.546566+00:00
 -- url     : https://prove2.me/theorems/eea1d99f-449f-5704-b6d6-861434c3cc6d

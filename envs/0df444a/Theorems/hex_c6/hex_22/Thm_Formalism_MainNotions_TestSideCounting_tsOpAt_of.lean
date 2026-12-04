@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_22.Thm_Formalism_MainNotions_TestSideCounting_tsOpAt_of
 -- name    : Formalism.MainNotions.TestSideCounting.tsOpAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:15:58.208856+00:00
 -- url     : https://prove2.me/theorems/c622b854-79ac-542e-914d-ee693bae43c9

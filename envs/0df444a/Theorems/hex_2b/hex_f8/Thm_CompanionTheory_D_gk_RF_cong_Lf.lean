@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f8.Thm_CompanionTheory_D_gk_RF_cong_Lf
 -- name    : CompanionTheory.D.gk.RF.cong_Lf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:06.8343+00:00
 -- url     : https://prove2.me/theorems/2bf881d8-9fa5-5f14-8766-c8046638b8d0

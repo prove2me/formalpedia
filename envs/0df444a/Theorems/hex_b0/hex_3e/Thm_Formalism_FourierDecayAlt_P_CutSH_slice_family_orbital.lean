@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3e.Thm_Formalism_FourierDecayAlt_P_CutSH_slice_family_orbital
 -- name    : Formalism.FourierDecayAlt.P.CutSH.slice_family_orbital
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:53.296182+00:00
 -- url     : https://prove2.me/theorems/b03eab81-c42e-5c1c-a1b9-12d2ac0650d4

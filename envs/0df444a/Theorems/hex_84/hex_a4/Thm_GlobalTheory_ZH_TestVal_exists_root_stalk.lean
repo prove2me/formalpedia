@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a4.Thm_GlobalTheory_ZH_TestVal_exists_root_stalk
 -- name    : GlobalTheory.ZH.TestVal.exists_root_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:33.309151+00:00
 -- url     : https://prove2.me/theorems/84a493f3-4de4-55e4-9ba4-3aedf4ff2483

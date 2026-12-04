@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_25.Thm_Formalism_MainNotions_BridgeRowsGenus_split_conj_ne
 -- name    : Formalism.MainNotions.BridgeRowsGenus.split_conj_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:52.259996+00:00
 -- url     : https://prove2.me/theorems/5d25540a-3869-5412-8579-4b519d0ef19f

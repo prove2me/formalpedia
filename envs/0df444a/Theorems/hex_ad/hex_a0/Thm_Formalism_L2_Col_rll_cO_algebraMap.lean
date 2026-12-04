@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a0.Thm_Formalism_L2_Col_rll_cO_algebraMap
 -- name    : Formalism.L2.Col.rll_cO_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:12.962963+00:00
 -- url     : https://prove2.me/theorems/ada0a867-b9e0-591d-a4d2-a63ad22adf29

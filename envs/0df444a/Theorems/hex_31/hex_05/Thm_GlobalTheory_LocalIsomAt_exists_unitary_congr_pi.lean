@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_05.Thm_GlobalTheory_LocalIsomAt_exists_unitary_congr_pi
 -- name    : GlobalTheory.LocalIsomAt.exists_unitary_congr_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:44.809147+00:00
 -- url     : https://prove2.me/theorems/3105859d-9525-5372-98e6-7a283241b05f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3f.Thm_GroundTheory_Automorphic_AutomorphicForm_isClosedEmbedding_archPair
 -- name    : GroundTheory.Automorphic.AutomorphicForm.isClosedEmbedding_archPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:01.601396+00:00
 -- url     : https://prove2.me/theorems/e53fb587-a019-5697-a895-ba8c73d6ff0f

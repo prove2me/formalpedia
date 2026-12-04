@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_GlobalTheory_exists_boxFam_multilinear
 -- name    : GlobalTheory.exists_boxFam_multilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:44:37.196+00:00
 -- url     : https://prove2.me/theorems/7bd40b74-9ce5-5841-af82-3522bc2ffc01

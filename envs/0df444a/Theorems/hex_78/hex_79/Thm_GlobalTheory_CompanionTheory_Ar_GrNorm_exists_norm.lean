@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_79.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_exists_norm
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.exists_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:37.979238+00:00
 -- url     : https://prove2.me/theorems/787928f6-fd21-5fd1-9723-d2e194d9cf1c

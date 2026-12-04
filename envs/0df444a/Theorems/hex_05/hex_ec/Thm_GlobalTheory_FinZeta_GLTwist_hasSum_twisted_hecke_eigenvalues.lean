@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ec.Thm_GlobalTheory_FinZeta_GLTwist_hasSum_twisted_hecke_eigenvalues
 -- name    : GlobalTheory.FinZeta.GLTwist.hasSum_twisted_hecke_eigenvalues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:43.698325+00:00
 -- url     : https://prove2.me/theorems/05ecb3a9-e910-5b68-8236-b11e1789a046

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e4.Thm_GlobalTheory_LowerHecke_emb_mem
 -- name    : GlobalTheory.LowerHecke.emb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:56.859183+00:00
 -- url     : https://prove2.me/theorems/8be4c60c-9c4e-58fd-8252-df67a91e8e0e

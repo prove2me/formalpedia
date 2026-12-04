@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_db.Thm_Formalism_MainNotions_RamifiedCoefficientChains_Asm_theorem_of_local_lemmas
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.Asm.theorem_of_local_lemmas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T13:50:40.641159+00:00
 -- url     : https://prove2.me/theorems/90db2912-c0c7-527c-ad57-0140cc21435d

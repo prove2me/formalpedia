@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_30.Thm_GlobalTheory_T_hermFramePair_scalar_eq_quot_ideals_norm_le
 -- name    : GlobalTheory.T.hermFramePair_scalar_eq_quot_ideals_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:38:50.436976+00:00
 -- url     : https://prove2.me/theorems/e53033f9-ac21-54c0-9567-d24d3ff72e6f

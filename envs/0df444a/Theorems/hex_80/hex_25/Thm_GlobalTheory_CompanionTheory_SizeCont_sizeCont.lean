@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_25.Thm_GlobalTheory_CompanionTheory_SizeCont_sizeCont
 -- name    : GlobalTheory.CompanionTheory.SizeCont.sizeCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:23:07.709813+00:00
 -- url     : https://prove2.me/theorems/8025397c-99c1-5e0d-b37f-dfa8ecb37b80

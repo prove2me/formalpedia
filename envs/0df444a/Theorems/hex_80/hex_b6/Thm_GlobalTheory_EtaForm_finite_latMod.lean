@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b6.Thm_GlobalTheory_EtaForm_finite_latMod
 -- name    : GlobalTheory.EtaForm.finite_latMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:54.010929+00:00
 -- url     : https://prove2.me/theorems/80b6591d-ab31-5724-9cb6-f436ba27fc65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_88.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Transl_sum_rigFG
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Transl.sum_rigFG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:42:21.250035+00:00
 -- url     : https://prove2.me/theorems/ab88b0aa-4928-595e-b6c0-55890f458589

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_50.Thm_GlobalTheory_UnitPerp_jpq_submatrix
 -- name    : GlobalTheory.UnitPerp.jpq_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:39.090869+00:00
 -- url     : https://prove2.me/theorems/ef5022d4-66db-5819-95e9-4b1719c5c9da

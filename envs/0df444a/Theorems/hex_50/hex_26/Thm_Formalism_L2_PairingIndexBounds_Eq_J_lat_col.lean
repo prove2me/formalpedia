@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_26.Thm_Formalism_L2_PairingIndexBounds_Eq_J_lat_col
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.lat_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:17:05.896718+00:00
 -- url     : https://prove2.me/theorems/5026aba2-9e53-517f-bff7-b73e515ec3af

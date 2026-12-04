@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_87.Thm_GlobalTheory_DiagForm_exists_lDiag_ne
 -- name    : GlobalTheory.DiagForm.exists_lDiag_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:14:35.667335+00:00
 -- url     : https://prove2.me/theorems/19876108-6149-57a6-9aac-fc6fe1015802

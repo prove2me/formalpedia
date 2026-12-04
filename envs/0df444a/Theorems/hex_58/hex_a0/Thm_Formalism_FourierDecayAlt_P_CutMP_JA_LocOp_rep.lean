@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LocOp_rep
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LocOp.rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:09:28.19283+00:00
 -- url     : https://prove2.me/theorems/58a0051d-420f-538a-a9c1-796144a4fc34

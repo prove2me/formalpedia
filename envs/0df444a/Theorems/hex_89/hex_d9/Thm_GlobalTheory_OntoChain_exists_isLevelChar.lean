@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d9.Thm_GlobalTheory_OntoChain_exists_isLevelChar
 -- name    : GlobalTheory.OntoChain.exists_isLevelChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:10.739173+00:00
 -- url     : https://prove2.me/theorems/89d9ec67-8df1-52df-9149-94eb76fe05ca

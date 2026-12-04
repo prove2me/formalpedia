@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_aa.Thm_GlobalTheory_UT_MixedConv_endF_genF
 -- name    : GlobalTheory.UT.MixedConv.endF_genF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:59.703497+00:00
 -- url     : https://prove2.me/theorems/bfaa436a-5403-5822-9b39-804597814a25

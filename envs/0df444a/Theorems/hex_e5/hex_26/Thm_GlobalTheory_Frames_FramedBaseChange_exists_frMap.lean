@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_26.Thm_GlobalTheory_Frames_FramedBaseChange_exists_frMap
 -- name    : GlobalTheory.Frames.FramedBaseChange.exists_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:59:02.041077+00:00
 -- url     : https://prove2.me/theorems/e5266fd1-bb1a-5537-a7c5-041c6138b66f

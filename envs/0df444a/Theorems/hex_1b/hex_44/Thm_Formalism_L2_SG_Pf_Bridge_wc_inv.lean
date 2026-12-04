@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_44.Thm_Formalism_L2_SG_Pf_Bridge_wc_inv
 -- name    : Formalism.L2.SG.Pf.Bridge.wc_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:08:11.885376+00:00
 -- url     : https://prove2.me/theorems/1b44c917-fefa-5351-a284-cdcb17fd4dad

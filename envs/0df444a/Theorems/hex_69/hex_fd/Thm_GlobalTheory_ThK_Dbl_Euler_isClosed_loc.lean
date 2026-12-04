@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fd.Thm_GlobalTheory_ThK_Dbl_Euler_isClosed_loc
 -- name    : GlobalTheory.ThK.Dbl.Euler.isClosed_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:28:41.377152+00:00
 -- url     : https://prove2.me/theorems/69fd6a64-d71d-5609-bc9d-f5ec090637fa

@@ -1,0 +1,54 @@
+-- Prove2me | Theorems.hex_7f.hex_73.Thm_GlobalTheory_ChF_unramified_companion_chart_characters
+-- name    : GlobalTheory.ChF.unramified_companion_chart_characters
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T06:25:46.413726+00:00
+-- url     : https://prove2.me/theorems/7f731a93-b2c6-5750-9332-0207caa1ca8a
+-- title:
+--   Ch F: unramified companion chart characters
+-- statement:
+--   The Ch F construction uses the unramified companion chart characters property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/UnramifiedDepth/UnramifiedCompanionChartCharacters.lean#L32-L75
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/UnramifiedDepth/UnramifiedCompanionChartCharacters.lean#L32-L75
+
+import Mathlib
+import Definitions.hex_ef.hex_e3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH
+import Definitions.hex_0c.hex_c7.Def_ReciprocityTheory_DualLattices_TowerZeroSurjective
+import Definitions.hex_f4.hex_79.Def_ReciprocityTheory_DualLattices_LinPairStatement
+import Definitions.hex_ab.hex_00.Def_ReciprocityTheory_DualLattices_LengthDegreeAbelianVariety
+import Definitions.hex_ac.hex_23.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil
+import Definitions.hex_67.hex_de.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses
+import Definitions.hex_59.hex_e7.Def_ReciprocityTheory_DualLattices_SubMemOfCompat
+import Definitions.hex_11.hex_56.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_GenericFiberCubeInclusion
+import Definitions.hex_e6.hex_60.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal
+import Definitions.hex_e3.hex_b4.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver
+import Definitions.hex_b5.hex_41.Def_Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff
+import Definitions.hex_4a.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_MapPderiv
+import Definitions.hex_f7.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsNilpotentGroupChartSmoothCommGroupStatement
+import Definitions.hex_f9.hex_4c.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsLinearDataOfSplitFormalGroupExtensionStatement
+import Definitions.hex_a8.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_UniformizationSplitFormalGroupLawEquivariantStatement
+import Definitions.hex_7b.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsHodgeTateDatumPolarisedAbelianCharactersStatement
+import Definitions.hex_c7.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_FormalGroupActionLinearPartRingHomStatement
+import Definitions.hex_e3.hex_50.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_LinearDataUnramifiedLengthBoundStatement
+import Definitions.hex_ee.hex_50.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_FormalGroupLawJacobianExtensionChangeCoeffStatement
+import Definitions.hex_78.hex_50.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_NilChartOfIsChartJStatement
+import Definitions.hex_fd.hex_98.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsPowerSeriesReadingGroupHomNilpotentChartsStatement
+import Definitions.hex_28.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_UnramifiedCompanionChartCharacters
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry TensorProduct Matrix
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ ReciprocityTheory.ChartRestriction.G.Pdiv.ChartF ReciprocityTheory.ChartRestriction.G.Pdiv.AvDefs
+open ReciprocityTheory.PGsh ReciprocityTheory.PGsh.Up ReciprocityTheory.PGsh.Be2 GlobalTheory.ChF
+open ReciprocityTheory.ChartRestriction.G.Chart (sp spMap)
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.ChF
+
+theorem GlobalTheory.ChF.unramified_companion_chart_characters : ∀ (p : ℕ) [Fact p.Prime], UpFSt p := by sorry

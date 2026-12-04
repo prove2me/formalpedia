@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cd.Thm_Formalism_L2_G_Cmp_locWCrit_proved
 -- name    : Formalism.L2.G.Cmp.locWCrit_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:20:08.12416+00:00
 -- url     : https://prove2.me/theorems/93cd0839-51a3-54e1-8126-9901be162a18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c9.Thm_GlobalTheory_DownLift_GenFinite_LiftOp_chF_inv
 -- name    : GlobalTheory.DownLift.GenFinite.LiftOp.chF_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:33.241611+00:00
 -- url     : https://prove2.me/theorems/22c9dac4-9ff6-5dbc-aafc-e83e973f043f

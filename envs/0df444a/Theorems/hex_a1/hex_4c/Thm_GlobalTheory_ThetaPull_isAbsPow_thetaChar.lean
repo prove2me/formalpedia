@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4c.Thm_GlobalTheory_ThetaPull_isAbsPow_thetaChar
 -- name    : GlobalTheory.ThetaPull.isAbsPow_thetaChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:40:28.918323+00:00
 -- url     : https://prove2.me/theorems/a14c9f0d-aab6-5457-9f8d-7334797b897b

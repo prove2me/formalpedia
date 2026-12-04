@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_06.Thm_Formalism_L2_SG_Pf_FibreCounting_norm_hsEmb_right
 -- name    : Formalism.L2.SG.Pf.FibreCounting.norm_hsEmb_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:11.8475+00:00
 -- url     : https://prove2.me/theorems/6306e77a-d96d-5a98-8a57-9b82bd332cfa

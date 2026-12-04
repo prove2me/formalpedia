@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_dd.Thm_GroundTheory_Global_Elliptic_exists_eq_some_ptX_ptY
 -- name    : GroundTheory.Global.Elliptic.exists_eq_some_ptX_ptY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:10.811334+00:00
 -- url     : https://prove2.me/theorems/a6dd16c8-eefc-5fd1-8b55-e4ea03952881

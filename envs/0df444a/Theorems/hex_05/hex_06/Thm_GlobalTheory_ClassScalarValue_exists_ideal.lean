@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_06.Thm_GlobalTheory_ClassScalarValue_exists_ideal
 -- name    : GlobalTheory.ClassScalarValue.exists_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:58:29.085725+00:00
 -- url     : https://prove2.me/theorems/05065761-8083-5637-b5aa-08f2ad4bd97f

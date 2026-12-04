@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_99.Thm_P2M_GlobalTheory_SmGL_ProdIrr_isIrreducible_of_prod__d55e8091bc2f
 -- name    : P2M_GlobalTheory_SmGL_ProdIrr_isIrreducible_of_prod__d55e8091bc2f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:45:06.622825+00:00
 -- url     : https://prove2.me/theorems/86995d6d-8a1d-56bc-b33a-7a691a0eded2

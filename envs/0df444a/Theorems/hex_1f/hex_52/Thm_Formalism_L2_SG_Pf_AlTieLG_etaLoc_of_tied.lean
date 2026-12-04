@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_52.Thm_Formalism_L2_SG_Pf_AlTieLG_etaLoc_of_tied
 -- name    : Formalism.L2.SG.Pf.AlTieLG.etaLoc_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:01:24.249138+00:00
 -- url     : https://prove2.me/theorems/1f52dd5e-915a-57b6-86d5-c2e61e13d8bb

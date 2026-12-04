@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e3.Thm_Formalism_L2_G_RelativeIndexFlags_weylLatticeDescent_holds
 -- name    : Formalism.L2.G.RelativeIndexFlags.weylLatticeDescent_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:36.454969+00:00
 -- url     : https://prove2.me/theorems/30e36b1d-acdd-56f6-9bd6-8fbb637b22f0

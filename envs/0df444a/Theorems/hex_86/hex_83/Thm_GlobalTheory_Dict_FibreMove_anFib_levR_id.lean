@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_83.Thm_GlobalTheory_Dict_FibreMove_anFib_levR_id
 -- name    : GlobalTheory.Dict.FibreMove.anFib_levR_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:56.570451+00:00
 -- url     : https://prove2.me/theorems/8683f60d-4ef3-5b91-ba86-6b9fd044ea61

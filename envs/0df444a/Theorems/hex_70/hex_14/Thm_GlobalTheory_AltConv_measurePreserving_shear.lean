@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_14.Thm_GlobalTheory_AltConv_measurePreserving_shear
 -- name    : GlobalTheory.AltConv.measurePreserving_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:29.917153+00:00
 -- url     : https://prove2.me/theorems/7014ae6c-4402-5306-8b4a-13817c67e39e

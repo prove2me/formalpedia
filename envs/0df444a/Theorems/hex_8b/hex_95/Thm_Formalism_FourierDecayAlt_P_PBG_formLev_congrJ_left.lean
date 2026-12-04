@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_95.Thm_Formalism_FourierDecayAlt_P_PBG_formLev_congrJ_left
 -- name    : Formalism.FourierDecayAlt.P.PBG.formLev_congrJ_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:50:01.212291+00:00
 -- url     : https://prove2.me/theorems/8b956d72-3319-585a-bee3-465a7f3fbff9

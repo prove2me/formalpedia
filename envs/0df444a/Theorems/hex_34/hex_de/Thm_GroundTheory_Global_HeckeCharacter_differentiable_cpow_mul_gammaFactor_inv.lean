@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_de.Thm_GroundTheory_Global_HeckeCharacter_differentiable_cpow_mul_gammaFactor_inv
 -- name    : GroundTheory.Global.HeckeCharacter.differentiable_cpow_mul_gammaFactor_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:02.015692+00:00
 -- url     : https://prove2.me/theorems/34de6964-5786-5900-844b-e7cffef770f3

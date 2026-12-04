@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_eb.Thm_Formalism_L2_SG_Pf_LocModel_LM_deltaUnitCof_of
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.deltaUnitCof_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:56:20.338274+00:00
 -- url     : https://prove2.me/theorems/41eb7c44-16bf-5b68-a00d-ed4f15d09150

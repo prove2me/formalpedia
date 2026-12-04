@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bc.Thm_GlobalTheory_T_hermitianMoves_total_measure_estimates
 -- name    : GlobalTheory.T.hermitianMoves_total_measure_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:10:46.104176+00:00
 -- url     : https://prove2.me/theorems/92bcc433-2f19-450f-aa03-1add9bac55aa

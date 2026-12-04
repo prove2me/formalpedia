@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c7.Thm_GlobalTheory_Cyc_Decomp_zeta_prim
 -- name    : GlobalTheory.Cyc.Decomp.zeta_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:22.335301+00:00
 -- url     : https://prove2.me/theorems/f0c7758d-5948-5e98-aae4-632ddfd36524

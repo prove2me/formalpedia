@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_44.Thm_Formalism_FourierDecayAlt_P_PBL_form_zero_r
 -- name    : Formalism.FourierDecayAlt.P.PBL.form_zero_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:04:12.597531+00:00
 -- url     : https://prove2.me/theorems/fc44b834-3d9d-5ca5-857b-6434a65cc089

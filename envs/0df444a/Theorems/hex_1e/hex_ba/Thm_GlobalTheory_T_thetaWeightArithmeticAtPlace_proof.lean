@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ba.Thm_GlobalTheory_T_thetaWeightArithmeticAtPlace_proof
 -- name    : GlobalTheory.T.thetaWeightArithmeticAtPlace_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:18.834244+00:00
 -- url     : https://prove2.me/theorems/1eba4113-fdfa-571a-96fd-739a8ff182c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_51.Thm_GlobalTheory_DiscSpec_Model_discreteSpectrum_one
 -- name    : GlobalTheory.DiscSpec.Model.discreteSpectrum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:26.780487+00:00
 -- url     : https://prove2.me/theorems/0c51ee6a-bea5-56bb-ba68-6f2c9bfc4bef

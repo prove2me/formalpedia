@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d9.Thm_Formalism_FourierDecayAlt_P_CutMP_En_l2BoundAtBuiltPlace_of_cvInCC
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.l2BoundAtBuiltPlace_of_cvInCC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:21.713782+00:00
 -- url     : https://prove2.me/theorems/0cd94a0e-9730-5261-9bcb-d66436dd205e

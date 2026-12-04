@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d0.Thm_GlobalTheory_SectionCount_aeval_eq_of_act
 -- name    : GlobalTheory.SectionCount.aeval_eq_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:44.538332+00:00
 -- url     : https://prove2.me/theorems/55d043da-bac8-5da6-aa2f-afc826694952

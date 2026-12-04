@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e5.Thm_Formalism_FourierDecayAlt_P_PBF_pb_sizeStdCpt_main
 -- name    : Formalism.FourierDecayAlt.P.PBF.pb_sizeStdCpt_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:34.426255+00:00
 -- url     : https://prove2.me/theorems/94e5a8cf-e4f2-5e89-adbd-fd1c2ba37da3

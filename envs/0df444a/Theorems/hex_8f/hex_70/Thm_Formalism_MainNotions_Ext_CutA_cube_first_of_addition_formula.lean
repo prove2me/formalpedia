@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_70.Thm_Formalism_MainNotions_Ext_CutA_cube_first_of_addition_formula
 -- name    : Formalism.MainNotions.Ext.CutA.cube_first_of_addition_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:13:37.435715+00:00
 -- url     : https://prove2.me/theorems/8f70f80f-97a0-590d-99b6-6afb22503a6a

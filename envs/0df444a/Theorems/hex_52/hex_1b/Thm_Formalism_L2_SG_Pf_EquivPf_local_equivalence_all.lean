@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1b.Thm_Formalism_L2_SG_Pf_EquivPf_local_equivalence_all
 -- name    : Formalism.L2.SG.Pf.EquivPf.local_equivalence_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:10.178246+00:00
 -- url     : https://prove2.me/theorems/521bcc5a-f290-5340-8bca-519792a0a7d2

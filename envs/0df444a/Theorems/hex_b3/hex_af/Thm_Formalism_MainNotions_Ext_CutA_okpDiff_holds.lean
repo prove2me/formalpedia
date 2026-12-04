@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_af.Thm_Formalism_MainNotions_Ext_CutA_okpDiff_holds
 -- name    : Formalism.MainNotions.Ext.CutA.okpDiff_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:32.600602+00:00
 -- url     : https://prove2.me/theorems/b3af5a1e-cf65-5a0c-b921-93634fd760c8

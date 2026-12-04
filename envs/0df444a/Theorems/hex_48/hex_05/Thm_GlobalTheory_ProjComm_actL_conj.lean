@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_05.Thm_GlobalTheory_ProjComm_actL_conj
 -- name    : GlobalTheory.ProjComm.actL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:27.672597+00:00
 -- url     : https://prove2.me/theorems/4805d1eb-4dcd-59c0-836e-57c1e49a6ab4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b6.Thm_GlobalTheory_SymVeryAmple_exists_symmetric_veryAmple
 -- name    : GlobalTheory.SymVeryAmple.exists_symmetric_veryAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:12:08.694941+00:00
 -- url     : https://prove2.me/theorems/a8b6bbaa-8143-5597-b116-1dc7abccc351

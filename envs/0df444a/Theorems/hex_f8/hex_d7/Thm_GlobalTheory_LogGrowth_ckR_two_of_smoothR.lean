@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d7.Thm_GlobalTheory_LogGrowth_ckR_two_of_smoothR
 -- name    : GlobalTheory.LogGrowth.ckR_two_of_smoothR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:28.906903+00:00
 -- url     : https://prove2.me/theorems/f8d7f385-425e-5a2d-b1f6-5a874c84f0a5

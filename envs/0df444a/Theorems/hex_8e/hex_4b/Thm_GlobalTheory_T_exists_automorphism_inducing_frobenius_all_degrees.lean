@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4b.Thm_GlobalTheory_T_exists_automorphism_inducing_frobenius_all_degrees
 -- name    : GlobalTheory.T.exists_automorphism_inducing_frobenius_all_degrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:32.298866+00:00
 -- url     : https://prove2.me/theorems/8e4b5bea-ab1d-57a4-8bc7-5fd6e9f84533

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_99.Thm_GlobalTheory_CharVal_muAtT_unit
 -- name    : GlobalTheory.CharVal.muAtT_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:11.709643+00:00
 -- url     : https://prove2.me/theorems/f799ff30-7de4-5ddb-9b1d-71eff16f0732

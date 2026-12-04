@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_65.Thm_GlobalTheory_UT_MixedConv_cross_at
 -- name    : GlobalTheory.UT.MixedConv.cross_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:59.635295+00:00
 -- url     : https://prove2.me/theorems/f0659e2b-c81e-5f72-adc7-7daeabfee12d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cc.Thm_P2M_Formalism_L2_SG_Pf_StabShape__L_eq_57d4bf459a42
 -- name    : P2M_Formalism_L2_SG_Pf_StabShape__L_eq_57d4bf459a42
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:41:26.706614+00:00
 -- url     : https://prove2.me/theorems/95cc28b0-1974-57de-86ee-18856cbb7cb2

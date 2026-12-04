@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_58.Thm_GlobalTheory_PerfdLat_CycElem_associated_zeta_succ
 -- name    : GlobalTheory.PerfdLat.CycElem.associated_zeta_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:32.554471+00:00
 -- url     : https://prove2.me/theorems/7e58bf05-2a4b-5099-be2b-d3345b45ee78

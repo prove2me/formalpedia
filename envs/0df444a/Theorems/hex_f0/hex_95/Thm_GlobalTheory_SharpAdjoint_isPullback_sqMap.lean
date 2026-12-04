@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_95.Thm_GlobalTheory_SharpAdjoint_isPullback_sqMap
 -- name    : GlobalTheory.SharpAdjoint.isPullback_sqMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:36.713475+00:00
 -- url     : https://prove2.me/theorems/f095ec2f-7dca-584e-b9b2-ef4fbc618295

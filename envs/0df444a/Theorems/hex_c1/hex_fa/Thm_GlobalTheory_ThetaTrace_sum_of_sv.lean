@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fa.Thm_GlobalTheory_ThetaTrace_sum_of_sv
 -- name    : GlobalTheory.ThetaTrace.sum_of_sv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:09.072214+00:00
 -- url     : https://prove2.me/theorems/c1fab1b8-cc38-50c9-972e-a77d689391d3

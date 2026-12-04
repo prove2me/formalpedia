@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3f.Thm_GlobalTheory_PowMap_prop_of_comm
 -- name    : GlobalTheory.PowMap.prop_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:02.996415+00:00
 -- url     : https://prove2.me/theorems/2c3f3f52-39fe-5fd2-9e99-e15e30710629

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_80.Thm_GlobalTheory_OneMapRef_Lift_sgnGL_comm
 -- name    : GlobalTheory.OneMapRef.Lift.sgnGL_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:01:34.295775+00:00
 -- url     : https://prove2.me/theorems/3f802980-4cf4-5d0b-be77-c7de95cd0aa3

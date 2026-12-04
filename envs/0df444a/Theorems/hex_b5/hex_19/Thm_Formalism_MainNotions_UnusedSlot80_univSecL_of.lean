@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_19.Thm_Formalism_MainNotions_UnusedSlot80_univSecL_of
 -- name    : Formalism.MainNotions.UnusedSlot80.univSecL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:41:18.724942+00:00
 -- url     : https://prove2.me/theorems/b51918ed-fc8d-5449-a39b-1519185b25d1

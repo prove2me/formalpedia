@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_03.Thm_GlobalTheory_ColNorms_CplCS_sq_sum_le
 -- name    : GlobalTheory.ColNorms.CplCS.sq_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:20:13.105875+00:00
 -- url     : https://prove2.me/theorems/04039249-8c43-5600-bee2-f273309fb395

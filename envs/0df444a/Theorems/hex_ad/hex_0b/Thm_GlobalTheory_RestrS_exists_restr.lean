@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0b.Thm_GlobalTheory_RestrS_exists_restr
 -- name    : GlobalTheory.RestrS.exists_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:34:09.481982+00:00
 -- url     : https://prove2.me/theorems/ad0b97ed-d10e-56f0-be56-356469eb518b

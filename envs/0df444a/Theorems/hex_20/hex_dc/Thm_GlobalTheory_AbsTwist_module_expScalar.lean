@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_dc.Thm_GlobalTheory_AbsTwist_module_expScalar
 -- name    : GlobalTheory.AbsTwist.module_expScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:15:47.879923+00:00
 -- url     : https://prove2.me/theorems/20dc0774-111d-5ac7-b5cd-4047eae1383f

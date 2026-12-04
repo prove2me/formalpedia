@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2c.Thm_CompanionTheory_D_gk_RF_adelic_cusp_of_infinite_cusp
 -- name    : CompanionTheory.D.gk.RF.adelic_cusp_of_infinite_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:06.102944+00:00
 -- url     : https://prove2.me/theorems/f32cbd27-9d59-57e4-8c4b-fd8253e613f0

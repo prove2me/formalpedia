@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0b.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_liftsAt_constants_type
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.liftsAt_constants_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:00:10.305014+00:00
 -- url     : https://prove2.me/theorems/f60b71e3-1129-5bf4-8088-7561bb6ae252

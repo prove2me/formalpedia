@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7f.Thm_GlobalTheory_BarStd_mem_localization_dual
 -- name    : GlobalTheory.BarStd.mem_localization_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:02:03.799004+00:00
 -- url     : https://prove2.me/theorems/427fc2b8-ff59-5e86-9965-9070cdbf0ee2

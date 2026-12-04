@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e1.Thm_Formalism_IndefR_AutomorphicEvaluation_lintegral_comp_symm_mul_eq_ofReal_mul_setLIntegral
 -- name    : Formalism.IndefR.AutomorphicEvaluation.lintegral_comp_symm_mul_eq_ofReal_mul_setLIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:57:24.7423+00:00
 -- url     : https://prove2.me/theorems/1ae1415a-52b6-52f0-ab3d-0b2524343c02

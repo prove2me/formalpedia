@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_59.Thm_Formalism_L2_Ker_weight_in_vv
 -- name    : Formalism.L2.Ker.weight_in_vv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:56:20.454302+00:00
 -- url     : https://prove2.me/theorems/fe594664-c165-50a5-b487-c91e2a9e78f6

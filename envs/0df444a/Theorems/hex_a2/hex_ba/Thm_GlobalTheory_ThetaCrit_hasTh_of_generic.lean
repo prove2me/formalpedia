@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ba.Thm_GlobalTheory_ThetaCrit_hasTh_of_generic
 -- name    : GlobalTheory.ThetaCrit.hasTh_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:48.970158+00:00
 -- url     : https://prove2.me/theorems/a2bab79a-52f1-597a-91f2-392ded38ffb9

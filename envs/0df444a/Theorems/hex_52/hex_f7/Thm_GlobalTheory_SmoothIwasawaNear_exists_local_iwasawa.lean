@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f7.Thm_GlobalTheory_SmoothIwasawaNear_exists_local_iwasawa
 -- name    : GlobalTheory.SmoothIwasawaNear.exists_local_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:23:18.638715+00:00
 -- url     : https://prove2.me/theorems/52f7eb36-19c8-5056-affc-318de86fdf6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d6.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_kap_toSm_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.kap_toSm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:38.617207+00:00
 -- url     : https://prove2.me/theorems/58d69983-5ee1-5a87-a4d0-b2230fdc7035

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9c.Thm_GlobalTheory_TorsionCut_sec_eq_zero
 -- name    : GlobalTheory.TorsionCut.sec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:02:10.592145+00:00
 -- url     : https://prove2.me/theorems/609c0e63-b2db-567c-8b61-f527044e39f8

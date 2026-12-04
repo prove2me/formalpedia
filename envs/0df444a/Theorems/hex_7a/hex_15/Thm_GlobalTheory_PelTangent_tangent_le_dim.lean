@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_15.Thm_GlobalTheory_PelTangent_tangent_le_dim
 -- name    : GlobalTheory.PelTangent.tangent_le_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:20:48.728809+00:00
 -- url     : https://prove2.me/theorems/7a15ae69-37e2-5f8e-b18b-14697a090101

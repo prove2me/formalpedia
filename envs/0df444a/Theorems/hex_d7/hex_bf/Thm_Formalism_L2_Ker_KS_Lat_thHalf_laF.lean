@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bf.Thm_Formalism_L2_Ker_KS_Lat_thHalf_laF
 -- name    : Formalism.L2.Ker.KS.Lat.thHalf_laF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:24:10.188091+00:00
 -- url     : https://prove2.me/theorems/d7bf7aa9-b641-5683-ab68-f7f956bd1a46

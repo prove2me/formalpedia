@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2f.Thm_GlobalTheory_LocalIsomAt_exists_unitary_congr
 -- name    : GlobalTheory.LocalIsomAt.exists_unitary_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:09:13.975935+00:00
 -- url     : https://prove2.me/theorems/912f1195-c600-516e-986f-70bcdd524424

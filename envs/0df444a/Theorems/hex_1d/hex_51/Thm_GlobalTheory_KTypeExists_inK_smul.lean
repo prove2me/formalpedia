@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_51.Thm_GlobalTheory_KTypeExists_inK_smul
 -- name    : GlobalTheory.KTypeExists.inK_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:25.101788+00:00
 -- url     : https://prove2.me/theorems/1d51bdb2-d27f-573a-8171-a81e6c8233cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ea.Thm_Formalism_FourierDecayAlt_P_uniform_decay_of_place
 -- name    : Formalism.FourierDecayAlt.P.uniform_decay_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:51.465714+00:00
 -- url     : https://prove2.me/theorems/1fea1c65-ce0b-559e-b5e9-af41fbd19e17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_44.Thm_GlobalTheory_AmpleGlobal_relAmple_of_pointwise
 -- name    : GlobalTheory.AmpleGlobal.relAmple_of_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:44:23.524962+00:00
 -- url     : https://prove2.me/theorems/be44b77b-c296-5a97-8583-6789ed3423ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5a.Thm_GlobalTheory_ZH_LabelKernel_pow_eq_one_of_chain
 -- name    : GlobalTheory.ZH.LabelKernel.pow_eq_one_of_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:22.085581+00:00
 -- url     : https://prove2.me/theorems/f85a406e-d859-5a6c-9ff4-69c7c94393df

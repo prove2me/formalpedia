@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_17.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_mulQ_ggiP
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.mulQ_ggiP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:12:16.457422+00:00
 -- url     : https://prove2.me/theorems/2e1722a1-13e7-5bd3-93aa-a75548eee46a

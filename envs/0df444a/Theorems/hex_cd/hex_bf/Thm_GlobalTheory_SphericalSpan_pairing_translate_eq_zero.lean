@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bf.Thm_GlobalTheory_SphericalSpan_pairing_translate_eq_zero
 -- name    : GlobalTheory.SphericalSpan.pairing_translate_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:06.876001+00:00
 -- url     : https://prove2.me/theorems/cdbf3db0-74fb-5f90-a1ff-f821e9dd841d

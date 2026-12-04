@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_67.Thm_GlobalTheory_Ex_AbPartIso_exists_iso
 -- name    : GlobalTheory.Ex.AbPartIso.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:17:23.726486+00:00
 -- url     : https://prove2.me/theorems/ef674fa0-66b9-5cd8-b1d3-c2d74b616a9c

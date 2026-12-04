@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_81.Thm_GlobalTheory_Survey_SobolevContinuityLowGeneration_eq_zero_of_lowGenerates
 -- name    : GlobalTheory.Survey.SobolevContinuityLowGeneration.eq_zero_of_lowGenerates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:51.123797+00:00
 -- url     : https://prove2.me/theorems/8e810f57-80b9-5dbc-95d4-5e9ed36c154e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_27.Thm_GlobalTheory_ZM_FlatFamily_homogeneousComponent_mem_vanIdeal
 -- name    : GlobalTheory.ZM.FlatFamily.homogeneousComponent_mem_vanIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:27.01896+00:00
 -- url     : https://prove2.me/theorems/72278fe9-85cd-5195-8cce-f46ab69ae77d

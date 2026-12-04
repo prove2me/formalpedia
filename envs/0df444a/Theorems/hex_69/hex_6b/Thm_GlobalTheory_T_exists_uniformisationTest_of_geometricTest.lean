@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6b.Thm_GlobalTheory_T_exists_uniformisationTest_of_geometricTest
 -- name    : GlobalTheory.T.exists_uniformisationTest_of_geometricTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:52:11.71415+00:00
 -- url     : https://prove2.me/theorems/696bc85a-4de9-5f82-b6d8-f7cd666763b5

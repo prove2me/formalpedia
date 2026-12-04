@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ae.Thm_Formalism_L2_SG_Pf_LocModel_topUnram_body
 -- name    : Formalism.L2.SG.Pf.LocModel.topUnram_body
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:30.678308+00:00
 -- url     : https://prove2.me/theorems/e3ae9872-0a6a-5462-b4ab-57a2b004ad7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_48.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_locCC_antiA
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.locCC_antiA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:16.063186+00:00
 -- url     : https://prove2.me/theorems/584833a2-e98b-559e-ba5c-75fa93bb4e78

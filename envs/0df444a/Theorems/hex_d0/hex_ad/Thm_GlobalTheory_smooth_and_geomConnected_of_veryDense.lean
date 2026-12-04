@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ad.Thm_GlobalTheory_smooth_and_geomConnected_of_veryDense
 -- name    : GlobalTheory.smooth_and_geomConnected_of_veryDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:43.057267+00:00
 -- url     : https://prove2.me/theorems/d0adbb36-e022-5bf7-a5d5-337a90fe74a5

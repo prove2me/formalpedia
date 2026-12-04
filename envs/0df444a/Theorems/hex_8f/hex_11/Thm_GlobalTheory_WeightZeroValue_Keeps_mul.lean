@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_11.Thm_GlobalTheory_WeightZeroValue_Keeps_mul
 -- name    : GlobalTheory.WeightZeroValue.Keeps.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:16.518276+00:00
 -- url     : https://prove2.me/theorems/8f11d252-604b-5eb9-815c-a71f8cc8ac8c

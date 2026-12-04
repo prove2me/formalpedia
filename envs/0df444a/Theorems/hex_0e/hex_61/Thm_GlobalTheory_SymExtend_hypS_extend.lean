@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_61.Thm_GlobalTheory_SymExtend_hypS_extend
 -- name    : GlobalTheory.SymExtend.hypS_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:47.466442+00:00
 -- url     : https://prove2.me/theorems/0e61f25c-ab6b-562b-94ca-42537693278b

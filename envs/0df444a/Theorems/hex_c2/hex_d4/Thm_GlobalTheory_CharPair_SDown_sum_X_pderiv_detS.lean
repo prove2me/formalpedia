@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d4.Thm_GlobalTheory_CharPair_SDown_sum_X_pderiv_detS
 -- name    : GlobalTheory.CharPair.SDown.sum_X_pderiv_detS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:45:05.659462+00:00
 -- url     : https://prove2.me/theorems/c2d48539-de69-5e02-813e-0c39f5e5347c

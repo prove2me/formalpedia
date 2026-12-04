@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9d.Thm_Formalism_IndefR_Fin_phiE_orth
 -- name    : Formalism.IndefR.Fin.phiE_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:25:56.645747+00:00
 -- url     : https://prove2.me/theorems/909d028d-55e0-5ed1-a66c-7b7af49d7a89

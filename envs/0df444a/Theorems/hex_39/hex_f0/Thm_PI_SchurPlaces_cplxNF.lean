@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f0.Thm_PI_SchurPlaces_cplxNF
 -- name    : PI.SchurPlaces.cplxNF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:35:07.095493+00:00
 -- url     : https://prove2.me/theorems/39f09032-4044-5c8f-a2e2-7ba863c5d4e7

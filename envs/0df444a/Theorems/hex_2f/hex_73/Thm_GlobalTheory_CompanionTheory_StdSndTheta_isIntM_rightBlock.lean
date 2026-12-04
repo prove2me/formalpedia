@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_73.Thm_GlobalTheory_CompanionTheory_StdSndTheta_isIntM_rightBlock
 -- name    : GlobalTheory.CompanionTheory.StdSndTheta.isIntM_rightBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:19.803855+00:00
 -- url     : https://prove2.me/theorems/2f73227e-eb01-564c-85aa-a80e6ba01ae8

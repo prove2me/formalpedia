@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6d.Thm_GlobalTheory_EtC_RedChern_red_chern_deg_one
 -- name    : GlobalTheory.EtC.RedChern.red_chern_deg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T01:46:44.762262+00:00
 -- url     : https://prove2.me/theorems/946d3659-281c-41bd-a9f1-a1a35f2c814f

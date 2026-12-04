@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b6.Thm_GroundTheory_Global_HeckeCharacter_tendsto_const_mul_cpow_half
 -- name    : GroundTheory.Global.HeckeCharacter.tendsto_const_mul_cpow_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:16.460471+00:00
 -- url     : https://prove2.me/theorems/41b66d38-96d4-5198-9411-179b57fb2fdf

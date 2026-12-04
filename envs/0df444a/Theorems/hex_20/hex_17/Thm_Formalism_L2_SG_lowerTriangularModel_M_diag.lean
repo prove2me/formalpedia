@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_17.Thm_Formalism_L2_SG_lowerTriangularModel_M_diag
 -- name    : Formalism.L2.SG.lowerTriangularModel.M_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:25:53.342407+00:00
 -- url     : https://prove2.me/theorems/20172bf1-89a5-5ebe-8b61-3f253806cc12

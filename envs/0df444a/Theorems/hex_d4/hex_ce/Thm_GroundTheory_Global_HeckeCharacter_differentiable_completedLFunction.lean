@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ce.Thm_GroundTheory_Global_HeckeCharacter_differentiable_completedLFunction
 -- name    : GroundTheory.Global.HeckeCharacter.differentiable_completedLFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:19.65357+00:00
 -- url     : https://prove2.me/theorems/d4cefdcc-3410-5b88-b62e-53f356a82957

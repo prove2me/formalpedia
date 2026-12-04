@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2a.Thm_Formalism_L2_SG_Pf_AlTieFD_local_a_factor_symmetric
 -- name    : Formalism.L2.SG.Pf.AlTieFD.local_a_factor_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:56:45.060919+00:00
 -- url     : https://prove2.me/theorems/7d2a43f8-b9ed-54ef-a3d7-90310465b9db

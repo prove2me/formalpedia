@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bd.Thm_GlobalTheory_Mem_ReadTwist_eq_one_iff
 -- name    : GlobalTheory.Mem.ReadTwist.eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:28:20.382206+00:00
 -- url     : https://prove2.me/theorems/c9bd980a-9a1f-5d55-b50b-772fe4e583b8

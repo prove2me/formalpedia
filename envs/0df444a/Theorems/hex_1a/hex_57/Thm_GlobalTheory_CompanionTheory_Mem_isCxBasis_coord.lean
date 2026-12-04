@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_57.Thm_GlobalTheory_CompanionTheory_Mem_isCxBasis_coord
 -- name    : GlobalTheory.CompanionTheory.Mem.isCxBasis_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:01:45.328523+00:00
 -- url     : https://prove2.me/theorems/1a578f4e-bd48-57cc-8ae8-b50ff04e2e30

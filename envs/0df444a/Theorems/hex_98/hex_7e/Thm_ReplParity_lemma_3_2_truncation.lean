@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7e.Thm_ReplParity_lemma_3_2_truncation
 -- name    : ReplParity.lemma_3_2_truncation
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T11:40:39.394608+00:00
 -- url     : https://prove2.me/theorems/987e02e7-037c-498e-8880-34e0164fc735

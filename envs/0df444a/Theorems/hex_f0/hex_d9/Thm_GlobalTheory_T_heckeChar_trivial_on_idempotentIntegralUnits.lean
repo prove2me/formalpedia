@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d9.Thm_GlobalTheory_T_heckeChar_trivial_on_idempotentIntegralUnits
 -- name    : GlobalTheory.T.heckeChar_trivial_on_idempotentIntegralUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:39:45.803539+00:00
 -- url     : https://prove2.me/theorems/f0d951f3-6847-54fd-85c8-1734cb84e3fe

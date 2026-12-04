@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_34.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedEstimateEtalePartManifold
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedEstimateEtalePartManifold
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-04T00:42:26.118341+00:00
+-- url     : https://prove2.me/theorems/34c261ea-b88a-55c1-a8be-200eebf4fb06
+-- title:
+--   Twisted Estimate Etale Part Manifold
+-- statement:
+--   Definitions and structural lemmas for Twisted Estimate Etale Part Manifold, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TwistedEstimateEtalePartManifold.lean
+
+import Mathlib
+import Definitions.hex_af.hex_7f.Def_ReciprocityTheory_L2DbarEstimates_Imports
+import Definitions.hex_66.hex_b8.Def_ReciprocityTheory_L2DbarEstimates_PlurisubharmonicCharts_FourSignHolds
+import Definitions.hex_b7.hex_e2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__L2ExtensionLogCanonical_fb563d4d44e4f50d
+import Definitions.hex_98.hex_f5.Def_Development_AbelianVarietyTheory_Definitions_Divisors_EtaleEmpty
+import Definitions.hex_98.hex_15.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonvanishingSetEtaleSteinStatement
+import Definitions.hex_19.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeasurableNsqExtendAndPsiStatement
+import Definitions.hex_15.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleHolomorphicIffChartHolomorphicStatement
+import Definitions.hex_70.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedExtensionEtaleSteinLogGrowthWeightStatement
+import Definitions.hex_8c.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendByZeroOnSubsetApplyCoe
+import Definitions.hex_10.hex_77.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameWeightSingularWeightSmoothLeviNonnegStatement
+import Definitions.hex_ae.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionQuotientHolomorphicMeasurableStatement
+import Definitions.hex_c7.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSectionHolomorphicMulFrameExtendByZeroStatement
+import Definitions.hex_ac.hex_df.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralWeightedAtlasFrameEtaleTransferStatement
+import Definitions.hex_c3.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedEstimateRhsLeManifoldStatement
+import Definitions.hex_d9.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightedL2EstimateTwistedSectionsStatement
+import Definitions.hex_24.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedEstimateLhsTransferStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Filter Topology Metric ReciprocityTheory.L2DbarEstimates ReciprocityTheory.L2DbarEstimates.Y GlobalTheory.OTY GlobalTheory.Published.L2Extension
+open scoped ENNReal ContDiff
+
+

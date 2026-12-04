@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0b.Thm_GlobalTheory_CompanionTheory_SignChain_gam_support
 -- name    : GlobalTheory.CompanionTheory.SignChain.gam_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:19:54.989351+00:00
 -- url     : https://prove2.me/theorems/f20bfcd2-3479-5c77-b166-d4e21d3f67ff

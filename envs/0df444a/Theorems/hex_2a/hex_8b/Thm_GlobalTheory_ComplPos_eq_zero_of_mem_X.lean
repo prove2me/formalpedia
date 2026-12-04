@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8b.Thm_GlobalTheory_ComplPos_eq_zero_of_mem_X
 -- name    : GlobalTheory.ComplPos.eq_zero_of_mem_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:32.869284+00:00
 -- url     : https://prove2.me/theorems/2a8bc351-10e3-5857-ae32-81dfa9563fd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_14.Thm_VHC_kemeny_ccac
 -- name    : VHC.kemeny_ccac
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T17:38:50.446+00:00
 -- url     : https://prove2.me/theorems/4d146511-3095-5790-818a-d95aea3f550c

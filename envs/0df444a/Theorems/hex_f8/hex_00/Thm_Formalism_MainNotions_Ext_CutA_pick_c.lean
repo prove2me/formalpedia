@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_00.Thm_Formalism_MainNotions_Ext_CutA_pick_c
 -- name    : Formalism.MainNotions.Ext.CutA.pick_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:28.013383+00:00
 -- url     : https://prove2.me/theorems/f80000f4-974d-5c53-8b3e-a2816acedf2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_12.Thm_GlobalTheory_T_shuffle_cup1_formula_positive_degree
 -- name    : GlobalTheory.T.shuffle_cup1_formula_positive_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:34.934149+00:00
 -- url     : https://prove2.me/theorems/4012c74d-8403-59f0-84b7-2deda77aea83

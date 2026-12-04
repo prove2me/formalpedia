@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0e.Thm_GlobalTheory_ResW_IrrInfChar_main
 -- name    : GlobalTheory.ResW.IrrInfChar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:17:55.593177+00:00
 -- url     : https://prove2.me/theorems/0f0e0d1e-55d3-5401-82c2-fbc899fdbc80

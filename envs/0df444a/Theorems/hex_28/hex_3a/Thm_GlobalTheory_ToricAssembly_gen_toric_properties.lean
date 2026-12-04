@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3a.Thm_GlobalTheory_ToricAssembly_gen_toric_properties
 -- name    : GlobalTheory.ToricAssembly.gen_toric_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:43.923737+00:00
 -- url     : https://prove2.me/theorems/283a9882-d5f0-59b5-9cdb-52f44f1f2598

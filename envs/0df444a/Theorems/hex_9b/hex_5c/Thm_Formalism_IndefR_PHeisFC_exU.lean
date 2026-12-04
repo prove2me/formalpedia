@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5c.Thm_Formalism_IndefR_PHeisFC_exU
 -- name    : Formalism.IndefR.PHeisFC.exU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:20.609257+00:00
 -- url     : https://prove2.me/theorems/9b5c7776-38c3-5c6a-b147-03414efd39c6

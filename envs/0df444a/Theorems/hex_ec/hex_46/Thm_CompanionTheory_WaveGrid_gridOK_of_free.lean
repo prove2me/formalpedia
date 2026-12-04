@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_46.Thm_CompanionTheory_WaveGrid_gridOK_of_free
 -- name    : CompanionTheory.WaveGrid.gridOK_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:07:47.469505+00:00
 -- url     : https://prove2.me/theorems/ec460e16-a1cc-5596-8209-1174da6de3d5

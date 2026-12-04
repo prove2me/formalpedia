@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_51.Thm_GlobalTheory_Cyc_ExpBound_q_mem
 -- name    : GlobalTheory.Cyc.ExpBound.q_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:46:23.194153+00:00
 -- url     : https://prove2.me/theorems/fb519965-b0bb-5a66-ba28-f696f1abb72e

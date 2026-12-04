@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_02.Thm_GlobalTheory_HWL_MatDecompl_exists_of_mem_modSub
 -- name    : GlobalTheory.HWL.MatDecompl.exists_of_mem_modSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:27.832838+00:00
 -- url     : https://prove2.me/theorems/74025086-0fb7-54a8-8528-ffcb8665b083

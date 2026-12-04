@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fc.Thm_IntMul_Kappa_uniform_multiplier_sequence
 -- name    : IntMul.Kappa.uniform_multiplier_sequence
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-11-30T23:14:54.336419+00:00
 -- url     : https://prove2.me/theorems/cdfc8a52-fd5a-5352-9014-22821e7eb9b1

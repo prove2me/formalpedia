@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_79.Thm_GlobalTheory_IntTerm_Transp_defLat_eq
 -- name    : GlobalTheory.IntTerm.Transp.defLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:22:14.620608+00:00
 -- url     : https://prove2.me/theorems/9b79569c-e9b9-534a-86e6-101f6f91b3f8

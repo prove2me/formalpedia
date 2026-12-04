@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2f.Thm_Formalism_FourierDecayAlt_P_CutMP_jDACapTodaV_of_parts
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jDACapTodaV_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:11.596987+00:00
 -- url     : https://prove2.me/theorems/d12fbea6-5d7b-522c-9ad8-b908cd7365bb

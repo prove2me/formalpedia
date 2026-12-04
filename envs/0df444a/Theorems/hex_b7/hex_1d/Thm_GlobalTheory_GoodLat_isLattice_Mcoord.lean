@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_1d.Thm_GlobalTheory_GoodLat_isLattice_Mcoord
 -- name    : GlobalTheory.GoodLat.isLattice_Mcoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:38.525871+00:00
 -- url     : https://prove2.me/theorems/b71dcce2-33b7-541d-bf06-0540370317fa

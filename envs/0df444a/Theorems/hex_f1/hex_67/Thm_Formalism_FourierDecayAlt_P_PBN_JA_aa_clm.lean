@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_67.Thm_Formalism_FourierDecayAlt_P_PBN_JA_aa_clm
 -- name    : Formalism.FourierDecayAlt.P.PBN.JA.aa_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:28.323238+00:00
 -- url     : https://prove2.me/theorems/f167ac63-e8ee-560e-89f5-a3ef95cd6712

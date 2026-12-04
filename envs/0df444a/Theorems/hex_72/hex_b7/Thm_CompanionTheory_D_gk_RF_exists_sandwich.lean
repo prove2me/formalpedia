@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b7.Thm_CompanionTheory_D_gk_RF_exists_sandwich
 -- name    : CompanionTheory.D.gk.RF.exists_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:48.271188+00:00
 -- url     : https://prove2.me/theorems/72b7ffbd-c0f2-5b37-9db2-072d5d24a382

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_23.Thm_PositivityTheory_ThKG_isHecke_div
 -- name    : PositivityTheory.ThKG.isHecke_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:59.102338+00:00
 -- url     : https://prove2.me/theorems/3923e1d9-5951-5c06-bd97-95cb3128acee

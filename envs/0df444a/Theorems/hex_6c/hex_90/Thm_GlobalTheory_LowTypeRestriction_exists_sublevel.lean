@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_90.Thm_GlobalTheory_LowTypeRestriction_exists_sublevel
 -- name    : GlobalTheory.LowTypeRestriction.exists_sublevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:01.122143+00:00
 -- url     : https://prove2.me/theorems/6c909ec2-1a6d-5379-aa9a-cb74195d9a72

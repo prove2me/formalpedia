@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8d.Thm_GlobalTheory_TwistIndex_Reads_lix_le
 -- name    : GlobalTheory.TwistIndex.Reads.lix_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:16:10.47183+00:00
 -- url     : https://prove2.me/theorems/5e8da1d4-b8d3-53ae-9c5e-09215f4df5de

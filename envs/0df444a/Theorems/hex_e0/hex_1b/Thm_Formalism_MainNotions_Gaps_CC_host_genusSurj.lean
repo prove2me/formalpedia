@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1b.Thm_Formalism_MainNotions_Gaps_CC_host_genusSurj
 -- name    : Formalism.MainNotions.Gaps.CC.host_genusSurj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:37.760912+00:00
 -- url     : https://prove2.me/theorems/e01b59fb-4f4b-53bb-bbb8-ad387cc4d6ac

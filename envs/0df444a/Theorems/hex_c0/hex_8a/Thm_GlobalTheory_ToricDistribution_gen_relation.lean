@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8a.Thm_GlobalTheory_ToricDistribution_gen_relation
 -- name    : GlobalTheory.ToricDistribution.gen_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:23:21.563509+00:00
 -- url     : https://prove2.me/theorems/c08ab45c-b7fe-5403-a5c1-19511bd61869

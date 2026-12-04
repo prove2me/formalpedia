@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_37.Thm_GlobalTheory_RowPar_hasSat_twist
 -- name    : GlobalTheory.RowPar.hasSat_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:38.616165+00:00
 -- url     : https://prove2.me/theorems/433782eb-0fa8-51e7-bda9-6d3cd2875100

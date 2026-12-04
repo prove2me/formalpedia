@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b6.Thm_GlobalTheory_FunObj_num_cloud
 -- name    : GlobalTheory.FunObj.num_cloud
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:04:48.917598+00:00
 -- url     : https://prove2.me/theorems/69b6104d-2093-53af-85aa-e9f639fbcf2a

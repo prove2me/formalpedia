@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_56.Thm_GlobalTheory_TermSize_coef_zero_of_famOf
 -- name    : GlobalTheory.TermSize.coef_zero_of_famOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:04.882414+00:00
 -- url     : https://prove2.me/theorems/c5568ee2-b1bd-5c33-8954-987483c3575f

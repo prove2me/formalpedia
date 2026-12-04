@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4c.Thm_GlobalTheory_SplitHecke_Stab_isInt_mulVec
 -- name    : GlobalTheory.SplitHecke.Stab.isInt_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:38.854228+00:00
 -- url     : https://prove2.me/theorems/de4c2fab-5b49-540e-9b4d-8507f4202003

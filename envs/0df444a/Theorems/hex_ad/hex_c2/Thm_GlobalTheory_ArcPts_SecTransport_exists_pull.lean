@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c2.Thm_GlobalTheory_ArcPts_SecTransport_exists_pull
 -- name    : GlobalTheory.ArcPts.SecTransport.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:14:36.995907+00:00
 -- url     : https://prove2.me/theorems/adc26d7e-db4a-55fe-b792-3de5441b7dd5

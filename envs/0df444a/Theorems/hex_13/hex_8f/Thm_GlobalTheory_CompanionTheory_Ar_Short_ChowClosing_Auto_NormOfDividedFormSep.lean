@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8f.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_Auto_NormOfDividedFormSep
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.Auto.NormOfDividedFormSep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:41:23.282627+00:00
 -- url     : https://prove2.me/theorems/138fdb8f-1889-5924-ba5e-7e1beacbe22b

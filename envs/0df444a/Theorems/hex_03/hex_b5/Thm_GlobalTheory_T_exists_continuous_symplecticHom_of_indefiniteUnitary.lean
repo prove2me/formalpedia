@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b5.Thm_GlobalTheory_T_exists_continuous_symplecticHom_of_indefiniteUnitary
 -- name    : GlobalTheory.T.exists_continuous_symplecticHom_of_indefiniteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:22:05.369422+00:00
 -- url     : https://prove2.me/theorems/03b5b28b-8778-5dbc-bb2b-c9bc62d85c10

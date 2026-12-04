@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_42.Thm_Formalism_L2_SG_Pf_ScalarFramePf_h_sub_left
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.h_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:20:22.002465+00:00
 -- url     : https://prove2.me/theorems/044240ec-f845-5ea2-91aa-ef6e569c8c53

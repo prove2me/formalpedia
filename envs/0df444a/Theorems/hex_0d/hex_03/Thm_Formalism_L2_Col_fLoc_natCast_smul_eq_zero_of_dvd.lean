@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_03.Thm_Formalism_L2_Col_fLoc_natCast_smul_eq_zero_of_dvd
 -- name    : Formalism.L2.Col.fLoc_natCast_smul_eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:13.506287+00:00
 -- url     : https://prove2.me/theorems/0d03d42b-a68a-5789-96ee-44612c64c7d9

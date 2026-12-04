@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_de.Thm_Formalism_L2_SG_Pf_ScalarFramePf_betaP_iso
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.betaP_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:31:03.332608+00:00
 -- url     : https://prove2.me/theorems/97de4db7-3ddf-5f46-b4be-78b2ed5417d5

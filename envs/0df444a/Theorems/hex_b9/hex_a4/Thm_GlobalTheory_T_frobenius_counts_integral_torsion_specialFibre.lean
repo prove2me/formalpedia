@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a4.Thm_GlobalTheory_T_frobenius_counts_integral_torsion_specialFibre
 -- name    : GlobalTheory.T.frobenius_counts_integral_torsion_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:58.8233+00:00
 -- url     : https://prove2.me/theorems/b9a40a67-ca7f-5717-9ba6-61e3244b3920

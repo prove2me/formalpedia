@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_08.Thm_PositivityTheory_RL_Fock_iota_update
 -- name    : PositivityTheory.RL.Fock.iota_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:53.038157+00:00
 -- url     : https://prove2.me/theorems/81083c27-9964-5f84-b752-2e18a4bdf3a4

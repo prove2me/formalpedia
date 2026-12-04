@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_14.Thm_GlobalTheory_ZH_TestFib_image_special_fibre_iff
 -- name    : GlobalTheory.ZH.TestFib.image_special_fibre_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:42:57.510611+00:00
 -- url     : https://prove2.me/theorems/15144b81-eb13-55e2-b05a-ced9f8d87d41

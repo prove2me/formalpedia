@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_87.Thm_GlobalTheory_DownLift_GenFinite_LiftOp_parLev_one
 -- name    : GlobalTheory.DownLift.GenFinite.LiftOp.parLev_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:32.259158+00:00
 -- url     : https://prove2.me/theorems/01879663-5fe1-5f46-b7e6-bb6d0fcd7216

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_35.Thm_GlobalTheory_VecInv_TwoBlockDet_firstDiagBlock_full_rank_eq_self
 -- name    : GlobalTheory.VecInv.TwoBlockDet.firstDiagBlock_full_rank_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:11.403252+00:00
 -- url     : https://prove2.me/theorems/ac35c4a2-6ab3-5c6a-ab93-68078d8d2b8a

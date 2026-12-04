@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_71.Thm_Formalism_L2_SG_Pf_BDat_jSqG_bdOf
 -- name    : Formalism.L2.SG.Pf.BDat.jSqG_bdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:30.619261+00:00
 -- url     : https://prove2.me/theorems/5d712dde-32e1-5b09-a14f-d90548efa65f

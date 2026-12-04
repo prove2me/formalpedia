@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7d.Thm_GlobalTheory_T_fundamental_set_to_fundamental_domain
 -- name    : GlobalTheory.T.fundamental_set_to_fundamental_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:26:09.435357+00:00
 -- url     : https://prove2.me/theorems/db7d0c0e-4c9a-5dc7-afe3-83e5d83bc687

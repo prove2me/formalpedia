@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0a.Thm_GlobalTheory_RatioVal_main
 -- name    : GlobalTheory.RatioVal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:45:33.811337+00:00
 -- url     : https://prove2.me/theorems/660a5ea0-408b-5508-a81f-eaf3117a0c27

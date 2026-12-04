@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_21.Thm_GlobalTheory_HeckeValues_fiberComplexPoint_mem_thetaTraceIsoChart_of_comp
 -- name    : GlobalTheory.HeckeValues.fiberComplexPoint_mem_thetaTraceIsoChart_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:23.546921+00:00
 -- url     : https://prove2.me/theorems/16213e3f-f6e4-5bcc-8ce8-e7c6efaef75c

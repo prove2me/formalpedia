@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7a.Thm_PositivityTheory_ThKEst_theta_sum
 -- name    : PositivityTheory.ThKEst.theta_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:45.109337+00:00
 -- url     : https://prove2.me/theorems/6b7a45e5-6d8b-5a30-a0ca-3054b3b09e32

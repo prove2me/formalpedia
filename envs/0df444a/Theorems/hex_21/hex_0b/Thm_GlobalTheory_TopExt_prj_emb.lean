@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0b.Thm_GlobalTheory_TopExt_prj_emb
 -- name    : GlobalTheory.TopExt.prj_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:54:56.055207+00:00
 -- url     : https://prove2.me/theorems/210b55f6-b645-5191-9eae-f7d21501b7c8

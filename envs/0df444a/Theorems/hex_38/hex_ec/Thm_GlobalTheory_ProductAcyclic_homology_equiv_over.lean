@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ec.Thm_GlobalTheory_ProductAcyclic_homology_equiv_over
 -- name    : GlobalTheory.ProductAcyclic.homology_equiv_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:32.370799+00:00
 -- url     : https://prove2.me/theorems/38ec3082-142f-596b-9174-d03853e375dc

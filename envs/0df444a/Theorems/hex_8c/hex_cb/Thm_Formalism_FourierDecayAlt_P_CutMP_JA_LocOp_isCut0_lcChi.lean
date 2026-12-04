@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cb.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LocOp_isCut0_lcChi
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LocOp.isCut0_lcChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:20.679473+00:00
 -- url     : https://prove2.me/theorems/8ccbf39f-efd5-5449-84a2-a4a6751fd1cb

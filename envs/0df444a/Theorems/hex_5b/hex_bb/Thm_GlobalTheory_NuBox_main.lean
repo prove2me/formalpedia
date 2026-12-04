@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bb.Thm_GlobalTheory_NuBox_main
 -- name    : GlobalTheory.NuBox.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:42:33.956447+00:00
 -- url     : https://prove2.me/theorems/5bbba9ea-6d5b-512b-abf1-38d8f22574d5

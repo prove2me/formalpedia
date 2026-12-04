@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f6.Thm_GlobalTheory_ModelSum_hasModel_sup
 -- name    : GlobalTheory.ModelSum.hasModel_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:27.827843+00:00
 -- url     : https://prove2.me/theorems/b9f6819c-6d2c-55b0-95db-2305653deafd

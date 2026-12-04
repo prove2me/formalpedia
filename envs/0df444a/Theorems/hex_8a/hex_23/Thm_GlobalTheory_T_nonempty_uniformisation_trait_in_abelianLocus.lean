@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_23.Thm_GlobalTheory_T_nonempty_uniformisation_trait_in_abelianLocus
 -- name    : GlobalTheory.T.nonempty_uniformisation_trait_in_abelianLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:21.452221+00:00
 -- url     : https://prove2.me/theorems/8a2380b2-37dd-533e-9d04-d901ceebc7ec

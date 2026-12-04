@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_da.Thm_GlobalTheory_ExpTan_anVec_bijective
 -- name    : GlobalTheory.ExpTan.anVec_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:27:04.581293+00:00
 -- url     : https://prove2.me/theorems/8dda4d63-646e-5c55-8dce-dae48fa524c5

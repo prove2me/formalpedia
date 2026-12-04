@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_88.Thm_GlobalTheory_CuspRep_CsdUnitary_isUnitary_of_isCsd
 -- name    : GlobalTheory.CuspRep.CsdUnitary.isUnitary_of_isCsd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:28.55232+00:00
 -- url     : https://prove2.me/theorems/28886b29-692b-51d0-8d10-8e385c0b6878

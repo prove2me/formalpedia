@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_aa.Thm_GlobalTheory_Poinc_Tors_ValPair_sumF_smul
 -- name    : GlobalTheory.Poinc.Tors.ValPair.sumF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:38:54.354591+00:00
 -- url     : https://prove2.me/theorems/59aaff7e-6a9a-5f04-94ff-1d392b9f2876

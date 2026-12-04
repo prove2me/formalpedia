@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b7.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxPosIndep_cx_simple_null
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_simple_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:26:28.23081+00:00
 -- url     : https://prove2.me/theorems/87b72edf-8446-56bd-9de7-57c7f7926872

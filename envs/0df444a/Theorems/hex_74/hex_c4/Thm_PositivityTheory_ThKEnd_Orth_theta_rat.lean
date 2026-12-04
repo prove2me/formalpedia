@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c4.Thm_PositivityTheory_ThKEnd_Orth_theta_rat
 -- name    : PositivityTheory.ThKEnd.Orth.theta_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:54:13.956943+00:00
 -- url     : https://prove2.me/theorems/74c44e0e-fbdf-5436-b6bd-bd52cdd36b95

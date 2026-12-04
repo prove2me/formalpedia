@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8d.Thm_Formalism_L2_SG_RealObj_EnergyIntQ_mem_DD
 -- name    : Formalism.L2.SG.RealObj.EnergyIntQ.mem_DD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:17:55.984676+00:00
 -- url     : https://prove2.me/theorems/648d84d1-c810-54be-833d-cb97cc67b547

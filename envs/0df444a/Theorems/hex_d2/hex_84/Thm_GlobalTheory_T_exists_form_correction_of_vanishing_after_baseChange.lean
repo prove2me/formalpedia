@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_84.Thm_GlobalTheory_T_exists_form_correction_of_vanishing_after_baseChange
 -- name    : GlobalTheory.T.exists_form_correction_of_vanishing_after_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:41.663724+00:00
 -- url     : https://prove2.me/theorems/d284e252-5f73-585f-89e2-4193414e9bfd

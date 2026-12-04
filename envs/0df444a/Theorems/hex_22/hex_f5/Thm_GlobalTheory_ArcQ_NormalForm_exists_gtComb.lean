@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f5.Thm_GlobalTheory_ArcQ_NormalForm_exists_gtComb
 -- name    : GlobalTheory.ArcQ.NormalForm.exists_gtComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:10.700841+00:00
 -- url     : https://prove2.me/theorems/22f578f2-06bc-5f51-8d1a-a78793e9d223

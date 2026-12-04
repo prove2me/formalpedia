@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e2.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curv_polyIn_sub
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curv_polyIn_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:58.461829+00:00
 -- url     : https://prove2.me/theorems/fae2390d-e010-5ec1-ac64-fd00e053771c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_30.Thm_GlobalTheory_CompanionTheory_Ar_HodgeMetric_valAt_sum_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.HodgeMetric.valAt_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:44.335853+00:00
 -- url     : https://prove2.me/theorems/bd30cfa7-fa7f-56e2-a253-54c2921679e2

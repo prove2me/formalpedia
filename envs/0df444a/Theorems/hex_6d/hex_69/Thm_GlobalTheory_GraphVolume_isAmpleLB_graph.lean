@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_69.Thm_GlobalTheory_GraphVolume_isAmpleLB_graph
 -- name    : GlobalTheory.GraphVolume.isAmpleLB_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:52:29.022951+00:00
 -- url     : https://prove2.me/theorems/6d69398b-b2df-5cbe-9f07-597261e41749

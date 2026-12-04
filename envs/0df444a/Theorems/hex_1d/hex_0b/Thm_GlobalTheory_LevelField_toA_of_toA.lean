@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0b.Thm_GlobalTheory_LevelField_toA_of_toA
 -- name    : GlobalTheory.LevelField.toA_of_toA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:45:47.142374+00:00
 -- url     : https://prove2.me/theorems/1d0b713c-f66a-5b96-9c44-5eb60db20444

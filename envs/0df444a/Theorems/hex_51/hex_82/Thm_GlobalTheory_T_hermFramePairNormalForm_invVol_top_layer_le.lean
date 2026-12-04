@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_82.Thm_GlobalTheory_T_hermFramePairNormalForm_invVol_top_layer_le
 -- name    : GlobalTheory.T.hermFramePairNormalForm_invVol_top_layer_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:38:48.634278+00:00
 -- url     : https://prove2.me/theorems/51824725-f7a3-56c2-a74d-766c693bb10c

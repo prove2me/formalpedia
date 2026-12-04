@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8c.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_resG_orth
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.resG_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:47:34.849178+00:00
 -- url     : https://prove2.me/theorems/0f8c5d00-030e-5927-801f-b3a674f6f9ae

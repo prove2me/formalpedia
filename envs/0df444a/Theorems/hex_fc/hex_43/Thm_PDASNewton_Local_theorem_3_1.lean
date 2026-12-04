@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_43.Thm_PDASNewton_Local_theorem_3_1
 -- name    : PDASNewton.Local.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:18.806935+00:00
 -- url     : https://prove2.me/theorems/fc43cbcb-d6a4-487c-9543-5bd914ccc640

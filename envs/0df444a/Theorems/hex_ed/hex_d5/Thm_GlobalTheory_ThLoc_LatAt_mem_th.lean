@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d5.Thm_GlobalTheory_ThLoc_LatAt_mem_th
 -- name    : GlobalTheory.ThLoc.LatAt.mem_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:00.411924+00:00
 -- url     : https://prove2.me/theorems/edd5cae6-1efe-5112-8dd6-9d51cfbdf910

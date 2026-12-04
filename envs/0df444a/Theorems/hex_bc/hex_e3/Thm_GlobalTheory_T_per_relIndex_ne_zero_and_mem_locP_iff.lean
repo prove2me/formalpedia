@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e3.Thm_GlobalTheory_T_per_relIndex_ne_zero_and_mem_locP_iff
 -- name    : GlobalTheory.T.per_relIndex_ne_zero_and_mem_locP_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:21:36.253087+00:00
 -- url     : https://prove2.me/theorems/bce34c34-26a9-51a4-8a03-eeb0edcc7bba

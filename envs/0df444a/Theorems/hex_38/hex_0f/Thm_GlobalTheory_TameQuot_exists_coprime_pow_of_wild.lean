@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0f.Thm_GlobalTheory_TameQuot_exists_coprime_pow_of_wild
 -- name    : GlobalTheory.TameQuot.exists_coprime_pow_of_wild
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:17.189426+00:00
 -- url     : https://prove2.me/theorems/380fa667-f4eb-5ead-9a70-39abe038dede

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_03.Thm_MemoryRegret_lemma_3_2_likelihood_ratio
 -- name    : MemoryRegret.lemma_3_2_likelihood_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T05:39:21.357382+00:00
 -- url     : https://prove2.me/theorems/51033e1a-c27f-4a7f-bf75-2b89711f8a85

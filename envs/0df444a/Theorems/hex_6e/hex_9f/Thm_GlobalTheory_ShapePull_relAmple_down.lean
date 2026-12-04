@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9f.Thm_GlobalTheory_ShapePull_relAmple_down
 -- name    : GlobalTheory.ShapePull.relAmple_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:25.029463+00:00
 -- url     : https://prove2.me/theorems/6e9f4206-a6f1-55dc-b1c7-3738c573ce91

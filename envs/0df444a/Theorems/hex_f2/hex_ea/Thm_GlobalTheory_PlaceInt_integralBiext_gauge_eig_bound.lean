@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ea.Thm_GlobalTheory_PlaceInt_integralBiext_gauge_eig_bound
 -- name    : GlobalTheory.PlaceInt.integralBiext_gauge_eig_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:14:35.09196+00:00
 -- url     : https://prove2.me/theorems/f2ea72ba-19e9-5ba4-9309-871f2075c505

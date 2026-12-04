@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d5.Thm_GlobalTheory_RawLift_Model_trivAt_one
 -- name    : GlobalTheory.RawLift.Model.trivAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:13:33.057272+00:00
 -- url     : https://prove2.me/theorems/4dd56b79-d601-54cd-881b-33cc8b1423e7

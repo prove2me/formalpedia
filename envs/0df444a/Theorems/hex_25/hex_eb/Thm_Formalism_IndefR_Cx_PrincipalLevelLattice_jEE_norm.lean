@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_eb.Thm_Formalism_IndefR_Cx_PrincipalLevelLattice_jEE_norm
 -- name    : Formalism.IndefR.Cx.PrincipalLevelLattice.jEE_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:33:14.266901+00:00
 -- url     : https://prove2.me/theorems/25ebb06b-06e5-5fa8-8d45-6b19da67a074

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_26.Thm_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_stdS_blk
 -- name    : Formalism.FourierDecayAlt.P.LiftDegreeLemmas.stdS_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:39.687894+00:00
 -- url     : https://prove2.me/theorems/442609d5-2f47-5782-bd47-70a8151f233a

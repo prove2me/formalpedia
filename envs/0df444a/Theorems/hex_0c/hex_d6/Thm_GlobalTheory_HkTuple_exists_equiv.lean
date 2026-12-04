@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d6.Thm_GlobalTheory_HkTuple_exists_equiv
 -- name    : GlobalTheory.HkTuple.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:00.98098+00:00
 -- url     : https://prove2.me/theorems/0cd6e7a1-eab2-582a-8d8e-2cd4d84fbb70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_bf.Thm_GlobalTheory_CompanionTheory_SW_GoodMass_mass_fibre_good
 -- name    : GlobalTheory.CompanionTheory.SW.GoodMass.mass_fibre_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:12:02.290133+00:00
 -- url     : https://prove2.me/theorems/c7bf918b-3bc4-54db-8386-02bfd6e08e66

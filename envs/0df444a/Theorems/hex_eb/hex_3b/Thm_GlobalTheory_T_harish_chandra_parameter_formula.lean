@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3b.Thm_GlobalTheory_T_harish_chandra_parameter_formula
 -- name    : GlobalTheory.T.harish_chandra_parameter_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:41.090346+00:00
 -- url     : https://prove2.me/theorems/eb3b89cf-e35f-5448-910a-7bb3f45ee0f1

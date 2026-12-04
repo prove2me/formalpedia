@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.Computability.MultitapeWeakETH.NativeGrid.descriptor_replay
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-03T20:03:16.958321+00:00
 -- url     : https://prove2.me/submissions/0ef7fcb8-7915-4c55-acab-1b882ac357e1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.Algebra.Basic
 import Mathlib.Algebra.Algebra.Rat

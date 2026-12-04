@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_bc.Thm_GlobalTheory_PhiRootVal_addChar_root
 -- name    : GlobalTheory.PhiRootVal.addChar_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:29:55.667078+00:00
 -- url     : https://prove2.me/theorems/76bc0579-566e-5a0e-a426-e57d2bd4d42c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d4.Thm_LeJEPA_isotropic_gaussian_optimal
 -- name    : LeJEPA.isotropic_gaussian_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-23T11:43:58.070736+00:00
 -- url     : https://prove2.me/theorems/dcd49524-9ee5-41af-b3d4-1b7037b1edea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f3.Thm_GlobalTheory_CharVal_partBChi
 -- name    : GlobalTheory.CharVal.partBChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:28.113856+00:00
 -- url     : https://prove2.me/theorems/dbf3ecea-2b83-5963-b44f-d6da47e73aa5

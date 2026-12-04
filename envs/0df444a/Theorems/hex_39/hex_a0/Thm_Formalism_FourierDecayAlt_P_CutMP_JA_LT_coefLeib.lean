@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_coefLeib
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.coefLeib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:29.744004+00:00
 -- url     : https://prove2.me/theorems/39a0e3c7-c688-599a-a428-2ab0915c00e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a6.Thm_GlobalTheory_ToricTransport_condQ_ne_bot
 -- name    : GlobalTheory.ToricTransport.condQ_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:22.073161+00:00
 -- url     : https://prove2.me/theorems/6da6b174-43f9-5936-833d-5af5f124aefc

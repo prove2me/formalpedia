@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c0.Thm_GlobalTheory_UT_MixedConv_level
 -- name    : GlobalTheory.UT.MixedConv.level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:10:15.127822+00:00
 -- url     : https://prove2.me/theorems/5cc0d9d4-70e8-570e-a749-a8f34e52fb83

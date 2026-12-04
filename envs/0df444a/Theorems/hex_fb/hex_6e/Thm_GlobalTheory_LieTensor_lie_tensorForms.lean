@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6e.Thm_GlobalTheory_LieTensor_lie_tensorForms
 -- name    : GlobalTheory.LieTensor.lie_tensorForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:21:59.786516+00:00
 -- url     : https://prove2.me/theorems/fb6ee4bf-4a87-5f62-aedb-aca14683e1ae

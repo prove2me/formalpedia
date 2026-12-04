@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8d.Thm_GlobalTheory_ThetaTrace_isThetaTrace_mulT
 -- name    : GlobalTheory.ThetaTrace.isThetaTrace_mulT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:04.76455+00:00
 -- url     : https://prove2.me/theorems/f28de39b-4d43-55aa-a3e5-af426be36c73

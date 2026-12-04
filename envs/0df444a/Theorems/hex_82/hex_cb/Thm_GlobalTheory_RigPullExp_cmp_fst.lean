@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cb.Thm_GlobalTheory_RigPullExp_cmp_fst
 -- name    : GlobalTheory.RigPullExp.cmp_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:14.112914+00:00
 -- url     : https://prove2.me/theorems/82cb664e-07f8-586e-8eca-6467da6fd3bd

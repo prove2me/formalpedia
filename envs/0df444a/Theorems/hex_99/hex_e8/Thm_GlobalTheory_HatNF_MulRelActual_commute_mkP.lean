@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e8.Thm_GlobalTheory_HatNF_MulRelActual_commute_mkP
 -- name    : GlobalTheory.HatNF.MulRelActual.commute_mkP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:15:19.896422+00:00
 -- url     : https://prove2.me/theorems/99e8e6de-c68e-5f92-be19-f366eb790ddc

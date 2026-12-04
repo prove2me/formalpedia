@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d8.Thm_GlobalTheory_SmallJumpExample_card_small
 -- name    : GlobalTheory.SmallJumpExample.card_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:47.768247+00:00
 -- url     : https://prove2.me/theorems/e2d8fbdd-6477-52d6-b8f3-382f775e2a0a

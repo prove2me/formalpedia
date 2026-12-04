@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ce.Thm_GlobalTheory_Hk3_ResWitt_redL_sum
 -- name    : GlobalTheory.Hk3.ResWitt.redL_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:20.506198+00:00
 -- url     : https://prove2.me/theorems/95ce5bd0-aa71-58ef-be2e-ff78b3c4183f

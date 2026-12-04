@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_38.Thm_Gp91_GlobalTheory_TauChoice_exists_tau
 -- name    : Gp91.GlobalTheory.TauChoice.exists_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:22.840012+00:00
 -- url     : https://prove2.me/theorems/5d38553d-ab5f-5617-8d64-4cd7e7f697f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_3d.Thm_GlobalTheory_ZM_FamilyScheme_fibre_of_unit
 -- name    : GlobalTheory.ZM.FamilyScheme.fibre_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:13.545313+00:00
 -- url     : https://prove2.me/theorems/023d50a8-a885-597b-a34c-1adfac064c38

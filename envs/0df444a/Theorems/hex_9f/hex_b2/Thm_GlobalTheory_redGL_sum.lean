@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b2.Thm_GlobalTheory_redGL_sum
 -- name    : GlobalTheory.redGL_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:58.110241+00:00
 -- url     : https://prove2.me/theorems/9fb25b13-eb44-5e58-977c-0b2e029039c3

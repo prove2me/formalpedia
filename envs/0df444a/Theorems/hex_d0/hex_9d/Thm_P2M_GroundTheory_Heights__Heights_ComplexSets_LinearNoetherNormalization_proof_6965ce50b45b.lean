@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9d.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_LinearNoetherNormalization_proof_6965ce50b45b
 -- name    : P2M_GroundTheory_Heights__Heights_ComplexSets_LinearNoetherNormalization_proof_6965ce50b45b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:35:48.873491+00:00
 -- url     : https://prove2.me/theorems/d09d23f8-68b0-59f2-b60c-473ad24dae93

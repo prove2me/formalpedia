@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d9.Thm_GlobalTheory_GaussSeriesVacuum_chiLat_add_real
 -- name    : GlobalTheory.GaussSeriesVacuum.chiLat_add_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:57.647631+00:00
 -- url     : https://prove2.me/theorems/07d99969-3437-5d76-9f30-2f42882d4ae7

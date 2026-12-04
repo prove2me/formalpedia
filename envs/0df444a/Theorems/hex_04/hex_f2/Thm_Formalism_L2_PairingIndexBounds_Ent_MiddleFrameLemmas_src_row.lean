@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f2.Thm_Formalism_L2_PairingIndexBounds_Ent_MiddleFrameLemmas_src_row
 -- name    : Formalism.L2.PairingIndexBounds.Ent.MiddleFrameLemmas.src_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:37:46.920169+00:00
 -- url     : https://prove2.me/theorems/04f2edde-ef21-5ca1-926a-64bbeb89be4e

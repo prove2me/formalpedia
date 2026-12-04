@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_35.Thm_Formalism_L2_SG_Pf_LocalPositivity_pp_pos_ord
 -- name    : Formalism.L2.SG.Pf.LocalPositivity.pp_pos_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:34.462259+00:00
 -- url     : https://prove2.me/theorems/5435a51e-9332-5aeb-ad4d-fc8bf0997877

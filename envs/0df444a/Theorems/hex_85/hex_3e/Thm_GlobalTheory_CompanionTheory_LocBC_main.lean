@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3e.Thm_GlobalTheory_CompanionTheory_LocBC_main
 -- name    : GlobalTheory.CompanionTheory.LocBC.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:19:25.1547+00:00
 -- url     : https://prove2.me/theorems/853ef578-2d25-547d-9e59-f0b20124ae3a

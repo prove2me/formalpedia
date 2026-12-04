@@ -14480,8 +14480,8 @@
 {"parent": "BirkhoffGlobalSection.convex_regularization_model_low_energy_tail", "child": "BirkhoffGlobalSection.positive_tangential_hessian_low_energy_tail", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.convex_regularization_model_low_energy_tail", "child": "BirkhoffGlobalSection.star_shaped_level_set_convex", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.convex_regularization_model_low_energy_tail", "child": "BirkhoffGlobalSection_ConvexRegularizationModel", "via": ["solution", "statement"]}
-{"parent": "BirkhoffGlobalSection.critical_estimate_hessian_pos", "child": "BirkhoffGlobalSection_EHCriticalConvexity", "via": ["statement"]}
-{"parent": "BirkhoffGlobalSection.critical_estimate_hessian_pos", "child": "BirkhoffGlobalSection_RegularizationModel", "via": ["statement"]}
+{"parent": "BirkhoffGlobalSection.critical_estimate_hessian_pos", "child": "BirkhoffGlobalSection_EHCriticalConvexity", "via": ["solution", "statement"]}
+{"parent": "BirkhoffGlobalSection.critical_estimate_hessian_pos", "child": "BirkhoffGlobalSection_RegularizationModel", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.critical_estimate_radial_pos", "child": "BirkhoffGlobalSection_EHCriticalConvexity", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.critical_estimate_radial_pos", "child": "BirkhoffGlobalSection_RegularizationModel", "via": ["statement"]}
 {"parent": "BirkhoffGlobalSection.critical_reference_model_exists", "child": "BirkhoffGlobalSection_EHCriticalConvexity", "via": ["solution", "statement"]}
@@ -14587,7 +14587,7 @@
 {"parent": "BirkhoffGlobalSection.elliptic_disk_page_of_dynamical_convexity", "child": "BirkhoffGlobalSection_DynamicalConvexity", "via": ["statement"]}
 {"parent": "BirkhoffGlobalSection.elliptic_disk_page_of_dynamical_convexity", "child": "BirkhoffGlobalSection_EllipticRationalDisk", "via": ["statement"]}
 {"parent": "BirkhoffGlobalSection.elliptic_disk_page_of_dynamical_convexity", "child": "BirkhoffGlobalSection_TransverseHopf", "via": ["statement"]}
-{"parent": "BirkhoffGlobalSection.equivariant_contactomorphism_smooth_isotopy", "child": "BirkhoffGlobalSection_SphereContact", "via": ["statement"]}
+{"parent": "BirkhoffGlobalSection.equivariant_contactomorphism_smooth_isotopy", "child": "BirkhoffGlobalSection_SphereContact", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.equivariant_diffeomorphism_smooth_isotopy", "child": "BirkhoffGlobalSection_SphereContact", "via": ["statement"]}
 {"parent": "BirkhoffGlobalSection.equivariant_diffeomorphism_smooth_isotopy", "child": "BirkhoffGlobalSection_SphereDiffeoIsotopy", "via": ["statement"]}
 {"parent": "BirkhoffGlobalSection.equivariant_sphere_contact_group_connected", "child": "BirkhoffGlobalSection.equivariant_contactomorphism_smooth_isotopy", "via": ["solution"]}
@@ -21468,9 +21468,6 @@
 {"parent": "BlottoFPTAS.Main.lemma_5_4", "child": "BlottoFPTAS_Main_Thresholds", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_5", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_5", "child": "BlottoFPTAS_Main_Params", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.lemma_5_6", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.lemma_5_6", "child": "BlottoFPTAS_Main_LearnIO", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.lemma_5_6", "child": "BlottoFPTAS_Main_Params", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_8", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_8", "child": "BlottoFPTAS_Main_Reduction", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_9", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
@@ -21479,7 +21476,6 @@
 {"parent": "BlottoFPTAS.Main.lemma_E_2", "child": "BlottoFPTAS_Main_Anchors", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lotto_equilibrium", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.lotto_equilibrium", "child": "BlottoFPTAS_Main_Lotto", "via": ["solution", "statement"]}
-{"parent": "BlottoFPTAS.Main.theorem_5_1", "child": "BlottoFPTAS_Main_Inputs", "via": ["statement"]}
 {"parent": "BlottoFPTAS_Main_Anchors", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
 {"parent": "BlottoFPTAS_Main_Anchors", "child": "BlottoFPTAS_Main_Params", "via": ["statement"]}
 {"parent": "BlottoFPTAS_Main_BitRAM", "child": "BlottoFPTAS_Main_Sizes", "via": ["statement"]}
@@ -63918,13 +63914,13 @@
 {"parent": "BreakingSample.Conservative.eq_57", "child": "BreakingSample_Perturbed_Absorbing", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Conservative.eq_57", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Conservative.eq_57", "child": "BreakingSample_Perturbed_Sampling", "via": ["solution", "statement"]}
-{"parent": "BreakingSample.Conservative.eq_88", "child": "BreakingSample_Perturbed_Absorbing", "via": ["statement"]}
-{"parent": "BreakingSample.Conservative.eq_88", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
+{"parent": "BreakingSample.Conservative.eq_88", "child": "BreakingSample_Perturbed_Absorbing", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Conservative.eq_88", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Conservative.lemma_1", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Conservative.lemma_1", "child": "BreakingSample_Perturbed_Sampling", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Conservative.lemma_2", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
-{"parent": "BreakingSample.Conservative.lemma_3", "child": "BreakingSample_Perturbed_Absorbing", "via": ["statement"]}
-{"parent": "BreakingSample.Conservative.lemma_3", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
+{"parent": "BreakingSample.Conservative.lemma_3", "child": "BreakingSample_Perturbed_Absorbing", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Conservative.lemma_3", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Conservative.lemma_7", "child": "BreakingSample_Conservative_Rule", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Conservative.lemma_7", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Conservative.lemma_7", "child": "FoundationsML.ReinforcementLearning.bellman_equations", "via": ["solution"]}
@@ -63941,27 +63937,27 @@
 {"parent": "BreakingSample.FiniteHorizon.eq_68", "child": "BreakingSample_FiniteHorizon_Model", "via": ["statement"]}
 {"parent": "BreakingSample.FiniteHorizon.eq_68", "child": "BreakingSample_FiniteHorizon_Sampling", "via": ["statement"]}
 {"parent": "BreakingSample.FiniteHorizon.eq_68", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "BreakingSample.FiniteHorizon.lemma_12", "child": "BreakingSample_FiniteHorizon_Model", "via": ["statement"]}
-{"parent": "BreakingSample.FiniteHorizon.lemma_12", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "BreakingSample.FiniteHorizon.lemma_9", "child": "BreakingSample_FiniteHorizon_Model", "via": ["statement"]}
-{"parent": "BreakingSample.FiniteHorizon.lemma_9", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
+{"parent": "BreakingSample.FiniteHorizon.lemma_12", "child": "BreakingSample_FiniteHorizon_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.FiniteHorizon.lemma_12", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.FiniteHorizon.lemma_9", "child": "BreakingSample_FiniteHorizon_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.FiniteHorizon.lemma_9", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.FiniteHorizon.sec7_3_bullet_2", "child": "BreakingSample_FiniteHorizon_Model", "via": ["statement"]}
 {"parent": "BreakingSample.FiniteHorizon.sec7_3_bullet_2", "child": "BreakingSample_FiniteHorizon_Sampling", "via": ["statement"]}
 {"parent": "BreakingSample.FiniteHorizon.sec7_3_bullet_2", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
 {"parent": "BreakingSample.FiniteHorizon.theorem_4", "child": "BreakingSample_FiniteHorizon_Model", "via": ["statement"]}
 {"parent": "BreakingSample.FiniteHorizon.theorem_4", "child": "BreakingSample_FiniteHorizon_Sampling", "via": ["statement"]}
 {"parent": "BreakingSample.FiniteHorizon.theorem_4", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.eq_88", "child": "BreakingSample_Perturbed_Absorbing", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.eq_88", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.eq_88", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
+{"parent": "BreakingSample.Perturbed.eq_88", "child": "BreakingSample_Perturbed_Absorbing", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Perturbed.eq_88", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Perturbed.eq_88", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Perturbed.lemma_1", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
 {"parent": "BreakingSample.Perturbed.lemma_1", "child": "BreakingSample_Perturbed_Sampling", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.lemma_2", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.lemma_2", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.lemma_3", "child": "BreakingSample_Perturbed_Absorbing", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.lemma_3", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.lemma_4", "child": "BreakingSample_Perturbed_Absorbing", "via": ["statement"]}
-{"parent": "BreakingSample.Perturbed.lemma_4", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
+{"parent": "BreakingSample.Perturbed.lemma_2", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Perturbed.lemma_2", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Perturbed.lemma_3", "child": "BreakingSample_Perturbed_Absorbing", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Perturbed.lemma_3", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Perturbed.lemma_4", "child": "BreakingSample_Perturbed_Absorbing", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.Perturbed.lemma_4", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Perturbed.lemma_5", "child": "BreakingSample_Perturbed_Absorbing", "via": ["statement"]}
 {"parent": "BreakingSample.Perturbed.lemma_5", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
 {"parent": "BreakingSample.Perturbed.lemma_5", "child": "BreakingSample_Perturbed_Sampling", "via": ["statement"]}
@@ -63971,22 +63967,22 @@
 {"parent": "BreakingSample.Perturbed.reward_stability", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.Perturbed.theorem_1", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
 {"parent": "BreakingSample.Perturbed.theorem_1", "child": "BreakingSample_Perturbed_Sampling", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.eq_27", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.eq_27", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.eq_70", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.eq_70", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.eq_80", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.eq_80", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
+{"parent": "BreakingSample.PolicyEval.eq_27", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.PolicyEval.eq_27", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.PolicyEval.eq_70", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.PolicyEval.eq_70", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.PolicyEval.eq_80", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.PolicyEval.eq_80", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.PolicyEval.eq_82", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
 {"parent": "BreakingSample.PolicyEval.eq_82", "child": "BreakingSample_Perturbed_Sampling", "via": ["statement"]}
 {"parent": "BreakingSample.PolicyEval.lemma_1", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
 {"parent": "BreakingSample.PolicyEval.lemma_1", "child": "BreakingSample_Perturbed_Sampling", "via": ["statement"]}
 {"parent": "BreakingSample.PolicyEval.lemma_10", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.PolicyEval.lemma_10", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
-{"parent": "BreakingSample.PolicyEval.lemma_11", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.lemma_11", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.lemma_2", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
-{"parent": "BreakingSample.PolicyEval.lemma_2", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
+{"parent": "BreakingSample.PolicyEval.lemma_11", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.PolicyEval.lemma_11", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.PolicyEval.lemma_2", "child": "BreakingSample_Perturbed_Model", "via": ["solution", "statement"]}
+{"parent": "BreakingSample.PolicyEval.lemma_2", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "BreakingSample.PolicyEval.theorem_3", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
 {"parent": "BreakingSample.PolicyEval.theorem_3", "child": "BreakingSample_Perturbed_Sampling", "via": ["statement"]}
 {"parent": "BreakingSample_FiniteHorizon_Model", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_28.Thm_Formalism_FourierDecayAlt_P_PBO_xi_bound
 -- name    : Formalism.FourierDecayAlt.P.PBO.xi_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:39.169784+00:00
 -- url     : https://prove2.me/theorems/a72843c9-da17-5fd1-b2d4-c9e8b0593b15

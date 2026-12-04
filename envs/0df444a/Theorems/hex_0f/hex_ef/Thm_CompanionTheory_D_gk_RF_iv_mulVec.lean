@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ef.Thm_CompanionTheory_D_gk_RF_iv_mulVec
 -- name    : CompanionTheory.D.gk.RF.iv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:04.147396+00:00
 -- url     : https://prove2.me/theorems/0fefe39c-924c-5a55-a3a8-25d70c486fa0

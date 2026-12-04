@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_38.Thm_GlobalTheory_WeilDeligne_sqrtChar_eq_one_iff
 -- name    : GlobalTheory.WeilDeligne.sqrtChar_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:45.8266+00:00
 -- url     : https://prove2.me/theorems/43389bb4-e11e-5b8d-a416-42f817398e66

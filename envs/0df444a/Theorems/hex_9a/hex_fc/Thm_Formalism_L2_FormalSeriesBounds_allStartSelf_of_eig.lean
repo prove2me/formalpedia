@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fc.Thm_Formalism_L2_FormalSeriesBounds_allStartSelf_of_eig
 -- name    : Formalism.L2.FormalSeriesBounds.allStartSelf_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:18:38.300264+00:00
 -- url     : https://prove2.me/theorems/9afcfd4b-17b6-53c8-a345-afe7121c98de

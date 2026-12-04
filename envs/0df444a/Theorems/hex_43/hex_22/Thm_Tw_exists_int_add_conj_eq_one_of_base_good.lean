@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_22.Thm_Tw_exists_int_add_conj_eq_one_of_base_good
 -- name    : Tw.exists_int_add_conj_eq_one_of_base_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:19.393473+00:00
 -- url     : https://prove2.me/theorems/4322898b-bad6-5301-b1dd-b02945355b2a

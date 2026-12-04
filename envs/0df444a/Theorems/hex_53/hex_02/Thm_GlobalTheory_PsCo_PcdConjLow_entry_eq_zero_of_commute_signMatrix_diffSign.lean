@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_02.Thm_GlobalTheory_PsCo_PcdConjLow_entry_eq_zero_of_commute_signMatrix_diffSign
 -- name    : GlobalTheory.PsCo.PcdConjLow.entry_eq_zero_of_commute_signMatrix_diffSign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:23.164373+00:00
 -- url     : https://prove2.me/theorems/5302306b-deb3-5d6e-beed-4df162b8b6ad

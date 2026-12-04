@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_dd.Thm_GlobalTheory_ThK_Dbl_Dense_map_star_mul
 -- name    : GlobalTheory.ThK.Dbl.Dense.map_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:11.660086+00:00
 -- url     : https://prove2.me/theorems/58dde1d7-b1bf-56dd-8d6b-1ce51405bbad

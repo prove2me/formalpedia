@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_de.Thm_GlobalTheory_T_frobenius_sub_one_wittTensorLattice_surjective_fixed
 -- name    : GlobalTheory.T.frobenius_sub_one_wittTensorLattice_surjective_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:45:24.849413+00:00
 -- url     : https://prove2.me/theorems/5cdeee3f-b531-4b27-a5ed-b6fa5319a74c

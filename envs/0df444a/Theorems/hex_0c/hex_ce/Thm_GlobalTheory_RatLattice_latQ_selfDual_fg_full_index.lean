@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ce.Thm_GlobalTheory_RatLattice_latQ_selfDual_fg_full_index
 -- name    : GlobalTheory.RatLattice.latQ_selfDual_fg_full_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:32.205311+00:00
 -- url     : https://prove2.me/theorems/0cce0e65-5736-5c41-b012-3e92f6d57247

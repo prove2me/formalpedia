@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d6.Thm_GlobalTheory_IntTerm_Unip_exists_UO
 -- name    : GlobalTheory.IntTerm.Unip.exists_UO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:22:56.18826+00:00
 -- url     : https://prove2.me/theorems/7dd6fcc0-a0fb-5906-a5d9-9360ccac6467

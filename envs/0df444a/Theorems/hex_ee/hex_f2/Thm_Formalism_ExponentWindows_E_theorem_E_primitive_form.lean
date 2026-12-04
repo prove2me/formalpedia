@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f2.Thm_Formalism_ExponentWindows_E_theorem_E_primitive_form
 -- name    : Formalism.ExponentWindows.E.theorem_E_primitive_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:43:45.368388+00:00
 -- url     : https://prove2.me/theorems/eef296c2-3379-445a-b43b-e12c6308c3e0

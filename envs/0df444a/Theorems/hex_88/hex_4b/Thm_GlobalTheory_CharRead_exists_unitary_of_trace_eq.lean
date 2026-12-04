@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_4b.Thm_GlobalTheory_CharRead_exists_unitary_of_trace_eq
 -- name    : GlobalTheory.CharRead.exists_unitary_of_trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:22:42.545612+00:00
 -- url     : https://prove2.me/theorems/884b4b45-41ab-56af-bbf6-915ef7bad8a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_08.Thm_GlobalTheory_LFun_Orbit_good_lab
 -- name    : GlobalTheory.LFun.Orbit.good_lab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:27:47.895938+00:00
 -- url     : https://prove2.me/theorems/88089894-6d80-5261-94cd-55a00e3725ff

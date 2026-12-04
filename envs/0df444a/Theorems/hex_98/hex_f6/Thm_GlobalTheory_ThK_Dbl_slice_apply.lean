@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f6.Thm_GlobalTheory_ThK_Dbl_slice_apply
 -- name    : GlobalTheory.ThK.Dbl.slice_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:34.935169+00:00
 -- url     : https://prove2.me/theorems/98f692b7-7d5c-5c30-87df-d4d5275d3899

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b8.Thm_GlobalTheory_CompanionTheory_ClosedSubgroupUnits_isClosedMatrixGroup_image
 -- name    : GlobalTheory.CompanionTheory.ClosedSubgroupUnits.isClosedMatrixGroup_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:46.645166+00:00
 -- url     : https://prove2.me/theorems/ffb86197-8234-5d41-9d59-5bed2d2f4455

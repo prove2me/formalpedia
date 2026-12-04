@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_af.Thm_Formalism_IndefR_TopMult_ga_decomp
 -- name    : Formalism.IndefR.TopMult.ga_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:40:30.888365+00:00
 -- url     : https://prove2.me/theorems/28af0e1e-bde9-56a9-904a-ee655f5f146a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_57.Thm_GlobalTheory_CM_Compare_conj_LFunction_conj
 -- name    : GlobalTheory.CM.Compare.conj_LFunction_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:27.761623+00:00
 -- url     : https://prove2.me/theorems/53576504-12d4-5916-ab84-b681f6f8cead

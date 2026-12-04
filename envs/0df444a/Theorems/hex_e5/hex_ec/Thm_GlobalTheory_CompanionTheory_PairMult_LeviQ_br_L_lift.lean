@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ec.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_br_L_lift
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.br_L_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:48:33.600272+00:00
 -- url     : https://prove2.me/theorems/e5ec2534-f981-537d-97b1-65f4e990aae3

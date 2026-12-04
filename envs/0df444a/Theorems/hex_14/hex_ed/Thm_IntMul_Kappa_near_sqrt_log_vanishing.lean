@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ed.Thm_IntMul_Kappa_near_sqrt_log_vanishing
 -- name    : IntMul.Kappa.near_sqrt_log_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-11-30T22:31:05.929602+00:00
 -- url     : https://prove2.me/theorems/14edc3fe-a71e-51c1-8b68-9e5e1459d2d9

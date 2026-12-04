@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_03.Thm_GlobalTheory_UnitaryBC_SatEx_exists_hasSatAt
 -- name    : GlobalTheory.UnitaryBC.SatEx.exists_hasSatAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:56:01.727335+00:00
 -- url     : https://prove2.me/theorems/eb039ff1-00b7-52ac-bcb8-447174bf0b82

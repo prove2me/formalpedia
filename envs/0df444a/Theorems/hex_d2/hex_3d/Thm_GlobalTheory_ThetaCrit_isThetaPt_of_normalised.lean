@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3d.Thm_GlobalTheory_ThetaCrit_isThetaPt_of_normalised
 -- name    : GlobalTheory.ThetaCrit.isThetaPt_of_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:00.806157+00:00
 -- url     : https://prove2.me/theorems/d23dc864-07b2-5e7b-820c-e72f897ad047

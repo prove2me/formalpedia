@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_06.Thm_GlobalTheory_T_elementaryDivisors_mul_minuscule_top_term
 -- name    : GlobalTheory.T.elementaryDivisors_mul_minuscule_top_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:35:54.582752+00:00
 -- url     : https://prove2.me/theorems/c306e3b3-dd87-50f1-a16a-b37b52bc79d5

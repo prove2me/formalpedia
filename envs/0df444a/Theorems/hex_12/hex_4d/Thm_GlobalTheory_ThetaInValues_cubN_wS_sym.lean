@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4d.Thm_GlobalTheory_ThetaInValues_cubN_wS_sym
 -- name    : GlobalTheory.ThetaInValues.cubN_wS_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:57.917935+00:00
 -- url     : https://prove2.me/theorems/124d6210-c51a-5532-a880-b1e3a62703a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_30.Thm_GlobalTheory_ExtCharCont_isRegSS_unitScalar_mul
 -- name    : GlobalTheory.ExtCharCont.isRegSS_unitScalar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:20:27.388058+00:00
 -- url     : https://prove2.me/theorems/b230ff55-7e10-5716-b53e-d5bd5c80adcb

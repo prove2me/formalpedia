@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7a.Thm_PositivityTheory_RgFd_kNull_of
 -- name    : PositivityTheory.RgFd.kNull_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T16:02:21.224154+00:00
 -- url     : https://prove2.me/theorems/a57aece8-11d2-54af-81d6-2b0c4f335fc2

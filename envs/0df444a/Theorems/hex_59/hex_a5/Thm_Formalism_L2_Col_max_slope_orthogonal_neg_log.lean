@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a5.Thm_Formalism_L2_Col_max_slope_orthogonal_neg_log
 -- name    : Formalism.L2.Col.max_slope_orthogonal_neg_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:55:38.139435+00:00
 -- url     : https://prove2.me/theorems/59a5783a-596e-56ce-912e-b4a8df1ca68e

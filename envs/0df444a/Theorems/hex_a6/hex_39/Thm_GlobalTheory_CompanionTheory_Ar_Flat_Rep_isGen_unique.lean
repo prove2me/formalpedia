@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_39.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Rep_isGen_unique
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Rep.isGen_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:41:00.903753+00:00
 -- url     : https://prove2.me/theorems/a639b68f-3da8-5c2b-b7e3-3a7d5c538c4a

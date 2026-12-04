@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4a.Thm_GlobalTheory_TopSteps_CrysRules_multV_shift
 -- name    : GlobalTheory.TopSteps.CrysRules.multV_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:34:32.527621+00:00
 -- url     : https://prove2.me/theorems/c64ae01c-7765-5c79-a140-ef523f78952a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_92.Thm_Formalism_MainNotions_UnusedSlot80_relay_general_case_of_admissible
 -- name    : Formalism.MainNotions.UnusedSlot80.relay_general_case_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:10:39.504135+00:00
 -- url     : https://prove2.me/theorems/9a920cc8-496c-5116-a12f-66015710caf1

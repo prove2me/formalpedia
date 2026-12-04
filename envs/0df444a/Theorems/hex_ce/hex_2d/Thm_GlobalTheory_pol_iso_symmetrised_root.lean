@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2d.Thm_GlobalTheory_pol_iso_symmetrised_root
 -- name    : GlobalTheory.pol_iso_symmetrised_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:14.714158+00:00
 -- url     : https://prove2.me/theorems/ce2db23f-1679-573c-abe5-4b22980342b0

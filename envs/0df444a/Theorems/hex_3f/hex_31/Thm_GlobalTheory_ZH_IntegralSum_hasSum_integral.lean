@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_31.Thm_GlobalTheory_ZH_IntegralSum_hasSum_integral
 -- name    : GlobalTheory.ZH.IntegralSum.hasSum_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:13.468341+00:00
 -- url     : https://prove2.me/theorems/3f3136c1-afbe-577d-b1cf-bc8e8dd8f062

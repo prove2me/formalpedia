@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e5.Thm_GlobalTheory_Frames_exists_univFrame_testRing
 -- name    : GlobalTheory.Frames.exists_univFrame_testRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:18.806698+00:00
 -- url     : https://prove2.me/theorems/afe540a8-4c12-5066-b812-2c65ffbd0e72

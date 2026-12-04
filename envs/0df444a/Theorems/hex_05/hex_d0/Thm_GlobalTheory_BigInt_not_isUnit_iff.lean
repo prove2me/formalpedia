@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d0.Thm_GlobalTheory_BigInt_not_isUnit_iff
 -- name    : GlobalTheory.BigInt.not_isUnit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:46:03.563336+00:00
 -- url     : https://prove2.me/theorems/05d012e5-6275-55d4-8ada-8764897a603d

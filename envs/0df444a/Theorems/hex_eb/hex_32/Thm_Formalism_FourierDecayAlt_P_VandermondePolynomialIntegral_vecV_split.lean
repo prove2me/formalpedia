@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_32.Thm_Formalism_FourierDecayAlt_P_VandermondePolynomialIntegral_vecV_split
 -- name    : Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.vecV_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:57:09.075434+00:00
 -- url     : https://prove2.me/theorems/eb32375b-9b45-5fbd-b3d4-034fbe72adf6

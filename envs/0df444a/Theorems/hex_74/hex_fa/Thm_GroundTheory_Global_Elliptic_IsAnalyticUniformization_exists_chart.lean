@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fa.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_exists_chart
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:45:17.301163+00:00
 -- url     : https://prove2.me/theorems/74fa1cbe-f9c0-56c7-a1ce-ad412b5925de

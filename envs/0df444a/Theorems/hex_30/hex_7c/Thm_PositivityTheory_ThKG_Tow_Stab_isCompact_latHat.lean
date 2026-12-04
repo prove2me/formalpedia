@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7c.Thm_PositivityTheory_ThKG_Tow_Stab_isCompact_latHat
 -- name    : PositivityTheory.ThKG.Tow.Stab.isCompact_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:44:56.085483+00:00
 -- url     : https://prove2.me/theorems/307c03ff-1b5b-5571-bf14-30c9eee59a27

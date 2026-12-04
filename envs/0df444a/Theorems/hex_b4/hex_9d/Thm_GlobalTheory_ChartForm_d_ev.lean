@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9d.Thm_GlobalTheory_ChartForm_d_ev
 -- name    : GlobalTheory.ChartForm.d_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:35.235686+00:00
 -- url     : https://prove2.me/theorems/b49d8e37-d201-50ea-ab05-5a14bba6b8c2

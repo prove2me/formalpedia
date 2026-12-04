@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b7.Thm_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_psd_shift
 -- name    : Formalism.FourierDecayAlt.P.LiftDegreeLemmas.psd_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:30.501457+00:00
 -- url     : https://prove2.me/theorems/feb72d3f-7652-570a-9f61-c9545b3fc77b

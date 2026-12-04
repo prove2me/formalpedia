@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_89.Thm_GlobalTheory_ThetaIntegrand_eventually_level
 -- name    : GlobalTheory.ThetaIntegrand.eventually_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:55:46.766959+00:00
 -- url     : https://prove2.me/theorems/92897699-bc83-59ae-ad16-02f578cd9139

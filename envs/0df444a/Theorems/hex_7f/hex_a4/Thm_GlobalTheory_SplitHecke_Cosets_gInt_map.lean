@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a4.Thm_GlobalTheory_SplitHecke_Cosets_gInt_map
 -- name    : GlobalTheory.SplitHecke.Cosets.gInt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:52.915575+00:00
 -- url     : https://prove2.me/theorems/7fa4192b-0fd6-576f-bb38-7764b5246c07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_50.Thm_GlobalTheory_PMon_fr_comm
 -- name    : GlobalTheory.PMon.fr_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:56:38.869919+00:00
 -- url     : https://prove2.me/theorems/cf50da98-71e3-5b73-ae77-066fc4508632

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_72.Thm_GlobalTheory_CompanionTheory_PosYGlobal_posY_of
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.posY_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:19:43.362216+00:00
 -- url     : https://prove2.me/theorems/ce725443-a4ed-51db-bcf3-551a89b84e7d

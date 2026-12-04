@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_41.Thm_Formalism_IndefR_TopMult_evL_left
 -- name    : Formalism.IndefR.TopMult.evL_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:02.134781+00:00
 -- url     : https://prove2.me/theorems/db415854-2ed7-5b10-a9ad-2b478a950272

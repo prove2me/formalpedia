@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a4.Thm_VHC_Kem_kemInst_polytime
 -- name    : VHC.Kem.kemInst_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T20:50:39.988166+00:00
 -- url     : https://prove2.me/theorems/1ca4b588-02f9-5047-8a8f-6522997ecda7

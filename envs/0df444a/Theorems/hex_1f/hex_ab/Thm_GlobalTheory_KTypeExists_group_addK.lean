@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ab.Thm_GlobalTheory_KTypeExists_group_addK
 -- name    : GlobalTheory.KTypeExists.group_addK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:11:51.268879+00:00
 -- url     : https://prove2.me/theorems/1fab10fa-07b1-54db-bab4-b0567ade71f9

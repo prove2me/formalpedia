@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6c.Thm_GlobalTheory_AdMark_exists_marking
 -- name    : GlobalTheory.AdMark.exists_marking
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:22:17.46526+00:00
 -- url     : https://prove2.me/theorems/816ceefa-a820-5b1d-a4fd-08c02e150c49

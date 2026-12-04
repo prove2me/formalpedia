@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_20.Thm_GlobalTheory_T_latticeNormalForm_modulo_unipotentSemidirect
 -- name    : GlobalTheory.T.latticeNormalForm_modulo_unipotentSemidirect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:35.061795+00:00
 -- url     : https://prove2.me/theorems/892031bd-2fda-5523-b6b8-d4ee194f2d43

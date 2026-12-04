@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_90.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSPh_star_ss_fst_apply
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSPh.star_ss_fst_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:20.246685+00:00
 -- url     : https://prove2.me/theorems/7a900536-23b1-5896-acc3-38040a01b996

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_41.Thm_GlobalTheory_TorsionCut_vamp_pull
 -- name    : GlobalTheory.TorsionCut.vamp_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:20.929184+00:00
 -- url     : https://prove2.me/theorems/a0416491-e75b-563f-a03b-a209bee50d55

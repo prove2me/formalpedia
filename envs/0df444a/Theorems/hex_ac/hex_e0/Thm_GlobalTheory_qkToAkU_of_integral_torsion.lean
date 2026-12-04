@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e0.Thm_GlobalTheory_qkToAkU_of_integral_torsion
 -- name    : GlobalTheory.qkToAkU_of_integral_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:10:37.437131+00:00
 -- url     : https://prove2.me/theorems/ace0d815-82fb-5245-8acb-7dfb955dd875

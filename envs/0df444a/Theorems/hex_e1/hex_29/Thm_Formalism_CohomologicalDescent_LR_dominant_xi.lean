@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_29.Thm_Formalism_CohomologicalDescent_LR_dominant_xi
 -- name    : Formalism.CohomologicalDescent.LR.dominant_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:22.908232+00:00
 -- url     : https://prove2.me/theorems/e12977ec-da15-5efc-ab28-b7ce1ef2ae3e

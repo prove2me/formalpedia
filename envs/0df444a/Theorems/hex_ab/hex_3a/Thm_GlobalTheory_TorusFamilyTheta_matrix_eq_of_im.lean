@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3a.Thm_GlobalTheory_TorusFamilyTheta_matrix_eq_of_im
 -- name    : GlobalTheory.TorusFamilyTheta.matrix_eq_of_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:25.891794+00:00
 -- url     : https://prove2.me/theorems/ab3a9b89-6430-521e-823b-3041a420d663

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6a.Thm_GlobalTheory_T_local_density_block_one_product
 -- name    : GlobalTheory.T.local_density_block_one_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T14:45:26.041814+00:00
 -- url     : https://prove2.me/theorems/506a3742-fc3c-55fd-85fd-7eed2505c3f2

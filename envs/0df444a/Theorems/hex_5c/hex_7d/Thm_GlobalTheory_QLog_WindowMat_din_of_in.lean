@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7d.Thm_GlobalTheory_QLog_WindowMat_din_of_in
 -- name    : GlobalTheory.QLog.WindowMat.din_of_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:19.471152+00:00
 -- url     : https://prove2.me/theorems/5c7d99c1-f317-5a6d-9c88-aa16ba66ca25

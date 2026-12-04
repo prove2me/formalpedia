@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4c.Thm_GlobalTheory_CuspRep_Central_exists_hasCentChar
 -- name    : GlobalTheory.CuspRep.Central.exists_hasCentChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:25.786154+00:00
 -- url     : https://prove2.me/theorems/f34c39bc-3ddf-5854-be94-9c1168b414ab

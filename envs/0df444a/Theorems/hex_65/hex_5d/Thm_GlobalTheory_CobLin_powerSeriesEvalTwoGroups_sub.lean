@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5d.Thm_GlobalTheory_CobLin_powerSeriesEvalTwoGroups_sub
 -- name    : GlobalTheory.CobLin.powerSeriesEvalTwoGroups_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:31.704968+00:00
 -- url     : https://prove2.me/theorems/655df83c-542b-5e90-a4d1-a7df962d8a35

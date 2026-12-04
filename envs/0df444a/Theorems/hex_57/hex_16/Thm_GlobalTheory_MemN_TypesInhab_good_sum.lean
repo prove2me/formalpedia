@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_16.Thm_GlobalTheory_MemN_TypesInhab_good_sum
 -- name    : GlobalTheory.MemN.TypesInhab.good_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:05:39.963611+00:00
 -- url     : https://prove2.me/theorems/571680a7-82fe-5751-9d9c-833e5986cdff

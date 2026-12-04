@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b8.Thm_GlobalTheory_FinAdIdent_Link_stab
 -- name    : GlobalTheory.FinAdIdent.Link.stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:58.452614+00:00
 -- url     : https://prove2.me/theorems/68b88766-e3d4-50fc-9e2f-6ea804cc22f1

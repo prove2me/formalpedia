@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9a.Thm_GlobalTheory_LocM_FJ_IsFat_exists_isolates
 -- name    : GlobalTheory.LocM.FJ.IsFat.exists_isolates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:08:48.528269+00:00
 -- url     : https://prove2.me/theorems/549a9fb4-45db-5c24-8ef9-3cf154ef29ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3f.Thm_Formalism_MainNotions_BridgeRowsGenus_unimod_mem_genus
 -- name    : Formalism.MainNotions.BridgeRowsGenus.unimod_mem_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:02.471648+00:00
 -- url     : https://prove2.me/theorems/983f78b8-bb3d-5d72-b160-48be19c0e5c3

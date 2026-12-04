@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e6.Thm_PositivityTheory_ThKEnd_Cusp_LocB_Le_zero
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.Le.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:09.683123+00:00
 -- url     : https://prove2.me/theorems/b3e6f6c7-0348-5a28-a99b-72a8b3e8cff3

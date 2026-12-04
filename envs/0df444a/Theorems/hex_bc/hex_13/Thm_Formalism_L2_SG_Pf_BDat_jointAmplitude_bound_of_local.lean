@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_13.Thm_Formalism_L2_SG_Pf_BDat_jointAmplitude_bound_of_local
 -- name    : Formalism.L2.SG.Pf.BDat.jointAmplitude_bound_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:45.318397+00:00
 -- url     : https://prove2.me/theorems/bc13285a-eaf5-52bd-b17b-6e979632d282

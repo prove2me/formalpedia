@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a7.Thm_GlobalTheory_constantCoeff_subst_of_constantCoeff_zero
 -- name    : GlobalTheory.constantCoeff_subst_of_constantCoeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:32.658294+00:00
 -- url     : https://prove2.me/theorems/27a7410f-2f75-53bd-a941-32e12416a8fe

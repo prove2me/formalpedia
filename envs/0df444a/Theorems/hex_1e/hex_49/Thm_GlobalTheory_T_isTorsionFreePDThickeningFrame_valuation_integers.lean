@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_49.Thm_GlobalTheory_T_isTorsionFreePDThickeningFrame_valuation_integers
 -- name    : GlobalTheory.T.isTorsionFreePDThickeningFrame_valuation_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:47.180074+00:00
 -- url     : https://prove2.me/theorems/1e49ede6-d4ad-5af7-89a0-f737e3039897

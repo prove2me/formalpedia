@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6e.Thm_GlobalTheory_Twist_SecModule_awayEquiv_awayFrac_eq_iff
 -- name    : GlobalTheory.Twist.SecModule.awayEquiv_awayFrac_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:20.008511+00:00
 -- url     : https://prove2.me/theorems/a76e9c75-e8ae-53b9-916a-6a96de927b30

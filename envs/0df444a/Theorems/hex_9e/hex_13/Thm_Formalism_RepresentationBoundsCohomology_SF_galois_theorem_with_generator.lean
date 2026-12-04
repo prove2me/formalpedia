@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_13.Thm_Formalism_RepresentationBoundsCohomology_SF_galois_theorem_with_generator
 -- name    : Formalism.RepresentationBoundsCohomology.SF.galois_theorem_with_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:29:49.627507+00:00
 -- url     : https://prove2.me/theorems/9e13b06a-e9a7-53ed-81cb-ddd5bf3b80b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_25.Thm_Formalism_L2_Ker_indAdd_of
 -- name    : Formalism.L2.Ker.indAdd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:45:58.752225+00:00
 -- url     : https://prove2.me/theorems/d825eb8f-8440-5ad0-8492-da791537942c

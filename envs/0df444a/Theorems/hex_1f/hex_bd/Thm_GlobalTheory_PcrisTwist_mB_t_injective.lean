@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bd.Thm_GlobalTheory_PcrisTwist_mB_t_injective
 -- name    : GlobalTheory.PcrisTwist.mB_t_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:00.962157+00:00
 -- url     : https://prove2.me/theorems/1fbdf8bd-1481-5a00-8ec2-3a7ec0ec3e1d

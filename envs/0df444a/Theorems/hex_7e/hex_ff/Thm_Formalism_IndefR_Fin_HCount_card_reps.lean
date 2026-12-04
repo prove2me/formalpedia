@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ff.Thm_Formalism_IndefR_Fin_HCount_card_reps
 -- name    : Formalism.IndefR.Fin.HCount.card_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:18:48.466159+00:00
 -- url     : https://prove2.me/theorems/7effddd9-d94e-55e5-958f-d21d8438fde3

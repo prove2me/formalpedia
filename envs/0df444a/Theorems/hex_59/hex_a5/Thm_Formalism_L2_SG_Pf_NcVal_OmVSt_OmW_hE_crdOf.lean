@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a5.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmW_hE_crdOf
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmW.hE_crdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:45:45.766154+00:00
 -- url     : https://prove2.me/theorems/59a50a30-2913-50aa-9e15-58167c94f0eb

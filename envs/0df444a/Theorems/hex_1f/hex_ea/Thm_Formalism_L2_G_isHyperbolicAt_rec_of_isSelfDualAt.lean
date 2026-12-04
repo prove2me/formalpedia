@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ea.Thm_Formalism_L2_G_isHyperbolicAt_rec_of_isSelfDualAt
 -- name    : Formalism.L2.G.isHyperbolicAt_rec_of_isSelfDualAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:01:31.839876+00:00
 -- url     : https://prove2.me/theorems/1feaebe0-3c5d-5f54-9b06-f4576fea254b

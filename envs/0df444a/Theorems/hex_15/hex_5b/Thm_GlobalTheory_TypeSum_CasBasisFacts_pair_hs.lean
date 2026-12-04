@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5b.Thm_GlobalTheory_TypeSum_CasBasisFacts_pair_hs
 -- name    : GlobalTheory.TypeSum.CasBasisFacts.pair_hs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:29.799359+00:00
 -- url     : https://prove2.me/theorems/155b51f2-4408-53c7-8643-8ace1e67f211

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1b.Thm_GlobalTheory_TraceIncl_mem_lvlNab
 -- name    : GlobalTheory.TraceIncl.mem_lvlNab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:25.851526+00:00
 -- url     : https://prove2.me/theorems/191b00ee-e0a4-5cd5-9955-578de9570f2c

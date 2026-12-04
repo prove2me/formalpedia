@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_75.Thm_IntMul_Kappa_near_sqrt_log_fixed
 -- name    : IntMul.Kappa.near_sqrt_log_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-11-30T19:09:02.35762+00:00
 -- url     : https://prove2.me/theorems/8075d752-1b08-519a-a1b0-1d0194c273ce

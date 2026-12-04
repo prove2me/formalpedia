@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_46.Thm_GlobalTheory_ThetaLaw_exists_lift
 -- name    : GlobalTheory.ThetaLaw.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:14:27.288382+00:00
 -- url     : https://prove2.me/theorems/a2465346-dd24-5252-933e-3cfbc10acea5

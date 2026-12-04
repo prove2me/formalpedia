@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_72.Thm_GlobalTheory_Mem_SJ_RowIso_finrank_comap_of_le_range
 -- name    : GlobalTheory.Mem.SJ.RowIso.finrank_comap_of_le_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:09:04.846322+00:00
 -- url     : https://prove2.me/theorems/d072f5bc-dddd-5cdb-a212-df2e2e28078e

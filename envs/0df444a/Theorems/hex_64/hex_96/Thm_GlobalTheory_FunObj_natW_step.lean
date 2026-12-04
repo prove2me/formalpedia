@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_96.Thm_GlobalTheory_FunObj_natW_step
 -- name    : GlobalTheory.FunObj.natW_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:06.845025+00:00
 -- url     : https://prove2.me/theorems/64969f00-3138-51a9-9c7b-16fda2ebecb2

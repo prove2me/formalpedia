@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f2.Thm_GlobalTheory_CM_LieBaseChange_lieLat_eq_span
 -- name    : GlobalTheory.CM.LieBaseChange.lieLat_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:20:46.36634+00:00
 -- url     : https://prove2.me/theorems/60f2a44a-80d8-515c-a9cc-b924a4dd0fe4

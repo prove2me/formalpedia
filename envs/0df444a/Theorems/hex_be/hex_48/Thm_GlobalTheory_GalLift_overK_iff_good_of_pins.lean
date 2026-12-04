@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_48.Thm_GlobalTheory_GalLift_overK_iff_good_of_pins
 -- name    : GlobalTheory.GalLift.overK_iff_good_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:58:54.228145+00:00
 -- url     : https://prove2.me/theorems/be48b001-821c-5b0c-8895-fe56ad3c31cd

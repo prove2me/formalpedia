@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ff.Thm_GlobalTheory_classPres_extMem_extBij_isom
 -- name    : GlobalTheory.classPres_extMem_extBij_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:28.262096+00:00
 -- url     : https://prove2.me/theorems/ebff22f2-442d-565a-8c64-077e03fad20e

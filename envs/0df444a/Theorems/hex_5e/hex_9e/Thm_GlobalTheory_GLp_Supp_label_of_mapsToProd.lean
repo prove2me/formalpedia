@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9e.Thm_GlobalTheory_GLp_Supp_label_of_mapsToProd
 -- name    : GlobalTheory.GLp.Supp.label_of_mapsToProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:51.465724+00:00
 -- url     : https://prove2.me/theorems/5e9ea1be-761d-5dda-89f8-42683d651507

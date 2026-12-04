@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ea.Thm_GlobalTheory_grpObj_of_thickenings
 -- name    : GlobalTheory.grpObj_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:26.972155+00:00
 -- url     : https://prove2.me/theorems/80ea2c05-3c64-514e-b499-048b6d2804de

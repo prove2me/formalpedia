@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9a.Thm_CrystallineSemistableComparison_Om_hdg_iso
 -- name    : CrystallineSemistableComparison.Om.hdg_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:22.739895+00:00
 -- url     : https://prove2.me/theorems/7d9a0575-0335-56c2-b635-ca90cbb8b3fb

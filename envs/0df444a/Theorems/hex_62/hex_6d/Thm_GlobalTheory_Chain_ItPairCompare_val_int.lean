@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6d.Thm_GlobalTheory_Chain_ItPairCompare_val_int
 -- name    : GlobalTheory.Chain.ItPairCompare.val_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:10.610198+00:00
 -- url     : https://prove2.me/theorems/626d1b3c-f5dd-5cae-b0e5-2154141f0a46

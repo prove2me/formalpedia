@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9b.Thm_GroundTheory_Automorphic_MultiplicityOne_continuous_adelicChar_neg_supSum
 -- name    : GroundTheory.Automorphic.MultiplicityOne.continuous_adelicChar_neg_supSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:41.568611+00:00
 -- url     : https://prove2.me/theorems/8c9bfb48-b661-5c59-ab52-45c26cb94610

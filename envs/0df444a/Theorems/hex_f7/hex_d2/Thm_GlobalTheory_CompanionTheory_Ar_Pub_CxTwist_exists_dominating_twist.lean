@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxTwist_exists_dominating_twist
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:32:39.685937+00:00
 -- url     : https://prove2.me/theorems/f7d25969-d4ec-5562-9bb1-64a4afb231a6

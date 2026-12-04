@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b0.Thm_GlobalTheory_TypeSum_admitted_isKFin_of_mem_closure
 -- name    : GlobalTheory.TypeSum.admitted.isKFin_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:42.427486+00:00
 -- url     : https://prove2.me/theorems/67b0f734-d1ce-50a2-97c9-8688c7692402

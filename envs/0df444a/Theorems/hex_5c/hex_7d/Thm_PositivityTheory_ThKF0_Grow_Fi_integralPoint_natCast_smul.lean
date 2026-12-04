@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7d.Thm_PositivityTheory_ThKF0_Grow_Fi_integralPoint_natCast_smul
 -- name    : PositivityTheory.ThKF0.Grow.Fi.integralPoint_natCast_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:51.258796+00:00
 -- url     : https://prove2.me/theorems/5c7d4135-689e-5b3c-baa6-edc93c671b19

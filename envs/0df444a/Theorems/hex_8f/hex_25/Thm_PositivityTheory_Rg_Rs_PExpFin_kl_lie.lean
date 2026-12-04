@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_25.Thm_PositivityTheory_Rg_Rs_PExpFin_kl_lie
 -- name    : PositivityTheory.Rg.Rs.PExpFin.kl_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:11.789613+00:00
 -- url     : https://prove2.me/theorems/8f25c0ab-bfbc-5fbe-a2c9-dc74c9f5e567

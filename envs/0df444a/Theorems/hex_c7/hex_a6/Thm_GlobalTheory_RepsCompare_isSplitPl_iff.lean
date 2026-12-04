@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a6.Thm_GlobalTheory_RepsCompare_isSplitPl_iff
 -- name    : GlobalTheory.RepsCompare.isSplitPl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:21:10.751364+00:00
 -- url     : https://prove2.me/theorems/c7a63ce1-9f47-5694-b2c6-806302e62b63

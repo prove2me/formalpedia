@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fb.Thm_Formalism_L2_SG_NGCut_VanishingOrbitalPoints_stepPoints_of_vanishLeaves
 -- name    : Formalism.L2.SG.NGCut.VanishingOrbitalPoints.stepPoints_of_vanishLeaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:43.877769+00:00
 -- url     : https://prove2.me/theorems/56fbc444-37b7-5eb4-ac0a-a7d62fcde6d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_39.Thm_GlobalTheory_TrueChars_red_same
 -- name    : GlobalTheory.TrueChars.red_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:11.068153+00:00
 -- url     : https://prove2.me/theorems/e539da6c-6e1f-5e94-a962-7012b49f01a1

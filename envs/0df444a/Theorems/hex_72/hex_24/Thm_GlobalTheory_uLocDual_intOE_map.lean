@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_24.Thm_GlobalTheory_uLocDual_intOE_map
 -- name    : GlobalTheory.uLocDual_intOE_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:00.415407+00:00
 -- url     : https://prove2.me/theorems/7224c1b7-ec10-5ab4-972b-c90b277465a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ea.Thm_GlobalTheory_DatumLaw_phiM_source
 -- name    : GlobalTheory.DatumLaw.phiM_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:45:04.078025+00:00
 -- url     : https://prove2.me/theorems/8dea0a53-a393-5c90-b271-4de819645a29

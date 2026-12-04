@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6c.Thm_GroundTheory_Automorphic_GJGlobal_Twist_twistCoord_map
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.twistCoord_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:13.533769+00:00
 -- url     : https://prove2.me/theorems/0a6c214c-e4be-51ad-ab86-e871ac80eb94

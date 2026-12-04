@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7a.Thm_GlobalTheory_ColClassCompare_full
 -- name    : GlobalTheory.ColClassCompare.full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:19:53.244568+00:00
 -- url     : https://prove2.me/theorems/8d7a4c29-aab0-5360-999c-0a502427bbff

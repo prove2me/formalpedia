@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4e.Thm_GlobalTheory_ThK_UnipDom_MatEq_fA_mulVec_left
 -- name    : GlobalTheory.ThK.UnipDom.MatEq.fA_mulVec_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:14.664156+00:00
 -- url     : https://prove2.me/theorems/734e1646-c2d3-5d1d-9675-c7fcbe791648

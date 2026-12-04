@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_16.Thm_GlobalTheory_SatInd_exists_hasSatGL_of_isIrreducible
 -- name    : GlobalTheory.SatInd.exists_hasSatGL_of_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:09:41.448462+00:00
 -- url     : https://prove2.me/theorems/8616f864-0b7d-5ef8-b13a-9bb1ed6366e8

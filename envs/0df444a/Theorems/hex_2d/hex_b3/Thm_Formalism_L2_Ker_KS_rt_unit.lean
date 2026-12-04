@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b3.Thm_Formalism_L2_Ker_KS_rt_unit
 -- name    : Formalism.L2.Ker.KS.rt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:08:30.598205+00:00
 -- url     : https://prove2.me/theorems/2db3b94a-9a71-521e-8133-34760a9cf329

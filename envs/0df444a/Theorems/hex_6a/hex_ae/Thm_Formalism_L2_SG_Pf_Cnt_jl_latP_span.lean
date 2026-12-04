@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ae.Thm_Formalism_L2_SG_Pf_Cnt_jl_latP_span
 -- name    : Formalism.L2.SG.Pf.Cnt.jl_latP_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:27.23848+00:00
 -- url     : https://prove2.me/theorems/6aae7286-0881-5078-a304-80f4a80be7f7

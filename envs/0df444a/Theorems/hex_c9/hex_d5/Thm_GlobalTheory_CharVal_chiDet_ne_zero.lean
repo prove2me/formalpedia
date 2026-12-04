@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d5.Thm_GlobalTheory_CharVal_chiDet_ne_zero
 -- name    : GlobalTheory.CharVal.chiDet_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:13.189839+00:00
 -- url     : https://prove2.me/theorems/c9d582e0-3a35-5fa5-9cd1-86b5802f9b3b

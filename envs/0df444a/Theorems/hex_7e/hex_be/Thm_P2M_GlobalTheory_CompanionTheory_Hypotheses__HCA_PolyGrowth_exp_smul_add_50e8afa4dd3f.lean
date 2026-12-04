@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_be.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_exp_smul_add_50e8afa4dd3f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_exp_smul_add_50e8afa4dd3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:29.583307+00:00
 -- url     : https://prove2.me/theorems/7ebec25c-4b0d-5076-bcc0-68dc8b269e68

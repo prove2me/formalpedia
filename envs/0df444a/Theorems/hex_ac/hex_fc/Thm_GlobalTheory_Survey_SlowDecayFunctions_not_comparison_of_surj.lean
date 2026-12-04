@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fc.Thm_GlobalTheory_Survey_SlowDecayFunctions_not_comparison_of_surj
 -- name    : GlobalTheory.Survey.SlowDecayFunctions.not_comparison_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:18.216931+00:00
 -- url     : https://prove2.me/theorems/acfcfe51-59bc-5f90-b933-8c9ee0cfaad7

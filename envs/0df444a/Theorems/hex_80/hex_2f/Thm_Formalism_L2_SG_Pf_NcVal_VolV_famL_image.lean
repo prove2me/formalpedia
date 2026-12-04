@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2f.Thm_Formalism_L2_SG_Pf_NcVal_VolV_famL_image
 -- name    : Formalism.L2.SG.Pf.NcVal.VolV.famL_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:19.264158+00:00
 -- url     : https://prove2.me/theorems/802f8b91-5f71-5210-a0ba-a9d100601395

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b9.Thm_Formalism_L2_SG_EvalTIota_infMat_brg_i
 -- name    : Formalism.L2.SG.EvalTIota.infMat_brg_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:55:19.277685+00:00
 -- url     : https://prove2.me/theorems/7bb917a6-caf6-5784-8f6e-13cf5fb890d1

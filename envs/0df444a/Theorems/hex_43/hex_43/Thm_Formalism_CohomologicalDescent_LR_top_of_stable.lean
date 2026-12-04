@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_43.Thm_Formalism_CohomologicalDescent_LR_top_of_stable
 -- name    : Formalism.CohomologicalDescent.LR.top_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:33:12.787149+00:00
 -- url     : https://prove2.me/theorems/43433aad-8cd3-529d-a353-8c7cbba82368

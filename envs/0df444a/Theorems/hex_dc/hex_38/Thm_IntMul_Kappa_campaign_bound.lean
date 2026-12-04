@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_38.Thm_IntMul_Kappa_campaign_bound
 -- name    : IntMul.Kappa.campaign_bound
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-11-30T02:17:44.85592+00:00
 -- url     : https://prove2.me/theorems/dc3835f1-b6e3-5ced-8293-48914688cdcb

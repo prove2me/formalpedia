@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_16.Thm_GlobalTheory_TypeSum_isAvg_sigma
 -- name    : GlobalTheory.TypeSum.isAvg_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:47.395979+00:00
 -- url     : https://prove2.me/theorems/8d16925d-a0e4-55f7-9313-4712331a2ba7

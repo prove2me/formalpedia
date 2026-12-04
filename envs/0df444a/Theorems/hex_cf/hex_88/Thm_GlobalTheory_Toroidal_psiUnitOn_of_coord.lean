@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_88.Thm_GlobalTheory_Toroidal_psiUnitOn_of_coord
 -- name    : GlobalTheory.Toroidal.psiUnitOn_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:56.460523+00:00
 -- url     : https://prove2.me/theorems/cf8890e7-7e4e-5162-a5c0-962a07a42ece

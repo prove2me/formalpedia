@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_11.Thm_GlobalTheory_ZH_GradedCharts_exists_sections
 -- name    : GlobalTheory.ZH.GradedCharts.exists_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:30:15.268801+00:00
 -- url     : https://prove2.me/theorems/9f11aab3-1c01-53bc-8b96-72f0083abccd

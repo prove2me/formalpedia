@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b1.Thm_Formalism_FourierDecayAlt_P_slice_germ_points
 -- name    : Formalism.FourierDecayAlt.P.slice_germ_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:34.585672+00:00
 -- url     : https://prove2.me/theorems/dab1d054-1151-5ab9-9bd0-1370014f7c44

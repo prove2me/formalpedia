@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_14.Thm_GlobalTheory_T_elementary_divisors_inv_hecke_element_split_place
 -- name    : GlobalTheory.T.elementary_divisors_inv_hecke_element_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:00.618299+00:00
 -- url     : https://prove2.me/theorems/6114d69d-8b01-5d4c-8766-4cf233fa4969

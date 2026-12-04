@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_53.Thm_PositivityTheory_ThKCT_reM_good
 -- name    : PositivityTheory.ThKCT.reM_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:42:16.729672+00:00
 -- url     : https://prove2.me/theorems/ce53a7cd-b473-589a-8243-341b86870454

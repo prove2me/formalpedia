@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a8.Thm_GlobalTheory_SteepSpan_le_wordSpan
 -- name    : GlobalTheory.SteepSpan.le_wordSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:18:40.93419+00:00
 -- url     : https://prove2.me/theorems/98a8e684-98ab-5d82-8550-ae470103fca6

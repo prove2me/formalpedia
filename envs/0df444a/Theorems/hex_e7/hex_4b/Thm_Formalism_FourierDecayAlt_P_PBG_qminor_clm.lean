@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4b.Thm_Formalism_FourierDecayAlt_P_PBG_qminor_clm
 -- name    : Formalism.FourierDecayAlt.P.PBG.qminor_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:13:18.155665+00:00
 -- url     : https://prove2.me/theorems/e74bac12-3c84-5a0c-aa97-ded6eb2565ab

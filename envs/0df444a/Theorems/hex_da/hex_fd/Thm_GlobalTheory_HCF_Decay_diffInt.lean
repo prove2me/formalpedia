@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fd.Thm_GlobalTheory_HCF_Decay_diffInt
 -- name    : GlobalTheory.HCF.Decay.diffInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:43.70191+00:00
 -- url     : https://prove2.me/theorems/dafde916-8b46-5a50-a248-2b3e2188dc9f

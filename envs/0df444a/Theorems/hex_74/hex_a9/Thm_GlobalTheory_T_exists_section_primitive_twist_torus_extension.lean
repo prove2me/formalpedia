@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a9.Thm_GlobalTheory_T_exists_section_primitive_twist_torus_extension
 -- name    : GlobalTheory.T.exists_section_primitive_twist_torus_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:45.633861+00:00
 -- url     : https://prove2.me/theorems/74a9ed2e-0d9a-5189-b448-9f5fca84e9fb

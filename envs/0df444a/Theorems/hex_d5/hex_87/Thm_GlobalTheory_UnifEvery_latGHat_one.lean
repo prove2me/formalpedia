@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_87.Thm_GlobalTheory_UnifEvery_latGHat_one
 -- name    : GlobalTheory.UnifEvery.latGHat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:02.58718+00:00
 -- url     : https://prove2.me/theorems/d587b608-2733-5b5e-b140-ca37f41b0507

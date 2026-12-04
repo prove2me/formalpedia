@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_61.Thm_GlobalTheory_T_padic_integers_finite_extension_open
 -- name    : GlobalTheory.T.padic_integers_finite_extension_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T02:22:01.909651+00:00
 -- url     : https://prove2.me/theorems/4d61fe69-2a22-5f54-9b88-26246b46aefc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fd.Thm_Formalism_L2_SG_Pf_LocModel_LM_finrank_fp_le
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.finrank_fp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:58:15.159541+00:00
 -- url     : https://prove2.me/theorems/bcfddf31-f6e9-57a9-abcd-bf5aae960ad8

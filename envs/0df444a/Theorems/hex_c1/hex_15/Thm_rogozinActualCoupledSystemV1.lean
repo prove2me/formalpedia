@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_15.Thm_rogozinActualCoupledSystemV1
 -- name    : rogozinActualCoupledSystemV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:16:40.092057+00:00
 -- url     : https://prove2.me/theorems/c115ae59-4461-5520-9378-7a01c0c84978

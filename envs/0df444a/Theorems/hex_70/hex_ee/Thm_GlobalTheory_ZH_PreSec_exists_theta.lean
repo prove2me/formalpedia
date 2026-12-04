@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ee.Thm_GlobalTheory_ZH_PreSec_exists_theta
 -- name    : GlobalTheory.ZH.PreSec.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:58.568286+00:00
 -- url     : https://prove2.me/theorems/70ee2a76-6029-5d0e-8e65-135472e0972d

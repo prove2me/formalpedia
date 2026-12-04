@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c5.Thm_GlobalTheory_PrincipalModel_cubWeil_generic
 -- name    : GlobalTheory.PrincipalModel.cubWeil_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:34.768892+00:00
 -- url     : https://prove2.me/theorems/91c52bae-1fb2-5265-894c-3e7bd1f33f23

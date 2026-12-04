@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b5.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_gS_inv_mem
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.gS_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:55:45.306441+00:00
 -- url     : https://prove2.me/theorems/52b5667f-f983-5c48-9b6f-4a4c0a706d2f

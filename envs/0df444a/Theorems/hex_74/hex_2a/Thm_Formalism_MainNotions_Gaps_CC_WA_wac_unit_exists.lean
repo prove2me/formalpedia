@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2a.Thm_Formalism_MainNotions_Gaps_CC_WA_wac_unit_exists
 -- name    : Formalism.MainNotions.Gaps.CC.WA.wac_unit_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:15:59.623367+00:00
 -- url     : https://prove2.me/theorems/742a6997-59d1-5686-ab7c-96cbde5ec89e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ea.Thm_GlobalTheory_CompanionTheory_TensStep_colOp_apply
 -- name    : GlobalTheory.CompanionTheory.TensStep.colOp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:39:11.208941+00:00
 -- url     : https://prove2.me/theorems/66ea5d46-726e-5015-858e-9bba5252e766

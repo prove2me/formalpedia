@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d9.Thm_CompanionTheory_Mirab_Restr_whProj_eig
 -- name    : CompanionTheory.Mirab.Restr.whProj_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:16.174145+00:00
 -- url     : https://prove2.me/theorems/60d955c7-afdc-51b5-aab1-0321e80eabd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e7.Thm_Formalism_L2_Ker_KS_Lat_relIdx_laF
 -- name    : Formalism.L2.Ker.KS.Lat.relIdx_laF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:24:14.820346+00:00
 -- url     : https://prove2.me/theorems/7ee7b4d0-26e6-5a48-8d22-f3076faf88e4

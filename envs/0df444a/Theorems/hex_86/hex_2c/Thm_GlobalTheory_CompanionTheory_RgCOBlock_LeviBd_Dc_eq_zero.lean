@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2c.Thm_GlobalTheory_CompanionTheory_RgCOBlock_LeviBd_Dc_eq_zero
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.LeviBd.Dc_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:48:34.630212+00:00
 -- url     : https://prove2.me/theorems/862cea22-d02b-581e-a786-aab2837b873f

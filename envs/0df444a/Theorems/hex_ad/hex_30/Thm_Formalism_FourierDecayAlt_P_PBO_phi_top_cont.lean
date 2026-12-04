@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_30.Thm_Formalism_FourierDecayAlt_P_PBO_phi_top_cont
 -- name    : Formalism.FourierDecayAlt.P.PBO.phi_top_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:50:13.61376+00:00
 -- url     : https://prove2.me/theorems/ad30af3c-97ca-53ed-b588-648aed03ff99

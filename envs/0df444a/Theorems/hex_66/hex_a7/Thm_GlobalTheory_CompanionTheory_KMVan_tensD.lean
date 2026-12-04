@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a7.Thm_GlobalTheory_CompanionTheory_KMVan_tensD
 -- name    : GlobalTheory.CompanionTheory.KMVan.tensD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:16:50.005712+00:00
 -- url     : https://prove2.me/theorems/66a7eeda-3dfc-5111-9f0d-60154dbf0281

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a7.Thm_GlobalTheory_PowAdj_cls_cube_box
 -- name    : GlobalTheory.PowAdj.cls_cube_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:19:21.677178+00:00
 -- url     : https://prove2.me/theorems/6ea7a322-c98f-50e6-ab3d-caeaa6b7ebd5

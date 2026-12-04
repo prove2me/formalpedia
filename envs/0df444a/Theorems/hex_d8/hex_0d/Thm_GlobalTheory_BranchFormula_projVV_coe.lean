@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0d.Thm_GlobalTheory_BranchFormula_projVV_coe
 -- name    : GlobalTheory.BranchFormula.projVV_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:23:53.944944+00:00
 -- url     : https://prove2.me/theorems/d80d9179-a2ac-51ba-a381-8dbc197370da

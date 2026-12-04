@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c7.Thm_GlobalTheory_WeylMinorDual_tensorLat_span
 -- name    : GlobalTheory.WeylMinorDual.tensorLat_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:17.76657+00:00
 -- url     : https://prove2.me/theorems/cdc7ab08-2ed9-5c14-b6d2-7ba4ee194805

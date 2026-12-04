@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fd.Thm_GlobalTheory_Mem_Col2_exists_locCst
 -- name    : GlobalTheory.Mem.Col2.exists_locCst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:09:45.408026+00:00
 -- url     : https://prove2.me/theorems/07fd2ea8-e72a-56e2-97e6-f94b41129262

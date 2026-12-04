@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_15.Thm_Formalism_L2_SG_Pf_LocModel_bb_glr
 -- name    : Formalism.L2.SG.Pf.LocModel.bb_glr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:55:33.742574+00:00
 -- url     : https://prove2.me/theorems/6715fbf2-83ef-5c4d-8434-3ed12d30d347

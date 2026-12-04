@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_25.Thm_GlobalTheory_RegularRing_quot_tensor_dual_crys
 -- name    : GlobalTheory.RegularRing.quot_tensor_dual_crys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:29:01.160435+00:00
 -- url     : https://prove2.me/theorems/eb25a33b-ac80-5197-84b9-29404394fc94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4b.Thm_GlobalTheory_isProjOver_descends_to_subring
 -- name    : GlobalTheory.isProjOver_descends_to_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:42:21.325428+00:00
 -- url     : https://prove2.me/theorems/0a4b82a5-ec42-5be8-83da-d29113765963

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f0.Thm_GlobalTheory_TameLabel_zpowers_top_iff
 -- name    : GlobalTheory.TameLabel.zpowers_top_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:41.20524+00:00
 -- url     : https://prove2.me/theorems/2cf00f68-d1e2-56eb-bad3-590b47f9bab8

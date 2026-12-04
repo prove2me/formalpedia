@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1d.Thm_GlobalTheory_boxFam_linearIndependent
 -- name    : GlobalTheory.boxFam_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:55:35.500212+00:00
 -- url     : https://prove2.me/theorems/1b1d50da-b7d9-51bc-a8f5-2ab45827e483

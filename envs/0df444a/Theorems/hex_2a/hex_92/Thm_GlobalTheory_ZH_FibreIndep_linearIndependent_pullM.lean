@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_92.Thm_GlobalTheory_ZH_FibreIndep_linearIndependent_pullM
 -- name    : GlobalTheory.ZH.FibreIndep.linearIndependent_pullM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:05.653991+00:00
 -- url     : https://prove2.me/theorems/2a9237fa-da11-5f79-825b-2db8df5b9870

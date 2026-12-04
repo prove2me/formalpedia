@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ab.Thm_GlobalTheory_TameQuot_cupT_unram
 -- name    : GlobalTheory.TameQuot.cupT_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:22.628128+00:00
 -- url     : https://prove2.me/theorems/f4ab1233-480b-53b1-a615-02004361be62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_21.Thm_GlobalTheory_ShortValMove_secRel_of_charts
 -- name    : GlobalTheory.ShortValMove.secRel_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:28.42841+00:00
 -- url     : https://prove2.me/theorems/c0212eff-7537-5a5c-8263-5eeeb045bb55

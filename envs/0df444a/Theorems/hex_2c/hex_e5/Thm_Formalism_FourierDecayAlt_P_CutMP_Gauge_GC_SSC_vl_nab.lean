@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e5.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSC_vl_nab
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSC.vl_nab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:40.593971+00:00
 -- url     : https://prove2.me/theorems/2ce56b6b-bb06-5d01-8f30-0bb3c7c37308

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b4.Thm_GlobalTheory_T_forall_term_ne_zero_of_psiRelation
 -- name    : GlobalTheory.T.forall_term_ne_zero_of_psiRelation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:07.837528+00:00
 -- url     : https://prove2.me/theorems/4db48b85-1bcc-5a2b-9918-a3c868cc2e55

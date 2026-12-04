@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9b.Thm_GlobalTheory_T_isUnit_koszulInvariant_of_finite_closedFibre_zeros
 -- name    : GlobalTheory.T.isUnit_koszulInvariant_of_finite_closedFibre_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:44:07.650903+00:00
 -- url     : https://prove2.me/theorems/1d9ba045-fc7a-598b-9eaa-3ab55e9a6337

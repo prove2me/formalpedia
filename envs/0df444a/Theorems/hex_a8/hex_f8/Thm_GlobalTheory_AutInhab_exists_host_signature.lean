@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f8.Thm_GlobalTheory_AutInhab_exists_host_signature
 -- name    : GlobalTheory.AutInhab.exists_host_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:26.048989+00:00
 -- url     : https://prove2.me/theorems/a8f8423d-fe63-54bf-b89f-f5ea26366e0a

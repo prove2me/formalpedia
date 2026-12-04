@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1a.Thm_Formalism_MainNotions_Gaps_CC_Stab_massSum
 -- name    : Formalism.MainNotions.Gaps.CC.Stab.massSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:40.738791+00:00
 -- url     : https://prove2.me/theorems/d51aed0d-970a-58ef-bdda-b0779518413c

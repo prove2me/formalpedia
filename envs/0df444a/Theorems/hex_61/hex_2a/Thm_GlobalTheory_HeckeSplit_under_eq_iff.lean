@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2a.Thm_GlobalTheory_HeckeSplit_under_eq_iff
 -- name    : GlobalTheory.HeckeSplit.under_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:15:28.201883+00:00
 -- url     : https://prove2.me/theorems/612a405e-5046-5d65-80b1-f28261eedd63

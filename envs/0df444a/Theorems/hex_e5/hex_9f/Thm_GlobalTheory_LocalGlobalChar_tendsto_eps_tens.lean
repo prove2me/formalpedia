@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9f.Thm_GlobalTheory_LocalGlobalChar_tendsto_eps_tens
 -- name    : GlobalTheory.LocalGlobalChar.tendsto_eps_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:47:09.195229+00:00
 -- url     : https://prove2.me/theorems/e59fb1a6-2907-50ca-b120-e1682776d2a3

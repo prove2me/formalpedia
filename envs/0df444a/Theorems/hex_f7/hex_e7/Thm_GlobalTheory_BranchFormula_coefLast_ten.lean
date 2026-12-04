@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e7.Thm_GlobalTheory_BranchFormula_coefLast_ten
 -- name    : GlobalTheory.BranchFormula.coefLast_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:20:12.916226+00:00
 -- url     : https://prove2.me/theorems/f7e7080b-b210-528a-a2c7-4bb339ccde7b

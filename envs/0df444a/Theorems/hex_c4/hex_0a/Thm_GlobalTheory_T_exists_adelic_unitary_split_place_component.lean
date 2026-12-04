@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0a.Thm_GlobalTheory_T_exists_adelic_unitary_split_place_component
 -- name    : GlobalTheory.T.exists_adelic_unitary_split_place_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:21:30.371494+00:00
 -- url     : https://prove2.me/theorems/c40a4dc3-9542-5921-bc78-d66ebf7bad88

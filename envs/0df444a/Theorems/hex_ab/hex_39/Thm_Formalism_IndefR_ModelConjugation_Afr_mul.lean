@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_39.Thm_Formalism_IndefR_ModelConjugation_Afr_mul
 -- name    : Formalism.IndefR.ModelConjugation.Afr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:30.331455+00:00
 -- url     : https://prove2.me/theorems/ab39e5cb-87c5-568a-b807-840c559fd2de

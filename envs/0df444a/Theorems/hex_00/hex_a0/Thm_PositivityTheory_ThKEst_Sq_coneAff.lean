@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a0.Thm_PositivityTheory_ThKEst_Sq_coneAff
 -- name    : PositivityTheory.ThKEst.Sq.coneAff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:12.181557+00:00
 -- url     : https://prove2.me/theorems/00a0e094-2a00-5154-b781-968c6c331e4b

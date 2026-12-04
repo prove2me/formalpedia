@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fa.Thm_GlobalTheory_PsiRing_exists_basis_fibNZ
 -- name    : GlobalTheory.PsiRing.exists_basis_fibNZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:01:59.01916+00:00
 -- url     : https://prove2.me/theorems/9cfafe76-40cc-5b3f-845e-18b3ea98ddbf

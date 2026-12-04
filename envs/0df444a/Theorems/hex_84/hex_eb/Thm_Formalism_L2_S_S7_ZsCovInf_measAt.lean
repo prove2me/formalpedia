@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_eb.Thm_Formalism_L2_S_S7_ZsCovInf_measAt
 -- name    : Formalism.L2.S.S7.ZsCovInf.measAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:55:57.438709+00:00
 -- url     : https://prove2.me/theorems/84eb0515-dc8f-587b-b48d-669e913ee7e6

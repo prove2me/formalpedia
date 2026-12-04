@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_2d.Thm_GlobalTheory_ConjPlaceRed_mem_St_of_Kset
 -- name    : GlobalTheory.ConjPlaceRed.mem_St_of_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:46.072182+00:00
 -- url     : https://prove2.me/theorems/a92d64dd-6689-55c2-86cb-40307ec77beb

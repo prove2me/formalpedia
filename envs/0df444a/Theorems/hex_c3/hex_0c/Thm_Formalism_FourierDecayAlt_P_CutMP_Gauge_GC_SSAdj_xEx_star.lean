@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0c.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSAdj_xEx_star
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSAdj.xEx_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:28.783027+00:00
 -- url     : https://prove2.me/theorems/c30cef4a-2fd0-5bbd-96b4-2dfcb2c44fe4

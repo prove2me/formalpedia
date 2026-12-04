@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_93.Thm_Formalism_MainNotions_N_K_Font_isDR_of_wpIso
 -- name    : Formalism.MainNotions.N.K.Font.isDR_of_wpIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:47:30.506075+00:00
 -- url     : https://prove2.me/theorems/b0933ece-0bac-5f96-a758-485e6c773a66

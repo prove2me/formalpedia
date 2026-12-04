@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ad.Thm_GlobalTheory_WinLift_mu_dvd_frob_xi_sub
 -- name    : GlobalTheory.WinLift.mu_dvd_frob_xi_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:36.089135+00:00
 -- url     : https://prove2.me/theorems/fdad34a4-6f0c-5fc3-ba29-f07bbfa08760

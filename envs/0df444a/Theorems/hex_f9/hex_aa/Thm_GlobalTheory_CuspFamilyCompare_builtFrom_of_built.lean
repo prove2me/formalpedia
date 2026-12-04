@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_aa.Thm_GlobalTheory_CuspFamilyCompare_builtFrom_of_built
 -- name    : GlobalTheory.CuspFamilyCompare.builtFrom_of_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:08:47.285712+00:00
 -- url     : https://prove2.me/theorems/f9aabdb6-d8cb-5d15-a37c-9645c2fd18b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_98.Thm_Formalism_L2_PairingIndexBounds_Xf_delta_ne_zero
 -- name    : Formalism.L2.PairingIndexBounds.Xf.delta_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:39.199395+00:00
 -- url     : https://prove2.me/theorems/61988e29-74c6-519d-ae48-03619677d3d1

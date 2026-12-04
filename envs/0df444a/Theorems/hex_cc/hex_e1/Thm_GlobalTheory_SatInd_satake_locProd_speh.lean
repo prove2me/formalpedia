@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e1.Thm_GlobalTheory_SatInd_satake_locProd_speh
 -- name    : GlobalTheory.SatInd.satake_locProd_speh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:11:20.00026+00:00
 -- url     : https://prove2.me/theorems/cce15226-d666-5e85-91a5-2ed98f18224f

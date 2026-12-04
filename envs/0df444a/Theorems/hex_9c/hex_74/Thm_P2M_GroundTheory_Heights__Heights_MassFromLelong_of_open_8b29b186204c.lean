@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_74.Thm_P2M_GroundTheory_Heights__Heights_MassFromLelong_of_open_8b29b186204c
 -- name    : P2M_GroundTheory_Heights__Heights_MassFromLelong_of_open_8b29b186204c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T09:41:37.508722+00:00
 -- url     : https://prove2.me/theorems/9c748376-3b01-5d8e-8688-ca52e8e880c8

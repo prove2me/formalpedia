@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fc.Thm_Formalism_FourierDecayAlt_P_PBF_common_eps_R
 -- name    : Formalism.FourierDecayAlt.P.PBF.common_eps_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:28:54.984436+00:00
 -- url     : https://prove2.me/theorems/83fca978-ece7-5507-9b33-33527e4b598f

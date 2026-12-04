@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5c.Thm_GlobalTheory_ResLoc_map_eq_mul_of_supp
 -- name    : GlobalTheory.ResLoc.map_eq_mul_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:05.927359+00:00
 -- url     : https://prove2.me/theorems/505c0472-8109-51a3-828b-24f0fac00ad4

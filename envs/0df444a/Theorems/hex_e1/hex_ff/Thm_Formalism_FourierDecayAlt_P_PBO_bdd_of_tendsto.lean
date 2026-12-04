@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ff.Thm_Formalism_FourierDecayAlt_P_PBO_bdd_of_tendsto
 -- name    : Formalism.FourierDecayAlt.P.PBO.bdd_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:24.565155+00:00
 -- url     : https://prove2.me/theorems/e1ff6ecf-084f-5613-9619-fb55a3cb48f7

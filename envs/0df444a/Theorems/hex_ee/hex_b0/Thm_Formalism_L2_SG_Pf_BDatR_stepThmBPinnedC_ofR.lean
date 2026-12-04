@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b0.Thm_Formalism_L2_SG_Pf_BDatR_stepThmBPinnedC_ofR
 -- name    : Formalism.L2.SG.Pf.BDatR.stepThmBPinnedC_ofR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:58.634982+00:00
 -- url     : https://prove2.me/theorems/eeb00bd2-ed1f-58cb-80d2-6d68ff5ab37b

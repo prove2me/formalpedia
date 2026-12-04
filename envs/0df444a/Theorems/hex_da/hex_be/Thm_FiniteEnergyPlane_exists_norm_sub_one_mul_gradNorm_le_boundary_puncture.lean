@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_be.Thm_FiniteEnergyPlane_exists_norm_sub_one_mul_gradNorm_le_boundary_puncture
 -- name    : FiniteEnergyPlane.exists_norm_sub_one_mul_gradNorm_le_boundary_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T11:41:37.781079+00:00
 -- url     : https://prove2.me/theorems/dabec6ed-1521-50fe-9b0d-21cb6e51d020

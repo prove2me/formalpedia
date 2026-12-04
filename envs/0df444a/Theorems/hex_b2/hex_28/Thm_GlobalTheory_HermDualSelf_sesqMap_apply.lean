@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_28.Thm_GlobalTheory_HermDualSelf_sesqMap_apply
 -- name    : GlobalTheory.HermDualSelf.sesqMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:23.571294+00:00
 -- url     : https://prove2.me/theorems/b2285eaf-ce3d-5a6b-8767-75944b7a1058

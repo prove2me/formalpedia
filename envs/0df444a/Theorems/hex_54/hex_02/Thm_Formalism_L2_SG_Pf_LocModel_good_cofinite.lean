@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_02.Thm_Formalism_L2_SG_Pf_LocModel_good_cofinite
 -- name    : Formalism.L2.SG.Pf.LocModel.good_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:18:03.032057+00:00
 -- url     : https://prove2.me/theorems/54020631-3788-5da0-b8a7-b27d48d4691d

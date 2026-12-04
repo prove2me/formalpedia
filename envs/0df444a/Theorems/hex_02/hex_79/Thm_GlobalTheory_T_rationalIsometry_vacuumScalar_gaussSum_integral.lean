@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_79.Thm_GlobalTheory_T_rationalIsometry_vacuumScalar_gaussSum_integral
 -- name    : GlobalTheory.T.rationalIsometry_vacuumScalar_gaussSum_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:02.150078+00:00
 -- url     : https://prove2.me/theorems/027978d6-9076-565d-9fa8-36e537e681d3

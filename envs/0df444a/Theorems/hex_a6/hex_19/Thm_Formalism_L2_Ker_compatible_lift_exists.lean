@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_19.Thm_Formalism_L2_Ker_compatible_lift_exists
 -- name    : Formalism.L2.Ker.compatible_lift_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:27:52.113873+00:00
 -- url     : https://prove2.me/theorems/a6199470-cecd-5b35-9af8-9b56e7f9fdcf

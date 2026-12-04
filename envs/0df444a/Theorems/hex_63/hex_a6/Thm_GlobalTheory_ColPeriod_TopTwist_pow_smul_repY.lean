@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a6.Thm_GlobalTheory_ColPeriod_TopTwist_pow_smul_repY
 -- name    : GlobalTheory.ColPeriod.TopTwist.pow_smul_repY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:15:32.247434+00:00
 -- url     : https://prove2.me/theorems/63a6441c-61da-561f-a2e8-d8f9d5bda3c1

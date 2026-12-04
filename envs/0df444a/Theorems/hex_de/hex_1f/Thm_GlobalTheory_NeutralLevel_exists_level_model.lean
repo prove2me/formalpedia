@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1f.Thm_GlobalTheory_NeutralLevel_exists_level_model
 -- name    : GlobalTheory.NeutralLevel.exists_level_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:46:33.581869+00:00
 -- url     : https://prove2.me/theorems/de1f1fb7-3ee3-5718-bea9-1e765c0a4e46

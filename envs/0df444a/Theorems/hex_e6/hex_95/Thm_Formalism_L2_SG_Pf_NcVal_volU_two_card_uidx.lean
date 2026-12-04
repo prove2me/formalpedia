@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_95.Thm_Formalism_L2_SG_Pf_NcVal_volU_two_card_uidx
 -- name    : Formalism.L2.SG.Pf.NcVal.volU_two_card_uidx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:39.194077+00:00
 -- url     : https://prove2.me/theorems/e6955fee-b695-5fc3-abd0-d09aafe3dcec

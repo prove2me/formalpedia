@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2b.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_third_link_of_archimedean
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.third_link_of_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:11:03.565147+00:00
 -- url     : https://prove2.me/theorems/992ba7b7-7526-5322-895e-f26abaadae2f

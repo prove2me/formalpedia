@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a3.Thm_GlobalTheory_TameResidue_exists_res
 -- name    : GlobalTheory.TameResidue.exists_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:18:36.525152+00:00
 -- url     : https://prove2.me/theorems/9ba3e32c-900a-56d1-b214-33baf255365a

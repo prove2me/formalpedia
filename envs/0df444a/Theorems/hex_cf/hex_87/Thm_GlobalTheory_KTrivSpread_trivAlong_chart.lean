@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_87.Thm_GlobalTheory_KTrivSpread_trivAlong_chart
 -- name    : GlobalTheory.KTrivSpread.trivAlong_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:33.54533+00:00
 -- url     : https://prove2.me/theorems/cf874d9c-8f1e-563c-9538-40984920547c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_95.Thm_GlobalTheory_TripleDescent_exists_sab_descent_of_galoisCover
 -- name    : GlobalTheory.TripleDescent.exists_sab_descent_of_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:01.087329+00:00
 -- url     : https://prove2.me/theorems/ef956f78-e014-59f2-af48-b35dc2a93e72

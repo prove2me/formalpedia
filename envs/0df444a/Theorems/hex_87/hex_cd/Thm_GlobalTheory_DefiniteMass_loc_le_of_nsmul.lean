@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_cd.Thm_GlobalTheory_DefiniteMass_loc_le_of_nsmul
 -- name    : GlobalTheory.DefiniteMass.loc_le_of_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:16.838064+00:00
 -- url     : https://prove2.me/theorems/87cdea02-da5f-5942-99d7-3b37ded3c756

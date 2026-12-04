@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8f.Thm_P2M_GroundTheory_Heights__Heights_Inter_Closed_Targets_CoordFibreDeg_c2b68e3a5503
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_Closed_Targets_CoordFibreDeg_c2b68e3a5503
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:43:51.386222+00:00
 -- url     : https://prove2.me/theorems/6e8fccf7-ccd1-5a4b-9229-9179c03a8f60

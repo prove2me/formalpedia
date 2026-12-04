@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_54.Thm_GlobalTheory_KFinExp_exists_expansion
 -- name    : GlobalTheory.KFinExp.exists_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:59:51.138181+00:00
 -- url     : https://prove2.me/theorems/1f541c80-81be-5a9f-a971-02dd019a507c

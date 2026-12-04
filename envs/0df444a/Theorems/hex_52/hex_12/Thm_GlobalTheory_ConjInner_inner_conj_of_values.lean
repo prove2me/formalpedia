@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_12.Thm_GlobalTheory_ConjInner_inner_conj_of_values
 -- name    : GlobalTheory.ConjInner.inner_conj_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:54.580646+00:00
 -- url     : https://prove2.me/theorems/5212eee1-5cc8-5c61-9808-ceb8cb46b729

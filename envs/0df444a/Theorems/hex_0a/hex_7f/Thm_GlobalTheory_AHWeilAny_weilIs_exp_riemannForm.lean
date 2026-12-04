@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7f.Thm_GlobalTheory_AHWeilAny_weilIs_exp_riemannForm
 -- name    : GlobalTheory.AHWeilAny.weilIs_exp_riemannForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:42:43.092484+00:00
 -- url     : https://prove2.me/theorems/0a7fe125-8208-5555-bf1f-6408631a09fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_68.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_cxChartModel
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.cxChartModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:16:09.754499+00:00
 -- url     : https://prove2.me/theorems/40686527-bb4d-5fba-bf88-615b82458484

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c3.Thm_GlobalTheory_ThetaPull_conjAd_infDiag
 -- name    : GlobalTheory.ThetaPull.conjAd_infDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:31.256882+00:00
 -- url     : https://prove2.me/theorems/95c3a717-64d8-5a9f-a77e-00835414a06e

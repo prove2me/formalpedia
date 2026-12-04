@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_30.Thm_GlobalTheory_DualSplitRel_hyp_eq_locPart
 -- name    : GlobalTheory.DualSplitRel.hyp_eq_locPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:22:12.428685+00:00
 -- url     : https://prove2.me/theorems/5a30cae4-e42e-576e-ab34-adb53984bd87

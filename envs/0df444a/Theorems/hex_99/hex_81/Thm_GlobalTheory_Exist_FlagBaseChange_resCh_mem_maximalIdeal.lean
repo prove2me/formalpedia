@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_81.Thm_GlobalTheory_Exist_FlagBaseChange_resCh_mem_maximalIdeal
 -- name    : GlobalTheory.Exist.FlagBaseChange.resCh_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:25.335829+00:00
 -- url     : https://prove2.me/theorems/998191b5-9b78-51cf-9099-2421cebc914e

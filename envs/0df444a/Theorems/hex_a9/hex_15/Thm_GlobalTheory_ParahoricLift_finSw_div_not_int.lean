@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_15.Thm_GlobalTheory_ParahoricLift_finSw_div_not_int
 -- name    : GlobalTheory.ParahoricLift.finSw_div_not_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:29.328325+00:00
 -- url     : https://prove2.me/theorems/a915b859-c678-5e9b-88b4-6ea8dbe30183

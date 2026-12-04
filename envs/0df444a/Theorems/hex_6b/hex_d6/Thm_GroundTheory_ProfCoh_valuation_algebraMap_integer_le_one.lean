@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d6.Thm_GroundTheory_ProfCoh_valuation_algebraMap_integer_le_one
 -- name    : GroundTheory.ProfCoh.valuation_algebraMap_integer_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:04.566316+00:00
 -- url     : https://prove2.me/theorems/6bd628a0-185a-5858-b336-f1694bcdcfc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_40.Thm_GlobalTheory_T_leviModulusOne_linearReductive_exp_mul_exp
 -- name    : GlobalTheory.T.leviModulusOne_linearReductive_exp_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:16:11.814491+00:00
 -- url     : https://prove2.me/theorems/cd40f821-1220-5d5e-acba-00c3086e147a

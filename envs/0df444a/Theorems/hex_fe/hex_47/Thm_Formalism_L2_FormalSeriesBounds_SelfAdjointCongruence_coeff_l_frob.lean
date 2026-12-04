@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_47.Thm_Formalism_L2_FormalSeriesBounds_SelfAdjointCongruence_coeff_l_frob
 -- name    : Formalism.L2.FormalSeriesBounds.SelfAdjointCongruence.coeff_l_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:14:42.18861+00:00
 -- url     : https://prove2.me/theorems/fe472b6c-edee-5585-9249-30ebcea2f0cc

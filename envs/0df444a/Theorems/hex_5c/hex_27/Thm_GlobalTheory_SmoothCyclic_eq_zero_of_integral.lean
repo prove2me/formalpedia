@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_27.Thm_GlobalTheory_SmoothCyclic_eq_zero_of_integral
 -- name    : GlobalTheory.SmoothCyclic.eq_zero_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:21.656508+00:00
 -- url     : https://prove2.me/theorems/5c2740cd-e3f0-5c32-bff9-dd85494c5e4a

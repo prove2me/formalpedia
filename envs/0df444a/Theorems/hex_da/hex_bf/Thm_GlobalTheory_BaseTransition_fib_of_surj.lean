@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_bf.Thm_GlobalTheory_BaseTransition_fib_of_surj
 -- name    : GlobalTheory.BaseTransition.fib_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:10.706601+00:00
 -- url     : https://prove2.me/theorems/dabfc104-14a3-5b7d-9dfc-7d265c38f6c8

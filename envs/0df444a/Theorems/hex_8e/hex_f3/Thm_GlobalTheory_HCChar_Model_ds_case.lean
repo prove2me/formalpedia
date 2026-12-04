@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f3.Thm_GlobalTheory_HCChar_Model_ds_case
 -- name    : GlobalTheory.HCChar.Model.ds_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:04.800217+00:00
 -- url     : https://prove2.me/theorems/8ef3a2cd-31e8-5309-8a03-324dba1b9a2b

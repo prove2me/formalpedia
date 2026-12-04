@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_5b.Thm_P2M_GlobalTheory_KerWt_psi_psi__ab96f9ac32ed
 -- name    : P2M_GlobalTheory_KerWt_psi_psi__ab96f9ac32ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:21.094493+00:00
 -- url     : https://prove2.me/theorems/ff5b3dc0-0475-5f84-823c-5ec0868fc956

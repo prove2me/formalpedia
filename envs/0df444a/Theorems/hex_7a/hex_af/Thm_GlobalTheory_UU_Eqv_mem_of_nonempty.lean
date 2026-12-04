@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_af.Thm_GlobalTheory_UU_Eqv_mem_of_nonempty
 -- name    : GlobalTheory.UU.Eqv.mem_of_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:06.000305+00:00
 -- url     : https://prove2.me/theorems/7aafdff3-deb6-5fc4-9099-c6db9495a3ef

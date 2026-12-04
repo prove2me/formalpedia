@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_da.Thm_GlobalTheory_TripleOut_splitFib
 -- name    : GlobalTheory.TripleOut.splitFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:11.903499+00:00
 -- url     : https://prove2.me/theorems/3adab30d-c860-5554-8f95-73bab1b60799

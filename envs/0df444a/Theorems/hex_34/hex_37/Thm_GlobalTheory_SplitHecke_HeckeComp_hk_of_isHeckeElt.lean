@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_37.Thm_GlobalTheory_SplitHecke_HeckeComp_hk_of_isHeckeElt
 -- name    : GlobalTheory.SplitHecke.HeckeComp.hk_of_isHeckeElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:42.241282+00:00
 -- url     : https://prove2.me/theorems/343742d7-a6e5-5cc9-a6db-fab6c3566338

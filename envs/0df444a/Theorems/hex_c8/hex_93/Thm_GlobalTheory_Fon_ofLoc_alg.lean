@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_93.Thm_GlobalTheory_Fon_ofLoc_alg
 -- name    : GlobalTheory.Fon.ofLoc_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:33.284242+00:00
 -- url     : https://prove2.me/theorems/c893ee48-f992-5b20-935a-9b2f41d82d44

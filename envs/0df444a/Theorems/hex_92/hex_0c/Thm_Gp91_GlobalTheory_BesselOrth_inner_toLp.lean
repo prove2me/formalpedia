@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0c.Thm_Gp91_GlobalTheory_BesselOrth_inner_toLp
 -- name    : Gp91.GlobalTheory.BesselOrth.inner_toLp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:19.763542+00:00
 -- url     : https://prove2.me/theorems/920c31f6-68cb-5bb1-a76b-70fd3db4b6e2

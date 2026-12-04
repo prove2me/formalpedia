@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e5.Thm_P2M_Formalism_L2_SG_RealObj_EnergyIntQ_psiGen_const__5506ba101f82
 -- name    : P2M_Formalism_L2_SG_RealObj_EnergyIntQ_psiGen_const__5506ba101f82
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:58.046503+00:00
 -- url     : https://prove2.me/theorems/b2e5d9d7-c89e-5cd3-9223-b94e2f911177

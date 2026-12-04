@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0d.Thm_GlobalTheory_T_isWeightedHomogeneous_div_and_diag_eq_choose_smul
 -- name    : GlobalTheory.T.isWeightedHomogeneous_div_and_diag_eq_choose_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:10.727966+00:00
 -- url     : https://prove2.me/theorems/6f0d76cc-3fdb-5580-9ecc-fb16298a75e4

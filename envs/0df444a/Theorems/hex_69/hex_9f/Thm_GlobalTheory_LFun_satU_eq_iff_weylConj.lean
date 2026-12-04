@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9f.Thm_GlobalTheory_LFun_satU_eq_iff_weylConj
 -- name    : GlobalTheory.LFun.satU_eq_iff_weylConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:27:26.220726+00:00
 -- url     : https://prove2.me/theorems/699ff376-7ff0-5b70-b71a-24ba1f2aa573

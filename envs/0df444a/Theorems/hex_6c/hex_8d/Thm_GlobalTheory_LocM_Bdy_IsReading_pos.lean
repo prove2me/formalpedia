@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8d.Thm_GlobalTheory_LocM_Bdy_IsReading_pos
 -- name    : GlobalTheory.LocM.Bdy.IsReading.pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:12:51.896139+00:00
 -- url     : https://prove2.me/theorems/6c8df959-1ad0-562a-959e-4cea89fe319b

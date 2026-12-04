@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_80.Thm_Formalism_L2_SG_Pf_FibQ_locU_int
 -- name    : Formalism.L2.SG.Pf.FibQ.locU_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:49.464135+00:00
 -- url     : https://prove2.me/theorems/d3805752-f909-5d97-8ed3-9db3b106073b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e1.Thm_GlobalTheory_CompanionTheory_SW_GoodMass_good_mass
 -- name    : GlobalTheory.CompanionTheory.SW.GoodMass.good_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:11:51.260397+00:00
 -- url     : https://prove2.me/theorems/6be18b15-3e9e-5e1d-b39e-bde16373b77d

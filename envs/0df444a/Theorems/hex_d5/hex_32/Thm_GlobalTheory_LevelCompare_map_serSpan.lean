@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_32.Thm_GlobalTheory_LevelCompare_map_serSpan
 -- name    : GlobalTheory.LevelCompare.map_serSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:32.040847+00:00
 -- url     : https://prove2.me/theorems/d532cb3d-7b7b-5f25-9b4c-d8565fb311ec

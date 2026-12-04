@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_90.Thm_Formalism_FourierDecayAlt_P_torus_cell
 -- name    : Formalism.FourierDecayAlt.P.torus_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:08:35.085103+00:00
 -- url     : https://prove2.me/theorems/63908afc-9783-5782-b212-b0cd61d2ea45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_af.Thm_P2M_CompanionTheory_WaveGrid_one_le_grid__be6262a1cbd7
 -- name    : P2M_CompanionTheory_WaveGrid_one_le_grid__be6262a1cbd7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:39:13.928551+00:00
 -- url     : https://prove2.me/theorems/c9af2c96-852b-5312-9189-c872604aec17

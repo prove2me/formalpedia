@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d4.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdLoc_pbOp_gauge
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc.pbOp_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:53.160163+00:00
 -- url     : https://prove2.me/theorems/f7d4132a-d514-5fd2-aeeb-c06f8e4be6a0

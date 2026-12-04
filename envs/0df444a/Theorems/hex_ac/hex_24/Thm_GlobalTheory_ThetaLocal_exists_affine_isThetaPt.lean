@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_24.Thm_GlobalTheory_ThetaLocal_exists_affine_isThetaPt
 -- name    : GlobalTheory.ThetaLocal.exists_affine_isThetaPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:36.106531+00:00
 -- url     : https://prove2.me/theorems/ac2434ef-4bfc-582e-9bc5-0fd30533edd3

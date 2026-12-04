@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3f.Thm_GlobalTheory_Survey_SlowDecayFunctions_isDR_triv
 -- name    : GlobalTheory.Survey.SlowDecayFunctions.isDR_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:53.206151+00:00
 -- url     : https://prove2.me/theorems/4f3f3440-939e-5c1a-91dd-46c8d77579ba

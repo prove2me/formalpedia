@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_35.Thm_GlobalTheory_T_gramSchmidt_flagDomain_orthonormalFrames
 -- name    : GlobalTheory.T.gramSchmidt_flagDomain_orthonormalFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:07:27.61556+00:00
 -- url     : https://prove2.me/theorems/b73594c5-0847-5cb6-b0fa-e908ad87c873

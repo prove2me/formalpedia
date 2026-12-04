@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f4.Thm_Formalism_MainNotions_UnusedSlot80_Split2_cutDataL_of
 -- name    : Formalism.MainNotions.UnusedSlot80.Split2.cutDataL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:32:39.375573+00:00
 -- url     : https://prove2.me/theorems/54f420d6-39a2-4ebd-bf62-0becd5d5b8e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9a.Thm_GlobalTheory_PDivGroup_TorsionTower_isPullback_y
 -- name    : GlobalTheory.PDivGroup.TorsionTower.isPullback_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:35:14.366311+00:00
 -- url     : https://prove2.me/theorems/bb9adbb9-d349-5f3a-926a-44bc39ba9c4f

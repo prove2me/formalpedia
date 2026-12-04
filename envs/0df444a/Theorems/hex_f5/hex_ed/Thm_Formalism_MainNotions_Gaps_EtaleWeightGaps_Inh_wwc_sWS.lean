@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ed.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Inh_wwc_sWS
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Inh.wwc_sWS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:20:17.794422+00:00
 -- url     : https://prove2.me/theorems/f5edf07c-b3c5-52d3-8388-0b79d2de5ec6

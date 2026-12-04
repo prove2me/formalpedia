@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9d.Thm_P7ThreeColor_Lemma11_claim_13
 -- name    : P7ThreeColor.Lemma11.claim_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:45:50.322567+00:00
 -- url     : https://prove2.me/theorems/089decc1-8358-4ba3-a71e-b722b405a412

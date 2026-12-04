@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_16.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_VarMassNearSmall_3bd5c7b4fe6e
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_VarMassNearSmall_3bd5c7b4fe6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:41:52.651263+00:00
 -- url     : https://prove2.me/theorems/1f16d73e-5470-5e77-9762-f2ed21da5ef6

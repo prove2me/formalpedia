@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9a.Thm_GlobalTheory_SplitCells_fix_of_not_mem
 -- name    : GlobalTheory.SplitCells.fix_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:31.288953+00:00
 -- url     : https://prove2.me/theorems/b99a7d0c-177a-5748-aaff-36e88ac4fab4

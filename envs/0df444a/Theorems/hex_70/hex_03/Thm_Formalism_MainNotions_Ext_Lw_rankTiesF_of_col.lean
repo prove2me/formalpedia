@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_03.Thm_Formalism_MainNotions_Ext_Lw_rankTiesF_of_col
 -- name    : Formalism.MainNotions.Ext.Lw.rankTiesF_of_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:14:14.662095+00:00
 -- url     : https://prove2.me/theorems/7003e196-eb3c-53cb-b8ee-fdb9cdbfdb5d

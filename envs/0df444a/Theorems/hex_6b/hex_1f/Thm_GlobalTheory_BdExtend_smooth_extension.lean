@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1f.Thm_GlobalTheory_BdExtend_smooth_extension
 -- name    : GlobalTheory.BdExtend.smooth_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:30:04.248392+00:00
 -- url     : https://prove2.me/theorems/6b1f3e39-edfb-5fdc-909b-8c54daad1109

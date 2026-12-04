@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6b.Thm_GlobalTheory_CuspFormLin_isCuspForm_smul_add
 -- name    : GlobalTheory.CuspFormLin.isCuspForm_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:21.268353+00:00
 -- url     : https://prove2.me/theorems/cc6b787d-444e-5d46-a153-bdadf9583d97

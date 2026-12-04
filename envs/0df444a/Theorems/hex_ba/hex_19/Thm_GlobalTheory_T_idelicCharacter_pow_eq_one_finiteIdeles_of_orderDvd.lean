@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_19.Thm_GlobalTheory_T_idelicCharacter_pow_eq_one_finiteIdeles_of_orderDvd
 -- name    : GlobalTheory.T.idelicCharacter_pow_eq_one_finiteIdeles_of_orderDvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T12:31:07.243836+00:00
 -- url     : https://prove2.me/theorems/ba196f13-7c41-5217-b31b-3b99cae265c0

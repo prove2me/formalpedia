@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f9.Thm_UpperTheory_ConvolutionTheory_Loc_howeLine
 -- name    : UpperTheory.ConvolutionTheory.Loc.howeLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T16:03:26.7217+00:00
 -- url     : https://prove2.me/theorems/19f98acd-89c3-50d8-93a9-d9174ec9a747

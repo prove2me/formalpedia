@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d3.Thm_GlobalTheory_KerRangeCount_card_below
 -- name    : GlobalTheory.KerRangeCount.card_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:08:22.018158+00:00
 -- url     : https://prove2.me/theorems/a1d33cba-13ff-5973-946c-2178e6a9f340

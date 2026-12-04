@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_6d.Thm_GlobalTheory_ShortValMove_mk_levRep
 -- name    : GlobalTheory.ShortValMove.mk_levRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:24.306154+00:00
 -- url     : https://prove2.me/theorems/316d4fd6-0fd4-5fe7-92ad-1fa432ad9163

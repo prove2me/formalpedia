@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a9.Thm_GlobalTheory_FlagTan_ksChg_eq_mul
 -- name    : GlobalTheory.FlagTan.ksChg_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:26.343752+00:00
 -- url     : https://prove2.me/theorems/aea95beb-1891-5c35-bbda-af5bb26628c0

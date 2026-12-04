@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_22.Thm_CompanionTheory_D_gk_RF_hf_unitary
 -- name    : CompanionTheory.D.gk.RF.hf_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:45.195454+00:00
 -- url     : https://prove2.me/theorems/e722c4bf-7fec-504e-8e2b-ba0e7d0b408a

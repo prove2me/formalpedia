@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0f.Thm_GlobalTheory_CharVal_chiFK_eq
 -- name    : GlobalTheory.CharVal.chiFK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:06.226157+00:00
 -- url     : https://prove2.me/theorems/280f6a32-9a0d-598e-a8ae-9ad809c9b26b

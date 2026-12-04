@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_40.Thm_GlobalTheory_UU_Eqv_pull_eq_of_isAdd
 -- name    : GlobalTheory.UU.Eqv.pull_eq_of_isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:19.690207+00:00
 -- url     : https://prove2.me/theorems/ec40d4b1-4a41-5df3-8ecc-4e53a40c911f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_39.Thm_GlobalTheory_ThetaCharts_exists_tateIso_of_level
 -- name    : GlobalTheory.ThetaCharts.exists_tateIso_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:51.553236+00:00
 -- url     : https://prove2.me/theorems/e339b041-d1b0-5987-b792-fdb190792e34

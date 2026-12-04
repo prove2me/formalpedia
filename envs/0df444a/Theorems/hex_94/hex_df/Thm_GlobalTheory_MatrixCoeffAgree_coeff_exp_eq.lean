@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_df.Thm_GlobalTheory_MatrixCoeffAgree_coeff_exp_eq
 -- name    : GlobalTheory.MatrixCoeffAgree.coeff_exp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:26.33249+00:00
 -- url     : https://prove2.me/theorems/94df8bdf-d342-5b21-b7b2-8f807bcdec95

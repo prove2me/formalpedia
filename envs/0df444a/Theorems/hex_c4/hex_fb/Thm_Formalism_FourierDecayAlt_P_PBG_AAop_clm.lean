@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fb.Thm_Formalism_FourierDecayAlt_P_PBG_AAop_clm
 -- name    : Formalism.FourierDecayAlt.P.PBG.AAop_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:36.229902+00:00
 -- url     : https://prove2.me/theorems/c4fbb46c-0de2-5e1a-ba85-50bc06a7fc92

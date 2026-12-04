@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ef.Thm_GlobalTheory_CompanionTheory_Mass_One_vector_length_formula_up_to_constant
 -- name    : GlobalTheory.CompanionTheory.Mass.One.vector_length_formula_up_to_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:11:37.327686+00:00
 -- url     : https://prove2.me/theorems/c1ef9d51-672f-53ac-8152-69e8480781be

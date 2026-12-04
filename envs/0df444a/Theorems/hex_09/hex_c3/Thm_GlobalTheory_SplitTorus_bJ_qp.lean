@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c3.Thm_GlobalTheory_SplitTorus_bJ_qp
 -- name    : GlobalTheory.SplitTorus.bJ_qp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:03.615189+00:00
 -- url     : https://prove2.me/theorems/09c3c50a-c2a2-52bd-8841-f5878d62a256

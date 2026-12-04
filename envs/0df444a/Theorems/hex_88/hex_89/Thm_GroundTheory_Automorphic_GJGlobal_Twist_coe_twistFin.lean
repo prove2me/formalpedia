@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_89.Thm_GroundTheory_Automorphic_GJGlobal_Twist_coe_twistFin
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.coe_twistFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:16.648068+00:00
 -- url     : https://prove2.me/theorems/88895e67-ec35-5cab-8f0d-f8d8c81ae4e6

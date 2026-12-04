@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c6.Thm_GlobalTheory_T_thetaSystem_exists_rootOfUnity_sum_norm_attained
 -- name    : GlobalTheory.T.thetaSystem_exists_rootOfUnity_sum_norm_attained
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:59.795517+00:00
 -- url     : https://prove2.me/theorems/e7c62f3f-4427-5878-93e1-be1b25a584b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_68.Thm_GlobalTheory_PMon_Gauss_isGauss_gC_target
 -- name    : GlobalTheory.PMon.Gauss.isGauss_gC_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:27:20.259829+00:00
 -- url     : https://prove2.me/theorems/556899ed-f8ca-52c0-bb77-4c71295b4bc6

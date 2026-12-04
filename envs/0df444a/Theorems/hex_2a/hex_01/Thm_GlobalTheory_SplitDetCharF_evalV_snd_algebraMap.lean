@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_01.Thm_GlobalTheory_SplitDetCharF_evalV_snd_algebraMap
 -- name    : GlobalTheory.SplitDetCharF.evalV_snd_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:35.273313+00:00
 -- url     : https://prove2.me/theorems/2a01f007-1cd0-5101-a37a-eec5014df993

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_50.Thm_GlobalTheory_SplitCharTrivial_tendsto_ratio_inf
 -- name    : GlobalTheory.SplitCharTrivial.tendsto_ratio_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:16.117871+00:00
 -- url     : https://prove2.me/theorems/5c502685-3f95-5cef-a074-f3eedfbf94c1

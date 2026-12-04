@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1b.Thm_GlobalTheory_ZH_TorsionNonzero_le_nonzeroLocus_iff
 -- name    : GlobalTheory.ZH.TorsionNonzero.le_nonzeroLocus_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:55.814331+00:00
 -- url     : https://prove2.me/theorems/491bef11-4e83-5482-8c46-914aad3a968c

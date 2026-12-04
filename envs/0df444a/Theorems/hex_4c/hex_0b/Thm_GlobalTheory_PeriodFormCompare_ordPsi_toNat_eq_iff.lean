@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0b.Thm_GlobalTheory_PeriodFormCompare_ordPsi_toNat_eq_iff
 -- name    : GlobalTheory.PeriodFormCompare.ordPsi_toNat_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:08:45.81375+00:00
 -- url     : https://prove2.me/theorems/4c0b8f6d-59c4-517d-bdaa-a89558b24b59

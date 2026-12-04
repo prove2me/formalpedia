@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7d.Thm_GlobalTheory_Orb_continuous_krylov
 -- name    : GlobalTheory.Orb.continuous_krylov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:23.316995+00:00
 -- url     : https://prove2.me/theorems/627d90a9-73cd-5163-991c-d95b8e42bcd6

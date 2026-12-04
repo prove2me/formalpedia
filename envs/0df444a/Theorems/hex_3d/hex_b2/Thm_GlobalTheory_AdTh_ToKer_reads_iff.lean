@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b2.Thm_GlobalTheory_AdTh_ToKer_reads_iff
 -- name    : GlobalTheory.AdTh.ToKer.reads_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:47:19.980632+00:00
 -- url     : https://prove2.me/theorems/3db246aa-5b5e-50bf-8148-0faa0e3ca1f9

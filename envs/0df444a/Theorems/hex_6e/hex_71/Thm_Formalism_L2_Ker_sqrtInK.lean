@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_71.Thm_Formalism_L2_Ker_sqrtInK
 -- name    : Formalism.L2.Ker.sqrtInK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:38:08.413788+00:00
 -- url     : https://prove2.me/theorems/6e71ba07-4c22-5990-afe9-03c4222e4b37

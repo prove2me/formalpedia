@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_9d.Thm_GlobalTheory_UU_TrivTwist_isGen_pull_iff
 -- name    : GlobalTheory.UU.TrivTwist.isGen_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:04.932805+00:00
 -- url     : https://prove2.me/theorems/dc9d22f2-3afe-5639-9189-532a2927c8bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_05.Thm_GlobalTheory_PatPlaces_pattern_to_places
 -- name    : GlobalTheory.PatPlaces.pattern_to_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:55:46.514896+00:00
 -- url     : https://prove2.me/theorems/9405cfac-fbc7-57d5-b45b-1a91ead5948b

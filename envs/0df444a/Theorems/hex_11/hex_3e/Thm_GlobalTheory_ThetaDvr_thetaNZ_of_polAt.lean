@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_3e.Thm_GlobalTheory_ThetaDvr_thetaNZ_of_polAt
 -- name    : GlobalTheory.ThetaDvr.thetaNZ_of_polAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:30.676934+00:00
 -- url     : https://prove2.me/theorems/113e0357-cde3-5279-9e62-ccdfcd5e0e6b

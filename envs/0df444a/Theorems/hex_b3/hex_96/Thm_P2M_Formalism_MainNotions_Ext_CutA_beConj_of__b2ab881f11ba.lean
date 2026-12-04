@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_96.Thm_P2M_Formalism_MainNotions_Ext_CutA_beConj_of__b2ab881f11ba
 -- name    : P2M_Formalism_MainNotions_Ext_CutA_beConj_of__b2ab881f11ba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:18:05.752865+00:00
 -- url     : https://prove2.me/theorems/b3967c7f-4f52-5efc-81cf-b8df9deb7323

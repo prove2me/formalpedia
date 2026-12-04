@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0a.Thm_GlobalTheory_CompIdem_const_on_component
 -- name    : GlobalTheory.CompIdem.const_on_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:05:02.487461+00:00
 -- url     : https://prove2.me/theorems/090a771d-109d-5805-a07e-c675cb261df5

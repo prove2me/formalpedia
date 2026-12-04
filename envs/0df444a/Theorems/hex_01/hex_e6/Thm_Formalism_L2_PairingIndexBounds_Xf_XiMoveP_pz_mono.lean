@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e6.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_pz_mono
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.pz_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:01.570856+00:00
 -- url     : https://prove2.me/theorems/01e6e7ec-7928-55ab-9512-22d108a6ad4f

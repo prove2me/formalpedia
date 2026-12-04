@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_af.Thm_GlobalTheory_TypeSum_Std_hasDerivAt_Dw
 -- name    : GlobalTheory.TypeSum.Std.hasDerivAt_Dw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:41:26.614773+00:00
 -- url     : https://prove2.me/theorems/81afa105-f172-5602-9bba-e01e071f9dd0

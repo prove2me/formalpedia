@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fa.Thm_GlobalTheory_CompanionTheory_WittIwasawa_iwasawa_witt_flag
 -- name    : GlobalTheory.CompanionTheory.WittIwasawa.iwasawa_witt_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:41.254362+00:00
 -- url     : https://prove2.me/theorems/c2fa939e-687a-5d1f-8ca7-0f44e48df030

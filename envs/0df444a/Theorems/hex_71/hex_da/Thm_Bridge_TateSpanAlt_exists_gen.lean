@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_da.Thm_Bridge_TateSpanAlt_exists_gen
 -- name    : Bridge.TateSpanAlt.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:00.318159+00:00
 -- url     : https://prove2.me/theorems/71da1476-a45a-5f9c-92c3-6c9952d09984

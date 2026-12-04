@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_50.Thm_GlobalTheory_ZH_isActOf_smul_of_thC
 -- name    : GlobalTheory.ZH.isActOf_smul_of_thC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:56.237254+00:00
 -- url     : https://prove2.me/theorems/5050b73e-3153-5d63-9460-50e35cbcc95a

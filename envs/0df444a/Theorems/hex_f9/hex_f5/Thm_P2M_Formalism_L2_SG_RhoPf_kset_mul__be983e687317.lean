@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f5.Thm_P2M_Formalism_L2_SG_RhoPf_kset_mul__be983e687317
 -- name    : P2M_Formalism_L2_SG_RhoPf_kset_mul__be983e687317
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:24.224151+00:00
 -- url     : https://prove2.me/theorems/f9f5dd16-f65b-54ca-940f-3ca422a85b91

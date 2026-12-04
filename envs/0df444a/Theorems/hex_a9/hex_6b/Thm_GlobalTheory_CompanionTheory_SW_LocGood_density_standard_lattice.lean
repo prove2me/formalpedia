@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6b.Thm_GlobalTheory_CompanionTheory_SW_LocGood_density_standard_lattice
 -- name    : GlobalTheory.CompanionTheory.SW.LocGood.density_standard_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:12:18.770714+00:00
 -- url     : https://prove2.me/theorems/a96b3773-1377-5c91-baf9-a422d3e1d5be

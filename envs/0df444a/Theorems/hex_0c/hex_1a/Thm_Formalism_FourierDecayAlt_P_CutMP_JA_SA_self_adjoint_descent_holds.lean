@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_self_adjoint_descent_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.self_adjoint_descent_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:14.044577+00:00
 -- url     : https://prove2.me/theorems/0c1ae7f4-62de-5691-9287-d7b4e58b59a9

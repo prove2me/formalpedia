@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_74.Thm_Formalism_L2_Col_host_emb_all
 -- name    : Formalism.L2.Col.host_emb_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:30.335137+00:00
 -- url     : https://prove2.me/theorems/e5744585-bf76-5de8-90cb-434059f77fc0

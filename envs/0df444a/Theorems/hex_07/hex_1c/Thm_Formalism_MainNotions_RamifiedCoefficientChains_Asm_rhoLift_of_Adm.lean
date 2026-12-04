@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_1c.Thm_Formalism_MainNotions_RamifiedCoefficientChains_Asm_rhoLift_of_Adm
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.Asm.rhoLift_of_Adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T13:50:55.199167+00:00
 -- url     : https://prove2.me/theorems/071c39ea-6e31-5984-9374-3717467e10ea

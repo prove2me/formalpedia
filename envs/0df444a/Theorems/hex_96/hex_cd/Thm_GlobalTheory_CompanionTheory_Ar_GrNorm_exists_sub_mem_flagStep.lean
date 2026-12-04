@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_cd.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_exists_sub_mem_flagStep
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.exists_sub_mem_flagStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:54.031247+00:00
 -- url     : https://prove2.me/theorems/96cdca37-e79d-5331-afe7-6132e5d44024

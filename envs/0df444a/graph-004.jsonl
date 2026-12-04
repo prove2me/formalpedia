@@ -31402,7 +31402,7 @@
 {"parent": "CongestionPoA.AsymMax.inequality1", "child": "CongestionPoA_AsymMax_Model", "via": ["solution", "statement"]}
 {"parent": "CongestionPoA.AsymMax.max_poa_theta_sqrt", "child": "CongestionPoA_AsymMax_Model", "via": ["solution", "statement"]}
 {"parent": "CongestionPoA.AsymMax.theorem1_sum_le_five_halves", "child": "CongestionPoA_AsymMax_Model", "via": ["solution", "statement"]}
-{"parent": "CongestionPoA.AsymMax.theorem5", "child": "CongestionPoA_AsymMax_Model", "via": ["statement"]}
+{"parent": "CongestionPoA.AsymMax.theorem5", "child": "CongestionPoA_AsymMax_Model", "via": ["solution", "statement"]}
 {"parent": "CongestionPoA.AsymMax.theorem6_lower", "child": "CongestionPoA_AsymMax_Model", "via": ["statement"]}
 {"parent": "CongestionPoA.AsymSum.nash_deviation_bound", "child": "CongestionPoA_AsymSum_Model", "via": ["solution", "statement"]}
 {"parent": "CongestionPoA.AsymSum.pure_poa_sum_eq_five_halves", "child": "CongestionPoA.AsymSum.theorem1_sum_le_five_halves", "via": ["solution"]}
@@ -35931,12 +35931,12 @@
 {"parent": "ContinualCounting_psi", "child": "ContinualCounting_InTs", "via": ["statement"]}
 {"parent": "ContinualCounting_psi", "child": "ContinualCounting_medianMechanism", "via": ["statement"]}
 {"parent": "ContinualCounting_sigmaL", "child": "ContinualCounting_Node", "via": ["statement"]}
-{"parent": "ContinualHardness.Linear.lemma_A_4", "child": "ContinualHardness_Linear_Dataset", "via": ["statement"]}
-{"parent": "ContinualHardness.Linear.lemma_A_4", "child": "ContinualHardness_Linear_Dict", "via": ["statement"]}
-{"parent": "ContinualHardness.Linear.lemma_A_5", "child": "ContinualHardness_Linear_Dataset", "via": ["statement"]}
-{"parent": "ContinualHardness.Linear.lemma_A_5", "child": "ContinualHardness_Linear_Dict", "via": ["statement"]}
-{"parent": "ContinualHardness.Linear.lemma_A_6", "child": "ContinualHardness_Linear_Dataset", "via": ["statement"]}
-{"parent": "ContinualHardness.Linear.lemma_A_6", "child": "ContinualHardness_Linear_Dict", "via": ["statement"]}
+{"parent": "ContinualHardness.Linear.lemma_A_4", "child": "ContinualHardness_Linear_Dataset", "via": ["solution", "statement"]}
+{"parent": "ContinualHardness.Linear.lemma_A_4", "child": "ContinualHardness_Linear_Dict", "via": ["solution", "statement"]}
+{"parent": "ContinualHardness.Linear.lemma_A_5", "child": "ContinualHardness_Linear_Dataset", "via": ["solution", "statement"]}
+{"parent": "ContinualHardness.Linear.lemma_A_5", "child": "ContinualHardness_Linear_Dict", "via": ["solution", "statement"]}
+{"parent": "ContinualHardness.Linear.lemma_A_6", "child": "ContinualHardness_Linear_Dataset", "via": ["solution", "statement"]}
+{"parent": "ContinualHardness.Linear.lemma_A_6", "child": "ContinualHardness_Linear_Dict", "via": ["solution", "statement"]}
 {"parent": "ContinualHardness.Linear.lemma_A_7", "child": "ContinualHardness_Linear_BerryEsseen", "via": ["statement"]}
 {"parent": "ContinualHardness.Linear.lemma_A_7", "child": "ContinualHardness_Linear_Dataset", "via": ["statement"]}
 {"parent": "ContinualHardness.Linear.lemma_A_7", "child": "ContinualHardness_Linear_Dict", "via": ["statement"]}
@@ -82587,23 +82587,23 @@
 {"parent": "CtxSearchTSR.eq_12_potential", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
 {"parent": "CtxSearchTSR.eq_31", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
 {"parent": "CtxSearchTSR.eq_31", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
-{"parent": "CtxSearchTSR.eq_32", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
-{"parent": "CtxSearchTSR.eq_32", "child": "CtxSearchTSR_Potentials", "via": ["statement"]}
-{"parent": "CtxSearchTSR.eq_33_trace_change", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
-{"parent": "CtxSearchTSR.eq_33_trace_change", "child": "CtxSearchTSR_Potentials", "via": ["statement"]}
-{"parent": "CtxSearchTSR.inverse_identity", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
-{"parent": "CtxSearchTSR.inverse_identity", "child": "CtxSearchTSR_Potentials", "via": ["statement"]}
-{"parent": "CtxSearchTSR.lemma_2_5", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
-{"parent": "CtxSearchTSR.lemma_2_5", "child": "CtxSearchTSR_Potentials", "via": ["statement"]}
-{"parent": "CtxSearchTSR.lemma_C_1", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
-{"parent": "CtxSearchTSR.lemma_C_1", "child": "CtxSearchTSR_Potentials", "via": ["statement"]}
-{"parent": "CtxSearchTSR.remark_2_3", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
-{"parent": "CtxSearchTSR.remark_2_3", "child": "CtxSearchTSR_Potentials", "via": ["statement"]}
-{"parent": "CtxSearchTSR.section_2_2_posDef_preserved", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
-{"parent": "CtxSearchTSR.section_2_2_posDef_preserved", "child": "CtxSearchTSR_Potentials", "via": ["statement"]}
-{"parent": "CtxSearchTSR.successor_quantities", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
-{"parent": "CtxSearchTSR.successor_quantities", "child": "CtxSearchTSR_Potentials", "via": ["statement"]}
-{"parent": "CtxSearchTSR.theorem_2_4_adversarial_contextual_search", "child": "CtxSearchTSR_ExpectedTotalLoss", "via": ["statement"]}
+{"parent": "CtxSearchTSR.eq_32", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.eq_32", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.eq_33_trace_change", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.eq_33_trace_change", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.inverse_identity", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.inverse_identity", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.lemma_2_5", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.lemma_2_5", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.lemma_C_1", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.lemma_C_1", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.remark_2_3", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.remark_2_3", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.section_2_2_posDef_preserved", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.section_2_2_posDef_preserved", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.successor_quantities", "child": "CtxSearchTSR_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.successor_quantities", "child": "CtxSearchTSR_Potentials", "via": ["solution", "statement"]}
+{"parent": "CtxSearchTSR.theorem_2_4_adversarial_contextual_search", "child": "CtxSearchTSR_ExpectedTotalLoss", "via": ["solution", "statement"]}
 {"parent": "CtxSearchTSR_Algorithm2", "child": "CtxSearchTSR_Protocol", "via": ["statement"]}
 {"parent": "CtxSearchTSR_ExpectedTotalLoss", "child": "CtxSearchTSR_Algorithm2", "via": ["statement"]}
 {"parent": "CtxSearchTSR_Supplement_Algorithm1", "child": "CtxSearchTSR_ExpectedTotalLoss", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_20.Thm_GlobalTheory_GLq_ResCuspProd_main
 -- name    : GlobalTheory.GLq.ResCuspProd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:46:06.640287+00:00
 -- url     : https://prove2.me/theorems/bf2008e2-4a63-5dee-8be2-298be5f3f039

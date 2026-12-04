@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_56.Thm_CompanionTheory_RgExh_Hk_UnitB_coeY_mem_Isub
 -- name    : CompanionTheory.RgExh.Hk.UnitB.coeY_mem_Isub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:34:49.026153+00:00
 -- url     : https://prove2.me/theorems/8456e263-8215-54c5-b254-8f600770ed4f

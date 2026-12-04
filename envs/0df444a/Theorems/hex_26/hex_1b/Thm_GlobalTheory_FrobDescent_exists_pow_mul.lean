@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1b.Thm_GlobalTheory_FrobDescent_exists_pow_mul
 -- name    : GlobalTheory.FrobDescent.exists_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:08:55.649534+00:00
 -- url     : https://prove2.me/theorems/261b11c3-81bf-5c1c-a9a0-ee97cb092eab

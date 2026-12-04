@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6e.Thm_Formalism_L2_SG_WConst_nW_eq
 -- name    : Formalism.L2.SG.WConst.nW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:08:38.834152+00:00
 -- url     : https://prove2.me/theorems/536ea1fb-c12b-5917-b3cc-d210e61b6a88

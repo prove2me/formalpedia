@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_08.Thm_Formalism_L2_G_Cmp_first_iff
 -- name    : Formalism.L2.G.Cmp.first_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:11:52.436785+00:00
 -- url     : https://prove2.me/theorems/7408ce38-bb25-4f1b-8baf-d8b6d1a2d941

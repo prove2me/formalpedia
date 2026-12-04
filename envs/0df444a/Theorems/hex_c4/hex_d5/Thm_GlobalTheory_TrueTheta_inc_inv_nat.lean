@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d5.Thm_GlobalTheory_TrueTheta_inc_inv_nat
 -- name    : GlobalTheory.TrueTheta.inc_inv_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:11.589894+00:00
 -- url     : https://prove2.me/theorems/c4d5e9d3-fea2-5af8-b519-42e6dea01116

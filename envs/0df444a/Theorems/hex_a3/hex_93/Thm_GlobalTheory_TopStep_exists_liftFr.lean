@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_93.Thm_GlobalTheory_TopStep_exists_liftFr
 -- name    : GlobalTheory.TopStep.exists_liftFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:02.366485+00:00
 -- url     : https://prove2.me/theorems/a3938d5d-be8d-5cdc-a802-02f574e1376a

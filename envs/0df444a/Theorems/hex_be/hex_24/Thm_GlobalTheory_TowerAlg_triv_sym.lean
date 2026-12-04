@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_24.Thm_GlobalTheory_TowerAlg_triv_sym
 -- name    : GlobalTheory.TowerAlg.triv_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:00.137695+00:00
 -- url     : https://prove2.me/theorems/be24a872-dfb4-5fa6-bc8f-b33856e061a2

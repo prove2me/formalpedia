@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ec.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_VanishNearPoint_full_b8893974fd3a
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_VanishNearPoint_full_b8893974fd3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:44.882453+00:00
 -- url     : https://prove2.me/theorems/a9ecb434-de9e-5497-af4b-616f353443b6

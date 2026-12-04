@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion.grBound_K
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T01:39:21.316305+00:00
+-- url     : https://prove2.me/submissions/c008c03a-0f6c-4acf-8b1e-0a51aa2e1e9f
+
+import Definitions.hex_ad.hex_83.Def_Formalism_LocalToGlobal_GlobalTheory_GL2_Statement
+import Definitions.hex_d0.hex_5f.Def_Formalism_SharpRestriction_GlobalSchurBounds_FirstClaimLemmaTwoFourOfLemmaTwoThree
+import Definitions.hex_4e.hex_b6.Def_Formalism_LocalRingCardinality_SpanPowerMembership_ExampleLayerExistsGenerators
+import Definitions.hex_cb.hex_38.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_Principal
+import Definitions.hex_7f.hex_a6.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_SplitK
+import Definitions.hex_bc.hex_b5.Def_Formalism_UnipotentAdelicQuotients_ClassNumberQuad
+import Definitions.hex_37.hex_c4.Def_Formalism_LocalToGlobal_GlobalTheory_GL2_TotallyComplexOfNoReal
+import Theorems.hex_37.hex_f0.Thm_Formalism_L2_GlobalTheoryTheory_FiltrationCocycleLiftCriterion_grBound_of
+import Theorems.hex_b9.hex_c3.Thm_Formalism_L2_GlobalTheoryTheory_FiltrationCocycleLiftCriterion_finrank_sqrt_K
+import Theorems.hex_af.hex_0a.Thm_Formalism_L2_GlobalTheoryTheory_FiltrationCocycleLiftCriterion_noReal_K
+import Theorems.hex_33.hex_45.Thm_P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d
+import Theorems.hex_c7.hex_43.Thm_P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431
+import Theorems.hex_b0.hex_57.Thm_P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154
+import Theorems.hex_af.hex_80.Thm_P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.GlobalTheoryTheory Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.ShortIntervalPrimes NumberField
+namespace Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion
+theorem _root_.solution (hCN : HeckeCharacterZeroLocus.ClassNumberQuad.ClassNumberLe.{0}) (D : D7) : GrBound D.host.K :=
+  grBound_of hCN (finrank_sqrt_K D).1 (noReal_K D)
+end Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion

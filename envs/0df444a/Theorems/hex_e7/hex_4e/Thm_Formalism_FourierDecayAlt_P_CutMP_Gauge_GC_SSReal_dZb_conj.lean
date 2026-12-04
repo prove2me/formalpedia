@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSReal_dZb_conj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSReal.dZb_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:30.474168+00:00
 -- url     : https://prove2.me/theorems/e74e5d05-e2b0-5c75-9cbc-91bc62ef61ff

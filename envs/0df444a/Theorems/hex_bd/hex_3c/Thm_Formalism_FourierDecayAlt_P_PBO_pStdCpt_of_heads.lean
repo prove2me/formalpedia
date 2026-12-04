@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3c.Thm_Formalism_FourierDecayAlt_P_PBO_pStdCpt_of_heads
 -- name    : Formalism.FourierDecayAlt.P.PBO.pStdCpt_of_heads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:21:57.898225+00:00
 -- url     : https://prove2.me/theorems/bd3c8c74-c399-5bfe-a72a-6ec20c52e3fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_89.Thm_GlobalTheory_OnTies_toForms_bijective
 -- name    : GlobalTheory.OnTies.toForms_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:17.107349+00:00
 -- url     : https://prove2.me/theorems/6189fb80-de99-5006-9c18-d0bb50feeb4a

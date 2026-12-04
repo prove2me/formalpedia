@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8f.Thm_GlobalTheory_unifUniq
 -- name    : GlobalTheory.unifUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:15:57.453916+00:00
 -- url     : https://prove2.me/theorems/708fbb37-f3c7-50f1-b3ec-ba418c9fc88a

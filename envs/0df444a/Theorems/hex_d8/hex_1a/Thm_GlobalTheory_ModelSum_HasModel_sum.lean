@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1a.Thm_GlobalTheory_ModelSum_HasModel_sum
 -- name    : GlobalTheory.ModelSum.HasModel.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:03:40.742313+00:00
 -- url     : https://prove2.me/theorems/d81a01dc-61c2-5c4f-9ea2-e8cc1debda9e

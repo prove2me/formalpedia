@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_72.Thm_OnlineListLabeling_theorem14_denseBound
 -- name    : OnlineListLabeling.theorem14_denseBound
--- status  : Open
+-- status  : Disproved
 -- author  : @ajhconway
 -- created : 2026-12-03T19:37:22.354614+00:00
 -- url     : https://prove2.me/theorems/38728f8b-7b0e-5a14-b949-04571213037d

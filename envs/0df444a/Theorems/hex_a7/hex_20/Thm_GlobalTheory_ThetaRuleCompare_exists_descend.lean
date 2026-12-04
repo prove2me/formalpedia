@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_20.Thm_GlobalTheory_ThetaRuleCompare_exists_descend
 -- name    : GlobalTheory.ThetaRuleCompare.exists_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:35:11.788392+00:00
 -- url     : https://prove2.me/theorems/a72096c1-6abf-52bc-b492-bdba89784742

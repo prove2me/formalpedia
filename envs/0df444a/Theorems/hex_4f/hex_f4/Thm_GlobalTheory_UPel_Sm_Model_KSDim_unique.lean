@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f4.Thm_GlobalTheory_UPel_Sm_Model_KSDim_unique
 -- name    : GlobalTheory.UPel.Sm.Model.KSDim.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:28:34.560153+00:00
 -- url     : https://prove2.me/theorems/4ff4e44b-3f34-5d42-94bb-2e7b83a2c2d6

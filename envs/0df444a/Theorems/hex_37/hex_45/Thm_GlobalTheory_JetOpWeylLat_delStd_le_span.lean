@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_45.Thm_GlobalTheory_JetOpWeylLat_delStd_le_span
 -- name    : GlobalTheory.JetOpWeylLat.delStd_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:21:50.430197+00:00
 -- url     : https://prove2.me/theorems/37450211-a1e5-5e21-a04b-fdedf30792fb

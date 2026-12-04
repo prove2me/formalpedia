@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d9.Thm_P2M_GroundTheory_Heights__Heights_PtsIntegralSegreChartProj_proof_4336a9043f51
 -- name    : P2M_GroundTheory_Heights__Heights_PtsIntegralSegreChartProj_proof_4336a9043f51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:58:54.024393+00:00
 -- url     : https://prove2.me/theorems/34d922af-8152-5f88-a968-93fd34809f5e

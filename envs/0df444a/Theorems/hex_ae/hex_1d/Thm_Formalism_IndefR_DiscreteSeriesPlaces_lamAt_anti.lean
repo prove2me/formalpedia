@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1d.Thm_Formalism_IndefR_DiscreteSeriesPlaces_lamAt_anti
 -- name    : Formalism.IndefR.DiscreteSeriesPlaces.lamAt_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:34.177429+00:00
 -- url     : https://prove2.me/theorems/ae1d8910-208e-53c9-8396-ea6af45c7c19

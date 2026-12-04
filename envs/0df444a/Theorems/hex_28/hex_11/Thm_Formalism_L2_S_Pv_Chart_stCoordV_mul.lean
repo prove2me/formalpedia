@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_11.Thm_Formalism_L2_S_Pv_Chart_stCoordV_mul
 -- name    : Formalism.L2.S.Pv.Chart.stCoordV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:08:20.946315+00:00
 -- url     : https://prove2.me/theorems/281185d7-ca20-5459-a4a3-0796a9d1674a

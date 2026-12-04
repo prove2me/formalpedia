@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_17.Thm_Formalism_L2_Col_ChainCounts_ybHyp_of
 -- name    : Formalism.L2.Col.ChainCounts.ybHyp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:17:34.016986+00:00
 -- url     : https://prove2.me/theorems/161702f7-ecc5-5e05-b672-1714c4e9b0d7

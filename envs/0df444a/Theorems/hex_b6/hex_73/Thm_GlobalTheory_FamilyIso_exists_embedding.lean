@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_73.Thm_GlobalTheory_FamilyIso_exists_embedding
 -- name    : GlobalTheory.FamilyIso.exists_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:20:41.929168+00:00
 -- url     : https://prove2.me/theorems/b673f2c0-635a-5f8d-9694-6435b3df5b82

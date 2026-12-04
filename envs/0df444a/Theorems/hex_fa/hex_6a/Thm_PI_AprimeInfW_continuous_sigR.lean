@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6a.Thm_PI_AprimeInfW_continuous_sigR
 -- name    : PI.AprimeInfW.continuous_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:38.333241+00:00
 -- url     : https://prove2.me/theorems/fa6a36f7-b441-59cb-be18-0f1c6f29b7eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9b.Thm_GlobalTheory_CechHOneInj_exists_cech_primitive
 -- name    : GlobalTheory.CechHOneInj.exists_cech_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:44:42.929154+00:00
 -- url     : https://prove2.me/theorems/839b8642-9ce1-583b-a2e0-974878ff8c61

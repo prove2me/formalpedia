@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_8f.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_gaPlus_eq_gram
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.gaPlus_eq_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:01:22.571328+00:00
 -- url     : https://prove2.me/theorems/4a8f822a-ce40-5d76-abcb-d6e7acd1b116

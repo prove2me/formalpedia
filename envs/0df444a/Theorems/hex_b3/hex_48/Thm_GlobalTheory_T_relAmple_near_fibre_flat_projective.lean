@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_48.Thm_GlobalTheory_T_relAmple_near_fibre_flat_projective
 -- name    : GlobalTheory.T.relAmple_near_fibre_flat_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:38:44.052702+00:00
 -- url     : https://prove2.me/theorems/b348f803-6d43-5562-8aff-3fb0651a6705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_16.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_stabiliser_of_local_transport
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.stabiliser_of_local_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:25.859148+00:00
 -- url     : https://prove2.me/theorems/a916ef8b-e1e1-552b-8a9d-1a8c857d7bdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_cf.Thm_Formalism_MainNotions_UnusedSlot80_UnivF_univLift_of
 -- name    : Formalism.MainNotions.UnusedSlot80.UnivF.univLift_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:40:10.225024+00:00
 -- url     : https://prove2.me/theorems/06cfe8fd-05b1-5d8e-815a-fc3451cc1f4d

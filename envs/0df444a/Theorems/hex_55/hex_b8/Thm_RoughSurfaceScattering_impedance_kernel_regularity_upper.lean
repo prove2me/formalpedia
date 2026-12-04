@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b8.Thm_RoughSurfaceScattering_impedance_kernel_regularity_upper
 -- name    : RoughSurfaceScattering.impedance_kernel_regularity_upper
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:06:18.49635+00:00
 -- url     : https://prove2.me/theorems/55b81ac2-c07d-5460-890a-c65812a9c996

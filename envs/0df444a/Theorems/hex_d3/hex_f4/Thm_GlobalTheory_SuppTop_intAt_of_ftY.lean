@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f4.Thm_GlobalTheory_SuppTop_intAt_of_ftY
 -- name    : GlobalTheory.SuppTop.intAt_of_ftY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:16.605613+00:00
 -- url     : https://prove2.me/theorems/d3f47740-4dce-52c1-9045-b5fbef186550

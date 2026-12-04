@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_55.Thm_Formalism_L2_SG_EvalTOntoRep_contRep_unique
 -- name    : Formalism.L2.SG.EvalTOntoRep.contRep_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:56:00.749154+00:00
 -- url     : https://prove2.me/theorems/ad55cc72-1ed3-50b8-8e0f-22e2a1fbf60f

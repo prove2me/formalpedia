@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c2.Thm_GlobalTheory_diagForm_glue_integral
 -- name    : GlobalTheory.diagForm_glue_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:04.702839+00:00
 -- url     : https://prove2.me/theorems/e7c28955-5add-59a1-932f-dfa5462f4155

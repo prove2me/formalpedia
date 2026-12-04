@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_6d.Thm_PositivityTheory_ThKEnd_Orth_finW
 -- name    : PositivityTheory.ThKEnd.Orth.finW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:02.912156+00:00
 -- url     : https://prove2.me/theorems/586dc625-8241-523d-9759-e8a6e0197169

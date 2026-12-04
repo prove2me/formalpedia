@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ba.Thm_GlobalTheory_Proof_twistPrimeDatum_integral_support_and_invariant_intAt_entB
 -- name    : GlobalTheory.Proof.twistPrimeDatum_integral_support_and_invariant.intAt_entB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:12.12345+00:00
 -- url     : https://prove2.me/theorems/e5bac28f-2484-54fb-a48c-34f8dc63996b

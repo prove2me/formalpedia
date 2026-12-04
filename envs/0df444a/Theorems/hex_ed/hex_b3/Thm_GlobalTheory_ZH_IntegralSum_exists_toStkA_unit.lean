@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b3.Thm_GlobalTheory_ZH_IntegralSum_exists_toStkA_unit
 -- name    : GlobalTheory.ZH.IntegralSum.exists_toStkA_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:42:40.168829+00:00
 -- url     : https://prove2.me/theorems/edb3991b-f33d-534c-9b4b-0960e7dc6e55

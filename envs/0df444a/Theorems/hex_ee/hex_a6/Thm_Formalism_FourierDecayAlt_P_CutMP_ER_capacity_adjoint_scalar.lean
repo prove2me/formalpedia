@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a6.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_capacity_adjoint_scalar
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.capacity_adjoint_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:43:50.359569+00:00
 -- url     : https://prove2.me/theorems/eea6a146-dcb9-59e3-96e7-bcf45e605d26

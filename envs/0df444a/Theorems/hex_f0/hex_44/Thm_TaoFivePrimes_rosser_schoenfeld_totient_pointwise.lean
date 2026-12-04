@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_44.Thm_TaoFivePrimes_rosser_schoenfeld_totient_pointwise
 -- name    : TaoFivePrimes.rosser_schoenfeld_totient_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @andreaskapfer
 -- created : 2026-09-17T08:35:38.323106+00:00
 -- url     : https://prove2.me/theorems/f044511a-1bac-4f2f-a2e0-fe2cfec0e5bf

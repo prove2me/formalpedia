@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_07.Thm_Formalism_L2_Ker_KS_Lat_eNat_laF
 -- name    : Formalism.L2.Ker.KS.Lat.eNat_laF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:23:11.988935+00:00
 -- url     : https://prove2.me/theorems/2b07d45d-6c9c-5e1f-a536-c98cfa74cab3

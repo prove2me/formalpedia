@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fd.Thm_GlobalTheory_SplitTorus_jm_conjTranspose
 -- name    : GlobalTheory.SplitTorus.jm_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:08.628164+00:00
 -- url     : https://prove2.me/theorems/56fde580-1396-544c-bfe9-03b399613fa4

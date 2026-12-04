@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_73.Thm_GroundTheory_Global_HeckeCharacter_exists_LFunction_continuation_of_forall
 -- name    : GroundTheory.Global.HeckeCharacter.exists_LFunction_continuation_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:14.851436+00:00
 -- url     : https://prove2.me/theorems/f4730d53-6291-59d6-b91d-f1fa509e71b4

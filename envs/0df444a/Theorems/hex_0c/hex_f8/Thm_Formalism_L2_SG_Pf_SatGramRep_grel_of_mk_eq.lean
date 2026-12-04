@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f8.Thm_Formalism_L2_SG_Pf_SatGramRep_grel_of_mk_eq
 -- name    : Formalism.L2.SG.Pf.SatGramRep.grel_of_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:17:19.457247+00:00
 -- url     : https://prove2.me/theorems/0cf8938c-bc8d-5a66-aef6-41726cda3bc8

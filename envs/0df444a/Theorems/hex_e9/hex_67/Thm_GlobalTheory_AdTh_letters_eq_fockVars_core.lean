@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_67.Thm_GlobalTheory_AdTh_letters_eq_fockVars_core
 -- name    : GlobalTheory.AdTh.letters_eq_fockVars_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:21:27.702479+00:00
 -- url     : https://prove2.me/theorems/e9676688-31c9-5757-9462-d61bb1765e88

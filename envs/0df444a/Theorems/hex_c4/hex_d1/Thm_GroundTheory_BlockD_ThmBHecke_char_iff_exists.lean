@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d1.Thm_GroundTheory_BlockD_ThmBHecke_char_iff_exists
 -- name    : GroundTheory.BlockD.ThmBHecke.char_iff_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:41:39.922445+00:00
 -- url     : https://prove2.me/theorems/c4d1cb8f-0699-5757-a98d-1580292219fc

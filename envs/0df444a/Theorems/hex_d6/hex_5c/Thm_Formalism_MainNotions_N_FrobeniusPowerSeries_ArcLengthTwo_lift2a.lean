@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_5c.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthTwo_lift2a
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.ArcLengthTwo.lift2a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:29:02.46932+00:00
 -- url     : https://prove2.me/theorems/d65c57d9-7d1c-536a-b3e2-77acfafbde6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d8.Thm_GlobalTheory_T_local_mass_formula
 -- name    : GlobalTheory.T.local_mass_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:10:10.513641+00:00
 -- url     : https://prove2.me/theorems/59d811d2-dfa7-5198-a8ee-76a6ce2aa09f

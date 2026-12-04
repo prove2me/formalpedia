@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fc.Thm_GlobalTheory_T_siegel_weil_orbital_measure
 -- name    : GlobalTheory.T.siegel_weil_orbital_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:08:00.109143+00:00
 -- url     : https://prove2.me/theorems/b9fc737f-8ac0-558c-bad8-db404fa35953

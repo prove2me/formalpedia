@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7d.Thm_GlobalTheory_DefiniteMass_mem_dual_iff
 -- name    : GlobalTheory.DefiniteMass.mem_dual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:40.953698+00:00
 -- url     : https://prove2.me/theorems/e77d06a0-99a6-59ad-923b-f6c49e6d532a

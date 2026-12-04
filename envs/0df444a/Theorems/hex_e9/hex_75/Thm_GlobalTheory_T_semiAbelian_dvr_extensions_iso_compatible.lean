@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_75.Thm_GlobalTheory_T_semiAbelian_dvr_extensions_iso_compatible
 -- name    : GlobalTheory.T.semiAbelian_dvr_extensions_iso_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:44.076649+00:00
 -- url     : https://prove2.me/theorems/e97562ce-8d39-5c8d-bc73-d61bfd25b647

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a0.Thm_Formalism_FourierDecayAlt_P_PBQ_zh_embG_mul
 -- name    : Formalism.FourierDecayAlt.P.PBQ.zh_embG_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:00.499331+00:00
 -- url     : https://prove2.me/theorems/52a09ab2-2418-5e39-b5b6-1b03a63214bf

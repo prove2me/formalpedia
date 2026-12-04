@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_bb.Thm_GlobalTheory_SplitCoord_exists_coord_field
 -- name    : GlobalTheory.SplitCoord.exists_coord_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:51.30217+00:00
 -- url     : https://prove2.me/theorems/8bbb30be-c203-5d50-9576-f298196b6ae0

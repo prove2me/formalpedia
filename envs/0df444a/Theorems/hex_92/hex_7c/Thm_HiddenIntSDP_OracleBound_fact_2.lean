@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7c.Thm_HiddenIntSDP_OracleBound_fact_2
 -- name    : HiddenIntSDP.OracleBound.fact_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:05:43.709103+00:00
 -- url     : https://prove2.me/theorems/927ca2eb-124e-403e-b253-bb4040c07281

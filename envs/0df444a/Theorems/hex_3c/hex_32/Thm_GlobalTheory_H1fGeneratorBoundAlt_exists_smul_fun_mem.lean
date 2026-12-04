@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_32.Thm_GlobalTheory_H1fGeneratorBoundAlt_exists_smul_fun_mem
 -- name    : GlobalTheory.H1fGeneratorBoundAlt.exists_smul_fun_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:09.307808+00:00
 -- url     : https://prove2.me/theorems/3c325287-b146-50f6-8218-24f70d5e8137

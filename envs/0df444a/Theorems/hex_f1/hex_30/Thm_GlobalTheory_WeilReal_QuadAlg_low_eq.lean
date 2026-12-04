@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_30.Thm_GlobalTheory_WeilReal_QuadAlg_low_eq
 -- name    : GlobalTheory.WeilReal.QuadAlg.low_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:30.491039+00:00
 -- url     : https://prove2.me/theorems/f130b5ca-fc09-5619-b139-733cf448e924

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a4.Thm_GlobalTheory_ZH_FibreImm_eq_of_points
 -- name    : GlobalTheory.ZH.FibreImm.eq_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:22.468622+00:00
 -- url     : https://prove2.me/theorems/21a40170-acd6-54ab-9cb0-ed1eef81d8cb

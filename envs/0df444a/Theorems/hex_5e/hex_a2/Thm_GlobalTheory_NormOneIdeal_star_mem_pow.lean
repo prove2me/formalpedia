@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a2.Thm_GlobalTheory_NormOneIdeal_star_mem_pow
 -- name    : GlobalTheory.NormOneIdeal.star_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:47.492386+00:00
 -- url     : https://prove2.me/theorems/5ea25ec1-9749-551f-a317-a5e1bd26ce0a

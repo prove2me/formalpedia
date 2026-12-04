@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5a.Thm_GlobalTheory_TameSplitChar_char_eq_prod_res
 -- name    : GlobalTheory.TameSplitChar.char_eq_prod_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:39:40.861178+00:00
 -- url     : https://prove2.me/theorems/c65abed3-6688-5856-b423-f24ee0176f8d

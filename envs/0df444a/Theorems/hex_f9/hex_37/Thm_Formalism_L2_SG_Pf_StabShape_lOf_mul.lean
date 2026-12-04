@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_37.Thm_Formalism_L2_SG_Pf_StabShape_lOf_mul
 -- name    : Formalism.L2.SG.Pf.StabShape.lOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:16:38.79128+00:00
 -- url     : https://prove2.me/theorems/f9379008-ab50-59b7-9e04-adf0ad90c681

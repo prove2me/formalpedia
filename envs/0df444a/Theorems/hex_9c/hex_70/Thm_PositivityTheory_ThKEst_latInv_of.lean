@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_70.Thm_PositivityTheory_ThKEst_latInv_of
 -- name    : PositivityTheory.ThKEst.latInv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:42.427161+00:00
 -- url     : https://prove2.me/theorems/9c709da2-5f04-5eef-82c3-27c225cc5b4b

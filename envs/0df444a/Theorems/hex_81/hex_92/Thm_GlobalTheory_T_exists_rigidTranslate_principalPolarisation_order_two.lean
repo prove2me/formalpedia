@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_92.Thm_GlobalTheory_T_exists_rigidTranslate_principalPolarisation_order_two
 -- name    : GlobalTheory.T.exists_rigidTranslate_principalPolarisation_order_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:25.303427+00:00
 -- url     : https://prove2.me/theorems/8192a362-c995-5f9f-b3d6-2a7e0cca5d1c

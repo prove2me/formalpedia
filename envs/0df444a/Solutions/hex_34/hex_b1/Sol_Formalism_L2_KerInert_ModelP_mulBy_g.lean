@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for Formalism.L2.KerInert.ModelP.mulBy_g
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T00:26:49.632022+00:00
+-- url     : https://prove2.me/submissions/d227badc-856f-4b56-a3b6-38e758c913e4
+
+import Mathlib
+import Definitions.hex_d6.hex_2d.Def_Formalism_LocalToGlobal_InertKernelTheory_StatementModel
+import Definitions.hex_6c.hex_14.Def_Formalism_LocalToGlobal_InertKernelTheory_GenusOneModelExistsLattice
+import Definitions.hex_6d.hex_8b.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_FormalExponentialAgree
+import Definitions.hex_b1.hex_41.Def_Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_FlowTwoTorsionWp
+import Definitions.hex_b1.hex_05.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_Points
+import Definitions.hex_2a.hex_6e.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_CurveEndoAll
+import Definitions.hex_4a.hex_4b.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_AdditionIdentityOfSigmaFormulaUnit
+import Definitions.hex_12.hex_bf.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_FormalGroupLawFirstHalfHolds
+import Definitions.hex_b3.hex_26.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FormalGroupCommon_ExpLog
+import Definitions.hex_18.hex_b7.Def_Formalism_ThetaLogCoordinates_UniformThetaSubstitution_FinalS
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GenusOneWittExistsOf
+import Theorems.hex_97.hex_26.Thm_Formalism_L2_KerInert_Dict_formal_exponential_agree
+import Theorems.hex_b6.hex_d6.Thm_Formalism_L2_KerInert_Dict_formal_logarithm_agree
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PowerSeries
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.KerInert Formalism.L2.KerInert.ModelP
+open NumberField Formalism.BasicNotions Formalism.MainNotions.GL3Theta Formalism.MainNotions.TaylorLogMetric
+variable {p : ℕ} [Fact p.Prime]
+namespace Formalism.L2.KerInert.ModelP
+theorem _root_.solution (g : G1 p) (hOk : g.Ok) (c : ℂ_[p]) :
+    (g.mulBy c (Xv ()) : MvPowerSeries Unit ℂ_[p]) =
+      Formalism.L2.Th1.C.mulBy (Formalism.L2.Th1.A.logSer g.W) (Formalism.L2.Th1.A.expSer g.W) c := by
+  have hl : g.l = Formalism.L2.Th1.A.logSer g.W := Formalism.L2.KerInert.Dict.formal_logarithm_agree p g.W g.wq hOk.2.1
+  have he : g.ex = Formalism.L2.Th1.A.expSer g.W := Formalism.L2.KerInert.Dict.formal_exponential_agree p g hOk
+  unfold G1.mulBy G1.pt G1.lg Formalism.L2.Th1.C.mulBy
+  rw [← hl, ← he]
+  have hx : (PowerSeries.subst (Xv () : MvPowerSeries Unit ℂ_[p]) g.l : MvPowerSeries Unit ℂ_[p]) = g.l :=
+    PowerSeries.X_subst g.l
+  rw [hx]
+  rfl
+end Formalism.L2.KerInert.ModelP

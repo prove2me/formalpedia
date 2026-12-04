@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_95.Thm_Formalism_MainNotions_CrystallineLiftingInputs_Tools_local_clause_of_frobenius_hyps
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.Tools.local_clause_of_frobenius_hyps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:17:46.715223+00:00
 -- url     : https://prove2.me/theorems/4095b8bf-4937-5720-9795-8face71cebcd

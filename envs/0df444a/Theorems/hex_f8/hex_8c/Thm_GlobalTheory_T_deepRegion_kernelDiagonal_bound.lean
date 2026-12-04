@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8c.Thm_GlobalTheory_T_deepRegion_kernelDiagonal_bound
 -- name    : GlobalTheory.T.deepRegion_kernelDiagonal_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:08:41.97673+00:00
 -- url     : https://prove2.me/theorems/f88ce7c6-6eca-5617-80ee-70d39d0d5168

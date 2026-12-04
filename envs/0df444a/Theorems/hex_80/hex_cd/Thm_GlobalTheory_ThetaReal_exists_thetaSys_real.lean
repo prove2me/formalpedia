@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_cd.Thm_GlobalTheory_ThetaReal_exists_thetaSys_real
 -- name    : GlobalTheory.ThetaReal.exists_thetaSys_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:55:50.767702+00:00
 -- url     : https://prove2.me/theorems/80cdcad3-79de-5ece-8d74-0a441c41e597

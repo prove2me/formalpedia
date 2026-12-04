@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8e.Thm_GlobalTheory_RealWeilF_BBF_norm_periodic
 -- name    : GlobalTheory.RealWeilF.BBF_norm_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:56:39.863359+00:00
 -- url     : https://prove2.me/theorems/8a8ee79b-f972-52b7-8e2e-7828d0055e52

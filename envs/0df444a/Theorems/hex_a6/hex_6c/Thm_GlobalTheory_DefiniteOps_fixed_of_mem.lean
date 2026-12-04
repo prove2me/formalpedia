@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6c.Thm_GlobalTheory_DefiniteOps_fixed_of_mem
 -- name    : GlobalTheory.DefiniteOps.fixed_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:43:26.685365+00:00
 -- url     : https://prove2.me/theorems/a66c9851-a5d2-5a4b-bfc8-b38b1c29cc70

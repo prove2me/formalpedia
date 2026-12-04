@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_70.Thm_GlobalTheory_SharpPeriods_exists_matrix_action
 -- name    : GlobalTheory.SharpPeriods.exists_matrix_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:38.359362+00:00
 -- url     : https://prove2.me/theorems/0a70ced9-94d2-5a15-88e0-123b8f56a397

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_80.Thm_GlobalTheory_TwistChoice_twOK_one
 -- name    : GlobalTheory.TwistChoice.twOK_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:46.389018+00:00
 -- url     : https://prove2.me/theorems/348009f9-81ed-5a33-860d-d8f5d35b1884

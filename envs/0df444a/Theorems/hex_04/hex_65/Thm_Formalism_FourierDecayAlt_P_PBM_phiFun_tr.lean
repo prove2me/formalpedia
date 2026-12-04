@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_65.Thm_Formalism_FourierDecayAlt_P_PBM_phiFun_tr
 -- name    : Formalism.FourierDecayAlt.P.PBM.phiFun_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:36.901374+00:00
 -- url     : https://prove2.me/theorems/0465422d-a495-5279-bb55-e66f81d38a4e

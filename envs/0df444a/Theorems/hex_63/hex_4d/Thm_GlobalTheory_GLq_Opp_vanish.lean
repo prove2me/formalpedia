@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4d.Thm_GlobalTheory_GLq_Opp_vanish
 -- name    : GlobalTheory.GLq.Opp.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:57:35.985002+00:00
 -- url     : https://prove2.me/theorems/634db1db-49ae-5beb-8276-814ad3fc9232

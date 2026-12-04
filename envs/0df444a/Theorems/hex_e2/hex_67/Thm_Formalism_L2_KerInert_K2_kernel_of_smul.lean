@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_67.Thm_Formalism_L2_KerInert_K2_kernel_of_smul
 -- name    : Formalism.L2.KerInert.K2.kernel_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:04:34.882498+00:00
 -- url     : https://prove2.me/theorems/e2677958-dcc0-5281-b575-a1258ec57733

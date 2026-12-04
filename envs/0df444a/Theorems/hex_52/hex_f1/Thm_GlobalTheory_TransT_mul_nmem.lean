@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f1.Thm_GlobalTheory_TransT_mul_nmem
 -- name    : GlobalTheory.TransT.mul_nmem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:23.759044+00:00
 -- url     : https://prove2.me/theorems/52f1ac1d-0700-5bc0-a33d-b0816c5ca88f

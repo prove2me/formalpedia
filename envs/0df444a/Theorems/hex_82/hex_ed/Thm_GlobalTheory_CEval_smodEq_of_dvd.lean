@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ed.Thm_GlobalTheory_CEval_smodEq_of_dvd
 -- name    : GlobalTheory.CEval.smodEq_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:32:27.781376+00:00
 -- url     : https://prove2.me/theorems/82ed0be3-2a06-5b9e-bcef-182a655baa20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f7.Thm_Formalism_MainNotions_RT_linkGLOBAL7_tied3
 -- name    : Formalism.MainNotions.RT.linkGLOBAL7_tied3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:49.303244+00:00
 -- url     : https://prove2.me/theorems/1ff736cb-6c0c-552a-aecc-4fe899d4ba80

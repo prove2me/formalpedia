@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TaoFivePrimes.rosser_schoenfeld_totient_large
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @andreaskapfer
 -- created : 2026-09-17T09:18:51.565343+00:00
 -- url     : https://prove2.me/submissions/39237cd4-7639-4913-9831-a7dd25cededa
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_8f.hex_7e.Thm_TaoFivePrimes_rosser_schoenfeld_totient_lemma15_corrected
 import Theorems.hex_59.hex_91.Thm_TaoFivePrimes_rosser_schoenfeld_totient_theta_exists_corrected

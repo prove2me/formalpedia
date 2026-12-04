@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_37.Thm_GlobalTheory_CharVal_muOff_vpLat
 -- name    : GlobalTheory.CharVal.muOff_vpLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:11.437017+00:00
 -- url     : https://prove2.me/theorems/c2378969-70ae-540c-9859-56072e59c5bb

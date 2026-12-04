@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_99.Thm_GlobalTheory_RealIndexBound_mem_Ms_iff
 -- name    : GlobalTheory.RealIndexBound.mem_Ms_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:15:25.724591+00:00
 -- url     : https://prove2.me/theorems/9699298a-5079-5e4b-bdd7-8a12ff709f0c

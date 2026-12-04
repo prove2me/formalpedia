@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8f.Thm_GlobalTheory_RunNum_one_le_size
 -- name    : GlobalTheory.RunNum.one_le_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:55:58.678159+00:00
 -- url     : https://prove2.me/theorems/b98fc6c3-d9c7-5876-b4d1-27e9a246d652

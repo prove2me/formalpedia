@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_db.Thm_GlobalTheory_PullGraph_h_smul_right
 -- name    : GlobalTheory.PullGraph.h_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:51:20.360692+00:00
 -- url     : https://prove2.me/theorems/47db78ac-868e-5ebd-85ce-e1441e42736a

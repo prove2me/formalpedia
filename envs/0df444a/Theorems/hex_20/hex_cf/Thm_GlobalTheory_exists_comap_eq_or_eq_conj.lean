@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cf.Thm_GlobalTheory_exists_comap_eq_or_eq_conj
 -- name    : GlobalTheory.exists_comap_eq_or_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:27.92125+00:00
 -- url     : https://prove2.me/theorems/20cfc0a8-4c6f-505b-a66a-589400cfca41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3b.Thm_GlobalTheory_ThetaConst_zpow_congr
 -- name    : GlobalTheory.ThetaConst.zpow_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:43:33.809277+00:00
 -- url     : https://prove2.me/theorems/703b7ffc-d3a4-55bd-b574-31d150c4660e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8a.Thm_zeroCreepingProbabilityGivesStrictFiniteOvershootAEV1
 -- name    : zeroCreepingProbabilityGivesStrictFiniteOvershootAEV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T22:13:12.950676+00:00
 -- url     : https://prove2.me/theorems/138a10f5-9815-4ad2-807f-3adbfd7c8ef0

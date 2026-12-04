@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f8.Thm_GlobalTheory_ProjComm_goodProjector_coeff_classFunction
 -- name    : GlobalTheory.ProjComm.goodProjector_coeff_classFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:33:52.330953+00:00
 -- url     : https://prove2.me/theorems/e8f8470b-18dd-5f5f-aa8a-fd3adf2748e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_50.Thm_GlobalTheory_Mass_exists_orthoLattice_of_unimodular
 -- name    : GlobalTheory.Mass.exists_orthoLattice_of_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:01.339174+00:00
 -- url     : https://prove2.me/theorems/b25089db-04d9-5a3d-ab98-4ffa00182fc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_GlobalTheory_FinalJoin2_ReadTwist_cjFin_val
 -- name    : GlobalTheory.FinalJoin2.ReadTwist.cjFin_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:59.237992+00:00
 -- url     : https://prove2.me/theorems/e777f3c4-f6c1-5e6a-8e24-890003f36077

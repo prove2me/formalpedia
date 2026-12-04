@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b1.Thm_AnytimeAdaVR_eq_38
 -- name    : AnytimeAdaVR.eq_38
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:29:32.984049+00:00
 -- url     : https://prove2.me/theorems/1eb142b3-4f3e-4fed-90e4-7ecff782c456

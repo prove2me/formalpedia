@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_08.Thm_Formalism_L2_SG_Pf_Cnt_rational_pair_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.rational_pair_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:04:17.25856+00:00
 -- url     : https://prove2.me/theorems/eb08cd99-4f97-500a-8547-408d7e945d15

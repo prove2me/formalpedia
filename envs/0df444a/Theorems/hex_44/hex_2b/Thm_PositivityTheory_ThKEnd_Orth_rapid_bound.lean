@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2b.Thm_PositivityTheory_ThKEnd_Orth_rapid_bound
 -- name    : PositivityTheory.ThKEnd.Orth.rapid_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:48:14.33661+00:00
 -- url     : https://prove2.me/theorems/442b6b1c-d126-5e00-ab44-0f8f3bf08dd1

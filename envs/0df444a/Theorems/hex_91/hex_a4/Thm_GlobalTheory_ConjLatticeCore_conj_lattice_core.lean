@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a4.Thm_GlobalTheory_ConjLatticeCore_conj_lattice_core
 -- name    : GlobalTheory.ConjLatticeCore.conj_lattice_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:33:26.128002+00:00
 -- url     : https://prove2.me/theorems/91a49856-868f-5a83-ae77-2e852a85ac21

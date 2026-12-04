@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_93.Thm_GlobalTheory_Proof_TensorMapDescent_branchingProjection_map
 -- name    : GlobalTheory.Proof.TensorMapDescent.branchingProjection_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:20:51.464589+00:00
 -- url     : https://prove2.me/theorems/559360c2-cdc1-566a-a50e-6cf419763616

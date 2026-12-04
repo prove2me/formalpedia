@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c1.Thm_GlobalTheory_T_exists_closed_subscheme_translation_kernel
 -- name    : GlobalTheory.T.exists_closed_subscheme_translation_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:28:10.265243+00:00
 -- url     : https://prove2.me/theorems/bcc116be-8395-540b-ace2-3174445735f9

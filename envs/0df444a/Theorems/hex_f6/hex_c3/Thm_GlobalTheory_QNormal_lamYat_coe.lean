@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c3.Thm_GlobalTheory_QNormal_lamYat_coe
 -- name    : GlobalTheory.QNormal.lamYat_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:30.747473+00:00
 -- url     : https://prove2.me/theorems/f6c345dc-1037-5d4f-bea7-0f8d22bfb4bd

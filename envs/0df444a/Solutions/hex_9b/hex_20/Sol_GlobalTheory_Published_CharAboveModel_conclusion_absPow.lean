@@ -1,0 +1,215 @@
+-- Prove2me | solution 1 for GlobalTheory.Published.CharAboveModel.conclusion_absPow
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-03T23:53:28.248555+00:00
+-- url     : https://prove2.me/submissions/84e51033-4f0b-4e58-be5e-bf0d1940ef79
+
+import Mathlib
+import Definitions.hex_93.hex_16.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__HeckeLAdicCharacterAboveIff_a748025deecfa075
+import Definitions.hex_de.hex_03.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__AbsPowOneNotIsAlgRat_164ae9f77981016f
+import Definitions.hex_79.hex_79.Def_Development_AbelianVarietyTheory_Counterexamples_NonGaloisSurvey_CrystallineCharacterRatio
+import Definitions.hex_5e.hex_52.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsNeZeroMemJumpTypeTwo
+import Definitions.hex_43.hex_15.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsDeRhamOfIsCrystallineSpan
+import Definitions.hex_9d.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteDimensionalAdjoinRange
+import Definitions.hex_b4.hex_89.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsOpenKerOfInfConn
+import Definitions.hex_e0.hex_94.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteDimensionalFilDR
+import Definitions.hex_9b.hex_10.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ConclusionAbsPow_62651d105448ad37
+import Theorems.hex_c1.hex_74.Thm_GlobalTheory_Published_CharAboveModel_eq_cyc_pow
+import Theorems.hex_5c.hex_20.Thm_GlobalTheory_Published_CharAboveModel_repE_powModel
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_ac.hex_5c.Thm_Formalism_HC_HostRaw_jOf_coe
+import Theorems.hex_7a.hex_33.Thm_Formalism_H_dualEquiv_apply
+import Theorems.hex_c2.hex_30.Thm_Formalism_L2_Host_Frame_iso_coe
+import Theorems.hex_27.hex_00.Thm_Formalism_L2_Host_jOf_coe
+import Theorems.hex_33.hex_e0.Thm_Formalism_L2_Host_restr_apply
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_dd.hex_d6.Thm_GlobalTheory_BoundedPowerSeriesDisc_evalBounded_C
+import Theorems.hex_2a.hex_94.Thm_GlobalTheory_BoundedPowerSeriesDisc_evalBounded_X
+import Theorems.hex_4a.hex_59.Thm_GlobalTheory_CoeffExt_funCoord_apply
+import Theorems.hex_e0.hex_71.Thm_GlobalTheory_CrysExt_incl_tmul
+import Theorems.hex_8f.hex_b4.Thm_GlobalTheory_DRFil_actVdR_tmul
+import Theorems.hex_1e.hex_f2.Thm_GlobalTheory_HTW_Rec_Model_cycPowSum_crys_mult
+import Theorems.hex_6f.hex_47.Thm_GlobalTheory_Idele_adelicMulEquiv_mk
+import Theorems.hex_e0.hex_0a.Thm_GlobalTheory_IsPolynomialFunction_comp
+import Theorems.hex_6b.hex_d6.Thm_GlobalTheory_Per_CrisDR_isDR_of_isCrys
+import Theorems.hex_e2.hex_07.Thm_GlobalTheory_Pst_IsCrysAt_isPotCrysAt
+import Theorems.hex_94.hex_9f.Thm_GlobalTheory_Pst_actSt_C
+import Theorems.hex_85.hex_d2.Thm_GlobalTheory_Pst_actSt_X
+import Theorems.hex_6d.hex_f5.Thm_GlobalTheory_Pst_monSt_apply
+import Theorems.hex_de.hex_d6.Thm_GlobalTheory_Pst_phiSt_C
+import Theorems.hex_b7.hex_e2.Thm_GlobalTheory_Pst_phiSt_X
+import Theorems.hex_a9.hex_90.Thm_GlobalTheory_Survey_CrystallineCharacterRatio_chi_eq_cyc
+import Theorems.hex_e8.hex_aa.Thm_GlobalTheory_WeilDeligne_WD_lpChar_mk
+import Theorems.hex_39.hex_25.Thm_GlobalTheory_WeilDeligne_WD_lpDim_lpSp
+import Theorems.hex_4c.hex_20.Thm_GlobalTheory_WeilDeligne_WD_lpDim_mk
+import Theorems.hex_3c.hex_d9.Thm_GlobalTheory_WeilDeligne_WD_lpDual_mk
+import Theorems.hex_e5.hex_23.Thm_GlobalTheory_WeilDeligne_WD_lpSum_mk
+import Theorems.hex_4e.hex_e9.Thm_GlobalTheory_WeilDeligne_WD_unr_mk
+import Theorems.hex_d3.hex_52.Thm_GlobalTheory_WeilDeligne_coe_qPow
+import Theorems.hex_35.hex_23.Thm_GlobalTheory_WeilDeligne_deg_ineIncl
+import Theorems.hex_d8.hex_27.Thm_GlobalTheory_WeilDeligne_qPow_zero
+import Theorems.hex_c7.hex_c3.Thm_GlobalTheory_WeilDeligne_unrChar_apply
+import Theorems.hex_f3.hex_a7.Thm_ReciprocityTheory_Gal_cyc_eq_map_cycZ
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_30.hex_e8.Thm_Reformulated_AutPerF_BcrisPlus_liftFracWitt_algebraMap
+import Theorems.hex_aa.hex_eb.Thm_Reformulated_AutPerF_BcrisPlus_theta_algebraMap
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_cc.hex_11.Thm_Reformulated_AutPerF_Bcris_toBdR_algebraMap_padic
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_81.hex_a5.Thm_Reformulated_AutPerF_Bst_monodromy_u
+import Theorems.hex_a7.hex_f0.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_C
+import Theorems.hex_93.hex_32.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_X
+import Theorems.hex_1c.hex_d6.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap
+import Theorems.hex_9e.hex_63.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap_padic
+import Theorems.hex_1b.hex_8b.Thm_Reformulated_AutPerF_Bst_toBdR_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_b4.hex_18.Thm_Reformulated_AutPerF_PFlat_div_self
+import Theorems.hex_e4.hex_d8.Thm_Reformulated_AutPerF_PFlat_twist_div
+import Theorems.hex_e5.hex_ba.Thm_Reformulated_AutPerF_PFlat_twist_div_self
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_0e.hex_48.Thm_Reformulated_AutPerF_thetaC_algClToBdRPlus
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.H.dualEquiv_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.HC.HostRaw.jOf_coe
+attribute [local simp] Formalism.L2.Host.Frame.iso_coe
+attribute [local simp] Formalism.L2.Host.jOf_coe
+attribute [local simp] Formalism.L2.Host.restr_apply
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] GlobalTheory.BoundedPowerSeriesDisc.evalBounded_C
+attribute [local simp] GlobalTheory.BoundedPowerSeriesDisc.evalBounded_X
+attribute [local simp] GlobalTheory.CoeffExt.funCoord_apply
+attribute [local simp] GlobalTheory.CrysExt.incl_tmul
+attribute [local simp] GlobalTheory.DRFil.actVdR_tmul
+attribute [local simp] GlobalTheory.Idele.adelicMulEquiv_mk
+attribute [local simp] GlobalTheory.Pst.actSt_C
+attribute [local simp] GlobalTheory.Pst.actSt_X
+attribute [local simp] GlobalTheory.Pst.monSt_apply
+attribute [local simp] GlobalTheory.Pst.phiSt_C
+attribute [local simp] GlobalTheory.Pst.phiSt_X
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpChar_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_lpSp
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDual_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpSum_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.unr_mk
+attribute [local simp] GlobalTheory.WeilDeligne.coe_qPow
+attribute [local simp] GlobalTheory.WeilDeligne.deg_ineIncl
+attribute [local simp] GlobalTheory.WeilDeligne.qPow_zero
+attribute [local simp] GlobalTheory.WeilDeligne.unrChar_apply
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.Bcris.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.theta_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_u
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_C
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_X
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.PFlat.div_self
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div_self
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_algClToBdRPlus
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Neutral.B1 Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.L2.Host Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N
+open GlobalTheory.HeckeGal GlobalTheory.Pst GlobalTheory.TripleGal GlobalTheory.HeckeGal.Model
+open GlobalTheory GlobalTheory.Published GlobalTheory.Published.CharAboveModel
+variable {E Ω : Type} [Field E] [NumberField E] [Field Ω] [Algebra E Ω] {l : ℕ} [Fact l.Prime]
+namespace GlobalTheory.Published.CharAboveModel
+theorem _root_.solution [IsAlgClosure E Ω] (P : LocPrime l) (AI : LocAinf l P) (hT : Nonempty (LocTied l P AI))
+    (ι : Qbar l ≃+* ℂ) (art : Ideles E →* Gab E Ω) (ha : IsGlobalArtin art) (m : ℕ) (μ : G E Ω →* (Qbar l)ˣ)
+    (hμ : Continuous μ) (h : IsLAdicOf art ι (absPow E m) (fun _ => (m : ℤ)) μ) (A : ValuationSubring Ω)
+    (O : Type) [CommRing O] [Algebra ℤ_[l] O] [TopologicalSpace O] (Bw : LocBridge l E Ω (Dec (F := E) A) O) :
+    IsdRAt P Bw ((rk1 μ).comp (Dec (F := E) A).subtype) ∧
+      IsPotCrysAt P Bw ((rk1 μ).comp (Dec (F := E) A).subtype) ∧
+      IsCrysAt P Bw ((rk1 μ).comp (Dec (F := E) A).subtype) ∧
+      ∀ (τ : E →+* Qbar l) (LL' : FinExt l) (τ' : ↥Bw.Kw.1 →ₐ[ℚ_[l]] ↥LL'.1), IsInduced Bw τ τ' →
+        IsJumpsAt P Bw ((rk1 μ).comp (Dec (F := E) A).subtype) τ {-(m : ℤ)} := by
+  obtain ⟨T⟩ := hT
+  obtain rfl := eq_cyc_pow ha hμ h
+  obtain ⟨hc, hm⟩ := GlobalTheory.HTW.Rec.Model.cycPowSum_crys_mult T Bw.Kw Bw.LL (fun _ : Fin 1 => -(m : ℤ))
+  have hd := (GlobalTheory.Per.CrisDR.isDR_of_isCrys l P AI T Bw.Kw Bw.LL _ _ hc).1
+  have hM : IsModel Bw ((rk1 (cyc E Ω l ^ m)).comp (Dec (F := E) A).subtype) Bw.LL (powModel P Bw m) := by
+    refine ⟨le_rfl, MonoidHom.ext fun g => ?_⟩
+    have e := GlobalTheory.Survey.CrystallineCharacterRatio.chi_eq_cyc P Bw.j (g : G E Ω) (Bw.e g : GQ l) (Bw.e_comm g)
+    ext a c
+    fin_cases a
+    fin_cases c
+    simp [powModel, rk1, mapRep, cycLL, P.PD_χ, e, cyc_eq_map_cycZ, Matrix.diagonal_pow]
+    rw [Matrix.diagonal_map (map_zero _), Matrix.diagonal_pow, Matrix.diagonal_apply_eq, Pi.pow_apply]
+    rfl
+  have hC : Bw.IsCrysE P Bw.LL (powModel P Bw m) := by
+    rw [LocBridge.IsCrysE, repE_powModel]; exact hc
+  have hD : Bw.IsdRE P Bw.LL (powModel P Bw m) := by
+    rw [LocBridge.IsdRE, repE_powModel]
+    have h2 : Module.finrank ↥Bw.LL.1 ↥(Formalism.WeaklyAdmissibleFiltrations.DdR (P.PD Bw.Kw)
+        (matRep (GlobalTheory.HTW.Rec.Model.cycPowSum P Bw.Kw Bw.LL (fun _ : Fin 1 => -(m : ℤ))))) =
+        Module.finrank ℚ_[l] ↥Bw.Kw.1 * Module.finrank ↥Bw.LL.1 (Fin 1 → ↥Bw.LL.1) := hd
+    simpa using h2
+  refine ⟨⟨_, _, hM, hD⟩, IsCrysAt.isPotCrysAt P Bw _ ⟨_, _, hM, hC⟩, ⟨_, _, hM, hC⟩, fun τ LL' τ' hτ => ?_⟩
+  let τ₂ : ↥Bw.Kw.1 →ₐ[ℚ_[l]] ↥Bw.LL.1 :=
+    (LL'.1.val.comp τ').codRestrict Bw.LL.1.toSubalgebra fun x => Bw.LL_split _ x
+  refine ⟨Bw.LL, _, hM, hD, τ₂, fun x => hτ x, fun n => ?_⟩
+  rw [LocBridge.multE, repE_powModel, hm τ₂ n]
+  simp only [List.ofFn_succ, List.ofFn_zero, Multiset.count_singleton, List.count_cons, List.count_nil]
+  by_cases h : n = -(m : ℤ)
+  · simp [h]
+  · simp [h, Ne.symm h]
+end GlobalTheory.Published.CharAboveModel

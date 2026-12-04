@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_22.Thm_GlobalTheory_ConstRatio_RatIn_of_mul
 -- name    : GlobalTheory.ConstRatio.RatIn.of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:09.840666+00:00
 -- url     : https://prove2.me/theorems/9e2221e1-b0e6-5ecf-b384-dbc9bf529c2c

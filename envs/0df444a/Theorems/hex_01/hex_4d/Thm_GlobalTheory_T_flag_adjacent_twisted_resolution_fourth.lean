@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_4d.Thm_GlobalTheory_T_flag_adjacent_twisted_resolution_fourth
 -- name    : GlobalTheory.T.flag_adjacent_twisted_resolution_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T04:03:52.070124+00:00
 -- url     : https://prove2.me/theorems/014dddd4-82a4-5064-b330-ad85f0b60188

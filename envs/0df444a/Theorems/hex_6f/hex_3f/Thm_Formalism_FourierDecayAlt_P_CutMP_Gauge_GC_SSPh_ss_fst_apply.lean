@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3f.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSPh_ss_fst_apply
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSPh.ss_fst_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:10.712089+00:00
 -- url     : https://prove2.me/theorems/6f3f21c2-2057-54ed-9d9e-6a7dc97b80e9

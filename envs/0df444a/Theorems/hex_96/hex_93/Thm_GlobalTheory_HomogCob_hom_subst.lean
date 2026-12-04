@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_93.Thm_GlobalTheory_HomogCob_hom_subst
 -- name    : GlobalTheory.HomogCob.hom_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:15.94433+00:00
 -- url     : https://prove2.me/theorems/96931804-06ef-5810-8629-d20adfa95bc4

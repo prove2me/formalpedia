@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1f.Thm_GlobalTheory_FunObj_VecEx_exists_isThetaAt_of_vac
 -- name    : GlobalTheory.FunObj.VecEx.exists_isThetaAt_of_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:20:58.113149+00:00
 -- url     : https://prove2.me/theorems/7f1f68fc-f21c-56d5-912e-f8b27dcae675

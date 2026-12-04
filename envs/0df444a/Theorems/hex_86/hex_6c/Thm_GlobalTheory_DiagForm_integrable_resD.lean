@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6c.Thm_GlobalTheory_DiagForm_integrable_resD
 -- name    : GlobalTheory.DiagForm.integrable_resD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:13:01.820441+00:00
 -- url     : https://prove2.me/theorems/866c5195-366a-5231-96e1-3ab258d0e6e8

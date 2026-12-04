@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_80.Thm_GlobalTheory_UnitaryCharRot_sig_diag
 -- name    : GlobalTheory.UnitaryCharRot.sig_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:07.435648+00:00
 -- url     : https://prove2.me/theorems/f1802fb8-ca3c-570c-a6d6-922f19d4c04b

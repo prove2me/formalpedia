@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e9.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_modelAtSt_place_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.modelAtSt_place_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:10:01.043467+00:00
 -- url     : https://prove2.me/theorems/eae92c0e-a601-5252-8e89-bf3029259a05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b5.Thm_Formalism_L2_Ker_Base_thZeroMem_of
 -- name    : Formalism.L2.Ker.Base.thZeroMem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:00:13.984953+00:00
 -- url     : https://prove2.me/theorems/68b51566-d0fc-5635-8f6d-0649771f390c

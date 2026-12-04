@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_57.Thm_GlobalTheory_DecomplMat_matrix_frob_sub_one_bijective
 -- name    : GlobalTheory.DecomplMat.matrix_frob_sub_one_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:15:40.378085+00:00
 -- url     : https://prove2.me/theorems/445794d6-d3b4-5aa9-a557-9f2e2033602a

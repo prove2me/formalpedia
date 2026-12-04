@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_40.Thm_GlobalTheory_JSW_schur_mul_det_eq_det
 -- name    : GlobalTheory.JSW.schur_mul_det_eq_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:23.951038+00:00
 -- url     : https://prove2.me/theorems/ec4063e0-6a7e-5873-ba78-ee2c2a11ba76

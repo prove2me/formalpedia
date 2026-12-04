@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_76.Thm_GlobalTheory_T_nonempty_thetaCoordinateSchemeData
 -- name    : GlobalTheory.T.nonempty_thetaCoordinateSchemeData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:10.335151+00:00
 -- url     : https://prove2.me/theorems/94762ca6-5019-517d-95fb-9be7aced1651

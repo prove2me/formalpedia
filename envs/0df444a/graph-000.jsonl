@@ -22572,8 +22572,8 @@
 {"parent": "AgnHalfMem_truncAlive", "child": "AgnHalfMem_colLaw", "via": ["statement"]}
 {"parent": "AgnHalfMem_truncAlive", "child": "AgnHalfMem_nrm1", "via": ["statement"]}
 {"parent": "AgnosticImitate.Reduction.lemma_3_3", "child": "AgnosticImitate_Reduction_Losses", "via": ["solution", "statement"]}
-{"parent": "AgnosticImitate.Reduction.lemma_3_4", "child": "AgnosticImitate_Reduction_Losses", "via": ["statement"]}
-{"parent": "AgnosticImitate.Reduction.lemma_3_5", "child": "AgnosticImitate_Reduction_Losses", "via": ["statement"]}
+{"parent": "AgnosticImitate.Reduction.lemma_3_4", "child": "AgnosticImitate_Reduction_Losses", "via": ["solution", "statement"]}
+{"parent": "AgnosticImitate.Reduction.lemma_3_5", "child": "AgnosticImitate_Reduction_Losses", "via": ["solution", "statement"]}
 {"parent": "AgnosticImitate.Reduction.lemma_3_6", "child": "AgnosticImitate_Reduction_Losses", "via": ["solution", "statement"]}
 {"parent": "AgnosticImitate.Reduction.lemma_3_8", "child": "AgnosticImitate_Reduction_Losses", "via": ["statement"]}
 {"parent": "AgnosticImitate.Reduction.theorem_1_1", "child": "AgnosticImitate_Reduction_Oracle", "via": ["statement"]}
@@ -65969,7 +65969,7 @@
 {"parent": "AnytimeAdaVR.Supplement.theorem_1", "child": "AnytimeAdaVR_Noiseless", "via": ["statement"]}
 {"parent": "AnytimeAdaVR.Supplement.theorem_1", "child": "AnytimeAdaVR_Supplement_alg1Run", "via": ["statement"]}
 {"parent": "AnytimeAdaVR.Supplement.theorem_1", "child": "AnytimeAdaVR_tapeMeasure", "via": ["statement"]}
-{"parent": "AnytimeAdaVR.eq_38", "child": "AnytimeAdaVR_paramSeq", "via": ["statement"]}
+{"parent": "AnytimeAdaVR.eq_38", "child": "AnytimeAdaVR_paramSeq", "via": ["solution", "statement"]}
 {"parent": "AnytimeAdaVR.eq_42", "child": "AnytimeAdaVR_Assumption1", "via": ["statement"]}
 {"parent": "AnytimeAdaVR.eq_42", "child": "AnytimeAdaVR_Assumption2", "via": ["statement"]}
 {"parent": "AnytimeAdaVR.eq_42", "child": "AnytimeAdaVR_AvgSmooth", "via": ["statement"]}
@@ -65980,9 +65980,9 @@
 {"parent": "AnytimeAdaVR.eq_43", "child": "AnytimeAdaVR_AvgSmooth", "via": ["statement"]}
 {"parent": "AnytimeAdaVR.eq_43", "child": "AnytimeAdaVR_coefV", "via": ["statement"]}
 {"parent": "AnytimeAdaVR.eq_43", "child": "AnytimeAdaVR_smState", "via": ["statement"]}
-{"parent": "AnytimeAdaVR.eq_46", "child": "AnytimeAdaVR_paramSeq", "via": ["statement"]}
-{"parent": "AnytimeAdaVR.eq_65_66", "child": "AnytimeAdaVR_coefCgamma", "via": ["statement"]}
-{"parent": "AnytimeAdaVR.eq_65_66", "child": "AnytimeAdaVR_coefD0", "via": ["statement"]}
+{"parent": "AnytimeAdaVR.eq_46", "child": "AnytimeAdaVR_paramSeq", "via": ["solution", "statement"]}
+{"parent": "AnytimeAdaVR.eq_65_66", "child": "AnytimeAdaVR_coefCgamma", "via": ["solution", "statement"]}
+{"parent": "AnytimeAdaVR.eq_65_66", "child": "AnytimeAdaVR_coefD0", "via": ["solution", "statement"]}
 {"parent": "AnytimeAdaVR.lemma_1", "child": "AnytimeAdaVR_Assumption2", "via": ["statement"]}
 {"parent": "AnytimeAdaVR.lemma_1", "child": "AnytimeAdaVR_Path", "via": ["statement"]}
 {"parent": "AnytimeAdaVR.lemma_B_1", "child": "AnytimeAdaVR_Assumption1", "via": ["statement"]}

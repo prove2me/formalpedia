@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_eb.Thm_GlobalTheory_HWL_MatDecompl_NearM_of_smul
 -- name    : GlobalTheory.HWL.MatDecompl.NearM.of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:06.582329+00:00
 -- url     : https://prove2.me/theorems/c9eb181d-b3cc-583b-af58-d2c43747478e

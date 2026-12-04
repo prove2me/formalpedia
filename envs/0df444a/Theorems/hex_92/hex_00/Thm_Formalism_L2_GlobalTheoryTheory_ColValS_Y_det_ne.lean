@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_92.hex_00.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_Y_det_ne
+-- name    : Formalism.L2.GlobalTheoryTheory.ColValS.Y_det_ne
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-03T23:30:20.320261+00:00
+-- url     : https://prove2.me/theorems/92006e0a-afa4-5514-9d67-3cd6c36214de
+-- title:
+--   Col Val S: Y det ne
+-- statement:
+--   The Col Val S construction uses the Y det ne property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GlobalTheory/GramNDetNe.lean#L58-L62
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GlobalTheory/GramNDetNe.lean#L58-L62
+
+import Definitions.hex_e1.hex_b4.Def_Formalism_LocalToGlobal_GlobalTheory_SigDEqStar
+import Definitions.hex_c1.hex_36.Def_Formalism_LocalToGlobal_GlobalTheory_GL4_PCoordH
+import Definitions.hex_64.hex_46.Def_Formalism_LocalToGlobal_GlobalTheory_GramNDetNe
+import Theorems.hex_f6.hex_58.Thm_Formalism_MainNotions_G_KapIDef_mem
+import Theorems.hex_c8.hex_d2.Thm_Formalism_ThetaLiftIndependence_ChainScalarLemmas_mem
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Matrix
+open Formalism Formalism.L2 Formalism.L2.GlobalTheoryTheory Formalism.L2.GlobalTheoryTheory.ColValS
+open Formalism.BasicNotions Formalism.UG Formalism.L2.Forms Formalism.MainNotions.GlobalTheoryTheory.Inhab
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7}
+variable {u : D.what₂.Word} (B : ColBase D u)
+
+theorem Formalism.L2.GlobalTheoryTheory.ColValS.Y_det_ne (v : InfinitePlace D.what₂.LL) (c : (D.mem u).C.cls 0) (τ : D.what₂.Tau) : (Ymat B v c τ).det ≠ 0 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c5.Thm_Formalism_CohomologicalDescent_LPR_diagonal_transfer
 -- name    : Formalism.CohomologicalDescent.LPR.diagonal_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:37.779+00:00
 -- url     : https://prove2.me/theorems/59c5e559-4d42-5ee5-b6e4-061e93e9eb27

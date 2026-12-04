@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_3e.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_classMass_of_steps
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.classMass_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:01:07.119496+00:00
 -- url     : https://prove2.me/theorems/a83e67d0-b5c8-5d05-81fc-1ce67ddd824d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cd.Thm_Formalism_IndefR_TopMult_isMultMap_toMap
 -- name    : Formalism.IndefR.TopMult.isMultMap_toMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:15.676849+00:00
 -- url     : https://prove2.me/theorems/15cde7a7-e1ca-5afc-a13a-53db3c89b35a

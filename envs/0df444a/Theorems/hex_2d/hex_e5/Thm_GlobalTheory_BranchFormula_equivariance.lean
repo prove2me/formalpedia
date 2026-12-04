@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e5.Thm_GlobalTheory_BranchFormula_equivariance
 -- name    : GlobalTheory.BranchFormula.equivariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:03:17.846728+00:00
 -- url     : https://prove2.me/theorems/2de5e037-fdda-5cef-8b64-9cafd96aaccf

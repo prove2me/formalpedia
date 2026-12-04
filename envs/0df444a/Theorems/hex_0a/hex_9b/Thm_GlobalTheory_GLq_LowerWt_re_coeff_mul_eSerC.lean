@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9b.Thm_GlobalTheory_GLq_LowerWt_re_coeff_mul_eSerC
 -- name    : GlobalTheory.GLq.LowerWt.re_coeff_mul_eSerC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:49.611179+00:00
 -- url     : https://prove2.me/theorems/0a9bb8e3-e2cb-5369-b3c7-0ebc9b27ed75

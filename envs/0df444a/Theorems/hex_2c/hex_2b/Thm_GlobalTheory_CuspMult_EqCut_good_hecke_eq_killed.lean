@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2b.Thm_GlobalTheory_CuspMult_EqCut_good_hecke_eq_killed
 -- name    : GlobalTheory.CuspMult.EqCut.good_hecke_eq_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:48:08.100643+00:00
 -- url     : https://prove2.me/theorems/2c2b8ddc-e31b-5dcf-8672-cacbd58b9245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4d.Thm_GlobalTheory_ThetaInValues_weilIs_weil
 -- name    : GlobalTheory.ThetaInValues.weilIs_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:47.346457+00:00
 -- url     : https://prove2.me/theorems/564d5feb-2cbd-5da2-9fa4-aebc9a724892

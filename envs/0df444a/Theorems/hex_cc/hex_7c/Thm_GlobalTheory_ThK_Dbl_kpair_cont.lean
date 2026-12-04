@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7c.Thm_GlobalTheory_ThK_Dbl_kpair_cont
 -- name    : GlobalTheory.ThK.Dbl.kpair_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:01.137806+00:00
 -- url     : https://prove2.me/theorems/cc7c2e53-35d9-5d1c-a8be-6228128cc258

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9d.Thm_GlobalTheory_ArcQ_FrBC_exists_rigIso_cancel
 -- name    : GlobalTheory.ArcQ.FrBC.exists_rigIso_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:23:55.043205+00:00
 -- url     : https://prove2.me/theorems/3d9d5fd8-03f1-5964-b176-862f0a91476f

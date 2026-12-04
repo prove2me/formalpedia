@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_24.Thm_GlobalTheory_SiegelPower_pow_eq_prod
 -- name    : GlobalTheory.SiegelPower.pow_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:50.054612+00:00
 -- url     : https://prove2.me/theorems/5324c4ba-833a-5119-b347-0ddad54a6e0c

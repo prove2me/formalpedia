@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_97.Thm_GlobalTheory_CompanionTheory_PairMult_COU_MorQ_lift_Ts
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.MorQ.lift_Ts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:05.482649+00:00
 -- url     : https://prove2.me/theorems/f3971e8b-298a-50d2-ac1c-3839de0c0ccc

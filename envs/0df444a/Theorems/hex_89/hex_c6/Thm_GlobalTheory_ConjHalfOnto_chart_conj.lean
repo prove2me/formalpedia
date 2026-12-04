@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c6.Thm_GlobalTheory_ConjHalfOnto_chart_conj
 -- name    : GlobalTheory.ConjHalfOnto.chart_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:33.767294+00:00
 -- url     : https://prove2.me/theorems/89c6cccd-c3f3-5c2c-a7fb-11398e38a4cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_77.Thm_GlobalTheory_WachExp_exists_ev
 -- name    : GlobalTheory.WachExp.exists_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:13.027986+00:00
 -- url     : https://prove2.me/theorems/91770fe4-ecdf-5079-a100-8c7a3162d428

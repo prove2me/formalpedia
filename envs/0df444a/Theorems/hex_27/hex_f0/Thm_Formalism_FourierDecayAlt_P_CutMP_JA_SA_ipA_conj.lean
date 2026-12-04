@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_ipA_conj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.ipA_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:27.715302+00:00
 -- url     : https://prove2.me/theorems/27f05453-1cd9-5ae5-9874-0a82ee9f3e14

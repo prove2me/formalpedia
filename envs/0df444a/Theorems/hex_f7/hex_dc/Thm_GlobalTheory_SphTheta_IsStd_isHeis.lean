@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_dc.Thm_GlobalTheory_SphTheta_IsStd_isHeis
 -- name    : GlobalTheory.SphTheta.IsStd.isHeis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:03:48.520153+00:00
 -- url     : https://prove2.me/theorems/f7dc4e06-a9e4-5200-9990-2ff2f2ca982f

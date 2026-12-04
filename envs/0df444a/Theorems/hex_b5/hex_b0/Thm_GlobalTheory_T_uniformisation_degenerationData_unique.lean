@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b0.Thm_GlobalTheory_T_uniformisation_degenerationData_unique
 -- name    : GlobalTheory.T.uniformisation_degenerationData_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:35.326422+00:00
 -- url     : https://prove2.me/theorems/b5b0caec-3faf-5bff-94bb-50ae633e8520

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_82.Thm_P2M_GlobalTheory_T_isClosed_unip__b0e5507c5f67
 -- name    : P2M_GlobalTheory_T_isClosed_unip__b0e5507c5f67
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:45:19.74232+00:00
 -- url     : https://prove2.me/theorems/0182d7fe-7a6f-50ba-8dd7-60d4abe44e0e

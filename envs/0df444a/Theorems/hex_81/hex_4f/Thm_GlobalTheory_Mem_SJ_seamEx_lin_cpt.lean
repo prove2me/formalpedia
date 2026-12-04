@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4f.Thm_GlobalTheory_Mem_SJ_seamEx_lin_cpt
 -- name    : GlobalTheory.Mem.SJ.seamEx_lin_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:24.601991+00:00
 -- url     : https://prove2.me/theorems/814f5127-31ec-5b3e-a194-2042ccfa340a

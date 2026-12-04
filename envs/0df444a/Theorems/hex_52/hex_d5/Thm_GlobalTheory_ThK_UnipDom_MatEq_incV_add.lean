@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d5.Thm_GlobalTheory_ThK_UnipDom_MatEq_incV_add
 -- name    : GlobalTheory.ThK.UnipDom.MatEq.incV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:36.17298+00:00
 -- url     : https://prove2.me/theorems/52d59365-b2a8-5d23-8f79-8a3ec7a271d7

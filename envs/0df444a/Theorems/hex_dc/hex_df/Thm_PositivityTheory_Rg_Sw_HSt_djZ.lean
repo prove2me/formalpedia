@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_df.Thm_PositivityTheory_Rg_Sw_HSt_djZ
 -- name    : PositivityTheory.Rg.Sw.HSt.djZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:19:19.019256+00:00
 -- url     : https://prove2.me/theorems/dcdf2f81-84bb-530c-8859-d5e9c328dfa9

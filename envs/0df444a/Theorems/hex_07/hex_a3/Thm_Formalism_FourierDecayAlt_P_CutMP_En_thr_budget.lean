@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a3.Thm_Formalism_FourierDecayAlt_P_CutMP_En_thr_budget
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.thr_budget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:19.06594+00:00
 -- url     : https://prove2.me/theorems/07a39ec5-9773-5b30-9d30-53efe5543731

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_14.Thm_Formalism_MainNotions_UnusedSlot80_SplitP_repVV_map
 -- name    : Formalism.MainNotions.UnusedSlot80.SplitP.repVV_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:32:49.692818+00:00
 -- url     : https://prove2.me/theorems/6c1419a3-d9e0-5b78-94e8-d8166570c6b0

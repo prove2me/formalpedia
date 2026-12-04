@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ca.Thm_GlobalTheory_ColPeriod_unfolding_isGoodCyclotomicInvariant_referenceLattices
 -- name    : GlobalTheory.ColPeriod.unfolding_isGoodCyclotomicInvariant_referenceLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:25.271214+00:00
 -- url     : https://prove2.me/theorems/38ca9b54-46b6-5596-a914-d0730cd9f29b

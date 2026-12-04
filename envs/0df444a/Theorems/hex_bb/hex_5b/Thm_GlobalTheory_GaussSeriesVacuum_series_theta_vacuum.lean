@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5b.Thm_GlobalTheory_GaussSeriesVacuum_series_theta_vacuum
 -- name    : GlobalTheory.GaussSeriesVacuum.series_theta_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:00.717153+00:00
 -- url     : https://prove2.me/theorems/bb5b2d96-a46c-5eb2-974d-b7c6ef91d4f2

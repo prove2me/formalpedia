@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cb.Thm_GlobalTheory_T_theta_function_sup_bound
 -- name    : GlobalTheory.T.theta_function_sup_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:11:30.717206+00:00
 -- url     : https://prove2.me/theorems/e9cbfa29-320b-5021-84d3-d96ca2bb520f

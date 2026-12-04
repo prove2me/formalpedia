@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e9.Thm_GlobalTheory_ZH_FibTorus_onlyShort_zero
 -- name    : GlobalTheory.ZH.FibTorus.onlyShort_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:13.072432+00:00
 -- url     : https://prove2.me/theorems/1fe92bf9-0258-56d6-add3-08fcffee931a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d4.Thm_GlobalTheory_ArcQ_RecFr_mem_of_vV_nonneg
 -- name    : GlobalTheory.ArcQ.RecFr.mem_of_vV_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:02.677305+00:00
 -- url     : https://prove2.me/theorems/fcd49871-5c26-5c77-8ea0-89cca5e7ef51

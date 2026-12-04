@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_53.Thm_GroundTheory_Automorphic_GodementJacquet_qs_shift_pow_mul_sqrtQ
 -- name    : GroundTheory.Automorphic.GodementJacquet.qs_shift_pow_mul_sqrtQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:20:58.636139+00:00
 -- url     : https://prove2.me/theorems/6d53b7ba-8ac0-53be-b335-ccc20aba1cca

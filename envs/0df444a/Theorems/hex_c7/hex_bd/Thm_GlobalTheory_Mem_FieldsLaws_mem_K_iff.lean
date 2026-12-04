@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_bd.Thm_GlobalTheory_Mem_FieldsLaws_mem_K_iff
 -- name    : GlobalTheory.Mem.FieldsLaws.mem_K_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:49.428529+00:00
 -- url     : https://prove2.me/theorems/c7bdf035-9eff-51d8-bd5e-29a365d357f6

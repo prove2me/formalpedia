@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9f.Thm_Formalism_MainNotions_UnusedSlot80_LevC_good_of_sec
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.good_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:33:51.903783+00:00
 -- url     : https://prove2.me/theorems/879faaa3-5919-538b-be90-5d40d89814c6

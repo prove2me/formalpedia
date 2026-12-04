@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8a.Thm_GlobalTheory_TopVec_tv_add_smul
 -- name    : GlobalTheory.TopVec.tv_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:17.214571+00:00
 -- url     : https://prove2.me/theorems/f48a57d8-0cf7-52b0-b1cc-0b4902ea20e7

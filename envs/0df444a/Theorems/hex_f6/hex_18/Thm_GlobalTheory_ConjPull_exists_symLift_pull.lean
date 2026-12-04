@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_18.Thm_GlobalTheory_ConjPull_exists_symLift_pull
 -- name    : GlobalTheory.ConjPull.exists_symLift_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:05:30.406955+00:00
 -- url     : https://prove2.me/theorems/f6188eaf-b251-51c3-9ab1-1188558c0c1c

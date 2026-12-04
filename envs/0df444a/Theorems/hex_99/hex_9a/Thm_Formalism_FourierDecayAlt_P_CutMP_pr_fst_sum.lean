@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutMP_pr_fst_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.pr_fst_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:08.63416+00:00
 -- url     : https://prove2.me/theorems/999a8ede-87d6-5d9d-8f9a-8b3279f74433

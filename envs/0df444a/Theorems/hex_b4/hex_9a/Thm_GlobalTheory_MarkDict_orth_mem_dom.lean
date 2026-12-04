@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9a.Thm_GlobalTheory_MarkDict_orth_mem_dom
 -- name    : GlobalTheory.MarkDict.orth_mem_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:30:25.99676+00:00
 -- url     : https://prove2.me/theorems/b49a78fd-def7-583f-b80f-6bdb85df6aef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a0.Thm_Formalism_L2_Col_rlt_isCompact_GLS
 -- name    : Formalism.L2.Col.rlt_isCompact_GLS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:57:53.5005+00:00
 -- url     : https://prove2.me/theorems/9ba056a0-43fe-5500-9e3e-04a46f02b26e

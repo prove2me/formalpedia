@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PointCompare_point_compare
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PointCompare.point_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:21:50.651882+00:00
 -- url     : https://prove2.me/theorems/c0538247-161a-5e42-ab6e-8445a4e5b3b0

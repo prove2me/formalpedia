@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_08.Thm_CompanionTheory_D_gk_RF_atV_sum
 -- name    : CompanionTheory.D.gk.RF.atV_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:13.149014+00:00
 -- url     : https://prove2.me/theorems/d208f1e5-314c-5bb0-a718-32b3f9a54781

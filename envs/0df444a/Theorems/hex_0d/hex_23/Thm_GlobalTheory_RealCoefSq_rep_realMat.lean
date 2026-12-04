@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_23.Thm_GlobalTheory_RealCoefSq_rep_realMat
 -- name    : GlobalTheory.RealCoefSq.rep_realMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:03.228908+00:00
 -- url     : https://prove2.me/theorems/0d2300f0-0d20-5e05-b576-4cf1e139e81b

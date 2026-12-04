@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_30.Thm_GlobalTheory_Proof_levelCharacter_stepZero_typePrime_chrG_zero
 -- name    : GlobalTheory.Proof.levelCharacter_stepZero_typePrime.chrG_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:42.150393+00:00
 -- url     : https://prove2.me/theorems/dd30c07f-e6b4-5a85-9c16-bf5c9bbe32fb

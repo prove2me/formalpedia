@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_53.Thm_GlobalTheory_Published_WeylIntegrationFormula_integral_mul_eq_zero
 -- name    : GlobalTheory.Published.WeylIntegrationFormula.integral_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:21.825602+00:00
 -- url     : https://prove2.me/theorems/5d539625-d07c-5957-9fe7-b15b8c45674a

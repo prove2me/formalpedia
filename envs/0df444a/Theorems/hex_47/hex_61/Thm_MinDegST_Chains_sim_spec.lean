@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_61.Thm_MinDegST_Chains_sim_spec
 -- name    : MinDegST.Chains.sim_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:06.392+00:00
 -- url     : https://prove2.me/theorems/4761b7e9-dd46-5fcc-8b90-3a27f39ba16a

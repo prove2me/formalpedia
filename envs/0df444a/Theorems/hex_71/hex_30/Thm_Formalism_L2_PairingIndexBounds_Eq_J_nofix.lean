@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_30.Thm_Formalism_L2_PairingIndexBounds_Eq_J_nofix
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.nofix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:17:17.931318+00:00
 -- url     : https://prove2.me/theorems/7130d714-6baa-5c60-8518-6031416cd436

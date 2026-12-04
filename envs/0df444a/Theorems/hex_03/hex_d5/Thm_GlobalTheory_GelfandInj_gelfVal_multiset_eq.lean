@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d5.Thm_GlobalTheory_GelfandInj_gelfVal_multiset_eq
 -- name    : GlobalTheory.GelfandInj.gelfVal_multiset_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:39.591922+00:00
 -- url     : https://prove2.me/theorems/03d5af3e-b37a-5983-a219-4c163e34b705

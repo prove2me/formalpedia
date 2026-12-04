@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f6.Thm_GlobalTheory_Balanced_keepsTors_down
 -- name    : GlobalTheory.Balanced.keepsTors_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:34.398167+00:00
 -- url     : https://prove2.me/theorems/13f69df8-bd8c-51d1-8df4-04b322b6be4c

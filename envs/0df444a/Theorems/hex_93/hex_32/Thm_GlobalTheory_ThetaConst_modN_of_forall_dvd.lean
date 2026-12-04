@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_32.Thm_GlobalTheory_ThetaConst_modN_of_forall_dvd
 -- name    : GlobalTheory.ThetaConst.modN_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:04.31015+00:00
 -- url     : https://prove2.me/theorems/933238a4-934a-5d95-a461-9b6df321b294

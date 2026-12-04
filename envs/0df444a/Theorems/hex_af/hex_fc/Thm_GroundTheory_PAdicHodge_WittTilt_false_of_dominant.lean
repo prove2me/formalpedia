@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fc.Thm_GroundTheory_PAdicHodge_WittTilt_false_of_dominant
 -- name    : GroundTheory.PAdicHodge.WittTilt.false_of_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T13:09:48.931573+00:00
 -- url     : https://prove2.me/theorems/affc61d3-c612-4dda-9aa5-6515ae97a8f1

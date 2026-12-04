@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_81.Thm_GlobalTheory_CM_TripleModel_exists_triple_of_abelian_model
 -- name    : GlobalTheory.CM.TripleModel.exists_triple_of_abelian_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:44:22.772841+00:00
 -- url     : https://prove2.me/theorems/3981eca1-abb7-52c6-a120-ad91191d106e

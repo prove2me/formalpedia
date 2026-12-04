@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c4.Thm_GlobalTheory_range_goodProjector_eq_range_goodCoordinates
 -- name    : GlobalTheory.range_goodProjector_eq_range_goodCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:40:32.697821+00:00
 -- url     : https://prove2.me/theorems/2dc4d58a-3ffc-52e1-876b-21de052fcf10

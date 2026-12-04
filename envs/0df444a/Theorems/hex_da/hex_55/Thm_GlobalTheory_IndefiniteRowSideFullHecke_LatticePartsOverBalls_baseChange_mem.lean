@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_55.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LatticePartsOverBalls_baseChange_mem
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LatticePartsOverBalls.baseChange_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:04:10.256317+00:00
 -- url     : https://prove2.me/theorems/da5560a9-c93f-508b-aa5e-b8f36d1e04dc

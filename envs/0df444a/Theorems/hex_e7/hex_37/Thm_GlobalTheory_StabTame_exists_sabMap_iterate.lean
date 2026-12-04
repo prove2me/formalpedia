@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_37.Thm_GlobalTheory_StabTame_exists_sabMap_iterate
 -- name    : GlobalTheory.StabTame.exists_sabMap_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:10.162964+00:00
 -- url     : https://prove2.me/theorems/e73733a9-a756-5def-ae6d-2191e8250ee8

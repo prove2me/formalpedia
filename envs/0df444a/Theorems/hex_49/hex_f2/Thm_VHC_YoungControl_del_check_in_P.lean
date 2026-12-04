@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f2.Thm_VHC_YoungControl_del_check_in_P
 -- name    : VHC.YoungControl.del_check_in_P
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-12-03T17:01:26.370138+00:00
 -- url     : https://prove2.me/theorems/49f2c262-7007-58ac-9dd9-df7797857cf4

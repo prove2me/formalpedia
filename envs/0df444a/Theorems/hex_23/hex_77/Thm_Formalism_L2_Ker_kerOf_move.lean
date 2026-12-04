@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_77.Thm_Formalism_L2_Ker_kerOf_move
 -- name    : Formalism.L2.Ker.kerOf_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:50:34.802279+00:00
 -- url     : https://prove2.me/theorems/23773cde-ae5e-5c94-8c43-34d517ba6d7a

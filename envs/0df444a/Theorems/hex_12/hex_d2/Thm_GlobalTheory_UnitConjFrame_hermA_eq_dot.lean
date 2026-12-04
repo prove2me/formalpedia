@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d2.Thm_GlobalTheory_UnitConjFrame_hermA_eq_dot
 -- name    : GlobalTheory.UnitConjFrame.hermA_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:44:08.340149+00:00
 -- url     : https://prove2.me/theorems/12d24d4f-f12d-5526-976f-d132b8c46232

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_af.Thm_GlobalTheory_SmoothCyclic_cyclic_UJ
 -- name    : GlobalTheory.SmoothCyclic.cyclic_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:14.897594+00:00
 -- url     : https://prove2.me/theorems/a5af96a2-4fda-591a-954c-294533eee293

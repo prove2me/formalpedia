@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c0.Thm_Formalism_MainNotions_N_KTate_finX_of
 -- name    : Formalism.MainNotions.N.KTate.finX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:53:34.225321+00:00
 -- url     : https://prove2.me/theorems/21c09196-3019-5920-91c1-5bb5f36869da

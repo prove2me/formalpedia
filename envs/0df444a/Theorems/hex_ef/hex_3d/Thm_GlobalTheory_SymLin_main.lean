@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3d.Thm_GlobalTheory_SymLin_main
 -- name    : GlobalTheory.SymLin.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:00:57.377972+00:00
 -- url     : https://prove2.me/theorems/ef3d0c02-8be0-550f-b9c7-9af2ebcaec78

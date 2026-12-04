@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d8.Thm_Formalism_FourierDecayAlt_P_TBBx5_integral_three_at_place_of_parts
 -- name    : Formalism.FourierDecayAlt.P.TBBx5.integral_three_at_place_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:09:39.012593+00:00
 -- url     : https://prove2.me/theorems/10d8240a-120e-548d-901e-0e8837c1521f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_00.Thm_GlobalTheory_ThetaSpan_transport_of_bijective
 -- name    : GlobalTheory.ThetaSpan.transport_of_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:33.9724+00:00
 -- url     : https://prove2.me/theorems/6c0070b4-e6dc-5edb-b5b9-1575d957627b

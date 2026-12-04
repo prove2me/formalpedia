@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f2.Thm_GlobalTheory_TopStep_locChar_mul
 -- name    : GlobalTheory.TopStep.locChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:35.230823+00:00
 -- url     : https://prove2.me/theorems/55f25835-430d-520a-b966-eb19f29a6deb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_77.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_LocalLemmasFromLiterature_local_lemmas_of_literature
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.LocalLemmasFromLiterature.local_lemmas_of_literature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:03:26.584733+00:00
 -- url     : https://prove2.me/theorems/94772eb5-52e5-521c-8d18-1ce4571b8448

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6d.Thm_GlobalTheory_Orb_starFn_mem_ccInf
 -- name    : GlobalTheory.Orb.starFn_mem_ccInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:05.378127+00:00
 -- url     : https://prove2.me/theorems/746d237a-ecae-5978-942c-cb5807187838

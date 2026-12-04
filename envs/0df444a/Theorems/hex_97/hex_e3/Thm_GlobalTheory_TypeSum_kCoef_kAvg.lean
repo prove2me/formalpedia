@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e3.Thm_GlobalTheory_TypeSum_kCoef_kAvg
 -- name    : GlobalTheory.TypeSum.kCoef_kAvg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:15:54.537004+00:00
 -- url     : https://prove2.me/theorems/97e35526-9ba0-5ab5-b704-b7aec7f17fc9

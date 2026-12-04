@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d1.Thm_GlobalTheory_GenusSelfDual_exists_unitary_near
 -- name    : GlobalTheory.GenusSelfDual.exists_unitary_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:06:04.419122+00:00
 -- url     : https://prove2.me/theorems/b0d13871-62ae-5eb0-9d87-4ea78d177962

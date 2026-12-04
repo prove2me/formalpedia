@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8a.Thm_GlobalTheory_ZH_GradedCharts_isAffineOpen_lin
 -- name    : GlobalTheory.ZH.GradedCharts.isAffineOpen_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:45.454729+00:00
 -- url     : https://prove2.me/theorems/728a9f14-2be8-55f2-94ae-8e03c191068d

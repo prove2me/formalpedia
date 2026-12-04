@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a3.Thm_Formalism_L2_AlgTh_KH_half_to
 -- name    : Formalism.L2.AlgTh.KH.half_to
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:58.545283+00:00
 -- url     : https://prove2.me/theorems/5aa3ce88-0136-5947-bd02-ee1684cde106

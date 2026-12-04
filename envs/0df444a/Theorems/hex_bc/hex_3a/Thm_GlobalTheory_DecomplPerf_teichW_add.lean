@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3a.Thm_GlobalTheory_DecomplPerf_teichW_add
 -- name    : GlobalTheory.DecomplPerf.teichW_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:17:23.979354+00:00
 -- url     : https://prove2.me/theorems/bc3ab91f-24e1-575b-bad6-47fffe31572d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d8.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_Ctx_norm_entry_le_prime_pow
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.Ctx.norm_entry_le_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:39.328448+00:00
 -- url     : https://prove2.me/theorems/62d83163-ad12-5e00-9689-6b47320e60d6

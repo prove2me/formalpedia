@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_da.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_exists_principal_pow
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.exists_principal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:14.57318+00:00
 -- url     : https://prove2.me/theorems/e3da29b8-9d28-5133-872c-b613d8ac17c1

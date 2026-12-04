@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d7.Thm_PositivityTheory_ThKF0_Grow_hasDerivAt_lineFn
 -- name    : PositivityTheory.ThKF0.Grow.hasDerivAt_lineFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:36.636155+00:00
 -- url     : https://prove2.me/theorems/0ed7237f-e62c-52bf-ab4c-797dd558d6a0

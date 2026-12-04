@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b1.Thm_Formalism_L2_FormalSeriesBounds_StartSelf_subst_lg_comp
 -- name    : Formalism.L2.FormalSeriesBounds.StartSelf.subst_lg_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:10:00.991676+00:00
 -- url     : https://prove2.me/theorems/8cb18e8b-e53a-5d09-961f-5692cd3bf547

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c2.Thm_GlobalTheory_SymFrame_canon_identity
 -- name    : GlobalTheory.SymFrame.canon_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:23.688151+00:00
 -- url     : https://prove2.me/theorems/31c242c0-6537-5732-9196-408163d38bd6

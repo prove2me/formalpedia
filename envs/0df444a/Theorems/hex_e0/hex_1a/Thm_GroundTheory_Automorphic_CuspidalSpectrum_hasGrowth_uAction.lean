@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1a.Thm_GroundTheory_Automorphic_CuspidalSpectrum_hasGrowth_uAction
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.hasGrowth_uAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:21:48.443301+00:00
 -- url     : https://prove2.me/theorems/e01a5841-6017-5538-b9bf-7fe3f52e71cb

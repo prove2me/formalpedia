@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a3.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_QO_agree_qOf
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.QO.agree_qOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:07.002013+00:00
 -- url     : https://prove2.me/theorems/42a3cdf6-fe16-5580-ab8f-c60def1aac71

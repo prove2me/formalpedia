@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f7.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_infPart_idemAt
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.infPart_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:31.162612+00:00
 -- url     : https://prove2.me/theorems/dbf70cd4-9db2-5927-b6f3-bb5fa9988616

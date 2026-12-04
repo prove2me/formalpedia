@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5f.Thm_GlobalTheory_LamTie_sum_th_empty_ne_zero
 -- name    : GlobalTheory.LamTie.sum_th_empty_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:20:34.812693+00:00
 -- url     : https://prove2.me/theorems/195f0edc-0183-5462-80de-abd121c81a93

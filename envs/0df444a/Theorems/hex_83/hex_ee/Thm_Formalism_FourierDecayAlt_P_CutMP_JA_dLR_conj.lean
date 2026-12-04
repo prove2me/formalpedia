@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ee.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_dLR_conj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.dLR_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:26.441251+00:00
 -- url     : https://prove2.me/theorems/83ee3a4b-0429-5849-a11c-4e26b131613f

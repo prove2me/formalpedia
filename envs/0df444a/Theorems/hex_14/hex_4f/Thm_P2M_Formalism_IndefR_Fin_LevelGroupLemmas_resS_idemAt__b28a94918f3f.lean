@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4f.Thm_P2M_Formalism_IndefR_Fin_LevelGroupLemmas_resS_idemAt__b28a94918f3f
 -- name    : P2M_Formalism_IndefR_Fin_LevelGroupLemmas_resS_idemAt__b28a94918f3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:35:28.927401+00:00
 -- url     : https://prove2.me/theorems/144f8e02-a7bd-5d01-9835-4881722e3695

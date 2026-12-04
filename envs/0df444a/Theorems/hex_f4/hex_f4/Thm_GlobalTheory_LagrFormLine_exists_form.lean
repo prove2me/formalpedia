@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f4.Thm_GlobalTheory_LagrFormLine_exists_form
 -- name    : GlobalTheory.LagrFormLine.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:16:46.307156+00:00
 -- url     : https://prove2.me/theorems/f4f42e34-2a7d-5508-85e2-9f8460718c44

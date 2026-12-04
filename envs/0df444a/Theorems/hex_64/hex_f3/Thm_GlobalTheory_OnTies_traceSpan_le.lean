@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f3.Thm_GlobalTheory_OnTies_traceSpan_le
 -- name    : GlobalTheory.OnTies.traceSpan_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:30.570182+00:00
 -- url     : https://prove2.me/theorems/64f3b212-2c3f-5d95-a5ea-02835c481804

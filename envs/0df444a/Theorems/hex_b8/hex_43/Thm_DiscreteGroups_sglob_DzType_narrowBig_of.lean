@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_43.Thm_DiscreteGroups_sglob_DzType_narrowBig_of
 -- name    : DiscreteGroups.sglob.DzType.narrowBig_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:54:13.980365+00:00
 -- url     : https://prove2.me/theorems/b8430ea7-927c-51f6-ac3c-49d0a81be5ad

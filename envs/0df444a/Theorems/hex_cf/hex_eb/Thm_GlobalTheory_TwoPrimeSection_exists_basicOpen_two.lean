@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_eb.Thm_GlobalTheory_TwoPrimeSection_exists_basicOpen_two
 -- name    : GlobalTheory.TwoPrimeSection.exists_basicOpen_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:10.879535+00:00
 -- url     : https://prove2.me/theorems/cfeb211a-30c4-5636-ad9a-942b09ee7139

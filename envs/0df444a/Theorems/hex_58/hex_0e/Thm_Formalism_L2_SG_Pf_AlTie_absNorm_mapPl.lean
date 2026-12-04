@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0e.Thm_Formalism_L2_SG_Pf_AlTie_absNorm_mapPl
 -- name    : Formalism.L2.SG.Pf.AlTie.absNorm_mapPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:14.471172+00:00
 -- url     : https://prove2.me/theorems/580e0143-bb18-5fda-86f8-9ecf72c955f8

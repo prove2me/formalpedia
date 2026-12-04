@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9c.Thm_GlobalTheory_BranchFormula_fockB_projVV
 -- name    : GlobalTheory.BranchFormula.fockB_projVV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:23:45.127295+00:00
 -- url     : https://prove2.me/theorems/419cc15e-ae18-5863-b3f0-2f2897489924

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_dc.Thm_GlobalTheory_WeberSplit_mem_of_invariant
 -- name    : GlobalTheory.WeberSplit.mem_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:26:52.785758+00:00
 -- url     : https://prove2.me/theorems/ebdc9930-b562-5be1-b604-e3cc7bbd1ebd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_50.Thm_GlobalTheory_RealLocOp_fix_iff
 -- name    : GlobalTheory.RealLocOp.fix_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:13.162602+00:00
 -- url     : https://prove2.me/theorems/8e50a55a-a1b2-5929-be5a-3cc9a229883d

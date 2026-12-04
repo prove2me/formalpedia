@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5f.Thm_GroundTheory_ProfCoh_cohomologyMapAlong_h0Class
 -- name    : GroundTheory.ProfCoh.cohomologyMapAlong_h0Class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:55.048827+00:00
 -- url     : https://prove2.me/theorems/a25f621b-c42b-5daf-b39f-4e125b52710d

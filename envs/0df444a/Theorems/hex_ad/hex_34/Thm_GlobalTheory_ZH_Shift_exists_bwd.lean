@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_34.Thm_GlobalTheory_ZH_Shift_exists_bwd
 -- name    : GlobalTheory.ZH.Shift.exists_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:20.267163+00:00
 -- url     : https://prove2.me/theorems/ad34d473-0a79-500c-b1e5-c602da5d8f62

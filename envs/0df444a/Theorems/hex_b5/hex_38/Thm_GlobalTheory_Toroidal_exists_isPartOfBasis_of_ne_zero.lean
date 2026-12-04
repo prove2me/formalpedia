@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_38.Thm_GlobalTheory_Toroidal_exists_isPartOfBasis_of_ne_zero
 -- name    : GlobalTheory.Toroidal.exists_isPartOfBasis_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:24.223273+00:00
 -- url     : https://prove2.me/theorems/b5381e42-0d70-56fa-8aca-980a5875789b

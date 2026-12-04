@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_31.Thm_GlobalTheory_TorsionFormCompare_isSmulPt_unique
 -- name    : GlobalTheory.TorsionFormCompare.isSmulPt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:23.826224+00:00
 -- url     : https://prove2.me/theorems/f731375a-06a7-57cb-828f-53b268b2f858

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_S3_det_tilde
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.S3.det_tilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:17.998156+00:00
 -- url     : https://prove2.me/theorems/74d0b626-3769-581f-b759-8192fbb8a99a

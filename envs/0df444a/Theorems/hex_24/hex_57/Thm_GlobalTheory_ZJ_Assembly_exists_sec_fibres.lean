@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_57.Thm_GlobalTheory_ZJ_Assembly_exists_sec_fibres
 -- name    : GlobalTheory.ZJ.Assembly.exists_sec_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:12.48025+00:00
 -- url     : https://prove2.me/theorems/24576f6e-5eaa-57de-99ba-0e9bbdd73544

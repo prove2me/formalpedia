@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ce.Thm_GlobalTheory_SymBridge_toLoc_id_square
 -- name    : GlobalTheory.SymBridge.toLoc_id_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:23:54.061152+00:00
 -- url     : https://prove2.me/theorems/97ce887b-62f7-598b-b6d4-cbf6302d8596

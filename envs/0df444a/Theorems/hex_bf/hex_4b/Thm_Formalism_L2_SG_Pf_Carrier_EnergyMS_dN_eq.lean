@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4b.Thm_Formalism_L2_SG_Pf_Carrier_EnergyMS_dN_eq
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyMS.dN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:55.803158+00:00
 -- url     : https://prove2.me/theorems/bf4bf4a3-291f-5662-8fbc-023a8ea50b23

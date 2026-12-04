@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b2.Thm_GlobalTheory_Mem_Top_DsLow_DsP_pos_and_lower
 -- name    : GlobalTheory.Mem.Top.DsLow.DsP_pos_and_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:29.790805+00:00
 -- url     : https://prove2.me/theorems/f0b27036-3dfb-5c00-b86f-7872943ffac8

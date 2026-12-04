@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e9.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ResidueInjectivityChar_ResInj_of_char
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ResidueInjectivityChar.ResInj.of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:55.916147+00:00
 -- url     : https://prove2.me/theorems/ace9e6e0-d0c4-5f53-8fb8-6ed6d64ef88f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4d.Thm_Formalism_L2_SG_Pf_Carrier_EnergyCV_gv_diag
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyCV.gv_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:30.056823+00:00
 -- url     : https://prove2.me/theorems/2e4da30d-6f7b-5267-b94e-71f8225a6835

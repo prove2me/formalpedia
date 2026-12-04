@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_81.Thm_Formalism_L2_SG_Pf_FinXP_s0_gmap_mapL_conj_eq_s0
 -- name    : Formalism.L2.SG.Pf.FinXP.s0_gmap_mapL_conj_eq_s0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:13:34.006494+00:00
 -- url     : https://prove2.me/theorems/6c81cf96-89a4-50a8-ae2c-967f6702e43c

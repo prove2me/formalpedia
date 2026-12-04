@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_82.Thm_Formalism_L2_SG_TermOp_Vanish_ratMem_holds
 -- name    : Formalism.L2.SG.TermOp.Vanish.ratMem_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:15:37.941199+00:00
 -- url     : https://prove2.me/theorems/e18250b8-06e6-5b78-b2e0-88ecb60eb1f7

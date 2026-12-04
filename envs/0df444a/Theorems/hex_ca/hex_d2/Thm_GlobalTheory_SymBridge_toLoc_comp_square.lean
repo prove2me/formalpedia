@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d2.Thm_GlobalTheory_SymBridge_toLoc_comp_square
 -- name    : GlobalTheory.SymBridge.toLoc_comp_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:30.748602+00:00
 -- url     : https://prove2.me/theorems/cad28243-bc4e-5084-80ec-0358f7a69f42

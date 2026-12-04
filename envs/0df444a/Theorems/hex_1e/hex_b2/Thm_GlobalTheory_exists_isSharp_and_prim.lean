@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b2.Thm_GlobalTheory_exists_isSharp_and_prim
 -- name    : GlobalTheory.exists_isSharp_and_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:21:26.878035+00:00
 -- url     : https://prove2.me/theorems/1eb2a82a-a56d-5c94-896c-d09122470987

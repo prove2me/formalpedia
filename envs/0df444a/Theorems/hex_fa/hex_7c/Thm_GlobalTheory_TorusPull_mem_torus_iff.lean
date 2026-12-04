@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7c.Thm_GlobalTheory_TorusPull_mem_torus_iff
 -- name    : GlobalTheory.TorusPull.mem_torus_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:21.044503+00:00
 -- url     : https://prove2.me/theorems/fa7cfb3c-18c9-5cc5-b04c-e6d4a4191698

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1d.Thm_GlobalTheory_ThK_Dbl_Dense_evI_half_trace
 -- name    : GlobalTheory.ThK.Dbl.Dense.evI_half_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:50.270965+00:00
 -- url     : https://prove2.me/theorems/9c1d6245-a6fd-5073-a7f2-87eb43f1bacb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7f.Thm_GlobalTheory_T_goodPlace_gramInvariant_minors_valuation_zero
 -- name    : GlobalTheory.T.goodPlace_gramInvariant_minors_valuation_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:50:16.678972+00:00
 -- url     : https://prove2.me/theorems/377f8a8c-7c1d-5756-a9a6-77e75e7119f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c9.Thm_GlobalTheory_T_hermitianDoubleCoset_kernel_row_sum_near_one
 -- name    : GlobalTheory.T.hermitianDoubleCoset_kernel_row_sum_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:22:05.300151+00:00
 -- url     : https://prove2.me/theorems/5cc96b86-cb69-5cca-9fb7-7e5a99eed709

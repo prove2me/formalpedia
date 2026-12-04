@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_23.Thm_Formalism_MainNotions_UnusedSlot80_universal_general_of_sections
 -- name    : Formalism.MainNotions.UnusedSlot80.universal_general_of_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:41:12.308131+00:00
 -- url     : https://prove2.me/theorems/3723d039-b194-56d6-9a18-d985a73be102

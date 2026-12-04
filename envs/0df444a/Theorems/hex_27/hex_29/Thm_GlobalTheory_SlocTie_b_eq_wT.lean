@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_29.Thm_GlobalTheory_SlocTie_b_eq_wT
 -- name    : GlobalTheory.SlocTie.b_eq_wT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:53.368928+00:00
 -- url     : https://prove2.me/theorems/27291d33-dc44-5e5b-9005-ac2db1bd8f50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ca.Thm_GlobalTheory_PsCo_PcEF_sumTypes_conjT_mem
 -- name    : GlobalTheory.PsCo.PcEF.sumTypes_conjT_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:49.362684+00:00
 -- url     : https://prove2.me/theorems/fecab597-f9bd-5892-a4ce-72c1bf3ee4ad

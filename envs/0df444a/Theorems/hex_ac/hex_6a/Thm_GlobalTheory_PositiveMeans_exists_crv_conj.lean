@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6a.Thm_GlobalTheory_PositiveMeans_exists_crv_conj
 -- name    : GlobalTheory.PositiveMeans.exists_crv_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:12:27.229323+00:00
 -- url     : https://prove2.me/theorems/ac6af217-a75f-5478-ab1c-611678beb254

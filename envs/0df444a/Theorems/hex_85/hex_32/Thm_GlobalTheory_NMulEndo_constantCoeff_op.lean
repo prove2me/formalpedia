@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_32.Thm_GlobalTheory_NMulEndo_constantCoeff_op
 -- name    : GlobalTheory.NMulEndo.constantCoeff_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:22.261248+00:00
 -- url     : https://prove2.me/theorems/8532719c-33df-5da0-98a3-06fc84e24be6

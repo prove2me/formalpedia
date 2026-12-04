@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_30.Thm_GlobalTheory_SiegelPower_rigidified_sharp
 -- name    : GlobalTheory.SiegelPower.rigidified_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:19.57162+00:00
 -- url     : https://prove2.me/theorems/013067a5-0f7b-593c-a324-dcd3ccfc5e29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_42.Thm_GlobalTheory_LevelQuotRep_exists_cover
 -- name    : GlobalTheory.LevelQuotRep.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:56:19.791087+00:00
 -- url     : https://prove2.me/theorems/fc429510-3f76-5b6b-adab-0c19c0228d0d

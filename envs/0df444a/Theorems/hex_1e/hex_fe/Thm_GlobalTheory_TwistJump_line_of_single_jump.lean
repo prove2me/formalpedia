@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fe.Thm_GlobalTheory_TwistJump_line_of_single_jump
 -- name    : GlobalTheory.TwistJump.line_of_single_jump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:54.176489+00:00
 -- url     : https://prove2.me/theorems/1efef1b5-8999-5eef-a084-95494059bd97

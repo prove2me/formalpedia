@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_02.Thm_GlobalTheory_T_finite_adelic_matrix_mem_lattice_of_columns
 -- name    : GlobalTheory.T.finite_adelic_matrix_mem_lattice_of_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:52.74455+00:00
 -- url     : https://prove2.me/theorems/420272cc-253d-533b-8d4d-6a586eee3b70

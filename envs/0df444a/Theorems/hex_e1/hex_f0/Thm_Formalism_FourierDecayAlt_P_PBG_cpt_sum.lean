@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f0.Thm_Formalism_FourierDecayAlt_P_PBG_cpt_sum
 -- name    : Formalism.FourierDecayAlt.P.PBG.cpt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:35.524362+00:00
 -- url     : https://prove2.me/theorems/e1f0c284-a407-5ecd-a7ab-144475f85bed

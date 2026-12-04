@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7c.Thm_GlobalTheory_TorusOfCharMap_torusMap_id
 -- name    : GlobalTheory.TorusOfCharMap.torusMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:23.001681+00:00
 -- url     : https://prove2.me/theorems/037cf35e-1989-50da-9079-3ba2e99e0f1f

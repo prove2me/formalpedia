@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c1.Thm_GlobalTheory_ThetaInValues_reg_const
 -- name    : GlobalTheory.ThetaInValues.reg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:02:58.347153+00:00
 -- url     : https://prove2.me/theorems/8dc1bbb5-b668-5951-9b32-5ed0446f78ef

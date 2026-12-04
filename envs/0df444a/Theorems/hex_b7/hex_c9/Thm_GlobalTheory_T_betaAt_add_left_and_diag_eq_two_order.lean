@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c9.Thm_GlobalTheory_T_betaAt_add_left_and_diag_eq_two_order
 -- name    : GlobalTheory.T.betaAt_add_left_and_diag_eq_two_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:50.621806+00:00
 -- url     : https://prove2.me/theorems/b7c964b9-e9c5-5fb0-887b-9590e662c84d

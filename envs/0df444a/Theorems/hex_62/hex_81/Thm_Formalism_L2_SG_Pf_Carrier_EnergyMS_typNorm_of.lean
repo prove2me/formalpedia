@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_81.Thm_Formalism_L2_SG_Pf_Carrier_EnergyMS_typNorm_of
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyMS.typNorm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:55.751654+00:00
 -- url     : https://prove2.me/theorems/62815084-7de3-5096-93db-413dcb2f2c21

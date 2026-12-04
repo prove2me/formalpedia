@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f9.Thm_Formalism_L2_Col_rll_baseSh_eq
 -- name    : Formalism.L2.Col.rll_baseSh_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:59:28.943291+00:00
 -- url     : https://prove2.me/theorems/33f91c32-8058-525a-bde4-be51bbd41dfc

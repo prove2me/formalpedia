@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cb.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_adms_core
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.adms_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:33:01.855895+00:00
 -- url     : https://prove2.me/theorems/0acb1f51-aeab-52d9-a399-4c73cac725b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5f.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volume_mass_of_genus_classes
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volume_mass_of_genus_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:59:07.794565+00:00
 -- url     : https://prove2.me/theorems/0c5f962a-c57f-5e71-824a-282939757f86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fe.Thm_GlobalTheory_TraitBasis_map_eq_zero_of_points
 -- name    : GlobalTheory.TraitBasis.map_eq_zero_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:27.729913+00:00
 -- url     : https://prove2.me/theorems/b3fe65b3-45bb-5bae-b0d6-1c5746c11b5e

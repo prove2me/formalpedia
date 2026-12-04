@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5b.Thm_Formalism_L2_SG_Pf_WFL_piB_entry
 -- name    : Formalism.L2.SG.Pf.WFL.piB_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:15:08.251078+00:00
 -- url     : https://prove2.me/theorems/1c5b3b05-3433-5e6d-8e90-77309c50fba4

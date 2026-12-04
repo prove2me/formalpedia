@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e3.Thm_GlobalTheory_TrivRep_exists_ideal
 -- name    : GlobalTheory.TrivRep.exists_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:29.17816+00:00
 -- url     : https://prove2.me/theorems/87e3a09b-668d-5823-9e91-9ef0982d209f

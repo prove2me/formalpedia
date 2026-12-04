@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_86.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_two_reduction
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_two_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:08:59.288055+00:00
 -- url     : https://prove2.me/theorems/c1864e31-dd97-5a4c-896d-0d9c36d00c43

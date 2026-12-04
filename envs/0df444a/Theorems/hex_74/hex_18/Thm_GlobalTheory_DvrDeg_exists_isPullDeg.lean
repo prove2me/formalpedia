@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_18.Thm_GlobalTheory_DvrDeg_exists_isPullDeg
 -- name    : GlobalTheory.DvrDeg.exists_isPullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:56:50.542156+00:00
 -- url     : https://prove2.me/theorems/74181b2a-ee8d-57ee-9d35-5c5f99779bca

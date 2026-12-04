@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_83.Thm_GlobalTheory_AdelicScalar_eventually_grpOf
 -- name    : GlobalTheory.AdelicScalar.eventually_grpOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:59:23.566204+00:00
 -- url     : https://prove2.me/theorems/068305c7-7c27-5bac-a18f-f1d309a00916

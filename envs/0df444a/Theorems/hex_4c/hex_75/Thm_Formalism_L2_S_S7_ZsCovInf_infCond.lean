@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_75.Thm_Formalism_L2_S_S7_ZsCovInf_infCond
 -- name    : Formalism.L2.S.S7.ZsCovInf.infCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:02:15.691562+00:00
 -- url     : https://prove2.me/theorems/4c75e535-4329-5817-ac6b-2e86e6f8e57e

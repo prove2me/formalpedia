@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_dd.Thm_GlobalTheory_WinLift_frob_xi
 -- name    : GlobalTheory.WinLift.frob_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:19.142612+00:00
 -- url     : https://prove2.me/theorems/c0dd1771-951d-5a1b-abc0-91b141b10b34

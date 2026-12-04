@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_78.Thm_GlobalTheory_GLq_IpCuspProd_finiteRing_sq_sub_mul_sq_eq_of_card
 -- name    : GlobalTheory.GLq.IpCuspProd.finiteRing_sq_sub_mul_sq_eq_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:39.448611+00:00
 -- url     : https://prove2.me/theorems/7678abd6-033c-5e1b-b4b4-9e0f98782e5d

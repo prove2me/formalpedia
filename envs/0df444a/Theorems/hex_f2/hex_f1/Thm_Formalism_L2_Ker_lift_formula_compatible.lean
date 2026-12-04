@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f1.Thm_Formalism_L2_Ker_lift_formula_compatible
 -- name    : Formalism.L2.Ker.lift_formula_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:58:03.635881+00:00
 -- url     : https://prove2.me/theorems/f2f11b26-767e-510a-b165-60dc23c6a2f2

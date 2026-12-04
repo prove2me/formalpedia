@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_51.Thm_GlobalTheory_T_principal_triple_extends_of_curve_homomorphisms
 -- name    : GlobalTheory.T.principal_triple_extends_of_curve_homomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:15:41.245167+00:00
 -- url     : https://prove2.me/theorems/2151f770-2318-5ac3-8ccf-ea23c008bf6b

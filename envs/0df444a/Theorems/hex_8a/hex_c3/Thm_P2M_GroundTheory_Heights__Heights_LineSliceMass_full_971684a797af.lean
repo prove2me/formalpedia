@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c3.Thm_P2M_GroundTheory_Heights__Heights_LineSliceMass_full_971684a797af
 -- name    : P2M_GroundTheory_Heights__Heights_LineSliceMass_full_971684a797af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:33:00.399541+00:00
 -- url     : https://prove2.me/theorems/8ac32889-3172-5544-9278-a171947c9c81

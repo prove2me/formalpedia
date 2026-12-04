@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_eb.Thm_GlobalTheory_T_shortThetaSum_eq_of_witnesses_common_algebra
 -- name    : GlobalTheory.T.shortThetaSum_eq_of_witnesses_common_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:45.700472+00:00
 -- url     : https://prove2.me/theorems/caebfec3-728b-5e86-ada1-9cef07b77a69

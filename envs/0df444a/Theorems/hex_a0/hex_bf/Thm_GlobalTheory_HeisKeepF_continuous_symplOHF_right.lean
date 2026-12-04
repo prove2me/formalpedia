@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_bf.Thm_GlobalTheory_HeisKeepF_continuous_symplOHF_right
 -- name    : GlobalTheory.HeisKeepF.continuous_symplOHF_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:59:50.703151+00:00
 -- url     : https://prove2.me/theorems/a0bf63c4-d95d-5e1b-958c-b69fc3dbcf48

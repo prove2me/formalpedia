@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_50.Thm_GlobalTheory_KeyFam_SameLam_potKnown_of_lamIs
 -- name    : GlobalTheory.KeyFam.SameLam.potKnown_of_lamIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:38.760201+00:00
 -- url     : https://prove2.me/theorems/0a50f594-d7ff-599c-9c00-e639d87032b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_29.Thm_GlobalTheory_twisting_statements_of_laws
 -- name    : GlobalTheory.twisting_statements_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:38:54.045167+00:00
 -- url     : https://prove2.me/theorems/cb293aa4-0518-5c0c-86d4-b9dc1c798a38

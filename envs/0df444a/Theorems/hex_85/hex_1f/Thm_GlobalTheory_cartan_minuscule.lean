@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1f.Thm_GlobalTheory_cartan_minuscule
 -- name    : GlobalTheory.cartan_minuscule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:37:42.13915+00:00
 -- url     : https://prove2.me/theorems/851fffa9-3bc8-50f1-8df3-e7f5df599d92

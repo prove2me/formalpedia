@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ee.Thm_GlobalTheory_AlgLawsCompare_valV_eq_one_iff_isUnit
 -- name    : GlobalTheory.AlgLawsCompare.valV_eq_one_iff_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:09:40.097448+00:00
 -- url     : https://prove2.me/theorems/22eed4e6-563e-5877-be54-d0f7e67e6ad4

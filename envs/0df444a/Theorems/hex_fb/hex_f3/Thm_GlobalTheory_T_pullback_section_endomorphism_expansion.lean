@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f3.Thm_GlobalTheory_T_pullback_section_endomorphism_expansion
 -- name    : GlobalTheory.T.pullback_section_endomorphism_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:02:53.83101+00:00
 -- url     : https://prove2.me/theorems/fbf38c2d-9002-52b0-b676-46834504d355

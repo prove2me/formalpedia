@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_95.Thm_GlobalTheory_ContrObj_contraction
 -- name    : GlobalTheory.ContrObj.contraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:27:22.243461+00:00
 -- url     : https://prove2.me/theorems/ab958b2f-7b57-5e82-ad42-239d39b7cf95

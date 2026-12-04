@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_08.Thm_Formalism_MainNotions_RamifiedCoefficientChains_Asm_wach_basis_lemma_of_admitted
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.Asm.wach_basis_lemma_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T13:50:32.884214+00:00
 -- url     : https://prove2.me/theorems/a208a3d6-3ad1-5d25-b985-7ebd72f7fb0e

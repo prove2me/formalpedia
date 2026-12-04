@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e0.Thm_GlobalTheory_Reg_atlas
 -- name    : GlobalTheory.Reg.atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:27:21.070016+00:00
 -- url     : https://prove2.me/theorems/1de02815-3213-5e97-af50-8c40b94ac2fe

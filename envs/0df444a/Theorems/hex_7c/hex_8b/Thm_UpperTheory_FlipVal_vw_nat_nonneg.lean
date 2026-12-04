@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8b.Thm_UpperTheory_FlipVal_vw_nat_nonneg
 -- name    : UpperTheory.FlipVal.vw_nat_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:33.902819+00:00
 -- url     : https://prove2.me/theorems/7c8ba501-dc39-5fa6-b0ac-65fd1989859a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7c.Thm_GlobalTheory_WeilReal_QuadAlg_sg_iff
 -- name    : GlobalTheory.WeilReal.QuadAlg.sg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:35.234624+00:00
 -- url     : https://prove2.me/theorems/1b7c43e1-0e02-5d39-8701-c78dcfb09efb

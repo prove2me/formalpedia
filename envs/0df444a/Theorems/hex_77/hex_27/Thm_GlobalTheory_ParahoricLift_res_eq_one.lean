@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_27.Thm_GlobalTheory_ParahoricLift_res_eq_one
 -- name    : GlobalTheory.ParahoricLift.res_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:10.549711+00:00
 -- url     : https://prove2.me/theorems/7727a60c-b2dc-50c2-a270-0c2c5828d4bb

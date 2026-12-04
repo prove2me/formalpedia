@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a5.Thm_GlobalTheory_SliceTwoSmooth_contDiff_blkA
 -- name    : GlobalTheory.SliceTwoSmooth.contDiff_blkA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:56.912641+00:00
 -- url     : https://prove2.me/theorems/f6a502d9-bcaa-532f-8eb6-bce897affbf5

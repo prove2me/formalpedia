@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ba.Thm_GlobalTheory_ParamLabel_exists_labels
 -- name    : GlobalTheory.ParamLabel.exists_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:12:52.047074+00:00
 -- url     : https://prove2.me/theorems/93ba8fb5-34a3-5961-aecc-48e4640d89f9

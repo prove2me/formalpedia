@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a2.Thm_GlobalTheory_DegCnt_OmCount_idx_dual_le
 -- name    : GlobalTheory.DegCnt.OmCount.idx_dual_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:46:02.14813+00:00
 -- url     : https://prove2.me/theorems/daa2038c-03b2-562a-a996-530495b77dce

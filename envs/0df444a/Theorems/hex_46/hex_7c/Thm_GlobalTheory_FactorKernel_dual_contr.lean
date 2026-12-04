@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7c.Thm_GlobalTheory_FactorKernel_dual_contr
 -- name    : GlobalTheory.FactorKernel.dual_contr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:36.670815+00:00
 -- url     : https://prove2.me/theorems/467c5472-278e-5757-916e-f9f1dab1dab9

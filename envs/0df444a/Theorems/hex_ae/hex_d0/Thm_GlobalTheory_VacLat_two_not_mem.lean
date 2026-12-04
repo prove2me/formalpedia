@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d0.Thm_GlobalTheory_VacLat_two_not_mem
 -- name    : GlobalTheory.VacLat.two_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:25:40.507416+00:00
 -- url     : https://prove2.me/theorems/aed08d7e-ed84-5d33-8dae-acdf64cdb1e7

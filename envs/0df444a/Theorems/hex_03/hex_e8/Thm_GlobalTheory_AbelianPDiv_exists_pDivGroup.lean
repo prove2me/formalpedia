@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e8.Thm_GlobalTheory_AbelianPDiv_exists_pDivGroup
 -- name    : GlobalTheory.AbelianPDiv.exists_pDivGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:52:01.206984+00:00
 -- url     : https://prove2.me/theorems/03e8a7ac-fdb3-5fcf-bc88-bc11fd503299

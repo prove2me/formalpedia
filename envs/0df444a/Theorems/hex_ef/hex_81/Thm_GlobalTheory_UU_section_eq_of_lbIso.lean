@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_81.Thm_GlobalTheory_UU_section_eq_of_lbIso
 -- name    : GlobalTheory.UU.section_eq_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:29.046882+00:00
 -- url     : https://prove2.me/theorems/ef8194d5-86d6-5e61-8017-a5920c877feb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e6.Thm_GlobalTheory_Core_Rk_Top_Model_hasMat_exists
 -- name    : GlobalTheory.Core.Rk.Top.Model.hasMat_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:57:55.465154+00:00
 -- url     : https://prove2.me/theorems/48e643b0-8b0c-5d9d-88d0-4df4f26da5c1

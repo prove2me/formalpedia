@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_36.Thm_Formalism_L2_PairingIndexBounds_Eq_smulSD
 -- name    : Formalism.L2.PairingIndexBounds.Eq.smulSD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:28:27.195254+00:00
 -- url     : https://prove2.me/theorems/f0363d61-ab48-580c-b012-f6eadec35aeb

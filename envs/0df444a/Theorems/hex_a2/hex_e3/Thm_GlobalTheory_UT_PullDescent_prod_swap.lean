@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e3.Thm_GlobalTheory_UT_PullDescent_prod_swap
 -- name    : GlobalTheory.UT.PullDescent.prod_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:01.400963+00:00
 -- url     : https://prove2.me/theorems/a2e3ed36-642d-595f-97ec-b00fe03da36f

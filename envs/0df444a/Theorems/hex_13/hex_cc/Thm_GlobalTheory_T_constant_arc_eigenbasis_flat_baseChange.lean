@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cc.Thm_GlobalTheory_T_constant_arc_eigenbasis_flat_baseChange
 -- name    : GlobalTheory.T.constant_arc_eigenbasis_flat_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:17:22.076428+00:00
 -- url     : https://prove2.me/theorems/13cc127d-7d10-5e47-8958-749e6fe1b098

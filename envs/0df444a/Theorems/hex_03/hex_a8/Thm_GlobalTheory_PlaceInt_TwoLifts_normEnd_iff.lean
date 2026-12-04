@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a8.Thm_GlobalTheory_PlaceInt_TwoLifts_normEnd_iff
 -- name    : GlobalTheory.PlaceInt.TwoLifts.normEnd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:53.808148+00:00
 -- url     : https://prove2.me/theorems/03a8daad-dc8f-5a3c-ac11-b928b8653f04

@@ -84860,23 +84860,23 @@
 {"parent": "OrderedExperts.Supplement.theorem_8", "child": "OrderedExperts_Supplement_IsBVLoss", "via": ["statement"]}
 {"parent": "OrderedExperts.Supplement.theorem_8", "child": "OrderedExperts_Supplement_bestExpertLoss", "via": ["statement"]}
 {"parent": "OrderedExperts.Supplement.theorem_8", "child": "OrderedExperts_Supplement_fullExpLoss", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_1", "child": "OrderedExperts_genEst", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_2", "child": "OrderedExperts_IsFloored", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_2", "child": "OrderedExperts_kappa", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_3", "child": "OrderedExperts_genEst", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_IsFloored", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_gamma", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_massOC", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_phi", "via": ["statement"]}
+{"parent": "OrderedExperts.lemma_1", "child": "OrderedExperts_genEst", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_2", "child": "OrderedExperts_IsFloored", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_2", "child": "OrderedExperts_kappa", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_3", "child": "OrderedExperts_genEst", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_IsFloored", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_gamma", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_massOC", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_phi", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_IsFloored", "via": ["statement"]}
 {"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_bigLambda", "via": ["statement"]}
 {"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_massCC", "via": ["statement"]}
 {"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_massOC", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_6", "child": "UnderstandingML_Online", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_7", "child": "OrderedExperts_massCC", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_7", "child": "OrderedExperts_pathFlow", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_9", "child": "OrderedExperts_IsFloored", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_9", "child": "OrderedExperts_est", "via": ["statement"]}
+{"parent": "OrderedExperts.lemma_6", "child": "UnderstandingML_Online", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_7", "child": "OrderedExperts_massCC", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_7", "child": "OrderedExperts_pathFlow", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_9", "child": "OrderedExperts_IsFloored", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_9", "child": "OrderedExperts_est", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_IsFloored", "via": ["statement"]}
 {"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_est", "via": ["statement"]}
 {"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_kappa", "via": ["statement"]}

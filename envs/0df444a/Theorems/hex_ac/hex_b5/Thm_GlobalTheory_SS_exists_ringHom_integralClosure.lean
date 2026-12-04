@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b5.Thm_GlobalTheory_SS_exists_ringHom_integralClosure
 -- name    : GlobalTheory.SS.exists_ringHom_integralClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:25:13.248618+00:00
 -- url     : https://prove2.me/theorems/acb5ed1b-223a-5bb6-9159-b1caf16f0ed7

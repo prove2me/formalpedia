@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e6.Thm_GlobalTheory_Models_isIncl_unique
 -- name    : GlobalTheory.Models.isIncl_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:15.933561+00:00
 -- url     : https://prove2.me/theorems/00e6d100-e11f-559e-83eb-613e3daadc78

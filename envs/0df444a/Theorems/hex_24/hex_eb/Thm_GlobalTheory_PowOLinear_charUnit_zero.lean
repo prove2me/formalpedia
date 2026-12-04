@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_eb.Thm_GlobalTheory_PowOLinear_charUnit_zero
 -- name    : GlobalTheory.PowOLinear.charUnit_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:32.640159+00:00
 -- url     : https://prove2.me/theorems/24ebbd80-e416-56b5-a68e-3f8b8eff0b14

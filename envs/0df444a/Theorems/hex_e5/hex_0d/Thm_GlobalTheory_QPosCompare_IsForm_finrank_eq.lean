@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0d.Thm_GlobalTheory_QPosCompare_IsForm_finrank_eq
 -- name    : GlobalTheory.QPosCompare.IsForm.finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:13:40.664892+00:00
 -- url     : https://prove2.me/theorems/e50d4c22-86af-5498-adb4-94a7e19c615d

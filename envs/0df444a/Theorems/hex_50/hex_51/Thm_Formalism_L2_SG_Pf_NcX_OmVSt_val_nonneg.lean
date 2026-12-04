@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_51.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_val_nonneg
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.val_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:37.43826+00:00
 -- url     : https://prove2.me/theorems/505110fa-1048-58e2-84bb-6f8614b81c84

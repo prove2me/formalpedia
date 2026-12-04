@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_93.Thm_GlobalTheory_ParamLabel_Labels_regular_iff
 -- name    : GlobalTheory.ParamLabel.Labels.regular_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:12:41.101148+00:00
 -- url     : https://prove2.me/theorems/8a930b13-4015-5fa1-a438-07d9773cfb39

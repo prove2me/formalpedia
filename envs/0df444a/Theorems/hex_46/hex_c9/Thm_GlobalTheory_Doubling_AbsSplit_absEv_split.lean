@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c9.Thm_GlobalTheory_Doubling_AbsSplit_absEv_split
 -- name    : GlobalTheory.Doubling.AbsSplit.absEv_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:49:56.003149+00:00
 -- url     : https://prove2.me/theorems/46c99b15-4b02-57b2-b8e2-e7f8c6691c84

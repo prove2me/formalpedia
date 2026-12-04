@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_51.Thm_GlobalTheory_GLq_Label_ip_sum_sum
 -- name    : GlobalTheory.GLq.Label.ip_sum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:33.744846+00:00
 -- url     : https://prove2.me/theorems/8c5136e4-394a-50ae-a837-55ec927c661a

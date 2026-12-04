@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_Formalism_L2_SG_Pf_NcVal_VolV_hermBox_meas
 -- name    : Formalism.L2.SG.Pf.NcVal.VolV.hermBox_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:22.375873+00:00
 -- url     : https://prove2.me/theorems/aff06a86-4683-55dd-88ea-19f5296d8127

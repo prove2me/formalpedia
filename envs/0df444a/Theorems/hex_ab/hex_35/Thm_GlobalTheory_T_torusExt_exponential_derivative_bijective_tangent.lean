@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_35.Thm_GlobalTheory_T_torusExt_exponential_derivative_bijective_tangent
 -- name    : GlobalTheory.T.torusExt_exponential_derivative_bijective_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:56:51.043745+00:00
 -- url     : https://prove2.me/theorems/ab35b801-a11d-5a73-894f-40cf39600be1

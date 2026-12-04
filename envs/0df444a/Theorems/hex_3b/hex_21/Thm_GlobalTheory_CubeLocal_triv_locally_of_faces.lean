@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_21.Thm_GlobalTheory_CubeLocal_triv_locally_of_faces
 -- name    : GlobalTheory.CubeLocal.triv_locally_of_faces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:44:56.41269+00:00
 -- url     : https://prove2.me/theorems/3b2135d6-1175-507c-93ef-fca11d94f1ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ee.Thm_GlobalTheory_RigidGeneric_exists_reindex
 -- name    : GlobalTheory.RigidGeneric.exists_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:41.103746+00:00
 -- url     : https://prove2.me/theorems/a5ee9959-21e5-5b91-aafe-5e8718d42c5e

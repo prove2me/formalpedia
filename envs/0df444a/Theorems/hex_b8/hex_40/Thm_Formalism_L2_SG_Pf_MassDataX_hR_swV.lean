@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_40.Thm_Formalism_L2_SG_Pf_MassDataX_hR_swV
 -- name    : Formalism.L2.SG.Pf.MassDataX.hR_swV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:53.975448+00:00
 -- url     : https://prove2.me/theorems/b84080ec-b382-58aa-9ddd-c632bcc55d2c

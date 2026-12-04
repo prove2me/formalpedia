@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ce.Thm_GlobalTheory_VacSign_sgnW_half
 -- name    : GlobalTheory.VacSign.sgnW_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:37.333436+00:00
 -- url     : https://prove2.me/theorems/52ce13a9-1bd1-5333-87bd-f58d5312fbdb

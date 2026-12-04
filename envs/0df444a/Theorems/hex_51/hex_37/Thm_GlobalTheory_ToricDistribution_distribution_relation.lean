@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_37.Thm_GlobalTheory_ToricDistribution_distribution_relation
 -- name    : GlobalTheory.ToricDistribution.distribution_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:46:03.327878+00:00
 -- url     : https://prove2.me/theorems/5137e5ee-7a3f-5630-93db-a3690ea1fb4c

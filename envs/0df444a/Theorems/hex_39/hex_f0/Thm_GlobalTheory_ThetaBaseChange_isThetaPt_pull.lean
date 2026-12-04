@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f0.Thm_GlobalTheory_ThetaBaseChange_isThetaPt_pull
 -- name    : GlobalTheory.ThetaBaseChange.isThetaPt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:55.526004+00:00
 -- url     : https://prove2.me/theorems/39f019d6-5917-55b3-bef6-7199b0ebe1b9

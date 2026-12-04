@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_50.Thm_GlobalTheory_T_mumford_bundle_cech_cohomology_finrank
 -- name    : GlobalTheory.T.mumford_bundle_cech_cohomology_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:48:51.985324+00:00
 -- url     : https://prove2.me/theorems/a4509e7c-d3a3-5986-b48e-fb5e736f1b4f

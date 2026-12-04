@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9f.Thm_GlobalTheory_StabDense_exists_trunc
 -- name    : GlobalTheory.StabDense.exists_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:11.145529+00:00
 -- url     : https://prove2.me/theorems/1d9f1cbd-7fd2-5813-bee5-8fb1881cada7

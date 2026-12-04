@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_21.Thm_GlobalTheory_UnitaryHeckeBaseChange_chiAt_eq
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.chiAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:15:24.651224+00:00
 -- url     : https://prove2.me/theorems/92215989-7279-53bf-a4b2-b3c6f876fd72

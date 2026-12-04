@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b3.Thm_GlobalTheory_ThetaInValues_exists_alpha
 -- name    : GlobalTheory.ThetaInValues.exists_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:30.560255+00:00
 -- url     : https://prove2.me/theorems/fab3d583-b208-5a57-9a35-6b01488e06ab

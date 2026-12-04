@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a7.Thm_Formalism_L2_SG_Pf_AlTieEta_fieldDict_of_eta
 -- name    : Formalism.L2.SG.Pf.AlTieEta.fieldDict_of_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:09:44.92181+00:00
 -- url     : https://prove2.me/theorems/e2a72616-d22e-5f76-9a86-9f65b75f1958

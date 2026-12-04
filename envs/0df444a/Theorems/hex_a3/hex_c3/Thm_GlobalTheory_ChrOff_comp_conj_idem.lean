@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c3.Thm_GlobalTheory_ChrOff_comp_conj_idem
 -- name    : GlobalTheory.ChrOff.comp_conj_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:53.81484+00:00
 -- url     : https://prove2.me/theorems/a3c39482-94bb-54e4-bba3-16334f07dd67

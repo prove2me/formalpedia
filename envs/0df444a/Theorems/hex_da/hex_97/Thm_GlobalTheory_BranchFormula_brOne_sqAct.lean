@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_97.Thm_GlobalTheory_BranchFormula_brOne_sqAct
 -- name    : GlobalTheory.BranchFormula.brOne_sqAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:54.74348+00:00
 -- url     : https://prove2.me/theorems/da9734f6-72b9-52af-bc12-2938ae184739

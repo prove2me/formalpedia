@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c3.Thm_GlobalTheory_Orb_IsPseudoCoeff_exists_smul
 -- name    : GlobalTheory.Orb.IsPseudoCoeff.exists_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:29.495505+00:00
 -- url     : https://prove2.me/theorems/efc3c7eb-c72d-5dc9-9977-0ffe8396b381

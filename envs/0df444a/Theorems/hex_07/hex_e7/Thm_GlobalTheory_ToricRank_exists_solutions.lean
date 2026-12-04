@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e7.Thm_GlobalTheory_ToricRank_exists_solutions
 -- name    : GlobalTheory.ToricRank.exists_solutions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:44.674722+00:00
 -- url     : https://prove2.me/theorems/07e78e2d-2347-5d70-a31d-56d30fdc2945

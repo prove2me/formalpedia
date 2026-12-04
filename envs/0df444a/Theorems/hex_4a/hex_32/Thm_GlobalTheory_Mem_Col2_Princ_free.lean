@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_32.Thm_GlobalTheory_Mem_Col2_Princ_free
 -- name    : GlobalTheory.Mem.Col2.Princ.free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:05:52.279316+00:00
 -- url     : https://prove2.me/theorems/4a327a16-5178-5556-a9a2-1d4afa41301e

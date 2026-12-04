@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_41.Thm_Formalism_L2_Col_levLoc_eq_levelVL
 -- name    : Formalism.L2.Col.levLoc_eq_levelVL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:11.611684+00:00
 -- url     : https://prove2.me/theorems/b5411588-adc0-5bf8-a59d-a29d1f85abe4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_43.Thm_Formalism_IndefR_Fin_splitIdem_int
 -- name    : Formalism.IndefR.Fin.splitIdem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:01:54.728414+00:00
 -- url     : https://prove2.me/theorems/bd439712-bfea-5921-ba7c-2287d1625dec

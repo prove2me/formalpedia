@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_68.Thm_Formalism_FourierDecayAlt_P_CutMP_jd_AB_le
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jd_AB_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:27.804969+00:00
 -- url     : https://prove2.me/theorems/22686fb1-3898-57c2-af66-1dfae140f2fc

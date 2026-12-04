@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7f.Thm_GlobalTheory_Chain_ItPairCompare_val_big
 -- name    : GlobalTheory.Chain.ItPairCompare.val_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:55.33138+00:00
 -- url     : https://prove2.me/theorems/dc7fa139-1c2e-5c97-9816-db0f95c767ee

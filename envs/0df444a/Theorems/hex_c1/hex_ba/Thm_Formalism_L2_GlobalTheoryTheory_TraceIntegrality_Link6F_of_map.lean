@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ba.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_Link6F_of_map
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.Link6F_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:54.281955+00:00
 -- url     : https://prove2.me/theorems/c1ba811f-9bc6-55e3-a0ef-3092d769a545

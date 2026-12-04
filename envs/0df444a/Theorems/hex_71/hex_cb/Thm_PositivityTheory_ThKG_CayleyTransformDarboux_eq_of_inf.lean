@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cb.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_eq_of_inf
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.eq_of_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:04:50.926627+00:00
 -- url     : https://prove2.me/theorems/71cba6cc-ff9a-5d3c-9285-d3ca3c9c65ed

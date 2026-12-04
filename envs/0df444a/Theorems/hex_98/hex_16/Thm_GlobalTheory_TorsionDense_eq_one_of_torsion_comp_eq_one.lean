@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_16.Thm_GlobalTheory_TorsionDense_eq_one_of_torsion_comp_eq_one
 -- name    : GlobalTheory.TorsionDense.eq_one_of_torsion_comp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:21.173156+00:00
 -- url     : https://prove2.me/theorems/9816acf4-5b12-5a42-9942-d8ef29496a36

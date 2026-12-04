@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ed.Thm_GlobalTheory_T_isQProjOver_of_isCompl_openImmersions
 -- name    : GlobalTheory.T.isQProjOver_of_isCompl_openImmersions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:55.458993+00:00
 -- url     : https://prove2.me/theorems/dced0be6-dd93-5fad-b17e-3580754dc711

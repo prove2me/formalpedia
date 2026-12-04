@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d0.Thm_PositivityTheory_ThKEst_LatticeQuotientMeasure_t2Space_cm_host_adeles
 -- name    : PositivityTheory.ThKEst.LatticeQuotientMeasure.t2Space_cm_host_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:41:17.951748+00:00
 -- url     : https://prove2.me/theorems/91d0a97c-2bab-51dd-8249-41ff2895ca46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_54.Thm_Formalism_FourierDecayAlt_P_PBG_foldT_under
 -- name    : Formalism.FourierDecayAlt.P.PBG.foldT_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:28.685892+00:00
 -- url     : https://prove2.me/theorems/c2544e8f-710a-50c0-b250-a79490a8b18b

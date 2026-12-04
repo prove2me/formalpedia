@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8f.Thm_Formalism_L2_SG_Pf_FibreCounting_orth_step
 -- name    : Formalism.L2.SG.Pf.FibreCounting.orth_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:35.358481+00:00
 -- url     : https://prove2.me/theorems/7c8f55c2-4cde-5b22-952d-4e8141fcbc68

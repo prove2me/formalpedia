@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_92.Thm_GlobalTheory_DiscreteUnit_lintegral_lt_top
 -- name    : GlobalTheory.DiscreteUnit.lintegral_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:52.709246+00:00
 -- url     : https://prove2.me/theorems/6692ea19-4d3d-53b3-bac5-baf0ac18a92c

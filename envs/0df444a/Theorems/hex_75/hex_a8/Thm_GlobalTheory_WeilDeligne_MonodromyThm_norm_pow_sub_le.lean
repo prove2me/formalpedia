@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a8.Thm_GlobalTheory_WeilDeligne_MonodromyThm_norm_pow_sub_le
 -- name    : GlobalTheory.WeilDeligne.MonodromyThm.norm_pow_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:45:12.454671+00:00
 -- url     : https://prove2.me/theorems/75a8b50e-cdf5-5345-ac65-cf7249525230

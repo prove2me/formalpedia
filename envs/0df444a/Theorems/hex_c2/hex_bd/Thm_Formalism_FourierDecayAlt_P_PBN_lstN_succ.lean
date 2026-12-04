@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_bd.Thm_Formalism_FourierDecayAlt_P_PBN_lstN_succ
 -- name    : Formalism.FourierDecayAlt.P.PBN.lstN_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:19.521147+00:00
 -- url     : https://prove2.me/theorems/c2bdd22a-0cff-5d13-a539-5d9450c197f4

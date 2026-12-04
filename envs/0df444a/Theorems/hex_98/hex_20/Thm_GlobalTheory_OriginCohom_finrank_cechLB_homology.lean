@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_20.Thm_GlobalTheory_OriginCohom_finrank_cechLB_homology
 -- name    : GlobalTheory.OriginCohom.finrank_cechLB_homology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:48:46.230311+00:00
 -- url     : https://prove2.me/theorems/98205caa-e1e4-5043-a1b8-f0d1ac61397f

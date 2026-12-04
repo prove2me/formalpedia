@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_dc.Thm_GlobalTheory_GalCentral_exists_cong_int
 -- name    : GlobalTheory.GalCentral.exists_cong_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:19.958499+00:00
 -- url     : https://prove2.me/theorems/94dce5f0-efde-5013-8e38-13732d36b0b0

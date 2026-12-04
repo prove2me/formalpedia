@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4c.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_ER_rw_clm__297444517fee
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_ER_rw_clm__297444517fee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:53.007091+00:00
 -- url     : https://prove2.me/theorems/a94cfeaf-3aec-5e5c-88ca-c38f950aa75a

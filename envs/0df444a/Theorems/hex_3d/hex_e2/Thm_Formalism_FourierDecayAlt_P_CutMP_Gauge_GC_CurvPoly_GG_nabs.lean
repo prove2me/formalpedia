@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e2.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvPoly_GG_nabs
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvPoly.GG_nabs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:56.606865+00:00
 -- url     : https://prove2.me/theorems/3de272e2-40df-5a0d-956e-1404f14c27cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_40.Thm_GlobalTheory_ValCmp_rowGen_adjugate_genM
 -- name    : GlobalTheory.ValCmp.rowGen_adjugate_genM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:42:56.081993+00:00
 -- url     : https://prove2.me/theorems/19403029-6fd9-557b-972d-92da8e8fc84e

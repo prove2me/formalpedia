@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_bb.Thm_DualFramesAlt_eigenRingInvariants_mk_prod_brk
 -- name    : DualFramesAlt.eigenRingInvariants.mk_prod_brk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:22:58.080657+00:00
 -- url     : https://prove2.me/theorems/acbb5db7-435b-591d-a8a1-90b2dccde2b8

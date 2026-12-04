@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_99.Thm_GlobalTheory_ZH_GradedCharts_crd_secPull
 -- name    : GlobalTheory.ZH.GradedCharts.crd_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:26.134713+00:00
 -- url     : https://prove2.me/theorems/62995b97-287a-5bd7-9929-0a8c098f78b0

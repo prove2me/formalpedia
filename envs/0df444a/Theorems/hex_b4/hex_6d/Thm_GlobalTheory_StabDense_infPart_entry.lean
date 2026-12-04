@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6d.Thm_GlobalTheory_StabDense_infPart_entry
 -- name    : GlobalTheory.StabDense.infPart_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:48.707581+00:00
 -- url     : https://prove2.me/theorems/b46d3255-db7e-51ea-8c01-f8d7b0d1ab73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a9.Thm_GlobalTheory_CompanionTheory_GrCech_Omega_evLift_mul_sub
 -- name    : GlobalTheory.CompanionTheory.GrCech.Omega.evLift_mul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:48.322728+00:00
 -- url     : https://prove2.me/theorems/4ea9ca23-bf20-523c-835c-cd8f63e28f69

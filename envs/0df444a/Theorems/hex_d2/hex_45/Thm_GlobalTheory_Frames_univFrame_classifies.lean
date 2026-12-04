@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_45.Thm_GlobalTheory_Frames_univFrame_classifies
 -- name    : GlobalTheory.Frames.univFrame_classifies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:11:47.646927+00:00
 -- url     : https://prove2.me/theorems/d2459af3-11da-5afe-ad5e-9df96cd8eada

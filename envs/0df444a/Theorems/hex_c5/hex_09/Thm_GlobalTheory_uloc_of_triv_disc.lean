@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_09.Thm_GlobalTheory_uloc_of_triv_disc
 -- name    : GlobalTheory.uloc_of_triv_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:21.405807+00:00
 -- url     : https://prove2.me/theorems/c5094232-f317-5da7-94e8-d877eeb61855

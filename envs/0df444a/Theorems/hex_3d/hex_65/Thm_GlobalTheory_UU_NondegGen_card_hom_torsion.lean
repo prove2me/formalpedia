@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_65.Thm_GlobalTheory_UU_NondegGen_card_hom_torsion
 -- name    : GlobalTheory.UU.NondegGen.card_hom_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:22.792838+00:00
 -- url     : https://prove2.me/theorems/3d653fc7-f831-5a71-a083-5521b6e67e5e

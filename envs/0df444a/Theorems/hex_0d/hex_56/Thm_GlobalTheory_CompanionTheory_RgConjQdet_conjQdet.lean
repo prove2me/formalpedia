@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_56.Thm_GlobalTheory_CompanionTheory_RgConjQdet_conjQdet
 -- name    : GlobalTheory.CompanionTheory.RgConjQdet.conjQdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:39:39.927174+00:00
 -- url     : https://prove2.me/theorems/0d56bfd5-c2d7-5eca-b92a-95be425bf13e

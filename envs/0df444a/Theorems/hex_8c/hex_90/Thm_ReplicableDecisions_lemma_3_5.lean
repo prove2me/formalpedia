@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_90.Thm_ReplicableDecisions_lemma_3_5
 -- name    : ReplicableDecisions.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:05:54.802191+00:00
 -- url     : https://prove2.me/theorems/8c90a977-bee7-4fca-94fb-a0071ff6bac1

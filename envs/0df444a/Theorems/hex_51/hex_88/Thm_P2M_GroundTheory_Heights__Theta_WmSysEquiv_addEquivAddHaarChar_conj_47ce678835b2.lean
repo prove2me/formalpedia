@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_P2M_GroundTheory_Heights__Theta_WmSysEquiv_addEquivAddHaarChar_conj_47ce678835b2
 -- name    : P2M_GroundTheory_Heights__Theta_WmSysEquiv_addEquivAddHaarChar_conj_47ce678835b2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:30.432772+00:00
 -- url     : https://prove2.me/theorems/5188689a-ef30-5568-87c1-19e9e63bd545

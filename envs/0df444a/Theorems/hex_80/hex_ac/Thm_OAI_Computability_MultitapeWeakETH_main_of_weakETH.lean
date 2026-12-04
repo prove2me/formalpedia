@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ac.Thm_OAI_Computability_MultitapeWeakETH_main_of_weakETH
 -- name    : OAI.Computability.MultitapeWeakETH.main_of_weakETH
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-01T21:58:47.403392+00:00
 -- url     : https://prove2.me/theorems/80acb4f0-b261-5673-98c2-17f234e4f1fa

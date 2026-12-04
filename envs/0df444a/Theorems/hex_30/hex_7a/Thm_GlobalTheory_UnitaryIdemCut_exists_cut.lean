@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7a.Thm_GlobalTheory_UnitaryIdemCut_exists_cut
 -- name    : GlobalTheory.UnitaryIdemCut.exists_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:16:47.315628+00:00
 -- url     : https://prove2.me/theorems/307ad364-9ced-5515-9b76-32b22f8f9a5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_62.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_pow_smul_lattice_le_weight_lattice
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.pow_smul_lattice_le_weight_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:21:10.712778+00:00
 -- url     : https://prove2.me/theorems/8762898e-2790-504a-b033-56087ce76871

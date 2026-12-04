@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_95.Thm_GlobalTheory_Mem_CoordForms_emb_single
 -- name    : GlobalTheory.Mem.CoordForms.emb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:30.778904+00:00
 -- url     : https://prove2.me/theorems/189531c3-e5a1-5675-8870-4b67ba36bd60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_de.Thm_GlobalTheory_IdeleMapInjective_ideleMap_injective
 -- name    : GlobalTheory.IdeleMapInjective.ideleMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:24.94061+00:00
 -- url     : https://prove2.me/theorems/46de7369-9db3-5511-a23b-65e78c6a081a

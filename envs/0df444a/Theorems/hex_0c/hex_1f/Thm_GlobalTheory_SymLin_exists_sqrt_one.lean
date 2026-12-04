@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1f.Thm_GlobalTheory_SymLin_exists_sqrt_one
 -- name    : GlobalTheory.SymLin.exists_sqrt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:10.398033+00:00
 -- url     : https://prove2.me/theorems/0c1fd9be-6479-51b4-aebd-9b8287637417

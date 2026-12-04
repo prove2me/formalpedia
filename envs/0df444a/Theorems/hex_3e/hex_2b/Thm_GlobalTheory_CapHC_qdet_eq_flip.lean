@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2b.Thm_GlobalTheory_CapHC_qdet_eq_flip
 -- name    : GlobalTheory.CapHC.qdet_eq_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:07.992554+00:00
 -- url     : https://prove2.me/theorems/3e2b8d13-6f56-5039-ac0f-c0fa97f02c6b

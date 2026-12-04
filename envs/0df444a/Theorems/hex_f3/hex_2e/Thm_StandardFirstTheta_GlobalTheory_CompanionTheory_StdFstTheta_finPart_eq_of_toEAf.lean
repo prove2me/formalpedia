@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2e.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_finPart_eq_of_toEAf
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.finPart_eq_of_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:02.281921+00:00
 -- url     : https://prove2.me/theorems/f32e2660-238d-55ca-bf9b-efccb1f12b2d

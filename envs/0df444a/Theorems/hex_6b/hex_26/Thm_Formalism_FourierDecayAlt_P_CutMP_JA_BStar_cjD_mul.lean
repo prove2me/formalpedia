@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_26.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_cjD_mul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.BStar.cjD_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:35.63088+00:00
 -- url     : https://prove2.me/theorems/6b2609e3-0c1e-5d31-a9d2-47a583652480

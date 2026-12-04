@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0a.Thm_GlobalTheory_ValCmp_rowDiv_rowWeight
 -- name    : GlobalTheory.ValCmp.rowDiv_rowWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:16:14.034381+00:00
 -- url     : https://prove2.me/theorems/440a5c77-2a5f-56de-9d92-c1f302b73d4d

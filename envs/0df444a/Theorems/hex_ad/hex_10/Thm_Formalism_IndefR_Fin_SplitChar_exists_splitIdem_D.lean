@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_10.Thm_Formalism_IndefR_Fin_SplitChar_exists_splitIdem_D
 -- name    : Formalism.IndefR.Fin.SplitChar.exists_splitIdem_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:57:12.247891+00:00
 -- url     : https://prove2.me/theorems/ad10772a-afd5-54d0-b38b-068a10da860b

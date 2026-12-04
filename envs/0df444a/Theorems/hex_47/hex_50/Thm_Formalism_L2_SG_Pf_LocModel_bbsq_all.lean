@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_50.Thm_Formalism_L2_SG_Pf_LocModel_bbsq_all
 -- name    : Formalism.L2.SG.Pf.LocModel.bbsq_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:55:56.447882+00:00
 -- url     : https://prove2.me/theorems/47503dc4-bd92-5949-8f7f-214b76232405

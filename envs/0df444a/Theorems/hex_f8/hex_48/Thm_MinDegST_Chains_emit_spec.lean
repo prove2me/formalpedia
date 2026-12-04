@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_48.Thm_MinDegST_Chains_emit_spec
 -- name    : MinDegST.Chains.emit_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:09.705169+00:00
 -- url     : https://prove2.me/theorems/f848e306-8ec6-53df-bfe5-06471e5a96ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cc.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_localization_eq_of_locBasis
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.localization_eq_of_locBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:32.418234+00:00
 -- url     : https://prove2.me/theorems/09cc3b7a-05c7-519a-bda0-361885e2dfe3

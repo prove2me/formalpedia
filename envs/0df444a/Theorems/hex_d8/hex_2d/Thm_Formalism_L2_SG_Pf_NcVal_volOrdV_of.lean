@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2d.Thm_Formalism_L2_SG_Pf_NcVal_volOrdV_of
 -- name    : Formalism.L2.SG.Pf.NcVal.volOrdV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:57.676256+00:00
 -- url     : https://prove2.me/theorems/d82ddc93-f28f-5031-b735-b1e661b01819

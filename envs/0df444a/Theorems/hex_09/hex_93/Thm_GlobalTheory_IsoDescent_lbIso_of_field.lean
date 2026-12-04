@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_93.Thm_GlobalTheory_IsoDescent_lbIso_of_field
 -- name    : GlobalTheory.IsoDescent.lbIso_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:24.993255+00:00
 -- url     : https://prove2.me/theorems/09936508-cd4f-5f57-af95-70ffb35f6901

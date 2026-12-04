@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f8.Thm_GlobalTheory_OrbitTerm_detNorm_eq_one_of_mem_autGL
 -- name    : GlobalTheory.OrbitTerm.detNorm_eq_one_of_mem_autGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:10.402298+00:00
 -- url     : https://prove2.me/theorems/29f8433b-f55b-53d0-a7dc-5188f8500dda

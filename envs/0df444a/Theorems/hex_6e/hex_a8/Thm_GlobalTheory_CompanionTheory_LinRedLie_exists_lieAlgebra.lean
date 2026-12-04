@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a8.Thm_GlobalTheory_CompanionTheory_LinRedLie_exists_lieAlgebra
 -- name    : GlobalTheory.CompanionTheory.LinRedLie.exists_lieAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:20:57.297773+00:00
 -- url     : https://prove2.me/theorems/6ea80aae-1497-5920-a33e-fa40f1bf7860

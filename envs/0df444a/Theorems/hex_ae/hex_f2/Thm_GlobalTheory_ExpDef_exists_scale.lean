@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f2.Thm_GlobalTheory_ExpDef_exists_scale
 -- name    : GlobalTheory.ExpDef.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:32:10.666205+00:00
 -- url     : https://prove2.me/theorems/aef29923-af72-5b29-a7ee-8b4f566dfbb1

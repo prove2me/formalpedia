@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_53.Thm_GlobalTheory_Mem_Col2_DGam_dvd
 -- name    : GlobalTheory.Mem.Col2.DGam_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:09:45.031509+00:00
 -- url     : https://prove2.me/theorems/4c53feb7-442d-567d-9955-87f28c1713d5

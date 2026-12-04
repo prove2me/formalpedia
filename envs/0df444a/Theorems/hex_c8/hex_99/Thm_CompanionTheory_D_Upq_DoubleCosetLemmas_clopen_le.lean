@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_99.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_clopen_le
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.clopen_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:54:24.284536+00:00
 -- url     : https://prove2.me/theorems/c899deda-43e3-5559-b333-101ebc0e7450

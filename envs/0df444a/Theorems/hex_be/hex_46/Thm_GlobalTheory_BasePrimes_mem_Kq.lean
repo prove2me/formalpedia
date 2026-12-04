@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_46.Thm_GlobalTheory_BasePrimes_mem_Kq
 -- name    : GlobalTheory.BasePrimes.mem_Kq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:06.201007+00:00
 -- url     : https://prove2.me/theorems/be46af86-9c48-5c6c-a5a9-a574f902f9f8

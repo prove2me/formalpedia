@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7a.Thm_GlobalTheory_CompanionTheory_UGeo_aT_Pz
 -- name    : GlobalTheory.CompanionTheory.UGeo.aT_Pz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:54:02.781877+00:00
 -- url     : https://prove2.me/theorems/fe7a37d8-b971-5e67-a34d-6ed67cde17b6

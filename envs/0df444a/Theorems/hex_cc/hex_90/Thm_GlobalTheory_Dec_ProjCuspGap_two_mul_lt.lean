@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_90.Thm_GlobalTheory_Dec_ProjCuspGap_two_mul_lt
 -- name    : GlobalTheory.Dec.ProjCuspGap.two_mul_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:07.026226+00:00
 -- url     : https://prove2.me/theorems/cc905203-383e-55d2-aeb4-ec41beb24232

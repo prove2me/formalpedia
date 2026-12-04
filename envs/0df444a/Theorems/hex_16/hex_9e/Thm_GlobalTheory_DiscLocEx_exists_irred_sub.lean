@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9e.Thm_GlobalTheory_DiscLocEx_exists_irred_sub
 -- name    : GlobalTheory.DiscLocEx.exists_irred_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:12.197396+00:00
 -- url     : https://prove2.me/theorems/169e8024-c1bf-5157-9072-a794c4b238c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e9.Thm_GlobalTheory_TamePow_exists_pow_sub_one_mem
 -- name    : GlobalTheory.TamePow.exists_pow_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:38.111931+00:00
 -- url     : https://prove2.me/theorems/46e92348-8078-5479-abb6-a504a9416799

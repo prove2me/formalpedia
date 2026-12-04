@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_44.Thm_GlobalTheory_UnitaryHeckeBaseChange_exists_isUnifIdele
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.exists_isUnifIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:49.159295+00:00
 -- url     : https://prove2.me/theorems/9944e055-da9d-59eb-b37c-7fe803723ea3

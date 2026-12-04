@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_90.Thm_OrderedExperts_lemma_9
 -- name    : OrderedExperts.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:35:32.620799+00:00
 -- url     : https://prove2.me/theorems/c6907f55-a060-4ac6-ae1f-5f561bdabdf8

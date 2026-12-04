@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d8.Thm_Formalism_L2_S_Pv_ConvG_Kv_inv
 -- name    : Formalism.L2.S.Pv.ConvG.Kv_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:25.490326+00:00
 -- url     : https://prove2.me/theorems/abd8c932-f410-5166-bacc-5facb5583d01

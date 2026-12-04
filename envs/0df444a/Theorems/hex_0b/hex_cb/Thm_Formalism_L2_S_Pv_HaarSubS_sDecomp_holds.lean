@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cb.Thm_Formalism_L2_S_Pv_HaarSubS_sDecomp_holds
 -- name    : Formalism.L2.S.Pv.HaarSubS.sDecomp_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:29:11.861093+00:00
 -- url     : https://prove2.me/theorems/0bcbf5b1-582c-5dd6-8f07-6ab95559c75f

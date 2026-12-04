@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_89.Thm_GroundTheory_Global_Elliptic_vcPoint_mul_apply
 -- name    : GroundTheory.Global.Elliptic.vcPoint_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:48:22.215153+00:00
 -- url     : https://prove2.me/theorems/6b89cd2c-398a-51d9-9d2f-c71b1938e4c5

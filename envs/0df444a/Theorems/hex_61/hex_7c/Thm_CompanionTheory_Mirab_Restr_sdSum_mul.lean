@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7c.Thm_CompanionTheory_Mirab_Restr_sdSum_mul
 -- name    : CompanionTheory.Mirab.Restr.sdSum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:50.032648+00:00
 -- url     : https://prove2.me/theorems/617cdfa2-c7c7-5e03-a5ab-7488ec69be82

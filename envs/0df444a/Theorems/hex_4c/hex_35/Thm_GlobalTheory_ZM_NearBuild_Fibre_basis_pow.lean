@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_35.Thm_GlobalTheory_ZM_NearBuild_Fibre_basis_pow
 -- name    : GlobalTheory.ZM.NearBuild.Fibre.basis_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:07.186409+00:00
 -- url     : https://prove2.me/theorems/4c35f2c5-e8e8-5581-8a26-a6fab85374df

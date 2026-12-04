@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e9.Thm_GlobalTheory_ClassScalarValue_mem_hLat
 -- name    : GlobalTheory.ClassScalarValue.mem_hLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:04:28.032481+00:00
 -- url     : https://prove2.me/theorems/bfe969ea-251d-5511-acb2-3a7e758ebdb8

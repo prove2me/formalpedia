@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_77.Thm_GlobalTheory_IsoValCocycle_exists_th_ne_zero
 -- name    : GlobalTheory.IsoValCocycle.exists_th_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:21:09.402309+00:00
 -- url     : https://prove2.me/theorems/2c775844-8644-5365-9ef6-f5785ee13204

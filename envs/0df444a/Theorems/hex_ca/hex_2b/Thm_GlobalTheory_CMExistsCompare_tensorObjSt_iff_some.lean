@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2b.Thm_GlobalTheory_CMExistsCompare_tensorObjSt_iff_some
 -- name    : GlobalTheory.CMExistsCompare.tensorObjSt_iff_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:05:54.902461+00:00
 -- url     : https://prove2.me/theorems/ca2bab4b-b635-55d7-b0e6-68673b3b6ec2

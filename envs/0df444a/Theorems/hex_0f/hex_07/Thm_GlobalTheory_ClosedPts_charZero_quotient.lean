@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_07.Thm_GlobalTheory_ClosedPts_charZero_quotient
 -- name    : GlobalTheory.ClosedPts.charZero_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:03:16.62877+00:00
 -- url     : https://prove2.me/theorems/0f076a01-bad4-5ead-a76b-19e8f9fbedf3

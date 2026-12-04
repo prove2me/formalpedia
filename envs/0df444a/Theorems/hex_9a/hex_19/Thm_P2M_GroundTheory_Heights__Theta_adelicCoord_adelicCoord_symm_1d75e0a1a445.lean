@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_19.Thm_P2M_GroundTheory_Heights__Theta_adelicCoord_adelicCoord_symm_1d75e0a1a445
 -- name    : P2M_GroundTheory_Heights__Theta_adelicCoord_adelicCoord_symm_1d75e0a1a445
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:21:50.23364+00:00
 -- url     : https://prove2.me/theorems/9a19cd0b-40bd-5ada-a4e7-2276153df30a

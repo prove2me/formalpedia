@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_66.Thm_GlobalTheory_pow_dvd_of_mul_natCast_eq_of_notMem_prime
 -- name    : GlobalTheory.pow_dvd_of_mul_natCast_eq_of_notMem_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:43.081153+00:00
 -- url     : https://prove2.me/theorems/0a660a91-2fc8-5116-af7e-7df698678116

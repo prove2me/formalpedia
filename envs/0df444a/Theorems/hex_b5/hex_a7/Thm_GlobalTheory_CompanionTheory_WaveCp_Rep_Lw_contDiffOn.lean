@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a7.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_Lw_contDiffOn
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.Lw_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:17.662623+00:00
 -- url     : https://prove2.me/theorems/b5a730f5-0269-52e8-9f84-54df3e1feebc

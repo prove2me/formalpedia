@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_19.Thm_Tw_VacIndic_at_mul_right
 -- name    : Tw.VacIndic.at_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:42.082241+00:00
 -- url     : https://prove2.me/theorems/ab19fbfb-24c6-5e50-abe5-f16acd81a1b5

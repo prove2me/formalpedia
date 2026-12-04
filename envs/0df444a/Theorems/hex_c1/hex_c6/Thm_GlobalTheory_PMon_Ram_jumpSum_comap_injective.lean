@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c6.Thm_GlobalTheory_PMon_Ram_jumpSum_comap_injective
 -- name    : GlobalTheory.PMon.Ram.jumpSum_comap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:47.307293+00:00
 -- url     : https://prove2.me/theorems/c1c69aee-69a2-53c2-8985-958e7c218ee4

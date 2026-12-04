@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_89.Thm_GlobalTheory_levCh_unramified_places
 -- name    : GlobalTheory.levCh_unramified_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:46:25.859333+00:00
 -- url     : https://prove2.me/theorems/e789d2c8-9a0d-5c68-831f-51cd55dbb338

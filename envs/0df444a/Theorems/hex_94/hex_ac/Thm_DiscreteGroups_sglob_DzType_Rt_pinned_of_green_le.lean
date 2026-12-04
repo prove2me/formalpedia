@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ac.Thm_DiscreteGroups_sglob_DzType_Rt_pinned_of_green_le
 -- name    : DiscreteGroups.sglob.DzType.Rt.pinned_of_green_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:10.239408+00:00
 -- url     : https://prove2.me/theorems/94acf9a0-0a41-520a-a94c-919057881a83

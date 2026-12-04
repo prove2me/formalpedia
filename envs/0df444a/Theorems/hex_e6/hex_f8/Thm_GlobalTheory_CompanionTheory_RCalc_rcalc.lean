@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f8.Thm_GlobalTheory_CompanionTheory_RCalc_rcalc
 -- name    : GlobalTheory.CompanionTheory.RCalc.rcalc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:10:21.378395+00:00
 -- url     : https://prove2.me/theorems/e6f8d036-e2ad-5f07-8275-c37e2c196a0e

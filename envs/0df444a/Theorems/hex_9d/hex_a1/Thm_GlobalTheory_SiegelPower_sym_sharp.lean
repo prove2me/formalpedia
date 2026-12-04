@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a1.Thm_GlobalTheory_SiegelPower_sym_sharp
 -- name    : GlobalTheory.SiegelPower.sym_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:22.721085+00:00
 -- url     : https://prove2.me/theorems/9da1901e-753c-54ca-afd2-ee94062e10ce

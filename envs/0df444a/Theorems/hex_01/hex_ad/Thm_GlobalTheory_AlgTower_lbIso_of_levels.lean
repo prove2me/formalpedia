@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ad.Thm_GlobalTheory_AlgTower_lbIso_of_levels
 -- name    : GlobalTheory.AlgTower.lbIso_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:32:29.875132+00:00
 -- url     : https://prove2.me/theorems/01ad2698-9ed0-5bed-a993-f761a002c3b6

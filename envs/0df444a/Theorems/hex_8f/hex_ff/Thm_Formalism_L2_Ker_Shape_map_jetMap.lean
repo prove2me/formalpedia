@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ff.Thm_Formalism_L2_Ker_Shape_map_jetMap
 -- name    : Formalism.L2.Ker.Shape.map_jetMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:40.294296+00:00
 -- url     : https://prove2.me/theorems/8fffde88-99bd-5465-bf77-119e1bd2f816

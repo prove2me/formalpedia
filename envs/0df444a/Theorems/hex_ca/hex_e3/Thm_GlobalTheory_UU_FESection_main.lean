@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e3.Thm_GlobalTheory_UU_FESection_main
 -- name    : GlobalTheory.UU.FESection.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:54:55.34203+00:00
 -- url     : https://prove2.me/theorems/cae34005-48b3-522f-8770-e3d9fd024882

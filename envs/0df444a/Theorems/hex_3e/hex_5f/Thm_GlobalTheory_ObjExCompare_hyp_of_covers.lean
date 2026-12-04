@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5f.Thm_GlobalTheory_ObjExCompare_hyp_of_covers
 -- name    : GlobalTheory.ObjExCompare.hyp_of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:07.407523+00:00
 -- url     : https://prove2.me/theorems/3e5fd48e-6351-57af-9b84-d7b5b2d00c82

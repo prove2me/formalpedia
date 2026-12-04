@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_70.Thm_Formalism_FourierDecayAlt_P_CutMP_actA_mul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.actA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:04:17.138468+00:00
 -- url     : https://prove2.me/theorems/4a70cadd-73cb-518d-adae-cddd27923874

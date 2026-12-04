@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_da.Thm_GlobalTheory_SplitLinear_section_act
 -- name    : GlobalTheory.SplitLinear.section_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:46:11.381165+00:00
 -- url     : https://prove2.me/theorems/fcda63d1-b78e-532e-beb0-0d766d85285f

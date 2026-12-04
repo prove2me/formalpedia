@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7c.Thm_FiniteEnergyPlane_exists_subseq_bound_iteratedFDerivWithin_halfBall_of_gradNorm_le
 -- name    : FiniteEnergyPlane.exists_subseq_bound_iteratedFDerivWithin_halfBall_of_gradNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T19:12:37.527496+00:00
 -- url     : https://prove2.me/theorems/257cb5d2-1c8c-5ab8-8d41-4cd93e44d220

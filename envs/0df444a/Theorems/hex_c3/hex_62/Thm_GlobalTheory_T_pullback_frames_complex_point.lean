@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_62.Thm_GlobalTheory_T_pullback_frames_complex_point
 -- name    : GlobalTheory.T.pullback_frames_complex_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:40:06.658257+00:00
 -- url     : https://prove2.me/theorems/c3629ec0-8d02-47ba-aed9-895995b231de

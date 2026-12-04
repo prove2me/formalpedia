@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e2.Thm_GlobalTheory_DetSelfDual_star_mul_mem
 -- name    : GlobalTheory.DetSelfDual.star_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:46.064406+00:00
 -- url     : https://prove2.me/theorems/49e28afb-050f-51c9-b560-b1a5c255c294

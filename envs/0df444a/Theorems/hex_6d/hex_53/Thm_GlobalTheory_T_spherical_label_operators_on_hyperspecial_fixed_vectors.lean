@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_53.Thm_GlobalTheory_T_spherical_label_operators_on_hyperspecial_fixed_vectors
 -- name    : GlobalTheory.T.spherical_label_operators_on_hyperspecial_fixed_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:34:37.079368+00:00
 -- url     : https://prove2.me/theorems/6d532d9f-d7d5-5473-85bb-042d70eeb039

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_95.Thm_Formalism_IndefR_FWT_FWTie_evaluates_of_lUnif
 -- name    : Formalism.IndefR.FWT.FWTie.evaluates_of_lUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:15:31.380547+00:00
 -- url     : https://prove2.me/theorems/d5954035-5140-5716-bd05-09009ccb7737

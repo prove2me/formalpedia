@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_be.Thm_GlobalTheory_KJInf_evalAt_mul_prod
 -- name    : GlobalTheory.KJInf.evalAt_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:21:52.451437+00:00
 -- url     : https://prove2.me/theorems/12be0b3b-8601-5286-942e-8c29209eaeda

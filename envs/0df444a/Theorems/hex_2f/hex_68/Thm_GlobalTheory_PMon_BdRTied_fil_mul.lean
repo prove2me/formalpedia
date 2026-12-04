@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_68.Thm_GlobalTheory_PMon_BdRTied_fil_mul
 -- name    : GlobalTheory.PMon.BdRTied.fil_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:13.413306+00:00
 -- url     : https://prove2.me/theorems/2f68090b-791d-5b19-8efa-a24e4bcc2185

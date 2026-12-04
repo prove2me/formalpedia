@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0d.Thm_P2M_GlobalTheory_SteepMult_CasDom_same_symm__a5d3bdf26f01
 -- name    : P2M_GlobalTheory_SteepMult_CasDom_same_symm__a5d3bdf26f01
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:43.405352+00:00
 -- url     : https://prove2.me/theorems/b50d260f-344c-59d9-8211-1bf371667838

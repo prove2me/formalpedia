@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_31.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_val_sum
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.val_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:32.40238+00:00
 -- url     : https://prove2.me/theorems/6c3118d4-4cdc-5655-ae14-c2761ff45173

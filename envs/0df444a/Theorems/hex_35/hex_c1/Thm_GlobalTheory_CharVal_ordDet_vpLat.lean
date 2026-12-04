@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c1.Thm_GlobalTheory_CharVal_ordDet_vpLat
 -- name    : GlobalTheory.CharVal.ordDet_vpLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:14.406389+00:00
 -- url     : https://prove2.me/theorems/35c16dc1-55c3-5984-b853-a6e9236fe354

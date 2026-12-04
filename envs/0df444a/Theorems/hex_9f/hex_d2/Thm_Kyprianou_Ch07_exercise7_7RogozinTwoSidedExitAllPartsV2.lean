@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d2.Thm_Kyprianou_Ch07_exercise7_7RogozinTwoSidedExitAllPartsV2
 -- name    : Kyprianou.Ch07.exercise7_7RogozinTwoSidedExitAllPartsV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T18:23:13.685912+00:00
 -- url     : https://prove2.me/theorems/9fd27113-25be-59d4-85cb-9cd5ed066442

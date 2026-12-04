@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3a.Thm_GlobalTheory_VecInv_isFrame_mul
 -- name    : GlobalTheory.VecInv.isFrame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:09.711538+00:00
 -- url     : https://prove2.me/theorems/f03a8a0a-a481-53ee-8550-d4f05bfc1571

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_33.Thm_GlobalTheory_OneBasis_exists_odd_prime_unit
 -- name    : GlobalTheory.OneBasis.exists_odd_prime_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:05.190936+00:00
 -- url     : https://prove2.me/theorems/ca335441-76c8-5406-8285-605717070e34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8c.Thm_GlobalTheory_ParabolicDatum_tri_zero
 -- name    : GlobalTheory.ParabolicDatum.tri_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:08.008769+00:00
 -- url     : https://prove2.me/theorems/348c39a3-52d4-5f4d-976e-4c95b7cd0266

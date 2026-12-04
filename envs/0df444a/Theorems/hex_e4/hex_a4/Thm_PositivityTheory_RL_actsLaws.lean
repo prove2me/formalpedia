@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a4.Thm_PositivityTheory_RL_actsLaws
 -- name    : PositivityTheory.RL.actsLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:59:43.050754+00:00
 -- url     : https://prove2.me/theorems/e4a44ac3-00ec-5134-ab60-e02bb72fcfde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7a.Thm_GlobalTheory_InfConj_conj_unip_mem_nhds
 -- name    : GlobalTheory.InfConj.conj_unip_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:47.060487+00:00
 -- url     : https://prove2.me/theorems/657a1fed-da74-5028-83b4-9b573e0e4f1f

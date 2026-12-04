@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4f.Thm_GlobalTheory_T_rowType_mul_on_symmetricLevel_at_typePrime
 -- name    : GlobalTheory.T.rowType_mul_on_symmetricLevel_at_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:44.704455+00:00
 -- url     : https://prove2.me/theorems/e74faaf8-79d1-5ed2-869a-baff1d4a807a

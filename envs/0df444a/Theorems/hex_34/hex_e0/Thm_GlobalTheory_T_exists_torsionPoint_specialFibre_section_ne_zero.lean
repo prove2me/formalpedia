@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e0.Thm_GlobalTheory_T_exists_torsionPoint_specialFibre_section_ne_zero
 -- name    : GlobalTheory.T.exists_torsionPoint_specialFibre_section_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:53.516663+00:00
 -- url     : https://prove2.me/theorems/34e09ceb-9b84-504d-9d92-f66e1732b3e1

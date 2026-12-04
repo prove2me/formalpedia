@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_af.Thm_PositivityTheory_ThKG_Tow_Pln_form_single
 -- name    : PositivityTheory.ThKG.Tow.Pln.form_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:44.174448+00:00
 -- url     : https://prove2.me/theorems/2bafa161-daea-5bc1-a050-e6483b6ccddb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5f.Thm_GlobalTheory_HeckeValues_rpt_mulT
 -- name    : GlobalTheory.HeckeValues.rpt_mulT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:48:42.630163+00:00
 -- url     : https://prove2.me/theorems/565f31bf-0f92-5bc3-9e6f-af3603adaf14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_23.Thm_Formalism_FourierDecayAlt_P5_HerC_level_zero_form_integrable_compact
 -- name    : Formalism.FourierDecayAlt.P5.HerC.level_zero_form_integrable_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:04:36.96443+00:00
 -- url     : https://prove2.me/theorems/f023d23b-26ef-5749-8420-d899b1f74471

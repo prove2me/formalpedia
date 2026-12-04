@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_43.Thm_PositivityTheory_RL_Fock_piInf_algebraMap
 -- name    : PositivityTheory.RL.Fock.piInf_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:54.472436+00:00
 -- url     : https://prove2.me/theorems/8443a4a5-5b42-5ca4-ad3a-251ef6ac4907

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e5.Thm_GlobalTheory_SeqDim_cE_eq
 -- name    : GlobalTheory.SeqDim.cE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:11.73631+00:00
 -- url     : https://prove2.me/theorems/7de5bb8e-0d25-5cae-88af-a2366682c717

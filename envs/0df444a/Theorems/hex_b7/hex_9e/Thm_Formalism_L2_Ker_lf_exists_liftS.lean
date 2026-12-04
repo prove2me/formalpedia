@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9e.Thm_Formalism_L2_Ker_lf_exists_liftS
 -- name    : Formalism.L2.Ker.lf_exists_liftS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:01:21.56213+00:00
 -- url     : https://prove2.me/theorems/b79eb15a-453b-5b4e-bc19-116e8c9305e0

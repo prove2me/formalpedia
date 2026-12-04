@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6b.Thm_GlobalTheory_exists_quotient_abelian_by_finite_points
 -- name    : GlobalTheory.exists_quotient_abelian_by_finite_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:51:39.478001+00:00
 -- url     : https://prove2.me/theorems/826b0c82-f7c3-5d26-9d7f-5afd21da1513

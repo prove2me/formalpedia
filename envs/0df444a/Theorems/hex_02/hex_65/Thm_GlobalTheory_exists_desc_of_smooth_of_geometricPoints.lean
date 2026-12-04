@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_65.Thm_GlobalTheory_exists_desc_of_smooth_of_geometricPoints
 -- name    : GlobalTheory.exists_desc_of_smooth_of_geometricPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:48.113235+00:00
 -- url     : https://prove2.me/theorems/02658be5-35b2-5af8-8dee-1bc3f738d11e

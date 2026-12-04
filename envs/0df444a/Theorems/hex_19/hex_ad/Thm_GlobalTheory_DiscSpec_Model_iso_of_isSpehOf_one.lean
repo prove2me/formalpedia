@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ad.Thm_GlobalTheory_DiscSpec_Model_iso_of_isSpehOf_one
 -- name    : GlobalTheory.DiscSpec.Model.iso_of_isSpehOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:08.009279+00:00
 -- url     : https://prove2.me/theorems/19ad2acf-05f2-5008-a2f3-14b40d0021e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_GlobalTheory_WeilDeligne_MonodromyThm_eq_one_of_pow_near
 -- name    : GlobalTheory.WeilDeligne.MonodromyThm.eq_one_of_pow_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:42.51431+00:00
 -- url     : https://prove2.me/theorems/b3332b2b-97c3-543e-8139-8b74eb92e65a

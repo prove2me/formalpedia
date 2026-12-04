@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_54.Thm_GlobalTheory_RatioExt_corresp_refl
 -- name    : GlobalTheory.RatioExt.corresp_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:03.856635+00:00
 -- url     : https://prove2.me/theorems/c654bf61-20f1-55c9-a742-fae217f24988

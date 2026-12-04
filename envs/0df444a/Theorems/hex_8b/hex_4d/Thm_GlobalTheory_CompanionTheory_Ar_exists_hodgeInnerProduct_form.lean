@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_4d.Thm_GlobalTheory_CompanionTheory_Ar_exists_hodgeInnerProduct_form
 -- name    : GlobalTheory.CompanionTheory.Ar.exists_hodgeInnerProduct_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:00:49.426156+00:00
 -- url     : https://prove2.me/theorems/8b4dec49-3276-5d19-b601-ff5be5d85dbc

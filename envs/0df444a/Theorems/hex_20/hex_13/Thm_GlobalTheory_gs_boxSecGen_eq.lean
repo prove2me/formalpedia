@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_13.Thm_GlobalTheory_gs_boxSecGen_eq
 -- name    : GlobalTheory.gs_boxSecGen_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:13.885214+00:00
 -- url     : https://prove2.me/theorems/20136cac-927d-585d-86e1-1d23b42f49c4

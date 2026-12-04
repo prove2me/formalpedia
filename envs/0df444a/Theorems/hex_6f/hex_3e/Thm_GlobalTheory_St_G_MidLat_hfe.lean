@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3e.Thm_GlobalTheory_St_G_MidLat_hfe
 -- name    : GlobalTheory.St.G.MidLat.hfe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:45:48.49379+00:00
 -- url     : https://prove2.me/theorems/6f3ee8b1-72a2-537b-8bba-79fa12573a83

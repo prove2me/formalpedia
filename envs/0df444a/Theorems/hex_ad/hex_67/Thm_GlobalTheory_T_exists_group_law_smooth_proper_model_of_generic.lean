@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_67.Thm_GlobalTheory_T_exists_group_law_smooth_proper_model_of_generic
 -- name    : GlobalTheory.T.exists_group_law_smooth_proper_model_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:35.828382+00:00
 -- url     : https://prove2.me/theorems/ad67ab12-acbe-5c9d-8b46-7b5debbeab8a

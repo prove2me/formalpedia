@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_df.Thm_P2M_Formalism_L2_SG_Pf_LocModel_unitAt_ne_zero__e68cb362c9be
 -- name    : P2M_Formalism_L2_SG_Pf_LocModel_unitAt_ne_zero__e68cb362c9be
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:17:45.008297+00:00
 -- url     : https://prove2.me/theorems/78df5a23-6664-5db1-8ea4-7475c44b189c

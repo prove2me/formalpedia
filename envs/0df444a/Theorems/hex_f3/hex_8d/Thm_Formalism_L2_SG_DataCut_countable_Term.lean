@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8d.Thm_Formalism_L2_SG_DataCut_countable_Term
 -- name    : Formalism.L2.SG.DataCut.countable_Term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:00:10.267149+00:00
 -- url     : https://prove2.me/theorems/f38d2b69-02be-5de8-88d7-a6be6ad1d673

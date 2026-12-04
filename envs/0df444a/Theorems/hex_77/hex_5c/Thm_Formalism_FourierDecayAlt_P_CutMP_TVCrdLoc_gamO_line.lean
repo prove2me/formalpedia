@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_5c.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdLoc_gamO_line
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc.gamO_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:50.499496+00:00
 -- url     : https://prove2.me/theorems/775c4067-9d23-56cf-8e19-a189b787ba7b

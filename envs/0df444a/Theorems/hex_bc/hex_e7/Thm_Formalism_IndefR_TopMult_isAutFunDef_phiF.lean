@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e7.Thm_Formalism_IndefR_TopMult_isAutFunDef_phiF
 -- name    : Formalism.IndefR.TopMult.isAutFunDef_phiF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:03.06075+00:00
 -- url     : https://prove2.me/theorems/bce74391-109b-5f11-9cdc-86fb6129e220

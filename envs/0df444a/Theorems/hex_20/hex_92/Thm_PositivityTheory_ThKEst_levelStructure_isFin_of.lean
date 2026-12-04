@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_92.Thm_PositivityTheory_ThKEst_levelStructure_isFin_of
 -- name    : PositivityTheory.ThKEst.levelStructure.isFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:34:07.416568+00:00
 -- url     : https://prove2.me/theorems/2092bb24-5063-5994-85f2-24b2cc402e89

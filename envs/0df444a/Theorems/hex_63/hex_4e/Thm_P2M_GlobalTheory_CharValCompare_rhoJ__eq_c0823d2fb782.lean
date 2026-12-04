@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4e.Thm_P2M_GlobalTheory_CharValCompare_rhoJ__eq_c0823d2fb782
 -- name    : P2M_GlobalTheory_CharValCompare_rhoJ__eq_c0823d2fb782
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:52:57.807941+00:00
 -- url     : https://prove2.me/theorems/634eb4d6-2a3f-4d6c-8a62-b221cccc7887

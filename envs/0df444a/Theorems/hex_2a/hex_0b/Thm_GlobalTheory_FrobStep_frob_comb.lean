@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0b.Thm_GlobalTheory_FrobStep_frob_comb
 -- name    : GlobalTheory.FrobStep.frob_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:22:28.523298+00:00
 -- url     : https://prove2.me/theorems/2a0bfda2-a5b5-52d8-a0d9-62a656fc9483

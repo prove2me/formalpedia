@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_08.Thm_VHC_main
 -- name    : VHC.main
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T17:38:50.426671+00:00
 -- url     : https://prove2.me/theorems/d9084c2b-127a-5bc7-b68d-2e9f10db1292

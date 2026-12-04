@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_29.Thm_GlobalTheory_exists_kaVal_of_split
 -- name    : GlobalTheory.exists_kaVal_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:34:24.494122+00:00
 -- url     : https://prove2.me/theorems/5529c1bb-1317-50f5-9f14-c4f71924f70f

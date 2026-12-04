@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_1c.Thm_GlobalTheory_DefLift_BilFischer_exists_pair
 -- name    : GlobalTheory.DefLift.BilFischer.exists_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:37:20.281061+00:00
 -- url     : https://prove2.me/theorems/bc1cdde6-e1ca-502b-9468-772da72c7949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_14.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdGerm_vABm_germ
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdGerm.vABm_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:12.165096+00:00
 -- url     : https://prove2.me/theorems/301478e7-4af7-59e0-ad9e-cb3343d4f466

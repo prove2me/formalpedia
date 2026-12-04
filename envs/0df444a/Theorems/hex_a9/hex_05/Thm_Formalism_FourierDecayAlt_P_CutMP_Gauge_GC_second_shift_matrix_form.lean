@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_05.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_second_shift_matrix_form
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.second_shift_matrix_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:03.519264+00:00
 -- url     : https://prove2.me/theorems/a9052ae8-b3f1-5f5e-b68a-9cba6e7253cb

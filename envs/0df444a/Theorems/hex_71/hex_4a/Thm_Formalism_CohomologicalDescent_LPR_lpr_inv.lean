@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4a.Thm_Formalism_CohomologicalDescent_LPR_lpr_inv
 -- name    : Formalism.CohomologicalDescent.LPR.lpr_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:19.552525+00:00
 -- url     : https://prove2.me/theorems/714a676d-2720-5068-a38e-e698bb73ac3d

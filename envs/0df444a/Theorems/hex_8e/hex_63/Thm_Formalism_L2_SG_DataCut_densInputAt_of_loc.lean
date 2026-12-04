@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_63.Thm_Formalism_L2_SG_DataCut_densInputAt_of_loc
 -- name    : Formalism.L2.SG.DataCut.densInputAt_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:01:13.613941+00:00
 -- url     : https://prove2.me/theorems/8e6352eb-bc27-54b0-9d73-fe12e0fcf7c5

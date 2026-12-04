@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1e.Thm_PositivityTheory_RL_Fock_emb_evI
 -- name    : PositivityTheory.RL.Fock.emb_evI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:42.329156+00:00
 -- url     : https://prove2.me/theorems/811e941d-c437-5f04-8915-8a9ae6f4a808

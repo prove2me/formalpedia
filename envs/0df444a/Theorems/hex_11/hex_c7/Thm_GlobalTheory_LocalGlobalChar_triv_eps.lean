@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_GlobalTheory_LocalGlobalChar_triv_eps
 -- name    : GlobalTheory.LocalGlobalChar.triv_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:39.104614+00:00
 -- url     : https://prove2.me/theorems/11c7fcf7-da66-53a5-a1cd-52fee5f099d3

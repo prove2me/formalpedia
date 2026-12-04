@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ce.Thm_GlobalTheory_existsUnique_thetaOf
 -- name    : GlobalTheory.existsUnique_thetaOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:17:32.069335+00:00
 -- url     : https://prove2.me/theorems/d0ce007f-cbb8-5336-a266-5f23f555bea5

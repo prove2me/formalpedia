@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_eb.Thm_Formalism_L2_FormalSeriesBounds_first_vanishing_core
 -- name    : Formalism.L2.FormalSeriesBounds.first_vanishing_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:30:23.399128+00:00
 -- url     : https://prove2.me/theorems/c4eb9042-70b3-55d5-961c-af9bd6f5d6e4

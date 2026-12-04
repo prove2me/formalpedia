@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_81.Thm_PositivityTheory_Rg_Rs_diffstep_exists_norm_conjArch_le
 -- name    : PositivityTheory.Rg.Rs.diffstep.exists_norm_conjArch_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:01.300761+00:00
 -- url     : https://prove2.me/theorems/db81f468-54e2-5eeb-a7bd-74554e9db830

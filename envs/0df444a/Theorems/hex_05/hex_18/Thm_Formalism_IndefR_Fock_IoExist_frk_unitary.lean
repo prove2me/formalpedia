@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_18.Thm_Formalism_IndefR_Fock_IoExist_frk_unitary
 -- name    : Formalism.IndefR.Fock.IoExist.frk_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:19.678811+00:00
 -- url     : https://prove2.me/theorems/051822db-b379-569c-9be5-6d1f514bef62

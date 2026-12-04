@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8d.Thm_Formalism_L2_G_hypAtP_C
 -- name    : Formalism.L2.G.hypAtP_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:01:06.716225+00:00
 -- url     : https://prove2.me/theorems/4d8d233f-6c11-5178-96cd-ff1ea3b430b1

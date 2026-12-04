@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c3.Thm_GlobalTheory_TorsionAnyChar_indAtComp_any
 -- name    : GlobalTheory.TorsionAnyChar.indAtComp_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:01:58.258926+00:00
 -- url     : https://prove2.me/theorems/80c348bd-045a-57a8-bb56-a2aaa46c152f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_75.Thm_GroundTheory_PAdicHodge_ACris_phi_of
 -- name    : GroundTheory.PAdicHodge.ACris.phi_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:03:30.695724+00:00
 -- url     : https://prove2.me/theorems/ee75a394-fefd-4ada-a319-4386b1499ca9

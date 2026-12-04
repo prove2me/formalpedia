@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_79.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_connF_phase
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.connF_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:40.387321+00:00
 -- url     : https://prove2.me/theorems/b779540c-5909-52f1-aa9b-1971de4d7354

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0b.Thm_PositivityTheory_Rg_Rs_count_holds
 -- name    : PositivityTheory.Rg.Rs.count_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:35:11.525188+00:00
 -- url     : https://prove2.me/theorems/b90b68f9-c9ee-5f40-85f0-823dcf936209

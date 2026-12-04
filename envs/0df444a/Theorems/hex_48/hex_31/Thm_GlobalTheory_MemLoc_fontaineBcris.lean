@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_31.Thm_GlobalTheory_MemLoc_fontaineBcris
 -- name    : GlobalTheory.MemLoc.fontaineBcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:07:34.819156+00:00
 -- url     : https://prove2.me/theorems/483141bc-0402-5925-bc8f-77ab410d66cb

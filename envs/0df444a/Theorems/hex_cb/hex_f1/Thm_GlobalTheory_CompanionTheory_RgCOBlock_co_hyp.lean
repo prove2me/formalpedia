@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f1.Thm_GlobalTheory_CompanionTheory_RgCOBlock_co_hyp
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.co_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:37:18.380218+00:00
 -- url     : https://prove2.me/theorems/cbf10a53-3ef1-508a-8b5e-9f7f183e0591

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1b.Thm_GlobalTheory_T_btOrder_base_change_generic
 -- name    : GlobalTheory.T.btOrder_base_change_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:30:56.172869+00:00
 -- url     : https://prove2.me/theorems/bb1bf035-546f-53ea-9c4c-3f3dfe467d85

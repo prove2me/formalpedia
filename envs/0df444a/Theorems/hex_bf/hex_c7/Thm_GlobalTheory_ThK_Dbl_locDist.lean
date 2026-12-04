@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c7.Thm_GlobalTheory_ThK_Dbl_locDist
 -- name    : GlobalTheory.ThK.Dbl.locDist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:30:08.962639+00:00
 -- url     : https://prove2.me/theorems/bfc70280-8a1d-5da1-b916-69af1ae18c7d

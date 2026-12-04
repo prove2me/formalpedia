@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_75.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_cV_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.cV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:43.181234+00:00
 -- url     : https://prove2.me/theorems/ed7514bc-57df-52a7-a0d0-a86597394d7d

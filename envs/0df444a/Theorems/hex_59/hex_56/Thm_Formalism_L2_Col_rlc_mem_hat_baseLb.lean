@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_56.Thm_Formalism_L2_Col_rlc_mem_hat_baseLb
 -- name    : Formalism.L2.Col.rlc_mem_hat_baseLb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:55:56.210208+00:00
 -- url     : https://prove2.me/theorems/5956ac53-0009-5726-8314-170689e9ca47

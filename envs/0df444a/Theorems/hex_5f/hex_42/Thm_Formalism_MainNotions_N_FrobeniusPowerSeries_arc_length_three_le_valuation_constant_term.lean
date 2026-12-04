@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_42.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_le_valuation_constant_term
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_le_valuation_constant_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:35:03.253511+00:00
 -- url     : https://prove2.me/theorems/5f422084-d2fb-40dc-bd9a-46958d478f64

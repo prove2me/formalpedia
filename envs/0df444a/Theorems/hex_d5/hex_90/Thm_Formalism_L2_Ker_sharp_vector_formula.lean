@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_90.Thm_Formalism_L2_Ker_sharp_vector_formula
 -- name    : Formalism.L2.Ker.sharp_vector_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:01:59.260292+00:00
 -- url     : https://prove2.me/theorems/d590a921-cdc5-5b08-92c6-a52576a760ee

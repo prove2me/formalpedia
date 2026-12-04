@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_92.Thm_GlobalTheory_ZM_LocalGraph_ne_zero_of_point
 -- name    : GlobalTheory.ZM.LocalGraph.ne_zero_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:28.470498+00:00
 -- url     : https://prove2.me/theorems/bc92b696-1c89-5563-82c6-d07057bcafdc

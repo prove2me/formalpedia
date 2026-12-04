@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_12.Thm_GlobalTheory_CompanionTheory_EpConvB_theta_bound
 -- name    : GlobalTheory.CompanionTheory.EpConvB.theta_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:47:18.795157+00:00
 -- url     : https://prove2.me/theorems/67123094-cb02-514d-9ab5-34d3ae3e20c6

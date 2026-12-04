@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3b.Thm_Formalism_MainNotions_UnusedSlot80_LevC_repVV_sum
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.repVV_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T12:11:20.171462+00:00
 -- url     : https://prove2.me/theorems/663bfeae-a079-5c8a-987c-73e01767c85e

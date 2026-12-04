@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_be.Thm_Formalism_L2_SG_Pf_NcVal_VolUL_volTLocPres_of
 -- name    : Formalism.L2.SG.Pf.NcVal.VolUL.volTLocPres_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:17.408222+00:00
 -- url     : https://prove2.me/theorems/3cbe6f7e-e5e1-515d-a91a-cc45930a4576

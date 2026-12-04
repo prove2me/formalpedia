@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_57.Thm_GlobalTheory_BranchMembers_members
 -- name    : GlobalTheory.BranchMembers.members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:50:51.400236+00:00
 -- url     : https://prove2.me/theorems/b257f567-5539-5b9a-8f81-80dcd3aae483

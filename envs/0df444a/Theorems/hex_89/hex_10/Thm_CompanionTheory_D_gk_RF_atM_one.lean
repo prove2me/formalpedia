@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_10.Thm_CompanionTheory_D_gk_RF_atM_one
 -- name    : CompanionTheory.D.gk.RF.atM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:55.890603+00:00
 -- url     : https://prove2.me/theorems/8910135a-d9c2-53f4-995c-42693037548f

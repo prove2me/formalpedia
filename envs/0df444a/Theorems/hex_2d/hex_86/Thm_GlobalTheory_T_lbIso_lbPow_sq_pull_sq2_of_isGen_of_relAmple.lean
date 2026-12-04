@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_86.Thm_GlobalTheory_T_lbIso_lbPow_sq_pull_sq2_of_isGen_of_relAmple
 -- name    : GlobalTheory.T.lbIso_lbPow_sq_pull_sq2_of_isGen_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:41:42.286357+00:00
 -- url     : https://prove2.me/theorems/2d86deec-b707-50aa-800f-c7a6f3238818

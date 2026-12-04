@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_71.Thm_GlobalTheory_TwoLattices_smul_kn_pos
 -- name    : GlobalTheory.TwoLattices.smul_kn_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:47.962635+00:00
 -- url     : https://prove2.me/theorems/0e7149a9-75b3-582a-afa9-424bd090f9ca

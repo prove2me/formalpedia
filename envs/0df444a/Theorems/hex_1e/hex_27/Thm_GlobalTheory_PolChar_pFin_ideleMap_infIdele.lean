@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_27.Thm_GlobalTheory_PolChar_pFin_ideleMap_infIdele
 -- name    : GlobalTheory.PolChar.pFin_ideleMap_infIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:24.589333+00:00
 -- url     : https://prove2.me/theorems/1e27e313-f3e6-59ed-8ce8-104fac417a98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6b.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_orthogonal_splitting
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_orthogonal_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:58:54.908622+00:00
 -- url     : https://prove2.me/theorems/066b8076-23ad-5e57-9cb3-ba111546e1a7

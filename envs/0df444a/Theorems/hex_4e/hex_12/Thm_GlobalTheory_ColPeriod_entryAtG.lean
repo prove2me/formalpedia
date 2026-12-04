@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_12.Thm_GlobalTheory_ColPeriod_entryAtG
 -- name    : GlobalTheory.ColPeriod.entryAtG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:45:08.163185+00:00
 -- url     : https://prove2.me/theorems/4e12f535-7b66-595f-a02c-eaedc7af2cd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5b.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmW_tau_coe
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmW.tau_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:48.59352+00:00
 -- url     : https://prove2.me/theorems/c65b7f52-945a-5550-ba9e-3162910f9bd8

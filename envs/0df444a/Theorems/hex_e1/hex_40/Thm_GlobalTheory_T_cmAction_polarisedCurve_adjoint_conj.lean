@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_40.Thm_GlobalTheory_T_cmAction_polarisedCurve_adjoint_conj
 -- name    : GlobalTheory.T.cmAction_polarisedCurve_adjoint_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:44.662147+00:00
 -- url     : https://prove2.me/theorems/e140bda4-e2eb-55df-bb85-b9183b30bed7

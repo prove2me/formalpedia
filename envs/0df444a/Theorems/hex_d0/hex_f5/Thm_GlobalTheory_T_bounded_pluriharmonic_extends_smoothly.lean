@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f5.Thm_GlobalTheory_T_bounded_pluriharmonic_extends_smoothly
 -- name    : GlobalTheory.T.bounded_pluriharmonic_extends_smoothly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:09:17.195596+00:00
 -- url     : https://prove2.me/theorems/d0f5be96-4d9c-48b4-95a8-a4d8d8252ae6

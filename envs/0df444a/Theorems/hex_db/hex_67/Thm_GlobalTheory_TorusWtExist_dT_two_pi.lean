@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_67.Thm_GlobalTheory_TorusWtExist_dT_two_pi
 -- name    : GlobalTheory.TorusWtExist.dT_two_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:45.926362+00:00
 -- url     : https://prove2.me/theorems/db676982-51b3-5048-8af3-22b8f3d1b286

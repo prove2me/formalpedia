@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a7.Thm_GlobalTheory_StepLaw_TypeDatum_mem_twoBlockTriangular_of_blockTriangular
 -- name    : GlobalTheory.StepLaw.TypeDatum.mem_twoBlockTriangular_of_blockTriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:57:43.842154+00:00
 -- url     : https://prove2.me/theorems/d7a7db71-b5fd-5897-8ed5-980d7fea3879

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ba.Thm_GlobalTheory_TorsionLift_Im_pow
 -- name    : GlobalTheory.TorsionLift.Im.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:45.513145+00:00
 -- url     : https://prove2.me/theorems/97ba48ab-b6d9-5dd6-a7e1-5c2cc3a0958f

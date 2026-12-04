@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a4.Thm_Formalism_IndefR_Eqv_Act_infHom_infOnly
 -- name    : Formalism.IndefR.Eqv.Act.infHom_infOnly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:15.960071+00:00
 -- url     : https://prove2.me/theorems/59a4748c-6f85-5b68-82e4-1a53f3ac8ecb

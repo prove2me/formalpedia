@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2a.Thm_GlobalTheory_ShortValueCompare_selfDual_of_inGenus
 -- name    : GlobalTheory.ShortValueCompare.selfDual_of_inGenus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:37.163427+00:00
 -- url     : https://prove2.me/theorems/aa2a7ef9-1b8d-56a8-9f5f-70bdd828b613

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_66.Thm_Formalism_IndefR_Links_RealDat3_eigOff_unique
 -- name    : Formalism.IndefR.Links.RealDat3.eigOff_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:27.566587+00:00
 -- url     : https://prove2.me/theorems/ee6677fc-723a-5d3c-869c-95e0264e1377

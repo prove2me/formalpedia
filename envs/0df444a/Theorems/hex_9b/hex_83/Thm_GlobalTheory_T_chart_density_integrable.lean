@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_83.Thm_GlobalTheory_T_chart_density_integrable
 -- name    : GlobalTheory.T.chart_density_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:14:39.389519+00:00
 -- url     : https://prove2.me/theorems/9b839fb4-cef8-5b11-9a1d-3635741eaafd

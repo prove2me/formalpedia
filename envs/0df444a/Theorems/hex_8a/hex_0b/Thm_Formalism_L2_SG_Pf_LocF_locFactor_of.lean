@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0b.Thm_Formalism_L2_SG_Pf_LocF_locFactor_of
 -- name    : Formalism.L2.SG.Pf.LocF.locFactor_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:58:34.042307+00:00
 -- url     : https://prove2.me/theorems/8a0b7144-6f69-54f7-bba0-cc91946ec6c2

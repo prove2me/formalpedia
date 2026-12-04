@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fa.Thm_GlobalTheory_TwistedTransportProof_isAlgebraic_modF_pow
 -- name    : GlobalTheory.TwistedTransportProof.isAlgebraic_modF_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:59.769169+00:00
 -- url     : https://prove2.me/theorems/4bfa8ea5-28ba-51f9-b457-e79cf82a4926

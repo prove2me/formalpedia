@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_da.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestA_conjugate_torsion_point_exists
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestA.conjugate_torsion_point_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:49:37.511856+00:00
 -- url     : https://prove2.me/theorems/65dae926-e23a-5055-9561-bdc8c3936c65

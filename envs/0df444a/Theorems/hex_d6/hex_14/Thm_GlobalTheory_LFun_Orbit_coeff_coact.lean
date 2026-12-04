@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_14.Thm_GlobalTheory_LFun_Orbit_coeff_coact
 -- name    : GlobalTheory.LFun.Orbit.coeff_coact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:27:29.429467+00:00
 -- url     : https://prove2.me/theorems/d614ca91-a36c-5ac1-8f5c-0a0f189b0d14

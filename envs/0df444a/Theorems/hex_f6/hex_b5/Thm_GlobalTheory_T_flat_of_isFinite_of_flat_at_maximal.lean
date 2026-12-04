@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b5.Thm_GlobalTheory_T_flat_of_isFinite_of_flat_at_maximal
 -- name    : GlobalTheory.T.flat_of_isFinite_of_flat_at_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:42.570956+00:00
 -- url     : https://prove2.me/theorems/f6b50c20-8aaf-576c-9c96-b5610670c4b5

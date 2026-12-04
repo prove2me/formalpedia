@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_71.Thm_GlobalTheory_Fon_Xs_eq
 -- name    : GlobalTheory.Fon.Xs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:19.767548+00:00
 -- url     : https://prove2.me/theorems/6671177a-2a21-571c-a280-6de736df1930

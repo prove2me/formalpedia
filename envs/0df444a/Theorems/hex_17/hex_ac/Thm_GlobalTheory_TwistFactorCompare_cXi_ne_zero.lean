@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ac.Thm_GlobalTheory_TwistFactorCompare_cXi_ne_zero
 -- name    : GlobalTheory.TwistFactorCompare.cXi_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:32.215506+00:00
 -- url     : https://prove2.me/theorems/17ac96de-4728-583d-912d-498a84f899c8

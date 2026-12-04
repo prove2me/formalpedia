@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b1.Thm_GlobalTheory_TopStep_PhiG_congr
 -- name    : GlobalTheory.TopStep.PhiG_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:32.533174+00:00
 -- url     : https://prove2.me/theorems/33b11efc-4962-5a9a-bb93-0a42942658f9

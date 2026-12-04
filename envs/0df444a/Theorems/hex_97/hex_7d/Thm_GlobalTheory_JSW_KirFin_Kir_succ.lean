@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7d.Thm_GlobalTheory_JSW_KirFin_Kir_succ
 -- name    : GlobalTheory.JSW.KirFin.Kir.succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:53:38.149684+00:00
 -- url     : https://prove2.me/theorems/977d87f1-d139-5c79-8c90-6b6845b59242

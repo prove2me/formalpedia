@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_40.Thm_Formalism_FourierDecayAlt_P_PBG_form_sesq_left
 -- name    : Formalism.FourierDecayAlt.P.PBG.form_sesq_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:55:15.473204+00:00
 -- url     : https://prove2.me/theorems/e94041e0-f6fa-5abc-a432-6377cd44ea3f

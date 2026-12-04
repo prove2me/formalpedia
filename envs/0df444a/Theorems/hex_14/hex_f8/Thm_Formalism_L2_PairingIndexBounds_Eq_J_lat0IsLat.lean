@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f8.Thm_Formalism_L2_PairingIndexBounds_Eq_J_lat0IsLat
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.lat0IsLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:04:23.010203+00:00
 -- url     : https://prove2.me/theorems/14f8c024-d006-5c46-b75b-4a6447b9e622

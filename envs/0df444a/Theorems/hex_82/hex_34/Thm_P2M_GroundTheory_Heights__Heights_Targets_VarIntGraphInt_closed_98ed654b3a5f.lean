@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_34.Thm_P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphInt_closed_98ed654b3a5f
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphInt_closed_98ed654b3a5f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:32:43.640857+00:00
 -- url     : https://prove2.me/theorems/82344dad-4832-50f8-b90b-11dfdc2726a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4a.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_ten_mem
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.ten_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:14:50.523271+00:00
 -- url     : https://prove2.me/theorems/4a4a9eaf-8d1c-553e-8aab-97237e6aa608

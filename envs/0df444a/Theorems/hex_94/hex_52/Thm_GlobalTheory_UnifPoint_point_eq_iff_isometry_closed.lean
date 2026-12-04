@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_52.Thm_GlobalTheory_UnifPoint_point_eq_iff_isometry_closed
 -- name    : GlobalTheory.UnifPoint.point_eq_iff_isometry_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:54:11.512151+00:00
 -- url     : https://prove2.me/theorems/94524838-b60b-5a5a-8733-b5ce1ad0c242

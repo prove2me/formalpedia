@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_79.Thm_Formalism_L2_SG_Pf_CovolIdx_covol_commens
 -- name    : Formalism.L2.SG.Pf.CovolIdx.covol_commens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:24:52.838809+00:00
 -- url     : https://prove2.me/theorems/9c798e8c-da7c-5712-bcb9-411ee5354431

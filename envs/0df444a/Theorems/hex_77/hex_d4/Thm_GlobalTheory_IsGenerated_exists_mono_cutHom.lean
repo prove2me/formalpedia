@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d4.Thm_GlobalTheory_IsGenerated_exists_mono_cutHom
 -- name    : GlobalTheory.IsGenerated.exists_mono_cutHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:59.634154+00:00
 -- url     : https://prove2.me/theorems/77d46bea-b49d-5a0c-9d56-745c91425110

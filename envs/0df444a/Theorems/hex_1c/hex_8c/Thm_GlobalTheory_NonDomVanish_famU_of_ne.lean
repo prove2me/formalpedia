@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8c.Thm_GlobalTheory_NonDomVanish_famU_of_ne
 -- name    : GlobalTheory.NonDomVanish.famU_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:47.329229+00:00
 -- url     : https://prove2.me/theorems/1c8c19fa-45fa-5dd1-88e8-2acf3f252fa2

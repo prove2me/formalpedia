@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_bd.Thm_GlobalTheory_LoopC_RowGlue_star_mem_one
 -- name    : GlobalTheory.LoopC.RowGlue.star_mem_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:12:49.661037+00:00
 -- url     : https://prove2.me/theorems/3fbdcfa8-609d-5430-8937-a00f20793c0c

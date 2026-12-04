@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d6.Thm_GlobalTheory_ZM_OpenFamily_Covered_dense
 -- name    : GlobalTheory.ZM.OpenFamily.Covered.dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:44:16.484379+00:00
 -- url     : https://prove2.me/theorems/2dd61a4d-e091-5d57-b402-2b4fdc825a32

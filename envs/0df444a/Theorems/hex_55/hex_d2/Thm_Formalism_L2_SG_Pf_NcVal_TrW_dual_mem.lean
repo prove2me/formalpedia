@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d2.Thm_Formalism_L2_SG_Pf_NcVal_TrW_dual_mem
 -- name    : Formalism.L2.SG.Pf.NcVal.TrW.dual_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:32.225154+00:00
 -- url     : https://prove2.me/theorems/55d23c66-96e2-5c3d-a71b-45ac4159f40f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0f.Thm_GlobalTheory_act_comm_of_isPullUnif_id
 -- name    : GlobalTheory.act_comm_of_isPullUnif_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:36:42.777234+00:00
 -- url     : https://prove2.me/theorems/0c0f9e3a-2b3a-52ea-b85c-7d5840091402

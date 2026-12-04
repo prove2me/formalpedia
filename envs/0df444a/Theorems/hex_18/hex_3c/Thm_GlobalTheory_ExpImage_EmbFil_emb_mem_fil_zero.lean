@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3c.Thm_GlobalTheory_ExpImage_EmbFil_emb_mem_fil_zero
 -- name    : GlobalTheory.ExpImage.EmbFil.emb_mem_fil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:23.792159+00:00
 -- url     : https://prove2.me/theorems/183c9a6e-5581-5cf9-8345-996d12156262

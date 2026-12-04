@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c5.Thm_GlobalTheory_Proof_TensorMapDescent_coefLast_map
 -- name    : GlobalTheory.Proof.TensorMapDescent.coefLast_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:25.763856+00:00
 -- url     : https://prove2.me/theorems/c2c59e81-b553-54ba-b6f4-6b2bedc4c749

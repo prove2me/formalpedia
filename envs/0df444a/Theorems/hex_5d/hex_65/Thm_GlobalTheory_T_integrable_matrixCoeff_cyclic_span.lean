@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_65.Thm_GlobalTheory_T_integrable_matrixCoeff_cyclic_span
 -- name    : GlobalTheory.T.integrable_matrixCoeff_cyclic_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:06.958105+00:00
 -- url     : https://prove2.me/theorems/5d65e021-3015-54d2-8133-0524a42ab6ed

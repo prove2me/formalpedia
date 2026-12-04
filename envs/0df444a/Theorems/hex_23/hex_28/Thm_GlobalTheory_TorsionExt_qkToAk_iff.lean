@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_28.Thm_GlobalTheory_TorsionExt_qkToAk_iff
 -- name    : GlobalTheory.TorsionExt.qkToAk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:01.317056+00:00
 -- url     : https://prove2.me/theorems/23287009-244e-5d84-b5fe-c5f50b87eb9c

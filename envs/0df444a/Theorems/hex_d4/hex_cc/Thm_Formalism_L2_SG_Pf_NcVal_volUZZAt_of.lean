@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cc.Thm_Formalism_L2_SG_Pf_NcVal_volUZZAt_of
 -- name    : Formalism.L2.SG.Pf.NcVal.volUZZAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:18.307353+00:00
 -- url     : https://prove2.me/theorems/d4cc37ff-a850-5560-8c6e-8688284cdfc2

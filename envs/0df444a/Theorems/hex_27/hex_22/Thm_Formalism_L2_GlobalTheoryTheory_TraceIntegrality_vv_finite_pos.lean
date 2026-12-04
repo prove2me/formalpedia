@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_vv_finite_pos
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.vv_finite_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:50:03.822145+00:00
 -- url     : https://prove2.me/theorems/2722539c-ea72-5167-8132-24f000d02b00

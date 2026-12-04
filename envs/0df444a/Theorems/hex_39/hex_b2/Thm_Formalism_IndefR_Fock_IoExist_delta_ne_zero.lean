@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b2.Thm_Formalism_IndefR_Fock_IoExist_delta_ne_zero
 -- name    : Formalism.IndefR.Fock.IoExist.delta_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:03:13.48485+00:00
 -- url     : https://prove2.me/theorems/39b2e54d-6b54-5960-ae33-23b03d9e5e04

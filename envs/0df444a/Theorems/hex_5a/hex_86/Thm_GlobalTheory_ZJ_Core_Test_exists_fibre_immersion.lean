@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_86.Thm_GlobalTheory_ZJ_Core_Test_exists_fibre_immersion
 -- name    : GlobalTheory.ZJ.Core.Test.exists_fibre_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:54.892155+00:00
 -- url     : https://prove2.me/theorems/5a869fb9-dd36-5307-b333-bd716526ccdb

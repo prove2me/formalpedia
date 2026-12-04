@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9c.Thm_GlobalTheory_SplitHecke_Cosets_intM_inv_smul_iff
 -- name    : GlobalTheory.SplitHecke.Cosets.intM_inv_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:10.445774+00:00
 -- url     : https://prove2.me/theorems/ee9ca83b-13a6-57de-b311-7b050b145990

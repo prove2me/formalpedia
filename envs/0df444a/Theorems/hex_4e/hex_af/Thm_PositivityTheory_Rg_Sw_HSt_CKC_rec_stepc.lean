@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_af.Thm_PositivityTheory_Rg_Sw_HSt_CKC_rec_stepc
 -- name    : PositivityTheory.Rg.Sw.HSt.CKC.rec_stepc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:17:20.87306+00:00
 -- url     : https://prove2.me/theorems/4eafbaa7-deb5-5ca4-a440-e31f4181b9be

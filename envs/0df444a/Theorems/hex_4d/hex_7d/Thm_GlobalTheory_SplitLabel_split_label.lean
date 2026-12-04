@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7d.Thm_GlobalTheory_SplitLabel_split_label
 -- name    : GlobalTheory.SplitLabel.split_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:41.425148+00:00
 -- url     : https://prove2.me/theorems/4d7db5e5-5527-52e1-9795-f83c32dee5ca

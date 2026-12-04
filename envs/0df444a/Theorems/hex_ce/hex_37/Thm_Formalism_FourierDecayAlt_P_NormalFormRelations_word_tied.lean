@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_37.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_word_tied
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.word_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:50:25.390337+00:00
 -- url     : https://prove2.me/theorems/ce377aa6-2329-5ca6-a937-72cb56efad46

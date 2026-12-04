@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b8.Thm_GlobalTheory_HCChar_IsCartanSub_quotInt_eq
 -- name    : GlobalTheory.HCChar.IsCartanSub.quotInt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:45.91471+00:00
 -- url     : https://prove2.me/theorems/f3b839c2-0d76-5f7b-aa74-752f2fe462ef

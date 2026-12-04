@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_53.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_classItemsAt_one_of_UJ
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.classItemsAt_one_of_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:00:24.782799+00:00
 -- url     : https://prove2.me/theorems/23530bfa-58d7-5d0b-b346-a2fa4445e9bd

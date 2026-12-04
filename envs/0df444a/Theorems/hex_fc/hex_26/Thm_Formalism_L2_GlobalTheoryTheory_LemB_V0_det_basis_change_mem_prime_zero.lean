@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_26.Thm_Formalism_L2_GlobalTheoryTheory_LemB_V0_det_basis_change_mem_prime_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.V0.det_basis_change_mem_prime_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:41.572324+00:00
 -- url     : https://prove2.me/theorems/fc26f7c8-9843-5cb3-b569-81eb10f23973

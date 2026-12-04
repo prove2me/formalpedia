@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_91.Thm_GlobalTheory_T_exists_level_characters_large
 -- name    : GlobalTheory.T.exists_level_characters_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:05.541102+00:00
 -- url     : https://prove2.me/theorems/4a919eaa-5b63-5069-bd1b-f6317ff80b1d

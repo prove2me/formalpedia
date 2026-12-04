@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ee.Thm_GlobalTheory_ThetaPrime_countable_of_finiteType
 -- name    : GlobalTheory.ThetaPrime.countable_of_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:50.368095+00:00
 -- url     : https://prove2.me/theorems/a0ee9e4b-b5e7-5b63-92d9-7cc14904469f

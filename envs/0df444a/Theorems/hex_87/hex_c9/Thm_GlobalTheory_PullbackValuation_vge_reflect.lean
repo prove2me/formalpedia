@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c9.Thm_GlobalTheory_PullbackValuation_vge_reflect
 -- name    : GlobalTheory.PullbackValuation.vge_reflect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:44.525271+00:00
 -- url     : https://prove2.me/theorems/87c930bb-74c9-5227-ac33-7b7ae67f4297

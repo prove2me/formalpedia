@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_28.Thm_GlobalTheory_Mem_FieldsLaws_mem_Kq_iff
 -- name    : GlobalTheory.Mem.FieldsLaws.mem_Kq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:43.339867+00:00
 -- url     : https://prove2.me/theorems/b5289fe7-5c40-559e-8287-02f76b0a011b

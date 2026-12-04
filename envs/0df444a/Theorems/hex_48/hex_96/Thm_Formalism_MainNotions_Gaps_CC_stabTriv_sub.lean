@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_96.Thm_Formalism_MainNotions_Gaps_CC_stabTriv_sub
 -- name    : Formalism.MainNotions.Gaps.CC.stabTriv_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:19.10897+00:00
 -- url     : https://prove2.me/theorems/4896569f-52cf-5bb9-8610-9c52b5a1a42a

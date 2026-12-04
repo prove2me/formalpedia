@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5d.Thm_GlobalTheory_T_lbIso_cube_graph_of_dense_fibres
 -- name    : GlobalTheory.T.lbIso_cube_graph_of_dense_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:21:45.17731+00:00
 -- url     : https://prove2.me/theorems/215d0fad-0b3c-544c-b5eb-2691af7034cd

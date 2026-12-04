@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_71.Thm_GlobalTheory_CM_FamCompare_isFam_conj_iff
 -- name    : GlobalTheory.CM.FamCompare.isFam_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:18.934175+00:00
 -- url     : https://prove2.me/theorems/0c71d402-d6a9-5c43-b656-3e1992bd9af2

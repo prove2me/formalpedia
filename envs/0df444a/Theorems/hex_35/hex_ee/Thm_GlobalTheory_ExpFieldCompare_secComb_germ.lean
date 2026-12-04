@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_35.hex_ee.Thm_GlobalTheory_ExpFieldCompare_secComb_germ
+-- name    : GlobalTheory.ExpFieldCompare.secComb_germ
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-04T01:43:45.894119+00:00
+-- url     : https://prove2.me/theorems/35eea38e-9717-5af5-ab90-8c12a66c5de5
+-- title:
+--   Exp Field Compare: sec Comb germ
+-- statement:
+--   The Exp Field Compare construction uses the sec Comb germ property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/UniformizationProofs/ExistsExpandsFScale.lean#L236-L258
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/UniformizationProofs/ExistsExpandsFScale.lean#L236-L258
+
+import Mathlib
+import Definitions.hex_96.hex_31.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU
+import Definitions.hex_75.hex_47.Def_Development_AbelianVarietyTheory_BlockTheory_UniformisationCharts_BaseChangeCharts
+import Definitions.hex_94.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExpansionBijectiveOverFields
+import Definitions.hex_bd.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ProdSumReindex
+import Definitions.hex_98.hex_56.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds
+import Definitions.hex_8f.hex_10.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsExpandsFScale
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace MonoidalCategory
+  CartesianMonoidalCategory MonObj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.ExpFieldCompare
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.DVR
+open GlobalTheory.FieldBaseChange
+open scoped CategoryTheory.Obj
+variable {R : Type} [CommRing R] [IsDomain R] {I : Ideal R} {D : DegData R I}
+  {A : PolAV (Spec (CommRingCat.of (FractionRing R)))}
+  {G : Over (Spec (CommRingCat.of R))} [GrpObj G] [IsCommMonObj G] (U : UnifPre I D A G)
+  (F : Type) [Field F] [Algebra (FractionRing R) F]
+variable {k : ℕ}
+
+theorem GlobalTheory.ExpFieldCompare.secComb_germ (w : IndefiniteRowSideFullHecke.BaseChangeCharts.Ident U) {n : ℕ} (c : Fin n → F) (σ : Fin n → U.SecK k)
+    (t : IndefiniteRowSideFullHecke.BaseChangeCharts.SecF F A k) {Z : Scheme.{0}} (r : Z ⟶ IndefiniteRowSideFullHecke.BaseChangeCharts.AF F A) (z : Z) (a : U.LG.L.ι) (b : A.L.ι)
+    (hz : r z ∈ IndefiniteRowSideFullHecke.BaseChangeCharts.cmpW F U a b) :
+    gs r z (IndefiniteRowSideFullHecke.BaseChangeCharts.cmpW F U a b) (@id Γ(IndefiniteRowSideFullHecke.BaseChangeCharts.AF F A, IndefiniteRowSideFullHecke.BaseChangeCharts.cmpW F U a b)
+        (pullU (IndefiniteRowSideFullHecke.BaseChangeCharts.toGK F U) _ (w.1.s (fun _ => a, fun _ => b))).val ^ k *
+      ((IndefiniteRowSideFullHecke.BaseChangeCharts.AF F A).presheaf.map (homOfLE (IndefiniteRowSideFullHecke.BaseChangeCharts.cmpW_le_L F U k a b)).op).hom (t.f (fun _ => b))) =
+      (isoVal w.1 (r ≫ IndefiniteRowSideFullHecke.BaseChangeCharts.toGK F U) z a b ^ (k : ℤ)).val * powVal t r z b ∧
+    gs r z (IndefiniteRowSideFullHecke.BaseChangeCharts.cmpW F U a b) (∑ i, @id Γ(IndefiniteRowSideFullHecke.BaseChangeCharts.AF F A, IndefiniteRowSideFullHecke.BaseChangeCharts.cmpW F U a b)
+        (liftFun A.A (T := TFK (R := R) F) (IndefiniteRowSideFullHecke.BaseChangeCharts.cmpW F U a b)
+        ((Scheme.ΓSpecIso (CommRingCat.of F)).inv.hom (c i))) *
+      ((IndefiniteRowSideFullHecke.BaseChangeCharts.AF F A).presheaf.map (homOfLE (IndefiniteRowSideFullHecke.BaseChangeCharts.cmpW_le_LG F U a b)).op).hom
+        (((IndefiniteRowSideFullHecke.BaseChangeCharts.toGK F U).app _).hom ((σ i).f (fun _ => a)))) =
+      ∑ i, constVal (r ≫ abelianBase A F) z (c i) * powVal (σ i) (r ≫ IndefiniteRowSideFullHecke.BaseChangeCharts.toGK F U) z a := by sorry

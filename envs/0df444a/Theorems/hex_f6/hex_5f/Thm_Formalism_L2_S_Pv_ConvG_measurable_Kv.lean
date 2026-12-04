@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5f.Thm_Formalism_L2_S_Pv_ConvG_measurable_Kv
 -- name    : Formalism.L2.S.Pv.ConvG.measurable_Kv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:45.517732+00:00
 -- url     : https://prove2.me/theorems/f65fba3d-0bcd-5179-b0db-37219743f9c4

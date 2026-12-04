@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_98.Thm_GlobalTheory_ThetaUnit_existsUnique_pullTerm
 -- name    : GlobalTheory.ThetaUnit.existsUnique_pullTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:03:06.353786+00:00
 -- url     : https://prove2.me/theorems/5998bce1-3a96-5bbe-83eb-c6eec7cf1459

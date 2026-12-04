@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0b.Thm_GlobalTheory_T_maxCompactSpan_highestWeight_line
 -- name    : GlobalTheory.T.maxCompactSpan_highestWeight_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:54.060103+00:00
 -- url     : https://prove2.me/theorems/9f0bcfa9-433c-5073-b4ff-4419f229844d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_2c.Thm_Formalism_L2_Ker_refine_of
 -- name    : Formalism.L2.Ker.refine_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:55:47.936182+00:00
 -- url     : https://prove2.me/theorems/522cfc10-4cbe-5135-8db5-01f0104072a6

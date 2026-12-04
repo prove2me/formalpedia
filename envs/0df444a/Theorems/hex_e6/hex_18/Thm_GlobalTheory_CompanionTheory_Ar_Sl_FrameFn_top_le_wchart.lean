@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_18.Thm_GlobalTheory_CompanionTheory_Ar_Sl_FrameFn_top_le_wchart
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.FrameFn.top_le_wchart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:21.892029+00:00
 -- url     : https://prove2.me/theorems/e618ecbd-b739-5b47-a61c-5315a4a6fba0

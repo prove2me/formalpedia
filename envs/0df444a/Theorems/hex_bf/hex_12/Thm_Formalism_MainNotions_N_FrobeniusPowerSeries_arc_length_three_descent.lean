@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_12.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_descent
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:44:02.466231+00:00
 -- url     : https://prove2.me/theorems/bf12a024-ede5-5b90-9ebb-292679b25aec

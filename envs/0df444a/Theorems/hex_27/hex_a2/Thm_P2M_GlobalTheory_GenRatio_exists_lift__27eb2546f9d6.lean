@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a2.Thm_P2M_GlobalTheory_GenRatio_exists_lift__27eb2546f9d6
 -- name    : P2M_GlobalTheory_GenRatio_exists_lift__27eb2546f9d6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:35:57.122712+00:00
 -- url     : https://prove2.me/theorems/27a2569c-fa81-5958-af3b-536367667d83

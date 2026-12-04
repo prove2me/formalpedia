@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_09.Thm_EffRobustLearn_eq_A_10
 -- name    : EffRobustLearn.eq_A_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:35:30.522341+00:00
 -- url     : https://prove2.me/theorems/c0095612-9311-48e2-b1ec-753de80b16c3

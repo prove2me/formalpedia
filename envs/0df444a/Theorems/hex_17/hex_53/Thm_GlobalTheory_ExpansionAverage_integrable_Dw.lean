@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_53.Thm_GlobalTheory_ExpansionAverage_integrable_Dw
 -- name    : GlobalTheory.ExpansionAverage.integrable_Dw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:09:07.150297+00:00
 -- url     : https://prove2.me/theorems/1753c63e-569b-5bb3-8337-1c3bfbcc8008

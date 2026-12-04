@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3e.Thm_GlobalTheory_Dieu_Base_F_verOp
 -- name    : GlobalTheory.Dieu.Base.F_verOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:21.046372+00:00
 -- url     : https://prove2.me/theorems/b93e7a21-77c7-5b09-a872-6729925a142c

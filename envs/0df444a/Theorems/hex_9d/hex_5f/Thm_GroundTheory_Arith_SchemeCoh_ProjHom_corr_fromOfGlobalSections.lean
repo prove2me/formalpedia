@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_5f.Thm_GroundTheory_Arith_SchemeCoh_ProjHom_corr_fromOfGlobalSections
 -- name    : GroundTheory.Arith.SchemeCoh.ProjHom.corr_fromOfGlobalSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T04:33:03.292832+00:00
 -- url     : https://prove2.me/theorems/9d5feaa7-5117-49b0-b8eb-7040e8cc9247

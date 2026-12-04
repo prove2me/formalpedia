@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5f.Thm_GlobalTheory_T_isClosedImmersion_testSpecialFibre_openPart
 -- name    : GlobalTheory.T.isClosedImmersion_testSpecialFibre_openPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:36.498827+00:00
 -- url     : https://prove2.me/theorems/975f7f42-e297-5c6b-82db-397f5e9f0c06

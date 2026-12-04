@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_97.Thm_Formalism_L2_Ker_yFinite
 -- name    : Formalism.L2.Ker.yFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:22:13.792298+00:00
 -- url     : https://prove2.me/theorems/e89751ae-f796-510b-83af-947ffeb081c0

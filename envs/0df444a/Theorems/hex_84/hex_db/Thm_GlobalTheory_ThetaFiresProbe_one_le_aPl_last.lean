@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_db.Thm_GlobalTheory_ThetaFiresProbe_one_le_aPl_last
 -- name    : GlobalTheory.ThetaFiresProbe.one_le_aPl_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:44.269284+00:00
 -- url     : https://prove2.me/theorems/84dbe55c-f766-52aa-b5e2-da75d0d8e455

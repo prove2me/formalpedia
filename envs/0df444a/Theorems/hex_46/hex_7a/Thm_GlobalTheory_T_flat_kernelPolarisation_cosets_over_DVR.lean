@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7a.Thm_GlobalTheory_T_flat_kernelPolarisation_cosets_over_DVR
 -- name    : GlobalTheory.T.flat_kernelPolarisation_cosets_over_DVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:38:40.253912+00:00
 -- url     : https://prove2.me/theorems/467ad47d-eb6a-5bda-8446-55d4420e0f16

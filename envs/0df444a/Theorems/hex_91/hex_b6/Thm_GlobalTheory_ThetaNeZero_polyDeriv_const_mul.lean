@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b6.Thm_GlobalTheory_ThetaNeZero_polyDeriv_const_mul
 -- name    : GlobalTheory.ThetaNeZero.polyDeriv_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:58.784804+00:00
 -- url     : https://prove2.me/theorems/91b6f662-ce0a-552d-9e24-fffff6f3651d

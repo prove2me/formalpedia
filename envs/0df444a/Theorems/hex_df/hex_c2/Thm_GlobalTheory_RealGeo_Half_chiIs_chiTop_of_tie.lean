@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c2.Thm_GlobalTheory_RealGeo_Half_chiIs_chiTop_of_tie
 -- name    : GlobalTheory.RealGeo.Half.chiIs_chiTop_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:34:24.588558+00:00
 -- url     : https://prove2.me/theorems/dfc2dfd6-8dff-5d28-95e7-5546d68c0a66

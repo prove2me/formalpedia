@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_13.Thm_GlobalTheory_ArcQ_isArcFr_of_frChg_const
 -- name    : GlobalTheory.ArcQ.isArcFr_of_frChg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:07:11.992208+00:00
 -- url     : https://prove2.me/theorems/a31347bc-2f9d-5492-b94e-d0ad1bcae5a5

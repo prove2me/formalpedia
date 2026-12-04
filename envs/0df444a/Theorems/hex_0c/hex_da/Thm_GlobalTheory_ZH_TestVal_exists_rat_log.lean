@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_da.Thm_GlobalTheory_ZH_TestVal_exists_rat_log
 -- name    : GlobalTheory.ZH.TestVal.exists_rat_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:31.3806+00:00
 -- url     : https://prove2.me/theorems/0cda6e57-3eb3-5a43-aab1-69af757a8895

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f2.Thm_GlobalTheory_T_multiset_of_strings_determines_points_degrees
 -- name    : GlobalTheory.T.multiset_of_strings_determines_points_degrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:30.301464+00:00
 -- url     : https://prove2.me/theorems/10f2374e-5a0d-562a-ba32-4f979fe6a997

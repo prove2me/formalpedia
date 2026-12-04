@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_20.Thm_Formalism_FourierDecayAlt_P_slice_compact_support_coefficient
 -- name    : Formalism.FourierDecayAlt.P.slice_compact_support_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:34:11.930447+00:00
 -- url     : https://prove2.me/theorems/4720c4f2-a233-5ab3-8ffd-6f71319005fb

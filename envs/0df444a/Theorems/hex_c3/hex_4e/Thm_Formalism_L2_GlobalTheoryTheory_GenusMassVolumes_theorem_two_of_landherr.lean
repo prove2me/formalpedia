@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4e.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_theorem_two_of_landherr
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.theorem_two_of_landherr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:57:45.332833+00:00
 -- url     : https://prove2.me/theorems/c34ef38d-fce6-5777-873f-e5b66e2d4274

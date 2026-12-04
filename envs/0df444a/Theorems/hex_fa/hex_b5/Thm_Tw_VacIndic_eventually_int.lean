@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b5.Thm_Tw_VacIndic_eventually_int
 -- name    : Tw.VacIndic.eventually_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:38.894785+00:00
 -- url     : https://prove2.me/theorems/fab5aabf-b590-556f-aec0-6dc0103fbf39

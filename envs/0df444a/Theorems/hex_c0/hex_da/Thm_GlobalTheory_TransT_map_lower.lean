@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_da.Thm_GlobalTheory_TransT_map_lower
 -- name    : GlobalTheory.TransT.map_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:37.454832+00:00
 -- url     : https://prove2.me/theorems/c0da5fcd-8a4a-5d7d-82d1-3399961e5b7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_dd.Thm_Formalism_IndefR_DiscreteSeriesPlaces_lamAt_of_b
 -- name    : Formalism.IndefR.DiscreteSeriesPlaces.lamAt_of_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:37.452151+00:00
 -- url     : https://prove2.me/theorems/cfdd6687-5122-5479-9585-4923f84c8ce7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_10.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_gaXi_cont2
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.gaXi_cont2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:04:37.196383+00:00
 -- url     : https://prove2.me/theorems/eb10d3f6-8b1d-5902-8c50-6413793e2303

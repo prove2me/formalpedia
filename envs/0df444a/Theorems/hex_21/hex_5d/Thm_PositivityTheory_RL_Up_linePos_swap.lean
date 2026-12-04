@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5d.Thm_PositivityTheory_RL_Up_linePos_swap
 -- name    : PositivityTheory.RL.Up.linePos_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:21.096324+00:00
 -- url     : https://prove2.me/theorems/215d3442-4bf5-5c55-ba92-3017002043af

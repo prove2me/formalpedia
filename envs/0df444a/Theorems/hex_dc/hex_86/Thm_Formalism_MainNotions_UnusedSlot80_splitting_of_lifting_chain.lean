@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_86.Thm_Formalism_MainNotions_UnusedSlot80_splitting_of_lifting_chain
 -- name    : Formalism.MainNotions.UnusedSlot80.splitting_of_lifting_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:38:07.500327+00:00
 -- url     : https://prove2.me/theorems/dc86282d-bdee-5c59-a641-bb5e68437d4d

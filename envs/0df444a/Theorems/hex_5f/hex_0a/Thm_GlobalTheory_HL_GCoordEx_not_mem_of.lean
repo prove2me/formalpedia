@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0a.Thm_GlobalTheory_HL_GCoordEx_not_mem_of
 -- name    : GlobalTheory.HL.GCoordEx.not_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:18.506746+00:00
 -- url     : https://prove2.me/theorems/5f0a05fe-0c03-506d-94d3-5c90bc122ce5

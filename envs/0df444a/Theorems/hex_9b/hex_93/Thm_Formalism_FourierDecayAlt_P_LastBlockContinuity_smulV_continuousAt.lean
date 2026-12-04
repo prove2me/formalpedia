@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_93.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_smulV_continuousAt
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.smulV_continuousAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:11:56.933019+00:00
 -- url     : https://prove2.me/theorems/9b937f3b-a6c2-5f9e-a6ca-9726e2e07879

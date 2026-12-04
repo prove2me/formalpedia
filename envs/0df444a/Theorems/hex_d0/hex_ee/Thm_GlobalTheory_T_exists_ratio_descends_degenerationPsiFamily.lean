@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ee.Thm_GlobalTheory_T_exists_ratio_descends_degenerationPsiFamily
 -- name    : GlobalTheory.T.exists_ratio_descends_degenerationPsiFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:03.061154+00:00
 -- url     : https://prove2.me/theorems/d0eef1fc-4ea6-5728-b945-94bf525ddc67

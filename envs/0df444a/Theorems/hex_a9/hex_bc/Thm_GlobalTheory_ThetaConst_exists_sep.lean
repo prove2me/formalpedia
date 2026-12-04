@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_bc.Thm_GlobalTheory_ThetaConst_exists_sep
 -- name    : GlobalTheory.ThetaConst.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:26.882689+00:00
 -- url     : https://prove2.me/theorems/a9bc7a76-8f03-5cc6-b9a2-679973b2c40c

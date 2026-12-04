@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_6d.Thm_GlobalTheory_FinZeta_GLTwist_isSatVecGL_twistRep
 -- name    : GlobalTheory.FinZeta.GLTwist.isSatVecGL_twistRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:06:57.882166+00:00
 -- url     : https://prove2.me/theorems/6a6d0bbb-abb5-5c58-9ba9-56c952a0c0aa

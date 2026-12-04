@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_aa.Thm_PositivityTheory_Rg_Rs_SliceTensor_interp
 -- name    : PositivityTheory.Rg.Rs.SliceTensor.interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:28:30.905383+00:00
 -- url     : https://prove2.me/theorems/fbaa0733-814a-5820-adf7-781ce01f4c21

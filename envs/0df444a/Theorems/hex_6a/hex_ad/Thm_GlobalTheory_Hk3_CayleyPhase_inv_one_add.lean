@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ad.Thm_GlobalTheory_Hk3_CayleyPhase_inv_one_add
 -- name    : GlobalTheory.Hk3.CayleyPhase.inv_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:31.474019+00:00
 -- url     : https://prove2.me/theorems/6aadf627-aca4-58df-bd3d-04111b363ed2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a3.Thm_PositivityTheory_KAmp_genTwistVanish
 -- name    : PositivityTheory.KAmp.genTwistVanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:01:28.449924+00:00
 -- url     : https://prove2.me/theorems/fca334bc-abe5-5164-b2f8-0365bb3e32f2

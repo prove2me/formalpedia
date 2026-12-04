@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_29.Thm_P2M_GroundTheory_Heights__Heights_SliceFormMass_of_open_e9c6ed6d8db2
 -- name    : P2M_GroundTheory_Heights__Heights_SliceFormMass_of_open_e9c6ed6d8db2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:42:06.290018+00:00
 -- url     : https://prove2.me/theorems/1b29ea78-c4e5-5d29-af57-3c9905b17b89

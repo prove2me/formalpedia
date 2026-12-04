@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b9.Thm_GlobalTheory_CoefWfUnram_coefWf_phW
 -- name    : GlobalTheory.CoefWfUnram.coefWf_phW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:49:05.553919+00:00
 -- url     : https://prove2.me/theorems/60b90e4e-e370-5db0-8d33-79ec89f52942

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_19.Thm_GlobalTheory_MumfordCohom_finrank_cechLB_translDiff
 -- name    : GlobalTheory.MumfordCohom.finrank_cechLB_translDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:48:05.907845+00:00
 -- url     : https://prove2.me/theorems/8019063b-5e19-54f4-966f-a825b6da3b7d

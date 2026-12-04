@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b1.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volRatioTrue_of_indep
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volRatioTrue_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:58:18.44677+00:00
 -- url     : https://prove2.me/theorems/62b1d170-d2a0-5e64-b86c-b1091e5a00b0

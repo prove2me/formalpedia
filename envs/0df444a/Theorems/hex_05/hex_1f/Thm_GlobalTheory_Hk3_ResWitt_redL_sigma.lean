@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1f.Thm_GlobalTheory_Hk3_ResWitt_redL_sigma
 -- name    : GlobalTheory.Hk3.ResWitt.redL_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:26.908245+00:00
 -- url     : https://prove2.me/theorems/051ff306-889c-5808-b662-6772d51e5f50

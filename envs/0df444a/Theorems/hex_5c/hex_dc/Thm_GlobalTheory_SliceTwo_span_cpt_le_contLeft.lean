@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_dc.Thm_GlobalTheory_SliceTwo_span_cpt_le_contLeft
 -- name    : GlobalTheory.SliceTwo.span_cpt_le_contLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:35.648428+00:00
 -- url     : https://prove2.me/theorems/5cdc532f-97fa-5895-a07c-d9bdf124ff3b

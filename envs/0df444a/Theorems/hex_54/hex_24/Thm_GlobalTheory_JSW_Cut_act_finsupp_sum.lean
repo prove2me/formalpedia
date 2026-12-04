@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_24.Thm_GlobalTheory_JSW_Cut_act_finsupp_sum
 -- name    : GlobalTheory.JSW.Cut.act_finsupp_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:48.392457+00:00
 -- url     : https://prove2.me/theorems/542433a2-48d6-532b-8caf-437f98e9c333

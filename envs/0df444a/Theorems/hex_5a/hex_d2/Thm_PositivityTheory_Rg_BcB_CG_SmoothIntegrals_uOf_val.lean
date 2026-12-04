@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d2.Thm_PositivityTheory_Rg_BcB_CG_SmoothIntegrals_uOf_val
 -- name    : PositivityTheory.Rg.BcB.CG.SmoothIntegrals.uOf_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:24.730039+00:00
 -- url     : https://prove2.me/theorems/5ad25e61-50ee-564f-8edd-c4b1abecedc8

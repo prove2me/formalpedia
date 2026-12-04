@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d8.Thm_Formalism_MainNotions_N_Ln03_Pf_lamInd_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lamInd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:06:06.122452+00:00
 -- url     : https://prove2.me/theorems/4bd89ea7-e2ff-596e-bf81-f5eacbbcd353

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_73.Thm_GlobalTheory_VolPoly_relAmple_of_cls_eq
 -- name    : GlobalTheory.VolPoly.relAmple_of_cls_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:16.085378+00:00
 -- url     : https://prove2.me/theorems/b1738e2d-35ed-5465-a8fe-496ea525db58

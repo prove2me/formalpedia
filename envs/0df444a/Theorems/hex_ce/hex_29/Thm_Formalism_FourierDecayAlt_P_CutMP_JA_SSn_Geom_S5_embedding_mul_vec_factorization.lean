@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_29.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_S5_embedding_mul_vec_factorization
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.S5.embedding_mul_vec_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:47.356004+00:00
 -- url     : https://prove2.me/theorems/ce29ad35-b078-5d77-8b72-9a786a622e01

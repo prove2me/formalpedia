@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bc.Thm_Formalism_L2_G_Pend_eSX_smul
 -- name    : Formalism.L2.G.Pend.eSX_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:03:06.086399+00:00
 -- url     : https://prove2.me/theorems/63bcf29a-d604-5a38-98ba-0c7e74ec3911

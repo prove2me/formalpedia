@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3e.Thm_GlobalTheory_T_familyUniformisation_of_abelianVariety_uniformisation
 -- name    : GlobalTheory.T.familyUniformisation_of_abelianVariety_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:12.846752+00:00
 -- url     : https://prove2.me/theorems/d03ed019-6d6c-52c4-90f5-a7d51cef437e

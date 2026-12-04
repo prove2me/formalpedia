@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_13.Thm_GlobalTheory_ThetaSpan_eq_sum_translates
 -- name    : GlobalTheory.ThetaSpan.eq_sum_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:31.785508+00:00
 -- url     : https://prove2.me/theorems/8a131364-b852-581b-8f66-443c0d947366

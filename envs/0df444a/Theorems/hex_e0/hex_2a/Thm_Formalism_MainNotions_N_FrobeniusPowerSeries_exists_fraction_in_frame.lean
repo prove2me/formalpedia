@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2a.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_exists_fraction_in_frame
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.exists_fraction_in_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:37:52.651623+00:00
 -- url     : https://prove2.me/theorems/e02a1e9a-ae56-5650-a687-ad3c5af59816

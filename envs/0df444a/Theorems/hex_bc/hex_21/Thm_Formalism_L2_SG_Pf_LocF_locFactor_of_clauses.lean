@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_21.Thm_Formalism_L2_SG_Pf_LocF_locFactor_of_clauses
 -- name    : Formalism.L2.SG.Pf.LocF.locFactor_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:59:04.234159+00:00
 -- url     : https://prove2.me/theorems/bc21e567-5037-5621-9622-30dc03ec4c19

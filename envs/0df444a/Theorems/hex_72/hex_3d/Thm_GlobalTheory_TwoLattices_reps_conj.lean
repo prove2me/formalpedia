@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3d.Thm_GlobalTheory_TwoLattices_reps_conj
 -- name    : GlobalTheory.TwoLattices.reps_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:28.890527+00:00
 -- url     : https://prove2.me/theorems/723d69b6-2cfa-5580-b50d-643b6843b915

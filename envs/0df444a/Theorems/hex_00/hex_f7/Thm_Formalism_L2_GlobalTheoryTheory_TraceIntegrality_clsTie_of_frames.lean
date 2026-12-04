@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f7.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_clsTie_of_frames
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.clsTie_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:56:40.714423+00:00
 -- url     : https://prove2.me/theorems/00f772e0-01b3-5020-93fa-664a23c52a34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_35.Thm_Formalism_L2_SG_Pf_AlTieEta_t_factor_product_of_eta
 -- name    : Formalism.L2.SG.Pf.AlTieEta.t_factor_product_of_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:01:35.365508+00:00
 -- url     : https://prove2.me/theorems/d33545c2-f0ec-5fc1-b238-4d12780e0cd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0a.Thm_GlobalTheory_T_smooth_intertwiner_extension
 -- name    : GlobalTheory.T.smooth_intertwiner_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:02.146697+00:00
 -- url     : https://prove2.me/theorems/6a0a1cf3-5c47-55d4-a06d-4263b07b211c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_13.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slope_formula_of_slice
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slope_formula_of_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:00:35.236325+00:00
 -- url     : https://prove2.me/theorems/21137464-2c7b-5ba9-aed9-3d40c4e1cd67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bc.Thm_GlobalTheory_DatAtCheck_coord_ne_zero
 -- name    : GlobalTheory.DatAtCheck.coord_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:49.392158+00:00
 -- url     : https://prove2.me/theorems/8fbc1673-a8f0-56e4-8603-70880a97a4e1

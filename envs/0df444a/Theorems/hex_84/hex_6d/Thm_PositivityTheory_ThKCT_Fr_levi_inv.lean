@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_6d.Thm_PositivityTheory_ThKCT_Fr_levi_inv
 -- name    : PositivityTheory.ThKCT.Fr.levi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:30:25.377522+00:00
 -- url     : https://prove2.me/theorems/846d41c3-1772-546d-84b1-03a054e6e643

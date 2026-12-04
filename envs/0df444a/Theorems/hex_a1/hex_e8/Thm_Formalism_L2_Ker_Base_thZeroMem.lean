@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e8.Thm_Formalism_L2_Ker_Base_thZeroMem
 -- name    : Formalism.L2.Ker.Base.thZeroMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:02:50.23656+00:00
 -- url     : https://prove2.me/theorems/a1e83d72-7710-510c-9028-62e9124bf3fa

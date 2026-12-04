@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_72.Thm_GlobalTheory_T_cofactorTwistRelation_rowAct_equivariant
 -- name    : GlobalTheory.T.cofactorTwistRelation_rowAct_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:53.460264+00:00
 -- url     : https://prove2.me/theorems/3672a75b-7c6e-5162-9b7a-96178ea66d0f

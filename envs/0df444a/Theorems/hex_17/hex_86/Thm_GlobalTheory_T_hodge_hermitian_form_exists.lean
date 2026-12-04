@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_86.Thm_GlobalTheory_T_hodge_hermitian_form_exists
 -- name    : GlobalTheory.T.hodge_hermitian_form_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:13.340169+00:00
 -- url     : https://prove2.me/theorems/1786cba4-aba6-576d-9502-fddeee47fd7a

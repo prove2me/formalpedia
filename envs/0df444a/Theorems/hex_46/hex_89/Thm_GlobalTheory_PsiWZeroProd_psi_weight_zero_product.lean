@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_89.Thm_GlobalTheory_PsiWZeroProd_psi_weight_zero_product
 -- name    : GlobalTheory.PsiWZeroProd.psi_weight_zero_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:18.397145+00:00
 -- url     : https://prove2.me/theorems/4689d670-2b20-5aeb-845b-8f60b00f2e3c

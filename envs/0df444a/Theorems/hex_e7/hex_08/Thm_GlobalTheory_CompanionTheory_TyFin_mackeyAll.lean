@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_08.Thm_GlobalTheory_CompanionTheory_TyFin_mackeyAll
 -- name    : GlobalTheory.CompanionTheory.TyFin.mackeyAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T19:34:14.844844+00:00
 -- url     : https://prove2.me/theorems/e70850e9-fc97-4dae-bf74-1760f2d6d77a

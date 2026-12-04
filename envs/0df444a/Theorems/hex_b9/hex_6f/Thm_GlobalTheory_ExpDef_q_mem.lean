@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6f.Thm_GlobalTheory_ExpDef_q_mem
 -- name    : GlobalTheory.ExpDef.q_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:18.302653+00:00
 -- url     : https://prove2.me/theorems/b96ff30b-ec01-5a35-8792-cc41e23abd1d

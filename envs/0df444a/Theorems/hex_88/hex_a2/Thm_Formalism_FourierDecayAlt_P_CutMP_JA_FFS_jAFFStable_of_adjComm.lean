@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a2.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_FFS_jAFFStable_of_adjComm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.FFS.jAFFStable_of_adjComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:24.2146+00:00
 -- url     : https://prove2.me/theorems/88a2736c-f929-541b-ac2c-1efe990ecfca

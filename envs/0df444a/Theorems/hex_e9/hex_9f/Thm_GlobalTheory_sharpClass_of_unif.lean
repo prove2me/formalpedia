@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9f.Thm_GlobalTheory_sharpClass_of_unif
 -- name    : GlobalTheory.sharpClass_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:15.3874+00:00
 -- url     : https://prove2.me/theorems/e99f9ed1-750f-5040-afe1-897dac065069

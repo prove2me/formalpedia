@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_20.Thm_GlobalTheory_WeilSplit_mul_det_eq
 -- name    : GlobalTheory.WeilSplit.mul_det_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:42.489385+00:00
 -- url     : https://prove2.me/theorems/a920452c-fc37-54c3-afc8-d6074111ae59

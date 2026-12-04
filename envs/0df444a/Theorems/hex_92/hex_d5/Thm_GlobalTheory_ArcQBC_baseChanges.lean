@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d5.Thm_GlobalTheory_ArcQBC_baseChanges
 -- name    : GlobalTheory.ArcQBC.baseChanges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:32.024144+00:00
 -- url     : https://prove2.me/theorems/92d5ca33-5645-5979-92fc-8cd27b589f33

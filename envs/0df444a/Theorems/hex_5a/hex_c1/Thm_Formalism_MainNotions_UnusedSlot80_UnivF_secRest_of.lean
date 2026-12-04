@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c1.Thm_Formalism_MainNotions_UnusedSlot80_UnivF_secRest_of
 -- name    : Formalism.MainNotions.UnusedSlot80.UnivF.secRest_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:40:08.838526+00:00
 -- url     : https://prove2.me/theorems/5ac12391-648b-58dc-a808-3aeff63933d5

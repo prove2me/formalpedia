@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7e.Thm_GroundTheory_Automorphic_CuspidalSpectrum_prodEquiv_conj_snd
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.prodEquiv_conj_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:55:33.043761+00:00
 -- url     : https://prove2.me/theorems/567eadf3-badb-5035-b96e-10ab133ddb4e

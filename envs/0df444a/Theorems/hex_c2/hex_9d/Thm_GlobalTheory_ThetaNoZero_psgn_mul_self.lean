@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9d.Thm_GlobalTheory_ThetaNoZero_psgn_mul_self
 -- name    : GlobalTheory.ThetaNoZero.psgn_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:51.200145+00:00
 -- url     : https://prove2.me/theorems/c29dfe5e-624c-562e-8410-161a20b7e90a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f6.Thm_GlobalTheory_UT_PullExp_term_eq_zero
 -- name    : GlobalTheory.UT.PullExp.term_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:22.331005+00:00
 -- url     : https://prove2.me/theorems/04f68e27-1f69-5687-aa85-ef78a7494948

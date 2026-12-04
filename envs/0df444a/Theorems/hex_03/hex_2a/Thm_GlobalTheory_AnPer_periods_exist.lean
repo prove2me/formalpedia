@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2a.Thm_GlobalTheory_AnPer_periods_exist
 -- name    : GlobalTheory.AnPer.periods_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:43:23.368236+00:00
 -- url     : https://prove2.me/theorems/032aaa87-b8b6-5b30-8e6a-31815e324f9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0d.Thm_GlobalTheory_SelfUnif_expandsAt_iff
 -- name    : GlobalTheory.SelfUnif.expandsAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:56.909149+00:00
 -- url     : https://prove2.me/theorems/3b0dd69c-4536-5be9-8805-4a276a34d07a

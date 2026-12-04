@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_02.Thm_GlobalTheory_SplitLinear_relIndex_comap_lattice
 -- name    : GlobalTheory.SplitLinear.relIndex_comap_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:30:11.339062+00:00
 -- url     : https://prove2.me/theorems/ac0213e7-4d20-5df1-834f-6789af825d39

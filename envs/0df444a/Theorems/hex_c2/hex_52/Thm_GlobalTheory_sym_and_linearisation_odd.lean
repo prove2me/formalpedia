@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_52.Thm_GlobalTheory_sym_and_linearisation_odd
 -- name    : GlobalTheory.sym_and_linearisation_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:39:32.305153+00:00
 -- url     : https://prove2.me/theorems/c252d888-a312-5234-8196-077d42a4fe7a

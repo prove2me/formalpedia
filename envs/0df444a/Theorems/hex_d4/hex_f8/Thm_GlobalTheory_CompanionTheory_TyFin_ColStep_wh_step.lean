@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f8.Thm_GlobalTheory_CompanionTheory_TyFin_ColStep_wh_step
 -- name    : GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T12:17:48.817211+00:00
 -- url     : https://prove2.me/theorems/d4f8e966-6849-4061-82a3-a2ad7d22cb72

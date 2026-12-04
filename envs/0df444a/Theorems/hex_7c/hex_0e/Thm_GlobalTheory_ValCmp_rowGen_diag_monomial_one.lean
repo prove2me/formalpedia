@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0e.Thm_GlobalTheory_ValCmp_rowGen_diag_monomial_one
 -- name    : GlobalTheory.ValCmp.rowGen_diag_monomial_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:43.98018+00:00
 -- url     : https://prove2.me/theorems/7c0e3bde-659c-5c60-aaa6-1327fe4f4e9f

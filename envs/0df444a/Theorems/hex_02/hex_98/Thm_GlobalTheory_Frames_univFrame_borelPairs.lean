@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_98.Thm_GlobalTheory_Frames_univFrame_borelPairs
 -- name    : GlobalTheory.Frames.univFrame_borelPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:26.293787+00:00
 -- url     : https://prove2.me/theorems/0298027c-6fc1-52dc-bcc1-e3e7f4f72f37

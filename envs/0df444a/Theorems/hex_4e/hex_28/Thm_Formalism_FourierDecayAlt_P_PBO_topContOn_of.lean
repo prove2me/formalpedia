@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_28.Thm_Formalism_FourierDecayAlt_P_PBO_topContOn_of
 -- name    : Formalism.FourierDecayAlt.P.PBO.topContOn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:47:33.864982+00:00
 -- url     : https://prove2.me/theorems/4e289dee-03f2-5ed3-ab1c-db0b0aacbe94

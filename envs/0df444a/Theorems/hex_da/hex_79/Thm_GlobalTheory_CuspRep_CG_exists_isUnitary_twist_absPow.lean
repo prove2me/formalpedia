@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_79.Thm_GlobalTheory_CuspRep_CG_exists_isUnitary_twist_absPow
 -- name    : GlobalTheory.CuspRep.CG.exists_isUnitary_twist_absPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:20:38.123276+00:00
 -- url     : https://prove2.me/theorems/da7932a1-a144-5958-8ae2-74607bec9e4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e8.Thm_GlobalTheory_AnPer_Charts_DegZero_vanish
 -- name    : GlobalTheory.AnPer.Charts.DegZero.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:59:01.998924+00:00
 -- url     : https://prove2.me/theorems/e2e8bcb8-cf57-584e-a776-b2d59ce645af

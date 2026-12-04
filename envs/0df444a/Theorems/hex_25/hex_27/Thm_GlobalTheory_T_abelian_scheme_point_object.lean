@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_27.Thm_GlobalTheory_T_abelian_scheme_point_object
 -- name    : GlobalTheory.T.abelian_scheme_point_object
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:21:52.996078+00:00
 -- url     : https://prove2.me/theorems/25279063-598a-5266-85cf-86b13ee31d68

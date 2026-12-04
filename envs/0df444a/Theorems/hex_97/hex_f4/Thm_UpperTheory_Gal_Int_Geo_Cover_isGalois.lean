@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f4.Thm_UpperTheory_Gal_Int_Geo_Cover_isGalois
 -- name    : UpperTheory.Gal.Int.Geo.Cover.isGalois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:14.720676+00:00
 -- url     : https://prove2.me/theorems/97f43d8d-c8df-52a0-967b-b7efd4ad5f1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_af.Thm_GlobalTheory_FinAdIdent_loc_gen
 -- name    : GlobalTheory.FinAdIdent.loc_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:51.370569+00:00
 -- url     : https://prove2.me/theorems/46afccc8-5bae-5fcf-8073-5b2f48ad94f7

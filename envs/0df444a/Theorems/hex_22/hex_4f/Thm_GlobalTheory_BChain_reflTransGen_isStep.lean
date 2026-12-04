@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4f.Thm_GlobalTheory_BChain_reflTransGen_isStep
 -- name    : GlobalTheory.BChain.reflTransGen_isStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:19:52.353729+00:00
 -- url     : https://prove2.me/theorems/224ffa90-dc07-5ec5-a6ac-76cc7336b16e

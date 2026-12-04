@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_da.hex_7d.Thm_Formalism_FourierDecayAlt_P_PBG_vLet_zero_near
+-- name    : Formalism.FourierDecayAlt.P.PBG.vLet_zero_near
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-03T23:57:59.013471+00:00
+-- url     : https://prove2.me/theorems/da7d9294-5019-5bfe-b06a-c97f8ae17fde
+-- title:
+--   PBG: v Let zero near
+-- statement:
+--   The PBG construction uses the v Let zero near property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/VLetZeroNear.lean#L64-L73
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/VLetZeroNear.lean#L64-L73
+
+import Definitions.hex_24.hex_64.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FirstDerivativeAtNormalSet
+import Definitions.hex_f3.hex_41.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_VLetZeroNear
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Finset MeasureTheory
+open scoped ComplexConjugate
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.PBG
+open Formalism.FourierDecayAlt Formalism.REAL Formalism.QuantumDeterminants
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+variable {k r : ℕ} {E : Type} [NormedAddCommGroup E] [NormedSpace ℂ E]
+
+theorem Formalism.FourierDecayAlt.P.PBG.vLet_zero_near (z z' : Fin (2 * r + k + 1) → ℂ) (j : ℕ) (hj : j ≤ r) (l : C.Letter) (e : Fin 2)
+    (f : B.Mat k r → E) {V : Set (Q.Mx k r)} (hV : IsOpen V) (hf : ∀ x ∈ V, x ∈ B.GV k r → f x = 0)
+    (g : B.Mat k r) (hg : g ∈ V) (hgG : g ∈ B.GV k r) : D.vLet k r z z' j hj l e f g = 0 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_56.Thm_Formalism_L2_SG_Pf_WFL_weighted_block_exists_of_local_data
 -- name    : Formalism.L2.SG.Pf.WFL.weighted_block_exists_of_local_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:47:01.888456+00:00
 -- url     : https://prove2.me/theorems/ee56d5ee-bf37-58ea-8028-915368c84011

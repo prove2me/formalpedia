@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c0.Thm_Formalism_L2_AlgTh_KH_smul_mem_of
 -- name    : Formalism.L2.AlgTh.KH.smul_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:16.102393+00:00
 -- url     : https://prove2.me/theorems/1ac0d3d7-e7f1-5a7d-93a2-72a411c1d1f5

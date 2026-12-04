@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6b.Thm_GlobalTheory_exists_heckeQuotient_triple_of_laws
 -- name    : GlobalTheory.exists_heckeQuotient_triple_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:03:07.538909+00:00
 -- url     : https://prove2.me/theorems/cf6bd924-e852-5dc9-b629-3c508bc040c0

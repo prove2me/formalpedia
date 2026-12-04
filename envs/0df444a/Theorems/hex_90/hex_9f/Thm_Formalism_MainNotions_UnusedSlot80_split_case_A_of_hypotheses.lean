@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9f.Thm_Formalism_MainNotions_UnusedSlot80_split_case_A_of_hypotheses
 -- name    : Formalism.MainNotions.UnusedSlot80.split_case_A_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:30:24.463297+00:00
 -- url     : https://prove2.me/theorems/909fb5e8-3005-5757-8073-15613e9860df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c3.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_actA_kap
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.actA_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:09.324152+00:00
 -- url     : https://prove2.me/theorems/38c31259-34a4-50b6-bf1b-7f36e85516ee

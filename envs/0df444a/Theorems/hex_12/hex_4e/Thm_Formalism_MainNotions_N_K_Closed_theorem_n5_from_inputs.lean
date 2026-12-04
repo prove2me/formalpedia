@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4e.Thm_Formalism_MainNotions_N_K_Closed_theorem_n5_from_inputs
 -- name    : Formalism.MainNotions.N.K.Closed.theorem_n5_from_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T19:15:22.221653+00:00
 -- url     : https://prove2.me/theorems/124e6eb6-e01a-521b-b56c-c646635b549b

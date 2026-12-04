@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b0.Thm_GlobalTheory_InertChar_char_eq_one_of_nonSplit
 -- name    : GlobalTheory.InertChar.char_eq_one_of_nonSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:10:36.314979+00:00
 -- url     : https://prove2.me/theorems/83b05cba-97d9-57a3-af9e-a7bcf81f3b9c

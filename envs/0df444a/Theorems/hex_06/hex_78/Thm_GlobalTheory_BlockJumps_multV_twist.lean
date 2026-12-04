@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_78.Thm_GlobalTheory_BlockJumps_multV_twist
 -- name    : GlobalTheory.BlockJumps.multV_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:15.200686+00:00
 -- url     : https://prove2.me/theorems/06781b3b-657f-578c-8f5a-f0eea83955aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_04.Thm_GlobalTheory_T_normal_form_bounds_unfolding
 -- name    : GlobalTheory.T.normal_form_bounds_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:13:07.867699+00:00
 -- url     : https://prove2.me/theorems/610419d5-8d55-5a2a-bc2a-4d81e6c2d4f6

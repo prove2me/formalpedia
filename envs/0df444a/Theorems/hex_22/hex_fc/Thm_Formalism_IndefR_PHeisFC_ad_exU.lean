@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fc.Thm_Formalism_IndefR_PHeisFC_ad_exU
 -- name    : Formalism.IndefR.PHeisFC.ad_exU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:47:53.967494+00:00
 -- url     : https://prove2.me/theorems/22fce90e-0a8f-587e-953c-c81819d39b8b

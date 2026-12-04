@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_af.Thm_Formalism_L2_SG_Pf_MassDataX_strongApproxN_holds
 -- name    : Formalism.L2.SG.Pf.MassDataX.strongApproxN_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:09:03.551838+00:00
 -- url     : https://prove2.me/theorems/6eaff72c-c976-52c7-baea-dca78fcf929e

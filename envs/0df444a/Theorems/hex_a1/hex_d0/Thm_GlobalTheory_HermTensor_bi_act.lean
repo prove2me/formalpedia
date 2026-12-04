@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d0.Thm_GlobalTheory_HermTensor_bi_act
 -- name    : GlobalTheory.HermTensor.bi_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:14.4772+00:00
 -- url     : https://prove2.me/theorems/a1d09ef6-bdee-5891-bca2-c093109f3ea7

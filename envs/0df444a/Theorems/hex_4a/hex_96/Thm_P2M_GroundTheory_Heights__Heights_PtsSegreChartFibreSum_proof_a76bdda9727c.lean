@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_96.Thm_P2M_GroundTheory_Heights__Heights_PtsSegreChartFibreSum_proof_a76bdda9727c
 -- name    : P2M_GroundTheory_Heights__Heights_PtsSegreChartFibreSum_proof_a76bdda9727c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:27:35.208599+00:00
 -- url     : https://prove2.me/theorems/4a964145-e7a8-59a6-9a04-06d103ecfce7

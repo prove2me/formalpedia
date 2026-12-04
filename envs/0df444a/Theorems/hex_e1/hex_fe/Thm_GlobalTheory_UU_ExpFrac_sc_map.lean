@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fe.Thm_GlobalTheory_UU_ExpFrac_sc_map
 -- name    : GlobalTheory.UU.ExpFrac.sc_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:55.909583+00:00
 -- url     : https://prove2.me/theorems/e1fe2389-3304-5d94-a619-d8b377767a0a

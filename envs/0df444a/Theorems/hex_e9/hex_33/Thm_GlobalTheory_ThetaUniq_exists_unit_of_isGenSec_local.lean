@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_33.Thm_GlobalTheory_ThetaUniq_exists_unit_of_isGenSec_local
 -- name    : GlobalTheory.ThetaUniq.exists_unit_of_isGenSec_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:13.100943+00:00
 -- url     : https://prove2.me/theorems/e933db9d-2b40-584f-b4bc-eaa909d44180

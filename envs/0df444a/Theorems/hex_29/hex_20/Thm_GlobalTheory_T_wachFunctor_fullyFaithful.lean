@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_20.Thm_GlobalTheory_T_wachFunctor_fullyFaithful
 -- name    : GlobalTheory.T.wachFunctor_fullyFaithful
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:53:04.363679+00:00
 -- url     : https://prove2.me/theorems/2920c59e-5e49-572a-971d-a70032984d54

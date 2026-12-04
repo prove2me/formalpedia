@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_12.Thm_Formalism_L2_SG_Pf_BlockPermutation_conj_apply
 -- name    : Formalism.L2.SG.Pf.BlockPermutation.conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:09:21.420236+00:00
 -- url     : https://prove2.me/theorems/f9123deb-1d85-5ddb-9fd2-e431681e3ced

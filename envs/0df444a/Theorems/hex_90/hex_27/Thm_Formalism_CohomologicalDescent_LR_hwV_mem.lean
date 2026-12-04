@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_27.Thm_Formalism_CohomologicalDescent_LR_hwV_mem
 -- name    : Formalism.CohomologicalDescent.LR.hwV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:32:57.831775+00:00
 -- url     : https://prove2.me/theorems/9027cff9-f83a-5276-8e78-0773201c1ced

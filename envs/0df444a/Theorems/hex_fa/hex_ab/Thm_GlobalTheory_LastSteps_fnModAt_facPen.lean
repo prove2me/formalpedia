@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ab.Thm_GlobalTheory_LastSteps_fnModAt_facPen
 -- name    : GlobalTheory.LastSteps.fnModAt_facPen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:48.032229+00:00
 -- url     : https://prove2.me/theorems/faab2f2c-fe88-5dd5-9758-19324acb9f9a

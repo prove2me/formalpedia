@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_88.Thm_GlobalTheory_PhiRootVal_RootOrZero_inv
 -- name    : GlobalTheory.PhiRootVal.RootOrZero.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:40:17.434029+00:00
 -- url     : https://prove2.me/theorems/66886b8b-9847-579c-805c-2d4ecd63e941

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_62.Thm_Formalism_FourierDecayAlt_P_TBBx5_form_cs
 -- name    : Formalism.FourierDecayAlt.P.TBBx5.form_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:44:29.651783+00:00
 -- url     : https://prove2.me/theorems/69623317-dcd0-50fe-913d-964f9f911f93

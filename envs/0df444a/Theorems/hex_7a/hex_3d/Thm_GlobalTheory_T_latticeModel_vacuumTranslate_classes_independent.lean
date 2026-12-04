@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3d.Thm_GlobalTheory_T_latticeModel_vacuumTranslate_classes_independent
 -- name    : GlobalTheory.T.latticeModel_vacuumTranslate_classes_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:25.905572+00:00
 -- url     : https://prove2.me/theorems/7a3d8168-2423-5865-8d69-2f7990485512

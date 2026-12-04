@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_12.Thm_P2M_GlobalTheory_FrobDescent_near___a3e0ff0efcb8
 -- name    : P2M_GlobalTheory_FrobDescent_near___a3e0ff0efcb8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:34:59.680397+00:00
 -- url     : https://prove2.me/theorems/3012ba97-5e4b-5966-86b6-a1fd7525f9d3

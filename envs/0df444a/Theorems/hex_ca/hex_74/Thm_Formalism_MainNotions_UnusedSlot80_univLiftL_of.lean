@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_74.Thm_Formalism_MainNotions_UnusedSlot80_univLiftL_of
 -- name    : Formalism.MainNotions.UnusedSlot80.univLiftL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:41:11.424333+00:00
 -- url     : https://prove2.me/theorems/ca7423b2-b023-5758-a56c-123dc506d895

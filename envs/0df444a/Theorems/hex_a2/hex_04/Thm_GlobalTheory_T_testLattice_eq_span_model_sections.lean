@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_04.Thm_GlobalTheory_T_testLattice_eq_span_model_sections
 -- name    : GlobalTheory.T.testLattice_eq_span_model_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:02.499594+00:00
 -- url     : https://prove2.me/theorems/a204149c-87ae-5776-bcbd-efa1e7c9dbd3

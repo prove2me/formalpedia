@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_16.Thm_GlobalTheory_BrCompare_fock_xi
 -- name    : GlobalTheory.BrCompare.fock_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:07.335507+00:00
 -- url     : https://prove2.me/theorems/b016389d-2027-5dd9-a7b4-035b6847d6b9

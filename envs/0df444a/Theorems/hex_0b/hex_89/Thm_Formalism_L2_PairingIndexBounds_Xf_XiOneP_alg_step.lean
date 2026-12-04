@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_89.Thm_Formalism_L2_PairingIndexBounds_Xf_XiOneP_alg_step
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiOneP.alg_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:19:56.087544+00:00
 -- url     : https://prove2.me/theorems/0b89eb33-8520-5381-9f76-99c23095a764

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_86.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_ssn_entry
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.ssn_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:18:59.858819+00:00
 -- url     : https://prove2.me/theorems/1086004c-0806-5c9e-bc75-b895bf063c1f

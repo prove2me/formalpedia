@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_eb.Thm_GlobalTheory_CompanionTheory_KostL_wtL_split
 -- name    : GlobalTheory.CompanionTheory.KostL.wtL_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:04:03.142497+00:00
 -- url     : https://prove2.me/theorems/25eb2a98-21e2-592b-b082-a98005dc15c8

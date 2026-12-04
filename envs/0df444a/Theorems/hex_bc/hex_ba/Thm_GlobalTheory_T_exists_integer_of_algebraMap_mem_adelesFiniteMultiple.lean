@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ba.Thm_GlobalTheory_T_exists_integer_of_algebraMap_mem_adelesFiniteMultiple
 -- name    : GlobalTheory.T.exists_integer_of_algebraMap_mem_adelesFiniteMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:22:11.784153+00:00
 -- url     : https://prove2.me/theorems/bcbad188-6c22-5fec-b6ee-e280f877ccd8

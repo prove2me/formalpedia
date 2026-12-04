@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_96.Thm_GlobalTheory_GenericKTriv_field_torsion
 -- name    : GlobalTheory.GenericKTriv.field_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:44:55.226896+00:00
 -- url     : https://prove2.me/theorems/7d96d44d-c6f9-5a98-a876-2d240953e43d

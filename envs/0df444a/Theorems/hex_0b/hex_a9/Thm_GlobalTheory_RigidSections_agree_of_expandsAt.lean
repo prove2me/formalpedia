@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a9.Thm_GlobalTheory_RigidSections_agree_of_expandsAt
 -- name    : GlobalTheory.RigidSections.agree_of_expandsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:15:05.438439+00:00
 -- url     : https://prove2.me/theorems/0ba927ce-0b8a-5058-9973-6f09c2a6d789

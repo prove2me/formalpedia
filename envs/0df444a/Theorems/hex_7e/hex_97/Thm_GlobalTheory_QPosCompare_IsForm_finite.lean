@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_97.Thm_GlobalTheory_QPosCompare_IsForm_finite
 -- name    : GlobalTheory.QPosCompare.IsForm.finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:14:23.320682+00:00
 -- url     : https://prove2.me/theorems/7e97ab5c-b865-5c4b-a339-c19bab46ef12

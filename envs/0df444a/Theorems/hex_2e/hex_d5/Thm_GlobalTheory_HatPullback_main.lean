@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d5.Thm_GlobalTheory_HatPullback_main
 -- name    : GlobalTheory.HatPullback.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:58:09.360368+00:00
 -- url     : https://prove2.me/theorems/2ed5cb35-bb2a-52c7-bbb7-a6c81f3c611f

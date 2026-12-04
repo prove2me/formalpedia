@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d7.Thm_GlobalTheory_T_weightedBoxSumAtPrime_eq_of_boundedSchwartz
 -- name    : GlobalTheory.T.weightedBoxSumAtPrime_eq_of_boundedSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:56.260271+00:00
 -- url     : https://prove2.me/theorems/41d7d086-63c0-5fce-aa58-e57a92f808ac

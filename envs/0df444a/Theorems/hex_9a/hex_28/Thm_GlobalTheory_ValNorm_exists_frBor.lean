@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_28.Thm_GlobalTheory_ValNorm_exists_frBor
 -- name    : GlobalTheory.ValNorm.exists_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:55:21.821299+00:00
 -- url     : https://prove2.me/theorems/9a28b264-a73a-5238-9d83-d4520f2f8bf8

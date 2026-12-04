@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d1.Thm_MinDegST_Chains_regions_spec
 -- name    : MinDegST.Chains.regions_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:09.438156+00:00
 -- url     : https://prove2.me/theorems/e5d1e9bc-a6c6-5df8-9375-384467582bdc

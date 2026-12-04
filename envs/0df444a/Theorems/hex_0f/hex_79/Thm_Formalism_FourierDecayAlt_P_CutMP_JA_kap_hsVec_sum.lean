@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_79.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_kap_hsVec_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.kap_hsVec_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:52:04.578807+00:00
 -- url     : https://prove2.me/theorems/0f792305-0da1-543c-8c23-76dca784a0f5

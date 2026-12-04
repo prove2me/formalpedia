@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_82.Thm_GlobalTheory_coeff_subst_leading
 -- name    : GlobalTheory.coeff_subst_leading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:15.888157+00:00
 -- url     : https://prove2.me/theorems/f7821cdf-5f4d-581c-be19-ea2664055f9e

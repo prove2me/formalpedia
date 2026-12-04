@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6a.Thm_GlobalTheory_UnifEvery_iA_mem
 -- name    : GlobalTheory.UnifEvery.iA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:26:58.063561+00:00
 -- url     : https://prove2.me/theorems/ae6a379e-e49e-5aec-9b5d-debcdc4a1b06

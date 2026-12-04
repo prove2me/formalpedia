@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3f.Thm_GlobalTheory_HeckeParts_goodPl
 -- name    : GlobalTheory.HeckeParts.goodPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:09:42.290028+00:00
 -- url     : https://prove2.me/theorems/7f3fa54a-2d3e-5db6-82b6-c85e2be9f076

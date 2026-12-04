@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_eb.Thm_GlobalTheory_TrueChars_exists_trueChars
 -- name    : GlobalTheory.TrueChars.exists_trueChars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:02.536874+00:00
 -- url     : https://prove2.me/theorems/4bebde0b-ad92-51df-a72a-7f443a93f38a

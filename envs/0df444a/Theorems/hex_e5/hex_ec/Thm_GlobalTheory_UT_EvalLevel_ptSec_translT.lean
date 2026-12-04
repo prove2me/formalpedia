@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ec.Thm_GlobalTheory_UT_EvalLevel_ptSec_translT
 -- name    : GlobalTheory.UT.EvalLevel.ptSec_translT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:52.668962+00:00
 -- url     : https://prove2.me/theorems/e5ecd8d7-fd19-5c0c-a7d7-c4f26d3a6511

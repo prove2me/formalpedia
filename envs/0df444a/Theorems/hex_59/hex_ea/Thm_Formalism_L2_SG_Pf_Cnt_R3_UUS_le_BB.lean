@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ea.Thm_Formalism_L2_SG_Pf_Cnt_R3_UUS_le_BB
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.UUS_le_BB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:00:06.317341+00:00
 -- url     : https://prove2.me/theorems/59ea2b9f-c817-5c45-98f5-9309bbfbe27d

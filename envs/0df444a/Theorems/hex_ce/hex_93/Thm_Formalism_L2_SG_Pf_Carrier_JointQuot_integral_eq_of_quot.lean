@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_93.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_integral_eq_of_quot
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.integral_eq_of_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:39.541151+00:00
 -- url     : https://prove2.me/theorems/ce93adb5-099c-5105-a106-d6edf065f885

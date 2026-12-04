@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_db.Thm_Formalism_L2_PairingIndexBounds_Xf_XiOneP_pn_int
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiOneP.pn_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:08.302737+00:00
 -- url     : https://prove2.me/theorems/88dbb3fc-b8e7-58bd-82a2-d72891693495

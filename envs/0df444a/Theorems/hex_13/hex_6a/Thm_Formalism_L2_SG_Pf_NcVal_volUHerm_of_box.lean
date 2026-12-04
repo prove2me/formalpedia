@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6a.Thm_Formalism_L2_SG_Pf_NcVal_volUHerm_of_box
 -- name    : Formalism.L2.SG.Pf.NcVal.volUHerm_of_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:26.009142+00:00
 -- url     : https://prove2.me/theorems/136a7892-4f3e-5648-9a5f-0623ced3f2c5

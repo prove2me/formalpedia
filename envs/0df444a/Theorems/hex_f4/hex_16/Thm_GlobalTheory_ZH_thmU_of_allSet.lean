@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_16.Thm_GlobalTheory_ZH_thmU_of_allSet
 -- name    : GlobalTheory.ZH.thmU_of_allSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:47.527741+00:00
 -- url     : https://prove2.me/theorems/f416e12a-117b-5c7c-af4f-c60102e350de

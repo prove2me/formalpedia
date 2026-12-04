@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a9.Thm_GlobalTheory_TorsionExt_expandsF_pull
 -- name    : GlobalTheory.TorsionExt.expandsF_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:15:38.299394+00:00
 -- url     : https://prove2.me/theorems/e3a97298-3283-5f04-9528-b9acbd141374

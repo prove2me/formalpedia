@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f3.Thm_GlobalTheory_WeberSplit_isCyclotomic_of_root
 -- name    : GlobalTheory.WeberSplit.isCyclotomic_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:26:15.530387+00:00
 -- url     : https://prove2.me/theorems/a3f3e3bd-5633-545a-b2e0-43215a154198

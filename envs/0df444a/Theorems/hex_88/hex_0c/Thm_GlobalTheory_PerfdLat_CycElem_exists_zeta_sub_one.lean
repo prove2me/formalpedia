@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0c.Thm_GlobalTheory_PerfdLat_CycElem_exists_zeta_sub_one
 -- name    : GlobalTheory.PerfdLat.CycElem.exists_zeta_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:17.512903+00:00
 -- url     : https://prove2.me/theorems/880c9e0f-83e4-5c4b-a593-a9bc4115c0bc

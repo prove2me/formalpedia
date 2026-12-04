@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9b.Thm_GlobalTheory_ThetaClosed_hasTh_of_local
 -- name    : GlobalTheory.ThetaClosed.hasTh_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:15.882251+00:00
 -- url     : https://prove2.me/theorems/739be6af-5945-51d1-b00b-5f31db795d4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_55.Thm_GlobalTheory_ZetaGL_differentiableOn_eulerFac
 -- name    : GlobalTheory.ZetaGL.differentiableOn_eulerFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:44:09.033136+00:00
 -- url     : https://prove2.me/theorems/48553ecd-1eb1-5d86-8230-415af3bc4db0

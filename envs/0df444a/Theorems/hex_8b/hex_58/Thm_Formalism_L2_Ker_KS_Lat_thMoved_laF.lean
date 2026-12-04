@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_58.Thm_Formalism_L2_Ker_KS_Lat_thMoved_laF
 -- name    : Formalism.L2.Ker.KS.Lat.thMoved_laF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:22:42.50525+00:00
 -- url     : https://prove2.me/theorems/8b58d317-cae4-574e-ae69-ca9c642feb91

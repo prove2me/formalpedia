@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_91.Thm_Formalism_L2_SG_RealObj_EnergyIntTor_be_tor
 -- name    : Formalism.L2.SG.RealObj.EnergyIntTor.be_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:03:08.056501+00:00
 -- url     : https://prove2.me/theorems/b6914d47-61ea-55c3-8d36-78d37b62ecd8

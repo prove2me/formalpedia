@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_bb.Thm_UpperTheory_V_TR_CuspSub_Iso_hasInfChar
 -- name    : UpperTheory.V.TR.CuspSub.Iso.hasInfChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:18:01.166499+00:00
 -- url     : https://prove2.me/theorems/f7bbf3df-00c2-5e07-bbc2-fbd3f73d1a08

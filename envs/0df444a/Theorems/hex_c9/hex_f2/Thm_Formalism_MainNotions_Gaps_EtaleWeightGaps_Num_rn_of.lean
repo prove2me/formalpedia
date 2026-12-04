@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f2.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Num_rn_of
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Num.rn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:48:18.046321+00:00
 -- url     : https://prove2.me/theorems/c9f2c3c9-78fd-546e-9c6e-68dad8b625c8

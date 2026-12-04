@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2a.Thm_P2M_GroundTheory_Heights__Heights_RegConeLimit_of_open_8170c591d084
 -- name    : P2M_GroundTheory_Heights__Heights_RegConeLimit_of_open_8170c591d084
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:53.941404+00:00
 -- url     : https://prove2.me/theorems/772abf42-c76b-5ba3-a36b-d8c3a3889269

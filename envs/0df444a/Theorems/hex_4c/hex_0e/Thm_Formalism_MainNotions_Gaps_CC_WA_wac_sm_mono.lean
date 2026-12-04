@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0e.Thm_Formalism_MainNotions_Gaps_CC_WA_wac_sm_mono
 -- name    : Formalism.MainNotions.Gaps.CC.WA.wac_sm_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:15:54.077279+00:00
 -- url     : https://prove2.me/theorems/4c0ebfa4-9119-588f-96bb-f87fb38a50fa

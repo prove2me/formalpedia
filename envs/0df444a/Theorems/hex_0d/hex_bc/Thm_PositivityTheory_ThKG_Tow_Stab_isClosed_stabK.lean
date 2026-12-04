@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bc.Thm_PositivityTheory_ThKG_Tow_Stab_isClosed_stabK
 -- name    : PositivityTheory.ThKG.Tow.Stab.isClosed_stabK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:53.864151+00:00
 -- url     : https://prove2.me/theorems/0dbc0a97-974b-5783-aade-328008b78cb7

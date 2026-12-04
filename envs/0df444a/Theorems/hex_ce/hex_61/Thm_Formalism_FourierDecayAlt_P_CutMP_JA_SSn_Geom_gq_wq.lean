@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_61.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_gq_wq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.gq_wq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:33:36.848587+00:00
 -- url     : https://prove2.me/theorems/ce618081-4a64-5f69-9af4-0ffca6ab05f7

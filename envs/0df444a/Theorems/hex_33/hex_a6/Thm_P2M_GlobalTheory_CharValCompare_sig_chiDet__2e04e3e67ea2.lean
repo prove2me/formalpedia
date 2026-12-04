@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a6.Thm_P2M_GlobalTheory_CharValCompare_sig_chiDet__2e04e3e67ea2
 -- name    : P2M_GlobalTheory_CharValCompare_sig_chiDet__2e04e3e67ea2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:28:04.114776+00:00
 -- url     : https://prove2.me/theorems/33a6b78f-4690-560e-9934-389340e4883b

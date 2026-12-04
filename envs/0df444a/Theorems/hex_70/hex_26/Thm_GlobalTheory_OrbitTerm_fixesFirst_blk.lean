@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_26.Thm_GlobalTheory_OrbitTerm_fixesFirst_blk
 -- name    : GlobalTheory.OrbitTerm.fixesFirst_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:15.543276+00:00
 -- url     : https://prove2.me/theorems/702647f4-9446-5de7-b718-4d1f27b8d3da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e9.Thm_GlobalTheory_RealIndexBound_goodOp_classSum
 -- name    : GlobalTheory.RealIndexBound.goodOp_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:33.421891+00:00
 -- url     : https://prove2.me/theorems/9de99839-bac0-5d61-8408-36dca8ea295d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a1.Thm_GroundTheory_Global_normResidueSymbol_eq_localArtinMapOfField
 -- name    : GroundTheory.Global.normResidueSymbol_eq_localArtinMapOfField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:22:01.158794+00:00
 -- url     : https://prove2.me/theorems/89a16a20-2c2e-54f0-a152-aae8df610eaa

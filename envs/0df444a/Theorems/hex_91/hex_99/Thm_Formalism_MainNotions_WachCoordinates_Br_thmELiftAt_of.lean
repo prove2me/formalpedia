@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_99.Thm_Formalism_MainNotions_WachCoordinates_Br_thmELiftAt_of
 -- name    : Formalism.MainNotions.WachCoordinates.Br.thmELiftAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:09:32.827576+00:00
 -- url     : https://prove2.me/theorems/9199e32f-a7b3-52b0-b8f8-c1e6d159302d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d0.Thm_GlobalTheory_ThetaRatGen_exists_anti
 -- name    : GlobalTheory.ThetaRatGen.exists_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:03:17.405444+00:00
 -- url     : https://prove2.me/theorems/b6d0bf1a-99f8-51f4-9b44-e5c0e7731df6

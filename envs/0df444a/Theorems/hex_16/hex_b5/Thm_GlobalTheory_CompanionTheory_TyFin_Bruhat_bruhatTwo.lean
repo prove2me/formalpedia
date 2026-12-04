@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b5.Thm_GlobalTheory_CompanionTheory_TyFin_Bruhat_bruhatTwo
 -- name    : GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhatTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T12:17:29.903802+00:00
 -- url     : https://prove2.me/theorems/16b5d780-3e3d-4a9b-afd8-c3454bc6ea4b

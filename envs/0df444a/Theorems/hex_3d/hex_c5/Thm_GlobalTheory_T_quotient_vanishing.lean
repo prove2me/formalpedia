@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c5.Thm_GlobalTheory_T_quotient_vanishing
 -- name    : GlobalTheory.T.quotient_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T11:08:33.63515+00:00
 -- url     : https://prove2.me/theorems/3dc53d84-bdf3-575a-9bf1-b8903120f1e6

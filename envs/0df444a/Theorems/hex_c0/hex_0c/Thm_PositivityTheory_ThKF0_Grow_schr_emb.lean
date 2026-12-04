@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0c.Thm_PositivityTheory_ThKF0_Grow_schr_emb
 -- name    : PositivityTheory.ThKF0.Grow.schr_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:43.52867+00:00
 -- url     : https://prove2.me/theorems/c00c0383-1fa6-5429-b115-3b71a3f54f00

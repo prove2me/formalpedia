@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_64.Thm_GlobalTheory_UnitTheta_grpPullback
 -- name    : GlobalTheory.UnitTheta.grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:26.008561+00:00
 -- url     : https://prove2.me/theorems/5a6432bf-5fb3-54bc-9dd8-2ed146ecb79c

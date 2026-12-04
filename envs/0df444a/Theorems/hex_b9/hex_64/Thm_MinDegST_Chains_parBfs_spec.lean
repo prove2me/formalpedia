@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_64.Thm_MinDegST_Chains_parBfs_spec
 -- name    : MinDegST.Chains.parBfs_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:13.377514+00:00
 -- url     : https://prove2.me/theorems/b964955b-bb1b-5d58-916d-43a7a53275ac

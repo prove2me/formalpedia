@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_64.Thm_P2M_GroundTheory_Heights__Heights_SliceSectionMass_of_open_c7b0cd12d391
 -- name    : P2M_GroundTheory_Heights__Heights_SliceSectionMass_of_open_c7b0cd12d391
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:40:13.083286+00:00
 -- url     : https://prove2.me/theorems/9a640d66-2bd4-5000-b8ad-718d99692308

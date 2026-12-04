@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2b.Thm_GlobalTheory_CapelliFoldBound_UnifOp_comp
 -- name    : GlobalTheory.CapelliFoldBound.UnifOp.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:11:45.821214+00:00
 -- url     : https://prove2.me/theorems/812b47f8-7fc0-5e2c-88b3-4f70ac23c600

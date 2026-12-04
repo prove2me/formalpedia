@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d2.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_kapRealiser_of_bd
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.kapRealiser_of_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:44.742336+00:00
 -- url     : https://prove2.me/theorems/d9d22fd0-9a0b-5653-9c3c-8eb4f01d9228

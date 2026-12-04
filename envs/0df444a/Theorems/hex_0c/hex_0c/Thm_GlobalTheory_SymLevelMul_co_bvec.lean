@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0c.Thm_GlobalTheory_SymLevelMul_co_bvec
 -- name    : GlobalTheory.SymLevelMul.co_bvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:15.024482+00:00
 -- url     : https://prove2.me/theorems/0c0ca371-e164-5545-a495-4d56398cd969

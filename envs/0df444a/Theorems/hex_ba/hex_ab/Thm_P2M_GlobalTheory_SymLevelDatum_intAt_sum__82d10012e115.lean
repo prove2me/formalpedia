@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ab.Thm_P2M_GlobalTheory_SymLevelDatum_intAt_sum__82d10012e115
 -- name    : P2M_GlobalTheory_SymLevelDatum_intAt_sum__82d10012e115
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:26.997294+00:00
 -- url     : https://prove2.me/theorems/baab97d7-0573-547e-bdf8-0d7e518e8831

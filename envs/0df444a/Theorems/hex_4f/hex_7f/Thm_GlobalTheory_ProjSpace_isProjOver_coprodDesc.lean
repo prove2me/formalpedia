@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7f.Thm_GlobalTheory_ProjSpace_isProjOver_coprodDesc
 -- name    : GlobalTheory.ProjSpace.isProjOver_coprodDesc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:28.952682+00:00
 -- url     : https://prove2.me/theorems/4f7f79c0-1996-518f-91a6-150c7ad3b3fa

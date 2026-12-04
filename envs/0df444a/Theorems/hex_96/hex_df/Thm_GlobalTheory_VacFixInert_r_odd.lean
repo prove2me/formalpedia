@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_df.Thm_GlobalTheory_VacFixInert_r_odd
 -- name    : GlobalTheory.VacFixInert.r_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:08.520148+00:00
 -- url     : https://prove2.me/theorems/96df7972-39bb-5b22-840b-4fc56a81e9c1

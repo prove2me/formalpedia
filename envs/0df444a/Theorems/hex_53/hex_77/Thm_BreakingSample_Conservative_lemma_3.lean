@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_77.Thm_BreakingSample_Conservative_lemma_3
 -- name    : BreakingSample.Conservative.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:02:39.728312+00:00
 -- url     : https://prove2.me/theorems/5377b7d9-b55a-4068-80c9-84e84dd4a277

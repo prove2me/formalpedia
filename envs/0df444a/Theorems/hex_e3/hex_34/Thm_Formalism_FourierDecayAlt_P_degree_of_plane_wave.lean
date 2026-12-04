@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_34.Thm_Formalism_FourierDecayAlt_P_degree_of_plane_wave
 -- name    : Formalism.FourierDecayAlt.P.degree_of_plane_wave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:24:02.103587+00:00
 -- url     : https://prove2.me/theorems/e33414dc-2b05-53c9-a157-69da7e52c358

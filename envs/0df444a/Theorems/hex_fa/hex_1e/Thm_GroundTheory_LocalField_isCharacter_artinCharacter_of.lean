@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1e.Thm_GroundTheory_LocalField_isCharacter_artinCharacter_of
 -- name    : GroundTheory.LocalField.isCharacter_artinCharacter_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:09:23.315134+00:00
 -- url     : https://prove2.me/theorems/fa1e1132-d01a-5abe-94f0-85204603c143

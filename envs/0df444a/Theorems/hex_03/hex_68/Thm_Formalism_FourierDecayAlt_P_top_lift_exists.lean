@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_68.Thm_Formalism_FourierDecayAlt_P_top_lift_exists
 -- name    : Formalism.FourierDecayAlt.P.top_lift_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:31:38.488514+00:00
 -- url     : https://prove2.me/theorems/03682f49-2ccd-5bae-87da-1f722f992aa0

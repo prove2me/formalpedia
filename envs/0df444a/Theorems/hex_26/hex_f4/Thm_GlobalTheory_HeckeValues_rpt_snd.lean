@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f4.Thm_GlobalTheory_HeckeValues_rpt_snd
 -- name    : GlobalTheory.HeckeValues.rpt_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:59.801292+00:00
 -- url     : https://prove2.me/theorems/26f479cc-5a20-5f36-95bb-bf2969dba88e

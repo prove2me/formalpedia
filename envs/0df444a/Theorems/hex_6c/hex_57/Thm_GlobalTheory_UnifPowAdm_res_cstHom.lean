@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_57.Thm_GlobalTheory_UnifPowAdm_res_cstHom
 -- name    : GlobalTheory.UnifPowAdm.res_cstHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:23.365017+00:00
 -- url     : https://prove2.me/theorems/6c5737e1-5c91-56e9-b0f9-f5127ba69abe

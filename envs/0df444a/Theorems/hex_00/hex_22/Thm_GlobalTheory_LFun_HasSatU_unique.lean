@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_22.Thm_GlobalTheory_LFun_HasSatU_unique
 -- name    : GlobalTheory.LFun.HasSatU.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:59:57.333728+00:00
 -- url     : https://prove2.me/theorems/00221709-c799-5b23-a7f5-93414d3a71d1

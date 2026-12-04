@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_61.Thm_GlobalTheory_T_thetaLevel_object_descends_fg_subfield
 -- name    : GlobalTheory.T.thetaLevel_object_descends_fg_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:39:23.531495+00:00
 -- url     : https://prove2.me/theorems/45616d4b-eee9-5dbf-bf08-1e78ba128372

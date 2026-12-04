@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_eb.Thm_GlobalTheory_SplitStab_mem_ksph_of_split
 -- name    : GlobalTheory.SplitStab.mem_ksph_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:57.483821+00:00
 -- url     : https://prove2.me/theorems/99eb80f8-b300-5c1e-abe1-da1da70aa2a1

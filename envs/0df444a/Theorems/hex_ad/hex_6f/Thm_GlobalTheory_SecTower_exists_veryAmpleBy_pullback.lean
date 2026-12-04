@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6f.Thm_GlobalTheory_SecTower_exists_veryAmpleBy_pullback
 -- name    : GlobalTheory.SecTower.exists_veryAmpleBy_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:22.797451+00:00
 -- url     : https://prove2.me/theorems/ad6f0965-97fc-58bb-9306-c22f17382e97

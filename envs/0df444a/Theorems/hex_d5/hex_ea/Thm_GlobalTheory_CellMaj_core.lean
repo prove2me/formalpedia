@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ea.Thm_GlobalTheory_CellMaj_core
 -- name    : GlobalTheory.CellMaj.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:01:32.139988+00:00
 -- url     : https://prove2.me/theorems/d5ea7758-98bf-5bc1-98fc-9a1b09e37635

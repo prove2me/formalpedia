@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f2.Thm_Formalism_MainNotions_UnusedSlot80_firstFiltrationTheoremEtale
 -- name    : Formalism.MainNotions.UnusedSlot80.firstFiltrationTheoremEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:51:16.777024+00:00
 -- url     : https://prove2.me/theorems/bdf2121c-cfa9-5290-b15b-c5853cac62a1

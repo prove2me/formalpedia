@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_66.Thm_GlobalTheory_GeoActCompare_exists_coord
 -- name    : GlobalTheory.GeoActCompare.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:03:22.546495+00:00
 -- url     : https://prove2.me/theorems/29669e4b-5289-5754-9b26-e793cd742fac

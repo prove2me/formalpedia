@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_be.Thm_Formalism_L2_Col_fMod_card
 -- name    : Formalism.L2.Col.fMod_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:12.382922+00:00
 -- url     : https://prove2.me/theorems/b8be867c-4408-56d5-b818-6f6ca1f70c7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_34.Thm_GlobalTheory_TwistRowType_mem_parL
 -- name    : GlobalTheory.TwistRowType.mem_parL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:37.568152+00:00
 -- url     : https://prove2.me/theorems/50347d69-323f-5dd3-9308-e4d354b19e3d

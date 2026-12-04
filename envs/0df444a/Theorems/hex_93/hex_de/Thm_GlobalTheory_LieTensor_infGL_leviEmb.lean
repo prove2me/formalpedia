@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_de.Thm_GlobalTheory_LieTensor_infGL_leviEmb
 -- name    : GlobalTheory.LieTensor.infGL_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:15:59.043163+00:00
 -- url     : https://prove2.me/theorems/93deeaf1-9e1c-5ef3-9685-81c6e6c4511f

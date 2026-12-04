@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1c.Thm_Formalism_FourierDecayAlt_P_PBFV_common_R
 -- name    : Formalism.FourierDecayAlt.P.PBFV.common_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:05.063479+00:00
 -- url     : https://prove2.me/theorems/291c08df-1d9c-5b6e-8075-8a05bff0ce2f

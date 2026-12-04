@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1d.Thm_GlobalTheory_TorsionZero_secOne_ratio
 -- name    : GlobalTheory.TorsionZero.secOne_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:20.672161+00:00
 -- url     : https://prove2.me/theorems/9e1df1ac-3410-5564-a4ea-ff2d8374e5bf

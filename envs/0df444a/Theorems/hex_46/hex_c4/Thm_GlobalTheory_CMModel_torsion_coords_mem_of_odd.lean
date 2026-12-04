@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c4.Thm_GlobalTheory_CMModel_torsion_coords_mem_of_odd
 -- name    : GlobalTheory.CMModel.torsion_coords_mem_of_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:26:41.465201+00:00
 -- url     : https://prove2.me/theorems/46c448a8-71a0-5c94-9cd5-83d9a5d8c5dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_51.Thm_GlobalTheory_TameQuot_choose_two_add
 -- name    : GlobalTheory.TameQuot.choose_two_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:18.171729+00:00
 -- url     : https://prove2.me/theorems/2751bebb-bab5-5eab-af6e-149499e080da

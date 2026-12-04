@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e3.Thm_GlobalTheory_redGL_redV_single
 -- name    : GlobalTheory.redGL_redV_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:47.160227+00:00
 -- url     : https://prove2.me/theorems/e1e389ff-d1cf-5921-8ba1-2817e3337196

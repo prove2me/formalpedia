@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5b.Thm_GlobalTheory_PerfdLat_b_eq_unit_smul_alDual
 -- name    : GlobalTheory.PerfdLat.b_eq_unit_smul_alDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:25.413947+00:00
 -- url     : https://prove2.me/theorems/a85b3e33-917d-5b4d-85b4-89811004d6bc

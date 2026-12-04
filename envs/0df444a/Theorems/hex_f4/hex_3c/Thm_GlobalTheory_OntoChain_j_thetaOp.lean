@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3c.Thm_GlobalTheory_OntoChain_j_thetaOp
 -- name    : GlobalTheory.OntoChain.j_thetaOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:31.726418+00:00
 -- url     : https://prove2.me/theorems/f43cb766-dcee-51d0-9669-3a78b3a643e9

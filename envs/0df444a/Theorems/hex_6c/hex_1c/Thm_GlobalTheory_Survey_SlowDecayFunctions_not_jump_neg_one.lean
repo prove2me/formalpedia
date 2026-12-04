@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1c.Thm_GlobalTheory_Survey_SlowDecayFunctions_not_jump_neg_one
 -- name    : GlobalTheory.Survey.SlowDecayFunctions.not_jump_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:35.835897+00:00
 -- url     : https://prove2.me/theorems/6c1ce7fe-8265-5abc-819d-2598fef80b45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3d.Thm_GlobalTheory_RunNum_runBaseConstant_two_bounds
 -- name    : GlobalTheory.RunNum.runBaseConstant_two_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:25.102521+00:00
 -- url     : https://prove2.me/theorems/123d1800-28de-50c0-b1ca-3899e1cb5eb1

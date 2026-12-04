@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_de.Thm_GlobalTheory_ToricRatioBridge_mem_algC
 -- name    : GlobalTheory.ToricRatioBridge.mem_algC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:22:49.306407+00:00
 -- url     : https://prove2.me/theorems/bcde4cdf-9422-5ecd-bb9f-5a8eb6c10e64

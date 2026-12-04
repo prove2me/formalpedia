@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_eb.Thm_Formalism_L2_G_Model_test_side_explicit_identification
 -- name    : Formalism.L2.G.Model.test_side_explicit_identification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:19.655951+00:00
 -- url     : https://prove2.me/theorems/32eb488a-1001-5fa7-8835-4241f49dee54

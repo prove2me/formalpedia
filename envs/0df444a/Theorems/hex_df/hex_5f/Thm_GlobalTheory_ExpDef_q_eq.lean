@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5f.Thm_GlobalTheory_ExpDef_q_eq
 -- name    : GlobalTheory.ExpDef.q_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:18.344193+00:00
 -- url     : https://prove2.me/theorems/df5f84e7-1c77-51e9-8889-03474ab86ab1

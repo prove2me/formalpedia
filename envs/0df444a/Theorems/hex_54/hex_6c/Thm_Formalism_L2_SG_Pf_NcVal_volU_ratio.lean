@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_6c.Thm_Formalism_L2_SG_Pf_NcVal_volU_ratio
 -- name    : Formalism.L2.SG.Pf.NcVal.volU_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:26.099042+00:00
 -- url     : https://prove2.me/theorems/546ce160-3c86-505f-a09e-b65f2dfad9ff

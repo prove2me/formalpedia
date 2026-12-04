@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1b.Thm_GlobalTheory_ThetaInValues_exists_symLift
 -- name    : GlobalTheory.ThetaInValues.exists_symLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:29.608301+00:00
 -- url     : https://prove2.me/theorems/811bc40c-3da3-5b7b-bb33-f7db139546d8

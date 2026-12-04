@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e0.Thm_DiscreteGroups_sglob_DzLc_isCuspidal_of_inflates
 -- name    : DiscreteGroups.sglob.DzLc.isCuspidal_of_inflates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:50:46.000155+00:00
 -- url     : https://prove2.me/theorems/ace053c1-f08c-51dc-9d56-810f27113e6b

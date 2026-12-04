@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_32.Thm_GlobalTheory_CompanionTheory_EpConvB_exists_majorant
 -- name    : GlobalTheory.CompanionTheory.EpConvB.exists_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:50:02.390172+00:00
 -- url     : https://prove2.me/theorems/54322a64-c8ee-549a-963d-a19c2dc62b14

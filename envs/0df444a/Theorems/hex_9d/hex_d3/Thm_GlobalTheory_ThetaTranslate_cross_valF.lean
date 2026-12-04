@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d3.Thm_GlobalTheory_ThetaTranslate_cross_valF
 -- name    : GlobalTheory.ThetaTranslate.cross_valF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:30.288103+00:00
 -- url     : https://prove2.me/theorems/9dd307a5-4b92-566d-ad93-244226b6b5e4

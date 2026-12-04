@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_66.Thm_GlobalTheory_AdjDatumMove_omegaK_mul
 -- name    : GlobalTheory.AdjDatumMove.omegaK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:05.986181+00:00
 -- url     : https://prove2.me/theorems/26664c3e-afdb-5f48-94a3-4ef31b3a703b

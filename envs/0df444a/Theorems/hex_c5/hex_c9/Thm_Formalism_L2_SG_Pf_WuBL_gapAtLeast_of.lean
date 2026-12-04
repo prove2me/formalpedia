@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c9.Thm_Formalism_L2_SG_Pf_WuBL_gapAtLeast_of
 -- name    : Formalism.L2.SG.Pf.WuBL.gapAtLeast_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:44:47.026659+00:00
 -- url     : https://prove2.me/theorems/c5c91919-0b4d-5d0c-bbfb-d97df0cec72d

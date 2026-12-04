@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a5.Thm_GlobalTheory_SphLabelOps_isLab_of_divAt
 -- name    : GlobalTheory.SphLabelOps.isLab_of_divAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:55:13.801803+00:00
 -- url     : https://prove2.me/theorems/14a5973b-42bf-5c7e-9794-01456e3d25ab

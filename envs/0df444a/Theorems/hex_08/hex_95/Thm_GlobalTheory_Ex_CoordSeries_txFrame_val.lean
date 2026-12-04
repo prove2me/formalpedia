@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_95.Thm_GlobalTheory_Ex_CoordSeries_txFrame_val
 -- name    : GlobalTheory.Ex.CoordSeries.txFrame_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:07:33.84391+00:00
 -- url     : https://prove2.me/theorems/08955882-0ae3-5175-a38b-286fd64a2f16

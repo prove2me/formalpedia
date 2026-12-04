@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_22.Thm_GlobalTheory_T_rank_one_gram_measurable_section
 -- name    : GlobalTheory.T.rank_one_gram_measurable_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:47:29.160275+00:00
 -- url     : https://prove2.me/theorems/ca220aff-b8eb-52b7-9f6c-43ac89142fc8

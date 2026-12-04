@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e0.Thm_GlobalTheory_AlgClosedDescent_torsion_descent
 -- name    : GlobalTheory.AlgClosedDescent.torsion_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:38.581754+00:00
 -- url     : https://prove2.me/theorems/dde0162a-f53f-5e47-82f4-dcb59b43de9f

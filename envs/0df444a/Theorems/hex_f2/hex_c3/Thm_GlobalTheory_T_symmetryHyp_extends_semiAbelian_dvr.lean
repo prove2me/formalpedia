@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c3.Thm_GlobalTheory_T_symmetryHyp_extends_semiAbelian_dvr
 -- name    : GlobalTheory.T.symmetryHyp_extends_semiAbelian_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:25.098362+00:00
 -- url     : https://prove2.me/theorems/f2c378ef-d7c3-598d-be74-1f361adfae68

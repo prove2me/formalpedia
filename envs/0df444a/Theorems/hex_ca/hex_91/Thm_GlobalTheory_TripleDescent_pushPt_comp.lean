@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_91.Thm_GlobalTheory_TripleDescent_pushPt_comp
 -- name    : GlobalTheory.TripleDescent.pushPt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:10.934678+00:00
 -- url     : https://prove2.me/theorems/ca919c30-004c-576f-8375-354ab6962d78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8e.Thm_GlobalTheory_SiegelPower_quad_one
 -- name    : GlobalTheory.SiegelPower.quad_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:12.272586+00:00
 -- url     : https://prove2.me/theorems/ef8e7e81-ccb3-5f52-a4d9-ff0ad25c483b

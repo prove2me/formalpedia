@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c0.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_isRep_toL
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.isRep_toL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:53:43.866918+00:00
 -- url     : https://prove2.me/theorems/35c0920e-8587-5199-a42a-0c207366d4e0

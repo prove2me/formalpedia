@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a6.Thm_Formalism_L2_SG_Pf_KernelOfEmbedding_ampCov_of
 -- name    : Formalism.L2.SG.Pf.KernelOfEmbedding.ampCov_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:33.524818+00:00
 -- url     : https://prove2.me/theorems/5da6ced9-d166-5439-bda8-2e1e0fca556e

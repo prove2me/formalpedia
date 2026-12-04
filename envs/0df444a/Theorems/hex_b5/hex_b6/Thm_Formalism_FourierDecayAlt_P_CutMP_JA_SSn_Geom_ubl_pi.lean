@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b6.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_ubl_pi
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.ubl_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:09:48.883374+00:00
 -- url     : https://prove2.me/theorems/b5b6702f-1ac9-5dcb-818a-85757d208f56

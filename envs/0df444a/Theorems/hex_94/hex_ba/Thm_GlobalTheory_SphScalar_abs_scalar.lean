@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ba.Thm_GlobalTheory_SphScalar_abs_scalar
 -- name    : GlobalTheory.SphScalar.abs_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:10:49.591916+00:00
 -- url     : https://prove2.me/theorems/94ba2c8e-bd04-5f9f-9f70-3e31d788337c

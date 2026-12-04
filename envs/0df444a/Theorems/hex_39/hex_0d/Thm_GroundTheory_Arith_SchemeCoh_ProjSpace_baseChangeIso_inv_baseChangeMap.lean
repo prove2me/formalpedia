@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0d.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_baseChangeIso_inv_baseChangeMap
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.baseChangeIso_inv_baseChangeMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:29.070056+00:00
 -- url     : https://prove2.me/theorems/390d2bf9-e518-5cd8-b3cb-a77deddd67ef

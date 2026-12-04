@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c4.Thm_Formalism_MainNotions_UnusedSlot80_LevC_good_zero
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.good_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:41:58.419144+00:00
 -- url     : https://prove2.me/theorems/77c466a7-c110-524c-b944-0216cc53e0ba

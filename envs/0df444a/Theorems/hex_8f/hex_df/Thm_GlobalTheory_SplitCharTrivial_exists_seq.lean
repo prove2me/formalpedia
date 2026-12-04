@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_df.Thm_GlobalTheory_SplitCharTrivial_exists_seq
 -- name    : GlobalTheory.SplitCharTrivial.exists_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:57:34.292267+00:00
 -- url     : https://prove2.me/theorems/8fdfcfb4-c43e-5cea-bc43-e7c2e59e2ec1

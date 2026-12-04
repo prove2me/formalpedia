@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6d.Thm_GlobalTheory_T_latticeNormalForm_via_matrix
 -- name    : GlobalTheory.T.latticeNormalForm_via_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:37.354282+00:00
 -- url     : https://prove2.me/theorems/a06d75a0-2d63-5fa0-82c7-4c8cc51cfe5a

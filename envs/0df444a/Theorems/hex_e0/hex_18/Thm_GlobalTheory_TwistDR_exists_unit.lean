@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_18.Thm_GlobalTheory_TwistDR_exists_unit
 -- name    : GlobalTheory.TwistDR.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:15:48.342286+00:00
 -- url     : https://prove2.me/theorems/e0185452-db38-5c07-9cd7-a01e8d92106d

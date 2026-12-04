@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6e.Thm_GlobalTheory_CompanionTheory_TorNorm_logAbs_det_tor
 -- name    : GlobalTheory.CompanionTheory.TorNorm.logAbs_det_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:22:32.508983+00:00
 -- url     : https://prove2.me/theorems/b36e8ff1-da4d-526f-b9fe-fbca483fdc4a

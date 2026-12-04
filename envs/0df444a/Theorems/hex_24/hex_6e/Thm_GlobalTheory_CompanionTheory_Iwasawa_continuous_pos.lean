@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6e.Thm_GlobalTheory_CompanionTheory_Iwasawa_continuous_pos
 -- name    : GlobalTheory.CompanionTheory.Iwasawa.continuous_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:09:11.361286+00:00
 -- url     : https://prove2.me/theorems/246e18ad-b92d-541e-b619-51db04b01bfd

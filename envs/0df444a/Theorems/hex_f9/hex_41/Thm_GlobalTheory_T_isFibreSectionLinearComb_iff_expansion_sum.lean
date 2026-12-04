@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_41.Thm_GlobalTheory_T_isFibreSectionLinearComb_iff_expansion_sum
 -- name    : GlobalTheory.T.isFibreSectionLinearComb_iff_expansion_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:19.604577+00:00
 -- url     : https://prove2.me/theorems/f941432e-c97d-5200-b08e-e32b4d2bcda6

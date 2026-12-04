@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0f.Thm_GlobalTheory_CompanionTheory_PairMult_COU_single_one_deg
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.single_one_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:54:57.08916+00:00
 -- url     : https://prove2.me/theorems/460f960a-f9ea-5456-b357-e496bf8ef5ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_54.Thm_GlobalTheory_TorsionHeight_model_polys
 -- name    : GlobalTheory.TorsionHeight.model_polys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:59.30855+00:00
 -- url     : https://prove2.me/theorems/b45474c1-c973-50bf-a2f8-2ddf86ed801d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2d.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_famExp_near
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_famExp_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T19:39:31.1938+00:00
 -- url     : https://prove2.me/theorems/f32d737b-1d9d-54b0-9e36-77cfcb140f6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7b.Thm_GlobalTheory_ThetaDvr_exists_sec_unit_closed_fibre
 -- name    : GlobalTheory.ThetaDvr.exists_sec_unit_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:17.086234+00:00
 -- url     : https://prove2.me/theorems/5c7baaac-3707-5476-8309-edd5c595a1f5

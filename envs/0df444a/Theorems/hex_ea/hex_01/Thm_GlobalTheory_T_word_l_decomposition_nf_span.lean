@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_01.Thm_GlobalTheory_T_word_l_decomposition_nf_span
 -- name    : GlobalTheory.T.word_l_decomposition_nf_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:54:59.13522+00:00
 -- url     : https://prove2.me/theorems/ea010f1d-b86d-5260-b1d8-f17d0da6ff2e

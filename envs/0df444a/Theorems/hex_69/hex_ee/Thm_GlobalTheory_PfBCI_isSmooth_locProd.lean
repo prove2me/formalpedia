@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ee.Thm_GlobalTheory_PfBCI_isSmooth_locProd
 -- name    : GlobalTheory.PfBCI.isSmooth_locProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:02.509448+00:00
 -- url     : https://prove2.me/theorems/69eed578-6958-5d4f-9d98-70843537ee5f

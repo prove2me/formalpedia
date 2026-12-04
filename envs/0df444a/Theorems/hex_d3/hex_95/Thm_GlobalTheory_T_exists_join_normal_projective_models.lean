@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_95.Thm_GlobalTheory_T_exists_join_normal_projective_models
 -- name    : GlobalTheory.T.exists_join_normal_projective_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:48.686159+00:00
 -- url     : https://prove2.me/theorems/d39559d4-6aaa-5fb0-91f9-38cad45b0597

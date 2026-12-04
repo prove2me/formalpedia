@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_72.Thm_PositivityTheory_ThKF_mkR_surj
 -- name    : PositivityTheory.ThKF.mkR_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:05.519898+00:00
 -- url     : https://prove2.me/theorems/3f721f58-96b1-59b7-a025-99290eb3552a

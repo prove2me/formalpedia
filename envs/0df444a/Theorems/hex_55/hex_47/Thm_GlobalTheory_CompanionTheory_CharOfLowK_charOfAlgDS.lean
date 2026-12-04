@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_47.Thm_GlobalTheory_CompanionTheory_CharOfLowK_charOfAlgDS
 -- name    : GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T16:31:49.215824+00:00
 -- url     : https://prove2.me/theorems/5547b48b-1d67-5688-be98-9209487b8147

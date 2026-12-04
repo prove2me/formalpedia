@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_70.Thm_GlobalTheory_CoreLawsCompare_exists_groupEquiv
 -- name    : GlobalTheory.CoreLawsCompare.exists_groupEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:36:16.438071+00:00
 -- url     : https://prove2.me/theorems/92708412-760b-5601-b4e1-2335740109e3

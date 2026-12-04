@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8a.Thm_GlobalTheory_RowPar_Spec_Sub_part_le
 -- name    : GlobalTheory.RowPar.Spec.Sub.part_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:48.267167+00:00
 -- url     : https://prove2.me/theorems/6d8a152c-66fa-5efc-ac0b-3a101aa1664f

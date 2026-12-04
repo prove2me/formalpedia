@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_6f.Thm_GlobalTheory_EtaForm_ScalarWeight_etaValAt_frBor
 -- name    : GlobalTheory.EtaForm.ScalarWeight.etaValAt_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:48:52.546162+00:00
 -- url     : https://prove2.me/theorems/3e6f869e-d109-55f2-b71d-6c25f5069ba9

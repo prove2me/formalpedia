@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3e.Thm_Formalism_L2_SG_RealObj_EnergyIntOm_zhat_tr
 -- name    : Formalism.L2.SG.RealObj.EnergyIntOm.zhat_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:16:52.522142+00:00
 -- url     : https://prove2.me/theorems/723eb13e-d67c-502c-8fd0-6d2d5b67cce7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b3.Thm_GlobalTheory_PerRed_eW_rep_o
 -- name    : GlobalTheory.PerRed.eW_rep_o
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:19.259381+00:00
 -- url     : https://prove2.me/theorems/4fb312fa-2366-550c-ac81-f1edd4795186

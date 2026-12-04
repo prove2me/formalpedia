@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_87.Thm_GlobalTheory_RunNum_ppv_four
 -- name    : GlobalTheory.RunNum.ppv_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:46.74543+00:00
 -- url     : https://prove2.me/theorems/5687f04c-9c37-5ebc-8176-ff027698c498

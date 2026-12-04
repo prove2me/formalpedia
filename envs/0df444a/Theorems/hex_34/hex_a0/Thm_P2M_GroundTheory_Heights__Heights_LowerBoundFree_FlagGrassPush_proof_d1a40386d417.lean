@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a0.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagGrassPush_proof_d1a40386d417
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagGrassPush_proof_d1a40386d417
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:24:20.526344+00:00
 -- url     : https://prove2.me/theorems/34a050c5-f406-5d41-8230-aae59e46e85a

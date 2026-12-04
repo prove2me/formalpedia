@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for IntMul.Kappa.uniform_multiplier_sequence
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-03T13:29:09.994448+00:00
 -- url     : https://prove2.me/submissions/9b23db71-0629-4a89-8e6e-756283f13983
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_47.hex_ff.Def_IntMul_MultitapeModel

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c0.Thm_Formalism_L2_Ker_hk_unr
 -- name    : Formalism.L2.Ker.hk_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:38:51.270834+00:00
 -- url     : https://prove2.me/theorems/c2c0563f-d4f4-5a54-8a57-d4a110b9ce7a

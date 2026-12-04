@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a6.Thm_VHC_YoungControl_independent_add_to_young
 -- name    : VHC.YoungControl.independent_add_to_young
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-12-03T17:10:47.725715+00:00
 -- url     : https://prove2.me/theorems/fba6adb5-a262-55bd-b9a8-0b6f2ae93f71

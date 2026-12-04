@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_db.Thm_GlobalTheory_psiCmp_of_secCmp
 -- name    : GlobalTheory.psiCmp_of_secCmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:30.476621+00:00
 -- url     : https://prove2.me/theorems/6adbaf8e-8258-594c-a143-32a058a579b9

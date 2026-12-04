@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_66.Thm_PositivityTheory_ThKG_Tow_towerA_of
 -- name    : PositivityTheory.ThKG.Tow.towerA_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:43.207423+00:00
 -- url     : https://prove2.me/theorems/4e664b0b-fe27-51f7-b0aa-bf91e215015d

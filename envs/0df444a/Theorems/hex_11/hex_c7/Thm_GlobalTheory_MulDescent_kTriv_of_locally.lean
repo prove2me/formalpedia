@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_GlobalTheory_MulDescent_kTriv_of_locally
 -- name    : GlobalTheory.MulDescent.kTriv_of_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:50.155615+00:00
 -- url     : https://prove2.me/theorems/11c784a6-bccf-5910-b83d-34c51a88e07e

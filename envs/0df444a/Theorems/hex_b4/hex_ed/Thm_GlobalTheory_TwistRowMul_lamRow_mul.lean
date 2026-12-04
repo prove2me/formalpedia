@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ed.Thm_GlobalTheory_TwistRowMul_lamRow_mul
 -- name    : GlobalTheory.TwistRowMul.lamRow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:22.488195+00:00
 -- url     : https://prove2.me/theorems/b4ed5cd1-efad-5968-9b1a-67d48d322c9f

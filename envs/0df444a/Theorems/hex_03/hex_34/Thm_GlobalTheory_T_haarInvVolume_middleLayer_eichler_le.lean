@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_34.Thm_GlobalTheory_T_haarInvVolume_middleLayer_eichler_le
 -- name    : GlobalTheory.T.haarInvVolume_middleLayer_eichler_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:40:37.154907+00:00
 -- url     : https://prove2.me/theorems/0334b686-4c35-46ec-ab0f-6ad9a6cb096b

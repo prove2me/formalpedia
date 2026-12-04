@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_09.Thm_GlobalTheory_EX_DQ_twGoodOne_setDiv
 -- name    : GlobalTheory.EX.DQ.twGoodOne_setDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:51.760224+00:00
 -- url     : https://prove2.me/theorems/12097cb3-d22f-539e-99ec-78feb10ee57b

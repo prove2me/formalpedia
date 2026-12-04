@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4b.Thm_GlobalTheory_SplitHecke_HeckeComp_intM_of_stable
 -- name    : GlobalTheory.SplitHecke.HeckeComp.intM_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:15.637149+00:00
 -- url     : https://prove2.me/theorems/5e4b3f5b-eaf7-5172-a39d-414710cb8b0b

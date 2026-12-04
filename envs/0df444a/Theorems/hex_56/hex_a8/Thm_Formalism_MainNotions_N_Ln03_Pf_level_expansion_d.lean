@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a8.Thm_Formalism_MainNotions_N_Ln03_Pf_level_expansion_d
 -- name    : Formalism.MainNotions.N.Ln03.Pf.level_expansion_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:56:07.716178+00:00
 -- url     : https://prove2.me/theorems/56a8ae9c-b41f-53ca-a197-7eee56e11544

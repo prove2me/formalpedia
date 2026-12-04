@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a1.Thm_GlobalTheory_ZJ_theta_few
 -- name    : GlobalTheory.ZJ.theta_few
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:21.812276+00:00
 -- url     : https://prove2.me/theorems/cfa1926d-1091-5b10-9112-0c1572634351

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_03.Thm_GlobalTheory_Proof_lattice_normal_form_coordinates_latticeNormalFormCoord_of
 -- name    : GlobalTheory.Proof.lattice_normal_form_coordinates.latticeNormalFormCoord_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:47:00.690274+00:00
 -- url     : https://prove2.me/theorems/eb0325c9-390b-5b7f-81a5-0a327dcbf1ea

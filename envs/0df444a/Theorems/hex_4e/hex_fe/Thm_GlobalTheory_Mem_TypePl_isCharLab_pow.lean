@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_fe.Thm_GlobalTheory_Mem_TypePl_isCharLab_pow
 -- name    : GlobalTheory.Mem.TypePl.isCharLab_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:04.79902+00:00
 -- url     : https://prove2.me/theorems/4efe4ebc-08de-52ca-918d-c1edf739f5d3

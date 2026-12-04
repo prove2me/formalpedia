@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_80.Thm_PositivityTheory_ThKG_Tow_Pln_splitLat_le
 -- name    : PositivityTheory.ThKG.Tow.Pln.splitLat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:50.596471+00:00
 -- url     : https://prove2.me/theorems/9d80053a-0a2c-59c0-afe0-2838e817f8c4

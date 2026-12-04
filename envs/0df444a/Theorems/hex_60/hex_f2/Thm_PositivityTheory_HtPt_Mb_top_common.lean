@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f2.Thm_PositivityTheory_HtPt_Mb_top_common
 -- name    : PositivityTheory.HtPt.Mb.top_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T23:45:40.910516+00:00
 -- url     : https://prove2.me/theorems/60f28769-f10d-5940-bc66-9aee39e159a2

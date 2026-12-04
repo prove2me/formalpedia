@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_21.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_C_typeT
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.C_typeT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:37:25.622229+00:00
 -- url     : https://prove2.me/theorems/de21a5e0-e5e5-59a2-8242-1a6b2be0318d

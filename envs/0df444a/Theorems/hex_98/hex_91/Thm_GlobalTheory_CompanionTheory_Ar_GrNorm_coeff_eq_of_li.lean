@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_91.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_coeff_eq_of_li
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.coeff_eq_of_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:53.691324+00:00
 -- url     : https://prove2.me/theorems/9891d7c5-c21b-566a-b744-27adf75bdf56

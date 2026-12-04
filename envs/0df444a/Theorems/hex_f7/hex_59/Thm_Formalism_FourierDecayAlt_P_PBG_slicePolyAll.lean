@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_59.Thm_Formalism_FourierDecayAlt_P_PBG_slicePolyAll
 -- name    : Formalism.FourierDecayAlt.P.PBG.slicePolyAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:26:06.894183+00:00
 -- url     : https://prove2.me/theorems/f759ab88-2be3-5acd-9ecc-97a33ae1eba1

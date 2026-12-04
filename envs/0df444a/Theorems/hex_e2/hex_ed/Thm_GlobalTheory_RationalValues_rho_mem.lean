@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ed.Thm_GlobalTheory_RationalValues_rho_mem
 -- name    : GlobalTheory.RationalValues.rho_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:06:43.891238+00:00
 -- url     : https://prove2.me/theorems/e2eda70c-2ede-53f6-ad40-962c642a08fb

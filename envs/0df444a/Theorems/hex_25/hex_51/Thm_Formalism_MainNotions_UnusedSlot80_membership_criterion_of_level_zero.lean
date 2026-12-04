@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_51.Thm_Formalism_MainNotions_UnusedSlot80_membership_criterion_of_level_zero
 -- name    : Formalism.MainNotions.UnusedSlot80.membership_criterion_of_level_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T12:24:35.233689+00:00
 -- url     : https://prove2.me/theorems/255134cf-efc7-53de-876a-952907334572

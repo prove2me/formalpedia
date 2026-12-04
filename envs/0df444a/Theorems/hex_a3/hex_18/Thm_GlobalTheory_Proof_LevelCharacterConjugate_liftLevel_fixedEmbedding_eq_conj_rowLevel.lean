@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_18.Thm_GlobalTheory_Proof_LevelCharacterConjugate_liftLevel_fixedEmbedding_eq_conj_rowLevel
 -- name    : GlobalTheory.Proof.LevelCharacterConjugate.liftLevel_fixedEmbedding_eq_conj_rowLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:48:08.821922+00:00
 -- url     : https://prove2.me/theorems/a318c1aa-fbaf-5d16-af14-4f5975644ceb

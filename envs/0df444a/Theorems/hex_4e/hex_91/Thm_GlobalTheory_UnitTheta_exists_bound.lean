@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_91.Thm_GlobalTheory_UnitTheta_exists_bound
 -- name    : GlobalTheory.UnitTheta.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:49:34.703485+00:00
 -- url     : https://prove2.me/theorems/4e912223-1816-5da3-b144-5de885803cb2

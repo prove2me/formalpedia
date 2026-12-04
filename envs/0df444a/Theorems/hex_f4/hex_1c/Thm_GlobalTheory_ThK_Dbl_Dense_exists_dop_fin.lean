@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1c.Thm_GlobalTheory_ThK_Dbl_Dense_exists_dop_fin
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_dop_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:01.769244+00:00
 -- url     : https://prove2.me/theorems/f41ca824-6e42-575f-917a-0d0bdcbb920f

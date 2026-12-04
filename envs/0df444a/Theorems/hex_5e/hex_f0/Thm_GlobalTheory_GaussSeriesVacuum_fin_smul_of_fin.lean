@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f0.Thm_GlobalTheory_GaussSeriesVacuum_fin_smul_of_fin
 -- name    : GlobalTheory.GaussSeriesVacuum.fin_smul_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:06:16.435408+00:00
 -- url     : https://prove2.me/theorems/5ef0db0c-ecd2-51f3-82e0-5de4a0fc3a20

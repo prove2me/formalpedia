@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3c.Thm_GlobalTheory_T_flagCharts_cover_framed_fieldPoints
 -- name    : GlobalTheory.T.flagCharts_cover_framed_fieldPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:42.728215+00:00
 -- url     : https://prove2.me/theorems/4a3c2a66-7f05-552e-96dd-47076e52272b

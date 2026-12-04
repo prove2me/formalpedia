@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ff.Thm_GlobalTheory_Ex_CoordSeries_kap_eq
 -- name    : GlobalTheory.Ex.CoordSeries.kap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:05:36.00881+00:00
 -- url     : https://prove2.me/theorems/50ffd9c3-255d-5847-8ccd-fb1e2c7dfa6d

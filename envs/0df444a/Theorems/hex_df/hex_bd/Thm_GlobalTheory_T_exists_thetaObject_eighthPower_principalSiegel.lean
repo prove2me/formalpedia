@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_bd.Thm_GlobalTheory_T_exists_thetaObject_eighthPower_principalSiegel
 -- name    : GlobalTheory.T.exists_thetaObject_eighthPower_principalSiegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:31.855229+00:00
 -- url     : https://prove2.me/theorems/dfbd46fe-f090-531c-9b66-83358ac1cff1

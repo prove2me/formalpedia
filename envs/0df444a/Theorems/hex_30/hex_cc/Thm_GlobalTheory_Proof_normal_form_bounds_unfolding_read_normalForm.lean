@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_cc.Thm_GlobalTheory_Proof_normal_form_bounds_unfolding_read_normalForm
 -- name    : GlobalTheory.Proof.normal_form_bounds_unfolding.read_normalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:02.167688+00:00
 -- url     : https://prove2.me/theorems/30cc34ba-395b-5cad-a3f0-b68d6e834843

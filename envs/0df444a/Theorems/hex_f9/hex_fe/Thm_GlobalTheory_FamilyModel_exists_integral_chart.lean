@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fe.Thm_GlobalTheory_FamilyModel_exists_integral_chart
 -- name    : GlobalTheory.FamilyModel.exists_integral_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:22.468738+00:00
 -- url     : https://prove2.me/theorems/f9fed13c-ce6a-528b-8fc2-b844a4cc44f9

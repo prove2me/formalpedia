@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4b.Thm_GlobalTheory_BasePrimes_split_facts
 -- name    : GlobalTheory.BasePrimes.split_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:51.732002+00:00
 -- url     : https://prove2.me/theorems/854b0db3-7378-55e7-bb7d-999316baf054

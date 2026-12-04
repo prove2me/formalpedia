@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9c.Thm_GlobalTheory_T_siegelFamily_tangent_dimension_bound
 -- name    : GlobalTheory.T.siegelFamily_tangent_dimension_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:39:06.852157+00:00
 -- url     : https://prove2.me/theorems/3a9c728b-73c1-5db5-b9c6-205d39718a3a

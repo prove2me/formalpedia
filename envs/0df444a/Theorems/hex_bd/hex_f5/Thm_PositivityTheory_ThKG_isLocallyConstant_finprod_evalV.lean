@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f5.Thm_PositivityTheory_ThKG_isLocallyConstant_finprod_evalV
 -- name    : PositivityTheory.ThKG.isLocallyConstant_finprod_evalV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:49.740097+00:00
 -- url     : https://prove2.me/theorems/bdf5466e-1a8a-54f2-8aa7-281a862be30a

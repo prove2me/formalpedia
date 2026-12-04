@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_79.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_qOf_gq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.qOf_gq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:09.441143+00:00
 -- url     : https://prove2.me/theorems/ef79c906-bbd6-541b-98e7-ee67ed34ce77

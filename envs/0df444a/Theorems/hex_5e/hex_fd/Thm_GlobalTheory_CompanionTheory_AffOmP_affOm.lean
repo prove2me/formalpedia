@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fd.Thm_GlobalTheory_CompanionTheory_AffOmP_affOm
 -- name    : GlobalTheory.CompanionTheory.AffOmP.affOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:12:38.490057+00:00
 -- url     : https://prove2.me/theorems/5efd93cf-36d4-55d1-b5f0-43867d1058d9

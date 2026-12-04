@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d7.Thm_GlobalTheory_DownLift_GenFinite_LiftOp_typeVec_move
 -- name    : GlobalTheory.DownLift.GenFinite.LiftOp.typeVec_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:32:30.091207+00:00
 -- url     : https://prove2.me/theorems/dfd71214-90e7-553a-b1e7-e65f3642bb6d

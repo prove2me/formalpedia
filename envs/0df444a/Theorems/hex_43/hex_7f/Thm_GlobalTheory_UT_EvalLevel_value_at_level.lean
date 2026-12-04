@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7f.Thm_GlobalTheory_UT_EvalLevel_value_at_level
 -- name    : GlobalTheory.UT.EvalLevel.value_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:12:42.025464+00:00
 -- url     : https://prove2.me/theorems/437f2af4-a0f7-5062-bd04-9f412a7231ea

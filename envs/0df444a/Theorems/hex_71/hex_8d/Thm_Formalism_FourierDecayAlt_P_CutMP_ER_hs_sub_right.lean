@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8d.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_hs_sub_right
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.hs_sub_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:08.481671+00:00
 -- url     : https://prove2.me/theorems/718da32c-a7c5-5daa-9f4a-cdd4cd523d51

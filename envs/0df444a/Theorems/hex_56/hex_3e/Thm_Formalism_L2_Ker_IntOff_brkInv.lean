@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_3e.Thm_Formalism_L2_Ker_IntOff_brkInv
 -- name    : Formalism.L2.Ker.IntOff.brkInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:01:18.152765+00:00
 -- url     : https://prove2.me/theorems/563eae6d-1fad-564d-92ce-6f48f7226b45

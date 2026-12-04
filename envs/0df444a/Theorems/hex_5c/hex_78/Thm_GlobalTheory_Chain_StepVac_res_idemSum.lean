@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_78.Thm_GlobalTheory_Chain_StepVac_res_idemSum
 -- name    : GlobalTheory.Chain.StepVac.res_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:53.695801+00:00
 -- url     : https://prove2.me/theorems/5c786049-3f4f-5186-9daf-9681d5918c4b

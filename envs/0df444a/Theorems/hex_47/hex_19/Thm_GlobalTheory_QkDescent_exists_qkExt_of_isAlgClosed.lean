@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_19.Thm_GlobalTheory_QkDescent_exists_qkExt_of_isAlgClosed
 -- name    : GlobalTheory.QkDescent.exists_qkExt_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:40.209984+00:00
 -- url     : https://prove2.me/theorems/47193d3d-96a3-521b-a921-fe44a024fc6d

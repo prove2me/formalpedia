@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e0.Thm_GlobalTheory_AnPer_Charts_exists_perCl
 -- name    : GlobalTheory.AnPer.Charts.exists_perCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T16:25:10.406985+00:00
 -- url     : https://prove2.me/theorems/9be0865d-0623-5568-8ba2-792c1d462990

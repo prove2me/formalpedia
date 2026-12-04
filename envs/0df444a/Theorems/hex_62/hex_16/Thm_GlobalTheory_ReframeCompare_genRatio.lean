@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_16.Thm_GlobalTheory_ReframeCompare_genRatio
 -- name    : GlobalTheory.ReframeCompare.genRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:39.267296+00:00
 -- url     : https://prove2.me/theorems/6216fca4-13f0-583b-8010-6d1fabfefca3

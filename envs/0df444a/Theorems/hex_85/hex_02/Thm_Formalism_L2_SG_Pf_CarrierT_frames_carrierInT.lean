@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_02.Thm_Formalism_L2_SG_Pf_CarrierT_frames_carrierInT
 -- name    : Formalism.L2.SG.Pf.CarrierT.frames_carrierInT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:09.916691+00:00
 -- url     : https://prove2.me/theorems/850214d5-6d14-518d-a806-c562cd8072b3

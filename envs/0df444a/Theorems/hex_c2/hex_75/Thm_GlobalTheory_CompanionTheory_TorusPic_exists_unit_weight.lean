@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_75.Thm_GlobalTheory_CompanionTheory_TorusPic_exists_unit_weight
 -- name    : GlobalTheory.CompanionTheory.TorusPic.exists_unit_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:39.006301+00:00
 -- url     : https://prove2.me/theorems/c27557b2-e9b5-50d6-bdde-243af514efe7

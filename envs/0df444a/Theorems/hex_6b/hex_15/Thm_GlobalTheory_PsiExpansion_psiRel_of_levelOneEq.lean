@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_15.Thm_GlobalTheory_PsiExpansion_psiRel_of_levelOneEq
 -- name    : GlobalTheory.PsiExpansion.psiRel_of_levelOneEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:40.110738+00:00
 -- url     : https://prove2.me/theorems/6b15753c-0053-5897-89d1-0434c4b58c33

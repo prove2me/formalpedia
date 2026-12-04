@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a0.Thm_GlobalTheory_KJInf_frDet_prod_ne_zero
 -- name    : GlobalTheory.KJInf.frDet_prod_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:46.616542+00:00
 -- url     : https://prove2.me/theorems/c9a0be6d-76ba-5311-ba93-d84d3b8bb752

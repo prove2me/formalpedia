@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_70.Thm_GlobalTheory_T_heckeEigenvalueSystemSet_finite
 -- name    : GlobalTheory.T.heckeEigenvalueSystemSet_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:16.172611+00:00
 -- url     : https://prove2.me/theorems/ca7016b8-6635-5e9f-91bc-4323c5291d39

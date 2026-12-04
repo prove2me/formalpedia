@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fb.Thm_GlobalTheory_Unfold_LsubG_mem_of_local
 -- name    : GlobalTheory.Unfold.LsubG.mem_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:33.252633+00:00
 -- url     : https://prove2.me/theorems/2ffb53fc-5611-5cda-9911-fbc383f21efc

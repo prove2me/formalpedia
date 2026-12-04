@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ec.Thm_GlobalTheory_UnitFrameGen_eq_of_norm_periodic
 -- name    : GlobalTheory.UnitFrameGen.eq_of_norm_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:11.825173+00:00
 -- url     : https://prove2.me/theorems/18eca753-65a9-5beb-a559-b69afe3f0b52

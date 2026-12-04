@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_04.Thm_GlobalTheory_T_deRham_subrep_quotient_and_strictness
 -- name    : GlobalTheory.T.deRham_subrep_quotient_and_strictness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:52.380523+00:00
 -- url     : https://prove2.me/theorems/2d047689-3d5d-5057-b007-9926f097cf48

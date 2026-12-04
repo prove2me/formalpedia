@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d8.Thm_GlobalTheory_SiegelPower_mem_pairGroup
 -- name    : GlobalTheory.SiegelPower.mem_pairGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:08.0378+00:00
 -- url     : https://prove2.me/theorems/59d8e3d1-1fbe-5fa8-aca2-0008f2567d6f

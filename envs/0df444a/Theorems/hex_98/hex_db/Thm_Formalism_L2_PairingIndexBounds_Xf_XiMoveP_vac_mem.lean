@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_db.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_vac_mem
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.vac_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:48:40.198952+00:00
 -- url     : https://prove2.me/theorems/98db7bdd-ee72-5d4b-b7f0-e0dfa70c3446

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3a.Thm_P2M_PositivityTheory_Rg_BcB_CG_SmoothIntegrals_isOpen_GLs__2b05ffb2e5d3
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_SmoothIntegrals_isOpen_GLs__2b05ffb2e5d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:38.096153+00:00
 -- url     : https://prove2.me/theorems/a03ab658-15cc-5a97-bb8c-44fc2498aefd

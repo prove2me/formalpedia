@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_aa.Thm_GlobalTheory_ColPeriod_degOneUnram_of_mem_vG
 -- name    : GlobalTheory.ColPeriod.degOneUnram_of_mem_vG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:50.231621+00:00
 -- url     : https://prove2.me/theorems/baaac226-1ba2-5898-9cd4-22c113b37b61

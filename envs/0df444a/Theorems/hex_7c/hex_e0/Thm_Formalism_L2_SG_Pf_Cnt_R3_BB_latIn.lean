@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e0.Thm_Formalism_L2_SG_Pf_Cnt_R3_BB_latIn
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.BB_latIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:31:44.97945+00:00
 -- url     : https://prove2.me/theorems/7ce0fbce-37da-5e34-8446-caf315e958d1

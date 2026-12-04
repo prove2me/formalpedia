@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_38.Thm_CompanionTheory_Mirab_Restr_permGL_conj
 -- name    : CompanionTheory.Mirab.Restr.permGL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:34.782066+00:00
 -- url     : https://prove2.me/theorems/f43873fe-6d86-57ce-9220-fdaa56db2110

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_70.Thm_GlobalTheory_UnfoldLaw_characterArgument_first_parabolic_shift
 -- name    : GlobalTheory.UnfoldLaw.characterArgument_first_parabolic_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:33:22.196797+00:00
 -- url     : https://prove2.me/theorems/2170e8d7-f097-57a4-96a3-d4e7ea508d78

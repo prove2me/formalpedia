@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_84.Thm_P2M_GroundTheory_Arith_SchemeCoh_idealPow__reesDeg_11a749397820
 -- name    : P2M_GroundTheory_Arith_SchemeCoh_idealPow__reesDeg_11a749397820
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:45.042596+00:00
 -- url     : https://prove2.me/theorems/f98426f5-9661-521d-a022-1d9359c19f62

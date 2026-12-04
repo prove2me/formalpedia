@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8a.Thm_Formalism_FourierDecayAlt_P_TBBx3_posAt_of_thmP
 -- name    : Formalism.FourierDecayAlt.P.TBBx3.posAt_of_thmP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:49:41.519303+00:00
 -- url     : https://prove2.me/theorems/448a5995-7354-55e2-95ae-6d0d488c3cc2

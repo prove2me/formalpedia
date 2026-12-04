@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ac.Thm_PositivityTheory_Mix_Real_tr_cmp
 -- name    : PositivityTheory.Mix.Real.tr_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:41.330405+00:00
 -- url     : https://prove2.me/theorems/a5acdfc9-f1dc-56bd-b4a5-98904033c348

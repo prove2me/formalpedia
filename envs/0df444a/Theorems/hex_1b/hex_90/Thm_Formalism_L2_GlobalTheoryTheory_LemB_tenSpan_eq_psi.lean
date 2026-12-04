@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_90.Thm_Formalism_L2_GlobalTheoryTheory_LemB_tenSpan_eq_psi
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.tenSpan_eq_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:26.294789+00:00
 -- url     : https://prove2.me/theorems/1b908ee6-5fcd-5cb0-abb6-74f60575589a

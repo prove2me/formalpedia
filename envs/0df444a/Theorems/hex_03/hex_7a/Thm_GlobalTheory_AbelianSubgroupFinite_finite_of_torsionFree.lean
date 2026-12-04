@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7a.Thm_GlobalTheory_AbelianSubgroupFinite_finite_of_torsionFree
 -- name    : GlobalTheory.AbelianSubgroupFinite.finite_of_torsionFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:04:11.848312+00:00
 -- url     : https://prove2.me/theorems/037ac7b7-3469-5856-b198-71e77437c895

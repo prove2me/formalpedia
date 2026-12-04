@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_be.Thm_GlobalTheory_PELFamily_exists_isPEL_of_dense
 -- name    : GlobalTheory.PELFamily.exists_isPEL_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:15.897901+00:00
 -- url     : https://prove2.me/theorems/1cbe53bb-b007-5453-a5b4-c359f519f390

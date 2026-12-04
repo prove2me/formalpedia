@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c8.Thm_Formalism_L2_Ker_TI_mem_halfAO_equiv
 -- name    : Formalism.L2.Ker.TI.mem_halfAO_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:28:24.689694+00:00
 -- url     : https://prove2.me/theorems/24c88d5c-42b2-5b0b-bde4-6c95ecd7ade1

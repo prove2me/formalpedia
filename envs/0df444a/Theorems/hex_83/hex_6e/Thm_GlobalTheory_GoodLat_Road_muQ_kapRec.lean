@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_6e.Thm_GlobalTheory_GoodLat_Road_muQ_kapRec
 -- name    : GlobalTheory.GoodLat.Road.muQ_kapRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:09.016979+00:00
 -- url     : https://prove2.me/theorems/836eb33e-346a-5d76-8aec-eaf2eb5a38c1

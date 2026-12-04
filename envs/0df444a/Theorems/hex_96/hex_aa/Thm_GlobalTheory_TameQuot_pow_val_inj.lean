@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_aa.Thm_GlobalTheory_TameQuot_pow_val_inj
 -- name    : GlobalTheory.TameQuot.pow_val_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:35.164741+00:00
 -- url     : https://prove2.me/theorems/96aa6d27-4846-5450-a3aa-27965728ec7c

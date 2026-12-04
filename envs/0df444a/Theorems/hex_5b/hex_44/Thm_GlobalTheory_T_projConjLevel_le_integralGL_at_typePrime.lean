@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_44.Thm_GlobalTheory_T_projConjLevel_le_integralGL_at_typePrime
 -- name    : GlobalTheory.T.projConjLevel_le_integralGL_at_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:47.592349+00:00
 -- url     : https://prove2.me/theorems/5b443c1c-1a6c-5032-b2f9-3389c19d38aa

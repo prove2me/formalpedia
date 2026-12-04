@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6f.Thm_Formalism_MainNotions_BridgeRowsGenus_rows_one_genus_of_cyclic
 -- name    : Formalism.MainNotions.BridgeRowsGenus.rows_one_genus_of_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:34.85703+00:00
 -- url     : https://prove2.me/theorems/b76fea6f-fded-59f3-9fd0-d66461ea386a

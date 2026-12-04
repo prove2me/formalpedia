@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_76.Thm_GlobalTheory_WachTensor_exists_descend
 -- name    : GlobalTheory.WachTensor.exists_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:37.715491+00:00
 -- url     : https://prove2.me/theorems/9576879d-375e-596d-979a-bf1f2cd5527b

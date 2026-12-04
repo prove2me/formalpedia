@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_83.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gTCHol_of_ref
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gTCHol_of_ref
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:58.881758+00:00
 -- url     : https://prove2.me/theorems/3283d727-bdbc-5e19-90ca-fcce24a9e2cd

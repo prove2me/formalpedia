@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ed.Thm_GlobalTheory_QNormal_sameDC_mul
 -- name    : GlobalTheory.QNormal.sameDC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:37.150724+00:00
 -- url     : https://prove2.me/theorems/63ed63d7-811b-5362-9030-2899e716e200

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_70.Thm_CrystallineSemistableComparison_Pb_loc_bc
 -- name    : CrystallineSemistableComparison.Pb.loc_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:49:03.153399+00:00
 -- url     : https://prove2.me/theorems/ef70b0ec-c2cc-5dfb-ac05-994e902bed0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7f.Thm_Formalism_L2_Ker_Base_thMoved_ne_zero
 -- name    : Formalism.L2.Ker.Base.thMoved_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:03:10.717249+00:00
 -- url     : https://prove2.me/theorems/1e7f79f0-722b-5df2-80e2-57a3323d7789

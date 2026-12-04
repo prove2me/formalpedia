@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_64.Thm_Formalism_L2_SG_Pf_HostUnramP_hostUnramG
 -- name    : Formalism.L2.SG.Pf.HostUnramP.hostUnramG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:56:07.3869+00:00
 -- url     : https://prove2.me/theorems/2e64e511-9fc2-5a94-adc5-254d816432d1

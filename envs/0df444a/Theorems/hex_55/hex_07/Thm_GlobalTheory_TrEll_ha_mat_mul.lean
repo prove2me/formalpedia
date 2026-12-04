@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_07.Thm_GlobalTheory_TrEll_ha_mat_mul
 -- name    : GlobalTheory.TrEll.ha_mat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:18.862149+00:00
 -- url     : https://prove2.me/theorems/55070f16-3a6d-5536-a213-1417516e741d

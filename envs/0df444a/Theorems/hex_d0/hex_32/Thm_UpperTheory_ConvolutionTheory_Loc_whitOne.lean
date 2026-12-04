@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_32.Thm_UpperTheory_ConvolutionTheory_Loc_whitOne
 -- name    : UpperTheory.ConvolutionTheory.Loc.whitOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:26:12.157117+00:00
 -- url     : https://prove2.me/theorems/d0321da3-40e8-57cb-86c3-d83acc36e20a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_76.Thm_Formalism_L2_SG_Pf_Cnt_R1_hpv_pv
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.hpv_pv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:34.214364+00:00
 -- url     : https://prove2.me/theorems/1676cc51-f2c9-5402-aebb-8bfe0e1f2189

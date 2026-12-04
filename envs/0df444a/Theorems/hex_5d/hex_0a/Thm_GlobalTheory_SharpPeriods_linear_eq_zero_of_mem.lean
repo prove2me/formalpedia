@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_0a.Thm_GlobalTheory_SharpPeriods_linear_eq_zero_of_mem
 -- name    : GlobalTheory.SharpPeriods.linear_eq_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:32.504491+00:00
 -- url     : https://prove2.me/theorems/5d0afebf-2392-529f-84fa-7a0f24769bb4

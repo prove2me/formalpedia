@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d3.Thm_Formalism_L2_GlobalTheoryTheory_LemB_cls_len
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.cls_len
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:57.169462+00:00
 -- url     : https://prove2.me/theorems/1dd35d10-478f-553a-b4d7-ddb2cd05e683

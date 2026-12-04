@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f4.Thm_GlobalTheory_Mem_Top_ev_preX_frame
 -- name    : GlobalTheory.Mem.Top.ev_preX_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:21:59.463162+00:00
 -- url     : https://prove2.me/theorems/32f43c9b-b270-51b5-882c-cff33be521e8

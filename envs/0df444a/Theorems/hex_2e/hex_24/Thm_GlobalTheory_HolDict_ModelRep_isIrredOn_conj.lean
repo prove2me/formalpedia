@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_24.Thm_GlobalTheory_HolDict_ModelRep_isIrredOn_conj
 -- name    : GlobalTheory.HolDict.ModelRep.isIrredOn_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:51.905376+00:00
 -- url     : https://prove2.me/theorems/2e2483da-6370-5466-8ebc-668195798b44

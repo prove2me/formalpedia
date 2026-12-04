@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c2.Thm_Formalism_L2_Ker_forms_sharp_description
 -- name    : Formalism.L2.Ker.forms_sharp_description
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:34:06.878853+00:00
 -- url     : https://prove2.me/theorems/56c2efd1-616e-5eaa-9d9a-eecf9f20fd38

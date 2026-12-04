@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_52.Thm_GlobalTheory_CechPoset_e2_mem_Z2_of_delta_eq_zero
 -- name    : GlobalTheory.CechPoset.e2_mem_Z2_of_delta_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:44:49.95063+00:00
 -- url     : https://prove2.me/theorems/1052a5bf-caec-5a63-aedd-d185653f665e

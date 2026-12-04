@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ac.Thm_GlobalTheory_UU_ImagePairing_eq_map_of_isCPMap
 -- name    : GlobalTheory.UU.ImagePairing.eq_map_of_isCPMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:16.621152+00:00
 -- url     : https://prove2.me/theorems/5dac1e7d-5d29-5197-9a0f-31b26ca6a5b0

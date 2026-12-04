@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_fa.Thm_GlobalTheory_AdSpan_isThetaFunO_reF
 -- name    : GlobalTheory.AdSpan.isThetaFunO_reF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:10:00.506563+00:00
 -- url     : https://prove2.me/theorems/a6fa83e2-d1b2-5d5e-96d9-d564ca20f41d

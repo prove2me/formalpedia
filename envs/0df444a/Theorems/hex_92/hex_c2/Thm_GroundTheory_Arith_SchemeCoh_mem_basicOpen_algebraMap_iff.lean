@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c2.Thm_GroundTheory_Arith_SchemeCoh_mem_basicOpen_algebraMap_iff
 -- name    : GroundTheory.Arith.SchemeCoh.mem_basicOpen_algebraMap_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:09.975737+00:00
 -- url     : https://prove2.me/theorems/92c27248-a9bf-502e-9309-d8130eb093d2

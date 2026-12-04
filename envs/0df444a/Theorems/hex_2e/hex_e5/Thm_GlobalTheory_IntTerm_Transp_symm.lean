@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e5.Thm_GlobalTheory_IntTerm_Transp_symm
 -- name    : GlobalTheory.IntTerm.Transp.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:22:03.67654+00:00
 -- url     : https://prove2.me/theorems/2ee56256-37ea-5148-afc6-3fbdc63f1a50

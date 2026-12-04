@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f9.Thm_GlobalTheory_SS_FrobTorsion_pullPow_pull
 -- name    : GlobalTheory.SS.FrobTorsion.pullPow_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:16.512139+00:00
 -- url     : https://prove2.me/theorems/0ff905e7-6383-5c84-9599-4b1f455f219c

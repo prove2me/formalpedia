@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cc.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_isInv_invUr
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.isInv_invUr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:25:11.156532+00:00
 -- url     : https://prove2.me/theorems/19ccae9a-8883-56b4-90cc-f402c12c2d96

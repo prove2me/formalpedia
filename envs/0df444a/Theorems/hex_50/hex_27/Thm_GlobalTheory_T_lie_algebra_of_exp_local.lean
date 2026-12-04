@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_27.Thm_GlobalTheory_T_lie_algebra_of_exp_local
 -- name    : GlobalTheory.T.lie_algebra_of_exp_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:01.546519+00:00
 -- url     : https://prove2.me/theorems/5027ef1f-b105-5c3c-b562-a343905562fa

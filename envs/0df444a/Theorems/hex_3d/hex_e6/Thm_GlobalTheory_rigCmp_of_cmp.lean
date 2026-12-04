@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e6.Thm_GlobalTheory_rigCmp_of_cmp
 -- name    : GlobalTheory.rigCmp_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:23.642586+00:00
 -- url     : https://prove2.me/theorems/3de620d3-fbdb-5d39-b060-786d1446156f

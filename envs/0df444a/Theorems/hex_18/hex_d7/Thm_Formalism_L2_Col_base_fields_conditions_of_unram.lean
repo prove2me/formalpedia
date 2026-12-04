@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d7.Thm_Formalism_L2_Col_base_fields_conditions_of_unram
 -- name    : Formalism.L2.Col.base_fields_conditions_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:48:51.214294+00:00
 -- url     : https://prove2.me/theorems/18d7d61c-f8c6-55e1-bda7-f126e245191d

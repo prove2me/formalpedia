@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2f.Thm_GlobalTheory_ObjExCompare_objEx_iff_scheme
 -- name    : GlobalTheory.ObjExCompare.objEx_iff_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:40.364859+00:00
 -- url     : https://prove2.me/theorems/f32f6185-0e3a-57c4-ab14-daaac3599b99

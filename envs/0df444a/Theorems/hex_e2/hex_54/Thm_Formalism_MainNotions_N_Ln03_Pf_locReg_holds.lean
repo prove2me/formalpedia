@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_54.Thm_Formalism_MainNotions_N_Ln03_Pf_locReg_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.locReg_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:02:44.069145+00:00
 -- url     : https://prove2.me/theorems/e25459e2-9c38-5ea0-bb50-7f977dac9a4f

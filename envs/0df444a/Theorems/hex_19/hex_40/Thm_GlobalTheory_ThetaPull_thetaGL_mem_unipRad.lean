@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_40.Thm_GlobalTheory_ThetaPull_thetaGL_mem_unipRad
 -- name    : GlobalTheory.ThetaPull.thetaGL_mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:16.967479+00:00
 -- url     : https://prove2.me/theorems/1940c3fd-9481-598e-98ae-f3df6becefd9

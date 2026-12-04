@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_83.Thm_GlobalTheory_QkNumberField_exists_finite_qk
 -- name    : GlobalTheory.QkNumberField.exists_finite_qk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:26:51.454553+00:00
 -- url     : https://prove2.me/theorems/df83644f-53d9-5495-83bc-8effe2f65cfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_28.Thm_Formalism_MainNotions_Gaps_CC_Stab_isClassReps_glob
 -- name    : Formalism.MainNotions.Gaps.CC.Stab.isClassReps_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:20:45.382189+00:00
 -- url     : https://prove2.me/theorems/9d285939-6f4a-5347-86c2-350f880751a3

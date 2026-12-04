@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_67.Thm_GlobalTheory_CompanionTheory_SlabGlue_slabGlue
 -- name    : GlobalTheory.CompanionTheory.SlabGlue.slabGlue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:21:14.474593+00:00
 -- url     : https://prove2.me/theorems/6967392d-8e39-541b-9475-10c359f706ff

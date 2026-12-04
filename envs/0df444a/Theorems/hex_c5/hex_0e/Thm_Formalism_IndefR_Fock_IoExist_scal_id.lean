@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0e.Thm_Formalism_IndefR_Fock_IoExist_scal_id
 -- name    : Formalism.IndefR.Fock.IoExist.scal_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:48.693489+00:00
 -- url     : https://prove2.me/theorems/c50ed85d-73f2-506a-8fe9-9f22eccf1586

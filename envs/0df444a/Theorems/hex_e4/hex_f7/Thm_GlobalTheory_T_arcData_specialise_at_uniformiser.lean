@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f7.Thm_GlobalTheory_T_arcData_specialise_at_uniformiser
 -- name    : GlobalTheory.T.arcData_specialise_at_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:13:30.536149+00:00
 -- url     : https://prove2.me/theorems/e4f750d8-aa09-5a0a-9604-4ec503ff7cc3

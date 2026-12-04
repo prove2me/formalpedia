@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_05.Thm_Formalism_L2_G_RelativeIndexFlags_Core_niAt_map_mul
 -- name    : Formalism.L2.G.RelativeIndexFlags.Core.niAt_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:47.754612+00:00
 -- url     : https://prove2.me/theorems/5f05a262-eb2b-58a7-a807-073e4bd4bf89

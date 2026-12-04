@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3e.Thm_Formalism_L2_SG_NGCut_VanishingOrbitalPoints_stepNormOne_of_vanishLeaves
 -- name    : Formalism.L2.SG.NGCut.VanishingOrbitalPoints.stepNormOne_of_vanishLeaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:43.849143+00:00
 -- url     : https://prove2.me/theorems/9b3e54e6-848a-5435-9383-773fb5fa4dcb

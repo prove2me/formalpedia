@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ff.Thm_GlobalTheory_PsCo_PcdConjLow_continuous_rM
 -- name    : GlobalTheory.PsCo.PcdConjLow.continuous_rM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:07.816973+00:00
 -- url     : https://prove2.me/theorems/a5ff2a62-b414-5fe2-bac7-54e62fbb0738

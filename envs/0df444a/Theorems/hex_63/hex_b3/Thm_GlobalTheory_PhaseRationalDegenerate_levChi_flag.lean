@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b3.Thm_GlobalTheory_PhaseRationalDegenerate_levChi_flag
 -- name    : GlobalTheory.PhaseRationalDegenerate.levChi_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:37.500427+00:00
 -- url     : https://prove2.me/theorems/63b3a06c-94fd-5194-a0fa-111b8c005fba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7f.Thm_GlobalTheory_Orb_isGroupCoord_archCoord
 -- name    : GlobalTheory.Orb.isGroupCoord_archCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:08.700288+00:00
 -- url     : https://prove2.me/theorems/417f9cda-c04d-54ac-b295-179bb797e649

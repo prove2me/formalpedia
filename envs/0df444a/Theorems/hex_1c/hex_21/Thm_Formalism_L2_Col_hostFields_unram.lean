@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_21.Thm_Formalism_L2_Col_hostFields_unram
 -- name    : Formalism.L2.Col.hostFields_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:30.7702+00:00
 -- url     : https://prove2.me/theorems/1c217ba4-4cac-50bb-93f0-102103020e49

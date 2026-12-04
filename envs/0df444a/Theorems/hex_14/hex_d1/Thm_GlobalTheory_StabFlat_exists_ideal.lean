@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d1.Thm_GlobalTheory_StabFlat_exists_ideal
 -- name    : GlobalTheory.StabFlat.exists_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:08.236541+00:00
 -- url     : https://prove2.me/theorems/14d10ea5-6bb5-5dd2-83dc-339ea0cbb289

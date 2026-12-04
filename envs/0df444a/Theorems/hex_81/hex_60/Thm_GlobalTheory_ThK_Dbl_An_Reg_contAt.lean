@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_60.Thm_GlobalTheory_ThK_Dbl_An_Reg_contAt
 -- name    : GlobalTheory.ThK.Dbl.An.Reg.contAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:09.023243+00:00
 -- url     : https://prove2.me/theorems/81603e4a-6a78-53ff-b28d-ac775d184222

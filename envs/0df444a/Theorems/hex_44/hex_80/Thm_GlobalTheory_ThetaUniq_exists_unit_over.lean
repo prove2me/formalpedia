@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_80.Thm_GlobalTheory_ThetaUniq_exists_unit_over
 -- name    : GlobalTheory.ThetaUniq.exists_unit_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:06.095411+00:00
 -- url     : https://prove2.me/theorems/4480e285-abc4-5987-93cc-95b6330c3c51

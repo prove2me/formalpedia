@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c8.Thm_GlobalTheory_KaIndep_valAt_unique
 -- name    : GlobalTheory.KaIndep.valAt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:55.049933+00:00
 -- url     : https://prove2.me/theorems/bfc8b790-a7cf-5ac3-889c-957512bd0554

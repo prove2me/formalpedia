@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8e.Thm_GlobalTheory_TorusOfCharMap_torusMap_comp
 -- name    : GlobalTheory.TorusOfCharMap.torusMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:23.877408+00:00
 -- url     : https://prove2.me/theorems/518e6492-1499-5283-83ac-369412d3ec9e

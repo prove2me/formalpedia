@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_8d.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_column_lattice_exact_slope
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.column_lattice_exact_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:57:32.612248+00:00
 -- url     : https://prove2.me/theorems/258da5a7-778d-527f-950f-a30ab4ef5dfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b2.Thm_GlobalTheory_T_harishChandraFiniteFormsGL_span_killed_scalarDerivative
 -- name    : GlobalTheory.T.harishChandraFiniteFormsGL_span_killed_scalarDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:40.552564+00:00
 -- url     : https://prove2.me/theorems/d3b2dcd3-ec1e-5188-a532-80e8b6d7523b

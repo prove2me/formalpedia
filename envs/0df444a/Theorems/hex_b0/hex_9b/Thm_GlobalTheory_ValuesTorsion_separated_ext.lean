@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9b.Thm_GlobalTheory_ValuesTorsion_separated_ext
 -- name    : GlobalTheory.ValuesTorsion.separated_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:18.793964+00:00
 -- url     : https://prove2.me/theorems/b09b0868-f904-5bbe-aa9d-a86e4e384945

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_26.Thm_GlobalTheory_Mem_Col2_LevMod_exists_levG
 -- name    : GlobalTheory.Mem.Col2.LevMod.exists_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:22.622066+00:00
 -- url     : https://prove2.me/theorems/4a267594-b6da-531f-8498-559e449342fb

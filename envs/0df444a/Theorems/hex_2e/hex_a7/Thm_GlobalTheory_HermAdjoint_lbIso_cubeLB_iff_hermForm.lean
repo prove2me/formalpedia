@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a7.Thm_GlobalTheory_HermAdjoint_lbIso_cubeLB_iff_hermForm
 -- name    : GlobalTheory.HermAdjoint.lbIso_cubeLB_iff_hermForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:49.124431+00:00
 -- url     : https://prove2.me/theorems/2ea72f27-89f9-57eb-918f-dc2e8f292755

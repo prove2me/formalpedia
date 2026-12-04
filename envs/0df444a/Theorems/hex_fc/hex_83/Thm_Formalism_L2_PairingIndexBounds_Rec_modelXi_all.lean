@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_83.Thm_Formalism_L2_PairingIndexBounds_Rec_modelXi_all
 -- name    : Formalism.L2.PairingIndexBounds.Rec.modelXi_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:35.514311+00:00
 -- url     : https://prove2.me/theorems/fc83a68b-a5c6-5140-af84-6497f92b161d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_39.Thm_GlobalTheory_DownLift_GenFinite_LiftOp_levChi_datVt
 -- name    : GlobalTheory.DownLift.GenFinite.LiftOp.levChi_datVt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:35.742177+00:00
 -- url     : https://prove2.me/theorems/9b394cbd-df22-5b94-ae1a-9986d8c7a1f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_21.Thm_GlobalTheory_BrCompare_rCap_kill
 -- name    : GlobalTheory.BrCompare.rCap_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:46:46.280924+00:00
 -- url     : https://prove2.me/theorems/3d218b2e-f6b2-592e-b991-bbf23c061d19

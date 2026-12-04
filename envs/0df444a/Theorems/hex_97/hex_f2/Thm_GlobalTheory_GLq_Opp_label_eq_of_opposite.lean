@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f2.Thm_GlobalTheory_GLq_Opp_label_eq_of_opposite
 -- name    : GlobalTheory.GLq.Opp.label_eq_of_opposite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:05.997597+00:00
 -- url     : https://prove2.me/theorems/97f28c61-5c91-592b-8a7a-a3eb20c42f80

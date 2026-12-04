@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_38.Thm_GlobalTheory_DiscreteUnit_isUnitarisable_of_isLocCompGL
 -- name    : GlobalTheory.DiscreteUnit.isUnitarisable_of_isLocCompGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:01:25.935341+00:00
 -- url     : https://prove2.me/theorems/76382164-472b-5f15-a692-264491a885f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_03.Thm_GlobalTheory_QPosCompare_span_image_eq
 -- name    : GlobalTheory.QPosCompare.span_image_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:06:19.992098+00:00
 -- url     : https://prove2.me/theorems/4903af9d-c031-5e0e-ab4d-7393fc0903ea

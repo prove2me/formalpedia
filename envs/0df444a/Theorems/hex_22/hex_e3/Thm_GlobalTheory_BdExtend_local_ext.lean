@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e3.Thm_GlobalTheory_BdExtend_local_ext
 -- name    : GlobalTheory.BdExtend.local_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:40:41.922609+00:00
 -- url     : https://prove2.me/theorems/22e32d7d-4c6e-58d6-aae6-34106014340e

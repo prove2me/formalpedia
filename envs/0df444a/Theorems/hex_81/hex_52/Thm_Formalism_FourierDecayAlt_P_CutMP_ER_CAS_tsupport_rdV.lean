@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_52.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_CAS_tsupport_rdV
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.CAS.tsupport_rdV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:11.487151+00:00
 -- url     : https://prove2.me/theorems/81527f2a-c69e-5420-a0e9-562e4906e83b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b8.Thm_GlobalTheory_T_degZeroCocycle_exists_coboundary_of_rich_based
 -- name    : GlobalTheory.T.degZeroCocycle_exists_coboundary_of_rich_based
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:10:00.289733+00:00
 -- url     : https://prove2.me/theorems/78b8f829-1a3a-5c2c-af1b-df71ac8cdd12

@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_42.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCechAugmentationSepClosureIsEquivalence
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCechAugmentationSepClosureIsEquivalence
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-04T02:46:22.708095+00:00
+-- url     : https://prove2.me/theorems/429e90c6-d92f-5efa-8c20-4153ae239920
+-- title:
+--   Etale Cech Augmentation Sep Closure Is Equivalence
+-- statement:
+--   Definitions and structural lemmas for Etale Cech Augmentation Sep Closure Is Equivalence, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EtaleCechAugmentationSepClosureIsEquivalence.lean
+
+import Mathlib
+import Definitions.hex_70.hex_46.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IndEtOfForallFinset
+import Definitions.hex_e0.hex_e8.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition
+import Definitions.hex_07.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingCocone
+import Definitions.hex_29.hex_44.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothSurjectiveCechDescentCohomologyStatement
+import Definitions.hex_a9.hex_23.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCohomologyContinuousOnConeOfLevelwiseStatement
+import Definitions.hex_e7.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechLevelRepresentableStatement
+import Definitions.hex_bc.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsColimitFiniteSubextensionRingCoconeStatement
+import Definitions.hex_93.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLimitFiniteSubextensionSpecArrowConeStatement
+import Definitions.hex_b5.hex_f8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechNerveLevelPreservesCofilteredLimitStatement
+import Definitions.hex_67.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuityCofilteredLimitRepresentedAffineStatement
+import Definitions.hex_4a.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecMapSmoothSurjectiveOfIsSeparableStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex CochainComplex.HomComplex Simplicial TensorProduct GlobalTheory.EtC
+namespace GlobalTheory.SepCech
+end GlobalTheory.SepCech
+
+

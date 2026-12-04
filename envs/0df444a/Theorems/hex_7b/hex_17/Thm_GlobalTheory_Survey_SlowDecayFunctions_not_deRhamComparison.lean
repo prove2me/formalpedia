@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_17.Thm_GlobalTheory_Survey_SlowDecayFunctions_not_deRhamComparison
 -- name    : GlobalTheory.Survey.SlowDecayFunctions.not_deRhamComparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:33.742392+00:00
 -- url     : https://prove2.me/theorems/7b172d76-fea9-5a7b-aad0-555cf0ba8d4c

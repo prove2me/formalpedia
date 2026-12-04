@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a2.Thm_PositivityTheory_ThKEst_epsOf_of
 -- name    : PositivityTheory.ThKEst.epsOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:57:09.377585+00:00
 -- url     : https://prove2.me/theorems/1ca2a9e7-9621-5e4d-9fe9-943414453add

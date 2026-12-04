@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_24.Thm_GlobalTheory_CompanionTheory_Ar_exists_flagBundle
 -- name    : GlobalTheory.CompanionTheory.Ar.exists_flagBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:02:17.272134+00:00
 -- url     : https://prove2.me/theorems/2c240a36-0577-5bed-b02b-196830b2e6dd

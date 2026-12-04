@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0a.Thm_GlobalTheory_UT_PhiMul_phi_mul
 -- name    : GlobalTheory.UT.PhiMul.phi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:58.243067+00:00
 -- url     : https://prove2.me/theorems/670a1a54-fdad-54fa-90ce-dcbfd586dfa6

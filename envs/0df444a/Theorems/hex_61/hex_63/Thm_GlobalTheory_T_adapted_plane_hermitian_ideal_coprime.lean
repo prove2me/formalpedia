@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_63.Thm_GlobalTheory_T_adapted_plane_hermitian_ideal_coprime
 -- name    : GlobalTheory.T.adapted_plane_hermitian_ideal_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:50.932047+00:00
 -- url     : https://prove2.me/theorems/6163de40-0e48-52ed-9c9f-ab16f3b63848

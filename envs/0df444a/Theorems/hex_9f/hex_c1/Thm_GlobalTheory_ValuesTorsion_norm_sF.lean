@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c1.Thm_GlobalTheory_ValuesTorsion_norm_sF
 -- name    : GlobalTheory.ValuesTorsion.norm_sF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:24.447767+00:00
 -- url     : https://prove2.me/theorems/9fc1fbd5-6d22-50f9-92d6-f2e8a8b4165f

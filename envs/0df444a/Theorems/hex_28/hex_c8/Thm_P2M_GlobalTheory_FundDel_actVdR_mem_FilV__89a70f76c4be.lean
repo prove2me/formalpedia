@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c8.Thm_P2M_GlobalTheory_FundDel_actVdR_mem_FilV__89a70f76c4be
 -- name    : P2M_GlobalTheory_FundDel_actVdR_mem_FilV__89a70f76c4be
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:36:06.152768+00:00
 -- url     : https://prove2.me/theorems/28c86400-a2a5-51db-83f9-7e7ba6aa335a

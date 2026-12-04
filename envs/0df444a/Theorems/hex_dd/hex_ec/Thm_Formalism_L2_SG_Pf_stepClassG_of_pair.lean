@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ec.Thm_Formalism_L2_SG_Pf_stepClassG_of_pair
 -- name    : Formalism.L2.SG.Pf.stepClassG_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:14:44.16463+00:00
 -- url     : https://prove2.me/theorems/ddec40eb-9e4d-5201-a92c-61c122e7c216

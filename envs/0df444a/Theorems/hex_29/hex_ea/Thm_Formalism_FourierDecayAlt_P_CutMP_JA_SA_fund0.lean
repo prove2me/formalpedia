@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ea.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_fund0
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.fund0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:54:11.933634+00:00
 -- url     : https://prove2.me/theorems/29ea2aab-1be6-5248-967c-eaf82d6ab988

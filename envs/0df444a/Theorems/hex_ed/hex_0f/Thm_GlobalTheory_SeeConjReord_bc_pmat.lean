@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_0f.Thm_GlobalTheory_SeeConjReord_bc_pmat
 -- name    : GlobalTheory.SeeConjReord.bc_pmat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:30.739072+00:00
 -- url     : https://prove2.me/theorems/ed0f1b00-70cf-5f4e-beab-47a0113e525b

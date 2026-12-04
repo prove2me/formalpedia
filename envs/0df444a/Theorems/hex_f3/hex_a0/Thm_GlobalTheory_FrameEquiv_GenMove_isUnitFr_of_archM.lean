@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a0.Thm_GlobalTheory_FrameEquiv_GenMove_isUnitFr_of_archM
 -- name    : GlobalTheory.FrameEquiv.GenMove.isUnitFr_of_archM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:10:29.158808+00:00
 -- url     : https://prove2.me/theorems/f3a07c85-fa29-5341-8ecf-ce52f6c854e6

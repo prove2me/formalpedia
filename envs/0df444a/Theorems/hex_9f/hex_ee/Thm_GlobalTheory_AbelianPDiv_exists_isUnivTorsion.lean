@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ee.Thm_GlobalTheory_AbelianPDiv_exists_isUnivTorsion
 -- name    : GlobalTheory.AbelianPDiv.exists_isUnivTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:46:22.886075+00:00
 -- url     : https://prove2.me/theorems/9feeb8de-2b1e-59df-9560-03e004542486

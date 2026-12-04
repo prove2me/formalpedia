@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a6.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_bcFun_int
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.bcFun_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:56:10.896465+00:00
 -- url     : https://prove2.me/theorems/78a62c7a-45e8-5b22-819c-81dfd6226ccf

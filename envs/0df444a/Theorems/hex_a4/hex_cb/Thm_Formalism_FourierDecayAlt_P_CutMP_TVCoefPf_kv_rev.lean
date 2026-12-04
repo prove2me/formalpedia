@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_cb.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCoefPf_kv_rev
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCoefPf.kv_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:11.318798+00:00
 -- url     : https://prove2.me/theorems/a4cbc0a2-2bb5-57d7-9854-c08b3f9ce8bb

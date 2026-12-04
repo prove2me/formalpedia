@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a2.Thm_GlobalTheory_CoefSpace_exists_coef_dualPair
 -- name    : GlobalTheory.CoefSpace.exists_coef_dualPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:40.372036+00:00
 -- url     : https://prove2.me/theorems/1ea2bcbd-49ce-5f41-9d3d-a2b44506d90f

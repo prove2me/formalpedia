@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8a.Thm_Formalism_MainNotions_Ext_Lw_rank_conditions_of_lowest_space
 -- name    : Formalism.MainNotions.Ext.Lw.rank_conditions_of_lowest_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:25:03.574352+00:00
 -- url     : https://prove2.me/theorems/ad8abb65-dc59-51a0-972e-460dc8b16a95

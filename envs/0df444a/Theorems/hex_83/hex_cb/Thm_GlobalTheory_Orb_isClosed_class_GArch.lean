@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_cb.Thm_GlobalTheory_Orb_isClosed_class_GArch
 -- name    : GlobalTheory.Orb.isClosed_class_GArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:05.624573+00:00
 -- url     : https://prove2.me/theorems/83cba0ee-6540-550c-9a38-3e722d9fb189

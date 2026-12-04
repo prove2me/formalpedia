@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ac.Thm_GlobalTheory_T_oscillator_model_values_third
 -- name    : GlobalTheory.T.oscillator_model_values_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:40.247733+00:00
 -- url     : https://prove2.me/theorems/c1acd4cb-eaef-5dd4-9c0a-5b9ff5c70bfa

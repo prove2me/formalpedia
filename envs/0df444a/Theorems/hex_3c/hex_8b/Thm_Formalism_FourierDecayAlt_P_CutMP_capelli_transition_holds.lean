@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_8b.Thm_Formalism_FourierDecayAlt_P_CutMP_capelli_transition_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capelli_transition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:26.065856+00:00
 -- url     : https://prove2.me/theorems/3c8bd7b0-343a-5fd4-bece-1835871d91c3

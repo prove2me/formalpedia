@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_68.Thm_GlobalTheory_UnRep_Move_exists_nat_coprime
 -- name    : GlobalTheory.UnRep.Move.exists_nat_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:59.10619+00:00
 -- url     : https://prove2.me/theorems/0d688e2c-56d5-5cf5-a654-6a26580eb95c

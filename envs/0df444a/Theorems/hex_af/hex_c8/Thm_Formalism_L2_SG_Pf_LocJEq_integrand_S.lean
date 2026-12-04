@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c8.Thm_Formalism_L2_SG_Pf_LocJEq_integrand_S
 -- name    : Formalism.L2.SG.Pf.LocJEq.integrand_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:09:56.167347+00:00
 -- url     : https://prove2.me/theorems/afc8a069-b9a7-5a88-87b4-b5813937f021

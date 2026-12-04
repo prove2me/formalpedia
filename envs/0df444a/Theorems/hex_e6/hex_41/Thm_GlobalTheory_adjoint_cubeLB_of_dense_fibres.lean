@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_41.Thm_GlobalTheory_adjoint_cubeLB_of_dense_fibres
 -- name    : GlobalTheory.adjoint_cubeLB_of_dense_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:37:11.493021+00:00
 -- url     : https://prove2.me/theorems/e641df29-5c51-5934-bcf8-f37fa82e23f8

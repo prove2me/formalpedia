@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8c.Thm_GlobalTheory_LFun_SplitTie_isSatVecGL_comp_symm
 -- name    : GlobalTheory.LFun.SplitTie.isSatVecGL_comp_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:00.911149+00:00
 -- url     : https://prove2.me/theorems/618c9df7-66ac-513b-8a37-a870a83caca9

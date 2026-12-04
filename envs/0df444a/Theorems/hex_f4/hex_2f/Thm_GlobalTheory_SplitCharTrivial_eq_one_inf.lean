@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2f.Thm_GlobalTheory_SplitCharTrivial_eq_one_inf
 -- name    : GlobalTheory.SplitCharTrivial.eq_one_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:08.661921+00:00
 -- url     : https://prove2.me/theorems/f42f41b3-af77-54af-ae8e-5c40121ad9cf

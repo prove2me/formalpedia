@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_90.Thm_GlobalTheory_StdBaseChange_weyl_map
 -- name    : GlobalTheory.StdBaseChange.weyl_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:14.474565+00:00
 -- url     : https://prove2.me/theorems/1590e355-f7d0-50f0-8e16-6cbaee6d35d1

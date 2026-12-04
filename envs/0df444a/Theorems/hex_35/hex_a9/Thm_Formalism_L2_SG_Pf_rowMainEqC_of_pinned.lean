@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a9.Thm_Formalism_L2_SG_Pf_rowMainEqC_of_pinned
 -- name    : Formalism.L2.SG.Pf.rowMainEqC_of_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:36.479605+00:00
 -- url     : https://prove2.me/theorems/35a91ee1-3942-506b-bf35-b52838241d6f

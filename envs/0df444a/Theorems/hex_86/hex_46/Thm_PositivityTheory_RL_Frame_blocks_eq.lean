@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_46.Thm_PositivityTheory_RL_Frame_blocks_eq
 -- name    : PositivityTheory.RL.Frame.blocks_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:37.879051+00:00
 -- url     : https://prove2.me/theorems/864603be-c61b-5c8c-8719-a1ab5a138869

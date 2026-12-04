@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ff.Thm_GlobalTheory_Proof_latticeSandwich_of_latticeNormalForm_inclAt
 -- name    : GlobalTheory.Proof.latticeSandwich_of_latticeNormalForm.inclAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:21.785437+00:00
 -- url     : https://prove2.me/theorems/b0ff3ce9-960b-543b-ba12-ee3736e6d6ce

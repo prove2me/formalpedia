@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cb.Thm_GlobalTheory_TwistJump_mulVdR_eq_act
 -- name    : GlobalTheory.TwistJump.mulVdR_eq_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:58.161145+00:00
 -- url     : https://prove2.me/theorems/32cbc7cb-5d1d-514a-8c28-3ed546e41283

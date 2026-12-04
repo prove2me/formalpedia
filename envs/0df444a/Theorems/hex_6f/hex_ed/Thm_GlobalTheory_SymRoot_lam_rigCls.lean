@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ed.Thm_GlobalTheory_SymRoot_lam_rigCls
 -- name    : GlobalTheory.SymRoot.lam_rigCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:21.109541+00:00
 -- url     : https://prove2.me/theorems/6fed8eb6-d46f-52c0-a3fb-0ce64e6fb858

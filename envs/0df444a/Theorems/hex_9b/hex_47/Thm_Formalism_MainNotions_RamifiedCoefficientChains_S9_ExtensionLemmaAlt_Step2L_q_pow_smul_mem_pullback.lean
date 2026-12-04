@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_47.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_ExtensionLemmaAlt_Step2L_q_pow_smul_mem_pullback
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.ExtensionLemmaAlt.Step2L.q_pow_smul_mem_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:23:49.042288+00:00
 -- url     : https://prove2.me/theorems/9b47d963-9977-56c7-98ef-97a53daeafc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_eb.Thm_GlobalTheory_VacLoc_split_cases
 -- name    : GlobalTheory.VacLoc.split_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:27:12.975644+00:00
 -- url     : https://prove2.me/theorems/25eb6c7d-989b-52cf-9d1b-329cf1de91c9

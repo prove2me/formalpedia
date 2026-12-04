@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_01.Thm_GlobalTheory_T_exists_symmetric_linearisation_square_diagonalBundle
 -- name    : GlobalTheory.T.exists_symmetric_linearisation_square_diagonalBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:22.771445+00:00
 -- url     : https://prove2.me/theorems/8101ace3-dc2f-5a1c-b19a-c68647b42449

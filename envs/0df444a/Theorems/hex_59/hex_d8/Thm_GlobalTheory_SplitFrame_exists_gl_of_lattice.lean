@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d8.Thm_GlobalTheory_SplitFrame_exists_gl_of_lattice
 -- name    : GlobalTheory.SplitFrame.exists_gl_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:29.547205+00:00
 -- url     : https://prove2.me/theorems/59d8d4b6-7caf-51a0-89e0-dd475a0bc25e

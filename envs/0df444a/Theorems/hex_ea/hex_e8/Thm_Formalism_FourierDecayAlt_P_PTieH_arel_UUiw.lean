@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e8.Thm_Formalism_FourierDecayAlt_P_PTieH_arel_UUiw
 -- name    : Formalism.FourierDecayAlt.P.PTieH.arel_UUiw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:57.57715+00:00
 -- url     : https://prove2.me/theorems/eae8a663-08b8-503c-a856-4153c6e309fb

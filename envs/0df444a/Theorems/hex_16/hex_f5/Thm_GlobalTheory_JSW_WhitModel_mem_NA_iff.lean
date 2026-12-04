@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f5.Thm_GlobalTheory_JSW_WhitModel_mem_NA_iff
 -- name    : GlobalTheory.JSW.WhitModel.mem_NA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:46.586633+00:00
 -- url     : https://prove2.me/theorems/16f5f8dd-7ef2-5de1-82fb-495f0661aacc

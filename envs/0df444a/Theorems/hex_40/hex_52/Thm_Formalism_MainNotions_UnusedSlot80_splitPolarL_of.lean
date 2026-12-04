@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_52.Thm_Formalism_MainNotions_UnusedSlot80_splitPolarL_of
 -- name    : Formalism.MainNotions.UnusedSlot80.splitPolarL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:01:43.847134+00:00
 -- url     : https://prove2.me/theorems/405269a1-ac06-5923-897a-7edb8a9b0ed6

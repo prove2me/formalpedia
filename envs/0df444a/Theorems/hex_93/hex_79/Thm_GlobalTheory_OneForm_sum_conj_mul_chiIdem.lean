@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_79.Thm_GlobalTheory_OneForm_sum_conj_mul_chiIdem
 -- name    : GlobalTheory.OneForm.sum_conj_mul_chiIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:34.444586+00:00
 -- url     : https://prove2.me/theorems/93798404-f734-5c23-afc1-a138238d3572

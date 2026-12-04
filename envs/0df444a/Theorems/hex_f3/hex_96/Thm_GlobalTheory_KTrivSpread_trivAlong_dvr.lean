@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_96.Thm_GlobalTheory_KTrivSpread_trivAlong_dvr
 -- name    : GlobalTheory.KTrivSpread.trivAlong_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:21:39.749174+00:00
 -- url     : https://prove2.me/theorems/f39635f9-6014-5f67-a51d-311d3acf6925

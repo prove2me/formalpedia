@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f2.Thm_GlobalTheory_T_exists_section_lift_closed_baseChange_of_h1Vanishes
 -- name    : GlobalTheory.T.exists_section_lift_closed_baseChange_of_h1Vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:30.444389+00:00
 -- url     : https://prove2.me/theorems/1cf25ce7-e53d-546e-97b3-a707456c3df3

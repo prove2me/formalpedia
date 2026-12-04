@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_95.Thm_GlobalTheory_WachTensor_map_smul_alg
 -- name    : GlobalTheory.WachTensor.map_smul_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:12.771721+00:00
 -- url     : https://prove2.me/theorems/4e95d840-1542-5aaa-96bb-362acd79a32b

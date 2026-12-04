@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f3.Thm_GlobalTheory_ShortCompare_eq_of_local
 -- name    : GlobalTheory.ShortCompare.eq_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:41.969292+00:00
 -- url     : https://prove2.me/theorems/ddf30fbe-6062-547c-9ba3-23bbdec8b6e3

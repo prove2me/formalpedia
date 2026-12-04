@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a6.Thm_GlobalTheory_LevelCompare_levN_eq_twist
 -- name    : GlobalTheory.LevelCompare.levN_eq_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:58.391328+00:00
 -- url     : https://prove2.me/theorems/a7a645cc-b9b3-512b-8913-01cddd8e625c

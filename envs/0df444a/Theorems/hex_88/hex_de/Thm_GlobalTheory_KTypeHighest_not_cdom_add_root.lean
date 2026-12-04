@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_de.Thm_GlobalTheory_KTypeHighest_not_cdom_add_root
 -- name    : GlobalTheory.KTypeHighest.not_cdom_add_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:44.287005+00:00
 -- url     : https://prove2.me/theorems/88def6b2-db9d-5ca0-a3f0-b097de97ec03

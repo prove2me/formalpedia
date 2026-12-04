@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_47.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestC_der_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestC.der_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:10:53.522628+00:00
 -- url     : https://prove2.me/theorems/dc4732d2-5f85-5e4e-9d9a-dceafb8412e7

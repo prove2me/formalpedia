@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8b.Thm_Formalism_MainNotions_Ext_CutA_cube3OfDet_holds
 -- name    : Formalism.MainNotions.Ext.CutA.cube3OfDet_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:39.420668+00:00
 -- url     : https://prove2.me/theorems/358bb09d-0173-5a8f-85fa-6235136bdfe2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_57.Thm_AgnosticImitate_Reduction_lemma_3_5
 -- name    : AgnosticImitate.Reduction.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:23:57.634842+00:00
 -- url     : https://prove2.me/theorems/db57c3cf-50cb-442e-b67f-05b39b4bd025

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b4.Thm_GlobalTheory_T_relAmple_of_generic_isogenous_dedekind
 -- name    : GlobalTheory.T.relAmple_of_generic_isogenous_dedekind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:39:12.451547+00:00
 -- url     : https://prove2.me/theorems/8fb4f5ee-0221-55b5-9f0e-3d87e5dde075

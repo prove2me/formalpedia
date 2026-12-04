@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ea.Thm_GlobalTheory_TorsionDense_finite_of_isClosed_abelian
 -- name    : GlobalTheory.TorsionDense.finite_of_isClosed_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:28.112364+00:00
 -- url     : https://prove2.me/theorems/95ea5a30-dcbf-5c4e-b050-a7b812c758b3

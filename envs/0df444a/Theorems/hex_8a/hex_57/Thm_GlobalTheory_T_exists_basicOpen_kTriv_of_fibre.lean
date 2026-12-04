@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_57.Thm_GlobalTheory_T_exists_basicOpen_kTriv_of_fibre
 -- name    : GlobalTheory.T.exists_basicOpen_kTriv_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:22.139869+00:00
 -- url     : https://prove2.me/theorems/8a57e1b4-63b3-58c8-ba06-201a2e8fe841

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_23.Thm_Formalism_MainNotions_BridgeRowsGenus_row_lattice_cyclic_type
 -- name    : Formalism.MainNotions.BridgeRowsGenus.row_lattice_cyclic_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:42.626042+00:00
 -- url     : https://prove2.me/theorems/5c23d422-4ec7-5154-81c9-7d371d4384f6

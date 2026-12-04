@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8b.Thm_GlobalTheory_PfBCI_unram_component
 -- name    : GlobalTheory.PfBCI.unram_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:33:31.968093+00:00
 -- url     : https://prove2.me/theorems/a48b2921-c223-5515-8409-dcfddb4f78ad

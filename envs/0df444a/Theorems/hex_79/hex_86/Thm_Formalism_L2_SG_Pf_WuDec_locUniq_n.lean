@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_86.Thm_Formalism_L2_SG_Pf_WuDec_locUniq_n
 -- name    : Formalism.L2.SG.Pf.WuDec.locUniq_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:04:39.620275+00:00
 -- url     : https://prove2.me/theorems/7986c690-fe5c-5734-9b1a-8379124bccfe

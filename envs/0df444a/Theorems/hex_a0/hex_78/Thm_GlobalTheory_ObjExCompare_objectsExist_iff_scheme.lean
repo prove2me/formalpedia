@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_78.Thm_GlobalTheory_ObjExCompare_objectsExist_iff_scheme
 -- name    : GlobalTheory.ObjExCompare.objectsExist_iff_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:54.825635+00:00
 -- url     : https://prove2.me/theorems/a0785cc4-13e2-5d99-9022-8254b5fa87ae

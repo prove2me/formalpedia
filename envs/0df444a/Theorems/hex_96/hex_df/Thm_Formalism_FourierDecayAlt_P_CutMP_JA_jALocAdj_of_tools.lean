@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_df.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_jALocAdj_of_tools
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.jALocAdj_of_tools
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:01:51.561064+00:00
 -- url     : https://prove2.me/theorems/96df6c5b-591e-478d-95ac-326f86e5d513

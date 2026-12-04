@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_15.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_aeval_int
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.aeval_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:11.969236+00:00
 -- url     : https://prove2.me/theorems/ac15206e-3d6d-5da1-a828-6b2ffa7a24bd

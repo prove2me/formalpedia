@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_81.Thm_GlobalTheory_CompFun_eq_of_fst_eq
 -- name    : GlobalTheory.CompFun.eq_of_fst_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:36.500209+00:00
 -- url     : https://prove2.me/theorems/3381fd6b-135b-53c0-94cd-544464cc663b

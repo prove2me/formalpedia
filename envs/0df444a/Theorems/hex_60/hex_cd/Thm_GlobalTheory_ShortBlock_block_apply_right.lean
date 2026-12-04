@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cd.Thm_GlobalTheory_ShortBlock_block_apply_right
 -- name    : GlobalTheory.ShortBlock.block_apply_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:36.82316+00:00
 -- url     : https://prove2.me/theorems/60cd8670-8c2f-500c-a714-d72c0b4cb6c2

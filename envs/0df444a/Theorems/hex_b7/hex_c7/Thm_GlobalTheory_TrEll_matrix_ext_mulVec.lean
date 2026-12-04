@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c7.Thm_GlobalTheory_TrEll_matrix_ext_mulVec
 -- name    : GlobalTheory.TrEll.matrix_ext_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:27.419008+00:00
 -- url     : https://prove2.me/theorems/b7c7a735-bedb-5334-9b5b-14aa416f26ea

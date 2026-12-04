@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_42.Thm_GlobalTheory_LowTypeDetermined_continuous_word_orbit
 -- name    : GlobalTheory.LowTypeDetermined.continuous_word_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:04:39.390341+00:00
 -- url     : https://prove2.me/theorems/8c4234bb-58f1-5c3b-b5b8-a4c58d69bcfc

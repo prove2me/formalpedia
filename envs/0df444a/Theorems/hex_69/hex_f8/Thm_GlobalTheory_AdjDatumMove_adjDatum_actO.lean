@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f8.Thm_GlobalTheory_AdjDatumMove_adjDatum_actO
 -- name    : GlobalTheory.AdjDatumMove.adjDatum_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:04.288915+00:00
 -- url     : https://prove2.me/theorems/69f8d639-b0cc-585f-8b79-4d2c899de9ca

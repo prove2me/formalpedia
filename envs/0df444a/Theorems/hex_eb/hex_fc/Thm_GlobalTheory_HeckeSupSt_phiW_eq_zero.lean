@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fc.Thm_GlobalTheory_HeckeSupSt_phiW_eq_zero
 -- name    : GlobalTheory.HeckeSupSt.phiW_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:20:47.54129+00:00
 -- url     : https://prove2.me/theorems/ebfce58a-dcaf-50f3-9b95-6255091cf733

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a2.Thm_GlobalTheory_ClassSumTranslate_levEnv_normal
 -- name    : GlobalTheory.ClassSumTranslate.levEnv_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:20:23.618815+00:00
 -- url     : https://prove2.me/theorems/73a2c4a7-a129-537b-9755-b4b5650428c4

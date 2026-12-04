@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_61.Thm_GlobalTheory_ZH_GradedCharts_split_pull
 -- name    : GlobalTheory.ZH.GradedCharts.split_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:23:56.947847+00:00
 -- url     : https://prove2.me/theorems/cc611226-e58d-5208-b56e-5f893374e500

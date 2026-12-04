@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f4.Thm_Formalism_FourierDecayAlt_P_integral_three_at_place
 -- name    : Formalism.FourierDecayAlt.P.integral_three_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:44:11.991992+00:00
 -- url     : https://prove2.me/theorems/88f48656-c99f-5e67-8f02-d4af9c612a9a

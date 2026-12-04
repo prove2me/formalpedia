@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_55.Thm_GlobalTheory_DSUFromSU_Small_rank_one
 -- name    : GlobalTheory.DSUFromSU.Small.rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:38.279096+00:00
 -- url     : https://prove2.me/theorems/a755a0fa-3ba1-5f32-88e3-df3969b797cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_07.Thm_GlobalTheory_SphTheta_str_odd
 -- name    : GlobalTheory.SphTheta.str_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:08:12.713661+00:00
 -- url     : https://prove2.me/theorems/ee079e27-f54a-552b-9ecc-509aa09a660e

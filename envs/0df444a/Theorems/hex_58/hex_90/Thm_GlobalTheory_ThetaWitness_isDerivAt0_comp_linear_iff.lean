@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_90.Thm_GlobalTheory_ThetaWitness_isDerivAt0_comp_linear_iff
 -- name    : GlobalTheory.ThetaWitness.isDerivAt0_comp_linear_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:35:06.421923+00:00
 -- url     : https://prove2.me/theorems/5890af4f-e699-5ae2-b8b9-0b8ffc26d4f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ac.Thm_GlobalTheory_UU_FormalTorusPts_isAdicFamily_aux
 -- name    : GlobalTheory.UU.FormalTorusPts.isAdicFamily_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:02.195404+00:00
 -- url     : https://prove2.me/theorems/71acb2c6-3c3c-5fe6-a383-78aa2ee4e0dd

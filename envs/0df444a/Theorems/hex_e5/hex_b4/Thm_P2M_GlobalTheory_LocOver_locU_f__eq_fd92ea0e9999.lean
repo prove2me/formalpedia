@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b4.Thm_P2M_GlobalTheory_LocOver_locU_f__eq_fd92ea0e9999
 -- name    : P2M_GlobalTheory_LocOver_locU_f__eq_fd92ea0e9999
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:04.009671+00:00
 -- url     : https://prove2.me/theorems/e5b43875-f150-51e0-8365-b9d582c660ab

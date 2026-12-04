@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f1.Thm_GlobalTheory_KCriterion_kTriv_of_points_of_tangents
 -- name    : GlobalTheory.KCriterion.kTriv_of_points_of_tangents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:45:38.590234+00:00
 -- url     : https://prove2.me/theorems/96f1ca04-49d2-5583-8fa8-f994ce15a8f5

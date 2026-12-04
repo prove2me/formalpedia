@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_90.Thm_GlobalTheory_SerSys_TameGen_pinned_of_green
 -- name    : GlobalTheory.SerSys.TameGen.pinned_of_green
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:43.642678+00:00
 -- url     : https://prove2.me/theorems/91902e13-89f6-52fa-b6c3-576825184318

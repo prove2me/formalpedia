@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.exercise7_7RogozinTwoSidedExitAllPartsV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-03T19:19:17.334131+00:00
 -- url     : https://prove2.me/submissions/24a32475-47ba-4b05-a643-8438e1e47f15
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e1.hex_30.Def_Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals

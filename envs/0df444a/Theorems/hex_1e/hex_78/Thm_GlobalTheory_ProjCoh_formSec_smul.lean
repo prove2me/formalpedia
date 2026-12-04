@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_78.Thm_GlobalTheory_ProjCoh_formSec_smul
 -- name    : GlobalTheory.ProjCoh.formSec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:24.835888+00:00
 -- url     : https://prove2.me/theorems/1e7884da-f15c-5cca-945c-1cac37aed722

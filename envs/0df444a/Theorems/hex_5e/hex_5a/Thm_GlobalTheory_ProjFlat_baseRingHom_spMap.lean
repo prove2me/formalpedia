@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5a.Thm_GlobalTheory_ProjFlat_baseRingHom_spMap
 -- name    : GlobalTheory.ProjFlat.baseRingHom_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:34.265342+00:00
 -- url     : https://prove2.me/theorems/5e5a2d4b-7678-5925-b5df-e15fa5107b08

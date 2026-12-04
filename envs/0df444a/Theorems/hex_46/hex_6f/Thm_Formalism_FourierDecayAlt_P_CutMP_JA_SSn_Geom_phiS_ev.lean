@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_phiS_ev
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.phiS_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:38.335126+00:00
 -- url     : https://prove2.me/theorems/466fe42d-dd9f-5581-8a8b-6ebf6e768ca0

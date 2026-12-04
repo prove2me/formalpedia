@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ec.Thm_P2M_Formalism_L2_SG_Pf_Carrier_JointQuot_hJ_cj__729733d5f11d
 -- name    : P2M_Formalism_L2_SG_Pf_Carrier_JointQuot_hJ_cj__729733d5f11d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:36:27.77415+00:00
 -- url     : https://prove2.me/theorems/c6ec558f-9796-5933-ac67-0f4ca22dc948

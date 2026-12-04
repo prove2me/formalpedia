@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d7.Thm_GlobalTheory_NonDomVanish_famU_self
 -- name    : GlobalTheory.NonDomVanish.famU_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:42.388889+00:00
 -- url     : https://prove2.me/theorems/47d7af42-a75d-5450-aced-26fb3740b5c9

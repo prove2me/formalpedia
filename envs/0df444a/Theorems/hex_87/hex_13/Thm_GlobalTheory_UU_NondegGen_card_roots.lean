@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_13.Thm_GlobalTheory_UU_NondegGen_card_roots
 -- name    : GlobalTheory.UU.NondegGen.card_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:13.120407+00:00
 -- url     : https://prove2.me/theorems/87139c1c-b135-5e4c-bd85-aa53f14ca209

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1f.Thm_Formalism_L2_Ker_KS_latPow_eq
 -- name    : Formalism.L2.Ker.KS.latPow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:25:59.948176+00:00
 -- url     : https://prove2.me/theorems/af1fd557-5741-5524-aeff-2104334ed79e

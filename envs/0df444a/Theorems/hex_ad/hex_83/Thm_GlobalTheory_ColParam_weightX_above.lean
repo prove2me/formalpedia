@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_83.Thm_GlobalTheory_ColParam_weightX_above
 -- name    : GlobalTheory.ColParam.weightX_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:27.249255+00:00
 -- url     : https://prove2.me/theorems/ad836aeb-edd9-5116-a5e4-c9585be1df1d

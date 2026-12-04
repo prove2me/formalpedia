@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e7.Thm_GlobalTheory_ZH_FibTorus_torusMap_comp_symm
 -- name    : GlobalTheory.ZH.FibTorus.torusMap_comp_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:17.553313+00:00
 -- url     : https://prove2.me/theorems/fce708c9-e671-5e56-b089-d81af74b83ee

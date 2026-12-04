@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2b.Thm_GlobalTheory_ObjExCompare_objOn_narrow_of_objectsExist
 -- name    : GlobalTheory.ObjExCompare.objOn_narrow_of_objectsExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:21.190582+00:00
 -- url     : https://prove2.me/theorems/aa2b5c08-34b6-5f35-af94-29b89f590d89

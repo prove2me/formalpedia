@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ee.Thm_GroundTheory_Automorphic_Spherical_evalAt_satakeTransform_integralHecke
 -- name    : GroundTheory.Automorphic.Spherical.evalAt_satakeTransform_integralHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:21:02.02689+00:00
 -- url     : https://prove2.me/theorems/a7eed43a-f076-5664-960d-1ed925e6a832

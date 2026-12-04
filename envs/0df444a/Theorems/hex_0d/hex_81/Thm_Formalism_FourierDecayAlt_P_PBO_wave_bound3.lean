@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_81.Thm_Formalism_FourierDecayAlt_P_PBO_wave_bound3
 -- name    : Formalism.FourierDecayAlt.P.PBO.wave_bound3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:28.741241+00:00
 -- url     : https://prove2.me/theorems/0d8110be-2834-5089-bd3d-d9ed5b7afbde

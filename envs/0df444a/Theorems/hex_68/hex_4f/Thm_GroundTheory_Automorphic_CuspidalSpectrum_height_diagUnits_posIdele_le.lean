@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4f.Thm_GroundTheory_Automorphic_CuspidalSpectrum_height_diagUnits_posIdele_le
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.height_diagUnits_posIdele_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:55:09.840871+00:00
 -- url     : https://prove2.me/theorems/684fadcb-c07b-57b1-a553-d7b0bcc1d60e

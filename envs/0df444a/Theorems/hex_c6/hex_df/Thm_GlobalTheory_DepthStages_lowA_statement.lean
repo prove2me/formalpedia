@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_df.Thm_GlobalTheory_DepthStages_lowA_statement
 -- name    : GlobalTheory.DepthStages.lowA_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:58:19.653222+00:00
 -- url     : https://prove2.me/theorems/c6dfc700-10d0-5615-b0db-6d312aaa5eb0

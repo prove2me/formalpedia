@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_datumCoef_ckOn
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.datumCoef_ckOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:26.445309+00:00
 -- url     : https://prove2.me/theorems/d35e7d92-0552-5c58-877b-a4439c1a16ba

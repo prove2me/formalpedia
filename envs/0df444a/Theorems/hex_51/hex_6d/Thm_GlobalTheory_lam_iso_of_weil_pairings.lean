@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6d.Thm_GlobalTheory_lam_iso_of_weil_pairings
 -- name    : GlobalTheory.lam_iso_of_weil_pairings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:56:01.986144+00:00
 -- url     : https://prove2.me/theorems/516d2dfb-ca4f-5486-9497-06049a98da57

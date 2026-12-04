@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_27.Thm_GlobalTheory_Dieu_exists_V_of_base
 -- name    : GlobalTheory.Dieu.exists_V_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:47.873514+00:00
 -- url     : https://prove2.me/theorems/cd27b7ab-b645-50e7-9cb3-efcb0b888cc1

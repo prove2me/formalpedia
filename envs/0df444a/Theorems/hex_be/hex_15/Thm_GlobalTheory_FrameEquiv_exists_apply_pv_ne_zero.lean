@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_15.Thm_GlobalTheory_FrameEquiv_exists_apply_pv_ne_zero
 -- name    : GlobalTheory.FrameEquiv.exists_apply_pv_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:06.527715+00:00
 -- url     : https://prove2.me/theorems/be15e782-ea3b-5d51-ac07-bc1e4bf8cc5e

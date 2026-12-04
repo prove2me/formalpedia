@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a2.Thm_GlobalTheory_HWL_MatDecompl_near_opT
 -- name    : GlobalTheory.HWL.MatDecompl.near_opT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:02.069566+00:00
 -- url     : https://prove2.me/theorems/95a2276d-ad02-53ea-a6bf-7a332180f003

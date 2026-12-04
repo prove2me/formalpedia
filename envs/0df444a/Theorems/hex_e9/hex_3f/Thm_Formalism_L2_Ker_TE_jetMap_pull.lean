@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3f.Thm_Formalism_L2_Ker_TE_jetMap_pull
 -- name    : Formalism.L2.Ker.TE.jetMap_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:54.774673+00:00
 -- url     : https://prove2.me/theorems/e93f7978-5119-5ac0-841f-530d024139f2

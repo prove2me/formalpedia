@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_df.Thm_GlobalTheory_T_norm_one_det_eq_one
 -- name    : GlobalTheory.T.norm_one_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:23.558429+00:00
 -- url     : https://prove2.me/theorems/2ddf118e-38b3-59b0-af4f-1a5ff51cb10c

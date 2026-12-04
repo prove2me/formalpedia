@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_24.Thm_GlobalTheory_ParamExists_param_exists
 -- name    : GlobalTheory.ParamExists.param_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:42.196168+00:00
 -- url     : https://prove2.me/theorems/0b242267-c69d-5643-a600-89a388cc13e9

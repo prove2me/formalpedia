@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e6.Thm_GlobalTheory_WeylCell_U21HeisenbergElement_monomial_mul_apply
 -- name    : GlobalTheory.WeylCell.U21HeisenbergElement.monomial_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:46.287313+00:00
 -- url     : https://prove2.me/theorems/f3e69c64-6451-5211-b81d-9ed4244abe66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_01.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_colSlopeEq_of
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.colSlopeEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:12:14.258885+00:00
 -- url     : https://prove2.me/theorems/7c0125d3-1c4b-573c-8169-ff0f3c08955a

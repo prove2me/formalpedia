@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d0.Thm_GlobalTheory_WeylCell_U21TorusFactor_ordL_inv
 -- name    : GlobalTheory.WeylCell.U21TorusFactor.ordL_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:31:01.740407+00:00
 -- url     : https://prove2.me/theorems/ccd0a79b-ddf9-5e51-8b29-be4c0ddd96a9

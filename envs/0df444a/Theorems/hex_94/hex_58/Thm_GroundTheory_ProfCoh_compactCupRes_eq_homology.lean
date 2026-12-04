@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_58.Thm_GroundTheory_ProfCoh_compactCupRes_eq_homology
 -- name    : GroundTheory.ProfCoh.compactCupRes_eq_homology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:15.451885+00:00
 -- url     : https://prove2.me/theorems/9458036a-93ca-55a9-a96d-e04ddbe54dd2

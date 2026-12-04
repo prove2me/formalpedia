@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a9.Thm_Formalism_MainNotions_Gaps_CC_WA_wac_cayley
 -- name    : Formalism.MainNotions.Gaps.CC.WA.wac_cayley
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:22.866174+00:00
 -- url     : https://prove2.me/theorems/07a93aff-73b2-5cdb-83cd-6ebac6c46954

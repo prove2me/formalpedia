@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_dc.Thm_GlobalTheory_ThetaAtReframe_reF_halfInd
 -- name    : GlobalTheory.ThetaAtReframe.reF_halfInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:51.753154+00:00
 -- url     : https://prove2.me/theorems/b2dca6b1-da41-585c-801f-2809bfeefdb3

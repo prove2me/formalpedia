@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_17.Thm_Formalism_L2_SG_Pf_NcVal_VolUF_tf_diff
 -- name    : Formalism.L2.SG.Pf.NcVal.VolUF.tf_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:52.166206+00:00
 -- url     : https://prove2.me/theorems/7417be05-1076-5e2a-9218-6724c7b770e7

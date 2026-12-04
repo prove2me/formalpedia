@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_eb.Thm_GlobalTheory_CritLevel_cfg_lam
 -- name    : GlobalTheory.CritLevel.cfg_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:56:27.953999+00:00
 -- url     : https://prove2.me/theorems/6cebb0c7-ea7d-5652-b6c9-a64e82439229

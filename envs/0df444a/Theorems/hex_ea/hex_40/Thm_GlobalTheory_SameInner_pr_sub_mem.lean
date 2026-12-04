@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_40.Thm_GlobalTheory_SameInner_pr_sub_mem
 -- name    : GlobalTheory.SameInner.pr_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:23:47.341565+00:00
 -- url     : https://prove2.me/theorems/ea40e457-df87-59b6-80bd-c29f2656a98c

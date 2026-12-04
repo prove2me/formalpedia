@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_01.Thm_GlobalTheory_T_constant_term_center_action_smooth_form
 -- name    : GlobalTheory.T.constant_term_center_action_smooth_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:36:07.407156+00:00
 -- url     : https://prove2.me/theorems/4101371d-db14-505a-9cb4-c4b6064bf6b3

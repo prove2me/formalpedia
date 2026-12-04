@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_05.Thm_GlobalTheory_exists_uniformised_model
 -- name    : GlobalTheory.exists_uniformised_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:55.472265+00:00
 -- url     : https://prove2.me/theorems/ca057421-403c-5e8d-9f48-cee2e83c5ede

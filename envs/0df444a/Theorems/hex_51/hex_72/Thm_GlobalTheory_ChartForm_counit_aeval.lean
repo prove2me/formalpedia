@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_72.Thm_GlobalTheory_ChartForm_counit_aeval
 -- name    : GlobalTheory.ChartForm.counit_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:49.07756+00:00
 -- url     : https://prove2.me/theorems/5172e26f-8ff8-5126-80ac-f22d2342b950

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_22.Thm_GlobalTheory_T_exists_rigidified_polarised_fibre_at_field_point
 -- name    : GlobalTheory.T.exists_rigidified_polarised_fibre_at_field_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:51.394151+00:00
 -- url     : https://prove2.me/theorems/ad2219a9-18ac-5808-b6d7-0129027306da

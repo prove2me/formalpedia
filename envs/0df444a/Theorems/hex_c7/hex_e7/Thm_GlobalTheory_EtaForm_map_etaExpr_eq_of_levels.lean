@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e7.Thm_GlobalTheory_EtaForm_map_etaExpr_eq_of_levels
 -- name    : GlobalTheory.EtaForm.map_etaExpr_eq_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:06:28.92218+00:00
 -- url     : https://prove2.me/theorems/c7e79ddf-1161-5568-afbf-576c5f2de4a0

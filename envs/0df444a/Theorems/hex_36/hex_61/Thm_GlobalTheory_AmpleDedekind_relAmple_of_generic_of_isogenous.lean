@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_61.Thm_GlobalTheory_AmpleDedekind_relAmple_of_generic_of_isogenous
 -- name    : GlobalTheory.AmpleDedekind.relAmple_of_generic_of_isogenous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:51.832607+00:00
 -- url     : https://prove2.me/theorems/3661b54e-397e-58d9-b3aa-9db9ea8761b3

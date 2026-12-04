@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c6.Thm_GlobalTheory_Diag_PG_Wit_rcd_datum
 -- name    : GlobalTheory.Diag.PG.Wit.rcd_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:43:50.273601+00:00
 -- url     : https://prove2.me/theorems/1cc60b27-dd53-51af-bf75-fb95b0713918

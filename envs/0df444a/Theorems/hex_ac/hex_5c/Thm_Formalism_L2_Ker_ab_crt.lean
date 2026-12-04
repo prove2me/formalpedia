@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5c.Thm_Formalism_L2_Ker_ab_crt
 -- name    : Formalism.L2.Ker.ab_crt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:28:42.098781+00:00
 -- url     : https://prove2.me/theorems/ac5c45f7-853c-5386-a9f7-52a513b4ae99

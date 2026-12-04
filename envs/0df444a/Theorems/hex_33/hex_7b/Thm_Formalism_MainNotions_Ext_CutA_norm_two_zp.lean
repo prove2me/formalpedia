@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7b.Thm_Formalism_MainNotions_Ext_CutA_norm_two_zp
 -- name    : Formalism.MainNotions.Ext.CutA.norm_two_zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:26.04883+00:00
 -- url     : https://prove2.me/theorems/337ba140-2c1b-505d-9092-9c2683826f9f

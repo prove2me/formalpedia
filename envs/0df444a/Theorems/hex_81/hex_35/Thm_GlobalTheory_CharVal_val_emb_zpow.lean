@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_35.Thm_GlobalTheory_CharVal_val_emb_zpow
 -- name    : GlobalTheory.CharVal.val_emb_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:56.858707+00:00
 -- url     : https://prove2.me/theorems/81356879-7909-54bb-850e-a067d43ca116

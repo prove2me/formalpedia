@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8d.Thm_GlobalTheory_Mem_Col2_IdxFin_exists_finite_index_of_adm_cosets
 -- name    : GlobalTheory.Mem.Col2.IdxFin.exists_finite_index_of_adm_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:22.797905+00:00
 -- url     : https://prove2.me/theorems/9b8d3fdd-a09f-5dc5-a5be-7e963dde775b

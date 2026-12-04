@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f3.Thm_GlobalTheory_T_hodgeCpt_frame_leading_term
 -- name    : GlobalTheory.T.hodgeCpt_frame_leading_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:55:13.231201+00:00
 -- url     : https://prove2.me/theorems/e6f39ec5-d7e6-45f6-b7b6-1a9463a86e83

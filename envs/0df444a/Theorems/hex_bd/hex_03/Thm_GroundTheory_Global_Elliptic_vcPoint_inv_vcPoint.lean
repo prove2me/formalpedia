@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_03.Thm_GroundTheory_Global_Elliptic_vcPoint_inv_vcPoint
 -- name    : GroundTheory.Global.Elliptic.vcPoint_inv_vcPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:48:17.447685+00:00
 -- url     : https://prove2.me/theorems/bd03d892-6213-5b0a-94d4-73a5add3d38a

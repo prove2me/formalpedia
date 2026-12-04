@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a2.Thm_GlobalTheory_ThetaClosed_exists_ideal_hasTh_iff
 -- name    : GlobalTheory.ThetaClosed.exists_ideal_hasTh_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:39:16.578807+00:00
 -- url     : https://prove2.me/theorems/12a2eb07-1064-5554-99f3-ad360d065572

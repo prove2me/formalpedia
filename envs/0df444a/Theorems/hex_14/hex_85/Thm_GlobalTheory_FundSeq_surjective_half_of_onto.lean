@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_85.Thm_GlobalTheory_FundSeq_surjective_half_of_onto
 -- name    : GlobalTheory.FundSeq.surjective_half_of_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:02:28.50342+00:00
 -- url     : https://prove2.me/theorems/1485dd4a-a723-59cb-87f6-fa15765e0d1e

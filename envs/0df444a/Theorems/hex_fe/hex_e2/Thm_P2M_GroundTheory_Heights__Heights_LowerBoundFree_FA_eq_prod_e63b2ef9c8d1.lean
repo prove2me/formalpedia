@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e2.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_FA_eq_prod_e63b2ef9c8d1
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_FA_eq_prod_e63b2ef9c8d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T13:49:55.334106+00:00
 -- url     : https://prove2.me/theorems/fee2b3ee-8a1b-58b4-a9fe-40e8ac1dc6c9

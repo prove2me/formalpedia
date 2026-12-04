@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_32.Thm_GlobalTheory_GKCoh_Tests_tempered_rank_one
 -- name    : GlobalTheory.GKCoh.Tests.tempered_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:47.860158+00:00
 -- url     : https://prove2.me/theorems/4a32bb3f-e3e5-5fe7-a668-ff2e406338db

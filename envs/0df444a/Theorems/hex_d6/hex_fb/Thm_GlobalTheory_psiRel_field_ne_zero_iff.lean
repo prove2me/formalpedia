@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fb.Thm_GlobalTheory_psiRel_field_ne_zero_iff
 -- name    : GlobalTheory.psiRel_field_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:12.862528+00:00
 -- url     : https://prove2.me/theorems/d6fbf5a8-7842-52dc-88da-5b210424a2db

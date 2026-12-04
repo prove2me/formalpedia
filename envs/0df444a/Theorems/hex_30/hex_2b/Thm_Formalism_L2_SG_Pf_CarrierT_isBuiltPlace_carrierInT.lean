@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2b.Thm_Formalism_L2_SG_Pf_CarrierT_isBuiltPlace_carrierInT
 -- name    : Formalism.L2.SG.Pf.CarrierT.isBuiltPlace_carrierInT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:13.490362+00:00
 -- url     : https://prove2.me/theorems/302bf800-242d-58a8-87f8-c825fd619a97

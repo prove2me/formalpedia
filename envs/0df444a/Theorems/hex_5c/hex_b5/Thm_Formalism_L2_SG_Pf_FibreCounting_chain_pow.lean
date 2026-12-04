@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b5.Thm_Formalism_L2_SG_Pf_FibreCounting_chain_pow
 -- name    : Formalism.L2.SG.Pf.FibreCounting.chain_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:54.291422+00:00
 -- url     : https://prove2.me/theorems/5cb56c29-c81d-5057-8450-6a40d9e6176a

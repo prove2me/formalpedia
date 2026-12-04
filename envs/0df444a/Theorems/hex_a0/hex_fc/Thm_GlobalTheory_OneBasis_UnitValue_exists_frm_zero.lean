@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_fc.Thm_GlobalTheory_OneBasis_UnitValue_exists_frm_zero
 -- name    : GlobalTheory.OneBasis.UnitValue.exists_frm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:31.204287+00:00
 -- url     : https://prove2.me/theorems/a0fc5cfc-e633-5cdd-bb23-fc193c9ad1e6

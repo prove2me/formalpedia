@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a5.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_localLattice_selfDual
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.localLattice_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:38:43.205863+00:00
 -- url     : https://prove2.me/theorems/cba56629-f0d0-59b8-982d-2bd3cf5c2682

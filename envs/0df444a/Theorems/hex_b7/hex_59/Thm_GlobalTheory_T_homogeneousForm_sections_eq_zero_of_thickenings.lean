@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_59.Thm_GlobalTheory_T_homogeneousForm_sections_eq_zero_of_thickenings
 -- name    : GlobalTheory.T.homogeneousForm_sections_eq_zero_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:16.787714+00:00
 -- url     : https://prove2.me/theorems/b7598e3b-f265-594f-ad32-4531acf447db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1a.Thm_Formalism_FourierDecayAlt_P5_thmPActualOfCore
 -- name    : Formalism.FourierDecayAlt.P5.thmPActualOfCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:28:11.880159+00:00
 -- url     : https://prove2.me/theorems/cf1af416-f101-58b4-89fa-c4ffa55d372b

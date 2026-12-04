@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ed.Thm_PositivityTheory_ThKCT_Fr_eps_sq
 -- name    : PositivityTheory.ThKCT.Fr.eps_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:42:08.11766+00:00
 -- url     : https://prove2.me/theorems/baedc625-b093-545f-9f5c-026d0d6e28ac

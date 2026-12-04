@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5e.Thm_GlobalTheory_OneBasis_UnifLoc_rel_cmb
 -- name    : GlobalTheory.OneBasis.UnifLoc.rel_cmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:03.499747+00:00
 -- url     : https://prove2.me/theorems/da5e849d-02ff-5947-977b-988c9e676ee9

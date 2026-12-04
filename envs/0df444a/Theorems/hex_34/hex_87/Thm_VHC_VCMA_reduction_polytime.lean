@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_87.Thm_VHC_VCMA_reduction_polytime
 -- name    : VHC.VCMA.reduction_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T20:27:40.039455+00:00
 -- url     : https://prove2.me/theorems/3487fb60-fb3f-55ec-a6cc-de33e084cec2

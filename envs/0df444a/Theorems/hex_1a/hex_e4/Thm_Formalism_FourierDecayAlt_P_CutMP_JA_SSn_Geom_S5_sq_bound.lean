@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_S5_sq_bound
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.S5.sq_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:40.259162+00:00
 -- url     : https://prove2.me/theorems/1ae4dad9-d278-5681-8cd3-e1ee369403f8

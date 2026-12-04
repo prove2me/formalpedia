@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_43.Thm_P2M_UpperTheory_GalS_weakA__f17fd2294cde
 -- name    : P2M_UpperTheory_GalS_weakA__f17fd2294cde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:08.80815+00:00
 -- url     : https://prove2.me/theorems/1043f743-3586-5784-a5d9-424f8a478e9c

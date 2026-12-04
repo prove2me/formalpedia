@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a2.Thm_GlobalTheory_Orb_IsUnitEquiv_hasTrace
 -- name    : GlobalTheory.Orb.IsUnitEquiv.hasTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:24.535983+00:00
 -- url     : https://prove2.me/theorems/61a2a23c-af93-5e39-a48a-761ecadb66b1

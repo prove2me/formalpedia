@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_40.Thm_PositivityTheory_Xgf_pure_family_decomposition
 -- name    : PositivityTheory.Xgf.pure_family_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:01:48.843174+00:00
 -- url     : https://prove2.me/theorems/fa407064-0128-52a6-933d-36a98e702035

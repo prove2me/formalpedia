@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_00.Thm_GlobalTheory_gtCoord_additive
 -- name    : GlobalTheory.gtCoord_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:37.874575+00:00
 -- url     : https://prove2.me/theorems/b1005831-b6ca-5f95-9ee5-b7d05c85b54b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ff.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_eigen_linkage_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.eigen_linkage_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:00:44.46084+00:00
 -- url     : https://prove2.me/theorems/2fff58c0-7e9b-5486-9953-b22682d06205

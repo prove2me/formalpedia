@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4c.Thm_GlobalTheory_HWL_Cmp_PerMap_act_inj
 -- name    : GlobalTheory.HWL.Cmp.PerMap.act_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:36:37.250076+00:00
 -- url     : https://prove2.me/theorems/604c964e-933c-5636-be19-9865cfdf19e6

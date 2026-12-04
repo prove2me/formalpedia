@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_01.Thm_GlobalTheory_DatumFock_isFockVacAt_of_isThetaAt
 -- name    : GlobalTheory.DatumFock.isFockVacAt_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:52:04.789241+00:00
 -- url     : https://prove2.me/theorems/2b0174ea-a906-5f4d-8aca-2a32a278086f

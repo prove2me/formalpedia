@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6d.Thm_Formalism_IndefR_Fin_split_emb
 -- name    : Formalism.IndefR.Fin.split_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:03:38.642631+00:00
 -- url     : https://prove2.me/theorems/116d7070-f380-5397-ad61-512849674ae5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6c.Thm_GlobalTheory_of_local_near_veryDense
 -- name    : GlobalTheory.of_local_near_veryDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:18.834443+00:00
 -- url     : https://prove2.me/theorems/906c16a0-e6cb-5528-923b-5df425820090

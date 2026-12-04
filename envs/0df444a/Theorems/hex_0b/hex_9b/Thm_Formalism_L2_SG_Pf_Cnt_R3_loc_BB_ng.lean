@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9b.Thm_Formalism_L2_SG_Pf_Cnt_R3_loc_BB_ng
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.loc_BB_ng
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:24:48.905301+00:00
 -- url     : https://prove2.me/theorems/0b9bc5b2-5265-590d-90cf-0bf46f9733c6

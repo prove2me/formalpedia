@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c7.Thm_GlobalTheory_UnfoldSum_affPt_add
 -- name    : GlobalTheory.UnfoldSum.affPt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:17.743604+00:00
 -- url     : https://prove2.me/theorems/08c7921c-4a03-5082-806f-93f8dd6598b0

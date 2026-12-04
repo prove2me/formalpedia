@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_49.Thm_GlobalTheory_TwistRenumber_unram_det_KO
 -- name    : GlobalTheory.TwistRenumber.unram_det_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:26.368418+00:00
 -- url     : https://prove2.me/theorems/334906a2-6367-582d-ae87-e8a60ca89eee

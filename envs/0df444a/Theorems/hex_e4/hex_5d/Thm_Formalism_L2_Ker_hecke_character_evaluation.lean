@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5d.Thm_Formalism_L2_Ker_hecke_character_evaluation
 -- name    : Formalism.L2.Ker.hecke_character_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:28:56.375417+00:00
 -- url     : https://prove2.me/theorems/e45d1086-9909-5930-8bce-31049f6f7c99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_bd.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_agNN_inSS
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.agNN_inSS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:12.186964+00:00
 -- url     : https://prove2.me/theorems/0bbdfa52-37d9-55d3-a6c7-142aa09cfb4d

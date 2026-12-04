@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_41.Thm_GlobalTheory_ZH_TestVal_val_eq_of_pow_eq
 -- name    : GlobalTheory.ZH.TestVal.val_eq_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:08.422511+00:00
 -- url     : https://prove2.me/theorems/d0415601-b8fe-5805-b3c4-ed49945356cd

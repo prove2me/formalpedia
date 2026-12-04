@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cc.Thm_PositivityTheory_RL_Der_hl_deriv
 -- name    : PositivityTheory.RL.Der.hl_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:34.41415+00:00
 -- url     : https://prove2.me/theorems/aecce6bd-fb86-574e-9afc-46dc09e82ae7

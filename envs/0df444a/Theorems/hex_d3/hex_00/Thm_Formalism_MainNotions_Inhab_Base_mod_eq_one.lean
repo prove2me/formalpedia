@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_00.Thm_Formalism_MainNotions_Inhab_Base_mod_eq_one
 -- name    : Formalism.MainNotions.Inhab.Base.mod_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:12:46.000257+00:00
 -- url     : https://prove2.me/theorems/d300ca29-0040-5007-af32-536f86cb3932

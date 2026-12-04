@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_18.Thm_GlobalTheory_RowIndex_sig_sig
 -- name    : GlobalTheory.RowIndex.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:06:31.577195+00:00
 -- url     : https://prove2.me/theorems/bf18c464-ba77-5cc0-9b50-3974e151bbb1

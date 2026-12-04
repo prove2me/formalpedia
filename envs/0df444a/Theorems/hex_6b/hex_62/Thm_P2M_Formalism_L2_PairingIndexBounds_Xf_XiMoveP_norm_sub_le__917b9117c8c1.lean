@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_62.Thm_P2M_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_norm_sub_le__917b9117c8c1
 -- name    : P2M_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_norm_sub_le__917b9117c8c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:38.578657+00:00
 -- url     : https://prove2.me/theorems/6b62eb77-f4d9-52c0-a3ec-e5cb6f223372

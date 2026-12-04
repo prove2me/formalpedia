@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ac.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Sl_Transl_FG_pow_succ__8d227f6a88cf
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Sl_Transl_FG_pow_succ__8d227f6a88cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:42:53.542469+00:00
 -- url     : https://prove2.me/theorems/03acaf42-7e17-5058-9aa5-09bc3a161eb4

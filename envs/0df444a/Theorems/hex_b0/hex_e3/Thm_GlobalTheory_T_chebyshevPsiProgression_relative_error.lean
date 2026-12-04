@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e3.Thm_GlobalTheory_T_chebyshevPsiProgression_relative_error
 -- name    : GlobalTheory.T.chebyshevPsiProgression_relative_error
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:11:17.70162+00:00
 -- url     : https://prove2.me/theorems/b0e3d020-98ee-53e2-9d47-a94be79349a4

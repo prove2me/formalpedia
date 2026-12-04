@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5f.Thm_GlobalTheory_ThetaPull_isSpehOf_thetaSub
 -- name    : GlobalTheory.ThetaPull.isSpehOf_thetaSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:40:32.297147+00:00
 -- url     : https://prove2.me/theorems/8e5fa303-155c-5c95-83df-b1393c5ec369

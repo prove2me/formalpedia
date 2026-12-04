@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_28.Thm_Formalism_MainNotions_TestSideCounting_restTSX
 -- name    : Formalism.MainNotions.TestSideCounting.restTSX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:07.457601+00:00
 -- url     : https://prove2.me/theorems/96289964-9280-505e-a3f5-0c2bab71c6cc

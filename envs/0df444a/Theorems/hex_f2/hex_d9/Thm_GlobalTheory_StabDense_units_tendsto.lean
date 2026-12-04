@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d9.Thm_GlobalTheory_StabDense_units_tendsto
 -- name    : GlobalTheory.StabDense.units_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:18.809254+00:00
 -- url     : https://prove2.me/theorems/f2d9253b-f28e-5870-ac1c-8fc4900bde18

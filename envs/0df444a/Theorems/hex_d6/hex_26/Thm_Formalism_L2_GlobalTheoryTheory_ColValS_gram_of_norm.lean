@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_26.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_gram_of_norm
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.gram_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:46.939316+00:00
 -- url     : https://prove2.me/theorems/d6267a07-7e2a-5a1a-bb66-71a4523300c8

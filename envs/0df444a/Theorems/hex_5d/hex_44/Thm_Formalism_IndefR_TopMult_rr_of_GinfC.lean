@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_44.Thm_Formalism_IndefR_TopMult_rr_of_GinfC
 -- name    : Formalism.IndefR.TopMult.rr_of_GinfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:02.967284+00:00
 -- url     : https://prove2.me/theorems/5d44824a-9f3d-510e-86ec-481fd08df316

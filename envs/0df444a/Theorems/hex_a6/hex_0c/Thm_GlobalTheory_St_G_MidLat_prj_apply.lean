@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0c.Thm_GlobalTheory_St_G_MidLat_prj_apply
 -- name    : GlobalTheory.St.G.MidLat.prj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:19.759149+00:00
 -- url     : https://prove2.me/theorems/a60cdfdb-146a-528e-be88-6ab0cecbdbd1

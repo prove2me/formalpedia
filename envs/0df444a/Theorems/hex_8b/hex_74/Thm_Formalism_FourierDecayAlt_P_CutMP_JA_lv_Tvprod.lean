@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_74.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_lv_Tvprod
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.lv_Tvprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:43:13.335986+00:00
 -- url     : https://prove2.me/theorems/8b74d41d-e42f-5b1b-b957-7cd678db2809

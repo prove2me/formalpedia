@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f1.Thm_Formalism_L2_Ker_kerOf_move_one
 -- name    : Formalism.L2.Ker.kerOf_move_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:00:20.614664+00:00
 -- url     : https://prove2.me/theorems/d5f1a302-89b7-517c-bad5-18b285cbc11d

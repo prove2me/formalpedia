@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_76.Thm_GlobalTheory_UnitFrameReal_gram_eq
 -- name    : GlobalTheory.UnitFrameReal.gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:56.158821+00:00
 -- url     : https://prove2.me/theorems/89765283-cd16-5dfc-aa99-8978750d3f5b

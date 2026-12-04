@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d5.Thm_GlobalTheory_TransPullCompare_isEndPull_iff
 -- name    : GlobalTheory.TransPullCompare.isEndPull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:20:39.781946+00:00
 -- url     : https://prove2.me/theorems/26d5af6f-61cf-52a9-ab6c-1ed053123f76

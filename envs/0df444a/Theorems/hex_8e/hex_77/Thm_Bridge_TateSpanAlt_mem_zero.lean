@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_77.Thm_Bridge_TateSpanAlt_mem_zero
 -- name    : Bridge.TateSpanAlt.mem_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:27.734893+00:00
 -- url     : https://prove2.me/theorems/8e775d58-d512-5be0-af8a-ef6928738a85

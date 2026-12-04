@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_be.Thm_GroundTheory_ProfCoh_natCard_groupCohomology_two_galUnits_of_isCyclic
 -- name    : GroundTheory.ProfCoh.natCard_groupCohomology_two_galUnits_of_isCyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:41:36.262277+00:00
 -- url     : https://prove2.me/theorems/1cbee9f9-118a-5e9f-9cc8-3adbfbf26625

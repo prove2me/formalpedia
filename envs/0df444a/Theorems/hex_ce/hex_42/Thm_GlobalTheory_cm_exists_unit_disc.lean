@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_42.Thm_GlobalTheory_cm_exists_unit_disc
 -- name    : GlobalTheory.cm_exists_unit_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:36.488182+00:00
 -- url     : https://prove2.me/theorems/ce422479-82d7-52e2-a5c5-17410689ac32

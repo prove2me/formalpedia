@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ca.Thm_CompanionTheory_D_gk_RF_transport_to_standard_form
 -- name    : CompanionTheory.D.gk.RF.transport_to_standard_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:12:51.153424+00:00
 -- url     : https://prove2.me/theorems/e8cad1d1-ef91-5e8f-bbe3-f62e80803ee1

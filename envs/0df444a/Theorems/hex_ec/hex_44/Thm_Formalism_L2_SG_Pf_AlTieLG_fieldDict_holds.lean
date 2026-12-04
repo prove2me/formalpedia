@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_44.Thm_Formalism_L2_SG_Pf_AlTieLG_fieldDict_holds
 -- name    : Formalism.L2.SG.Pf.AlTieLG.fieldDict_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:00:43.668461+00:00
 -- url     : https://prove2.me/theorems/ec44b512-f06d-5728-a693-2f72b8e09601

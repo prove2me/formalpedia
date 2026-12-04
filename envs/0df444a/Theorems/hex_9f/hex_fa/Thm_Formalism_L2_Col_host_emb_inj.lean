@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fa.Thm_Formalism_L2_Col_host_emb_inj
 -- name    : Formalism.L2.Col.host_emb_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:55:19.689987+00:00
 -- url     : https://prove2.me/theorems/9ffa416c-87d0-5694-8daf-72dd7bd2e619

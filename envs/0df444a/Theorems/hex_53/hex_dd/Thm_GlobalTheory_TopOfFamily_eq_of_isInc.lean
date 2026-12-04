@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_dd.Thm_GlobalTheory_TopOfFamily_eq_of_isInc
 -- name    : GlobalTheory.TopOfFamily.eq_of_isInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:16.77371+00:00
 -- url     : https://prove2.me/theorems/53dd04ed-4a6c-53e4-b762-6aaae0ab5b9b

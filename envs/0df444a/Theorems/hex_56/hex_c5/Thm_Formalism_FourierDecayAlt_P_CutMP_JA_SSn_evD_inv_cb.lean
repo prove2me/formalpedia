@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c5.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_evD_inv_cb
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.evD_inv_cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:18.260878+00:00
 -- url     : https://prove2.me/theorems/56c59264-3593-50ee-ac21-93aaa1e5ba17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c8.Thm_GlobalTheory_DiscreteSpectrumCM_isUnitarisable_of_isSpeh_one
 -- name    : GlobalTheory.DiscreteSpectrumCM.isUnitarisable_of_isSpeh_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:21:57.566431+00:00
 -- url     : https://prove2.me/theorems/73c86abc-b805-59af-9689-76700abed485

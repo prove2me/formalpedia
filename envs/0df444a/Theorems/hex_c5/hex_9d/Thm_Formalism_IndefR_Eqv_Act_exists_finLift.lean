@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9d.Thm_Formalism_IndefR_Eqv_Act_exists_finLift
 -- name    : Formalism.IndefR.Eqv.Act.exists_finLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:08.922332+00:00
 -- url     : https://prove2.me/theorems/c59dfac7-21c7-5f43-9347-6d6e805fac7d

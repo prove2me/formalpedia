@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f5.Thm_GlobalTheory_T_torusCoord_unit_and_section_eq_expansion
 -- name    : GlobalTheory.T.torusCoord_unit_and_section_eq_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:39:50.400332+00:00
 -- url     : https://prove2.me/theorems/d8f5c706-4861-5bc8-9c59-0f88113572c3

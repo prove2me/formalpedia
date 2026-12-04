@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b6.Thm_P2M_GlobalTheory_T_cellConv__bc8ef53afab8
 -- name    : P2M_GlobalTheory_T_cellConv__bc8ef53afab8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:22:13.953268+00:00
 -- url     : https://prove2.me/theorems/b4b6d245-f939-5beb-9398-b21a787e0b16

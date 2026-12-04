@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0c.Thm_GlobalTheory_LeviDense_analytic_exp
 -- name    : GlobalTheory.LeviDense.analytic_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:50.963415+00:00
 -- url     : https://prove2.me/theorems/c60cb4b8-2b4d-56e1-a75c-40701dd850b0

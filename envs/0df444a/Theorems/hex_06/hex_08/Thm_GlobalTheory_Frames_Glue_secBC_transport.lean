@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_GlobalTheory_Frames_Glue_secBC_transport
 -- name    : GlobalTheory.Frames.Glue.secBC_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:35.579153+00:00
 -- url     : https://prove2.me/theorems/06085510-b31b-50b2-9ad1-fc0f5f1354e4

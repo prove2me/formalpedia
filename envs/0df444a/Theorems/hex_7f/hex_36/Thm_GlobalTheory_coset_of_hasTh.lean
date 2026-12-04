@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_36.Thm_GlobalTheory_coset_of_hasTh
 -- name    : GlobalTheory.coset_of_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:16:02.009052+00:00
 -- url     : https://prove2.me/theorems/7f3608fb-7ed9-5c9c-a2d1-5ffd7614120f

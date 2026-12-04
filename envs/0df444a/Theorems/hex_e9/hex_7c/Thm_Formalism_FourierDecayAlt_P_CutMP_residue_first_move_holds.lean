@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7c.Thm_Formalism_FourierDecayAlt_P_CutMP_residue_first_move_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.residue_first_move_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:26:28.117273+00:00
 -- url     : https://prove2.me/theorems/e97c4e14-5acc-5b4e-b41b-e05d025701db

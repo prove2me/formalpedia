@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_tan_of_valAt
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.tan_of_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:52:33.778155+00:00
 -- url     : https://prove2.me/theorems/d0ad1ac8-01db-576f-b54c-a83ca2442c03

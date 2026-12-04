@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b1.Thm_GlobalTheory_VecInv_TwoBlockDet_blockPartitionOf_eq_twoBlock
 -- name    : GlobalTheory.VecInv.TwoBlockDet.blockPartitionOf_eq_twoBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:11.15009+00:00
 -- url     : https://prove2.me/theorems/45b1ee9d-04ec-50bf-991e-f0b8262a4729

@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_3c.hex_95.Thm_Formalism_IndefR_Fin_incA_eq_tmul
+-- name    : Formalism.IndefR.Fin.incA_eq_tmul
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-03T23:56:42.905352+00:00
+-- url     : https://prove2.me/theorems/3c95b2fd-d8fc-5402-a069-0ac5b0eda224
+-- title:
+--   Fin: inc A eq tmul
+-- statement:
+--   The Fin construction uses the inc A eq tmul property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/IndefiniteReal/FinitePlaces/CharLem.lean#L126-L126
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/IndefiniteReal/FinitePlaces/CharLem.lean#L126-L126
+
+import Definitions.hex_27.hex_04.Def_Formalism_LocalToGlobal_IndefiniteReal_DatumLemmas
+import Definitions.hex_6d.hex_17.Def_Formalism_LocalToGlobal_IndefiniteReal_PHeisThA
+import Definitions.hex_61.hex_ec.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_StdCharExists
+import Definitions.hex_26.hex_b7.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_CharLem
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum MeasureTheory
+  IsDedekindDomain NumberField Matrix
+open scoped TensorProduct
+open Formalism Formalism.IndefR Formalism.IndefR.Fin
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7} (S T : HSp D)
+
+theorem Formalism.IndefR.Fin.incA_eq_tmul (e : D.host.E) : incA D e = (1 : AF D.host.F) ⊗ₜ[D.host.F] e := by sorry

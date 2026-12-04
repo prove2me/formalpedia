@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_35.Thm_GlobalTheory_CharValCompare_chiDet_ne_zero
 -- name    : GlobalTheory.CharValCompare.chiDet_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:32.575602+00:00
 -- url     : https://prove2.me/theorems/5835dc11-ec9c-5b78-88ab-e5cb433cca7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a7.Thm_Formalism_MainNotions_N_Ln17_GammaOnLevels_hA4
 -- name    : Formalism.MainNotions.N.Ln17.GammaOnLevels.hA4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:32:01.467694+00:00
 -- url     : https://prove2.me/theorems/e0a72726-72cb-56cc-94a7-75340f3cda50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_10.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_slice_map_bijective
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.slice_map_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:01:46.609944+00:00
 -- url     : https://prove2.me/theorems/6a102378-ec75-5c24-839b-d6524280f7b2

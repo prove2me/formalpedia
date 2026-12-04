@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c5.Thm_Formalism_L2_SG_Pf_Rescale_standard_gram_nondegenerate
 -- name    : Formalism.L2.SG.Pf.Rescale.standard_gram_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:10:14.633005+00:00
 -- url     : https://prove2.me/theorems/0cc529b4-3da9-5f7c-852d-8f211620689c

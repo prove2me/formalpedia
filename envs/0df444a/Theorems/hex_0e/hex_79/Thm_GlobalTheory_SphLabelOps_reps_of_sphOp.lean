@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_79.Thm_GlobalTheory_SphLabelOps_reps_of_sphOp
 -- name    : GlobalTheory.SphLabelOps.reps_of_sphOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:54:59.131865+00:00
 -- url     : https://prove2.me/theorems/0e79b3ae-d069-59ea-8c63-c9e99d936ff5

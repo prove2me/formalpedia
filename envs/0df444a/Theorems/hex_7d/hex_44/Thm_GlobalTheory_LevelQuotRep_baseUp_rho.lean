@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_44.Thm_GlobalTheory_LevelQuotRep_baseUp_rho
 -- name    : GlobalTheory.LevelQuotRep.baseUp_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:42.717422+00:00
 -- url     : https://prove2.me/theorems/7d442380-3f61-5fb1-9c08-0e8b5b9b672d

@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for PositivityTheory.ThKW.SplitChar.cutA_mul
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-03T23:45:11.059029+00:00
+-- url     : https://prove2.me/submissions/c04703e1-f7af-4c64-afb2-95ad429874f7
+
+import Mathlib
+import Definitions.hex_fd.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryAdelicCharacterTrivialRatAndSplit
+import Definitions.hex_44.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsSplitAt
+import Definitions.hex_1f.hex_57.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_ImportsMore
+import Definitions.hex_71.hex_d5.Def_Development_WeilBound_ThetaLifts_Reductions_WeilPairs_ExistsSplitAt
+import Theorems.hex_e8.hex_b0.Thm_PositivityTheory_ThKW_SplitChar_mt_ext
+import Theorems.hex_e0.hex_2c.Thm_GlobalTheory_SplitCharTrivial_mt_ext
+import Theorems.hex_11.hex_75.Thm_GlobalTheory_UnRep_SplitRep_mix_mul_mix
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+noncomputable section
+open PositivityTheory PositivityTheory.ThKW PositivityTheory.ThKW.SplitChar
+open Filter Topology
+open scoped TensorProduct Matrix
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.IndefR.DatumF
+open GlobalTheory.UnRep GlobalTheory.SplitCharTrivial GlobalTheory.SplitIdem
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+variable {n : ℕ} {σ : E →ₐ[F] E} {J : Matrix (Fin n) (Fin n) E}
+namespace PositivityTheory.ThKW.SplitChar
+theorem _root_.solution (ε : AEF F E) (hε : ε * ε = ε) (hσ : cAF σ ε = ε)
+    (hε' : (1 - ε) * (1 - ε) = 1 - ε) (hσ' : cAF σ (1 - ε) = 1 - ε) (g : GAF σ J) :
+    cutA σ J ε hε hσ g * cutA σ J (1 - ε) hε' hσ' g = g :=
+  mt_ext (GlobalTheory.UnRep.SplitRep.mix_mul_mix ε hε hε' (matHomF σ J g))
+end PositivityTheory.ThKW.SplitChar

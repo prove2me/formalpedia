@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8c.Thm_GlobalTheory_BranchLogBound_interlace_w
 -- name    : GlobalTheory.BranchLogBound.interlace_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:04.514215+00:00
 -- url     : https://prove2.me/theorems/f98c815c-f9f4-5d34-93cd-75fcaeb9c024

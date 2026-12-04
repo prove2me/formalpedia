@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_01.Thm_MinDegST_Chains_call1_spec
 -- name    : MinDegST.Chains.call1_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:08.930014+00:00
 -- url     : https://prove2.me/theorems/00019bd0-ad92-53d5-9ad8-788d22990976

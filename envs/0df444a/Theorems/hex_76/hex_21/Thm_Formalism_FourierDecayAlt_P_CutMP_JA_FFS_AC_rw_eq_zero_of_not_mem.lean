@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_21.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_FFS_AC_rw_eq_zero_of_not_mem
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.FFS.AC.rw_eq_zero_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:22.920284+00:00
 -- url     : https://prove2.me/theorems/7621158b-41a4-5708-a94a-63d466d63fc1

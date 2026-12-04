@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e4.Thm_GlobalTheory_HolChartLift_exists_frames_of_holPeriods
 -- name    : GlobalTheory.HolChartLift.exists_frames_of_holPeriods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:05:08.789388+00:00
 -- url     : https://prove2.me/theorems/09e4660f-54fe-5beb-bee8-5306cfeb3cba

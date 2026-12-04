@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a9.Thm_Formalism_L2_Ker_jet_weight
 -- name    : Formalism.L2.Ker.jet_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:59:42.818475+00:00
 -- url     : https://prove2.me/theorems/c2a91dd2-8bf2-5510-b3f9-44c6fecb541e

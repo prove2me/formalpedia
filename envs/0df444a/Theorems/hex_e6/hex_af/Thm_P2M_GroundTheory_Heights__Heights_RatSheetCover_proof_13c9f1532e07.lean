@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_af.Thm_P2M_GroundTheory_Heights__Heights_RatSheetCover_proof_13c9f1532e07
 -- name    : P2M_GroundTheory_Heights__Heights_RatSheetCover_proof_13c9f1532e07
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:40:57.142377+00:00
 -- url     : https://prove2.me/theorems/e6af34ee-b8a5-5002-908d-d5ab16b66c98

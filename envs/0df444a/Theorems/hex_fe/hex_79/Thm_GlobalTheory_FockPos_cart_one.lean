@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_79.Thm_GlobalTheory_FockPos_cart_one
 -- name    : GlobalTheory.FockPos.cart_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:15:26.432038+00:00
 -- url     : https://prove2.me/theorems/fe79ec2f-c856-5217-9a95-81c51f6719af

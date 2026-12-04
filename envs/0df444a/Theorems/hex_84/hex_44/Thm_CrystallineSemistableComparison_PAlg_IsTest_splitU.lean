@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_44.Thm_CrystallineSemistableComparison_PAlg_IsTest_splitU
 -- name    : CrystallineSemistableComparison.PAlg.IsTest.splitU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:56.612546+00:00
 -- url     : https://prove2.me/theorems/84443d97-3ea8-5f38-98a1-164e86adf22b

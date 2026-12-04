@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_41.Thm_GlobalTheory_VolPoly_isWeightedHomogeneous_aeval
 -- name    : GlobalTheory.VolPoly.isWeightedHomogeneous_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:05.654155+00:00
 -- url     : https://prove2.me/theorems/9341f1b0-f960-5809-992e-de220329826c

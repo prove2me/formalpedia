@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ef.Thm_GlobalTheory_T_bruhat_decomposition_two_blocks
 -- name    : GlobalTheory.T.bruhat_decomposition_two_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T20:26:41.01867+00:00
 -- url     : https://prove2.me/theorems/76ef68d2-ed5d-44e0-9be3-95d6fcbbb407

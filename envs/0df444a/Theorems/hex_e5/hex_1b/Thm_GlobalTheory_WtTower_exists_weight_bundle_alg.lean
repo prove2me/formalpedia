@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1b.Thm_GlobalTheory_WtTower_exists_weight_bundle_alg
 -- name    : GlobalTheory.WtTower.exists_weight_bundle_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:22.718383+00:00
 -- url     : https://prove2.me/theorems/e51b42c3-f15b-5a7d-8ba7-93f6a8235702

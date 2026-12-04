@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fc.Thm_GlobalTheory_ZM_FamilyScheme_prop_pullback_snd
 -- name    : GlobalTheory.ZM.FamilyScheme.prop_pullback_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:33.134286+00:00
 -- url     : https://prove2.me/theorems/22fc0622-a806-5780-a91b-ec66b45b3da4

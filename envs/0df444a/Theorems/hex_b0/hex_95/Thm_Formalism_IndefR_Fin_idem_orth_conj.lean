@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_95.Thm_Formalism_IndefR_Fin_idem_orth_conj
 -- name    : Formalism.IndefR.Fin.idem_orth_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:14:28.81217+00:00
 -- url     : https://prove2.me/theorems/b095ab75-1684-52cb-b051-820349d5f018

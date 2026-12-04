@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fa.Thm_CompanionTheory_WaveGrid_free_dist
 -- name    : CompanionTheory.WaveGrid.free_dist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:57.704379+00:00
 -- url     : https://prove2.me/theorems/42fa1071-3f04-5434-a2ec-f2d7a0579028

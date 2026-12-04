@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_81.Thm_Formalism_L2_SG_Pf_StabShape_move
 -- name    : Formalism.L2.SG.Pf.StabShape.move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:33:59.467898+00:00
 -- url     : https://prove2.me/theorems/0e81a3f9-e3fc-5006-a8fa-ded426cd6ec5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f1.Thm_GlobalTheory_Ex_StepInh_exists_coord
 -- name    : GlobalTheory.Ex.StepInh.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:41:12.060401+00:00
 -- url     : https://prove2.me/theorems/09f12b93-bd09-5f39-905c-7e41b18dbc31

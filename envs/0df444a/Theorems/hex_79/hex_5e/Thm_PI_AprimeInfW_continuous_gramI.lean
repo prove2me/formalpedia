@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5e.Thm_PI_AprimeInfW_continuous_gramI
 -- name    : PI.AprimeInfW.continuous_gramI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:51.054272+00:00
 -- url     : https://prove2.me/theorems/795e535c-df82-53b5-9774-8f035a13fa08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7c.Thm_GlobalTheory_TorsionExt_qkToAkU_iff_of_algebra
 -- name    : GlobalTheory.TorsionExt.qkToAkU_iff_of_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:01:51.00286+00:00
 -- url     : https://prove2.me/theorems/c17c2862-f590-542f-8b6c-3574cbb129ae

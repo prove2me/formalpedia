@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a7.Thm_GlobalTheory_ZH_LabelKernel_germTop_injective
 -- name    : GlobalTheory.ZH.LabelKernel.germTop_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:18.488632+00:00
 -- url     : https://prove2.me/theorems/82a73da4-3069-53e7-a329-d18c63bbd89d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_31.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_gramZ_zOf
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.gramZ_zOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:00:02.628903+00:00
 -- url     : https://prove2.me/theorems/3d31700d-15dc-5d77-897e-edfd1c3c3577

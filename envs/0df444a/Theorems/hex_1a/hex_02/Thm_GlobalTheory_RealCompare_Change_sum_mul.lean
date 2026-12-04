@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_02.Thm_GlobalTheory_RealCompare_Change_sum_mul
 -- name    : GlobalTheory.RealCompare.Change.sum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:03.523222+00:00
 -- url     : https://prove2.me/theorems/1a026175-93c7-5f6c-95d4-429b0e499afe

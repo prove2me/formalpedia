@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ac.Thm_GlobalTheory_ShortValueCompare_inZ_comp
 -- name    : GlobalTheory.ShortValueCompare.inZ_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:20:34.77215+00:00
 -- url     : https://prove2.me/theorems/3dac5a7d-a4b1-5629-b5ae-5f4a90fbfe99

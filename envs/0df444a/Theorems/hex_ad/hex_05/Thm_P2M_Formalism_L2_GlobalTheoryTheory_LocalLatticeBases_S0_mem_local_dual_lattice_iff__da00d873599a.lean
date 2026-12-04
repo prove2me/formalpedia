@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_05.Thm_P2M_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_mem_local_dual_lattice_iff__da00d873599a
 -- name    : P2M_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_mem_local_dual_lattice_iff__da00d873599a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:46:57.605735+00:00
 -- url     : https://prove2.me/theorems/ad05a668-dd01-5523-ba4c-5428fb89d864

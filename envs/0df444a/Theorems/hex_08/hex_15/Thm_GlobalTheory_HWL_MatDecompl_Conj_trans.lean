@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_15.Thm_GlobalTheory_HWL_MatDecompl_Conj_trans
 -- name    : GlobalTheory.HWL.MatDecompl.Conj.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:36:53.147158+00:00
 -- url     : https://prove2.me/theorems/0815d6ff-bae7-5764-94b1-06a7434c8641

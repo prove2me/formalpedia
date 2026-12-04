@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_07.Thm_PositivityTheory_ThKEnd_split_of_pure
 -- name    : PositivityTheory.ThKEnd.split_of_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:11.978241+00:00
 -- url     : https://prove2.me/theorems/b907eafe-4c77-5bab-8586-c65402ca7e5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2d.Thm_Formalism_L2_G_Pend_thGeo_rep
 -- name    : Formalism.L2.G.Pend.thGeo_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:57:33.196311+00:00
 -- url     : https://prove2.me/theorems/4d2d0ce3-2207-532d-bcae-69f294dcde95

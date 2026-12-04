@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_10.Thm_GlobalTheory_WachTensor_bil_expand
 -- name    : GlobalTheory.WachTensor.bil_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:06.012425+00:00
 -- url     : https://prove2.me/theorems/3c107edb-970c-5732-9140-e4d17c62ba48

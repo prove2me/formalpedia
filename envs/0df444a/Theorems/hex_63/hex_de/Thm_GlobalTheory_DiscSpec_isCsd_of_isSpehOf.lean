@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_de.Thm_GlobalTheory_DiscSpec_isCsd_of_isSpehOf
 -- name    : GlobalTheory.DiscSpec.isCsd_of_isSpehOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:34:48.832322+00:00
 -- url     : https://prove2.me/theorems/63def789-2796-53f5-b978-1a848b8bfdce

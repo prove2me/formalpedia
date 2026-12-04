@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ed.Thm_GroundTheory_Global_normalizedDedekindZeta_eq
 -- name    : GroundTheory.Global.normalizedDedekindZeta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:16:31.714597+00:00
 -- url     : https://prove2.me/theorems/cded39af-bfd5-54ec-817e-61958a64e8d9

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VHC.main
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-03T15:33:38.236335+00:00
 -- url     : https://prove2.me/submissions/592e4af7-7c28-4456-9a5f-e122b92d8337
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_bb.hex_6c.Thm_VHC_kemeny_ccdc_star
 import Theorems.hex_4d.hex_14.Thm_VHC_kemeny_ccac

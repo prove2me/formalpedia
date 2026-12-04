@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d2.Thm_GlobalTheory_CompanionTheory_EpConvB_integrable_lineFn
 -- name    : GlobalTheory.CompanionTheory.EpConvB.integrable_lineFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:47:17.576738+00:00
 -- url     : https://prove2.me/theorems/8bd2620d-045a-5a2a-bc89-719b9f443987

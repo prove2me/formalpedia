@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_97.Thm_GlobalTheory_ZH_LatChar_lin_eq_zero
 -- name    : GlobalTheory.ZH.LatChar.lin_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:31.589704+00:00
 -- url     : https://prove2.me/theorems/ac97e3e8-8628-5b78-adc6-ea3b73c45226

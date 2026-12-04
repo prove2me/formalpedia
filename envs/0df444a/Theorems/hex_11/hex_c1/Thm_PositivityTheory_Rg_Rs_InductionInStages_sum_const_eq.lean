@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c1.Thm_PositivityTheory_Rg_Rs_InductionInStages_sum_const_eq
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.sum_const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:37.138156+00:00
 -- url     : https://prove2.me/theorems/11c17d58-0b5d-53f5-a6bb-38b5de4ac4af

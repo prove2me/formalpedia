@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gCore_of_genTransfer
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T00:17:29.514801+00:00
+-- url     : https://prove2.me/submissions/7b768cb4-d7af-4a02-9f81-9e0ebf1696a6
+
+import Definitions.hex_49.hex_68.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCAsm
+import Definitions.hex_d1.hex_09.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCModelLocal
+import Definitions.hex_90.hex_52.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCRadSpSmooth
+import Definitions.hex_1b.hex_44.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCGenToQQ
+import Definitions.hex_25.hex_79.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCFamLocal
+import Definitions.hex_b3.hex_ad.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCSecMove
+import Definitions.hex_24.hex_b0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TheSectionStab
+import Definitions.hex_7a.hex_b8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGaugeGQLFam
+import Definitions.hex_63.hex_5c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGaugeGRawSmooth
+import Definitions.hex_17.hex_df.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCFinal
+import Theorems.hex_29.hex_41.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_assumption_on_sections_holds
+import Theorems.hex_02.hex_cb.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_family_locality_holds
+import Theorems.hex_57.hex_5d.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gauge_construction_of_truncation
+import Theorems.hex_1c.hex_d3.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gauge_section_exists
+import Theorems.hex_ab.hex_a7.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_generator_to_quadratic_form
+import Theorems.hex_07.hex_e8.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_model_locality_holds
+import Theorems.hex_3c.hex_d8.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_radial_space_smoothness
+import Theorems.hex_24.hex_67.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_section_move_holds
+import Theorems.hex_cb.hex_17.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_quadratic_local_family_holds
+import Theorems.hex_4f.hex_f6.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_raw_gauge_smoothness_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.Gauge Formalism.FourierDecayAlt.P.CutMP.Gauge.GC
+namespace Formalism.FourierDecayAlt.P.CutMP.Gauge.GC
+theorem _root_.solution (hGT : GenTransfer) : GCore :=
+  gauge_construction_of_truncation gauge_section_exists section_move_holds family_locality_holds hGT generator_to_quadratic_form model_locality_holds
+    radial_space_smoothness Formalism.FourierDecayAlt.P.CutMP.Gauge.raw_gauge_smoothness_holds Formalism.FourierDecayAlt.P.CutMP.Gauge.quadratic_local_family_holds assumption_on_sections_holds
+end Formalism.FourierDecayAlt.P.CutMP.Gauge.GC

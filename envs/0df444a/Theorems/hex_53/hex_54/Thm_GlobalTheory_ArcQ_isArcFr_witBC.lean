@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_54.Thm_GlobalTheory_ArcQ_isArcFr_witBC
 -- name    : GlobalTheory.ArcQ.isArcFr_witBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:25:08.556152+00:00
 -- url     : https://prove2.me/theorems/5354a502-18b9-5ff1-bf20-e401d3a0efed

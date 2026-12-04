@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a2.Thm_GlobalTheory_KTypeExists_rdV_left
 -- name    : GlobalTheory.KTypeExists.rdV_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:46.993322+00:00
 -- url     : https://prove2.me/theorems/26a25e53-f0d2-56f2-a5a7-5291cca70e38

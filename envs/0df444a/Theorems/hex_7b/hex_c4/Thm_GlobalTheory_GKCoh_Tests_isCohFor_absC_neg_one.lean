@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c4.Thm_GlobalTheory_GKCoh_Tests_isCohFor_absC_neg_one
 -- name    : GlobalTheory.GKCoh.Tests.isCohFor_absC_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:09.163503+00:00
 -- url     : https://prove2.me/theorems/7bc44275-e4b4-5b77-b59e-2a1f9e1b5c02

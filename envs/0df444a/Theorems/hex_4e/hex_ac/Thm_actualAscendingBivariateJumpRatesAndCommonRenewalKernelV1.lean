@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ac.Thm_actualAscendingBivariateJumpRatesAndCommonRenewalKernelV1
 -- name    : actualAscendingBivariateJumpRatesAndCommonRenewalKernelV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:40:30.966782+00:00
 -- url     : https://prove2.me/theorems/4eac17ce-dc9a-59d2-9cfe-674cd17fc9eb

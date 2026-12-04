@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_bc.Thm_GlobalTheory_UnramZl_deg_one
 -- name    : GlobalTheory.UnramZl.deg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:28.832908+00:00
 -- url     : https://prove2.me/theorems/a4bccc19-36d4-5589-acf4-f1772ad9235d

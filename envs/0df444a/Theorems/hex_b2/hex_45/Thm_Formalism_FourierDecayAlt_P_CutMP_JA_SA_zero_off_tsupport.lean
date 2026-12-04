@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_45.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_zero_off_tsupport
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.zero_off_tsupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:09.021555+00:00
 -- url     : https://prove2.me/theorems/b2455d4c-da6d-5404-96c0-009ec9976c72

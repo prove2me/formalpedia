@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a1.Thm_Formalism_L2_SG_Pf_frameGenLoc_holds
 -- name    : Formalism.L2.SG.Pf.frameGenLoc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:22:36.309158+00:00
 -- url     : https://prove2.me/theorems/36a1b651-ce58-56ef-920e-6dec76054b9a

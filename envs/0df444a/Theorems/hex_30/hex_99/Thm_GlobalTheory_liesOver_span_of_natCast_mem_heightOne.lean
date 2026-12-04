@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_99.Thm_GlobalTheory_liesOver_span_of_natCast_mem_heightOne
 -- name    : GlobalTheory.liesOver_span_of_natCast_mem_heightOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:45.32974+00:00
 -- url     : https://prove2.me/theorems/3099e4f2-8f62-545e-bdc7-cbdedaaa9e4b

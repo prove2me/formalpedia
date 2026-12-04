@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d3.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_nu_det_of_mem
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.nu_det_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:13:07.447017+00:00
 -- url     : https://prove2.me/theorems/25d33e50-301c-5794-a2b6-1a4cdb5a7ed7

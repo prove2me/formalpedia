@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_cf.Thm_GlobalTheory_RealCoefSq_umat_frameEquiv
 -- name    : GlobalTheory.RealCoefSq.umat_frameEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:06.364878+00:00
 -- url     : https://prove2.me/theorems/a7cf5c99-7dd7-58fe-9931-b7fac11ce9e7

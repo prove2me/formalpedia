@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_66.Thm_Formalism_FourierDecayAlt_P_PBG_AdL_pR
 -- name    : Formalism.FourierDecayAlt.P.PBG.AdL_pR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:19.560872+00:00
 -- url     : https://prove2.me/theorems/e266585e-2057-5cbe-9e1f-b215c62d9d89

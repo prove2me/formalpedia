@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3f.Thm_Formalism_IndefR_Links_thDn_mem
 -- name    : Formalism.IndefR.Links.thDn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:36:17.305302+00:00
 -- url     : https://prove2.me/theorems/653f0bdb-558c-5749-9f0d-b80c296ec02c

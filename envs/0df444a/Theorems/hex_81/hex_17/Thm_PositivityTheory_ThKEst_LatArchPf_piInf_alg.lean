@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_17.Thm_PositivityTheory_ThKEst_LatArchPf_piInf_alg
 -- name    : PositivityTheory.ThKEst.LatArchPf.piInf_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:41:43.34901+00:00
 -- url     : https://prove2.me/theorems/81179ed0-97d6-596c-a9de-3e994e299920

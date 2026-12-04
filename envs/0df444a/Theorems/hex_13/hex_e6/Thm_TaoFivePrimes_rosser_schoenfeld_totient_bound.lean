@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e6.Thm_TaoFivePrimes_rosser_schoenfeld_totient_bound
 -- name    : TaoFivePrimes.rosser_schoenfeld_totient_bound
--- status  : Open
+-- status  : Proved
 -- author  : @andreaskapfer
 -- created : 2026-09-17T06:55:02.62056+00:00
 -- url     : https://prove2.me/theorems/13e6ac07-8b76-4b45-b23d-65aa8490a64b

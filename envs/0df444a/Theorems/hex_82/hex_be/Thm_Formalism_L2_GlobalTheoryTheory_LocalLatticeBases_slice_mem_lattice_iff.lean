@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_be.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_slice_mem_lattice_iff
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.slice_mem_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:55:46.328153+00:00
 -- url     : https://prove2.me/theorems/82bea843-919c-5366-917e-746d772df40e

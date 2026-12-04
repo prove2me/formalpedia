@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6a.Thm_GlobalTheory_T_exists_closedSubscheme_locallyTrivial_product_lineBundle
 -- name    : GlobalTheory.T.exists_closedSubscheme_locallyTrivial_product_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:21.944182+00:00
 -- url     : https://prove2.me/theorems/346ae3ef-fbfd-5987-ab41-ff13b094445a

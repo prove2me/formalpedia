@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_54.Thm_Formalism_L2_SG_Pf_BDat_ties_core
 -- name    : Formalism.L2.SG.Pf.BDat.ties_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:58.757369+00:00
 -- url     : https://prove2.me/theorems/c6547ef1-4c5c-5fd2-b865-d311eedffc7d

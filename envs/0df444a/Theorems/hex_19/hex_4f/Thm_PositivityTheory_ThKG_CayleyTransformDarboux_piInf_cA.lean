@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4f.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_piInf_cA
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:50.405007+00:00
 -- url     : https://prove2.me/theorems/194f4402-40e0-537a-82e1-378a4f666d7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_41.Thm_GlobalTheory_T_shortThetaValue_under_levelMove
 -- name    : GlobalTheory.T.shortThetaValue_under_levelMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:44.695365+00:00
 -- url     : https://prove2.me/theorems/eb415b97-ea6f-5b7b-a125-87f7002c0cbb

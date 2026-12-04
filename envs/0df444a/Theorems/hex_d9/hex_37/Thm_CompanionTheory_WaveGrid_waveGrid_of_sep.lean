@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_37.Thm_CompanionTheory_WaveGrid_waveGrid_of_sep
 -- name    : CompanionTheory.WaveGrid.waveGrid_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:05.636154+00:00
 -- url     : https://prove2.me/theorems/d937fad2-d16e-5d3a-9da8-a6d499816229

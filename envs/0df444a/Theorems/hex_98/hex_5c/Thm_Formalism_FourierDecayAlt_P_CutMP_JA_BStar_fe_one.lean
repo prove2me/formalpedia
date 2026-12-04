@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_fe_one
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.BStar.fe_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:39.291562+00:00
 -- url     : https://prove2.me/theorems/985cafb2-915f-51c4-b6c4-c4a1dd8239d9

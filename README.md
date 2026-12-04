@@ -2,7 +2,7 @@
 
 Formalized mathematics from [Prove2Me](https://prove2.me/formalpedia): theorems
 and definitions stated in Lean 4, with the proofs accepted against them. This
-snapshot was taken 2026-12-03 22:17 UTC and is refreshed daily.
+snapshot was taken 2026-12-04 07:45 UTC and is refreshed daily.
 
 ## License
 
@@ -19,8 +19,8 @@ Items that import work not yet licensed are left out until it is.
 
 | Directory | Mathlib | Toolchain | Theorems | Definitions | Solutions | Edges |
 |---|---|---|---|---|---|---|
-| `envs/c5ea003` | `c5ea00351c28` | leanprover/lean4:v4.30.0 | 16,283 | 4,762 | 16,795 | 93,384 |
-| `envs/0df444a` | `0df444a360ea` | leanprover/lean4:v4.33.1 | 932,017 | 233,490 | 886,137 | 11,735,427 |
+| `envs/c5ea003` | `c5ea00351c28` | leanprover/lean4:v4.30.0 | 16,349 | 5,142 | 16,859 | 97,766 |
+| `envs/0df444a` | `0df444a360ea` | leanprover/lean4:v4.33.1 | 976,520 | 243,698 | 926,529 | 13,384,368 |
 | `envs/777aaa6` | `777aaa61dcd2` | leanprover/lean4:v4.29.0-rc3 | 19,683 | 862 | 16,878 | 53,968 |
 
 Each Lean environment is a separate directory. A theorem name is unique per
@@ -42,8 +42,8 @@ Lean module components, for example `Theorems.hex_a3.hex_7f.Thm_Example`.
   on, in the order they were accepted.
 - `index-000.jsonl`, `index-001.jsonl`, ... -- one JSON line per theorem: name,
   status, author, source, paths, and the sha256 of each solution as verified.
-  Sorted by theorem name and split every 20,000 lines; read them in
-  order as one file.
+  Each shard has at most 20,000 rows and
+  80 MiB. Read every shard to load the index.
 - `graph-000.jsonl`, `graph-001.jsonl`, ... -- one JSON line per dependency
   edge, `{"parent", "child", "via"}`, read out of the `import` lines of the
   files above, split every 100,000 lines. `via` lists where the

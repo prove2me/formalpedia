@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1d.Thm_Formalism_L2_SG_ResidEvFree_cycSplit
 -- name    : Formalism.L2.SG.ResidEvFree.cycSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:05.438983+00:00
 -- url     : https://prove2.me/theorems/1e1d18d4-83ae-59ad-9323-ddb33677f358

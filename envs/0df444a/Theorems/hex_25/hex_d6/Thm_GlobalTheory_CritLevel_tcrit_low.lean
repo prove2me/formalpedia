@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d6.Thm_GlobalTheory_CritLevel_tcrit_low
 -- name    : GlobalTheory.CritLevel.tcrit_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:07:53.108915+00:00
 -- url     : https://prove2.me/theorems/25d6a064-12e0-5b14-badf-02301d61f54e

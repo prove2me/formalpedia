@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e2.Thm_GlobalTheory_ClosedPts_exists_pull
 -- name    : GlobalTheory.ClosedPts.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:50:45.04657+00:00
 -- url     : https://prove2.me/theorems/98e28bd9-a2a2-5c32-8736-5ba9efdd924e

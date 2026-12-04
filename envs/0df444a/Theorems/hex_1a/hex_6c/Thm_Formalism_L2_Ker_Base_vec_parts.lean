@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6c.Thm_Formalism_L2_Ker_Base_vec_parts
 -- name    : Formalism.L2.Ker.Base.vec_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:00:59.003937+00:00
 -- url     : https://prove2.me/theorems/1a6c1716-7479-56ed-83f2-09c6367aa0ee

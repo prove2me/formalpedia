@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_52.Thm_Formalism_L2_AlgTh_kernel_index_form
 -- name    : Formalism.L2.AlgTh.kernel_index_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:23.033016+00:00
 -- url     : https://prove2.me/theorems/5f525c53-d50f-5315-8967-77234ad1d7ae

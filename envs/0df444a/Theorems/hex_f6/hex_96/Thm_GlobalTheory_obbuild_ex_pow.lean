@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_96.Thm_GlobalTheory_obbuild_ex_pow
 -- name    : GlobalTheory.obbuild_ex_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:17.656685+00:00
 -- url     : https://prove2.me/theorems/f696821c-a810-515d-8a86-c4134cd56edb

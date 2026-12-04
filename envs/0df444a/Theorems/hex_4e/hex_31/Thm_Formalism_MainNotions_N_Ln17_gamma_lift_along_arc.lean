@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_31.Thm_Formalism_MainNotions_N_Ln17_gamma_lift_along_arc
 -- name    : Formalism.MainNotions.N.Ln17.gamma_lift_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:51:08.341325+00:00
 -- url     : https://prove2.me/theorems/4e31880e-b0fe-5634-aef9-654c44deb75e

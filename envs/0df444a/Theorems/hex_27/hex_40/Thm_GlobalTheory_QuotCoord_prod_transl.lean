@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_40.Thm_GlobalTheory_QuotCoord_prod_transl
 -- name    : GlobalTheory.QuotCoord.prod_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:42.322152+00:00
 -- url     : https://prove2.me/theorems/2740a72f-6161-5f93-bd4e-a3478abedfdd

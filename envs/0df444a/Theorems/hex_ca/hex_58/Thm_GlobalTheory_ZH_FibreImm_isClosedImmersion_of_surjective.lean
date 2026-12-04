@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_58.Thm_GlobalTheory_ZH_FibreImm_isClosedImmersion_of_surjective
 -- name    : GlobalTheory.ZH.FibreImm.isClosedImmersion_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:30.578433+00:00
 -- url     : https://prove2.me/theorems/ca58fcb1-24c2-5c15-98ae-c15b5e2d09bc

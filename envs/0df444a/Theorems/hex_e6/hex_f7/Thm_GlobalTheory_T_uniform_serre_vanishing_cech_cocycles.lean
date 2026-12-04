@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f7.Thm_GlobalTheory_T_uniform_serre_vanishing_cech_cocycles
 -- name    : GlobalTheory.T.uniform_serre_vanishing_cech_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:40:23.47013+00:00
 -- url     : https://prove2.me/theorems/e6f78792-36d6-54c5-a6e0-b2ac7c2a0b78

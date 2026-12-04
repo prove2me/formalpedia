@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bb.Thm_GlobalTheory_T_unramifiedWeierstrassCurve_transform_coefficients_wellFormed
 -- name    : GlobalTheory.T.unramifiedWeierstrassCurve_transform_coefficients_wellFormed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:11:47.80037+00:00
 -- url     : https://prove2.me/theorems/61bbbdc6-3999-5133-9e3f-9d1765f716f6

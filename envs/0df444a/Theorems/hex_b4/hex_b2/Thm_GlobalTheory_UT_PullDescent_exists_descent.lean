@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b2.Thm_GlobalTheory_UT_PullDescent_exists_descent
 -- name    : GlobalTheory.UT.PullDescent.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:10:36.864937+00:00
 -- url     : https://prove2.me/theorems/b4b2c378-5c59-5b8b-872d-0eaffe18772a

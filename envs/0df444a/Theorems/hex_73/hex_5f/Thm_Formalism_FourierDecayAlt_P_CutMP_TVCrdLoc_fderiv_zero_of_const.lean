@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_5f.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdLoc_fderiv_zero_of_const
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc.fderiv_zero_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:19.493036+00:00
 -- url     : https://prove2.me/theorems/735f20f7-e2e8-5987-ab2e-bc8cc2d34bde

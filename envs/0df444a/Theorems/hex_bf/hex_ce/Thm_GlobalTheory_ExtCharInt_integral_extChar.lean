@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ce.Thm_GlobalTheory_ExtCharInt_integral_extChar
 -- name    : GlobalTheory.ExtCharInt.integral_extChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:05.268333+00:00
 -- url     : https://prove2.me/theorems/bfceb27b-6c77-5ac5-8b54-94bbbbbfeeee

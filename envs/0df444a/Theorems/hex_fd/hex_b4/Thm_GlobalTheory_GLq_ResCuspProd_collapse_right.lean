@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b4.Thm_GlobalTheory_GLq_ResCuspProd_collapse_right
 -- name    : GlobalTheory.GLq.ResCuspProd.collapse_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:33.555853+00:00
 -- url     : https://prove2.me/theorems/fdb41b64-2f0f-5dbb-8bbe-68dbff9a4419

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6c.Thm_PositivityTheory_RL_Fock_Jm_mul_self
 -- name    : PositivityTheory.RL.Fock.Jm_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:41.994808+00:00
 -- url     : https://prove2.me/theorems/f26c956c-8042-5bf7-8694-fcfb626a416e

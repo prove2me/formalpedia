@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_33.Thm_GlobalTheory_T_lineBundleIso_descends_field_to_dedekindDomain
 -- name    : GlobalTheory.T.lineBundleIso_descends_field_to_dedekindDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:37.51087+00:00
 -- url     : https://prove2.me/theorems/4733577c-813e-59c4-9c1a-d8ac3acbb60f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b4.Thm_PositivityTheory_Rg_Sw_HSt_crux
 -- name    : PositivityTheory.Rg.Sw.HSt.crux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T05:18:15.880783+00:00
 -- url     : https://prove2.me/theorems/b3b4ef1d-8e6d-531f-8ccc-efde4ce620d4

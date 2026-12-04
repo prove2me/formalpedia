@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e8.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_maj_bc
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.maj_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:33.554058+00:00
 -- url     : https://prove2.me/theorems/1ae8d70d-c01d-5f18-b84b-f7b1afd9418f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_75.Thm_GlobalTheory_FinZeta_LevelOff_one_sub_ind_tmul_mul
 -- name    : GlobalTheory.FinZeta.LevelOff.one_sub_ind_tmul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:54:32.820764+00:00
 -- url     : https://prove2.me/theorems/f275add9-6b17-4a3e-b783-baab17df9fd6

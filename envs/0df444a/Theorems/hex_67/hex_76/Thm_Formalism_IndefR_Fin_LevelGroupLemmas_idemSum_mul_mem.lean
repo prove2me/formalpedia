@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_76.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idemSum_mul_mem
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idemSum_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:45.919149+00:00
 -- url     : https://prove2.me/theorems/67762bc2-3fc1-5289-bc0e-1d498ebcd187

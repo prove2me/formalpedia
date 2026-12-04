@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_36.Thm_GlobalTheory_VecInv_mem_latO_iff
 -- name    : GlobalTheory.VecInv.mem_latO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:33:24.904538+00:00
 -- url     : https://prove2.me/theorems/7b365a0e-fd6f-548d-bb8b-f6609b5ec0e0

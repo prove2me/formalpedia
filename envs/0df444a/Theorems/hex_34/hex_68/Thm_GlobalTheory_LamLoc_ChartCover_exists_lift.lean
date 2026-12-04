@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_68.Thm_GlobalTheory_LamLoc_ChartCover_exists_lift
 -- name    : GlobalTheory.LamLoc.ChartCover.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:26:07.326418+00:00
 -- url     : https://prove2.me/theorems/34683971-9fde-5a6a-9434-9f2a7c090978

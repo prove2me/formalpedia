@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2e.Thm_Formalism_IndefR_Links_RealDat_subspaces_of_scalar_update
 -- name    : Formalism.IndefR.Links.RealDat.subspaces_of_scalar_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:53.106441+00:00
 -- url     : https://prove2.me/theorems/302e4336-972b-548b-9746-ff22f3d6c074

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_99.Thm_GlobalTheory_Ex_OneLevel_eq_zero_of_sq
 -- name    : GlobalTheory.Ex.OneLevel.eq_zero_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:21.806385+00:00
 -- url     : https://prove2.me/theorems/0d997912-ceb5-54b5-adab-ca225b8da927

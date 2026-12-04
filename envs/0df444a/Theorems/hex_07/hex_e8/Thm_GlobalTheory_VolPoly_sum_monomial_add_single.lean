@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e8.Thm_GlobalTheory_VolPoly_sum_monomial_add_single
 -- name    : GlobalTheory.VolPoly.sum_monomial_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:16.045286+00:00
 -- url     : https://prove2.me/theorems/07e8dae6-a593-54a6-a462-8d7e44f67093

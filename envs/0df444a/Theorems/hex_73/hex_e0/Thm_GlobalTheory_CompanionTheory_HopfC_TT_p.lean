@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e0.Thm_GlobalTheory_CompanionTheory_HopfC_TT_p
 -- name    : GlobalTheory.CompanionTheory.HopfC.TT_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:15:10.667083+00:00
 -- url     : https://prove2.me/theorems/73e0ab4a-0474-594c-9dac-518c135d3d0a

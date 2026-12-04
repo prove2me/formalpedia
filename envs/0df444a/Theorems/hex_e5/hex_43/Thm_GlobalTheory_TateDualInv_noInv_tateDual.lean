@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_43.Thm_GlobalTheory_TateDualInv_noInv_tateDual
 -- name    : GlobalTheory.TateDualInv.noInv_tateDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:21.334808+00:00
 -- url     : https://prove2.me/theorems/e543f046-ba71-58cb-9288-515f5415b37b

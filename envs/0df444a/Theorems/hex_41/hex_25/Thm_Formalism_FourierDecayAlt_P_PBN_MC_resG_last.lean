@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_25.Thm_Formalism_FourierDecayAlt_P_PBN_MC_resG_last
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.resG_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:08:54.469166+00:00
 -- url     : https://prove2.me/theorems/4125db6e-1d32-5f31-8e06-4f62c9e120f1

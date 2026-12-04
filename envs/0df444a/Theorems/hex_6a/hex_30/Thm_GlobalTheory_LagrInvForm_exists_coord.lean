@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_30.Thm_GlobalTheory_LagrInvForm_exists_coord
 -- name    : GlobalTheory.LagrInvForm.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:03:29.996256+00:00
 -- url     : https://prove2.me/theorems/6a301301-b06b-50b6-b8e1-9dece0521bca

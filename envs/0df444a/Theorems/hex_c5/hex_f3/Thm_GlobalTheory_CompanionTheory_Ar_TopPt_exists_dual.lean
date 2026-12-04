@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_TopPt_exists_dual
 -- name    : GlobalTheory.CompanionTheory.Ar.TopPt.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:49.003551+00:00
 -- url     : https://prove2.me/theorems/c5f3182c-a29f-546a-b77a-e85370b7a984

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_73.Thm_PositivityTheory_ThKCT_Fr_det_ne
 -- name    : PositivityTheory.ThKCT.Fr.det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:33:41.37937+00:00
 -- url     : https://prove2.me/theorems/76738c93-dfaf-54ba-aa9a-9e74a0be79eb

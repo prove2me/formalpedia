@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_12.Thm_GlobalTheory_UnitaryBC_SatEx_cLoc_infU
 -- name    : GlobalTheory.UnitaryBC.SatEx.cLoc_infU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:53.837644+00:00
 -- url     : https://prove2.me/theorems/54121505-fd9e-5467-9e3c-76f4167d410f

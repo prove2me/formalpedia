@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.Inhab.trivialFamily_compatibilities
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T07:18:02.2943+00:00
+-- url     : https://prove2.me/submissions/a3c275df-86f3-443c-8c5a-393fab9f2fce
+
+import Definitions.hex_26.hex_11.Def_Formalism_SharpRestriction_InertJacobiLevels_TrivialDatumMultiplicitySpaceSubsingleton
+import Definitions.hex_64.hex_09.Def_Formalism_LocalRingCardinality_DataParams
+import Definitions.hex_3e.hex_05.Def_Formalism_SharpRestriction_InertJacobiLevels_ExtraF
+import Theorems.hex_13.hex_3a.Thm_Formalism_FrobeniusOrbits_Final_conj
+import Theorems.hex_fc.hex_d3.Thm_P2M_Formalism_BasicNotions_Examples__ties_withTw_b48207d2d081
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.Inhab
+open Formalism.BasicNotions Formalism.BasicNotions.Examples₂ Formalism.MainNotions Formalism.FrobeniusOrbits NumberField IsDedekindDomain
+variable {R : Ranks} (H : Host R) (hc : Tau2 R → HCParam R) (etaF : ℝ) (Dn : ℕ) (hDel : (0 : ℚ) < (Dn : ℚ))
+  (hgap : ∀ (τ : Tau2 R) (l : ℕ) (h : l + 1 < R.k - 1),
+    (hc τ).v ⟨l, by omega⟩ - (hc τ).v ⟨l + 1, h⟩ = 4 * (Dn : ℚ))
+  (hlet : ∀ (τ : Tau2 R) (l : ℕ) (h : l < R.k - 2),
+    (hc τ).u ⟨l + 1, by omega⟩ = (hc τ).v ⟨l, by omega⟩ - 1 / 2)
+  (hu : ∀ τ, FdegUniq R (hc τ))
+  (hv : ℝ) (vol : @HSpace H.E _ _ H.cmStar → ℝ) (hvol : ∀ W, 0 < vol W) (K : ClsPkg)
+  (T : ℕ) [hT : Fact T.Prime] (Dst : ℝ) (hD : 0 < Dst) (du : ℕ) (hdu : 0 < du) (Gam : ℝ) (hG : 1 < Gam)
+  (hwin : (mem3 hc K T Dst hD du hdu Gam hG).A.Tstar ≤ (T : ℝ) ∧
+    (T : ℝ) ≤ (1 + 1 / ((R.f : ℝ) * R.k)) * (mem3 hc K T Dst hD du hdu Gam hG).A.Tstar)
+  (hg : ∀ k, (placesOver H.E (H.g k)).ncard = Module.finrank ℚ H.E) (ht : THyp H)
+  (hlev : T ∈ H.levelPrimes) (hpde : T ≠ H.pde ∧ T ≠ H.pde')
+  (pz : 𝓞 H.E) (hK : (pz : H.E) ∈ H.K) (hpz : (pz : H.E) * H.conj (pz : H.E) = (T : H.E))
+  (hcong : (pz - 1) ∈ Ideal.span {((H.QS * H.q * H.d * (H.g 0 * H.g 1) ^ 2 : ℕ) : 𝓞 H.E)})
+  (lat : letI := H.cmStar; ∀ i, K.cls i → Submodule (𝓞 H.E) ((hostSpacesOfNorm H T pz hpz).X i).V)
+  (hlat : letI := H.cmStar; ∀ i c, Submodule.IsLattice H.E (lat i c))
+  (G : LocalGap H)
+  (kb : ∀ j, Tau2 R → Fin (R.sigW j).1 → ℤ) (ks : ∀ j, Tau2 R → Fin (R.sigW j).2 → ℤ)
+  (tw : (@placesOf H.E _ _ H.cmStar).Pl → Bool)
+  (htw : ∀ w, tw ((@placesOf H.E _ _ H.cmStar).conj w) = tw w)
+namespace Formalism.MainNotions.Inhab
+theorem _root_.solution (W : TwGap (d7F H hc etaF Dn hDel hgap hlet hu hv vol hvol K T Dst hD du hdu Gam hG hwin hg ht hlev hpde pz hK hpz hcong lat hlat G kb ks tw htw)) : Ties (withTw (d7F H hc etaF Dn hDel hgap hlet hu hv vol hvol K T Dst hD du hdu Gam hG hwin hg ht hlev hpde pz hK hpz hcong lat hlat G kb ks tw htw) W) :=
+  ties_withTw _ W rfl (fun τ V _ _ σ d h1 h2 => (hu τ).choose_spec.2 V σ d h1 h2)
+    (fun _ _ _ _ => rfl) (fun _ _ _ => rfl) ⟨fun x => Empty.elim x⟩
+end Formalism.MainNotions.Inhab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e2.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_compact_support_lemma_three
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.compact_support_lemma_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:28.970045+00:00
 -- url     : https://prove2.me/theorems/c2e200d3-6eb8-5299-be8b-3f0184d096c8

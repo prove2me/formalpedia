@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_df.Thm_Formalism_FourierDecayAlt_P_PBN_herm_eI
 -- name    : Formalism.FourierDecayAlt.P.PBN.herm_eI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:20.818884+00:00
 -- url     : https://prove2.me/theorems/a4df6531-f911-58c6-9923-284112142b83

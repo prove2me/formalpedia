@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_avgCutoff_of_parts
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.avgCutoff_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:39.995486+00:00
 -- url     : https://prove2.me/theorems/eb4e9315-fe51-59e5-a87a-a5b1e3659949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3b.Thm_GlobalTheory_TransitionUnique_isDominant_j
 -- name    : GlobalTheory.TransitionUnique.isDominant_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:41:23.7249+00:00
 -- url     : https://prove2.me/theorems/d23b175d-b967-5ce1-bce3-45d6fbc342f9

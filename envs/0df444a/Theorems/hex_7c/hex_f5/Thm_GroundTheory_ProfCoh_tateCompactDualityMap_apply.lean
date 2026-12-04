@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f5.Thm_GroundTheory_ProfCoh_tateCompactDualityMap_apply
 -- name    : GroundTheory.ProfCoh.tateCompactDualityMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:34.775665+00:00
 -- url     : https://prove2.me/theorems/7cf5fcc6-a7e3-5c90-bd52-95472add82fd

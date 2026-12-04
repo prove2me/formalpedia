@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_52.Thm_Formalism_L2_Ker_twist_representatives
 -- name    : Formalism.L2.Ker.twist_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:24:03.109051+00:00
 -- url     : https://prove2.me/theorems/cf52da50-db60-5060-95ad-b511a94ac6a2

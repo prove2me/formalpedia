@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4d.Thm_GlobalTheory_ThK_UnipDom_coA_mul_of_mem_unip
 -- name    : GlobalTheory.ThK.UnipDom.coA_mul_of_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:32.928978+00:00
 -- url     : https://prove2.me/theorems/de4d5fcf-e573-5c29-8fa7-1c19f4b060ec

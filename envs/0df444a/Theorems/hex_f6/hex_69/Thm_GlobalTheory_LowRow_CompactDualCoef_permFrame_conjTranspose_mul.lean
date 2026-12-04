@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_69.Thm_GlobalTheory_LowRow_CompactDualCoef_permFrame_conjTranspose_mul
 -- name    : GlobalTheory.LowRow.CompactDualCoef.permFrame_conjTranspose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:06:40.26938+00:00
 -- url     : https://prove2.me/theorems/f6691703-09ad-572e-a909-6c737d7deed6

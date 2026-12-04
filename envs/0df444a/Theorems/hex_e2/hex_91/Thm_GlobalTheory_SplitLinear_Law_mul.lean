@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_91.Thm_GlobalTheory_SplitLinear_Law_mul
 -- name    : GlobalTheory.SplitLinear.Law.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:34:04.851168+00:00
 -- url     : https://prove2.me/theorems/e29188c4-690a-5dee-aac9-d3fe98c8099b

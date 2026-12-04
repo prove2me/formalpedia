@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e6.Thm_Formalism_L2_SG_Pf_Cnt_jl_unit_iff
 -- name    : Formalism.L2.SG.Pf.Cnt.jl_unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:49.422699+00:00
 -- url     : https://prove2.me/theorems/dee689ba-5549-57e6-bd0b-632f79b83055

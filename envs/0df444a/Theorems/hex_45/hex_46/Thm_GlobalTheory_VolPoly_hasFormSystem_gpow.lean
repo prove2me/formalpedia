@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_46.Thm_GlobalTheory_VolPoly_hasFormSystem_gpow
 -- name    : GlobalTheory.VolPoly.hasFormSystem_gpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:03.938457+00:00
 -- url     : https://prove2.me/theorems/4546552b-e174-54e2-a84d-7acd37363eed

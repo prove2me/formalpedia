@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4f.Thm_GlobalTheory_T_connectionForm_degZeroCocycle_closed
 -- name    : GlobalTheory.T.connectionForm_degZeroCocycle_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:40:22.144021+00:00
 -- url     : https://prove2.me/theorems/6f4f7f9a-8c09-52b6-829c-3dd416c7a7b8

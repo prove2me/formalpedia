@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2f.Thm_GlobalTheory_BasePoint_rho_ker
 -- name    : GlobalTheory.BasePoint.rho_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:16:47.219089+00:00
 -- url     : https://prove2.me/theorems/5f2fd2b0-ffdf-52cd-bbd1-bc04684ce381

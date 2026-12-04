@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3e.Thm_GlobalTheory_T_allPositive_model_finiteDimensional_compactType
 -- name    : GlobalTheory.T.allPositive_model_finiteDimensional_compactType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:53.256382+00:00
 -- url     : https://prove2.me/theorems/0c3e188b-61c9-542f-9325-ce705f116e58

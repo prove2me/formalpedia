@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4b.Thm_GlobalTheory_Proof_NormalFormAtPrime_idxNF_iff
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.idxNF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:59.812633+00:00
 -- url     : https://prove2.me/theorems/744b29a2-3c2c-58b6-a1ad-fbebd5ffeb89

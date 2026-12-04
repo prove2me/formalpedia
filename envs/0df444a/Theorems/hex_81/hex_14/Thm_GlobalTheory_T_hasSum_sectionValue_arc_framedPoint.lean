@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_14.Thm_GlobalTheory_T_hasSum_sectionValue_arc_framedPoint
 -- name    : GlobalTheory.T.hasSum_sectionValue_arc_framedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:19.378305+00:00
 -- url     : https://prove2.me/theorems/8114ad37-1c4e-5087-87b0-09951af17744

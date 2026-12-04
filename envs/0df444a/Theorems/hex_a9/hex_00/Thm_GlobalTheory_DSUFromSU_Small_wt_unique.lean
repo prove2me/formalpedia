@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_00.Thm_GlobalTheory_DSUFromSU_Small_wt_unique
 -- name    : GlobalTheory.DSUFromSU.Small.wt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:06.801948+00:00
 -- url     : https://prove2.me/theorems/a900577b-ce92-59e1-8dac-783f744ec3e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_41.Thm_GlobalTheory_ZH_TestFib_crd_image
 -- name    : GlobalTheory.ZH.TestFib.crd_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:56.029163+00:00
 -- url     : https://prove2.me/theorems/b0417b4c-88cb-512c-af44-92c770e5dadb

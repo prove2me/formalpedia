@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b8.Thm_GlobalTheory_uLocDual_hform_one
 -- name    : GlobalTheory.uLocDual_hform_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:45.331057+00:00
 -- url     : https://prove2.me/theorems/a0b89c59-205e-5158-bb44-e2bcdca4bdf4

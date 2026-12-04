@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_bf.Thm_Formalism_MainNotions_UnusedSlot80_SplitP_polar_core
 -- name    : Formalism.MainNotions.UnusedSlot80.SplitP.polar_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T12:54:09.447858+00:00
 -- url     : https://prove2.me/theorems/bbbfaa71-d0c3-544c-ae05-5631cf654eac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_55.Thm_Formalism_IndefR_PHeisFC_fundamental_set_subset_compact
 -- name    : Formalism.IndefR.PHeisFC.fundamental_set_subset_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:39.673772+00:00
 -- url     : https://prove2.me/theorems/37559c76-ea0a-5db0-a3d5-fdcc040fbba6

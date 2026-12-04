@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e3.Thm_GlobalTheory_QuotCoord_exists_iso_pullback
 -- name    : GlobalTheory.QuotCoord.exists_iso_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:19.785809+00:00
 -- url     : https://prove2.me/theorems/e6e34a64-0980-52a9-a8d8-7f218a80c2c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_26.Thm_Formalism_FourierDecayAlt_P_PBP_rd_op_mul
 -- name    : Formalism.FourierDecayAlt.P.PBP.rd_op_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:52:55.634674+00:00
 -- url     : https://prove2.me/theorems/0526fe4a-3df5-5db6-b1cc-1c39d712573d

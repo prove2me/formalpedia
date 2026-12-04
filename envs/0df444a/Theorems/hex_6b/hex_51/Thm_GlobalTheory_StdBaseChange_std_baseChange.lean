@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_51.Thm_GlobalTheory_StdBaseChange_std_baseChange
 -- name    : GlobalTheory.StdBaseChange.std_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:10.966069+00:00
 -- url     : https://prove2.me/theorems/6b51611d-3911-555d-bb12-a29959c84420

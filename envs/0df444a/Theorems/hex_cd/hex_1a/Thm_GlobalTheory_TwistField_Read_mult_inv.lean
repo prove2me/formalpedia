@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1a.Thm_GlobalTheory_TwistField_Read_mult_inv
 -- name    : GlobalTheory.TwistField.Read.mult_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:31.278134+00:00
 -- url     : https://prove2.me/theorems/cd1a34e1-6fb7-5091-8d33-1de19e56d6e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_81.Thm_GlobalTheory_T_endU_twist_of_iso
 -- name    : GlobalTheory.T.endU_twist_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:07.705156+00:00
 -- url     : https://prove2.me/theorems/f7810c08-2d7d-5747-a177-50805c46c512

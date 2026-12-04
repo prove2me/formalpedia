@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3e.Thm_GlobalTheory_AmpleCrit_relAmple_of_effective
 -- name    : GlobalTheory.AmpleCrit.relAmple_of_effective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:59:57.395251+00:00
 -- url     : https://prove2.me/theorems/f53e803a-1542-508d-b46c-4215de2bd6a4

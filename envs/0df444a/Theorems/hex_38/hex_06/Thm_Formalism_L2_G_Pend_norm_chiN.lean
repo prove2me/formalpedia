@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_06.Thm_Formalism_L2_G_Pend_norm_chiN
 -- name    : Formalism.L2.G.Pend.norm_chiN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:44:21.849862+00:00
 -- url     : https://prove2.me/theorems/3806acad-52fb-5d84-9015-61c2e786b5eb

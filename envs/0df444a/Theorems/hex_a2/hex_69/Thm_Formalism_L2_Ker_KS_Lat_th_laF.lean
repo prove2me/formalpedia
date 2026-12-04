@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_69.Thm_Formalism_L2_Ker_KS_Lat_th_laF
 -- name    : Formalism.L2.Ker.KS.Lat.th_laF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:23:43.762441+00:00
 -- url     : https://prove2.me/theorems/a26939fe-2a24-57c3-b932-77a91fe7b6d2

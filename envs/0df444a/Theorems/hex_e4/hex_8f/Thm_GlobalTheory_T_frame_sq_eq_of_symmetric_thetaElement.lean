@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8f.Thm_GlobalTheory_T_frame_sq_eq_of_symmetric_thetaElement
 -- name    : GlobalTheory.T.frame_sq_eq_of_symmetric_thetaElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:47.084023+00:00
 -- url     : https://prove2.me/theorems/e48fd63b-0ff6-5b56-b1c2-a79c3419aed8

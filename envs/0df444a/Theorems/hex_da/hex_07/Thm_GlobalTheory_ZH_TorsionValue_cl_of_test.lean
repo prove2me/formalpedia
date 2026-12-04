@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_07.Thm_GlobalTheory_ZH_TorsionValue_cl_of_test
 -- name    : GlobalTheory.ZH.TorsionValue.cl_of_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:47.484852+00:00
 -- url     : https://prove2.me/theorems/da073ea4-2a44-5bc8-a174-b53fe04cadcf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_32.Thm_GlobalTheory_FundSeq_eq_core_of_isCrisDR
 -- name    : GlobalTheory.FundSeq.eq_core_of_isCrisDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:02:27.217251+00:00
 -- url     : https://prove2.me/theorems/d6325627-7750-5263-9ff8-abaf574f5f3c

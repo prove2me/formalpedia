@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1b.Thm_GlobalTheory_TypeValues_exists_lift_mem
 -- name    : GlobalTheory.TypeValues.exists_lift_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:09.29362+00:00
 -- url     : https://prove2.me/theorems/621b11a0-7495-5b97-a8cc-2cede235f744

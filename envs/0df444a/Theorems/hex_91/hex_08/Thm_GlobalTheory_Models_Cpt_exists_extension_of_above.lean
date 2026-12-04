@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_08.Thm_GlobalTheory_Models_Cpt_exists_extension_of_above
 -- name    : GlobalTheory.Models.Cpt.exists_extension_of_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:20:58.905156+00:00
 -- url     : https://prove2.me/theorems/91082336-5e29-5216-8eb5-4205eabc2659

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2d.Thm_GlobalTheory_StepLaw_TypeDatum_omegaG_of_not
 -- name    : GlobalTheory.StepLaw.TypeDatum.omegaG_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:18:34.586073+00:00
 -- url     : https://prove2.me/theorems/322d9737-f90b-58d7-b48d-badaeec22962

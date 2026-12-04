@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ea.Thm_GlobalTheory_TopExt_ixE_inl
 -- name    : GlobalTheory.TopExt.ixE_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:21:40.11209+00:00
 -- url     : https://prove2.me/theorems/48ea7c4f-c7df-5ec1-bd73-f4f932a7c8c0

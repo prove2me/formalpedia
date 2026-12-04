@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d7.Thm_Formalism_L2_Ker_xv_supp
 -- name    : Formalism.L2.Ker.xv_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:55.392611+00:00
 -- url     : https://prove2.me/theorems/e8d796bd-a9ad-58f4-aa31-2a132b1a32e4

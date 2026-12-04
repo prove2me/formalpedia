@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_67.Thm_GlobalTheory_H1fGeneratorBoundAlt_ker_redMap_le
 -- name    : GlobalTheory.H1fGeneratorBoundAlt.ker_redMap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:50.398387+00:00
 -- url     : https://prove2.me/theorems/cf670da6-d6e3-5b3f-8cbf-a852a49b61cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_12.Thm_Formalism_MainNotions_UnusedSlot80_splitShapeL_rec
 -- name    : Formalism.MainNotions.UnusedSlot80.splitShapeL_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:09:27.008243+00:00
 -- url     : https://prove2.me/theorems/8b12d53d-ced9-5e48-bc43-ea4f1413dca5

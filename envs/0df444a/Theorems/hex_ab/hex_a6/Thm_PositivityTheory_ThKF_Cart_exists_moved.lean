@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a6.Thm_PositivityTheory_ThKF_Cart_exists_moved
 -- name    : PositivityTheory.ThKF.Cart.exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:21.929089+00:00
 -- url     : https://prove2.me/theorems/aba6ae95-406e-5ed9-82ba-79f172e1287d

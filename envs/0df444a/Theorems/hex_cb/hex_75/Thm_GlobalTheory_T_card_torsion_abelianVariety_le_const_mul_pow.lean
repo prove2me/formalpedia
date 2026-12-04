@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_75.Thm_GlobalTheory_T_card_torsion_abelianVariety_le_const_mul_pow
 -- name    : GlobalTheory.T.card_torsion_abelianVariety_le_const_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:01.548725+00:00
 -- url     : https://prove2.me/theorems/cb754d9d-76c8-5761-a7af-333894135fcf

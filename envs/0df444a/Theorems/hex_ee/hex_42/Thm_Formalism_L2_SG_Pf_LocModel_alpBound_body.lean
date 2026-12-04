@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_42.Thm_Formalism_L2_SG_Pf_LocModel_alpBound_body
 -- name    : Formalism.L2.SG.Pf.LocModel.alpBound_body
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:55:30.34178+00:00
 -- url     : https://prove2.me/theorems/ee42133c-de25-5688-8401-09917f704209

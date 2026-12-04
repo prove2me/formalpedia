@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_83.Thm_GlobalTheory_FramedCMPointCompare_clauses_iff_existsUnique
 -- name    : GlobalTheory.FramedCMPointCompare.clauses_iff_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:07:17.774517+00:00
 -- url     : https://prove2.me/theorems/4083de25-a4c9-5c3b-bfb4-5d859e935aa5

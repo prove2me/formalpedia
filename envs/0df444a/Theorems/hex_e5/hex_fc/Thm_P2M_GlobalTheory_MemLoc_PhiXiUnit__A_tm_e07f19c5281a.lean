@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fc.Thm_P2M_GlobalTheory_MemLoc_PhiXiUnit__A_tm_e07f19c5281a
 -- name    : P2M_GlobalTheory_MemLoc_PhiXiUnit__A_tm_e07f19c5281a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:49.842195+00:00
 -- url     : https://prove2.me/theorems/e5fc40c1-d975-500f-88e9-d52b5e59164b

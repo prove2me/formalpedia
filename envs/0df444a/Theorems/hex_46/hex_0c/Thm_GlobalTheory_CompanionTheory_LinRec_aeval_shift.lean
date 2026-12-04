@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0c.Thm_GlobalTheory_CompanionTheory_LinRec_aeval_shift
 -- name    : GlobalTheory.CompanionTheory.LinRec.aeval_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:21:36.43061+00:00
 -- url     : https://prove2.me/theorems/460c9511-795b-5192-9a6f-62f2831d4b4d

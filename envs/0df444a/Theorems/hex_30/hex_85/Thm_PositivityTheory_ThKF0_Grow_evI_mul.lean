@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_85.Thm_PositivityTheory_ThKF0_Grow_evI_mul
 -- name    : PositivityTheory.ThKF0.Grow.evI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:44.383128+00:00
 -- url     : https://prove2.me/theorems/308512a5-a3ac-5ce5-bcfb-eceb726ad636

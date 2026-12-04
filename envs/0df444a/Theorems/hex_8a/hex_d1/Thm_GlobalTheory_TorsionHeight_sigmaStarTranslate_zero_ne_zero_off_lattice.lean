@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d1.Thm_GlobalTheory_TorsionHeight_sigmaStarTranslate_zero_ne_zero_off_lattice
 -- name    : GlobalTheory.TorsionHeight.sigmaStarTranslate_zero_ne_zero_off_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:33.124728+00:00
 -- url     : https://prove2.me/theorems/8ad19ca5-c123-5a19-8f5d-063921bd9adb

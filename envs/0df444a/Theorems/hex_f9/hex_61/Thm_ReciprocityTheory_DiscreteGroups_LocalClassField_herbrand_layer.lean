@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_61.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_herbrand_layer
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.herbrand_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:15:51.622606+00:00
 -- url     : https://prove2.me/theorems/f961735d-247a-5210-b71a-f7efa0b1be14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fd.Thm_Formalism_L2_Col_decoRaw_L
 -- name    : Formalism.L2.Col.decoRaw_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:57:08.510965+00:00
 -- url     : https://prove2.me/theorems/e0fd0d77-8183-5993-809b-15b6ad950be6

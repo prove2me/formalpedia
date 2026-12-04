@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_62.Thm_Formalism_FourierDecayAlt_P_standard_pairing_of_heads
 -- name    : Formalism.FourierDecayAlt.P.standard_pairing_of_heads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:20:01.184664+00:00
 -- url     : https://prove2.me/theorems/6162a7b1-28eb-5567-b775-256af4c73e27

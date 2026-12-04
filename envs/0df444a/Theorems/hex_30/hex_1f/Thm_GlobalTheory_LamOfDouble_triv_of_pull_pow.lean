@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1f.Thm_GlobalTheory_LamOfDouble_triv_of_pull_pow
 -- name    : GlobalTheory.LamOfDouble.triv_of_pull_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:33.524049+00:00
 -- url     : https://prove2.me/theorems/301f9732-18e9-529e-8296-c95a65a4b701

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fe.Thm_GlobalTheory_Amp_sqrt_hsNormSq_amplitude_le_degBd
 -- name    : GlobalTheory.Amp.sqrt_hsNormSq_amplitude_le_degBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:22:19.726888+00:00
 -- url     : https://prove2.me/theorems/f1fe9ad9-3733-5872-8d40-580935858a1a

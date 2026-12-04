@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3b.Thm_GlobalTheory_CompanionTheory_BZPhiPG_Onto_mem_imC
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.Onto.mem_imC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:31:25.179347+00:00
 -- url     : https://prove2.me/theorems/773b1e20-ab6e-5c7d-ac1d-b21548105cd4

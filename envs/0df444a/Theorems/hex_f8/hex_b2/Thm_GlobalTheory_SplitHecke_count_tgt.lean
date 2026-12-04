@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b2.Thm_GlobalTheory_SplitHecke_count_tgt
 -- name    : GlobalTheory.SplitHecke.count_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:29.209662+00:00
 -- url     : https://prove2.me/theorems/f8b2847b-4369-592f-8e24-630116a1c137

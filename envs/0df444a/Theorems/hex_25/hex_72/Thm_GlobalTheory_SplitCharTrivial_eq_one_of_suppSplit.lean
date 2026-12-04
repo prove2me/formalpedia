@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_72.Thm_GlobalTheory_SplitCharTrivial_eq_one_of_suppSplit
 -- name    : GlobalTheory.SplitCharTrivial.eq_one_of_suppSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:03.756787+00:00
 -- url     : https://prove2.me/theorems/2572c5cc-67b2-5176-8b13-83f0bb57ad0a

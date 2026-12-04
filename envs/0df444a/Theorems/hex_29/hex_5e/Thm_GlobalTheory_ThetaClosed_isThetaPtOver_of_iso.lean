@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5e.Thm_GlobalTheory_ThetaClosed_isThetaPtOver_of_iso
 -- name    : GlobalTheory.ThetaClosed.isThetaPtOver_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:30.183256+00:00
 -- url     : https://prove2.me/theorems/295e2b9f-5cdb-580f-8e6a-7a5ab1351de4

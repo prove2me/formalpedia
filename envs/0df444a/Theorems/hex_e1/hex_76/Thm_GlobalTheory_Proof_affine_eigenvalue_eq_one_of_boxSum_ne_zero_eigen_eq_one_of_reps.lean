@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_76.Thm_GlobalTheory_Proof_affine_eigenvalue_eq_one_of_boxSum_ne_zero_eigen_eq_one_of_reps
 -- name    : GlobalTheory.Proof.affine_eigenvalue_eq_one_of_boxSum_ne_zero.eigen_eq_one_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:26.793321+00:00
 -- url     : https://prove2.me/theorems/e176f5e4-815f-591d-80c4-c8d46edb9f6f

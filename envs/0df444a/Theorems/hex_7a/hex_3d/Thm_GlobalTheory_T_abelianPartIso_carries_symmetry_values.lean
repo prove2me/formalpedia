@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3d.Thm_GlobalTheory_T_abelianPartIso_carries_symmetry_values
 -- name    : GlobalTheory.T.abelianPartIso_carries_symmetry_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:48.083145+00:00
 -- url     : https://prove2.me/theorems/7a3d5811-fbd3-5496-b23a-a284819f92a0

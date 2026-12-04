@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f7.Thm_Formalism_FourierDecayAlt_P_top_unipotent_integral
 -- name    : Formalism.FourierDecayAlt.P.top_unipotent_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:57:32.364037+00:00
 -- url     : https://prove2.me/theorems/44f7c153-0d01-503f-bcc0-d71bd71c0785

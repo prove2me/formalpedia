@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_be.Thm_GlobalTheory_ExtChar_root_scalarMul
 -- name    : GlobalTheory.ExtChar.root_scalarMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:09:54.07105+00:00
 -- url     : https://prove2.me/theorems/a3bef4f9-0a45-5d80-a48f-7de49fc0a581

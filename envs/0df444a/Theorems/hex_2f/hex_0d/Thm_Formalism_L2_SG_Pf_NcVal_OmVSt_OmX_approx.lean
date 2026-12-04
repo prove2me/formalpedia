@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_0d.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmX_approx
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmX.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:02:01.689311+00:00
 -- url     : https://prove2.me/theorems/2f0d7e0f-9ccf-5db2-ad82-37f8520852e1

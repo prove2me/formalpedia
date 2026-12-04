@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_13.Thm_GlobalTheory_FlagBase_SiegelStep_poisson_ne_zero
 -- name    : GlobalTheory.FlagBase.SiegelStep.poisson_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:53.952254+00:00
 -- url     : https://prove2.me/theorems/b7131958-292e-5fdf-ae79-be28a92257c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0d.Thm_GlobalTheory_T_exists_endomorphism_action_uniformization_data
 -- name    : GlobalTheory.T.exists_endomorphism_action_uniformization_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:50.019666+00:00
 -- url     : https://prove2.me/theorems/ec0dd5b8-ee54-5072-87a1-615ff7e363ed

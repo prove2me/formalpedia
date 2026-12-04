@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ec.Thm_GlobalTheory_OneForm_semi_asAlg
 -- name    : GlobalTheory.OneForm.semi_asAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:18.352547+00:00
 -- url     : https://prove2.me/theorems/ffec74cd-ab05-50a4-b4fb-c13f09a0a834

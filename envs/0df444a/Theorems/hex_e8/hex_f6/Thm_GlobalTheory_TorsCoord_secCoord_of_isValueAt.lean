@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f6.Thm_GlobalTheory_TorsCoord_secCoord_of_isValueAt
 -- name    : GlobalTheory.TorsCoord.secCoord_of_isValueAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:38.599252+00:00
 -- url     : https://prove2.me/theorems/e8f64fd1-f466-55e0-919b-eccd9788b5b3

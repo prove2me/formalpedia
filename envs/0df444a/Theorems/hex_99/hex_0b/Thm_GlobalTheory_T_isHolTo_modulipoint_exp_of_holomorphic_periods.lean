@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0b.Thm_GlobalTheory_T_isHolTo_modulipoint_exp_of_holomorphic_periods
 -- name    : GlobalTheory.T.isHolTo_modulipoint_exp_of_holomorphic_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:34.4837+00:00
 -- url     : https://prove2.me/theorems/990b9af0-90f5-5774-ac77-1c3c6a924649

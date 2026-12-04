@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_91.Thm_Formalism_FourierDecayAlt_P_PBN_MC_claim
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.claim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:56:22.675363+00:00
 -- url     : https://prove2.me/theorems/29918665-62f6-5a02-8583-73994f0e83b6

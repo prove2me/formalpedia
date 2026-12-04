@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5d.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_chr_base
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.chr_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:18.866722+00:00
 -- url     : https://prove2.me/theorems/d05d0516-8d4e-5c85-92cc-9d47675a6080

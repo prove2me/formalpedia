@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_66.Thm_GlobalTheory_ProjSpace_points_and_stability
 -- name    : GlobalTheory.ProjSpace.points_and_stability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:43.986872+00:00
 -- url     : https://prove2.me/theorems/ce66c98f-3172-5ad3-9b51-ec3daa02127a

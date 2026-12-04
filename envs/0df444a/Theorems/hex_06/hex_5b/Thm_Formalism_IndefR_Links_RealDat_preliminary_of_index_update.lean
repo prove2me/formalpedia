@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5b.Thm_Formalism_IndefR_Links_RealDat_preliminary_of_index_update
 -- name    : Formalism.IndefR.Links.RealDat.preliminary_of_index_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:24.57335+00:00
 -- url     : https://prove2.me/theorems/065bc9e3-1d7c-5f0a-b327-eb358cc9f608

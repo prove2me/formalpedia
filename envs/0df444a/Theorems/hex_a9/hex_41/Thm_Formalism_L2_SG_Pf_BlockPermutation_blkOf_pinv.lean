@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_41.Thm_Formalism_L2_SG_Pf_BlockPermutation_blkOf_pinv
 -- name    : Formalism.L2.SG.Pf.BlockPermutation.blkOf_pinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:16:32.088641+00:00
 -- url     : https://prove2.me/theorems/a941bb27-7195-5f3a-a0d7-87fb87d238e9

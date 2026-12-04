@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c5.Thm_Formalism_L2_SG_Pf_BDat_orbSqO_le_bdOf
 -- name    : Formalism.L2.SG.Pf.BDat.orbSqO_le_bdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:52.715336+00:00
 -- url     : https://prove2.me/theorems/1bc5a580-b57b-5411-955f-541589f1ebab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_dd.Thm_GlobalTheory_boxProduct_span
 -- name    : GlobalTheory.boxProduct_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:42:24.822193+00:00
 -- url     : https://prove2.me/theorems/7addd8d5-4aef-5e3c-99ae-4c2848a7a9b3

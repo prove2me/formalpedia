@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d3.Thm_Formalism_FourierDecayAlt_P_PBL_xs_eq_prod
 -- name    : Formalism.FourierDecayAlt.P.PBL.xs_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:43.040475+00:00
 -- url     : https://prove2.me/theorems/62d3ddfc-74ba-5786-ba3d-7ae3c86a25ce

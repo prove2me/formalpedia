@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7a.Thm_GlobalTheory_CompanionTheory_ThetaSpan_span_of_reps
 -- name    : GlobalTheory.CompanionTheory.ThetaSpan.span_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:12:00.290579+00:00
 -- url     : https://prove2.me/theorems/527a68ac-ca99-5a22-91ce-26000eb94664

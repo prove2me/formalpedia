@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_29.Thm_GlobalTheory_BasePrimes_primes_ok
 -- name    : GlobalTheory.BasePrimes.primes_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:45:48.829094+00:00
 -- url     : https://prove2.me/theorems/6629c758-0513-5ef3-ba8c-8055951defca

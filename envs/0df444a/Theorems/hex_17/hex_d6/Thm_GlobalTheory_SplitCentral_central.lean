@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d6.Thm_GlobalTheory_SplitCentral_central
 -- name    : GlobalTheory.SplitCentral.central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:28:52.158419+00:00
 -- url     : https://prove2.me/theorems/17d63002-4af7-5e05-98f4-f5a3c42fbcd8

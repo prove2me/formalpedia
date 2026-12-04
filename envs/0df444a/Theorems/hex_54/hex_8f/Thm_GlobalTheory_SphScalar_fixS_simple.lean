@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8f.Thm_GlobalTheory_SphScalar_fixS_simple
 -- name    : GlobalTheory.SphScalar.fixS_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:28.655377+00:00
 -- url     : https://prove2.me/theorems/548fda43-1be0-5acb-b188-5077f844038f

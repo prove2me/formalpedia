@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_76.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_congruence_lift
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_congruence_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:37:06.273261+00:00
 -- url     : https://prove2.me/theorems/d976f874-4242-591f-84be-ad0be27311b8

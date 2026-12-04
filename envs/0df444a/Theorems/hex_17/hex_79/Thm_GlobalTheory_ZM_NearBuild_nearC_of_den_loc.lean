@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_79.Thm_GlobalTheory_ZM_NearBuild_nearC_of_den_loc
 -- name    : GlobalTheory.ZM.NearBuild.nearC_of_den_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:34:54.004307+00:00
 -- url     : https://prove2.me/theorems/17798c34-1285-589f-a4e6-67cd8ad645c8

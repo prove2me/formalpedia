@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8f.Thm_GlobalTheory_TameQuot_dvd_of_isProGen
 -- name    : GlobalTheory.TameQuot.dvd_of_isProGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:36:44.076195+00:00
 -- url     : https://prove2.me/theorems/5d8f5d32-f201-531f-aac6-08edd01692dc

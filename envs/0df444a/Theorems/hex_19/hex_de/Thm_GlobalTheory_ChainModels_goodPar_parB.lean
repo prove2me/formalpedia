@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_de.Thm_GlobalTheory_ChainModels_goodPar_parB
 -- name    : GlobalTheory.ChainModels.goodPar_parB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:55:37.990593+00:00
 -- url     : https://prove2.me/theorems/19dea403-51af-50f9-ba49-3da8e6c00a29

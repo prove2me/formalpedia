@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_62.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_resG_compl
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.resG_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:45:41.307532+00:00
 -- url     : https://prove2.me/theorems/766213c8-9de3-5278-b543-6761f238d27e

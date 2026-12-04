@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ff.Thm_GlobalTheory_JSW_norm_entry_le_htGL
 -- name    : GlobalTheory.JSW.norm_entry_le_htGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:08.389719+00:00
 -- url     : https://prove2.me/theorems/40ff9383-69c0-5a52-9b66-157330a34fec

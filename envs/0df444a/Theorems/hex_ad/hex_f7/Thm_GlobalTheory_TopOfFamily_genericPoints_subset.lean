@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f7.Thm_GlobalTheory_TopOfFamily_genericPoints_subset
 -- name    : GlobalTheory.TopOfFamily.genericPoints_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:28.111375+00:00
 -- url     : https://prove2.me/theorems/adf70fe7-a141-54aa-ada0-97b8d38dcb7b

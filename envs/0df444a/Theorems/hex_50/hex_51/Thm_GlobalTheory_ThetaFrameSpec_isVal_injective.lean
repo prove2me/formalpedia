@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_51.Thm_GlobalTheory_ThetaFrameSpec_isVal_injective
 -- name    : GlobalTheory.ThetaFrameSpec.isVal_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:25.767284+00:00
 -- url     : https://prove2.me/theorems/505176c8-b3cc-5d6c-8593-ce67474f0baf

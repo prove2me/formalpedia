@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6b.Thm_PositivityTheory_RgJS_rankin_selberg_unitary_of_pole
 -- name    : PositivityTheory.RgJS.rankin_selberg_unitary_of_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:20:30.34155+00:00
 -- url     : https://prove2.me/theorems/876bfde5-c82e-5b19-9f1c-dd562690ba1b

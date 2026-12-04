@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_33.Thm_GlobalTheory_HeckeSup_exists_liftW_act
 -- name    : GlobalTheory.HeckeSup.exists_liftW_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:21:51.169205+00:00
 -- url     : https://prove2.me/theorems/69339e6a-8850-5a29-9ecc-482130d46fae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_31.Thm_GlobalTheory_ConjForms_levChar_mem
 -- name    : GlobalTheory.ConjForms.levChar_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:21:40.025929+00:00
 -- url     : https://prove2.me/theorems/4e31a415-12e8-5110-9011-104165260575

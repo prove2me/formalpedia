@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c9.Thm_GlobalTheory_UnipRadUnit_Jm_Jm_mul
 -- name    : GlobalTheory.UnipRadUnit.Jm_Jm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:48.406638+00:00
 -- url     : https://prove2.me/theorems/eec9b253-78a6-5c8e-95f4-629e96e62eac

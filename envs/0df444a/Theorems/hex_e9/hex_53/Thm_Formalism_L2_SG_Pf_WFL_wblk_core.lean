@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_53.Thm_Formalism_L2_SG_Pf_WFL_wblk_core
 -- name    : Formalism.L2.SG.Pf.WFL.wblk_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:15:18.091146+00:00
 -- url     : https://prove2.me/theorems/e9532627-4509-5578-9d4a-45dba05b8222

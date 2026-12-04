@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_22.Thm_GlobalTheory_ThetaAffineGlue_tMap_cancel
 -- name    : GlobalTheory.ThetaAffineGlue.tMap_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:34.841074+00:00
 -- url     : https://prove2.me/theorems/f722fdbe-eea1-593e-92cb-3c920415b18a

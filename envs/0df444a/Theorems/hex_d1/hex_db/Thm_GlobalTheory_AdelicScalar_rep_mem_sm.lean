@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_db.Thm_GlobalTheory_AdelicScalar_rep_mem_sm
 -- name    : GlobalTheory.AdelicScalar.rep_mem_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:47:05.148248+00:00
 -- url     : https://prove2.me/theorems/d1dbc409-21f0-57a3-905c-e81a7790815b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_51.Thm_GlobalTheory_KPerp_cdom_of_not_le_orthogonal
 -- name    : GlobalTheory.KPerp.cdom_of_not_le_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:48.933657+00:00
 -- url     : https://prove2.me/theorems/8451a48e-bb7e-566e-86a5-faeb79225c3f

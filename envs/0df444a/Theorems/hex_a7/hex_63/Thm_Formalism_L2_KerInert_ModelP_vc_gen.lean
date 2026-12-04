@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_63.Thm_Formalism_L2_KerInert_ModelP_vc_gen
 -- name    : Formalism.L2.KerInert.ModelP.vc_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:03:32.370489+00:00
 -- url     : https://prove2.me/theorems/a763f931-d163-5e5d-a8bf-8d9ad59c83dd

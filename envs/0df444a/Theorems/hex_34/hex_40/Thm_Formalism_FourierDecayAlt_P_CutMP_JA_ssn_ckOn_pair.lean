@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_40.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_ssn_ckOn_pair
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.ssn_ckOn_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:05.127943+00:00
 -- url     : https://prove2.me/theorems/3440211d-85e2-5f66-9fe0-0235dfb8b074

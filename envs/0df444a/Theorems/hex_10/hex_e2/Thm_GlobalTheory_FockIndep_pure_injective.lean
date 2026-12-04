@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e2.Thm_GlobalTheory_FockIndep_pure_injective
 -- name    : GlobalTheory.FockIndep.pure_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:06:30.530821+00:00
 -- url     : https://prove2.me/theorems/10e2cfb5-c3a2-50bc-bb26-6f0d21cbcf07

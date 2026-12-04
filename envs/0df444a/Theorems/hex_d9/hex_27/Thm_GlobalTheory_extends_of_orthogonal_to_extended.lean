@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_27.Thm_GlobalTheory_extends_of_orthogonal_to_extended
 -- name    : GlobalTheory.extends_of_orthogonal_to_extended
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:39:09.285823+00:00
 -- url     : https://prove2.me/theorems/d9279244-ee9f-5163-944a-ae178f8fecaa

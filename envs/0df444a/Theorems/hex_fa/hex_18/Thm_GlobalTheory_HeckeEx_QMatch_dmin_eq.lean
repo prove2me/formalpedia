@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_18.Thm_GlobalTheory_HeckeEx_QMatch_dmin_eq
 -- name    : GlobalTheory.HeckeEx.QMatch.dmin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:11:50.119467+00:00
 -- url     : https://prove2.me/theorems/fa1848d6-071e-5785-91e0-88ceaa0da7fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d9.Thm_GlobalTheory_SplitPlace_lift_reps
 -- name    : GlobalTheory.SplitPlace.lift_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:47.816145+00:00
 -- url     : https://prove2.me/theorems/d4d9b3a6-765d-50a3-955c-ca9167ae3e2d

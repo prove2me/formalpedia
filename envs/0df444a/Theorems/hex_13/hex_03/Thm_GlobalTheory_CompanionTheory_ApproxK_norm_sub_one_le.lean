@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_03.Thm_GlobalTheory_CompanionTheory_ApproxK_norm_sub_one_le
 -- name    : GlobalTheory.CompanionTheory.ApproxK.norm_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:27:40.844544+00:00
 -- url     : https://prove2.me/theorems/1303df49-4e93-5f54-b558-79a56f19cfbc

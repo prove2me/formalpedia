@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_57.Thm_GlobalTheory_MemLoc_AwayT_away_of_injective
 -- name    : GlobalTheory.MemLoc.AwayT.away_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:38.998344+00:00
 -- url     : https://prove2.me/theorems/43572d6c-e41a-5130-8ae4-1b5e30b5318a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_af.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_phi_operator_transfer_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.phi_operator_transfer_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:26.044016+00:00
 -- url     : https://prove2.me/theorems/cbaf925a-4d52-5bc9-9371-0df32c80d81c

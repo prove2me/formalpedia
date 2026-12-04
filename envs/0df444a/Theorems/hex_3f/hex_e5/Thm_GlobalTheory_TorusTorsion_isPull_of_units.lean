@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e5.Thm_GlobalTheory_TorusTorsion_isPull_of_units
 -- name    : GlobalTheory.TorusTorsion.isPull_of_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:00:20.136823+00:00
 -- url     : https://prove2.me/theorems/3fe53370-5121-5a42-add3-f9cc292f4015

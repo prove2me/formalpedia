@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_37.Thm_GlobalTheory_HTW_RecS_Model_continuous_twistedDual_rhoO
 -- name    : GlobalTheory.HTW.RecS.Model.continuous_twistedDual_rhoO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:44:04.62226+00:00
 -- url     : https://prove2.me/theorems/3437aa95-9d86-5e88-9d1e-1a9ff3de7452

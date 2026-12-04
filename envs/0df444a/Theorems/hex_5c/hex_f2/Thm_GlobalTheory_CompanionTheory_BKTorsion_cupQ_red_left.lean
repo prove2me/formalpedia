@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f2.Thm_GlobalTheory_CompanionTheory_BKTorsion_cupQ_red_left
 -- name    : GlobalTheory.CompanionTheory.BKTorsion.cupQ_red_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:05.180075+00:00
 -- url     : https://prove2.me/theorems/5cf2cbaa-bd6a-5f47-aeec-8cd000ec2d04

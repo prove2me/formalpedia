@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_52.Thm_GlobalTheory_T_rosatiAdjoint_abelianPart_and_classifying_map_linear
 -- name    : GlobalTheory.T.rosatiAdjoint_abelianPart_and_classifying_map_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:02:58.671711+00:00
 -- url     : https://prove2.me/theorems/a352a537-c741-563f-ab64-61bf5342fb12

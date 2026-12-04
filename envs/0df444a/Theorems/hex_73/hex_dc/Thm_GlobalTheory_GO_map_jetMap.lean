@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_dc.Thm_GlobalTheory_GO_map_jetMap
 -- name    : GlobalTheory.GO.map_jetMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:53:29.578058+00:00
 -- url     : https://prove2.me/theorems/73dcac43-0d9d-51ef-94ac-614f38b14642

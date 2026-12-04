@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cb.Thm_Formalism_L2_SG_Pf_Cnt_StabilizerQuotient_row_count
 -- name    : Formalism.L2.SG.Pf.Cnt.StabilizerQuotient.row_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:59:44.784617+00:00
 -- url     : https://prove2.me/theorems/5dcb2b07-e140-5375-a350-6937d70f3973

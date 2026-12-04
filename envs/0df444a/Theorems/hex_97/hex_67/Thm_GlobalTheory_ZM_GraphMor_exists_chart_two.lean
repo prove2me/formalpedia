@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_67.Thm_GlobalTheory_ZM_GraphMor_exists_chart_two
 -- name    : GlobalTheory.ZM.GraphMor.exists_chart_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:16.365336+00:00
 -- url     : https://prove2.me/theorems/97674c3d-c836-54f5-9371-5ddb623e9b74

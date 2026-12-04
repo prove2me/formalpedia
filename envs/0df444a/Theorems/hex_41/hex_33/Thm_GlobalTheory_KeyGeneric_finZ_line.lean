@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_33.Thm_GlobalTheory_KeyGeneric_finZ_line
 -- name    : GlobalTheory.KeyGeneric.finZ_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:45:55.118241+00:00
 -- url     : https://prove2.me/theorems/41337288-3278-54d1-9739-22e175276482

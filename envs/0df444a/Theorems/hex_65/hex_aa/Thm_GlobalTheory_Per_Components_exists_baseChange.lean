@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_aa.Thm_GlobalTheory_Per_Components_exists_baseChange
 -- name    : GlobalTheory.Per.Components.exists_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:20:48.342355+00:00
 -- url     : https://prove2.me/theorems/65aa0cf4-99a3-5376-97b7-8319e31802ee

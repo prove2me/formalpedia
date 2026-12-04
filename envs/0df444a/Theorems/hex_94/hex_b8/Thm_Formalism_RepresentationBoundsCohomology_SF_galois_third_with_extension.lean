@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b8.Thm_Formalism_RepresentationBoundsCohomology_SF_galois_third_with_extension
 -- name    : Formalism.RepresentationBoundsCohomology.SF.galois_third_with_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:33:39.032156+00:00
 -- url     : https://prove2.me/theorems/94b8d7f1-6a1c-5ee5-8b2a-1a88b3786171

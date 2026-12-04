@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_03.Thm_GlobalTheory_SplitCharTrivial_eq_one_of_rat_of_split
 -- name    : GlobalTheory.SplitCharTrivial.eq_one_of_rat_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:04:13.93916+00:00
 -- url     : https://prove2.me/theorems/4e039725-0957-5782-b8af-e7668c219e46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_25.Thm_GlobalTheory_CartanFinite_conj_of_gram_eq
 -- name    : GlobalTheory.CartanFinite.conj_of_gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:14:51.846054+00:00
 -- url     : https://prove2.me/theorems/ef257eb6-f8a4-5923-8b89-b989d8caa7d5

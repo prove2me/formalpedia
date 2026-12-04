@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0b.Thm_GlobalTheory_Orb_isRepOp_conj
 -- name    : GlobalTheory.Orb.isRepOp_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:33.389941+00:00
 -- url     : https://prove2.me/theorems/270b3680-c6cc-5f5f-85e2-b5e05c709131

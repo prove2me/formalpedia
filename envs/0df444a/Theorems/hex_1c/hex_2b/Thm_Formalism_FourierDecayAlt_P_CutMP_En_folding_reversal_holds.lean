@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2b.Thm_Formalism_FourierDecayAlt_P_CutMP_En_folding_reversal_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.folding_reversal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:05.761707+00:00
 -- url     : https://prove2.me/theorems/1c2b74d3-b389-529a-b236-16c550b0def3

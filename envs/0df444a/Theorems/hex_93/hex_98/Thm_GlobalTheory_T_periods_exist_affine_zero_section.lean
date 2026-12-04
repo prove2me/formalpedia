@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_98.Thm_GlobalTheory_T_periods_exist_affine_zero_section
 -- name    : GlobalTheory.T.periods_exist_affine_zero_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:52:12.009145+00:00
 -- url     : https://prove2.me/theorems/939839bc-5d59-50b4-9392-179406166d0f

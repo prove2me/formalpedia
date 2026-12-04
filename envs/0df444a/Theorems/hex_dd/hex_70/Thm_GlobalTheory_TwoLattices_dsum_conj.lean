@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_70.Thm_GlobalTheory_TwoLattices_dsum_conj
 -- name    : GlobalTheory.TwoLattices.dsum_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:23.203019+00:00
 -- url     : https://prove2.me/theorems/dd709951-5fa4-55fa-a1d6-e6aab37404d2

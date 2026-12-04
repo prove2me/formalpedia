@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a0.Thm_GlobalTheory_CompanionTheory_RgExhHecke_Dual_hasChar_tw
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.Dual.hasChar_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:03.864927+00:00
 -- url     : https://prove2.me/theorems/59a066e5-09c7-5fa8-ac45-9717726edbb1

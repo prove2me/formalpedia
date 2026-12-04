@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1d.Thm_Formalism_L2_G_Cmp_cmpF_apply
 -- name    : Formalism.L2.G.Cmp.cmpF_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:57.987447+00:00
 -- url     : https://prove2.me/theorems/3d1df428-a39b-5002-a32c-5c5bc26ee298

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_94.Thm_GlobalTheory_Frames_allTest_of_secBaseChange
 -- name    : GlobalTheory.Frames.allTest_of_secBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:36:21.816759+00:00
 -- url     : https://prove2.me/theorems/8494a7d2-e4f9-524d-8ac5-3b8ca7a81ea8

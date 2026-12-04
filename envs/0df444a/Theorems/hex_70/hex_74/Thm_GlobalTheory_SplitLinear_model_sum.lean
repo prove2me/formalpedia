@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_74.Thm_GlobalTheory_SplitLinear_model_sum
 -- name    : GlobalTheory.SplitLinear.model_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:30:06.52289+00:00
 -- url     : https://prove2.me/theorems/7074946e-4171-5094-875c-e705cf548be9

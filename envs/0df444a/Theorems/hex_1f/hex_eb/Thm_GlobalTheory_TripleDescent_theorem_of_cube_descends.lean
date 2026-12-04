@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_eb.Thm_GlobalTheory_TripleDescent_theorem_of_cube_descends
 -- name    : GlobalTheory.TripleDescent.theorem_of_cube_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:26.53982+00:00
 -- url     : https://prove2.me/theorems/1feb11dd-cc84-5ff2-9431-1e49f8d55d06

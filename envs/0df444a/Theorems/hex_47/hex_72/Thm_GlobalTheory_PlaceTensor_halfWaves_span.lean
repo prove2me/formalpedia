@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_72.Thm_GlobalTheory_PlaceTensor_halfWaves_span
 -- name    : GlobalTheory.PlaceTensor.halfWaves_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:16:04.11215+00:00
 -- url     : https://prove2.me/theorems/4772dfa9-6f31-5f1f-b3e1-d10d7b4aaab8

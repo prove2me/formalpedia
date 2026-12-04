@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_50.Thm_Formalism_FourierDecayAlt_P_PBP_dzb_congr
 -- name    : Formalism.FourierDecayAlt.P.PBP.dzb_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:52:46.355491+00:00
 -- url     : https://prove2.me/theorems/c050176d-9edc-5976-ac30-aae3f5283730

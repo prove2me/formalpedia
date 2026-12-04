@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bf.Thm_GlobalTheory_QLog_Window_ql_zero
 -- name    : GlobalTheory.QLog.Window.ql_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:54.088165+00:00
 -- url     : https://prove2.me/theorems/35bfce59-6776-504e-a606-72a40721ce30

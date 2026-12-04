@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_34.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_hom_nsmul
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.hom_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:27.850733+00:00
 -- url     : https://prove2.me/theorems/e234023a-8c41-5281-8d7b-339309ff566b

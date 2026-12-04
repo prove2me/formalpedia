@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5a.Thm_GlobalTheory_UnifEvery_iota_mem_idl
 -- name    : GlobalTheory.UnifEvery.iota_mem_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:14.67609+00:00
 -- url     : https://prove2.me/theorems/075aca4c-4013-5a32-98a4-7727b612c9a1

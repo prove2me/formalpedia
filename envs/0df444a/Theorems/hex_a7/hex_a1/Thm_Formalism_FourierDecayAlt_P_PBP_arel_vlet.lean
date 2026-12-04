@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a1.Thm_Formalism_FourierDecayAlt_P_PBP_arel_vlet
 -- name    : Formalism.FourierDecayAlt.P.PBP.arel_vlet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:58.9127+00:00
 -- url     : https://prove2.me/theorems/a7a1aa3b-d9f6-5a1c-bebb-f97fe5213fe8

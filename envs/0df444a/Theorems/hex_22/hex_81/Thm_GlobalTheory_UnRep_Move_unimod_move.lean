@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_81.Thm_GlobalTheory_UnRep_Move_unimod_move
 -- name    : GlobalTheory.UnRep.Move.unimod_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:38:56.184191+00:00
 -- url     : https://prove2.me/theorems/22810dff-bd8e-5a87-9c02-a7e769963a30

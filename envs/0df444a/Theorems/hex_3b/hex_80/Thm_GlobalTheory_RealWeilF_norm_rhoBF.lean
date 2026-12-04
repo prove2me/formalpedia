@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_80.Thm_GlobalTheory_RealWeilF_norm_rhoBF
 -- name    : GlobalTheory.RealWeilF.norm_rhoBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:59:14.843017+00:00
 -- url     : https://prove2.me/theorems/3b809191-5c95-5965-b986-0b7638586245

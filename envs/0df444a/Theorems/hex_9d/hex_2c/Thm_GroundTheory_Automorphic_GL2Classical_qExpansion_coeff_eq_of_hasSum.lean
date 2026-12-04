@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2c.Thm_GroundTheory_Automorphic_GL2Classical_qExpansion_coeff_eq_of_hasSum
 -- name    : GroundTheory.Automorphic.GL2Classical.qExpansion_coeff_eq_of_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:49:43.078448+00:00
 -- url     : https://prove2.me/theorems/9d2c9c05-052e-5949-95e3-78c857c4ddd4

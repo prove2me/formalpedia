@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_be.Thm_GlobalTheory_CompanionTheory_SaGen_idem_unique
 -- name    : GlobalTheory.CompanionTheory.SaGen.idem_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:23:40.610081+00:00
 -- url     : https://prove2.me/theorems/53be0b86-b9f7-5d5c-897a-9df3779ac3aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c9.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_norm_le_pow_of_inv
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.norm_le_pow_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:53.12616+00:00
 -- url     : https://prove2.me/theorems/b7c9b0cd-128a-5927-acac-6f460d3fcedd

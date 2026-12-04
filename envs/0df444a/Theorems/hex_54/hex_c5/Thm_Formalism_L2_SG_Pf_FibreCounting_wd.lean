@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c5.Thm_Formalism_L2_SG_Pf_FibreCounting_wd
 -- name    : Formalism.L2.SG.Pf.FibreCounting.wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:08.111616+00:00
 -- url     : https://prove2.me/theorems/54c55ca1-c7e5-513f-a336-427e18e308be

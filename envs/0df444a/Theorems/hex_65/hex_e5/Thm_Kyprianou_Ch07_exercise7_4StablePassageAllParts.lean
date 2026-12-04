@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e5.Thm_Kyprianou_Ch07_exercise7_4StablePassageAllParts
 -- name    : Kyprianou.Ch07.exercise7_4StablePassageAllParts
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T15:03:05.177178+00:00
 -- url     : https://prove2.me/theorems/65e5de7f-38b3-4164-91b1-62910b2e723b

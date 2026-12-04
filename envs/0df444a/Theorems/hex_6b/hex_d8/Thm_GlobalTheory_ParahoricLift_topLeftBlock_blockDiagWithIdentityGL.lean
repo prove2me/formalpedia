@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d8.Thm_GlobalTheory_ParahoricLift_topLeftBlock_blockDiagWithIdentityGL
 -- name    : GlobalTheory.ParahoricLift.topLeftBlock_blockDiagWithIdentityGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:53.260929+00:00
 -- url     : https://prove2.me/theorems/6bd819eb-0d53-5203-9c57-80580ea98161

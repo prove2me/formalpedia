@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_12.Thm_GlobalTheory_IdealTransport_trI_surj
 -- name    : GlobalTheory.IdealTransport.trI_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:40.394001+00:00
 -- url     : https://prove2.me/theorems/da12b101-7fbe-561b-9b99-f16e59a44856

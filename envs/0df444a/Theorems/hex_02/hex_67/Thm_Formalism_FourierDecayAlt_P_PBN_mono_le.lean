@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_67.Thm_Formalism_FourierDecayAlt_P_PBN_mono_le
 -- name    : Formalism.FourierDecayAlt.P.PBN.mono_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:20.926974+00:00
 -- url     : https://prove2.me/theorems/0267d9fb-c806-56ba-bd2d-5765a2c73a77

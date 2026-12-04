@@ -4071,12 +4071,12 @@
 {"parent": "Formalism.MainNotions.InterlacingSignCuts.Hz.ch_add", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OrbitalIntegralConvergesAbs", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.InterlacingSignCuts.Hz.ch_add", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OneLevelInequality", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.InterlacingSignCuts.Hz.ch_add", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_OscillatoryIntegralBounds", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionCoordsMemOfOddStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionCoordsMemOfOdd", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddMonoidHomEqZeroOfEventually", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDiscreteValuationRingValuationSubringAtPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DatumOfIsIntegersLattice", "via": ["statement"]}
+{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionCoordsMemOfOddStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionCoordsMemOfOdd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddMonoidHomEqZeroOfEventually", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDiscreteValuationRingValuationSubringAtPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DatumOfIsIntegersLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeibPhi.mem_mirabolicParabolic_iff_iotaM_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemParabolicIffMemEmbedded", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeibPhi.mem_mirabolicParabolic_iff_iotaM_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsCIndValue", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.WSq.Fib.Shear.minor_shear", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ElementaryFactorProperties", "via": ["solution", "statement"]}
@@ -7123,8 +7123,6 @@
 {"parent": "RamanujanLiftTower136.Tower.norm_generators", "child": "RamanujanLiftTower136.Tower.norm_generators_count", "via": ["solution"]}
 {"parent": "ZCDPtoGDP.Sharp.eq_13", "child": "ZCDPtoGDP.Sharp.Aux.bern_renyi_logit", "via": ["solution"]}
 {"parent": "ParityBarrier563.Trilinear.lemma_2_1", "child": "HypercliqueAC0_FixedDepth_Switching", "via": ["solution"]}
-{"parent": "HypRecov.theorem_D_1", "child": "HypRecov.theorem_D_1_a", "via": ["solution"]}
-{"parent": "HypRecov.theorem_D_1", "child": "HypRecov.theorem_D_1_b", "via": ["solution"]}
 {"parent": "QuantumOnePCA369.PauliPCA.lepskii_estimate", "child": "TroppMatrixConcentration.hermitian_bernstein", "via": ["solution"]}
 {"parent": "QuantumOnePCA369.PauliPCA.lepskii_estimate", "child": "TroppMatrixConcentration_spectral", "via": ["solution"]}
 {"parent": "LowRandomnessDP.KNorm.lemma_3_1", "child": "LowRandomnessDP.KNorm.Aux.random_covering_points", "via": ["solution"]}

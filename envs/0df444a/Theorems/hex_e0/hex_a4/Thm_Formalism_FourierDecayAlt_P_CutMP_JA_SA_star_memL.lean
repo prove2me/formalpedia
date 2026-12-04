@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_star_memL
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.star_memL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:05.182682+00:00
 -- url     : https://prove2.me/theorems/e0a4f4a3-0d05-5580-99d8-b5a1cd3e8539

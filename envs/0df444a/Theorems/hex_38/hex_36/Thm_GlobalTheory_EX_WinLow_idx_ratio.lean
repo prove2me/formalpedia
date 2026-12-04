@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_36.Thm_GlobalTheory_EX_WinLow_idx_ratio
 -- name    : GlobalTheory.EX.WinLow.idx_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:40.51416+00:00
 -- url     : https://prove2.me/theorems/383648ff-c520-577e-9c27-f5041e1a6701

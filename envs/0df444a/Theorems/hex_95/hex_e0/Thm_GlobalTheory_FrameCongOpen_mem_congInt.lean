@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e0.Thm_GlobalTheory_FrameCongOpen_mem_congInt
 -- name    : GlobalTheory.FrameCongOpen.mem_congInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:07:48.224013+00:00
 -- url     : https://prove2.me/theorems/95e075e4-96cc-54a0-b61f-3938a018d9a9

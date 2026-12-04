@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_26.Thm_GlobalTheory_DefiniteData_eq_zero_of_herm_self
 -- name    : GlobalTheory.DefiniteData.eq_zero_of_herm_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:20.083146+00:00
 -- url     : https://prove2.me/theorems/47266628-5291-509b-b1c7-e164d53431d7

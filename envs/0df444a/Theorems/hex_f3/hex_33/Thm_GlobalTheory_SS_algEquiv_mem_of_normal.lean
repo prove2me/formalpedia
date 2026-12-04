@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_33.Thm_GlobalTheory_SS_algEquiv_mem_of_normal
 -- name    : GlobalTheory.SS.algEquiv_mem_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:00.686361+00:00
 -- url     : https://prove2.me/theorems/f33378b0-9440-56ff-b928-fa5914f519b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e6.Thm_PositivityTheory_RgBcC_Cxa_cf_hbM
 -- name    : PositivityTheory.RgBcC.Cxa.cf_hbM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:16:45.643747+00:00
 -- url     : https://prove2.me/theorems/eee6f58a-4227-5f59-99ea-43720ebe53c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0e.Thm_Formalism_IndefR_Fin_conj_idem_eq
 -- name    : Formalism.IndefR.Fin.conj_idem_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:48:37.639427+00:00
 -- url     : https://prove2.me/theorems/360e8586-f2e4-5b2d-a2bf-45434ca8fa3b

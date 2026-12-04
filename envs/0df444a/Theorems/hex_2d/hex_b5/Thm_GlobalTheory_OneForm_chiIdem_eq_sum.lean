@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b5.Thm_GlobalTheory_OneForm_chiIdem_eq_sum
 -- name    : GlobalTheory.OneForm.chiIdem_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:07.820727+00:00
 -- url     : https://prove2.me/theorems/2db5fa2e-2cd9-50f6-bcd1-47bb45f9418c

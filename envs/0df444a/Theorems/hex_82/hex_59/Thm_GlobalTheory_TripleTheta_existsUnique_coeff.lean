@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_59.Thm_GlobalTheory_TripleTheta_existsUnique_coeff
 -- name    : GlobalTheory.TripleTheta.existsUnique_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:03:58.775694+00:00
 -- url     : https://prove2.me/theorems/8259c61d-bc03-5352-93db-fea8ac55ea03

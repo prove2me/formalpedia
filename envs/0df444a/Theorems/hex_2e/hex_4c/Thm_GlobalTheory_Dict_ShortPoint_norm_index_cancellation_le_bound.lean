@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4c.Thm_GlobalTheory_Dict_ShortPoint_norm_index_cancellation_le_bound
 -- name    : GlobalTheory.Dict.ShortPoint.norm_index_cancellation_le_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:24:51.882004+00:00
 -- url     : https://prove2.me/theorems/2e4c6acf-6255-54a1-b282-6e7aad5a984c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_92.Thm_GlobalTheory_NL_EvdR_mem_iff
 -- name    : GlobalTheory.NL.EvdR.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:34.519283+00:00
 -- url     : https://prove2.me/theorems/7a92583c-af26-53b8-866f-b17ab0e8a590

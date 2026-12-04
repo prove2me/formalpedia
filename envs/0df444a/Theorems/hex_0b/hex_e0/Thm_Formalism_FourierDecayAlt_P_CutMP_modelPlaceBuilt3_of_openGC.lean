@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e0.Thm_Formalism_FourierDecayAlt_P_CutMP_modelPlaceBuilt3_of_openGC
 -- name    : Formalism.FourierDecayAlt.P.CutMP.modelPlaceBuilt3_of_openGC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:21.727287+00:00
 -- url     : https://prove2.me/theorems/0be00f35-9c7c-5538-9674-20fd185b7744

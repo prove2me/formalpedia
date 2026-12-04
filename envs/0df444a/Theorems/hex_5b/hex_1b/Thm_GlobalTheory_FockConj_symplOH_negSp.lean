@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1b.Thm_GlobalTheory_FockConj_symplOH_negSp
 -- name    : GlobalTheory.FockConj.symplOH_negSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:04.449506+00:00
 -- url     : https://prove2.me/theorems/5b1b1cb0-3623-5be8-8c58-20b14ee33268

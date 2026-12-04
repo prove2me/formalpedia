@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_90.Thm_GlobalTheory_T_trace_adelic_cm_extension
 -- name    : GlobalTheory.T.trace_adelic_cm_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:15.141556+00:00
 -- url     : https://prove2.me/theorems/6f90014a-2ec1-581b-90ca-092c940e7752

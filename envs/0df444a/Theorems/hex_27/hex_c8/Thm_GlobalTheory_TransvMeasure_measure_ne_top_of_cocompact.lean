@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c8.Thm_GlobalTheory_TransvMeasure_measure_ne_top_of_cocompact
 -- name    : GlobalTheory.TransvMeasure.measure_ne_top_of_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:15.053065+00:00
 -- url     : https://prove2.me/theorems/27c82be8-6245-518c-b49a-bb69a0256f5f

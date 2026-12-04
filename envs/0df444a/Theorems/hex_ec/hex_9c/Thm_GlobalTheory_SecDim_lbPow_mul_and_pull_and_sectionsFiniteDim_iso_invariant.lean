@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9c.Thm_GlobalTheory_SecDim_lbPow_mul_and_pull_and_sectionsFiniteDim_iso_invariant
 -- name    : GlobalTheory.SecDim.lbPow_mul_and_pull_and_sectionsFiniteDim_iso_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:11:28.049371+00:00
 -- url     : https://prove2.me/theorems/ec9cbbc6-0719-57e4-b80d-3d9e0ec93a30

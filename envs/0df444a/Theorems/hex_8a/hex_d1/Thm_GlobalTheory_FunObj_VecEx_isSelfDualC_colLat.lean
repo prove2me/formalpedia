@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d1.Thm_GlobalTheory_FunObj_VecEx_isSelfDualC_colLat
 -- name    : GlobalTheory.FunObj.VecEx.isSelfDualC_colLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:04:27.129906+00:00
 -- url     : https://prove2.me/theorems/8ad17bfc-23cf-55f3-a29d-f3309327a557

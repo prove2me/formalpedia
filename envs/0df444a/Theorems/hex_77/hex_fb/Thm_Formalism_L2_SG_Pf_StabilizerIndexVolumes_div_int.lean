@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fb.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_div_int
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.div_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:03.255384+00:00
 -- url     : https://prove2.me/theorems/77fb5eb3-33c0-5248-8321-4a79544292b9

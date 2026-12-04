@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_83.Thm_GlobalTheory_T_family_identities_descend_field_to_dedekind
 -- name    : GlobalTheory.T.family_identities_descend_field_to_dedekind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:21:30.634864+00:00
 -- url     : https://prove2.me/theorems/1e833396-8167-53d2-8314-7da2b2bfcd06

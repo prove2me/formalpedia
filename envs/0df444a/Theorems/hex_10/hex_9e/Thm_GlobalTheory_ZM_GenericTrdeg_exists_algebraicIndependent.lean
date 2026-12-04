@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9e.Thm_GlobalTheory_ZM_GenericTrdeg_exists_algebraicIndependent
 -- name    : GlobalTheory.ZM.GenericTrdeg.exists_algebraicIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:44.0903+00:00
 -- url     : https://prove2.me/theorems/109ed1b5-183b-5dd5-ab90-a95d425703e1

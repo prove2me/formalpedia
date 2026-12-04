@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9f.Thm_GroundTheory_LocalField_span_discr_eq_prod_irrChars
 -- name    : GroundTheory.LocalField.span_discr_eq_prod_irrChars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:10:31.916681+00:00
 -- url     : https://prove2.me/theorems/7d9f7a53-31ba-5bbe-bb9f-cf736de4e189

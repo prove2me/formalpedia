@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_69.Thm_Formalism_L2_Col_hfs_iSup_maxGen_of_splits
 -- name    : Formalism.L2.Col.hfs_iSup_maxGen_of_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:48:37.548275+00:00
 -- url     : https://prove2.me/theorems/1d69a161-4c34-566d-b305-eba39d86030f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_30.Thm_GlobalTheory_CompanionTheory_StdSndTheta_rightBlock_shift
 -- name    : GlobalTheory.CompanionTheory.StdSndTheta.rightBlock_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:09.291596+00:00
 -- url     : https://prove2.me/theorems/f3309920-ac23-5374-95d1-756b479ad3f3

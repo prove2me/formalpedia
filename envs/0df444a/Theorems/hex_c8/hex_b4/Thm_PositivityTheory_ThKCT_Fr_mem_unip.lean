@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b4.Thm_PositivityTheory_ThKCT_Fr_mem_unip
 -- name    : PositivityTheory.ThKCT.Fr.mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:04.799028+00:00
 -- url     : https://prove2.me/theorems/c8b4eef6-eb5f-56a4-8534-dc83ec8f7c9b

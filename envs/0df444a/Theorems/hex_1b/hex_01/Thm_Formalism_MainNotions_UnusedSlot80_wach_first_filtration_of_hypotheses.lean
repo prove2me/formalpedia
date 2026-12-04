@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_01.Thm_Formalism_MainNotions_UnusedSlot80_wach_first_filtration_of_hypotheses
 -- name    : Formalism.MainNotions.UnusedSlot80.wach_first_filtration_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:02:59.58614+00:00
 -- url     : https://prove2.me/theorems/1b019d32-6147-5d71-b240-8d190c2a9f64

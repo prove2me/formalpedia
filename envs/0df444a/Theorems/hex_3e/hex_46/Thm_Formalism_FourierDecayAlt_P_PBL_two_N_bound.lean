@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_46.Thm_Formalism_FourierDecayAlt_P_PBL_two_N_bound
 -- name    : Formalism.FourierDecayAlt.P.PBL.two_N_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:26.881817+00:00
 -- url     : https://prove2.me/theorems/3e462b41-6bfd-5dab-b83d-37bac6ea5678

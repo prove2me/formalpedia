@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cf.Thm_GlobalTheory_UT_WeightValue_coef_tor
 -- name    : GlobalTheory.UT.WeightValue.coef_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:21.654199+00:00
 -- url     : https://prove2.me/theorems/e0cf4680-3625-5bd4-9bda-d8db8ee89b97

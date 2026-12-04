@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4c.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSPh_fnZ_const_mul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSPh.fnZ_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:49.92492+00:00
 -- url     : https://prove2.me/theorems/784c4262-c4b7-514b-aa03-7edbb25149c8

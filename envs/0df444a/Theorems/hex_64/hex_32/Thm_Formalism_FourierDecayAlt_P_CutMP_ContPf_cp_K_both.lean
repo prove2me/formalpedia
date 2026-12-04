@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_32.Thm_Formalism_FourierDecayAlt_P_CutMP_ContPf_cp_K_both
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ContPf.cp_K_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:58.368921+00:00
 -- url     : https://prove2.me/theorems/6432b550-8f3e-5b97-8151-c0e9c11be0d0

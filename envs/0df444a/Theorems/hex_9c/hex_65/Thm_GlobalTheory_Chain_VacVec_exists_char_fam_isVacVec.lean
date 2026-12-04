@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_65.Thm_GlobalTheory_Chain_VacVec_exists_char_fam_isVacVec
 -- name    : GlobalTheory.Chain.VacVec.exists_char_fam_isVacVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:56.509467+00:00
 -- url     : https://prove2.me/theorems/9c6595aa-0476-514e-9c6d-7e5950b37cfc

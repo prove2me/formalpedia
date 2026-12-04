@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_59.Thm_GlobalTheory_CompanionTheory_LocSlice_one_le_wt
 -- name    : GlobalTheory.CompanionTheory.LocSlice.one_le_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:24:17.585635+00:00
 -- url     : https://prove2.me/theorems/d5598660-bb0c-5fbe-b00e-295203471859

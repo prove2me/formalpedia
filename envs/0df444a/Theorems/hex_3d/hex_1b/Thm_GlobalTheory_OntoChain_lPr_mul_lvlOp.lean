@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1b.Thm_GlobalTheory_OntoChain_lPr_mul_lvlOp
 -- name    : GlobalTheory.OntoChain.lPr_mul_lvlOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:38.032501+00:00
 -- url     : https://prove2.me/theorems/3d1bdbaf-6c11-53b2-90a9-de794f71f2f6

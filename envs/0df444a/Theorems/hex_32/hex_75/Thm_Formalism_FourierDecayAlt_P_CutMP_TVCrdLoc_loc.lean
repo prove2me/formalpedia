@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_75.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdLoc_loc
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc.loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:44:35.79436+00:00
 -- url     : https://prove2.me/theorems/32750675-42f9-501d-a7ed-a67e9a7de78b

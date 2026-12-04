@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a2.Thm_GlobalTheory_serre_lemma_semiAbelian
 -- name    : GlobalTheory.serre_lemma_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:23.240878+00:00
 -- url     : https://prove2.me/theorems/62a28c04-d90e-5662-bb77-ab20338f907e

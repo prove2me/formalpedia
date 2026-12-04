@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ef.Thm_GlobalTheory_T_exists_fibreSection_pow_mul_baseChange_away
 -- name    : GlobalTheory.T.exists_fibreSection_pow_mul_baseChange_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:11.019341+00:00
 -- url     : https://prove2.me/theorems/afefab4c-577a-51de-8269-cc58508e5e7e

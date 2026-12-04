@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_90.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_gamma_sub_of_frobenius_power
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.gamma_sub_of_frobenius_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:50:26.097248+00:00
 -- url     : https://prove2.me/theorems/8790d9d5-dbae-55a6-a6cc-52e474d9b603

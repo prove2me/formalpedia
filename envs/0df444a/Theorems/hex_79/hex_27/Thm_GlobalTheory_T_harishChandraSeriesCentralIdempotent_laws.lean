@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_27.Thm_GlobalTheory_T_harishChandraSeriesCentralIdempotent_laws
 -- name    : GlobalTheory.T.harishChandraSeriesCentralIdempotent_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:38.68576+00:00
 -- url     : https://prove2.me/theorems/7927c9fc-8d54-50ff-abb6-bb7657c4ae94

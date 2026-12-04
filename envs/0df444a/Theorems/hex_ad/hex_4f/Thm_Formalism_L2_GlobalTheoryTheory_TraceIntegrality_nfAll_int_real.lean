@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4f.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_nfAll_int_real
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.nfAll_int_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:01:15.011537+00:00
 -- url     : https://prove2.me/theorems/ad4fbdef-d5d7-5b42-bbc7-984d9ec48eee

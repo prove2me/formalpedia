@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_cf.Thm_PositivityTheory_RgFd_nd_finrank
 -- name    : PositivityTheory.RgFd.nd_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T15:59:17.562073+00:00
 -- url     : https://prove2.me/theorems/c6cf9fb3-5611-5fe8-a8f8-31bcb2fa09a3

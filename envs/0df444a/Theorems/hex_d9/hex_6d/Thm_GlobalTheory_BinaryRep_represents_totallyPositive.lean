@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6d.Thm_GlobalTheory_BinaryRep_represents_totallyPositive
 -- name    : GlobalTheory.BinaryRep.represents_totallyPositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:47.792923+00:00
 -- url     : https://prove2.me/theorems/d96d9a3d-f08d-59a1-a941-9976ab75dfda

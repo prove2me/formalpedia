@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_fd.Thm_Formalism_MainNotions_DIV_HookProducts_RBCompl3_abs_logOm_le
 -- name    : Formalism.MainNotions.DIV.HookProducts.RBCompl3.abs_logOm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:15:31.549161+00:00
 -- url     : https://prove2.me/theorems/86fde262-5b63-5d44-afe8-38d32aac01ee

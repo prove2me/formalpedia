@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_05.Thm_Formalism_L2_SG_Pf_AlTieEta_etaV_eq_etaF
 -- name    : Formalism.L2.SG.Pf.AlTieEta.etaV_eq_etaF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:19.036317+00:00
 -- url     : https://prove2.me/theorems/a9059ba6-5304-555c-b58b-cd9aa5008219

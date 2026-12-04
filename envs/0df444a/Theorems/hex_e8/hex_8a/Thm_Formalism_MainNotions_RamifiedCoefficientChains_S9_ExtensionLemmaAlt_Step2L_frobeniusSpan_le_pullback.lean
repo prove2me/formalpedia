@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8a.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_ExtensionLemmaAlt_Step2L_frobeniusSpan_le_pullback
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.ExtensionLemmaAlt.Step2L.frobeniusSpan_le_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:23:34.821408+00:00
 -- url     : https://prove2.me/theorems/e88abe0f-7870-5804-a8da-c48c75732a9c

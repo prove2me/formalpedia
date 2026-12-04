@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0e.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_maj_ratHerm
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.maj_ratHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:57:45.93169+00:00
 -- url     : https://prove2.me/theorems/1f0eb57e-ce53-591d-8609-7288c1238da1

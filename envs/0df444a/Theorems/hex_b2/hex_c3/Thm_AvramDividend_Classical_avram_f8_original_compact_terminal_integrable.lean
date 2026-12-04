@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c3.Thm_AvramDividend_Classical_avram_f8_original_compact_terminal_integrable
 -- name    : AvramDividend.Classical.avram_f8_original_compact_terminal_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T07:10:52.65302+00:00
 -- url     : https://prove2.me/theorems/b2c37cde-a271-44d5-9424-6b0e75f6600e

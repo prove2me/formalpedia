@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_bd.Thm_GlobalTheory_HWL_MatDecompl_isUnit_of_mul_eq
 -- name    : GlobalTheory.HWL.MatDecompl.isUnit_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:00.316226+00:00
 -- url     : https://prove2.me/theorems/0abdb9f7-6564-5602-9135-0e5a20be382d

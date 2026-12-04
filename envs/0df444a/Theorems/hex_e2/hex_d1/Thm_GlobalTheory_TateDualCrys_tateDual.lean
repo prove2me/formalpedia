@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d1.Thm_GlobalTheory_TateDualCrys_tateDual
 -- name    : GlobalTheory.TateDualCrys.tateDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:50.545764+00:00
 -- url     : https://prove2.me/theorems/e2d14700-01ee-58ca-9981-3c6058c1447f

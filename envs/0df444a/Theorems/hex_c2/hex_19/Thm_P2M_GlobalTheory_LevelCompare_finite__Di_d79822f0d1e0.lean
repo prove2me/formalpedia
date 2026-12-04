@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_19.Thm_P2M_GlobalTheory_LevelCompare_finite__Di_d79822f0d1e0
 -- name    : P2M_GlobalTheory_LevelCompare_finite__Di_d79822f0d1e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:33.930005+00:00
 -- url     : https://prove2.me/theorems/c21971f1-5a5e-51c2-9a1f-0866e857403f

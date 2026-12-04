@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_07.Thm_Formalism_L2_AlgTh_CapelliMinorMembership_norm_natCast
 -- name    : Formalism.L2.AlgTh.CapelliMinorMembership.norm_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:37.597151+00:00
 -- url     : https://prove2.me/theorems/10073d0a-8544-5699-8156-651d1971c9e8

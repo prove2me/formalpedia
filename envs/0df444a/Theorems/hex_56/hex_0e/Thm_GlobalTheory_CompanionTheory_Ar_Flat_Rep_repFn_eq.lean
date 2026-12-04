@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0e.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Rep_repFn_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Rep.repFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:41:16.144142+00:00
 -- url     : https://prove2.me/theorems/560e7dba-e446-5250-bf17-26702500c921

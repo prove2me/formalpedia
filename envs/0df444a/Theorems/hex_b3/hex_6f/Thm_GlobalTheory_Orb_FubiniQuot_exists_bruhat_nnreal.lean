@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6f.Thm_GlobalTheory_Orb_FubiniQuot_exists_bruhat_nnreal
 -- name    : GlobalTheory.Orb.FubiniQuot.exists_bruhat_nnreal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:01:34.480335+00:00
 -- url     : https://prove2.me/theorems/b36f7641-03bf-508b-a831-c00f42ce184d

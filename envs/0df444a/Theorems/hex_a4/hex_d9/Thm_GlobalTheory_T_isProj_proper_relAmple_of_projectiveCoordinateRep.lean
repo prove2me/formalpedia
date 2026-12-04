@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d9.Thm_GlobalTheory_T_isProj_proper_relAmple_of_projectiveCoordinateRep
 -- name    : GlobalTheory.T.isProj_proper_relAmple_of_projectiveCoordinateRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:02:53.730091+00:00
 -- url     : https://prove2.me/theorems/a4d959e3-6cfd-5c7d-9ef4-a71b0a4bb4ad

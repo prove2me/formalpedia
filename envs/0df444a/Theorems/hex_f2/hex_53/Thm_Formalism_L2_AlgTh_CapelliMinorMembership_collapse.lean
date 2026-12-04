@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_53.Thm_Formalism_L2_AlgTh_CapelliMinorMembership_collapse
 -- name    : Formalism.L2.AlgTh.CapelliMinorMembership.collapse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:35.177469+00:00
 -- url     : https://prove2.me/theorems/f253493d-473d-55d7-ae0a-eaa4b09b153b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_95.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slice_map_value_at_class
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slice_map_value_at_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:12:44.610585+00:00
 -- url     : https://prove2.me/theorems/fc950709-d204-54a6-9fee-685217ce8de7

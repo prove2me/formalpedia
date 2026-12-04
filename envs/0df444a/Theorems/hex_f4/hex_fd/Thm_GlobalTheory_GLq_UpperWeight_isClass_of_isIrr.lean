@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fd.Thm_GlobalTheory_GLq_UpperWeight_isClass_of_isIrr
 -- name    : GlobalTheory.GLq.UpperWeight.isClass_of_isIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:21:27.358478+00:00
 -- url     : https://prove2.me/theorems/f4fd66fa-ad69-550c-8930-9af7abaa3c9d

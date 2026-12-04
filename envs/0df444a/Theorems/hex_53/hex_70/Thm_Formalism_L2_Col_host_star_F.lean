@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_70.Thm_Formalism_L2_Col_host_star_F
 -- name    : Formalism.L2.Col.host_star_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:56:45.617944+00:00
 -- url     : https://prove2.me/theorems/53706c64-853d-548e-b85e-7e5d35d3c76c

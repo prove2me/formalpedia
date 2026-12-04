@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8c.Thm_GlobalTheory_PairWeightArith_aM_cast
 -- name    : GlobalTheory.PairWeightArith.aM_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:05:26.779038+00:00
 -- url     : https://prove2.me/theorems/998c9fce-c130-582c-87ea-7634c16557de

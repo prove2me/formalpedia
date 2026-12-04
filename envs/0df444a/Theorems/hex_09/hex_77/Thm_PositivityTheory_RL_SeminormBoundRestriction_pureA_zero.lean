@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_77.Thm_PositivityTheory_RL_SeminormBoundRestriction_pureA_zero
 -- name    : PositivityTheory.RL.SeminormBoundRestriction.pureA_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:52.600182+00:00
 -- url     : https://prove2.me/theorems/09779798-fdbd-5102-9d7c-4c3a0aa4c4e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6a.Thm_GlobalTheory_SymFrame_hasGen_cub
 -- name    : GlobalTheory.SymFrame.hasGen_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:30.367702+00:00
 -- url     : https://prove2.me/theorems/fc6a9c13-c042-5306-bd64-e7a04b6f4a4f

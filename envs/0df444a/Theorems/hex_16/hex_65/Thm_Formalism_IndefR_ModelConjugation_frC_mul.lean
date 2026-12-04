@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_65.Thm_Formalism_IndefR_ModelConjugation_frC_mul
 -- name    : Formalism.IndefR.ModelConjugation.frC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:35.543375+00:00
 -- url     : https://prove2.me/theorems/1665c4bc-29fd-57fb-bf51-6b97c24bf2e9

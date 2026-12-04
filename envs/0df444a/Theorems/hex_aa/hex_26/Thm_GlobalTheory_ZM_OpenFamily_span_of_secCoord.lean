@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_26.Thm_GlobalTheory_ZM_OpenFamily_span_of_secCoord
 -- name    : GlobalTheory.ZM.OpenFamily.span_of_secCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:39.614242+00:00
 -- url     : https://prove2.me/theorems/aa26de9b-7dee-5ec2-8946-9b5cfad622cb

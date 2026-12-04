@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_50.Thm_GroundTheory_Automorphic_CuspidalSpectrum_diffSum_sum
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.diffSum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:13.50624+00:00
 -- url     : https://prove2.me/theorems/eb502f78-a5d7-5e3d-a918-ad4df7ae8a85

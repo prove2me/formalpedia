@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fc.Thm_PositivityTheory_RL_Fock_im_ne_zero
 -- name    : PositivityTheory.RL.Fock.im_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:52.554658+00:00
 -- url     : https://prove2.me/theorems/68fca013-2304-5583-bf8a-663a9800283b

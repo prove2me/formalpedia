@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1d.Thm_Formalism_MainNotions_DIV_Proofs_ScaledLatticeNorms_map_ne_bot
 -- name    : Formalism.MainNotions.DIV.Proofs.ScaledLatticeNorms.map_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:32:56.287018+00:00
 -- url     : https://prove2.me/theorems/091d8055-6637-50a9-a1e5-590942901451

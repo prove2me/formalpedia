@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4f.Thm_GlobalTheory_KeyFam_SameLam_lbIso_pull_both
 -- name    : GlobalTheory.KeyFam.SameLam.lbIso_pull_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:24.788797+00:00
 -- url     : https://prove2.me/theorems/944f3d58-2c6b-5f0a-9b53-cffd1277a0c7

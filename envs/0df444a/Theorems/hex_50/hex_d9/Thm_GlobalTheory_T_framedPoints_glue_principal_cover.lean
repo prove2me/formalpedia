@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d9.Thm_GlobalTheory_T_framedPoints_glue_principal_cover
 -- name    : GlobalTheory.T.framedPoints_glue_principal_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:28.822315+00:00
 -- url     : https://prove2.me/theorems/50d94cd4-0dd0-5b7e-908c-c8b05a8d7c8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_89.Thm_GlobalTheory_ResRecip_local_pair
 -- name    : GlobalTheory.ResRecip.local_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:49.271256+00:00
 -- url     : https://prove2.me/theorems/4b891a28-956f-54bb-9091-e128e31c899e

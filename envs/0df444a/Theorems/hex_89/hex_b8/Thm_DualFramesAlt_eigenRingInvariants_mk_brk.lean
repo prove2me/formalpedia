@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b8.Thm_DualFramesAlt_eigenRingInvariants_mk_brk
 -- name    : DualFramesAlt.eigenRingInvariants.mk_brk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:22:57.611057+00:00
 -- url     : https://prove2.me/theorems/89b8324d-cd91-55f5-8eee-48ce07bc7a7f

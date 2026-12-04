@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5e.Thm_Formalism_FourierDecayAlt_P_slices_finite_regularity_built
 -- name    : Formalism.FourierDecayAlt.P.slices_finite_regularity_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:44:53.226724+00:00
 -- url     : https://prove2.me/theorems/aa5eeef0-0c0f-52e2-8a99-b2ade95f3e7c

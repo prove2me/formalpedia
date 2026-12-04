@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d1.Thm_Formalism_L2_Ker_chain_char_eval
 -- name    : Formalism.L2.Ker.chain_char_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:59:38.724777+00:00
 -- url     : https://prove2.me/theorems/35d1f083-c0f1-59d5-81e8-d3898057e552

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_49.Thm_GlobalTheory_T_psiEven_tauBimult_descend_of_injective
 -- name    : GlobalTheory.T.psiEven_tauBimult_descend_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:16.046154+00:00
 -- url     : https://prove2.me/theorems/d549085e-4b53-5cd7-974d-9ddc4a8661f5

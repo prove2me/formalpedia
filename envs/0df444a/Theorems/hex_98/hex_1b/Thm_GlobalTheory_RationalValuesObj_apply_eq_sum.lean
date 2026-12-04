@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1b.Thm_GlobalTheory_RationalValuesObj_apply_eq_sum
 -- name    : GlobalTheory.RationalValuesObj.apply_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:07:01.350435+00:00
 -- url     : https://prove2.me/theorems/981bdd70-5ebd-509b-9209-ea2c720a5d3d

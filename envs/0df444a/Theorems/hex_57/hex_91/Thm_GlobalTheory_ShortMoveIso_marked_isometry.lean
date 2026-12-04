@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_91.Thm_GlobalTheory_ShortMoveIso_marked_isometry
 -- name    : GlobalTheory.ShortMoveIso.marked_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:51.160219+00:00
 -- url     : https://prove2.me/theorems/57911503-192b-5a75-9d48-7e9345fe3235

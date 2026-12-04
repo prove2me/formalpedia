@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_44.Thm_GlobalTheory_LFun_ConjPlace_eq_map_inv_of_hasParam
 -- name    : GlobalTheory.LFun.ConjPlace.eq_map_inv_of_hasParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:20:31.147217+00:00
 -- url     : https://prove2.me/theorems/c7446ab0-49ab-5e81-94db-724eb1800813

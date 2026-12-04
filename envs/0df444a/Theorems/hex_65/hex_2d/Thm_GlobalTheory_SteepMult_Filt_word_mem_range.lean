@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2d.Thm_GlobalTheory_SteepMult_Filt_word_mem_range
 -- name    : GlobalTheory.SteepMult.Filt.word_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:59.651251+00:00
 -- url     : https://prove2.me/theorems/652db8bf-6d69-56ee-a5fb-bb730b6a6923

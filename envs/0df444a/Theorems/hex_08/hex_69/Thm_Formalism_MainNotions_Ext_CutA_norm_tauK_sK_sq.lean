@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_69.Thm_Formalism_MainNotions_Ext_CutA_norm_tauK_sK_sq
 -- name    : Formalism.MainNotions.Ext.CutA.norm_tauK_sK_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:23.294814+00:00
 -- url     : https://prove2.me/theorems/08690260-9163-5099-bf01-57bf1e1e13be

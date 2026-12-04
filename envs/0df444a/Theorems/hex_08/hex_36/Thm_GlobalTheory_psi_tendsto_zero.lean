@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_36.Thm_GlobalTheory_psi_tendsto_zero
 -- name    : GlobalTheory.psi_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:26.642419+00:00
 -- url     : https://prove2.me/theorems/08369bd5-40b5-5351-a26a-251e328df60f

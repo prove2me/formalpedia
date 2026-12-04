@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4b.Thm_GlobalTheory_ParamLabel_Labels_cyc
 -- name    : GlobalTheory.ParamLabel.Labels.cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:51.715812+00:00
 -- url     : https://prove2.me/theorems/544beaa0-7360-51f5-9492-309544063be6

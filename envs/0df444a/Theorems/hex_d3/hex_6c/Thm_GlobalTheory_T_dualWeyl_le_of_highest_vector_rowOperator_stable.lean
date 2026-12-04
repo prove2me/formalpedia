@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6c.Thm_GlobalTheory_T_dualWeyl_le_of_highest_vector_rowOperator_stable
 -- name    : GlobalTheory.T.dualWeyl_le_of_highest_vector_rowOperator_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:29:21.456517+00:00
 -- url     : https://prove2.me/theorems/d36c7c60-5106-522d-9a4e-463b79f78bba

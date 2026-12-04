@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_14.Thm_GlobalTheory_ThetaReal_exists_real_of_univBasis
 -- name    : GlobalTheory.ThetaReal.exists_real_of_univBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:08.015949+00:00
 -- url     : https://prove2.me/theorems/a7147b26-abfc-5aa3-8be2-f17f26ba6533

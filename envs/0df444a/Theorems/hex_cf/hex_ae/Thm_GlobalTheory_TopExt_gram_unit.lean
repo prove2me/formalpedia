@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ae.Thm_GlobalTheory_TopExt_gram_unit
 -- name    : GlobalTheory.TopExt.gram_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:22:08.07818+00:00
 -- url     : https://prove2.me/theorems/cfaed6c4-aebc-5131-a752-d4435080ea3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1b.Thm_GlobalTheory_SUChar_chamberDenom_of_strictAnti
 -- name    : GlobalTheory.SUChar.chamberDenom_of_strictAnti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:48.308809+00:00
 -- url     : https://prove2.me/theorems/661b3f92-b303-5b86-8b52-164529aa1ee5

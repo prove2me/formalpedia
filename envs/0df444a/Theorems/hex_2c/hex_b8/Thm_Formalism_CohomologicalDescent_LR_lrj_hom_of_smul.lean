@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b8.Thm_Formalism_CohomologicalDescent_LR_lrj_hom_of_smul
 -- name    : Formalism.CohomologicalDescent.LR.lrj_hom_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:33.681161+00:00
 -- url     : https://prove2.me/theorems/2cb8421d-0cc4-5df7-a337-a04c6fc04692

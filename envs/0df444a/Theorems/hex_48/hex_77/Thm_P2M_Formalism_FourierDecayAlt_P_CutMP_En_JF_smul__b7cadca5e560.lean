@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_77.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_En_JF_smul__b7cadca5e560
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_En_JF_smul__b7cadca5e560
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:39:25.977029+00:00
 -- url     : https://prove2.me/theorems/48774569-3e29-5494-be93-0c6bbc2d13c6

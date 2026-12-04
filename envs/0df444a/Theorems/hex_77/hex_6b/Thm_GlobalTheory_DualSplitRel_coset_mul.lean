@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6b.Thm_GlobalTheory_DualSplitRel_coset_mul
 -- name    : GlobalTheory.DualSplitRel.coset_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:54:23.194267+00:00
 -- url     : https://prove2.me/theorems/776bd613-b9fb-5bf5-b6d3-5c8836cfcd16

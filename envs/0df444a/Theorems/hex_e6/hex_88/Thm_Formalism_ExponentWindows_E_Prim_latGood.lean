@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_88.Thm_Formalism_ExponentWindows_E_Prim_latGood
 -- name    : Formalism.ExponentWindows.E.Prim.latGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:34:16.584754+00:00
 -- url     : https://prove2.me/theorems/e688673c-7d0f-5032-a13e-e27076a1d46b

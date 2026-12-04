@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_72.Thm_GlobalTheory_MomT_LatFin_per_lattice_facts
 -- name    : GlobalTheory.MomT.LatFin.per_lattice_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:14.818971+00:00
 -- url     : https://prove2.me/theorems/ef72b951-cccd-5b9c-ba4b-74afb42081f5

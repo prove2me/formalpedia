@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ad.Thm_GlobalTheory_Frames_chartCoverF_of_secBaseChange
 -- name    : GlobalTheory.Frames.chartCoverF_of_secBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:23:02.790681+00:00
 -- url     : https://prove2.me/theorems/71ad26dc-cae1-5a8d-ace2-680c97c40a2d

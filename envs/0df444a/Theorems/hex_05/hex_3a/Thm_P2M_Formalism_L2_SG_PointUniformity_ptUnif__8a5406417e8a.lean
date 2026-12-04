@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3a.Thm_P2M_Formalism_L2_SG_PointUniformity_ptUnif__8a5406417e8a
 -- name    : P2M_Formalism_L2_SG_PointUniformity_ptUnif__8a5406417e8a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:46.586904+00:00
 -- url     : https://prove2.me/theorems/053a7151-4634-51cc-9997-ca64911458fe

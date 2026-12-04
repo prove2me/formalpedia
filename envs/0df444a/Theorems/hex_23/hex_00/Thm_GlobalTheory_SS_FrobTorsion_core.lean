@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_00.Thm_GlobalTheory_SS_FrobTorsion_core
 -- name    : GlobalTheory.SS.FrobTorsion.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:04:01.635211+00:00
 -- url     : https://prove2.me/theorems/2300d2b6-e0ea-5ed4-b334-27f7999dff3c

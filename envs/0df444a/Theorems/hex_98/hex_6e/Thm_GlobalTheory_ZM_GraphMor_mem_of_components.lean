@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6e.Thm_GlobalTheory_ZM_GraphMor_mem_of_components
 -- name    : GlobalTheory.ZM.GraphMor.mem_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:50.221256+00:00
 -- url     : https://prove2.me/theorems/986e042a-fc96-5ccf-bf26-8bc3b169e9b9

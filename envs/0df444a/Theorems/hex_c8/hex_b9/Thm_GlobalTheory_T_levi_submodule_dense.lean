@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b9.Thm_GlobalTheory_T_levi_submodule_dense
 -- name    : GlobalTheory.T.levi_submodule_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:47.58763+00:00
 -- url     : https://prove2.me/theorems/c8b9446d-10e2-5776-b6ac-e2fcf1dfab08

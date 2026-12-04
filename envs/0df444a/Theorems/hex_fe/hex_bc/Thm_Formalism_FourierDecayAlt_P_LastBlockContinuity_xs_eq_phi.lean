@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bc.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_xs_eq_phi
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.xs_eq_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:19.094779+00:00
 -- url     : https://prove2.me/theorems/febc7816-5b20-5eda-934f-25063c9caa9e

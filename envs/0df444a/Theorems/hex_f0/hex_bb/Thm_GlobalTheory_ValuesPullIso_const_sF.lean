@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_bb.Thm_GlobalTheory_ValuesPullIso_const_sF
 -- name    : GlobalTheory.ValuesPullIso.const_sF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:54.719207+00:00
 -- url     : https://prove2.me/theorems/f0bb067b-5222-5b2b-985d-4d94d71f06e8

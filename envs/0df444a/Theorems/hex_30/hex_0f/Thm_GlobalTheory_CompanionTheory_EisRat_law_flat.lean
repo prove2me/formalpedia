@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_0f.Thm_GlobalTheory_CompanionTheory_EisRat_law_flat
 -- name    : GlobalTheory.CompanionTheory.EisRat.law_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:20:44.653263+00:00
 -- url     : https://prove2.me/theorems/300ffa93-eed2-5685-b06f-2e1ceeb1f5ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_15.Thm_GlobalTheory_ThetaPull_pull_mem_indForms
 -- name    : GlobalTheory.ThetaPull.pull_mem_indForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:56.726504+00:00
 -- url     : https://prove2.me/theorems/b3151b40-e574-5efa-87ff-5b122b58b793

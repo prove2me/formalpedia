@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_42.Thm_GlobalTheory_ThK_Dbl_Dense_eq_of_piInf
 -- name    : GlobalTheory.ThK.Dbl.Dense.eq_of_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:08.644583+00:00
 -- url     : https://prove2.me/theorems/1742ee57-3b05-5a00-9811-c8fc2286cec8

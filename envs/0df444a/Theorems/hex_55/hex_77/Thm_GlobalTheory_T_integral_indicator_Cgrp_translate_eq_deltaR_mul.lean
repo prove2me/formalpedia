@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_77.Thm_GlobalTheory_T_integral_indicator_Cgrp_translate_eq_deltaR_mul
 -- name    : GlobalTheory.T.integral_indicator_Cgrp_translate_eq_deltaR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T22:20:57.1958+00:00
 -- url     : https://prove2.me/theorems/55774b32-ee57-4f34-aa74-d108a11b4330

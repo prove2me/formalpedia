@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4c.Thm_GlobalTheory_ThetaMove_CommonRef_exists_nat_smul_le
 -- name    : GlobalTheory.ThetaMove.CommonRef.exists_nat_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:47.637316+00:00
 -- url     : https://prove2.me/theorems/7d4cdd3b-2469-56de-aaa7-2acd85bd3eb1

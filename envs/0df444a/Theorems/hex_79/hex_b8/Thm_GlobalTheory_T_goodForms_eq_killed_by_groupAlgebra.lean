@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b8.Thm_GlobalTheory_T_goodForms_eq_killed_by_groupAlgebra
 -- name    : GlobalTheory.T.goodForms_eq_killed_by_groupAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:39:49.06549+00:00
 -- url     : https://prove2.me/theorems/79b80de3-0fcf-5891-b91e-eac4b8343138

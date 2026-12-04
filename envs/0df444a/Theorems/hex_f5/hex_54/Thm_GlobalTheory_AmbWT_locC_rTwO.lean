@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_54.Thm_GlobalTheory_AmbWT_locC_rTwO
 -- name    : GlobalTheory.AmbWT.locC_rTwO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:08.705281+00:00
 -- url     : https://prove2.me/theorems/f55490f7-4f43-5233-b5e7-68369a236f70

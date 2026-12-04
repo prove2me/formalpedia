@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e0.Thm_GlobalTheory_GenericIso_LevelIso_exists_expansion
 -- name    : GlobalTheory.GenericIso.LevelIso.exists_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:59:27.741883+00:00
 -- url     : https://prove2.me/theorems/05e04b13-3346-56bf-88e2-02b16b325a65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ad.Thm_GlobalTheory_Mem_Col2_IdxExZeroQ_zero_level
 -- name    : GlobalTheory.Mem.Col2.IdxExZeroQ.zero_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:55.131512+00:00
 -- url     : https://prove2.me/theorems/c2ade784-0df6-5eb2-a6d1-0781eaef4e05

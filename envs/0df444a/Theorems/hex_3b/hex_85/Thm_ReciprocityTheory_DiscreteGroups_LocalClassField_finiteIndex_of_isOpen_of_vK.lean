@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_85.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_finiteIndex_of_isOpen_of_vK
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.finiteIndex_of_isOpen_of_vK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:16:23.882283+00:00
 -- url     : https://prove2.me/theorems/3b852bff-23a3-5635-b0df-0a10a22b8fc7

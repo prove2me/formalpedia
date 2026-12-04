@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3a.Thm_Formalism_L2_Col_plUnder_vGs
 -- name    : Formalism.L2.Col.plUnder_vGs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:45.165357+00:00
 -- url     : https://prove2.me/theorems/6d3a4ea3-cdae-5930-a3aa-9604e1b5615d

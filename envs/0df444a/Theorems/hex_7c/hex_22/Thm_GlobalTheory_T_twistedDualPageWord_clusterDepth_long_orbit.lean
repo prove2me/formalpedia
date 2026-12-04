@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_22.Thm_GlobalTheory_T_twistedDualPageWord_clusterDepth_long_orbit
 -- name    : GlobalTheory.T.twistedDualPageWord_clusterDepth_long_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:55:04.788286+00:00
 -- url     : https://prove2.me/theorems/7c22e719-0b4c-5c96-8b3e-e7d9cfece322

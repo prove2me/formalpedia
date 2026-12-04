@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_69.Thm_ArbLindbladLearn_proof_theorem_3_8_coverage
 -- name    : ArbLindbladLearn.proof_theorem_3_8_coverage
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:21:37.721527+00:00
 -- url     : https://prove2.me/theorems/9a69ba69-500f-47ba-8448-93aa997be726

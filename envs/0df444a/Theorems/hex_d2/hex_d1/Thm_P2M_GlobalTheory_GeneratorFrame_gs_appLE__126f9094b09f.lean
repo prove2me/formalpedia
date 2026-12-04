@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d1.Thm_P2M_GlobalTheory_GeneratorFrame_gs_appLE__126f9094b09f
 -- name    : P2M_GlobalTheory_GeneratorFrame_gs_appLE__126f9094b09f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:36:46.577919+00:00
 -- url     : https://prove2.me/theorems/d2d1fd3c-c81d-5d5f-a554-4742ca57454f

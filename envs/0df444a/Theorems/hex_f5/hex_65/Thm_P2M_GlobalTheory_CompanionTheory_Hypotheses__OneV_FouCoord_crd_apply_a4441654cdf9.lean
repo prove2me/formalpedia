@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_65.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_crd_apply_a4441654cdf9
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_crd_apply_a4441654cdf9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:34.674156+00:00
 -- url     : https://prove2.me/theorems/f565014c-1417-5625-a301-de323ef06961

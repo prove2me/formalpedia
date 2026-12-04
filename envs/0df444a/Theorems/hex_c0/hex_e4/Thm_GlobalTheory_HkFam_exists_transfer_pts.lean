@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e4.Thm_GlobalTheory_HkFam_exists_transfer_pts
 -- name    : GlobalTheory.HkFam.exists_transfer_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:57.524977+00:00
 -- url     : https://prove2.me/theorems/c0e4b68c-6e5d-5c54-a817-b27613d9edfb

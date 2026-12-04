@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4c.Thm_GlobalTheory_UU_TrivTwist_gm_div_g_one
 -- name    : GlobalTheory.UU.TrivTwist.gm_div_g_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:02.294692+00:00
 -- url     : https://prove2.me/theorems/8e4c9e82-673a-561e-94e8-f97868998a4e

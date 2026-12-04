@@ -20470,7 +20470,7 @@
 {"parent": "CNFLearnMQ.Supplement.theorem_6_3", "child": "CNFLearnMQ_memOracle", "via": ["statement"]}
 {"parent": "CNFLearnMQ.Supplement.theorem_7_1", "child": "CNFLearnMQ_Supplement_CNFGuarantee", "via": ["statement"]}
 {"parent": "CNFLearnMQ.Supplement.theorem_7_1", "child": "CNFLearning873_Valiant_Thresholds", "via": ["statement"]}
-{"parent": "CNFLearnMQ.corollary_4_4", "child": "CNFLearnMQ_cores", "via": ["statement"]}
+{"parent": "CNFLearnMQ.corollary_4_4", "child": "CNFLearnMQ_cores", "via": ["solution", "statement"]}
 {"parent": "CNFLearnMQ.lemma_3_5", "child": "CNFLearnMQ_Xi", "via": ["statement"]}
 {"parent": "CNFLearnMQ.lemma_4_3", "child": "CNFLearnMQ_cores", "via": ["solution", "statement"]}
 {"parent": "CNFLearnMQ.lemma_4_8", "child": "CNFLearnMQ_learnCore", "via": ["statement"]}

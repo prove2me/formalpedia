@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_23.Thm_GlobalTheory_sum_valsQ_eq_of_support_intAt
 -- name    : GlobalTheory.sum_valsQ_eq_of_support_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:39:06.29956+00:00
 -- url     : https://prove2.me/theorems/a623e3aa-50d2-5b5f-91fa-adaa50a678e8

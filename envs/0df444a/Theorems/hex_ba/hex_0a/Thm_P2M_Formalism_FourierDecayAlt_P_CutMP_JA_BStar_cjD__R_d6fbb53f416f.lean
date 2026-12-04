@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0a.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_cjD__R_d6fbb53f416f
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_cjD__R_d6fbb53f416f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:40:54.942617+00:00
 -- url     : https://prove2.me/theorems/ba0a067c-2882-514a-8772-bf3ba73b7a87

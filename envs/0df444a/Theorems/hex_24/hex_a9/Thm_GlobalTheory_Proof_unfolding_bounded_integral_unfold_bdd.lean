@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a9.Thm_GlobalTheory_Proof_unfolding_bounded_integral_unfold_bdd
 -- name    : GlobalTheory.Proof.unfolding_bounded_integral.unfold_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:46:41.204598+00:00
 -- url     : https://prove2.me/theorems/24a9cc6a-d21a-516a-9161-f548fe458a0d

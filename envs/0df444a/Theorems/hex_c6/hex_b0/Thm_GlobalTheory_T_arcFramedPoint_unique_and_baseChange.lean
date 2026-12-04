@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b0.Thm_GlobalTheory_T_arcFramedPoint_unique_and_baseChange
 -- name    : GlobalTheory.T.arcFramedPoint_unique_and_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:49:13.055287+00:00
 -- url     : https://prove2.me/theorems/c6b067fe-aac5-5551-a8a0-495464e7256e

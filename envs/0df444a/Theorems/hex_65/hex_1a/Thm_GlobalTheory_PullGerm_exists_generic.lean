@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1a.Thm_GlobalTheory_PullGerm_exists_generic
 -- name    : GlobalTheory.PullGerm.exists_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:56:51.42759+00:00
 -- url     : https://prove2.me/theorems/651a88fc-9110-5cd5-8973-732530331143

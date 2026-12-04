@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d7.Thm_Formalism_MainNotions_N_Ln17_arc_section_map
 -- name    : Formalism.MainNotions.N.Ln17.arc_section_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:38:20.611201+00:00
 -- url     : https://prove2.me/theorems/cbd7022f-a0d4-53f1-adae-5df450b7993c

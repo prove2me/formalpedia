@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8a.Thm_GroundTheory_Global_differentiableAt_tateZeta
 -- name    : GroundTheory.Global.differentiableAt_tateZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:08:54.186409+00:00
 -- url     : https://prove2.me/theorems/098a15a8-4fcb-5361-9667-f37c210e1811

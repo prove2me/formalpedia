@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_70.Thm_GlobalTheory_SecAlgLinComb_exists_sec_linComb
 -- name    : GlobalTheory.SecAlgLinComb.exists_sec_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:15:12.201159+00:00
 -- url     : https://prove2.me/theorems/4e70a645-74cd-5b31-ae0a-d069e5b68bf6

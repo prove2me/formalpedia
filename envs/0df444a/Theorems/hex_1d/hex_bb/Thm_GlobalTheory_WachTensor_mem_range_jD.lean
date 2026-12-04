@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bb.Thm_GlobalTheory_WachTensor_mem_range_jD
 -- name    : GlobalTheory.WachTensor.mem_range_jD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:29.781748+00:00
 -- url     : https://prove2.me/theorems/1dbb2780-d1aa-599c-b92d-e8a0f6c8eb3f

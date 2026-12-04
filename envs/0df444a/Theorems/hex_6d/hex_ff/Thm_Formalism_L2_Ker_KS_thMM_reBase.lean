@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ff.Thm_Formalism_L2_Ker_KS_thMM_reBase
 -- name    : Formalism.L2.Ker.KS.thMM_reBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:27.794002+00:00
 -- url     : https://prove2.me/theorems/6dffdddd-9dac-5338-a524-57e5d1f5a972

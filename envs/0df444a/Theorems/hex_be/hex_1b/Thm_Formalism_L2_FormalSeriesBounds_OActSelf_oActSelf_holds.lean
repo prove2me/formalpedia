@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1b.Thm_Formalism_L2_FormalSeriesBounds_OActSelf_oActSelf_holds
 -- name    : Formalism.L2.FormalSeriesBounds.OActSelf.oActSelf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:13:47.488352+00:00
 -- url     : https://prove2.me/theorems/be1b3897-2f82-5776-9348-22e2a357cc48

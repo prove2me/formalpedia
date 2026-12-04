@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e5.Thm_GlobalTheory_Mem_TypePl_card_placesOver
 -- name    : GlobalTheory.Mem.TypePl.card_placesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:57:18.25048+00:00
 -- url     : https://prove2.me/theorems/c2e546d8-1e70-5b9e-99d7-fa21fbf49ea9

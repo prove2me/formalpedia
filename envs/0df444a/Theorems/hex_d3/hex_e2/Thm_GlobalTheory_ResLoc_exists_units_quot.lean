@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e2.Thm_GlobalTheory_ResLoc_exists_units_quot
 -- name    : GlobalTheory.ResLoc.exists_units_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:16.241525+00:00
 -- url     : https://prove2.me/theorems/d3e2a2d3-ee53-53ab-9c5d-ff974877c14d

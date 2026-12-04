@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3b.Thm_Formalism_L2_Col_levU_parFam_eq_lev_inf
 -- name    : Formalism.L2.Col.levU_parFam_eq_lev_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:58:50.34115+00:00
 -- url     : https://prove2.me/theorems/793b90d7-9b65-5e84-9498-b31eb6089d7c

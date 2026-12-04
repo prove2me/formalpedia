@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f6.Thm_PositivityTheory_ThKEst_Sq_posWt_eq
 -- name    : PositivityTheory.ThKEst.Sq.posWt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:35.486479+00:00
 -- url     : https://prove2.me/theorems/d8f67f20-fc00-5804-898d-534f6601bfa6

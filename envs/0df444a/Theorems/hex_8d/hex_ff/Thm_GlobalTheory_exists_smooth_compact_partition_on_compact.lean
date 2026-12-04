@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ff.Thm_GlobalTheory_exists_smooth_compact_partition_on_compact
 -- name    : GlobalTheory.exists_smooth_compact_partition_on_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:34.18168+00:00
 -- url     : https://prove2.me/theorems/8dff1069-624a-503a-9940-7d3a237d749d

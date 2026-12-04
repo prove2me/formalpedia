@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a8.Thm_GlobalTheory_RawLift_FamSum_out_famCls
 -- name    : GlobalTheory.RawLift.FamSum.out_famCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:13:46.788646+00:00
 -- url     : https://prove2.me/theorems/77a8c9e5-be9a-5892-a855-32a85692c587

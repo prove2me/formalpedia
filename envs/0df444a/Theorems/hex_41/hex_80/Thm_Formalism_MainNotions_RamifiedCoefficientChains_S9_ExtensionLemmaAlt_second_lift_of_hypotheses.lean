@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_80.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_ExtensionLemmaAlt_second_lift_of_hypotheses
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.ExtensionLemmaAlt.second_lift_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:18:22.187252+00:00
 -- url     : https://prove2.me/theorems/418014b8-9f0e-5b3b-a0dd-81aee094b36c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b0.Thm_GlobalTheory_QLogDefect_nmul_succ
 -- name    : GlobalTheory.QLogDefect.nmul_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:44.070603+00:00
 -- url     : https://prove2.me/theorems/6fb05bc6-0add-59dd-8a76-4e43188c44c5

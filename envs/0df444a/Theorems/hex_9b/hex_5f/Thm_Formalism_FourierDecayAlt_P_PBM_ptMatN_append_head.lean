@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5f.Thm_Formalism_FourierDecayAlt_P_PBM_ptMatN_append_head
 -- name    : Formalism.FourierDecayAlt.P.PBM.ptMatN_append_head
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:13.955713+00:00
 -- url     : https://prove2.me/theorems/9b5fdce9-db49-5bf8-bad0-4976d1c1eae7

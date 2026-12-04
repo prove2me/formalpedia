@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c5.Thm_GlobalTheory_VolPoly_exists_poly
 -- name    : GlobalTheory.VolPoly.exists_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:23:19.020345+00:00
 -- url     : https://prove2.me/theorems/16c56cbb-51a6-51d5-94ad-f3906600a0b2

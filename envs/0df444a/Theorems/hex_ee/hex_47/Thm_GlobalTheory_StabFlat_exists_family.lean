@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_47.Thm_GlobalTheory_StabFlat_exists_family
 -- name    : GlobalTheory.StabFlat.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:09:37.38097+00:00
 -- url     : https://prove2.me/theorems/ee47b5ae-ab1a-5187-b48d-ce784ad3d8cc

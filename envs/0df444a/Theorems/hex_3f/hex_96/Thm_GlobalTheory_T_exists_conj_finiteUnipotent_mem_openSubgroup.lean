@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_96.Thm_GlobalTheory_T_exists_conj_finiteUnipotent_mem_openSubgroup
 -- name    : GlobalTheory.T.exists_conj_finiteUnipotent_mem_openSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:21:16.229507+00:00
 -- url     : https://prove2.me/theorems/3f96e6da-8077-5973-9f74-48cd3654d5cb

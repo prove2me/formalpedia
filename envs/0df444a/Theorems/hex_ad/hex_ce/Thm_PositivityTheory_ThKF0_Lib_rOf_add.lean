@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ce.Thm_PositivityTheory_ThKF0_Lib_rOf_add
 -- name    : PositivityTheory.ThKF0.Lib.rOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:44.269483+00:00
 -- url     : https://prove2.me/theorems/adcea4e6-0342-584e-8157-009bf4c69973

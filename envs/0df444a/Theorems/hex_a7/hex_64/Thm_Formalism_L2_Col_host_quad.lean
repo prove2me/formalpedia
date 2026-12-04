@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_64.Thm_Formalism_L2_Col_host_quad
 -- name    : Formalism.L2.Col.host_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:55:33.34392+00:00
 -- url     : https://prove2.me/theorems/a764d0ae-40f0-58b9-bb5b-75fe892b82f1

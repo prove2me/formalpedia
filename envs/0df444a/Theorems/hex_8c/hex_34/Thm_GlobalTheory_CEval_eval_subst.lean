@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_34.Thm_GlobalTheory_CEval_eval_subst
 -- name    : GlobalTheory.CEval.eval_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:01.399763+00:00
 -- url     : https://prove2.me/theorems/8c34c0d2-ece9-51c2-b385-f638d98c82a1

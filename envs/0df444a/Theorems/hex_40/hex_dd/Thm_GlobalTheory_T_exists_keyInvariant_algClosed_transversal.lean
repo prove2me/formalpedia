@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_dd.Thm_GlobalTheory_T_exists_keyInvariant_algClosed_transversal
 -- name    : GlobalTheory.T.exists_keyInvariant_algClosed_transversal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:24:25.114445+00:00
 -- url     : https://prove2.me/theorems/40dd827c-93d3-520c-8703-0e8c33ed948e

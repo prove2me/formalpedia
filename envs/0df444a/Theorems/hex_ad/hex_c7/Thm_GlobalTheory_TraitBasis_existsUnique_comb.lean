@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c7.Thm_GlobalTheory_TraitBasis_existsUnique_comb
 -- name    : GlobalTheory.TraitBasis.existsUnique_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:38.550926+00:00
 -- url     : https://prove2.me/theorems/adc7e94d-6a0d-5ee4-a7d8-8fbd81e1e4aa

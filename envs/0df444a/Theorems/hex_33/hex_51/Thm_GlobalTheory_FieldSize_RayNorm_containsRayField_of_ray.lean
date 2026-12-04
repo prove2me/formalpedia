@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_51.Thm_GlobalTheory_FieldSize_RayNorm_containsRayField_of_ray
 -- name    : GlobalTheory.FieldSize.RayNorm.containsRayField_of_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:33:22.115154+00:00
 -- url     : https://prove2.me/theorems/3351d579-04fc-589d-a4b0-947428b96cec

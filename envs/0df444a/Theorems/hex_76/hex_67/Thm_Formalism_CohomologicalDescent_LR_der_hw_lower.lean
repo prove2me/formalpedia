@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_67.Thm_Formalism_CohomologicalDescent_LR_der_hw_lower
 -- name    : Formalism.CohomologicalDescent.LR.der_hw_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:40:39.273539+00:00
 -- url     : https://prove2.me/theorems/76673679-abb3-589b-a3f3-e960524f2a00

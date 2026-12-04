@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e9.Thm_GlobalTheory_GLp_Supp_lab_eq
 -- name    : GlobalTheory.GLp.Supp.lab_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:25:19.346647+00:00
 -- url     : https://prove2.me/theorems/fae93b3b-796e-5740-b96d-0dd8fefb7af8

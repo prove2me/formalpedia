@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_79.Thm_GlobalTheory_UT_MixedConv_endF_gFK
 -- name    : GlobalTheory.UT.MixedConv.endF_gFK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:55.900148+00:00
 -- url     : https://prove2.me/theorems/fd792bc3-5c73-5f74-8560-7fb3b981bdb2

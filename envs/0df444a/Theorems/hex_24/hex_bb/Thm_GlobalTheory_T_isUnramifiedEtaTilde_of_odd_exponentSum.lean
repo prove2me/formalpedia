@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_bb.Thm_GlobalTheory_T_isUnramifiedEtaTilde_of_odd_exponentSum
 -- name    : GlobalTheory.T.isUnramifiedEtaTilde_of_odd_exponentSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:16:35.740671+00:00
 -- url     : https://prove2.me/theorems/24bb7b5d-2859-581e-8201-ebd8bdba1ec9

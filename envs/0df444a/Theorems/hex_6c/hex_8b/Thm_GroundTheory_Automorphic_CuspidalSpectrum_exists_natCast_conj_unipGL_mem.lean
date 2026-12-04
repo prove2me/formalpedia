@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8b.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_natCast_conj_unipGL_mem
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_natCast_conj_unipGL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:05:26.191658+00:00
 -- url     : https://prove2.me/theorems/6c8b3d05-bbc5-5799-ba88-6e996935e671

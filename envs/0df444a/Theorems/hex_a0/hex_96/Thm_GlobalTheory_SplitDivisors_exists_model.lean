@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_96.Thm_GlobalTheory_SplitDivisors_exists_model
 -- name    : GlobalTheory.SplitDivisors.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:12:02.224697+00:00
 -- url     : https://prove2.me/theorems/a096656f-a495-5c48-98e5-288c43a2b05f

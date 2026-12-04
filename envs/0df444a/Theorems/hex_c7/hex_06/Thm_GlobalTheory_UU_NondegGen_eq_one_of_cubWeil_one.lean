@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_06.Thm_GlobalTheory_UU_NondegGen_eq_one_of_cubWeil_one
 -- name    : GlobalTheory.UU.NondegGen.eq_one_of_cubWeil_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:36.013615+00:00
 -- url     : https://prove2.me/theorems/c706ffac-7fea-598f-af6e-9e99d8921c41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b8.Thm_Formalism_L2_G_Cmp_stab_card
 -- name    : Formalism.L2.G.Cmp.stab_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:48:43.032656+00:00
 -- url     : https://prove2.me/theorems/8eb88299-c147-598b-8ed4-d9b234f7cb6a

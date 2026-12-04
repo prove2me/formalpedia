@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e5.Thm_PositivityTheory_ThKEst_latMeas
 -- name    : PositivityTheory.ThKEst.latMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:34.065367+00:00
 -- url     : https://prove2.me/theorems/82e5b5dc-a400-536a-83b3-c1f79f4c9cb0

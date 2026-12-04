@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_74.Thm_Formalism_L2_Ker_ab_conjP_under
 -- name    : Formalism.L2.Ker.ab_conjP_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:28:36.067158+00:00
 -- url     : https://prove2.me/theorems/50743817-83db-5418-a7e0-508a1705b717

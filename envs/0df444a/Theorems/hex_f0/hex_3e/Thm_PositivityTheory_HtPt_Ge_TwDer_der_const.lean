@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3e.Thm_PositivityTheory_HtPt_Ge_TwDer_der_const
 -- name    : PositivityTheory.HtPt.Ge.TwDer.der_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:48:13.27837+00:00
 -- url     : https://prove2.me/theorems/f03e5de2-e021-520d-be0c-ce16966a4f0c

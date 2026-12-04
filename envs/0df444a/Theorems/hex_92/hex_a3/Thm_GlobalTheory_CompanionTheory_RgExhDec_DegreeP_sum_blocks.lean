@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a3.Thm_GlobalTheory_CompanionTheory_RgExhDec_DegreeP_sum_blocks
 -- name    : GlobalTheory.CompanionTheory.RgExhDec.DegreeP.sum_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:00.536954+00:00
 -- url     : https://prove2.me/theorems/92a37741-55cd-5d9e-b183-be910b6309a7

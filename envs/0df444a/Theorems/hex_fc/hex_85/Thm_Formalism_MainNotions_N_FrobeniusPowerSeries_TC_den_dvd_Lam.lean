@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_85.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_TC_den_dvd_Lam
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.TC.den_dvd_Lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:28:27.02018+00:00
 -- url     : https://prove2.me/theorems/fc859506-c26d-5421-9b60-acaf1a323ae6

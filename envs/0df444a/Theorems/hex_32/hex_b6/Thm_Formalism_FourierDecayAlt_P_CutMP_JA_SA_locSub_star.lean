@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b6.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_locSub_star
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.locSub_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:06.868447+00:00
 -- url     : https://prove2.me/theorems/32b6d1e3-d44f-511a-ad4d-ca33845f5c5a

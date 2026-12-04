@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_56.Thm_PositivityTheory_ThKEst_one_le_ht
 -- name    : PositivityTheory.ThKEst.one_le_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:39:53.390243+00:00
 -- url     : https://prove2.me/theorems/2f560c49-60d0-5b7c-9352-720982143dac

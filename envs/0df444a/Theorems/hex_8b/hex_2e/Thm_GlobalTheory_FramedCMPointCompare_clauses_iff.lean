@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2e.Thm_GlobalTheory_FramedCMPointCompare_clauses_iff
 -- name    : GlobalTheory.FramedCMPointCompare.clauses_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:07:17.64605+00:00
 -- url     : https://prove2.me/theorems/8b2ec0fa-d60f-50e7-9b20-8b28dec5001d

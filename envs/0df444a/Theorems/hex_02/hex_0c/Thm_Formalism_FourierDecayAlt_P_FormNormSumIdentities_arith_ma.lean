@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0c.Thm_Formalism_FourierDecayAlt_P_FormNormSumIdentities_arith_ma
 -- name    : Formalism.FourierDecayAlt.P.FormNormSumIdentities.arith_ma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:15.985151+00:00
 -- url     : https://prove2.me/theorems/020c9e4b-1e64-5573-8dcf-e3425ed7f848

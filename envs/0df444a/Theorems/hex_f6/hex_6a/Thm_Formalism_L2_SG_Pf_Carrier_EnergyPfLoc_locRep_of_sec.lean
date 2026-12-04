@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6a.Thm_Formalism_L2_SG_Pf_Carrier_EnergyPfLoc_locRep_of_sec
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyPfLoc.locRep_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:07.433813+00:00
 -- url     : https://prove2.me/theorems/f66a624d-3d00-5dac-8420-38aa636bfe9a

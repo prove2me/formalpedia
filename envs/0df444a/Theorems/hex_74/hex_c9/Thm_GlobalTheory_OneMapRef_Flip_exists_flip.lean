@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c9.Thm_GlobalTheory_OneMapRef_Flip_exists_flip
 -- name    : GlobalTheory.OneMapRef.Flip.exists_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:23:54.306095+00:00
 -- url     : https://prove2.me/theorems/74c9aaa2-5806-57da-a972-ec0bbd21e947

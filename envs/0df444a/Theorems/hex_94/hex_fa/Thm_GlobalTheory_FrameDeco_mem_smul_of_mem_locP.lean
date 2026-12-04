@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fa.Thm_GlobalTheory_FrameDeco_mem_smul_of_mem_locP
 -- name    : GlobalTheory.FrameDeco.mem_smul_of_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:49.811269+00:00
 -- url     : https://prove2.me/theorems/94fa3e5a-b013-5c33-bb03-a688226ec02c

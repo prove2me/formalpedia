@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_41.Thm_Formalism_L2_Ker_stepHyp_of_la
 -- name    : Formalism.L2.Ker.stepHyp_of_la
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:55:46.419781+00:00
 -- url     : https://prove2.me/theorems/eb41923e-d011-5a6b-8b71-e04cf876503e

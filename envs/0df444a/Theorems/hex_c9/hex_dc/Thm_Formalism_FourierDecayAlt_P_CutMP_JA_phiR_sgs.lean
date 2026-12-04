@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_dc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_phiR_sgs
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.phiR_sgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:38.624062+00:00
 -- url     : https://prove2.me/theorems/c9dc879f-6034-5160-a6b8-c1dcfb8b2b69

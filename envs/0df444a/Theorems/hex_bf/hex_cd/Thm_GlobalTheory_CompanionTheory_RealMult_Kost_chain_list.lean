@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_cd.Thm_GlobalTheory_CompanionTheory_RealMult_Kost_chain_list
 -- name    : GlobalTheory.CompanionTheory.RealMult.Kost.chain_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:03:28.397156+00:00
 -- url     : https://prove2.me/theorems/bfcdc72a-65e5-5e00-8069-01e23110f01c

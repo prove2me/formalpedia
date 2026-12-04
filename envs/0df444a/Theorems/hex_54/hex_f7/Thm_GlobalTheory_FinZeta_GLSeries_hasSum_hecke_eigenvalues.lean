@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f7.Thm_GlobalTheory_FinZeta_GLSeries_hasSum_hecke_eigenvalues
 -- name    : GlobalTheory.FinZeta.GLSeries.hasSum_hecke_eigenvalues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:39.733991+00:00
 -- url     : https://prove2.me/theorems/54f72d3e-49ca-5676-bf95-b84decc30517

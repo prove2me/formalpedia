@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_19.Thm_GroundTheory_Automorphic_CuspidalSpectrum_continuous_archExp
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.continuous_archExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:28.744432+00:00
 -- url     : https://prove2.me/theorems/2a194622-cc63-5ae2-acba-fa59eac7c2d4

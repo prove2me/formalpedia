@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b4.Thm_Formalism_MainNotions_UnusedSlot80_splitting_general_of_exactness
 -- name    : Formalism.MainNotions.UnusedSlot80.splitting_general_of_exactness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:22:54.401567+00:00
 -- url     : https://prove2.me/theorems/92b4aba7-0fe5-5090-9f82-5ccc349b9612

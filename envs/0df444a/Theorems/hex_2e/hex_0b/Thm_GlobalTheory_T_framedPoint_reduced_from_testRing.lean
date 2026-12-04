@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_0b.Thm_GlobalTheory_T_framedPoint_reduced_from_testRing
 -- name    : GlobalTheory.T.framedPoint_reduced_from_testRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:48:38.851549+00:00
 -- url     : https://prove2.me/theorems/2e0b9e56-67d3-508d-bb94-22d858911eec

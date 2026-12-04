@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b6.Thm_GlobalTheory_T_sphere_moment_power
 -- name    : GlobalTheory.T.sphere_moment_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:42:32.215989+00:00
 -- url     : https://prove2.me/theorems/6ab609b2-568b-4873-bf0b-a56abf60a16d

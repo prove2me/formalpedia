@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_98.Thm_PositivityTheory_RL_Fock_trB_apply
 -- name    : PositivityTheory.RL.Fock.trB_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:36.842549+00:00
 -- url     : https://prove2.me/theorems/7b98617a-dab8-5a62-9b87-9841c0627240

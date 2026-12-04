@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c9.Thm_GlobalTheory_JSW_IsRapidF_integrable
 -- name    : GlobalTheory.JSW.IsRapidF.integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:28:34.817785+00:00
 -- url     : https://prove2.me/theorems/e3c96d6e-117e-5521-b46f-49c73dcb4bfe

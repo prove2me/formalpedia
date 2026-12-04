@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f4.Thm_GlobalTheory_InfinitePlacesProbe_clauseB_of_lifts
 -- name    : GlobalTheory.InfinitePlacesProbe.clauseB_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:30:15.946786+00:00
 -- url     : https://prove2.me/theorems/f4f4f152-bfcf-54ef-82f4-3d1e264620c6

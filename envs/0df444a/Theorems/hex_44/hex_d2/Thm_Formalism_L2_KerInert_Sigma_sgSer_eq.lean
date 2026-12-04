@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d2.Thm_Formalism_L2_KerInert_Sigma_sgSer_eq
 -- name    : Formalism.L2.KerInert.Sigma.sgSer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:55:21.155828+00:00
 -- url     : https://prove2.me/theorems/44d2f7a9-ef04-520d-ab3a-1a96424cad61

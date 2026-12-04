@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7d.Thm_GlobalTheory_TwoPrimeSection_exists_sec_fibre
 -- name    : GlobalTheory.TwoPrimeSection.exists_sec_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:44.864586+00:00
 -- url     : https://prove2.me/theorems/c17de22e-83ab-5b34-be34-bed490ff0fe1

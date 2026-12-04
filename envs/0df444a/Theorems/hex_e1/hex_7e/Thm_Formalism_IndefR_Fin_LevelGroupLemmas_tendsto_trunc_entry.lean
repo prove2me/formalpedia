@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7e.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_tendsto_trunc_entry
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.tendsto_trunc_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:14.547182+00:00
 -- url     : https://prove2.me/theorems/e17e05f2-1128-5b03-9d1d-9eb4c321df23

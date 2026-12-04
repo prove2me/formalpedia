@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_50.Thm_GlobalTheory_KPerp_inner_eq_zero_of_ne
 -- name    : GlobalTheory.KPerp.inner_eq_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:16.640047+00:00
 -- url     : https://prove2.me/theorems/a1508b5f-fa59-554a-b4f4-0c239406f8db

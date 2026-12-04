@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_13.Thm_GlobalTheory_GalLift_Transl_lifts
 -- name    : GlobalTheory.GalLift.Transl.lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:21:46.933157+00:00
 -- url     : https://prove2.me/theorems/9513cae2-b83b-5e27-b7fd-5b313de2a970

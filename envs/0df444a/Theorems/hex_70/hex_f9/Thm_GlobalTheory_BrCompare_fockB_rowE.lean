@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f9.Thm_GlobalTheory_BrCompare_fockB_rowE
 -- name    : GlobalTheory.BrCompare.fockB_rowE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:27:11.183356+00:00
 -- url     : https://prove2.me/theorems/70f9beff-3d16-53c8-85a8-79ab3048d348

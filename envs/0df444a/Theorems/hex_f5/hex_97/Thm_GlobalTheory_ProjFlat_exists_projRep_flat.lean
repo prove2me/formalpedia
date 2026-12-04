@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_97.Thm_GlobalTheory_ProjFlat_exists_projRep_flat
 -- name    : GlobalTheory.ProjFlat.exists_projRep_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:53.842341+00:00
 -- url     : https://prove2.me/theorems/f597dcb8-cb48-51d3-a835-87e5dcd2d260

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_bc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_adjComm_at
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.adjComm_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:28.057531+00:00
 -- url     : https://prove2.me/theorems/45bc498b-0375-5751-af78-1d2f071614ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_50.Thm_GlobalTheory_IndefiniteRowSideFullHecke_CharacterMatchingGaps_mem_finS
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.CharacterMatchingGaps.mem_finS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:42.260714+00:00
 -- url     : https://prove2.me/theorems/79504159-8c3b-5900-aebb-2ba3b215e540

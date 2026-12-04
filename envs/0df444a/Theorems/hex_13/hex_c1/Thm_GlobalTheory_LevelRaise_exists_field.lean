@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c1.Thm_GlobalTheory_LevelRaise_exists_field
 -- name    : GlobalTheory.LevelRaise.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:42:03.746974+00:00
 -- url     : https://prove2.me/theorems/13c1ea31-19bf-5f0b-b877-d8941e63390c

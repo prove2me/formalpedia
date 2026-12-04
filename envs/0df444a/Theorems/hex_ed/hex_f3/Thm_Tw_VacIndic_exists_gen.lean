@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f3.Thm_Tw_VacIndic_exists_gen
 -- name    : Tw.VacIndic.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:54:11.012143+00:00
 -- url     : https://prove2.me/theorems/edf35d64-1b56-516f-af41-ef583993dd27

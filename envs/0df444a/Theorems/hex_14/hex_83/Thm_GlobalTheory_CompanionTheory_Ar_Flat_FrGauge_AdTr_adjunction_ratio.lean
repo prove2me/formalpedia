@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_83.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_AdTr_adjunction_ratio
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FrGauge.AdTr.adjunction_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:54:33.69716+00:00
 -- url     : https://prove2.me/theorems/148345a1-5ae5-5393-a03d-ba5c3701bbfb

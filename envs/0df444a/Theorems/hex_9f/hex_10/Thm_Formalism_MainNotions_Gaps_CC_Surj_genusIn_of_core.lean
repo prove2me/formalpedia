@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_10.Thm_Formalism_MainNotions_Gaps_CC_Surj_genusIn_of_core
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.genusIn_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:19.620338+00:00
 -- url     : https://prove2.me/theorems/9f10b577-06f1-5c3d-8e96-6f32d51c94b8

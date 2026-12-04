@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2c.Thm_GlobalTheory_Fc_built_val
 -- name    : GlobalTheory.Fc.built_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:31:43.940153+00:00
 -- url     : https://prove2.me/theorems/752cf065-f242-5286-a45d-35cdd5ef7e11

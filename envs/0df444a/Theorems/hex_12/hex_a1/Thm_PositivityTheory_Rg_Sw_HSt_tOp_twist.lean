@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a1.Thm_PositivityTheory_Rg_Sw_HSt_tOp_twist
 -- name    : PositivityTheory.Rg.Sw.HSt.tOp_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:20:14.989127+00:00
 -- url     : https://prove2.me/theorems/12a1d2e2-a5ea-5e77-a8c5-c859317bebed

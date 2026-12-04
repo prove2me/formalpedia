@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_60.Thm_GlobalTheory_TypeSum_isKFin_dRep
 -- name    : GlobalTheory.TypeSum.isKFin_dRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:15:41.363367+00:00
 -- url     : https://prove2.me/theorems/c760cb56-c373-5037-a53a-adf5a994b6de

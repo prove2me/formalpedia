@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_42.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_height_le_normOne
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_height_le_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:55:22.116836+00:00
 -- url     : https://prove2.me/theorems/8942c1c0-bbfc-5419-b82e-8e5dd2d79f10

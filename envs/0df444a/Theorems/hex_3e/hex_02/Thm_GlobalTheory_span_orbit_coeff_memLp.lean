@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_02.Thm_GlobalTheory_span_orbit_coeff_memLp
 -- name    : GlobalTheory.span_orbit_coeff_memLp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:47.428379+00:00
 -- url     : https://prove2.me/theorems/3e02e8d5-3df7-5d72-ac47-0c7855e411ae

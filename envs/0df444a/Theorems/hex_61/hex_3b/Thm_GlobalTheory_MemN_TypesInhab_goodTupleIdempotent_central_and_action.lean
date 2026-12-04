@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3b.Thm_GlobalTheory_MemN_TypesInhab_goodTupleIdempotent_central_and_action
 -- name    : GlobalTheory.MemN.TypesInhab.goodTupleIdempotent_central_and_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:08:54.879696+00:00
 -- url     : https://prove2.me/theorems/613b6ad2-132d-57a0-9b68-9adbc7a5073f

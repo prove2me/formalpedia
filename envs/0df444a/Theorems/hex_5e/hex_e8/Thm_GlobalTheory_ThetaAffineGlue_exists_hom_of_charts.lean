@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e8.Thm_GlobalTheory_ThetaAffineGlue_exists_hom_of_charts
 -- name    : GlobalTheory.ThetaAffineGlue.exists_hom_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:05.758251+00:00
 -- url     : https://prove2.me/theorems/5ee83235-fc0e-5a02-9e1a-9012fe6746c3

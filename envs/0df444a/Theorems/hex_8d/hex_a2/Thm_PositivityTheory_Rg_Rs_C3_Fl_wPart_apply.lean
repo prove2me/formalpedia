@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a2.Thm_PositivityTheory_Rg_Rs_C3_Fl_wPart_apply
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.wPart_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:39.558678+00:00
 -- url     : https://prove2.me/theorems/8da231a3-c6bf-5378-9546-005171416a42

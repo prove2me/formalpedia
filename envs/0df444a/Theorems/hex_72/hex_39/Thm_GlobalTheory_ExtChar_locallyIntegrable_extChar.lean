@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_39.Thm_GlobalTheory_ExtChar_locallyIntegrable_extChar
 -- name    : GlobalTheory.ExtChar.locallyIntegrable_extChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:11.895254+00:00
 -- url     : https://prove2.me/theorems/7239161a-0552-5651-a8f4-e83aa6451211

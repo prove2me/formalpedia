@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1d.Thm_GlobalTheory_SphLabelOps_exists_reps
 -- name    : GlobalTheory.SphLabelOps.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:52:43.408278+00:00
 -- url     : https://prove2.me/theorems/461db4bc-1621-5c5c-8efb-42f8fa62eb10

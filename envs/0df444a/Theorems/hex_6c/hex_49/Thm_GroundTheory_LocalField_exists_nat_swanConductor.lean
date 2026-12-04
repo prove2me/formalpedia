@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_49.Thm_GroundTheory_LocalField_exists_nat_swanConductor
 -- name    : GroundTheory.LocalField.exists_nat_swanConductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:10:25.825031+00:00
 -- url     : https://prove2.me/theorems/6c4911a3-474b-5a16-a3f8-1da13c29d78f

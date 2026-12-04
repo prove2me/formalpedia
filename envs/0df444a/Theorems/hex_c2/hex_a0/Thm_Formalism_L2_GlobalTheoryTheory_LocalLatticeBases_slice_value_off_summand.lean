@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a0.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_slice_value_off_summand
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.slice_value_off_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:09:13.765162+00:00
 -- url     : https://prove2.me/theorems/c2a0ad08-d0cc-5816-8ca4-776b5175763c

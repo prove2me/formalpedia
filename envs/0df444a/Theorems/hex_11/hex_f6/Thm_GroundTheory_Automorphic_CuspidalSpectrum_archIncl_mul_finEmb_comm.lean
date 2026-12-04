@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f6.Thm_GroundTheory_Automorphic_CuspidalSpectrum_archIncl_mul_finEmb_comm
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.archIncl_mul_finEmb_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:10.692145+00:00
 -- url     : https://prove2.me/theorems/11f66546-7bf4-51f4-bc90-435feb68303f

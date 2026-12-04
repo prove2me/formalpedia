@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ca.Thm_GlobalTheory_TopInv_intAt_sum_div
 -- name    : GlobalTheory.TopInv.intAt_sum_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:16.592837+00:00
 -- url     : https://prove2.me/theorems/31ca1ca9-afc0-5f16-bd37-737c20283d98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_43.Thm_GlobalTheory_ThK_Dbl_mem_UG_of
 -- name    : GlobalTheory.ThK.Dbl.mem_UG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:01.758957+00:00
 -- url     : https://prove2.me/theorems/d543146d-8fbf-532a-bf28-331175abf009

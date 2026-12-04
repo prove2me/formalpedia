@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_39.Thm_GlobalTheory_StabConjIndex_exists_toGL
 -- name    : GlobalTheory.StabConjIndex.exists_toGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:16:48.270597+00:00
 -- url     : https://prove2.me/theorems/24392725-87dd-565e-8512-802a04ae14e8

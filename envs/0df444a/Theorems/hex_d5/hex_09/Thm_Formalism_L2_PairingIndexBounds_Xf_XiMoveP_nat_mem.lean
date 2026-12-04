@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_09.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_nat_mem
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.nat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:51.234555+00:00
 -- url     : https://prove2.me/theorems/d509073c-81aa-58da-b7a4-a22a499db207

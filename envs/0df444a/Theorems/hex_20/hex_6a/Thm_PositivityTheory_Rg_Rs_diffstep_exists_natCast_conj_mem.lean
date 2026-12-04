@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6a.Thm_PositivityTheory_Rg_Rs_diffstep_exists_natCast_conj_mem
 -- name    : PositivityTheory.Rg.Rs.diffstep.exists_natCast_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:34:19.30164+00:00
 -- url     : https://prove2.me/theorems/206a1283-a043-5119-a84d-8d37a985e337

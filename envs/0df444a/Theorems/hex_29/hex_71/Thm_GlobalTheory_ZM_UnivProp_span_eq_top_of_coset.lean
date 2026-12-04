@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_71.Thm_GlobalTheory_ZM_UnivProp_span_eq_top_of_coset
 -- name    : GlobalTheory.ZM.UnivProp.span_eq_top_of_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:10.792915+00:00
 -- url     : https://prove2.me/theorems/297134c9-fae0-503f-aa47-7cdd23aa1530

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e3.Thm_Formalism_FourierDecayAlt_P_CutMP_capa_Tvl_mul_0
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capa_Tvl_mul_0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:52:40.027328+00:00
 -- url     : https://prove2.me/theorems/43e35193-fe99-59e2-baa5-277530a320ab

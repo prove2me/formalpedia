@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_56.Thm_P2M_Formalism_L2_PairingIndexBounds_Eq_J_Copies_unitaryData__17cb617723dc
 -- name    : P2M_Formalism_L2_PairingIndexBounds_Eq_J_Copies_unitaryData__17cb617723dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:35:56.831488+00:00
 -- url     : https://prove2.me/theorems/495620be-81cb-51fe-ba27-071410e189cc

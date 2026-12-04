@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e3.Thm_GlobalTheory_FrameMove_exists_carry
 -- name    : GlobalTheory.FrameMove.exists_carry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:32.39766+00:00
 -- url     : https://prove2.me/theorems/32e32516-1902-545a-a67f-17b90819bf92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fa.Thm_GlobalTheory_RepsCompare_exists_splitAt_of_isIdemAt
 -- name    : GlobalTheory.RepsCompare.exists_splitAt_of_isIdemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:16:40.413879+00:00
 -- url     : https://prove2.me/theorems/cdfa4b8f-148e-5914-bc3c-5e7c65e8e519

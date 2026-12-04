@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_91.Thm_GlobalTheory_ExpDef_tw_act
 -- name    : GlobalTheory.ExpDef.tw_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:11:12.893149+00:00
 -- url     : https://prove2.me/theorems/a79129e5-da5e-590a-bda6-5010b783673c

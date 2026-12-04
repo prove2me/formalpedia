@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3a.Thm_Formalism_L2_FormalSeriesBounds_allStartSelf_of
 -- name    : Formalism.L2.FormalSeriesBounds.allStartSelf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:56:13.820244+00:00
 -- url     : https://prove2.me/theorems/673a2556-53e4-587b-87bf-b0e8d4bbc845

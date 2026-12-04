@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_36.Thm_Formalism_L2_G_evRat_of_blocks
 -- name    : Formalism.L2.G.evRat_of_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:47:58.548902+00:00
 -- url     : https://prove2.me/theorems/8f363eed-7432-5a7d-a1a4-960ee14e9c99

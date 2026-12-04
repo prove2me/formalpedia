@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_07.Thm_PositivityTheory_ThKG_Tow_Pln_isLattice_comap
 -- name    : PositivityTheory.ThKG.Tow.Pln.isLattice_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:17.977412+00:00
 -- url     : https://prove2.me/theorems/7f0760e1-58e7-5086-9438-b7ab2823810f

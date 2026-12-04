@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ee.Thm_GlobalTheory_T_adelic_orbit_of_rational_tuple
 -- name    : GlobalTheory.T.adelic_orbit_of_rational_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:16:57.182326+00:00
 -- url     : https://prove2.me/theorems/92ee4f70-01e9-5c90-8daf-9407d0e41741

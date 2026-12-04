@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ea.Thm_GlobalTheory_Unfold_Inter_Stab_map_X
 -- name    : GlobalTheory.Unfold.Inter.Stab.map_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:49.364353+00:00
 -- url     : https://prove2.me/theorems/d8ea69a9-931a-5213-84de-33d68a8582a8

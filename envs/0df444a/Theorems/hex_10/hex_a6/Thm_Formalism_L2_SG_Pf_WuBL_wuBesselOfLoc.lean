@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a6.Thm_Formalism_L2_SG_Pf_WuBL_wuBesselOfLoc
 -- name    : Formalism.L2.SG.Pf.WuBL.wuBesselOfLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:03:24.582686+00:00
 -- url     : https://prove2.me/theorems/10a667df-5c5b-52b4-ba6e-29bf4d967781

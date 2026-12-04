@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0d.Thm_GlobalTheory_LBAlgLocal_exists_veryAmpleBy_of_isPullback
 -- name    : GlobalTheory.LBAlgLocal.exists_veryAmpleBy_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:31.499781+00:00
 -- url     : https://prove2.me/theorems/1f0d0812-2a0e-51f7-a8e6-34dde3f4d62e

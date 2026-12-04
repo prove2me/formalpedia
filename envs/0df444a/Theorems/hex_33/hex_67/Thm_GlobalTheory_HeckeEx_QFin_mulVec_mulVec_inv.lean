@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_67.Thm_GlobalTheory_HeckeEx_QFin_mulVec_mulVec_inv
 -- name    : GlobalTheory.HeckeEx.QFin.mulVec_mulVec_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:17.731732+00:00
 -- url     : https://prove2.me/theorems/3367c43f-14ef-5966-b8cb-6b721d725320

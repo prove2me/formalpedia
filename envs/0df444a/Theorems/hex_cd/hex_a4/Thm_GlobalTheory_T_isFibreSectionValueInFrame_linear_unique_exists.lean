@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a4.Thm_GlobalTheory_T_isFibreSectionValueInFrame_linear_unique_exists
 -- name    : GlobalTheory.T.isFibreSectionValueInFrame_linear_unique_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:40.493148+00:00
 -- url     : https://prove2.me/theorems/cda4e757-337c-576b-8ed9-0edca02339d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3b.Thm_GlobalTheory_ProductAcyclic_acyclic_of_over_affine_and_converse
 -- name    : GlobalTheory.ProductAcyclic.acyclic_of_over_affine_and_converse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:38.845986+00:00
 -- url     : https://prove2.me/theorems/153b8d3b-caf9-5f1f-a64e-9b9ad9e11f22

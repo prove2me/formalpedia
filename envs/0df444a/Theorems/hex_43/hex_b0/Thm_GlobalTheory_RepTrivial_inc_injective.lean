@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b0.Thm_GlobalTheory_RepTrivial_inc_injective
 -- name    : GlobalTheory.RepTrivial.inc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:07:32.422337+00:00
 -- url     : https://prove2.me/theorems/43b019e1-e5d2-5574-8ef5-c75c6794bbef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_16.Thm_Formalism_L2_KerInert_ModelP_simeq_zero_neg
 -- name    : Formalism.L2.KerInert.ModelP.simeq_zero_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:04:09.727952+00:00
 -- url     : https://prove2.me/theorems/8016142e-d53b-52f6-ac6f-9b52e83876ed

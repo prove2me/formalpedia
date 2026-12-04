@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_14.Thm_GlobalTheory_VacLaw_detScal_one
 -- name    : GlobalTheory.VacLaw.detScal_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:29.855329+00:00
 -- url     : https://prove2.me/theorems/4d14cf71-dc31-5573-8767-c573f260c193

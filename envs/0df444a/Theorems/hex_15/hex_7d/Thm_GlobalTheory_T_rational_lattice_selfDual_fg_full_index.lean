@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7d.Thm_GlobalTheory_T_rational_lattice_selfDual_fg_full_index
 -- name    : GlobalTheory.T.rational_lattice_selfDual_fg_full_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:32.946194+00:00
 -- url     : https://prove2.me/theorems/157d770b-aff0-5f64-9fb3-f45202e8d9e0

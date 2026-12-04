@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_49.Thm_GlobalTheory_FormVan_form_eq_zero
 -- name    : GlobalTheory.FormVan.form_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:12:25.433158+00:00
 -- url     : https://prove2.me/theorems/6349d10a-c1d7-53b9-9913-80cbdf88c08c

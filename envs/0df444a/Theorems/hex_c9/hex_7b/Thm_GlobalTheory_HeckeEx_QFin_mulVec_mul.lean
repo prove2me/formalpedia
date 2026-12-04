@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7b.Thm_GlobalTheory_HeckeEx_QFin_mulVec_mul
 -- name    : GlobalTheory.HeckeEx.QFin.mulVec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:29:50.807565+00:00
 -- url     : https://prove2.me/theorems/c97bafd9-0ee7-5c08-b34f-4d65f42639fc

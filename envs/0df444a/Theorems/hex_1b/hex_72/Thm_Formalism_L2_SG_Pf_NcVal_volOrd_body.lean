@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_72.Thm_Formalism_L2_SG_Pf_NcVal_volOrd_body
 -- name    : Formalism.L2.SG.Pf.NcVal.volOrd_body
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:57.711979+00:00
 -- url     : https://prove2.me/theorems/1b72b514-5c78-5cb5-85db-a1bfcb5ec856

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3b.Thm_HeckeCharacterValueBounds_GlobalTheory_CompanionTheory_CharValues_exists_approx
 -- name    : HeckeCharacterValueBounds.GlobalTheory.CompanionTheory.CharValues.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:28:44.740245+00:00
 -- url     : https://prove2.me/theorems/2e3bf283-9f56-5c5b-8d6b-c04d9acaf7a9

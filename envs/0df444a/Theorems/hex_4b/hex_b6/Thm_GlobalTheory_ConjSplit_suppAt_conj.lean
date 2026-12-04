@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b6.Thm_GlobalTheory_ConjSplit_suppAt_conj
 -- name    : GlobalTheory.ConjSplit.suppAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:20:18.601561+00:00
 -- url     : https://prove2.me/theorems/4bb6a434-042e-5463-acad-1e735e3d0e8d

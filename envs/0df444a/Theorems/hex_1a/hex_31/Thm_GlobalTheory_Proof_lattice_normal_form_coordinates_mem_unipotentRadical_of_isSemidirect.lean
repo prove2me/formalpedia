@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_31.Thm_GlobalTheory_Proof_lattice_normal_form_coordinates_mem_unipotentRadical_of_isSemidirect
 -- name    : GlobalTheory.Proof.lattice_normal_form_coordinates.mem_unipotentRadical_of_isSemidirect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:11.230332+00:00
 -- url     : https://prove2.me/theorems/1a3180e6-9b12-5ff9-8d19-7dd1c5081040

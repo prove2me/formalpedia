@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1b.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_phase_holomorphy_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.phase_holomorphy_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:38.8112+00:00
 -- url     : https://prove2.me/theorems/a21b3aae-2984-5953-8008-aa883f3ed477

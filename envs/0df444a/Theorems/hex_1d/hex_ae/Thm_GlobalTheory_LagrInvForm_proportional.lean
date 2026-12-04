@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ae.Thm_GlobalTheory_LagrInvForm_proportional
 -- name    : GlobalTheory.LagrInvForm.proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:03:11.688068+00:00
 -- url     : https://prove2.me/theorems/1dae2892-77fb-58f6-992f-6d52ccb93f8b

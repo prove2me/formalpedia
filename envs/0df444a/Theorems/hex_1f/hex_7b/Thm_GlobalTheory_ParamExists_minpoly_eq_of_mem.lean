@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7b.Thm_GlobalTheory_ParamExists_minpoly_eq_of_mem
 -- name    : GlobalTheory.ParamExists.minpoly_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:22:03.624994+00:00
 -- url     : https://prove2.me/theorems/1f7bd524-90c6-5310-a199-e0c2c53572c3

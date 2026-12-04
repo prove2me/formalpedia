@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b8.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_zpow_mem_intW
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.zpow_mem_intW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:15:04.197458+00:00
 -- url     : https://prove2.me/theorems/99b87475-d241-5633-85a9-585480eac34a

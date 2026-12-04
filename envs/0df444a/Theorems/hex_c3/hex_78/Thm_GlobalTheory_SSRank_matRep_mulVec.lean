@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_78.Thm_GlobalTheory_SSRank_matRep_mulVec
 -- name    : GlobalTheory.SSRank.matRep_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:47:34.054636+00:00
 -- url     : https://prove2.me/theorems/c378ee61-3f59-572b-8a8d-b04c9ec996e4

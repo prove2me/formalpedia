@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_57.Thm_GlobalTheory_LFun_SplitChart_exists_isSplitChart
 -- name    : GlobalTheory.LFun.SplitChart.exists_isSplitChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:17:11.269858+00:00
 -- url     : https://prove2.me/theorems/cb57df5d-0dc8-538d-965f-d959ccd89aa3

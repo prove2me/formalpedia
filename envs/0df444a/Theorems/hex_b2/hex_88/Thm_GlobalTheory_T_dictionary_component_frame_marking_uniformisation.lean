@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_88.Thm_GlobalTheory_T_dictionary_component_frame_marking_uniformisation
 -- name    : GlobalTheory.T.dictionary_component_frame_marking_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:59.943517+00:00
 -- url     : https://prove2.me/theorems/b2884d92-2c9a-549f-9f78-bed5005aef5c

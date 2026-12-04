@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_4f.Thm_Formalism_L2_SG_Pf_WuBL_sideQ
 -- name    : Formalism.L2.SG.Pf.WuBL.sideQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:03:03.143983+00:00
 -- url     : https://prove2.me/theorems/d34f9e30-74f6-5866-a248-e2f058f5070e

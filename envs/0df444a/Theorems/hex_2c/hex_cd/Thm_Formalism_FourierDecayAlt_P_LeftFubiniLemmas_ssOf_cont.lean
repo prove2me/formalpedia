@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_cd.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_ssOf_cont
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.ssOf_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:54:58.012399+00:00
 -- url     : https://prove2.me/theorems/2ccd271c-4efd-5010-8148-bd5ea23bc78e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_69.Thm_GlobalTheory_AbsTwist_exists_eq_mul_log_module
 -- name    : GlobalTheory.AbsTwist.exists_eq_mul_log_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:18:43.528562+00:00
 -- url     : https://prove2.me/theorems/03693aff-0dcb-5fb4-aee1-0c2666fd17a5

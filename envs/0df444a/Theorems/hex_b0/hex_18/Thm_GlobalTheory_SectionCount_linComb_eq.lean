@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_18.Thm_GlobalTheory_SectionCount_linComb_eq
 -- name    : GlobalTheory.SectionCount.linComb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:47.150165+00:00
 -- url     : https://prove2.me/theorems/b0188ace-f781-56ee-9cd2-aeacebf2297e

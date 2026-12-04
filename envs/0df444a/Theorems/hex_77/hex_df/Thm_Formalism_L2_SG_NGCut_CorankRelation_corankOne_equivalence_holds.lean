@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_df.Thm_Formalism_L2_SG_NGCut_CorankRelation_corankOne_equivalence_holds
 -- name    : Formalism.L2.SG.NGCut.CorankRelation.corankOne_equivalence_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:02.041942+00:00
 -- url     : https://prove2.me/theorems/77df0d83-e06f-59a2-b79f-4eef75a320f8

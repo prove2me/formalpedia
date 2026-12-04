@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_6c.Thm_Formalism_L2_Col_hostFields_ok
 -- name    : Formalism.L2.Col.hostFields_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:18.194177+00:00
 -- url     : https://prove2.me/theorems/f76cc58e-c646-5b0b-8cfc-393f0ece9882

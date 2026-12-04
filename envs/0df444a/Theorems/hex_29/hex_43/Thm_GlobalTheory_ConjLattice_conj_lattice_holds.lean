@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_43.Thm_GlobalTheory_ConjLattice_conj_lattice_holds
 -- name    : GlobalTheory.ConjLattice.conj_lattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:32:56.465877+00:00
 -- url     : https://prove2.me/theorems/29433ea0-83cd-5625-9d56-8fbdbfa0651d

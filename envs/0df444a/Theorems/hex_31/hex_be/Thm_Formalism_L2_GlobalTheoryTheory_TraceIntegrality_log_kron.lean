@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_be.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_log_kron
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.log_kron
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:57:08.202944+00:00
 -- url     : https://prove2.me/theorems/31be0f01-582f-5c26-85ad-5651d3a56791

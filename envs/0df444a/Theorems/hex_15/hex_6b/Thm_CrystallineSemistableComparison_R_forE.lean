@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6b.Thm_CrystallineSemistableComparison_R_forE
 -- name    : CrystallineSemistableComparison.R.forE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:32:40.069498+00:00
 -- url     : https://prove2.me/theorems/156b6668-a886-5d15-8577-2bc6ba06cffb

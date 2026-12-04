@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_37.Thm_GlobalTheory_UnipKill_tv_mem_unipRad
 -- name    : GlobalTheory.UnipKill.tv_mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:58.695599+00:00
 -- url     : https://prove2.me/theorems/e937338f-ef23-5a99-8ef2-3335706ad812

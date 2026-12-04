@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d2.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_class_rep_group_elem_unique
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.class_rep_group_elem_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:10:58.675154+00:00
 -- url     : https://prove2.me/theorems/9cd2d142-cf75-5687-ba9c-9c7e7b76ce7e

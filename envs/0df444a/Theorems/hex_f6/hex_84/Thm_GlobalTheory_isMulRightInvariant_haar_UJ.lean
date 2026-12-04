@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_84.Thm_GlobalTheory_isMulRightInvariant_haar_UJ
 -- name    : GlobalTheory.isMulRightInvariant_haar_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:40.0683+00:00
 -- url     : https://prove2.me/theorems/f68469d0-471e-5266-9980-e57a8f3365da

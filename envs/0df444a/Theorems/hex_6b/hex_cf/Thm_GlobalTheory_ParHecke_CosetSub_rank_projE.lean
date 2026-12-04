@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_cf.Thm_GlobalTheory_ParHecke_CosetSub_rank_projE
 -- name    : GlobalTheory.ParHecke.CosetSub.rank_projE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:07.303549+00:00
 -- url     : https://prove2.me/theorems/6bcf0f4e-1996-52da-a98a-036c77889d32

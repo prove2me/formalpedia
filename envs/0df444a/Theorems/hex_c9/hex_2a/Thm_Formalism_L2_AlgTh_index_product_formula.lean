@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2a.Thm_Formalism_L2_AlgTh_index_product_formula
 -- name    : Formalism.L2.AlgTh.index_product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:31.320143+00:00
 -- url     : https://prove2.me/theorems/c92a5b4e-708b-5886-a52e-88b5b6a790fa

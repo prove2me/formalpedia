@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f2.Thm_GlobalTheory_T_sobolev_embedding_discrete_series_hilbertSchmidt
 -- name    : GlobalTheory.T.sobolev_embedding_discrete_series_hilbertSchmidt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:36.815629+00:00
 -- url     : https://prove2.me/theorems/93f2825e-1d36-5ba3-81c4-3ef2900ff8fb

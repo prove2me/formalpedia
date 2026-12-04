@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b5.Thm_GlobalTheory_ZH_FibreImm_isClosedImmersion_special_fibre
 -- name    : GlobalTheory.ZH.FibreImm.isClosedImmersion_special_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:48.748533+00:00
 -- url     : https://prove2.me/theorems/a2b561e7-09a6-5780-b317-7ecff60cf2fe

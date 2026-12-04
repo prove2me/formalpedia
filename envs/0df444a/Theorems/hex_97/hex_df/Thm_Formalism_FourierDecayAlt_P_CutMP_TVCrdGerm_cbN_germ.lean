@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_df.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdGerm_cbN_germ
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdGerm.cbN_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:01.702075+00:00
 -- url     : https://prove2.me/theorems/97df71ca-a8c6-505a-920e-db9462ac35b9

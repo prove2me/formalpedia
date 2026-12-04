@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b1.Thm_GlobalTheory_T_exists_period_cohomologyClass_of_rich_based
 -- name    : GlobalTheory.T.exists_period_cohomologyClass_of_rich_based
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:34:48.523023+00:00
 -- url     : https://prove2.me/theorems/0eb17740-d180-5520-90ef-41ffea0c3bf1

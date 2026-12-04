@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b0.Thm_Formalism_MainNotions_N_K_Font_dR_of_wp
 -- name    : Formalism.MainNotions.N.K.Font.dR_of_wp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:47:26.872483+00:00
 -- url     : https://prove2.me/theorems/6cb0986b-6a73-5132-9522-053c62efd77c

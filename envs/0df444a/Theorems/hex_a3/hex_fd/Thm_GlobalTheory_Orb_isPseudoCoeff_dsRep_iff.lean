@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fd.Thm_GlobalTheory_Orb_isPseudoCoeff_dsRep_iff
 -- name    : GlobalTheory.Orb.isPseudoCoeff_dsRep_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:29.838869+00:00
 -- url     : https://prove2.me/theorems/a3fd074b-3c65-5453-8d2d-1ad65e3c2c13

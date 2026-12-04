@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ad.Thm_Formalism_L2_SG_Pf_Cnt_R1_surj_pairing
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.surj_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:49.731523+00:00
 -- url     : https://prove2.me/theorems/c8adc014-61cc-55cb-a871-4679c54fcdeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e4.Thm_GlobalTheory_SliceTwoSmooth_continuousAt_iteratedFDeriv
 -- name    : GlobalTheory.SliceTwoSmooth.continuousAt_iteratedFDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:58.14535+00:00
 -- url     : https://prove2.me/theorems/7ce4f80f-d1fc-5471-aa24-64b3cc35a075

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e3.Thm_GlobalTheory_EtaTildeOddParity_isEtaTilde_of_odd
 -- name    : GlobalTheory.EtaTildeOddParity.isEtaTilde_of_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:46:27.813524+00:00
 -- url     : https://prove2.me/theorems/a7e37bd5-12fc-5492-94d3-a62cc26a5416

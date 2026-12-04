@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_28.Thm_GlobalTheory_TorsionAnyChar_coefPhi_any
 -- name    : GlobalTheory.TorsionAnyChar.coefPhi_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:13.635247+00:00
 -- url     : https://prove2.me/theorems/b428e345-42f8-5fae-8a41-42c60cff77ba

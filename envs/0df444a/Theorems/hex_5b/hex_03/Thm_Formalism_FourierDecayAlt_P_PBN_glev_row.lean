@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_03.Thm_Formalism_FourierDecayAlt_P_PBN_glev_row
 -- name    : Formalism.FourierDecayAlt.P.PBN.glev_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:14.547153+00:00
 -- url     : https://prove2.me/theorems/5b032c85-0442-5b41-8a8b-3dfd9bfe8c8b

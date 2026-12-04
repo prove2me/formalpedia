@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d5.Thm_PositivityTheory_ThKG_Tow_Pln_map_herm
 -- name    : PositivityTheory.ThKG.Tow.Pln.map_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:41.531558+00:00
 -- url     : https://prove2.me/theorems/53d5171d-a684-5b00-858b-7fd91b727783

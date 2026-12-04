@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b9.Thm_GlobalTheory_ThetaExtend_gen_eq_of_section
 -- name    : GlobalTheory.ThetaExtend.gen_eq_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:42:47.689828+00:00
 -- url     : https://prove2.me/theorems/1cb98d0c-97fc-5299-81b8-94b9c973f868

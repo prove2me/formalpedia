@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9d.Thm_GlobalTheory_GenericIso_LevelIso_agreeAll
 -- name    : GlobalTheory.GenericIso.LevelIso.agreeAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:50.832574+00:00
 -- url     : https://prove2.me/theorems/ec9db97a-9689-58f9-8a10-db073707df8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c1.Thm_GlobalTheory_TrueTheta_exists_kappa
 -- name    : GlobalTheory.TrueTheta.exists_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:13:27.729659+00:00
 -- url     : https://prove2.me/theorems/bfc14cfd-fed1-51a4-a421-dc5d57e90acc

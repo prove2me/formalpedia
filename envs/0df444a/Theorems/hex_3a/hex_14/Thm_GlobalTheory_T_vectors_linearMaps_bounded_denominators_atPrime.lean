@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_14.Thm_GlobalTheory_T_vectors_linearMaps_bounded_denominators_atPrime
 -- name    : GlobalTheory.T.vectors_linearMaps_bounded_denominators_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:53.564969+00:00
 -- url     : https://prove2.me/theorems/3a14c9a2-21da-51e0-be3b-dc7ee7d9b8e1

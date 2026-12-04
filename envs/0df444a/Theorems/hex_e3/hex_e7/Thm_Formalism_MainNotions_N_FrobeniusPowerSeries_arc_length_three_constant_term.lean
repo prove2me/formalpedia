@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e7.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_constant_term
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_constant_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:12:47.544695+00:00
 -- url     : https://prove2.me/theorems/e3e7f7bf-5299-5dbc-a48e-52aa4d19acca

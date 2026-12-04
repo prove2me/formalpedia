@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3f.Thm_GlobalTheory_T_thetaParameter_of_thetaParameter_mul_degree
 -- name    : GlobalTheory.T.thetaParameter_of_thetaParameter_mul_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:32.209425+00:00
 -- url     : https://prove2.me/theorems/003f38ad-6388-5c97-a1fe-6dfd1f6bff47

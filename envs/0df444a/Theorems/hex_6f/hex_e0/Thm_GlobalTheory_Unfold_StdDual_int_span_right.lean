@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e0.Thm_GlobalTheory_Unfold_StdDual_int_span_right
 -- name    : GlobalTheory.Unfold.StdDual.int_span_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:27.262068+00:00
 -- url     : https://prove2.me/theorems/6fe061ba-a798-5cd5-9cf5-a4a430d811a2

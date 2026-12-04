@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3a.Thm_GlobalTheory_PullInt_main
 -- name    : GlobalTheory.PullInt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:45:36.030185+00:00
 -- url     : https://prove2.me/theorems/de3ad7ff-bf16-5fb6-b7fc-ca0dae12a6ef

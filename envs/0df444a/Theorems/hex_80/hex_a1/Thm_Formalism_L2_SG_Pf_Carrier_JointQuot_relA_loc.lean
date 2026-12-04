@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a1.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_relA_loc
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.relA_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:47:18.744299+00:00
 -- url     : https://prove2.me/theorems/80a132bd-dad9-5bd6-bfe3-c5c1a3f3ff46

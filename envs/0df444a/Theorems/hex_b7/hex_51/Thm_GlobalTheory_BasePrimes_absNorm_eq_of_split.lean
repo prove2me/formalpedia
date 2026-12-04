@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_51.Thm_GlobalTheory_BasePrimes_absNorm_eq_of_split
 -- name    : GlobalTheory.BasePrimes.absNorm_eq_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:26.98116+00:00
 -- url     : https://prove2.me/theorems/b751f09d-3b78-5729-a8aa-150ce9497a54

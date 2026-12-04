@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_66.Thm_Formalism_L2_Col_GSDBC_mem_span_lift
 -- name    : Formalism.L2.Col.GSDBC.mem_span_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:37.299633+00:00
 -- url     : https://prove2.me/theorems/91662c6d-83de-5d9e-b2c9-913d8ef2e620

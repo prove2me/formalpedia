@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_PB_FibN_stereo_one
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FibN.stereo_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:27:22.15908+00:00
 -- url     : https://prove2.me/theorems/78accdb7-0b87-50ec-955a-37d4e396c393

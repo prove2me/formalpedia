@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b9.Thm_GlobalTheory_ExtCharCont_scalarMul_loc
 -- name    : GlobalTheory.ExtCharCont.scalarMul_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:04:36.904437+00:00
 -- url     : https://prove2.me/theorems/a2b9d57f-486d-5a68-9af4-1c1195163585

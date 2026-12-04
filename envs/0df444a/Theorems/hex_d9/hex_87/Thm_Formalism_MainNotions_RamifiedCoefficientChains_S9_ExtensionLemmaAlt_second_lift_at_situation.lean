@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_87.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_ExtensionLemmaAlt_second_lift_at_situation
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.ExtensionLemmaAlt.second_lift_at_situation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:02:48.837128+00:00
 -- url     : https://prove2.me/theorems/d9873ca3-c25e-5aee-84bb-4769d31bac05

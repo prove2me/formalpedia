@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_bf.Thm_GlobalTheory_TorsionUnram_exists_subalgebra_of_card
 -- name    : GlobalTheory.TorsionUnram.exists_subalgebra_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:20.00089+00:00
 -- url     : https://prove2.me/theorems/a2bf824a-1d0e-5f54-9a74-7ca0055102ed

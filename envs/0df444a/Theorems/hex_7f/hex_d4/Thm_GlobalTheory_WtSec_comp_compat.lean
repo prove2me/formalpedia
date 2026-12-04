@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d4.Thm_GlobalTheory_WtSec_comp_compat
 -- name    : GlobalTheory.WtSec.comp_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:15.088156+00:00
 -- url     : https://prove2.me/theorems/7fd41ab2-cb69-595a-a440-3ca23e7c8afd

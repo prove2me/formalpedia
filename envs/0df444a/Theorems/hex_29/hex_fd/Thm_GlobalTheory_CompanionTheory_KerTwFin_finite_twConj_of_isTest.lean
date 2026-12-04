@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fd.Thm_GlobalTheory_CompanionTheory_KerTwFin_finite_twConj_of_isTest
 -- name    : GlobalTheory.CompanionTheory.KerTwFin.finite_twConj_of_isTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:26:16.656524+00:00
 -- url     : https://prove2.me/theorems/29fd6b72-8267-57a3-928d-c3de30e48a33

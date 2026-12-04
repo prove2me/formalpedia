@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3e.Thm_GlobalTheory_HolRead_good_iff_labE_and_lab_conj
 -- name    : GlobalTheory.HolRead.good_iff_labE_and_lab_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:25.616322+00:00
 -- url     : https://prove2.me/theorems/593e62ea-5fc4-5c7a-b1df-c8abe7f18045

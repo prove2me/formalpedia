@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_cc.Thm_GlobalTheory_BranchFormula_brStd_rhoK
 -- name    : GlobalTheory.BranchFormula.brStd_rhoK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:03:15.607573+00:00
 -- url     : https://prove2.me/theorems/52cc00f3-46d8-5d4d-bc9a-187805bbdee2

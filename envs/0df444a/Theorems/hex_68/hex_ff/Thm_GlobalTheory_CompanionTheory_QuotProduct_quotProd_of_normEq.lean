@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ff.Thm_GlobalTheory_CompanionTheory_QuotProduct_quotProd_of_normEq
 -- name    : GlobalTheory.CompanionTheory.QuotProduct.quotProd_of_normEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:19:43.987703+00:00
 -- url     : https://prove2.me/theorems/68ff8537-1d1a-5560-a40d-850e4c40e5fd

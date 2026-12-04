@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4e.Thm_GlobalTheory_HeckeEx_QMatch_mem_dom
 -- name    : GlobalTheory.HeckeEx.QMatch.mem_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:29.464006+00:00
 -- url     : https://prove2.me/theorems/724ec309-82e2-5b31-ac14-956eb52bb788

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e0.Thm_GlobalTheory_WeilReal_QuadAlg_fCoord_conj
 -- name    : GlobalTheory.WeilReal.QuadAlg.fCoord_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:43.657169+00:00
 -- url     : https://prove2.me/theorems/8ee075f1-d87d-51da-8aaa-880054836437

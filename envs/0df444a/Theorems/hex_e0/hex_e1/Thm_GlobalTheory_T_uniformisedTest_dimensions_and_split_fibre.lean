@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e1.Thm_GlobalTheory_T_uniformisedTest_dimensions_and_split_fibre
 -- name    : GlobalTheory.T.uniformisedTest_dimensions_and_split_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:16:01.330172+00:00
 -- url     : https://prove2.me/theorems/e0e1340d-e504-5a1c-a945-0f0a647adaaa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_cc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_lphi_cut
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.lphi_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:02:34.278831+00:00
 -- url     : https://prove2.me/theorems/14cc1cb7-5ad7-486b-8b16-37fac4105f1c

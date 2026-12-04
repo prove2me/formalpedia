@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5d.Thm_GlobalTheory_TwoPrimeSection_exists_global
 -- name    : GlobalTheory.TwoPrimeSection.exists_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:04.176779+00:00
 -- url     : https://prove2.me/theorems/235d47c0-0579-5f51-a510-ca10a8273713

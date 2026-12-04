@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_a1.hex_8d.Thm_GlobalTheory_PsCo_PcEF_VandermondeCompactNoncompactSplit_lhs_eq
+-- name    : GlobalTheory.PsCo.PcEF.VandermondeCompactNoncompactSplit.lhs_eq
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-04T06:41:50.002154+00:00
+-- url     : https://prove2.me/theorems/a18d1e9f-2943-56b5-865d-1458e96f117f
+-- title:
+--   Vandermonde Compact Noncompact Split: lhs eq
+-- statement:
+--   The Vandermonde Compact Noncompact Split construction uses the lhs eq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/VandermondeSplitsCompactNoncompact.lean#L13-L21
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/VandermondeSplitsCompactNoncompact.lean#L13-L21
+
+import Definitions.hex_63.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DatumEquiv
+import Definitions.hex_2c.hex_5e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_VdmSplit
+import Definitions.hex_1e.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VandermondeSplitsCompactNoncompact
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PsCo.PcEG
+open Finset
+open GlobalTheory GlobalTheory.PsCo GlobalTheory.PsCo.PcEF GlobalTheory.PsCo.PcEF.VandermondeCompactNoncompactSplit
+variable {n : ℕ}
+
+theorem GlobalTheory.PsCo.PcEF.VandermondeCompactNoncompactSplit.lhs_eq (t : Fin n → ℂ) :
+    (∏ a, ∏ b ∈ Finset.Ioi a, (t a - t b)) =
+      ∏ x : Fin n × Fin n, if x.1 < x.2 then t x.1 - t x.2 else 1 := by sorry

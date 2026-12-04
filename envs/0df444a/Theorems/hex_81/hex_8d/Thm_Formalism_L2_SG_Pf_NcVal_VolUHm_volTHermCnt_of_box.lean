@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8d.Thm_Formalism_L2_SG_Pf_NcVal_VolUHm_volTHermCnt_of_box
 -- name    : Formalism.L2.SG.Pf.NcVal.VolUHm.volTHermCnt_of_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:07.289919+00:00
 -- url     : https://prove2.me/theorems/818d2e58-3387-5b53-9d66-f3b4bf7fbb70

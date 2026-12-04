@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for actualAscendingSmallLocalTimeJumpCountMatchesDescendingPotentialV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-03T19:48:06.802164+00:00
 -- url     : https://prove2.me/submissions/2b243e2b-c11a-4e45-a7d4-85c3f495a441
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e1.hex_30.Def_Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals

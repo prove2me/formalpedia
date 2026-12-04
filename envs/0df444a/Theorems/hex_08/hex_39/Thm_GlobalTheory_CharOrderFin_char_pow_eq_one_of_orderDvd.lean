@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_39.Thm_GlobalTheory_CharOrderFin_char_pow_eq_one_of_orderDvd
 -- name    : GlobalTheory.CharOrderFin.char_pow_eq_one_of_orderDvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:43:13.717231+00:00
 -- url     : https://prove2.me/theorems/0839ae0e-8fb3-513d-a65f-28402dc39e6d

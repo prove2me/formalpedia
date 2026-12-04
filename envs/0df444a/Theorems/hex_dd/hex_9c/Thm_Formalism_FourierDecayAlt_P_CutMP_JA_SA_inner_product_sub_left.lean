@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_inner_product_sub_left
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.inner_product_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:58.29426+00:00
 -- url     : https://prove2.me/theorems/dd9ca77e-5bb2-5901-85ec-7684519a901e

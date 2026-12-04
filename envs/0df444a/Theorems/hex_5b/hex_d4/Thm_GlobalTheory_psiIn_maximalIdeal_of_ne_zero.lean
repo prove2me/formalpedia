@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d4.Thm_GlobalTheory_psiIn_maximalIdeal_of_ne_zero
 -- name    : GlobalTheory.psiIn_maximalIdeal_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:27.953005+00:00
 -- url     : https://prove2.me/theorems/5bd42e30-942a-50fb-b33c-c275c6f3844b

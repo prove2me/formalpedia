@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_93.Thm_Formalism_L2_Col_basePi_of_ok
 -- name    : Formalism.L2.Col.basePi_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:57:30.727493+00:00
 -- url     : https://prove2.me/theorems/6093ceac-a3bd-58ab-97bd-f93f70c0a8e0

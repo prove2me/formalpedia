@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5a.Thm_GlobalTheory_Unfold_RowCls_nrat_fvec_sub
 -- name    : GlobalTheory.Unfold.RowCls.nrat_fvec_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:27:16.549999+00:00
 -- url     : https://prove2.me/theorems/6e5a34d2-3789-5fc6-8891-48a97edcef93

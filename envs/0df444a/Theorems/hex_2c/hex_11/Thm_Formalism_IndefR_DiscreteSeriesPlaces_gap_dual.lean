@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_11.Thm_Formalism_IndefR_DiscreteSeriesPlaces_gap_dual
 -- name    : Formalism.IndefR.DiscreteSeriesPlaces.gap_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:22.009317+00:00
 -- url     : https://prove2.me/theorems/2c112248-80b3-5726-8e60-effb430b7514

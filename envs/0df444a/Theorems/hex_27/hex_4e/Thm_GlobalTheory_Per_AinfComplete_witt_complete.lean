@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4e.Thm_GlobalTheory_Per_AinfComplete_witt_complete
 -- name    : GlobalTheory.Per.AinfComplete.witt_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:41.689157+00:00
 -- url     : https://prove2.me/theorems/274eb6b7-6663-5b6f-919c-baabdef93d5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c3.Thm_GlobalTheory_LieUnif_lieMult_unif
 -- name    : GlobalTheory.LieUnif.lieMult_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:16:42.037263+00:00
 -- url     : https://prove2.me/theorems/cec31c48-686a-5099-b411-3f24eea946f9

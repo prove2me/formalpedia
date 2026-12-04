@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_77.Thm_GlobalTheory_UnipZero_mem_unipRad_of_eq_one
 -- name    : GlobalTheory.UnipZero.mem_unipRad_of_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:51.22727+00:00
 -- url     : https://prove2.me/theorems/bf773a75-e0c4-5554-bb0a-69e25f916d0e

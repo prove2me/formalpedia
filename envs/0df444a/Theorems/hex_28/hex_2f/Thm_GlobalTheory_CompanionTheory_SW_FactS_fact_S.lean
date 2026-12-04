@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2f.Thm_GlobalTheory_CompanionTheory_SW_FactS_fact_S
 -- name    : GlobalTheory.CompanionTheory.SW.FactS.fact_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:12:15.455898+00:00
 -- url     : https://prove2.me/theorems/282fab69-7b15-5143-ab94-6a29b7151853

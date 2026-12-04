@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_third_proposition_of_class
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.third_proposition_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:55:38.909126+00:00
 -- url     : https://prove2.me/theorems/2a1c0d7e-9d35-5dc3-8121-63f362bb0fdb

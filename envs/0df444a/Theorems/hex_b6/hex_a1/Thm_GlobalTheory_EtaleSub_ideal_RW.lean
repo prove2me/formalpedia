@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a1.Thm_GlobalTheory_EtaleSub_ideal_RW
 -- name    : GlobalTheory.EtaleSub.ideal_RW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:04:22.525174+00:00
 -- url     : https://prove2.me/theorems/b6a1520d-3751-52e2-876e-ff63b7bff78c

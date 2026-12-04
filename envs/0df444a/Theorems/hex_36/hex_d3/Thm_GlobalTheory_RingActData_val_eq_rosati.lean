@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d3.Thm_GlobalTheory_RingActData_val_eq_rosati
 -- name    : GlobalTheory.RingActData.val_eq_rosati
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:35.103337+00:00
 -- url     : https://prove2.me/theorems/36d3d046-aadb-52b5-8a98-2e6969a4a361

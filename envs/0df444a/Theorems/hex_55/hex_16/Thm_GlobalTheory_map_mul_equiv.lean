@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_16.Thm_GlobalTheory_map_mul_equiv
 -- name    : GlobalTheory.map_mul_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:29.298093+00:00
 -- url     : https://prove2.me/theorems/55161acd-345b-508c-9be7-17434d12931e

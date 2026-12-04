@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f9.Thm_P2M_GroundTheory_Heights__Heights_CutOffLimit_of_open_efac6e61fcec
 -- name    : P2M_GroundTheory_Heights__Heights_CutOffLimit_of_open_efac6e61fcec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:40:10.143088+00:00
 -- url     : https://prove2.me/theorems/0ef97ba2-6658-5957-a487-2c4e8e52216a

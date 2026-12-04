@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1f.Thm_Formalism_L2_Col_weylDim_holds
 -- name    : Formalism.L2.Col.weylDim_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:35.654162+00:00
 -- url     : https://prove2.me/theorems/d41f80dc-9c3c-5ff5-8dfc-4c79b44006fa

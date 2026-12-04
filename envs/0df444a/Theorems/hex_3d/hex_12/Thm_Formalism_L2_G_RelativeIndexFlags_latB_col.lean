@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_12.Thm_Formalism_L2_G_RelativeIndexFlags_latB_col
 -- name    : Formalism.L2.G.RelativeIndexFlags.latB_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:23:13.395237+00:00
 -- url     : https://prove2.me/theorems/3d12338a-ad27-5131-abe3-32fb84c6178b

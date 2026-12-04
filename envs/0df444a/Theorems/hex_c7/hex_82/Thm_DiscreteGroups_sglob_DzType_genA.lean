@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_82.Thm_DiscreteGroups_sglob_DzType_genA
 -- name    : DiscreteGroups.sglob.DzType.genA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:06.436069+00:00
 -- url     : https://prove2.me/theorems/c782fe9a-7b40-5fa3-aa22-cb8dcc7dd4df

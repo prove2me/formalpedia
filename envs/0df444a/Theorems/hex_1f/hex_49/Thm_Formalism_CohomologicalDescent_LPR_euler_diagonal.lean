@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_49.Thm_Formalism_CohomologicalDescent_LPR_euler_diagonal
 -- name    : Formalism.CohomologicalDescent.LPR.euler_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:37.834865+00:00
 -- url     : https://prove2.me/theorems/1f49b340-5970-5402-9b87-0e8166127e9c

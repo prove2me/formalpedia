@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_92.Thm_GlobalTheory_UnitaryHeckeBaseChange_delta_conj
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.delta_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:08.105994+00:00
 -- url     : https://prove2.me/theorems/8a92f714-196f-5d49-a1d8-3dd3be040235

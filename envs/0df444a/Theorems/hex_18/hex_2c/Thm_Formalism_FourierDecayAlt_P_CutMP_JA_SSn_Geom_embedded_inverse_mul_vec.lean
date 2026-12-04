@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_embedded_inverse_mul_vec
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.embedded_inverse_mul_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:32:54.344953+00:00
 -- url     : https://prove2.me/theorems/182c7c53-7c6c-5f74-bb55-a8e7de149458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_02.Thm_Formalism_L2_G_Triv_adm17
 -- name    : Formalism.L2.G.Triv.adm17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:27:06.917575+00:00
 -- url     : https://prove2.me/theorems/d4020cdf-7f60-5fae-abb6-789feec0deb9

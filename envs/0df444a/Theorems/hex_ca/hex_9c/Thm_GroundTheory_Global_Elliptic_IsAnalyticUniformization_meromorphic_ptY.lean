@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9c.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_meromorphic_ptY
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.meromorphic_ptY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:45:19.552301+00:00
 -- url     : https://prove2.me/theorems/ca9c59d3-8e01-554b-a8e7-4c476fd06b45

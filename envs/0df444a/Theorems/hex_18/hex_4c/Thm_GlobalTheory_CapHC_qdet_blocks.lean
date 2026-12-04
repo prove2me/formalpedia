@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_4c.Thm_GlobalTheory_CapHC_qdet_blocks
 -- name    : GlobalTheory.CapHC.qdet_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:23.130882+00:00
 -- url     : https://prove2.me/theorems/184c3dc2-9f91-5002-a6f0-8619878e624f

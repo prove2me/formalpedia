@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_70.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_xcofL_gq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.xcofL_gq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:58.952436+00:00
 -- url     : https://prove2.me/theorems/e27063c1-6863-5a1e-9153-a25901e2f269

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_79.Thm_GlobalTheory_ZH_exists_setting_of_hypS
 -- name    : GlobalTheory.ZH.exists_setting_of_hypS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:04.291036+00:00
 -- url     : https://prove2.me/theorems/9579f3e9-0cf3-586d-9985-8569f7f09f8f

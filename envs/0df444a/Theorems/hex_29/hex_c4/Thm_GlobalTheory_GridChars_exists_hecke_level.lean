@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c4.Thm_GlobalTheory_GridChars_exists_hecke_level
 -- name    : GlobalTheory.GridChars.exists_hecke_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:04:59.258675+00:00
 -- url     : https://prove2.me/theorems/29c44259-f819-5522-899f-060f35548e94

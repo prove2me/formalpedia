@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5e.Thm_Formalism_IndefR_Fin_plOf_split
 -- name    : Formalism.IndefR.Fin.plOf_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:01:55.311723+00:00
 -- url     : https://prove2.me/theorems/bb5e34b8-a6b1-5dd6-86a2-a96600740ce7

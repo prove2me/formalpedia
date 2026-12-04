@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3c.Thm_GlobalTheory_LocGL_TemperedTests_not_isLSeg_detRep_two
 -- name    : GlobalTheory.LocGL.TemperedTests.not_isLSeg_detRep_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:37.684154+00:00
 -- url     : https://prove2.me/theorems/7a3c2f2a-31b8-55d6-add7-7bd926174677

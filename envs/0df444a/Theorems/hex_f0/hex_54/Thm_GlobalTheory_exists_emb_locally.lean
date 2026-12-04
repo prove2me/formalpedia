@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_54.Thm_GlobalTheory_exists_emb_locally
 -- name    : GlobalTheory.exists_emb_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:53.021553+00:00
 -- url     : https://prove2.me/theorems/f0548f6c-41fc-5ab7-b17c-1d34bada7a93

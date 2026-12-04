@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3a.Thm_GlobalTheory_StdCharWeilDatum_at_pairA
 -- name    : GlobalTheory.StdCharWeilDatum.at_pairA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:39.099168+00:00
 -- url     : https://prove2.me/theorems/6d3ab5b3-00f7-5a9b-b52f-94cc7e2a109c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a3.Thm_PositivityTheory_ThKF0_Grow_borelV
 -- name    : PositivityTheory.ThKF0.Grow.borelV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:45.211447+00:00
 -- url     : https://prove2.me/theorems/34a3415a-9129-585b-aa17-c9c904c83630

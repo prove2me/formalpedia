@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ef.Thm_Formalism_L2_G_ServJoint_plc_plEq
 -- name    : Formalism.L2.G.ServJoint.plc_plEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:57:22.115152+00:00
 -- url     : https://prove2.me/theorems/daef6bc6-293d-51dd-b91f-ab26d4ea43e1

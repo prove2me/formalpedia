@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0d.Thm_GlobalTheory_SymLevelMul_entB_col
 -- name    : GlobalTheory.SymLevelMul.entB_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:25.487146+00:00
 -- url     : https://prove2.me/theorems/2b0defd5-e1c9-5738-bccb-a9f672bd6d33

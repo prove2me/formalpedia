@@ -55302,7 +55302,7 @@
 {"parent": "DualMirrorAlloc.theorem_1", "child": "DualMirrorAlloc_Bregman", "via": ["statement"]}
 {"parent": "DualMirrorAlloc.theorem_1", "child": "DualMirrorAlloc_Model", "via": ["statement"]}
 {"parent": "DualMirrorAlloc_Model", "child": "DualMirrorAlloc_Bregman", "via": ["statement"]}
-{"parent": "DualMoments.RiskPremium.eq_3_2", "child": "DualMoments_RiskPremium_Model", "via": ["statement"]}
+{"parent": "DualMoments.RiskPremium.eq_3_2", "child": "DualMoments_RiskPremium_Model", "via": ["solution", "statement"]}
 {"parent": "DualMoments.RiskPremium.eq_3_3", "child": "DualMoments_RiskPremium_Model", "via": ["solution", "statement"]}
 {"parent": "DualMoments.RiskPremium.eq_3_4", "child": "DualMoments_RiskPremium_Model", "via": ["statement"]}
 {"parent": "DualMoments.RiskPremium.eq_4_2", "child": "DualMoments_RiskPremium_Model", "via": ["statement"]}
@@ -56493,7 +56493,7 @@
 {"parent": "DynHaussler.lemma_13", "child": "DynHaussler_QCount", "via": ["statement"]}
 {"parent": "DynHaussler.lemma_13", "child": "DynHaussler_schedPred", "via": ["statement"]}
 {"parent": "DynHaussler.lemma_13", "child": "DynHaussler_schedules", "via": ["statement"]}
-{"parent": "DynHaussler.lemma_14", "child": "DynHaussler_QCount", "via": ["statement"]}
+{"parent": "DynHaussler.lemma_14", "child": "DynHaussler_QCount", "via": ["solution", "statement"]}
 {"parent": "DynHaussler.lemma_15", "child": "DynHaussler_errClass", "via": ["solution", "statement"]}
 {"parent": "DynHaussler.lemma_15", "child": "DynHaussler_partialLdim", "via": ["solution", "statement"]}
 {"parent": "DynHaussler.lemma_15", "child": "NondualOpt_sfat", "via": ["solution", "statement"]}
@@ -70911,16 +70911,16 @@
 {"parent": "EffRobustLearn.Supplement.theorem_D_1", "child": "EffRobustLearn_IsContaminationAdversary", "via": ["statement"]}
 {"parent": "EffRobustLearn.Supplement.theorem_D_1", "child": "EffRobustLearn_Supplement_IsHypercontractive", "via": ["statement"]}
 {"parent": "EffRobustLearn.Supplement.theorem_D_1", "child": "EffRobustLearn_Supplement_IsWIPFRun", "via": ["statement"]}
-{"parent": "EffRobustLearn.eq_A_10", "child": "EffRobustLearn_majK", "via": ["statement"]}
-{"parent": "EffRobustLearn.eq_A_10", "child": "EffRobustLearn_signPM", "via": ["statement"]}
-{"parent": "EffRobustLearn.eq_A_3", "child": "EffRobustLearn_certificate", "via": ["statement"]}
-{"parent": "EffRobustLearn.eq_A_3", "child": "EffRobustLearn_certificateProb", "via": ["statement"]}
+{"parent": "EffRobustLearn.eq_A_10", "child": "EffRobustLearn_majK", "via": ["solution", "statement"]}
+{"parent": "EffRobustLearn.eq_A_10", "child": "EffRobustLearn_signPM", "via": ["solution", "statement"]}
+{"parent": "EffRobustLearn.eq_A_3", "child": "EffRobustLearn_certificate", "via": ["solution", "statement"]}
+{"parent": "EffRobustLearn.eq_A_3", "child": "EffRobustLearn_certificateProb", "via": ["solution", "statement"]}
 {"parent": "EffRobustLearn.fact_3_2", "child": "EffRobustLearn_IsERMOracle", "via": ["statement"]}
 {"parent": "EffRobustLearn.fact_3_2", "child": "EffRobustLearn_weightedERM", "via": ["statement"]}
 {"parent": "EffRobustLearn.fact_C_3_item_2", "child": "EffRobustLearn_rademacherD", "via": ["statement"]}
 {"parent": "EffRobustLearn.fact_C_3_item_2", "child": "EffRobustLearn_toPM", "via": ["statement"]}
 {"parent": "EffRobustLearn.fact_C_3_item_2", "child": "UnderstandingML_VC", "via": ["statement"]}
-{"parent": "EffRobustLearn.fact_C_3_item_3", "child": "EffRobustLearn_rademacherD", "via": ["statement"]}
+{"parent": "EffRobustLearn.fact_C_3_item_3", "child": "EffRobustLearn_rademacherD", "via": ["solution", "statement"]}
 {"parent": "EffRobustLearn.fact_C_3_item_5", "child": "EffRobustLearn_MajClass", "via": ["statement"]}
 {"parent": "EffRobustLearn.fact_C_3_item_5", "child": "UnderstandingML_VC", "via": ["statement"]}
 {"parent": "EffRobustLearn.fact_C_3_item_6", "child": "EffRobustLearn_PointwiseSeparableReal", "via": ["statement"]}
@@ -70931,9 +70931,9 @@
 {"parent": "EffRobustLearn.lemma_3_11", "child": "EffRobustLearn_certificate", "via": ["statement"]}
 {"parent": "EffRobustLearn.lemma_3_11", "child": "UnderstandingML_VC", "via": ["statement"]}
 {"parent": "EffRobustLearn.lemma_3_5", "child": "EffRobustLearn_feasibleSet", "via": ["solution", "statement"]}
-{"parent": "EffRobustLearn.lemma_3_6", "child": "EffRobustLearn_certificate", "via": ["statement"]}
-{"parent": "EffRobustLearn.lemma_3_6", "child": "EffRobustLearn_errD", "via": ["statement"]}
-{"parent": "EffRobustLearn.lemma_3_6", "child": "EffRobustLearn_gVec", "via": ["statement"]}
+{"parent": "EffRobustLearn.lemma_3_6", "child": "EffRobustLearn_certificate", "via": ["solution", "statement"]}
+{"parent": "EffRobustLearn.lemma_3_6", "child": "EffRobustLearn_errD", "via": ["solution", "statement"]}
+{"parent": "EffRobustLearn.lemma_3_6", "child": "EffRobustLearn_gVec", "via": ["solution", "statement"]}
 {"parent": "EffRobustLearn.lemma_3_7", "child": "EffRobustLearn_gVec", "via": ["solution", "statement"]}
 {"parent": "EffRobustLearn.lemma_3_8", "child": "EffRobustLearn_IsERMOracle", "via": ["statement"]}
 {"parent": "EffRobustLearn.lemma_3_8", "child": "EffRobustLearn_alg1", "via": ["statement"]}
@@ -96861,23 +96861,23 @@
 {"parent": "ExactLearningSeparation678_Randomized_Observations", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "ExactLearningSeparation678_Randomized_Supplement_Models", "child": "QAlgorithms_Defs_Learning", "via": ["statement"]}
 {"parent": "ExactLearningSeparation678_Randomized_Supplement_Teaching", "child": "QAlgorithms_Defs_Learning", "via": ["statement"]}
-{"parent": "ExactModKL.lemma_3_1_i", "child": "ExactModKL_Ieta", "via": ["statement"]}
-{"parent": "ExactModKL.lemma_3_1_i", "child": "ExactModKL_PhiClass", "via": ["statement"]}
-{"parent": "ExactModKL.lemma_3_1_i", "child": "ExactModKL_leftDeriv", "via": ["statement"]}
+{"parent": "ExactModKL.lemma_3_1_i", "child": "ExactModKL_Ieta", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.lemma_3_1_i", "child": "ExactModKL_PhiClass", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.lemma_3_1_i", "child": "ExactModKL_leftDeriv", "via": ["solution", "statement"]}
 {"parent": "ExactModKL.lemma_3_1_ii", "child": "ExactModKL_Ieta", "via": ["solution", "statement"]}
 {"parent": "ExactModKL.lemma_3_1_ii", "child": "ExactModKL_PhiClass", "via": ["solution", "statement"]}
 {"parent": "ExactModKL.lemma_3_1_ii", "child": "ExactModKL_leftDeriv", "via": ["solution", "statement"]}
-{"parent": "ExactModKL.lemma_3_8", "child": "ExactModKL_Ieta", "via": ["statement"]}
-{"parent": "ExactModKL.lemma_3_8", "child": "ExactModKL_leftDeriv", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_Ieta", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_KLIneq", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_PhiClass", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_dist0", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_exactModulus", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_hfun", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_leftDeriv", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9", "child": "NonconvexSplitting_Shared_StandingAssumptions", "via": ["statement"]}
+{"parent": "ExactModKL.lemma_3_8", "child": "ExactModKL_Ieta", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.lemma_3_8", "child": "ExactModKL_leftDeriv", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_Ieta", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_KLIneq", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_PhiClass", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_dist0", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_exactModulus", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_hfun", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "ExactModKL_leftDeriv", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9", "child": "NonconvexSplitting_Shared_StandingAssumptions", "via": ["solution", "statement"]}
 {"parent": "ExactModKL.proposition_3_9_h_antitone", "child": "ExactModKL_Ieta", "via": ["solution", "statement"]}
 {"parent": "ExactModKL.proposition_3_9_h_antitone", "child": "ExactModKL_KLIneq", "via": ["solution", "statement"]}
 {"parent": "ExactModKL.proposition_3_9_h_antitone", "child": "ExactModKL_PhiClass", "via": ["solution", "statement"]}
@@ -96897,15 +96897,15 @@
 {"parent": "ExactModKL.proposition_3_9_h_le_leftDeriv", "child": "ExactModKL_leftDeriv", "via": ["solution", "statement"]}
 {"parent": "ExactModKL.proposition_3_9_h_le_leftDeriv", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution", "statement"]}
 {"parent": "ExactModKL.proposition_3_9_h_le_leftDeriv", "child": "NonconvexSplitting_Shared_StandingAssumptions", "via": ["solution", "statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_Ieta", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_KLIneq", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_PhiClass", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_dist0", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_exactModulus", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_hfun", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_leftDeriv", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
-{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "NonconvexSplitting_Shared_StandingAssumptions", "via": ["statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_Ieta", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_KLIneq", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_PhiClass", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_dist0", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_exactModulus", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_hfun", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "ExactModKL_leftDeriv", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution", "statement"]}
+{"parent": "ExactModKL.proposition_3_9_leftDeriv_ge", "child": "NonconvexSplitting_Shared_StandingAssumptions", "via": ["solution", "statement"]}
 {"parent": "ExactModKL_KLIneq", "child": "ExactModKL_leftDeriv", "via": ["statement"]}
 {"parent": "ExactModKL_KLIneq", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
 {"parent": "ExactModKL_PhiClass", "child": "ExactModKL_Ieta", "via": ["statement"]}

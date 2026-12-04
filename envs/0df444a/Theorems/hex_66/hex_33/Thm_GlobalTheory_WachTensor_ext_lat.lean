@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_33.Thm_GlobalTheory_WachTensor_ext_lat
 -- name    : GlobalTheory.WachTensor.ext_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:33.140324+00:00
 -- url     : https://prove2.me/theorems/6633372b-7723-56fd-82dd-e60cd0de0664

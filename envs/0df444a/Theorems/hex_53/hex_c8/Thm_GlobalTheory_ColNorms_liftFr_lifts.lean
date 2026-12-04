@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c8.Thm_GlobalTheory_ColNorms_liftFr_lifts
 -- name    : GlobalTheory.ColNorms.liftFr_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:20:45.179151+00:00
 -- url     : https://prove2.me/theorems/53c82980-a72b-5348-b66c-9976633b4c63

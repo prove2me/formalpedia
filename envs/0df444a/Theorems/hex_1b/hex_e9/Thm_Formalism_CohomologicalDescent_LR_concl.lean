@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e9.Thm_Formalism_CohomologicalDescent_LR_concl
 -- name    : Formalism.CohomologicalDescent.LR.concl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:10.869672+00:00
 -- url     : https://prove2.me/theorems/1be995fa-5ad9-553d-8051-a6190eb68b76

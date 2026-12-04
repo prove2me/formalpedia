@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_eb.Thm_Formalism_FourierDecayAlt_P_slice_orbital_block
 -- name    : Formalism.FourierDecayAlt.P.slice_orbital_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:44.603471+00:00
 -- url     : https://prove2.me/theorems/7deb4d51-b6ae-5eb7-917d-89d5e2fb31f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ae.Thm_Formalism_L2_AlgTh_KH_ne_zero_E
 -- name    : Formalism.L2.AlgTh.KH.ne_zero_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:58.785183+00:00
 -- url     : https://prove2.me/theorems/73ae640a-ae60-5eed-97ab-d04e5bea591d

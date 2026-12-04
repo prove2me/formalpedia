@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_44.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_omV_of
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.omV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:09:22.004169+00:00
 -- url     : https://prove2.me/theorems/504450d3-5f8e-5dfc-85b4-6db4e1bb15d7

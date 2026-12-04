@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e8.Thm_GlobalTheory_QBox_exists_goodV
 -- name    : GlobalTheory.QBox.exists_goodV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:33.867413+00:00
 -- url     : https://prove2.me/theorems/66e8a31c-bff5-5074-a795-085fac38355e

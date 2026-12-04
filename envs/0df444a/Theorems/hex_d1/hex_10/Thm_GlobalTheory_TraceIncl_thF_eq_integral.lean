@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_10.Thm_GlobalTheory_TraceIncl_thF_eq_integral
 -- name    : GlobalTheory.TraceIncl.thF_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:25.364209+00:00
 -- url     : https://prove2.me/theorems/d110888c-b9eb-5f12-bb94-7e0c5e435c4c

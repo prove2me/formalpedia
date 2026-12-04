@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a8.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSReal_integ_of
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSReal.integ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:48.255337+00:00
 -- url     : https://prove2.me/theorems/23a8d230-75d3-5bd5-a3b7-1afbb90a244c

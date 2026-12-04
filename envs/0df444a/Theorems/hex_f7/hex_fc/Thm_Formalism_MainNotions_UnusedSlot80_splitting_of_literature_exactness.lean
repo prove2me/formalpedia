@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fc.Thm_Formalism_MainNotions_UnusedSlot80_splitting_of_literature_exactness
 -- name    : Formalism.MainNotions.UnusedSlot80.splitting_of_literature_exactness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:29:37.582249+00:00
 -- url     : https://prove2.me/theorems/f7fcb7a2-e1bf-5c1f-ad18-233758c17538

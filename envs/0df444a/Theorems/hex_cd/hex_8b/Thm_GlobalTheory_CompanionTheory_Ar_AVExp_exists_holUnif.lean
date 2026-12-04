@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8b.Thm_GlobalTheory_CompanionTheory_Ar_AVExp_exists_holUnif
 -- name    : GlobalTheory.CompanionTheory.Ar.AVExp.exists_holUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:35.300439+00:00
 -- url     : https://prove2.me/theorems/cd8b20df-2984-57ff-aee4-84ce93a34fd6

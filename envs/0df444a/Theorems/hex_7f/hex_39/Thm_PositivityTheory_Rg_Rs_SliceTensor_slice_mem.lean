@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_39.Thm_PositivityTheory_Rg_Rs_SliceTensor_slice_mem
 -- name    : PositivityTheory.Rg.Rs.SliceTensor.slice_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:29.20132+00:00
 -- url     : https://prove2.me/theorems/7f3911e5-fb98-52a8-8f54-446ac70eef15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cf.Thm_GlobalTheory_GalCentral_redFn_int
 -- name    : GlobalTheory.GalCentral.redFn_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:59:12.460854+00:00
 -- url     : https://prove2.me/theorems/accf7839-fa85-5ec3-aedf-d0b523073856

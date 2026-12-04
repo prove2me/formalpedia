@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_FFS_hermitian_curvature_adjoint_integral
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.FFS.hermitian_curvature_adjoint_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:46.403369+00:00
 -- url     : https://prove2.me/theorems/511ad080-41bf-5743-bf48-c9b54de2677f

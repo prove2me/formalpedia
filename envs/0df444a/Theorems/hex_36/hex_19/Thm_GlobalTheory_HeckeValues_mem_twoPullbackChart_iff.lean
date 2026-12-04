@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_19.Thm_GlobalTheory_HeckeValues_mem_twoPullbackChart_iff
 -- name    : GlobalTheory.HeckeValues.mem_twoPullbackChart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:39.782149+00:00
 -- url     : https://prove2.me/theorems/3619178b-ddae-5066-b9d6-f422879f079b

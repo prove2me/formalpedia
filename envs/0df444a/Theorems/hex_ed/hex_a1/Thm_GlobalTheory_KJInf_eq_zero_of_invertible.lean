@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a1.Thm_GlobalTheory_KJInf_eq_zero_of_invertible
 -- name    : GlobalTheory.KJInf.eq_zero_of_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:20.153255+00:00
 -- url     : https://prove2.me/theorems/eda1b747-af4a-5304-973b-5b125cc0b8d2

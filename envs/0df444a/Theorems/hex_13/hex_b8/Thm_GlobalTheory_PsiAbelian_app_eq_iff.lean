@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b8.Thm_GlobalTheory_PsiAbelian_app_eq_iff
 -- name    : GlobalTheory.PsiAbelian.app_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:01.089546+00:00
 -- url     : https://prove2.me/theorems/13b8ac1a-76ac-5ee0-8d37-6fcafa684c97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_bc.Thm_GlobalTheory_T_keyData_descend_countable_subrings
 -- name    : GlobalTheory.T.keyData_descend_countable_subrings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:42.922697+00:00
 -- url     : https://prove2.me/theorems/d4bc6557-f143-516e-9986-4b99634c4708

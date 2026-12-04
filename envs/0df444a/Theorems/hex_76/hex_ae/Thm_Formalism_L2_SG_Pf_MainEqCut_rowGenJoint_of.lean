@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ae.Thm_Formalism_L2_SG_Pf_MainEqCut_rowGenJoint_of
 -- name    : Formalism.L2.SG.Pf.MainEqCut.rowGenJoint_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:27:14.896419+00:00
 -- url     : https://prove2.me/theorems/76aea578-1a1b-55b7-9b3c-804ef37f4bc3

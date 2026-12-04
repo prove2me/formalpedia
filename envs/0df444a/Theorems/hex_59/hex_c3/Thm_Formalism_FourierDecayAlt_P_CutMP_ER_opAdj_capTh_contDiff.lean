@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c3.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_opAdj_capTh_contDiff
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.opAdj_capTh_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:07.664543+00:00
 -- url     : https://prove2.me/theorems/59c32808-cb44-5028-9a7a-5682688fcf2f

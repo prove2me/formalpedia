@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a7.Thm_GlobalTheory_PMon_kd_mem_Fil
 -- name    : GlobalTheory.PMon.kd_mem_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:41:47.763411+00:00
 -- url     : https://prove2.me/theorems/75a78333-fc6b-59ce-a685-0305a92ebf98

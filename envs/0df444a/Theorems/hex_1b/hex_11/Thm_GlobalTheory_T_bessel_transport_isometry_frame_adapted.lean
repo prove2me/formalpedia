@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_11.Thm_GlobalTheory_T_bessel_transport_isometry_frame_adapted
 -- name    : GlobalTheory.T.bessel_transport_isometry_frame_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:16.639215+00:00
 -- url     : https://prove2.me/theorems/1b1122d2-816a-5add-a5d1-0c8194a30fc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_cd.Thm_P2M_GlobalTheory_QLog_Chart_isHausdorff__13552c5ea732
 -- name    : P2M_GlobalTheory_QLog_Chart_isHausdorff__13552c5ea732
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:23.834372+00:00
 -- url     : https://prove2.me/theorems/e6cd20d0-2e70-5342-9bcc-b40d4e7e8ad8

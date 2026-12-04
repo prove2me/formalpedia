@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_63.Thm_PI_AprimeInfW_kPos_holds
 -- name    : PI.AprimeInfW.kPos_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:48.02015+00:00
 -- url     : https://prove2.me/theorems/6d631a29-dc9f-588c-bea8-552da22c012d

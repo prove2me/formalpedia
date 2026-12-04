@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5c.Thm_GlobalTheory_SplitDetCharF_continuous_cutDet
 -- name    : GlobalTheory.SplitDetCharF.continuous_cutDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:01.596149+00:00
 -- url     : https://prove2.me/theorems/2f5cd418-ae61-5601-b74e-3900a941e209

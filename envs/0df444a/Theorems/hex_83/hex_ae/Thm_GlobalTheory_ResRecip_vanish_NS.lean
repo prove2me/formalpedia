@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ae.Thm_GlobalTheory_ResRecip_vanish_NS
 -- name    : GlobalTheory.ResRecip.vanish_NS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:32:01.93802+00:00
 -- url     : https://prove2.me/theorems/83ae1032-20e7-5160-803d-f2e0c5df8f0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d7.Thm_Formalism_L2_SG_Pf_BlockPermutation_st_of_X
 -- name    : Formalism.L2.SG.Pf.BlockPermutation.st_of_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:09:36.955652+00:00
 -- url     : https://prove2.me/theorems/9dd74817-b34c-5f23-bf27-c57dc5638ffc

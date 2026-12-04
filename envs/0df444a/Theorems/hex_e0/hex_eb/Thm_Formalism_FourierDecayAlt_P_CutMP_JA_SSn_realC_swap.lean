@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_eb.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_realC_swap
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.realC_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:31.543732+00:00
 -- url     : https://prove2.me/theorems/e0eb7cd3-f91b-53ff-9a17-d78d11ebce5b

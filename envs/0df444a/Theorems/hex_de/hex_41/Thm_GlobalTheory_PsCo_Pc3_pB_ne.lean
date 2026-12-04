@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_41.Thm_GlobalTheory_PsCo_Pc3_pB_ne
 -- name    : GlobalTheory.PsCo.Pc3.pB_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:12:10.966745+00:00
 -- url     : https://prove2.me/theorems/de4176f2-7564-5da7-b8f7-169abb2424cd

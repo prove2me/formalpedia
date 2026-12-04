@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_df.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_goodL_pt
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.goodL_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:13.707271+00:00
 -- url     : https://prove2.me/theorems/eedfce32-614c-50c0-bbee-f6220711e865

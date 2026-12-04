@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_49.Thm_GlobalTheory_ShortValueCompare_exists_enum
 -- name    : GlobalTheory.ShortValueCompare.exists_enum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:24:11.757416+00:00
 -- url     : https://prove2.me/theorems/f1494da3-2a05-5414-8954-a92b0a818847

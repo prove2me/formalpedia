@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6b.Thm_Formalism_L2_SG_Pf_MainEqCut_rowGenAbstract_of
 -- name    : Formalism.L2.SG.Pf.MainEqCut.rowGenAbstract_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:05.563864+00:00
 -- url     : https://prove2.me/theorems/8a6b577f-4a18-5108-8601-0e8759a83d68

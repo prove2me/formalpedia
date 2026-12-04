@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ba.Thm_Formalism_FourierDecayAlt_P_PBQ_corner_matrix_block_three_mul
 -- name    : Formalism.FourierDecayAlt.P.PBQ.corner_matrix_block_three_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:46:45.845154+00:00
 -- url     : https://prove2.me/theorems/a9baf92a-234b-5a6a-84b6-2d015f360cff

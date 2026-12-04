@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_45.Thm_GlobalTheory_T_schwartzBruhatHalf_span_modulated_translates
 -- name    : GlobalTheory.T.schwartzBruhatHalf_span_modulated_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:16:40.022262+00:00
 -- url     : https://prove2.me/theorems/c945197d-ce03-538c-a6d1-48c8f267e7f3

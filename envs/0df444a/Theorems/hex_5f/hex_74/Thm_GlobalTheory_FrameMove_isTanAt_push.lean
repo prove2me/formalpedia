@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_74.Thm_GlobalTheory_FrameMove_isTanAt_push
 -- name    : GlobalTheory.FrameMove.isTanAt_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:10.112471+00:00
 -- url     : https://prove2.me/theorems/5f74a50f-0f7d-5424-bdec-75bbb088bb89

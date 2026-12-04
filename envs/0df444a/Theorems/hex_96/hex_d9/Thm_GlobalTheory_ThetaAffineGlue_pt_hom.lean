@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d9.Thm_GlobalTheory_ThetaAffineGlue_pt_hom
 -- name    : GlobalTheory.ThetaAffineGlue.pt_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:41.731189+00:00
 -- url     : https://prove2.me/theorems/96d9a95d-6613-5304-9596-163a960ec80b

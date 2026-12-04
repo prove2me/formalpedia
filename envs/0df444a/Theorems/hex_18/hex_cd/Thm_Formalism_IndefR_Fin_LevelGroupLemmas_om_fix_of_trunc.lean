@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cd.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_om_fix_of_trunc
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.om_fix_of_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:45.718004+00:00
 -- url     : https://prove2.me/theorems/18cd09d0-e16d-5d2a-8f22-7a4d3ffe1877

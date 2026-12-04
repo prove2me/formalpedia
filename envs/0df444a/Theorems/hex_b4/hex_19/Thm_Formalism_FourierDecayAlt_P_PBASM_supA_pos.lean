@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_19.Thm_Formalism_FourierDecayAlt_P_PBASM_supA_pos
 -- name    : Formalism.FourierDecayAlt.P.PBASM.supA_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:57:27.270693+00:00
 -- url     : https://prove2.me/theorems/b4196776-9ab8-59a8-985f-68872a944a18

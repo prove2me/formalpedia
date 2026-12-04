@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f9.Thm_GlobalTheory_T_exists_concretePeriodDatum_padicFiniteExtension
 -- name    : GlobalTheory.T.exists_concretePeriodDatum_padicFiniteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:56.316596+00:00
 -- url     : https://prove2.me/theorems/89f9174e-c80f-57da-be41-ebea0b6b6590

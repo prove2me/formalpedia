@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6b.Thm_GlobalTheory_PcrisTwist_tate_twist_multiplication_intertwines
 -- name    : GlobalTheory.PcrisTwist.tate_twist_multiplication_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:50.030955+00:00
 -- url     : https://prove2.me/theorems/d56b5276-4fdf-52fc-845f-de05083bf3c8

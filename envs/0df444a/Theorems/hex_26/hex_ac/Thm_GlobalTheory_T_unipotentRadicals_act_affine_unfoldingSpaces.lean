@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ac.Thm_GlobalTheory_T_unipotentRadicals_act_affine_unfoldingSpaces
 -- name    : GlobalTheory.T.unipotentRadicals_act_affine_unfoldingSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:32:40.847841+00:00
 -- url     : https://prove2.me/theorems/26ac8430-d97a-5330-84be-5c3b991480ee

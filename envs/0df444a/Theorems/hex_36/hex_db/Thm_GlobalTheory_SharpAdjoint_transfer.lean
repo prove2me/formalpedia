@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_db.Thm_GlobalTheory_SharpAdjoint_transfer
 -- name    : GlobalTheory.SharpAdjoint.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:57:44.172378+00:00
 -- url     : https://prove2.me/theorems/36dbaff7-a7a0-5002-861c-c6702211063e

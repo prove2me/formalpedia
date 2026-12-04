@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_69.Thm_GlobalTheory_SplitCentral_mulVec_shift
 -- name    : GlobalTheory.SplitCentral.mulVec_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:25.522807+00:00
 -- url     : https://prove2.me/theorems/fd699801-a9e9-5d32-ae2b-4f325e6f9f0a

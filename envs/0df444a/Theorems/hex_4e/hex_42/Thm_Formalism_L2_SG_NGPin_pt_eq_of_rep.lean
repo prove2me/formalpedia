@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_42.Thm_Formalism_L2_SG_NGPin_pt_eq_of_rep
 -- name    : Formalism.L2.SG.NGPin.pt_eq_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:17.873208+00:00
 -- url     : https://prove2.me/theorems/4e42d066-092d-5cac-8528-3ee2f9c60331

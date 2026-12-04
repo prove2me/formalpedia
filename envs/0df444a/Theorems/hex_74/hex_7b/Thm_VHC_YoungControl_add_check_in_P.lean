@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_7b.Thm_VHC_YoungControl_add_check_in_P
 -- name    : VHC.YoungControl.add_check_in_P
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-12-03T17:01:26.374337+00:00
 -- url     : https://prove2.me/theorems/747bfff5-954a-5c46-88e9-bbabafa451c5

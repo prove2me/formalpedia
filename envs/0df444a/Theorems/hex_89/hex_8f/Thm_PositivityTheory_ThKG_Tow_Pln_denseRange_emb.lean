@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_8f.Thm_PositivityTheory_ThKG_Tow_Pln_denseRange_emb
 -- name    : PositivityTheory.ThKG.Tow.Pln.denseRange_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:33.520633+00:00
 -- url     : https://prove2.me/theorems/898ff23a-e03b-5cd9-8956-d72739604668

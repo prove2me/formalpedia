@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3e.Thm_GlobalTheory_Proof_LatticeNormalFormUnipotent_exists_eq_span_zpow
 -- name    : GlobalTheory.Proof.LatticeNormalFormUnipotent.exists_eq_span_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:16.50334+00:00
 -- url     : https://prove2.me/theorems/b53e94fb-155f-5b9f-b630-404003a2ea35

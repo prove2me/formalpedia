@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6a.Thm_GlobalTheory_ThetaInValues_prod_cubN_wS
 -- name    : GlobalTheory.ThetaInValues.prod_cubN_wS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:51.697661+00:00
 -- url     : https://prove2.me/theorems/da6a57fe-6023-5f3c-a10b-400d2f8f5b1f

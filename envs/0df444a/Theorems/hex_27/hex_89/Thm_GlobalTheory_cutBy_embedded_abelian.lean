@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_89.Thm_GlobalTheory_cutBy_embedded_abelian
 -- name    : GlobalTheory.cutBy_embedded_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:42:43.214231+00:00
 -- url     : https://prove2.me/theorems/2789f87a-0699-5e0d-90e9-e1f3306b58af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_da.Thm_GlobalTheory_T_rigidified_picard_class_zero_of_locally_zero
 -- name    : GlobalTheory.T.rigidified_picard_class_zero_of_locally_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:14:34.297705+00:00
 -- url     : https://prove2.me/theorems/6bdaad57-52a0-5500-a0a8-3d847983f280

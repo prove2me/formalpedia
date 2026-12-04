@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c0.Thm_GlobalTheory_OnTies_sub_orthProj_mem_perpOf
 -- name    : GlobalTheory.OnTies.sub_orthProj_mem_perpOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:45.815401+00:00
 -- url     : https://prove2.me/theorems/9ac0e4f7-dbd4-52cd-9fca-5eb2bdbf948b

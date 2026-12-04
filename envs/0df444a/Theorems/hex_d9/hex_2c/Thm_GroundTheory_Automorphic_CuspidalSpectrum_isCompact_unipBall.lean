@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2c.Thm_GroundTheory_Automorphic_CuspidalSpectrum_isCompact_unipBall
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.isCompact_unipBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:06:01.904686+00:00
 -- url     : https://prove2.me/theorems/d92c02e5-87e6-529a-9c1c-10230afbeec4

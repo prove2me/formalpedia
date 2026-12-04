@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_de.Thm_GlobalTheory_HCChar_IsCartanSub_le_cent
 -- name    : GlobalTheory.HCChar.IsCartanSub.le_cent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:23.71556+00:00
 -- url     : https://prove2.me/theorems/7ade2617-aa0f-5b5e-87a6-23331f296432

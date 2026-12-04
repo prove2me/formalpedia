@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ee.Thm_Formalism_FourierDecayAlt_P_PBQ_mp_shearE
 -- name    : Formalism.FourierDecayAlt.P.PBQ.mp_shearE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:48:48.175428+00:00
 -- url     : https://prove2.me/theorems/91ee1c23-0c0e-5afb-b025-527a035de943

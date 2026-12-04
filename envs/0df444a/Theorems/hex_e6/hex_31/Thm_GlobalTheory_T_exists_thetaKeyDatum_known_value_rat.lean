@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_31.Thm_GlobalTheory_T_exists_thetaKeyDatum_known_value_rat
 -- name    : GlobalTheory.T.exists_thetaKeyDatum_known_value_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:45.16665+00:00
 -- url     : https://prove2.me/theorems/e631f157-2571-58ff-bc76-4337453f5bfa

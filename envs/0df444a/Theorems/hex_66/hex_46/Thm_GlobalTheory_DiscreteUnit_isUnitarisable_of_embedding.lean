@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_46.Thm_GlobalTheory_DiscreteUnit_isUnitarisable_of_embedding
 -- name    : GlobalTheory.DiscreteUnit.isUnitarisable_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:03:53.94599+00:00
 -- url     : https://prove2.me/theorems/6646c821-1f7d-55a9-b7f7-2faf6fdd283c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ca.Thm_GlobalTheory_AlgTower_triv_sym_of_levels
 -- name    : GlobalTheory.AlgTower.triv_sym_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:33:02.205812+00:00
 -- url     : https://prove2.me/theorems/daca4943-12fb-50a1-ae7d-01bc2ae06181

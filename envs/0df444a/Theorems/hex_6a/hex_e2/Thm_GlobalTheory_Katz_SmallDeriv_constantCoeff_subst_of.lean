@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e2.Thm_GlobalTheory_Katz_SmallDeriv_constantCoeff_subst_of
 -- name    : GlobalTheory.Katz.SmallDeriv.constantCoeff_subst_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:33.617703+00:00
 -- url     : https://prove2.me/theorems/6ae208a1-e5bf-540e-8d05-cac7167c3d9d

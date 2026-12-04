@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_41.Thm_Formalism_L2_S_S7_CovolumeGaugeFrames_covolume_gauge_of_frames
 -- name    : Formalism.L2.S.S7.CovolumeGaugeFrames.covolume_gauge_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:59:01.713909+00:00
 -- url     : https://prove2.me/theorems/9b41f996-e688-51c1-b72f-4e958c5675e3

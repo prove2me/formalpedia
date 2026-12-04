@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_10.Thm_PositivityTheory_HtPt_Ge_TwDer_der_unique
 -- name    : PositivityTheory.HtPt.Ge.TwDer.der_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:48:02.575049+00:00
 -- url     : https://prove2.me/theorems/9710dd59-2f7f-5797-b2cc-a0f2549e1dca

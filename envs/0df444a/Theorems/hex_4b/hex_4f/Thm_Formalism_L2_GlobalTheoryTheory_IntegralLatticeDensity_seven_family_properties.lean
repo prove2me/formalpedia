@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_seven_family_properties
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.seven_family_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:57:23.94215+00:00
 -- url     : https://prove2.me/theorems/4b4fd5e1-ab1c-5f73-bf55-5872dc21c33c

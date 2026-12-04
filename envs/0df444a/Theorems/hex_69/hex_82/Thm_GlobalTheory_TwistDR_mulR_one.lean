@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_82.Thm_GlobalTheory_TwistDR_mulR_one
 -- name    : GlobalTheory.TwistDR.mulR_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:59.243444+00:00
 -- url     : https://prove2.me/theorems/6982de35-14c5-57c6-bd42-9155c55ce61d

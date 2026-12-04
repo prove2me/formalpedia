@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ef.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_layerU_Kur_H_subsingleton
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.layerU_Kur_H_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:15:01.604324+00:00
 -- url     : https://prove2.me/theorems/84ef3cbb-69ab-55e4-8225-6bbff77b5b8b

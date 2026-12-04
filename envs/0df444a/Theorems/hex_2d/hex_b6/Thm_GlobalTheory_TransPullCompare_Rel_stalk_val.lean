@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b6.Thm_GlobalTheory_TransPullCompare_Rel_stalk_val
 -- name    : GlobalTheory.TransPullCompare.Rel.stalk_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:56:13.635156+00:00
 -- url     : https://prove2.me/theorems/2db6213e-1ad0-5271-bc28-0098e5aeb146

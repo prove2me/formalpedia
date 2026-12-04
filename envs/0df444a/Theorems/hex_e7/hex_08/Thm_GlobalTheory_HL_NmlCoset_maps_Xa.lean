@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_08.Thm_GlobalTheory_HL_NmlCoset_maps_Xa
 -- name    : GlobalTheory.HL.NmlCoset.maps_Xa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:15:19.468103+00:00
 -- url     : https://prove2.me/theorems/e7087a17-0dfb-5ea7-9d09-b83315e235c9

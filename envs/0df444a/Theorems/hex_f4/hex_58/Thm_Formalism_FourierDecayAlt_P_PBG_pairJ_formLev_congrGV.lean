@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_58.Thm_Formalism_FourierDecayAlt_P_PBG_pairJ_formLev_congrGV
 -- name    : Formalism.FourierDecayAlt.P.PBG.pairJ_formLev_congrGV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:36:47.318363+00:00
 -- url     : https://prove2.me/theorems/f458600b-9302-5aa6-aa69-9b0553a39681

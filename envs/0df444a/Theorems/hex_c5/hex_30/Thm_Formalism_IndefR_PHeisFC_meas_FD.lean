@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_30.Thm_Formalism_IndefR_PHeisFC_meas_FD
 -- name    : Formalism.IndefR.PHeisFC.meas_FD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:20.561177+00:00
 -- url     : https://prove2.me/theorems/c53072b4-2a17-5ea2-a69d-c469d6f5b59a

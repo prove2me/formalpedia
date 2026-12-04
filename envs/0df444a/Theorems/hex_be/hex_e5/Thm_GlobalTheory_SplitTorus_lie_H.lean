@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e5.Thm_GlobalTheory_SplitTorus_lie_H
 -- name    : GlobalTheory.SplitTorus.lie_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:45.208203+00:00
 -- url     : https://prove2.me/theorems/bee53918-7727-51e8-a498-ff507847e8ab

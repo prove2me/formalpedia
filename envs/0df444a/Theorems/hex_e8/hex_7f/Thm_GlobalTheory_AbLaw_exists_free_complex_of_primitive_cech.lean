@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7f.Thm_GlobalTheory_AbLaw_exists_free_complex_of_primitive_cech
 -- name    : GlobalTheory.AbLaw.exists_free_complex_of_primitive_cech
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:43:46.619571+00:00
 -- url     : https://prove2.me/theorems/e87fd778-7a23-541a-b732-154c7d479817

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e5.Thm_Formalism_L2_Col_regModZX_of_card
 -- name    : Formalism.L2.Col.regModZX_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:36:04.709007+00:00
 -- url     : https://prove2.me/theorems/64e5e0f5-f426-5e52-b53a-3d77b3d6613e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_01.Thm_Formalism_L2_SG_Pf_RowForm_chiOO_decomp
 -- name    : Formalism.L2.SG.Pf.RowForm.chiOO_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:16:47.91917+00:00
 -- url     : https://prove2.me/theorems/78010b27-5525-54b9-9e54-99ebc74f90fc

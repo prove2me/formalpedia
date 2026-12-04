@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b4.Thm_PositivityTheory_Rg_Rs_JLatOf_vv_eq
 -- name    : PositivityTheory.Rg.Rs.JLatOf.vv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:09.576371+00:00
 -- url     : https://prove2.me/theorems/49b4b161-b569-5550-a70d-2aa9aa8c2d49

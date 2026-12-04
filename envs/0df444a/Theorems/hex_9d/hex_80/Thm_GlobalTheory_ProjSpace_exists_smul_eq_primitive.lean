@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_80.Thm_GlobalTheory_ProjSpace_exists_smul_eq_primitive
 -- name    : GlobalTheory.ProjSpace.exists_smul_eq_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:04.703143+00:00
 -- url     : https://prove2.me/theorems/9d80c932-1633-5708-a2ed-2693f4c46a6a

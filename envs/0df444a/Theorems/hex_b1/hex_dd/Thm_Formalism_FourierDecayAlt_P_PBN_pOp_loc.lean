@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_dd.Thm_Formalism_FourierDecayAlt_P_PBN_pOp_loc
 -- name    : Formalism.FourierDecayAlt.P.PBN.pOp_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:48.3356+00:00
 -- url     : https://prove2.me/theorems/b1dd71d5-de20-5897-931e-308af21e3ef4

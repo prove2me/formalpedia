@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_69.Thm_GlobalTheory_OntoChain_liftWeight_complexPoint_eq_twist
 -- name    : GlobalTheory.OntoChain.liftWeight_complexPoint_eq_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:49.107251+00:00
 -- url     : https://prove2.me/theorems/c169724f-b0f0-5695-9381-ef763549efac

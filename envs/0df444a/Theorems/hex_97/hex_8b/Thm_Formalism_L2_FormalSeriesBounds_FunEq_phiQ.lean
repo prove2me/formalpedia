@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8b.Thm_Formalism_L2_FormalSeriesBounds_FunEq_phiQ
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.phiQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:35:32.534546+00:00
 -- url     : https://prove2.me/theorems/978be802-bb15-537c-b30a-40420782e7fd

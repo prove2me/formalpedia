@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_26.Thm_GlobalTheory_MultiplicativeTorusSetting_exists_even_sec
 -- name    : GlobalTheory.MultiplicativeTorusSetting.exists_even_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:45:05.405921+00:00
 -- url     : https://prove2.me/theorems/3e260278-4503-5432-8567-483a5a90d515

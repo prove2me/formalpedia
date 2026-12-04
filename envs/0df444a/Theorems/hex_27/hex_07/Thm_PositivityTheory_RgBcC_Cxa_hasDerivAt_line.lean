@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_07.Thm_PositivityTheory_RgBcC_Cxa_hasDerivAt_line
 -- name    : PositivityTheory.RgBcC.Cxa.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:17:04.630452+00:00
 -- url     : https://prove2.me/theorems/2707b733-a07f-5c31-87b5-5a9f683f13dd

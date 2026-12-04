@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e2.Thm_GlobalTheory_LFun_SplitChart_isFrameAt_bc
 -- name    : GlobalTheory.LFun.SplitChart.isFrameAt_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:55.681306+00:00
 -- url     : https://prove2.me/theorems/7ee290d3-d17e-5796-816b-64bf8b347945

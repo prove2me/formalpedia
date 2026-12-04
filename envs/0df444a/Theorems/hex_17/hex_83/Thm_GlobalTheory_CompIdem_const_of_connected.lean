@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_83.Thm_GlobalTheory_CompIdem_const_of_connected
 -- name    : GlobalTheory.CompIdem.const_of_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:52.189781+00:00
 -- url     : https://prove2.me/theorems/1783c8fb-3df8-5f6b-b86d-15d0a5725f4f

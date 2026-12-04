@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_thetaJ_apply
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.thetaJ_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:11.594155+00:00
 -- url     : https://prove2.me/theorems/3a0d87be-f377-52f4-b694-62dc72ff4a8b

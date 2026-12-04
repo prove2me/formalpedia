@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c9.Thm_GlobalTheory_TateDualCrys_lineUnit_of_tied
 -- name    : GlobalTheory.TateDualCrys.lineUnit_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:51:55.190466+00:00
 -- url     : https://prove2.me/theorems/38c904e2-43b1-5480-8095-b16cfc1ed630

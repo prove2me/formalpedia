@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_54.Thm_GlobalTheory_T_cofactorTwistRelation_rowDiv_swap
 -- name    : GlobalTheory.T.cofactorTwistRelation_rowDiv_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:58.755259+00:00
 -- url     : https://prove2.me/theorems/5754a9a6-a050-5ed6-8557-0fb97532811b

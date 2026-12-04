@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c8.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slice_mem_lattice_iff
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slice_mem_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:46.176101+00:00
 -- url     : https://prove2.me/theorems/78c878e2-f2e3-5a8d-901e-b78d1f65c592

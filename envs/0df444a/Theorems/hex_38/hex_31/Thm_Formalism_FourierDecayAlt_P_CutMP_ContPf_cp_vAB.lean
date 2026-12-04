@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_31.Thm_Formalism_FourierDecayAlt_P_CutMP_ContPf_cp_vAB
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ContPf.cp_vAB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:54:16.576361+00:00
 -- url     : https://prove2.me/theorems/3831cac7-6cb0-55bd-b518-2b1e080fd027

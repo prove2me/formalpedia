@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6e.Thm_GlobalTheory_T_exists_form_correction_next_thickening_local
 -- name    : GlobalTheory.T.exists_form_correction_next_thickening_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:42.003348+00:00
 -- url     : https://prove2.me/theorems/246e7760-ebee-5294-b38b-c3d6d43e1d9b

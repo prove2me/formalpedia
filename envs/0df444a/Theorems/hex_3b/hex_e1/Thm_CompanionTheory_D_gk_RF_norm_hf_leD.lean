@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e1.Thm_CompanionTheory_D_gk_RF_norm_hf_leD
 -- name    : CompanionTheory.D.gk.RF.norm_hf_leD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:05.823432+00:00
 -- url     : https://prove2.me/theorems/3be104a0-faf3-5596-b473-b43b86770c77

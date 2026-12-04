@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_36.Thm_Formalism_L2_Ker_WtInVV_core
 -- name    : Formalism.L2.Ker.WtInVV_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:33:46.984952+00:00
 -- url     : https://prove2.me/theorems/c23654e8-8b58-5a7c-9fe1-8c5923480a1c

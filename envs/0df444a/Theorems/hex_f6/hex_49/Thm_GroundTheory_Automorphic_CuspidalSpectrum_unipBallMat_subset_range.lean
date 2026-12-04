@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_49.Thm_GroundTheory_Automorphic_CuspidalSpectrum_unipBallMat_subset_range
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.unipBallMat_subset_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:42:56.694547+00:00
 -- url     : https://prove2.me/theorems/f6495540-927d-597e-9b0f-f31c41d46409

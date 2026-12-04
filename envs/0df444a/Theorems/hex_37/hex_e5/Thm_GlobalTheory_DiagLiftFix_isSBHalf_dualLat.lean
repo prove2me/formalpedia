@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e5.Thm_GlobalTheory_DiagLiftFix_isSBHalf_dualLat
 -- name    : GlobalTheory.DiagLiftFix.isSBHalf_dualLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:48:20.910607+00:00
 -- url     : https://prove2.me/theorems/37e5d86b-d6ed-5fdc-8498-a1d066969df1

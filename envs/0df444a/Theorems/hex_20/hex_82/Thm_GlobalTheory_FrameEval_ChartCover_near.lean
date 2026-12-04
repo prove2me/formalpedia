@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_82.Thm_GlobalTheory_FrameEval_ChartCover_near
 -- name    : GlobalTheory.FrameEval.ChartCover.near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:43:23.531712+00:00
 -- url     : https://prove2.me/theorems/2082fffa-b746-5b41-9195-e185b87110f4

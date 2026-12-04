@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b0.Thm_CompanionTheory_D_gk_RF_eq_zero_of_small
 -- name    : CompanionTheory.D.gk.RF.eq_zero_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:20.261625+00:00
 -- url     : https://prove2.me/theorems/4ab09d4b-43ce-59d1-b882-1693759b3838

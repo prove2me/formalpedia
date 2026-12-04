@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b2.Thm_Formalism_L2_Ker_rf_zero
 -- name    : Formalism.L2.Ker.rf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:01:12.361613+00:00
 -- url     : https://prove2.me/theorems/b6b2f3e6-5794-5837-9e88-8d6eed6e2e6c

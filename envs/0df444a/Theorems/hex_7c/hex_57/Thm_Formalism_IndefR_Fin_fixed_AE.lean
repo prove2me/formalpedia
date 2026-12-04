@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_57.Thm_Formalism_IndefR_Fin_fixed_AE
 -- name    : Formalism.IndefR.Fin.fixed_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:24.292307+00:00
 -- url     : https://prove2.me/theorems/7c578682-e12a-5b8c-bba3-97333245a847

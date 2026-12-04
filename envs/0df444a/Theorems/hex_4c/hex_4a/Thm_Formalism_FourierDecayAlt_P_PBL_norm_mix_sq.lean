@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4a.Thm_Formalism_FourierDecayAlt_P_PBL_norm_mix_sq
 -- name    : Formalism.FourierDecayAlt.P.PBL.norm_mix_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:08.428817+00:00
 -- url     : https://prove2.me/theorems/4c4a080f-31f6-5512-b5c7-99e62503a3e6

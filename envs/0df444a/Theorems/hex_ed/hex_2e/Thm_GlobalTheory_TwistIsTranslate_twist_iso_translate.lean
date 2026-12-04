@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2e.Thm_GlobalTheory_TwistIsTranslate_twist_iso_translate
 -- name    : GlobalTheory.TwistIsTranslate.twist_iso_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:48.81288+00:00
 -- url     : https://prove2.me/theorems/ed2ec36d-d065-5704-be01-36689e679ca5

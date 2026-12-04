@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7c.Thm_P2M_GlobalTheory_SymBridge_ComplRes_coe_mul__af11df231c8e
 -- name    : P2M_GlobalTheory_SymBridge_ComplRes_coe_mul__af11df231c8e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:23.163625+00:00
 -- url     : https://prove2.me/theorems/1a7c88f6-720a-5012-b868-634bcd77052d

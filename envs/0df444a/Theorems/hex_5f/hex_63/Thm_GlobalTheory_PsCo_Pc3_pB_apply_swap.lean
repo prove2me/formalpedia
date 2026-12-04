@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_63.Thm_GlobalTheory_PsCo_Pc3_pB_apply_swap
 -- name    : GlobalTheory.PsCo.Pc3.pB_apply_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:20.333155+00:00
 -- url     : https://prove2.me/theorems/5f63b7b5-1a66-526f-a8c7-5a0c6323b5d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3b.Thm_GroundTheory_Automorphic_CuspidalSpectrum_HasGrowth_of_eq_integral
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.HasGrowth.of_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:37.336603+00:00
 -- url     : https://prove2.me/theorems/bc3ba876-75a4-588e-bb96-90ab9cefad38

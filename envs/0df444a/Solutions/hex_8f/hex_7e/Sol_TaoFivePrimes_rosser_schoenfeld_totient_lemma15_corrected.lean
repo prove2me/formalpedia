@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TaoFivePrimes.rosser_schoenfeld_totient_lemma15_corrected
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @andreaskapfer
 -- created : 2026-09-17T09:18:03.31015+00:00
 -- url     : https://prove2.me/submissions/18d8948a-66d2-4c33-8ed6-38bc025638fd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2e.hex_ee.Thm_TaoFivePrimes_rosser_schoenfeld_totient_theorem33
 import Theorems.hex_fc.hex_e5.Thm_TaoFivePrimes_rosser_schoenfeld_product_bound

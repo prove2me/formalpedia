@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c2.Thm_GlobalTheory_ObjExCompare_Scheme_of_covers
 -- name    : GlobalTheory.ObjExCompare.Scheme.of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:30.898477+00:00
 -- url     : https://prove2.me/theorems/17c280a8-ff0b-56a6-9d9e-796772453fbb

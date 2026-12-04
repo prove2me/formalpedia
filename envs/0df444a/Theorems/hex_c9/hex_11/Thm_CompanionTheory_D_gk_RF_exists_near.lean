@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_11.Thm_CompanionTheory_D_gk_RF_exists_near
 -- name    : CompanionTheory.D.gk.RF.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:47.785598+00:00
 -- url     : https://prove2.me/theorems/c911262a-b746-53a7-ae25-bb95fbe466ea

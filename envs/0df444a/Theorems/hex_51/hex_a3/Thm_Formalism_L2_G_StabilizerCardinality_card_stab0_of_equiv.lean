@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a3.Thm_Formalism_L2_G_StabilizerCardinality_card_stab0_of_equiv
 -- name    : Formalism.L2.G.StabilizerCardinality.card_stab0_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:32:49.142719+00:00
 -- url     : https://prove2.me/theorems/51a368c6-4e21-5213-8836-313740b72561

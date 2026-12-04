@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d0.Thm_GlobalTheory_SuppIdele_tmul_smul_eq
 -- name    : GlobalTheory.SuppIdele.tmul_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:48.478267+00:00
 -- url     : https://prove2.me/theorems/ead091ec-f0aa-5d79-a74b-4cebd8c03822

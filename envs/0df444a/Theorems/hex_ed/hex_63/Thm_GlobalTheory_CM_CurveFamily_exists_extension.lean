@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_63.Thm_GlobalTheory_CM_CurveFamily_exists_extension
 -- name    : GlobalTheory.CM.CurveFamily.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:36:21.538562+00:00
 -- url     : https://prove2.me/theorems/ed635569-4f7a-5b4c-886a-65cc0378e201

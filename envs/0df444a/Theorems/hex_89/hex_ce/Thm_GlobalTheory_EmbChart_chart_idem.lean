@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ce.Thm_GlobalTheory_EmbChart_chart_idem
 -- name    : GlobalTheory.EmbChart.chart_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:21:11.567165+00:00
 -- url     : https://prove2.me/theorems/89ce196d-82e6-5028-98d6-eb71ee6c1b55

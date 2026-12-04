@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_76.Thm_GroundTheory_Global_homConst_vcHom_mul_inv
 -- name    : GroundTheory.Global.homConst_vcHom_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:57:50.767617+00:00
 -- url     : https://prove2.me/theorems/c8765569-d448-53a5-8ced-b27a09173576

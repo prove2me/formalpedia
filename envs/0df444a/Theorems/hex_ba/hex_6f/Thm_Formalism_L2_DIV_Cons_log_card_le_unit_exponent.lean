@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6f.Thm_Formalism_L2_DIV_Cons_log_card_le_unit_exponent
 -- name    : Formalism.L2.DIV.Cons.log_card_le_unit_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:58.842851+00:00
 -- url     : https://prove2.me/theorems/ba6fd24d-fef5-5c4d-af82-d8900a734c33

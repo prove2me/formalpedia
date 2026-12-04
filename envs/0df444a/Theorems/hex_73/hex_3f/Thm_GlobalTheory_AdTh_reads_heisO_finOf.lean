@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3f.Thm_GlobalTheory_AdTh_reads_heisO_finOf
 -- name    : GlobalTheory.AdTh.reads_heisO_finOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:46:12.246133+00:00
 -- url     : https://prove2.me/theorems/733f7ff1-e65c-58dd-8c7e-71a5275b13d2

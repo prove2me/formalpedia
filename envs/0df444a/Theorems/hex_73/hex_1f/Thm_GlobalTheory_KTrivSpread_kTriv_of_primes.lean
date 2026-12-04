@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1f.Thm_GlobalTheory_KTrivSpread_kTriv_of_primes
 -- name    : GlobalTheory.KTrivSpread.kTriv_of_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:24:09.026235+00:00
 -- url     : https://prove2.me/theorems/731ff4ef-fbcb-5dd9-aff1-7fdf6cf22f67

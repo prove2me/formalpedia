@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a2.Thm_Formalism_FourierDecayAlt_P_PBE_rw_sub
 -- name    : Formalism.FourierDecayAlt.P.PBE.rw_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:20.860406+00:00
 -- url     : https://prove2.me/theorems/bfa28ea3-87f7-57cf-881c-9527765a1a55

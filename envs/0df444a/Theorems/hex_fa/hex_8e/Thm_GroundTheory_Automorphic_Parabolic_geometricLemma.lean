@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8e.Thm_GroundTheory_Automorphic_Parabolic_geometricLemma
 -- name    : GroundTheory.Automorphic.Parabolic.geometricLemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:06:48.865119+00:00
 -- url     : https://prove2.me/theorems/fa8e95a9-a7d3-55d8-840c-6073981c43cc

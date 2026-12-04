@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ae.Thm_GlobalTheory_CompanionTheory_SW_GoodStep_blockFibre_mass
 -- name    : GlobalTheory.CompanionTheory.SW.GoodStep.blockFibre_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:12:03.183476+00:00
 -- url     : https://prove2.me/theorems/2eaeaacf-2dd0-579d-afc0-22bc27d3bd09

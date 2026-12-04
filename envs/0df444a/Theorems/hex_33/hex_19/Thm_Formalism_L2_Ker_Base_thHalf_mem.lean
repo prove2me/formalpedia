@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_19.Thm_Formalism_L2_Ker_Base_thHalf_mem
 -- name    : Formalism.L2.Ker.Base.thHalf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:03:17.715576+00:00
 -- url     : https://prove2.me/theorems/3319d74f-ebd3-5e57-90b6-0ddeb484df08

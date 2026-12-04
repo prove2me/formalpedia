@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_85.Thm_GlobalTheory_HkClopen_heckeKer_iff
 -- name    : GlobalTheory.HkClopen.heckeKer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:49:14.497169+00:00
 -- url     : https://prove2.me/theorems/a585db5a-44e1-5c6b-8e9f-98b782aad614

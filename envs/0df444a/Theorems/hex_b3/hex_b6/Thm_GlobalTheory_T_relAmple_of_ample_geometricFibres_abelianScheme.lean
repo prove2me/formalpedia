@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b6.Thm_GlobalTheory_T_relAmple_of_ample_geometricFibres_abelianScheme
 -- name    : GlobalTheory.T.relAmple_of_ample_geometricFibres_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:38:39.696313+00:00
 -- url     : https://prove2.me/theorems/b3b66985-9a39-52c2-9a54-c36b7b691ae2

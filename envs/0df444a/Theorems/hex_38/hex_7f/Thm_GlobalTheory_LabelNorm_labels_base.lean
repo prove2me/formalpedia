@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7f.Thm_GlobalTheory_LabelNorm_labels_base
 -- name    : GlobalTheory.LabelNorm.labels_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:42.312854+00:00
 -- url     : https://prove2.me/theorems/387fe8de-9732-5e49-8354-9b6bf3e69f67

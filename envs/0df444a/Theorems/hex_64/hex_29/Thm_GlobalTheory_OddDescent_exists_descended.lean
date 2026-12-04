@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_29.Thm_GlobalTheory_OddDescent_exists_descended
 -- name    : GlobalTheory.OddDescent.exists_descended
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:08:30.823604+00:00
 -- url     : https://prove2.me/theorems/6429699e-b5d0-5a2e-9031-ccc2781e1649

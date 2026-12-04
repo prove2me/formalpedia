@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_01.Thm_GlobalTheory_SmallJumpExample_lows_small
 -- name    : GlobalTheory.SmallJumpExample.lows_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:41.588816+00:00
 -- url     : https://prove2.me/theorems/fe0165ee-3982-5a68-ac60-fcba45d933a0

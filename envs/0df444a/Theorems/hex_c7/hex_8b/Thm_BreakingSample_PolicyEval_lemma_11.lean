@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8b.Thm_BreakingSample_PolicyEval_lemma_11
 -- name    : BreakingSample.PolicyEval.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:42.114257+00:00
 -- url     : https://prove2.me/theorems/c78b4b36-135f-4323-9d12-7ff698a443fa

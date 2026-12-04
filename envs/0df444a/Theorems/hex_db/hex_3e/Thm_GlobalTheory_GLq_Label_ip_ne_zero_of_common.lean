@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3e.Thm_GlobalTheory_GLq_Label_ip_ne_zero_of_common
 -- name    : GlobalTheory.GLq.Label.ip_ne_zero_of_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:59:56.009382+00:00
 -- url     : https://prove2.me/theorems/db3e146b-1c61-5036-9bdb-69ea853f9b47

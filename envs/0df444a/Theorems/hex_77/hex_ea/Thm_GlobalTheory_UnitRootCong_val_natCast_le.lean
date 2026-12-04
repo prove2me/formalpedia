@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ea.Thm_GlobalTheory_UnitRootCong_val_natCast_le
 -- name    : GlobalTheory.UnitRootCong.val_natCast_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:42.064286+00:00
 -- url     : https://prove2.me/theorems/77eac30a-bcc6-5b3f-b399-e35a6645358a

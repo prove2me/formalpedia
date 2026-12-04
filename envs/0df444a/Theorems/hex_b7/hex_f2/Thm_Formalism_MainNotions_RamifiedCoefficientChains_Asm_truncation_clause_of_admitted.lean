@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f2.Thm_Formalism_MainNotions_RamifiedCoefficientChains_Asm_truncation_clause_of_admitted
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.Asm.truncation_clause_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T13:50:47.756581+00:00
 -- url     : https://prove2.me/theorems/b7f23f39-9a13-54dc-b9cd-044642d8ff39

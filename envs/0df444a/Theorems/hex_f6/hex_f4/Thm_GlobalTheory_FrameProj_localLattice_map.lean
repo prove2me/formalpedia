@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f4.Thm_GlobalTheory_FrameProj_localLattice_map
 -- name    : GlobalTheory.FrameProj.localLattice_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:54:51.476188+00:00
 -- url     : https://prove2.me/theorems/f6f4d5d9-f578-5429-9c8f-5424e6b6a86d

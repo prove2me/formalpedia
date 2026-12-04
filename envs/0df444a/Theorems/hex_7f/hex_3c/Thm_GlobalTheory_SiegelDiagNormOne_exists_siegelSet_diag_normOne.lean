@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3c.Thm_GlobalTheory_SiegelDiagNormOne_exists_siegelSet_diag_normOne
 -- name    : GlobalTheory.SiegelDiagNormOne.exists_siegelSet_diag_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:18:57.140533+00:00
 -- url     : https://prove2.me/theorems/7f3c8753-ebd3-5976-aaaa-1c8c9cf69d4b

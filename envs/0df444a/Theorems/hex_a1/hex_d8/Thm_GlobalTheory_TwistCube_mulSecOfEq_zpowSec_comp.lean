@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d8.Thm_GlobalTheory_TwistCube_mulSecOfEq_zpowSec_comp
 -- name    : GlobalTheory.TwistCube.mulSecOfEq_zpowSec_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:18.902162+00:00
 -- url     : https://prove2.me/theorems/a1d8152a-9179-5a7d-8373-875cf85cfa66

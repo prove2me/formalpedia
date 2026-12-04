@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a9.Thm_GlobalTheory_JetBlock_fockF_rename
 -- name    : GlobalTheory.JetBlock.fockF_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:48.31722+00:00
 -- url     : https://prove2.me/theorems/6ba9a747-c058-54e3-a78f-e4a4ca17e7f4

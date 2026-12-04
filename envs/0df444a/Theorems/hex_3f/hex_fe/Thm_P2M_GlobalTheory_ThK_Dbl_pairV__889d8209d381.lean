@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fe.Thm_P2M_GlobalTheory_ThK_Dbl_pairV__889d8209d381
 -- name    : P2M_GlobalTheory_ThK_Dbl_pairV__889d8209d381
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:28:56.599259+00:00
 -- url     : https://prove2.me/theorems/3ffec8b8-b9e9-5c00-9604-c288901f97cc

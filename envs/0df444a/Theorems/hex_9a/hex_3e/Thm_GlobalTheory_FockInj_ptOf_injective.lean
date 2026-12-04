@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3e.Thm_GlobalTheory_FockInj_ptOf_injective
 -- name    : GlobalTheory.FockInj.ptOf_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:47:27.188011+00:00
 -- url     : https://prove2.me/theorems/9a3eb90c-bdda-5337-9e13-74efc6f31e36

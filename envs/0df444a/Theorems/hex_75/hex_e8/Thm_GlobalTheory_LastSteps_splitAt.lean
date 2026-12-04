@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e8.Thm_GlobalTheory_LastSteps_splitAt
 -- name    : GlobalTheory.LastSteps.splitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:56:05.778963+00:00
 -- url     : https://prove2.me/theorems/75e83753-06f0-5a1c-b798-df08c01f2882

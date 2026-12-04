@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_18.Thm_GlobalTheory_VecInv_unrOff_mu
 -- name    : GlobalTheory.VecInv.unrOff_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:08:01.284094+00:00
 -- url     : https://prove2.me/theorems/4d18ff64-f675-5480-9074-ba0403d0c9b8

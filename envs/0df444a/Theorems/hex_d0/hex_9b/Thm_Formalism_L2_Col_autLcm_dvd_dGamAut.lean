@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9b.Thm_Formalism_L2_Col_autLcm_dvd_dGamAut
 -- name    : Formalism.L2.Col.autLcm_dvd_dGamAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:50:12.954953+00:00
 -- url     : https://prove2.me/theorems/d09b2159-e674-5654-b5df-d6a863e7ae57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e2.Thm_Formalism_FourierDecayAlt_P_PBASM_intBOfParts
 -- name    : Formalism.FourierDecayAlt.P.PBASM.intBOfParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:23.416433+00:00
 -- url     : https://prove2.me/theorems/59e2d539-6bbf-53a2-a231-2aec29f58f21

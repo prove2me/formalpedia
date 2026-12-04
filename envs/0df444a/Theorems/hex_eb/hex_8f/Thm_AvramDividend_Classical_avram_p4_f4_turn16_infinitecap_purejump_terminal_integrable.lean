@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8f.Thm_AvramDividend_Classical_avram_p4_f4_turn16_infinitecap_purejump_terminal_integrable
 -- name    : AvramDividend.Classical.avram_p4_f4_turn16_infinitecap_purejump_terminal_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T09:02:10.620373+00:00
 -- url     : https://prove2.me/theorems/eb8f9242-fe36-4af0-9f4d-4af67ee21d0f

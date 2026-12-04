@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_06.Thm_GlobalTheory_Ex_AbPartIso_main
 -- name    : GlobalTheory.Ex.AbPartIso.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:30:15.909227+00:00
 -- url     : https://prove2.me/theorems/ba06f0cd-b306-58c3-b7e1-70c9158814ed

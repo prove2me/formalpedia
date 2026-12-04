@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f2.Thm_GlobalTheory_TypeSum_isAvg_kAvg
 -- name    : GlobalTheory.TypeSum.isAvg_kAvg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:46.14431+00:00
 -- url     : https://prove2.me/theorems/3ef22a1e-88c6-5f0c-abb8-8025f8095547

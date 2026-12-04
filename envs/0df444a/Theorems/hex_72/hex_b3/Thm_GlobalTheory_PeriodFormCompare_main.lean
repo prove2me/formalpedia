@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b3.Thm_GlobalTheory_PeriodFormCompare_main
 -- name    : GlobalTheory.PeriodFormCompare.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:55:40.056811+00:00
 -- url     : https://prove2.me/theorems/72b3aea7-e6da-5026-85d3-ee2fcabe9126

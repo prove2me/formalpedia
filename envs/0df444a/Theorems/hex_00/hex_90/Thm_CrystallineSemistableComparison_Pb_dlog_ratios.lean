@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_90.Thm_CrystallineSemistableComparison_Pb_dlog_ratios
 -- name    : CrystallineSemistableComparison.Pb.dlog_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:50:30.654332+00:00
 -- url     : https://prove2.me/theorems/0090360c-2925-5a37-a9a2-40a0a946b23e

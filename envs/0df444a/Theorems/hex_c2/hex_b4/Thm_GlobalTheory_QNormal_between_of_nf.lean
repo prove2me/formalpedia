@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b4.Thm_GlobalTheory_QNormal_between_of_nf
 -- name    : GlobalTheory.QNormal.between_of_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:49:28.356313+00:00
 -- url     : https://prove2.me/theorems/c2b4f7cc-5fcb-5f6e-b1a1-7f3bda58dcb5

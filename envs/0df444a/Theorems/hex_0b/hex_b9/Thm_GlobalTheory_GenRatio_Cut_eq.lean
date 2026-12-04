@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b9.Thm_GlobalTheory_GenRatio_Cut_eq
 -- name    : GlobalTheory.GenRatio.Cut.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:16:34.990145+00:00
 -- url     : https://prove2.me/theorems/0bb947b0-fb55-5640-95c6-a5931d3a4a03

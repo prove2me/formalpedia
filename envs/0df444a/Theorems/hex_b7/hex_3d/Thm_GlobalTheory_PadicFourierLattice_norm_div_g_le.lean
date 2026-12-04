@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3d.Thm_GlobalTheory_PadicFourierLattice_norm_div_g_le
 -- name    : GlobalTheory.PadicFourierLattice.norm_div_g_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:19.971686+00:00
 -- url     : https://prove2.me/theorems/b73d5cb4-4fad-5e9b-9b3c-91d1ebc73a60

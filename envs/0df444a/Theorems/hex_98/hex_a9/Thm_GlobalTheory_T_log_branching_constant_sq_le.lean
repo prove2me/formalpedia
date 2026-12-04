@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a9.Thm_GlobalTheory_T_log_branching_constant_sq_le
 -- name    : GlobalTheory.T.log_branching_constant_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:42:42.857983+00:00
 -- url     : https://prove2.me/theorems/98a9923e-2e08-59d0-823b-3a899fcb000d

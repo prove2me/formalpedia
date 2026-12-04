@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_da.Thm_Formalism_L2_SG_Pf_LocModel_LM_DeltaC_psiE_O
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.DeltaC.psiE_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:55:31.977342+00:00
 -- url     : https://prove2.me/theorems/c2da5794-9e8e-5187-8587-4103cd6403a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0e.Thm_GlobalTheory_LevelAction_exists_levIs
 -- name    : GlobalTheory.LevelAction.exists_levIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:04:00.014232+00:00
 -- url     : https://prove2.me/theorems/c10e40dd-69b6-5f3f-91a0-932236c0e447

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d3.Thm_GlobalTheory_MulFiniteFlat_isFinite_and_flat_mul
 -- name    : GlobalTheory.MulFiniteFlat.isFinite_and_flat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:38:48.443329+00:00
 -- url     : https://prove2.me/theorems/a5d3a935-9064-540f-9e53-18d7b8ceeff5

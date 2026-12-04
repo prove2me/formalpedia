@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d5.Thm_GlobalTheory_ConjPlaceOff_isSplitPl_iff
 -- name    : GlobalTheory.ConjPlaceOff.isSplitPl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:28:48.022248+00:00
 -- url     : https://prove2.me/theorems/ced5dc25-5222-58a1-875a-110a2157cbf3

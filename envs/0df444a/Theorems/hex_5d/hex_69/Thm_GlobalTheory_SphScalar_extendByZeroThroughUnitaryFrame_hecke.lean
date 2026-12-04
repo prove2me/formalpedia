@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_69.Thm_GlobalTheory_SphScalar_extendByZeroThroughUnitaryFrame_hecke
 -- name    : GlobalTheory.SphScalar.extendByZeroThroughUnitaryFrame_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:48.013032+00:00
 -- url     : https://prove2.me/theorems/5d69cfc2-dcc7-5f94-97e3-01dcf0969909

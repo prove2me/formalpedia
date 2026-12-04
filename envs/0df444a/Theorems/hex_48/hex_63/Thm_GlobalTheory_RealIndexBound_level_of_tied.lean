@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_63.Thm_GlobalTheory_RealIndexBound_level_of_tied
 -- name    : GlobalTheory.RealIndexBound.level_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:59:53.977314+00:00
 -- url     : https://prove2.me/theorems/48633f75-5a69-5b05-bba1-3288b99fe871

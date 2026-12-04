@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_86.Thm_GlobalTheory_VacLat_under_eq_of_delta
 -- name    : GlobalTheory.VacLat.under_eq_of_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:59.247305+00:00
 -- url     : https://prove2.me/theorems/e9867fc1-3367-5271-8fe0-37e994171188

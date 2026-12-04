@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ea.Thm_Formalism_L2_SG_Pf_Bridge_ptMatN_lptOf
 -- name    : Formalism.L2.SG.Pf.Bridge.ptMatN_lptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:56:44.190143+00:00
 -- url     : https://prove2.me/theorems/f1ea4589-c7c6-5853-88c9-53956643d6eb

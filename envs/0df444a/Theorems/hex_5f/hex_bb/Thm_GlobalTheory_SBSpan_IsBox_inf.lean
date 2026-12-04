@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_bb.Thm_GlobalTheory_SBSpan_IsBox_inf
 -- name    : GlobalTheory.SBSpan.IsBox.inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:23:52.985265+00:00
 -- url     : https://prove2.me/theorems/5fbb5986-0b24-5369-975c-2777923351ab

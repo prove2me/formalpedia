@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_98.Thm_GlobalTheory_Mem_ReadEx_finAf_diag
 -- name    : GlobalTheory.Mem.ReadEx.finAf_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:40.404697+00:00
 -- url     : https://prove2.me/theorems/9e988512-9bd6-5c72-b120-4a4ca6ae5f6e

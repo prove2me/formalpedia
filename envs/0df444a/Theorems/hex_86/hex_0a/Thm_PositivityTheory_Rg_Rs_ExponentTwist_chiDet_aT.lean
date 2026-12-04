@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_0a.Thm_PositivityTheory_Rg_Rs_ExponentTwist_chiDet_aT
 -- name    : PositivityTheory.Rg.Rs.ExponentTwist.chiDet_aT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:42:34.614352+00:00
 -- url     : https://prove2.me/theorems/860a746c-7cf7-543d-b3e1-69a4bc4310b1

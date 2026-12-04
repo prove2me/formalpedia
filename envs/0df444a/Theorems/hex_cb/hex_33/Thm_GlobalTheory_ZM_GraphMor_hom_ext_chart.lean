@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_33.Thm_GlobalTheory_ZM_GraphMor_hom_ext_chart
 -- name    : GlobalTheory.ZM.GraphMor.hom_ext_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:44.2886+00:00
 -- url     : https://prove2.me/theorems/cb336105-339a-50c4-a7c5-7b20edac9539

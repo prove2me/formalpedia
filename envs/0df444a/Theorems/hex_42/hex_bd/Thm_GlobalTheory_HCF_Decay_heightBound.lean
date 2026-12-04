@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_bd.Thm_GlobalTheory_HCF_Decay_heightBound
 -- name    : GlobalTheory.HCF.Decay.heightBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:57.854366+00:00
 -- url     : https://prove2.me/theorems/42bd575c-6cea-5260-b51f-3e1bb45ec0af

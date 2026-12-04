@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1d.Thm_GlobalTheory_UT_TwistCompare_alg_origin
 -- name    : GlobalTheory.UT.TwistCompare.alg_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:03.053201+00:00
 -- url     : https://prove2.me/theorems/b31d90be-599f-5fa2-bb9d-b9d9d20c7e85

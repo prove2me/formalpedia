@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_be.Thm_GlobalTheory_ZH_GradedCharts_eq_of_ne_zero
 -- name    : GlobalTheory.ZH.GradedCharts.eq_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:41.434485+00:00
 -- url     : https://prove2.me/theorems/abbef646-65ca-5cf6-8c4d-d1d76bbd051c

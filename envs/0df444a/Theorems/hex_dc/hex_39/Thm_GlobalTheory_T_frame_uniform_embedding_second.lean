@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_39.Thm_GlobalTheory_T_frame_uniform_embedding_second
 -- name    : GlobalTheory.T.frame_uniform_embedding_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:45.908988+00:00
 -- url     : https://prove2.me/theorems/dc394c69-f0e5-5477-a17e-5be3f0e34efd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2f.Thm_CompanionTheory_Mirab_Restr_patSet_eq
 -- name    : CompanionTheory.Mirab.Restr.patSet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:12.091843+00:00
 -- url     : https://prove2.me/theorems/532f2dcd-5b5d-512b-a052-58d6b8bf9be4

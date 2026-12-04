@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_35.Thm_Formalism_L2_Ker_dualWeyl_bor
 -- name    : Formalism.L2.Ker.dualWeyl_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:00:56.796306+00:00
 -- url     : https://prove2.me/theorems/f735133f-f4e5-5387-b970-8b221d481c64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_21.Thm_GlobalTheory_ThetaSysOfObj_exists_unit_generic
 -- name    : GlobalTheory.ThetaSysOfObj.exists_unit_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:49.650587+00:00
 -- url     : https://prove2.me/theorems/232184a3-7db1-5255-b647-bed23d59642a

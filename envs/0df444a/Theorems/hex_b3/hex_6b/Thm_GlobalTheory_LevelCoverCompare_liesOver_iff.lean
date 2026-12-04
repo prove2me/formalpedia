@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6b.Thm_GlobalTheory_LevelCoverCompare_liesOver_iff
 -- name    : GlobalTheory.LevelCoverCompare.liesOver_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:54.458399+00:00
 -- url     : https://prove2.me/theorems/b36b0318-a107-5fa2-a163-01e4b5913e21

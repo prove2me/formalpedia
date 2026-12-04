@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_00.Thm_GlobalTheory_UU_exists_factor_quotient
 -- name    : GlobalTheory.UU.exists_factor_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:01.828563+00:00
 -- url     : https://prove2.me/theorems/4a00552f-5690-5074-8ba4-47f85b69bef5

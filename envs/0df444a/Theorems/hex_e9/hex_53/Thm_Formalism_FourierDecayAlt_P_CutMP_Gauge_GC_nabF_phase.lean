@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_53.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_nabF_phase
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.nabF_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:30.38691+00:00
 -- url     : https://prove2.me/theorems/e9532181-d29f-5166-8285-9ebe7c957744

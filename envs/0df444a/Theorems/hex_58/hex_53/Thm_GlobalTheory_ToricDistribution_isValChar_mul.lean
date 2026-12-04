@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_53.Thm_GlobalTheory_ToricDistribution_isValChar_mul
 -- name    : GlobalTheory.ToricDistribution.isValChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:46:33.758549+00:00
 -- url     : https://prove2.me/theorems/58539791-f596-5809-b4b5-70f4b5819ac4

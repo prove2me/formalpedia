@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ec.Thm_GlobalTheory_LoopC_RowGlue_IsHypFrame_mem_glue_of_mid
 -- name    : GlobalTheory.LoopC.RowGlue.IsHypFrame.mem_glue_of_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:57:01.863256+00:00
 -- url     : https://prove2.me/theorems/51ecb27b-37cc-5307-ab92-c517934d847a

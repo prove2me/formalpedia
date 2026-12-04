@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a3.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Growth_integrable_sq_366e6a009aff
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Growth_integrable_sq_366e6a009aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:47:42.796322+00:00
 -- url     : https://prove2.me/theorems/6aa37eff-b566-5b3f-a5e5-cfbdf18b0fbd

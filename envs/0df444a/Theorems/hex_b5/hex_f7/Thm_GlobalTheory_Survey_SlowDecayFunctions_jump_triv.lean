@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f7.Thm_GlobalTheory_Survey_SlowDecayFunctions_jump_triv
 -- name    : GlobalTheory.Survey.SlowDecayFunctions.jump_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:36:00.016684+00:00
 -- url     : https://prove2.me/theorems/b5f764b8-0437-5099-867f-9dfa28daae24

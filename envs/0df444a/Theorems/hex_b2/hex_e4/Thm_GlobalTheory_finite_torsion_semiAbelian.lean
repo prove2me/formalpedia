@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e4.Thm_GlobalTheory_finite_torsion_semiAbelian
 -- name    : GlobalTheory.finite_torsion_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:48:05.333153+00:00
 -- url     : https://prove2.me/theorems/b2e4d443-8d7c-5b11-89f7-4a80bb381cc9

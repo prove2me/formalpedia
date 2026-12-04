@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_39.Thm_GlobalTheory_Mem_R3_DefLatBC_mem_nabLat_iff
 -- name    : GlobalTheory.Mem.R3.DefLatBC.mem_nabLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:05:24.233414+00:00
 -- url     : https://prove2.me/theorems/0b396fa0-1bd2-5ea7-9920-0e8f94c270d5

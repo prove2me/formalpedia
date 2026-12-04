@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d5.Thm_Formalism_L2_Fam_NPC_BaseC_oc_adic
 -- name    : Formalism.L2.Fam.NPC.BaseC.oc_adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:37.718789+00:00
 -- url     : https://prove2.me/theorems/0bd581a3-9bba-56b0-875f-aabda38b8007

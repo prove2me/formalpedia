@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a6.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_ga_det_ne
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.ga_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:58:06.918918+00:00
 -- url     : https://prove2.me/theorems/44a6a7f2-2063-513e-b792-f3f8d1d85216

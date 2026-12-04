@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1a.Thm_GlobalTheory_GoodLatCompare_mjLatticeRec_of_mLat
 -- name    : GlobalTheory.GoodLatCompare.mjLatticeRec_of_mLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:18.138478+00:00
 -- url     : https://prove2.me/theorems/531ab65a-08e5-52ca-b70e-ecf47113ad6d

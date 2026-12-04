@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7e.Thm_GlobalTheory_CoverRead_CompIndep_comp_eq_of_cover
 -- name    : GlobalTheory.CoverRead.CompIndep.comp_eq_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:38:02.317162+00:00
 -- url     : https://prove2.me/theorems/ff7ec45d-b5c9-5ad4-bec8-50c62b7119db

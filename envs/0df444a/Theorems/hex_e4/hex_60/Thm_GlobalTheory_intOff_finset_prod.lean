@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_60.Thm_GlobalTheory_intOff_finset_prod
 -- name    : GlobalTheory.intOff_finset_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:22.165904+00:00
 -- url     : https://prove2.me/theorems/e460ba02-6d67-53b5-8bc9-f5e2c4a1e87b

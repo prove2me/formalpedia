@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8c.Thm_GlobalTheory_UU_TrivTwist_triv_pull_div_iff
 -- name    : GlobalTheory.UU.TrivTwist.triv_pull_div_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:04.858078+00:00
 -- url     : https://prove2.me/theorems/808c35af-c1ae-53ab-a264-330e9bcea9b0

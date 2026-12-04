@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c0.Thm_ReciprocityTheory_Ty_Fin_mackey_cuspidal
 -- name    : ReciprocityTheory.Ty.Fin.mackey_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:11:06.106049+00:00
 -- url     : https://prove2.me/theorems/54c080d4-4a21-54f7-8d2d-c69a58782211

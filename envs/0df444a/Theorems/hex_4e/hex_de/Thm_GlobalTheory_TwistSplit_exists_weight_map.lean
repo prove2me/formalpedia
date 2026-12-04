@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_de.Thm_GlobalTheory_TwistSplit_exists_weight_map
 -- name    : GlobalTheory.TwistSplit.exists_weight_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:41.106487+00:00
 -- url     : https://prove2.me/theorems/4ededb43-d5b5-5369-958f-a7d7cdf72d0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3f.Thm_GlobalTheory_T_exists_family_exponential_locally
 -- name    : GlobalTheory.T.exists_family_exponential_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:57:53.173837+00:00
 -- url     : https://prove2.me/theorems/383fd63a-c405-436f-992d-5eae8a8c9615

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f7.Thm_Formalism_L2_SG_Pf_Cnt_R1_two_le_Wsp
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.two_le_Wsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:58:58.989921+00:00
 -- url     : https://prove2.me/theorems/19f7d7da-2412-5dec-a26c-8c7665cff7f3

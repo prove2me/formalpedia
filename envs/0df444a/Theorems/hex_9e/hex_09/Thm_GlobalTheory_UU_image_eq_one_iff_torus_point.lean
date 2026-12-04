@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_09.Thm_GlobalTheory_UU_image_eq_one_iff_torus_point
 -- name    : GlobalTheory.UU.image_eq_one_iff_torus_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:02.665353+00:00
 -- url     : https://prove2.me/theorems/9e09b20a-7130-5098-ad17-84c90918fa4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_11.Thm_GroundTheory_LocalField_addVal_discr_eq_sum_irrChars_nat
 -- name    : GroundTheory.LocalField.addVal_discr_eq_sum_irrChars_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:09:11.464392+00:00
 -- url     : https://prove2.me/theorems/1f11f863-dcfd-5b2e-889f-dedbf665f514

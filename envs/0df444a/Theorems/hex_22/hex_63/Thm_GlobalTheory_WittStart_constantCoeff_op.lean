@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_63.Thm_GlobalTheory_WittStart_constantCoeff_op
 -- name    : GlobalTheory.WittStart.constantCoeff_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:49:04.940553+00:00
 -- url     : https://prove2.me/theorems/2263934f-6c65-5804-8ad4-098031d4c3ba

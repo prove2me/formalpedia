@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a7.Thm_GlobalTheory_T_idempotent_twisted_group_endomorphism
 -- name    : GlobalTheory.T.idempotent_twisted_group_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:51.60318+00:00
 -- url     : https://prove2.me/theorems/8fa7894c-99f7-5c0f-9e91-331f51d4960e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ff.Thm_GlobalTheory_T_rationalFractions_represent_primeNormQuotient
 -- name    : GlobalTheory.T.rationalFractions_represent_primeNormQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:17:41.140181+00:00
 -- url     : https://prove2.me/theorems/1aff5e69-d405-5463-b189-26310039df75

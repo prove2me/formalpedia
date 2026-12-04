@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_15.Thm_Formalism_MainNotions_N_Ln17_coresAt
 -- name    : Formalism.MainNotions.N.Ln17.coresAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:25:52.184233+00:00
 -- url     : https://prove2.me/theorems/d715c92d-669d-59f4-a10e-871e725f26c4

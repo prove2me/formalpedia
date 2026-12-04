@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_80.Thm_StationaryBwK_eq_10_11
 -- name    : StationaryBwK.eq_10_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:51:22.288706+00:00
 -- url     : https://prove2.me/theorems/278099f2-5bae-4616-8971-aa4ea1bff5b7

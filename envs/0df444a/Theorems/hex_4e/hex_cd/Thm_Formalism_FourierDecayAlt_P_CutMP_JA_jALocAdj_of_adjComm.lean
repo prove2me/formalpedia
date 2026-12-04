@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_cd.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_jALocAdj_of_adjComm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.jALocAdj_of_adjComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:51.432472+00:00
 -- url     : https://prove2.me/theorems/4ecd4f4b-04d3-5464-8f77-be291e3ca6d4

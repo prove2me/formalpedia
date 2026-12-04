@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e8.Thm_GlobalTheory_PeriodOnStep_pairAt_rho
 -- name    : GlobalTheory.PeriodOnStep.pairAt_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:15.4774+00:00
 -- url     : https://prove2.me/theorems/c0e84536-6275-5b4e-bd24-8e0715e82b91

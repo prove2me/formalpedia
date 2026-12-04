@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4f.Thm_Formalism_CohomologicalDescent_LPR_real_form_modular
 -- name    : Formalism.CohomologicalDescent.LPR.real_form_modular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:01:57.508973+00:00
 -- url     : https://prove2.me/theorems/f34fc657-a0a1-55b0-8109-3aad7da70c76

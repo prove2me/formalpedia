@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0c.Thm_GlobalTheory_T_exists_linear_fourierJacobi_expansion_family
 -- name    : GlobalTheory.T.exists_linear_fourierJacobi_expansion_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:03.846017+00:00
 -- url     : https://prove2.me/theorems/420c9377-fc4c-59b0-90ff-36804c4c7102

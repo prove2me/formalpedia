@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2c.Thm_GlobalTheory_T_exists_algebraization_group_operations_cdvr
 -- name    : GlobalTheory.T.exists_algebraization_group_operations_cdvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:20.211682+00:00
 -- url     : https://prove2.me/theorems/872c7f66-0f82-5dea-84e5-b1777c34cad3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_00.Thm_GlobalTheory_ChartCmp_intData_models_iso
 -- name    : GlobalTheory.ChartCmp.intData_models_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:46:07.961423+00:00
 -- url     : https://prove2.me/theorems/1d00046d-1e99-54e8-a924-a158ede51cab

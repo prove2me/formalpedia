@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_cb.Thm_GlobalTheory_SphLabelOps_exists_basis
 -- name    : GlobalTheory.SphLabelOps.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:55:49.907614+00:00
 -- url     : https://prove2.me/theorems/89cbbe58-eea7-5d73-93f6-48c9b6d319d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_bf.Thm_PositivityTheory_Rg_Rs_proj_of
 -- name    : PositivityTheory.Rg.Rs.proj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:57.240155+00:00
 -- url     : https://prove2.me/theorems/73bf5073-6a98-50fa-be2e-fb7a8824de98

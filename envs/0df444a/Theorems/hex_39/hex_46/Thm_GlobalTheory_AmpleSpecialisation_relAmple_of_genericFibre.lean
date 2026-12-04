@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_46.Thm_GlobalTheory_AmpleSpecialisation_relAmple_of_genericFibre
 -- name    : GlobalTheory.AmpleSpecialisation.relAmple_of_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:46.293247+00:00
 -- url     : https://prove2.me/theorems/39469c42-b2b2-5c62-886d-5f3005503379

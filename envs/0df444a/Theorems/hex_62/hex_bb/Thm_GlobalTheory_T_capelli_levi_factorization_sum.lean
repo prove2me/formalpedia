@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_bb.Thm_GlobalTheory_T_capelli_levi_factorization_sum
 -- name    : GlobalTheory.T.capelli_levi_factorization_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:45.097927+00:00
 -- url     : https://prove2.me/theorems/62bbe523-204e-5325-8021-d01970065363

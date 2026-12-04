@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f3.Thm_GlobalTheory_ParamLabel_Labels_series
 -- name    : GlobalTheory.ParamLabel.Labels.series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:13:22.447191+00:00
 -- url     : https://prove2.me/theorems/31f37463-6f3f-5572-b7d8-fad05b1b49c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_97.Thm_Formalism_L2_DIV_Cons_dGamSize_record
 -- name    : Formalism.L2.DIV.Cons.dGamSize_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:49.044387+00:00
 -- url     : https://prove2.me/theorems/9397b047-42c2-562d-a175-43f9c9c6efc1

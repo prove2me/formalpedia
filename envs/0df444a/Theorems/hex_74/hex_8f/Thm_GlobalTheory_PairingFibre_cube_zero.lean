@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_8f.Thm_GlobalTheory_PairingFibre_cube_zero
 -- name    : GlobalTheory.PairingFibre.cube_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:33.044428+00:00
 -- url     : https://prove2.me/theorems/748f9172-d2c7-5f50-92bf-a352f51135ec

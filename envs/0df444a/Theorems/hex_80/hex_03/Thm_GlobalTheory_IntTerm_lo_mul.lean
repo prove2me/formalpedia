@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_03.Thm_GlobalTheory_IntTerm_lo_mul
 -- name    : GlobalTheory.IntTerm.lo_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:29.306348+00:00
 -- url     : https://prove2.me/theorems/80036bf3-5dee-56d2-9853-30ee29dbe25e

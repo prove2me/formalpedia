@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_ContPf_loc_add
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ContPf.loc_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:44.176249+00:00
 -- url     : https://prove2.me/theorems/5e0d9f24-0313-5c4b-b236-2d6841363fae

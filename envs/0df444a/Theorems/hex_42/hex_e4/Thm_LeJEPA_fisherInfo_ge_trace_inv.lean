@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e4.Thm_LeJEPA_fisherInfo_ge_trace_inv
 -- name    : LeJEPA.fisherInfo_ge_trace_inv
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-23T11:41:58.451628+00:00
 -- url     : https://prove2.me/theorems/42e4a934-7088-44be-8f09-1059d6ccfd4e

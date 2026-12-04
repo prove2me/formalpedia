@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b7.Thm_GlobalTheory_ColPeriod_TopTwist_valuation_PhiQ
 -- name    : GlobalTheory.ColPeriod.TopTwist.valuation_PhiQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:15:33.066264+00:00
 -- url     : https://prove2.me/theorems/d4b7fa26-8eb1-5b00-a870-b96afd20b38d

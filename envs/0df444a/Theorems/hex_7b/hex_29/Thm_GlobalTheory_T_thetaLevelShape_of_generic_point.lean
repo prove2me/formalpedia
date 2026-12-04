@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_29.Thm_GlobalTheory_T_thetaLevelShape_of_generic_point
 -- name    : GlobalTheory.T.thetaLevelShape_of_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:13.060947+00:00
 -- url     : https://prove2.me/theorems/7b297f50-4d49-574e-a2d7-9d0a90fc667f

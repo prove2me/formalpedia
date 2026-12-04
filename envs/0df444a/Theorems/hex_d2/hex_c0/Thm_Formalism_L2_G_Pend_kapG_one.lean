@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c0.Thm_Formalism_L2_G_Pend_kapG_one
 -- name    : Formalism.L2.G.Pend.kapG_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:01:46.246948+00:00
 -- url     : https://prove2.me/theorems/d2c07816-5ea1-516f-b19e-d268143eb01a

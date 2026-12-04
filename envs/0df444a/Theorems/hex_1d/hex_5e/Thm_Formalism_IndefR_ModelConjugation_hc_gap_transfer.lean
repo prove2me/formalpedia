@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5e.Thm_Formalism_IndefR_ModelConjugation_hc_gap_transfer
 -- name    : Formalism.IndefR.ModelConjugation.hc_gap_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:39.203788+00:00
 -- url     : https://prove2.me/theorems/1d5ef433-4226-571a-bb91-f25897c6e343

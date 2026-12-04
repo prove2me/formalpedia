@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_de.Thm_GlobalTheory_ColRows_nuLat_comap_isLattice
 -- name    : GlobalTheory.ColRows.nuLat_comap_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:30.504319+00:00
 -- url     : https://prove2.me/theorems/0fdecc89-e2e9-5fd3-96aa-8a3b35709bc4

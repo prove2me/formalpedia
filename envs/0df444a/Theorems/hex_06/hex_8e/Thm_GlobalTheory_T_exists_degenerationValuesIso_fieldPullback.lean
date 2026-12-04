@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8e.Thm_GlobalTheory_T_exists_degenerationValuesIso_fieldPullback
 -- name    : GlobalTheory.T.exists_degenerationValuesIso_fieldPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:39.657658+00:00
 -- url     : https://prove2.me/theorems/068ed8d3-0f1c-5ce8-843a-4ac725a484e6

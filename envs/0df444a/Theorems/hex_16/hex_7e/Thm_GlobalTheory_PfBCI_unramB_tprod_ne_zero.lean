@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7e.Thm_GlobalTheory_PfBCI_unramB_tprod_ne_zero
 -- name    : GlobalTheory.PfBCI.unramB_tprod_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:22.155755+00:00
 -- url     : https://prove2.me/theorems/167ee665-a2f8-5ec0-b5d7-ca70dab3b4de

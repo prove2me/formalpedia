@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b9.Thm_GlobalTheory_TwistChoice_ReadsAt_nonempty_reading
 -- name    : GlobalTheory.TwistChoice.ReadsAt.nonempty_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:56:24.08516+00:00
 -- url     : https://prove2.me/theorems/4cb9eede-effb-58ad-82d9-ce342ed32970

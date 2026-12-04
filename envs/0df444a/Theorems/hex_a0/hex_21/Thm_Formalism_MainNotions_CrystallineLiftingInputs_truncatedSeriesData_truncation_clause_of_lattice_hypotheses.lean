@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_21.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_truncation_clause_of_lattice_hypotheses
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.truncation_clause_of_lattice_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:13:06.616122+00:00
 -- url     : https://prove2.me/theorems/a0218c48-cb08-5bd8-9538-d64d97d2b5eb

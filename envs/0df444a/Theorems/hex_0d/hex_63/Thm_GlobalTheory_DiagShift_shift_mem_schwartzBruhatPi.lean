@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_63.Thm_GlobalTheory_DiagShift_shift_mem_schwartzBruhatPi
 -- name    : GlobalTheory.DiagShift.shift_mem_schwartzBruhatPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:06:34.049311+00:00
 -- url     : https://prove2.me/theorems/0d635690-7669-5532-b450-ed2fe155e258

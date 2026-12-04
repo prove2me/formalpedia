@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_69.Thm_Formalism_MainNotions_Inhab_norm_mod
 -- name    : Formalism.MainNotions.Inhab.norm_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:13:48.246967+00:00
 -- url     : https://prove2.me/theorems/d269221c-69e4-5a1c-a43d-38497a757336

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_74.Thm_GlobalTheory_PELFrom_fromC_of_isPEL
 -- name    : GlobalTheory.PELFrom.fromC_of_isPEL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:48.688245+00:00
 -- url     : https://prove2.me/theorems/6c74167e-a11a-58d7-8ea4-1cc96133f45d

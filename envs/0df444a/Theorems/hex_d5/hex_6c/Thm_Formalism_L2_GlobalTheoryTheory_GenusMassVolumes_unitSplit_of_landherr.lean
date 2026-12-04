@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6c.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_unitSplit_of_landherr
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.unitSplit_of_landherr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:57:55.418315+00:00
 -- url     : https://prove2.me/theorems/d56cd5da-4452-59ac-af07-fdf4950a856b

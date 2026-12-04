@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a5.Thm_Formalism_FourierDecayAlt_P_CutMP_cq_pOp_loc
 -- name    : Formalism.FourierDecayAlt.P.CutMP.cq_pOp_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:15.850355+00:00
 -- url     : https://prove2.me/theorems/2ca5867c-f9ba-5e51-a054-b40eabdd8ec5

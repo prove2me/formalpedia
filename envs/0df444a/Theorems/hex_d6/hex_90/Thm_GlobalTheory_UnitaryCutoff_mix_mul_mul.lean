@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_90.Thm_GlobalTheory_UnitaryCutoff_mix_mul_mul
 -- name    : GlobalTheory.UnitaryCutoff.mix_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:08.544793+00:00
 -- url     : https://prove2.me/theorems/d6900651-5de7-51dc-b651-f193537c6a12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_15.Thm_GlobalTheory_TiedUnif_injective_of_indep
 -- name    : GlobalTheory.TiedUnif.injective_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:18:32.084451+00:00
 -- url     : https://prove2.me/theorems/4615dbc5-18d0-5fd4-9f6d-eb5d3e51ddd8

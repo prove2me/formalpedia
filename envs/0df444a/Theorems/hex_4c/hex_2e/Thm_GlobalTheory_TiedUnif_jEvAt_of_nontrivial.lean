@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2e.Thm_GlobalTheory_TiedUnif_jEvAt_of_nontrivial
 -- name    : GlobalTheory.TiedUnif.jEvAt_of_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:01.805659+00:00
 -- url     : https://prove2.me/theorems/4c2eae78-065d-597f-9ea2-50ce67836b1d

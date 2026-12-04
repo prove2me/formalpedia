@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f5.Thm_GlobalTheory_ZH_TestFib_mem_cone_iff
 -- name    : GlobalTheory.ZH.TestFib.mem_cone_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:27.233592+00:00
 -- url     : https://prove2.me/theorems/09f56a5e-c241-5cd7-b306-186c16886dd7

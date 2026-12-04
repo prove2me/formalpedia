@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f5.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_normE
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.normE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:55:41.774557+00:00
 -- url     : https://prove2.me/theorems/d9f5147f-7504-5c33-9959-3c143264f395

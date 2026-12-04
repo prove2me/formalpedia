@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_31.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_gaPlus_det_unit
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.gaPlus_det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:57:28.911416+00:00
 -- url     : https://prove2.me/theorems/1c31f6bf-636a-5b23-bd9f-c15ee0c00500

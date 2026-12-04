@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_Sl_TanIso_isTangent_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.TanIso.isTangent_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:57.514381+00:00
 -- url     : https://prove2.me/theorems/a5337f4f-24d4-59b9-8bd6-787e738ac05d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_63.Thm_GlobalTheory_ZH_UFib_exists_pol
 -- name    : GlobalTheory.ZH.UFib.exists_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:41.471264+00:00
 -- url     : https://prove2.me/theorems/9663a8e2-f0bc-5d9c-b418-2a330ec13489

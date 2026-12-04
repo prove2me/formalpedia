@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_71.hex_f2.Thm_Formalism_L2_SG_Pf_LocOrbCut_orbR_eq
+-- name    : Formalism.L2.SG.Pf.LocOrbCut.orbR_eq
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T06:16:29.353409+00:00
+-- url     : https://prove2.me/theorems/71f2fcb1-bbbe-5dfd-9191-fa873b670948
+-- title:
+--   Loc Orb Cut: orb R eq
+-- statement:
+--   The Loc Orb Cut construction uses the orb R eq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/LocOrbCut.lean#L93-L106
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/LocOrbCut.lean#L93-L106
+
+import Definitions.hex_a5.hex_78.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LocOrbSumPf
+import Definitions.hex_64.hex_c1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LocOrbCut
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.LocOrbCut
+open NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.LocalSplitGroups Formalism.L2.SG.TermDef Formalism.L2.SG.DataCut MeasureTheory
+open Formalism.L2.SG.LsDatumB Formalism.L2.SG.Pf.LocOrbSumPf
+open Classical ValuativeRel
+variable {F : Type} [Field F] [ValuativeRel F] [TopologicalSpace F]
+variable {E : Type} [CommRing E] [Algebra F E] [TopologicalSpace E] [MeasurableSpace E]
+
+theorem Formalism.L2.SG.Pf.LocOrbCut.orbR_eq (M : Loc.Model F E) {n : ℕ} {Z Z' : Matrix (Fin n) (Fin n) E} (h : Z' ∈ orbR M Z) :
+    orbR M Z' = orbR M Z := by sorry

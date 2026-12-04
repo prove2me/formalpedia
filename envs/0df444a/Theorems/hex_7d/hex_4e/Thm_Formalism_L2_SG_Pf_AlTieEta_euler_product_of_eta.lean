@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4e.Thm_Formalism_L2_SG_Pf_AlTieEta_euler_product_of_eta
 -- name    : Formalism.L2.SG.Pf.AlTieEta.euler_product_of_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:12:36.579097+00:00
 -- url     : https://prove2.me/theorems/7d4e93ae-37fd-5007-96b8-3857c4ad8485

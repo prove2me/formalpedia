@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1f.Thm_GlobalTheory_SeqDim_mem_Dcris
 -- name    : GlobalTheory.SeqDim.mem_Dcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:10.838479+00:00
 -- url     : https://prove2.me/theorems/e51fe407-fd67-5033-8d4c-b2589e711e16

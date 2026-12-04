@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_49.Thm_GlobalTheory_ThK_Dbl_Euler_mem_of_lat
 -- name    : GlobalTheory.ThK.Dbl.Euler.mem_of_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:28.071344+00:00
 -- url     : https://prove2.me/theorems/6449e460-be15-59db-acaa-dd3c5f67e711

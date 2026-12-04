@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_db.Thm_GlobalTheory_T_sectionsHaveFiniteDimension_lbDiv_linComb
 -- name    : GlobalTheory.T.sectionsHaveFiniteDimension_lbDiv_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:08.261811+00:00
 -- url     : https://prove2.me/theorems/cadba050-affa-59bb-aae8-7eeadb79c496

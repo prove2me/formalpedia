@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_20.Thm_GlobalTheory_AdelicLattice_card_quot_extId
 -- name    : GlobalTheory.AdelicLattice.card_quot_extId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:46:20.645789+00:00
 -- url     : https://prove2.me/theorems/6020214e-d879-5ebb-acaf-1b5ea5ccd96c

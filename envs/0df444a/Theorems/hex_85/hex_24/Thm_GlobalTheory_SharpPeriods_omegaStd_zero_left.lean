@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_24.Thm_GlobalTheory_SharpPeriods_omegaStd_zero_left
 -- name    : GlobalTheory.SharpPeriods.omegaStd_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:39.86247+00:00
 -- url     : https://prove2.me/theorems/8524f20a-186e-5b86-a796-d4a0ac28ae47

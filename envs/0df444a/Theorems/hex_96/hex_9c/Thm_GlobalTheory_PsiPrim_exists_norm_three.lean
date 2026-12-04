@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9c.Thm_GlobalTheory_PsiPrim_exists_norm_three
 -- name    : GlobalTheory.PsiPrim.exists_norm_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:22.475008+00:00
 -- url     : https://prove2.me/theorems/969c061c-e0d6-5613-b105-77dca99688c9

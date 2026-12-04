@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ac.Thm_GlobalTheory_FundSeq_ontoAt_of_core
 -- name    : GlobalTheory.FundSeq.ontoAt_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:02:25.515834+00:00
 -- url     : https://prove2.me/theorems/b4acf995-eba6-582d-b3f7-49b0b4c3e8d8

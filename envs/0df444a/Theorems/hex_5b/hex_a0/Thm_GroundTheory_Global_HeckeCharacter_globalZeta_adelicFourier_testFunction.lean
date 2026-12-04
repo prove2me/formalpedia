@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a0.Thm_GroundTheory_Global_HeckeCharacter_globalZeta_adelicFourier_testFunction
 -- name    : GroundTheory.Global.HeckeCharacter.globalZeta_adelicFourier_testFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:55:09.976888+00:00
 -- url     : https://prove2.me/theorems/5ba0ef35-5c09-5dc9-a280-1fd866732e19

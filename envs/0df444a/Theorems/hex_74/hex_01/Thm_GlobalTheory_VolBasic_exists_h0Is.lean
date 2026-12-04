@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_01.Thm_GlobalTheory_VolBasic_exists_h0Is
 -- name    : GlobalTheory.VolBasic.exists_h0Is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:14.478814+00:00
 -- url     : https://prove2.me/theorems/7401a8ee-f836-58a8-971d-981dcd4a1a51

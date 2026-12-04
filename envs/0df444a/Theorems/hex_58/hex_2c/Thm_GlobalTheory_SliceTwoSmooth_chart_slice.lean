@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2c.Thm_GlobalTheory_SliceTwoSmooth_chart_slice
 -- name    : GlobalTheory.SliceTwoSmooth.chart_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:18.276322+00:00
 -- url     : https://prove2.me/theorems/582ccfcf-11e6-52c0-a932-43613bc0c2d3

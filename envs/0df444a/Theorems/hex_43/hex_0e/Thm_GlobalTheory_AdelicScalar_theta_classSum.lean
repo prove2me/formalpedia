@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0e.Thm_GlobalTheory_AdelicScalar_theta_classSum
 -- name    : GlobalTheory.AdelicScalar.theta_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:46:54.220728+00:00
 -- url     : https://prove2.me/theorems/430e933c-fb6c-5967-9d97-3fbe52cf027c

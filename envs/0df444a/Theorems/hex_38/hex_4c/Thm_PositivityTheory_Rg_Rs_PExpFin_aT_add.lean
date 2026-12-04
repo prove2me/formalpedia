@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4c.Thm_PositivityTheory_Rg_Rs_PExpFin_aT_add
 -- name    : PositivityTheory.Rg.Rs.PExpFin.aT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:52:42.564511+00:00
 -- url     : https://prove2.me/theorems/384c9935-acb9-5642-851f-e9976dfc5c9d

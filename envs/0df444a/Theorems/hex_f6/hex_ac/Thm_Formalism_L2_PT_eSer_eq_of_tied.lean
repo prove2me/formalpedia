@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ac.Thm_Formalism_L2_PT_eSer_eq_of_tied
 -- name    : Formalism.L2.PT.eSer_eq_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:37:09.017438+00:00
 -- url     : https://prove2.me/theorems/f6ac70fa-d775-5741-9a23-812a1397ce07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7f.Thm_PositivityTheory_Rg_Rs_JLatOf_rho_eq_of_mk
 -- name    : PositivityTheory.Rg.Rs.JLatOf.rho_eq_of_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:11.676554+00:00
 -- url     : https://prove2.me/theorems/077f6c64-0c31-5b2e-8d4d-e976a8d2cb04

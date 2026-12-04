@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a5.Thm_GlobalTheory_LieTensor_leviTensor_all
 -- name    : GlobalTheory.LieTensor.leviTensor_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:32.806101+00:00
 -- url     : https://prove2.me/theorems/29a53c18-4c98-5fae-a882-742e3afacc3e

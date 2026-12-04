@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_25.Thm_GlobalTheory_PolChar_ideleConj_eq
 -- name    : GlobalTheory.PolChar.ideleConj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:57:31.013429+00:00
 -- url     : https://prove2.me/theorems/76258f67-1069-5259-afb9-3fddab02c115

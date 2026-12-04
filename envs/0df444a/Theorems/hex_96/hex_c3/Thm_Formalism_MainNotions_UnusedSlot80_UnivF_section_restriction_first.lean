@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c3.Thm_Formalism_MainNotions_UnusedSlot80_UnivF_section_restriction_first
 -- name    : Formalism.MainNotions.UnusedSlot80.UnivF.section_restriction_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:40:12.866135+00:00
 -- url     : https://prove2.me/theorems/96c36b51-d8fc-51f7-a782-78428fb710d3

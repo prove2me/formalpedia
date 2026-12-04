@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5e.Thm_GlobalTheory_T_cuspidal_norm_le_of_alternatingSum_scaledUnipFD
 -- name    : GlobalTheory.T.cuspidal_norm_le_of_alternatingSum_scaledUnipFD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:33.536631+00:00
 -- url     : https://prove2.me/theorems/de5eef0d-ddc6-52ef-b0a5-3d13ee8f538e

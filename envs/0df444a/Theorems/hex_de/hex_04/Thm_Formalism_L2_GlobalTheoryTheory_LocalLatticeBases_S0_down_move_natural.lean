@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_04.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_down_move_natural
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.down_move_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:38:05.362531+00:00
 -- url     : https://prove2.me/theorems/de049f71-ad8e-544a-9a72-d78ca7a5575a

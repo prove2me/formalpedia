@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1e.Thm_GlobalTheory_MarkUniq_matched
 -- name    : GlobalTheory.MarkUniq.matched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:02.428268+00:00
 -- url     : https://prove2.me/theorems/1a1ede15-eec5-5c9c-9e30-c691bb66d382

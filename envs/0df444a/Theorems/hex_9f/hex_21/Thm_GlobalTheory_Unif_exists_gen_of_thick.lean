@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_21.Thm_GlobalTheory_Unif_exists_gen_of_thick
 -- name    : GlobalTheory.Unif.exists_gen_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:34.134156+00:00
 -- url     : https://prove2.me/theorems/9f218bfd-d2c9-57c1-bb80-2786ff848ba1

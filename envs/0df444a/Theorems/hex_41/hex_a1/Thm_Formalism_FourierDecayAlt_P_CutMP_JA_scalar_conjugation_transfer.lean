@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a1.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_scalar_conjugation_transfer
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.scalar_conjugation_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:09:44.119469+00:00
 -- url     : https://prove2.me/theorems/41a10d57-b3ff-5358-9fdf-04a220e98c84

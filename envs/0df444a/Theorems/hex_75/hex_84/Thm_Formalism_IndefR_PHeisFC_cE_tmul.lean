@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_84.Thm_Formalism_IndefR_PHeisFC_cE_tmul
 -- name    : Formalism.IndefR.PHeisFC.cE_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:57.565952+00:00
 -- url     : https://prove2.me/theorems/7584f7c9-aa66-58f0-8f5d-9e51a771ceef

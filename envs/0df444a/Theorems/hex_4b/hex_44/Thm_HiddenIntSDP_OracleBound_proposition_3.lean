@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_44.Thm_HiddenIntSDP_OracleBound_proposition_3
 -- name    : HiddenIntSDP.OracleBound.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:05:54.695258+00:00
 -- url     : https://prove2.me/theorems/4b441cfb-0abb-498e-9734-47b9d3afb92c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_bc.Thm_Formalism_L2_SG_NGPin_stepPinExists_of
 -- name    : Formalism.L2.SG.NGPin.stepPinExists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:03.228709+00:00
 -- url     : https://prove2.me/theorems/2cbc2f38-a471-5308-8bb3-35dc2b245d52

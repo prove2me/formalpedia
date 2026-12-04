@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b4.Thm_PositivityTheory_ThKEst_levelStructure_coef_near
 -- name    : PositivityTheory.ThKEst.levelStructure.coef_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:12.106155+00:00
 -- url     : https://prove2.me/theorems/78b4ddc9-0f96-5e44-b3e9-ad15aa6a6a1c

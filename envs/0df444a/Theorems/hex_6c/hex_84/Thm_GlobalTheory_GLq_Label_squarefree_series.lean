@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_84.Thm_GlobalTheory_GLq_Label_squarefree_series
 -- name    : GlobalTheory.GLq.Label.squarefree_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:09.249956+00:00
 -- url     : https://prove2.me/theorems/6c84dd0a-e4ca-51ac-a477-5e02779599f1

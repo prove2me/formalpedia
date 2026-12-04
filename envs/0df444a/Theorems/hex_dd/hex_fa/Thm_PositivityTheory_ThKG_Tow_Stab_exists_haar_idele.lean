@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fa.Thm_PositivityTheory_ThKG_Tow_Stab_exists_haar_idele
 -- name    : PositivityTheory.ThKG.Tow.Stab.exists_haar_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:31.113864+00:00
 -- url     : https://prove2.me/theorems/ddfa6958-6cb0-5aa0-8f8d-2bad2952f4dc

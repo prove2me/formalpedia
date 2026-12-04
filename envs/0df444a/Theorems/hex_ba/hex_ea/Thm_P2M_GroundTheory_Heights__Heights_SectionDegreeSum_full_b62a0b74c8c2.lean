@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ea.Thm_P2M_GroundTheory_Heights__Heights_SectionDegreeSum_full_b62a0b74c8c2
 -- name    : P2M_GroundTheory_Heights__Heights_SectionDegreeSum_full_b62a0b74c8c2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:32:51.456524+00:00
 -- url     : https://prove2.me/theorems/baea3897-9f66-5112-907a-a8e12ade111d

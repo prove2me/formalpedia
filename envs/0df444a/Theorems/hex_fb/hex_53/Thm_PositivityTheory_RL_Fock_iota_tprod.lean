@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_53.Thm_PositivityTheory_RL_Fock_iota_tprod
 -- name    : PositivityTheory.RL.Fock.iota_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:40.609154+00:00
 -- url     : https://prove2.me/theorems/fb537be0-e07b-5a72-8fce-15ef1b5c5239

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b7.Thm_GlobalTheory_CrysWD_exists_descent
 -- name    : GlobalTheory.CrysWD.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:23.495473+00:00
 -- url     : https://prove2.me/theorems/dcb73dc7-272f-5c79-acaa-1de19ab4267e

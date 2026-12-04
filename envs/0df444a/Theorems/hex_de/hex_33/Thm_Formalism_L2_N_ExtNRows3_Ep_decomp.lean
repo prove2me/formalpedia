@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_33.Thm_Formalism_L2_N_ExtNRows3_Ep_decomp
 -- name    : Formalism.L2.N.ExtNRows3.Ep_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:12:55.971222+00:00
 -- url     : https://prove2.me/theorems/de335cea-7c64-569c-b3bb-9df5540583d8

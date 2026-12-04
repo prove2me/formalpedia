@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b7.Thm_GlobalTheory_Mem_Col2_IdxEx_nf_matrix
 -- name    : GlobalTheory.Mem.Col2.IdxEx.nf_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:58.842144+00:00
 -- url     : https://prove2.me/theorems/57b79d01-bfcc-54fc-b309-0df9a23bd815

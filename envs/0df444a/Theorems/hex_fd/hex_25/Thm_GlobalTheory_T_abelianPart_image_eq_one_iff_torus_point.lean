@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_25.Thm_GlobalTheory_T_abelianPart_image_eq_one_iff_torus_point
 -- name    : GlobalTheory.T.abelianPart_image_eq_one_iff_torus_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:09:50.739097+00:00
 -- url     : https://prove2.me/theorems/fd25b788-a55e-5d01-b0ca-e5462b840247

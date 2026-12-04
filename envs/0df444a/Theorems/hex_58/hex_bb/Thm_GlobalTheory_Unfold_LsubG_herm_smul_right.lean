@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bb.Thm_GlobalTheory_Unfold_LsubG_herm_smul_right
 -- name    : GlobalTheory.Unfold.LsubG.herm_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:50.31636+00:00
 -- url     : https://prove2.me/theorems/58bbe426-2a5a-59b4-8793-6c9df6616210

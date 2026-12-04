@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1f.Thm_GlobalTheory_ThetaAtReframe_reFi_reF
 -- name    : GlobalTheory.ThetaAtReframe.reFi_reF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:41:27.715589+00:00
 -- url     : https://prove2.me/theorems/da1f6c62-5720-5343-a5b6-2945ff70417c

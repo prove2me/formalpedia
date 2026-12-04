@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_61.Thm_GlobalTheory_LoopC_RowGlue_IsHypFrame_fe
 -- name    : GlobalTheory.LoopC.RowGlue.IsHypFrame.fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:45.01189+00:00
 -- url     : https://prove2.me/theorems/a1610f3a-e603-5569-a666-342d988c60d7

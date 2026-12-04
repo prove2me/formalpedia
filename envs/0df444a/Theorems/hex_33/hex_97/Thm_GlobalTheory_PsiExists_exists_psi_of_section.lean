@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_97.Thm_GlobalTheory_PsiExists_exists_psi_of_section
 -- name    : GlobalTheory.PsiExists.exists_psi_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:14.09734+00:00
 -- url     : https://prove2.me/theorems/339716c6-0781-53db-aef6-5d8265eb3229

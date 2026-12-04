@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8f.Thm_Formalism_L2_G_Pend_kapG_mul
 -- name    : Formalism.L2.G.Pend.kapG_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:44:41.479154+00:00
 -- url     : https://prove2.me/theorems/e58fabe4-e411-54f9-9b07-dd95fe516acc

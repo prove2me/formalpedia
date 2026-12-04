@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_eb.Thm_GlobalTheory_FrameGram_gram_unimodular
 -- name    : GlobalTheory.FrameGram.gram_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:59.260492+00:00
 -- url     : https://prove2.me/theorems/93eb0866-b9cf-5d7a-8216-468bc3c9c797

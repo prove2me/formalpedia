@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_81.Thm_GlobalTheory_TwistRowType_lamQB_mul_inv
 -- name    : GlobalTheory.TwistRowType.lamQB_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:08.025154+00:00
 -- url     : https://prove2.me/theorems/9e810d6f-a278-51ca-86d1-4349775dd13b

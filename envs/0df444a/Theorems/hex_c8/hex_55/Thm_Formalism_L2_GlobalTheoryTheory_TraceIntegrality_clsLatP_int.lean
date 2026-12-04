@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_55.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_clsLatP_int
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.clsLatP_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:27:28.261139+00:00
 -- url     : https://prove2.me/theorems/c8557e94-e35a-5fd6-874d-0d9376e7fd8e

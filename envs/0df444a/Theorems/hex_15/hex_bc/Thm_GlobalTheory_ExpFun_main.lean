@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_bc.Thm_GlobalTheory_ExpFun_main
 -- name    : GlobalTheory.ExpFun.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:52:25.054154+00:00
 -- url     : https://prove2.me/theorems/15bc3263-600c-5715-8053-a6240565b94d

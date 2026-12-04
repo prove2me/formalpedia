@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_14.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_idem_norm
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.idem_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:24.876309+00:00
 -- url     : https://prove2.me/theorems/5a1498a8-a4b0-56be-9286-dbd937045ee9

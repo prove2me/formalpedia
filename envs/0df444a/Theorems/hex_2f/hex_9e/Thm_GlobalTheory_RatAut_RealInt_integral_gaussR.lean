@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9e.Thm_GlobalTheory_RatAut_RealInt_integral_gaussR
 -- name    : GlobalTheory.RatAut.RealInt.integral_gaussR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:31:41.550562+00:00
 -- url     : https://prove2.me/theorems/2f9e2db0-496d-5fac-92a6-b0ecd745beaa

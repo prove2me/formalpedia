@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4d.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volume_mass_of_low_ranks
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volume_mass_of_low_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:00:28.392311+00:00
 -- url     : https://prove2.me/theorems/eb4d7a30-94af-5335-a66d-26527bff3134

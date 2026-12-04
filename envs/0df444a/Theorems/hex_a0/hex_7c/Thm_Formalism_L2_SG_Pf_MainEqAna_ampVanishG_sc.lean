@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7c.Thm_Formalism_L2_SG_Pf_MainEqAna_ampVanishG_sc
 -- name    : Formalism.L2.SG.Pf.MainEqAna.ampVanishG_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:30:09.684553+00:00
 -- url     : https://prove2.me/theorems/a07c2c41-0d40-56bc-9919-87d0397c728f

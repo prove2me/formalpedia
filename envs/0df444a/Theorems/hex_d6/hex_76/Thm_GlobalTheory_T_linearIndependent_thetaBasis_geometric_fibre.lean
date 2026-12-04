@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_76.Thm_GlobalTheory_T_linearIndependent_thetaBasis_geometric_fibre
 -- name    : GlobalTheory.T.linearIndependent_thetaBasis_geometric_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:27.742638+00:00
 -- url     : https://prove2.me/theorems/d676be31-54df-5464-94d4-64a8e62dc66a

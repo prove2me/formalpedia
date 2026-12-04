@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_db.Thm_GlobalTheory_TorusTangent_chV_comp
 -- name    : GlobalTheory.TorusTangent.chV_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:10.815037+00:00
 -- url     : https://prove2.me/theorems/b4dbc219-7a32-59a7-81c7-15fa54a667c4

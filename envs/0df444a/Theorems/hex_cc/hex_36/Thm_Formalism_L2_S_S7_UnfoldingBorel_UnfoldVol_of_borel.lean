@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_36.Thm_Formalism_L2_S_S7_UnfoldingBorel_UnfoldVol_of_borel
 -- name    : Formalism.L2.S.S7.UnfoldingBorel.UnfoldVol_of_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:59:08.491271+00:00
 -- url     : https://prove2.me/theorems/cc36c5b6-b4af-5ec8-a201-827879893192

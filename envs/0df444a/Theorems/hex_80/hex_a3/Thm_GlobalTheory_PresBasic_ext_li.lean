@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a3.Thm_GlobalTheory_PresBasic_ext_li
 -- name    : GlobalTheory.PresBasic.ext_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:21:53.362668+00:00
 -- url     : https://prove2.me/theorems/80a3af6b-de19-521c-bbde-a6e6c98e9eac

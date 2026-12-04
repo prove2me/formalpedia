@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_80.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdGerm_iteratedOperator_germ
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdGerm.iteratedOperator_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:02.579987+00:00
 -- url     : https://prove2.me/theorems/08807f1d-44ab-5807-b416-141fd63cfe2b

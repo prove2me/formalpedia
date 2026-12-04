@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_38.Thm_GlobalTheory_SmoothCyclic_continuous_garding
 -- name    : GlobalTheory.SmoothCyclic.continuous_garding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:14.196993+00:00
 -- url     : https://prove2.me/theorems/f638d700-cb33-5931-b77c-7a1bfcee39c9

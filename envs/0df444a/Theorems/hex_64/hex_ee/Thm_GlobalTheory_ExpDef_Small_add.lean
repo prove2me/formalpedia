@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ee.Thm_GlobalTheory_ExpDef_Small_add
 -- name    : GlobalTheory.ExpDef.Small.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:31:59.689441+00:00
 -- url     : https://prove2.me/theorems/64ee774c-2811-5f67-924d-7236d608c331

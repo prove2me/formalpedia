@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5a.Thm_GlobalTheory_Unfold_Inter_pair_comb
 -- name    : GlobalTheory.Unfold.Inter.pair_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:22.853156+00:00
 -- url     : https://prove2.me/theorems/265af7f3-fef3-5f08-b546-facd0fe56f63

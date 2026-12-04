@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4e.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_ShellGroup_mid_eq
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.ShellGroup.mid_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:35:23.625388+00:00
 -- url     : https://prove2.me/theorems/724e39c1-15ce-520b-90a3-b5be9f00d4ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e9.Thm_GlobalTheory_TripleDescent_pull_cubeCls_prim
 -- name    : GlobalTheory.TripleDescent.pull_cubeCls_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:14.908317+00:00
 -- url     : https://prove2.me/theorems/c2e9e318-1265-59c3-bcd6-f2d81c868c3e

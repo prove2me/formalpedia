@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d9.Thm_GlobalTheory_ModelSum_isNormalScheme_coprod
 -- name    : GlobalTheory.ModelSum.isNormalScheme_coprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:16.117395+00:00
 -- url     : https://prove2.me/theorems/a3d9ec66-857d-5981-a7fd-0f00b892d031

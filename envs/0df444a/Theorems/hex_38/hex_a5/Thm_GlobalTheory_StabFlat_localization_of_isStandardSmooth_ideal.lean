@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a5.Thm_GlobalTheory_StabFlat_localization_of_isStandardSmooth_ideal
 -- name    : GlobalTheory.StabFlat.localization_of_isStandardSmooth_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:22.931161+00:00
 -- url     : https://prove2.me/theorems/38a58964-f7ed-545e-b691-cd035b635de9

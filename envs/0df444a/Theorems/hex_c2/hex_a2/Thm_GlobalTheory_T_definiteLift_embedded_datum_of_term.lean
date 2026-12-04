@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a2.Thm_GlobalTheory_T_definiteLift_embedded_datum_of_term
 -- name    : GlobalTheory.T.definiteLift_embedded_datum_of_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:20:58.593651+00:00
 -- url     : https://prove2.me/theorems/c2a22066-b179-5b74-8d30-42281b431d72

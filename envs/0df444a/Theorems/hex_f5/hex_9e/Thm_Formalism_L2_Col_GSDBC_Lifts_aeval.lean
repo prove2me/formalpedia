@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9e.Thm_Formalism_L2_Col_GSDBC_Lifts_aeval
 -- name    : Formalism.L2.Col.GSDBC.Lifts.aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:23:59.69469+00:00
 -- url     : https://prove2.me/theorems/f59ec88e-9b15-5ced-a1f8-fb4904c1ded1

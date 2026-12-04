@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_fm_SS
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.BStar.fm_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:40.468919+00:00
 -- url     : https://prove2.me/theorems/167ea390-2f18-5146-9d50-05574f9cc992

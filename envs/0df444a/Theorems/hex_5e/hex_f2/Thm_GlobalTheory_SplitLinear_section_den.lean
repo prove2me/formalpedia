@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f2.Thm_GlobalTheory_SplitLinear_section_den
 -- name    : GlobalTheory.SplitLinear.section_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:46:19.183815+00:00
 -- url     : https://prove2.me/theorems/5ef266ee-d1cc-57a7-93d3-7236d8d2a3e4

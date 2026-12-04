@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ea.Thm_GlobalTheory_Hk3_IntWitt_ElemDiv_mulVec_int
 -- name    : GlobalTheory.Hk3.IntWitt.ElemDiv.mulVec_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:44.998485+00:00
 -- url     : https://prove2.me/theorems/b7eaac54-a25a-5886-a7e5-2b5c54d08268

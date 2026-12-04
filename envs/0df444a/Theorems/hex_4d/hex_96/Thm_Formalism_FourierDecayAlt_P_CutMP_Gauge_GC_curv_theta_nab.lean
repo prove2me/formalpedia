@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_96.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curv_theta_nab
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curv_theta_nab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:52.808593+00:00
 -- url     : https://prove2.me/theorems/4d96125d-0c1a-5cdc-b317-f3c7fe136991

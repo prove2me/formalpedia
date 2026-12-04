@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4b.Thm_GlobalTheory_BridgeDict_bridge_dict
 -- name    : GlobalTheory.BridgeDict.bridge_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:55:56.821528+00:00
 -- url     : https://prove2.me/theorems/744b4498-ba5c-5bcd-a179-2569764b5a9a

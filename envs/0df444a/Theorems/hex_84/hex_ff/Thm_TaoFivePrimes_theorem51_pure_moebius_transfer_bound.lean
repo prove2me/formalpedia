@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ff.Thm_TaoFivePrimes_theorem51_pure_moebius_transfer_bound
 -- name    : TaoFivePrimes.theorem51_pure_moebius_transfer_bound
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-09-29T20:44:21.709542+00:00
 -- url     : https://prove2.me/theorems/84ff0eaf-4aa7-435a-a810-dff67fcdb081

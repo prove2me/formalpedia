@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_36.Thm_GlobalTheory_PowerTangent_exists_isLieBasis_kronecker
 -- name    : GlobalTheory.PowerTangent.exists_isLieBasis_kronecker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:21:43.543507+00:00
 -- url     : https://prove2.me/theorems/67361b14-c0d5-50b7-9898-b8a702799498

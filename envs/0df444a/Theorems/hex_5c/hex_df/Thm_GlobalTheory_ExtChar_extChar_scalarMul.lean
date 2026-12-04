@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_df.Thm_GlobalTheory_ExtChar_extChar_scalarMul
 -- name    : GlobalTheory.ExtChar.extChar_scalarMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:43:39.753811+00:00
 -- url     : https://prove2.me/theorems/5cdf3b49-f237-54f1-bcd1-4a33f1012add

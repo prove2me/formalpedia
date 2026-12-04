@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_93.Thm_GlobalTheory_TripleOut_adj_extend
 -- name    : GlobalTheory.TripleOut.adj_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:33.98678+00:00
 -- url     : https://prove2.me/theorems/259342e3-5925-5696-ba7f-0a37e2f25ed6

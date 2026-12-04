@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_02.Thm_GlobalTheory_T_principal_hermitian_fibre
 -- name    : GlobalTheory.T.principal_hermitian_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:28:42.103144+00:00
 -- url     : https://prove2.me/theorems/d002feab-1dad-544d-b3ea-2a1076436326

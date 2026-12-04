@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3c.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_Mol_toL_congr
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.Mol.toL_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:17.830895+00:00
 -- url     : https://prove2.me/theorems/7e3c0bea-0b6f-5fad-b9a8-985f282454d7

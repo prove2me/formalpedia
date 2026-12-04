@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a1.Thm_GlobalTheory_T_exists_openChart_framedPoint_testRing
 -- name    : GlobalTheory.T.exists_openChart_framedPoint_testRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:43:56.074884+00:00
 -- url     : https://prove2.me/theorems/d3a107d8-491a-5f14-8819-a1941f506622

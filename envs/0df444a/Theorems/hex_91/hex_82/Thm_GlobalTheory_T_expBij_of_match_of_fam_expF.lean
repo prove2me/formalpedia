@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_82.Thm_GlobalTheory_T_expBij_of_match_of_fam_expF
 -- name    : GlobalTheory.T.expBij_of_match_of_fam_expF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:43.273008+00:00
 -- url     : https://prove2.me/theorems/918274fe-06df-51dd-a690-3866f9208115

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_19.Thm_PositivityTheory_ThKF0_Grow_Fi_dot_fst
 -- name    : PositivityTheory.ThKF0.Grow.Fi.dot_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:56.819838+00:00
 -- url     : https://prove2.me/theorems/cf191b0d-04ff-50bb-8fda-5e7e19dc7529

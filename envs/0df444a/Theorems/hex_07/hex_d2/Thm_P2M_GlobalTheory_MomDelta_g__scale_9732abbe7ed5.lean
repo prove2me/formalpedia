@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d2.Thm_P2M_GlobalTheory_MomDelta_g__scale_9732abbe7ed5
 -- name    : P2M_GlobalTheory_MomDelta_g__scale_9732abbe7ed5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:44.96698+00:00
 -- url     : https://prove2.me/theorems/07d2a381-8194-5741-99d3-71738a776753

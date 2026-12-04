@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_75.Thm_P2M_Formalism_L2_SG_Pf_StabilizerIndexVolumes_sL_Xa__d5224005b62d
 -- name    : P2M_Formalism_L2_SG_Pf_StabilizerIndexVolumes_sL_Xa__d5224005b62d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:47:23.535883+00:00
 -- url     : https://prove2.me/theorems/4375e7b0-5cf9-5b7e-a06c-82838de21d26

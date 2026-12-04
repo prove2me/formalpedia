@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f7.Thm_GlobalTheory_MorAlgIdeal_exists_section
 -- name    : GlobalTheory.MorAlgIdeal.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:09:45.279777+00:00
 -- url     : https://prove2.me/theorems/86f728e0-0560-5be5-a2d0-17187c42b981

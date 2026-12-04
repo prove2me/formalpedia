@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_cf.Thm_GlobalTheory_AbelianLimit_surjective_pow
 -- name    : GlobalTheory.AbelianLimit.surjective_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:09:53.625776+00:00
 -- url     : https://prove2.me/theorems/41cfd86d-459f-555e-a48d-1f2410348a81

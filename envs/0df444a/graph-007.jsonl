@@ -28180,7 +28180,7 @@
 {"parent": "ExpBias.OwnBias.frontier_display_kink", "child": "ExpBias_OwnBias_Model", "via": ["statement"]}
 {"parent": "ExpBias.OwnBias.nBiased_responses", "child": "ExpBias_OwnBias_Model", "via": ["statement"]}
 {"parent": "ExpBias.OwnBias.pHat_threshold", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
-{"parent": "ExpBias.OwnBias.posteriors", "child": "ExpBias_OwnBias_Model", "via": ["statement"]}
+{"parent": "ExpBias.OwnBias.posteriors", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
 {"parent": "ExpBias.OwnBias.proposition_1", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
 {"parent": "ExpBias.OwnBias.proposition_1_pairwise", "child": "ExpBias_OwnBias_Model", "via": ["solution", "statement"]}
 {"parent": "ExpBias.OwnBias.wBiased_responses", "child": "ExpBias_OwnBias_Model", "via": ["statement"]}
@@ -63166,7 +63166,7 @@
 {"parent": "FewExperts.Supplement.theorem_7_adaptive_lower_bound", "child": "FewExperts_Supplement_adaptivePlay", "via": ["statement"]}
 {"parent": "FewExperts.eq_18_19_epoch_potential", "child": "FewExperts_fewExpertsAlg", "via": ["statement"]}
 {"parent": "FewExperts.eq_1_softmin_sandwich", "child": "FewExperts_softmin", "via": ["solution", "statement"]}
-{"parent": "FewExperts.lemma_2_hedge", "child": "FewExperts_hedgeWeights", "via": ["statement"]}
+{"parent": "FewExperts.lemma_2_hedge", "child": "FewExperts_hedgeWeights", "via": ["solution", "statement"]}
 {"parent": "FewExperts.lemma_6_bad_index", "child": "FewExperts_harvest", "via": ["statement"]}
 {"parent": "FewExperts.lemma_7_failure", "child": "FewExperts_harvest", "via": ["statement"]}
 {"parent": "FewExperts.proposition_2_harvest_gain", "child": "FewExperts_harvest", "via": ["statement"]}
@@ -68370,8 +68370,8 @@
 {"parent": "FirstOrderFG.lemma_B_1", "child": "FirstOrderFG_StronglyObservable", "via": ["statement"]}
 {"parent": "FirstOrderFG.lemma_B_1", "child": "FirstOrderFG_binner", "via": ["statement"]}
 {"parent": "FirstOrderFG.lemma_B_1", "child": "FirstOrderFG_gvec", "via": ["statement"]}
-{"parent": "FirstOrderFG.lemma_B_2", "child": "FirstOrderFG_Dphi", "via": ["statement"]}
-{"parent": "FirstOrderFG.lemma_B_2", "child": "FirstOrderFG_Dphi0", "via": ["statement"]}
+{"parent": "FirstOrderFG.lemma_B_2", "child": "FirstOrderFG_Dphi", "via": ["solution", "statement"]}
+{"parent": "FirstOrderFG.lemma_B_2", "child": "FirstOrderFG_Dphi0", "via": ["solution", "statement"]}
 {"parent": "FirstOrderFG.lemma_B_3", "child": "FirstOrderFG_Alg2_init", "via": ["statement"]}
 {"parent": "FirstOrderFG.lemma_B_3", "child": "FirstOrderFG_Alg2_runFrom", "via": ["statement"]}
 {"parent": "FirstOrderFG.lemma_B_3", "child": "FirstOrderFG_DPsi", "via": ["statement"]}

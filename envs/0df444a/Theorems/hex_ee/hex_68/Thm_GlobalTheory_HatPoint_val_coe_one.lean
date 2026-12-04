@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_68.Thm_GlobalTheory_HatPoint_val_coe_one
 -- name    : GlobalTheory.HatPoint.val_coe_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:11:48.970151+00:00
 -- url     : https://prove2.me/theorems/ee687fcc-ab2d-5abb-88e4-6d2bb48a472f

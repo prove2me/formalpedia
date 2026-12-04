@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_79.Thm_GlobalTheory_PeakOrbit_testFn_dom
 -- name    : GlobalTheory.PeakOrbit.testFn_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:10:20.290673+00:00
 -- url     : https://prove2.me/theorems/9179e78a-ca56-50f1-b491-aa8d1bb20536

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_34.Thm_Formalism_IndefR_PHeisFC_Phi_add
 -- name    : Formalism.IndefR.PHeisFC.Phi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:10.234651+00:00
 -- url     : https://prove2.me/theorems/87343ea6-e398-5e5c-85b8-026aa95bcc41

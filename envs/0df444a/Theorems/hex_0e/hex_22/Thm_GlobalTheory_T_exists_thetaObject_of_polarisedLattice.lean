@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_22.Thm_GlobalTheory_T_exists_thetaObject_of_polarisedLattice
 -- name    : GlobalTheory.T.exists_thetaObject_of_polarisedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:50.420518+00:00
 -- url     : https://prove2.me/theorems/0e22a4de-cee8-5f19-80f7-b6cfe5300e4f

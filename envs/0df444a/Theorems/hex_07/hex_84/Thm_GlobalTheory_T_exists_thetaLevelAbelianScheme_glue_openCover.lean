@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_84.Thm_GlobalTheory_T_exists_thetaLevelAbelianScheme_glue_openCover
 -- name    : GlobalTheory.T.exists_thetaLevelAbelianScheme_glue_openCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:29:53.401364+00:00
 -- url     : https://prove2.me/theorems/07841d87-ed35-5435-a53a-6593521a4c05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_88.Thm_GlobalTheory_T_measure_limit_statement_holds
 -- name    : GlobalTheory.T.measure_limit_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:42:17.07632+00:00
 -- url     : https://prove2.me/theorems/1b887f69-50fe-5766-b1e6-317d6246820d

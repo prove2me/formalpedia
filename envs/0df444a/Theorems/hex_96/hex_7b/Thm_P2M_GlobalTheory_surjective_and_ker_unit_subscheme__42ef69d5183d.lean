@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7b.Thm_P2M_GlobalTheory_surjective_and_ker_unit_subscheme__42ef69d5183d
 -- name    : P2M_GlobalTheory_surjective_and_ker_unit_subscheme__42ef69d5183d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:12:17.940154+00:00
 -- url     : https://prove2.me/theorems/967b8185-930a-57a4-9877-e3961340b8b9

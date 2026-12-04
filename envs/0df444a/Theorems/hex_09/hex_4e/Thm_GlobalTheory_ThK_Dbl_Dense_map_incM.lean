@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4e.Thm_GlobalTheory_ThK_Dbl_Dense_map_incM
 -- name    : GlobalTheory.ThK.Dbl.Dense.map_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:22.766799+00:00
 -- url     : https://prove2.me/theorems/094eabda-d39d-52ad-ae59-43efdf7bbad6

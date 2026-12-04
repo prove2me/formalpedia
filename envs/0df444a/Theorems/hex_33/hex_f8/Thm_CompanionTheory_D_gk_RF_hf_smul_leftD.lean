@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f8.Thm_CompanionTheory_D_gk_RF_hf_smul_leftD
 -- name    : CompanionTheory.D.gk.RF.hf_smul_leftD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:51.027337+00:00
 -- url     : https://prove2.me/theorems/33f84beb-0bbd-5083-8aba-ee173d14811b

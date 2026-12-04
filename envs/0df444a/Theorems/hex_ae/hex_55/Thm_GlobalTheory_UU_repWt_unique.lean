@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_55.Thm_GlobalTheory_UU_repWt_unique
 -- name    : GlobalTheory.UU.repWt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:30.449122+00:00
 -- url     : https://prove2.me/theorems/ae55a48f-6524-57c1-97dc-1ca29568c349

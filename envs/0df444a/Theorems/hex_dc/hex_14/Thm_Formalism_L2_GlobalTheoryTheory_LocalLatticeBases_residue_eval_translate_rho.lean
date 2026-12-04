@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_14.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_residue_eval_translate_rho
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.residue_eval_translate_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:01:04.393246+00:00
 -- url     : https://prove2.me/theorems/dc14f94f-712f-5c0b-a7e7-53649f7da8b1

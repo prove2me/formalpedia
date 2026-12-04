@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_97.Thm_GlobalTheory_TwoLattices_finite_stab_mono
 -- name    : GlobalTheory.TwoLattices.finite_stab_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:17.547158+00:00
 -- url     : https://prove2.me/theorems/ec976dec-81a8-5c3e-a790-e2e1c1d20875

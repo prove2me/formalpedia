@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fc.Thm_GlobalTheory_ToricRational_val_apply_sub_lt_one
 -- name    : GlobalTheory.ToricRational.val_apply_sub_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:07.47438+00:00
 -- url     : https://prove2.me/theorems/2ffc5364-d511-5204-94f7-d0e4b548889b

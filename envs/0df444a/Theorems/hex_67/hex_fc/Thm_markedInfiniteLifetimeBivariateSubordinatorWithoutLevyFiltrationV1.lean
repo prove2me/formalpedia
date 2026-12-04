@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fc.Thm_markedInfiniteLifetimeBivariateSubordinatorWithoutLevyFiltrationV1
 -- name    : markedInfiniteLifetimeBivariateSubordinatorWithoutLevyFiltrationV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T20:24:45.797148+00:00
 -- url     : https://prove2.me/theorems/67fc6063-5479-5c85-8bc3-1a1224317545

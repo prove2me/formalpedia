@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6c.Thm_GlobalTheory_CoreLawsCompare_exists_isCoord
 -- name    : GlobalTheory.CoreLawsCompare.exists_isCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:54:40.435072+00:00
 -- url     : https://prove2.me/theorems/ed6c14fc-38f1-5e9d-8a10-b055c7315a84

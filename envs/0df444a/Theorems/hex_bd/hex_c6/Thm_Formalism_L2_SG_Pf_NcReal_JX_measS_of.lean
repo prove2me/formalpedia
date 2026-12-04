@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c6.Thm_Formalism_L2_SG_Pf_NcReal_JX_measS_of
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.measS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:08.907416+00:00
 -- url     : https://prove2.me/theorems/bdc66f87-8f0a-55c7-9a3a-1a5be983c9e1

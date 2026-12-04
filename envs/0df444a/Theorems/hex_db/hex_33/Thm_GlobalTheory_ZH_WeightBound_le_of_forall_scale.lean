@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_33.Thm_GlobalTheory_ZH_WeightBound_le_of_forall_scale
 -- name    : GlobalTheory.ZH.WeightBound.le_of_forall_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:04.780565+00:00
 -- url     : https://prove2.me/theorems/db335cd3-df31-5162-8d1e-e54e28fa90fd

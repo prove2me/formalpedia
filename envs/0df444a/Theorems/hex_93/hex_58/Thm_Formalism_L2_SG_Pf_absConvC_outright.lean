@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_58.Thm_Formalism_L2_SG_Pf_absConvC_outright
 -- name    : Formalism.L2.SG.Pf.absConvC_outright
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:25:56.378248+00:00
 -- url     : https://prove2.me/theorems/93589c86-ec5e-505f-a40d-c0a088b68056

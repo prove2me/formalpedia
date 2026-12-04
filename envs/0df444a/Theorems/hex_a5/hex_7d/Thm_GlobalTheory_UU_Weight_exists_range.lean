@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7d.Thm_GlobalTheory_UU_Weight_exists_range
 -- name    : GlobalTheory.UU.Weight.exists_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:33.43886+00:00
 -- url     : https://prove2.me/theorems/a57d89e5-2920-552f-83fe-6129a1e7383d

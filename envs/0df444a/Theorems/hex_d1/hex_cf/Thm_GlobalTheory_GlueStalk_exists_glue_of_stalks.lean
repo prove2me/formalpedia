@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_cf.Thm_GlobalTheory_GlueStalk_exists_glue_of_stalks
 -- name    : GlobalTheory.GlueStalk.exists_glue_of_stalks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:20:59.811781+00:00
 -- url     : https://prove2.me/theorems/d1cfd9e5-ad5a-5502-b603-4d5288fdaf39

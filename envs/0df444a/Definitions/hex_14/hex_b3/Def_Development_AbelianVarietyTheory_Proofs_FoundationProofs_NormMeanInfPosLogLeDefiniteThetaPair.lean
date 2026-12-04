@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_14.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_NormMeanInfPosLogLeDefiniteThetaPair
+-- name    : Development_AbelianVarietyTheory_Proofs_FoundationProofs_NormMeanInfPosLogLeDefiniteThetaPair
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-04T01:58:24.572917+00:00
+-- url     : https://prove2.me/theorems/14b3abfc-524e-5700-8783-a64f0dbec701
+-- title:
+--   Norm Mean Inf Pos Log Le Definite Theta Pair
+-- statement:
+--   Definitions and structural lemmas for Norm Mean Inf Pos Log Le Definite Theta Pair, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FoundationProofs/NormMeanInfPosLogLeDefiniteThetaPair.lean
+
+import Mathlib
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_f2.hex_b3.Def_Formalism_PairingDivisors_StatementH
+import Definitions.hex_1e.hex_52.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_UnitaryDoubleCosetClassesFiniteCardLe
+import Definitions.hex_90.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_MeanInfPosLogLe
+import Definitions.hex_d0.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_SumCoeffMonomial
+import Definitions.hex_35.hex_52.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_UnitaryRationalConjIntersectionCardDvdInvariant
+import Definitions.hex_e5.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsIntegerMapEqHalfOneAddSqrt
+import Definitions.hex_b2.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_LatticeUnitNormSqNonneg
+import Definitions.hex_33.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_DefiniteThetaPairCoordinateConjugatesBoundedStatement
+import Definitions.hex_66.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ConjugateLatticeMeansPosLogAreaThetaBoundedStatement
+import Definitions.hex_7d.hex_10.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_InducedTypeThetaGenusOnePermutesStatement
+import Definitions.hex_11.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsTwoTorsionCMPointAllConjugatesStatement
+import Definitions.hex_eb.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntegralJAndAlgebraicDataStatement
+import Definitions.hex_a6.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_DerivationDenominatorsAndHostFieldSizesStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Classical Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.TaylorLogMetric Formalism.MainNotions.StandardLatticesGL3 GlobalTheory.NormSum
+open scoped BigOperators
+namespace GlobalTheory.ArchFree.norm
+open GlobalTheory.ArchNorm
+end GlobalTheory.ArchFree.norm
+
+

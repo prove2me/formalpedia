@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fa.Thm_GlobalTheory_CoverRead_CompIndep_congr_of_marked
 -- name    : GlobalTheory.CoverRead.CompIndep.congr_of_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:25.295645+00:00
 -- url     : https://prove2.me/theorems/52fa526f-de9b-5d67-84ab-0c4707fd8d5a

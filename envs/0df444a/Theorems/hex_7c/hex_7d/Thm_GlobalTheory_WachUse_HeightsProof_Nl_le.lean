@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_7d.Thm_GlobalTheory_WachUse_HeightsProof_Nl_le
 -- name    : GlobalTheory.WachUse.HeightsProof.Nl_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:24:39.480155+00:00
 -- url     : https://prove2.me/theorems/7c7d8ff6-e0d6-526e-a8fe-ab7013e9572d

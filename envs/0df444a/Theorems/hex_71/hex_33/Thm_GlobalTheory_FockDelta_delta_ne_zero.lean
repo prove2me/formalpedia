@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_33.Thm_GlobalTheory_FockDelta_delta_ne_zero
 -- name    : GlobalTheory.FockDelta.delta_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:48:12.388154+00:00
 -- url     : https://prove2.me/theorems/71335ef5-ef85-5fdb-bc9a-22d45b41f00a

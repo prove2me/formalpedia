@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_35.Thm_GlobalTheory_MemN_TypesInhab_exists_tie
 -- name    : GlobalTheory.MemN.TypesInhab.exists_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:06:40.692384+00:00
 -- url     : https://prove2.me/theorems/e7358017-fd17-59a0-85d5-0977b971be37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d6.Thm_P2M_GroundTheory_Heights__Heights_Inter_PropAPrime_of_remaining_9f0ec23953b7
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PropAPrime_of_remaining_9f0ec23953b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:39:01.988418+00:00
 -- url     : https://prove2.me/theorems/eed69e76-d27f-5ae0-ba23-72e41212ad75

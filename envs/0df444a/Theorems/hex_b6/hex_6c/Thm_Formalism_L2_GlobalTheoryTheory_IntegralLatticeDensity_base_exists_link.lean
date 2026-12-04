@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6c.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_base_exists_link
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.base_exists_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:49:07.901552+00:00
 -- url     : https://prove2.me/theorems/b66ce210-65b5-528e-8d0a-dc7a52cf5e95

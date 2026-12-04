@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ca.Thm_GlobalTheory_Proof_localCharacter_ne_zero_of_ne_zero_locChar_ne_zero
 -- name    : GlobalTheory.Proof.localCharacter_ne_zero_of_ne_zero.locChar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:16.636419+00:00
 -- url     : https://prove2.me/theorems/03ca4580-e580-5a5e-838a-b9ceabe21117

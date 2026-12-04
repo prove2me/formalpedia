@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_31.Thm_GlobalTheory_FinAdIdent_exists_latIsom
 -- name    : GlobalTheory.FinAdIdent.exists_latIsom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:06:10.735753+00:00
 -- url     : https://prove2.me/theorems/0c31f56e-ad78-5a20-8d2d-25ee3eb64093

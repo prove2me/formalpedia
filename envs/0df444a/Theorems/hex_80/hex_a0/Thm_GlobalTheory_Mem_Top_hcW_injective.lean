@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a0.Thm_GlobalTheory_Mem_Top_hcW_injective
 -- name    : GlobalTheory.Mem.Top.hcW_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:43.707767+00:00
 -- url     : https://prove2.me/theorems/80a0027d-f680-5d1e-8604-d5bc17ea2ce8

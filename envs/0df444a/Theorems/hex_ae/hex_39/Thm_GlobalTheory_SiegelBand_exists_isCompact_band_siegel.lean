@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_39.Thm_GlobalTheory_SiegelBand_exists_isCompact_band_siegel
 -- name    : GlobalTheory.SiegelBand.exists_isCompact_band_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:57.789173+00:00
 -- url     : https://prove2.me/theorems/ae39d592-a441-5c25-9e1a-bc82bdc754f0

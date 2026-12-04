@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9a.Thm_GlobalTheory_ExtCharCont_continuousAt_locPart
 -- name    : GlobalTheory.ExtCharCont.continuousAt_locPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:33.036884+00:00
 -- url     : https://prove2.me/theorems/c39a588b-f430-5cc4-9aab-4961f1d90fbf

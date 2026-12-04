@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_GlobalTheory_ColNorms_StepRows_stepWeights
 -- name    : GlobalTheory.ColNorms.StepRows.stepWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:25.913917+00:00
 -- url     : https://prove2.me/theorems/32bfd51c-d486-5352-aa59-4873515f4c9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5a.Thm_GlobalTheory_CoverHalf_exists_half_of_laws
 -- name    : GlobalTheory.CoverHalf.exists_half_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:56:55.552262+00:00
 -- url     : https://prove2.me/theorems/045a7a94-2a7e-5c9d-a687-9dfddc917947

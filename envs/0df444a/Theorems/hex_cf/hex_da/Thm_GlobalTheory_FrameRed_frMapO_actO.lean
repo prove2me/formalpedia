@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_da.Thm_GlobalTheory_FrameRed_frMapO_actO
 -- name    : GlobalTheory.FrameRed.frMapO_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:40:48.943166+00:00
 -- url     : https://prove2.me/theorems/cfda680d-3cec-5898-b6e1-a7817c975d8c

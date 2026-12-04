@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_62.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_matching_move_mem_level_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.matching_move_mem_level_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:54.295786+00:00
 -- url     : https://prove2.me/theorems/ad62c4ad-2ac3-5e02-90cc-eeeb750d0541

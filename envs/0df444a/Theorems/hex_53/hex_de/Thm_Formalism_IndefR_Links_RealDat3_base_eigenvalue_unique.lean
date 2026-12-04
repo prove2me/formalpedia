@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_de.Thm_Formalism_IndefR_Links_RealDat3_base_eigenvalue_unique
 -- name    : Formalism.IndefR.Links.RealDat3.base_eigenvalue_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:17.4019+00:00
 -- url     : https://prove2.me/theorems/53de88c3-25e7-59dd-a478-05ec2fa07e7e

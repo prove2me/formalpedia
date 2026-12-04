@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_51.Thm_GlobalTheory_LoopC_RowGlue_mem_sup_X
 -- name    : GlobalTheory.LoopC.RowGlue.mem_sup_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:50.187375+00:00
 -- url     : https://prove2.me/theorems/845108e1-530f-5a64-90f7-cb65071c11ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_40.Thm_KMedianPP_Tight_lemma_4_7
 -- name    : KMedianPP.Tight.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:02:43.961829+00:00
 -- url     : https://prove2.me/theorems/ea400e80-b490-4ca9-b4ee-70ce1532e872

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_11.Thm_GlobalTheory_SplitHecke_HeckeComp_smul_mem_LamHat
 -- name    : GlobalTheory.SplitHecke.HeckeComp.smul_mem_LamHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:11:30.769044+00:00
 -- url     : https://prove2.me/theorems/a8110c72-07cc-5d8e-bd7f-dd0b849bbdb4

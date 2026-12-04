@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3c.Thm_GlobalTheory_StabFin_finite_of_fix
 -- name    : GlobalTheory.StabFin.finite_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:36.111379+00:00
 -- url     : https://prove2.me/theorems/853ca375-71e8-5272-bb1a-c8b5f8025990

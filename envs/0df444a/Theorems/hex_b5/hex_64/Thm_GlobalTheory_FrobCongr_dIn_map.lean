@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_b5.hex_64.Thm_GlobalTheory_FrobCongr_dIn_map
+-- name    : GlobalTheory.FrobCongr.dIn_map
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-04T01:55:34.02778+00:00
+-- url     : https://prove2.me/theorems/b564bcfe-9f4e-552b-aeb5-019fdc1f10ce
+-- title:
+--   Frob Congr: d In map
+-- statement:
+--   The Frob Congr construction uses the d In map property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoboundaryFrobeniusCommuteModPQuasiLog.lean#L69-L75
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CoboundaryFrobeniusCommuteModPQuasiLog.lean#L69-L75
+
+import Mathlib
+import Definitions.hex_ee.hex_c6.Def_Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd
+import Definitions.hex_bb.hex_77.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SubstSubIn
+import Definitions.hex_e5.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DividedInOfQuasiLogarithm
+import Definitions.hex_15.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoboundaryFrobeniusCommuteModPQuasiLog
+import Theorems.hex_46.hex_48.Thm_GlobalTheory_IsBicharacter_map
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPowerSeries GlobalTheory GlobalTheory.Katz GlobalTheory.QLog GlobalTheory.PDivGroup GlobalTheory.Sandwich GlobalTheory.IndefiniteRowSideFullHecke.EpsilonPairingZeta GlobalTheory.PDivLat
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.FrobCongr
+
+theorem GlobalTheory.FrobCongr.dIn_map {B Q σ : Type} [CommRing B] [CommRing Q] [Algebra B Q] (φ : B →+* B) (s : Q →+* Q)
+    (hs : ∀ b, s (algebraMap B Q b) = algebraMap B Q (φ b)) (f : MvPowerSeries σ Q)
+    (hf : DIn (⊤ : Ideal B) f) : DIn (⊤ : Ideal B) (map s f) := by sorry

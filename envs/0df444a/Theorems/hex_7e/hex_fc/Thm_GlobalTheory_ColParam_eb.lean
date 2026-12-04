@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fc.Thm_GlobalTheory_ColParam_eb
 -- name    : GlobalTheory.ColParam.eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:52.72481+00:00
 -- url     : https://prove2.me/theorems/7efc67c8-4de3-5401-97b0-4547f6f44ac9

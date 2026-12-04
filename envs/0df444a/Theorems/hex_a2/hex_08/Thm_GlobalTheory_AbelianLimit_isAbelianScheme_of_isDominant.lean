@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_08.Thm_GlobalTheory_AbelianLimit_isAbelianScheme_of_isDominant
 -- name    : GlobalTheory.AbelianLimit.isAbelianScheme_of_isDominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:24.560705+00:00
 -- url     : https://prove2.me/theorems/a208812e-3582-58df-9ef5-f01d2ed4a9ac

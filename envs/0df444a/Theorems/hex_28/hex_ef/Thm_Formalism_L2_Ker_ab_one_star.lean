@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ef.Thm_Formalism_L2_Ker_ab_one_star
 -- name    : Formalism.L2.Ker.ab_one_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:28:43.646846+00:00
 -- url     : https://prove2.me/theorems/28ef8eba-5f0e-5158-aa58-7cca9cc06ee4

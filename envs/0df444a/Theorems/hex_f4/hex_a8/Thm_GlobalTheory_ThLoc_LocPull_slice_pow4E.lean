@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a8.Thm_GlobalTheory_ThLoc_LocPull_slice_pow4E
 -- name    : GlobalTheory.ThLoc.LocPull.slice_pow4E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:37.081849+00:00
 -- url     : https://prove2.me/theorems/f4a8e7c0-f9a7-5354-8eab-4a9327d6d34b

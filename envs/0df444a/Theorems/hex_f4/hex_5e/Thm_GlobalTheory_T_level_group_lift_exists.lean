@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5e.Thm_GlobalTheory_T_level_group_lift_exists
 -- name    : GlobalTheory.T.level_group_lift_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:18.107495+00:00
 -- url     : https://prove2.me/theorems/f45e67f7-c234-54bd-8294-1671854ede2b

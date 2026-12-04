@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1b.Thm_GlobalTheory_cm_local_neg_one
 -- name    : GlobalTheory.cm_local_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:07.730152+00:00
 -- url     : https://prove2.me/theorems/8f1bc166-e730-586b-8008-72d4f59d73be

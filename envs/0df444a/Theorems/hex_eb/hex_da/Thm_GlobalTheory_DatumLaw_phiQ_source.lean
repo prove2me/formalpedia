@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_da.Thm_GlobalTheory_DatumLaw_phiQ_source
 -- name    : GlobalTheory.DatumLaw.phiQ_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:44:55.32251+00:00
 -- url     : https://prove2.me/theorems/ebdaf298-ef2d-5a67-bee1-ad9ab09ad0ac

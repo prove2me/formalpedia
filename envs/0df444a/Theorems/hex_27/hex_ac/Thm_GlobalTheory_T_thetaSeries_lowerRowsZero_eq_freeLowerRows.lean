@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ac.Thm_GlobalTheory_T_thetaSeries_lowerRowsZero_eq_freeLowerRows
 -- name    : GlobalTheory.T.thetaSeries_lowerRowsZero_eq_freeLowerRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:34:58.7872+00:00
 -- url     : https://prove2.me/theorems/27ac79c8-f924-5a08-aced-ab281b2636da

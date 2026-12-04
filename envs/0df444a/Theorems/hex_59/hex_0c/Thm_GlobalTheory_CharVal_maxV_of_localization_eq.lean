@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0c.Thm_GlobalTheory_CharVal_maxV_of_localization_eq
 -- name    : GlobalTheory.CharVal.maxV_of_localization_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:48.363427+00:00
 -- url     : https://prove2.me/theorems/590c25e9-10d2-5e9a-bed0-0176d45d5498

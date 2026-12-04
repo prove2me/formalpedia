@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_60.Thm_GlobalTheory_GoodLatCompare_PlaceIso_mem_unipG
 -- name    : GlobalTheory.GoodLatCompare.PlaceIso.mem_unipG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:46.380155+00:00
 -- url     : https://prove2.me/theorems/0560acf0-3299-5536-a9aa-1a6f689c9faf

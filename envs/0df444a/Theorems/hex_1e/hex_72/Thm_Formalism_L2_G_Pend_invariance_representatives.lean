@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_72.Thm_Formalism_L2_G_Pend_invariance_representatives
 -- name    : Formalism.L2.G.Pend.invariance_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:01:46.246403+00:00
 -- url     : https://prove2.me/theorems/1e72be16-36f7-53a9-98d4-3f1ed4979d19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fa.Thm_GlobalTheory_T_thetaSystem_sum_character_orthogonal_eq_zero
 -- name    : GlobalTheory.T.thetaSystem_sum_character_orthogonal_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:57.153608+00:00
 -- url     : https://prove2.me/theorems/19fa8733-312d-5856-bec3-6c4530135165

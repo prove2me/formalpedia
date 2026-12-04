@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ea.Thm_GlobalTheory_T_thetaCoefficient_isSchwartzBruhat_uniform_split
 -- name    : GlobalTheory.T.thetaCoefficient_isSchwartzBruhat_uniform_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:42:39.273165+00:00
 -- url     : https://prove2.me/theorems/f8ea3ace-7eec-5c80-bb7d-babcb815f3eb

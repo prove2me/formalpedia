@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_48.Thm_GlobalTheory_T_exists_levelGroup_mod_typePrime
 -- name    : GlobalTheory.T.exists_levelGroup_mod_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:15.550688+00:00
 -- url     : https://prove2.me/theorems/b948f989-f962-594e-8e4a-1f1e432b4f7c

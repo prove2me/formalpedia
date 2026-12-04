@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ef.Thm_PositivityTheory_ThKF0_Lib_evI_realAd
 -- name    : PositivityTheory.ThKF0.Lib.evI_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:48.829931+00:00
 -- url     : https://prove2.me/theorems/b9ef194c-97dc-5474-ba28-306c6f9a8d8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ac.Thm_GlobalTheory_WeylCell_gl_diag_ne_zero_of_offdiag
 -- name    : GlobalTheory.WeylCell.gl_diag_ne_zero_of_offdiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:52:38.424393+00:00
 -- url     : https://prove2.me/theorems/2aac2228-4d35-59c5-be12-cd90f7dcad73

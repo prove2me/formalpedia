@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_28.Thm_GlobalTheory_T_lie_derivative_induced_tensor_forms
 -- name    : GlobalTheory.T.lie_derivative_induced_tensor_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:10.411737+00:00
 -- url     : https://prove2.me/theorems/052897a5-f341-5a6b-89af-c9c7bdbf4104

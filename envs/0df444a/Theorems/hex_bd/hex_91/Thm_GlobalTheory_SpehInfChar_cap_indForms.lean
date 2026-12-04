@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_91.Thm_GlobalTheory_SpehInfChar_cap_indForms
 -- name    : GlobalTheory.SpehInfChar.cap_indForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:45:36.922661+00:00
 -- url     : https://prove2.me/theorems/bd9179c8-4b0d-51ed-84cc-4080415a0261

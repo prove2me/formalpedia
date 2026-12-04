@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f5.Thm_UpperTheory_Zero_LLC_isRecT_of_isRec
 -- name    : UpperTheory.Zero.LLC.isRecT_of_isRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:53:00.954037+00:00
 -- url     : https://prove2.me/theorems/c2f585db-e76a-53c2-80cf-c4df386dd4be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_51.Thm_BreakingSample_Perturbed_lemma_3
 -- name    : BreakingSample.Perturbed.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:06:08.333485+00:00
 -- url     : https://prove2.me/theorems/0751a267-3534-488a-b71d-495a7d6201af

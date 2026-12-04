@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b8.Thm_P2M_GlobalTheory_CompanionTheory_PairMult_COU_lift_cre__7ee4f268289f
 -- name    : P2M_GlobalTheory_CompanionTheory_PairMult_COU_lift_cre__7ee4f268289f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:41.014815+00:00
 -- url     : https://prove2.me/theorems/feb8e088-61f3-567b-8f54-30882f7cca2f

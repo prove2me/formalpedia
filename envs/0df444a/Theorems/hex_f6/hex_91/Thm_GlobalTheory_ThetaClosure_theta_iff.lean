@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_91.Thm_GlobalTheory_ThetaClosure_theta_iff
 -- name    : GlobalTheory.ThetaClosure.theta_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:11.86932+00:00
 -- url     : https://prove2.me/theorems/f691475c-489d-58c3-bb60-8236ab09f2e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fd.Thm_GlobalTheory_LocalIsomAt_perfect_range
 -- name    : GlobalTheory.LocalIsomAt.perfect_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:04.188079+00:00
 -- url     : https://prove2.me/theorems/b4fd9d5a-91e8-5b60-a47c-5d8fa8ddd237

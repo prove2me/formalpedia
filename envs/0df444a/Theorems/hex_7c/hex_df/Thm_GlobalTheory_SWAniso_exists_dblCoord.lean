@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_df.Thm_GlobalTheory_SWAniso_exists_dblCoord
 -- name    : GlobalTheory.SWAniso.exists_dblCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:59.066352+00:00
 -- url     : https://prove2.me/theorems/7cdfdf93-0f64-5dc1-addc-1c4cca9515ba

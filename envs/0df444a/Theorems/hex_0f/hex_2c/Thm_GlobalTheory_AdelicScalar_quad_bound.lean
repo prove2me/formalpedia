@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2c.Thm_GlobalTheory_AdelicScalar_quad_bound
 -- name    : GlobalTheory.AdelicScalar.quad_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:47:03.629577+00:00
 -- url     : https://prove2.me/theorems/0f2cfdb1-3499-59b7-872f-e44c91a7e70e

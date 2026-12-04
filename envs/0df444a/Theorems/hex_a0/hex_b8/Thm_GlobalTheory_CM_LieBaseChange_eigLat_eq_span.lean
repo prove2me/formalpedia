@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b8.Thm_GlobalTheory_CM_LieBaseChange_eigLat_eq_span
 -- name    : GlobalTheory.CM.LieBaseChange.eigLat_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:20:04.449701+00:00
 -- url     : https://prove2.me/theorems/a0b872a8-3eab-5dba-ace0-350beb55d9b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9b.Thm_Formalism_L2_Col_ChainCounts_cong_of_redM
 -- name    : Formalism.L2.Col.ChainCounts.cong_of_redM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:18:14.145161+00:00
 -- url     : https://prove2.me/theorems/f09b4024-8ab6-51c6-b351-537c45b754ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_72.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_big_cell_inverse_mul_vec
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.big_cell_inverse_mul_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:45:04.248824+00:00
 -- url     : https://prove2.me/theorems/a572319a-d6ff-5c29-942e-ca01937a8af5

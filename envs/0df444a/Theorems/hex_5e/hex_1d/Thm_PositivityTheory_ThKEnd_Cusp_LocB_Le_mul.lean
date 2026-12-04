@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_1d.Thm_PositivityTheory_ThKEnd_Cusp_LocB_Le_mul
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.Le.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:26.388808+00:00
 -- url     : https://prove2.me/theorems/5e1dd226-2b0d-5456-88bb-83e99770ac50

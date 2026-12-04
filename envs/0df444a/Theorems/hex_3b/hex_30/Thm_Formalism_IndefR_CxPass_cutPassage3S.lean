@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_30.Thm_Formalism_IndefR_CxPass_cutPassage3S
 -- name    : Formalism.IndefR.CxPass.cutPassage3S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:12:25.975389+00:00
 -- url     : https://prove2.me/theorems/3b30a11c-b6e2-5da7-806f-4f3ca8af8ee6

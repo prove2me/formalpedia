@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b7.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_zjH_inv_cont
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.zjH_inv_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:20.744823+00:00
 -- url     : https://prove2.me/theorems/b1b7daed-0215-5328-97b3-35ab3079345b

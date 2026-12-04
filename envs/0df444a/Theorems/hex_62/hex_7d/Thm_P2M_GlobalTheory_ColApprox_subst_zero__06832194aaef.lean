@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7d.Thm_P2M_GlobalTheory_ColApprox_subst_zero__06832194aaef
 -- name    : P2M_GlobalTheory_ColApprox_subst_zero__06832194aaef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:45:42.558517+00:00
 -- url     : https://prove2.me/theorems/627d45f6-4f4e-579a-9ea2-8ed682195188

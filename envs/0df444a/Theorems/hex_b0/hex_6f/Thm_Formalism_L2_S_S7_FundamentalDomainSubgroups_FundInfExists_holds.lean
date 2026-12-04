@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6f.Thm_Formalism_L2_S_S7_FundamentalDomainSubgroups_FundInfExists_holds
 -- name    : Formalism.L2.S.S7.FundamentalDomainSubgroups.FundInfExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:58:14.124701+00:00
 -- url     : https://prove2.me/theorems/b06f4919-f4c9-55e0-9056-7c1d475c21ab

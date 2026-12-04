@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e4.Thm_PositivityTheory_ThKCT_SchI_cont_D
 -- name    : PositivityTheory.ThKCT.SchI.cont_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:57.993388+00:00
 -- url     : https://prove2.me/theorems/87e4d27c-b7a8-5910-8a3f-48412a75a380

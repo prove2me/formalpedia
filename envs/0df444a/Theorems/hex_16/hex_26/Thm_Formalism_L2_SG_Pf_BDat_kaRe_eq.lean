@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_26.Thm_Formalism_L2_SG_Pf_BDat_kaRe_eq
 -- name    : Formalism.L2.SG.Pf.BDat.kaRe_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:30.993102+00:00
 -- url     : https://prove2.me/theorems/1626ff74-d69f-52c8-b2ec-d2f36590807b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fa.Thm_GlobalTheory_SphTheta_exists_pairing_single_ne
 -- name    : GlobalTheory.SphTheta.exists_pairing_single_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:40:10.561774+00:00
 -- url     : https://prove2.me/theorems/d8fa0b13-224c-5658-b92d-4b3bb4c0ba35

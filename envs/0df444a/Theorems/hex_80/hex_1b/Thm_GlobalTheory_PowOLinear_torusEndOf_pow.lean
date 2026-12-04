@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1b.Thm_GlobalTheory_PowOLinear_torusEndOf_pow
 -- name    : GlobalTheory.PowOLinear.torusEndOf_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:34.367381+00:00
 -- url     : https://prove2.me/theorems/801b1807-f30b-5735-9d5c-e71e77176f17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_74.Thm_GlobalTheory_TwistTors_BD_ne_bot
 -- name    : GlobalTheory.TwistTors.BD_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:20.668924+00:00
 -- url     : https://prove2.me/theorems/b1749702-99d2-5b91-b412-f4ed196be387

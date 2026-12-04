@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_be.Thm_Formalism_FourierDecayAlt_P_PBN_JA_rho_aa
 -- name    : Formalism.FourierDecayAlt.P.PBN.JA.rho_aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:52:46.028273+00:00
 -- url     : https://prove2.me/theorems/49befbe6-f367-547e-99be-fc0ec5e8e5db

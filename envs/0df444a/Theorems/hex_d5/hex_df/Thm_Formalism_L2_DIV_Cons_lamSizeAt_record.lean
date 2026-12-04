@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_df.Thm_Formalism_L2_DIV_Cons_lamSizeAt_record
 -- name    : Formalism.L2.DIV.Cons.lamSizeAt_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:40.593175+00:00
 -- url     : https://prove2.me/theorems/d5df74c5-bceb-5e7a-8a55-cf0ab6089e1c

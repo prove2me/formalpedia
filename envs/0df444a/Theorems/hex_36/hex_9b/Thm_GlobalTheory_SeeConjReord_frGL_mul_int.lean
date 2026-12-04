@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9b.Thm_GlobalTheory_SeeConjReord_frGL_mul_int
 -- name    : GlobalTheory.SeeConjReord.frGL_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:49.341816+00:00
 -- url     : https://prove2.me/theorems/369b2841-50c5-5ac6-b659-57d04532e316

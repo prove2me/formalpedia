@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_32.Thm_GlobalTheory_TameInertiaCyclic_map_mem_Kur
 -- name    : GlobalTheory.TameInertiaCyclic.map_mem_Kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:05.611927+00:00
 -- url     : https://prove2.me/theorems/44320284-eb8a-5119-b807-710f071b15bb

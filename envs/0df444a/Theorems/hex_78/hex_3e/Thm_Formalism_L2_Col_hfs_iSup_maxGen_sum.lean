@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_3e.Thm_Formalism_L2_Col_hfs_iSup_maxGen_sum
 -- name    : Formalism.L2.Col.hfs_iSup_maxGen_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:48:37.395505+00:00
 -- url     : https://prove2.me/theorems/783e440d-dc44-56fe-98d3-29be8ad3be16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6c.Thm_GlobalTheory_OneBasis_UnitValue_exists_frm_cast
 -- name    : GlobalTheory.OneBasis.UnitValue.exists_frm_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:13.962958+00:00
 -- url     : https://prove2.me/theorems/e56cb801-7cb7-5127-9a02-c9ae622b23f3

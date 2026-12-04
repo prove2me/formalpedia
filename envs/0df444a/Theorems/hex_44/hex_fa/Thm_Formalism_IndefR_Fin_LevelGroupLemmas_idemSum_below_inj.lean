@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fa.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idemSum_below_inj
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idemSum_below_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:21:39.255663+00:00
 -- url     : https://prove2.me/theorems/44fac1eb-3d60-5d2c-86ac-7ba960c3f553

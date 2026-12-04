@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f1.Thm_GlobalTheory_TorusWtExist_continuous_dT
 -- name    : GlobalTheory.TorusWtExist.continuous_dT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:37.254728+00:00
 -- url     : https://prove2.me/theorems/baf1ed71-c369-562c-b302-3998fa553849

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_62.Thm_GlobalTheory_RecLaws_rec_hasSatGL
 -- name    : GlobalTheory.RecLaws.rec_hasSatGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:34:20.985185+00:00
 -- url     : https://prove2.me/theorems/63621a01-b236-5d4d-800e-a0b28e5de7cb

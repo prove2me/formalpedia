@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_fc.Thm_P2M_GlobalTheory_IoInj_not_isUnit__root_sub_one_1f3a40a781c8
 -- name    : P2M_GlobalTheory_IoInj_not_isUnit__root_sub_one_1f3a40a781c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:13.157172+00:00
 -- url     : https://prove2.me/theorems/43fcc934-e57b-5906-8f94-be1c08ef2237

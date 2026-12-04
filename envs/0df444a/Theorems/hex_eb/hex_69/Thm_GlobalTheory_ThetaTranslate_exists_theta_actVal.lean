@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_69.Thm_GlobalTheory_ThetaTranslate_exists_theta_actVal
 -- name    : GlobalTheory.ThetaTranslate.exists_theta_actVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:03:05.632156+00:00
 -- url     : https://prove2.me/theorems/eb6919b0-a8eb-5066-bb2b-fa78859a51b6

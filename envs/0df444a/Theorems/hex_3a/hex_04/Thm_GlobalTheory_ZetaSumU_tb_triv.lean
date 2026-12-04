@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_04.Thm_GlobalTheory_ZetaSumU_tb_triv
 -- name    : GlobalTheory.ZetaSumU.tb_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:45.17617+00:00
 -- url     : https://prove2.me/theorems/3a04735d-04bf-53c0-be36-55a7e73a22aa

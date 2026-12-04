@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d7.Thm_PrefixVR_eq_46
 -- name    : PrefixVR.eq_46
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:37:42.437483+00:00
 -- url     : https://prove2.me/theorems/95d77b48-181d-481b-91c9-1601b68de6aa

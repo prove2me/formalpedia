@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_58.Thm_Formalism_IndefR_Fock_IoExist_piAct_unip_delta
 -- name    : Formalism.IndefR.Fock.IoExist.piAct_unip_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:17.025241+00:00
 -- url     : https://prove2.me/theorems/9c589141-b9de-59f5-8d5c-442144fcd951

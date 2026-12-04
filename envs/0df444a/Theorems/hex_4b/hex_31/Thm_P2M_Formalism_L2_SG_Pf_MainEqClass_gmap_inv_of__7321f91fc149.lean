@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_31.Thm_P2M_Formalism_L2_SG_Pf_MainEqClass_gmap_inv_of__7321f91fc149
 -- name    : P2M_Formalism_L2_SG_Pf_MainEqClass_gmap_inv_of__7321f91fc149
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:37:08.925061+00:00
 -- url     : https://prove2.me/theorems/4b318e0f-30c4-52f8-b2f2-02dad8122811

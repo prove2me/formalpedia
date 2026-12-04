@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_22.Thm_GlobalTheory_ClassUniq_eq_of_matched
 -- name    : GlobalTheory.ClassUniq.eq_of_matched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:06:29.1018+00:00
 -- url     : https://prove2.me/theorems/752279a2-b8ac-5151-82e5-2eb4dfcff5fe

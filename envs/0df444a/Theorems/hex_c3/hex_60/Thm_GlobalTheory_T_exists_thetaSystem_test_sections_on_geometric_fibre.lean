@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_60.Thm_GlobalTheory_T_exists_thetaSystem_test_sections_on_geometric_fibre
 -- name    : GlobalTheory.T.exists_thetaSystem_test_sections_on_geometric_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:56.0039+00:00
 -- url     : https://prove2.me/theorems/c360169f-5e9c-5b8a-85bb-396e72d89db8

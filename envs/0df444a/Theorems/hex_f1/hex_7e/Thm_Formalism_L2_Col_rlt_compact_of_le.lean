@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7e.Thm_Formalism_L2_Col_rlt_compact_of_le
 -- name    : Formalism.L2.Col.rlt_compact_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:56:53.851153+00:00
 -- url     : https://prove2.me/theorems/f17e9b6d-e478-5402-9a2e-f653c6a7c876

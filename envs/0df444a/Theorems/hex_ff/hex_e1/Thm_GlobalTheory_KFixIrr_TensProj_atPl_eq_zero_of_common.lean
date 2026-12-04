@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e1.Thm_GlobalTheory_KFixIrr_TensProj_atPl_eq_zero_of_common
 -- name    : GlobalTheory.KFixIrr.TensProj.atPl_eq_zero_of_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:56.526326+00:00
 -- url     : https://prove2.me/theorems/ffe15c19-4e9f-50e4-8a28-a294f656ec01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e8.Thm_PositivityTheory_ThKCT_pair_pres
 -- name    : PositivityTheory.ThKCT.pair_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:49.562013+00:00
 -- url     : https://prove2.me/theorems/aee866a9-b54d-5cbd-be99-0d5310038d6f

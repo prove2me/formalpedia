@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_35.Thm_GlobalTheory_SecDim_sectionsHaveFiniteDimension_iff_of_lineBundleIso
 -- name    : GlobalTheory.SecDim.sectionsHaveFiniteDimension_iff_of_lineBundleIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:33.028307+00:00
 -- url     : https://prove2.me/theorems/67353f11-52f6-57fd-8000-28cdcd84d5ce

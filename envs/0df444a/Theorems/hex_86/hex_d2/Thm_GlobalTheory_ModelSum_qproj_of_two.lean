@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d2.Thm_GlobalTheory_ModelSum_qproj_of_two
 -- name    : GlobalTheory.ModelSum.qproj_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:10.783776+00:00
 -- url     : https://prove2.me/theorems/86d2f561-946a-5f21-b844-fc76efbde228

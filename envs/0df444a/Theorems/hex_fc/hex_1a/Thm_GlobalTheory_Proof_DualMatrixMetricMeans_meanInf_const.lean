@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1a.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_meanInf_const
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.meanInf_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:08:50.44028+00:00
 -- url     : https://prove2.me/theorems/fc1a8b43-41ff-523f-89c2-6cc4b5f8fbba

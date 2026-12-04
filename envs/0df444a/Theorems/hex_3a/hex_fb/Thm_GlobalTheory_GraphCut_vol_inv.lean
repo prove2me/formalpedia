@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fb.Thm_GlobalTheory_GraphCut_vol_inv
 -- name    : GlobalTheory.GraphCut.vol_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:18.491706+00:00
 -- url     : https://prove2.me/theorems/3afb88cd-970d-56f9-a554-28e107f86277

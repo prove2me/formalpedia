@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7e.Thm_TaoFivePrimes_rosser_schoenfeld_totient_lemma15_corrected
 -- name    : TaoFivePrimes.rosser_schoenfeld_totient_lemma15_corrected
--- status  : Open
+-- status  : Proved
 -- author  : @andreaskapfer
 -- created : 2026-09-17T09:14:04.371951+00:00
 -- url     : https://prove2.me/theorems/8f7e6e2d-a25b-4c8e-919a-5fae583a8734

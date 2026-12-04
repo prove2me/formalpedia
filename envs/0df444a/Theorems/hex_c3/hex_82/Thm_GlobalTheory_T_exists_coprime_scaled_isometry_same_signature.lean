@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_82.Thm_GlobalTheory_T_exists_coprime_scaled_isometry_same_signature
 -- name    : GlobalTheory.T.exists_coprime_scaled_isometry_same_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:53.221912+00:00
 -- url     : https://prove2.me/theorems/c382ac32-fd9b-574c-a7f4-8559bf46443a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e5.Thm_GlobalTheory_ArcQ_FrUniq_unique
 -- name    : GlobalTheory.ArcQ.FrUniq.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:52:43.88016+00:00
 -- url     : https://prove2.me/theorems/3fe59a6e-9dc8-5dbc-93c3-8d4c9af35e9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cf.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_ubl_star
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.ubl_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:05.141453+00:00
 -- url     : https://prove2.me/theorems/32cf83ff-1246-5776-beab-59da710a81b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b3.Thm_Formalism_L2_G_cmpRec_lat_pf
 -- name    : Formalism.L2.G.cmpRec_lat_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:17:13.700979+00:00
 -- url     : https://prove2.me/theorems/f8b32549-22e9-5a31-9f5a-8f06208718fc

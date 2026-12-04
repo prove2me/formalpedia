@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_93.Thm_GlobalTheory_AdjDatumMove_fin_move
 -- name    : GlobalTheory.AdjDatumMove.fin_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:11.916559+00:00
 -- url     : https://prove2.me/theorems/fc936346-2845-5cb2-83bd-c628fe6486b6

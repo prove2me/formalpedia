@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_12.Thm_Formalism_L2_SG_NGHTie_hTie_of
 -- name    : Formalism.L2.SG.NGHTie.hTie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:10:17.668333+00:00
 -- url     : https://prove2.me/theorems/4412876b-94ef-5908-8c9e-4da0c96049c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a8.Thm_GlobalTheory_GLq_Opp_inB_swap
 -- name    : GlobalTheory.GLq.Opp.inB_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:08:21.979492+00:00
 -- url     : https://prove2.me/theorems/44a8456f-a81d-554f-b133-39b03fa86868

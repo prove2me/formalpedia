@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_9c.Thm_GlobalTheory_KTypeExists_isWeight_of_isWtOnK
 -- name    : GlobalTheory.KTypeExists.isWeight_of_isWtOnK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:11:59.639983+00:00
 -- url     : https://prove2.me/theorems/2a9cf5f2-c2e1-5318-8d3a-700bc0e9922a

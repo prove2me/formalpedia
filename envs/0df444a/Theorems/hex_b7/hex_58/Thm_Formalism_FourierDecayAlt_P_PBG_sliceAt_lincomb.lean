@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_58.Thm_Formalism_FourierDecayAlt_P_PBG_sliceAt_lincomb
 -- name    : Formalism.FourierDecayAlt.P.PBG.sliceAt_lincomb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:50:54.69971+00:00
 -- url     : https://prove2.me/theorems/b758b4e4-e6c4-5efa-bdde-8401b7e18137

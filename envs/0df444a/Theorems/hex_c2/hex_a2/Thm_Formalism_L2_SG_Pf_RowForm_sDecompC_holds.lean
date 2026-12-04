@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a2.Thm_Formalism_L2_SG_Pf_RowForm_sDecompC_holds
 -- name    : Formalism.L2.SG.Pf.RowForm.sDecompC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:11:26.472665+00:00
 -- url     : https://prove2.me/theorems/c2a2554b-93d4-51d7-a6c0-3df69f03d457

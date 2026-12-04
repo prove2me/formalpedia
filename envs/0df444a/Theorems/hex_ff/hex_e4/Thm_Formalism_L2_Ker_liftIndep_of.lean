@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e4.Thm_Formalism_L2_Ker_liftIndep_of
 -- name    : Formalism.L2.Ker.liftIndep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:48:48.807818+00:00
 -- url     : https://prove2.me/theorems/ffe4ff63-4b2f-55fc-bae7-ad8bbd12abeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1c.Thm_GlobalTheory_FockInj_aPlusAll_eq
 -- name    : GlobalTheory.FockInj.aPlusAll_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:06:49.871771+00:00
 -- url     : https://prove2.me/theorems/421cad5d-b4a6-5735-b0a6-63525777d7f8

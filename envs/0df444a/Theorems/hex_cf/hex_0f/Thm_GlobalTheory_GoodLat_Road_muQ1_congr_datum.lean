@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0f.Thm_GlobalTheory_GoodLat_Road_muQ1_congr_datum
 -- name    : GlobalTheory.GoodLat.Road.muQ1_congr_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:08.294181+00:00
 -- url     : https://prove2.me/theorems/cf0f4f6d-3101-5506-adb7-ec84db147d3a

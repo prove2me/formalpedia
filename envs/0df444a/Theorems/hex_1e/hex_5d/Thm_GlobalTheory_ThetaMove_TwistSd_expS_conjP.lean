@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5d.Thm_GlobalTheory_ThetaMove_TwistSd_expS_conjP
 -- name    : GlobalTheory.ThetaMove.TwistSd.expS_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:57.658431+00:00
 -- url     : https://prove2.me/theorems/1e5dec20-af5f-5e5f-9c04-708a4cdc22a3

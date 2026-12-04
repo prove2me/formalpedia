@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_13.Thm_GlobalTheory_FinZeta_GLSeries_exists_coMax
 -- name    : GlobalTheory.FinZeta.GLSeries.exists_coMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:18.476821+00:00
 -- url     : https://prove2.me/theorems/d71359f6-5ea7-5234-bdd7-2239ca886f1c

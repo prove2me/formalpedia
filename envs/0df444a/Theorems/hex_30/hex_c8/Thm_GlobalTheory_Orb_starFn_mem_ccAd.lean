@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c8.Thm_GlobalTheory_Orb_starFn_mem_ccAd
 -- name    : GlobalTheory.Orb.starFn_mem_ccAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:01:00.624751+00:00
 -- url     : https://prove2.me/theorems/30c8bddb-b011-5b2d-8a3e-2586095de622

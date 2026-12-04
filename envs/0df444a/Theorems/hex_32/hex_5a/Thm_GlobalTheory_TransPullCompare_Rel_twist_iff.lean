@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5a.Thm_GlobalTheory_TransPullCompare_Rel_twist_iff
 -- name    : GlobalTheory.TransPullCompare.Rel.twist_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:41:22.328852+00:00
 -- url     : https://prove2.me/theorems/325adb33-a0b2-5d78-9930-6808623d00e6

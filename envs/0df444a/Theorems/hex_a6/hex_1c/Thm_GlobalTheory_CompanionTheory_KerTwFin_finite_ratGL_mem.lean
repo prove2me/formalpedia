@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1c.Thm_GlobalTheory_CompanionTheory_KerTwFin_finite_ratGL_mem
 -- name    : GlobalTheory.CompanionTheory.KerTwFin.finite_ratGL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:03:15.77555+00:00
 -- url     : https://prove2.me/theorems/a61c7769-ddeb-53d0-afbd-777e676812e5

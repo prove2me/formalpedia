@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_64.Thm_GlobalTheory_WachTensor_mulL_tmul
 -- name    : GlobalTheory.WachTensor.mulL_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:48.882138+00:00
 -- url     : https://prove2.me/theorems/5b649637-9dcf-55be-9305-c0d74a5893e7

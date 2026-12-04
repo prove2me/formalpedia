@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_22.Thm_GlobalTheory_T_generators_in_dual_weyl_module
 -- name    : GlobalTheory.T.generators_in_dual_weyl_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:29:39.347167+00:00
 -- url     : https://prove2.me/theorems/ef229e4c-49cf-590c-9a5e-8f246ad36843

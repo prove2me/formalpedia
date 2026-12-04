@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8c.Thm_GlobalTheory_SgGlob_LocModel_IsUnitGen_int_iff
 -- name    : GlobalTheory.SgGlob.LocModel.IsUnitGen.int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:37:38.077233+00:00
 -- url     : https://prove2.me/theorems/408c6fd4-a303-541a-9323-f263b1ffb1a0

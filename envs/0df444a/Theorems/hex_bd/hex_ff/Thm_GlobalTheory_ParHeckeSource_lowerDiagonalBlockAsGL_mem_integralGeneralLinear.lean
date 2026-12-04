@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ff.Thm_GlobalTheory_ParHeckeSource_lowerDiagonalBlockAsGL_mem_integralGeneralLinear
 -- name    : GlobalTheory.ParHeckeSource.lowerDiagonalBlockAsGL_mem_integralGeneralLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:24.94625+00:00
 -- url     : https://prove2.me/theorems/bdff2b2f-422e-50ff-82ef-e94d82fd195e

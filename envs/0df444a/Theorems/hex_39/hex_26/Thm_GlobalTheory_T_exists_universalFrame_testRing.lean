@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_26.Thm_GlobalTheory_T_exists_universalFrame_testRing
 -- name    : GlobalTheory.T.exists_universalFrame_testRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:28:27.350554+00:00
 -- url     : https://prove2.me/theorems/3926f005-5537-5dcf-8651-4f5d1c2d886e

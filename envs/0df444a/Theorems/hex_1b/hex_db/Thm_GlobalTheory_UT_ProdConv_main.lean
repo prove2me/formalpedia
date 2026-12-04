@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_db.Thm_GlobalTheory_UT_ProdConv_main
 -- name    : GlobalTheory.UT.ProdConv.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:10:32.928015+00:00
 -- url     : https://prove2.me/theorems/1bdbd45b-99cc-58b5-8753-8baf6c248aee

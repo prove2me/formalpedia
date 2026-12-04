@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_5f.Thm_GlobalTheory_T_exists_principalPolarization_section_nonzero_near_two_primes
 -- name    : GlobalTheory.T.exists_principalPolarization_section_nonzero_near_two_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:36.91255+00:00
 -- url     : https://prove2.me/theorems/435ff9b2-b476-5955-9bd6-4c50f0e58c43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7f.Thm_GroundTheory_ProfCoh_adjoin_gen_eq_top
 -- name    : GroundTheory.ProfCoh.adjoin_gen_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:06.617345+00:00
 -- url     : https://prove2.me/theorems/1f7fdcf3-d85c-5a3f-a48e-8c4592793fd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_34.Thm_GlobalTheory_IndefiniteRowSideFullHecke_PlaceLogThetaBounds_HostTie_pr_cond
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.PlaceLogThetaBounds.HostTie.pr_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:14.55727+00:00
 -- url     : https://prove2.me/theorems/62341417-5fbf-5314-b6ae-459faa2746a9

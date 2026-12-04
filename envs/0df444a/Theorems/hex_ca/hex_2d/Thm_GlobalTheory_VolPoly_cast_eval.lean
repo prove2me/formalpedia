@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2d.Thm_GlobalTheory_VolPoly_cast_eval
 -- name    : GlobalTheory.VolPoly.cast_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:53.454158+00:00
 -- url     : https://prove2.me/theorems/ca2d3bde-eeaa-5c4e-9144-b52b3bfa8e90

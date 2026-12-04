@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_58.Thm_Formalism_L2_SG_Pf_BDat_normalized_amplitude_hypotheses_hold
 -- name    : Formalism.L2.SG.Pf.BDat.normalized_amplitude_hypotheses_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:00.264321+00:00
 -- url     : https://prove2.me/theorems/9d5801d7-efc4-5acf-bb64-91f9bc3d4bbe

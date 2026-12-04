@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b4.Thm_GlobalTheory_RunJoin_InhAll_Tp_eq
 -- name    : GlobalTheory.RunJoin.InhAll.Tp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:23.123952+00:00
 -- url     : https://prove2.me/theorems/34b45766-f9dc-58d1-9e8d-dcd9825e66af

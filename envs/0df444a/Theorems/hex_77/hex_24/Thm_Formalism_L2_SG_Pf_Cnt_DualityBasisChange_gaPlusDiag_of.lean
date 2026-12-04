@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_24.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_gaPlusDiag_of
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.gaPlusDiag_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:00:10.090546+00:00
 -- url     : https://prove2.me/theorems/7724332d-42b7-53c2-858b-2fb2c6a7ab30

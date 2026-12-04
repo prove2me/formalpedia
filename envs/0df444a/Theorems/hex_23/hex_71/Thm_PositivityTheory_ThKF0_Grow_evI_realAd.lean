@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_71.Thm_PositivityTheory_ThKF0_Grow_evI_realAd
 -- name    : PositivityTheory.ThKF0.Grow.evI_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:56.502492+00:00
 -- url     : https://prove2.me/theorems/2371fc34-3e9f-5875-a0b1-6ab27c7b079c

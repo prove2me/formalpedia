@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f2.Thm_GlobalTheory_UnitaryBC_SatEx_typeU_act
 -- name    : GlobalTheory.UnitaryBC.SatEx.typeU_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:44.969375+00:00
 -- url     : https://prove2.me/theorems/0ff225bd-e993-50fe-99b0-a1c5e50a899c

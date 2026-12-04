@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_19.Thm_GlobalTheory_StdCharWeilDatum_sum_infFam
 -- name    : GlobalTheory.StdCharWeilDatum.sum_infFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:03.827148+00:00
 -- url     : https://prove2.me/theorems/a81955d4-dd4b-59a0-9a7d-41c7ff1b71f4

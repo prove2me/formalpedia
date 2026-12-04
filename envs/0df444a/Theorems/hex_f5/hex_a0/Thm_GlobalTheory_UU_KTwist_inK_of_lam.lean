@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a0.Thm_GlobalTheory_UU_KTwist_inK_of_lam
 -- name    : GlobalTheory.UU.KTwist.inK_of_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:51.560574+00:00
 -- url     : https://prove2.me/theorems/f5a01f7b-f1ef-5e05-b5ab-9039b2af2a72

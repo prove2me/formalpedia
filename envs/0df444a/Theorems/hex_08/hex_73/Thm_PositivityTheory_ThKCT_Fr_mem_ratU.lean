@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_73.Thm_PositivityTheory_ThKCT_Fr_mem_ratU
 -- name    : PositivityTheory.ThKCT.Fr.mem_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:07.420053+00:00
 -- url     : https://prove2.me/theorems/087361e9-28b5-53c8-b2bc-8cb405d5d811

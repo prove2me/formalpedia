@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_de.Thm_Formalism_FourierDecayAlt_P_PBL_second_defect_plus_word_le
 -- name    : Formalism.FourierDecayAlt.P.PBL.second_defect_plus_word_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:29.060765+00:00
 -- url     : https://prove2.me/theorems/abde3123-2952-52a3-98d4-44dab632a85c

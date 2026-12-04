@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_23.Thm_GlobalTheory_T_power_map_locally_quasi_finite
 -- name    : GlobalTheory.T.power_map_locally_quasi_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:16:32.283791+00:00
 -- url     : https://prove2.me/theorems/70238293-7577-5272-b5d0-a67bf27b46c9

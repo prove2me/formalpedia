@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bd.Thm_GlobalTheory_AltConv_shear_apply
 -- name    : GlobalTheory.AltConv.shear_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:09.589213+00:00
 -- url     : https://prove2.me/theorems/b0bd76e8-1c5a-546a-b527-744afa70f23d

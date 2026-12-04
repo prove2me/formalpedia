@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1e.Thm_GlobalTheory_Mem_BVal_mem_of_primes
 -- name    : GlobalTheory.Mem.BVal.mem_of_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:22:51.558143+00:00
 -- url     : https://prove2.me/theorems/2c1e9f33-45b5-5f35-8043-286e7812216d

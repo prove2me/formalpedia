@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_00.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_lv_nab
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.lv_nab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:43:39.434629+00:00
 -- url     : https://prove2.me/theorems/24005703-f581-587a-aeb7-30419e093025

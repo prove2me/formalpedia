@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_78.Thm_GlobalTheory_StdCharWeilDatum_sum_eq_trace
 -- name    : GlobalTheory.StdCharWeilDatum.sum_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:38.075041+00:00
 -- url     : https://prove2.me/theorems/4a78968e-6e58-597c-8bf1-e09b0db7f996

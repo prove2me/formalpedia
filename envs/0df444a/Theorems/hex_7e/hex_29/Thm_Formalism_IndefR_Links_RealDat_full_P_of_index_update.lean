@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_29.Thm_Formalism_IndefR_Links_RealDat_full_P_of_index_update
 -- name    : Formalism.IndefR.Links.RealDat.full_P_of_index_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:09.373207+00:00
 -- url     : https://prove2.me/theorems/7e29470f-8890-5e25-bef1-7ee42d2f781f

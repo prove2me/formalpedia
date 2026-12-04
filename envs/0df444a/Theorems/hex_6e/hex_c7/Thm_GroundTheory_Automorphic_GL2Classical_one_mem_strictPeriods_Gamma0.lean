@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c7.Thm_GroundTheory_Automorphic_GL2Classical_one_mem_strictPeriods_Gamma0
 -- name    : GroundTheory.Automorphic.GL2Classical.one_mem_strictPeriods_Gamma0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:47.835135+00:00
 -- url     : https://prove2.me/theorems/6ec7a604-042a-5d49-98f1-737d1665f052

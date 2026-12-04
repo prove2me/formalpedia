@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c4.Thm_GroundTheory_Automorphic_AdelicGLn_nonempty_tensorDecomposition
 -- name    : GroundTheory.Automorphic.AdelicGLn.nonempty_tensorDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:42.272296+00:00
 -- url     : https://prove2.me/theorems/9cc4c17b-5c02-5188-8823-270a96d91ecb

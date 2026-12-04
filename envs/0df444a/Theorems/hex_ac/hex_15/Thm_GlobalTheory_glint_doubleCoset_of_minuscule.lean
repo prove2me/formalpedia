@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_15.Thm_GlobalTheory_glint_doubleCoset_of_minuscule
 -- name    : GlobalTheory.glint_doubleCoset_of_minuscule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:08.489886+00:00
 -- url     : https://prove2.me/theorems/ac1580c4-4911-54c4-ad24-3c8246ef2e8e

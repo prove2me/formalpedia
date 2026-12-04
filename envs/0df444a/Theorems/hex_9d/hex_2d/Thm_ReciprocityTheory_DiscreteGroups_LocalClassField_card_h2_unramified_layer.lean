@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2d.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_card_h2_unramified_layer
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.card_h2_unramified_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:25:07.892748+00:00
 -- url     : https://prove2.me/theorems/9d2d0c44-e870-5f40-8930-defe56481562

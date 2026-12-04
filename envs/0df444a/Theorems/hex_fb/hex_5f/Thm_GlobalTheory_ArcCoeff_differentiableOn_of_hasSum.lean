@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5f.Thm_GlobalTheory_ArcCoeff_differentiableOn_of_hasSum
 -- name    : GlobalTheory.ArcCoeff.differentiableOn_of_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:53.089051+00:00
 -- url     : https://prove2.me/theorems/fb5fa14e-5275-51a3-b810-ef07ce5108d4

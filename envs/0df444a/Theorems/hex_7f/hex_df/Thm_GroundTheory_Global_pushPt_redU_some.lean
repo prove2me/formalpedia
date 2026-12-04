@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_df.Thm_GroundTheory_Global_pushPt_redU_some
 -- name    : GroundTheory.Global.pushPt_redU_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T13:51:29.455043+00:00
 -- url     : https://prove2.me/theorems/7fdfc849-c8ae-5d5b-b852-8a0d79cd7c49

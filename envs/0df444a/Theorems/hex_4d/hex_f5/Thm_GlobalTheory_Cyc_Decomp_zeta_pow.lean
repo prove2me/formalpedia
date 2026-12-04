@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f5.Thm_GlobalTheory_Cyc_Decomp_zeta_pow
 -- name    : GlobalTheory.Cyc.Decomp.zeta_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:54:56.453587+00:00
 -- url     : https://prove2.me/theorems/4df50a19-77a1-5178-860f-6a26ed455be8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0e.Thm_GlobalTheory_FunObj_wt_top_zero
 -- name    : GlobalTheory.FunObj.wt_top_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:31.894809+00:00
 -- url     : https://prove2.me/theorems/730e5c41-c1cf-5ff2-be34-aea22fc8f29c

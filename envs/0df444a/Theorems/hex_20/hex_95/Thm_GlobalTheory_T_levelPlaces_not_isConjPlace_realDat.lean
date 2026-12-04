@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_95.Thm_GlobalTheory_T_levelPlaces_not_isConjPlace_realDat
 -- name    : GlobalTheory.T.levelPlaces_not_isConjPlace_realDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:00.234351+00:00
 -- url     : https://prove2.me/theorems/20951857-69bd-5084-bd55-2f2dfc3d2a47

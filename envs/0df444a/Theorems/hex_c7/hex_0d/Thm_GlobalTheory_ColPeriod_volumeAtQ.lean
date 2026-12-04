@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0d.Thm_GlobalTheory_ColPeriod_volumeAtQ
 -- name    : GlobalTheory.ColPeriod.volumeAtQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:15:00.665009+00:00
 -- url     : https://prove2.me/theorems/c70d228f-7574-5504-8d25-f6efae50c574

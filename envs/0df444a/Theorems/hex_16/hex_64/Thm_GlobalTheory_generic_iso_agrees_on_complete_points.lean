@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_64.Thm_GlobalTheory_generic_iso_agrees_on_complete_points
 -- name    : GlobalTheory.generic_iso_agrees_on_complete_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:59.10316+00:00
 -- url     : https://prove2.me/theorems/16648650-e1d6-5701-b031-a835632ca5cf

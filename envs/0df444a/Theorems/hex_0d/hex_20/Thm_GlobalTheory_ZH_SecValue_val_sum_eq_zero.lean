@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_20.Thm_GlobalTheory_ZH_SecValue_val_sum_eq_zero
 -- name    : GlobalTheory.ZH.SecValue.val_sum_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:56.321951+00:00
 -- url     : https://prove2.me/theorems/0d20d380-4b54-50fa-908c-72395d24ebdb

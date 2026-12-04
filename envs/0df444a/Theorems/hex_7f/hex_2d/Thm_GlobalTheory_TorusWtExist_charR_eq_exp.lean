@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_2d.Thm_GlobalTheory_TorusWtExist_charR_eq_exp
 -- name    : GlobalTheory.TorusWtExist.charR_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:41.568021+00:00
 -- url     : https://prove2.me/theorems/7f2de6e7-0bf1-50a4-a7b0-280da3cbbc1b

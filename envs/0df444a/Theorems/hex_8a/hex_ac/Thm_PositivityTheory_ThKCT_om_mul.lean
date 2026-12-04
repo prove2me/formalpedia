@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ac.Thm_PositivityTheory_ThKCT_om_mul
 -- name    : PositivityTheory.ThKCT.om_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:03.570669+00:00
 -- url     : https://prove2.me/theorems/8aacc4d7-2e0f-556a-8450-26d8e4590ef7

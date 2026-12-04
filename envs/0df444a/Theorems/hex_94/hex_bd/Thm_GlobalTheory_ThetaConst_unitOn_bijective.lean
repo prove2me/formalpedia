@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_bd.Thm_GlobalTheory_ThetaConst_unitOn_bijective
 -- name    : GlobalTheory.ThetaConst.unitOn_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:39.499753+00:00
 -- url     : https://prove2.me/theorems/94bdc513-9d0c-5dbc-8c9d-7025c0f638bf

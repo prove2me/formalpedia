@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_04.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_gaLoc_eq
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.gaLoc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:56:22.538343+00:00
 -- url     : https://prove2.me/theorems/9304aad9-8dc5-5079-afbe-1a8294f7f5db

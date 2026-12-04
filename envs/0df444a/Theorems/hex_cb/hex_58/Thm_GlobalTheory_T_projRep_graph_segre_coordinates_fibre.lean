@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_58.Thm_GlobalTheory_T_projRep_graph_segre_coordinates_fibre
 -- name    : GlobalTheory.T.projRep_graph_segre_coordinates_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:38:29.758682+00:00
 -- url     : https://prove2.me/theorems/cb5858a2-5a95-559e-9373-28fc9cbbf654

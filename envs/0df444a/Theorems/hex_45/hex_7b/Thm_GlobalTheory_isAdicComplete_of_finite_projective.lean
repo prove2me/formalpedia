@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7b.Thm_GlobalTheory_isAdicComplete_of_finite_projective
 -- name    : GlobalTheory.isAdicComplete_of_finite_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:49:16.504322+00:00
 -- url     : https://prove2.me/theorems/457b8d4f-fa2d-50cd-94a3-de7378149051

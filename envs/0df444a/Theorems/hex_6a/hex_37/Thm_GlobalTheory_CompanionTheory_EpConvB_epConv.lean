@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_37.Thm_GlobalTheory_CompanionTheory_EpConvB_epConv
 -- name    : GlobalTheory.CompanionTheory.EpConvB.epConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:03:14.008842+00:00
 -- url     : https://prove2.me/theorems/6a37ec2f-9b29-5507-993b-0f82406626b3

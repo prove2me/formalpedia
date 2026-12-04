@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_10.Thm_PositivityTheory_Rg_Rs_boxvol_holds
 -- name    : PositivityTheory.Rg.Rs.boxvol_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:17:24.971872+00:00
 -- url     : https://prove2.me/theorems/4c1078a7-8ab8-5953-aec2-d08f0345cc4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_61.Thm_GlobalTheory_ExpTan_core
 -- name    : GlobalTheory.ExpTan.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:53:00.721257+00:00
 -- url     : https://prove2.me/theorems/a7610087-f4d3-5726-8bb2-6ded25c0a19d

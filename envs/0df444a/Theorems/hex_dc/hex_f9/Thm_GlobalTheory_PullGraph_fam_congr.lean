@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f9.Thm_GlobalTheory_PullGraph_fam_congr
 -- name    : GlobalTheory.PullGraph.fam_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:51:20.802177+00:00
 -- url     : https://prove2.me/theorems/dcf98414-a3c3-54d3-91e3-b500fd5a4cad

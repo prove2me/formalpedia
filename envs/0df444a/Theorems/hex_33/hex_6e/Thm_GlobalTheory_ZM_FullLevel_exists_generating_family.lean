@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6e.Thm_GlobalTheory_ZM_FullLevel_exists_generating_family
 -- name    : GlobalTheory.ZM.FullLevel.exists_generating_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:57.299515+00:00
 -- url     : https://prove2.me/theorems/336e0403-d299-5b0c-84b9-8ad7f6bcfa4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_83.Thm_Formalism_L2_Ker_induced_kernel_degree_compat
 -- name    : Formalism.L2.Ker.induced_kernel_degree_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:00:30.009902+00:00
 -- url     : https://prove2.me/theorems/ee83a398-da37-5b79-8123-2c5c102b3e22

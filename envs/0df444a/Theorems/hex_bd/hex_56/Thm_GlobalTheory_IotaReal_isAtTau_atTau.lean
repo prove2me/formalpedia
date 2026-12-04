@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_56.Thm_GlobalTheory_IotaReal_isAtTau_atTau
 -- name    : GlobalTheory.IotaReal.isAtTau_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:17.428503+00:00
 -- url     : https://prove2.me/theorems/bd561415-4ee0-5bcd-a773-007b92f0611f

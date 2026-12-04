@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_51.Thm_GlobalTheory_ClassFin_classFinite_integralLevel
 -- name    : GlobalTheory.ClassFin.classFinite_integralLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:17:59.828486+00:00
 -- url     : https://prove2.me/theorems/c55183d2-d4c6-5c98-8ed7-40d82ccb448d

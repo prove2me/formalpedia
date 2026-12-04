@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Transl_FG_v_const
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Transl.FG.v_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:13.811264+00:00
 -- url     : https://prove2.me/theorems/aa4522fc-4f52-5012-9937-859cce590dc3

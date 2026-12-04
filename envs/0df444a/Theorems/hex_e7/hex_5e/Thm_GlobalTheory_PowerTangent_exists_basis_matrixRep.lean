@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5e.Thm_GlobalTheory_PowerTangent_exists_basis_matrixRep
 -- name    : GlobalTheory.PowerTangent.exists_basis_matrixRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:04.302148+00:00
 -- url     : https://prove2.me/theorems/e75e883b-7330-5b0c-829c-1fd711ee05ad

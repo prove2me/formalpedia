@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_93.Thm_Formalism_MainNotions_DIV_HookProducts_AdmPtTw_Pt_integralT
 -- name    : Formalism.MainNotions.DIV.HookProducts.AdmPtTw.Pt_integralT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:49:52.72826+00:00
 -- url     : https://prove2.me/theorems/a593e164-790f-587f-9f73-0cb433dd369a

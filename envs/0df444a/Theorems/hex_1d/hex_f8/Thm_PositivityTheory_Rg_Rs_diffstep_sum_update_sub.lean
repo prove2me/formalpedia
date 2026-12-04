@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f8.Thm_PositivityTheory_Rg_Rs_diffstep_sum_update_sub
 -- name    : PositivityTheory.Rg.Rs.diffstep.sum_update_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:14.538451+00:00
 -- url     : https://prove2.me/theorems/1df87ed4-4a44-51f5-9f1b-b3224472038d

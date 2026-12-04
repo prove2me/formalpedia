@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0c.Thm_Formalism_IndefR_Fock_IoExist_prod_telescope
 -- name    : Formalism.IndefR.Fock.IoExist.prod_telescope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:32.780713+00:00
 -- url     : https://prove2.me/theorems/f40c622a-ee0c-5c0f-a575-bef915276be1

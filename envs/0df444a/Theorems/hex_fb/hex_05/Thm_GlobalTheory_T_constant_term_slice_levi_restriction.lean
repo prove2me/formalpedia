@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_05.Thm_GlobalTheory_T_constant_term_slice_levi_restriction
 -- name    : GlobalTheory.T.constant_term_slice_levi_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:22.522759+00:00
 -- url     : https://prove2.me/theorems/fb052cb6-8045-5e51-a640-8d559fb3c501

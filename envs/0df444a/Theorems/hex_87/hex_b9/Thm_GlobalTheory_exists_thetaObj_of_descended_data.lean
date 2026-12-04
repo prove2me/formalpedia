@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b9.Thm_GlobalTheory_exists_thetaObj_of_descended_data
 -- name    : GlobalTheory.exists_thetaObj_of_descended_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:23.29582+00:00
 -- url     : https://prove2.me/theorems/87b92ef3-b5ca-501e-93a4-79785c7ff246

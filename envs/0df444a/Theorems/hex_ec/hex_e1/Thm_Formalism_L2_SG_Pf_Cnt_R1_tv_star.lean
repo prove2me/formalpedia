@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e1.Thm_Formalism_L2_SG_Pf_Cnt_R1_tv_star
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.tv_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:59:10.148976+00:00
 -- url     : https://prove2.me/theorems/ece17dbe-6838-5c0b-b1f3-7642f45a1231

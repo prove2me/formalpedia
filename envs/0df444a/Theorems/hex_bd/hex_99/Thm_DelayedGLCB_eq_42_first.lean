@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_99.Thm_DelayedGLCB_eq_42_first
 -- name    : DelayedGLCB.eq_42_first
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T08:26:54.96527+00:00
 -- url     : https://prove2.me/theorems/bd99faa4-4bb7-448a-93bd-468b15211f76

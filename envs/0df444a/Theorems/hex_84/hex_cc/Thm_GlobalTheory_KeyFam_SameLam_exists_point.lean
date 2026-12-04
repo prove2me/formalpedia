@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cc.Thm_GlobalTheory_KeyFam_SameLam_exists_point
 -- name    : GlobalTheory.KeyFam.SameLam.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:55:34.260149+00:00
 -- url     : https://prove2.me/theorems/84ccc9f1-ae97-5c60-9161-703bb72fb060

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e3.Thm_GlobalTheory_UnRep_Move_smul_mem_of_dvd
 -- name    : GlobalTheory.UnRep.Move.smul_mem_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:38:56.882727+00:00
 -- url     : https://prove2.me/theorems/a8e3b522-b8af-5046-98d7-c7ddf55feda7

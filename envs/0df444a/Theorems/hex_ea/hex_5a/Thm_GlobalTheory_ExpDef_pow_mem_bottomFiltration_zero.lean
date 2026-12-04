@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5a.Thm_GlobalTheory_ExpDef_pow_mem_bottomFiltration_zero
 -- name    : GlobalTheory.ExpDef.pow_mem_bottomFiltration_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:14.026395+00:00
 -- url     : https://prove2.me/theorems/ea5a64b5-ee62-5e63-95b1-78d8bb078c65

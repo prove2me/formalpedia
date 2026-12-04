@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9c.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_fstA_coord_of_infPart
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.fstA_coord_of_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:16.010495+00:00
 -- url     : https://prove2.me/theorems/369cc8a4-6187-561e-8a8d-11edfdd38776

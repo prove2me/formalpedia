@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_07.Thm_GlobalTheory_Hk3_CayleyPhase_small_smul
 -- name    : GlobalTheory.Hk3.CayleyPhase.small_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:12.951269+00:00
 -- url     : https://prove2.me/theorems/a007de8e-a3a0-5496-b65d-854d99bc8333

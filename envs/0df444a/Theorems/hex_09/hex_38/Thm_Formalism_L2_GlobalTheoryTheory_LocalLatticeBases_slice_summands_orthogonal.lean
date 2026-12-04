@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_38.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_slice_summands_orthogonal
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.slice_summands_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:55:45.047489+00:00
 -- url     : https://prove2.me/theorems/0938a05d-9af9-5b54-ac84-ea6ed8341719

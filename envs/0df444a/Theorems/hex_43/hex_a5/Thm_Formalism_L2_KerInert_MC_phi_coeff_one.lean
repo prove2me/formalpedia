@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a5.Thm_Formalism_L2_KerInert_MC_phi_coeff_one
 -- name    : Formalism.L2.KerInert.MC.phi_coeff_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:04:05.028338+00:00
 -- url     : https://prove2.me/theorems/43a55442-4f03-559d-aa8a-6a6acb27cc04

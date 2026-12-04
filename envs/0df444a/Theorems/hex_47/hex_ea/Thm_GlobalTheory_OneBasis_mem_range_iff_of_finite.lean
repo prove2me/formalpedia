@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ea.Thm_GlobalTheory_OneBasis_mem_range_iff_of_finite
 -- name    : GlobalTheory.OneBasis.mem_range_iff_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:52.814266+00:00
 -- url     : https://prove2.me/theorems/47eae99d-84f9-51f5-b5bd-ae0aa7914f4b

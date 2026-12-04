@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4f.Thm_GlobalTheory_MarkUniq_sub_eq_nsmul_sub
 -- name    : GlobalTheory.MarkUniq.sub_eq_nsmul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:09.827443+00:00
 -- url     : https://prove2.me/theorems/de4ffbe0-e607-523e-9ed6-983c5a1758ce

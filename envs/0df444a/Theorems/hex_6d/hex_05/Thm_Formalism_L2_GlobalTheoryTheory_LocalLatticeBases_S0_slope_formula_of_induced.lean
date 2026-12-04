@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_05.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slope_formula_of_induced
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slope_formula_of_induced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:00:52.700532+00:00
 -- url     : https://prove2.me/theorems/6d05f9d8-b9b7-553d-86fc-aa24c5f79e0f

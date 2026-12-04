@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_53.Thm_GlobalTheory_PairingFibre_exists_gen_cube_one
 -- name    : GlobalTheory.PairingFibre.exists_gen_cube_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:48.087499+00:00
 -- url     : https://prove2.me/theorems/e553e705-58fd-54ee-9b41-5c4503c8480a

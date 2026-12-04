@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_AVExp_exists_div
 -- name    : GlobalTheory.CompanionTheory.Ar.AVExp.exists_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:10:31.121574+00:00
 -- url     : https://prove2.me/theorems/c3928022-0dd3-51a3-9c84-985933cd7e4a

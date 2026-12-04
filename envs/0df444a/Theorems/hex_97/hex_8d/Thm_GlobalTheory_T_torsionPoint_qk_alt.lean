@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8d.Thm_GlobalTheory_T_torsionPoint_qk_alt
 -- name    : GlobalTheory.T.torsionPoint_qk_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:17.341269+00:00
 -- url     : https://prove2.me/theorems/978d8d51-90bd-570e-a240-b5a452e4696d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_bc.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_lieOf_isLieSubalgebra_f73eeee4ee49
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_lieOf_isLieSubalgebra_f73eeee4ee49
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:35.464295+00:00
 -- url     : https://prove2.me/theorems/5fbc1d86-9ee5-5d7e-9b78-df18ab0f13dc

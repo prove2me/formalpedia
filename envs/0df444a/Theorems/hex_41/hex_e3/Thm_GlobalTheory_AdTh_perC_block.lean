@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e3.Thm_GlobalTheory_AdTh_perC_block
 -- name    : GlobalTheory.AdTh.perC_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:45:42.957297+00:00
 -- url     : https://prove2.me/theorems/41e3b961-082d-5226-a034-52199ac1910a

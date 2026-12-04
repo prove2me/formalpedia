@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a7.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_generator_to_quadratic_form
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.generator_to_quadratic_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:33:56.702506+00:00
 -- url     : https://prove2.me/theorems/aba73494-6e06-44c8-9eb8-b78d095f8037

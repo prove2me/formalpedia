@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_40.Thm_GlobalTheory_GridChars_exists_tame_par
 -- name    : GlobalTheory.GridChars.exists_tame_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:05:12.718122+00:00
 -- url     : https://prove2.me/theorems/0b401952-e9de-527a-b958-31c004e368ef

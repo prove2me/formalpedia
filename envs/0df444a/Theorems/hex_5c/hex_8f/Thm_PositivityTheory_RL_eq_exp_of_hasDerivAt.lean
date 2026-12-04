@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8f.Thm_PositivityTheory_RL_eq_exp_of_hasDerivAt
 -- name    : PositivityTheory.RL.eq_exp_of_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:37.772252+00:00
 -- url     : https://prove2.me/theorems/5c8fccc7-cae5-5305-be9e-be55984e6ffb

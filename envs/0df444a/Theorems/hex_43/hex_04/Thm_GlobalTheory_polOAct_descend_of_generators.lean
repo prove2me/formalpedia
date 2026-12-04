@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_04.Thm_GlobalTheory_polOAct_descend_of_generators
 -- name    : GlobalTheory.polOAct_descend_of_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:31.282451+00:00
 -- url     : https://prove2.me/theorems/43049a08-0ec9-5c3e-bd40-4271988cadd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1c.Thm_Formalism_FourierDecayAlt_P_CutMP_vcq_pbOp_neg_add
 -- name    : Formalism.FourierDecayAlt.P.CutMP.vcq_pbOp_neg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:03.867275+00:00
 -- url     : https://prove2.me/theorems/dd1cf9ad-0c26-5a9a-add9-b292e91cddb1

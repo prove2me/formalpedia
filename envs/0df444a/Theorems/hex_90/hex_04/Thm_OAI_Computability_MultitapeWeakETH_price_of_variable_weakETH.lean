@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_04.Thm_OAI_Computability_MultitapeWeakETH_price_of_variable_weakETH
 -- name    : OAI.Computability.MultitapeWeakETH.price_of_variable_weakETH
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T16:53:24.989594+00:00
 -- url     : https://prove2.me/theorems/900485e3-7445-5d1f-8813-fc2b7a934627

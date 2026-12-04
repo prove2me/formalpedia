@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5f.Thm_Formalism_L2_SG_ResidEvFree_residEv_closed_free
 -- name    : Formalism.L2.SG.ResidEvFree.residEv_closed_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:57:51.753612+00:00
 -- url     : https://prove2.me/theorems/655f94de-d7d0-570b-abd8-f34b088014b9

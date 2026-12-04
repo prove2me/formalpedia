@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4a.Thm_GlobalTheory_HolDict_Chart_chain
 -- name    : GlobalTheory.HolDict.Chart.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:45:29.099722+00:00
 -- url     : https://prove2.me/theorems/8c4a00ca-1600-57e5-95a6-4570e226126e

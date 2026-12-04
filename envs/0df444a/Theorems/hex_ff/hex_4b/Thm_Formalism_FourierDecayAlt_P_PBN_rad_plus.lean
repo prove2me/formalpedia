@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4b.Thm_Formalism_FourierDecayAlt_P_PBN_rad_plus
 -- name    : Formalism.FourierDecayAlt.P.PBN.rad_plus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:02.419762+00:00
 -- url     : https://prove2.me/theorems/ff4ba998-9b03-5c4c-88b9-9ee3a812182c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_97.Thm_Formalism_MainNotions_N_Ln03_Pf_lvBasis_cmp_ind
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvBasis_cmp_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:48:30.481883+00:00
 -- url     : https://prove2.me/theorems/049777b1-7ea7-558e-a897-78577e713b96

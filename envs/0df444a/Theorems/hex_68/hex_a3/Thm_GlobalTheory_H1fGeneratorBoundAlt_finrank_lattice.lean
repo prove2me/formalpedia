@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a3.Thm_GlobalTheory_H1fGeneratorBoundAlt_finrank_lattice
 -- name    : GlobalTheory.H1fGeneratorBoundAlt.finrank_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:01.54216+00:00
 -- url     : https://prove2.me/theorems/68a3f588-9314-5022-8d4a-872dec38690e

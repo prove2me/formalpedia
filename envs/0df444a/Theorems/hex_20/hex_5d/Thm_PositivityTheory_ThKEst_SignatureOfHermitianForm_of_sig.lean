@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5d.Thm_PositivityTheory_ThKEst_SignatureOfHermitianForm_of_sig
 -- name    : PositivityTheory.ThKEst.SignatureOfHermitianForm.of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:42:11.490015+00:00
 -- url     : https://prove2.me/theorems/205dd1a1-0886-5a05-baff-7a45d021d473

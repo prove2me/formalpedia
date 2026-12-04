@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bc.Thm_OnlineListLabeling_lemma13_rankShifting
 -- name    : OnlineListLabeling.lemma13_rankShifting
--- status  : Open
+-- status  : Proved
 -- author  : @ajhconway
 -- created : 2026-12-03T19:37:11.990771+00:00
 -- url     : https://prove2.me/theorems/f6bc2412-59fa-5e77-8c5e-3686acff4355

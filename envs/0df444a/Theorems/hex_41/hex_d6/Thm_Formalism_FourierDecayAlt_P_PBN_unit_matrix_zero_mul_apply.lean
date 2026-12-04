@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d6.Thm_Formalism_FourierDecayAlt_P_PBN_unit_matrix_zero_mul_apply
 -- name    : Formalism.FourierDecayAlt.P.PBN.unit_matrix_zero_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:06.948291+00:00
 -- url     : https://prove2.me/theorems/41d63837-f766-5559-bc90-832addbad297

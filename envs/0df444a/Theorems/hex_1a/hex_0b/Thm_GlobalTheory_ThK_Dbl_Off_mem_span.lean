@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0b.Thm_GlobalTheory_ThK_Dbl_Off_mem_span
 -- name    : GlobalTheory.ThK.Dbl.Off.mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:27.891467+00:00
 -- url     : https://prove2.me/theorems/1a0bf6fb-7d2e-565b-9f3f-a90ae5e73b7d

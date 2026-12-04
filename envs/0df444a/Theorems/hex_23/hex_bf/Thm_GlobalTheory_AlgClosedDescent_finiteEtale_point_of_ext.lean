@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bf.Thm_GlobalTheory_AlgClosedDescent_finiteEtale_point_of_ext
 -- name    : GlobalTheory.AlgClosedDescent.finiteEtale_point_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:51:10.870442+00:00
 -- url     : https://prove2.me/theorems/23bfc859-c6f7-5931-bfa2-b8f8dc05f8ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4d.Thm_Formalism_FourierDecayAlt_P_ParameterFamilyAlgebra_krI_aesm
 -- name    : Formalism.FourierDecayAlt.P.ParameterFamilyAlgebra.krI_aesm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:24.644947+00:00
 -- url     : https://prove2.me/theorems/aa4d08fd-6fee-5e02-97e5-27c6f3bfed34

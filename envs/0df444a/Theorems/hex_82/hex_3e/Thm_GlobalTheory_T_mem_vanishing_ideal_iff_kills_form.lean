@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3e.Thm_GlobalTheory_T_mem_vanishing_ideal_iff_kills_form
 -- name    : GlobalTheory.T.mem_vanishing_ideal_iff_kills_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:02.28717+00:00
 -- url     : https://prove2.me/theorems/823ecbf0-2894-5575-8435-7f9aa22c1161

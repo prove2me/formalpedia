@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_86.Thm_GlobalTheory_UnipotentUpperMul_isUniUp_mul
 -- name    : GlobalTheory.UnipotentUpperMul.isUniUp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:56.851862+00:00
 -- url     : https://prove2.me/theorems/88868c98-4e73-5fdf-b30c-c938557a774f

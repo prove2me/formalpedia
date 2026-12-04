@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_09.Thm_GlobalTheory_UnitaryBC_SatEx_coef_mem
 -- name    : GlobalTheory.UnitaryBC.SatEx.coef_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:52.287167+00:00
 -- url     : https://prove2.me/theorems/c40962a9-383e-5e7c-bffe-1114e35849f9

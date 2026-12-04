@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_32.Thm_Formalism_L2_SG_NGPin_exists_at
 -- name    : Formalism.L2.SG.NGPin.exists_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:11:01.695408+00:00
 -- url     : https://prove2.me/theorems/ef329157-53f4-537a-8261-25f536b2c665

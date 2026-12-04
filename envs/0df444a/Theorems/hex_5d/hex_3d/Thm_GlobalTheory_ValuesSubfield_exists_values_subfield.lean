@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3d.Thm_GlobalTheory_ValuesSubfield_exists_values_subfield
 -- name    : GlobalTheory.ValuesSubfield.exists_values_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:08.480894+00:00
 -- url     : https://prove2.me/theorems/5d3d07d3-bcc3-5806-8382-7392545ab881

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_78.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_cornerA_cont
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.cornerA_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:02.948614+00:00
 -- url     : https://prove2.me/theorems/6178bb2a-200a-5bf8-bbc7-bf0a0752c412

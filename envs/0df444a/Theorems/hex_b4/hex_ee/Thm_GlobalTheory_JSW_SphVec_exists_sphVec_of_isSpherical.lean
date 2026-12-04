@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ee.Thm_GlobalTheory_JSW_SphVec_exists_sphVec_of_isSpherical
 -- name    : GlobalTheory.JSW.SphVec.exists_sphVec_of_isSpherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:49:14.207516+00:00
 -- url     : https://prove2.me/theorems/b4ee5843-f676-5e5f-950d-2e23b73b60ed

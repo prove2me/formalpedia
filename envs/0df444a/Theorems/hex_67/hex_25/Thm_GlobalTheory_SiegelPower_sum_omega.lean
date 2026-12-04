@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_25.Thm_GlobalTheory_SiegelPower_sum_omega
 -- name    : GlobalTheory.SiegelPower.sum_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:16.077461+00:00
 -- url     : https://prove2.me/theorems/672527f0-8766-55a3-9c08-14950320f6ba

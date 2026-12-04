@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_24.Thm_Formalism_MainNotions_UnusedSlot80_LevC_piLam_of_sec
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.piLam_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:12:24.162224+00:00
 -- url     : https://prove2.me/theorems/a1240e3a-d8cf-5fed-b2d3-5eed976c841e

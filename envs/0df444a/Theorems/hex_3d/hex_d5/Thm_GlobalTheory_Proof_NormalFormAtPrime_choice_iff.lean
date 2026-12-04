@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d5.Thm_GlobalTheory_Proof_NormalFormAtPrime_choice_iff
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.choice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:12:14.636297+00:00
 -- url     : https://prove2.me/theorems/3dd5f703-3bc2-5c58-8540-7a21ba7fdd0e

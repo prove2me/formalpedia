@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_61.Thm_CrystallineSemistableComparison_Pb_zar2
 -- name    : CrystallineSemistableComparison.Pb.zar2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:50:00.89183+00:00
 -- url     : https://prove2.me/theorems/c961eb98-ffa9-5ca8-add6-043b21d51f71

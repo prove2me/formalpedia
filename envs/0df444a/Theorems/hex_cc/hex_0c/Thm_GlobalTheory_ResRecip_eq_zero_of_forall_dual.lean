@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0c.Thm_GlobalTheory_ResRecip_eq_zero_of_forall_dual
 -- name    : GlobalTheory.ResRecip.eq_zero_of_forall_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:47.628158+00:00
 -- url     : https://prove2.me/theorems/cc0c05f6-cc06-51b7-b5a7-1baffe3998e9

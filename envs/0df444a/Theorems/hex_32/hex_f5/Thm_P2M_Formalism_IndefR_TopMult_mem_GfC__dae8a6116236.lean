@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f5.Thm_P2M_Formalism_IndefR_TopMult_mem_GfC__dae8a6116236
 -- name    : P2M_Formalism_IndefR_TopMult_mem_GfC__dae8a6116236
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:36:00.944269+00:00
 -- url     : https://prove2.me/theorems/32f56c27-0da9-5f7a-9e49-aeba691ca803

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f4.Thm_GlobalTheory_BlockJumps_exists_eigen_line
 -- name    : GlobalTheory.BlockJumps.exists_eigen_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:07.369927+00:00
 -- url     : https://prove2.me/theorems/d5f402df-9f1d-5a7e-9601-533f7a0813b2

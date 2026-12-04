@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1b.Thm_GlobalTheory_CompanionTheory_ThetaSpan_theta_span
 -- name    : GlobalTheory.CompanionTheory.ThetaSpan.theta_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:09:51.90419+00:00
 -- url     : https://prove2.me/theorems/531bc443-b8c4-581f-96fb-37c69bb06ca5

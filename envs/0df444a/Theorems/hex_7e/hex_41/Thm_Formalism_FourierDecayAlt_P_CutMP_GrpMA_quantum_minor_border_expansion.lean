@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_41.Thm_Formalism_FourierDecayAlt_P_CutMP_GrpMA_quantum_minor_border_expansion
 -- name    : Formalism.FourierDecayAlt.P.CutMP.GrpMA.quantum_minor_border_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:31.078787+00:00
 -- url     : https://prove2.me/theorems/7e41d5c1-4c4a-58a8-a201-4f50b3b71f13

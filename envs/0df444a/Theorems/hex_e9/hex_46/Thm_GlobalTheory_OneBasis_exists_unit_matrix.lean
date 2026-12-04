@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_46.Thm_GlobalTheory_OneBasis_exists_unit_matrix
 -- name    : GlobalTheory.OneBasis.exists_unit_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:13.84877+00:00
 -- url     : https://prove2.me/theorems/e946b91b-4a21-5653-9d9c-f8f55c9b2df6

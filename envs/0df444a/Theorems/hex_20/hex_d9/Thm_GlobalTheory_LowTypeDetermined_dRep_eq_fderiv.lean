@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d9.Thm_GlobalTheory_LowTypeDetermined_dRep_eq_fderiv
 -- name    : GlobalTheory.LowTypeDetermined.dRep_eq_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:55.615036+00:00
 -- url     : https://prove2.me/theorems/20d90553-aa1f-5fe9-a249-1bbc38043b18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6e.Thm_GlobalTheory_Orb_isMulCommutative_cent_realUJ
 -- name    : GlobalTheory.Orb.isMulCommutative_cent_realUJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:19.938023+00:00
 -- url     : https://prove2.me/theorems/a36e648a-cba9-50e3-a54b-9a0e9bf710ba

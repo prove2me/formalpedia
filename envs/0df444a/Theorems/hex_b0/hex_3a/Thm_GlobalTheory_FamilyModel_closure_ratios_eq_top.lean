@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3a.Thm_GlobalTheory_FamilyModel_closure_ratios_eq_top
 -- name    : GlobalTheory.FamilyModel.closure_ratios_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:12.992201+00:00
 -- url     : https://prove2.me/theorems/b03aa7c1-23d3-5046-a5c7-fd9fa4656b95

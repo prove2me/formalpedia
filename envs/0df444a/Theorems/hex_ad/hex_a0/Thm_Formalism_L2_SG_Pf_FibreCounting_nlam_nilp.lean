@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a0.Thm_Formalism_L2_SG_Pf_FibreCounting_nlam_nilp
 -- name    : Formalism.L2.SG.Pf.FibreCounting.nlam_nilp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:15:32.931183+00:00
 -- url     : https://prove2.me/theorems/ada0330b-60be-508f-9ca7-e8a0dbcb9793

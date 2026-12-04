@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5a.Thm_GlobalTheory_ZH_SeriesProd_exists_frm_mul
 -- name    : GlobalTheory.ZH.SeriesProd.exists_frm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:24.917292+00:00
 -- url     : https://prove2.me/theorems/325afe3f-7e20-53b3-b22b-6dc11c642a5a

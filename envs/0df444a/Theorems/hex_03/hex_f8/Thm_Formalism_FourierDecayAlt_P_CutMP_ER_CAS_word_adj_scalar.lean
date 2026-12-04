@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f8.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_CAS_word_adj_scalar
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.CAS.word_adj_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:09.460659+00:00
 -- url     : https://prove2.me/theorems/03f8abf9-26e8-521e-8296-08dd8c14e8d2

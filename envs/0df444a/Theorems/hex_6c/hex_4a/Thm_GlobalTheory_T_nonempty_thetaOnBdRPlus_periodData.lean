@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4a.Thm_GlobalTheory_T_nonempty_thetaOnBdRPlus_periodData
 -- name    : GlobalTheory.T.nonempty_thetaOnBdRPlus_periodData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:11.045776+00:00
 -- url     : https://prove2.me/theorems/6c4af050-f6ba-500c-910c-f93834631742

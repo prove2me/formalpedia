@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fb.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Transl_sum_mulFG
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Transl.sum_mulFG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:44:47.394087+00:00
 -- url     : https://prove2.me/theorems/4ffb7b78-fd7b-5bb3-9bef-123aad600a8a

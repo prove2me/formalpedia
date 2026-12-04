@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_eb.Thm_GlobalTheory_SS_exists_ampleCub_spFibre
 -- name    : GlobalTheory.SS.exists_ampleCub_spFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:52.302215+00:00
 -- url     : https://prove2.me/theorems/a4eb998d-70d5-53f8-b2e4-f230e2efff20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_64.Thm_GlobalTheory_SharpShape_pos_of_relAmple
 -- name    : GlobalTheory.SharpShape.pos_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:25.090796+00:00
 -- url     : https://prove2.me/theorems/6a64cc78-186e-5cf9-aeb5-6b01868d61a4

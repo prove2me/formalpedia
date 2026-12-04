@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_aa.Thm_GlobalTheory_SiegelPower_exists_tObj_isSharp
 -- name    : GlobalTheory.SiegelPower.exists_tObj_isSharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:38.81779+00:00
 -- url     : https://prove2.me/theorems/c4aafae2-339b-53dd-9a64-09723153969f

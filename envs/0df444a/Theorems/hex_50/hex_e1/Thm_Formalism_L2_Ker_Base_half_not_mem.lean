@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e1.Thm_Formalism_L2_Ker_Base_half_not_mem
 -- name    : Formalism.L2.Ker.Base.half_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:21:54.797334+00:00
 -- url     : https://prove2.me/theorems/50e197ec-dc69-5d74-94f5-673ec0e85ec1

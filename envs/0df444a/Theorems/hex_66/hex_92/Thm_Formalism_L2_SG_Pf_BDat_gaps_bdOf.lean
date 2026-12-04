@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_92.Thm_Formalism_L2_SG_Pf_BDat_gaps_bdOf
 -- name    : Formalism.L2.SG.Pf.BDat.gaps_bdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:39:51.931151+00:00
 -- url     : https://prove2.me/theorems/6692348c-8110-51f5-8023-16cc2febb735

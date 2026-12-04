@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d1.Thm_Formalism_FourierDecayAlt_P5_HerC_herCptTopAll
 -- name    : Formalism.FourierDecayAlt.P5.HerC.herCptTopAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:29:12.423922+00:00
 -- url     : https://prove2.me/theorems/35d148f2-f5d5-5aca-a95a-dce94179dad1

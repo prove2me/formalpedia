@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fc.Thm_GlobalTheory_T_exists_keyInvariant_after_dvr_extension
 -- name    : GlobalTheory.T.exists_keyInvariant_after_dvr_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:56:03.454251+00:00
 -- url     : https://prove2.me/theorems/8afcd54e-6d84-5bca-9d6d-c1765075b797

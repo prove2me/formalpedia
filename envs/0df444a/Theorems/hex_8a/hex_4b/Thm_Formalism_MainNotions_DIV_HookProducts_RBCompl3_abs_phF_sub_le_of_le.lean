@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_4b.Thm_Formalism_MainNotions_DIV_HookProducts_RBCompl3_abs_phF_sub_le_of_le
 -- name    : Formalism.MainNotions.DIV.HookProducts.RBCompl3.abs_phF_sub_le_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:15:41.686552+00:00
 -- url     : https://prove2.me/theorems/8a4bc27f-7924-5d89-b74e-a776528102e5

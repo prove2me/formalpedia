@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9f.Thm_P2M_GlobalTheory_MomDelta_g__scale_03563d68bf6e
 -- name    : P2M_GlobalTheory_MomDelta_g__scale_03563d68bf6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:35:34.224533+00:00
 -- url     : https://prove2.me/theorems/559ffa8b-3ab6-5dc6-a999-55bc99c8087b

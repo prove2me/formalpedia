@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_be.Thm_Formalism_L2_G_Pend_len_smul
 -- name    : Formalism.L2.G.Pend.len_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:01:45.988402+00:00
 -- url     : https://prove2.me/theorems/1cbe4f61-46c2-5d82-845f-2607f41a8821

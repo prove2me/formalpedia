@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_36.Thm_P2M_GlobalTheory_LevelForms_mem_eigenspace_iff__a5447a37daa1
 -- name    : P2M_GlobalTheory_LevelForms_mem_eigenspace_iff__a5447a37daa1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:17.731272+00:00
 -- url     : https://prove2.me/theorems/e136fff5-6659-584d-ba41-4940eb3c6c28

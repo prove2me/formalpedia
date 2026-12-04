@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_10.Thm_GlobalTheory_Unfold_SideEq_frame_castSucc
 -- name    : GlobalTheory.Unfold.SideEq.frame_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:25.969945+00:00
 -- url     : https://prove2.me/theorems/3010da5c-0401-513a-b5ac-1c0d159b7174

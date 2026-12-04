@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b1.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_NC_ne_bot
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.NC_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:51:02.553269+00:00
 -- url     : https://prove2.me/theorems/9db1c35d-c3fc-5431-8c6a-c3f417194165

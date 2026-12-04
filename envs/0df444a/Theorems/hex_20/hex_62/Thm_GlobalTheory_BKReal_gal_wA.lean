@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_20.hex_62.Thm_GlobalTheory_BKReal_gal_wA
+-- name    : GlobalTheory.BKReal.gal_wA
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-12-04T06:38:18.069919+00:00
+-- url     : https://prove2.me/theorems/2062f86c-484a-59cf-8840-33e27cfec8eb
+-- title:
+--   BKReal: gal w A
+-- statement:
+--   The BKReal construction uses the gal w A property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/NonGaloisDescent/IsAdicCompleteOfPowLe.lean#L1092-L1111
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/NonGaloisDescent/IsAdicCompleteOfPowLe.lean#L1092-L1111
+
+import Mathlib
+import Definitions.hex_49.hex_d2.Def_ReciprocityTheory_AdicCompleteness_IsAdicCompleteComapConstantCoeff
+import Definitions.hex_f8.hex_36.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NormLeOneOfMemOL
+import Definitions.hex_88.hex_22.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConstantCoeffTeichSub
+import Definitions.hex_6e.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnramifiedIntegersTensorEqLetterwiseProductAinf
+import Definitions.hex_dc.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsPolynomialSubMem
+import Definitions.hex_e1.hex_a3.Def_Development_AbelianVarietyTheory_CrystallinePeriods_RingIface
+import Definitions.hex_09.hex_e9.Def_Development_AbelianVarietyTheory_CrystallinePeriods_AdicMaps
+import Definitions.hex_95.hex_f1.Def_Development_AbelianVarietyTheory_CrystallinePeriods_RingBasics
+import Definitions.hex_e6.hex_dd.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsAdicCompleteOfPowLe
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc TensorProduct PowerSeries GlobalTheory.Prism
+open scoped Formalism.Per
+open GlobalTheory GlobalTheory.BKReal
+variable (l : ℕ) [hl : Fact l.Prime] (a : ℕ)
+variable [NeZero a]
+variable (e : ℕ) [NeZero e]
+
+theorem GlobalTheory.BKReal.gal_wA {g : GQ l} (hg : ∀ x ∈ Kunr l a, g x = x) (w : Wq l a) : Per.σA g (wA l a w) = wA l a w := by sorry

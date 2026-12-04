@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ca.Thm_GlobalTheory_AdaptedPlaneIdeal_ideal_ne_zero_and_count_eq_zero
 -- name    : GlobalTheory.AdaptedPlaneIdeal.ideal_ne_zero_and_count_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:24:04.919147+00:00
 -- url     : https://prove2.me/theorems/09cac75e-868e-52a0-b176-80a8427d30ce

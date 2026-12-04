@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_43.Thm_GlobalTheory_RowPar_continuous_red
 -- name    : GlobalTheory.RowPar.continuous_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:33.427021+00:00
 -- url     : https://prove2.me/theorems/2a431848-def0-550d-bac7-0ccbff7b79f2

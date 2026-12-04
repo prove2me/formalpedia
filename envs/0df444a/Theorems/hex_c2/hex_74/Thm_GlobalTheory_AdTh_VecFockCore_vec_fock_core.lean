@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_74.Thm_GlobalTheory_AdTh_VecFockCore_vec_fock_core
 -- name    : GlobalTheory.AdTh.VecFockCore.vec_fock_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:52:49.316156+00:00
 -- url     : https://prove2.me/theorems/c2741aaf-ac82-51d5-9633-dbf9be3f6b35

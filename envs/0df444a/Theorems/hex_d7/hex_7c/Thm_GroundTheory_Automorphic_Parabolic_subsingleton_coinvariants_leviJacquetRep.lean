@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7c.Thm_GroundTheory_Automorphic_Parabolic_subsingleton_coinvariants_leviJacquetRep
 -- name    : GroundTheory.Automorphic.Parabolic.subsingleton_coinvariants_leviJacquetRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:15:12.129483+00:00
 -- url     : https://prove2.me/theorems/d77ce739-7e1d-5f80-bdea-bb3d567e365c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c8.Thm_GlobalTheory_GenericSpread_exists_eq_mul_of_field
 -- name    : GlobalTheory.GenericSpread.exists_eq_mul_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:45:55.398853+00:00
 -- url     : https://prove2.me/theorems/acc83f56-0243-5f7c-8a15-bca8118047e5

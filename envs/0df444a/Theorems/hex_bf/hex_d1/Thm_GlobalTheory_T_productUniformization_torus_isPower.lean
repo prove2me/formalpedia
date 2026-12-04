@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d1.Thm_GlobalTheory_T_productUniformization_torus_isPower
 -- name    : GlobalTheory.T.productUniformization_torus_isPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:29:57.569771+00:00
 -- url     : https://prove2.me/theorems/bfd13739-537a-597b-ae98-404a4161852f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1b.Thm_GlobalTheory_UT_PullExp_comb_eq_zero
 -- name    : GlobalTheory.UT.PullExp.comb_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:04.227183+00:00
 -- url     : https://prove2.me/theorems/581bb64c-533f-5a31-855f-8156279a6cbb

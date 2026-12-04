@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_71.Thm_GlobalTheory_ZH_UFib_isPart_sumSec
 -- name    : GlobalTheory.ZH.UFib.isPart_sumSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:34.041751+00:00
 -- url     : https://prove2.me/theorems/7271df82-f154-5551-af8f-83fee0498925

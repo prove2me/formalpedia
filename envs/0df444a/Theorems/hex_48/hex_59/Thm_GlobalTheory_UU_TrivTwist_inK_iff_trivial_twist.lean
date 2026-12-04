@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_59.Thm_GlobalTheory_UU_TrivTwist_inK_iff_trivial_twist
 -- name    : GlobalTheory.UU.TrivTwist.inK_iff_trivial_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:47:04.978127+00:00
 -- url     : https://prove2.me/theorems/4859df97-d35c-52ea-8d5e-94a1163a9ae2

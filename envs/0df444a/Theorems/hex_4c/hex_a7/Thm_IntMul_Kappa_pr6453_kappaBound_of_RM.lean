@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a7.Thm_IntMul_Kappa_pr6453_kappaBound_of_RM
 -- name    : IntMul.Kappa.pr6453_kappaBound_of_RM
--- status  : Open
+-- status  : Proved
 -- author  : @gustasmickus
 -- created : 2026-11-09T12:31:53.230676+00:00
 -- url     : https://prove2.me/theorems/4ca71117-43ec-4b0b-b3dd-5abc005427d2

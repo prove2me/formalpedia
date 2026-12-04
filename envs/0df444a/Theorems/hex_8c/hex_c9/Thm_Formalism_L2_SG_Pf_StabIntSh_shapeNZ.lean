@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_8c.hex_c9.Thm_Formalism_L2_SG_Pf_StabIntSh_shapeNZ
+-- name    : Formalism.L2.SG.Pf.StabIntSh.shapeNZ
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-04T00:46:00.534534+00:00
+-- url     : https://prove2.me/theorems/8cc9bd8c-87f3-543d-b722-2613fe9530fb
+-- title:
+--   Stab Int Sh: shape NZ
+-- statement:
+--   The Stab Int Sh construction uses the shape NZ property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/StabIntPfLocGlob.lean#L119-L127
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/StabIntPfLocGlob.lean#L119-L127
+
+import Mathlib
+import Definitions.hex_83.hex_6b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_StabIntPfSk
+import Definitions.hex_67.hex_16.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_GlobalConditionOfLocalAgreement
+import Definitions.hex_bc.hex_91.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_StabIntPfLocGlob
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical
+open NumberField ValuativeRel IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.LocalSplitGroups
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.StabIntSh
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7}
+
+theorem Formalism.L2.SG.Pf.StabIntSh.shapeNZ : ShapeNZ D := by sorry

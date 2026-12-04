@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_09.Thm_GlobalTheory_BlockCap_restrLin_Eop
 -- name    : GlobalTheory.BlockCap.restrLin_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:04:09.120156+00:00
 -- url     : https://prove2.me/theorems/7a09bb9c-d3d3-5b22-b3fb-4b8dc0b972b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_28.Thm_GlobalTheory_CMClaims_isLieComb_comb
 -- name    : GlobalTheory.CMClaims.isLieComb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:53.471158+00:00
 -- url     : https://prove2.me/theorems/ff28435b-1625-52a1-a543-8ccb5c648b02

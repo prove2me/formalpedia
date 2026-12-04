@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_74.Thm_GlobalTheory_ResRecip_reciprocity
 -- name    : GlobalTheory.ResRecip.reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:31:48.50759+00:00
 -- url     : https://prove2.me/theorems/7c741dd1-4d3d-52b4-ac7f-8837f58d0ab4

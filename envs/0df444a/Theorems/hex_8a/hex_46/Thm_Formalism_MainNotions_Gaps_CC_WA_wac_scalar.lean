@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_46.Thm_Formalism_MainNotions_Gaps_CC_WA_wac_scalar
 -- name    : Formalism.MainNotions.Gaps.CC.WA.wac_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:37.087143+00:00
 -- url     : https://prove2.me/theorems/8a4634bc-4887-5885-9ec8-60ab30c9ef55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a8.Thm_GlobalTheory_CompanionTheory_LocSlice_countable_ratH
 -- name    : GlobalTheory.CompanionTheory.LocSlice.countable_ratH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:35.869146+00:00
 -- url     : https://prove2.me/theorems/5fa87b9a-f250-5121-94d6-db2c25604c69

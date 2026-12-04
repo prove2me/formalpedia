@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_da.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_S7_ubl_entry
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.S7.ubl_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:06.753488+00:00
 -- url     : https://prove2.me/theorems/f7da34bc-1f0f-5040-abfd-10c0462957c9

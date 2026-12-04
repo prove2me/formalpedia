@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_56.Thm_Formalism_L2_SG_Pf_WFL_piB_mat_unitary
 -- name    : Formalism.L2.SG.Pf.WFL.piB_mat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:15:41.337163+00:00
 -- url     : https://prove2.me/theorems/0e56c24c-4a21-5e7d-a78d-0f07aba78769

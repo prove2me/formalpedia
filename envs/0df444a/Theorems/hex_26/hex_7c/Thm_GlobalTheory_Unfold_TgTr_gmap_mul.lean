@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7c.Thm_GlobalTheory_Unfold_TgTr_gmap_mul
 -- name    : GlobalTheory.Unfold.TgTr.gmap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:46.397164+00:00
 -- url     : https://prove2.me/theorems/267cf77d-f2c4-5ba5-b325-4b930dcd1b36

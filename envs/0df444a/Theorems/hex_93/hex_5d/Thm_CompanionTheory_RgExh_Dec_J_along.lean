@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5d.Thm_CompanionTheory_RgExh_Dec_J_along
 -- name    : CompanionTheory.RgExh.Dec.J.along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:44.044272+00:00
 -- url     : https://prove2.me/theorems/935d6880-b7d3-5df2-834e-e6cbd7c19fab

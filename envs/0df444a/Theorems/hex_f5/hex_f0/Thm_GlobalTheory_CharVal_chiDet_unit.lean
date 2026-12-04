@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f0.Thm_GlobalTheory_CharVal_chiDet_unit
 -- name    : GlobalTheory.CharVal.chiDet_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:10:48.991239+00:00
 -- url     : https://prove2.me/theorems/f5f0bf8c-f5ff-506b-90e3-a25015e4a5a4

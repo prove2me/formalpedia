@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VHC.YoungControl.independent_add_to_young
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-03T17:16:01.60738+00:00
 -- url     : https://prove2.me/submissions/69d11a73-e126-4903-ac9a-b96047d42c0e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_26.hex_f5.Thm_VHC_YoungControl_graphElection_correct
 import Theorems.hex_7c.hex_b8.Thm_VHC_YoungControl_add_election_encoding_polytime

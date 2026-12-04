@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_03.Thm_GlobalTheory_RunJoin_InhAll_gapZ_prog
 -- name    : GlobalTheory.RunJoin.InhAll.gapZ_prog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:26.59184+00:00
 -- url     : https://prove2.me/theorems/1103b520-e0b4-5ec9-856b-22f151e5ca50

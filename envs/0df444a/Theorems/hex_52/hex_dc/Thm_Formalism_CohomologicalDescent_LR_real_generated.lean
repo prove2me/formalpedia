@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dc.Thm_Formalism_CohomologicalDescent_LR_real_generated
 -- name    : Formalism.CohomologicalDescent.LR.real_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:17.904566+00:00
 -- url     : https://prove2.me/theorems/52dc759e-e0fe-53d9-9ddd-5b254e0cf05a

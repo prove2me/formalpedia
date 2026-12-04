@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_dd.Thm_GlobalTheory_Per_Components_components_finrank
 -- name    : GlobalTheory.Per.Components.components_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:28:24.602164+00:00
 -- url     : https://prove2.me/theorems/dfddbd37-666f-5c93-a76a-8b006368f405

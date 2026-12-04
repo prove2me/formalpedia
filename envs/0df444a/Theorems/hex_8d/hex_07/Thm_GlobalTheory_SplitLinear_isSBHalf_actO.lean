@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_07.Thm_GlobalTheory_SplitLinear_isSBHalf_actO
 -- name    : GlobalTheory.SplitLinear.isSBHalf_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:16:15.6365+00:00
 -- url     : https://prove2.me/theorems/8d0737bc-ceeb-57b1-958d-8686775b2d5e

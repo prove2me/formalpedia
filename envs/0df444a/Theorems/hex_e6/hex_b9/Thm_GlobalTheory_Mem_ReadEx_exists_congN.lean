@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b9.Thm_GlobalTheory_Mem_ReadEx_exists_congN
 -- name    : GlobalTheory.Mem.ReadEx.exists_congN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:52:26.817586+00:00
 -- url     : https://prove2.me/theorems/e6b94450-b263-5df7-a89f-108cb29cf438

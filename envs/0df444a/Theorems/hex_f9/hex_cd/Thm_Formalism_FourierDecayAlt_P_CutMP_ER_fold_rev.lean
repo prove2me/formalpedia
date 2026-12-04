@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cd.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_fold_rev
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.fold_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:03:51.163323+00:00
 -- url     : https://prove2.me/theorems/f9cdca73-d22d-5f34-a2c8-1ec235aebe2a

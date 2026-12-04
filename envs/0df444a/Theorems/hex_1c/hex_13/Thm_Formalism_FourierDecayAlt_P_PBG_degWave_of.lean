@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_13.Thm_Formalism_FourierDecayAlt_P_PBG_degWave_of
 -- name    : Formalism.FourierDecayAlt.P.PBG.degWave_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:50:01.517669+00:00
 -- url     : https://prove2.me/theorems/1c13fdab-535e-5dcb-9350-02fc10e1997e

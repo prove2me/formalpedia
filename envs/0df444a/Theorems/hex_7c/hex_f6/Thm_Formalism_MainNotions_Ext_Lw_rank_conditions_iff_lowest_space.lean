@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f6.Thm_Formalism_MainNotions_Ext_Lw_rank_conditions_iff_lowest_space
 -- name    : Formalism.MainNotions.Ext.Lw.rank_conditions_iff_lowest_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:14:22.89251+00:00
 -- url     : https://prove2.me/theorems/7cf63538-9877-51fc-b701-6b7ec91accf5

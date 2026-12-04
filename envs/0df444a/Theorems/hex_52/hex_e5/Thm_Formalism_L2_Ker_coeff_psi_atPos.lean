@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e5.Thm_Formalism_L2_Ker_coeff_psi_atPos
 -- name    : Formalism.L2.Ker.coeff_psi_atPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:33:45.145204+00:00
 -- url     : https://prove2.me/theorems/52e5b3fe-ce3e-566c-89cd-88b91f9b6805

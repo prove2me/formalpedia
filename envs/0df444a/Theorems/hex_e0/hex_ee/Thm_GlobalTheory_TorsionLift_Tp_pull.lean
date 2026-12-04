@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ee.Thm_GlobalTheory_TorsionLift_Tp_pull
 -- name    : GlobalTheory.TorsionLift.Tp.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:46.16789+00:00
 -- url     : https://prove2.me/theorems/e0eed772-32f2-57d6-b956-6ae14a875898

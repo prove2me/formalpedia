@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_98.Thm_GlobalTheory_SplitTorus_bJ_twist
 -- name    : GlobalTheory.SplitTorus.bJ_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:42:05.611841+00:00
 -- url     : https://prove2.me/theorems/0998bb83-26f1-5722-a2c4-bb4a0b59b37c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b5.Thm_GlobalTheory_SplitCharTrivial_eq_one_rat
 -- name    : GlobalTheory.SplitCharTrivial.eq_one_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:59:31.561151+00:00
 -- url     : https://prove2.me/theorems/edb5e06e-8106-51d4-adec-de6c6388e465

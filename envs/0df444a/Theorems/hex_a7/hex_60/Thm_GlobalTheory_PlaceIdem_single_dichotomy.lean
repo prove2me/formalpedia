@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_60.Thm_GlobalTheory_PlaceIdem_single_dichotomy
 -- name    : GlobalTheory.PlaceIdem.single_dichotomy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:03.589128+00:00
 -- url     : https://prove2.me/theorems/a7606b5a-6e61-5c34-9390-1207e13aa855

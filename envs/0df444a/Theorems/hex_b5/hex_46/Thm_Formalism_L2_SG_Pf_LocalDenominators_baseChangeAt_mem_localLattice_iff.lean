@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_46.Thm_Formalism_L2_SG_Pf_LocalDenominators_baseChangeAt_mem_localLattice_iff
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.baseChangeAt_mem_localLattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:23:45.600907+00:00
 -- url     : https://prove2.me/theorems/b54613db-3e93-5013-a13c-0bb687097880

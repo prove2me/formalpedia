@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f4.Thm_Formalism_MainNotions_UnusedSlot80_universal_general_of_inverse_levels
 -- name    : Formalism.MainNotions.UnusedSlot80.universal_general_of_inverse_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:17:53.877918+00:00
 -- url     : https://prove2.me/theorems/a8f4d193-4a80-57b6-a0fb-4edfb6913629

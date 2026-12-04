@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_00.Thm_PositivityTheory_Rg_Rs_ParabolicProjection_exists_decomp
 -- name    : PositivityTheory.Rg.Rs.ParabolicProjection.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:15.291722+00:00
 -- url     : https://prove2.me/theorems/4200b5cf-90b7-5d78-9fd9-2c9ce8506725

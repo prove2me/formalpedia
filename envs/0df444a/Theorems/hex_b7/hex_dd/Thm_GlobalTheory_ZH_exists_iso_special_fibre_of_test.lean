@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_dd.Thm_GlobalTheory_ZH_exists_iso_special_fibre_of_test
 -- name    : GlobalTheory.ZH.exists_iso_special_fibre_of_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:45:00.648047+00:00
 -- url     : https://prove2.me/theorems/b7dd932e-2d5f-5950-9904-b23d2c967788

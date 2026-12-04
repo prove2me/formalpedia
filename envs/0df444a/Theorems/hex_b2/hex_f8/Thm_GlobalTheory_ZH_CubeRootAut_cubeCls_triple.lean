@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f8.Thm_GlobalTheory_ZH_CubeRootAut_cubeCls_triple
 -- name    : GlobalTheory.ZH.CubeRootAut.cubeCls_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:23.230885+00:00
 -- url     : https://prove2.me/theorems/b2f83af2-eb30-5282-823c-b78926b3ff13

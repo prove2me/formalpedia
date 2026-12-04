@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_de.Thm_OnlineListLabeling_observation8_symmetric
 -- name    : OnlineListLabeling.observation8_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @ajhconway
 -- created : 2026-12-03T19:36:29.787663+00:00
 -- url     : https://prove2.me/theorems/15dee4ba-7943-5fa0-830e-fe97a700f4eb

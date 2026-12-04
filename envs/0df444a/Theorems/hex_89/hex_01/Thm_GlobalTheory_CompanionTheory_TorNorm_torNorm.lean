@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_01.Thm_GlobalTheory_CompanionTheory_TorNorm_torNorm
 -- name    : GlobalTheory.CompanionTheory.TorNorm.torNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:27:24.72625+00:00
 -- url     : https://prove2.me/theorems/8901a34a-7d6d-55e9-91bb-a0639d3d9af0

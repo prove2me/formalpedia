@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_59.Thm_GlobalTheory_ZM_FamilyScheme_projRep_congr
 -- name    : GlobalTheory.ZM.FamilyScheme.projRep_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:29.261666+00:00
 -- url     : https://prove2.me/theorems/3859ce31-620e-54cc-97f7-7314a3d8d4d8

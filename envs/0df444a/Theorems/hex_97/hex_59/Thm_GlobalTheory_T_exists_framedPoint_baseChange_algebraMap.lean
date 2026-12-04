@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_59.Thm_GlobalTheory_T_exists_framedPoint_baseChange_algebraMap
 -- name    : GlobalTheory.T.exists_framedPoint_baseChange_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:15:53.18242+00:00
 -- url     : https://prove2.me/theorems/9759a22e-48d5-56c2-aa96-56f5fe104e4c

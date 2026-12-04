@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a0.Thm_P2M_Formalism_BasicNotions_Examples__NZ_atTN_du_5727f8040545
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_atTN_du_5727f8040545
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:22:37.566158+00:00
 -- url     : https://prove2.me/theorems/c0a02c82-07c3-5ed3-9db6-c663998e617e

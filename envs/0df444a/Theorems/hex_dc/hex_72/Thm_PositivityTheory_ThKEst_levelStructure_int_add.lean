@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_72.Thm_PositivityTheory_ThKEst_levelStructure_int_add
 -- name    : PositivityTheory.ThKEst.levelStructure.int_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:56.07061+00:00
 -- url     : https://prove2.me/theorems/dc72cd92-e417-59f7-9d47-f1254a13db03

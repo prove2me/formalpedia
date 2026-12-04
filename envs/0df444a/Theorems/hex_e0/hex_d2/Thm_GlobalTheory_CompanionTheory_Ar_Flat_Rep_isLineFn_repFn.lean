@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Rep_isLineFn_repFn
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Rep.isLineFn_repFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:41:17.67197+00:00
 -- url     : https://prove2.me/theorems/e0d2b4b3-be62-52d3-9590-1e25f88cfccd

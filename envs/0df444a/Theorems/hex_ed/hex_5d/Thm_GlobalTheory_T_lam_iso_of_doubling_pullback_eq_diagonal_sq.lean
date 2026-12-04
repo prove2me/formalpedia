@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5d.Thm_GlobalTheory_T_lam_iso_of_doubling_pullback_eq_diagonal_sq
 -- name    : GlobalTheory.T.lam_iso_of_doubling_pullback_eq_diagonal_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:52.627154+00:00
 -- url     : https://prove2.me/theorems/ed5daa89-d66f-52e8-8889-ce1771c560b8

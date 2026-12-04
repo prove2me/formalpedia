@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e1.Thm_GlobalTheory_VacLoc_mul_zero_of
 -- name    : GlobalTheory.VacLoc.mul_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:39.881145+00:00
 -- url     : https://prove2.me/theorems/19e1f744-877f-5d1e-a09c-1a87cc12c57c

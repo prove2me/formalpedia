@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8c.Thm_GlobalTheory_SplitProjChart_chart_rdA
 -- name    : GlobalTheory.SplitProjChart.chart_rdA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:23:10.393279+00:00
 -- url     : https://prove2.me/theorems/098cd7de-3424-56a5-a87a-01b7837e5905

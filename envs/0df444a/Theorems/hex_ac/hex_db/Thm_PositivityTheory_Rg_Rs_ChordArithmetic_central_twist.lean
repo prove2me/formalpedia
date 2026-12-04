@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_db.Thm_PositivityTheory_Rg_Rs_ChordArithmetic_central_twist
 -- name    : PositivityTheory.Rg.Rs.ChordArithmetic.central_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:21.887319+00:00
 -- url     : https://prove2.me/theorems/acdb6ab3-fed6-5ea2-a5e9-25e6aeea7471

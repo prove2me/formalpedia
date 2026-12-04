@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_45.Thm_GlobalTheory_HL_CoordAmp_amp_mass_eq
 -- name    : GlobalTheory.HL.CoordAmp.amp_mass_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T06:58:41.898391+00:00
 -- url     : https://prove2.me/theorems/5f45f87f-52f4-4348-9cbf-c9de6e8a8839

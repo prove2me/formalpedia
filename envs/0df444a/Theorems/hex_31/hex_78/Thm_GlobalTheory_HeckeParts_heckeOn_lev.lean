@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_78.Thm_GlobalTheory_HeckeParts_heckeOn_lev
 -- name    : GlobalTheory.HeckeParts.heckeOn_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:09:35.375478+00:00
 -- url     : https://prove2.me/theorems/3178fc2f-35b5-5f6e-a3b6-95488f348dd1

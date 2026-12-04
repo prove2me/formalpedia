@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5a.Thm_GlobalTheory_T_crossRelation_gives_convolution_relation
 -- name    : GlobalTheory.T.crossRelation_gives_convolution_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:32.464695+00:00
 -- url     : https://prove2.me/theorems/325a7e56-5537-5e13-897f-e0a40698acfb

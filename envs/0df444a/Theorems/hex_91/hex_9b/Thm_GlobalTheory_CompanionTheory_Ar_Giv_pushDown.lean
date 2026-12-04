@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9b.Thm_GlobalTheory_CompanionTheory_Ar_Giv_pushDown
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.pushDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:02:03.181345+00:00
 -- url     : https://prove2.me/theorems/919bcf55-dc57-5dbf-9518-33696275b8b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8f.Thm_GlobalTheory_UnitaryBC_SatEx_exists_spherical
 -- name    : GlobalTheory.UnitaryBC.SatEx.exists_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:58.175781+00:00
 -- url     : https://prove2.me/theorems/5d8f9130-2987-5f21-b2a6-5063fcb09650

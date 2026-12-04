@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_80.Thm_GlobalTheory_RatAut_toMatrix_sandw
 -- name    : GlobalTheory.RatAut.toMatrix_sandw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:52:17.764694+00:00
 -- url     : https://prove2.me/theorems/e180a36c-1c6e-5f28-a780-442deaba2448

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3d.Thm_GlobalTheory_CEval_eval_unique
 -- name    : GlobalTheory.CEval.eval_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:53.148754+00:00
 -- url     : https://prove2.me/theorems/403d18d9-a642-532d-b13b-e970d89d2508

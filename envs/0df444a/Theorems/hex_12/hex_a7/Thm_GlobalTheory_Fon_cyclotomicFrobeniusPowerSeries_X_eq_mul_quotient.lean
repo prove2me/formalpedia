@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a7.Thm_GlobalTheory_Fon_cyclotomicFrobeniusPowerSeries_X_eq_mul_quotient
 -- name    : GlobalTheory.Fon.cyclotomicFrobeniusPowerSeries_X_eq_mul_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:25.962068+00:00
 -- url     : https://prove2.me/theorems/12a7ff9e-9a06-5ddc-95d3-57bbbb899c16

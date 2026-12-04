@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7f.Thm_Formalism_MainNotions_N_Ln03_Pf_hv_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.hv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:07:06.396072+00:00
 -- url     : https://prove2.me/theorems/f27fe421-9794-5073-9422-028002793aaf

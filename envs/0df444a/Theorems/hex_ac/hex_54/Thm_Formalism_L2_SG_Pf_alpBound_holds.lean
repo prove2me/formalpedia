@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_54.Thm_Formalism_L2_SG_Pf_alpBound_holds
 -- name    : Formalism.L2.SG.Pf.alpBound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:19:11.094543+00:00
 -- url     : https://prove2.me/theorems/ac548e39-7c40-55df-a118-5dadbc4e23a3

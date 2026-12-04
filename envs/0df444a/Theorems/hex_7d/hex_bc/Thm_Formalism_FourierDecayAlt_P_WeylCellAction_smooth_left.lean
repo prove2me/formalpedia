@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bc.Thm_Formalism_FourierDecayAlt_P_WeylCellAction_smooth_left
 -- name    : Formalism.FourierDecayAlt.P.WeylCellAction.smooth_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:08:01.255811+00:00
 -- url     : https://prove2.me/theorems/7dbcd097-9031-5daa-bec3-fdbf3318d3b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0d.Thm_GlobalTheory_LeviDense_leviSubmoduleDense
 -- name    : GlobalTheory.LeviDense.leviSubmoduleDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:07:37.818582+00:00
 -- url     : https://prove2.me/theorems/ad0daba4-889b-598b-9429-57d3ae7a598d

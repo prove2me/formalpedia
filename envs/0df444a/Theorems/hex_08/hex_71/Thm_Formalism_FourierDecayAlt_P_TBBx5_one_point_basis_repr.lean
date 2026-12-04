@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_71.Thm_Formalism_FourierDecayAlt_P_TBBx5_one_point_basis_repr
 -- name    : Formalism.FourierDecayAlt.P.TBBx5.one_point_basis_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:11:06.325359+00:00
 -- url     : https://prove2.me/theorems/087109e0-13a8-555d-9fa4-169cceec4295

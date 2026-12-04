@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ec.Thm_GlobalTheory_HCF_Decay_conj_unip_eq
 -- name    : GlobalTheory.HCF.Decay.conj_unip_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:43.67105+00:00
 -- url     : https://prove2.me/theorems/e7ec757e-e39b-51d4-9e3d-6f0a6d880047

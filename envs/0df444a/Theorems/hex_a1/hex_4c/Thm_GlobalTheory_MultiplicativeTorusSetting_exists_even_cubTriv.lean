@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4c.Thm_GlobalTheory_MultiplicativeTorusSetting_exists_even_cubTriv
 -- name    : GlobalTheory.MultiplicativeTorusSetting.exists_even_cubTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:39:53.725703+00:00
 -- url     : https://prove2.me/theorems/a14ce877-6eab-59df-a315-d9d503eca53d

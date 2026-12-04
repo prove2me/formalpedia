@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_18.Thm_Formalism_FourierDecayAlt_P_PBG_op_zero_near
 -- name    : Formalism.FourierDecayAlt.P.PBG.op_zero_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:11.946175+00:00
 -- url     : https://prove2.me/theorems/c218abd1-53e3-5887-8874-1aae9bb77dc9

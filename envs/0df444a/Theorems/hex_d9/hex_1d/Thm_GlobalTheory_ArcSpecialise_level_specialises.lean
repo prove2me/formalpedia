@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1d.Thm_GlobalTheory_ArcSpecialise_level_specialises
 -- name    : GlobalTheory.ArcSpecialise.level_specialises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:46.433074+00:00
 -- url     : https://prove2.me/theorems/d91dc00c-357e-504d-bbeb-7a5024a6e5c3

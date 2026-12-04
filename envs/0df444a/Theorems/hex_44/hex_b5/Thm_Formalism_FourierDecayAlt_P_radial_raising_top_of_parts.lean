@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b5.Thm_Formalism_FourierDecayAlt_P_radial_raising_top_of_parts
 -- name    : Formalism.FourierDecayAlt.P.radial_raising_top_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:18.410953+00:00
 -- url     : https://prove2.me/theorems/44b5c963-0c81-5139-b8c7-07ba2b3b4077

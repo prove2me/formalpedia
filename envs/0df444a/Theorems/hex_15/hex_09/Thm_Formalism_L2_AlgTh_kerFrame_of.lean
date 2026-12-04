@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_09.Thm_Formalism_L2_AlgTh_kerFrame_of
 -- name    : Formalism.L2.AlgTh.kerFrame_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:20.933842+00:00
 -- url     : https://prove2.me/theorems/150958b1-17d9-5ad6-b99a-bacd3412be8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_12.Thm_GlobalTheory_FundSeq_tensor_fundamental_sequence
 -- name    : GlobalTheory.FundSeq.tensor_fundamental_sequence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:49:07.142177+00:00
 -- url     : https://prove2.me/theorems/1112dfd1-bcc4-50de-8c34-215040d792d4

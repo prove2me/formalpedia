@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ef.Thm_GlobalTheory_EX_WinLow_dimV_col
 -- name    : GlobalTheory.EX.WinLow.dimV_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:56.890512+00:00
 -- url     : https://prove2.me/theorems/f1eff903-c72d-5d41-a038-0750af570620

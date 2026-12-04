@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0d.Thm_GlobalTheory_FrobStick_AtData_atData
 -- name    : GlobalTheory.FrobStick.AtData.atData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:55:17.511166+00:00
 -- url     : https://prove2.me/theorems/360dca15-a9c9-5cde-ad47-ea5518769589

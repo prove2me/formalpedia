@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cc.Thm_GlobalTheory_PadicFourierLattice_norm_le_inv
 -- name    : GlobalTheory.PadicFourierLattice.norm_le_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:35.422556+00:00
 -- url     : https://prove2.me/theorems/1acc19bc-a7f1-5c57-b424-6fbe79689d81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bb.Thm_PositivityTheory_ThKG_Tow_Pln_trace_mixedEmbedding
 -- name    : PositivityTheory.ThKG.Tow.Pln.trace_mixedEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:51.101156+00:00
 -- url     : https://prove2.me/theorems/c1bbe0ba-6066-51a7-b53a-c218ab68268d

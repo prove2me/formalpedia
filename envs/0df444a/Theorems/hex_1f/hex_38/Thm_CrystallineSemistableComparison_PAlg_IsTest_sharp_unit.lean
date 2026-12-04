@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_38.Thm_CrystallineSemistableComparison_PAlg_IsTest_sharp_unit
 -- name    : CrystallineSemistableComparison.PAlg.IsTest.sharp_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:55.59194+00:00
 -- url     : https://prove2.me/theorems/1f386d9f-2399-539c-947e-72dff1326106

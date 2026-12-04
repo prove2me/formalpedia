@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1c.Thm_Formalism_L2_Ker_KS_Lat_al_eq_La
 -- name    : Formalism.L2.Ker.KS.Lat.al_eq_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:23:34.314987+00:00
 -- url     : https://prove2.me/theorems/c61cb3c6-088f-5830-8686-56271a204df3

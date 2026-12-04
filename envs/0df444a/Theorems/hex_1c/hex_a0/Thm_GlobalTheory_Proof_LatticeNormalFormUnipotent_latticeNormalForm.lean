@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a0.Thm_GlobalTheory_Proof_LatticeNormalFormUnipotent_latticeNormalForm
 -- name    : GlobalTheory.Proof.LatticeNormalFormUnipotent.latticeNormalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:30:17.877487+00:00
 -- url     : https://prove2.me/theorems/1ca074dc-aad2-51e4-bce4-cda03cdfa309

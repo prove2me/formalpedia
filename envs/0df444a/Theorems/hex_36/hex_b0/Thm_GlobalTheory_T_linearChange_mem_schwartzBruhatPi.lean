@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b0.Thm_GlobalTheory_T_linearChange_mem_schwartzBruhatPi
 -- name    : GlobalTheory.T.linearChange_mem_schwartzBruhatPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:15:03.105879+00:00
 -- url     : https://prove2.me/theorems/36b0f34f-2cd3-5032-8491-8bef2364a694

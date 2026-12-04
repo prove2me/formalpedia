@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b9.Thm_GlobalTheory_ExtChar_exists_toCircle_eq
 -- name    : GlobalTheory.ExtChar.exists_toCircle_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:57.154249+00:00
 -- url     : https://prove2.me/theorems/7cb94ed5-35ba-5362-81cd-b0c709a803d2

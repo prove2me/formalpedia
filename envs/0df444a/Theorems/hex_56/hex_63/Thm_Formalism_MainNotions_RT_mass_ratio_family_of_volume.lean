@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_63.Thm_Formalism_MainNotions_RT_mass_ratio_family_of_volume
 -- name    : Formalism.MainNotions.RT.mass_ratio_family_of_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:47.848572+00:00
 -- url     : https://prove2.me/theorems/56636c9d-661c-5c47-9c4e-0c173d477912

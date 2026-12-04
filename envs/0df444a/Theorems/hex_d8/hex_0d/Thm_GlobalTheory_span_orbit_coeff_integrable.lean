@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0d.Thm_GlobalTheory_span_orbit_coeff_integrable
 -- name    : GlobalTheory.span_orbit_coeff_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:53.643015+00:00
 -- url     : https://prove2.me/theorems/d80d63dc-8e91-597b-bbc7-06a9adba4351

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_05.Thm_Formalism_MainNotions_N_K_Final_theorem_n5_of_ring_inputs
 -- name    : Formalism.MainNotions.N.K.Final.theorem_n5_of_ring_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T19:14:24.589153+00:00
 -- url     : https://prove2.me/theorems/500500be-bed4-554e-923a-0b17a2dc8de3

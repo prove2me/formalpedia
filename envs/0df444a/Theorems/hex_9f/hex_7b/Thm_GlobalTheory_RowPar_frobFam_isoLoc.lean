@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7b.Thm_GlobalTheory_RowPar_frobFam_isoLoc
 -- name    : GlobalTheory.RowPar.frobFam_isoLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:34:09.29316+00:00
 -- url     : https://prove2.me/theorems/9f7bb995-abb7-5c4c-9a55-103a48c1285c

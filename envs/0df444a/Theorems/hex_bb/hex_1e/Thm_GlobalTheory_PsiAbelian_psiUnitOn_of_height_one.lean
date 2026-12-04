@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1e.Thm_GlobalTheory_PsiAbelian_psiUnitOn_of_height_one
 -- name    : GlobalTheory.PsiAbelian.psiUnitOn_of_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:08:54.840021+00:00
 -- url     : https://prove2.me/theorems/bb1e9bfb-84dc-5748-8ef5-23af332f84f2

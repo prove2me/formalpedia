@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8b.Thm_GlobalTheory_Unfold_Inter_surj_of_stable
 -- name    : GlobalTheory.Unfold.Inter.surj_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:07.921639+00:00
 -- url     : https://prove2.me/theorems/028b40c4-8a74-5a7d-85fa-ea3feea67135

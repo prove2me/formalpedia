@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_08.Thm_GlobalTheory_CharValCompare_isSdLat_vpLat
 -- name    : GlobalTheory.CharValCompare.isSdLat_vpLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:16.82523+00:00
 -- url     : https://prove2.me/theorems/ae085fb0-7d7b-5bc2-b289-8aeaef0f0a5c

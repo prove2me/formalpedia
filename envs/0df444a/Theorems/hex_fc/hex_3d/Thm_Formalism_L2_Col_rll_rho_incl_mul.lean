@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3d.Thm_Formalism_L2_Col_rll_rho_incl_mul
 -- name    : Formalism.L2.Col.rll_rho_incl_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:47.742884+00:00
 -- url     : https://prove2.me/theorems/fc3d6efc-2e71-52d8-b60f-69e2297b9c63

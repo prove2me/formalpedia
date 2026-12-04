@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b8.Thm_P2M_GlobalTheory_Proof_ConjugateTransposeMajorant_map_mulVec__b70a3b4a1270
 -- name    : P2M_GlobalTheory_Proof_ConjugateTransposeMajorant_map_mulVec__b70a3b4a1270
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:35.397142+00:00
 -- url     : https://prove2.me/theorems/14b8d455-82a6-5521-bf1c-539ad42d4f7c

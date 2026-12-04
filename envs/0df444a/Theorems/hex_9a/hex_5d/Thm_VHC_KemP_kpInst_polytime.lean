@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_5d.Thm_VHC_KemP_kpInst_polytime
 -- name    : VHC.KemP.kpInst_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-12-01T00:14:31.2671+00:00
 -- url     : https://prove2.me/theorems/9a5db754-e062-5b82-afc2-e61e99e6d221

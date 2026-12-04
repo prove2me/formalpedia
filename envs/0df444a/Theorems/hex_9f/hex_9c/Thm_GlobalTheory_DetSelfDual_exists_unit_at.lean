@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9c.Thm_GlobalTheory_DetSelfDual_exists_unit_at
 -- name    : GlobalTheory.DetSelfDual.exists_unit_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:11.596595+00:00
 -- url     : https://prove2.me/theorems/9f9cf404-31c5-5230-9b56-624c7c95b5e1

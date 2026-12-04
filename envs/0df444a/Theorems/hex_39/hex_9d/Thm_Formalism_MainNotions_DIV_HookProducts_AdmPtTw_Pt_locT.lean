@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9d.Thm_Formalism_MainNotions_DIV_HookProducts_AdmPtTw_Pt_locT
 -- name    : Formalism.MainNotions.DIV.HookProducts.AdmPtTw.Pt_locT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:59.634156+00:00
 -- url     : https://prove2.me/theorems/399dfb6c-c0b7-520f-8826-ef63fd314337

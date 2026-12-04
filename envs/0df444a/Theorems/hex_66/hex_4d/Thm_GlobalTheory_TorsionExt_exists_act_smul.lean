@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_4d.Thm_GlobalTheory_TorsionExt_exists_act_smul
 -- name    : GlobalTheory.TorsionExt.exists_act_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:05.264+00:00
 -- url     : https://prove2.me/theorems/664dc1fa-70e9-593e-80a1-c4a499869357

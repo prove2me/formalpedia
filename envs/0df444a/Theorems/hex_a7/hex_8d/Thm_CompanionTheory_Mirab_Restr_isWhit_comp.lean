@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8d.Thm_CompanionTheory_Mirab_Restr_isWhit_comp
 -- name    : CompanionTheory.Mirab.Restr.isWhit_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:49.181155+00:00
 -- url     : https://prove2.me/theorems/a78d78e1-cd4f-5540-ac51-e9fce878185d

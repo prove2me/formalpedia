@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8f.Thm_Formalism_MainNotions_Gaps_CC_Surj_conv_IE_latS_iff
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.conv_IE_latS_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:24.812292+00:00
 -- url     : https://prove2.me/theorems/268fd5be-da0a-5098-82a9-5eff9f39e847

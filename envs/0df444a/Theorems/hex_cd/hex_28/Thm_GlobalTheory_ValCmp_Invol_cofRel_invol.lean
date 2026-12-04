@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_28.Thm_GlobalTheory_ValCmp_Invol_cofRel_invol
 -- name    : GlobalTheory.ValCmp.Invol.cofRel_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:32:16.075878+00:00
 -- url     : https://prove2.me/theorems/cd2887b4-dfd1-56fb-84de-99f8be8dc062

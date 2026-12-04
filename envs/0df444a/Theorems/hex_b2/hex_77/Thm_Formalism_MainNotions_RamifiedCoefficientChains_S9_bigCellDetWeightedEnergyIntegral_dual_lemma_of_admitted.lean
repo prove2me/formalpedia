@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_77.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_bigCellDetWeightedEnergyIntegral_dual_lemma_of_admitted
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.bigCellDetWeightedEnergyIntegral.dual_lemma_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T13:45:35.41618+00:00
 -- url     : https://prove2.me/theorems/b27708b0-0773-5bcc-8bf9-f0b13fdfa49b

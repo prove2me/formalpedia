@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4d.Thm_GlobalTheory_SeqDim_coboundary_mem_blochKatoCocycles
 -- name    : GlobalTheory.SeqDim.coboundary_mem_blochKatoCocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:07.303536+00:00
 -- url     : https://prove2.me/theorems/e44dcc3f-348c-5a9c-87b2-c44edeba0f73

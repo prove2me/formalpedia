@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c0.Thm_GlobalTheory_T_gl_relations_triangular_annihilation
 -- name    : GlobalTheory.T.gl_relations_triangular_annihilation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:45.418892+00:00
 -- url     : https://prove2.me/theorems/cdc0c953-278e-5d52-962e-6079ff8db0cb

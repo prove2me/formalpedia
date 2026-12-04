@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_28.Thm_GlobalTheory_PeriodFormEdge_iSup_pow_mem
 -- name    : GlobalTheory.PeriodFormEdge.iSup_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:20:57.653351+00:00
 -- url     : https://prove2.me/theorems/d1282dcf-07b6-53e4-bca9-cfa48eb9c6bf

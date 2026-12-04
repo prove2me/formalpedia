@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6d.Thm_GlobalTheory_ParahoricLift_liftsExist
 -- name    : GlobalTheory.ParahoricLift.liftsExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:52:47.288954+00:00
 -- url     : https://prove2.me/theorems/af6ddcaf-19be-53fc-af20-600eeb69d63a

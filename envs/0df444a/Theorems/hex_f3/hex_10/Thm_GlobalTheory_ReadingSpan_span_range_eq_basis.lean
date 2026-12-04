@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_10.Thm_GlobalTheory_ReadingSpan_span_range_eq_basis
 -- name    : GlobalTheory.ReadingSpan.span_range_eq_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:56:37.378943+00:00
 -- url     : https://prove2.me/theorems/f310365f-6218-565b-a201-8d7872763cf6

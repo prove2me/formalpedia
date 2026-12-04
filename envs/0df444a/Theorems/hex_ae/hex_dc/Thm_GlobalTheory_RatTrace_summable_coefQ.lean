@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_dc.Thm_GlobalTheory_RatTrace_summable_coefQ
 -- name    : GlobalTheory.RatTrace.summable_coefQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:38.030772+00:00
 -- url     : https://prove2.me/theorems/aedca155-44a0-576b-a7f0-072abea8b46b

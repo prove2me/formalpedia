@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8a.Thm_VHC_kemenyPrime_ccav
 -- name    : VHC.kemenyPrime_ccav
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T17:38:50.120177+00:00
 -- url     : https://prove2.me/theorems/dc8acce5-1d0d-58fd-b7e7-b4a59b1c989c

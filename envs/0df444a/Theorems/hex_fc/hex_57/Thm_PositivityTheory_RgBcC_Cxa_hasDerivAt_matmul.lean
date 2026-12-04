@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_57.Thm_PositivityTheory_RgBcC_Cxa_hasDerivAt_matmul
 -- name    : PositivityTheory.RgBcC.Cxa.hasDerivAt_matmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:16:48.975678+00:00
 -- url     : https://prove2.me/theorems/fc57de4b-95f9-552f-a00f-178fefa74527

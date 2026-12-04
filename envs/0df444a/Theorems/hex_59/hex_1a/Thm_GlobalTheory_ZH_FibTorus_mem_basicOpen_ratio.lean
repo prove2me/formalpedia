@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1a.Thm_GlobalTheory_ZH_FibTorus_mem_basicOpen_ratio
 -- name    : GlobalTheory.ZH.FibTorus.mem_basicOpen_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:16.263677+00:00
 -- url     : https://prove2.me/theorems/591aa216-9aac-5d0b-aff6-515e1e103758

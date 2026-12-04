@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3f.Thm_GlobalTheory_ZH_LabelKernel_exists_integral_of_fixed
 -- name    : GlobalTheory.ZH.LabelKernel.exists_integral_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:15.813205+00:00
 -- url     : https://prove2.me/theorems/1e3ff285-1330-5169-a8d6-bb012856fb6a

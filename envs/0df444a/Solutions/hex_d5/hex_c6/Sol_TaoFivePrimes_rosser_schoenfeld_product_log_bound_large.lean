@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TaoFivePrimes.rosser_schoenfeld_product_log_bound_large
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-09-25T12:15:35.879771+00:00
 -- url     : https://prove2.me/submissions/2e2f528c-0752-49c6-bd4f-b90c4e2aa5a3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d6.hex_48.Thm_TaoFivePrimes_reciprocal_prime_sum_upper_bound_strict
 import Theorems.hex_c1.hex_0a.Thm_TaoFivePrimes_mertens_tail_le_partial_sum

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ce.Thm_PositivityTheory_RL_Up_sw_low
 -- name    : PositivityTheory.RL.Up.sw_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:47.058371+00:00
 -- url     : https://prove2.me/theorems/96ced7eb-9237-5a4f-8f82-aec557b61bfb

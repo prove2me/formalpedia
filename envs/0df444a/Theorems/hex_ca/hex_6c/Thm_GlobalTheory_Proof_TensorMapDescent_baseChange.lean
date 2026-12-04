@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6c.Thm_GlobalTheory_Proof_TensorMapDescent_baseChange
 -- name    : GlobalTheory.Proof.TensorMapDescent.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:21:09.650639+00:00
 -- url     : https://prove2.me/theorems/ca6c250a-b670-5a8f-a592-d51e83fa4bfa

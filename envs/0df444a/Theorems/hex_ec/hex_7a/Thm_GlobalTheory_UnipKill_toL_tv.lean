@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7a.Thm_GlobalTheory_UnipKill_toL_tv
 -- name    : GlobalTheory.UnipKill.toL_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:47.909302+00:00
 -- url     : https://prove2.me/theorems/ec7a4e3e-d63e-5f87-9241-81524dd31eb3

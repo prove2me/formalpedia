@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b7.Thm_GlobalTheory_HL_ComplAct_termW
 -- name    : GlobalTheory.HL.ComplAct.termW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T06:24:30.939026+00:00
 -- url     : https://prove2.me/theorems/71b73b70-2d6c-41f4-9849-34acc0f489f9

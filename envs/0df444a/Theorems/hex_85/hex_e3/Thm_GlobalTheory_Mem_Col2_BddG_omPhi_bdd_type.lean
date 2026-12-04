@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e3.Thm_GlobalTheory_Mem_Col2_BddG_omPhi_bdd_type
 -- name    : GlobalTheory.Mem.Col2.BddG.omPhi_bdd_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:17:01.940744+00:00
 -- url     : https://prove2.me/theorems/85e30fe1-8dcc-51a7-8c4a-68fb54611bff

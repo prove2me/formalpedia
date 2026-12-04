@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_91.Thm_GlobalTheory_UT_MixedConv_end_fGl
 -- name    : GlobalTheory.UT.MixedConv.end_fGl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:52.884045+00:00
 -- url     : https://prove2.me/theorems/a791eafe-f1ec-53ae-bc3d-b600acab85cd

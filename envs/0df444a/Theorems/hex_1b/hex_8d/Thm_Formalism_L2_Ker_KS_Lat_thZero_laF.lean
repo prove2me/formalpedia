@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8d.Thm_Formalism_L2_Ker_KS_Lat_thZero_laF
 -- name    : Formalism.L2.Ker.KS.Lat.thZero_laF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:24:18.748867+00:00
 -- url     : https://prove2.me/theorems/1b8d338a-8ad7-55cc-aa1a-ead6189b6fbb

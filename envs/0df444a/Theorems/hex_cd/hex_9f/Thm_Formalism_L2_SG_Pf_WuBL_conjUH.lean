@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9f.Thm_Formalism_L2_SG_Pf_WuBL_conjUH
 -- name    : Formalism.L2.SG.Pf.WuBL.conjUH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:16:37.694454+00:00
 -- url     : https://prove2.me/theorems/cd9f7c7c-4fd3-5cce-839a-ce59f4ba1a79

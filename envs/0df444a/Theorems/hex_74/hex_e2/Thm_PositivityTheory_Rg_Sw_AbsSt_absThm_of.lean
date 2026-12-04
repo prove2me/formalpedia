@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e2.Thm_PositivityTheory_Rg_Sw_AbsSt_absThm_of
 -- name    : PositivityTheory.Rg.Sw.AbsSt.absThm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:18:40.440151+00:00
 -- url     : https://prove2.me/theorems/74e272d4-4fd9-509b-a9af-98d2f262296e

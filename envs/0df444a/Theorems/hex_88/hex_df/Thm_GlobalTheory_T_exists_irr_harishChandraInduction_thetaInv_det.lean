@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_df.Thm_GlobalTheory_T_exists_irr_harishChandraInduction_thetaInv_det
 -- name    : GlobalTheory.T.exists_irr_harishChandraInduction_thetaInv_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:30:36.407934+00:00
 -- url     : https://prove2.me/theorems/88dff151-0a06-5f15-9d04-af09f07affaa

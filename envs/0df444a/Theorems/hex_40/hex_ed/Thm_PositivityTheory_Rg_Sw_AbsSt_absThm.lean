@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ed.Thm_PositivityTheory_Rg_Sw_AbsSt_absThm
 -- name    : PositivityTheory.Rg.Sw.AbsSt.absThm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:30:43.623823+00:00
 -- url     : https://prove2.me/theorems/40ede1e9-ceda-541e-b878-8cdf4beb9c82

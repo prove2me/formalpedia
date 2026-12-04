@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_23.Thm_GlobalTheory_T_seriesIdempotent_mul_of_maps_to_parabolicInduction
 -- name    : GlobalTheory.T.seriesIdempotent_mul_of_maps_to_parabolicInduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:43.495914+00:00
 -- url     : https://prove2.me/theorems/8423609d-abf0-548a-a882-2f2d398e134c

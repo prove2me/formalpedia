@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_50.Thm_PositivityTheory_Rg_Rs_SatakeVectors_satLike_map_mulChi
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.satLike_map_mulChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:47.899267+00:00
 -- url     : https://prove2.me/theorems/845077d3-b14e-5440-9de8-ccb47d21e558

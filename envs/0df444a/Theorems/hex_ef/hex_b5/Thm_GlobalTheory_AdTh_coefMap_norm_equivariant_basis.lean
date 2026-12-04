@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b5.Thm_GlobalTheory_AdTh_coefMap_norm_equivariant_basis
 -- name    : GlobalTheory.AdTh.coefMap_norm_equivariant_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:04:38.816474+00:00
 -- url     : https://prove2.me/theorems/efb5b4a2-9e49-5128-8050-b4f3626a5daa

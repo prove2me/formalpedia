@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_51.Thm_GlobalTheory_TopStep_tameFr_thDistC
 -- name    : GlobalTheory.TopStep.tameFr_thDistC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:12.753159+00:00
 -- url     : https://prove2.me/theorems/27514ece-4a9d-5d7e-9277-0be1f21f2ca9

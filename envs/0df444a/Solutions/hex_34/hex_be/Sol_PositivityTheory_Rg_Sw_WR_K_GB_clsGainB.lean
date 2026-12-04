@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.WR.K.GB.clsGainB
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T23:21:02.182418+00:00
+-- url     : https://prove2.me/submissions/9595aca9-9dec-42e9-bf69-506625ac2931
+
+import Definitions.hex_c2.hex_30.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ContDiffHerm
+import Definitions.hex_ae.hex_1e.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBCauchy
+import Definitions.hex_92.hex_c7.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBInvar
+import Definitions.hex_60.hex_57.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBBound
+import Definitions.hex_a6.hex_5c.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBLink
+import Definitions.hex_ae.hex_04.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist
+import Definitions.hex_91.hex_c2.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBLagr
+import Definitions.hex_09.hex_27.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBClose
+import Theorems.hex_3f.hex_77.Thm_PositivityTheory_Rg_Sw_WR_K_GB_cauchyW
+import Theorems.hex_02.hex_d0.Thm_PositivityTheory_Rg_Sw_WR_K_GB_clsGainB_of
+import Theorems.hex_16.hex_50.Thm_PositivityTheory_Rg_Sw_WR_K_GB_invar
+import Theorems.hex_11.hex_f6.Thm_PositivityTheory_Rg_Sw_WR_K_GB_lagr
+import Theorems.hex_6c.hex_24.Thm_PositivityTheory_Rg_Sw_WR_K_GB_link
+import Theorems.hex_7c.hex_ce.Thm_PositivityTheory_Rg_Sw_WR_K_GB_pBound
+import Theorems.hex_e3.hex_84.Thm_PositivityTheory_Rg_Sw_WR_K_GB_twist
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.WR PositivityTheory.Rg.Sw.WR.K PositivityTheory.Rg.Sw.WR.K.GB
+namespace PositivityTheory.Rg.Sw.WR.K.GB
+theorem _root_.solution : PositivityTheory.Rg.Sw.WR.ClsGain := clsGainB_of cauchyW invar pBound link twist lagr
+end PositivityTheory.Rg.Sw.WR.K.GB

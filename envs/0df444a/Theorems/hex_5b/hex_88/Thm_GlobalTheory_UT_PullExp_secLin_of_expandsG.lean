@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_88.Thm_GlobalTheory_UT_PullExp_secLin_of_expandsG
 -- name    : GlobalTheory.UT.PullExp.secLin_of_expandsG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:41:48.220686+00:00
 -- url     : https://prove2.me/theorems/5b881cf7-1197-578f-9c2d-6b3dd9a3f359

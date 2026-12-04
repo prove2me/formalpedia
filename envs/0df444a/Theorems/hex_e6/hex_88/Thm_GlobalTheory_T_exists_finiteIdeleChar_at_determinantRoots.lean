@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_88.Thm_GlobalTheory_T_exists_finiteIdeleChar_at_determinantRoots
 -- name    : GlobalTheory.T.exists_finiteIdeleChar_at_determinantRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:55.699894+00:00
 -- url     : https://prove2.me/theorems/e6883851-b576-5eec-adc1-9c04687e20a0

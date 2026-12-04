@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_80.Thm_GlobalTheory_HWL_MatDecompl_NearM_sub
 -- name    : GlobalTheory.HWL.MatDecompl.NearM.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:36:56.764439+00:00
 -- url     : https://prove2.me/theorems/c280c8ab-2c43-563f-b92f-3709563dcb72

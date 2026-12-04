@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2b.Thm_Formalism_MainNotions_N_Ln03_Pf_level_expansion_exponent
 -- name    : Formalism.MainNotions.N.Ln03.Pf.level_expansion_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:56:01.589933+00:00
 -- url     : https://prove2.me/theorems/982bf21b-eee8-54f7-8df3-6f5fba7b1265

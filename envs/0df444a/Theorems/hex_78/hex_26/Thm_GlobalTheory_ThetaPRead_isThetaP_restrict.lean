@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_26.Thm_GlobalTheory_ThetaPRead_isThetaP_restrict
 -- name    : GlobalTheory.ThetaPRead.isThetaP_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:20.56692+00:00
 -- url     : https://prove2.me/theorems/78269976-be4e-5977-b835-671519cbb549

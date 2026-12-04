@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_5e.Thm_GlobalTheory_CompanionTheory_CTFin_CapFactor_cap_levi
 -- name    : GlobalTheory.CompanionTheory.CTFin.CapFactor.cap_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:39:59.155475+00:00
 -- url     : https://prove2.me/theorems/435e0016-3c7f-567a-b0d7-a3e6687b5883

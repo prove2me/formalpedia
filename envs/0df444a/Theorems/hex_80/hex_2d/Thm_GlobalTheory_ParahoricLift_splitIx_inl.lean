@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2d.Thm_GlobalTheory_ParahoricLift_splitIx_inl
 -- name    : GlobalTheory.ParahoricLift.splitIx_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:27.651459+00:00
 -- url     : https://prove2.me/theorems/802db3c1-6fd0-52ff-b4f7-a0c980a04300

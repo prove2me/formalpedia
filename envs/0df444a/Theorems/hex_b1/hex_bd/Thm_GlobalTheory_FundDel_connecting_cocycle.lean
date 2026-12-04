@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bd.Thm_GlobalTheory_FundDel_connecting_cocycle
 -- name    : GlobalTheory.FundDel.connecting_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:03:30.354378+00:00
 -- url     : https://prove2.me/theorems/b1bdcaec-4ad4-5709-b656-c63c9fc9aa4f

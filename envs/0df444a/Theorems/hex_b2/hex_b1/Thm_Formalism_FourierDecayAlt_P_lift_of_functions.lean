@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b1.Thm_Formalism_FourierDecayAlt_P_lift_of_functions
 -- name    : Formalism.FourierDecayAlt.P.lift_of_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:44.983564+00:00
 -- url     : https://prove2.me/theorems/b2b1490b-1f75-55cf-a8a5-a822e2f5313e

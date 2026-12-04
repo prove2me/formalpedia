@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fe.Thm_GlobalTheory_Orb_isClosed_class_GL
 -- name    : GlobalTheory.Orb.isClosed_class_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:54.682711+00:00
 -- url     : https://prove2.me/theorems/69fe885d-d098-5aed-a25e-eeb840973309

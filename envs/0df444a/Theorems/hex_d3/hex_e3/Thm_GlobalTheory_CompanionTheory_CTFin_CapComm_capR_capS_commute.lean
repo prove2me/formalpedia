@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e3.Thm_GlobalTheory_CompanionTheory_CTFin_CapComm_capR_capS_commute
 -- name    : GlobalTheory.CompanionTheory.CTFin.CapComm.capR_capS_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:52.83193+00:00
 -- url     : https://prove2.me/theorems/d3e38e29-d657-505f-8275-76bc80b931f9

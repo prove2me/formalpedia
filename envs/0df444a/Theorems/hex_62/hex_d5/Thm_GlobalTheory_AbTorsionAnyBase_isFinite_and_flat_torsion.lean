@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d5.Thm_GlobalTheory_AbTorsionAnyBase_isFinite_and_flat_torsion
 -- name    : GlobalTheory.AbTorsionAnyBase.isFinite_and_flat_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:05:34.982061+00:00
 -- url     : https://prove2.me/theorems/62d5f0c2-7bc8-5b4b-9073-ae38a098b888

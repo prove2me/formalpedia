@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8f.Thm_Formalism_FourierDecayAlt_P_PBN_radSide_chain
 -- name    : Formalism.FourierDecayAlt.P.PBN.radSide_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:07:25.518914+00:00
 -- url     : https://prove2.me/theorems/028f7235-85a0-5d6a-85b3-b059a149db1c

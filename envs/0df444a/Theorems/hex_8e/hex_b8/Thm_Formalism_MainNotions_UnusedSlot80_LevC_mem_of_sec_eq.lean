@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b8.Thm_Formalism_MainNotions_UnusedSlot80_LevC_mem_of_sec_eq
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.mem_of_sec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:54:42.15859+00:00
 -- url     : https://prove2.me/theorems/8eb86c14-6080-51c8-ae29-d7cb8792f456

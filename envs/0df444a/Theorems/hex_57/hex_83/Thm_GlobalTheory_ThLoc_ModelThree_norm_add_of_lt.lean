@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_83.Thm_GlobalTheory_ThLoc_ModelThree_norm_add_of_lt
 -- name    : GlobalTheory.ThLoc.ModelThree.norm_add_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:41.67385+00:00
 -- url     : https://prove2.me/theorems/5783fa80-13da-5462-822f-dc725c30aa98

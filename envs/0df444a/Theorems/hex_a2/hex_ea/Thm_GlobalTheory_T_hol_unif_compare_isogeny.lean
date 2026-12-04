@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ea.Thm_GlobalTheory_T_hol_unif_compare_isogeny
 -- name    : GlobalTheory.T.hol_unif_compare_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:31:34.747152+00:00
 -- url     : https://prove2.me/theorems/a2ea2df7-6fa9-5ed5-8b3e-c1b29b79c77d

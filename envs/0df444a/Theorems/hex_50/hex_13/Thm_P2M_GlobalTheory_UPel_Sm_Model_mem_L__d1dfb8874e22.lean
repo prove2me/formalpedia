@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_13.Thm_P2M_GlobalTheory_UPel_Sm_Model_mem_L__d1dfb8874e22
 -- name    : P2M_GlobalTheory_UPel_Sm_Model_mem_L__d1dfb8874e22
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:51.84759+00:00
 -- url     : https://prove2.me/theorems/5013cf0f-05a6-5d50-824b-94772eb4a69d

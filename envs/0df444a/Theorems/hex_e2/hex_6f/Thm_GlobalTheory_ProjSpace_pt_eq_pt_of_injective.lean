@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6f.Thm_GlobalTheory_ProjSpace_pt_eq_pt_of_injective
 -- name    : GlobalTheory.ProjSpace.pt_eq_pt_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:12.440667+00:00
 -- url     : https://prove2.me/theorems/e26fe4ba-2409-5a4f-8bb3-0fcc918fb263

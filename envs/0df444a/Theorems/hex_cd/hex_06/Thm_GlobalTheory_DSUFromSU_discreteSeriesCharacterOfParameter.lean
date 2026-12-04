@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_06.Thm_GlobalTheory_DSUFromSU_discreteSeriesCharacterOfParameter
 -- name    : GlobalTheory.DSUFromSU.discreteSeriesCharacterOfParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:29.023083+00:00
 -- url     : https://prove2.me/theorems/cd06468e-f0c3-5281-bb7e-06f2b18571b2

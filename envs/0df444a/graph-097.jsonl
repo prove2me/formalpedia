@@ -3682,10 +3682,10 @@
 {"parent": "LateralTheory.Fin.AdicFin.etale_torsion_cohomology_primary_part_basic", "child": "Development_EtaleCohomology_TateTwists_EtaleSheafInjectiveResolutionPropertiesOfMathlib", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0241", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0426", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisThirdWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator", "child": "Formalism_WachLatticeTwists_RealClassMaps_RealClassMapProofs_TheoremNFiveRealAllLiftThird", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisThirdWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator", "child": "Formalism_WachLatticeTwists_RealClassMaps_RealClassMapProofs_TheoremNFiveRealAllLiftThird", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3693", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0722", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgn.A_s_joinright.pairNumRelabel", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PGenericDimGe", "via": ["solution", "statement"]}
@@ -99750,19 +99750,19 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SeesawRigidifiedLineBundleDenseFibresStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SeesawRigidifiedLineBundleDenseFibresStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SeesawRigidifiedLineBundleDenseFibresStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsHeckeQuotientTriple", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_BiadditiveOfTrivAxes", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsClosedSubschemeLocallyTrivialProductLineBu", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_LamIsoOfDoublingPullbackEqDiagonalSq", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsClosedTriv", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FiniteFlatSurjectiveMulByNAbelianScheme", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Definitions_KeyFormula_GeomIntSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Statements_ThetaLevelCharacters_MemThetaLevelCharDimZero", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsProjBySmoothIsProperGeometricallyIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Statements_FundamentalDomains_AtOfNumberField", "via": ["statement"]}
-{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsHeckeQuotientTriple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_BiadditiveOfTrivAxes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsClosedSubschemeLocallyTrivialProductLineBu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_LamIsoOfDoublingPullbackEqDiagonalSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsClosedTriv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FiniteFlatSurjectiveMulByNAbelianScheme", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Definitions_KeyFormula_GeomIntSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Statements_ThetaLevelCharacters_MemThetaLevelCharDimZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsProjBySmoothIsProperGeometricallyIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "Development_AbelianVarietyTheory_Statements_FundamentalDomains_AtOfNumberField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LamOfDouble.triv_of_pull_pow", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1375", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.BBTie.bt_z_mem_Xplus", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_EFSymmCont", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.BBTie.bt_z_mem_Xplus", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_LocalDiscriminantIsUnit", "via": ["solution", "statement"]}

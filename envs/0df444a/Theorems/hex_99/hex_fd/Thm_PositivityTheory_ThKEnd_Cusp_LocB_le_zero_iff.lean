@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fd.Thm_PositivityTheory_ThKEnd_Cusp_LocB_le_zero_iff
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.le_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:48:02.194353+00:00
 -- url     : https://prove2.me/theorems/99fd1d0d-a695-5d75-a557-cbdfdb954831

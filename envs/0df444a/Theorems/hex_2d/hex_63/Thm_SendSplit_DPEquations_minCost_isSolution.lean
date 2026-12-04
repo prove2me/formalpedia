@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_63.Thm_SendSplit_DPEquations_minCost_isSolution
 -- name    : SendSplit.DPEquations.minCost_isSolution
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:39:38.832356+00:00
 -- url     : https://prove2.me/theorems/2d633a4e-0ebe-4182-b16d-639ae08d1d89

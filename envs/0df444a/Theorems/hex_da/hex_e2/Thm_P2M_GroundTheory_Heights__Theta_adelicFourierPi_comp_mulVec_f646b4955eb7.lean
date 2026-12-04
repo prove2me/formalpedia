@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e2.Thm_P2M_GroundTheory_Heights__Theta_adelicFourierPi_comp_mulVec_f646b4955eb7
 -- name    : P2M_GroundTheory_Heights__Theta_adelicFourierPi_comp_mulVec_f646b4955eb7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:17:18.822269+00:00
 -- url     : https://prove2.me/theorems/dae25368-5bbd-5368-bda0-3fd5ea8ae57b

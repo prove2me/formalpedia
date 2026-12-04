@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_24.Thm_PositivityTheory_ThKEnd_Cusp_LocB_u_pos
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.u_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:42.070181+00:00
 -- url     : https://prove2.me/theorems/8d24adb6-855b-5b89-998b-bdfecf9bac8e

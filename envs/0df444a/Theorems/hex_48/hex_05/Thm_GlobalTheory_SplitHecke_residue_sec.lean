@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_05.Thm_GlobalTheory_SplitHecke_residue_sec
 -- name    : GlobalTheory.SplitHecke.residue_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:30.128269+00:00
 -- url     : https://prove2.me/theorems/480522c8-da2d-554c-bc60-2c8448ad6fab

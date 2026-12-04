@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_55.Thm_GlobalTheory_TameInertiaCyclic_res_ratio_zpow
 -- name    : GlobalTheory.TameInertiaCyclic.res_ratio_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:50.257031+00:00
 -- url     : https://prove2.me/theorems/075533ac-38cd-55b7-97b6-458467730329

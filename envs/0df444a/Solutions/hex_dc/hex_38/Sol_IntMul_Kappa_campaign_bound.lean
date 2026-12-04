@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntMul.Kappa.campaign_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @nirsi_math
 -- created : 2026-11-30T18:36:40.337302+00:00
 -- url     : https://prove2.me/submissions/83feb029-9042-40c2-9fbb-5934a9038a2f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_47.hex_ff.Def_IntMul_MultitapeModel
 import Theorems.hex_ad.hex_75.Thm_IntMul_Kappa_kappaBound_of_polylog_slack

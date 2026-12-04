@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3e.Thm_GlobalTheory_HeckeInfExp_hasInfExp_of_chrEq
 -- name    : GlobalTheory.HeckeInfExp.hasInfExp_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:48:15.01216+00:00
 -- url     : https://prove2.me/theorems/603ef086-e62c-58e4-9f6b-14838afd1144

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_54.Thm_GlobalTheory_T_abelianPart_image_one_mul_inv
 -- name    : GlobalTheory.T.abelianPart_image_one_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:09:52.599311+00:00
 -- url     : https://prove2.me/theorems/85543402-1664-53d0-8e17-69ac0da4d60e

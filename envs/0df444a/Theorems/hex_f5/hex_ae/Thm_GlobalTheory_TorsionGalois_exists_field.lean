@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ae.Thm_GlobalTheory_TorsionGalois_exists_field
 -- name    : GlobalTheory.TorsionGalois.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:28:22.386085+00:00
 -- url     : https://prove2.me/theorems/f5aeee82-78b1-5a46-b6ba-fff991a1e670

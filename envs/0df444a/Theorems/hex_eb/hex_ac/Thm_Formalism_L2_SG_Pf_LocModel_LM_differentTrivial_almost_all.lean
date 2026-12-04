@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ac.Thm_Formalism_L2_SG_Pf_LocModel_LM_differentTrivial_almost_all
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.differentTrivial_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:57:25.43031+00:00
 -- url     : https://prove2.me/theorems/ebac8776-8c96-58db-ade7-0dd70d7805a9

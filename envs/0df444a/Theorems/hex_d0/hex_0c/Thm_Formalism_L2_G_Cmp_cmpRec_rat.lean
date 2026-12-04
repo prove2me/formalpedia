@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0c.Thm_Formalism_L2_G_Cmp_cmpRec_rat
 -- name    : Formalism.L2.G.Cmp.cmpRec_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:55.770809+00:00
 -- url     : https://prove2.me/theorems/d00c9ef7-356b-5e50-94d3-c9ee52fce0ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ec.Thm_GlobalTheory_ParamLabel_Labels_two_iff
 -- name    : GlobalTheory.ParamLabel.Labels.two_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:05.032236+00:00
 -- url     : https://prove2.me/theorems/64ecdaac-dcc8-5b0c-990b-0c3a2a89e5f7

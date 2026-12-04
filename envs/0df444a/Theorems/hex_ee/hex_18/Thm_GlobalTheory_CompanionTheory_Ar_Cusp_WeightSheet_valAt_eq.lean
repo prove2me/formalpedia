@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_18.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_WeightSheet_valAt_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.WeightSheet.valAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:29.873075+00:00
 -- url     : https://prove2.me/theorems/ee18076c-2e59-50eb-8017-12699c66cf27

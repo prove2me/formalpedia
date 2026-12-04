@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b3.Thm_GlobalTheory_sum_range_mul_of_periodic
 -- name    : GlobalTheory.sum_range_mul_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:39:06.739555+00:00
 -- url     : https://prove2.me/theorems/3bb322ef-3679-5845-b755-9f76e0e6dca4

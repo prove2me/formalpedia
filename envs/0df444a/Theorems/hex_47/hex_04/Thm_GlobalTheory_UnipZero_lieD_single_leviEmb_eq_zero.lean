@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_04.Thm_GlobalTheory_UnipZero_lieD_single_leviEmb_eq_zero
 -- name    : GlobalTheory.UnipZero.lieD_single_leviEmb_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:15:19.627404+00:00
 -- url     : https://prove2.me/theorems/4704b429-8458-5b06-b6de-05a64e952396

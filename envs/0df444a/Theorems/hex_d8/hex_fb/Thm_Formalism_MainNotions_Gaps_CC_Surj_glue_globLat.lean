@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fb.Thm_Formalism_MainNotions_Gaps_CC_Surj_glue_globLat
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.glue_globLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:14:42.617153+00:00
 -- url     : https://prove2.me/theorems/d8fbe53d-b75c-57b2-83a9-a3d5facbb945

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_45.Thm_GroundTheory_Global_Elliptic_ell_smul_eq_self_iff
 -- name    : GroundTheory.Global.Elliptic.ell_smul_eq_self_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:20.800397+00:00
 -- url     : https://prove2.me/theorems/4e4529f5-d8c2-53e6-9736-d5e3a088272a

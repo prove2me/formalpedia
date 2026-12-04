@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for GlobalTheory.FinAdIdent.isLocLatIsom_map
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T06:26:56.719599+00:00
+-- url     : https://prove2.me/submissions/c3a5ca53-f7ef-4c02-9834-071d03f99c5d
+
+import Mathlib
+import Definitions.hex_30.hex_4a.Def_Formalism_LocalToGlobal_IndefiniteReal_LinksDefs
+import Definitions.hex_ff.hex_51.Def_Formalism_LocalToGlobal_Divisibility_DefGroupLemmas
+import Definitions.hex_e3.hex_f1.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_AfsplitB
+import Definitions.hex_a4.hex_79.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_IsometryCarriesCharacter
+import Definitions.hex_d7.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIntegralChangeBaseFrameOrthonormal
+import Definitions.hex_6c.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteAdelicUnitaryGroupIso
+import Definitions.hex_7d.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCompatFiniteIsometry
+import Definitions.hex_cf.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ParahoricLevelLiftsExist
+import Definitions.hex_dc.hex_12.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairGluing_ExistsDenLe
+import Definitions.hex_d1.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsUnitaryPart
+import Theorems.hex_46.hex_af.Thm_GlobalTheory_FinAdIdent_loc_gen
+import Theorems.hex_49.hex_4a.Thm_GlobalTheory_Published_HasseNorm_cm
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice IsDedekindDomain NumberField Matrix
+open Formalism.L2.Theta Formalism.IndefR.Lev Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.L2.DIV GlobalTheory.IndefiniteRowSideFullHecke.IsometryCarriesCharacter
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.FinAdIdent
+variable {D : D7}
+namespace GlobalTheory.FinAdIdent
+theorem _root_.solution {V V' : HSp D} {Λ : Submodule (𝓞 D.host.E) (Fin V.rank → D.host.E)}
+    {Λ' : Submodule (𝓞 D.host.E) (Fin V'.rank → D.host.E)} {j : Matrix (Fin V'.rank) (Fin V.rank) (EAf D)}
+    (h : IsLatIsom V V' Λ Λ' j) (v : HeightOneSpectrum (𝓞 D.host.F)) :
+    IsLocLatIsom V V' Λ Λ' v (j.map (Formalism.UG.prV (E := D.host.E) v)) := by
+  obtain ⟨⟨hb, hi⟩, hl⟩ := h
+  exact loc_gen D.sp.cm.sig v Λ Λ' V.gram V'.gram j hb hi hl
+end GlobalTheory.FinAdIdent

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_06.Thm_GlobalTheory_CompanionTheory_RgCz_charInt
 -- name    : GlobalTheory.CompanionTheory.RgCz.charInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:20.235801+00:00
 -- url     : https://prove2.me/theorems/13068752-4fb6-5907-948d-bacae896fdf0

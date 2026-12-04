@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cc.Thm_MCTSBandit_NonstatUCB_lemma_1
 -- name    : MCTSBandit.NonstatUCB.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:32:03.240348+00:00
 -- url     : https://prove2.me/theorems/19ccf29b-9528-41d6-9ebf-c4c663c8e4f8

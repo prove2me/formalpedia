@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_23.Thm_GlobalTheory_exists_action_model_of_ext
 -- name    : GlobalTheory.exists_action_model_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:48.146163+00:00
 -- url     : https://prove2.me/theorems/4a2300b7-7c5b-5a8e-9562-2cab3df63f08

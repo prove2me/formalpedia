@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0d.Thm_GlobalTheory_NL_CompD_exists_part
 -- name    : GlobalTheory.NL.CompD.exists_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:57:16.083151+00:00
 -- url     : https://prove2.me/theorems/ca0d1109-797f-5b69-998d-8958ee28aee4

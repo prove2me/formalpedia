@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8a.Thm_Formalism_MainNotions_RT_hR_tied
 -- name    : Formalism.MainNotions.RT.hR_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:50.638559+00:00
 -- url     : https://prove2.me/theorems/998accb8-8fcb-5d92-a63c-2922b5d1c80d

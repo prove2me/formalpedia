@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_80.Thm_GlobalTheory_QPosCompare_IsForm_finrank_span
 -- name    : GlobalTheory.QPosCompare.IsForm.finrank_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:05:22.753452+00:00
 -- url     : https://prove2.me/theorems/e38063a6-a1f0-57c5-80fc-222773e9625a

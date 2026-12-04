@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_45.Thm_GlobalTheory_FramedForms_frmGSD_ok
 -- name    : GlobalTheory.FramedForms.frmGSD_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:03.648398+00:00
 -- url     : https://prove2.me/theorems/31451dfe-8276-5d7a-86fc-0cc5648665cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d9.Thm_GlobalTheory_level_eq_of_pow_eq_of_hasTh
 -- name    : GlobalTheory.level_eq_of_pow_eq_of_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:42:24.61525+00:00
 -- url     : https://prove2.me/theorems/25d9f1b7-c403-57e7-9bcd-075db7e37956

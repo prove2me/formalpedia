@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_40.Thm_PositivityTheory_Xgn_FunctionOnChart_inv_mem_range
 -- name    : PositivityTheory.Xgn.FunctionOnChart.inv_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:27.997996+00:00
 -- url     : https://prove2.me/theorems/5b406095-f519-5729-bf47-830647e04a8c

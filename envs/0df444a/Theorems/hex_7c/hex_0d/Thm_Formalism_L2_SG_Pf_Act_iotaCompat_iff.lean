@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0d.Thm_Formalism_L2_SG_Pf_Act_iotaCompat_iff
 -- name    : Formalism.L2.SG.Pf.Act.iotaCompat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:16:30.080129+00:00
 -- url     : https://prove2.me/theorems/7c0dd31d-1afe-5d22-a283-7e4bbe151aa6

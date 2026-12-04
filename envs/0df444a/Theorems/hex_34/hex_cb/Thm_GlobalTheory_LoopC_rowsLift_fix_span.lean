@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_cb.Thm_GlobalTheory_LoopC_rowsLift_fix_span
 -- name    : GlobalTheory.LoopC.rowsLift_fix_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:12:55.954366+00:00
 -- url     : https://prove2.me/theorems/34cb73d3-7d00-541a-8e86-e41b76aad723

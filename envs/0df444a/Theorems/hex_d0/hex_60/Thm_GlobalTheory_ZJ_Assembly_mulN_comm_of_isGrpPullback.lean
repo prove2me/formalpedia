@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_60.Thm_GlobalTheory_ZJ_Assembly_mulN_comm_of_isGrpPullback
 -- name    : GlobalTheory.ZJ.Assembly.mulN_comm_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:18.192485+00:00
 -- url     : https://prove2.me/theorems/d0605f7d-540a-597e-b0bb-51b5aaf2b7e8

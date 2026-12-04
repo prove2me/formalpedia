@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f2.Thm_GroundTheory_Automorphic_sum_norm_sq_eq_dotProduct
 -- name    : GroundTheory.Automorphic.sum_norm_sq_eq_dotProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:36.040555+00:00
 -- url     : https://prove2.me/theorems/34f2ae93-b684-5385-aec2-65a1e1950904

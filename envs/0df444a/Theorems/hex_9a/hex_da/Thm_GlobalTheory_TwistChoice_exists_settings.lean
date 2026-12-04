@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_da.Thm_GlobalTheory_TwistChoice_exists_settings
 -- name    : GlobalTheory.TwistChoice.exists_settings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:21.941704+00:00
 -- url     : https://prove2.me/theorems/9ada7f60-8dee-5e8b-9b0f-d43756843bcf

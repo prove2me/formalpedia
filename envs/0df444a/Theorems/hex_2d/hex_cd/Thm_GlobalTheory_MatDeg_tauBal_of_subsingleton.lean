@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_cd.Thm_GlobalTheory_MatDeg_tauBal_of_subsingleton
 -- name    : GlobalTheory.MatDeg.tauBal_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:30.470096+00:00
 -- url     : https://prove2.me/theorems/2dcdf039-8ca3-54e2-b43c-c8e5914deb51

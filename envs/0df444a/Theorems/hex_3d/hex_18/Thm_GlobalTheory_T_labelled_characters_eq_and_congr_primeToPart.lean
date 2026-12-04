@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_18.Thm_GlobalTheory_T_labelled_characters_eq_and_congr_primeToPart
 -- name    : GlobalTheory.T.labelled_characters_eq_and_congr_primeToPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:16:16.804821+00:00
 -- url     : https://prove2.me/theorems/3d180e03-ac87-53a2-bef0-ae20ce760eab

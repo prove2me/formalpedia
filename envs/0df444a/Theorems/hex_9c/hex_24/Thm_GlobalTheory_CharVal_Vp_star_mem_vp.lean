@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_24.Thm_GlobalTheory_CharVal_Vp_star_mem_vp
 -- name    : GlobalTheory.CharVal.Vp.star_mem_vp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:06.247977+00:00
 -- url     : https://prove2.me/theorems/9c247bb8-e317-5420-b3e9-2dfd3e1fc801

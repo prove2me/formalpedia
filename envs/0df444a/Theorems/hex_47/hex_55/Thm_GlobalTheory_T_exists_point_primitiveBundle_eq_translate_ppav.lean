@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_55.Thm_GlobalTheory_T_exists_point_primitiveBundle_eq_translate_ppav
 -- name    : GlobalTheory.T.exists_point_primitiveBundle_eq_translate_ppav
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:45.079408+00:00
 -- url     : https://prove2.me/theorems/47556787-2657-5f6f-b1bd-3d27670eebf0

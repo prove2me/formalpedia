@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_dd.Thm_GlobalTheory_WinLift_frob_teich
 -- name    : GlobalTheory.WinLift.frob_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:50.402036+00:00
 -- url     : https://prove2.me/theorems/e1dd244a-80e3-5c9d-9335-005c5ca36ba6

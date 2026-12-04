@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1b.Thm_GlobalTheory_T_inducesFrobeniusOnSections_translation_iff_image
 -- name    : GlobalTheory.T.inducesFrobeniusOnSections_translation_iff_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:22.710423+00:00
 -- url     : https://prove2.me/theorems/d81b4965-d1ae-545f-a197-07e94ae4a26e

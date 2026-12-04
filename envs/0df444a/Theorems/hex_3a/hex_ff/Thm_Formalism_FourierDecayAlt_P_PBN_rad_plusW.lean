@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ff.Thm_Formalism_FourierDecayAlt_P_PBN_rad_plusW
 -- name    : Formalism.FourierDecayAlt.P.PBN.rad_plusW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:10.048424+00:00
 -- url     : https://prove2.me/theorems/3aff1798-4ddd-5c1c-bb6a-8b06817a10fc

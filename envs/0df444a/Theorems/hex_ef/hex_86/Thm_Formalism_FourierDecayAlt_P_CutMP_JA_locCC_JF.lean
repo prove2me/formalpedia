@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_86.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_locCC_JF
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.locCC_JF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:18.864838+00:00
 -- url     : https://prove2.me/theorems/ef86c136-49fe-54cf-876c-029e6c90ecef

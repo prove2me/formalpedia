@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_52.Thm_GroundTheory_ProfCoh_conjActionOf_smul
 -- name    : GroundTheory.ProfCoh.conjActionOf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:59.318156+00:00
 -- url     : https://prove2.me/theorems/ad52b6cf-8b4f-5a3b-b21b-e24cddc54fa8

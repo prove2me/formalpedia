@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1a.Thm_P2M_Formalism_L2_SG_Pf_JointAmplitudePoints_card_pos__7379c8f19229
 -- name    : P2M_Formalism_L2_SG_Pf_JointAmplitudePoints_card_pos__7379c8f19229
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:37:02.486313+00:00
 -- url     : https://prove2.me/theorems/771a7721-d1d6-5ceb-940a-63fc510dcbc4

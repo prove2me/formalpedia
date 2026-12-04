@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_96.Thm_GlobalTheory_ThetaDetCompare_int_eq_of_frames
 -- name    : GlobalTheory.ThetaDetCompare.int_eq_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:21:21.836668+00:00
 -- url     : https://prove2.me/theorems/c596ffbb-a0b8-5be9-8286-4637b2d14185

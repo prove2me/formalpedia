@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a2.Thm_Formalism_L2_SG_Pf_FinXP_pairIndep_of
 -- name    : Formalism.L2.SG.Pf.FinXP.pairIndep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:55:32.419911+00:00
 -- url     : https://prove2.me/theorems/08a2a195-6967-5169-a2ab-e7d7e8ceec4b

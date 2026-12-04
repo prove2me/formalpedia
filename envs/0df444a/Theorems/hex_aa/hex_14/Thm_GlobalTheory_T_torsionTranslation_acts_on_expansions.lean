@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_14.Thm_GlobalTheory_T_torsionTranslation_acts_on_expansions
 -- name    : GlobalTheory.T.torsionTranslation_acts_on_expansions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:34.829814+00:00
 -- url     : https://prove2.me/theorems/aa148aa9-eb15-5fa9-9b7c-27d62634a2e7

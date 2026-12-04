@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f8.Thm_GlobalTheory_HL_NmlCoset_X_le_orth
 -- name    : GlobalTheory.HL.NmlCoset.X_le_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:31.048296+00:00
 -- url     : https://prove2.me/theorems/f7f8c4e8-0152-5a0b-a9f7-9bc71746903f

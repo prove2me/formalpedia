@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8b.Thm_Formalism_FourierDecayAlt_P_CutMP_TemperedBoundGL3_hermitian_invariant_cell_action
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TemperedBoundGL3.hermitian_invariant_cell_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:29.288287+00:00
 -- url     : https://prove2.me/theorems/168b0868-dabf-551d-9ac8-d6511ea37c00

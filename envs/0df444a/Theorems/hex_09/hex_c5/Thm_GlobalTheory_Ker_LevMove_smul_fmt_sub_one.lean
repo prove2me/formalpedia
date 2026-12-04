@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c5.Thm_GlobalTheory_Ker_LevMove_smul_fmt_sub_one
 -- name    : GlobalTheory.Ker.LevMove.smul_fmt_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:58.731424+00:00
 -- url     : https://prove2.me/theorems/09c59087-acc9-558b-8cf9-b637ba1460f8

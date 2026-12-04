@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_1f.Thm_P2M_ReciprocityTheory_DiscreteGroups_LocalClassField_finiteIndex_range_pow__b421cc9a338e
 -- name    : P2M_ReciprocityTheory_DiscreteGroups_LocalClassField_finiteIndex_range_pow__b421cc9a338e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:16:24.296145+00:00
 -- url     : https://prove2.me/theorems/4b1f112f-8b18-5061-94e6-a3c3e3ba2965

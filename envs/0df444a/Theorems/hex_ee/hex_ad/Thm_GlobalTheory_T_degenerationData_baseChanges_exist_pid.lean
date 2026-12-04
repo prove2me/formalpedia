@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ad.Thm_GlobalTheory_T_degenerationData_baseChanges_exist_pid
 -- name    : GlobalTheory.T.degenerationData_baseChanges_exist_pid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:21:43.205156+00:00
 -- url     : https://prove2.me/theorems/eeadc577-8308-5a47-8c8a-e8a335a083d7

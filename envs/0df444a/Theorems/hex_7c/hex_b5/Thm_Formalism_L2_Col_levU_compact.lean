@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b5.Thm_Formalism_L2_Col_levU_compact
 -- name    : Formalism.L2.Col.levU_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:19.394663+00:00
 -- url     : https://prove2.me/theorems/7cb5d39a-a7ca-5813-b31d-d57b1061c12d

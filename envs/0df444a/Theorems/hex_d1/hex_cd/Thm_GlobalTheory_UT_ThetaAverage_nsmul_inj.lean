@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_cd.Thm_GlobalTheory_UT_ThetaAverage_nsmul_inj
 -- name    : GlobalTheory.UT.ThetaAverage.nsmul_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:33.28029+00:00
 -- url     : https://prove2.me/theorems/d1cd2c34-85f4-5951-9c20-6055b731a8f3

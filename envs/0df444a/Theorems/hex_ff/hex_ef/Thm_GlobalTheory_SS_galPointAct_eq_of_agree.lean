@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ef.Thm_GlobalTheory_SS_galPointAct_eq_of_agree
 -- name    : GlobalTheory.SS.galPointAct_eq_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:43.419559+00:00
 -- url     : https://prove2.me/theorems/ffef89f5-ced6-5227-b974-a3dae5d25249

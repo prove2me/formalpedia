@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_92.Thm_GlobalTheory_SS_PrincIsog_pow_eq_one_of_etale
 -- name    : GlobalTheory.SS.PrincIsog.pow_eq_one_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:49.560054+00:00
 -- url     : https://prove2.me/theorems/3e92b432-5f1f-589d-8d03-19f4e902a0f0

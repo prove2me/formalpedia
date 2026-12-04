@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_42.Thm_GlobalTheory_T_localCharacter_ne_zero_of_ne_zero
 -- name    : GlobalTheory.T.localCharacter_ne_zero_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:26.556345+00:00
 -- url     : https://prove2.me/theorems/1d42b5ec-81e5-511a-a1fd-06d6507c978d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_65.Thm_Formalism_L2_SG_Pf_AlTie_locOf_al_eq
 -- name    : Formalism.L2.SG.Pf.AlTie.locOf_al_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:37:34.228978+00:00
 -- url     : https://prove2.me/theorems/ab6562f9-139c-5465-a805-ab745f429d09

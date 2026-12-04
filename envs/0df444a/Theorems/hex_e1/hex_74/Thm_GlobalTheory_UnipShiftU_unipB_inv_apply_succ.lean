@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_74.Thm_GlobalTheory_UnipShiftU_unipB_inv_apply_succ
 -- name    : GlobalTheory.UnipShiftU.unipB_inv_apply_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:50.654409+00:00
 -- url     : https://prove2.me/theorems/e174c400-1a5a-55ef-ba3b-c7d10d9868aa

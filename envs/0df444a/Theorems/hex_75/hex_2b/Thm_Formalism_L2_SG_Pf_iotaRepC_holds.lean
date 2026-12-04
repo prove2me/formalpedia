@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2b.Thm_Formalism_L2_SG_Pf_iotaRepC_holds
 -- name    : Formalism.L2.SG.Pf.iotaRepC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:11:01.521561+00:00
 -- url     : https://prove2.me/theorems/752b3582-e65e-58d9-bfdc-5aa04d705f7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c8.Thm_GlobalTheory_ExpImage_epsT_pow
 -- name    : GlobalTheory.ExpImage.epsT_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:13.428883+00:00
 -- url     : https://prove2.me/theorems/9dc8fcd8-9f69-53d9-a17a-182d51eba2c5

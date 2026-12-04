@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b9.Thm_GlobalTheory_Proof_NormalFormAtPrime_rep_iff
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.rep_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:12:27.079168+00:00
 -- url     : https://prove2.me/theorems/99b92a49-9bd3-5482-a393-16db185db4e1

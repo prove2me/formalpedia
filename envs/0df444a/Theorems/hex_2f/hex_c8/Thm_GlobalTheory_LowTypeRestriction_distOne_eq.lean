@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c8.Thm_GlobalTheory_LowTypeRestriction_distOne_eq
 -- name    : GlobalTheory.LowTypeRestriction.distOne_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:59.210726+00:00
 -- url     : https://prove2.me/theorems/2fc8198c-3321-5957-b024-8a9d5245686e

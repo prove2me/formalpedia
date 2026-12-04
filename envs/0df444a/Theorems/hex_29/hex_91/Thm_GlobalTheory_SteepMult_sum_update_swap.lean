@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_91.Thm_GlobalTheory_SteepMult_sum_update_swap
 -- name    : GlobalTheory.SteepMult.sum_update_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:18:57.921149+00:00
 -- url     : https://prove2.me/theorems/2991ae5f-0f8d-5b09-9344-4d8a4dec7231

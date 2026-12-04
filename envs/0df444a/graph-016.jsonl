@@ -3141,9 +3141,9 @@
 {"parent": "GlobalTheory.homogeneousComponent_mul_mem_span_degree", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.homogeneous_components_of_integral_equation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomogeneousComponentsOfConeIntegralEquation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.homogeneous_components_of_integral_equation", "child": "P2M_GlobalTheory_coeff_eval__C_mul_X_25956fd9ea4d", "via": ["solution"]}
-{"parent": "GlobalTheory.homogeneous_correction_next_level", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_ExistsAwayFracOfMemHomLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.homogeneous_correction_next_level", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomogeneousCorrectionNextLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.homogeneous_correction_next_level", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformSerreSectionsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.homogeneous_correction_next_level", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_ExistsAwayFracOfMemHomLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.homogeneous_correction_next_level", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomogeneousCorrectionNextLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.homogeneous_correction_next_level", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformSerreSectionsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.homogeneous_poly_coeff_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_EigenOfTwoStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.homogeneous_poly_coeff_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsRootOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.homogeneous_poly_coeff_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HomogeneousPolyCoeffEqZero", "via": ["solution", "statement"]}
@@ -19161,10 +19161,10 @@
 {"parent": "GlobalTheory.unif_value_jac_zeros", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_MapsAtLeA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.unif_value_jac_zeros", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SymplecticGenerators_IsPluriharmonicSiegel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.unif_value_jac_zeros", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SymplecticGenerators_SymplecticCharacters_OneEqSpTranslZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.uniformSerre_cocycle", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_ExistsAwayFracOfMemHomLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.uniformSerre_cocycle", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCoboundaryOfFractionCocycleHomogeneousIdeaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.uniformSerre_cocycle", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHomogeneousIdealOverReesAlgebraStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.uniformSerre_cocycle", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformSerreVanishingCechCocycles", "via": ["statement"]}
+{"parent": "GlobalTheory.uniformSerre_cocycle", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_ExistsAwayFracOfMemHomLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.uniformSerre_cocycle", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCoboundaryOfFractionCocycleHomogeneousIdeaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.uniformSerre_cocycle", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHomogeneousIdealOverReesAlgebraStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.uniformSerre_cocycle", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformSerreVanishingCechCocycles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.uniform_log_expansion_of_pointwise", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_UniformLogExpansionOfPointwise", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.uniform_serre_sections", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_ExistsAwayFracOfMemHomLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.uniform_serre_sections", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFormOfCompatibleFractionsStatement", "via": ["solution", "statement"]}
@@ -34407,8 +34407,8 @@
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_apply", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjSpaceHom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_comp", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_comp", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.eq_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.eq_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.fromOfGlobalSections_eq_of_twist", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
@@ -55897,8 +55897,8 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.cA_incA", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.cA_tmul", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.cA_tmul", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.char_iff_exists", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.char_iff_exists", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.char_iff_exists", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.char_iff_exists", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.char_of_adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.char_of_adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.coe_ideleEquiv", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["solution", "statement"]}
@@ -73301,8 +73301,8 @@
 {"parent": "GroundTheory.PAdicHodge.ACris.dpow_p_pow_succ", "child": "GroundTheory.PAdicHodge.ACris.dpow_mul_dpow", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.dpow_p_pow_succ", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.dpow_p_pow_succ", "child": "GroundTheory_PAdicHodge_FontaineLemmaPeriod", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_pow_mul_of_iota_eq_zero", "child": "GroundTheory_PAdicHodge_ACrisBdR", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_pow_mul_of_iota_eq_zero", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_pow_mul_of_iota_eq_zero", "child": "GroundTheory_PAdicHodge_ACrisBdR", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_pow_mul_of_iota_eq_zero", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.exists_mu_pow_eq", "child": "GroundTheory.PAdicHodge.ACris.xi_sub_pow_mem", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.exists_mu_pow_eq", "child": "GroundTheory.PAdicHodge.AInf.fontaineTheta_xi", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.exists_mu_pow_eq", "child": "GroundTheory.PAdicHodge.AInf.mu_eq_xi_mul", "via": ["solution"]}
@@ -73387,8 +73387,8 @@
 {"parent": "GroundTheory.PAdicHodge.ACris.iota_algebraMap", "child": "GroundTheory_PAdicHodge_BdRLattice", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.iota_algebraMap", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.iota_algebraMap", "child": "GroundTheory_PowerSubgroups_CountableNeighbourhoods_PrecompleteOfSurjective", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.iota_injective", "child": "GroundTheory_PAdicHodge_ACrisBdR", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.iota_injective", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.iota_injective", "child": "GroundTheory_PAdicHodge_ACrisBdR", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.iota_injective", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.iota_of", "child": "GroundTheory.PAdicHodge.ACris.iotaQ_of", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.iota_of", "child": "GroundTheory_PAdicHodge_ACrisBdR", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.iota_of", "child": "GroundTheory_PAdicHodge_BdRLattice", "via": ["solution", "statement"]}
@@ -73523,9 +73523,9 @@
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_logTerm", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_logTermJA", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_logTermJA", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_AInfXi", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_ThetaPlus", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_AInfXi", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_ThetaPlus", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["statement"]}
@@ -76559,8 +76559,8 @@
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_toB_mul", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_toB_mul", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_toB_mul", "child": "GroundTheory_PAdicHodge_KerTheta", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.false_of_dominant", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.false_of_dominant", "child": "GroundTheory_PAdicHodge_BCrisNewtonDom", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.false_of_dominant", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.false_of_dominant", "child": "GroundTheory_PAdicHodge_BCrisNewtonDom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.gaussNorm_single_one", "child": "GroundTheory.PAdicHodge.Laurent.ConvergesAt.le_gaussNorm", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.gaussNorm_single_one", "child": "GroundTheory.PAdicHodge.Laurent.gaussNorm_le", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.gaussNorm_single_one", "child": "GroundTheory.PAdicHodge.TeichLift.coeff_ofCoeff", "via": ["solution"]}

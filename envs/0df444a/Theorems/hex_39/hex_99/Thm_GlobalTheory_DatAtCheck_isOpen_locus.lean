@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_99.Thm_GlobalTheory_DatAtCheck_isOpen_locus
 -- name    : GlobalTheory.DatAtCheck.isOpen_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:20.16468+00:00
 -- url     : https://prove2.me/theorems/39994e52-552c-5f21-a04b-85a08ae20ef6

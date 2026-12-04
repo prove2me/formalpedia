@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_06.Thm_HeavyTailNV_Tail_theorem_4_3_a
 -- name    : HeavyTailNV.Tail.theorem_4_3_a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T13:23:15.200026+00:00
 -- url     : https://prove2.me/theorems/3806cfb3-758b-4cb7-b4a4-e544444b0a30

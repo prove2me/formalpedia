@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_68.Thm_GlobalTheory_Proof_unfoldingCharArg_mul_left_unipotent_chArg_left
 -- name    : GlobalTheory.Proof.unfoldingCharArg_mul_left_unipotent.chArg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:48.628222+00:00
 -- url     : https://prove2.me/theorems/ef683bdf-11dd-586c-ab73-2fcc3c4dc6df

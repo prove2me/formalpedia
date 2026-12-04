@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_30.Thm_GlobalTheory_ThetaFrameCompare_scal_one
 -- name    : GlobalTheory.ThetaFrameCompare.scal_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:30.155165+00:00
 -- url     : https://prove2.me/theorems/243012f2-6245-536e-9f92-2f13ec409e17

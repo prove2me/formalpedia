@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_13.Thm_GlobalTheory_T_le_ringKrullDim_thetaFamily_genericFibre
 -- name    : GlobalTheory.T.le_ringKrullDim_thetaFamily_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:01.630833+00:00
 -- url     : https://prove2.me/theorems/e913d6cf-5787-55fe-ac82-b992e5c070d5

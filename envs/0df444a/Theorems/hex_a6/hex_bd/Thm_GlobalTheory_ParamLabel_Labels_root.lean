@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_bd.Thm_GlobalTheory_ParamLabel_Labels_root
 -- name    : GlobalTheory.ParamLabel.Labels.root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:15:15.25216+00:00
 -- url     : https://prove2.me/theorems/a6bd0f05-d2a0-5f61-8f93-1e649fb1b329

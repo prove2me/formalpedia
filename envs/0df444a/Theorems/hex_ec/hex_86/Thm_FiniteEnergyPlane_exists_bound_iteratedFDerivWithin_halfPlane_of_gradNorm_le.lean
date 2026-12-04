@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_86.Thm_FiniteEnergyPlane_exists_bound_iteratedFDerivWithin_halfPlane_of_gradNorm_le
 -- name    : FiniteEnergyPlane.exists_bound_iteratedFDerivWithin_halfPlane_of_gradNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T18:31:53.587765+00:00
 -- url     : https://prove2.me/theorems/ec861226-0322-5efc-9d14-7954a5ab8c85

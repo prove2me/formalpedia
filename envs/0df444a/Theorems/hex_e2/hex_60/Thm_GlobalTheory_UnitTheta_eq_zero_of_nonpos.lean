@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_60.Thm_GlobalTheory_UnitTheta_eq_zero_of_nonpos
 -- name    : GlobalTheory.UnitTheta.eq_zero_of_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:18.996258+00:00
 -- url     : https://prove2.me/theorems/e260ea4a-7a17-57ac-8ce7-d12709d44aa6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_bc.Thm_GlobalTheory_StabFin_finite_conj_mem
 -- name    : GlobalTheory.StabFin.finite_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:24:32.260484+00:00
 -- url     : https://prove2.me/theorems/b8bc40b3-1666-5a13-8b91-f4daf9714c35

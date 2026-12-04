@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_61.Thm_GlobalTheory_GLq_LowerWt_weight_nonneg
 -- name    : GlobalTheory.GLq.LowerWt.weight_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:00.460268+00:00
 -- url     : https://prove2.me/theorems/0161d182-b8d3-5d56-84ba-9d6cfd7e7c66

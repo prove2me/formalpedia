@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_48.Thm_Formalism_L2_SG_Pf_DensLoc_qP_lt_three_finite
 -- name    : Formalism.L2.SG.Pf.DensLoc.qP_lt_three_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:56:07.92983+00:00
 -- url     : https://prove2.me/theorems/964884b5-836c-585a-9378-54b3e53f339e

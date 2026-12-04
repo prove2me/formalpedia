@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ad.Thm_GlobalTheory_T_semiabelian_hom_lie_extends
 -- name    : GlobalTheory.T.semiabelian_hom_lie_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:57:01.416033+00:00
 -- url     : https://prove2.me/theorems/fcad2c72-5aec-54b4-94bb-a3e04448c74b

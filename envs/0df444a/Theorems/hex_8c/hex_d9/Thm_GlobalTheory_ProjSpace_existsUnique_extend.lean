@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d9.Thm_GlobalTheory_ProjSpace_existsUnique_extend
 -- name    : GlobalTheory.ProjSpace.existsUnique_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:46.72989+00:00
 -- url     : https://prove2.me/theorems/8cd9db28-1b37-54e9-ac61-b62502acc2b1

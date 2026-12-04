@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_90.Thm_GlobalTheory_GLq_Opp_sum_mul_left
 -- name    : GlobalTheory.GLq.Opp.sum_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:09:13.76417+00:00
 -- url     : https://prove2.me/theorems/9d903651-0af7-50f9-bbfd-e2e35d4fcecc

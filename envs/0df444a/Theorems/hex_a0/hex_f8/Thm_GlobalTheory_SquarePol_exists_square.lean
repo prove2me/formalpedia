@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f8.Thm_GlobalTheory_SquarePol_exists_square
 -- name    : GlobalTheory.SquarePol.exists_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:11:54.215866+00:00
 -- url     : https://prove2.me/theorems/a0f89901-c87c-572b-8592-6faec1e36188

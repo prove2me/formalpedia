@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b2.Thm_GlobalTheory_SphericalSpan_mem_of_invariant
 -- name    : GlobalTheory.SphericalSpan.mem_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:00.187937+00:00
 -- url     : https://prove2.me/theorems/e0b2c758-acfc-5c72-a760-1043c804c46f

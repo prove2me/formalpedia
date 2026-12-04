@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ad.Thm_GlobalTheory_PMon_UnrDeg_fr_apply
 -- name    : GlobalTheory.PMon.UnrDeg.fr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:29.662356+00:00
 -- url     : https://prove2.me/theorems/6badfc05-b10e-5115-97a9-7f74415c34cc

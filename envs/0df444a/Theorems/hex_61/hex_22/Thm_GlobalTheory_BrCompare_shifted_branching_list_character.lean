@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_22.Thm_GlobalTheory_BrCompare_shifted_branching_list_character
 -- name    : GlobalTheory.BrCompare.shifted_branching_list_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:04:00.213732+00:00
 -- url     : https://prove2.me/theorems/61226e4d-eaa8-5515-962c-0a990acc45db

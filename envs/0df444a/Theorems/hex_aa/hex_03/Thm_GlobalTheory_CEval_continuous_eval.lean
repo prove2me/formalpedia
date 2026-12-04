@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_03.Thm_GlobalTheory_CEval_continuous_eval
 -- name    : GlobalTheory.CEval.continuous_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:42.668072+00:00
 -- url     : https://prove2.me/theorems/aa03cbcc-a7b6-5cb1-8263-2cf1d5f4ef66

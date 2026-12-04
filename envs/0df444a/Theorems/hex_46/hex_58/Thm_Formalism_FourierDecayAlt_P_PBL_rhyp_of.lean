@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_58.Thm_Formalism_FourierDecayAlt_P_PBL_rhyp_of
 -- name    : Formalism.FourierDecayAlt.P.PBL.rhyp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:53.577813+00:00
 -- url     : https://prove2.me/theorems/46580dde-c318-5fa4-8220-7794b85a2cdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d0.Thm_GlobalTheory_UU_SymSec_core
 -- name    : GlobalTheory.UU.SymSec.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:45:35.824046+00:00
 -- url     : https://prove2.me/theorems/b5d0dc64-ce7c-51bd-bed6-2b23bc3410d6

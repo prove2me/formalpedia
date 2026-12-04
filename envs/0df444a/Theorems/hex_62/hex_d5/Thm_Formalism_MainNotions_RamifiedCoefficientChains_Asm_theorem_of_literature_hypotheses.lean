@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d5.Thm_Formalism_MainNotions_RamifiedCoefficientChains_Asm_theorem_of_literature_hypotheses
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.Asm.theorem_of_literature_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T13:50:32.363494+00:00
 -- url     : https://prove2.me/theorems/62d50252-1f4b-5f54-8ab8-730ecd931c51

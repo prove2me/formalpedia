@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_73.Thm_GlobalTheory_VacFixInert_two_not_mem
 -- name    : GlobalTheory.VacFixInert.two_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:28.791658+00:00
 -- url     : https://prove2.me/theorems/20731bf9-549b-5a33-a154-bea792655080

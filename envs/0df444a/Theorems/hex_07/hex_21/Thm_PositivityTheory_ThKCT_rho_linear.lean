@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_21.Thm_PositivityTheory_ThKCT_rho_linear
 -- name    : PositivityTheory.ThKCT.rho_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:14.12626+00:00
 -- url     : https://prove2.me/theorems/072142d4-abb3-5315-8a2a-aa4fb1c164de

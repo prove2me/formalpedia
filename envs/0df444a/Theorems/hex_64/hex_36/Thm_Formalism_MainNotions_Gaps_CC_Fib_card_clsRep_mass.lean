@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_36.Thm_Formalism_MainNotions_Gaps_CC_Fib_card_clsRep_mass
 -- name    : Formalism.MainNotions.Gaps.CC.Fib.card_clsRep_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:14:06.513157+00:00
 -- url     : https://prove2.me/theorems/64363466-64eb-586a-8d26-5db900542951

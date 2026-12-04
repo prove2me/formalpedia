@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_10.Thm_GlobalTheory_UU_TwistKer_cls_twist_pull
 -- name    : GlobalTheory.UU.TwistKer.cls_twist_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:28.087861+00:00
 -- url     : https://prove2.me/theorems/6c1005c8-d062-50fe-b23a-672f8bc2b3a2

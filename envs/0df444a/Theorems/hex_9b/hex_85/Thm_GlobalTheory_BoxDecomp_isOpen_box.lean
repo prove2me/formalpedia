@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_85.Thm_GlobalTheory_BoxDecomp_isOpen_box
 -- name    : GlobalTheory.BoxDecomp.isOpen_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:47:03.168258+00:00
 -- url     : https://prove2.me/theorems/9b854570-932e-54a2-9412-857efa0fe3cb

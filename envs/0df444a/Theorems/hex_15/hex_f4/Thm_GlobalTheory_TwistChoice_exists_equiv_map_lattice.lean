@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f4.Thm_GlobalTheory_TwistChoice_exists_equiv_map_lattice
 -- name    : GlobalTheory.TwistChoice.exists_equiv_map_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:22.610999+00:00
 -- url     : https://prove2.me/theorems/15f4affd-1692-579f-aaa5-18aabe07d6e3

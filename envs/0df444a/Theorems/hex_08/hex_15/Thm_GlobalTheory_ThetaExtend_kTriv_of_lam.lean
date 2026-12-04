@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_15.Thm_GlobalTheory_ThetaExtend_kTriv_of_lam
 -- name    : GlobalTheory.ThetaExtend.kTriv_of_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:38:54.478192+00:00
 -- url     : https://prove2.me/theorems/08156a5f-bb2d-5f83-8fe2-555f422e3fb4

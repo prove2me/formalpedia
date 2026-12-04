@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e0.Thm_GlobalTheory_SmallJumpExample_count_eq
 -- name    : GlobalTheory.SmallJumpExample.count_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:57:22.655147+00:00
 -- url     : https://prove2.me/theorems/b2e06b76-ec43-52be-b62b-d29778560ce4

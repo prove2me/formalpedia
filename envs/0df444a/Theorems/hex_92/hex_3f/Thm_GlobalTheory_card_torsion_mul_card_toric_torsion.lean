@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_3f.Thm_GlobalTheory_card_torsion_mul_card_toric_torsion
 -- name    : GlobalTheory.card_torsion_mul_card_toric_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:08.691796+00:00
 -- url     : https://prove2.me/theorems/923f0dc3-a72f-5309-9948-db3b26aba4c7

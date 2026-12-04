@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f4.Thm_GlobalTheory_Frames_TestDescent_exists_lift_away
 -- name    : GlobalTheory.Frames.TestDescent.exists_lift_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:55.816671+00:00
 -- url     : https://prove2.me/theorems/b8f42e0c-e051-5a2a-bcd7-12970de1ccfc

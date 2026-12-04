@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c6.Thm_GlobalTheory_UT_rosatiAdj_and_c_linear_of_endU
 -- name    : GlobalTheory.UT.rosatiAdj_and_c_linear_of_endU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:23.532244+00:00
 -- url     : https://prove2.me/theorems/52c68920-356d-5a31-b5b1-8b34df591fe2

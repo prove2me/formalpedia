@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f4.Thm_GlobalTheory_BirigidPow_lineBundleIso_tensorPowSq_pullback_mulPair
 -- name    : GlobalTheory.BirigidPow.lineBundleIso_tensorPowSq_pullback_mulPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:51:34.80306+00:00
 -- url     : https://prove2.me/theorems/2cf46f95-462c-53bc-b1d6-225c785ad9a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c3.Thm_GlobalTheory_Mem_Col2_tilH_Lsh
 -- name    : GlobalTheory.Mem.Col2.tilH_Lsh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:14.348043+00:00
 -- url     : https://prove2.me/theorems/80c375b6-037e-5997-a413-1746acdc215c

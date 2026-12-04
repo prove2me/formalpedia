@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fd.Thm_PositivityTheory_Rg_Rs_expTw_holds
 -- name    : PositivityTheory.Rg.Rs.expTw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:31.636509+00:00
 -- url     : https://prove2.me/theorems/0bfd7bb4-4e9b-5341-8480-087e09ee8028

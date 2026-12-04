@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_97.Thm_GlobalTheory_T_exists_splitSupported_unitary_component
 -- name    : GlobalTheory.T.exists_splitSupported_unitary_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:24.734831+00:00
 -- url     : https://prove2.me/theorems/499779e2-f05d-53d4-b7f2-e766740630c8

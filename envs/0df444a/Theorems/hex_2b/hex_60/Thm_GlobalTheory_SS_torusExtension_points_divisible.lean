@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_60.Thm_GlobalTheory_SS_torusExtension_points_divisible
 -- name    : GlobalTheory.SS.torusExtension_points_divisible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:42.47779+00:00
 -- url     : https://prove2.me/theorems/2b60ed2d-4181-5cd1-b436-a151a57c7c51

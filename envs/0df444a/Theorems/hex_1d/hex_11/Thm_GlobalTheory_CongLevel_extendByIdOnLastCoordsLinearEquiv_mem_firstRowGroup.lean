@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_11.Thm_GlobalTheory_CongLevel_extendByIdOnLastCoordsLinearEquiv_mem_firstRowGroup
 -- name    : GlobalTheory.CongLevel.extendByIdOnLastCoordsLinearEquiv_mem_firstRowGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:14:16.614158+00:00
 -- url     : https://prove2.me/theorems/1d11a8c7-dacf-5aa6-91b0-2835644486e5

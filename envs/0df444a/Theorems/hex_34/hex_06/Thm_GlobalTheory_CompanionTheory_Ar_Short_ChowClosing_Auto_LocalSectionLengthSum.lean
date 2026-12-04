@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_Auto_LocalSectionLengthSum
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.Auto.LocalSectionLengthSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:40:11.773101+00:00
 -- url     : https://prove2.me/theorems/34063470-bfe9-5454-b9be-d967dcde1106

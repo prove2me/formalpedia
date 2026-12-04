@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8b.Thm_GlobalTheory_EtaForm_exists_level_baseChange
 -- name    : GlobalTheory.EtaForm.exists_level_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:06:21.722257+00:00
 -- url     : https://prove2.me/theorems/b68b4f82-16de-5db9-97b2-c075b254974d

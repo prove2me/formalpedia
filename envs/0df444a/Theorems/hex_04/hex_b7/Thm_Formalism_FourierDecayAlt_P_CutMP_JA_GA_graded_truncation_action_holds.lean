@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b7.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_GA_graded_truncation_action_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.GA.graded_truncation_action_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:20.452342+00:00
 -- url     : https://prove2.me/theorems/04b70939-9129-5e4d-b751-e301a9d9ad0e

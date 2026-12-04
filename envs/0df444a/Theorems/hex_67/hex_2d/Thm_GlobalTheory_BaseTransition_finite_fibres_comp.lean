@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2d.Thm_GlobalTheory_BaseTransition_finite_fibres_comp
 -- name    : GlobalTheory.BaseTransition.finite_fibres_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:18:43.950425+00:00
 -- url     : https://prove2.me/theorems/672dbd5a-4b6c-5194-839b-daafa8280c66

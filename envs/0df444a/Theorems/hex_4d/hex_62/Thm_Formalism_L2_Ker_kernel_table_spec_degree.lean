@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_4d.hex_62.Thm_Formalism_L2_Ker_kernel_table_spec_degree
+-- name    : Formalism.L2.Ker.kernel_table_spec_degree
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-03T23:40:11.195501+00:00
+-- url     : https://prove2.me/theorems/4d62ddd4-945c-52d4-bde5-c531a542fe58
+-- title:
+--   Ker: kernel table spec degree
+-- statement:
+--   The Ker construction uses the kernel table spec degree property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/RatKDeg.lean#L218-L248
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/RatKDeg.lean#L218-L248
+
+import Mathlib
+import Definitions.hex_bb.hex_6a.Def_Formalism_LocalToGlobal_KernelLattices_RatKDeg
+import Definitions.hex_d9.hex_02.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_JetsRationalOfKernelRationality
+import Definitions.hex_30.hex_6d.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ColInst
+import Definitions.hex_c2.hex_33.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_RatKDeg
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Ker
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.L2.Col Formalism.L2.Th1.H Formalism.MainNotions
+
+theorem Formalism.L2.Ker.kernel_table_spec_degree : TabKSpecD := by sorry

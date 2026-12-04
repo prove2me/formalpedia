@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9d.Thm_GlobalTheory_T_constant_term_automorphic_form_integral
 -- name    : GlobalTheory.T.constant_term_automorphic_form_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:22.11488+00:00
 -- url     : https://prove2.me/theorems/d49df504-c740-5bf0-a638-1b5bc2976982

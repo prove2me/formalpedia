@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_cc.Thm_Formalism_FourierDecayAlt_P_PBG_foldT_clm
 -- name    : Formalism.FourierDecayAlt.P.PBG.foldT_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:33.714832+00:00
 -- url     : https://prove2.me/theorems/f6cc919a-2429-5827-95b2-01f2d0585244

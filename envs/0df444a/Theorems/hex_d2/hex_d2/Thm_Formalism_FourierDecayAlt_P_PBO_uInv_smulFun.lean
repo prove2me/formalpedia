@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d2.Thm_Formalism_FourierDecayAlt_P_PBO_uInv_smulFun
 -- name    : Formalism.FourierDecayAlt.P.PBO.uInv_smulFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:25.488808+00:00
 -- url     : https://prove2.me/theorems/d2d2ca22-f42b-589e-8f54-0391ecd3ba76

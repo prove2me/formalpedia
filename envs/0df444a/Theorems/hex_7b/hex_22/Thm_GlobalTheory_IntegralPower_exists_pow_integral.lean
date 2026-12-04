@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_22.Thm_GlobalTheory_IntegralPower_exists_pow_integral
 -- name    : GlobalTheory.IntegralPower.exists_pow_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:27.927159+00:00
 -- url     : https://prove2.me/theorems/7b22fd2c-bead-5961-b475-adea5dd6e2fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_0f.Thm_GlobalTheory_BlockJumps_blockJumps_at_all
 -- name    : GlobalTheory.BlockJumps.blockJumps_at_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:15:49.554788+00:00
 -- url     : https://prove2.me/theorems/f00fff06-b870-5184-8ae5-cf054d3d9d15

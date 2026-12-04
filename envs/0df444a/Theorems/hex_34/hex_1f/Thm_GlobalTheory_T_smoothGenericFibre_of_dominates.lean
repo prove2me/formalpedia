@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1f.Thm_GlobalTheory_T_smoothGenericFibre_of_dominates
 -- name    : GlobalTheory.T.smoothGenericFibre_of_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:20:10.685065+00:00
 -- url     : https://prove2.me/theorems/341fd947-a94d-5748-b2bb-7960493b3fe7

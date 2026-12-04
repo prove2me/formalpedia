@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7c.Thm_Formalism_L2_PairingIndexBounds_Eq_la_img
 -- name    : Formalism.L2.PairingIndexBounds.Eq.la_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:38:06.216488+00:00
 -- url     : https://prove2.me/theorems/d57c5b64-49e9-554b-b7ae-2f1b53ddfe59

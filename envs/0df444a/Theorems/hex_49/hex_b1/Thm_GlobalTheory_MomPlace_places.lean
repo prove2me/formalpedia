@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b1.Thm_GlobalTheory_MomPlace_places
 -- name    : GlobalTheory.MomPlace.places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:03:08.973515+00:00
 -- url     : https://prove2.me/theorems/49b16c17-e49e-50e1-be15-7d618b7d8241

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b3.Thm_GlobalTheory_ThLoc_LatAt_selfDual
 -- name    : GlobalTheory.ThLoc.LatAt.selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:12.200226+00:00
 -- url     : https://prove2.me/theorems/efb38d6c-c831-51af-8a04-d314ea1ec225

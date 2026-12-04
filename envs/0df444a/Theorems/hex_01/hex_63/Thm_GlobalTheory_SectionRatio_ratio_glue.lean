@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_63.Thm_GlobalTheory_SectionRatio_ratio_glue
 -- name    : GlobalTheory.SectionRatio.ratio_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:36.32518+00:00
 -- url     : https://prove2.me/theorems/0163deea-f28a-5a71-ba80-23497b0cd898

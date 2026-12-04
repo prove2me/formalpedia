@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_51.Thm_GlobalTheory_UT_TorsionValue_frame_eq
 -- name    : GlobalTheory.UT.TorsionValue.frame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:29.155269+00:00
 -- url     : https://prove2.me/theorems/93512a0e-1fa5-58b4-a543-85a8f1d445b9

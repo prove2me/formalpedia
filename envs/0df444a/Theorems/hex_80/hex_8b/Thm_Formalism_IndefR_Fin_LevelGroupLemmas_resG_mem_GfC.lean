@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8b.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_resG_mem_GfC
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.resG_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:45:51.871088+00:00
 -- url     : https://prove2.me/theorems/808b2155-149c-5826-bb48-5d7e264bf665

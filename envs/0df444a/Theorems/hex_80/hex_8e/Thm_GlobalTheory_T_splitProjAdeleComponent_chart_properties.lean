@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8e.Thm_GlobalTheory_T_splitProjAdeleComponent_chart_properties
 -- name    : GlobalTheory.T.splitProjAdeleComponent_chart_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:21:42.921178+00:00
 -- url     : https://prove2.me/theorems/808e6e4f-186b-5122-aa9b-8d23677ad17a

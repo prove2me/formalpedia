@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9d.Thm_GlobalTheory_T_exists_symmetryHypothesis_spread_from_genericFibre
 -- name    : GlobalTheory.T.exists_symmetryHypothesis_spread_from_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:33.105335+00:00
 -- url     : https://prove2.me/theorems/e69dd68b-147a-5838-98fa-ba2353a9233d

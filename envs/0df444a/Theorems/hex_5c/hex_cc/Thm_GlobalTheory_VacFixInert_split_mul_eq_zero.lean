@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cc.Thm_GlobalTheory_VacFixInert_split_mul_eq_zero
 -- name    : GlobalTheory.VacFixInert.split_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:45.390123+00:00
 -- url     : https://prove2.me/theorems/5ccc8708-b59b-5ba1-bd3c-29a43cf45458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bd.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_Link6F_of_class
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.Link6F_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:50:28.769371+00:00
 -- url     : https://prove2.me/theorems/febd4ddf-383a-51a9-a0af-4060abde31dc

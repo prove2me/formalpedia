@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_18.Thm_GlobalTheory_InertiaPairs_sigmaOf_mul
 -- name    : GlobalTheory.InertiaPairs.sigmaOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:04:25.867039+00:00
 -- url     : https://prove2.me/theorems/15182713-4ca2-5fcf-8a0a-eebaa57b62d1

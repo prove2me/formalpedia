@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_03.Thm_GlobalTheory_PrincipalModel_exists_valuationSubring
 -- name    : GlobalTheory.PrincipalModel.exists_valuationSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:01.662161+00:00
 -- url     : https://prove2.me/theorems/d603f01a-2c52-5d84-9f60-81359240f1fa

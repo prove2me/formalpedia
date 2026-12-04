@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b5.Thm_Formalism_L2_SG_Pf_NcVal_hasProd_absV_dV
 -- name    : Formalism.L2.SG.Pf.NcVal.hasProd_absV_dV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:40.483157+00:00
 -- url     : https://prove2.me/theorems/d6b56a24-e935-5acd-b2c5-687a3c212f0c

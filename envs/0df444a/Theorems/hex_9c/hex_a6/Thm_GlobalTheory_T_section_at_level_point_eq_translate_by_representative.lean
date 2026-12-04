@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a6.Thm_GlobalTheory_T_section_at_level_point_eq_translate_by_representative
 -- name    : GlobalTheory.T.section_at_level_point_eq_translate_by_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:51:07.681125+00:00
 -- url     : https://prove2.me/theorems/9ca6757f-f085-5cb4-9899-719c206c62eb

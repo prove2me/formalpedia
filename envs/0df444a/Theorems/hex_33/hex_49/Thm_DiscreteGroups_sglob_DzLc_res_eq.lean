@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_49.Thm_DiscreteGroups_sglob_DzLc_res_eq
 -- name    : DiscreteGroups.sglob.DzLc.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:50:34.320568+00:00
 -- url     : https://prove2.me/theorems/3349c575-fd74-5880-82f5-7990f7ff1051

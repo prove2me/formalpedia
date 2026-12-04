@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b5.Thm_Formalism_L2_Col_rll_Row_of_stabFun
 -- name    : Formalism.L2.Col.rll_Row_of_stabFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:57:12.088156+00:00
 -- url     : https://prove2.me/theorems/25b5029a-f147-5c68-a953-fa3d4cdfbcca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2e.Thm_GlobalTheory_exists_periods_of_sharpClass
 -- name    : GlobalTheory.exists_periods_of_sharpClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:45.599457+00:00
 -- url     : https://prove2.me/theorems/802eecad-c00c-5672-b017-cb76d66a3c56

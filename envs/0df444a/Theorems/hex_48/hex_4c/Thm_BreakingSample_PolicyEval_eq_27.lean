@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4c.Thm_BreakingSample_PolicyEval_eq_27
 -- name    : BreakingSample.PolicyEval.eq_27
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:49.784981+00:00
 -- url     : https://prove2.me/theorems/484ca602-4ecf-4048-bf31-65e70a52460a

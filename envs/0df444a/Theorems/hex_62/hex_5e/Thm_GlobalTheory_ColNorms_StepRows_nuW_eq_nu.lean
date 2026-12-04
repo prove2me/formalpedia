@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5e.Thm_GlobalTheory_ColNorms_StepRows_nuW_eq_nu
 -- name    : GlobalTheory.ColNorms.StepRows.nuW_eq_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:00.452297+00:00
 -- url     : https://prove2.me/theorems/625ef8d8-5879-502d-b5a9-4e2fc7ce0d51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_69.Thm_Formalism_FourierDecayAlt_P_PBFV_uInv_zero_at
 -- name    : Formalism.FourierDecayAlt.P.PBFV.uInv_zero_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:16.103745+00:00
 -- url     : https://prove2.me/theorems/2569419a-fa18-5284-9fe5-1d5624bb5778

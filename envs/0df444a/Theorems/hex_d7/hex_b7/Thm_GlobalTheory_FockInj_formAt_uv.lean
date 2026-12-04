@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b7.Thm_GlobalTheory_FockInj_formAt_uv
 -- name    : GlobalTheory.FockInj.formAt_uv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:40.530495+00:00
 -- url     : https://prove2.me/theorems/d7b7dd29-7445-504e-be1a-0c8c2a42399c

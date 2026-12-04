@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_42.Thm_GlobalTheory_DiagLiftFix_isTheta_placeModel
 -- name    : GlobalTheory.DiagLiftFix.isTheta_placeModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:55:37.612308+00:00
 -- url     : https://prove2.me/theorems/e74257db-ac25-50a0-874a-4e1f03c630ab

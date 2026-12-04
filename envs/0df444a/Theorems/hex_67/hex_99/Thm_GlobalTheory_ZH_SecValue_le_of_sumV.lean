@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_99.Thm_GlobalTheory_ZH_SecValue_le_of_sumV
 -- name    : GlobalTheory.ZH.SecValue.le_of_sumV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:52.132554+00:00
 -- url     : https://prove2.me/theorems/6799ef80-033b-5162-84af-dcc5644a6e31

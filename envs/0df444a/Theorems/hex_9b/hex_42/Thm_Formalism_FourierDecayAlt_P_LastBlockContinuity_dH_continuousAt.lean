@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_42.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_dH_continuousAt
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.dH_continuousAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:09.56152+00:00
 -- url     : https://prove2.me/theorems/9b424589-7a89-56f3-8fbf-ce7df4c46ce3

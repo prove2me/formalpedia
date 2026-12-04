@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_46.Thm_GlobalTheory_LFun_ConjPlace_param_conj_place
 -- name    : GlobalTheory.LFun.ConjPlace.param_conj_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:16:09.382503+00:00
 -- url     : https://prove2.me/theorems/88467ff6-f51b-5773-a9e4-57b00eb579cb

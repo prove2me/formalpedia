@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_13.Thm_GlobalTheory_KerRangeCount_card_subspaces
 -- name    : GlobalTheory.KerRangeCount.card_subspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:08:30.008367+00:00
 -- url     : https://prove2.me/theorems/1a133fd9-0cc6-5bd1-a92e-630f1a46a42b

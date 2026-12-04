@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_59.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_nuG__gq_f4752216cc0b
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_nuG__gq_f4752216cc0b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:36:11.6097+00:00
 -- url     : https://prove2.me/theorems/315948e9-c484-58e1-987f-14eb6bd555d4

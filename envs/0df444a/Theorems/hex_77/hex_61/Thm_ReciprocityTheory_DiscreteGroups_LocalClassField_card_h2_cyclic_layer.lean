@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_61.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_card_h2_cyclic_layer
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.card_h2_cyclic_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:15:47.617981+00:00
 -- url     : https://prove2.me/theorems/7761e26f-e423-5fe9-95ad-bf3dcc2146df

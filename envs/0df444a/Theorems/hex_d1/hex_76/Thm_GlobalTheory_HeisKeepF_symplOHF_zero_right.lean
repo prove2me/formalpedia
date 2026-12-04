@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_76.Thm_GlobalTheory_HeisKeepF_symplOHF_zero_right
 -- name    : GlobalTheory.HeisKeepF.symplOHF_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:59:43.385721+00:00
 -- url     : https://prove2.me/theorems/d1763e38-2240-50de-96fc-b1f9551d6657

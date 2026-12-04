@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_95.Thm_GlobalTheory_GenericSpread_exists_ne_zero_hasTh_shape_prim
 -- name    : GlobalTheory.GenericSpread.exists_ne_zero_hasTh_shape_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:45:58.529168+00:00
 -- url     : https://prove2.me/theorems/cf95bb28-eea9-5263-8500-e8436df9ffa7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_31.Thm_GlobalTheory_PDiv_exists_aug_dUnit_eq
 -- name    : GlobalTheory.PDiv.exists_aug_dUnit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:47.84014+00:00
 -- url     : https://prove2.me/theorems/2931605b-b49c-5047-a990-f5b3cf09226b

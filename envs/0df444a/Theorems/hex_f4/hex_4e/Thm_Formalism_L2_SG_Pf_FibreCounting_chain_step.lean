@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4e.Thm_Formalism_L2_SG_Pf_FibreCounting_chain_step
 -- name    : Formalism.L2.SG.Pf.FibreCounting.chain_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:03.60901+00:00
 -- url     : https://prove2.me/theorems/f44e455a-2baf-5a35-b817-f670b81f95c2

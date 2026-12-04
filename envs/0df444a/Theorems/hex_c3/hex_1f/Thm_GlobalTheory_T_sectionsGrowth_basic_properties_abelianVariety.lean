@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1f.Thm_GlobalTheory_T_sectionsGrowth_basic_properties_abelianVariety
 -- name    : GlobalTheory.T.sectionsGrowth_basic_properties_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:16:02.701601+00:00
 -- url     : https://prove2.me/theorems/c31f5524-c216-5c2a-ada5-948b640237b4

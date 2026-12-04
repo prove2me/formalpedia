@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ca.Thm_GlobalTheory_TwistFactorCompare_isCanTheta_unique
 -- name    : GlobalTheory.TwistFactorCompare.isCanTheta_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:30.714881+00:00
 -- url     : https://prove2.me/theorems/ceca053e-8ac2-5b13-a272-27b3da5d81bb

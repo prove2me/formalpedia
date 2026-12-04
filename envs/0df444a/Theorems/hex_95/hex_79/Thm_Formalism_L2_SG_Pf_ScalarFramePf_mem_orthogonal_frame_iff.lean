@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_79.Thm_Formalism_L2_SG_Pf_ScalarFramePf_mem_orthogonal_frame_iff
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.mem_orthogonal_frame_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:58.062287+00:00
 -- url     : https://prove2.me/theorems/9579a02c-31ba-51e2-a9d3-692bde3db54c

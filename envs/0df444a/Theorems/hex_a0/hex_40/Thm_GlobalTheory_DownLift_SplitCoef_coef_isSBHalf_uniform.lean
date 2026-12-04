@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_40.Thm_GlobalTheory_DownLift_SplitCoef_coef_isSBHalf_uniform
 -- name    : GlobalTheory.DownLift.SplitCoef.coef_isSBHalf_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:16.820525+00:00
 -- url     : https://prove2.me/theorems/a040afe1-4d13-5695-937b-a247e1d82962

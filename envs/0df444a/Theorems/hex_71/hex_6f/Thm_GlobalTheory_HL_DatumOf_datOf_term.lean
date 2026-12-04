@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6f.Thm_GlobalTheory_HL_DatumOf_datOf_term
 -- name    : GlobalTheory.HL.DatumOf.datOf_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:27:45.862015+00:00
 -- url     : https://prove2.me/theorems/716f5307-760f-5061-8cac-c2e6f4274140

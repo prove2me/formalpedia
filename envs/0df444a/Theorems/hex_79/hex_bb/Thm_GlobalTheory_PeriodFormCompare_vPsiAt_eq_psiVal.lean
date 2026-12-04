@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bb.Thm_GlobalTheory_PeriodFormCompare_vPsiAt_eq_psiVal
 -- name    : GlobalTheory.PeriodFormCompare.vPsiAt_eq_psiVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:08:52.78103+00:00
 -- url     : https://prove2.me/theorems/79bb7234-447f-5eb3-a4a6-ce6961edc0ee

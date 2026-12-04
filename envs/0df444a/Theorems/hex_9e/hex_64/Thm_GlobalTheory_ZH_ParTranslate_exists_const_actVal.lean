@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_64.Thm_GlobalTheory_ZH_ParTranslate_exists_const_actVal
 -- name    : GlobalTheory.ZH.ParTranslate.exists_const_actVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:21.447314+00:00
 -- url     : https://prove2.me/theorems/9e64d898-6ca2-5b38-a474-ae63d85886ba

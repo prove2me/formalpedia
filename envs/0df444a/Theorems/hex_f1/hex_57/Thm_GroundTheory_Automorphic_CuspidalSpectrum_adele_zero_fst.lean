@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_57.Thm_GroundTheory_Automorphic_CuspidalSpectrum_adele_zero_fst
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.adele_zero_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:12.152721+00:00
 -- url     : https://prove2.me/theorems/f1572b81-137e-5fd2-a498-e64b08bb11b8

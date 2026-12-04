@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bc.Thm_GlobalTheory_KerWt_jetMap_shift
 -- name    : GlobalTheory.KerWt.jetMap_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:15.542418+00:00
 -- url     : https://prove2.me/theorems/31bc414c-ffd7-5742-b61e-401e226099f1

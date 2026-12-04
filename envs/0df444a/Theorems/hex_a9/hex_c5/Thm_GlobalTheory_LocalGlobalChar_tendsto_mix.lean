@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c5.Thm_GlobalTheory_LocalGlobalChar_tendsto_mix
 -- name    : GlobalTheory.LocalGlobalChar.tendsto_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:00.08287+00:00
 -- url     : https://prove2.me/theorems/a9c52cda-fd48-56a5-80cc-6a3f8190d6d4

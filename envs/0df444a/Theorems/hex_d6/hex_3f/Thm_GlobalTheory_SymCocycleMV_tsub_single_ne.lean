@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3f.Thm_GlobalTheory_SymCocycleMV_tsub_single_ne
 -- name    : GlobalTheory.SymCocycleMV.tsub_single_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:51.108994+00:00
 -- url     : https://prove2.me/theorems/d63f9bc4-1022-543b-9a5f-7a88833b071c

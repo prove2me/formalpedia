@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4b.Thm_GlobalTheory_BaseIdeleTriv_finite_idele_base_trivial
 -- name    : GlobalTheory.BaseIdeleTriv.finite_idele_base_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:28:36.223146+00:00
 -- url     : https://prove2.me/theorems/344b7c0b-7307-5c63-8f8a-51c5aef98e74

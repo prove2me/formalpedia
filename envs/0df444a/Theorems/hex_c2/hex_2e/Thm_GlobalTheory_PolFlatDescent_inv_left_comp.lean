@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2e.Thm_GlobalTheory_PolFlatDescent_inv_left_comp
 -- name    : GlobalTheory.PolFlatDescent.inv_left_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:47.878377+00:00
 -- url     : https://prove2.me/theorems/c22e2f89-d7f8-5c36-b46c-0211841f3395

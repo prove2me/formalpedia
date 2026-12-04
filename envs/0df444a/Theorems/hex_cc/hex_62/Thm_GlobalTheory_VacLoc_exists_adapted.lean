@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_62.Thm_GlobalTheory_VacLoc_exists_adapted
 -- name    : GlobalTheory.VacLoc.exists_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:04.124891+00:00
 -- url     : https://prove2.me/theorems/cc627d84-7405-5679-8489-2b086bfd5d0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ee.Thm_GlobalTheory_CompanionTheory_SW_LocBin_locMass
 -- name    : GlobalTheory.CompanionTheory.SW.LocBin.locMass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:12:33.881684+00:00
 -- url     : https://prove2.me/theorems/53eebde0-0b52-5d55-bd37-d8a6dee18407

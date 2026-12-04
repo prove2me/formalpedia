@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f3.Thm_IntMul_Kappa_pr6453_machine
 -- name    : IntMul.Kappa.pr6453_machine
--- status  : Open
+-- status  : Proved
 -- author  : @gustasmickus
 -- created : 2026-11-08T00:24:15.937372+00:00
 -- url     : https://prove2.me/theorems/60f34c9f-b0e4-48d7-90da-2f7482679c50

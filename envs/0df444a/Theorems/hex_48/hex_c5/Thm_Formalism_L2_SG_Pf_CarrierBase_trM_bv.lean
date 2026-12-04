@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c5.Thm_Formalism_L2_SG_Pf_CarrierBase_trM_bv
 -- name    : Formalism.L2.SG.Pf.CarrierBase.trM_bv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:23:30.330146+00:00
 -- url     : https://prove2.me/theorems/48c54f91-7439-5045-86b8-2e19b972f967

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9a.Thm_GlobalTheory_ExpansionClause_expBij_of_match
 -- name    : GlobalTheory.ExpansionClause.expBij_of_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:13:48.50864+00:00
 -- url     : https://prove2.me/theorems/1b9a3dbd-7a6b-50ba-b3a3-41c3a7c8b6de

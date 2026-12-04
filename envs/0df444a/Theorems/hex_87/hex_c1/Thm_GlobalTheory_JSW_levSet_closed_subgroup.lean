@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c1.Thm_GlobalTheory_JSW_levSet_closed_subgroup
 -- name    : GlobalTheory.JSW.levSet_closed_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:54:58.259773+00:00
 -- url     : https://prove2.me/theorems/87c1e387-ee56-5717-913b-a7f12cfb1f3c

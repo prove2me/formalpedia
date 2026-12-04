@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_52.Thm_Formalism_L2_FormalSeriesBounds_ZeroAxisEmbedding_coeff_l_frob0
 -- name    : Formalism.L2.FormalSeriesBounds.ZeroAxisEmbedding.coeff_l_frob0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:27:37.491266+00:00
 -- url     : https://prove2.me/theorems/b3528397-b0c2-4101-811b-80a3cad7d484

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_09.Thm_Formalism_FourierDecayAlt_P_PBN_cutWord_plusW
 -- name    : Formalism.FourierDecayAlt.P.PBN.cutWord_plusW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:29.961128+00:00
 -- url     : https://prove2.me/theorems/9c09d9de-fb59-5e39-a43e-c0bdd4c4f4ce

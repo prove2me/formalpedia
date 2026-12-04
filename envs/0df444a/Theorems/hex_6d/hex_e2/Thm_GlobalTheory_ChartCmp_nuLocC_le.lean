@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e2.Thm_GlobalTheory_ChartCmp_nuLocC_le
 -- name    : GlobalTheory.ChartCmp.nuLocC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:46:18.839539+00:00
 -- url     : https://prove2.me/theorems/6de2d6db-6f6f-5655-832f-eff23cc1ef85

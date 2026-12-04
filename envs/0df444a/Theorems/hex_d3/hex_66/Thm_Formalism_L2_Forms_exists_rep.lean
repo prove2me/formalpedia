@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_66.Thm_Formalism_L2_Forms_exists_rep
 -- name    : Formalism.L2.Forms.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:12:04.135989+00:00
 -- url     : https://prove2.me/theorems/d3666f33-f2fe-5c8a-aa7a-3ca7c2342d90

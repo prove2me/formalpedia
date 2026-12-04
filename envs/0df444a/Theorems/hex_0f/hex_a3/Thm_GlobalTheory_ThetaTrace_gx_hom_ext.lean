@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a3.Thm_GlobalTheory_ThetaTrace_gx_hom_ext
 -- name    : GlobalTheory.ThetaTrace.gx_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:39.129081+00:00
 -- url     : https://prove2.me/theorems/0fa3b33f-7089-5ba1-9451-8d5d13640b5c

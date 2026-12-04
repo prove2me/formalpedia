@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_92.Thm_GlobalTheory_UU_RedAdd_main
 -- name    : GlobalTheory.UU.RedAdd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:46.173282+00:00
 -- url     : https://prove2.me/theorems/7692a0e3-7ac5-568d-87b1-c528c9785220

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c7.Thm_Formalism_L2_SG_Pf_SatGramRep_grel_rep
 -- name    : Formalism.L2.SG.Pf.SatGramRep.grel_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:29.035096+00:00
 -- url     : https://prove2.me/theorems/15c769c5-b691-5f27-8e42-cd606ccd778e

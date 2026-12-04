@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_60.Thm_NashOrTriangle_lemma_C2a
 -- name    : NashOrTriangle.lemma_C2a
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T21:45:19.85899+00:00
 -- url     : https://prove2.me/theorems/4a60a00e-2fdd-4762-8b3e-1a10ccf3f068

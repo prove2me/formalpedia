@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_de.Thm_GlobalTheory_forall_ne_zero_of_psiRel
 -- name    : GlobalTheory.forall_ne_zero_of_psiRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:43.516419+00:00
 -- url     : https://prove2.me/theorems/8cde2300-a720-5cc8-9b6b-6fc7feb235c0

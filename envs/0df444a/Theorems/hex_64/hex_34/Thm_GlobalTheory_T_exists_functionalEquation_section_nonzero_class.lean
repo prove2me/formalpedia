@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_34.Thm_GlobalTheory_T_exists_functionalEquation_section_nonzero_class
 -- name    : GlobalTheory.T.exists_functionalEquation_section_nonzero_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:49.209767+00:00
 -- url     : https://prove2.me/theorems/64345abf-6af4-54c5-9f17-88484f5c53d9

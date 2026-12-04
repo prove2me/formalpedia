@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_43.Thm_GlobalTheory_Mem_CoordForms_emb_span
 -- name    : GlobalTheory.Mem.CoordForms.emb_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:32.518175+00:00
 -- url     : https://prove2.me/theorems/7c43149c-8f19-5610-8239-4a61537d6fea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_be.Thm_GlobalTheory_T_unramified_isCrys_and_jump_eq_zero
 -- name    : GlobalTheory.T.unramified_isCrys_and_jump_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:08.3276+00:00
 -- url     : https://prove2.me/theorems/00beb277-8fd3-5d32-93ea-0a627862647f

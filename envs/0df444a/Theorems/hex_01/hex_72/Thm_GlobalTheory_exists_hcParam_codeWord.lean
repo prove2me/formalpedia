@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_72.Thm_GlobalTheory_exists_hcParam_codeWord
 -- name    : GlobalTheory.exists_hcParam_codeWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:50.626196+00:00
 -- url     : https://prove2.me/theorems/0172cc78-fa17-5635-8778-fd119ea2b9fa

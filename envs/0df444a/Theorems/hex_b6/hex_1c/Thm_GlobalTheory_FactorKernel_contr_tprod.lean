@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1c.Thm_GlobalTheory_FactorKernel_contr_tprod
 -- name    : GlobalTheory.FactorKernel.contr_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:07.378915+00:00
 -- url     : https://prove2.me/theorems/b61c4ff5-5852-50c7-b511-90c1b4498663

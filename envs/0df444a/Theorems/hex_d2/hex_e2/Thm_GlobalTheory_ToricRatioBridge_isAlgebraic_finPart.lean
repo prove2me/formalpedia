@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e2.Thm_GlobalTheory_ToricRatioBridge_isAlgebraic_finPart
 -- name    : GlobalTheory.ToricRatioBridge.isAlgebraic_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:35.034405+00:00
 -- url     : https://prove2.me/theorems/d2e2f2a1-6c82-5fce-8077-cccda0f60d31

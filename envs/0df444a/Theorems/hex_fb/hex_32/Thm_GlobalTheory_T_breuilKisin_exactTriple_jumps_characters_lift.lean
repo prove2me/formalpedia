@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_32.Thm_GlobalTheory_T_breuilKisin_exactTriple_jumps_characters_lift
 -- name    : GlobalTheory.T.breuilKisin_exactTriple_jumps_characters_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:40:03.040107+00:00
 -- url     : https://prove2.me/theorems/fb32634e-ff48-506a-88fb-521ac5aff8ff

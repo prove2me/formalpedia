@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c9.Thm_GlobalTheory_VacSign_continuous_finTens
 -- name    : GlobalTheory.VacSign.continuous_finTens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:59.775274+00:00
 -- url     : https://prove2.me/theorems/11c9d2b8-c758-5739-b7ba-24a6bf70c1a4

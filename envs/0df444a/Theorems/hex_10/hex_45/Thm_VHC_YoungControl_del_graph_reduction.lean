@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_45.Thm_VHC_YoungControl_del_graph_reduction
 -- name    : VHC.YoungControl.del_graph_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-12-03T17:01:26.519717+00:00
 -- url     : https://prove2.me/theorems/10456e7a-4f6e-55d2-ae7f-3ea05b9e1beb

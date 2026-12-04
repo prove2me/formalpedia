@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_98.Thm_Formalism_IndefR_TopMult_lift_unique
 -- name    : Formalism.IndefR.TopMult.lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:01:33.422019+00:00
 -- url     : https://prove2.me/theorems/1e983b92-abd1-527f-bf36-771d14865a26

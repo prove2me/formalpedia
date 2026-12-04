@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_61.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_NTB_letter_const
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.letter_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:24:39.288024+00:00
 -- url     : https://prove2.me/theorems/5d6165c8-458d-5ccb-8e03-0ecaedb8be38

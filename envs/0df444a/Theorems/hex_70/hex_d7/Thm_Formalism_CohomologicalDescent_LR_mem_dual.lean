@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d7.Thm_Formalism_CohomologicalDescent_LR_mem_dual
 -- name    : Formalism.CohomologicalDescent.LR.mem_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:24.992207+00:00
 -- url     : https://prove2.me/theorems/70d75f30-8394-5759-8f4a-37b88389ca8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b5.Thm_GlobalTheory_LowTypeRestriction_distOne_conj
 -- name    : GlobalTheory.LowTypeRestriction.distOne_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:05.247413+00:00
 -- url     : https://prove2.me/theorems/93b50c2c-e4d1-52d2-8bf3-94db1a7ed77c

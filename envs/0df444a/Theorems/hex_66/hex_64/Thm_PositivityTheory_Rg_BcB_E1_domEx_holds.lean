@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_64.Thm_PositivityTheory_Rg_BcB_E1_domEx_holds
 -- name    : PositivityTheory.Rg.BcB.E1.domEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:21:58.273462+00:00
 -- url     : https://prove2.me/theorems/6664bbe5-dcd9-531b-98e2-739d6cef39fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_51.Thm_GlobalTheory_KeyCountableDescent_exists_keyIn_descent
 -- name    : GlobalTheory.KeyCountableDescent.exists_keyIn_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:46:08.395289+00:00
 -- url     : https://prove2.me/theorems/6451d10c-fcb7-5586-8c5c-4fb5816d65e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c2.Thm_GlobalTheory_isLattice_complement_of_adapted_plane
 -- name    : GlobalTheory.isLattice_complement_of_adapted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:00.315738+00:00
 -- url     : https://prove2.me/theorems/32c21ded-7c36-5186-848c-87e6fd7b10a2

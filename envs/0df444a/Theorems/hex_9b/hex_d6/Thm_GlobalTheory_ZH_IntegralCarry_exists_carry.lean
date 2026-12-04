@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d6.Thm_GlobalTheory_ZH_IntegralCarry_exists_carry
 -- name    : GlobalTheory.ZH.IntegralCarry.exists_carry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:22.667659+00:00
 -- url     : https://prove2.me/theorems/9bd64e9f-826b-54a3-ba4f-3a7f75ff500e

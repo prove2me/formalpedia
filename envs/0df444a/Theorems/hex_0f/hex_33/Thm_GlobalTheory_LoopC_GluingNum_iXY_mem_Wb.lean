@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_33.Thm_GlobalTheory_LoopC_GluingNum_iXY_mem_Wb
 -- name    : GlobalTheory.LoopC.GluingNum.iXY_mem_Wb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:15:02.413237+00:00
 -- url     : https://prove2.me/theorems/0f33d9e4-bc88-5d8a-9bce-72f5db0ab5f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_16.Thm_GlobalTheory_ColPeriod_mem_dualFr_tauLat
 -- name    : GlobalTheory.ColPeriod.mem_dualFr_tauLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:20:11.617098+00:00
 -- url     : https://prove2.me/theorems/901626b0-e22f-5e77-9c8c-650738be381c

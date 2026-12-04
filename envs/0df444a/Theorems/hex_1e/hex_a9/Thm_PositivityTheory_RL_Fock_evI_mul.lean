@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a9.Thm_PositivityTheory_RL_Fock_evI_mul
 -- name    : PositivityTheory.RL.Fock.evI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:33.247569+00:00
 -- url     : https://prove2.me/theorems/1ea9129a-6877-5e7e-b622-6854ad8de400

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3c.Thm_GlobalTheory_ArcCoeff_coeff_eq_of_betaAt
 -- name    : GlobalTheory.ArcCoeff.coeff_eq_of_betaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:53.391155+00:00
 -- url     : https://prove2.me/theorems/e03c17ca-045c-5544-b010-0c5c3d46b290

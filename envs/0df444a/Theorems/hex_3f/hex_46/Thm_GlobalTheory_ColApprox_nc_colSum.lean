@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_46.Thm_GlobalTheory_ColApprox_nc_colSum
 -- name    : GlobalTheory.ColApprox.nc_colSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:34:19.2702+00:00
 -- url     : https://prove2.me/theorems/3f460f99-5f3e-53d6-9fdf-5123cb92cc06

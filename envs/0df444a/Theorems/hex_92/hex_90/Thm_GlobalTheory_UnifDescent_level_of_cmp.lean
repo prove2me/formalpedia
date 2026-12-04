@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_90.Thm_GlobalTheory_UnifDescent_level_of_cmp
 -- name    : GlobalTheory.UnifDescent.level_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:32.335487+00:00
 -- url     : https://prove2.me/theorems/92906bf3-281c-5dd6-85f7-db6a4a66cc79

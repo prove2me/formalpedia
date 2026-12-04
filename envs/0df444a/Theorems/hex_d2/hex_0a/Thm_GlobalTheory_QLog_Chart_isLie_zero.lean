@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0a.Thm_GlobalTheory_QLog_Chart_isLie_zero
 -- name    : GlobalTheory.QLog.Chart.isLie_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:59:46.468316+00:00
 -- url     : https://prove2.me/theorems/d20ac037-b17d-5574-99a7-160ad0ce3518

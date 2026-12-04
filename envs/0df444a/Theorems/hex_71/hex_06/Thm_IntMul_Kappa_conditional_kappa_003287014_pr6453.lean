@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_06.Thm_IntMul_Kappa_conditional_kappa_003287014_pr6453
 -- name    : IntMul.Kappa.conditional_kappa_003287014_pr6453
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-03T22:22:12.455369+00:00
 -- url     : https://prove2.me/theorems/710610af-fae4-4aa4-8219-a900b99dbb19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f7.Thm_GlobalTheory_KTrivSpread_exists_kTriv_of_isUnit
 -- name    : GlobalTheory.KTrivSpread.exists_kTriv_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:28:01.869312+00:00
 -- url     : https://prove2.me/theorems/c3f7a0fb-3d64-59d4-8587-613838b2a30d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_39.Thm_GlobalTheory_ZM_Amp_chart_affine
 -- name    : GlobalTheory.ZM.Amp.chart_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:05.473153+00:00
 -- url     : https://prove2.me/theorems/cc393832-0f4e-5856-b7c1-3a446f6a00a0

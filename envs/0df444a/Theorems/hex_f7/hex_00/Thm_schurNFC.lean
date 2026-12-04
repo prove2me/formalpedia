@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_00.Thm_schurNFC
 -- name    : schurNFC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:13:39.879388+00:00
 -- url     : https://prove2.me/theorems/f700e631-eec2-5fe1-9857-6410e9a29b60

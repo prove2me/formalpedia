@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4b.Thm_PositivityTheory_Rg_Rs_JLatOf_dd_val
 -- name    : PositivityTheory.Rg.Rs.JLatOf.dd_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:47.115148+00:00
 -- url     : https://prove2.me/theorems/a14bb68f-6e5a-5b64-80cb-cc556439aec1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_65.Thm_PositivityTheory_ThKF0_Grow_derivOK
 -- name    : PositivityTheory.ThKF0.Grow.derivOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:48:45.597694+00:00
 -- url     : https://prove2.me/theorems/1f653a6b-8835-5641-a7ce-eceb2dcf8108

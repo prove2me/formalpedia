@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4e.Thm_P2M_GlobalTheory_PositionRel_sameBlock_symm__e2acd6b4a8f2
 -- name    : P2M_GlobalTheory_PositionRel_sameBlock_symm__e2acd6b4a8f2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:59.979258+00:00
 -- url     : https://prove2.me/theorems/db4eff82-2a0e-5b1f-9869-fed92cb1867f

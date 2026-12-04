@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c1.Thm_GlobalTheory_ValuesPullIso_stalk_th
 -- name    : GlobalTheory.ValuesPullIso.stalk_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:42:23.326345+00:00
 -- url     : https://prove2.me/theorems/55c1ace9-6bc2-50c7-8fa3-1ce16069dacd

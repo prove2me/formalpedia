@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c6.Thm_GlobalTheory_FlagBase_Test_isAdapted_rank_three
 -- name    : GlobalTheory.FlagBase.Test.isAdapted_rank_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:04:09.699233+00:00
 -- url     : https://prove2.me/theorems/92c65ce0-ab12-593f-aa86-3b2d2771c1b5

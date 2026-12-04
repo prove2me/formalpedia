@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6b.Thm_Formalism_MainNotions_Gaps_CC_Surj_conv_genus
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.conv_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:41.515779+00:00
 -- url     : https://prove2.me/theorems/b96b7232-9133-5ab4-8e6c-7daf0b2017ce

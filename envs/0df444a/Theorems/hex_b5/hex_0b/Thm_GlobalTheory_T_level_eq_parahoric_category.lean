@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0b.Thm_GlobalTheory_T_level_eq_parahoric_category
 -- name    : GlobalTheory.T.level_eq_parahoric_category
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:41.609607+00:00
 -- url     : https://prove2.me/theorems/b50bac4f-0474-5192-934a-b2d3fc1f3e9c

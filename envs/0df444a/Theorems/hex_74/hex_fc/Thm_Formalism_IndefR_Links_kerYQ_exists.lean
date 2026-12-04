@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fc.Thm_Formalism_IndefR_Links_kerYQ_exists
 -- name    : Formalism.IndefR.Links.kerYQ_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:51:54.979155+00:00
 -- url     : https://prove2.me/theorems/74fcdfb9-7cbd-5808-8204-3384e8bf0121

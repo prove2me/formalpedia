@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b2.Thm_GlobalTheory_UnitaryHeckeBaseChange_isUnifIdele_iff
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.isUnifIdele_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:16:36.516474+00:00
 -- url     : https://prove2.me/theorems/00b2bfe7-4ab6-508e-8927-4b40d318622e

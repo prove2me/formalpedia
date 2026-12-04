@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_75.Thm_GlobalTheory_exists_holomorphic_thetaConstants_of_family
 -- name    : GlobalTheory.exists_holomorphic_thetaConstants_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:39:06.826785+00:00
 -- url     : https://prove2.me/theorems/6675c34e-0623-51b0-ba39-2301a5a49dac

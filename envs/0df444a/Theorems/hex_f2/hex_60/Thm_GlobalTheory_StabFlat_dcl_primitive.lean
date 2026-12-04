@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_60.Thm_GlobalTheory_StabFlat_dcl_primitive
 -- name    : GlobalTheory.StabFlat.dcl_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:25.668644+00:00
 -- url     : https://prove2.me/theorems/f260a22b-34bb-572a-963a-8ca24a0e768b

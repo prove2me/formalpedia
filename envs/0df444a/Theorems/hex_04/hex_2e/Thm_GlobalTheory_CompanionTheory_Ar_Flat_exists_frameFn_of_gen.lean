@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2e.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_frameFn_of_gen
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_frameFn_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:41:14.909238+00:00
 -- url     : https://prove2.me/theorems/042e171b-da7d-5da8-9f97-db3d9f7a0311

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_GeoNumCut_7ae63bb6eb38
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_GeoNumCut_7ae63bb6eb38
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:10.655309+00:00
 -- url     : https://prove2.me/theorems/979bc6a5-1ba9-5042-b340-0fd4b4d72806

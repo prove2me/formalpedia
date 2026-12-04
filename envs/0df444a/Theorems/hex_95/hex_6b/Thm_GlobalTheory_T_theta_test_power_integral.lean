@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6b.Thm_GlobalTheory_T_theta_test_power_integral
 -- name    : GlobalTheory.T.theta_test_power_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:16.578648+00:00
 -- url     : https://prove2.me/theorems/956b3380-a464-5c96-9f83-26007b88b7e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_70.Thm_GlobalTheory_Square_square_of_cubical
 -- name    : GlobalTheory.Square.square_of_cubical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:04.907315+00:00
 -- url     : https://prove2.me/theorems/5570fe51-7f9d-5bad-abb2-4ff5d98f1228

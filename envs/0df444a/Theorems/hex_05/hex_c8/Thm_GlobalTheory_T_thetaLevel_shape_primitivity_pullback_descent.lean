@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c8.Thm_GlobalTheory_T_thetaLevel_shape_primitivity_pullback_descent
 -- name    : GlobalTheory.T.thetaLevel_shape_primitivity_pullback_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:26.233763+00:00
 -- url     : https://prove2.me/theorems/05c8ee47-a8ca-55dd-9ad3-b7e3492a2d28

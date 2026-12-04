@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7a.Thm_Formalism_L2_GlobalTheoryTheory_FiltrationCocycleLiftCriterion_split_clause
 -- name    : Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion.split_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:27:54.684443+00:00
 -- url     : https://prove2.me/theorems/887a215b-3cca-5e8d-9e23-f98315271ccb

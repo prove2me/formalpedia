@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_energyReal_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.energyReal_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:53.923012+00:00
 -- url     : https://prove2.me/theorems/d30d4dc3-e6ae-5ca3-a905-84015a5af50a

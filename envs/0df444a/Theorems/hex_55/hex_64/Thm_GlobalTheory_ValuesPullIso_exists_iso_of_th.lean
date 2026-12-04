@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_64.Thm_GlobalTheory_ValuesPullIso_exists_iso_of_th
 -- name    : GlobalTheory.ValuesPullIso.exists_iso_of_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:42:14.559422+00:00
 -- url     : https://prove2.me/theorems/556476c8-e3c4-59d4-8fb0-10d9df901e83

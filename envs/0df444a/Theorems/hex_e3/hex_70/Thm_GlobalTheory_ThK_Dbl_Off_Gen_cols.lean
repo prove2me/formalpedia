@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_70.Thm_GlobalTheory_ThK_Dbl_Off_Gen_cols
 -- name    : GlobalTheory.ThK.Dbl.Off.Gen.cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:12.292385+00:00
 -- url     : https://prove2.me/theorems/e370e607-e799-5323-89f9-01224e72ba09

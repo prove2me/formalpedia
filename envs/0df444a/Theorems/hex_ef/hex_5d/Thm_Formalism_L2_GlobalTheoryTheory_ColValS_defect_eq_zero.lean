@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5d.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_defect_eq_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.defect_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:03.95054+00:00
 -- url     : https://prove2.me/theorems/ef5d945f-a179-5ca4-874e-2e02a0759334

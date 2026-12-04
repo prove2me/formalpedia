@@ -28038,19 +28038,19 @@
 {"parent": "MaxCutSample2027_Coreset_model", "child": "MaxCutSample2027_Coreset_averages", "via": ["statement"]}
 {"parent": "MaxCutSample2027_Coreset_model", "child": "MaxCutSample2027_Coreset_cuts", "via": ["statement"]}
 {"parent": "MaxCutSample2027_Coreset_signed", "child": "MaxCutSample2027_Coreset_fractional", "via": ["statement"]}
-{"parent": "MaxEntCont.fact_5_3", "child": "MaxEntCont_IsFace", "via": ["statement"]}
-{"parent": "MaxEntCont.fact_5_3", "child": "TriangleFace", "via": ["statement"]}
-{"parent": "MaxEntCont.fact_5_4", "child": "MaxEntCont_IsLowerSemicontinuousFaceFunction", "via": ["statement"]}
-{"parent": "MaxEntCont.fact_5_4", "child": "MaxEntCont_IsStable", "via": ["statement"]}
-{"parent": "MaxEntCont.fact_5_4", "child": "MaxEntCont_faceDim", "via": ["statement"]}
-{"parent": "MaxEntCont.fact_5_4", "child": "TriangleFace", "via": ["statement"]}
+{"parent": "MaxEntCont.fact_5_3", "child": "MaxEntCont_IsFace", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.fact_5_3", "child": "TriangleFace", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.fact_5_4", "child": "MaxEntCont_IsLowerSemicontinuousFaceFunction", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.fact_5_4", "child": "MaxEntCont_IsStable", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.fact_5_4", "child": "MaxEntCont_faceDim", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.fact_5_4", "child": "TriangleFace", "via": ["solution", "statement"]}
 {"parent": "MaxEntCont.lemma_5_5_1", "child": "TriangleFace", "via": ["solution", "statement"]}
-{"parent": "MaxEntCont.lemma_5_5_2", "child": "TriangleFace", "via": ["statement"]}
-{"parent": "MaxEntCont.theorem_5_6", "child": "MaxEntCont_IsStable", "via": ["statement"]}
-{"parent": "MaxEntCont.theorem_5_6", "child": "MaxEntCont_faceDim", "via": ["statement"]}
-{"parent": "MaxEntCont.theorem_5_6", "child": "TriangleFace", "via": ["statement"]}
-{"parent": "MaxEntCont.theorem_5_6_two_of_one", "child": "MaxEntCont_faceDim", "via": ["statement"]}
-{"parent": "MaxEntCont.theorem_5_6_two_of_one", "child": "TriangleFace", "via": ["statement"]}
+{"parent": "MaxEntCont.lemma_5_5_2", "child": "TriangleFace", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.theorem_5_6", "child": "MaxEntCont_IsStable", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.theorem_5_6", "child": "MaxEntCont_faceDim", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.theorem_5_6", "child": "TriangleFace", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.theorem_5_6_two_of_one", "child": "MaxEntCont_faceDim", "via": ["solution", "statement"]}
+{"parent": "MaxEntCont.theorem_5_6_two_of_one", "child": "TriangleFace", "via": ["solution", "statement"]}
 {"parent": "MaxEntCont_IsLowerSemicontinuousFaceFunction", "child": "TriangleFace", "via": ["statement"]}
 {"parent": "MaxEntCont_faceDim", "child": "TriangleFace", "via": ["statement"]}
 {"parent": "MaxEntOCRS.closing_step", "child": "MaxEntOCRS_alpha", "via": ["solution", "statement"]}
@@ -46748,9 +46748,9 @@
 {"parent": "MemoSDPI_Main_Selection", "child": "MemoSDPI_Main_ProductBernoulli", "via": ["statement"]}
 {"parent": "MemoryRegret.fact_3_1_badblock", "child": "MemoryRegret_IsProbVec", "via": ["statement"]}
 {"parent": "MemoryRegret.fact_3_1_badblock", "child": "MemoryRegret_berBlock", "via": ["statement"]}
-{"parent": "MemoryRegret.lemma_3_2_likelihood_ratio", "child": "MemoryRegret_IsProbVec", "via": ["statement"]}
-{"parent": "MemoryRegret.lemma_3_2_likelihood_ratio", "child": "MemoryRegret_berBlock", "via": ["statement"]}
-{"parent": "MemoryRegret.lemma_3_2_likelihood_ratio", "child": "MemoryRegret_sgn", "via": ["statement"]}
+{"parent": "MemoryRegret.lemma_3_2_likelihood_ratio", "child": "MemoryRegret_IsProbVec", "via": ["solution", "statement"]}
+{"parent": "MemoryRegret.lemma_3_2_likelihood_ratio", "child": "MemoryRegret_berBlock", "via": ["solution", "statement"]}
+{"parent": "MemoryRegret.lemma_3_2_likelihood_ratio", "child": "MemoryRegret_sgn", "via": ["solution", "statement"]}
 {"parent": "MemoryRegret.lemma_3_3_hybrids", "child": "MemoryRegret_BranchingProgram", "via": ["statement"]}
 {"parent": "MemoryRegret.lemma_3_3_hybrids", "child": "MemoryRegret_IsL2Extractor", "via": ["statement"]}
 {"parent": "MemoryRegret.lemma_3_3_hybrids", "child": "MemoryRegret_IsProbVec", "via": ["statement"]}
@@ -55745,10 +55745,10 @@
 {"parent": "MinDegST.AddOne.lemma_14_6", "child": "MinDegST_AddOne_Inputs", "via": ["solution", "statement"]}
 {"parent": "MinDegST.AddOne.lemma_14_6", "child": "MinDegST_AddOne_Machine", "via": ["solution", "statement"]}
 {"parent": "MinDegST.AddOne.lemma_14_6", "child": "MinDegST_AddOne_Molecules", "via": ["solution", "statement"]}
-{"parent": "MinDegST.AddOne.lemma_16_1", "child": "CongruencyTU_Machine", "via": ["statement"]}
-{"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Graph", "via": ["statement"]}
-{"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Machine", "via": ["statement"]}
-{"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Molecules", "via": ["statement"]}
+{"parent": "MinDegST.AddOne.lemma_16_1", "child": "CongruencyTU_Machine", "via": ["solution", "statement"]}
+{"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Graph", "via": ["solution", "statement"]}
+{"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Machine", "via": ["solution", "statement"]}
+{"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Molecules", "via": ["solution", "statement"]}
 {"parent": "MinDegST.AddOne.lemma_16_12", "child": "MinDegST_AddOne_Graph", "via": ["solution", "statement"]}
 {"parent": "MinDegST.AddOne.lemma_16_12", "child": "MinDegST_AddOne_Molecules", "via": ["solution", "statement"]}
 {"parent": "MinDegST.AddOne.lemma_16_12_k_ge_two", "child": "MinDegST_AddOne_Graph", "via": ["solution", "statement"]}
@@ -55765,9 +55765,9 @@
 {"parent": "MinDegST.AddOne.theorem_13_1", "child": "CongruencyTU_Machine", "via": ["statement"]}
 {"parent": "MinDegST.AddOne.theorem_13_1", "child": "MinDegST_AddOne_Graph", "via": ["statement"]}
 {"parent": "MinDegST.AddOne.theorem_13_1", "child": "MinDegST_AddOne_Machine", "via": ["statement"]}
-{"parent": "MinDegST.AddOne.theorem_1_1", "child": "CongruencyTU_Machine", "via": ["statement"]}
-{"parent": "MinDegST.AddOne.theorem_1_1", "child": "MinDegST_AddOne_Graph", "via": ["statement"]}
-{"parent": "MinDegST.AddOne.theorem_1_1", "child": "MinDegST_AddOne_Machine", "via": ["statement"]}
+{"parent": "MinDegST.AddOne.theorem_1_1", "child": "CongruencyTU_Machine", "via": ["solution", "statement"]}
+{"parent": "MinDegST.AddOne.theorem_1_1", "child": "MinDegST_AddOne_Graph", "via": ["solution", "statement"]}
+{"parent": "MinDegST.AddOne.theorem_1_1", "child": "MinDegST_AddOne_Machine", "via": ["solution", "statement"]}
 {"parent": "MinDegST_AddOne_Inputs", "child": "MinDegST_AddOne_Graph", "via": ["statement"]}
 {"parent": "MinDegST_AddOne_Inputs", "child": "MinDegST_AddOne_Machine", "via": ["statement"]}
 {"parent": "MinDegST_AddOne_Inputs", "child": "MinDegST_AddOne_Molecules", "via": ["statement"]}

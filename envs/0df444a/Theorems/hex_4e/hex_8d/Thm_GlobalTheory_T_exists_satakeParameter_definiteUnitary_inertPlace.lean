@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8d.Thm_GlobalTheory_T_exists_satakeParameter_definiteUnitary_inertPlace
 -- name    : GlobalTheory.T.exists_satakeParameter_definiteUnitary_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:52.803504+00:00
 -- url     : https://prove2.me/theorems/4e8d1c24-dc41-5100-8a85-6fcb558b0a3a

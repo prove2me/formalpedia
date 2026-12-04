@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5d.Thm_GlobalTheory_SatBcInj_monoJ_act
 -- name    : GlobalTheory.SatBcInj.monoJ_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:58.430387+00:00
 -- url     : https://prove2.me/theorems/4c5d669b-4b85-5786-a66a-8ec57735420a

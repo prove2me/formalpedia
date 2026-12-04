@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ec.Thm_GlobalTheory_TwistJump_finrank_twist
 -- name    : GlobalTheory.TwistJump.finrank_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:32:12.278249+00:00
 -- url     : https://prove2.me/theorems/d2ecc186-9037-5b9e-83a0-e98c1a57877d

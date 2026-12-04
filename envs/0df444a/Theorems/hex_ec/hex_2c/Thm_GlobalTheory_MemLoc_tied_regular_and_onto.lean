@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2c.Thm_GlobalTheory_MemLoc_tied_regular_and_onto
 -- name    : GlobalTheory.MemLoc.tied_regular_and_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:39:04.651163+00:00
 -- url     : https://prove2.me/theorems/ec2c2091-7404-58ff-a275-43b78d3f66b8

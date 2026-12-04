@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_df.Thm_GlobalTheory_GxConj_hJ_adj
 -- name    : GlobalTheory.GxConj.hJ_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:55:13.922143+00:00
 -- url     : https://prove2.me/theorems/83dfd24c-d820-5436-ab8f-6ebdc7e37acb

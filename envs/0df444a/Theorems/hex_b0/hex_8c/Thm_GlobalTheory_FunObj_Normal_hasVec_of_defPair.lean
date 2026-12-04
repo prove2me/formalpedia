@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8c.Thm_GlobalTheory_FunObj_Normal_hasVec_of_defPair
 -- name    : GlobalTheory.FunObj.Normal.hasVec_of_defPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:21:10.819007+00:00
 -- url     : https://prove2.me/theorems/b08c4216-f79b-5eeb-858e-4f6853879ee7

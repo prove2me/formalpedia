@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_51.Thm_GlobalTheory_TrEll_algBase_tmul
 -- name    : GlobalTheory.TrEll.algBase_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:29.737497+00:00
 -- url     : https://prove2.me/theorems/e95178fa-0b7d-52ee-b294-bf9190a8ec09

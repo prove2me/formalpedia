@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_99.Thm_GlobalTheory_T_totallyPositive_orthogonal_of_two_flagExtendedSpaces
 -- name    : GlobalTheory.T.totallyPositive_orthogonal_of_two_flagExtendedSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:07:07.204142+00:00
 -- url     : https://prove2.me/theorems/5299e24e-585c-5fd7-8205-2e1645560b79

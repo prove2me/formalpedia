@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_30.Thm_Formalism_MainNotions_Gaps_CC_classCount_par
 -- name    : Formalism.MainNotions.Gaps.CC.classCount_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:27:03.654935+00:00
 -- url     : https://prove2.me/theorems/d3308dee-e849-56fc-bb1e-c7c96a2e5ce9

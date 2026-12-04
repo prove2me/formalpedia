@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ff.Thm_Formalism_L2_AlgTh_product_scaling_jets
 -- name    : Formalism.L2.AlgTh.product_scaling_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T09:38:11.458965+00:00
 -- url     : https://prove2.me/theorems/16ffbbb2-5f86-5b3e-85bf-94c201139d88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b6.Thm_GlobalTheory_TorsionFormCompare_isZero_of_isAdd
 -- name    : GlobalTheory.TorsionFormCompare.isZero_of_isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:12.03248+00:00
 -- url     : https://prove2.me/theorems/d3b6cc9c-727a-58f8-8041-14c376c1321d

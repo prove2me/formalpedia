@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c4.Thm_GlobalTheory_T_exists_isCompact_detBand_siegelSet
 -- name    : GlobalTheory.T.exists_isCompact_detBand_siegelSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:39.919102+00:00
 -- url     : https://prove2.me/theorems/93c4bd3f-8613-5a9f-854c-08da08cfeb01

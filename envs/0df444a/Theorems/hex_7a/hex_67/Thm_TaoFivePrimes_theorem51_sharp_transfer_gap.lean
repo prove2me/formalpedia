@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_67.Thm_TaoFivePrimes_theorem51_sharp_transfer_gap
 -- name    : TaoFivePrimes.theorem51_sharp_transfer_gap
--- status  : Open
+-- status  : Disproved
 -- author  : @andreaskapfer
 -- created : 2026-09-22T14:52:54.541821+00:00
 -- url     : https://prove2.me/theorems/7a679c13-718c-40e2-8bec-19a2367ce736

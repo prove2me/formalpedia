@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d0.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_isometry_linkage_at_split_prime
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.isometry_linkage_at_split_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:19:18.525149+00:00
 -- url     : https://prove2.me/theorems/d5d01c32-9b1b-5515-81cf-dfb5b6889dfa

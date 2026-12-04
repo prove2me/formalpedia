@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4b.Thm_GlobalTheory_Orb_isProperOrbit_GArch
 -- name    : GlobalTheory.Orb.isProperOrbit_GArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:23:52.967368+00:00
 -- url     : https://prove2.me/theorems/c24bdb50-dbb9-59bd-b7b6-fa88f945aee9

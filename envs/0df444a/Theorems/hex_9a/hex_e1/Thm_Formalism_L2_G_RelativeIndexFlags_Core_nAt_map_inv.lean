@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e1.Thm_Formalism_L2_G_RelativeIndexFlags_Core_nAt_map_inv
 -- name    : Formalism.L2.G.RelativeIndexFlags.Core.nAt_map_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:32.2631+00:00
 -- url     : https://prove2.me/theorems/9ae164c7-fd6e-542b-aa92-96dbf18ecb9e

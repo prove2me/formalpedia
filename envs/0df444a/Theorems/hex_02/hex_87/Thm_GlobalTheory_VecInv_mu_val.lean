@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_87.Thm_GlobalTheory_VecInv_mu_val
 -- name    : GlobalTheory.VecInv.mu_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:07:52.967942+00:00
 -- url     : https://prove2.me/theorems/0287a9b3-bf03-5d7c-9d8c-0a2f540e52d5

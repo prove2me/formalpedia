@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c4.Thm_GlobalTheory_ZM_exists_complete_dvr_point
 -- name    : GlobalTheory.ZM.exists_complete_dvr_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:03.252736+00:00
 -- url     : https://prove2.me/theorems/86c48dfb-0639-5b0d-9184-b704ac57b6b4

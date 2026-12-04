@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_75.Thm_GlobalTheory_ZH_SeriesAtPoint_secLin_of_secScal
 -- name    : GlobalTheory.ZH.SeriesAtPoint.secLin_of_secScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:02.821323+00:00
 -- url     : https://prove2.me/theorems/cf7590f1-0926-5c6c-b8f1-71207693304f

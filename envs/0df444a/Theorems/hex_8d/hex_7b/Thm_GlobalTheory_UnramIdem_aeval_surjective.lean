@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7b.Thm_GlobalTheory_UnramIdem_aeval_surjective
 -- name    : GlobalTheory.UnramIdem.aeval_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:40:46.752148+00:00
 -- url     : https://prove2.me/theorems/8d7b1d69-dbcb-55e0-91b4-e5c053c6322f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b6.Thm_GlobalTheory_UnfoldSum_ch_add
 -- name    : GlobalTheory.UnfoldSum.ch_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:34.565618+00:00
 -- url     : https://prove2.me/theorems/8cb6c541-9cca-5d0b-ad1d-d2eec836de53

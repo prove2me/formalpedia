@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0f.Thm_GlobalTheory_ConjPlaceRed_redFn_conj_eq_one
 -- name    : GlobalTheory.ConjPlaceRed.redFn_conj_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:02:13.592606+00:00
 -- url     : https://prove2.me/theorems/9f0fef7e-826a-5db5-b081-a7b0c15b21c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f5.Thm_GlobalTheory_SymFrame_val_rigT_zero
 -- name    : GlobalTheory.SymFrame.val_rigT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:05.913154+00:00
 -- url     : https://prove2.me/theorems/6ef57200-c2f1-51f9-bf07-4af9f682e011

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c5.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_locInt
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.locInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:52.330385+00:00
 -- url     : https://prove2.me/theorems/93c5208d-fa5e-5f16-9267-192f56e25def

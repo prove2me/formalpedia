@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f8.Thm_GlobalTheory_KFinDual_kIso_orth
 -- name    : GlobalTheory.KFinDual.kIso_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:16:49.572083+00:00
 -- url     : https://prove2.me/theorems/e5f891c8-d669-504d-8694-ff34815a54a0

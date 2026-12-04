@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_06.Thm_GlobalTheory_Degen_exists_form_correction_local
 -- name    : GlobalTheory.Degen.exists_form_correction_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:44:43.400076+00:00
 -- url     : https://prove2.me/theorems/7606f120-45b2-5bbb-9ad4-fd7402d0562c

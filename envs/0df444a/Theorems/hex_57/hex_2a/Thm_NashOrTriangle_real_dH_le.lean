@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2a.Thm_NashOrTriangle_real_dH_le
 -- name    : NashOrTriangle.real_dH_le
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T21:47:08.883754+00:00
 -- url     : https://prove2.me/theorems/572aec63-ff44-42e0-ab94-7cfee419a776

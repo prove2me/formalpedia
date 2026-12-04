@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8d.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gTCCurv_of_ref
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gTCCurv_of_ref
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:56.877675+00:00
 -- url     : https://prove2.me/theorems/8e8d4487-9587-5978-9887-61b74358306c

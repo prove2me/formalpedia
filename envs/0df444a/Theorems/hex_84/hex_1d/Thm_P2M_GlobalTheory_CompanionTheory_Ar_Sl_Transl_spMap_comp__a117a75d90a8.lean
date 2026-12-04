@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1d.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Sl_Transl_spMap_comp__a117a75d90a8
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Sl_Transl_spMap_comp__a117a75d90a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:42:46.498858+00:00
 -- url     : https://prove2.me/theorems/841d1298-afee-5f12-9e0c-95bed9fbebf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ab.Thm_GlobalTheory_JSW_SphVec_exists_sphVec
 -- name    : GlobalTheory.JSW.SphVec.exists_sphVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:49:11.933324+00:00
 -- url     : https://prove2.me/theorems/b1abab18-b3ca-5b81-a415-c9fa91c03aae

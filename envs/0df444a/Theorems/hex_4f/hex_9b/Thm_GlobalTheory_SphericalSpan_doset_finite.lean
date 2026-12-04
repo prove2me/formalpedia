@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9b.Thm_GlobalTheory_SphericalSpan_doset_finite
 -- name    : GlobalTheory.SphericalSpan.doset_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:48.282155+00:00
 -- url     : https://prove2.me/theorems/4f9b9a8f-d91d-594e-957c-75c046f5c73a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9d.Thm_GlobalTheory_Mem_Col2_BddG_good_omPhi_two
 -- name    : GlobalTheory.Mem.Col2.BddG.good_omPhi_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:44.144421+00:00
 -- url     : https://prove2.me/theorems/349dec25-216e-524d-ba38-24c6294a8203

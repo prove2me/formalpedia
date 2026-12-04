@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_38.Thm_GlobalTheory_Orb_IsRegSS_exists_aeval
 -- name    : GlobalTheory.Orb.IsRegSS.exists_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:43.451865+00:00
 -- url     : https://prove2.me/theorems/3f386231-66f9-577a-a933-b4f5f6c9612f

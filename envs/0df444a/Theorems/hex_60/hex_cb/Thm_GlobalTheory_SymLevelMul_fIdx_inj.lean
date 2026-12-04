@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cb.Thm_GlobalTheory_SymLevelMul_fIdx_inj
 -- name    : GlobalTheory.SymLevelMul.fIdx_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:52.205366+00:00
 -- url     : https://prove2.me/theorems/60cb514b-b887-549f-8a4b-ed622ebeb0a6

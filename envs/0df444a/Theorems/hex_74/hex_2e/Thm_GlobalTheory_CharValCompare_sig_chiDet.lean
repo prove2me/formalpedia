@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2e.Thm_GlobalTheory_CharValCompare_sig_chiDet
 -- name    : GlobalTheory.CharValCompare.sig_chiDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:37.212176+00:00
 -- url     : https://prove2.me/theorems/742e1aa6-245d-582f-8b0e-2dd4297ac5a7

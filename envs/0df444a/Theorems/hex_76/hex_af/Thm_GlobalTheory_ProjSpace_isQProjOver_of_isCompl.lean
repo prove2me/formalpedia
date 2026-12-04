@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_af.Thm_GlobalTheory_ProjSpace_isQProjOver_of_isCompl
 -- name    : GlobalTheory.ProjSpace.isQProjOver_of_isCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:00.775066+00:00
 -- url     : https://prove2.me/theorems/76af24f2-a4bc-5446-8010-16f616014b21

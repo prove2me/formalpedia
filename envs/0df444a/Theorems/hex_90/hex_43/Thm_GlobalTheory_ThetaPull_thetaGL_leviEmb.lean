@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_43.Thm_GlobalTheory_ThetaPull_thetaGL_leviEmb
 -- name    : GlobalTheory.ThetaPull.thetaGL_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:00.021761+00:00
 -- url     : https://prove2.me/theorems/90439efa-f7bb-584a-a0cb-a38b185c05b4

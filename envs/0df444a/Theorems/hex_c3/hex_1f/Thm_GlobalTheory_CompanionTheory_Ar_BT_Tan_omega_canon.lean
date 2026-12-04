@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tan_omega_canon
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tan.omega_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:29:14.574383+00:00
 -- url     : https://prove2.me/theorems/c31f5915-b244-5cf2-abbe-d96dfd144797

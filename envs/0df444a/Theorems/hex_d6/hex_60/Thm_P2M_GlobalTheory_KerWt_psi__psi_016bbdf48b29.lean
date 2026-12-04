@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_60.Thm_P2M_GlobalTheory_KerWt_psi__psi_016bbdf48b29
 -- name    : P2M_GlobalTheory_KerWt_psi__psi_016bbdf48b29
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:02.611291+00:00
 -- url     : https://prove2.me/theorems/d660d9d6-e86f-543f-ae4a-541c7e987b40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_86.Thm_GlobalTheory_T_vector_length_formula_of_parts
 -- name    : GlobalTheory.T.vector_length_formula_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:17:11.050296+00:00
 -- url     : https://prove2.me/theorems/6f863eea-2612-5596-98b5-89d6e89e215c

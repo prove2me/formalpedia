@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_fb.Thm_GlobalTheory_ZM_LocalGraph_homogeneousComponent_mem_vanIdeal
 -- name    : GlobalTheory.ZM.LocalGraph.homogeneousComponent_mem_vanIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:42.554512+00:00
 -- url     : https://prove2.me/theorems/18fb511a-2673-52dd-b095-f37c44d31167

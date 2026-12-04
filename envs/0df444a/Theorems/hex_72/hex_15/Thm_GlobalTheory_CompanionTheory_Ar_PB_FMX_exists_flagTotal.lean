@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_exists_flagTotal
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T18:18:11.728915+00:00
 -- url     : https://prove2.me/theorems/7215d0d2-e0cd-5e5e-a3a3-eb622cf04dd0

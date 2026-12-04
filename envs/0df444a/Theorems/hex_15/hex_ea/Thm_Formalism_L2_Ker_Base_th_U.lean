@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ea.Thm_Formalism_L2_Ker_Base_th_U
 -- name    : Formalism.L2.Ker.Base.th_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:00:28.452177+00:00
 -- url     : https://prove2.me/theorems/15ea8a0c-7110-5e42-85c1-ded293aa5c07

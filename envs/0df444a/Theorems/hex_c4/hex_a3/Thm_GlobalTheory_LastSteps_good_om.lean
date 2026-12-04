@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a3.Thm_GlobalTheory_LastSteps_good_om
 -- name    : GlobalTheory.LastSteps.good_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:14.168505+00:00
 -- url     : https://prove2.me/theorems/c4a3aed1-a055-547f-b794-9f2e16ce58a7

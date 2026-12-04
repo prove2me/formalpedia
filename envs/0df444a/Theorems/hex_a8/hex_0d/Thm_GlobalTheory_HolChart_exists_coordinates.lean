@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0d.Thm_GlobalTheory_HolChart_exists_coordinates
 -- name    : GlobalTheory.HolChart.exists_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:04.670331+00:00
 -- url     : https://prove2.me/theorems/a80db250-c078-5e6e-89de-871c32376739

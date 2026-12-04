@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_24.Thm_P2M_GroundTheory_Heights__Heights_ConeHyperplaneNull_full_b0e853c94fb5
 -- name    : P2M_GroundTheory_Heights__Heights_ConeHyperplaneNull_full_b0e853c94fb5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:32:52.824193+00:00
 -- url     : https://prove2.me/theorems/0424e267-33b3-5fd7-a4a2-665c12001f5f

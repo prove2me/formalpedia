@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4f.Thm_GlobalTheory_KTypeExists_eabV_eabVK
 -- name    : GlobalTheory.KTypeExists.eabV_eabVK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:50.386966+00:00
 -- url     : https://prove2.me/theorems/f54f5610-6044-5959-8483-5b65446c6b64

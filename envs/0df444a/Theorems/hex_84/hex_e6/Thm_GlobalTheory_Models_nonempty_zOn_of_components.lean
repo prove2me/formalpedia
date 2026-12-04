@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e6.Thm_GlobalTheory_Models_nonempty_zOn_of_components
 -- name    : GlobalTheory.Models.nonempty_zOn_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:55:59.370177+00:00
 -- url     : https://prove2.me/theorems/84e66dc4-d9de-56f7-9408-66b6ff6f21b2

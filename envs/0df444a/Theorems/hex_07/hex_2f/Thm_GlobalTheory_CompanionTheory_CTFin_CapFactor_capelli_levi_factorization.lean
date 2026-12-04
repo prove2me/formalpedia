@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2f.Thm_GlobalTheory_CompanionTheory_CTFin_CapFactor_capelli_levi_factorization
 -- name    : GlobalTheory.CompanionTheory.CTFin.CapFactor.capelli_levi_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:03.482247+00:00
 -- url     : https://prove2.me/theorems/072f1d39-d2dc-5131-8e8e-6f73ecd0d736

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_98.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmW_gram_eq
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmW.gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:42:16.287589+00:00
 -- url     : https://prove2.me/theorems/33981664-6538-58f1-8118-11805d69864e

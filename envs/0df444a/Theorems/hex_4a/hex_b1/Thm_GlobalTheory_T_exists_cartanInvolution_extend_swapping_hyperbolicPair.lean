@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b1.Thm_GlobalTheory_T_exists_cartanInvolution_extend_swapping_hyperbolicPair
 -- name    : GlobalTheory.T.exists_cartanInvolution_extend_swapping_hyperbolicPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:10:53.581401+00:00
 -- url     : https://prove2.me/theorems/4ab1ccaf-bf26-51e2-90a6-34f3f8e937e3

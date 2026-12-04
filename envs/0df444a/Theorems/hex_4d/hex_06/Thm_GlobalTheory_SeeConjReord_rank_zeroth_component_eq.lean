@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_06.Thm_GlobalTheory_SeeConjReord_rank_zeroth_component_eq
 -- name    : GlobalTheory.SeeConjReord.rank_zeroth_component_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:45:32.668054+00:00
 -- url     : https://prove2.me/theorems/4d06e4b6-869f-53db-9b89-cb836102bfd0

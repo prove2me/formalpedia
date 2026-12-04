@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fe.Thm_GlobalTheory_ExportSeries_detChar_rat
 -- name    : GlobalTheory.ExportSeries.detChar_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:30.638605+00:00
 -- url     : https://prove2.me/theorems/aefe90ce-f4bf-5673-9113-aaa0ed5fb160

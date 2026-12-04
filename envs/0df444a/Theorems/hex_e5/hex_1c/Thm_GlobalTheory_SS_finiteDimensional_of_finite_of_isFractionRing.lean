@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_GlobalTheory_SS_finiteDimensional_of_finite_of_isFractionRing
 -- name    : GlobalTheory.SS.finiteDimensional_of_finite_of_isFractionRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:36.994145+00:00
 -- url     : https://prove2.me/theorems/e51cf7d7-e952-5b41-9cec-522291287985

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_04.Thm_GlobalTheory_TameSplitChar_locK_eq_of_congr
 -- name    : GlobalTheory.TameSplitChar.locK_eq_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:38.078455+00:00
 -- url     : https://prove2.me/theorems/4f042313-950b-582d-9822-bb06747541e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_14.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_inId_shift
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.inId_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:48.106313+00:00
 -- url     : https://prove2.me/theorems/52147bf1-b584-5ae4-b49a-5fae7235fa1d

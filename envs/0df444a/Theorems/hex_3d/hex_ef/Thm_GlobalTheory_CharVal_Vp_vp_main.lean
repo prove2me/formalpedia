@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ef.Thm_GlobalTheory_CharVal_Vp_vp_main
 -- name    : GlobalTheory.CharVal.Vp.vp_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:03:09.390152+00:00
 -- url     : https://prove2.me/theorems/3deffc66-95e4-5e06-8dc9-eea18a32dc57

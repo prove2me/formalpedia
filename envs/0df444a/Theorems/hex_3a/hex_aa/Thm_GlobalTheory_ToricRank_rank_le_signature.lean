@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_aa.Thm_GlobalTheory_ToricRank_rank_le_signature
 -- name    : GlobalTheory.ToricRank.rank_le_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:22:14.771125+00:00
 -- url     : https://prove2.me/theorems/3aaa23c8-f98a-590b-a2eb-7e2ad356aa40

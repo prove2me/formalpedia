@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cd.Thm_GlobalTheory_Mem_FieldsLaws_embLL_comp_embBar
 -- name    : GlobalTheory.Mem.FieldsLaws.embLL_comp_embBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:45.439052+00:00
 -- url     : https://prove2.me/theorems/13cd5933-1a92-54c7-9fa2-edfe11eac0bf

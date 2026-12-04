@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9d.Thm_GlobalTheory_IntRebase_smT_unit
 -- name    : GlobalTheory.IntRebase.smT_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:27:19.064348+00:00
 -- url     : https://prove2.me/theorems/789d7583-47c4-5d5c-93e0-431b76b1e42e

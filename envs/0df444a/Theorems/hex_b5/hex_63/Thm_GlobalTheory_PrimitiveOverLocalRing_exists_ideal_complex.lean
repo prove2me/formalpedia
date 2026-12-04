@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_63.Thm_GlobalTheory_PrimitiveOverLocalRing_exists_ideal_complex
 -- name    : GlobalTheory.PrimitiveOverLocalRing.exists_ideal_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:16:42.701153+00:00
 -- url     : https://prove2.me/theorems/b563cf10-2fe1-5a93-86de-23aae841d2b7

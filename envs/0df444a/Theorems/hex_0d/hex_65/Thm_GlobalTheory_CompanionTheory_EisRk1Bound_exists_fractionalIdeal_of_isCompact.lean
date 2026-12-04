@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_65.Thm_GlobalTheory_CompanionTheory_EisRk1Bound_exists_fractionalIdeal_of_isCompact
 -- name    : GlobalTheory.CompanionTheory.EisRk1Bound.exists_fractionalIdeal_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:46:54.248413+00:00
 -- url     : https://prove2.me/theorems/0d652e23-9f99-5db7-8ece-c9a0f3d4b20c

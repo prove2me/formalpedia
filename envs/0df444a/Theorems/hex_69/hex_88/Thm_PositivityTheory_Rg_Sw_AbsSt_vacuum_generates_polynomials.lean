@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_88.Thm_PositivityTheory_Rg_Sw_AbsSt_vacuum_generates_polynomials
 -- name    : PositivityTheory.Rg.Sw.AbsSt.vacuum_generates_polynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:31:04.497232+00:00
 -- url     : https://prove2.me/theorems/6988ef1c-16db-5aae-a5f3-ff2273cab5de

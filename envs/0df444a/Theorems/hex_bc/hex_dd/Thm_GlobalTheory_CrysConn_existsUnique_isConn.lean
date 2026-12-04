@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_dd.Thm_GlobalTheory_CrysConn_existsUnique_isConn
 -- name    : GlobalTheory.CrysConn.existsUnique_isConn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:21:03.442833+00:00
 -- url     : https://prove2.me/theorems/bcdd983b-79e1-5580-a9e7-8bb3b05940af

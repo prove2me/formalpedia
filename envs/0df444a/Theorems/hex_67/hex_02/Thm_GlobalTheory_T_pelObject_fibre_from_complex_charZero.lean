@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_02.Thm_GlobalTheory_T_pelObject_fibre_from_complex_charZero
 -- name    : GlobalTheory.T.pelObject_fibre_from_complex_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:52.27925+00:00
 -- url     : https://prove2.me/theorems/6702d8fa-13a7-5590-a728-51fc83c57b98

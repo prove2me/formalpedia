@@ -1,0 +1,197 @@
+-- Prove2me | solution 1 for UpperTheory.V.Ws.Pp.gram
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T00:41:58.206542+00:00
+-- url     : https://prove2.me/submissions/e9d1d9b6-7002-46f1-901b-3a2b170e0704
+
+import Definitions.hex_bf.hex_02.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_SymplecticIwahori_AdjMulSelf
+import Definitions.hex_ff.hex_23.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_SymplecticIwahori_GramCore
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_7a.hex_33.Thm_Formalism_H_dualEquiv_apply
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_94.hex_9f.Thm_GlobalTheory_Pst_actSt_C
+import Theorems.hex_85.hex_d2.Thm_GlobalTheory_Pst_actSt_X
+import Theorems.hex_6d.hex_f5.Thm_GlobalTheory_Pst_monSt_apply
+import Theorems.hex_de.hex_d6.Thm_GlobalTheory_Pst_phiSt_C
+import Theorems.hex_b7.hex_e2.Thm_GlobalTheory_Pst_phiSt_X
+import Theorems.hex_e8.hex_aa.Thm_GlobalTheory_WeilDeligne_WD_lpChar_mk
+import Theorems.hex_39.hex_25.Thm_GlobalTheory_WeilDeligne_WD_lpDim_lpSp
+import Theorems.hex_4c.hex_20.Thm_GlobalTheory_WeilDeligne_WD_lpDim_mk
+import Theorems.hex_3c.hex_d9.Thm_GlobalTheory_WeilDeligne_WD_lpDual_mk
+import Theorems.hex_e5.hex_23.Thm_GlobalTheory_WeilDeligne_WD_lpSum_mk
+import Theorems.hex_4e.hex_e9.Thm_GlobalTheory_WeilDeligne_WD_unr_mk
+import Theorems.hex_d3.hex_52.Thm_GlobalTheory_WeilDeligne_coe_qPow
+import Theorems.hex_35.hex_23.Thm_GlobalTheory_WeilDeligne_deg_ineIncl
+import Theorems.hex_d8.hex_27.Thm_GlobalTheory_WeilDeligne_qPow_zero
+import Theorems.hex_c7.hex_c3.Thm_GlobalTheory_WeilDeligne_unrChar_apply
+import Theorems.hex_fe.hex_52.Thm_P2M_UpperTheory_V_abelian__ev_C_7eb6eca78d51
+import Theorems.hex_e0.hex_15.Thm_P2M_UpperTheory_V_abelian__ev_X_94e100ce861c
+import Theorems.hex_9e.hex_bb.Thm_P2M_UpperTheory_V_abelian__pt_ofPt_5f314b0a873d
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_30.hex_e8.Thm_Reformulated_AutPerF_BcrisPlus_liftFracWitt_algebraMap
+import Theorems.hex_aa.hex_eb.Thm_Reformulated_AutPerF_BcrisPlus_theta_algebraMap
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_cc.hex_11.Thm_Reformulated_AutPerF_Bcris_toBdR_algebraMap_padic
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_81.hex_a5.Thm_Reformulated_AutPerF_Bst_monodromy_u
+import Theorems.hex_a7.hex_f0.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_C
+import Theorems.hex_93.hex_32.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_X
+import Theorems.hex_1c.hex_d6.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap
+import Theorems.hex_9e.hex_63.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap_padic
+import Theorems.hex_1b.hex_8b.Thm_Reformulated_AutPerF_Bst_toBdR_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_b4.hex_18.Thm_Reformulated_AutPerF_PFlat_div_self
+import Theorems.hex_e4.hex_d8.Thm_Reformulated_AutPerF_PFlat_twist_div
+import Theorems.hex_e5.hex_ba.Thm_Reformulated_AutPerF_PFlat_twist_div_self
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_0e.hex_48.Thm_Reformulated_AutPerF_thetaC_algClToBdRPlus
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+import Theorems.hex_24.hex_6c.Thm_UpperTheory_V_Alg_Lift_map_hom
+import Theorems.hex_54.hex_33.Thm_UpperTheory_V_GradeZeroInterpolatingElement_grp
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.H.dualEquiv_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] GlobalTheory.Pst.actSt_C
+attribute [local simp] GlobalTheory.Pst.actSt_X
+attribute [local simp] GlobalTheory.Pst.monSt_apply
+attribute [local simp] GlobalTheory.Pst.phiSt_C
+attribute [local simp] GlobalTheory.Pst.phiSt_X
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpChar_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_lpSp
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDual_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpSum_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.unr_mk
+attribute [local simp] GlobalTheory.WeilDeligne.coe_qPow
+attribute [local simp] GlobalTheory.WeilDeligne.deg_ineIncl
+attribute [local simp] GlobalTheory.WeilDeligne.qPow_zero
+attribute [local simp] GlobalTheory.WeilDeligne.unrChar_apply
+attribute [local simp] P2M_UpperTheory_V_abelian__ev_C_7eb6eca78d51
+attribute [local simp] P2M_UpperTheory_V_abelian__ev_X_94e100ce861c
+attribute [local simp] P2M_UpperTheory_V_abelian__pt_ofPt_5f314b0a873d
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.Bcris.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.theta_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_u
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_C
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_X
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.PFlat.div_self
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div_self
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_algClToBdRPlus
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+attribute [local simp] UpperTheory.V.Alg.Lift.map_hom
+
+
+section
+open IsLocalRing Polynomial UpperTheory.V.Alg UpperTheory.V.GradeZeroInterpolatingElement UpperTheory.V.Ws UpperTheory.V.Ws.Pp
+private theorem gram_core {R : Type} [CommRing R] (Q : M4 R) (hQ : IsUp Q) (a' d' : R)
+    (ha : Q 0 0 * a' = 1) (hd : Q 1 1 * d' = 1)
+    (h33 : Q 3 3 = Q 0 0) (h22 : Q 2 2 = Q 1 1) (h23 : Q 2 3 = Q 0 1) (h13 : Q 1 3 = - Q 0 2)
+    (h03 : Q 0 3 = 0) (h12 : Q 1 2 = 0) :
+    ∃ t : M4 R, IsUp t ∧ adj t * Q * t = 1 := by
+  have h10 := hQ 1 0 (by decide)
+  have h20 := hQ 2 0 (by decide)
+  have h21 := hQ 2 1 (by decide)
+  have h30 := hQ 3 0 (by decide)
+  have h31 := hQ 3 1 (by decide)
+  have h32 := hQ 3 2 (by decide)
+  refine ⟨!![a', -(a' * (Q 0 1 * d')), -(a' * Q 0 2), 0; 0, d', 0, 0; 0, 0, 1, 0; 0, 0, 0, 1], ?_, ?_⟩
+  · intro i j hij
+    fin_cases i <;> fin_cases j <;> simp at hij ⊢
+  · ext i j
+    fin_cases i <;> fin_cases j <;>
+      simp [Matrix.mul_apply, Fin.sum_univ_four, adj_apply, sgn, h10, h20, h21, h30, h31, h32,
+        h33, h22, h23, h13, h03, h12]
+    all_goals first
+      | linear_combination ha
+      | linear_combination hd
+      | linear_combination (-(Q 0 1 * d')) * ha
+      | linear_combination (-Q 0 2) * ha
+      | linear_combination (Q 0 2) * ha
+end
+
+set_option autoImplicit false
+open IsLocalRing Polynomial UpperTheory.V.Alg UpperTheory.V.GradeZeroInterpolatingElement UpperTheory.V.Ws UpperTheory.V.Ws.Pp
+namespace UpperTheory.V.Ws.Pp
+theorem _root_.solution :
+    ∀ {R : Type} [CommRing R] (k : (M4 R)ˣ), IsUp (adj (k : M4 R) * (k : M4 R)) → ∃ t : (M4 R)ˣ, IsUp (t : M4 R) ∧ IsGSp (1 : R) ((k : M4 R) * (t : M4 R)) := by
+  intro R _ k hQ
+  have hinv : adj (k : M4 R) * adj ((k⁻¹ : (M4 R)ˣ) : M4 R) = 1 := by
+    rw [← (grp R).1, Units.inv_mul, (grp R).2.2.2.2.1]
+  have hdet : IsUnit (adj (k : M4 R) * (k : M4 R)).det := by
+    apply Matrix.isUnit_det_of_right_inverse
+      (B := ((k⁻¹ : (M4 R)ˣ) : M4 R) * adj ((k⁻¹ : (M4 R)ˣ) : M4 R))
+    rw [Matrix.mul_assoc, ← Matrix.mul_assoc (k : M4 R), Units.mul_inv, Matrix.one_mul, hinv]
+  rw [Matrix.det_of_upperTriangular (fun i j h => hQ i j h), Fin.prod_univ_four] at hdet
+  obtain ⟨a', ha⟩ := (isUnit_of_mul_isUnit_left
+    (isUnit_of_mul_isUnit_left (isUnit_of_mul_isUnit_left hdet))).exists_right_inv
+  obtain ⟨d', hd⟩ := (isUnit_of_mul_isUnit_right
+    (isUnit_of_mul_isUnit_left (isUnit_of_mul_isUnit_left hdet))).exists_right_inv
+  obtain ⟨t, ht, htQ⟩ := gram_core _ hQ a' d' ha hd
+    (by simp [Matrix.mul_apply, Fin.sum_univ_four, adj_apply, sgn] <;> ring)
+    (by simp [Matrix.mul_apply, Fin.sum_univ_four, adj_apply, sgn] <;> ring)
+    (by simp [Matrix.mul_apply, Fin.sum_univ_four, adj_apply, sgn] <;> ring)
+    (by simp [Matrix.mul_apply, Fin.sum_univ_four, adj_apply, sgn] <;> ring)
+    (by simp [Matrix.mul_apply, Fin.sum_univ_four, adj_apply, sgn] <;> ring)
+    (by simp [Matrix.mul_apply, Fin.sum_univ_four, adj_apply, sgn] <;> ring)
+  refine ⟨⟨t, adj t * (adj (k : M4 R) * (k : M4 R)), mul_eq_one_comm.mp htQ, htQ⟩, ht, ?_⟩
+  show adj ((k : M4 R) * t) * ((k : M4 R) * t) = (1 : R) • 1
+  rw [(grp R).1, one_smul, ← htQ]
+  simp only [Matrix.mul_assoc]
+end UpperTheory.V.Ws.Pp

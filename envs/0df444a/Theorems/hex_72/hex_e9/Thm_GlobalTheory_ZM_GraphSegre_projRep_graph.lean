@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e9.Thm_GlobalTheory_ZM_GraphSegre_projRep_graph
 -- name    : GlobalTheory.ZM.GraphSegre.projRep_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:25.947272+00:00
 -- url     : https://prove2.me/theorems/72e9a57d-6323-5ba4-ae51-38c54f4b204d

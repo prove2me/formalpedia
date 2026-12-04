@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2b.Thm_PositivityTheory_RL_Frame_Jm_eq
 -- name    : PositivityTheory.RL.Frame.Jm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:39.230748+00:00
 -- url     : https://prove2.me/theorems/762bcdd8-8cb6-5225-b7f7-c90aa56cf7fc

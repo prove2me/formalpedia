@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3f.Thm_GlobalTheory_UnfoldSum_typeFrame_bas
 -- name    : GlobalTheory.UnfoldSum.typeFrame_bas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:00.669217+00:00
 -- url     : https://prove2.me/theorems/7e3f25b5-e21c-5f58-9035-9a6e54b49491

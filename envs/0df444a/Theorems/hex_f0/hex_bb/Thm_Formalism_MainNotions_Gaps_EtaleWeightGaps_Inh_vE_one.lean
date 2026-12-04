@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_f0.hex_bb.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Inh_vE_one
+-- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Inh.vE_one
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-03T23:51:44.745179+00:00
+-- url     : https://prove2.me/theorems/f0bb5a4c-6d9a-5092-b1f9-3ac72381c999
+-- title:
+--   Inh: v E one
+-- statement:
+--   The Inh construction uses the v E one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/SubsingletonQuotientOfIdealEqTop.lean#L315-L316
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/SubsingletonQuotientOfIdealEqTop.lean#L315-L316
+
+import Definitions.hex_a6.hex_03.Def_Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound
+import Definitions.hex_78.hex_6c.Def_Formalism_SharpRestriction_InertJacobiLevels_HostFam
+import Definitions.hex_65.hex_54.Def_Formalism_SharpRestriction_Divisibility_LocalNonemptiness_WeightAlgebra
+import Definitions.hex_a3.hex_ba.Def_Formalism_SharpRestriction_Divisibility_LocalNonemptiness_SubsingletonRankIndicatorIff
+import Definitions.hex_ab.hex_0b.Def_Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_SubsingletonQuotientOfIdealEqTop
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.MainNotions.WeightAlgebra Formalism.BasicNotions NumberField IsDedekindDomain Module
+open Formalism Formalism.MainNotions Formalism.MainNotions.Gaps Formalism.MainNotions.Gaps.EtaleWeightGaps Formalism.MainNotions.Gaps.EtaleWeightGaps.Inh
+variable {K : Type} [Field K] [NumberField K]
+
+theorem Formalism.MainNotions.Gaps.EtaleWeightGaps.Inh.vE_one (la : HeightOneSpectrum (𝓞 K)) : vE la (1 : K) = 0 := by sorry

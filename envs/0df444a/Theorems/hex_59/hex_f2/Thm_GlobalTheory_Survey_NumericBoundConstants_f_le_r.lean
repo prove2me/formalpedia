@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f2.Thm_GlobalTheory_Survey_NumericBoundConstants_f_le_r
 -- name    : GlobalTheory.Survey.NumericBoundConstants.f_le_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:29:54.130489+00:00
 -- url     : https://prove2.me/theorems/59f2222f-7a62-5be6-98eb-4d644f39d0b3

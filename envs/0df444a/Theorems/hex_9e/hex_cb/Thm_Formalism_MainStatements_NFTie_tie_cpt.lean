@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cb.Thm_Formalism_MainStatements_NFTie_tie_cpt
 -- name    : Formalism.MainStatements.NFTie.tie_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:27:56.661143+00:00
 -- url     : https://prove2.me/theorems/9ecb2920-bd15-5145-853f-1eda54450fc8

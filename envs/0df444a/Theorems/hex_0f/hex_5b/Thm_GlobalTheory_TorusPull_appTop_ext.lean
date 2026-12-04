@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5b.Thm_GlobalTheory_TorusPull_appTop_ext
 -- name    : GlobalTheory.TorusPull.appTop_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:28.254499+00:00
 -- url     : https://prove2.me/theorems/0f5b08e6-351c-5f15-9e5b-9275f15ff940

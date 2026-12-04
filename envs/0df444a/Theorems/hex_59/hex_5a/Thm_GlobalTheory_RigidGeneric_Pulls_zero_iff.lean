@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5a.Thm_GlobalTheory_RigidGeneric_Pulls_zero_iff
 -- name    : GlobalTheory.RigidGeneric.Pulls.zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:19.712948+00:00
 -- url     : https://prove2.me/theorems/595aa3ce-621a-58db-8ff6-ed9e38ca98a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_HTTie_core_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.HTTie.core_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:17:41.991305+00:00
 -- url     : https://prove2.me/theorems/e3ad9919-01dc-5cae-a5a4-b622a456da21

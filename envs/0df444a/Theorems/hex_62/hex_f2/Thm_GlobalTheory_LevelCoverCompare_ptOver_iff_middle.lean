@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f2.Thm_GlobalTheory_LevelCoverCompare_ptOver_iff_middle
 -- name    : GlobalTheory.LevelCoverCompare.ptOver_iff_middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:16.77709+00:00
 -- url     : https://prove2.me/theorems/62f28fe5-3577-5723-bdec-9e1b977c3ff0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d2.Thm_GlobalTheory_Adelic_projSys_form_eq
 -- name    : GlobalTheory.Adelic.projSys.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:13.415688+00:00
 -- url     : https://prove2.me/theorems/cfd2e92e-f780-5cb6-9bf3-30c22b17bbe7

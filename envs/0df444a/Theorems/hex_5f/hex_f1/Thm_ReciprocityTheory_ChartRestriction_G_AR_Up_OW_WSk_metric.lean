@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f1.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OW_WSk_metric
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OW.WSk_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:57:00.499763+00:00
 -- url     : https://prove2.me/theorems/5ff1e462-c367-5d54-b811-e4867eb0c1b6

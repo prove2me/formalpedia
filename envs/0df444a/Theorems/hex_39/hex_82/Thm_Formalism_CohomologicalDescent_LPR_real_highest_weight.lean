@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_82.Thm_Formalism_CohomologicalDescent_LPR_real_highest_weight
 -- name    : Formalism.CohomologicalDescent.LPR.real_highest_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:28.777401+00:00
 -- url     : https://prove2.me/theorems/39828546-0a80-53cd-90dc-74bf0967f544

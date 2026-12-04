@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_17.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_mul_mul_le_mul_mul_of_nonneg
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.mul_mul_le_mul_mul_of_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:11.536086+00:00
 -- url     : https://prove2.me/theorems/d21763f7-ce5b-52b4-adc4-62ebc78dddbe

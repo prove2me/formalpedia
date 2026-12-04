@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_94.Thm_GlobalTheory_TiedUnif_phiC_eq_phiAt
 -- name    : GlobalTheory.TiedUnif.phiC_eq_phiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:26.440683+00:00
 -- url     : https://prove2.me/theorems/a3940cdd-12b3-5d05-8641-cdc043b0040f

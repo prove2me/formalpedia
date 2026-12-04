@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6e.Thm_GlobalTheory_PsiExpansion_exists_lift_of_retraction
 -- name    : GlobalTheory.PsiExpansion.exists_lift_of_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:22.087189+00:00
 -- url     : https://prove2.me/theorems/8f6e8683-f028-5a3b-ab0c-912466dfaf2d

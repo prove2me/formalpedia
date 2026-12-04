@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f3.Thm_GlobalTheory_ThetaBound_le_of_sum
 -- name    : GlobalTheory.ThetaBound.le_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:15.613252+00:00
 -- url     : https://prove2.me/theorems/f1f3efb4-422e-5f84-bbd1-4f8c96543a1f

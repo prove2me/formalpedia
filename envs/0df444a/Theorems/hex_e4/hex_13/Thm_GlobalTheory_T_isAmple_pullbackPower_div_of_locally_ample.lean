@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_13.Thm_GlobalTheory_T_isAmple_pullbackPower_div_of_locally_ample
 -- name    : GlobalTheory.T.isAmple_pullbackPower_div_of_locally_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:23.28982+00:00
 -- url     : https://prove2.me/theorems/e4133e85-d5dd-541d-a3fc-4a31788bd6e6

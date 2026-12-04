@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_88.Thm_GlobalTheory_KeyFam_SameLam_exists_finset_point
 -- name    : GlobalTheory.KeyFam.SameLam.exists_finset_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:05.084883+00:00
 -- url     : https://prove2.me/theorems/0e887e58-138e-5b74-b01c-4b3e911b2621

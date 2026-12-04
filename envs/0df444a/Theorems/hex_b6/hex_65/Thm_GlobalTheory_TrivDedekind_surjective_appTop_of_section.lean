@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_65.Thm_GlobalTheory_TrivDedekind_surjective_appTop_of_section
 -- name    : GlobalTheory.TrivDedekind.surjective_appTop_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:34.918578+00:00
 -- url     : https://prove2.me/theorems/b665dea8-5ce7-554f-81d0-32f9943f96bf

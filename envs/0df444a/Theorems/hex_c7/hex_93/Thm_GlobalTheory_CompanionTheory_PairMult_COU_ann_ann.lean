@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_93.Thm_GlobalTheory_CompanionTheory_PairMult_COU_ann_ann
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.ann_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:03:34.350152+00:00
 -- url     : https://prove2.me/theorems/c793669b-5f08-5e11-b39b-8257c11926ea

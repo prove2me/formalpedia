@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_40.Thm_GlobalTheory_ThetaIntegrand_integrableOn_form
 -- name    : GlobalTheory.ThetaIntegrand.integrableOn_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:16:46.568153+00:00
 -- url     : https://prove2.me/theorems/c2404b01-9907-56a6-ba06-e54095ec45c0

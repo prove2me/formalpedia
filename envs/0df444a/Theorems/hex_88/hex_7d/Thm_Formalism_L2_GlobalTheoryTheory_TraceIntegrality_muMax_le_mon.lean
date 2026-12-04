@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7d.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_muMax_le_mon
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.muMax_le_mon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:27.969172+00:00
 -- url     : https://prove2.me/theorems/887dda88-2a9a-56e7-a2af-dbabbe93c513

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_51.Thm_GlobalTheory_TorusWtExist_dT_mem_Kset
 -- name    : GlobalTheory.TorusWtExist.dT_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:50.341197+00:00
 -- url     : https://prove2.me/theorems/38515162-8801-5ce1-a8c1-7da63c1550e2

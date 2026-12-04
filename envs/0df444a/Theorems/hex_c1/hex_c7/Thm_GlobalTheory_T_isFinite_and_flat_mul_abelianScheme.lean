@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c7.Thm_GlobalTheory_T_isFinite_and_flat_mul_abelianScheme
 -- name    : GlobalTheory.T.isFinite_and_flat_mul_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:15:18.843382+00:00
 -- url     : https://prove2.me/theorems/c1c7daad-58b1-5995-8e44-146a5e401f99

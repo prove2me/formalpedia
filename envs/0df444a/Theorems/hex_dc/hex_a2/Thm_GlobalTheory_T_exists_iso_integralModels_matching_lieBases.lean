@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a2.Thm_GlobalTheory_T_exists_iso_integralModels_matching_lieBases
 -- name    : GlobalTheory.T.exists_iso_integralModels_matching_lieBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:58.295459+00:00
 -- url     : https://prove2.me/theorems/dca20eeb-a9be-5d67-88f2-57fb4aeda2c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_17.Thm_GlobalTheory_SiegelPower_smoothOfRelativeDimension_of_card
 -- name    : GlobalTheory.SiegelPower.smoothOfRelativeDimension_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:28.178584+00:00
 -- url     : https://prove2.me/theorems/9317ef0b-67b2-5e20-a2cb-76868cfb5161

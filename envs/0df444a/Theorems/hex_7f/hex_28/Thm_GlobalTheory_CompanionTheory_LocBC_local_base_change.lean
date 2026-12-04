@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_28.Thm_GlobalTheory_CompanionTheory_LocBC_local_base_change
 -- name    : GlobalTheory.CompanionTheory.LocBC.local_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:16:16.822034+00:00
 -- url     : https://prove2.me/theorems/7f2841fa-0b10-5d52-8b3c-132f20ddf365

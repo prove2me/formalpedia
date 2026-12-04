@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_25.Thm_GlobalTheory_RigidLocal_lbIso_of_local
 -- name    : GlobalTheory.RigidLocal.lbIso_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:15:31.41356+00:00
 -- url     : https://prove2.me/theorems/be25ec9f-bf61-5e6c-856b-85e6d4c617d2

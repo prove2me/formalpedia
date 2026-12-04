@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_dc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_kap_gpos_sgs
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.kap_gpos_sgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:59.094417+00:00
 -- url     : https://prove2.me/theorems/96dc5a45-2a72-5c47-8caa-199834d11c00

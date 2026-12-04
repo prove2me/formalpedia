@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_2a.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_eigen_linkage_all_primes
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.eigen_linkage_all_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:00:34.382046+00:00
 -- url     : https://prove2.me/theorems/f22ad224-b9c9-55ee-b75e-17c17a71028d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ab.Thm_GlobalTheory_AdTh_VecFock_isCartanInv_cart
 -- name    : GlobalTheory.AdTh.VecFock.isCartanInv_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:58:05.475254+00:00
 -- url     : https://prove2.me/theorems/a5aba816-6648-594d-b902-47e818962841

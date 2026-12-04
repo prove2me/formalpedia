@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a3.Thm_GlobalTheory_ThK_Dbl_Dense_heisLine_tens
 -- name    : GlobalTheory.ThK.Dbl.Dense.heisLine_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:40.864934+00:00
 -- url     : https://prove2.me/theorems/52a38c6c-de0b-5944-8dea-63678df8279b

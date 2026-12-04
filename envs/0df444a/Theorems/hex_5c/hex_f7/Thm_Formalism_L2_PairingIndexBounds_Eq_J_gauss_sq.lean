@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f7.Thm_Formalism_L2_PairingIndexBounds_Eq_J_gauss_sq
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.gauss_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:49:41.848155+00:00
 -- url     : https://prove2.me/theorems/5cf79a0c-1f2e-557c-9edb-5c9297dd0392

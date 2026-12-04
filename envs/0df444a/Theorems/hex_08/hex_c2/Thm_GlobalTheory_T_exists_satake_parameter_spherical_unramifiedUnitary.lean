@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c2.Thm_GlobalTheory_T_exists_satake_parameter_spherical_unramifiedUnitary
 -- name    : GlobalTheory.T.exists_satake_parameter_spherical_unramifiedUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:29:45.090687+00:00
 -- url     : https://prove2.me/theorems/08c25eba-f533-54ee-9e5f-55b694553562

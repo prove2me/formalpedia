@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_14.Thm_GlobalTheory_PowerTangent_polar_sum
 -- name    : GlobalTheory.PowerTangent.polar_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:07.334384+00:00
 -- url     : https://prove2.me/theorems/bc1466a1-d63d-5473-96d9-dccdb30a08c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5a.Thm_GlobalTheory_InertChar_coord_withLat
 -- name    : GlobalTheory.InertChar.coord_withLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:35.791429+00:00
 -- url     : https://prove2.me/theorems/475aed1c-b4cb-5a54-bc30-aa6378fa24f6

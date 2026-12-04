@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5a.Thm_P2M_UpperTheory_N_Num_cost_le__7d6426c9344d
 -- name    : P2M_UpperTheory_N_Num_cost_le__7d6426c9344d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:54:28.676082+00:00
 -- url     : https://prove2.me/theorems/785abce5-4803-5b23-a429-d3c973244e06

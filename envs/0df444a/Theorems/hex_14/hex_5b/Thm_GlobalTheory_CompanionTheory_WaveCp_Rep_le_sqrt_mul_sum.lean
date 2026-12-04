@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5b.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_le_sqrt_mul_sum
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.le_sqrt_mul_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:19.8718+00:00
 -- url     : https://prove2.me/theorems/145bc970-b01e-54f8-8285-b987bf8f7a30

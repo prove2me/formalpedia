@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f1.Thm_Formalism_IndefR_ModelConjugation_epsS_eq
 -- name    : Formalism.IndefR.ModelConjugation.epsS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:01.075626+00:00
 -- url     : https://prove2.me/theorems/18f1f497-ec30-55e9-b28e-0515cc2d5833

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9d.Thm_PositivityTheory_ThKF0_Grow_at_inf
 -- name    : PositivityTheory.ThKF0.Grow.at_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:49.804859+00:00
 -- url     : https://prove2.me/theorems/3f9d6765-0c10-5438-8be9-5b3af3988fa8

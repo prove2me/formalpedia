@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ef.Thm_GlobalTheory_ColNorms_BadPrimes_eq_of_natCast_mem
 -- name    : GlobalTheory.ColNorms.BadPrimes.eq_of_natCast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:23.715264+00:00
 -- url     : https://prove2.me/theorems/07efe4d3-3e09-5ffc-9cdf-3cac542b45bc

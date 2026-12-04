@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1c.Thm_GlobalTheory_UU_FormalTorusPts_exists_lift_quot
 -- name    : GlobalTheory.UU.FormalTorusPts.exists_lift_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:52.342655+00:00
 -- url     : https://prove2.me/theorems/6d1cc3ca-9b0a-5b44-adf0-dbde2b101160

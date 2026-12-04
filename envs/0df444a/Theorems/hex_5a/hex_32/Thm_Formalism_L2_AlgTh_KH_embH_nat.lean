@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_32.Thm_Formalism_L2_AlgTh_KH_embH_nat
 -- name    : Formalism.L2.AlgTh.KH.embH_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:54:05.760156+00:00
 -- url     : https://prove2.me/theorems/5a322427-6499-52c2-91e7-59dae45c4a4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_07.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvPoly_kappa_of_weight_function
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvPoly.kappa_of_weight_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:35.166944+00:00
 -- url     : https://prove2.me/theorems/f207d50e-49bc-517c-b722-ac88e5878d48

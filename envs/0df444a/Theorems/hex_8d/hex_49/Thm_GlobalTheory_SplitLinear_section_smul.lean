@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_49.Thm_GlobalTheory_SplitLinear_section_smul
 -- name    : GlobalTheory.SplitLinear.section_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:40:37.442892+00:00
 -- url     : https://prove2.me/theorems/8d493dfd-bf76-5ff7-9cb6-1d0238fd1117

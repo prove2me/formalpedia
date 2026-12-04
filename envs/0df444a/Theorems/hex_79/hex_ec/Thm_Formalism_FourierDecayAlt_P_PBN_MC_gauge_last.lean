@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ec.Thm_Formalism_FourierDecayAlt_P_PBN_MC_gauge_last
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.gauge_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:52.449103+00:00
 -- url     : https://prove2.me/theorems/79ec403b-5bfe-5b83-b03e-53c5fcbe10c8

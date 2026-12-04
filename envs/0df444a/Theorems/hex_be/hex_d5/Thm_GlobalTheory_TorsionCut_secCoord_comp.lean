@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d5.Thm_GlobalTheory_TorsionCut_secCoord_comp
 -- name    : GlobalTheory.TorsionCut.secCoord_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:05.084353+00:00
 -- url     : https://prove2.me/theorems/bed53311-2811-582d-a25f-80c94fda9a3f

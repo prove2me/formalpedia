@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7d.Thm_Formalism_FourierDecayAlt_P_CutMP_actA_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.actA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:11:14.076207+00:00
 -- url     : https://prove2.me/theorems/227d0efa-6576-5321-ada1-d6cdb923e77a

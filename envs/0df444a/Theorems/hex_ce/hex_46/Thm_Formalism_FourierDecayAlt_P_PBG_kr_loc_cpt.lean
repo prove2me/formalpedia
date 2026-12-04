@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_46.Thm_Formalism_FourierDecayAlt_P_PBG_kr_loc_cpt
 -- name    : Formalism.FourierDecayAlt.P.PBG.kr_loc_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:09:33.854173+00:00
 -- url     : https://prove2.me/theorems/ce462282-08ac-5054-8ca2-97491740b9d9

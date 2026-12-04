@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a7.Thm_Formalism_L2_G_Pend_SA_mul
 -- name    : Formalism.L2.G.Pend.SA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:44:12.139723+00:00
 -- url     : https://prove2.me/theorems/c7a71786-0db9-59c1-973f-b398ee9a4ad6

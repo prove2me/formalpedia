@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d7.Thm_GlobalTheory_WtTower_exists_levels
 -- name    : GlobalTheory.WtTower.exists_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:23.081339+00:00
 -- url     : https://prove2.me/theorems/a9d70203-0843-5021-bdff-c03cd69839d2

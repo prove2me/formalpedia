@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8c.Thm_GlobalTheory_Mem_DuInt_card_dvd_card_GL
 -- name    : GlobalTheory.Mem.DuInt.card_dvd_card_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:53.105573+00:00
 -- url     : https://prove2.me/theorems/fc8c1690-0cf9-5efa-9682-0c811b233cb9

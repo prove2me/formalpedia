@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ed.Thm_GlobalTheory_QNormal_first_unipotent_class_transfer
 -- name    : GlobalTheory.QNormal.first_unipotent_class_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:26.92925+00:00
 -- url     : https://prove2.me/theorems/7eed2e2d-0a22-5bf4-8636-7507f1b4a540

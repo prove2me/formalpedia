@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_84.Thm_GlobalTheory_ForcedWeights_lamLForced
 -- name    : GlobalTheory.ForcedWeights.lamLForced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:17:50.358175+00:00
 -- url     : https://prove2.me/theorems/ee84c4e3-4248-53ab-8993-ee64b23e61c5

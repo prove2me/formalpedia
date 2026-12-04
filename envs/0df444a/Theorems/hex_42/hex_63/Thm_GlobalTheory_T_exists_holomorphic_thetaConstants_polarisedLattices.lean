@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_63.Thm_GlobalTheory_T_exists_holomorphic_thetaConstants_polarisedLattices
 -- name    : GlobalTheory.T.exists_holomorphic_thetaConstants_polarisedLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:53.226072+00:00
 -- url     : https://prove2.me/theorems/4263ab9b-36ca-528e-8fd1-8005c3c99c2a

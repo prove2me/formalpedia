@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9a.Thm_Formalism_L2_PairingIndexBounds_Eq_J_const_copies
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.const_copies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:21:11.684343+00:00
 -- url     : https://prove2.me/theorems/a09aed49-3484-565c-8500-013584a7fd95

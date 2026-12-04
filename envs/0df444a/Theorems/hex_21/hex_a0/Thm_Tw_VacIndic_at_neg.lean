@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a0.Thm_Tw_VacIndic_at_neg
 -- name    : Tw.VacIndic.at_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:18.901147+00:00
 -- url     : https://prove2.me/theorems/21a08e28-536d-5d02-928b-8f6d85b686a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6c.Thm_Formalism_IndefR_DiscreteSeriesPlaces_isHCParam_dual
 -- name    : Formalism.IndefR.DiscreteSeriesPlaces.isHCParam_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:36.462007+00:00
 -- url     : https://prove2.me/theorems/986c32ca-7051-5992-ba0a-3a126ef76b6d

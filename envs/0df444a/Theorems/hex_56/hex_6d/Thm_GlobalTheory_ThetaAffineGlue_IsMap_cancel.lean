@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6d.Thm_GlobalTheory_ThetaAffineGlue_IsMap_cancel
 -- name    : GlobalTheory.ThetaAffineGlue.IsMap.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:05:09.066077+00:00
 -- url     : https://prove2.me/theorems/566dfc62-721f-534c-905a-144c942256e1

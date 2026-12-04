@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_2a.Thm_GlobalTheory_SiegDesc_siegPre_descends
 -- name    : GlobalTheory.SiegDesc.siegPre_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:37.750888+00:00
 -- url     : https://prove2.me/theorems/a22a431f-af3e-5b68-ab75-bf361476f4e7

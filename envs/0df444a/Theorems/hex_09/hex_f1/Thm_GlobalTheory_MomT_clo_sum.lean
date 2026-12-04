@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f1.Thm_GlobalTheory_MomT_clo_sum
 -- name    : GlobalTheory.MomT.clo_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:52:51.530638+00:00
 -- url     : https://prove2.me/theorems/09f1d00a-a6af-5304-9f82-eb82ba484123

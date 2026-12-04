@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_af.Thm_GlobalTheory_UnitaryHeckeBaseChange_of_isPrimeIdem
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.of_isPrimeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:03:01.695069+00:00
 -- url     : https://prove2.me/theorems/7cafe8b4-2f71-5db0-9439-9b7d9faec390

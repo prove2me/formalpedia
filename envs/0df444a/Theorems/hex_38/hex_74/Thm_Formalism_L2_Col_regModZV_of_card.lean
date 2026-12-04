@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_74.Thm_Formalism_L2_Col_regModZV_of_card
 -- name    : Formalism.L2.Col.regModZV_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:36:04.701539+00:00
 -- url     : https://prove2.me/theorems/3874eb1a-0e5b-5a3f-a728-b3770bba74d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_26.Thm_GlobalTheory_CompanionTheory_FormalAlg_Lift_serre_cech_pairs
 -- name    : GlobalTheory.CompanionTheory.FormalAlg.Lift.serre_cech_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:59:22.488881+00:00
 -- url     : https://prove2.me/theorems/5126ab31-10f6-514d-9107-347b7c8b3c50

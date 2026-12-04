@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7e.Thm_GlobalTheory_CompanionTheory_KerUniq_cpt_sec
 -- name    : GlobalTheory.CompanionTheory.KerUniq.cpt_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:53:11.684705+00:00
 -- url     : https://prove2.me/theorems/f97e8dc4-f281-559b-bc31-b1b094a11497

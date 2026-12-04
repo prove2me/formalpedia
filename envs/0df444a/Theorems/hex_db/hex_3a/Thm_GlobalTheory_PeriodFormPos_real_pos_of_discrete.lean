@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3a.Thm_GlobalTheory_PeriodFormPos_real_pos_of_discrete
 -- name    : GlobalTheory.PeriodFormPos.real_pos_of_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:19:55.520952+00:00
 -- url     : https://prove2.me/theorems/db3ad11f-82da-5af6-80ef-73b2629f9e39

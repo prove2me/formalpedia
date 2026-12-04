@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c2.Thm_GlobalTheory_GoodLatCompare_goodSeriesIdempotent_central_idempotent
 -- name    : GlobalTheory.GoodLatCompare.goodSeriesIdempotent_central_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:14:49.194892+00:00
 -- url     : https://prove2.me/theorems/8ec290dd-16d3-5e54-9b1c-adfae0f05fcd

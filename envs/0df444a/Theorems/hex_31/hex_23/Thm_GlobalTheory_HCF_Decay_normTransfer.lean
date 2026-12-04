@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_23.Thm_GlobalTheory_HCF_Decay_normTransfer
 -- name    : GlobalTheory.HCF.Decay.normTransfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:02.314864+00:00
 -- url     : https://prove2.me/theorems/312346f0-b56a-530a-85f6-9cd0346ff4f8

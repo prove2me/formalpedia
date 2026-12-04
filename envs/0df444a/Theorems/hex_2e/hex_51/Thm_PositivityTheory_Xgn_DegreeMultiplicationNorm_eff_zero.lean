@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_51.Thm_PositivityTheory_Xgn_DegreeMultiplicationNorm_eff_zero
 -- name    : PositivityTheory.Xgn.DegreeMultiplicationNorm.eff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:51.460163+00:00
 -- url     : https://prove2.me/theorems/2e51f21c-62b5-5219-b938-f17f019204ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_3d.Thm_GlobalTheory_T_thickening_affine_preimage
 -- name    : GlobalTheory.T.thickening_affine_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:00:31.775501+00:00
 -- url     : https://prove2.me/theorems/c53d0f7b-a5a5-5f80-83e6-6dd841e15b02

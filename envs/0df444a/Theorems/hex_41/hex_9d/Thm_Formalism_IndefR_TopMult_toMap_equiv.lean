@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9d.Thm_Formalism_IndefR_TopMult_toMap_equiv
 -- name    : Formalism.IndefR.TopMult.toMap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:49.229098+00:00
 -- url     : https://prove2.me/theorems/419d46aa-4ec9-5fc8-bf84-69aaff469d65

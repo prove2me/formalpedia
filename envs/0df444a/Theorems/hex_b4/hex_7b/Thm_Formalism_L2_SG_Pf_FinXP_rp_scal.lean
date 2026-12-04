@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7b.Thm_Formalism_L2_SG_Pf_FinXP_rp_scal
 -- name    : Formalism.L2.SG.Pf.FinXP.rp_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:13:48.484934+00:00
 -- url     : https://prove2.me/theorems/b47b6a15-6776-5121-a298-5dd3701fa0f0

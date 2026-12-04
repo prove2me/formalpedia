@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_62.Thm_GlobalTheory_T_inert_place_hecke_double_cosets_inverse_reps_label
 -- name    : GlobalTheory.T.inert_place_hecke_double_cosets_inverse_reps_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:02.755401+00:00
 -- url     : https://prove2.me/theorems/35623e01-f217-5c24-8e9f-64a05949a81a

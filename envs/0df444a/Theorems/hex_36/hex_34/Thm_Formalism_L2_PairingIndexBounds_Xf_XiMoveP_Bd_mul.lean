@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_34.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_Bd_mul
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.Bd.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:27.119942+00:00
 -- url     : https://prove2.me/theorems/3634935c-0c3e-5cd9-bbca-405694211f15

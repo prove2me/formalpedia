@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1e.Thm_GlobalTheory_ThetaClosure_finiteType_of_qproj
 -- name    : GlobalTheory.ThetaClosure.finiteType_of_qproj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:13.575785+00:00
 -- url     : https://prove2.me/theorems/6b1e497c-a67f-53e4-8c15-9844897757dd

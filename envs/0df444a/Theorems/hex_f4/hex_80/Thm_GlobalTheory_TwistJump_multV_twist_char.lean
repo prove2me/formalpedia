@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_80.Thm_GlobalTheory_TwistJump_multV_twist_char
 -- name    : GlobalTheory.TwistJump.multV_twist_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:30:21.870458+00:00
 -- url     : https://prove2.me/theorems/f480fd3a-7214-59da-862d-de6d8893accf

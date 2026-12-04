@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4a.Thm_GlobalTheory_InertiaDecomp_iner_decomp
 -- name    : GlobalTheory.InertiaDecomp.iner_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:04:07.469523+00:00
 -- url     : https://prove2.me/theorems/924a3d00-023b-578e-a87b-c5d014cb28eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_59.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_provision_link_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.provision_link_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:34:55.250657+00:00
 -- url     : https://prove2.me/theorems/0659163c-ee40-582e-a5e4-229507af10f0

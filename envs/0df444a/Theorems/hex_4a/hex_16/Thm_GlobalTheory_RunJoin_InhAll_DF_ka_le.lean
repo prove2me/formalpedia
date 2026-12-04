@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_16.Thm_GlobalTheory_RunJoin_InhAll_DF_ka_le
 -- name    : GlobalTheory.RunJoin.InhAll.DF_ka_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:38:07.199351+00:00
 -- url     : https://prove2.me/theorems/4a1644ee-9381-5587-9d96-38dc3615cc04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b7.Thm_Formalism_L2_AlgTh_taylor_jet_expansion
 -- name    : Formalism.L2.AlgTh.taylor_jet_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:28:21.066609+00:00
 -- url     : https://prove2.me/theorems/76b7e881-c003-5905-bbdd-70bddeaf7650

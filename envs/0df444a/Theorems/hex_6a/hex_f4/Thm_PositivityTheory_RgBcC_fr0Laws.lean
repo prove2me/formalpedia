@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f4.Thm_PositivityTheory_RgBcC_fr0Laws
 -- name    : PositivityTheory.RgBcC.fr0Laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:52:53.486253+00:00
 -- url     : https://prove2.me/theorems/6af48b15-5e4b-5bca-bd54-820c925bb4ee

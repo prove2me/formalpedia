@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_df.Thm_Formalism_FourierDecayAlt_P_integral_bound_of_parts
 -- name    : Formalism.FourierDecayAlt.P.integral_bound_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:54.100154+00:00
 -- url     : https://prove2.me/theorems/aedf5989-40fd-545a-a56d-514629e29da0

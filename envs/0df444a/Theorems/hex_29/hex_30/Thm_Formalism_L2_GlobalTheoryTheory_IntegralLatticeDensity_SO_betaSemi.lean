@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_30.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SO_betaSemi
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.SO.betaSemi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:22:10.168899+00:00
 -- url     : https://prove2.me/theorems/29300188-9aa5-5cf6-ace9-e03e86d052b9

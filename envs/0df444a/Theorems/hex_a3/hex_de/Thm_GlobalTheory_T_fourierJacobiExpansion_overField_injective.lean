@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_de.Thm_GlobalTheory_T_fourierJacobiExpansion_overField_injective
 -- name    : GlobalTheory.T.fourierJacobiExpansion_overField_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:16:16.780225+00:00
 -- url     : https://prove2.me/theorems/a3de110f-0a27-5f84-bfec-b3e6c44e3c23

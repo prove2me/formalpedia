@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9f.Thm_GlobalTheory_CharValCompare_chiFac_eq
 -- name    : GlobalTheory.CharValCompare.chiFac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:45:38.536889+00:00
 -- url     : https://prove2.me/theorems/409f4221-e871-54ca-be23-d06d1827a3da

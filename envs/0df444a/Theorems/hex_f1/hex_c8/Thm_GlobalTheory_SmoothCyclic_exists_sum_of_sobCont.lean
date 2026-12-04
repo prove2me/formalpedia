@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c8.Thm_GlobalTheory_SmoothCyclic_exists_sum_of_sobCont
 -- name    : GlobalTheory.SmoothCyclic.exists_sum_of_sobCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:25.452831+00:00
 -- url     : https://prove2.me/theorems/f1c858ea-7317-5f4f-b709-8ec8f9ea7486

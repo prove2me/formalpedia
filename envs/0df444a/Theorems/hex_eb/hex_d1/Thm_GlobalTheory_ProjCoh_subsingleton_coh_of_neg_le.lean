@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d1.Thm_GlobalTheory_ProjCoh_subsingleton_coh_of_neg_le
 -- name    : GlobalTheory.ProjCoh.subsingleton_coh_of_neg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:44.392005+00:00
 -- url     : https://prove2.me/theorems/ebd166be-7d21-52bd-ba27-f67bb50b3aba

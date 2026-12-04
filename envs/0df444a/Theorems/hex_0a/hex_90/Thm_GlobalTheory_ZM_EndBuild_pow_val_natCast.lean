@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_90.Thm_GlobalTheory_ZM_EndBuild_pow_val_natCast
 -- name    : GlobalTheory.ZM.EndBuild.pow_val_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:26.597532+00:00
 -- url     : https://prove2.me/theorems/0a908510-c34a-5031-b424-8c037b1c0273

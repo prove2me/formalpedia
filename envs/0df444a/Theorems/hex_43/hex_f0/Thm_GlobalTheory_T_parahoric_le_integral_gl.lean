@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f0.Thm_GlobalTheory_T_parahoric_le_integral_gl
 -- name    : GlobalTheory.T.parahoric_le_integral_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:33.830225+00:00
 -- url     : https://prove2.me/theorems/43f0c806-26d9-5197-a4a2-dc41c2306608

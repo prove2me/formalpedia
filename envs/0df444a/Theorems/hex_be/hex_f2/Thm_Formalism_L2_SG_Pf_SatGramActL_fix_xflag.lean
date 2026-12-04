@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f2.Thm_Formalism_L2_SG_Pf_SatGramActL_fix_xflag
 -- name    : Formalism.L2.SG.Pf.SatGramActL.fix_xflag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:49.426077+00:00
 -- url     : https://prove2.me/theorems/bef27722-67e5-5fdd-9b21-a67bae47f78f

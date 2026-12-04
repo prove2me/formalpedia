@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_01.Thm_GlobalTheory_ZM_GraphMor_exists_coord_field
 -- name    : GlobalTheory.ZM.GraphMor.exists_coord_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:32.130582+00:00
 -- url     : https://prove2.me/theorems/7e017b87-7b97-5bc2-9508-9f9f65989a9e

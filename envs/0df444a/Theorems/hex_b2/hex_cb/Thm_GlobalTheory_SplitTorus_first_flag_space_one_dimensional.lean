@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_cb.Thm_GlobalTheory_SplitTorus_first_flag_space_one_dimensional
 -- name    : GlobalTheory.SplitTorus.first_flag_space_one_dimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:42.179983+00:00
 -- url     : https://prove2.me/theorems/b2cb7946-9608-56d5-8e71-98e4ddabdaf5

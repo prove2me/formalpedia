@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_38.Thm_GlobalTheory_BKRightExact_isDR_of_res
 -- name    : GlobalTheory.BKRightExact.isDR_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:27:59.896836+00:00
 -- url     : https://prove2.me/theorems/aa384370-a629-5f6f-a6e6-06dd3535f8a0

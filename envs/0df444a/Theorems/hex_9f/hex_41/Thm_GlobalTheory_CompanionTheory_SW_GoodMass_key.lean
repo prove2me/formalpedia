@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_41.Thm_GlobalTheory_CompanionTheory_SW_GoodMass_key
 -- name    : GlobalTheory.CompanionTheory.SW.GoodMass.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:49:41.530421+00:00
 -- url     : https://prove2.me/theorems/9f41d6b9-99d7-53ae-b86e-856b4e66bccf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1b.Thm_GroundTheory_Automorphic_GL2Classical_hasSum_qExpansion_cusp
 -- name    : GroundTheory.Automorphic.GL2Classical.hasSum_qExpansion_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:04.114479+00:00
 -- url     : https://prove2.me/theorems/651b84b1-18fd-5b41-8a9e-bc0c1e2deaf2

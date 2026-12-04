@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_07.Thm_GlobalTheory_LevelIndex_congPre_le
 -- name    : GlobalTheory.LevelIndex.congPre_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:17:54.394706+00:00
 -- url     : https://prove2.me/theorems/310723c8-b217-53aa-ab9d-978b8836cb52

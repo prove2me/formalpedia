@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5e.Thm_Formalism_RepresentationBoundsCohomology_SF_galois_third_with_generator
 -- name    : Formalism.RepresentationBoundsCohomology.SF.galois_third_with_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:33:37.177512+00:00
 -- url     : https://prove2.me/theorems/ed5e8fbd-cd89-5b33-957e-17707c8f5df2

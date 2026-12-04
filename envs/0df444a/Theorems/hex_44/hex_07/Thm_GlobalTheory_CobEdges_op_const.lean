@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_07.Thm_GlobalTheory_CobEdges_op_const
 -- name    : GlobalTheory.CobEdges.op_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:23.383771+00:00
 -- url     : https://prove2.me/theorems/44079b32-f83b-56cd-af7f-d717c4288eae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_49.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_IsPar_v_det
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.IsPar.v_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:30.765399+00:00
 -- url     : https://prove2.me/theorems/c349b642-bf45-5ac1-869e-e589b8bc5f1e

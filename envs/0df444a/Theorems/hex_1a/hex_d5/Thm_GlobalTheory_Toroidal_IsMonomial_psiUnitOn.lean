@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d5.Thm_GlobalTheory_Toroidal_IsMonomial_psiUnitOn
 -- name    : GlobalTheory.Toroidal.IsMonomial.psiUnitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:12:12.198533+00:00
 -- url     : https://prove2.me/theorems/1ad57c0e-cbd8-5df4-9176-26069aa893fd

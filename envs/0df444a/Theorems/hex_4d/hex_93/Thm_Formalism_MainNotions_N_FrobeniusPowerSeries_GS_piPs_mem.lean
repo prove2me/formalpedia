@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_93.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_GS_piPs_mem
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.GS.piPs_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:13:59.706608+00:00
 -- url     : https://prove2.me/theorems/4d93b930-a1b1-523d-987e-515fb6900022

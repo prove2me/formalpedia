@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ff.Thm_Formalism_L2_SG_Pf_NcVal_annX_of
 -- name    : Formalism.L2.SG.Pf.NcVal.annX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:37:45.037153+00:00
 -- url     : https://prove2.me/theorems/d7ffe7a0-5ed6-51fa-901e-9bb208231691

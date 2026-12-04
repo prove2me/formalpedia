@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ac.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_sf_two
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.sf_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:18.662758+00:00
 -- url     : https://prove2.me/theorems/ecaced9d-ed20-5611-bef1-af9e56715dee

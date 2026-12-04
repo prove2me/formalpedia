@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8d.Thm_Formalism_FourierDecayAlt_P5_thmPActualOfAnalytic
 -- name    : Formalism.FourierDecayAlt.P5.thmPActualOfAnalytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:28:10.363457+00:00
 -- url     : https://prove2.me/theorems/bd8d32ef-c8b7-56f5-bb8e-c94025cc1a2f

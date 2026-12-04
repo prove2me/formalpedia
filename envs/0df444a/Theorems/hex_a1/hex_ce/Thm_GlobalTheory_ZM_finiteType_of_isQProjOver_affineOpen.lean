@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ce.Thm_GlobalTheory_ZM_finiteType_of_isQProjOver_affineOpen
 -- name    : GlobalTheory.ZM.finiteType_of_isQProjOver_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:44.423517+00:00
 -- url     : https://prove2.me/theorems/a1ce9d77-b175-54ba-bbca-77cea36f3ef3

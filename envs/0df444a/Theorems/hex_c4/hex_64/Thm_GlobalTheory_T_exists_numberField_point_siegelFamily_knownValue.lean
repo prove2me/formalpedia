@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_64.Thm_GlobalTheory_T_exists_numberField_point_siegelFamily_knownValue
 -- name    : GlobalTheory.T.exists_numberField_point_siegelFamily_knownValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:48.367316+00:00
 -- url     : https://prove2.me/theorems/c464faaf-2a13-5794-a531-35f9b4a493b5

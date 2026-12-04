@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9c.Thm_Formalism_FourierDecayAlt_P_PBL_nodes_level
 -- name    : Formalism.FourierDecayAlt.P.PBL.nodes_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:54:38.022207+00:00
 -- url     : https://prove2.me/theorems/359cfcc4-1ac1-5e1f-a6f1-374bdc53b67a

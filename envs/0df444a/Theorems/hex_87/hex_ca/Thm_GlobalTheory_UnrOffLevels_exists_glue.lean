@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ca.Thm_GlobalTheory_UnrOffLevels_exists_glue
 -- name    : GlobalTheory.UnrOffLevels.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:17.479527+00:00
 -- url     : https://prove2.me/theorems/87caa748-c1da-5902-b42d-6abdd1425c0c

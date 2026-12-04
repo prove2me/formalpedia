@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c4.Thm_GlobalTheory_LvT_BuiltChain_br_map
 -- name    : GlobalTheory.LvT.BuiltChain.br_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:12.697777+00:00
 -- url     : https://prove2.me/theorems/bec4f256-1df7-5cf3-b457-e3617204897f

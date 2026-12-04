@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_34.Thm_GlobalTheory_ZM_ThetaFam_smooth_genericFibre
 -- name    : GlobalTheory.ZM.ThetaFam.smooth_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:22.460007+00:00
 -- url     : https://prove2.me/theorems/54345962-e4c5-5947-8414-1251d77c2ccc

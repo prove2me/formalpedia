@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a9.Thm_GlobalTheory_FunObj_OrthoFrame_isSelfDualC_colLat_of_orthonormal
 -- name    : GlobalTheory.FunObj.OrthoFrame.isSelfDualC_colLat_of_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:31:57.273152+00:00
 -- url     : https://prove2.me/theorems/3da92912-64f1-5804-ae4b-be5cf226416f

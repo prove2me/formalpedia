@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c3.Thm_GlobalTheory_SplitTorus_lie_algebra_split_torus_generator
 -- name    : GlobalTheory.SplitTorus.lie_algebra_split_torus_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:42.70374+00:00
 -- url     : https://prove2.me/theorems/24c3a56a-b539-5625-9c76-1884268c8126

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8f.Thm_GlobalTheory_FinalJoin2_ReadTwist_cF_cF
 -- name    : GlobalTheory.FinalJoin2.ReadTwist.cF_cF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:40.002297+00:00
 -- url     : https://prove2.me/theorems/d58fedd6-56a7-5422-ac47-1af389f6c392

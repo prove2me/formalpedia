@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4a.Thm_Formalism_L2_SG_Pf_FinXP_pairTies_of
 -- name    : Formalism.L2.SG.Pf.FinXP.pairTies_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:15:47.200684+00:00
 -- url     : https://prove2.me/theorems/d84aaa6d-38cd-51d0-bd83-87a62cb91b07

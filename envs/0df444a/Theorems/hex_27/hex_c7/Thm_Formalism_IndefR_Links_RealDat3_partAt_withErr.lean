@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c7.Thm_Formalism_IndefR_Links_RealDat3_partAt_withErr
 -- name    : Formalism.IndefR.Links.RealDat3.partAt_withErr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:12.878917+00:00
 -- url     : https://prove2.me/theorems/27c71a1b-eba2-557f-b7e4-635426e90060

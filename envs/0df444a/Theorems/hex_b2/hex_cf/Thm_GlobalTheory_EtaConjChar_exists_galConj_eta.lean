@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_cf.Thm_GlobalTheory_EtaConjChar_exists_galConj_eta
 -- name    : GlobalTheory.EtaConjChar.exists_galConj_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:21:26.941911+00:00
 -- url     : https://prove2.me/theorems/b2cf33fe-95f4-5105-b460-40643036abb4

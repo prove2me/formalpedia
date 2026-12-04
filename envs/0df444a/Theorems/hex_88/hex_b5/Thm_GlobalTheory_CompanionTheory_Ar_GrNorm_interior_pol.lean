@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b5.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_interior_pol
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.interior_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:41.359986+00:00
 -- url     : https://prove2.me/theorems/88b5c876-cc6b-5f1c-a62a-1e58a58a6d6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0f.Thm_Formalism_FourierDecayAlt_P_PBL_one_add_pow_le_exp
 -- name    : Formalism.FourierDecayAlt.P.PBL.one_add_pow_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:27.847519+00:00
 -- url     : https://prove2.me/theorems/770faccb-0582-50b1-8e42-eeecdc636668

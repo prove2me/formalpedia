@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_41.Thm_GlobalTheory_StdCharWeilDatum_isCharAF
 -- name    : GlobalTheory.StdCharWeilDatum.isCharAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:02:32.156133+00:00
 -- url     : https://prove2.me/theorems/b0412451-f50b-532c-ab76-b4a40ecb5452

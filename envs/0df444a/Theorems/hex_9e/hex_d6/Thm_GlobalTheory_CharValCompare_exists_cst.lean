@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d6.Thm_GlobalTheory_CharValCompare_exists_cst
 -- name    : GlobalTheory.CharValCompare.exists_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:45:45.792154+00:00
 -- url     : https://prove2.me/theorems/9ed65e15-ae7d-5500-9585-870e490220bc

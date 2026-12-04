@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_99.Thm_CompanionTheory_RgExh_Dec_J_nset_congr
 -- name    : CompanionTheory.RgExh.Dec.J.nset_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:53.235327+00:00
 -- url     : https://prove2.me/theorems/4d99fd48-a9ce-5087-a9c1-e0f4f252c174

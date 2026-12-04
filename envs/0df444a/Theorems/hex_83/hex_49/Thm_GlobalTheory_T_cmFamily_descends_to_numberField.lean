@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_49.Thm_GlobalTheory_T_cmFamily_descends_to_numberField
 -- name    : GlobalTheory.T.cmFamily_descends_to_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:16:09.43198+00:00
 -- url     : https://prove2.me/theorems/8349218d-ffa8-590b-beb3-8ab4e8adc799

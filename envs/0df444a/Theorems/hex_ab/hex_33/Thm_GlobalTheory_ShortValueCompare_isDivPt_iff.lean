@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_33.Thm_GlobalTheory_ShortValueCompare_isDivPt_iff
 -- name    : GlobalTheory.ShortValueCompare.isDivPt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:32.867284+00:00
 -- url     : https://prove2.me/theorems/ab33e9d1-7b06-5cab-aaf8-9ed6dd2546a1

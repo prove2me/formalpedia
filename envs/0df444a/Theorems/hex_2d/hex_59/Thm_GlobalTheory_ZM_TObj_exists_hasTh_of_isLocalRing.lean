@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_59.Thm_GlobalTheory_ZM_TObj_exists_hasTh_of_isLocalRing
 -- name    : GlobalTheory.ZM.TObj.exists_hasTh_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:49:13.009185+00:00
 -- url     : https://prove2.me/theorems/2d59d3f1-ffcf-56d9-b432-241b5ea7c850

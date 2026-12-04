@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f2.Thm_GlobalTheory_DefLift_BilFischer_pair_mul_X
 -- name    : GlobalTheory.DefLift.BilFischer.pair_mul_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:33:58.949872+00:00
 -- url     : https://prove2.me/theorems/01f2f390-6cf6-58f3-9c99-da775a8ebe88

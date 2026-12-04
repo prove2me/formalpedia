@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a6.Thm_GlobalTheory_UnRep_Move_fv_smul
 -- name    : GlobalTheory.UnRep.Move.fv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:59.749793+00:00
 -- url     : https://prove2.me/theorems/7fa6bcde-9e0c-5fc9-8fa4-edc6d0a0a0a3

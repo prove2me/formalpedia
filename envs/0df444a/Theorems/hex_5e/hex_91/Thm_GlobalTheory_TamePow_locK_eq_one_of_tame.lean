@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_91.Thm_GlobalTheory_TamePow_locK_eq_one_of_tame
 -- name    : GlobalTheory.TamePow.locK_eq_one_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:31.526304+00:00
 -- url     : https://prove2.me/theorems/5e91c68c-8357-5de6-9965-aa4bee6b66a2

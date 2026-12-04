@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c8.Thm_PositivityTheory_ThKEst_sq_alg_inj
 -- name    : PositivityTheory.ThKEst.sq_alg_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:22.012728+00:00
 -- url     : https://prove2.me/theorems/11c86197-d0cd-52ed-b0ed-13351cf749a7

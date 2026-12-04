@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3c.Thm_Formalism_FourierDecayAlt_P_PBASM_intB_of
 -- name    : Formalism.FourierDecayAlt.P.PBASM.intB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:24.040819+00:00
 -- url     : https://prove2.me/theorems/4d3cb6ff-ebdc-5a19-8af4-d5fd29e1ad8a

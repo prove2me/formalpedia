@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c6.Thm_GlobalTheory_RedFrame_finE_iota_symm
 -- name    : GlobalTheory.RedFrame.finE_iota_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:43.879976+00:00
 -- url     : https://prove2.me/theorems/eac6a6a9-e13c-51c5-8867-261c62dff9bd

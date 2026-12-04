@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_67.Thm_GlobalTheory_KTypeExists_rdV_skewK
 -- name    : GlobalTheory.KTypeExists.rdV_skewK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:07.810158+00:00
 -- url     : https://prove2.me/theorems/db672479-cbc7-5d28-b840-380ccee9afbe

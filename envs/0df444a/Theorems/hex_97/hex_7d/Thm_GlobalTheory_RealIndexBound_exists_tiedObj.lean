@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7d.Thm_GlobalTheory_RealIndexBound_exists_tiedObj
 -- name    : GlobalTheory.RealIndexBound.exists_tiedObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:34.762209+00:00
 -- url     : https://prove2.me/theorems/977dde54-2a1f-5fb3-80d0-abc7496c2528

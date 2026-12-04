@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_64.Thm_PositivityTheory_ThKEst_umg_continuousMul
 -- name    : PositivityTheory.ThKEst.umg_continuousMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:07.400881+00:00
 -- url     : https://prove2.me/theorems/c964bc70-7801-5611-bb10-50c0824edcab

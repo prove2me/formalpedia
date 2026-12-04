@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0e.Thm_GlobalTheory_Dict_ShortPoint_sum_coeff_rename
 -- name    : GlobalTheory.Dict.ShortPoint.sum_coeff_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:24:44.453708+00:00
 -- url     : https://prove2.me/theorems/b00e8957-9e98-5804-ab69-0acf143d34ca

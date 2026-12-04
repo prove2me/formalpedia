@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_37.Thm_Formalism_L2_SG_Pf_CarrierT_isTransp_Qcs
 -- name    : Formalism.L2.SG.Pf.CarrierT.isTransp_Qcs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:58:07.698833+00:00
 -- url     : https://prove2.me/theorems/80377910-31ba-5112-abb6-fb63a78fe948

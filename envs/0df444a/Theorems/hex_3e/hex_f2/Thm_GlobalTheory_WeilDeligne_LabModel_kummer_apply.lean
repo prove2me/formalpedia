@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f2.Thm_GlobalTheory_WeilDeligne_LabModel_kummer_apply
 -- name    : GlobalTheory.WeilDeligne.LabModel.kummer_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:48.779233+00:00
 -- url     : https://prove2.me/theorems/3ef2e62a-9312-5374-b921-72a9b5399adf

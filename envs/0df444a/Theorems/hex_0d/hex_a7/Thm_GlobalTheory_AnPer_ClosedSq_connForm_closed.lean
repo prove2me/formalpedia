@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a7.Thm_GlobalTheory_AnPer_ClosedSq_connForm_closed
 -- name    : GlobalTheory.AnPer.ClosedSq.connForm_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:30:06.844105+00:00
 -- url     : https://prove2.me/theorems/0da77058-962c-5eb8-9ecc-e32f92312ef5

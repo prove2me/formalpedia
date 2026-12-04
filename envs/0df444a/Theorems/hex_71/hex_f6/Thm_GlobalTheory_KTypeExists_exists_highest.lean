@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f6.Thm_GlobalTheory_KTypeExists_exists_highest
 -- name    : GlobalTheory.KTypeExists.exists_highest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:31.617395+00:00
 -- url     : https://prove2.me/theorems/71f64966-e6f7-5a61-8bca-a3cba669250b

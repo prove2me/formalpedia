@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ea.Thm_GlobalTheory_SmoothCyclic_continuous_word
 -- name    : GlobalTheory.SmoothCyclic.continuous_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:53.648176+00:00
 -- url     : https://prove2.me/theorems/34ea2e39-365b-5469-a48d-0a87d5ac7ab4

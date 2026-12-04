@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_09.Thm_GlobalTheory_FormAction_act_eq_translate
 -- name    : GlobalTheory.FormAction.act_eq_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:21:19.455027+00:00
 -- url     : https://prove2.me/theorems/15096c80-f733-5b02-898b-f2ff952abf7d

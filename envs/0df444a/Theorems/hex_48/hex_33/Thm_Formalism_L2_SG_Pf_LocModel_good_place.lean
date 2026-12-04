@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_33.Thm_Formalism_L2_SG_Pf_LocModel_good_place
 -- name    : Formalism.L2.SG.Pf.LocModel.good_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:18:00.752631+00:00
 -- url     : https://prove2.me/theorems/4833cd61-8bdc-596e-a5bd-4fbf46c9dd22

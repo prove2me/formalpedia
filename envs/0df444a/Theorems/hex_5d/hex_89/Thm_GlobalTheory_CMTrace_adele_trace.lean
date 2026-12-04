@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_89.Thm_GlobalTheory_CMTrace_adele_trace
 -- name    : GlobalTheory.CMTrace.adele_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:12:47.937834+00:00
 -- url     : https://prove2.me/theorems/5d899bf2-6464-503f-aa72-6b9ea0b740f0

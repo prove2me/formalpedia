@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_72.Thm_GlobalTheory_CoefSpace_coefA_cont
 -- name    : GlobalTheory.CoefSpace.coefA_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:59:15.07181+00:00
 -- url     : https://prove2.me/theorems/22723ee4-c15e-552f-8c22-ba7a819af380

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c7.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_tendsto_AF
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.tendsto_AF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:01:42.466067+00:00
 -- url     : https://prove2.me/theorems/b0c77777-f7da-5a26-9e9e-4dd3bc4f4c83

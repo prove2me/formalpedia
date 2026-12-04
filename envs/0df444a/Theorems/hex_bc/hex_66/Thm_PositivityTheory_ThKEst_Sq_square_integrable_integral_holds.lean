@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_66.Thm_PositivityTheory_ThKEst_Sq_square_integrable_integral_holds
 -- name    : PositivityTheory.ThKEst.Sq.square_integrable_integral_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:46.44936+00:00
 -- url     : https://prove2.me/theorems/bc669233-c32d-59fa-afd2-f6fc6cac882e

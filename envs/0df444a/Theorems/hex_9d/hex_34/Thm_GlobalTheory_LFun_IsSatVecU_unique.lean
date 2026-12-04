@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_34.Thm_GlobalTheory_LFun_IsSatVecU_unique
 -- name    : GlobalTheory.LFun.IsSatVecU.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:59:57.364907+00:00
 -- url     : https://prove2.me/theorems/9d34d4d7-1b76-58b7-b804-1dd1bfe8d763

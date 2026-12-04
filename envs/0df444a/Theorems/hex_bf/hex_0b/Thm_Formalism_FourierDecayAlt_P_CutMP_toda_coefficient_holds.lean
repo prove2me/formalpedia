@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0b.Thm_Formalism_FourierDecayAlt_P_CutMP_toda_coefficient_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.toda_coefficient_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:45.606255+00:00
 -- url     : https://prove2.me/theorems/bf0b1a80-e6f8-5b07-8624-6208e3d073e3

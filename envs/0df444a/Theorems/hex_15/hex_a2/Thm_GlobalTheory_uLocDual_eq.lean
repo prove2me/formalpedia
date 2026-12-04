@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a2.Thm_GlobalTheory_uLocDual_eq
 -- name    : GlobalTheory.uLocDual_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:47:22.622835+00:00
 -- url     : https://prove2.me/theorems/15a22eda-665d-530d-82ff-922fc9ae036e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1b.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_star_mul_self_of_norm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.star_mul_self_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:01.293102+00:00
 -- url     : https://prove2.me/theorems/2a1b92a0-9f42-54a1-8773-dc0a2b43f4ca

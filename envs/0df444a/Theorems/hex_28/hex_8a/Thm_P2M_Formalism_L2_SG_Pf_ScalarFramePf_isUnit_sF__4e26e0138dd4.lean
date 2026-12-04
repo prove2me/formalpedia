@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_8a.Thm_P2M_Formalism_L2_SG_Pf_ScalarFramePf_isUnit_sF__4e26e0138dd4
 -- name    : P2M_Formalism_L2_SG_Pf_ScalarFramePf_isUnit_sF__4e26e0138dd4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:21:03.572428+00:00
 -- url     : https://prove2.me/theorems/288addbc-28eb-50b1-b861-50a823020b96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Rep_rat_cocycle
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Rep.rat_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:41:22.715596+00:00
 -- url     : https://prove2.me/theorems/e3f08b0c-1c88-5c44-b225-701ad162e97b

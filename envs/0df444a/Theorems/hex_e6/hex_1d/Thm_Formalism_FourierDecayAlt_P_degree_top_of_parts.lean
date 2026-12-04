@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_1d.Thm_Formalism_FourierDecayAlt_P_degree_top_of_parts
 -- name    : Formalism.FourierDecayAlt.P.degree_top_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:57:09.318458+00:00
 -- url     : https://prove2.me/theorems/e61d2e51-d666-5918-9b4c-b46650f8361f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_71.Thm_GlobalTheory_RigidGeneric_pulls_of_secScal
 -- name    : GlobalTheory.RigidGeneric.pulls_of_secScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:47.958136+00:00
 -- url     : https://prove2.me/theorems/1d710e57-37bf-5fcd-9f8f-620a890decd7

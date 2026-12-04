@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_74.Thm_GlobalTheory_T_lambdaBundleIso_of_primeToP_weilPairings
 -- name    : GlobalTheory.T.lambdaBundleIso_of_primeToP_weilPairings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:22:02.725359+00:00
 -- url     : https://prove2.me/theorems/0e74086b-6921-552f-b194-8c6c7f4c25af

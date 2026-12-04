@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a2.Thm_GlobalTheory_UU_TrivTwist_linComb_pw_zero_g
 -- name    : GlobalTheory.UU.TrivTwist.linComb_pw_zero_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:42:54.675184+00:00
 -- url     : https://prove2.me/theorems/72a2de7f-c346-55b8-a713-734e2d4c5e53

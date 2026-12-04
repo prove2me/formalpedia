@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ed.Thm_GlobalTheory_FlagTan_IsWedgeVal_comb
 -- name    : GlobalTheory.FlagTan.IsWedgeVal.comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:16:20.010939+00:00
 -- url     : https://prove2.me/theorems/c1ed2aa1-f906-5612-8676-e51a8b85f9dc

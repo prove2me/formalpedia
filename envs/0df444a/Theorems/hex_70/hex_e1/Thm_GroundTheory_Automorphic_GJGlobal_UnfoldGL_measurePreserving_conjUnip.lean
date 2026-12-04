@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e1.Thm_GroundTheory_Automorphic_GJGlobal_UnfoldGL_measurePreserving_conjUnip
 -- name    : GroundTheory.Automorphic.GJGlobal.UnfoldGL.measurePreserving_conjUnip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:52.880419+00:00
 -- url     : https://prove2.me/theorems/70e10959-1aca-5d35-b70b-2fbd32ba20c1

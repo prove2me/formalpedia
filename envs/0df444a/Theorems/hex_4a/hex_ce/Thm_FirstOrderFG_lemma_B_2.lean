@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ce.Thm_FirstOrderFG_lemma_B_2
 -- name    : FirstOrderFG.lemma_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:46:23.044662+00:00
 -- url     : https://prove2.me/theorems/4acebfbd-3a26-408d-9323-0107323f077a

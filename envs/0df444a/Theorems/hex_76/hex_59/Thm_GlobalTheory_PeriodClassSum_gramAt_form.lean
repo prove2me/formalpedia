@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_59.Thm_GlobalTheory_PeriodClassSum_gramAt_form
 -- name    : GlobalTheory.PeriodClassSum.gramAt_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:16:38.687152+00:00
 -- url     : https://prove2.me/theorems/7659edef-1c11-5c1e-974b-8e79fe3ad26d

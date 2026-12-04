@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8a.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_ccCoefM_mono
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.ccCoefM_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:03.90973+00:00
 -- url     : https://prove2.me/theorems/908a8ce9-1017-58c4-881d-586a86055ccd

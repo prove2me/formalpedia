@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ca.Thm_Formalism_L2_SG_Pf_Cnt_rowsGroupoid_of
 -- name    : Formalism.L2.SG.Pf.Cnt.rowsGroupoid_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:47.490759+00:00
 -- url     : https://prove2.me/theorems/7dca7e60-c4a0-5778-878f-6ed12b5191bf

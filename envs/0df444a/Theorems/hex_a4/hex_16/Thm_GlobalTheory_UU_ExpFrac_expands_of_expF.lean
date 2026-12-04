@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_16.Thm_GlobalTheory_UU_ExpFrac_expands_of_expF
 -- name    : GlobalTheory.UU.ExpFrac.expands_of_expF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:01.511337+00:00
 -- url     : https://prove2.me/theorems/a4160f8a-2286-5351-99a2-8713794bf129

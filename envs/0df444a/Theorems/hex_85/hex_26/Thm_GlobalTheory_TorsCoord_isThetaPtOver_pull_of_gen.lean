@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_26.Thm_GlobalTheory_TorsCoord_isThetaPtOver_pull_of_gen
 -- name    : GlobalTheory.TorsCoord.isThetaPtOver_pull_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:10.260151+00:00
 -- url     : https://prove2.me/theorems/8526370d-ca71-524d-94a0-20bf3db5503e

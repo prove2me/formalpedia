@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_21.Thm_GlobalTheory_ArcSpecialise_specialise
 -- name    : GlobalTheory.ArcSpecialise.specialise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:06:59.994004+00:00
 -- url     : https://prove2.me/theorems/192108b5-78eb-5668-9800-20302e844192

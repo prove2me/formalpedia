@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_af.Thm_Formalism_MainNotions_UnusedSlot80_LevC_secCrit_all
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.secCrit_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T12:18:27.428676+00:00
 -- url     : https://prove2.me/theorems/7bafa0e0-be93-55d3-809a-5733a0a809bc

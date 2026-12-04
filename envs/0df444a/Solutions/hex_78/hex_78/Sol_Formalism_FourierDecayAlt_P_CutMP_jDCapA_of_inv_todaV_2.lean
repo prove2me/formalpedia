@@ -1,0 +1,29 @@
+-- Prove2me | solution 2 for Formalism.FourierDecayAlt.P.CutMP.jDCapA_of_inv_todaV
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T03:08:03.726486+00:00
+-- url     : https://prove2.me/submissions/29d4b778-e473-40f4-857a-8acc2037f214
+
+import Definitions.hex_e4.hex_92.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDCapAVTr
+import Definitions.hex_84.hex_7f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDCapARep
+import Definitions.hex_17.hex_96.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDACapToda
+import Definitions.hex_40.hex_b9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDCapAInv
+import Definitions.hex_e4.hex_ed.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDACapTodaV
+import Definitions.hex_ab.hex_24.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDCapAAll
+import Theorems.hex_a1.hex_8f.Thm_Formalism_FourierDecayAlt_P_CutMP_jDCapA_of_inv_toda
+import Theorems.hex_56.hex_0a.Thm_Formalism_FourierDecayAlt_P_CutMP_jda_capelli_toda_proof
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP
+namespace Formalism.FourierDecayAlt.P.CutMP
+theorem _root_.solution (hI : JDACapInv) (hTv : JDACapTodaV) : JDCapA :=
+  jDCapA_of_inv_toda hI jda_capelli_toda_proof hTv
+end Formalism.FourierDecayAlt.P.CutMP

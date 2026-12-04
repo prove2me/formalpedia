@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VHC.kemeny_ccac
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T20:52:06.396007+00:00
 -- url     : https://prove2.me/submissions/294346d6-9906-40bf-a5df-06037aa03043
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ba.hex_61.Thm_CookPvsNP_polyReducible_trans
 import Theorems.hex_1c.hex_e6.Thm_VHC_vc_member_add

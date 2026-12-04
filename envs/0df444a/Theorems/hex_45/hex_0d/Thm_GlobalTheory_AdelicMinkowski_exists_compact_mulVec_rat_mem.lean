@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0d.Thm_GlobalTheory_AdelicMinkowski_exists_compact_mulVec_rat_mem
 -- name    : GlobalTheory.AdelicMinkowski.exists_compact_mulVec_rat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:39:44.582861+00:00
 -- url     : https://prove2.me/theorems/450d8a41-f4e0-5eef-98c3-f0a91f3e9879

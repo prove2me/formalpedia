@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_24.Thm_GlobalTheory_IntRebase_grpPull_prod
 -- name    : GlobalTheory.IntRebase.grpPull_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:58:44.282254+00:00
 -- url     : https://prove2.me/theorems/91241cce-c1fe-5f13-bc6d-159d6788929d

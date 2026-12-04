@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b4.Thm_GlobalTheory_CompanionTheory_SW_Growth_eventually_half
 -- name    : GlobalTheory.CompanionTheory.SW.Growth.eventually_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:45:26.644071+00:00
 -- url     : https://prove2.me/theorems/93b4e666-0e88-5241-8f53-ee0ed087f6e8

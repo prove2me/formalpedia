@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_06.Thm_Formalism_L2_SG_Pf_JointAmplitudePoints_isPtRep_of_J2of
 -- name    : Formalism.L2.SG.Pf.JointAmplitudePoints.isPtRep_of_J2of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:37.784858+00:00
 -- url     : https://prove2.me/theorems/5906b081-670b-5a27-ab37-f34bd8ac02d2

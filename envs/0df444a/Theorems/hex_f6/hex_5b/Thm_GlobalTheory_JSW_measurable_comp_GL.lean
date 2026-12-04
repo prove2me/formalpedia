@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5b.Thm_GlobalTheory_JSW_measurable_comp_GL
 -- name    : GlobalTheory.JSW.measurable_comp_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:26:34.284402+00:00
 -- url     : https://prove2.me/theorems/f65b0c91-f1dd-5f7c-96b4-05a8241326f9

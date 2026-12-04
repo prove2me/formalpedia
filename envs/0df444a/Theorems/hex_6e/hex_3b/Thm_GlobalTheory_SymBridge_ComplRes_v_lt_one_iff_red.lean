@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3b.Thm_GlobalTheory_SymBridge_ComplRes_v_lt_one_iff_red
 -- name    : GlobalTheory.SymBridge.ComplRes.v_lt_one_iff_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:40.783967+00:00
 -- url     : https://prove2.me/theorems/6e3b9141-b55a-56c2-813f-9e08094a05a5

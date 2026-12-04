@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_04.Thm_GlobalTheory_T_exists_splitPureTypePeriod_of_signatureSplit
 -- name    : GlobalTheory.T.exists_splitPureTypePeriod_of_signatureSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:24.176618+00:00
 -- url     : https://prove2.me/theorems/1104c575-e32a-5424-aa7a-799da18fc607

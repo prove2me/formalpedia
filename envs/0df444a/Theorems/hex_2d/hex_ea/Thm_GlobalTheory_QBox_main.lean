@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ea.Thm_GlobalTheory_QBox_main
 -- name    : GlobalTheory.QBox.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:45:31.614143+00:00
 -- url     : https://prove2.me/theorems/2dea1903-e942-57db-89c5-2588203cf412

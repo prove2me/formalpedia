@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VHC.YoungControl.add_graph_reduction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-03T17:12:31.696428+00:00
 -- url     : https://prove2.me/submissions/604d7a00-900f-4f46-8980-ece13cf6b561
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_04.hex_98.Thm_VHC_YoungControl_gateInstance_correct
 import Theorems.hex_da.hex_84.Thm_VHC_YoungControl_gate_encoding_polytime

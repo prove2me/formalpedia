@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_04.Thm_GlobalTheory_WinLift_root_prim
 -- name    : GlobalTheory.WinLift.root_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:30.988038+00:00
 -- url     : https://prove2.me/theorems/240418a2-2967-5d0b-a826-afff66264143

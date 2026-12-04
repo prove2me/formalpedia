@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_55.Thm_GlobalTheory_HL_ComplAct_main
 -- name    : GlobalTheory.HL.ComplAct.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T06:23:40.068417+00:00
 -- url     : https://prove2.me/theorems/c555546c-afea-47b6-ae8b-1008715709a0

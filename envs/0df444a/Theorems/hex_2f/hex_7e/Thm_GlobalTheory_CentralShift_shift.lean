@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7e.Thm_GlobalTheory_CentralShift_shift
 -- name    : GlobalTheory.CentralShift.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:34:14.979764+00:00
 -- url     : https://prove2.me/theorems/2f7ed97d-06c0-5a5e-82a7-3009b9266472

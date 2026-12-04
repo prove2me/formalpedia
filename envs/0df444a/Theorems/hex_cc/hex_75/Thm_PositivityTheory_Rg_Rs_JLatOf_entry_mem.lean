@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_75.Thm_PositivityTheory_Rg_Rs_JLatOf_entry_mem
 -- name    : PositivityTheory.Rg.Rs.JLatOf.entry_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:47.199989+00:00
 -- url     : https://prove2.me/theorems/cc755a2a-e55f-5e77-ab77-b18aef8757ca

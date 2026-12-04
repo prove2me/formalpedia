@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f2.Thm_GlobalTheory_TripleGal_galois_hypotheses_of_attached
 -- name    : GlobalTheory.TripleGal.galois_hypotheses_of_attached
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:43.649795+00:00
 -- url     : https://prove2.me/theorems/49f23403-eaf2-5428-9f9c-068e7513af8a

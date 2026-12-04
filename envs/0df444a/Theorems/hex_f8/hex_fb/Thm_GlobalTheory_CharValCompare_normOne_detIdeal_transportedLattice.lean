@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fb.Thm_GlobalTheory_CharValCompare_normOne_detIdeal_transportedLattice
 -- name    : GlobalTheory.CharValCompare.normOne_detIdeal_transportedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:10.516372+00:00
 -- url     : https://prove2.me/theorems/f8fb24fe-36f3-5f7d-aa08-4eb48ff6606f

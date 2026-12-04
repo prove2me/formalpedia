@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_not_inFibre
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.not_inFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:53.677378+00:00
 -- url     : https://prove2.me/theorems/1dacccde-ebc0-58ed-969b-5f668b9d10f0

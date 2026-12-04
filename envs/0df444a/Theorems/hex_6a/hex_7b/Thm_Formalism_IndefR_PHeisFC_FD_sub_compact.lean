@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7b.Thm_Formalism_IndefR_PHeisFC_FD_sub_compact
 -- name    : Formalism.IndefR.PHeisFC.FD_sub_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:08.021592+00:00
 -- url     : https://prove2.me/theorems/6a7bd477-ca61-5bb2-a1e8-a19177677759

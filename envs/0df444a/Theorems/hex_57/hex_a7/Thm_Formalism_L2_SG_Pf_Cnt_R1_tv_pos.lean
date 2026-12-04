@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a7.Thm_Formalism_L2_SG_Pf_Cnt_R1_tv_pos
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.tv_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:58:12.221534+00:00
 -- url     : https://prove2.me/theorems/57a768db-012a-5232-957c-2b7451254d3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_14.Thm_Formalism_MainNotions_BridgeRowsGenus_unimodular_mem_genus
 -- name    : Formalism.MainNotions.BridgeRowsGenus.unimodular_mem_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:06:42.437793+00:00
 -- url     : https://prove2.me/theorems/2914de28-9b24-5cc7-bf4f-0589075ff233

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_GlobalTheory_SpehInfChar_list_prod_along
 -- name    : GlobalTheory.SpehInfChar.list_prod_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:18.669516+00:00
 -- url     : https://prove2.me/theorems/32bfceb0-152a-5a42-b3ac-5a58e368b430

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1d.Thm_GlobalTheory_joint_eigenvectors_eq_zero_of_sum_eq_zero
 -- name    : GlobalTheory.joint_eigenvectors_eq_zero_of_sum_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:09.041857+00:00
 -- url     : https://prove2.me/theorems/9c1d4846-c491-5cf1-98fb-5e67a098d9f9

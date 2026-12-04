@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e3.Thm_GlobalTheory_T_concrete_gram_hermitian_nondegenerate_lattice_selfDual
 -- name    : GlobalTheory.T.concrete_gram_hermitian_nondegenerate_lattice_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:36.548155+00:00
 -- url     : https://prove2.me/theorems/73e3fe18-a230-5727-bc79-825670b6ec57

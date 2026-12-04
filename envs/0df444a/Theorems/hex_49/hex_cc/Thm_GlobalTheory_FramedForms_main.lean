@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cc.Thm_GlobalTheory_FramedForms_main
 -- name    : GlobalTheory.FramedForms.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:13:55.947269+00:00
 -- url     : https://prove2.me/theorems/49ccb4e6-54cf-5588-97c2-95a91dec816c

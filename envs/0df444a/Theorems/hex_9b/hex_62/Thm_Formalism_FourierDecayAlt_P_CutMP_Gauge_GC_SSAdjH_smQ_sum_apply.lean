@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_62.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSAdjH_smQ_sum_apply
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSAdjH.smQ_sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:37.631325+00:00
 -- url     : https://prove2.me/theorems/9b620fa1-63ad-52ee-9f4d-3373bac1a0bd

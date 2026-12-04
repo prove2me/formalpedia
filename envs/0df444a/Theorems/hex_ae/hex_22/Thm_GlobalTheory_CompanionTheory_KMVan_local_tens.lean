@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_22.Thm_GlobalTheory_CompanionTheory_KMVan_local_tens
 -- name    : GlobalTheory.CompanionTheory.KMVan.local_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:16:56.975913+00:00
 -- url     : https://prove2.me/theorems/ae224989-3b49-5519-ab6e-0126f52ced45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_98.Thm_OAI_Computability_VPVNP_CompressorRecords_ShrinkScheduledRun_ofSources
 -- name    : OAI.Computability.VPVNP.CompressorRecords.ShrinkScheduledRun.ofSources
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T20:11:53.715287+00:00
 -- url     : https://prove2.me/theorems/e0989a82-a85a-598f-9e52-c89fb01b3092

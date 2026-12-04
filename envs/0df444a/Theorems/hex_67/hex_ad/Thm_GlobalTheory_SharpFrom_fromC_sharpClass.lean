@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ad.Thm_GlobalTheory_SharpFrom_fromC_sharpClass
 -- name    : GlobalTheory.SharpFrom.fromC_sharpClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:38.225207+00:00
 -- url     : https://prove2.me/theorems/67ad0644-7634-56c8-8f4f-49ea2541797d

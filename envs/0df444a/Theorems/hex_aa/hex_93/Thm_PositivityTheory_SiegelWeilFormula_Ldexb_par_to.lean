@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_aa.hex_93.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_par_to
+-- name    : PositivityTheory.SiegelWeilFormula.Ldexb.par_to
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-04T01:56:17.463181+00:00
+-- url     : https://prove2.me/theorems/aa937c2b-809f-5028-bbdd-7f12633277d9
+-- title:
+--   Ldexb: par to
+-- statement:
+--   The Ldexb construction uses the par to property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/LocalUnitExistence/InclusionFromRowsIdentityZero.lean#L93-L112
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/LocalUnitExistence/InclusionFromRowsIdentityZero.lean#L93-L112
+
+import Definitions.hex_5a.hex_07.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_LdExOfLeaves
+import Definitions.hex_3f.hex_93.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalUnitExistence_InclusionFromRowsIdentityZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped TensorProduct NNReal Matrix Classical
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK.Dbl GlobalTheory.Cont PositivityTheory.Rg.Sw
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Ldexb
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {σ : E →ₐ[F] E}
+variable {n : ℕ} {Y : Spc F E n}
+
+theorem PositivityTheory.SiegelWeilFormula.Ldexb.par_to {b : GL (Fin n ⊕ Fin n) E} (hb : IsFrame2 σ Y b) {p : G2 σ Y} {t : GL (Fin n) (AE F E)} (h : IsPar p t) :
+    ParF b p ∧ (inFrame b p).toBlocks₁₁.det = t.1.det := by sorry

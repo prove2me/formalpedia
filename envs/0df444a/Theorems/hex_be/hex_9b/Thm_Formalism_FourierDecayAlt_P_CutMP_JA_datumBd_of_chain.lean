@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9b.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_datumBd_of_chain
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.datumBd_of_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:28:50.064331+00:00
 -- url     : https://prove2.me/theorems/be9b53f6-150b-504a-994c-0ac714c1229f

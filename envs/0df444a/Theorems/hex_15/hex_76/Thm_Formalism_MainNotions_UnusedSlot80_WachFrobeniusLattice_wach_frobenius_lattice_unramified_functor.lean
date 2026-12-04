@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_76.Thm_Formalism_MainNotions_UnusedSlot80_WachFrobeniusLattice_wach_frobenius_lattice_unramified_functor
 -- name    : Formalism.MainNotions.UnusedSlot80.WachFrobeniusLattice.wach_frobenius_lattice_unramified_functor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:53:10.348812+00:00
 -- url     : https://prove2.me/theorems/157689ba-08c0-5970-aa12-a0f84a0369a5

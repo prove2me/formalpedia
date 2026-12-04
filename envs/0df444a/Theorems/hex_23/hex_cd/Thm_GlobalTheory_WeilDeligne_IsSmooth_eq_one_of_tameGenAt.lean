@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_cd.Thm_GlobalTheory_WeilDeligne_IsSmooth_eq_one_of_tameGenAt
 -- name    : GlobalTheory.WeilDeligne.IsSmooth.eq_one_of_tameGenAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:21.359059+00:00
 -- url     : https://prove2.me/theorems/23cd04ea-6044-570a-9841-0c4e79925354

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_46.Thm_GlobalTheory_MinorWeight_good_one
 -- name    : GlobalTheory.MinorWeight.good_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:40.632485+00:00
 -- url     : https://prove2.me/theorems/aa4623f7-e229-55cd-9e94-642b46fcc82b

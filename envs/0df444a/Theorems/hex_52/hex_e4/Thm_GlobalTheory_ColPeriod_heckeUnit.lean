@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e4.Thm_GlobalTheory_ColPeriod_heckeUnit
 -- name    : GlobalTheory.ColPeriod.heckeUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:15:36.525744+00:00
 -- url     : https://prove2.me/theorems/52e4ac33-58be-5b6c-999b-fc0b616cfbfe

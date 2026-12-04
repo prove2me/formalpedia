@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4b.Thm_GlobalTheory_ParahoricLift_split_lift_fin
 -- name    : GlobalTheory.ParahoricLift.split_lift_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:58.49521+00:00
 -- url     : https://prove2.me/theorems/9d4b682c-b18c-53da-b098-1752577c1cfb

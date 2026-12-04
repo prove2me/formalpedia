@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4d.Thm_GlobalTheory_ConjFrame_swapAE_conjAL
 -- name    : GlobalTheory.ConjFrame.swapAE_conjAL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:08.427159+00:00
 -- url     : https://prove2.me/theorems/634d2913-7175-54ff-8d20-404f4ad1db3a

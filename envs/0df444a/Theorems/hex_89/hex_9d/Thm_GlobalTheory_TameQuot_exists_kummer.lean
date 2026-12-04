@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9d.Thm_GlobalTheory_TameQuot_exists_kummer
 -- name    : GlobalTheory.TameQuot.exists_kummer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:20.413334+00:00
 -- url     : https://prove2.me/theorems/899d41ea-dd57-5d9f-9643-5e007a5b489c

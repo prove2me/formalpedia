@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7c.Thm_GlobalTheory_MonoJet_jet_eq
 -- name    : GlobalTheory.MonoJet.jet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:38.59732+00:00
 -- url     : https://prove2.me/theorems/8f7c6cd1-56e3-5134-80bf-5220b8e0e6c2

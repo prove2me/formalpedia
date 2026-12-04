@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c5.Thm_GlobalTheory_ZH_CrdMove_exists_transport
 -- name    : GlobalTheory.ZH.CrdMove.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:45:42.951676+00:00
 -- url     : https://prove2.me/theorems/cbc55253-a89e-5e56-b405-3d63f6056914

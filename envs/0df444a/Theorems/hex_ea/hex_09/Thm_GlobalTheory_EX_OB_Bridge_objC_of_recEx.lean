@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_09.Thm_GlobalTheory_EX_OB_Bridge_objC_of_recEx
 -- name    : GlobalTheory.EX.OB.Bridge.objC_of_recEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:58:03.460516+00:00
 -- url     : https://prove2.me/theorems/ea091b5b-0cd1-597f-9da0-c9571669e02e

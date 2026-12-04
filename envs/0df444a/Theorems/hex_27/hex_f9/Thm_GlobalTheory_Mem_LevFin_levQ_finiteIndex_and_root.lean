@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f9.Thm_GlobalTheory_Mem_LevFin_levQ_finiteIndex_and_root
 -- name    : GlobalTheory.Mem.LevFin.levQ_finiteIndex_and_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:17.642551+00:00
 -- url     : https://prove2.me/theorems/27f9d3d8-cec6-5134-92c0-38dd2774b39a

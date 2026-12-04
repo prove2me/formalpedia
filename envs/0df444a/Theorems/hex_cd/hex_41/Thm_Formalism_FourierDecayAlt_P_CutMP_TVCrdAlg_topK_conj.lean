@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_41.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdAlg_topK_conj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdAlg.topK_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:53:01.352357+00:00
 -- url     : https://prove2.me/theorems/cd41c04b-547d-52ae-a456-b8962c2dce1c

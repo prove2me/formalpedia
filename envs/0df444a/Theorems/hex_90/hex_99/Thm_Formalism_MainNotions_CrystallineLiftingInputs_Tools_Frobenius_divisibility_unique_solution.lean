@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_99.Thm_Formalism_MainNotions_CrystallineLiftingInputs_Tools_Frobenius_divisibility_unique_solution
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.Tools.Frobenius_divisibility_unique_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:17:53.423986+00:00
 -- url     : https://prove2.me/theorems/9099a3a9-e0ad-591e-a884-448c0ff1a44f

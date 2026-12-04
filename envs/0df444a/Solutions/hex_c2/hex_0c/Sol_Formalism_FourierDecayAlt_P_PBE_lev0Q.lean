@@ -1,0 +1,219 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.PBE.lev0Q
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T00:10:37.238666+00:00
+-- url     : https://prove2.me/submissions/41df6f76-2a49-480d-ad1e-0a7b13a99d0e
+
+import Definitions.hex_17.hex_31.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OpApplySub
+import Definitions.hex_1b.hex_7a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PositiveDensityModerateGrowth
+import Definitions.hex_4e.hex_37.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FormLevLimit
+import Theorems.hex_55.hex_be.Thm_CCRuleCW_apO_cons
+import Theorems.hex_43.hex_a7.Thm_CCRuleCW_apO_nil
+import Theorems.hex_5f.hex_51.Thm_Formalism_DoubleCosetMeasures_P_Phase_blk_revF
+import Theorems.hex_30.hex_99.Thm_Formalism_DoubleCosetMeasures_P_Phase_revF_revF
+import Theorems.hex_c2.hex_12.Thm_Formalism_DoubleCosetMeasures_P_Phase_revF_val
+import Theorems.hex_29.hex_6d.Thm_Formalism_FourierDecayAlt_P_A5x5_mv_apply
+import Theorems.hex_83.hex_fa.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_first_eq_one
+import Theorems.hex_41.hex_66.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_last_eq_zero
+import Theorems.hex_b4.hex_49.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_restriction_zero
+import Theorems.hex_91.hex_90.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_first_eq_zero
+import Theorems.hex_19.hex_e8.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_last
+import Theorems.hex_fa.hex_ca.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_restriction_zero
+import Theorems.hex_31.hex_23.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_F
+import Theorems.hex_b8.hex_32.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_L
+import Theorems.hex_45.hex_b8.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_res
+import Theorems.hex_f1.hex_a7.Thm_Formalism_FourierDecayAlt_P_JCTx6_Lev0_bumpOne_one
+import Theorems.hex_7e.hex_07.Thm_Formalism_FourierDecayAlt_P_JCTx6_Lev0_inDD_idOp
+import Theorems.hex_89.hex_7e.Thm_Formalism_FourierDecayAlt_P_JCTx6_Lev0_isCutC_bumpOne
+import Theorems.hex_1a.hex_dd.Thm_Formalism_FourierDecayAlt_P_JCTx6_Lev0_isCutG_div
+import Theorems.hex_76.hex_4f.Thm_Formalism_FourierDecayAlt_P_JCTx6_Lev0_opApply_idOp
+import Theorems.hex_e9.hex_93.Thm_Formalism_FourierDecayAlt_P_JCx2_pd_ccle_mono_c
+import Theorems.hex_a7.hex_d1.Thm_Formalism_FourierDecayAlt_P_JCx2_pd_ccle_nonneg
+import Theorems.hex_08.hex_46.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_at
+import Theorems.hex_9e.hex_2c.Thm_Formalism_FourierDecayAlt_P_Qx6_HatData_Rep_apply
+import Theorems.hex_d6.hex_6c.Thm_Formalism_FourierDecayAlt_P_S3x2_coe_phi
+import Theorems.hex_05.hex_6c.Thm_Formalism_FourierDecayAlt_P_S3x3_block11_levi_embedding
+import Theorems.hex_a1.hex_4b.Thm_Formalism_FourierDecayAlt_P_S3x3_block11_levi_embedding_mul
+import Theorems.hex_0c.hex_25.Thm_Formalism_FourierDecayAlt_P_S3x3_block11_map
+import Theorems.hex_a7.hex_ba.Thm_Formalism_FourierDecayAlt_P_S3x3_block11_mul_levi_embedding
+import Theorems.hex_f4.hex_7a.Thm_Formalism_FourierDecayAlt_P_S3x3_block12_levi_embedding
+import Theorems.hex_cf.hex_3f.Thm_Formalism_FourierDecayAlt_P_S3x3_block12_levi_embedding_mul
+import Theorems.hex_57.hex_92.Thm_Formalism_FourierDecayAlt_P_S3x3_block12_map
+import Theorems.hex_69.hex_5c.Thm_Formalism_FourierDecayAlt_P_S3x3_block12_mul_levi_embedding
+import Theorems.hex_ce.hex_ff.Thm_Formalism_FourierDecayAlt_P_S3x3_block13_levi_embedding
+import Theorems.hex_16.hex_fb.Thm_Formalism_FourierDecayAlt_P_S3x3_block13_levi_embedding_mul
+import Theorems.hex_35.hex_ab.Thm_Formalism_FourierDecayAlt_P_S3x3_block13_map
+import Theorems.hex_88.hex_3e.Thm_Formalism_FourierDecayAlt_P_S3x3_block13_mul_levi_embedding
+import Theorems.hex_32.hex_cb.Thm_Formalism_FourierDecayAlt_P_S3x3_block21_levi_embedding
+import Theorems.hex_25.hex_9d.Thm_Formalism_FourierDecayAlt_P_S3x3_block21_levi_embedding_mul
+import Theorems.hex_14.hex_77.Thm_Formalism_FourierDecayAlt_P_S3x3_block21_map
+import Theorems.hex_1f.hex_f2.Thm_Formalism_FourierDecayAlt_P_S3x3_block21_mul_levi_embedding
+import Theorems.hex_fa.hex_2b.Thm_Formalism_FourierDecayAlt_P_S3x3_block22_levi_embedding
+import Theorems.hex_e8.hex_47.Thm_Formalism_FourierDecayAlt_P_S3x3_block22_levi_embedding_mul
+import Theorems.hex_b9.hex_4b.Thm_Formalism_FourierDecayAlt_P_S3x3_block22_map
+import Theorems.hex_c1.hex_1d.Thm_Formalism_FourierDecayAlt_P_S3x3_block22_mul_levi_embedding
+import Theorems.hex_59.hex_24.Thm_Formalism_FourierDecayAlt_P_S3x3_block23_levi_embedding
+import Theorems.hex_b4.hex_ec.Thm_Formalism_FourierDecayAlt_P_S3x3_block23_levi_embedding_mul
+import Theorems.hex_d7.hex_be.Thm_Formalism_FourierDecayAlt_P_S3x3_block23_map
+import Theorems.hex_26.hex_71.Thm_Formalism_FourierDecayAlt_P_S3x3_block23_mul_levi_embedding
+import Theorems.hex_7a.hex_5d.Thm_Formalism_FourierDecayAlt_P_S3x3_block31_levi_embedding
+import Theorems.hex_35.hex_15.Thm_Formalism_FourierDecayAlt_P_S3x3_block31_levi_embedding_mul
+import Theorems.hex_75.hex_e4.Thm_Formalism_FourierDecayAlt_P_S3x3_block31_map
+import Theorems.hex_f7.hex_12.Thm_Formalism_FourierDecayAlt_P_S3x3_block31_mul_levi_embedding
+import Theorems.hex_ef.hex_48.Thm_Formalism_FourierDecayAlt_P_S3x3_block32_levi_embedding
+import Theorems.hex_f4.hex_80.Thm_Formalism_FourierDecayAlt_P_S3x3_block32_levi_embedding_mul
+import Theorems.hex_20.hex_4c.Thm_Formalism_FourierDecayAlt_P_S3x3_block32_map
+import Theorems.hex_dd.hex_64.Thm_Formalism_FourierDecayAlt_P_S3x3_block32_mul_levi_embedding
+import Theorems.hex_23.hex_ad.Thm_Formalism_FourierDecayAlt_P_S3x3_block33_levi_embedding
+import Theorems.hex_f4.hex_4b.Thm_Formalism_FourierDecayAlt_P_S3x3_block33_levi_embedding_mul
+import Theorems.hex_0f.hex_d6.Thm_Formalism_FourierDecayAlt_P_S3x3_block33_map
+import Theorems.hex_93.hex_2c.Thm_Formalism_FourierDecayAlt_P_S3x3_block33_mul_levi_embedding
+import Theorems.hex_86.hex_95.Thm_Formalism_FourierDecayAlt_P_S3x7_border_cc
+import Theorems.hex_e1.hex_f0.Thm_Formalism_FourierDecayAlt_P_S3x7_border_cl
+import Theorems.hex_9f.hex_a9.Thm_Formalism_FourierDecayAlt_P_S3x7_border_lc
+import Theorems.hex_9a.hex_eb.Thm_Formalism_FourierDecayAlt_P_S3x7_border_ll
+import Theorems.hex_ae.hex_8a.Thm_Formalism_FourierDecayAlt_P_SignAntidiagonal_pe_val
+import Theorems.hex_42.hex_b6.Thm_Formalism_FourierDecayAlt_P_SignAntidiagonal_ps_val
+import Theorems.hex_8b.hex_24.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_RE_rearr_apply
+import Theorems.hex_61.hex_ba.Thm_Formalism_FourierDecayAlt_P_compactly_supported_monotone
+import Theorems.hex_72.hex_d6.Thm_Formalism_FourierDecayAlt_P_corollary_u1_truncated_alt
+import Theorems.hex_7a.hex_33.Thm_Formalism_H_dualEquiv_apply
+import Theorems.hex_74.hex_6e.Thm_NFOne_sg_val
+import Theorems.hex_36.hex_1d.Thm_PI_QnWCellW_cN_val
+import Theorems.hex_a2.hex_81.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_e_e
+import Theorems.hex_a2.hex_66.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_e_es
+import Theorems.hex_61.hex_dd.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_e_l
+import Theorems.hex_8f.hex_2e.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_es_e
+import Theorems.hex_fb.hex_02.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_es_es
+import Theorems.hex_8f.hex_49.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_es_l
+import Theorems.hex_f3.hex_4e.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_l_e
+import Theorems.hex_53.hex_b9.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_d_l_es
+import Theorems.hex_ed.hex_e4.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_StepA_lift_last
+import Theorems.hex_54.hex_47.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_StepA_lift_mp
+import Theorems.hex_eb.hex_9e.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_StepA_lift_zero_pos
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] CCRuleCW.apO_cons
+attribute [local simp] CCRuleCW.apO_nil
+attribute [local simp] Formalism.DoubleCosetMeasures.P.Phase.blk_revF
+attribute [local simp] Formalism.DoubleCosetMeasures.P.Phase.revF_revF
+attribute [local simp] Formalism.DoubleCosetMeasures.P.Phase.revF_val
+attribute [local simp] Formalism.FourierDecayAlt.P.A5x5.mv_apply
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_first_eq_one
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_last_eq_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_restriction_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_first_eq_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_last
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_restriction_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_F
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_L
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_res
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x2.coe_phi
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block11_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block11_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block11_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block11_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block12_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block12_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block12_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block12_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block13_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block13_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block13_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block13_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block21_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block21_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block21_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block21_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block22_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block22_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block22_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block22_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block23_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block23_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block23_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block23_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block31_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block31_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block31_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block31_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block32_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block32_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block32_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block32_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block33_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block33_levi_embedding_mul
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block33_map
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x3.block33_mul_levi_embedding
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x7.border_cc
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x7.border_cl
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x7.border_lc
+attribute [local simp] Formalism.FourierDecayAlt.P.S3x7.border_ll
+attribute [local simp] Formalism.FourierDecayAlt.P.SignAntidiagonal.pe_val
+attribute [local simp] Formalism.FourierDecayAlt.P.SignAntidiagonal.ps_val
+attribute [local simp] Formalism.FourierDecayAlt.P.StabilizerDisintegration.RE.rearr_apply
+attribute [local simp] Formalism.H.dualEquiv_apply
+attribute [local simp] NFOne.sg_val
+attribute [local simp] PI.QnWCellW.cN_val
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_e_e
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_e_es
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_e_l
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_es_e
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_es_es
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_es_l
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_l_e
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_l_es
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.StepA.lift_last
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.StepA.lift_mp
+attribute [local simp] ReciprocityTheory.ChartRestriction.DS.Xi.StepA.lift_zero_pos
+
+
+
+set_option autoImplicit false
+open Matrix MeasureTheory Filter Topology
+open scoped ContDiff
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.PBE
+open Formalism.FourierDecayAlt Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt.P.JCTx6.Lev0
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+namespace Formalism.FourierDecayAlt.P.PBE
+theorem _root_.solution {k ρ : ℕ} {Wp Wq : Type} [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp]
+    [NormedAddCommGroup Wq] [InnerProductSpace ℂ Wq] [FiniteDimensional ℂ Wq]
+    (z z' : Fin (2 * (0 + ρ) + k + 1) → ℂ) (χ : ℝ → ℝ) (hχ : C6.IsCut0 χ) (ε : ℝ) (hε : 0 < ε)
+    (A₀ A : ℝ) (mm : ℕ) (hA : A + 2 * (((0 + ρ : ℕ) : ℝ) + 1) * (mm : ℝ) ≤ A₀) :
+    ∃ ε' C : ℝ, 0 < ε' ∧ 0 ≤ C ∧ ∀ (f : B.Mat k (0 + ρ) → (Wq →L[ℂ] Wp)) (c : ℝ), B.CCle A₀ mm f c →
+      B.CCle A mm (fun g => ((χ (Gf k (0 + ρ) z z' g / ε) : ℝ) : ℂ) • f g) (C * c) ∧
+      ∀ g ∈ B.GV k (0 + ρ), ((χ (Gf k (0 + ρ) z z' g / ε) : ℝ) : ℂ) • f g ≠ 0 → ε' ≤ Gf k (0 + ρ) z z' g := by
+  obtain ⟨δ, hδ, hG, hsupp⟩ := isCutG_div hχ hε
+  obtain ⟨C, hC⟩ := Formalism.FourierDecayAlt.P.corollary_u1_truncated_alt k 0 ρ Wp Wq z z' 0 0 (idOp k (0 + ρ) Wp Wq) bumpOne
+    (fun x => χ (x / ε)) (δ * ε) (inDD_idOp k ρ Wp Wq) isCutC_bumpOne hG mm mm A₀ (by simp)
+  refine ⟨δ * ε, max C 0, by positivity, le_max_right _ _, fun f c hc => ?_⟩
+  have hc0 : 0 ≤ c := Formalism.FourierDecayAlt.P.JCx2.pd_ccle_nonneg hc
+  have hS := hC f c hc
+  have hF : B.opApply (idOp k (0 + ρ) Wp Wq) (U.cutDG k 0 ρ z z' bumpOne (fun x => χ (x / ε)) f) =
+      fun g => ((χ (Gf k (0 + ρ) z z' g / ε) : ℝ) : ℂ) • f g := by
+    rw [opApply_idOp]
+    funext g
+    simp [U.cutDG, U.DjU, bumpOne_one]
+  rw [hF] at hS
+  obtain ⟨hck, -, hbd⟩ := hS
+  refine ⟨Formalism.FourierDecayAlt.P.JCx2.pd_ccle_mono_c (Formalism.FourierDecayAlt.P.compactly_supported_monotone k (0 + ρ) _
+      (A₀ - ((0 : ℕ) : ℝ) - ((0 : ℕ) : ℝ) * ((0 : ℕ) : ℝ) - 2 * (((0 + ρ : ℕ) : ℝ) + 1) * ((mm + 0 : ℕ) : ℝ))
+      A (C * c) mm _ ?_ ⟨hck, ?_⟩) (mul_le_mul_of_nonneg_right (le_max_left _ _) hc0), ?_⟩
+  · push_cast at hA ⊢; linarith
+  · intro u v hu hv hl g hg
+    refine hbd u v ?_ ?_ hl g hg
+    · intro X hX; exact ⟨⟨(hu X hX).1, fun i b hb => absurd hb (Nat.not_lt_zero _)⟩, (hu X hX).2⟩
+    · intro X hX; exact ⟨⟨(hv X hX).1, fun i b hb => absurd hb (Nat.not_lt_zero _)⟩, (hv X hX).2⟩
+  · intro g hg hne
+    have h1 : χ (Gf k (0 + ρ) z z' g / ε) ≠ 0 := by
+      intro h0; apply hne; simp [h0]
+    have h2 := hsupp _ h1
+    rw [le_div_iff₀ hε] at h2
+    linarith
+end Formalism.FourierDecayAlt.P.PBE

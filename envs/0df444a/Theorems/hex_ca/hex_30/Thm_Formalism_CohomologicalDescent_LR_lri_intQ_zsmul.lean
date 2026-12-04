@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_30.Thm_Formalism_CohomologicalDescent_LR_lri_intQ_zsmul
 -- name    : Formalism.CohomologicalDescent.LR.lri_intQ_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:18.913703+00:00
 -- url     : https://prove2.me/theorems/ca30dc3f-a04a-5cba-ae67-afee2488a6cc

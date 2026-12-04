@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_aa.Thm_GroundTheory_Automorphic_CuspidalSpectrum_uAction_lieOf_apply
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.uAction_lieOf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:45:17.620006+00:00
 -- url     : https://prove2.me/theorems/2daacad9-8e54-5538-b2b9-80bf05b85f78

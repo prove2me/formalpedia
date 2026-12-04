@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0d.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_normV_plGw
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.normV_plGw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:17.601148+00:00
 -- url     : https://prove2.me/theorems/620d8b30-6fe0-5daf-807b-07e545dd77b6

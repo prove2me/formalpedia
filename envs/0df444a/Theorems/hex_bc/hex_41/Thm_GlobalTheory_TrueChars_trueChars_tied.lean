@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_41.Thm_GlobalTheory_TrueChars_trueChars_tied
 -- name    : GlobalTheory.TrueChars.trueChars_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:13.18607+00:00
 -- url     : https://prove2.me/theorems/bc41883f-a1c4-5711-9273-4a707040a217

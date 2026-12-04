@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_4a.Thm_GlobalTheory_ForcedWeights_entry_injective
 -- name    : GlobalTheory.ForcedWeights.entry_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:19:41.28641+00:00
 -- url     : https://prove2.me/theorems/df4af1a4-d8e7-53d5-9a60-b029df4a7ba8

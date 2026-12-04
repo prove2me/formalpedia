@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cd.Thm_actualBivariateLadderLawRealAndCharacteristicSpecializationsV1
 -- name    : actualBivariateLadderLawRealAndCharacteristicSpecializationsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T22:07:12.713751+00:00
 -- url     : https://prove2.me/theorems/00cd64d1-03ef-54a4-91b5-0e1010706d4f

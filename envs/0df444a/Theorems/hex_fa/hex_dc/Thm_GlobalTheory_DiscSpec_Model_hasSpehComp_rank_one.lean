@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_dc.Thm_GlobalTheory_DiscSpec_Model_hasSpehComp_rank_one
 -- name    : GlobalTheory.DiscSpec.Model.hasSpehComp_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:36.222059+00:00
 -- url     : https://prove2.me/theorems/fadcdbc8-7c85-5812-bc57-e063048778f0

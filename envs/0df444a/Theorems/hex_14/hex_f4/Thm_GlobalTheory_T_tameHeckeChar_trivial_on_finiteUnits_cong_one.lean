@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f4.Thm_GlobalTheory_T_tameHeckeChar_trivial_on_finiteUnits_cong_one
 -- name    : GlobalTheory.T.tameHeckeChar_trivial_on_finiteUnits_cong_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:56.418153+00:00
 -- url     : https://prove2.me/theorems/14f4886e-b044-5e78-b015-383e5f6e4d10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ef.Thm_GlobalTheory_CharVal_mu_unit
 -- name    : GlobalTheory.CharVal.mu_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:08:51.341274+00:00
 -- url     : https://prove2.me/theorems/b3effac7-654e-5749-b3fd-5af89f9b3be4

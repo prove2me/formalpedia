@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_89.Thm_GlobalTheory_FunObj_blockC_bd
 -- name    : GlobalTheory.FunObj.blockC_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:58:25.820845+00:00
 -- url     : https://prove2.me/theorems/838931a4-cd26-548b-b772-911dc19a5ba9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fc.Thm_Formalism_FourierDecayAlt_P_PBL_topOf_big
 -- name    : Formalism.FourierDecayAlt.P.PBL.topOf_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:15.510279+00:00
 -- url     : https://prove2.me/theorems/91fcf8fb-ad07-516e-9aee-7e77f4c45371

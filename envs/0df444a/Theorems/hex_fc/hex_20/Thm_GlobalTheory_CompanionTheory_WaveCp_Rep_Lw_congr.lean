@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_20.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_Lw_congr
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.Lw_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:15.528294+00:00
 -- url     : https://prove2.me/theorems/fc20dfc3-375c-5e46-8bd7-2f38efde02b7

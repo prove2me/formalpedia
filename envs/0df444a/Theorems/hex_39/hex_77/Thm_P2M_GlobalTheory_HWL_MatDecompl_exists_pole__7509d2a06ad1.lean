@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_77.Thm_P2M_GlobalTheory_HWL_MatDecompl_exists_pole__7509d2a06ad1
 -- name    : P2M_GlobalTheory_HWL_MatDecompl_exists_pole__7509d2a06ad1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:10.489518+00:00
 -- url     : https://prove2.me/theorems/3977b62c-a307-5995-81de-5793bad30ce4

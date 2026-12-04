@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fb.Thm_GlobalTheory_ProjSpace_isProjOver_of_disjoint_cover
 -- name    : GlobalTheory.ProjSpace.isProjOver_of_disjoint_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:23.769657+00:00
 -- url     : https://prove2.me/theorems/f9fbae35-f700-5104-977b-19aa6dd0f20d

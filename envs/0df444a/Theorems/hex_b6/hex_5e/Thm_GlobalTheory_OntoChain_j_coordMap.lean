@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5e.Thm_GlobalTheory_OntoChain_j_coordMap
 -- name    : GlobalTheory.OntoChain.j_coordMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:46:52.645033+00:00
 -- url     : https://prove2.me/theorems/b65e35f3-e870-5c1e-9e13-86f8e9b9ae09

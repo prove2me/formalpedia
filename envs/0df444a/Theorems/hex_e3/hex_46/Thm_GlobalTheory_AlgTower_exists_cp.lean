@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_46.Thm_GlobalTheory_AlgTower_exists_cp
 -- name    : GlobalTheory.AlgTower.exists_cp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:06:44.399927+00:00
 -- url     : https://prove2.me/theorems/e346d629-b87a-5c7c-a65f-be511b9aaa4e

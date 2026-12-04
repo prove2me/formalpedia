@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_44.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_ts_rel
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.ts_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:57.017634+00:00
 -- url     : https://prove2.me/theorems/d2442750-7a0b-5458-8f82-a1c41db0d436

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_65.Thm_GlobalTheory_WeilSplit_splitFacO_mul
 -- name    : GlobalTheory.WeilSplit.splitFacO_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:43.601284+00:00
 -- url     : https://prove2.me/theorems/34657901-575b-523a-9871-c1543ee28fcf

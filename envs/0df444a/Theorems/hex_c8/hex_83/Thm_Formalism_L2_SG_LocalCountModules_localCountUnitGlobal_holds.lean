@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_83.Thm_Formalism_L2_SG_LocalCountModules_localCountUnitGlobal_holds
 -- name    : Formalism.L2.SG.LocalCountModules.localCountUnitGlobal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T16:46:37.744079+00:00
 -- url     : https://prove2.me/theorems/c8836a89-3348-5717-a996-f22052099f53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e4.Thm_GlobalTheory_AdelTranslate_exists_adelic_translate
 -- name    : GlobalTheory.AdelTranslate.exists_adelic_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:04:19.907085+00:00
 -- url     : https://prove2.me/theorems/67e47baf-90f0-542a-8187-a7305b426369

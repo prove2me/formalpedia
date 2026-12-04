@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8e.Thm_GlobalTheory_BranchFormula_brAt_eq_pullback
 -- name    : GlobalTheory.BranchFormula.brAt_eq_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:20:31.142878+00:00
 -- url     : https://prove2.me/theorems/0f8ea4f6-b028-5af6-bacd-544d85f4f372

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cf.Thm_GlobalTheory_GoodPol_relAmple_of_generic
 -- name    : GlobalTheory.GoodPol.relAmple_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:48:00.932438+00:00
 -- url     : https://prove2.me/theorems/fccf9a18-b4d9-5077-8af2-b42f2f5dc4e2

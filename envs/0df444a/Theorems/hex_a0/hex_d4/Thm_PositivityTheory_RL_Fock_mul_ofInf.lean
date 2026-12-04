@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d4.Thm_PositivityTheory_RL_Fock_mul_ofInf
 -- name    : PositivityTheory.RL.Fock.mul_ofInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:03.51808+00:00
 -- url     : https://prove2.me/theorems/a0d4758f-5fdd-57e2-931e-5e798ed3553c

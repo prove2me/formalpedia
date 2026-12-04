@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c5.Thm_GlobalTheory_Points_isTopologicalGroup_over
 -- name    : GlobalTheory.Points.isTopologicalGroup_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:10:38.068823+00:00
 -- url     : https://prove2.me/theorems/0ec5e516-4b18-5369-ae58-9d604b2bc633

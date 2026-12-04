@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_51.Thm_GlobalTheory_T_automorphicFormFn_inv_iff_twistedSubstitution_mem
 -- name    : GlobalTheory.T.automorphicFormFn_inv_iff_twistedSubstitution_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:09:18.282991+00:00
 -- url     : https://prove2.me/theorems/f451e05e-345c-5a99-a9a7-65ad76dc7180

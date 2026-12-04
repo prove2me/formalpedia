@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1e.Thm_GlobalTheory_ThetaInValues_reg_mulq
 -- name    : GlobalTheory.ThetaInValues.reg_mulq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:35.109683+00:00
 -- url     : https://prove2.me/theorems/881e8df9-147e-537d-ad01-79c1839791ed

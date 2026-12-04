@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_50.Thm_GlobalTheory_MulFiniteAny_isFinite_mulA
 -- name    : GlobalTheory.MulFiniteAny.isFinite_mulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:21:07.79601+00:00
 -- url     : https://prove2.me/theorems/d950bd9a-f63b-5c32-8df1-0100c1f8f3ee

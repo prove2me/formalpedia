@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_95.Thm_GlobalTheory_VerticalUnit_unitAt_of_isUnit
 -- name    : GlobalTheory.VerticalUnit.unitAt_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:37:52.454762+00:00
 -- url     : https://prove2.me/theorems/9d954b74-74f7-4714-a09d-ea165f7b70d2

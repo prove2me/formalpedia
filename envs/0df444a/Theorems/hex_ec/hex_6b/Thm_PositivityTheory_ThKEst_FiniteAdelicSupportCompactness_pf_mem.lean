@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6b.Thm_PositivityTheory_ThKEst_FiniteAdelicSupportCompactness_pf_mem
 -- name    : PositivityTheory.ThKEst.FiniteAdelicSupportCompactness.pf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:46.455821+00:00
 -- url     : https://prove2.me/theorems/ec6b2390-365e-5846-9e82-fe836f3797f1

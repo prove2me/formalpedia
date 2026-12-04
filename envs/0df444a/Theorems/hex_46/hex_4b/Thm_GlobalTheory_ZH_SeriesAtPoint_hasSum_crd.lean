@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4b.Thm_GlobalTheory_ZH_SeriesAtPoint_hasSum_crd
 -- name    : GlobalTheory.ZH.SeriesAtPoint.hasSum_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:02.087297+00:00
 -- url     : https://prove2.me/theorems/464ba9d6-9e83-5af7-b7ec-6db4d09728c2

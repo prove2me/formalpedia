@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ae.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_frames_of_classes
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.frames_of_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:10:06.583592+00:00
 -- url     : https://prove2.me/theorems/4aaedfff-99e6-5fb7-a7d4-41868ff7621b

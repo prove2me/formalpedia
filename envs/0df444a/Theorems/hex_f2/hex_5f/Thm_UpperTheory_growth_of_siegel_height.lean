@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5f.Thm_UpperTheory_growth_of_siegel_height
 -- name    : UpperTheory.growth_of_siegel_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T22:05:33.225609+00:00
 -- url     : https://prove2.me/theorems/f25fc8df-92cb-5808-aae2-b71f3ea0018b

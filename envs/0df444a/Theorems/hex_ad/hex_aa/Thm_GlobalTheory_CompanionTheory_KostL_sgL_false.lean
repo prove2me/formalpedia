@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_aa.Thm_GlobalTheory_CompanionTheory_KostL_sgL_false
 -- name    : GlobalTheory.CompanionTheory.KostL.sgL_false
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:03:45.268546+00:00
 -- url     : https://prove2.me/theorems/adaa38a3-ad89-54cd-81de-98b16b1f9776

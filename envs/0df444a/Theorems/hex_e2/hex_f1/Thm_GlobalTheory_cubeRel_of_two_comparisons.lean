@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f1.Thm_GlobalTheory_cubeRel_of_two_comparisons
 -- name    : GlobalTheory.cubeRel_of_two_comparisons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:51.781531+00:00
 -- url     : https://prove2.me/theorems/e2f1e101-c127-54ef-9d46-63f2209c7dcd

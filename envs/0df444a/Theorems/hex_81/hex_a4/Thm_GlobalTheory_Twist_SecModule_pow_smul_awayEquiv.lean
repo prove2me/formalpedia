@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a4.Thm_GlobalTheory_Twist_SecModule_pow_smul_awayEquiv
 -- name    : GlobalTheory.Twist.SecModule.pow_smul_awayEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:19.742955+00:00
 -- url     : https://prove2.me/theorems/81a415ce-0c48-56ce-b936-5f94287377b5

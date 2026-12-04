@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_cb.Thm_GlobalTheory_Unfold_SideEq_xflag_top
 -- name    : GlobalTheory.Unfold.SideEq.xflag_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:19.078166+00:00
 -- url     : https://prove2.me/theorems/dfcb1817-08f3-5a27-b101-afa80883be7b

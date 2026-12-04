@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_43.Thm_GlobalTheory_KTypeHighest_orth_kstable
 -- name    : GlobalTheory.KTypeHighest.orth_kstable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:30.902234+00:00
 -- url     : https://prove2.me/theorems/e243a2f8-e0d7-5fd9-a3a6-a86421645ba8

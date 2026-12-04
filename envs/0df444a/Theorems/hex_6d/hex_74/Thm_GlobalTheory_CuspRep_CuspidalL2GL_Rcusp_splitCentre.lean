@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_74.Thm_GlobalTheory_CuspRep_CuspidalL2GL_Rcusp_splitCentre
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.Rcusp_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:51.885294+00:00
 -- url     : https://prove2.me/theorems/6d74d00c-89b6-5e62-9527-dbf563355418

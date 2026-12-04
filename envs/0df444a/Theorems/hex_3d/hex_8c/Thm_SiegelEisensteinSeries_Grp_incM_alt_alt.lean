@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8c.Thm_SiegelEisensteinSeries_Grp_incM_alt_alt
 -- name    : SiegelEisensteinSeries.Grp.incM_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:21.019721+00:00
 -- url     : https://prove2.me/theorems/3d8c53d6-1765-5ce9-9e9e-e4d66d3202d1

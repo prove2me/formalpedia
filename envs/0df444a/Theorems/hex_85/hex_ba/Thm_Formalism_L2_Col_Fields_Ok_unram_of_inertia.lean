@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ba.Thm_Formalism_L2_Col_Fields_Ok_unram_of_inertia
 -- name    : Formalism.L2.Col.Fields.Ok.unram_of_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:05:18.351354+00:00
 -- url     : https://prove2.me/theorems/85ba8be1-0993-503c-861d-e41b9f26a471

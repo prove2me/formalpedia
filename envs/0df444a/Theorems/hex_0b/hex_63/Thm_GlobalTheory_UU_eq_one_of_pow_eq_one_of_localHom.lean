@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_63.Thm_GlobalTheory_UU_eq_one_of_pow_eq_one_of_localHom
 -- name    : GlobalTheory.UU.eq_one_of_pow_eq_one_of_localHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:02.233287+00:00
 -- url     : https://prove2.me/theorems/0b6378af-b6ee-51df-a05c-ea7f6ebd03fe

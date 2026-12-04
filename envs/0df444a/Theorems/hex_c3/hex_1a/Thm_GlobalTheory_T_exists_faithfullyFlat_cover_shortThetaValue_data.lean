@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1a.Thm_GlobalTheory_T_exists_faithfullyFlat_cover_shortThetaValue_data
 -- name    : GlobalTheory.T.exists_faithfullyFlat_cover_shortThetaValue_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:43.614309+00:00
 -- url     : https://prove2.me/theorems/c31aef62-39b6-5399-87c1-adc6b22d3ef4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8f.Thm_Formalism_FourierDecayAlt_P_TBBx5_lp_covol
 -- name    : Formalism.FourierDecayAlt.P.TBBx5.lp_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:07:32.479156+00:00
 -- url     : https://prove2.me/theorems/be8fed7d-5f7a-57d2-87ef-ec3781bfbc88

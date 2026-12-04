@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fc.Thm_Formalism_FourierDecayAlt_P_PBM_highestUnipotentIntegral
 -- name    : Formalism.FourierDecayAlt.P.PBM.highestUnipotentIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:37.386954+00:00
 -- url     : https://prove2.me/theorems/b5fc06b8-8250-59a2-9b60-5624285f33bb

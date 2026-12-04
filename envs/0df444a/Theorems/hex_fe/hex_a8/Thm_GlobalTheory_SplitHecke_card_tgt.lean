@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a8.Thm_GlobalTheory_SplitHecke_card_tgt
 -- name    : GlobalTheory.SplitHecke.card_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:57.108598+00:00
 -- url     : https://prove2.me/theorems/fea844c2-f3a4-5cd3-b3e8-2106732cc19f

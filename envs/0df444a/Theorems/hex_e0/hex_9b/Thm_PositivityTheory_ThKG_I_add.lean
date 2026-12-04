@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9b.Thm_PositivityTheory_ThKG_I_add
 -- name    : PositivityTheory.ThKG.I_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:00.416885+00:00
 -- url     : https://prove2.me/theorems/e09b6781-482c-52ae-a41c-18d4340da402

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_71.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_mem_mul_lattice_iff
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.mem_mul_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:33:43.791168+00:00
 -- url     : https://prove2.me/theorems/6f7187ac-a40e-5702-bff3-ca0c73f4cef8

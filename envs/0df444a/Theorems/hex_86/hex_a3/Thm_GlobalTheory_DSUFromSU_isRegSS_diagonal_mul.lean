@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a3.Thm_GlobalTheory_DSUFromSU_isRegSS_diagonal_mul
 -- name    : GlobalTheory.DSUFromSU.isRegSS_diagonal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:20.430525+00:00
 -- url     : https://prove2.me/theorems/86a339b8-3c19-5755-842b-e7f937de3cea

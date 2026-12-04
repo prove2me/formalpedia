@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_92.Thm_GlobalTheory_isZero_cut
 -- name    : GlobalTheory.isZero_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:12.786449+00:00
 -- url     : https://prove2.me/theorems/9692ddb8-4fee-523d-8f04-b35377e029d9

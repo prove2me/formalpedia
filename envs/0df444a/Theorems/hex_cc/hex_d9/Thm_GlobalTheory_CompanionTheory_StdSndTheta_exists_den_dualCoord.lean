@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d9.Thm_GlobalTheory_CompanionTheory_StdSndTheta_exists_den_dualCoord
 -- name    : GlobalTheory.CompanionTheory.StdSndTheta.exists_den_dualCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:11.463162+00:00
 -- url     : https://prove2.me/theorems/ccd97d63-d7ef-57e7-80b3-274663d4b6bd

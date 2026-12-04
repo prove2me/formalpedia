@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_fe.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_sign_sign_mul_a3fa39118595
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_sign_sign_mul_a3fa39118595
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:44.465708+00:00
 -- url     : https://prove2.me/theorems/e9feeca7-f34b-5e66-982e-5fea5e499b1b

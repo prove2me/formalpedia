@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ea.Thm_GlobalTheory_AdelicSide_exists_thAd_of_models
 -- name    : GlobalTheory.AdelicSide.exists_thAd_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:20:18.328533+00:00
 -- url     : https://prove2.me/theorems/66ea7375-24f5-5d82-9117-765170ca9c45

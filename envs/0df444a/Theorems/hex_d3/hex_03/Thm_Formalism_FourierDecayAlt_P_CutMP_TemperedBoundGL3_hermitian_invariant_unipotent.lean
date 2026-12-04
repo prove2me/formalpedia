@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_03.Thm_Formalism_FourierDecayAlt_P_CutMP_TemperedBoundGL3_hermitian_invariant_unipotent
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TemperedBoundGL3.hermitian_invariant_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:52:14.583481+00:00
 -- url     : https://prove2.me/theorems/d30326c5-722d-5ee5-92b4-c5eb9b032187

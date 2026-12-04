@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f8.Thm_GlobalTheory_ZH_SeriesProd_mul_back
 -- name    : GlobalTheory.ZH.SeriesProd.mul_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:31.018449+00:00
 -- url     : https://prove2.me/theorems/7ff8a1c9-0707-5ffb-b5cd-2841915ed3df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_17.Thm_GlobalTheory_T_isPELObject_of_primitive_periodMap_uniformised
 -- name    : GlobalTheory.T.isPELObject_of_primitive_periodMap_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:47.526047+00:00
 -- url     : https://prove2.me/theorems/4b1736b8-1573-56a0-b3e1-55e1d5ec1cc8

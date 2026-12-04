@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f8.Thm_Formalism_L2_SG_FixedDecomposition_rHaarRel0_holds
 -- name    : Formalism.L2.SG.FixedDecomposition.rHaarRel0_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:55:33.825644+00:00
 -- url     : https://prove2.me/theorems/bff880fe-b437-51a6-9e3f-e5f9a6b63cfc

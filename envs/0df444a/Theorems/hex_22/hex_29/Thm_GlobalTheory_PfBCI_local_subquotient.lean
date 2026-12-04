@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_29.Thm_GlobalTheory_PfBCI_local_subquotient
 -- name    : GlobalTheory.PfBCI.local_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:55:06.295659+00:00
 -- url     : https://prove2.me/theorems/2229bb2e-e1fa-56ce-a435-65ca24ebc7b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_61.Thm_GlobalTheory_TameQuot_kummer_conj
 -- name    : GlobalTheory.TameQuot.kummer_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:45.25088+00:00
 -- url     : https://prove2.me/theorems/146126db-655c-555a-a2f9-cfb51dc1b15c

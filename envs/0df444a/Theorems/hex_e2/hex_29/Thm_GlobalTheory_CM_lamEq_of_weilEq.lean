@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_29.Thm_GlobalTheory_CM_lamEq_of_weilEq
 -- name    : GlobalTheory.CM.lamEq_of_weilEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:56:05.752681+00:00
 -- url     : https://prove2.me/theorems/e22989ae-4d49-5e70-bb82-af877027d372

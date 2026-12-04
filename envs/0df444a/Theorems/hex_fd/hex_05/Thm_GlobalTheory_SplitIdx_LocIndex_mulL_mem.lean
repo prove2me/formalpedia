@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_05.Thm_GlobalTheory_SplitIdx_LocIndex_mulL_mem
 -- name    : GlobalTheory.SplitIdx.LocIndex.mulL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:26:17.376735+00:00
 -- url     : https://prove2.me/theorems/fd053ef2-1027-5233-b40f-20ffea73cb4a

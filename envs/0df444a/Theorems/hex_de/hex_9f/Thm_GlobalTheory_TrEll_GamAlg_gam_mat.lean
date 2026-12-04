@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9f.Thm_GlobalTheory_TrEll_GamAlg_gam_mat
 -- name    : GlobalTheory.TrEll.GamAlg.gam_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:21.191217+00:00
 -- url     : https://prove2.me/theorems/de9f30b3-c97c-5503-8d44-1775b93013a9

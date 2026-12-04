@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8c.Thm_GlobalTheory_uniformSerre_cocycle
 -- name    : GlobalTheory.uniformSerre_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T00:56:38.714105+00:00
 -- url     : https://prove2.me/theorems/658c33ba-4ed6-4314-9885-61b08edcde65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_16.Thm_PositivityTheory_RL_Fock_Heis_lam_neg
 -- name    : PositivityTheory.RL.Fock.Heis.lam_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:38.051635+00:00
 -- url     : https://prove2.me/theorems/e7166718-143a-575b-a77e-45d6c3fddce0

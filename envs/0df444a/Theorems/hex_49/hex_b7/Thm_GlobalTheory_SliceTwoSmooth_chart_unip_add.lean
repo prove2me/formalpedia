@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b7.Thm_GlobalTheory_SliceTwoSmooth_chart_unip_add
 -- name    : GlobalTheory.SliceTwoSmooth.chart_unip_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:30.011984+00:00
 -- url     : https://prove2.me/theorems/49b71377-903a-5b54-b971-e0772c7d9183

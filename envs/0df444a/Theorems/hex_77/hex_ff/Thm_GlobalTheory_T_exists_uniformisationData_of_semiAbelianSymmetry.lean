@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ff.Thm_GlobalTheory_T_exists_uniformisationData_of_semiAbelianSymmetry
 -- name    : GlobalTheory.T.exists_uniformisationData_of_semiAbelianSymmetry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:07.501463+00:00
 -- url     : https://prove2.me/theorems/77ffe231-7bbe-54c9-ae6e-1b0b4124bc30

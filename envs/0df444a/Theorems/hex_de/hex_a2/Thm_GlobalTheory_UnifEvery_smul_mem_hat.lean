@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a2.Thm_GlobalTheory_UnifEvery_smul_mem_hat
 -- name    : GlobalTheory.UnifEvery.smul_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:05.502285+00:00
 -- url     : https://prove2.me/theorems/dea2054f-2f41-5757-a290-d31acbb031c4

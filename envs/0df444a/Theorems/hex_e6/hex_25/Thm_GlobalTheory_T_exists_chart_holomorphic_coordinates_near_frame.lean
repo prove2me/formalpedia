@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_25.Thm_GlobalTheory_T_exists_chart_holomorphic_coordinates_near_frame
 -- name    : GlobalTheory.T.exists_chart_holomorphic_coordinates_near_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:48.77315+00:00
 -- url     : https://prove2.me/theorems/e6258292-cddd-574c-80da-665c6b6a351c

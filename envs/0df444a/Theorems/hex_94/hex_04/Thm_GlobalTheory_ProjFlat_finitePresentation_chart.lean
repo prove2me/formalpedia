@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_04.Thm_GlobalTheory_ProjFlat_finitePresentation_chart
 -- name    : GlobalTheory.ProjFlat.finitePresentation_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:28.605738+00:00
 -- url     : https://prove2.me/theorems/9404eed1-9409-5287-98a9-1a3b3a43bc62

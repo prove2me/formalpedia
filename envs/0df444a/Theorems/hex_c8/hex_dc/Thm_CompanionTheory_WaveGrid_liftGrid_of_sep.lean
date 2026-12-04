@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_dc.Thm_CompanionTheory_WaveGrid_liftGrid_of_sep
 -- name    : CompanionTheory.WaveGrid.liftGrid_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:57.668369+00:00
 -- url     : https://prove2.me/theorems/c8dc2db4-f717-5307-a860-f2cd84dd2e47

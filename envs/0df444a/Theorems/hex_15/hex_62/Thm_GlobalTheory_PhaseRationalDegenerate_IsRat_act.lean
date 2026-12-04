@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_62.Thm_GlobalTheory_PhaseRationalDegenerate_IsRat_act
 -- name    : GlobalTheory.PhaseRationalDegenerate.IsRat.act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:45:23.125754+00:00
 -- url     : https://prove2.me/theorems/1562ba63-d05a-55b0-8bf8-2d5922232411

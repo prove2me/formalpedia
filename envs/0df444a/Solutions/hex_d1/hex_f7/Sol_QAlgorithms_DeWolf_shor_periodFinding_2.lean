@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for QAlgorithms.DeWolf.shor_periodFinding
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @fizzyinc3
 -- created : 2026-10-18T11:57:32.021965+00:00
 -- url     : https://prove2.me/submissions/508c694e-375f-41db-b094-771f99ea71f3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_e3.hex_a1.Def_QAlgorithms_Defs_Fourier
 import Theorems.hex_e1.hex_d4.Thm_QAlgorithms_DeWolf_shor_good_probability_totient

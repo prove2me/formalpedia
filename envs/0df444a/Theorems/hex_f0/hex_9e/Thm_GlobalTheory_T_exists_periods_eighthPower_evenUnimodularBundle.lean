@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9e.Thm_GlobalTheory_T_exists_periods_eighthPower_evenUnimodularBundle
 -- name    : GlobalTheory.T.exists_periods_eighthPower_evenUnimodularBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:57.051364+00:00
 -- url     : https://prove2.me/theorems/f09e0ae3-91bf-53a4-b76e-8f3aa910f948

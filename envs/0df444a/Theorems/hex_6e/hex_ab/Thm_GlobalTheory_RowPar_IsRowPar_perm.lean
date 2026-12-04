@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ab.Thm_GlobalTheory_RowPar_IsRowPar_perm
 -- name    : GlobalTheory.RowPar.IsRowPar.perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:23:51.90757+00:00
 -- url     : https://prove2.me/theorems/6eabc957-b44b-5f6d-8082-32c78ac29a10

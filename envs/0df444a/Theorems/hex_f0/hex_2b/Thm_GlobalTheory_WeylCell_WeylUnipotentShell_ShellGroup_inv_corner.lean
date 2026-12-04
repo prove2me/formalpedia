@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2b.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_ShellGroup_inv_corner
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.ShellGroup.inv_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:50.286148+00:00
 -- url     : https://prove2.me/theorems/f02b95b1-a2fb-558b-ad4c-db5475c9d41e

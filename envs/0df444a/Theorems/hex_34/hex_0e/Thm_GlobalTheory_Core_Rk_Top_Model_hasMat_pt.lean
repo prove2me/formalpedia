@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_0e.Thm_GlobalTheory_Core_Rk_Top_Model_hasMat_pt
 -- name    : GlobalTheory.Core.Rk.Top.Model.hasMat_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:03.139347+00:00
 -- url     : https://prove2.me/theorems/340e379d-4f6e-5b52-9b02-9e83994b1185

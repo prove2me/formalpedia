@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_29.Thm_GlobalTheory_CompanionTheory_RealMult_Kost_kill_list
 -- name    : GlobalTheory.CompanionTheory.RealMult.Kost.kill_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:48:10.204151+00:00
 -- url     : https://prove2.me/theorems/872926e8-b75a-50f1-8df7-5e966650abbc

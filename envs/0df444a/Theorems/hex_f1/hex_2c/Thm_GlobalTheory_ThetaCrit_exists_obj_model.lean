@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2c.Thm_GlobalTheory_ThetaCrit_exists_obj_model
 -- name    : GlobalTheory.ThetaCrit.exists_obj_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:37.768404+00:00
 -- url     : https://prove2.me/theorems/f12cb681-4e1b-5dc2-b577-c20cc394744d

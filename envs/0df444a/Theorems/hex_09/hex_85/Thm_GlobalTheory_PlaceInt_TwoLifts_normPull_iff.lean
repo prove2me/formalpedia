@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_85.Thm_GlobalTheory_PlaceInt_TwoLifts_normPull_iff
 -- name    : GlobalTheory.PlaceInt.TwoLifts.normPull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:17.431052+00:00
 -- url     : https://prove2.me/theorems/0985dd2d-2ffb-5f6e-9779-1dbb63ed961f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8d.Thm_Formalism_FourierDecayAlt_P_PBE_slice_pos_cpt
 -- name    : Formalism.FourierDecayAlt.P.PBE.slice_pos_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:35:34.155641+00:00
 -- url     : https://prove2.me/theorems/6a8d342e-3366-534d-b226-e96869a2b7fd

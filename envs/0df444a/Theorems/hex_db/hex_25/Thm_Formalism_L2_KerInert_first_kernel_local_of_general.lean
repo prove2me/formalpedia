@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_db.hex_25.Thm_Formalism_L2_KerInert_first_kernel_local_of_general
+-- name    : Formalism.L2.KerInert.first_kernel_local_of_general
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-04T01:17:33.505416+00:00
+-- url     : https://prove2.me/theorems/db2516ea-9bc4-5051-9924-c5032b9f35a0
+-- title:
+--   Ker Inert: first kernel local of general
+-- statement:
+--   The Ker Inert construction uses the first kernel local of general property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/InertKernelTheory/InertCoprimeLemmas/LocalLevelIsKOneAtT.lean#L354-L358
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/InertKernelTheory/InertCoprimeLemmas/LocalLevelIsKOneAtT.lean#L354-L358
+
+import Definitions.hex_fe.hex_db.Def_Formalism_LocalToGlobal_InertKernelTheory_StatementLoc
+import Definitions.hex_fc.hex_19.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_LocalLevelIsKOneAtT
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.MainNotions.G Formalism.MainNotions.FormalGroupSystem Formalism.L2.PairingIndexBounds.PowerSeriesNecessity
+open Formalism Formalism.L2 Formalism.L2.KerInert
+open Formalism.L2.KerInert.Loc Formalism.L2.G.Pend
+
+theorem Formalism.L2.KerInert.first_kernel_local_of_general : FirstKernelLocalOfGeneral := by sorry

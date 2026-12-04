@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0e.Thm_GlobalTheory_PullGerm_surjective_appTop
 -- name    : GlobalTheory.PullGerm.surjective_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:13:27.499471+00:00
 -- url     : https://prove2.me/theorems/830e6871-3a94-5707-a6f0-c6c8de6dc746

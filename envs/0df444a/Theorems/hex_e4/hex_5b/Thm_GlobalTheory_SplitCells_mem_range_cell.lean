@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5b.Thm_GlobalTheory_SplitCells_mem_range_cell
 -- name    : GlobalTheory.SplitCells.mem_range_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:17:24.441882+00:00
 -- url     : https://prove2.me/theorems/e45bdfc6-4fa3-5264-9984-c98ef63cec92

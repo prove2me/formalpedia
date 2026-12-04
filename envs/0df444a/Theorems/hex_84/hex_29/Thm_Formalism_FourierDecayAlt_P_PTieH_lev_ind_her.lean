@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_29.Thm_Formalism_FourierDecayAlt_P_PTieH_lev_ind_her
 -- name    : Formalism.FourierDecayAlt.P.PTieH.lev_ind_her
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:21.985181+00:00
 -- url     : https://prove2.me/theorems/8429a278-1ec4-514b-8c73-a984ae2bb8c9

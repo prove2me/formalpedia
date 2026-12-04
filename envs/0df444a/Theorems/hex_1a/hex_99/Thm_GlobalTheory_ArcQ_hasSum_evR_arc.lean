@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_99.Thm_GlobalTheory_ArcQ_hasSum_evR_arc
 -- name    : GlobalTheory.ArcQ.hasSum_evR_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:13:53.899276+00:00
 -- url     : https://prove2.me/theorems/1a99b034-6aed-5af0-b27f-14edbc7f5940

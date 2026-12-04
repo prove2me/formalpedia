@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d1.Thm_GlobalTheory_TripleOut_prim_extend
 -- name    : GlobalTheory.TripleOut.prim_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:03.058489+00:00
 -- url     : https://prove2.me/theorems/b3d1114b-9ca2-58bb-ae4c-7b33c569097a

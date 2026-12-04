@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ba.Thm_UpperTheory_Gal_KunnethLefschetz_projBC_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.projBC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T10:39:35.831962+00:00
 -- url     : https://prove2.me/theorems/eaba33fa-4261-5de1-801d-379002f7d0a5

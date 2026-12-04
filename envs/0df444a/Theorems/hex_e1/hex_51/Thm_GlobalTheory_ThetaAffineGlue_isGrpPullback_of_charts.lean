@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_51.Thm_GlobalTheory_ThetaAffineGlue_isGrpPullback_of_charts
 -- name    : GlobalTheory.ThetaAffineGlue.isGrpPullback_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:26.739901+00:00
 -- url     : https://prove2.me/theorems/e1517505-2b69-5f4c-89ee-027f670c7ac3

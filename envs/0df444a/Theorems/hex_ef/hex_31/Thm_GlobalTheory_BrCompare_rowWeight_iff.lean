@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_31.Thm_GlobalTheory_BrCompare_rowWeight_iff
 -- name    : GlobalTheory.BrCompare.rowWeight_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:41:13.153999+00:00
 -- url     : https://prove2.me/theorems/ef319567-1ec0-5758-bc87-a0dcc206ed39

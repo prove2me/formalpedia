@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_67.Thm_GlobalTheory_T_abelianSections_proportional_of_coordinates
 -- name    : GlobalTheory.T.abelianSections_proportional_of_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:10.349516+00:00
 -- url     : https://prove2.me/theorems/0e675844-41a9-591d-b59e-1247561e1f26

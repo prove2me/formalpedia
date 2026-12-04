@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_07.Thm_GlobalTheory_TrueChars_trueChars_ok
 -- name    : GlobalTheory.TrueChars.trueChars_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:14.069375+00:00
 -- url     : https://prove2.me/theorems/d907ba94-518c-5979-91e2-9adea733eec8

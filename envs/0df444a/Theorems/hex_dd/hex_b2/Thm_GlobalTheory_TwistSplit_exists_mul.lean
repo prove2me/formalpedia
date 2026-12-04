@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b2.Thm_GlobalTheory_TwistSplit_exists_mul
 -- name    : GlobalTheory.TwistSplit.exists_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:55:49.288973+00:00
 -- url     : https://prove2.me/theorems/ddb2c170-b663-5519-8c18-33280ead4d1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c2.Thm_GlobalTheory_SmoothFactor_isClosedEmbedding_toHomUnits
 -- name    : GlobalTheory.SmoothFactor.isClosedEmbedding_toHomUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:58.879654+00:00
 -- url     : https://prove2.me/theorems/44c27378-4238-5195-9013-b64ed5667a31

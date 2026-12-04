@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e5.Thm_GlobalTheory_UnitTheta_exists_translate
 -- name    : GlobalTheory.UnitTheta.exists_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:48:22.673402+00:00
 -- url     : https://prove2.me/theorems/71e586da-12cd-5652-8ea1-4e68c4cdb52c

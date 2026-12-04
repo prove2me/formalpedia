@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_Formalism_FourierDecayAlt_P_PBH_pointStep
 -- name    : Formalism.FourierDecayAlt.P.PBH.pointStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:06:11.469805+00:00
 -- url     : https://prove2.me/theorems/2980e9c6-3124-56d6-8953-4d27ee7a02a0

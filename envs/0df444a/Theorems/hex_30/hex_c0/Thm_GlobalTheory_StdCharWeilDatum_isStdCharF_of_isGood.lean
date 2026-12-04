@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c0.Thm_GlobalTheory_StdCharWeilDatum_isStdCharF_of_isGood
 -- name    : GlobalTheory.StdCharWeilDatum.isStdCharF_of_isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:02:05.842304+00:00
 -- url     : https://prove2.me/theorems/30c0ed3d-9f3f-5ad7-b146-baa0f39c31d6

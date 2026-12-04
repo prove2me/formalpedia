@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_30.Thm_Formalism_L2_Ker_ab_read
 -- name    : Formalism.L2.Ker.ab_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:51.460853+00:00
 -- url     : https://prove2.me/theorems/dc30ffce-5450-5173-8060-5c186f76cffc

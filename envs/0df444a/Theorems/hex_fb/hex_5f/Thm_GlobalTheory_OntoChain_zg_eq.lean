@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5f.Thm_GlobalTheory_OntoChain_zg_eq
 -- name    : GlobalTheory.OntoChain.zg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:46:46.788149+00:00
 -- url     : https://prove2.me/theorems/fb5fffac-97f0-51af-bb74-0dd91449d13f

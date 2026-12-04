@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b8.Thm_GlobalTheory_CuspFormLin_isAutForm_smul_add
 -- name    : GlobalTheory.CuspFormLin.isAutForm_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:02:20.442914+00:00
 -- url     : https://prove2.me/theorems/4ab849c6-f220-5bb2-956c-a0dc5eeb6860

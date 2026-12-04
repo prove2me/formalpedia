@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_61.Thm_GlobalTheory_TorsionLift_scal_comp_specMap
 -- name    : GlobalTheory.TorsionLift.scal_comp_specMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:10.304995+00:00
 -- url     : https://prove2.me/theorems/8261145f-cddb-5057-a3d2-e29e591bc0cd

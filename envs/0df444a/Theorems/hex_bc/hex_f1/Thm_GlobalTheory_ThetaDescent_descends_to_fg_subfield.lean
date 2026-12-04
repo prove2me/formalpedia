@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f1.Thm_GlobalTheory_ThetaDescent_descends_to_fg_subfield
 -- name    : GlobalTheory.ThetaDescent.descends_to_fg_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:26.31647+00:00
 -- url     : https://prove2.me/theorems/bcf17cfb-fa40-5492-8f71-7a3e1d2ea949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_05.Thm_GlobalTheory_gtCoord_compat_of_torusCompat
 -- name    : GlobalTheory.gtCoord_compat_of_torusCompat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:29.442692+00:00
 -- url     : https://prove2.me/theorems/b405d02d-7ff7-556d-a69e-31004b94c71e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f8.Thm_GlobalTheory_ThetaObjCompare_toTh_lev
 -- name    : GlobalTheory.ThetaObjCompare.toTh_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:06.734147+00:00
 -- url     : https://prove2.me/theorems/a7f88880-c54c-5d95-bcbf-f553f63b6c3f

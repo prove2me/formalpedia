@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d2.Thm_GlobalTheory_ValuesSubfield_exists_numOf_th
 -- name    : GlobalTheory.ValuesSubfield.exists_numOf_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:58.826061+00:00
 -- url     : https://prove2.me/theorems/50d211be-e214-55a8-8337-642dd534a8cd

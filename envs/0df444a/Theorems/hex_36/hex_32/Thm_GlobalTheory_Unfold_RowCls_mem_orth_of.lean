@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_32.Thm_GlobalTheory_Unfold_RowCls_mem_orth_of
 -- name    : GlobalTheory.Unfold.RowCls.mem_orth_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:55.662681+00:00
 -- url     : https://prove2.me/theorems/3632b38e-e13e-5ffe-9e14-9d194b118b39

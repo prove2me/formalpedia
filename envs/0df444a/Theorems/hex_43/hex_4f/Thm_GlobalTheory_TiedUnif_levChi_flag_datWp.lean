@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4f.Thm_GlobalTheory_TiedUnif_levChi_flag_datWp
 -- name    : GlobalTheory.TiedUnif.levChi_flag_datWp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:28.469239+00:00
 -- url     : https://prove2.me/theorems/434fa5b5-a181-5840-a983-09b18b6f83b7

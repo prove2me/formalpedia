@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_dd.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_tendsto_fin
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.tendsto_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:00.508972+00:00
 -- url     : https://prove2.me/theorems/c3ddd84b-6b67-5828-aacd-e65043beb4c5

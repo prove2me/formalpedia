@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_64.Thm_GlobalTheory_VolEx_exists_vol
 -- name    : GlobalTheory.VolEx.exists_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:10:57.577465+00:00
 -- url     : https://prove2.me/theorems/c8640dbd-7323-58a7-9d01-626a11b30182

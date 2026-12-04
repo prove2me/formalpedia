@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_19.Thm_GlobalTheory_ValCmp_nuDual_shapeDeg
 -- name    : GlobalTheory.ValCmp.nuDual_shapeDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:42:52.221153+00:00
 -- url     : https://prove2.me/theorems/0319b13e-4e8f-563f-b3cf-de5d6170e9fd

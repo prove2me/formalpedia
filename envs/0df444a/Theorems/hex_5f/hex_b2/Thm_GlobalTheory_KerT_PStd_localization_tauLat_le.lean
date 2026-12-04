@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b2.Thm_GlobalTheory_KerT_PStd_localization_tauLat_le
 -- name    : GlobalTheory.KerT.PStd.localization_tauLat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:30:03.024067+00:00
 -- url     : https://prove2.me/theorems/5fb2f105-a1e6-54b2-9e8e-3583e73ab53b

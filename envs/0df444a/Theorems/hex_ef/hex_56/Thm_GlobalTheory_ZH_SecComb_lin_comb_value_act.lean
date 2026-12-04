@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_56.Thm_GlobalTheory_ZH_SecComb_lin_comb_value_act
 -- name    : GlobalTheory.ZH.SecComb.lin_comb_value_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:15:01.683157+00:00
 -- url     : https://prove2.me/theorems/ef560b9d-b8da-51ff-be5c-ec3b6caf2651

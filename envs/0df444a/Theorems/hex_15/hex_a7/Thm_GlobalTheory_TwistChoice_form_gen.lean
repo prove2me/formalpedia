@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a7.Thm_GlobalTheory_TwistChoice_form_gen
 -- name    : GlobalTheory.TwistChoice.form_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:14.373028+00:00
 -- url     : https://prove2.me/theorems/15a7f804-e917-528c-b529-1423fd99933f

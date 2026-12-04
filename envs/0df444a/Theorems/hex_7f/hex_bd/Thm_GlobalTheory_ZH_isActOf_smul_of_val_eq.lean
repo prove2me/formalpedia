@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bd.Thm_GlobalTheory_ZH_isActOf_smul_of_val_eq
 -- name    : GlobalTheory.ZH.isActOf_smul_of_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:54.241183+00:00
 -- url     : https://prove2.me/theorems/7fbd7929-2021-5bdb-8418-b876e78d533c

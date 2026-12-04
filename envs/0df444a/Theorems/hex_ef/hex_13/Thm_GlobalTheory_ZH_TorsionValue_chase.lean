@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_13.Thm_GlobalTheory_ZH_TorsionValue_chase
 -- name    : GlobalTheory.ZH.TorsionValue.chase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:45.380152+00:00
 -- url     : https://prove2.me/theorems/ef13ed8f-0aa8-5fa0-b7a9-0b55abc0e90b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_98.Thm_GlobalTheory_integralChart_baseChange
 -- name    : GlobalTheory.integralChart_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:49:29.796501+00:00
 -- url     : https://prove2.me/theorems/6798fec4-cf70-5db9-9329-3abcd6619e0e

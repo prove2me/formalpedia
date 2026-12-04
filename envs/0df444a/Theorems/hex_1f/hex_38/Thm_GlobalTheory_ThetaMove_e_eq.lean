@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_38.Thm_GlobalTheory_ThetaMove_e_eq
 -- name    : GlobalTheory.ThetaMove.e_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:10.981031+00:00
 -- url     : https://prove2.me/theorems/1f38bee9-fabf-5721-8499-9073646aede1

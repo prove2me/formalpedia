@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7d.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_rk_eq_of_commens
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.rk_eq_of_commens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T12:55:39.49765+00:00
 -- url     : https://prove2.me/theorems/cf7de7cc-5137-5693-8d24-c95b3adf1e0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5f.Thm_GlobalTheory_T_heckeOperator_multiplicative_on_section_products
 -- name    : GlobalTheory.T.heckeOperator_multiplicative_on_section_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:20.397153+00:00
 -- url     : https://prove2.me/theorems/c45fff1b-b4af-5291-b953-e02ecfe4e0a7

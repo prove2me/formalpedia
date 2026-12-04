@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c9.Thm_GlobalTheory_T_normaliser_unipSym_char_pattern
 -- name    : GlobalTheory.T.normaliser_unipSym_char_pattern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:44:55.88389+00:00
 -- url     : https://prove2.me/theorems/a8c958d4-2614-59ba-9f16-ef134e190cf7

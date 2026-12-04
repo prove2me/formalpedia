@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4c.Thm_GlobalTheory_UnramifiedChar_isCrys_and_multV_eq
 -- name    : GlobalTheory.UnramifiedChar.isCrys_and_multV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:56:21.514173+00:00
 -- url     : https://prove2.me/theorems/834ced86-9e14-551d-a18d-0bdcb79cbef5

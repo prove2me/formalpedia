@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_57.Thm_Formalism_L2_SG_Pf_Carrier_EnergyMS_diffProd_holds
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyMS.diffProd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:49.148571+00:00
 -- url     : https://prove2.me/theorems/e057b2df-7eae-52c2-8fde-e5311dffc356

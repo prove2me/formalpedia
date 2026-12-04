@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_83.Thm_GlobalTheory_TameQuot_exists_unram
 -- name    : GlobalTheory.TameQuot.exists_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:25.50415+00:00
 -- url     : https://prove2.me/theorems/2a835cd0-5df1-55f4-9b89-0c4243394f36

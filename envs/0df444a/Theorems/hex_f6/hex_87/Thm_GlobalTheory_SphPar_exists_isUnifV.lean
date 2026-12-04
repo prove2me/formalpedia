@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_87.Thm_GlobalTheory_SphPar_exists_isUnifV
 -- name    : GlobalTheory.SphPar.exists_isUnifV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:24:08.954732+00:00
 -- url     : https://prove2.me/theorems/f6871733-2e2f-5f5f-a2ef-f1179176d825

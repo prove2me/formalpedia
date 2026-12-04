@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4e.Thm_Formalism_MainNotions_Gaps_CC_Surj_genusSurj
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.genusSurj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:20.338337+00:00
 -- url     : https://prove2.me/theorems/f54e29ae-f8f8-57d3-b429-d52b00b9f31f

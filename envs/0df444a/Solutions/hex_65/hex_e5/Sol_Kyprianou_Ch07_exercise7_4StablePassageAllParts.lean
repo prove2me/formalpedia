@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.exercise7_4StablePassageAllParts
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-03T19:47:04.390255+00:00
 -- url     : https://prove2.me/submissions/ea73723c-7b36-467e-911a-d9461c5cc091
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d0.hex_4a.Def_Kyprianou_Ch05_FirstPassageObservables

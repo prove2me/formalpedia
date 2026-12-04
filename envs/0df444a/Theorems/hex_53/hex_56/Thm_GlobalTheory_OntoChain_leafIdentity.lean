@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_56.Thm_GlobalTheory_OntoChain_leafIdentity
 -- name    : GlobalTheory.OntoChain.leafIdentity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:46:59.078759+00:00
 -- url     : https://prove2.me/theorems/53566aac-3740-590d-8951-01526f0cf44a

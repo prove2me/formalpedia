@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_23.Thm_GlobalTheory_T_finrank_mumfordBundle_cech_homology_origin
 -- name    : GlobalTheory.T.finrank_mumfordBundle_cech_homology_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:48:44.544259+00:00
 -- url     : https://prove2.me/theorems/05232498-f1b3-5b3c-9bc1-ed4c344be06e

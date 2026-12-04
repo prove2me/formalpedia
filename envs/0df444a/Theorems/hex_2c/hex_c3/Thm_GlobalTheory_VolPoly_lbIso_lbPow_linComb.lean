@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c3.Thm_GlobalTheory_VolPoly_lbIso_lbPow_linComb
 -- name    : GlobalTheory.VolPoly.lbIso_lbPow_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:13.218832+00:00
 -- url     : https://prove2.me/theorems/2cc38628-a931-5241-80ba-11f372287b75

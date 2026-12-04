@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3e.Thm_GlobalTheory_ZM_OpenFamily_Covered_exists_local
 -- name    : GlobalTheory.ZM.OpenFamily.Covered.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:44:15.704397+00:00
 -- url     : https://prove2.me/theorems/2a3eae06-8e24-5f83-bd9b-345c54a883de

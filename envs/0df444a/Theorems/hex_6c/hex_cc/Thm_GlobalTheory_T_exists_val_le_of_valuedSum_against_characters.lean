@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cc.Thm_GlobalTheory_T_exists_val_le_of_valuedSum_against_characters
 -- name    : GlobalTheory.T.exists_val_le_of_valuedSum_against_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:34.129924+00:00
 -- url     : https://prove2.me/theorems/6ccc115b-4207-53fc-a8d3-60a80d0d82a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6b.Thm_GlobalTheory_SplitHecke_sum_combine
 -- name    : GlobalTheory.SplitHecke.sum_combine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:23.135046+00:00
 -- url     : https://prove2.me/theorems/7b6b22ea-3197-51eb-afed-a04bcbeba871

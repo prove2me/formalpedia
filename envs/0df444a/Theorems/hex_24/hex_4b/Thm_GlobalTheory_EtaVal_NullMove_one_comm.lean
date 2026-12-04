@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4b.Thm_GlobalTheory_EtaVal_NullMove_one_comm
 -- name    : GlobalTheory.EtaVal.NullMove.one_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:12:33.542231+00:00
 -- url     : https://prove2.me/theorems/244bfee4-7700-5484-bb31-e54d8292e495

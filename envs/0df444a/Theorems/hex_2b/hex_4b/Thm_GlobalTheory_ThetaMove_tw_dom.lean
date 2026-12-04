@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_4b.Thm_GlobalTheory_ThetaMove_tw_dom
 -- name    : GlobalTheory.ThetaMove.tw_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:04.763157+00:00
 -- url     : https://prove2.me/theorems/2b4b7e98-b59d-5d76-9b7c-d9bb0e67a512

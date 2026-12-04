@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_12.Thm_GlobalTheory_GenericIso_LevelIso_enough
 -- name    : GlobalTheory.GenericIso.LevelIso.enough
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:58:53.272424+00:00
 -- url     : https://prove2.me/theorems/0e12779e-3aca-5dee-8f4c-d13f6d11003b

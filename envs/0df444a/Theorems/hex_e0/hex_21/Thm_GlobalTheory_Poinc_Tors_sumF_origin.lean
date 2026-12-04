@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_21.Thm_GlobalTheory_Poinc_Tors_sumF_origin
 -- name    : GlobalTheory.Poinc.Tors.sumF_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:43:11.046167+00:00
 -- url     : https://prove2.me/theorems/e02172bf-8716-5bdf-bfb4-19719ef8a354

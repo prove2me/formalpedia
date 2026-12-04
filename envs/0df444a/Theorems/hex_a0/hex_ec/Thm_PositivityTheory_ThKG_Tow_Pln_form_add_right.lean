@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ec.Thm_PositivityTheory_ThKG_Tow_Pln_form_add_right
 -- name    : PositivityTheory.ThKG.Tow.Pln.form_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:33.935606+00:00
 -- url     : https://prove2.me/theorems/a0ecf82c-834b-5485-9ce6-62fbadd7859e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_35.Thm_DiscreteGroups_sglob_DzType_Rt_InInd_rank_le
 -- name    : DiscreteGroups.sglob.DzType.Rt.InInd.rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:06.182145+00:00
 -- url     : https://prove2.me/theorems/75350b2f-e2a9-54b5-b67a-5581452bd92c

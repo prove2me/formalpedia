@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_26.Thm_GlobalTheory_ShortValueCompare_splitsZ_iff
 -- name    : GlobalTheory.ShortValueCompare.splitsZ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:24:12.828251+00:00
 -- url     : https://prove2.me/theorems/14269757-6a7e-5da0-ba92-b776335924b5

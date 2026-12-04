@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6c.Thm_GlobalTheory_LFun_SplitChart_split_chart_and_places
 -- name    : GlobalTheory.LFun.SplitChart.split_chart_and_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:26.756638+00:00
 -- url     : https://prove2.me/theorems/fe6ca24f-5c73-5447-89a1-94fcb0f80954

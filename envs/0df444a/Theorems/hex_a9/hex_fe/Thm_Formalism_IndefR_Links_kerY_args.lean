@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fe.Thm_Formalism_IndefR_Links_kerY_args
 -- name    : Formalism.IndefR.Links.kerY_args
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:07.231263+00:00
 -- url     : https://prove2.me/theorems/a9fed01d-f682-5bdc-acb9-b3bab2f769dc

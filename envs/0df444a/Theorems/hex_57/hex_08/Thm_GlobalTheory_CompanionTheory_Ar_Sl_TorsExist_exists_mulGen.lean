@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_08.Thm_GlobalTheory_CompanionTheory_Ar_Sl_TorsExist_exists_mulGen
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.TorsExist.exists_mulGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:16:49.730164+00:00
 -- url     : https://prove2.me/theorems/5708d3d6-c994-5f5b-a5cb-403fce539766

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_80.Thm_OAI_Computability_MultitapeWeakETH_optimal_exponent_of_weakETH
 -- name    : OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-01T21:58:58.770069+00:00
 -- url     : https://prove2.me/theorems/92806244-e4a8-5983-bf19-790dfaa4baa5

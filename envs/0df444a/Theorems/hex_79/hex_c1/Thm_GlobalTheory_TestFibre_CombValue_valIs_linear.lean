@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c1.Thm_GlobalTheory_TestFibre_CombValue_valIs_linear
 -- name    : GlobalTheory.TestFibre.CombValue.valIs_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:53.682494+00:00
 -- url     : https://prove2.me/theorems/79c16ba9-6d32-5d32-a57c-f41d581487b9

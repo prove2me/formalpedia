@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_eb.Thm_GlobalTheory_PfBCI_nontrivial_piTensor
 -- name    : GlobalTheory.PfBCI.nontrivial_piTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:05.997574+00:00
 -- url     : https://prove2.me/theorems/a3eb1924-76ca-5969-946f-e4b56ecdbbb8

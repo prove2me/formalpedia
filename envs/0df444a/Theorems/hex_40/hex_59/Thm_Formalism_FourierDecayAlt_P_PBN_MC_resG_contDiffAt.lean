@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_59.Thm_Formalism_FourierDecayAlt_P_PBN_MC_resG_contDiffAt
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.resG_contDiffAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:19.581463+00:00
 -- url     : https://prove2.me/theorems/405954de-500b-5ca8-95ea-86fd74f7e410

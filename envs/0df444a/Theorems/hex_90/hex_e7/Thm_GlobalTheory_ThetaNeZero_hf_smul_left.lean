@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e7.Thm_GlobalTheory_ThetaNeZero_hf_smul_left
 -- name    : GlobalTheory.ThetaNeZero.hf_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:25.807504+00:00
 -- url     : https://prove2.me/theorems/90e7acf0-6310-5fda-b6e3-85cb36d0e7cf

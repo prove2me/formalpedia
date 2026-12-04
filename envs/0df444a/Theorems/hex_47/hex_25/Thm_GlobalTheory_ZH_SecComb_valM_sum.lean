@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_25.Thm_GlobalTheory_ZH_SecComb_valM_sum
 -- name    : GlobalTheory.ZH.SecComb.valM_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:44.578266+00:00
 -- url     : https://prove2.me/theorems/47254e3c-82a4-5ee4-983a-8e477e1c6750

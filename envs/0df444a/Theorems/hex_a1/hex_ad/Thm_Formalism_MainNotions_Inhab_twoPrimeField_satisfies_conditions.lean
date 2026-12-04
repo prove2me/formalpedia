@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ad.Thm_Formalism_MainNotions_Inhab_twoPrimeField_satisfies_conditions
 -- name    : Formalism.MainNotions.Inhab.twoPrimeField_satisfies_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:13:48.661146+00:00
 -- url     : https://prove2.me/theorems/a1ad39f1-4026-57e4-884e-083268ce427a

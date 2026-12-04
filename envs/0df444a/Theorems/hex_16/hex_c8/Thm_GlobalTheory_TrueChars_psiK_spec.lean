@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c8.Thm_GlobalTheory_TrueChars_psiK_spec
 -- name    : GlobalTheory.TrueChars.psiK_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:06.585316+00:00
 -- url     : https://prove2.me/theorems/16c80f3c-f97b-5ae3-8fdd-0917e7f9741d

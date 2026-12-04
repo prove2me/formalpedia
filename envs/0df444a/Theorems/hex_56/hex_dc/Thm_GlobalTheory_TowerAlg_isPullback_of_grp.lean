@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_dc.Thm_GlobalTheory_TowerAlg_isPullback_of_grp
 -- name    : GlobalTheory.TowerAlg.isPullback_of_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:16.561888+00:00
 -- url     : https://prove2.me/theorems/56dc3b69-f20a-5dd0-94db-5ca9784bdb12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ef.Thm_Formalism_IndefR_TopMult_fd_span_translates
 -- name    : Formalism.IndefR.TopMult.fd_span_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:11.801043+00:00
 -- url     : https://prove2.me/theorems/c2ef94b0-5cdd-500e-bbf0-1481c5a9a2aa

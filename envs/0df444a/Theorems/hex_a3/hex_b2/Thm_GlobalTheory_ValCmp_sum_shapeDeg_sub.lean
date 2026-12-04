@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b2.Thm_GlobalTheory_ValCmp_sum_shapeDeg_sub
 -- name    : GlobalTheory.ValCmp.sum_shapeDeg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:32.264019+00:00
 -- url     : https://prove2.me/theorems/a3b26625-2359-5ef9-99ac-446eaa3517ae

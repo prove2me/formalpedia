@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_32.Thm_Formalism_L2_SG_Pf_wuDecay_of_gap_scalar
 -- name    : Formalism.L2.SG.Pf.wuDecay_of_gap_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:43.346155+00:00
 -- url     : https://prove2.me/theorems/d9325a64-9790-5953-b883-b7037fe63a1e

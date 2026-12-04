@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f6.Thm_GlobalTheory_EmbCut_symB_of_iso
 -- name    : GlobalTheory.EmbCut.symB_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:46:12.850443+00:00
 -- url     : https://prove2.me/theorems/9df6b6a5-4cbf-5665-a07c-02440f0065b2

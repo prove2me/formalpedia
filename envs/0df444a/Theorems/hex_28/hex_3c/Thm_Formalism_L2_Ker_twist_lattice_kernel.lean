@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3c.Thm_Formalism_L2_Ker_twist_lattice_kernel
 -- name    : Formalism.L2.Ker.twist_lattice_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:00:42.795306+00:00
 -- url     : https://prove2.me/theorems/283cff65-848f-5067-929c-34ab8b245681

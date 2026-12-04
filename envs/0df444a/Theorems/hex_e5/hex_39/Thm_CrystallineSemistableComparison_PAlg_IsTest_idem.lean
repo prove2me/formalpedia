@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_39.Thm_CrystallineSemistableComparison_PAlg_IsTest_idem
 -- name    : CrystallineSemistableComparison.PAlg.IsTest.idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:18.639993+00:00
 -- url     : https://prove2.me/theorems/e5392fd3-b59e-555c-803a-398dbddf4af7

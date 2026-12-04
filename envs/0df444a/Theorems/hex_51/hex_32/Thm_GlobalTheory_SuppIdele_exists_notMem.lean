@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_32.Thm_GlobalTheory_SuppIdele_exists_notMem
 -- name    : GlobalTheory.SuppIdele.exists_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:44.527373+00:00
 -- url     : https://prove2.me/theorems/51323273-b94b-582f-bc15-00506a89e6a6

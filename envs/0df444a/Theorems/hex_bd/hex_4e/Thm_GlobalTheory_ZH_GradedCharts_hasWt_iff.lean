@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4e.Thm_GlobalTheory_ZH_GradedCharts_hasWt_iff
 -- name    : GlobalTheory.ZH.GradedCharts.hasWt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:46.355338+00:00
 -- url     : https://prove2.me/theorems/bd4ecf79-b93b-5d75-bab8-ccc70b9cf93e

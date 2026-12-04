@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9c.Thm_GlobalTheory_T_mumfordTower_repWt_unique
 -- name    : GlobalTheory.T.mumfordTower_repWt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:18.897034+00:00
 -- url     : https://prove2.me/theorems/f49c79d3-1a8d-5573-8f9c-a4ac9de33ff1

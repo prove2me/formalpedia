@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_92.Thm_GlobalTheory_CharPair_SDown_pderiv_u_detS
 -- name    : GlobalTheory.CharPair.SDown.pderiv_u_detS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:46:09.986158+00:00
 -- url     : https://prove2.me/theorems/2b922e06-be8f-57e5-be93-d622acbd574c

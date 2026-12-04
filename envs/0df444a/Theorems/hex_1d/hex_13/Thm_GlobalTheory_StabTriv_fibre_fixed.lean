@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_13.Thm_GlobalTheory_StabTriv_fibre_fixed
 -- name    : GlobalTheory.StabTriv.fibre_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:23.081772+00:00
 -- url     : https://prove2.me/theorems/1d139e59-e62b-5ac9-9d05-ade65622c4e1

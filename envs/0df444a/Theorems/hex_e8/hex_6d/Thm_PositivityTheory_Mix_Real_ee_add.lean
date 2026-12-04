@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6d.Thm_PositivityTheory_Mix_Real_ee_add
 -- name    : PositivityTheory.Mix.Real.ee_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:50.825866+00:00
 -- url     : https://prove2.me/theorems/e86dc51c-4363-5805-b6e0-81e142ddb11e

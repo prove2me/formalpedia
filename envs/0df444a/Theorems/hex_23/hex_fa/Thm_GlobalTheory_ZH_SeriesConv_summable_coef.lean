@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fa.Thm_GlobalTheory_ZH_SeriesConv_summable_coef
 -- name    : GlobalTheory.ZH.SeriesConv.summable_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:10.690006+00:00
 -- url     : https://prove2.me/theorems/23fa617d-e408-5ac6-8100-45b743aadabf

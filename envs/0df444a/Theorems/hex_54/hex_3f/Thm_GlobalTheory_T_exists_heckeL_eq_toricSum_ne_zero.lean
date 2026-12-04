@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3f.Thm_GlobalTheory_T_exists_heckeL_eq_toricSum_ne_zero
 -- name    : GlobalTheory.T.exists_heckeL_eq_toricSum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:32:18.282232+00:00
 -- url     : https://prove2.me/theorems/543f62a9-aa9b-5dad-b833-13c469401952

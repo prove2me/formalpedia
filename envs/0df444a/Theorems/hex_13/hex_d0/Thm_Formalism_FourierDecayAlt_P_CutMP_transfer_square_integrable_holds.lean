@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d0.Thm_Formalism_FourierDecayAlt_P_CutMP_transfer_square_integrable_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.transfer_square_integrable_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:52:09.974462+00:00
 -- url     : https://prove2.me/theorems/13d07c52-3a40-564f-b37a-b354aea6b26a

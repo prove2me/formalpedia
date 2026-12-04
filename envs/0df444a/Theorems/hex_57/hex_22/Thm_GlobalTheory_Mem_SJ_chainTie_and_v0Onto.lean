@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_22.Thm_GlobalTheory_Mem_SJ_chainTie_and_v0Onto
 -- name    : GlobalTheory.Mem.SJ.chainTie_and_v0Onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:40.247323+00:00
 -- url     : https://prove2.me/theorems/572251d5-3c11-5b45-bcf9-f0c5f4e510e6

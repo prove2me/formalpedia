@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cd.Thm_ExpBias_OwnBias_posteriors
 -- name    : ExpBias.OwnBias.posteriors
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:40:19.168394+00:00
 -- url     : https://prove2.me/theorems/3fcda353-c353-4408-a600-5772251b8f11

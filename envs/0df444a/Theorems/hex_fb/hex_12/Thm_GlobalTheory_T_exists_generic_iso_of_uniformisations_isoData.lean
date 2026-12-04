@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_12.Thm_GlobalTheory_T_exists_generic_iso_of_uniformisations_isoData
 -- name    : GlobalTheory.T.exists_generic_iso_of_uniformisations_isoData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:42.642511+00:00
 -- url     : https://prove2.me/theorems/fb1231a3-87bc-5fc5-a1a1-92fe5aa3ca71

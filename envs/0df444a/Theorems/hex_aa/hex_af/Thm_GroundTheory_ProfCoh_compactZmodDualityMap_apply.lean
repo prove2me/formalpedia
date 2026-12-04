@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_af.Thm_GroundTheory_ProfCoh_compactZmodDualityMap_apply
 -- name    : GroundTheory.ProfCoh.compactZmodDualityMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:59.703408+00:00
 -- url     : https://prove2.me/theorems/aaafab0a-f5d4-5b73-b409-222178e26069

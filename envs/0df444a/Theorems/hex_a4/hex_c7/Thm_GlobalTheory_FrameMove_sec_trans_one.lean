@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c7.Thm_GlobalTheory_FrameMove_sec_trans_one
 -- name    : GlobalTheory.FrameMove.sec_trans_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:19.36998+00:00
 -- url     : https://prove2.me/theorems/a4c7d9b5-f35f-5d54-b2a1-dddaa82e0061

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_37.Thm_GlobalTheory_QhtUnip_heis_zero
 -- name    : GlobalTheory.QhtUnip.heis_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:14:25.786471+00:00
 -- url     : https://prove2.me/theorems/4337baeb-7f15-59df-bc08-7b76c7106cb6

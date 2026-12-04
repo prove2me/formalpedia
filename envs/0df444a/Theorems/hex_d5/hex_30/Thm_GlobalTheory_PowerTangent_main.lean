@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_30.Thm_GlobalTheory_PowerTangent_main
 -- name    : GlobalTheory.PowerTangent.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:57:20.686405+00:00
 -- url     : https://prove2.me/theorems/d5305e7b-c92e-58d3-901b-f35acac22412

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_be.Thm_GlobalTheory_JSW_Bialt_schur_zero
 -- name    : GlobalTheory.JSW.Bialt.schur_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:53.007616+00:00
 -- url     : https://prove2.me/theorems/18be5945-97be-5788-9265-dd76ed42756e

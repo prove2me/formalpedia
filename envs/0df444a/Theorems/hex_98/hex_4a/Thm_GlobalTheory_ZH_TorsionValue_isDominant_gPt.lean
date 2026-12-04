@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4a.Thm_GlobalTheory_ZH_TorsionValue_isDominant_gPt
 -- name    : GlobalTheory.ZH.TorsionValue.isDominant_gPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:20.154856+00:00
 -- url     : https://prove2.me/theorems/984acaba-0b72-5fcb-91e5-e11fb772d02e

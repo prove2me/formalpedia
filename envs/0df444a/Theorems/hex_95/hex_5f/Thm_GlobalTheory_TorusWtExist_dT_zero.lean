@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5f.Thm_GlobalTheory_TorusWtExist_dT_zero
 -- name    : GlobalTheory.TorusWtExist.dT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:50.844802+00:00
 -- url     : https://prove2.me/theorems/955fc61d-109d-590e-93a2-e9ff18acce23

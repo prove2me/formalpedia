@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ef.Thm_GlobalTheory_ValCmp_rowGen_cofAct
 -- name    : GlobalTheory.ValCmp.rowGen_cofAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:17.008902+00:00
 -- url     : https://prove2.me/theorems/8aef999f-dba1-51e2-9471-1ca22afc4edb

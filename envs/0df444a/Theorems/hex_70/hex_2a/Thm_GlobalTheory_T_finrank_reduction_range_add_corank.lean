@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2a.Thm_GlobalTheory_T_finrank_reduction_range_add_corank
 -- name    : GlobalTheory.T.finrank_reduction_range_add_corank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:17.65553+00:00
 -- url     : https://prove2.me/theorems/702a93be-787c-54a9-9dfa-53bbc86f29aa

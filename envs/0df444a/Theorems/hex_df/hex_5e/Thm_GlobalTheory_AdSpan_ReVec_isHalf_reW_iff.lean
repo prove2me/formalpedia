@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5e.Thm_GlobalTheory_AdSpan_ReVec_isHalf_reW_iff
 -- name    : GlobalTheory.AdSpan.ReVec.isHalf_reW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:21:43.296923+00:00
 -- url     : https://prove2.me/theorems/df5e86ff-be9f-56a4-8974-638fd5557c93

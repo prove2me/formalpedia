@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_47.Thm_GlobalTheory_Proof_vectors_linearMaps_bounded_denominators_atPrime_exists_intAt_family
 -- name    : GlobalTheory.Proof.vectors_linearMaps_bounded_denominators_atPrime.exists_intAt_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:47.26316+00:00
 -- url     : https://prove2.me/theorems/8a475de4-304f-5461-aae7-f34cfa0bf046

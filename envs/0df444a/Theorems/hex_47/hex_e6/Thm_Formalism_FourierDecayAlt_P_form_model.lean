@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e6.Thm_Formalism_FourierDecayAlt_P_form_model
 -- name    : Formalism.FourierDecayAlt.P.form_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:31.848177+00:00
 -- url     : https://prove2.me/theorems/47e66939-a643-5bf3-bdc7-5140914f05b8

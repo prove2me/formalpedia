@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ab.Thm_GlobalTheory_FockJetOrigin_coord_unit
 -- name    : GlobalTheory.FockJetOrigin.coord_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:15:28.819463+00:00
 -- url     : https://prove2.me/theorems/44ab1a9f-0151-51c6-9a89-0026aeefe7d7

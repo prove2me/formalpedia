@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_db.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_translate_mem_span_adelic
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.translate_mem_span_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:47.389655+00:00
 -- url     : https://prove2.me/theorems/06db96eb-a144-5fe8-856b-8d7a1eb382a3

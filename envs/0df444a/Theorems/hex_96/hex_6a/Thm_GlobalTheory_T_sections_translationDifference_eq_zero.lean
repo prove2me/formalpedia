@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6a.Thm_GlobalTheory_T_sections_translationDifference_eq_zero
 -- name    : GlobalTheory.T.sections_translationDifference_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:48:54.024406+00:00
 -- url     : https://prove2.me/theorems/966ab42d-7e69-5d7e-a924-0518a6b2008f

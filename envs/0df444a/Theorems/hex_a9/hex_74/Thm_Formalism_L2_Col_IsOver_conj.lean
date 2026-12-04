@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_74.Thm_Formalism_L2_Col_IsOver_conj
 -- name    : Formalism.L2.Col.IsOver.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:57:40.147767+00:00
 -- url     : https://prove2.me/theorems/a974a6e7-74a8-5e7a-ab9e-45b39c76bfac

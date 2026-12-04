@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e1.Thm_PositivityTheory_ThKF0_Lib_actsD_dop
 -- name    : PositivityTheory.ThKF0.Lib.actsD_dop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:05:48.831429+00:00
 -- url     : https://prove2.me/theorems/36e11f82-ce05-5987-806a-9bb79972425c

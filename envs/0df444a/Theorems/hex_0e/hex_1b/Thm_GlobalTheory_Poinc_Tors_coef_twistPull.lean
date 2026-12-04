@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1b.Thm_GlobalTheory_Poinc_Tors_coef_twistPull
 -- name    : GlobalTheory.Poinc.Tors.coef_twistPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:49:13.596144+00:00
 -- url     : https://prove2.me/theorems/0e1bebf4-e3fd-521c-8477-72dc84c7e753

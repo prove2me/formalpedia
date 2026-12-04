@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_30.Thm_Formalism_FourierDecayAlt_P_PBM_Tz_lift
 -- name    : Formalism.FourierDecayAlt.P.PBM.Tz_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:23.743462+00:00
 -- url     : https://prove2.me/theorems/a03016ab-2189-58e6-8b54-26ebec2713da

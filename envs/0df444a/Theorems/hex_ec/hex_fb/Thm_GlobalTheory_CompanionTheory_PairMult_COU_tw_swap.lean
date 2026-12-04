@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fb.Thm_GlobalTheory_CompanionTheory_PairMult_COU_tw_swap
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.tw_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:53:01.299619+00:00
 -- url     : https://prove2.me/theorems/ecfbde9d-73b4-57a2-9932-760c898a0846

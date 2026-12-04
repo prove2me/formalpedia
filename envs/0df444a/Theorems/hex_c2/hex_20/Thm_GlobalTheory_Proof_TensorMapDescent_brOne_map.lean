@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_20.Thm_GlobalTheory_Proof_TensorMapDescent_brOne_map
 -- name    : GlobalTheory.Proof.TensorMapDescent.brOne_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:12:40.246023+00:00
 -- url     : https://prove2.me/theorems/c220f635-9e5e-5bad-a0e0-ff87f48cc960

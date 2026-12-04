@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c9.Thm_GlobalTheory_GenericPoints_hasVal_of_chart
 -- name    : GlobalTheory.GenericPoints.hasVal_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:23:53.997274+00:00
 -- url     : https://prove2.me/theorems/2cc9d02c-a232-5180-b272-9c03988c0be0

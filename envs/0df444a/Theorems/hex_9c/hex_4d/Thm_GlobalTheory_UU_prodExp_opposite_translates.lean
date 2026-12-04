@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4d.Thm_GlobalTheory_UU_prodExp_opposite_translates
 -- name    : GlobalTheory.UU.prodExp_opposite_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:10.261338+00:00
 -- url     : https://prove2.me/theorems/9c4d410a-99db-5e0a-9787-85401b84e92a

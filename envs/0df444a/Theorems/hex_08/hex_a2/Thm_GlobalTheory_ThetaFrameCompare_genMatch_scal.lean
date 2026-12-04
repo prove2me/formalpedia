@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a2.Thm_GlobalTheory_ThetaFrameCompare_genMatch_scal
 -- name    : GlobalTheory.ThetaFrameCompare.genMatch_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:00.422157+00:00
 -- url     : https://prove2.me/theorems/08a239f8-bba8-59c1-b457-0eee8f3d5e98

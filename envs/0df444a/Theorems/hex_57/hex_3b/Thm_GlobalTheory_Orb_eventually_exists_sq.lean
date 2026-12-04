@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3b.Thm_GlobalTheory_Orb_eventually_exists_sq
 -- name    : GlobalTheory.Orb.eventually_exists_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:00.127942+00:00
 -- url     : https://prove2.me/theorems/573b80da-c685-5478-b067-7425473b2403

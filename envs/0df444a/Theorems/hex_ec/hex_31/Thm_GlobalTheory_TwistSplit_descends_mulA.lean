@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_31.Thm_GlobalTheory_TwistSplit_descends_mulA
 -- name    : GlobalTheory.TwistSplit.descends_mulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:35.74595+00:00
 -- url     : https://prove2.me/theorems/ec31f137-4dcd-5282-a56a-c3ac92fdd247

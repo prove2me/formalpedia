@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_15.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_ssn_Dw_pair
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.ssn_Dw_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:19.547129+00:00
 -- url     : https://prove2.me/theorems/af152760-01f5-5bbb-8ccc-02adc2a94c8e

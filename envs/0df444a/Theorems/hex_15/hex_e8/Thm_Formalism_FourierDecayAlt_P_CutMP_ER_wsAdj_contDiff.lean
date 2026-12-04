@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e8.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_wsAdj_contDiff
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.wsAdj_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:13.473686+00:00
 -- url     : https://prove2.me/theorems/15e86d04-dc51-565d-9c37-27b6538f7989

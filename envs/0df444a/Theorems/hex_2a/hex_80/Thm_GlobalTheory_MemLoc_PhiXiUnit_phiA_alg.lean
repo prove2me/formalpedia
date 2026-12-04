@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_80.Thm_GlobalTheory_MemLoc_PhiXiUnit_phiA_alg
 -- name    : GlobalTheory.MemLoc.PhiXiUnit.phiA_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:40.014497+00:00
 -- url     : https://prove2.me/theorems/2a8027bd-3a77-5702-abf3-df8ae3472ec1

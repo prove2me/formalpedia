@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ad.Thm_GlobalTheory_AdTh_ToKer_hx_eq
 -- name    : GlobalTheory.AdTh.ToKer.hx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:47:13.027153+00:00
 -- url     : https://prove2.me/theorems/04ad0da9-2326-5677-afc6-0ee8ffacb932

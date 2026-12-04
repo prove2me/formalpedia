@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0c.Thm_Formalism_L2_Col_regModZV_of
 -- name    : Formalism.L2.Col.regModZV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:53:24.866176+00:00
 -- url     : https://prove2.me/theorems/d00cc86b-c53e-53a0-b5b7-9b627522cb0f

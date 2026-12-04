@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7f.Thm_Formalism_FourierDecayAlt_P_PBN_lstN_full
 -- name    : Formalism.FourierDecayAlt.P.PBN.lstN_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:21.341506+00:00
 -- url     : https://prove2.me/theorems/027f5283-0a31-5935-a596-8d145cf08dfe

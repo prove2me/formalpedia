@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f1.Thm_GlobalTheory_ThetaTranslate_phiRel_constFam
 -- name    : GlobalTheory.ThetaTranslate.phiRel_constFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:32.147154+00:00
 -- url     : https://prove2.me/theorems/2af1ca7c-5ca6-5fdb-afb2-7a1ee10f1597

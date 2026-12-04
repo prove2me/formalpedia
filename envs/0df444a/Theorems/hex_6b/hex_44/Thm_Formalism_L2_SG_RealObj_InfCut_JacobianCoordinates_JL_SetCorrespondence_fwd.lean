@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_44.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_SetCorrespondence_fwd
 -- name    : Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.SetCorrespondence.fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:55:55.349925+00:00
 -- url     : https://prove2.me/theorems/6b44321c-371d-5c98-96dc-8d4b1b4cda32

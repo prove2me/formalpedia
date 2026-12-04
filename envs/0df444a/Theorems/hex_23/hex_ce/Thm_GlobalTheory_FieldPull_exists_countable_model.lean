@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ce.Thm_GlobalTheory_FieldPull_exists_countable_model
 -- name    : GlobalTheory.FieldPull.exists_countable_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:59:26.602752+00:00
 -- url     : https://prove2.me/theorems/23ce1457-76d0-5881-98b8-450ea1924a0c

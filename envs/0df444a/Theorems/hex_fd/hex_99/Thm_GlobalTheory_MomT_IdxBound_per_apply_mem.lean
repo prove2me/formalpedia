@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_99.Thm_GlobalTheory_MomT_IdxBound_per_apply_mem
 -- name    : GlobalTheory.MomT.IdxBound.per_apply_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:18.254385+00:00
 -- url     : https://prove2.me/theorems/fd99de2a-f5e1-5d98-abd8-3c5002505742

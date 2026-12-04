@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_34.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_dR_continuousAt
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.dR_continuousAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:49.192836+00:00
 -- url     : https://prove2.me/theorems/42345db1-aa43-53ae-b7ef-43bb96b637b3

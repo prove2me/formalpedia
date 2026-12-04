@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_94.Thm_GlobalTheory_FrameEval_ChartCover_cls_loc
 -- name    : GlobalTheory.FrameEval.ChartCover.cls_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:02.3547+00:00
 -- url     : https://prove2.me/theorems/5c9402c0-74fd-5ae4-8e8f-c5793263d74b

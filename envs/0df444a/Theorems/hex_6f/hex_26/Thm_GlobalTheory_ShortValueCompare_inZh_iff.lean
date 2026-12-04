@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_26.Thm_GlobalTheory_ShortValueCompare_inZh_iff
 -- name    : GlobalTheory.ShortValueCompare.inZh_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:20:16.575038+00:00
 -- url     : https://prove2.me/theorems/6f26aaf5-264c-5798-8c75-d78e2d1e1508

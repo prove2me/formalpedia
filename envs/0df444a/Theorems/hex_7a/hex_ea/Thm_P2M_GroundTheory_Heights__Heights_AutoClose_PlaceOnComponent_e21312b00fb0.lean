@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ea.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_PlaceOnComponent_e21312b00fb0
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_PlaceOnComponent_e21312b00fb0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:40:23.936949+00:00
 -- url     : https://prove2.me/theorems/7aeab4cf-af5e-5ea2-a69a-f7004afdfd16

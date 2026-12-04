@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_70.Thm_GlobalTheory_QNormal_omPhi_bdd
 -- name    : GlobalTheory.QNormal.omPhi_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:49:41.628353+00:00
 -- url     : https://prove2.me/theorems/ea70f589-f7b9-5dee-bde3-3f95b0ca5248

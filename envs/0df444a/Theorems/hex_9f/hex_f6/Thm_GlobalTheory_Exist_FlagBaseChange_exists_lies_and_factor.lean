@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f6.Thm_GlobalTheory_Exist_FlagBaseChange_exists_lies_and_factor
 -- name    : GlobalTheory.Exist.FlagBaseChange.exists_lies_and_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:28.692146+00:00
 -- url     : https://prove2.me/theorems/9ff6b7ba-188e-5779-ae63-1468d9c6d963

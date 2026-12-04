@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f1.Thm_GlobalTheory_CompanionTheory_SW_TransUC_trans_uc
 -- name    : GlobalTheory.CompanionTheory.SW.TransUC.trans_uc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:41.36588+00:00
 -- url     : https://prove2.me/theorems/71f19cb2-2410-5b50-9b06-43f599b5fa5d

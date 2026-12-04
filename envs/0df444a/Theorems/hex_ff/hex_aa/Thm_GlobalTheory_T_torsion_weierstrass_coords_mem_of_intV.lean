@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_aa.Thm_GlobalTheory_T_torsion_weierstrass_coords_mem_of_intV
 -- name    : GlobalTheory.T.torsion_weierstrass_coords_mem_of_intV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:51:09.690973+00:00
 -- url     : https://prove2.me/theorems/ffaa5096-3abe-5df1-ae28-ca961189d05b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4a.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCoefPf_sm_eq_id
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCoefPf.sm_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:29.866205+00:00
 -- url     : https://prove2.me/theorems/234ab199-6495-5dc9-9cbf-aecb20488bc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0b.Thm_GlobalTheory_BaseChars_exists_chars_of_roots
 -- name    : GlobalTheory.BaseChars.exists_chars_of_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:27.839045+00:00
 -- url     : https://prove2.me/theorems/f10bbde3-0cf2-5977-964f-734071a26b9b

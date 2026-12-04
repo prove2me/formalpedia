@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_68.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_liftsAt_thin_letter_type
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.liftsAt_thin_letter_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:00:08.91372+00:00
 -- url     : https://prove2.me/theorems/37684a4e-6bf5-5638-b2a2-c6fe01d27d4b

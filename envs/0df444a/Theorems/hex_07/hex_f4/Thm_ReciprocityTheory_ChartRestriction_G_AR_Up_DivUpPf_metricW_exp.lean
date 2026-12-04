@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f4.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivUpPf_metricW_exp
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivUpPf.metricW_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:53.441413+00:00
 -- url     : https://prove2.me/theorems/07f4dea7-c503-5742-8d2b-d68af4e72c09

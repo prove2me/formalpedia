@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e5.Thm_GlobalTheory_LevelHecke_map_mem_ratSpan
 -- name    : GlobalTheory.LevelHecke.map_mem_ratSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:17:39.642633+00:00
 -- url     : https://prove2.me/theorems/8be53f04-4dfa-52ed-90d1-d5e3593bbfc6

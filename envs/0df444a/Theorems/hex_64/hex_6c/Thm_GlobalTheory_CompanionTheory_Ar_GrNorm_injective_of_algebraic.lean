@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6c.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_injective_of_algebraic
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.injective_of_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:40.519164+00:00
 -- url     : https://prove2.me/theorems/646c3098-efc8-5e6b-8043-50cc170c843f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_39.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCoefPf_det_entry
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCoefPf.det_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:10:52.331978+00:00
 -- url     : https://prove2.me/theorems/a239d2e7-d117-5624-90bd-5bebb95d316c

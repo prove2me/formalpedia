@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_42.Thm_GlobalTheory_UU_unit_eq_one_of_localHom
 -- name    : GlobalTheory.UU.unit_eq_one_of_localHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:43:22.900149+00:00
 -- url     : https://prove2.me/theorems/094211eb-a6da-5825-816c-bb2d225e92df

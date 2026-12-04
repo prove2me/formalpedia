@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_12.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_locCC_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.locCC_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:11.190145+00:00
 -- url     : https://prove2.me/theorems/f512d7d0-a3bd-5e5c-b544-2546bbd32bf6

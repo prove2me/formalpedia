@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_01.Thm_GlobalTheory_ForcedWeights_entry_ne_vblock
 -- name    : GlobalTheory.ForcedWeights.entry_ne_vblock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:26.668865+00:00
 -- url     : https://prove2.me/theorems/7f011aa0-fe28-5304-8a78-97edeac3204c

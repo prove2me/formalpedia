@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f6.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_ClsTieOfTied_of_step0
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.ClsTieOfTied_of_step0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:36.600222+00:00
 -- url     : https://prove2.me/theorems/36f61131-c126-5cb5-a201-4ebb7b89fb79

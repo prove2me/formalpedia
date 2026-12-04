@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bb.Thm_GlobalTheory_LeviPolar_herm_exp_inj
 -- name    : GlobalTheory.LeviPolar.herm_exp_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:06:55.876171+00:00
 -- url     : https://prove2.me/theorems/8fbb4ef4-8798-57fa-99f8-0cd63005c970

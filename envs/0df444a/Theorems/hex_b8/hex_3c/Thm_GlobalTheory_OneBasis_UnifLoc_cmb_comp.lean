@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3c.Thm_GlobalTheory_OneBasis_UnifLoc_cmb_comp
 -- name    : GlobalTheory.OneBasis.UnifLoc.cmb_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:49.570306+00:00
 -- url     : https://prove2.me/theorems/b83c22b0-b5b3-5ee8-819a-92ec7f1ff848

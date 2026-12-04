@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b8.Thm_GlobalTheory_TwistTors_HfD_eq_BD
 -- name    : GlobalTheory.TwistTors.HfD_eq_BD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:38.65834+00:00
 -- url     : https://prove2.me/theorems/f1b8323d-ea6b-537a-b7f5-f015a6b97f2c

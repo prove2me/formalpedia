@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_25.Thm_PositivityTheory_ThKF_rad_of_zero
 -- name    : PositivityTheory.ThKF.rad_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:28.538766+00:00
 -- url     : https://prove2.me/theorems/5c258ec5-1721-5a72-9b3b-91ebad3d7681

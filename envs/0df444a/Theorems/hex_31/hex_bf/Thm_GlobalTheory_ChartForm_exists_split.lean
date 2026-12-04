@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bf.Thm_GlobalTheory_ChartForm_exists_split
 -- name    : GlobalTheory.ChartForm.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:33.743334+00:00
 -- url     : https://prove2.me/theorems/31bf123b-800f-5a2f-85f7-be95a9c79fce

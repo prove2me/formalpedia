@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8e.Thm_Formalism_IndefR_Fock_IoExist_isInfEl_atTau
 -- name    : Formalism.IndefR.Fock.IoExist.isInfEl_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:44.992295+00:00
 -- url     : https://prove2.me/theorems/9b8eed8a-d6ef-5833-b788-e7f856485024

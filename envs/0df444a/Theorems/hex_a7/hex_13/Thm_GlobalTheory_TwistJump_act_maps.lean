@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_13.Thm_GlobalTheory_TwistJump_act_maps
 -- name    : GlobalTheory.TwistJump.act_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:32:11.048857+00:00
 -- url     : https://prove2.me/theorems/a713fead-4d1c-5645-a3fb-09c6c1959868

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_08.Thm_Formalism_L2_Col_formGSD_stab_dvd_dGamAut
 -- name    : Formalism.L2.Col.formGSD_stab_dvd_dGamAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:18:13.199205+00:00
 -- url     : https://prove2.me/theorems/f3080265-98d1-54c1-9785-24731aab1744

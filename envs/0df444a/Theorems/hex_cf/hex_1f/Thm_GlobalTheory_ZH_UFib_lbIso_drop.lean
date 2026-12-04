@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1f.Thm_GlobalTheory_ZH_UFib_lbIso_drop
 -- name    : GlobalTheory.ZH.UFib.lbIso_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:15.561151+00:00
 -- url     : https://prove2.me/theorems/cf1fcb29-79dc-5354-b3f8-db61db6297d0

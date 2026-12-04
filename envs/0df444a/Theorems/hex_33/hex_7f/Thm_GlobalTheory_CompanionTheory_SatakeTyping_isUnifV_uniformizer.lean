@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7f.Thm_GlobalTheory_CompanionTheory_SatakeTyping_isUnifV_uniformizer
 -- name    : GlobalTheory.CompanionTheory.SatakeTyping.isUnifV_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:39.348987+00:00
 -- url     : https://prove2.me/theorems/337f175d-c6ef-57ea-81cc-75eab4525c55

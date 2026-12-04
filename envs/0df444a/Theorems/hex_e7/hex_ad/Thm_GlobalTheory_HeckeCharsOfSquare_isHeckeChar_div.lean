@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ad.Thm_GlobalTheory_HeckeCharsOfSquare_isHeckeChar_div
 -- name    : GlobalTheory.HeckeCharsOfSquare.isHeckeChar_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:46.014264+00:00
 -- url     : https://prove2.me/theorems/e7adb869-a98e-502e-87bc-729e65d15404

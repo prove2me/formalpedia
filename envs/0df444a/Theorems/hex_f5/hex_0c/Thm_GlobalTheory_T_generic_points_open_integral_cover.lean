@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0c.Thm_GlobalTheory_T_generic_points_open_integral_cover
 -- name    : GlobalTheory.T.generic_points_open_integral_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:55.916243+00:00
 -- url     : https://prove2.me/theorems/f50c115e-85d0-5d49-820c-ff6ae8968d4d

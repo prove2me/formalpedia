@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5c.Thm_Formalism_MainNotions_Ext_stmt_endIntW_holds
 -- name    : Formalism.MainNotions.Ext.stmt_endIntW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:54.819136+00:00
 -- url     : https://prove2.me/theorems/785cfc5b-2420-5f94-bb78-a56353fa4ff8

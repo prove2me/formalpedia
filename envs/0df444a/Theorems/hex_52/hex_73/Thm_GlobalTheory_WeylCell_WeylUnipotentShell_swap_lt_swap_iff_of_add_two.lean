@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_73.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_swap_lt_swap_iff_of_add_two
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.swap_lt_swap_iff_of_add_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:32.258082+00:00
 -- url     : https://prove2.me/theorems/5273c636-a9b7-554c-bf07-7a571b3e6260

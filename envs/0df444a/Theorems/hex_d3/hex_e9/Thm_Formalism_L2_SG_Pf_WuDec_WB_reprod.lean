@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e9.Thm_Formalism_L2_SG_Pf_WuDec_WB_reprod
 -- name    : Formalism.L2.SG.Pf.WuDec.WB_reprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:10:08.803592+00:00
 -- url     : https://prove2.me/theorems/d3e9a52e-6fad-5531-9476-3d05a6569c8c

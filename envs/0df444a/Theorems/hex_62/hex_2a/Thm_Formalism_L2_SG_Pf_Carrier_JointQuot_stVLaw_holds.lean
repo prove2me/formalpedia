@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_2a.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_stVLaw_holds
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.stVLaw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:25:04.331175+00:00
 -- url     : https://prove2.me/theorems/622a8b98-97c2-558e-a2cb-57b5ed9728b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b1.Thm_PositivityTheory_Rg_BcB_E1_ratProper_holds
 -- name    : PositivityTheory.Rg.BcB.E1.ratProper_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:23:55.872345+00:00
 -- url     : https://prove2.me/theorems/23b11fd3-0569-5caf-83ac-9b03a907027c

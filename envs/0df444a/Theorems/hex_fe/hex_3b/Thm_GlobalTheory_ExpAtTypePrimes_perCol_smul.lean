@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3b.Thm_GlobalTheory_ExpAtTypePrimes_perCol_smul
 -- name    : GlobalTheory.ExpAtTypePrimes.perCol_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:03:10.882935+00:00
 -- url     : https://prove2.me/theorems/fe3b0abf-504e-56ec-aa7d-52e1668ee808

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_08.Thm_Formalism_L2_G_RelativeIndexFlags_Core_blk_ev
 -- name    : Formalism.L2.G.RelativeIndexFlags.Core.blk_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:10:01.625388+00:00
 -- url     : https://prove2.me/theorems/79089951-a58d-5446-b658-d6b52ce84d79

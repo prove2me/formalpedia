@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1a.Thm_GlobalTheory_ForcedWeights_v_lt
 -- name    : GlobalTheory.ForcedWeights.v_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:02.998328+00:00
 -- url     : https://prove2.me/theorems/0b1a673a-5920-5999-ac51-6bf87ba988ac

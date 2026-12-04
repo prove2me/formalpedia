@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_81.Thm_GlobalTheory_CompanionTheory_GradLine_lineFacts
 -- name    : GlobalTheory.CompanionTheory.GradLine.lineFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:53:47.054375+00:00
 -- url     : https://prove2.me/theorems/f581ea7e-ecf2-5d34-b6da-f9d2a14adcdd

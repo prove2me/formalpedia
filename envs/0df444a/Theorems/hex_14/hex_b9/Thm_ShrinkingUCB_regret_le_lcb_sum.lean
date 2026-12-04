@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b9.Thm_ShrinkingUCB_regret_le_lcb_sum
 -- name    : ShrinkingUCB.regret_le_lcb_sum
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:20:21.129776+00:00
 -- url     : https://prove2.me/theorems/14b97b94-2b09-466e-a332-1a3f6a83ff3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5d.Thm_PositivityTheory_ThKF0_RealL_ec_zero
 -- name    : PositivityTheory.ThKF0.RealL.ec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:47.688513+00:00
 -- url     : https://prove2.me/theorems/2c5d51ef-67f2-5050-8cf3-443257f56827

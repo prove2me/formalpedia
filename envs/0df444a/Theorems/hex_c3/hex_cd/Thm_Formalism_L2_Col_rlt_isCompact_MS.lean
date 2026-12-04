@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cd.Thm_Formalism_L2_Col_rlt_isCompact_MS
 -- name    : Formalism.L2.Col.rlt_isCompact_MS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:00:31.791846+00:00
 -- url     : https://prove2.me/theorems/c3cd3dbc-6bbb-5798-8861-cae321482fdd

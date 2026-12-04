@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7f.Thm_Formalism_FourierDecayAlt_P_PBG_reduceJ
 -- name    : Formalism.FourierDecayAlt.P.PBG.reduceJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:54:36.884848+00:00
 -- url     : https://prove2.me/theorems/757f8ec2-5e5e-5fa1-af75-a0e3b33caff9

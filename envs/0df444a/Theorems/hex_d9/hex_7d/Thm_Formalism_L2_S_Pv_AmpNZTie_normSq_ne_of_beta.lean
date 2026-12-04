@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7d.Thm_Formalism_L2_S_Pv_AmpNZTie_normSq_ne_of_beta
 -- name    : Formalism.L2.S.Pv.AmpNZTie.normSq_ne_of_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:14:39.991159+00:00
 -- url     : https://prove2.me/theorems/d97d96f6-2327-5d2c-a035-906760a634c8

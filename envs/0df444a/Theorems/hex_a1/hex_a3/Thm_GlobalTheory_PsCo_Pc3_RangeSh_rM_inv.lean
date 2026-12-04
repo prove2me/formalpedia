@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a3.Thm_GlobalTheory_PsCo_Pc3_RangeSh_rM_inv
 -- name    : GlobalTheory.PsCo.Pc3.RangeSh.rM_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:12:10.845404+00:00
 -- url     : https://prove2.me/theorems/a1a3dadc-d691-5908-b19b-4ecfe3aeb88d

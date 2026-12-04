@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5a.Thm_GlobalTheory_finiteAdele_apply_sub_one_of_eq
 -- name    : GlobalTheory.finiteAdele_apply_sub_one_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:27.632863+00:00
 -- url     : https://prove2.me/theorems/165aa32c-8fe6-5ebc-a11d-cfd4ef1be6c8

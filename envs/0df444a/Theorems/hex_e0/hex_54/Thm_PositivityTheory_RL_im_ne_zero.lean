@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_54.Thm_PositivityTheory_RL_im_ne_zero
 -- name    : PositivityTheory.RL.im_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:46.936492+00:00
 -- url     : https://prove2.me/theorems/e0548b7b-8681-5b86-9220-6e80c952ece0

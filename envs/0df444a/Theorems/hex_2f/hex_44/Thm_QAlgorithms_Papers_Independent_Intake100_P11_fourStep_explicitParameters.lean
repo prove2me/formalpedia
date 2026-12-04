@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_44.Thm_QAlgorithms_Papers_Independent_Intake100_P11_fourStep_explicitParameters
 -- name    : QAlgorithms.Papers.Independent.Intake100.P11.fourStep_explicitParameters
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:52:45.323973+00:00
 -- url     : https://prove2.me/theorems/2f442633-48b8-43a8-919f-33d3c8ebdbf3

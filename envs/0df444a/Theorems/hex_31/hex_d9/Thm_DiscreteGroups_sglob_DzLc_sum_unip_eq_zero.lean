@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d9.Thm_DiscreteGroups_sglob_DzLc_sum_unip_eq_zero
 -- name    : DiscreteGroups.sglob.DzLc.sum_unip_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:09:16.602025+00:00
 -- url     : https://prove2.me/theorems/31d9fc63-63ec-59ae-b9ad-b79113669453

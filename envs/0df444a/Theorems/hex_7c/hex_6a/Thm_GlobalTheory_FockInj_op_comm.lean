@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6a.Thm_GlobalTheory_FockInj_op_comm
 -- name    : GlobalTheory.FockInj.op_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:30.730745+00:00
 -- url     : https://prove2.me/theorems/7c6ae697-f6c1-5c97-97b3-50bf83d61c88

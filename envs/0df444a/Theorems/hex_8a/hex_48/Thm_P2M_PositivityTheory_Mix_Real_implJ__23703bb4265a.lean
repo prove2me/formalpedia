@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_48.Thm_P2M_PositivityTheory_Mix_Real_implJ__23703bb4265a
 -- name    : P2M_PositivityTheory_Mix_Real_implJ__23703bb4265a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:17.343829+00:00
 -- url     : https://prove2.me/theorems/8a480fbf-7dbc-5a10-ac9b-e8003ee1b1cd

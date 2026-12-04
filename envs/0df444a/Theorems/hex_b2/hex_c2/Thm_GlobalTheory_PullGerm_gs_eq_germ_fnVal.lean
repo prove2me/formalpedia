@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c2.Thm_GlobalTheory_PullGerm_gs_eq_germ_fnVal
 -- name    : GlobalTheory.PullGerm.gs_eq_germ_fnVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:20.654147+00:00
 -- url     : https://prove2.me/theorems/b2c2df7b-aab2-5507-b3d7-5f72a83ab5f5

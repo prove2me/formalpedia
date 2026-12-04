@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_af.Thm_GlobalTheory_DefiniteData_nonempty_data
 -- name    : GlobalTheory.DefiniteData.nonempty_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:15:35.625603+00:00
 -- url     : https://prove2.me/theorems/38afbdeb-7e3b-5541-9035-bc962b7e300b

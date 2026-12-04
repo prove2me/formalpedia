@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_8d.Thm_GlobalTheory_BKRightExact_lift_periods
 -- name    : GlobalTheory.BKRightExact.lift_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:27:59.496259+00:00
 -- url     : https://prove2.me/theorems/278d8a4c-6ca9-5cbc-a606-7213ad410f19

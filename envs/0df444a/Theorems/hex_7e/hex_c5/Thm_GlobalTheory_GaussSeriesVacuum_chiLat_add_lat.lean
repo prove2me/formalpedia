@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c5.Thm_GlobalTheory_GaussSeriesVacuum_chiLat_add_lat
 -- name    : GlobalTheory.GaussSeriesVacuum.chiLat_add_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:54.418945+00:00
 -- url     : https://prove2.me/theorems/7ec5bf33-38d0-54d1-84ed-7d6b2a00e173

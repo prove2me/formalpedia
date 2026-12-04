@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3d.Thm_Formalism_L2_Ker_jet_in_vv_reduction
 -- name    : Formalism.L2.Ker.jet_in_vv_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:58:46.737957+00:00
 -- url     : https://prove2.me/theorems/c63d483b-853d-53a4-aefa-d37888999b36

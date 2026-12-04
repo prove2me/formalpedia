@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9b.Thm_Formalism_MainNotions_N_Ln03_K8_detect
 -- name    : Formalism.MainNotions.N.Ln03.K8.detect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:31:48.721533+00:00
 -- url     : https://prove2.me/theorems/e79b96d7-275f-5ae2-b9f7-bd958fd81cd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_91.Thm_CompanionTheory_RgGu_NR_BoundB_avL_fixed
 -- name    : CompanionTheory.RgGu.NR.BoundB.avL_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:34:33.580152+00:00
 -- url     : https://prove2.me/theorems/7b913279-8a2f-5cd9-9b69-eda511eb788c

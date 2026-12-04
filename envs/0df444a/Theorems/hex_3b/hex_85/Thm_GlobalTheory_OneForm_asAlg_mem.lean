@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_85.Thm_GlobalTheory_OneForm_asAlg_mem
 -- name    : GlobalTheory.OneForm.asAlg_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:50.823154+00:00
 -- url     : https://prove2.me/theorems/3b85fd96-b422-5911-a056-3b227f55ff7f

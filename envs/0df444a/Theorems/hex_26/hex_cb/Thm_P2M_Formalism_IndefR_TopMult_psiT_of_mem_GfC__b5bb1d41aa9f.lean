@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_cb.Thm_P2M_Formalism_IndefR_TopMult_psiT_of_mem_GfC__b5bb1d41aa9f
 -- name    : P2M_Formalism_IndefR_TopMult_psiT_of_mem_GfC__b5bb1d41aa9f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:35:11.094007+00:00
 -- url     : https://prove2.me/theorems/26cb568a-c435-5667-9b1a-37bea2e0aa8f

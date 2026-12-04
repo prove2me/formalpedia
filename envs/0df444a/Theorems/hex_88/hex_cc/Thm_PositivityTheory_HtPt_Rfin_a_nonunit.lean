@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cc.Thm_PositivityTheory_HtPt_Rfin_a_nonunit
 -- name    : PositivityTheory.HtPt.Rfin.a_nonunit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:11:02.526927+00:00
 -- url     : https://prove2.me/theorems/88cc9333-eb93-4fd0-8719-e1a8e37815ba

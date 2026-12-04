@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b6.Thm_GlobalTheory_LoopC_RowGlue_IsHypFrame_mid_mid
 -- name    : GlobalTheory.LoopC.RowGlue.IsHypFrame.mid_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:48.299143+00:00
 -- url     : https://prove2.me/theorems/18b64e6f-a201-50bf-809a-70bfcc1c9ae0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3e.Thm_GlobalTheory_TopInv_form_apply
 -- name    : GlobalTheory.TopInv.form_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:15.006519+00:00
 -- url     : https://prove2.me/theorems/593e3b07-0eaf-5117-b44c-a04ce27cc431

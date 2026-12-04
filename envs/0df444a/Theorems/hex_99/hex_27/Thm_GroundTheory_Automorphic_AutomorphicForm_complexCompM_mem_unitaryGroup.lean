@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_27.Thm_GroundTheory_Automorphic_AutomorphicForm_complexCompM_mem_unitaryGroup
 -- name    : GroundTheory.Automorphic.AutomorphicForm.complexCompM_mem_unitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:36:29.648142+00:00
 -- url     : https://prove2.me/theorems/9927d464-7031-5777-adfe-7cc27e4b0004

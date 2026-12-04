@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_83.Thm_GlobalTheory_TorCompact_torUnit_torOf
 -- name    : GlobalTheory.TorCompact.torUnit_torOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:01.907274+00:00
 -- url     : https://prove2.me/theorems/c0832dae-790c-5d83-850b-baf329e3d6e7

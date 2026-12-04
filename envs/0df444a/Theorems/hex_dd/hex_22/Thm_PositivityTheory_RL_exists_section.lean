@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_22.Thm_PositivityTheory_RL_exists_section
 -- name    : PositivityTheory.RL.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:39.300137+00:00
 -- url     : https://prove2.me/theorems/dd224d85-15cb-5b53-a652-97805478ef41

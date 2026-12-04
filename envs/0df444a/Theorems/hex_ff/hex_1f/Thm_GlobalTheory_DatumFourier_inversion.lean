@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_1f.Thm_GlobalTheory_DatumFourier_inversion
 -- name    : GlobalTheory.DatumFourier.inversion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:39:56.860659+00:00
 -- url     : https://prove2.me/theorems/ff1f5bc4-d720-55c5-b23c-78d34670e6d9

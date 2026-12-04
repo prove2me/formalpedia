@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b8.Thm_GlobalTheory_LoopC_RowGlue_IsHypFrame_coords
 -- name    : GlobalTheory.LoopC.RowGlue.IsHypFrame.coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:18:05.208895+00:00
 -- url     : https://prove2.me/theorems/b0b8dc1a-4316-5876-b46e-7b41f3d90115

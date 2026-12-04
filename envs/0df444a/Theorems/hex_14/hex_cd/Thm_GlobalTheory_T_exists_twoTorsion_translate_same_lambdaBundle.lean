@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_cd.Thm_GlobalTheory_T_exists_twoTorsion_translate_same_lambdaBundle
 -- name    : GlobalTheory.T.exists_twoTorsion_translate_same_lambdaBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:43:01.699245+00:00
 -- url     : https://prove2.me/theorems/14cd62ce-889a-524d-ba9f-00eb48c2af4d

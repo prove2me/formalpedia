@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_95.Thm_P2M_GlobalTheory_QLog_Window_map_smul__a8723e4853eb
 -- name    : P2M_GlobalTheory_QLog_Window_map_smul__a8723e4853eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:10.247555+00:00
 -- url     : https://prove2.me/theorems/10955270-8c82-5b55-bf5b-91788d1923f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_48.Thm_GlobalTheory_TUniq_emb_shrink
 -- name    : GlobalTheory.TUniq.emb_shrink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:04.316471+00:00
 -- url     : https://prove2.me/theorems/89481786-f2b1-5b14-835a-0ab5bb78248e

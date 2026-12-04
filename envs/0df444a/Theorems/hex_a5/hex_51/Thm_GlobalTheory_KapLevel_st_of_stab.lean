@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_51.Thm_GlobalTheory_KapLevel_st_of_stab
 -- name    : GlobalTheory.KapLevel.st_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:51.919136+00:00
 -- url     : https://prove2.me/theorems/a5515349-5695-54a6-a654-76152b049293

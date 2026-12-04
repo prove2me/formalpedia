@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_68.Thm_GlobalTheory_LeviPolar_exists_exp_mul_exp
 -- name    : GlobalTheory.LeviPolar.exists_exp_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:47.026485+00:00
 -- url     : https://prove2.me/theorems/55684a9a-463f-5629-9b6e-f9c25f4f41d1

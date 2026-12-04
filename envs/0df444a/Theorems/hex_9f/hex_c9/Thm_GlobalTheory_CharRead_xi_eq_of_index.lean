@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c9.Thm_GlobalTheory_CharRead_xi_eq_of_index
 -- name    : GlobalTheory.CharRead.xi_eq_of_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:37.894585+00:00
 -- url     : https://prove2.me/theorems/9fc96030-b58c-5605-8821-efb92f5c6da1

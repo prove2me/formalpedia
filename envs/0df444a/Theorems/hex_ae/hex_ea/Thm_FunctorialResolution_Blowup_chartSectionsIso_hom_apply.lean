@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ea.Thm_FunctorialResolution_Blowup_chartSectionsIso_hom_apply
 -- name    : FunctorialResolution.Blowup.chartSectionsIso_hom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T12:53:32.2518+00:00
 -- url     : https://prove2.me/theorems/aeea62ea-858d-46cd-b0de-74f7861ce759

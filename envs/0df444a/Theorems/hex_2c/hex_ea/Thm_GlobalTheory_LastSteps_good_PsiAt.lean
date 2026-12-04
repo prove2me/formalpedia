@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ea.Thm_GlobalTheory_LastSteps_good_PsiAt
 -- name    : GlobalTheory.LastSteps.good_PsiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:55:50.656543+00:00
 -- url     : https://prove2.me/theorems/2ceaf76e-d8c4-5172-b3fa-b5bc5e72466e

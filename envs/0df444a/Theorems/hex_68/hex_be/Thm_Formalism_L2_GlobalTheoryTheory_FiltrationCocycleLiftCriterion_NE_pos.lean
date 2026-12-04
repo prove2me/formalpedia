@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_be.Thm_Formalism_L2_GlobalTheoryTheory_FiltrationCocycleLiftCriterion_NE_pos
 -- name    : Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion.NE_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:14:11.145151+00:00
 -- url     : https://prove2.me/theorems/68be1716-1fb1-5f0f-951b-d344f3e30054

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_40.Thm_GlobalTheory_CompanionTheory_BZPhiPG_Onto_eC_translate
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.Onto.eC_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:18.082476+00:00
 -- url     : https://prove2.me/theorems/16407927-a6d6-55d3-b4e8-2b978e4f71d0

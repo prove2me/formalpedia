@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_06.Thm_GlobalTheory_PowTorusProj_char_prod
 -- name    : GlobalTheory.PowTorusProj.char_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:06.78716+00:00
 -- url     : https://prove2.me/theorems/45066378-9a7f-51d4-89db-4510031b8f17

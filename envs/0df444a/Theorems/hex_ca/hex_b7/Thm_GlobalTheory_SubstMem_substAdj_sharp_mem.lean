@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b7.Thm_GlobalTheory_SubstMem_substAdj_sharp_mem
 -- name    : GlobalTheory.SubstMem.substAdj_sharp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:53:59.844437+00:00
 -- url     : https://prove2.me/theorems/cab7ce92-97a0-59ee-85a0-bdcf19f57153

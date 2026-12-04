@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e6.Thm_GlobalTheory_StabRef_intAt_sum
 -- name    : GlobalTheory.StabRef.intAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:36.654031+00:00
 -- url     : https://prove2.me/theorems/b1e65d1d-d066-5387-a820-2b4ec53ac539

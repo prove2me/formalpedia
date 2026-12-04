@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b0.Thm_GlobalTheory_ThetaTrace_isThetaTrace_iff
 -- name    : GlobalTheory.ThetaTrace.isThetaTrace_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:22:39.284184+00:00
 -- url     : https://prove2.me/theorems/8eb07e99-1688-5123-8934-fd1ee7509f1e

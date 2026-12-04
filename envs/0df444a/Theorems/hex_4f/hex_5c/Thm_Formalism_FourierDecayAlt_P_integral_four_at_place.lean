@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_5c.Thm_Formalism_FourierDecayAlt_P_integral_four_at_place
 -- name    : Formalism.FourierDecayAlt.P.integral_four_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:44:10.658157+00:00
 -- url     : https://prove2.me/theorems/4f5c6317-6158-558a-9f81-ecfa9085acd4

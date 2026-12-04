@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8d.Thm_GlobalTheory_HL_UniExt_main
 -- name    : GlobalTheory.HL.UniExt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:22.822774+00:00
 -- url     : https://prove2.me/theorems/728d9485-6aa9-50b1-8611-daddf92b50ac

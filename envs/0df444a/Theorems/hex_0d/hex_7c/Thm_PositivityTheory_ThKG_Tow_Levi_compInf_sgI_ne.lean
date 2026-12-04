@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7c.Thm_PositivityTheory_ThKG_Tow_Levi_compInf_sgI_ne
 -- name    : PositivityTheory.ThKG.Tow.Levi.compInf_sgI_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:03.222154+00:00
 -- url     : https://prove2.me/theorems/0d7c037f-63d5-521e-8d9e-f1f690ac83a5

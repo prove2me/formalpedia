@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a1.Thm_GlobalTheory_T_local_cup_pairing_reduced_cocycles
 -- name    : GlobalTheory.T.local_cup_pairing_reduced_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:47.115375+00:00
 -- url     : https://prove2.me/theorems/e1a17f5b-f535-5e6a-be0c-1f20170e8d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1f.Thm_Formalism_L2_G_Triv_trivStabU_rec
 -- name    : Formalism.L2.G.Triv.trivStabU_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:59:09.109046+00:00
 -- url     : https://prove2.me/theorems/c41ffccf-bc01-5805-a3ab-2e6af6d2a8f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d4.Thm_GlobalTheory_LocM_FJ_IsExpansion_coefNorm_eq
 -- name    : GlobalTheory.LocM.FJ.IsExpansion.coefNorm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:08:55.619166+00:00
 -- url     : https://prove2.me/theorems/d3d49373-675a-5f4f-b900-a660b4ea146d

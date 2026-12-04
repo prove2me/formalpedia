@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_47.Thm_GlobalTheory_ZM_nonempty_MMPre
 -- name    : GlobalTheory.ZM.nonempty_MMPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:42:50.200151+00:00
 -- url     : https://prove2.me/theorems/f447fecc-b64c-5a75-9be5-a0fc8dbdcd47

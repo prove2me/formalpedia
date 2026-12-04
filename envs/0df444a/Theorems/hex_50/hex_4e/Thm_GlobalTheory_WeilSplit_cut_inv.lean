@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4e.Thm_GlobalTheory_WeilSplit_cut_inv
 -- name    : GlobalTheory.WeilSplit.cut_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:32.703073+00:00
 -- url     : https://prove2.me/theorems/504e5f27-1562-5624-93e9-d39dd8fe3c5c

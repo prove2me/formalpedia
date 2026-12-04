@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b3.Thm_Formalism_FourierDecayAlt_P5_HerB_int_dZv_hs
 -- name    : Formalism.FourierDecayAlt.P5.HerB.int_dZv_hs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:50:52.711976+00:00
 -- url     : https://prove2.me/theorems/40b33bc8-4b2e-5c9f-9a40-6b67db8b9812

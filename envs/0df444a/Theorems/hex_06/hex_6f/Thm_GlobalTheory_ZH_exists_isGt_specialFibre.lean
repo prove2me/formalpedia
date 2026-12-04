@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6f.Thm_GlobalTheory_ZH_exists_isGt_specialFibre
 -- name    : GlobalTheory.ZH.exists_isGt_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:43.164101+00:00
 -- url     : https://prove2.me/theorems/066f1198-f64d-52fe-8324-6fe2a006f5a6

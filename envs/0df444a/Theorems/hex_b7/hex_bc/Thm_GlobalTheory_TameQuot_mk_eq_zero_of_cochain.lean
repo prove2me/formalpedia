@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bc.Thm_GlobalTheory_TameQuot_mk_eq_zero_of_cochain
 -- name    : GlobalTheory.TameQuot.mk_eq_zero_of_cochain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:58.338349+00:00
 -- url     : https://prove2.me/theorems/b7bcbcca-4b28-54ea-bb5f-3b6e728def19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_19.Thm_GlobalTheory_ZH_TorsionValue_integral_eq_section
 -- name    : GlobalTheory.ZH.TorsionValue.integral_eq_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:48.360384+00:00
 -- url     : https://prove2.me/theorems/501920b2-0a46-5f54-8c64-c19551d24bc5

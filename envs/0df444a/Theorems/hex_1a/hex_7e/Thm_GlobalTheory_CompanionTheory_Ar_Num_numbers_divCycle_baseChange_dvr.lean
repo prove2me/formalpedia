@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7e.Thm_GlobalTheory_CompanionTheory_Ar_Num_numbers_divCycle_baseChange_dvr
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.numbers_divCycle_baseChange_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:36:44.98574+00:00
 -- url     : https://prove2.me/theorems/1a7e2a4b-b001-414d-9f06-e3a1eb692a58

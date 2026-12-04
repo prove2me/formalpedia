@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_53.Thm_Formalism_MainNotions_G_CmpJ_StepsMu_cmp_int
 -- name    : Formalism.MainNotions.G.CmpJ.StepsMu.cmp_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:20:29.50776+00:00
 -- url     : https://prove2.me/theorems/e25301fd-01bf-56fe-8311-2a52549880bf

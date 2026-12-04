@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ca.Thm_GlobalTheory_DefLift_AllPlus_finite_smooth_irreducible
 -- name    : GlobalTheory.DefLift.AllPlus.finite_smooth_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:55:37.857968+00:00
 -- url     : https://prove2.me/theorems/d2ca336b-755a-5d9b-b672-2da02e881a02

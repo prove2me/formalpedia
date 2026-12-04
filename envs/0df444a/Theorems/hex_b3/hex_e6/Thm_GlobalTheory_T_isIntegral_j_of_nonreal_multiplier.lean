@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e6.Thm_GlobalTheory_T_isIntegral_j_of_nonreal_multiplier
 -- name    : GlobalTheory.T.isIntegral_j_of_nonreal_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:14:02.923628+00:00
 -- url     : https://prove2.me/theorems/b3e640fc-7cf1-590b-83f4-23fb27a4823f

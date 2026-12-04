@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fc.Thm_GlobalTheory_VolPoly_eq_coeff_of_tendsto
 -- name    : GlobalTheory.VolPoly.eq_coeff_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:39.609636+00:00
 -- url     : https://prove2.me/theorems/4ffcffb5-b7f4-564b-a8a9-5cae6d33bede

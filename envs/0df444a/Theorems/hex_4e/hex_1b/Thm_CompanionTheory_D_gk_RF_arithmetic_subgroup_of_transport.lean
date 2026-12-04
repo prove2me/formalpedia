@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1b.Thm_CompanionTheory_D_gk_RF_arithmetic_subgroup_of_transport
 -- name    : CompanionTheory.D.gk.RF.arithmetic_subgroup_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:17:57.79338+00:00
 -- url     : https://prove2.me/theorems/4e1b4577-2da7-5afe-9be7-b8ed1380d1fc

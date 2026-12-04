@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7c.Thm_GlobalTheory_SBSpan_IsBox_isOpen
 -- name    : GlobalTheory.SBSpan.IsBox.isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:23:52.667348+00:00
 -- url     : https://prove2.me/theorems/6a7cee6e-17a0-5c03-800e-2f0cc8e713dd

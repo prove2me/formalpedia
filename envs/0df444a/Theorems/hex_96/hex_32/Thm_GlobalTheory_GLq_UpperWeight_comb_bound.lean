@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_32.Thm_GlobalTheory_GLq_UpperWeight_comb_bound
 -- name    : GlobalTheory.GLq.UpperWeight.comb_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:53.509505+00:00
 -- url     : https://prove2.me/theorems/96327136-b2c1-5724-9ea2-0177013eaa84

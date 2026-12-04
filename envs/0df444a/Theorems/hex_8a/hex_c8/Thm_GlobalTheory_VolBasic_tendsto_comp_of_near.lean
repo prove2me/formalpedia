@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c8.Thm_GlobalTheory_VolBasic_tendsto_comp_of_near
 -- name    : GlobalTheory.VolBasic.tendsto_comp_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:37.27135+00:00
 -- url     : https://prove2.me/theorems/8ac8e75f-425d-5233-bd85-a1d75db8c6dc

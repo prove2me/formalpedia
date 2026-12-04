@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_42.Thm_GlobalTheory_ThetaCompare_generates_iff_smul
 -- name    : GlobalTheory.ThetaCompare.generates_iff_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:25.43131+00:00
 -- url     : https://prove2.me/theorems/0942a444-ff06-559b-aaf6-10c0ad1bd256

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_02.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_lFq_eq
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.lFq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:51:17.805972+00:00
 -- url     : https://prove2.me/theorems/f10295e4-c212-556c-b7de-8a0b4f984b55

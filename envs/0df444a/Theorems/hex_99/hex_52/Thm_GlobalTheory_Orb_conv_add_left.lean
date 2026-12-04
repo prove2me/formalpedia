@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_52.Thm_GlobalTheory_Orb_conv_add_left
 -- name    : GlobalTheory.Orb.conv_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:31.338902+00:00
 -- url     : https://prove2.me/theorems/9952b8e4-b114-59ca-909d-71d5effcf841

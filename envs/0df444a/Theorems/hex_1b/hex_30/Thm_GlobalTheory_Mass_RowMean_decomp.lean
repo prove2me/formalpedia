@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_30.Thm_GlobalTheory_Mass_RowMean_decomp
 -- name    : GlobalTheory.Mass.RowMean.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:58:15.416143+00:00
 -- url     : https://prove2.me/theorems/1b30942e-f52a-5f39-b01c-3116cacc7188

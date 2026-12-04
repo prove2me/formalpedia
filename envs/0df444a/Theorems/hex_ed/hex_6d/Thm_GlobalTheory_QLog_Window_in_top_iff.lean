@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6d.Thm_GlobalTheory_QLog_Window_in_top_iff
 -- name    : GlobalTheory.QLog.Window.in_top_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:54.923426+00:00
 -- url     : https://prove2.me/theorems/ed6de5f5-25de-5272-8072-9bf8fc123572

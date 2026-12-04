@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b5.Thm_GlobalTheory_SharpPeriods_multiplier_of_power
 -- name    : GlobalTheory.SharpPeriods.multiplier_of_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:15.31696+00:00
 -- url     : https://prove2.me/theorems/0fb53f03-c414-510f-a6f8-f002e4316d5d

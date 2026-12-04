@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_46.Thm_GlobalTheory_ResW_IrrInfChar_exists_hasInfCharGL
 -- name    : GlobalTheory.ResW.IrrInfChar.exists_hasInfCharGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:23:41.79704+00:00
 -- url     : https://prove2.me/theorems/d746cef5-7311-5a07-8089-f179b0e8fd7e

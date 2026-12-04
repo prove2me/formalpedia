@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d1.Thm_PositivityTheory_ThKCT_Fr_isFr
 -- name    : PositivityTheory.ThKCT.Fr.isFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:07.328155+00:00
 -- url     : https://prove2.me/theorems/25d1ea1b-1482-50eb-89cc-29380df03a32

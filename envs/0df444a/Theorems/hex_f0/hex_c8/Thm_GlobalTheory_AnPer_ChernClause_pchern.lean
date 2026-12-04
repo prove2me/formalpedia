@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c8.Thm_GlobalTheory_AnPer_ChernClause_pchern
 -- name    : GlobalTheory.AnPer.ChernClause.pchern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:22:16.731408+00:00
 -- url     : https://prove2.me/theorems/f0c896c8-0129-5a4a-b51e-99a84185734c

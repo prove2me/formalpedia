@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5a.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdGerm_cbiN_germ
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdGerm.cbiN_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:07.94816+00:00
 -- url     : https://prove2.me/theorems/cc5af8f6-4a4b-5b92-8624-b0e1845428a3

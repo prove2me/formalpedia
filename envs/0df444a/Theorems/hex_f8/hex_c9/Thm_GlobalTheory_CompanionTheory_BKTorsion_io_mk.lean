@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c9.Thm_GlobalTheory_CompanionTheory_BKTorsion_io_mk
 -- name    : GlobalTheory.CompanionTheory.BKTorsion.io_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:12.692955+00:00
 -- url     : https://prove2.me/theorems/f8c98aab-a481-5fa2-b05d-5be1e4152384

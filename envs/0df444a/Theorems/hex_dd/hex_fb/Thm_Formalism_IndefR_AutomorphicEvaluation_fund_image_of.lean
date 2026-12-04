@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fb.Thm_Formalism_IndefR_AutomorphicEvaluation_fund_image_of
 -- name    : Formalism.IndefR.AutomorphicEvaluation.fund_image_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:56.475075+00:00
 -- url     : https://prove2.me/theorems/ddfbaae1-05b3-5073-b10f-f59c34dcae16

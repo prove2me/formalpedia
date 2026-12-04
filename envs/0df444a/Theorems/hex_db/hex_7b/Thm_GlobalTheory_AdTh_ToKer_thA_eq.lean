@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7b.Thm_GlobalTheory_AdTh_ToKer_thA_eq
 -- name    : GlobalTheory.AdTh.ToKer.thA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:47:09.624041+00:00
 -- url     : https://prove2.me/theorems/db7b4ecd-5eee-5459-af9c-387367991525

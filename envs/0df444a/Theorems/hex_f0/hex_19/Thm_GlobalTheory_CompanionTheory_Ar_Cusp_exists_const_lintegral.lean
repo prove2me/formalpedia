@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_19.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_exists_const_lintegral
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.exists_const_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:23:20.198469+00:00
 -- url     : https://prove2.me/theorems/f01982a6-8b94-52e5-bcb2-a8f67c746526

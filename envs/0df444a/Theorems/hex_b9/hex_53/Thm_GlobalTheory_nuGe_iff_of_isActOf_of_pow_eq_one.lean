@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_53.Thm_GlobalTheory_nuGe_iff_of_isActOf_of_pow_eq_one
 -- name    : GlobalTheory.nuGe_iff_of_isActOf_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:17.416753+00:00
 -- url     : https://prove2.me/theorems/b953408b-62c4-5164-8edd-b5fb64960c1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_30.Thm_GlobalTheory_GLq_Opp_irr_vanish
 -- name    : GlobalTheory.GLq.Opp.irr_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:19.973625+00:00
 -- url     : https://prove2.me/theorems/2d30cc92-b17f-5a9b-9a3c-8b88f14abec8

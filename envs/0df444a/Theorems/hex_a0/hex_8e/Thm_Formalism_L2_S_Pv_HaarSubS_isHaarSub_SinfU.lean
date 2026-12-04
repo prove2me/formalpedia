@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8e.Thm_Formalism_L2_S_Pv_HaarSubS_isHaarSub_SinfU
 -- name    : Formalism.L2.S.Pv.HaarSubS.isHaarSub_SinfU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:29:06.87489+00:00
 -- url     : https://prove2.me/theorems/a08e514b-a838-5f3c-9836-4d722dd82f07

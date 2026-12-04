@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_23.Thm_Formalism_L2_SG_Pf_LocJEq_locJ_map_eq
 -- name    : Formalism.L2.SG.Pf.LocJEq.locJ_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:55:28.421303+00:00
 -- url     : https://prove2.me/theorems/ce23f076-7be9-5a8b-b5eb-6ae57b7bceb7

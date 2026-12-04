@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_55.Thm_GlobalTheory_TameQuot_closure_frob_sup_Ine
 -- name    : GlobalTheory.TameQuot.closure_frob_sup_Ine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:07.734267+00:00
 -- url     : https://prove2.me/theorems/a255deb4-07a7-5a7c-a49f-d9b5078d99b5

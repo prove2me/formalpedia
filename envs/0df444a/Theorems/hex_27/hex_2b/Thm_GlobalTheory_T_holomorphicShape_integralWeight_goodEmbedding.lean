@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2b.Thm_GlobalTheory_T_holomorphicShape_integralWeight_goodEmbedding
 -- name    : GlobalTheory.T.holomorphicShape_integralWeight_goodEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:01.124274+00:00
 -- url     : https://prove2.me/theorems/272bbdf4-38df-5bfd-8670-b6e306445e2d

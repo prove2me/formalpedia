@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_66.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gTSSLocal_of_radT
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gTSSLocal_of_radT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:47:13.745233+00:00
 -- url     : https://prove2.me/theorems/6e660807-c81a-5614-bf26-eb106ff24987

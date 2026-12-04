@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ea.Thm_Tw_VacIndic_indicator_int_ne_zero
 -- name    : Tw.VacIndic.indicator_int_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:04.841648+00:00
 -- url     : https://prove2.me/theorems/52ea1288-0f2a-5ad8-a44e-db2360bcd431

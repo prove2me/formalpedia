@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f2.Thm_GlobalTheory_existsUnique_hom_extension_semiAbelian
 -- name    : GlobalTheory.existsUnique_hom_extension_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:12:57.704532+00:00
 -- url     : https://prove2.me/theorems/40f24b3d-2fde-5592-a40a-1386838b8f0e

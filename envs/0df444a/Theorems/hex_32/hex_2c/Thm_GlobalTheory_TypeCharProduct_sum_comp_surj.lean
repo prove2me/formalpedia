@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2c.Thm_GlobalTheory_TypeCharProduct_sum_comp_surj
 -- name    : GlobalTheory.TypeCharProduct.sum_comp_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:54.129999+00:00
 -- url     : https://prove2.me/theorems/322c77fb-3c09-5968-af7c-2a0a8d4f0c03

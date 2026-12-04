@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5b.Thm_GlobalTheory_T_exists_smooth_metrics_nonneg_density
 -- name    : GlobalTheory.T.exists_smooth_metrics_nonneg_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:40:31.160567+00:00
 -- url     : https://prove2.me/theorems/c85b244f-1766-5f5e-b0e8-a422475b1e6d

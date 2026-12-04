@@ -1,0 +1,29 @@
+-- Prove2me | Definitions.hex_a4.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsWeightBruhatFundamentalDomainCentralizer
+-- name    : Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsWeightBruhatFundamentalDomainCentralizer
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-04T01:35:56.988469+00:00
+-- url     : https://prove2.me/theorems/a4adba75-9f42-5ecd-9cbb-673de698d920
+-- title:
+--   Exists Weight Bruhat Fundamental Domain Centralizer
+-- statement:
+--   Definitions and structural lemmas for Exists Weight Bruhat Fundamental Domain Centralizer, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsWeightBruhatFundamentalDomainCentralizer.lean
+
+import Mathlib
+import Definitions.hex_9c.hex_fc.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_NonFieldTypeVanishing
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Set GlobalTheory.Orb GlobalTheory.AutomorphicL2Unitary
+open scoped ENNReal
+namespace GlobalTheory.WeightUnfold
+end GlobalTheory.WeightUnfold
+
+

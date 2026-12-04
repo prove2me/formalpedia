@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cc.Thm_GlobalTheory_Mem_SJ_RowIso_finrank_twSub
 -- name    : GlobalTheory.Mem.SJ.RowIso.finrank_twSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:08:53.558593+00:00
 -- url     : https://prove2.me/theorems/36ccb5b6-b95c-5e26-8266-da373b605fc4

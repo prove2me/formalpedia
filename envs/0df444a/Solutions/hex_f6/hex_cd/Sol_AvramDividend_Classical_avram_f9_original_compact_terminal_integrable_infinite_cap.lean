@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_f9_original_compact_terminal_integrable_infinite_cap
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T09:07:10.700665+00:00
 -- url     : https://prove2.me/submissions/9e46d73d-7858-47f3-bed1-eb87196dbb4b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_6a.hex_6c.Thm_AvramDividend_Classical_avram_p4_f4_turn16_infinitecap_gaussian_terminal_integrable
 import Theorems.hex_eb.hex_8f.Thm_AvramDividend_Classical_avram_p4_f4_turn16_infinitecap_purejump_terminal_integrable

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d1.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_defClassDecomp_of_UJ
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.defClassDecomp_of_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:01:15.137223+00:00
 -- url     : https://prove2.me/theorems/99d154ea-529d-58ab-92c7-39b9751b9f62

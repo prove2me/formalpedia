@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0c.Thm_GlobalTheory_SymBridge_ComplRes_q_prime_char
 -- name    : GlobalTheory.SymBridge.ComplRes.q_prime_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:34.282506+00:00
 -- url     : https://prove2.me/theorems/820c24a6-f418-5d00-908d-40051cf81ea6

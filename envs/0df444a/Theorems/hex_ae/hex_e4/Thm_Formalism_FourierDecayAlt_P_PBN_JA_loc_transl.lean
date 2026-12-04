@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e4.Thm_Formalism_FourierDecayAlt_P_PBN_JA_loc_transl
 -- name    : Formalism.FourierDecayAlt.P.PBN.JA.loc_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:45:05.794147+00:00
 -- url     : https://prove2.me/theorems/aee47ee0-2221-5ccc-92f9-dbd64cd5f845

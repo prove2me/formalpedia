@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4b.Thm_GlobalTheory_CharVal_half_N_succ
 -- name    : GlobalTheory.CharVal.half_N_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:08.413522+00:00
 -- url     : https://prove2.me/theorems/3c4b3a27-a014-5a88-ab12-d76c4115dd97

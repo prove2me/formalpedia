@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_51.Thm_GlobalTheory_T_finite_points_abelianVariety_of_no_torsion
 -- name    : GlobalTheory.T.finite_points_abelianVariety_of_no_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:29.385692+00:00
 -- url     : https://prove2.me/theorems/b8510f14-500f-508d-8f11-4acaadfc8b00

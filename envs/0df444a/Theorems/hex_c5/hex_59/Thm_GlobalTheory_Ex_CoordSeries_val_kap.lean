@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_59.Thm_GlobalTheory_Ex_CoordSeries_val_kap
 -- name    : GlobalTheory.Ex.CoordSeries.val_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:12:30.804174+00:00
 -- url     : https://prove2.me/theorems/c559f5e8-4510-5fff-992d-a9505ba43930

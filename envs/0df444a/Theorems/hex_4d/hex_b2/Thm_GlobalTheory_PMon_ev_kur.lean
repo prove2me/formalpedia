@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b2.Thm_GlobalTheory_PMon_ev_kur
 -- name    : GlobalTheory.PMon.ev_kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:44:16.048941+00:00
 -- url     : https://prove2.me/theorems/4db20bcc-fe1b-5c58-949d-b5cbc977c48f

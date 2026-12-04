@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d5.Thm_GlobalTheory_Proof_rationalFractions_represent_primeNormQuotient_valsQ_reps
 -- name    : GlobalTheory.Proof.rationalFractions_represent_primeNormQuotient.valsQ_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:55:48.173541+00:00
 -- url     : https://prove2.me/theorems/28d5d159-cca3-5e9f-ad80-c6f2d4a0685d

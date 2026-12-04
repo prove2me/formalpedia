@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_39.Thm_GlobalTheory_UU_exists_factor_thick
 -- name    : GlobalTheory.UU.exists_factor_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:29.403476+00:00
 -- url     : https://prove2.me/theorems/3339d436-ae5f-5727-8a9a-58d6e2f9936d

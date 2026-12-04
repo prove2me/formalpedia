@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ce.Thm_GlobalTheory_SectionCount_PolyHom_sq
 -- name    : GlobalTheory.SectionCount.PolyHom.sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:13:51.994072+00:00
 -- url     : https://prove2.me/theorems/bfceb1aa-be95-5c30-85d0-1545936d272b

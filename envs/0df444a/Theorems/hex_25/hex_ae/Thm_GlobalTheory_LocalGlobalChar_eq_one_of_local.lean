@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ae.Thm_GlobalTheory_LocalGlobalChar_eq_one_of_local
 -- name    : GlobalTheory.LocalGlobalChar.eq_one_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:59:53.172156+00:00
 -- url     : https://prove2.me/theorems/25ae9de4-aa53-50b7-8236-76c88d4bc281

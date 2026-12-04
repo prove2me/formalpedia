@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3e.Thm_GlobalTheory_RealIndexBound_eq_thetaOp
 -- name    : GlobalTheory.RealIndexBound.eq_thetaOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:36.437454+00:00
 -- url     : https://prove2.me/theorems/f93eb392-7792-59f6-9cd8-60f9145f57e3

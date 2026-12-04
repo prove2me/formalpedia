@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c5.Thm_PositivityTheory_ThKEnd_Orth_th_cont
 -- name    : PositivityTheory.ThKEnd.Orth.th_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:21.620985+00:00
 -- url     : https://prove2.me/theorems/86c59122-429c-5184-8604-8b37c217e31c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_71.Thm_GlobalTheory_T_cartan_commuting_isometries_bounded
 -- name    : GlobalTheory.T.cartan_commuting_isometries_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:33:32.445314+00:00
 -- url     : https://prove2.me/theorems/8271cc37-9fb7-5f7b-8388-950867825550

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_aa.Thm_Formalism_FourierDecayAlt_P_CutMP_En_weight_budget_L2_inequality
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.weight_budget_L2_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:26.581775+00:00
 -- url     : https://prove2.me/theorems/f9aa50b8-e436-5823-b08b-8c1d0b9b68f7

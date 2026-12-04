@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ac.Thm_GlobalTheory_FlagTan_IsKS_of_frChg
 -- name    : GlobalTheory.FlagTan.IsKS.of_frChg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:30:13.415423+00:00
 -- url     : https://prove2.me/theorems/b6ac8644-d919-5c89-85c6-cea9d9aa49a9

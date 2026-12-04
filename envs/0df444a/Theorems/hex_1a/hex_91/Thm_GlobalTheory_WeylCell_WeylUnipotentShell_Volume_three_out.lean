@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_91.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_Volume_three_out
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.Volume.three_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:17.437124+00:00
 -- url     : https://prove2.me/theorems/1a9189fc-31c3-5a34-84f2-c46572fcd9c9

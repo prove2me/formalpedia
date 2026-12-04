@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_79.Thm_GlobalTheory_EtaJoin_TypeSum_typeV_of_transport
 -- name    : GlobalTheory.EtaJoin.TypeSum.typeV_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:41:26.873569+00:00
 -- url     : https://prove2.me/theorems/b0793389-f1b8-57bc-9992-7646e2882511

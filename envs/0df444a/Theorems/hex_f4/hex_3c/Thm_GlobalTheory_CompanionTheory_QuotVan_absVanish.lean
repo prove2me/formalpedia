@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3c.Thm_GlobalTheory_CompanionTheory_QuotVan_absVanish
 -- name    : GlobalTheory.CompanionTheory.QuotVan.absVanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:18:21.721519+00:00
 -- url     : https://prove2.me/theorems/f43c2bff-61a9-5b9d-a9e0-403d017372c2

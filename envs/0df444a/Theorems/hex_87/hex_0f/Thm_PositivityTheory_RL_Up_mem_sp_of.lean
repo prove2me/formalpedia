@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0f.Thm_PositivityTheory_RL_Up_mem_sp_of
 -- name    : PositivityTheory.RL.Up.mem_sp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:54.279152+00:00
 -- url     : https://prove2.me/theorems/870f490d-ebd4-551a-9f35-8a26d25e26b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_82.Thm_Formalism_FourierDecayAlt_P_PBG_kr_words
 -- name    : Formalism.FourierDecayAlt.P.PBG.kr_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:07.057157+00:00
 -- url     : https://prove2.me/theorems/8d82c21a-d144-5709-8779-0fdee9156c5d

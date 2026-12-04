@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d6.Thm_GlobalTheory_MemN_TypesInhab_exists_nTypes
 -- name    : GlobalTheory.MemN.TypesInhab.exists_nTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:28.512351+00:00
 -- url     : https://prove2.me/theorems/f3d63dd6-c82c-56a0-8b53-f1b7b334b0ae

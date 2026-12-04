@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_Giv_muMeasureLimit
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.muMeasureLimit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T16:33:38.691325+00:00
 -- url     : https://prove2.me/theorems/0235b603-a727-5ca8-85ae-ba30926702ce

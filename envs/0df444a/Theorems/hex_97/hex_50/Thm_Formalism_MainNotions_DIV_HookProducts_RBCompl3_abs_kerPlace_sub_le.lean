@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_50.Thm_Formalism_MainNotions_DIV_HookProducts_RBCompl3_abs_kerPlace_sub_le
 -- name    : Formalism.MainNotions.DIV.HookProducts.RBCompl3.abs_kerPlace_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:16:10.403488+00:00
 -- url     : https://prove2.me/theorems/97508a34-ac82-5a48-8123-dc547ec08637

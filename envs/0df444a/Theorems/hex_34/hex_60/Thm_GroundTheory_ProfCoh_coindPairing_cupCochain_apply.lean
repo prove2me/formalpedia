@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_60.Thm_GroundTheory_ProfCoh_coindPairing_cupCochain_apply
 -- name    : GroundTheory.ProfCoh.coindPairing_cupCochain_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:05.900144+00:00
 -- url     : https://prove2.me/theorems/34608a45-b826-53ad-bf10-7f73cc26bbfd

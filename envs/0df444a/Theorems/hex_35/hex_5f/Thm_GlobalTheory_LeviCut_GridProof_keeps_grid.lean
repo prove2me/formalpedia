@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5f.Thm_GlobalTheory_LeviCut_GridProof_keeps_grid
 -- name    : GlobalTheory.LeviCut.GridProof.keeps_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:38.813514+00:00
 -- url     : https://prove2.me/theorems/355f850d-e236-5cdf-9a37-b5747c150090

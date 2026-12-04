@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ab.Thm_GlobalTheory_HWL_MatDecompl_ioE_mem_perfI
 -- name    : GlobalTheory.HWL.MatDecompl.ioE_mem_perfI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:49.237905+00:00
 -- url     : https://prove2.me/theorems/6aab9b80-52cb-5e1e-a52f-4f5c16c2729a

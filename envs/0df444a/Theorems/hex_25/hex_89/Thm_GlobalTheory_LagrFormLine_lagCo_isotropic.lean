@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_89.Thm_GlobalTheory_LagrFormLine_lagCo_isotropic
 -- name    : GlobalTheory.LagrFormLine.lagCo_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:48:12.070268+00:00
 -- url     : https://prove2.me/theorems/258912be-9da9-50df-b665-e2668067a5c8

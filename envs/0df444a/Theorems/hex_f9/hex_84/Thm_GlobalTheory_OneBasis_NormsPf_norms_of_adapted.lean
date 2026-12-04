@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_84.Thm_GlobalTheory_OneBasis_NormsPf_norms_of_adapted
 -- name    : GlobalTheory.OneBasis.NormsPf.norms_of_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:12:58.353494+00:00
 -- url     : https://prove2.me/theorems/f9841e96-0241-52e2-ad3d-730716011110

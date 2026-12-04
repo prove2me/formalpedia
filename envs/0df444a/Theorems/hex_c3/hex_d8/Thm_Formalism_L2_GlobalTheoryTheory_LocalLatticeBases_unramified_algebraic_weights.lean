@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d8.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_unramified_algebraic_weights
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.unramified_algebraic_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:47.94883+00:00
 -- url     : https://prove2.me/theorems/c3d825ac-9db8-545e-822b-67f8367451c2

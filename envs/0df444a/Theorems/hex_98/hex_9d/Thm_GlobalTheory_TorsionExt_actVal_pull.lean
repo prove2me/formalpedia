@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9d.Thm_GlobalTheory_TorsionExt_actVal_pull
 -- name    : GlobalTheory.TorsionExt.actVal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:12.203501+00:00
 -- url     : https://prove2.me/theorems/989dc771-c4f8-54d5-a273-32e5287fcc4f

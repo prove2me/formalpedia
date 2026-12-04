@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6a.Thm_Formalism_L2_Ker_Lat0
 -- name    : Formalism.L2.Ker.Lat0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:02:50.574065+00:00
 -- url     : https://prove2.me/theorems/356a5cfb-fa96-55ca-b345-e217b3559529

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e6.Thm_ReciprocityTheory_ChartRestriction_G_DVR_ValuationAtUnit_exists_glue_ratio
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.ValuationAtUnit.exists_glue_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:03.093333+00:00
 -- url     : https://prove2.me/theorems/08e6efb9-88a7-53a6-b17a-57c1e4bc0d28

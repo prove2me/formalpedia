@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c6.Thm_PositivityTheory_Rg_Sw_AbsSt_secZero
 -- name    : PositivityTheory.Rg.Sw.AbsSt.secZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:09:10.442156+00:00
 -- url     : https://prove2.me/theorems/10c6d23c-faba-5d5c-9757-bf8bf1a75dbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_bb.Thm_GlobalTheory_boxProduct_linearIndependent
 -- name    : GlobalTheory.boxProduct_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:37:11.01243+00:00
 -- url     : https://prove2.me/theorems/a6bbba94-0144-513a-829f-aedaa89dec2c

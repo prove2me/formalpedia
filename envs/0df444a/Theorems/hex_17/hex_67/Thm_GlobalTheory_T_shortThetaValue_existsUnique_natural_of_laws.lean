@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_67.Thm_GlobalTheory_T_shortThetaValue_existsUnique_natural_of_laws
 -- name    : GlobalTheory.T.shortThetaValue_existsUnique_natural_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:47:50.422632+00:00
 -- url     : https://prove2.me/theorems/1767b134-322e-541e-ac63-9030dabda004

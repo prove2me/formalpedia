@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e1.Thm_Formalism_IndefR_Eqv_Act_red_of_lift
 -- name    : Formalism.IndefR.Eqv.Act.red_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:09.59843+00:00
 -- url     : https://prove2.me/theorems/e6e1b04b-a4df-5b07-9fb6-27c96e239db8

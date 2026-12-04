@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8a.Thm_GlobalTheory_PairWeightArith_lamPrime_eq
 -- name    : GlobalTheory.PairWeightArith.lamPrime_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:09.863408+00:00
 -- url     : https://prove2.me/theorems/ef8a871f-91fc-5794-a823-c5dad76b4cc4

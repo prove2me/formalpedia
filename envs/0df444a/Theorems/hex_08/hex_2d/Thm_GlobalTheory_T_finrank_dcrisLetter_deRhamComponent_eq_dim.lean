@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2d.Thm_GlobalTheory_T_finrank_dcrisLetter_deRhamComponent_eq_dim
 -- name    : GlobalTheory.T.finrank_dcrisLetter_deRhamComponent_eq_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:02.568541+00:00
 -- url     : https://prove2.me/theorems/082db544-3548-5e60-8a13-b5a3f14ea4a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_80.Thm_GlobalTheory_Proof_LatticeNormalFormUnipotent_finiteDimensional_of_isLattice
 -- name    : GlobalTheory.Proof.LatticeNormalFormUnipotent.finiteDimensional_of_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:51.832161+00:00
 -- url     : https://prove2.me/theorems/a480a617-5dc7-59ff-94b9-2e1c80713893

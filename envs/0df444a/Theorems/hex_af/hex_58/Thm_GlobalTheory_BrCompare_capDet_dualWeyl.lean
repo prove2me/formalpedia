@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_58.Thm_GlobalTheory_BrCompare_capDet_dualWeyl
 -- name    : GlobalTheory.BrCompare.capDet_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:46:27.973846+00:00
 -- url     : https://prove2.me/theorems/af586c1d-91ee-51b7-b099-84f290918e19

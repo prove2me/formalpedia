@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c0.Thm_GlobalTheory_T_exists_adapted_basis_sections_mod_k
 -- name    : GlobalTheory.T.exists_adapted_basis_sections_mod_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:35.365966+00:00
 -- url     : https://prove2.me/theorems/5ac06a77-ec11-56f7-8c6c-2b0ecb5a2e50

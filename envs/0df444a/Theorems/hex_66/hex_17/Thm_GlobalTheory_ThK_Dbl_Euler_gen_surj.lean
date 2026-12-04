@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_17.Thm_GlobalTheory_ThK_Dbl_Euler_gen_surj
 -- name    : GlobalTheory.ThK.Dbl.Euler.gen_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:41:50.056345+00:00
 -- url     : https://prove2.me/theorems/6617afc0-3e18-563a-a1d7-a670eb9b2bfb

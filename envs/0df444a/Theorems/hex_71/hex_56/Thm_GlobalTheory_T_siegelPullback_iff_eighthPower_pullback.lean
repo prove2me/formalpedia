@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_56.Thm_GlobalTheory_T_siegelPullback_iff_eighthPower_pullback
 -- name    : GlobalTheory.T.siegelPullback_iff_eighthPower_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:39:21.900156+00:00
 -- url     : https://prove2.me/theorems/71564a6a-4905-5aa9-a6ea-e431575d2a76

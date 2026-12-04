@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3f.Thm_GroundTheory_PAdicHodge_ACris_iota_injective
 -- name    : GroundTheory.PAdicHodge.ACris.iota_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:40:45.940232+00:00
 -- url     : https://prove2.me/theorems/033f5f2f-2aa4-4d05-97df-aeea01ea1bc8

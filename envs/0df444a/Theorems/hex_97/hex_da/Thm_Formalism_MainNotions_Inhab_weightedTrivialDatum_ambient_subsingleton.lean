@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_da.Thm_Formalism_MainNotions_Inhab_weightedTrivialDatum_ambient_subsingleton
 -- name    : Formalism.MainNotions.Inhab.weightedTrivialDatum_ambient_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:14:21.368301+00:00
 -- url     : https://prove2.me/theorems/97da314d-3d4b-5b13-a555-9fb9141867b7

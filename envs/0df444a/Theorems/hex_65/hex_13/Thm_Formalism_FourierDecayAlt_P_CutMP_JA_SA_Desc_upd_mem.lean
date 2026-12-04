@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_13.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_Desc_upd_mem
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.Desc.upd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:28.772748+00:00
 -- url     : https://prove2.me/theorems/6513af39-4447-53e7-bb89-6dd6e589c3b1

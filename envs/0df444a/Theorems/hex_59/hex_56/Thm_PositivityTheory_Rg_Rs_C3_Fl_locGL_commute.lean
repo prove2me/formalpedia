@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_56.Thm_PositivityTheory_Rg_Rs_C3_Fl_locGL_commute
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.locGL_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:12.165093+00:00
 -- url     : https://prove2.me/theorems/59561fb9-0f6e-59ac-90a4-2cd55cc2c87b

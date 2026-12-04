@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7b.Thm_PositivityTheory_Rg_Rs_JLatOf_red_eq_zero_iff
 -- name    : PositivityTheory.Rg.Rs.JLatOf.red_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:11.551548+00:00
 -- url     : https://prove2.me/theorems/4c7bcf9f-3925-502a-a186-6191bdc0232c

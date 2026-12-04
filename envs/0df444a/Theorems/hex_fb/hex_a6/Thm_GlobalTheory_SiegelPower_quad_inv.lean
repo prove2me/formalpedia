@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a6.Thm_GlobalTheory_SiegelPower_quad_inv
 -- name    : GlobalTheory.SiegelPower.quad_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:57.609948+00:00
 -- url     : https://prove2.me/theorems/fba6e3b2-42db-545a-ab42-111e8f83ddfe

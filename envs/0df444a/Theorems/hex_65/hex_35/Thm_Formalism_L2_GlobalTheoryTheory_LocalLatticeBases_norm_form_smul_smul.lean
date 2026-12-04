@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_35.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_norm_form_smul_smul
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.norm_form_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:58:14.226638+00:00
 -- url     : https://prove2.me/theorems/65352842-af47-5011-b94f-040a7c392c92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_00.Thm_GlobalTheory_locallyOfFinitePresentation_pspace_str
 -- name    : GlobalTheory.locallyOfFinitePresentation_pspace_str
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:52.296603+00:00
 -- url     : https://prove2.me/theorems/7f00a3ff-e995-5fdd-b8c5-7e165cd94bc9

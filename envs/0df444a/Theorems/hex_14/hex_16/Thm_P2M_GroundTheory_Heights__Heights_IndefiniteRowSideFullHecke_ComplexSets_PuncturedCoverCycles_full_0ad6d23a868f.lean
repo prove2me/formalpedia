@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_16.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_PuncturedCoverCycles_full_0ad6d23a868f
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_PuncturedCoverCycles_full_0ad6d23a868f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:54.16287+00:00
 -- url     : https://prove2.me/theorems/14169715-7cf3-594d-ad7b-ecfb86437cfb

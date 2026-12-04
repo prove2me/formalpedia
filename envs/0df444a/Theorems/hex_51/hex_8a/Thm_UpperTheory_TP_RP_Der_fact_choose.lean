@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8a.Thm_UpperTheory_TP_RP_Der_fact_choose
 -- name    : UpperTheory.TP.RP.Der.fact_choose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:15.086305+00:00
 -- url     : https://prove2.me/theorems/518a3b55-4590-5412-9ca6-aa06c0f5ef27

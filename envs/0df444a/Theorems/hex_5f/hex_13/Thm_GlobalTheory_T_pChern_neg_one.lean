@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_13.Thm_GlobalTheory_T_pChern_neg_one
 -- name    : GlobalTheory.T.pChern_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:29:48.877068+00:00
 -- url     : https://prove2.me/theorems/5f1315db-7820-582a-8554-7b20e2d7387d

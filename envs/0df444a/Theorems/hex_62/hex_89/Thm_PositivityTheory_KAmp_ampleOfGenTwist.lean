@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_89.Thm_PositivityTheory_KAmp_ampleOfGenTwist
 -- name    : PositivityTheory.KAmp.ampleOfGenTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:01:28.444062+00:00
 -- url     : https://prove2.me/theorems/6289e219-19f4-500e-9df4-2cb7b0ae9961

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3d.Thm_GlobalTheory_FlatDegreeCompare_locOrd_of_gen
 -- name    : GlobalTheory.FlatDegreeCompare.locOrd_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:48:29.705152+00:00
 -- url     : https://prove2.me/theorems/0f3d0882-6473-534b-8fae-ad2be66a8a13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d4.Thm_Formalism_L2_SG_Pf_MassDataX_nfinU_of_tf
 -- name    : Formalism.L2.SG.Pf.MassDataX.nfinU_of_tf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:46.656911+00:00
 -- url     : https://prove2.me/theorems/4ed43092-79d0-58cf-9e78-969f885e7c27

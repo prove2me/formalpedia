@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_af.Thm_Formalism_MainNotions_S_Pv_LemmaJ_ampNZCoef_of
 -- name    : Formalism.MainNotions.S.Pv.LemmaJ.ampNZCoef_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:39.203901+00:00
 -- url     : https://prove2.me/theorems/85af36ba-e7eb-5b6f-bd16-f366c48e2204

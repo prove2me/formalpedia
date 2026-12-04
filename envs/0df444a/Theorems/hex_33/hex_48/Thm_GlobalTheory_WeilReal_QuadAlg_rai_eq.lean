@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_48.Thm_GlobalTheory_WeilReal_QuadAlg_rai_eq
 -- name    : GlobalTheory.WeilReal.QuadAlg.rai_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:21.913255+00:00
 -- url     : https://prove2.me/theorems/33489e08-25df-5e32-85db-4074663315b2

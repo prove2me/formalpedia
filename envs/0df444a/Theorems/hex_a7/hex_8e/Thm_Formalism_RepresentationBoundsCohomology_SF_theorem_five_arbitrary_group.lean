@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8e.Thm_Formalism_RepresentationBoundsCohomology_SF_theorem_five_arbitrary_group
 -- name    : Formalism.RepresentationBoundsCohomology.SF.theorem_five_arbitrary_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:09:21.443689+00:00
 -- url     : https://prove2.me/theorems/a78ec331-a926-5ab6-9cef-749ecd12c606

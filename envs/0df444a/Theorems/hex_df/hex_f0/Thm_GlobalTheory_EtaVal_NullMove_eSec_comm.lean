@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f0.Thm_GlobalTheory_EtaVal_NullMove_eSec_comm
 -- name    : GlobalTheory.EtaVal.NullMove.eSec_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:29.287175+00:00
 -- url     : https://prove2.me/theorems/dff0cb90-8c72-5fd5-b232-75d2c4f64aab

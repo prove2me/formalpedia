@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b0.Thm_GlobalTheory_SS_SpecialCount_smConn_pullback
 -- name    : GlobalTheory.SS.SpecialCount.smConn_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:01.45702+00:00
 -- url     : https://prove2.me/theorems/c3b0ccd1-cd19-5953-b919-8e1460b8fc7f

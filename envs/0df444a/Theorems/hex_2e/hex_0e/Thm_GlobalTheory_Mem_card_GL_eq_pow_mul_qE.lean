@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_0e.Thm_GlobalTheory_Mem_card_GL_eq_pow_mul_qE
 -- name    : GlobalTheory.Mem.card_GL_eq_pow_mul_qE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:16:16.143224+00:00
 -- url     : https://prove2.me/theorems/2e0e0516-8dd9-5ee1-9a2d-741d6a8edec9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_66.Thm_GlobalTheory_ThK_Dbl_St_isCompact_latHat
 -- name    : GlobalTheory.ThK.Dbl.St.isCompact_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:35:39.780802+00:00
 -- url     : https://prove2.me/theorems/e56669c5-74c8-5951-8c35-26149d9ff5a2

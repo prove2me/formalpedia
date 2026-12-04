@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b2.Thm_GlobalTheory_ExpDef_th_q
 -- name    : GlobalTheory.ExpDef.th_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:10:42.66338+00:00
 -- url     : https://prove2.me/theorems/72b2904c-f211-5e84-a238-b5a2eb7c3c3d

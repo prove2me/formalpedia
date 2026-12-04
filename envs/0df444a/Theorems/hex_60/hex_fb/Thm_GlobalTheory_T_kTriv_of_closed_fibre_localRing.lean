@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fb.Thm_GlobalTheory_T_kTriv_of_closed_fibre_localRing
 -- name    : GlobalTheory.T.kTriv_of_closed_fibre_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:40:11.698156+00:00
 -- url     : https://prove2.me/theorems/60fb28fc-edaf-5a45-86b1-4c1113565d6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_03.Thm_GlobalTheory_SplitLinear_chart_det
 -- name    : GlobalTheory.SplitLinear.chart_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:06.170182+00:00
 -- url     : https://prove2.me/theorems/57032186-97fa-5b41-859b-7ddd4aa6cf5b

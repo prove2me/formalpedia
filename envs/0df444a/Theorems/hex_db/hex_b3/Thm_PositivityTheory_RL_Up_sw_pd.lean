@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b3.Thm_PositivityTheory_RL_Up_sw_pd
 -- name    : PositivityTheory.RL.Up.sw_pd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:49.479968+00:00
 -- url     : https://prove2.me/theorems/dbb3525a-5be5-5657-8fd4-fd7b24b1a2cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5a.Thm_GlobalTheory_SplitHecke_card_inversePrimeReps_integral_right_mul_hecke
 -- name    : GlobalTheory.SplitHecke.card_inversePrimeReps_integral_right_mul_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:04.324149+00:00
 -- url     : https://prove2.me/theorems/fe5a572d-2e48-5790-b4db-7ff9da9f0e7b

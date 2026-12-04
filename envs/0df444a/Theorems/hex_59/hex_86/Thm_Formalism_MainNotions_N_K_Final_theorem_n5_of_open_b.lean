@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_86.Thm_Formalism_MainNotions_N_K_Final_theorem_n5_of_open_b
 -- name    : Formalism.MainNotions.N.K.Final.theorem_n5_of_open_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T19:14:24.740681+00:00
 -- url     : https://prove2.me/theorems/59861efd-d316-5ccf-b484-59315204bb03

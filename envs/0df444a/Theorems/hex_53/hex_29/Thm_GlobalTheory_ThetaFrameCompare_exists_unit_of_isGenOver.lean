@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_29.Thm_GlobalTheory_ThetaFrameCompare_exists_unit_of_isGenOver
 -- name    : GlobalTheory.ThetaFrameCompare.exists_unit_of_isGenOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:58.119214+00:00
 -- url     : https://prove2.me/theorems/53292ff3-ddf4-5ad9-a8e6-5eaa674e8768

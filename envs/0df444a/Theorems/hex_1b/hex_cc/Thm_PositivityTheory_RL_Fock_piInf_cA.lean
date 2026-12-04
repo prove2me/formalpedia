@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cc.Thm_PositivityTheory_RL_Fock_piInf_cA
 -- name    : PositivityTheory.RL.Fock.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:32:51.521518+00:00
 -- url     : https://prove2.me/theorems/1bcce4c1-cb58-5671-a922-4388a15ee120

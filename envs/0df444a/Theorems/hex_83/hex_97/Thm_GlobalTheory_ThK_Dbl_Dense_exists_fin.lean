@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_97.Thm_GlobalTheory_ThK_Dbl_Dense_exists_fin
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:33.94962+00:00
 -- url     : https://prove2.me/theorems/8397907b-7a5c-5c3e-8f60-a660a0e4add7

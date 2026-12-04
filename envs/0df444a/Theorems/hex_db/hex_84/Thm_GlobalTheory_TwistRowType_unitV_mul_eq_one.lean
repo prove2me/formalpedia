@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_84.Thm_GlobalTheory_TwistRowType_unitV_mul_eq_one
 -- name    : GlobalTheory.TwistRowType.unitV_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:41.11119+00:00
 -- url     : https://prove2.me/theorems/db84d9f2-deda-5fde-bbab-d3fb6b181737

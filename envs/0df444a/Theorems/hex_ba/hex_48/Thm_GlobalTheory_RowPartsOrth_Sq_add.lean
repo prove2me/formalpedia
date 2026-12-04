@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_48.Thm_GlobalTheory_RowPartsOrth_Sq_add
 -- name    : GlobalTheory.RowPartsOrth.Sq.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:05.749311+00:00
 -- url     : https://prove2.me/theorems/ba489ab5-107d-547f-9766-dd68ee334f0d

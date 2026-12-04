@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d5.Thm_GlobalTheory_SeriesCompare_isUnit_iff_norm
 -- name    : GlobalTheory.SeriesCompare.isUnit_iff_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:55.403709+00:00
 -- url     : https://prove2.me/theorems/91d53794-4ef9-56e2-ad84-e6b3f45dea13

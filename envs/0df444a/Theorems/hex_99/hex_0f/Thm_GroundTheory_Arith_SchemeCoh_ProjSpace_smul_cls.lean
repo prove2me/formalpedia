@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0f.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_smul_cls
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.smul_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:19:17.775825+00:00
 -- url     : https://prove2.me/theorems/990fa493-5d43-5aec-a96a-02b0bd9a787b

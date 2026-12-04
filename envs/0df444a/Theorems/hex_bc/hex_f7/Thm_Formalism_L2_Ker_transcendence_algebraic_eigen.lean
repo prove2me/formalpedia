@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f7.Thm_Formalism_L2_Ker_transcendence_algebraic_eigen
 -- name    : Formalism.L2.Ker.transcendence_algebraic_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:28:35.957264+00:00
 -- url     : https://prove2.me/theorems/bcf7433d-2b08-52d1-82e8-a9c105353684

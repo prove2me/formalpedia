@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_40.Thm_GlobalTheory_obbuild_hf_smul_left
 -- name    : GlobalTheory.obbuild_hf_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:39.879884+00:00
 -- url     : https://prove2.me/theorems/52407439-ba15-555a-9ece-c00a93575c3f

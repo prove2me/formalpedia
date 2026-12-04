@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ad.Thm_PositivityTheory_RL_im_extension
 -- name    : PositivityTheory.RL.im_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:37.487151+00:00
 -- url     : https://prove2.me/theorems/69aded58-31f1-52b2-90ab-bd4c5b979a17

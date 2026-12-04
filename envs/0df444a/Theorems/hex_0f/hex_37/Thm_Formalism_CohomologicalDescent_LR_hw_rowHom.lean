@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_37.Thm_Formalism_CohomologicalDescent_LR_hw_rowHom
 -- name    : Formalism.CohomologicalDescent.LR.hw_rowHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:31:06.637891+00:00
 -- url     : https://prove2.me/theorems/0f376875-367f-5f67-be5f-7d633e34bd1c

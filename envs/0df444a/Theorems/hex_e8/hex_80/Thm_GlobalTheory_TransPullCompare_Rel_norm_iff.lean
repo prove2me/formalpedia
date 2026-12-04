@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_80.Thm_GlobalTheory_TransPullCompare_Rel_norm_iff
 -- name    : GlobalTheory.TransPullCompare.Rel.norm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:36:19.605707+00:00
 -- url     : https://prove2.me/theorems/e880266c-ffff-5eee-9e65-60ce89dd17cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_67.Thm_GlobalTheory_TamePow_exists_pow_locK_mul_inf
 -- name    : GlobalTheory.TamePow.exists_pow_locK_mul_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:02:53.169298+00:00
 -- url     : https://prove2.me/theorems/8a67a839-6f18-59df-b91f-6b58b44ce850

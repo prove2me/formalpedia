@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ec.Thm_P2M_GroundTheory_Heights__Heights_Inter_GenericPointsAvoidBadLocus_of_remaining_bf7f79b9609c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_GenericPointsAvoidBadLocus_of_remaining_bf7f79b9609c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:36:43.758904+00:00
 -- url     : https://prove2.me/theorems/f7ecc8a8-ef6e-5066-807a-a6436eac99e7

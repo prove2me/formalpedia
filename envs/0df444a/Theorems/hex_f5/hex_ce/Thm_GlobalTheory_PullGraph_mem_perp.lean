@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ce.Thm_GlobalTheory_PullGraph_mem_perp
 -- name    : GlobalTheory.PullGraph.mem_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:51:21.030765+00:00
 -- url     : https://prove2.me/theorems/f5cef344-9405-5378-bb65-5e365cb9ca6e

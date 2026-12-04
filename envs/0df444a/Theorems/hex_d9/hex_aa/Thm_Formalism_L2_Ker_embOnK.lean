@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_aa.Thm_Formalism_L2_Ker_embOnK
 -- name    : Formalism.L2.Ker.embOnK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:38:01.435528+00:00
 -- url     : https://prove2.me/theorems/d9aa2050-9e3e-5d93-ae26-eaddedbb9a0b

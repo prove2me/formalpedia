@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_73.Thm_Formalism_L2_SG_WConst_block_prod
 -- name    : Formalism.L2.SG.WConst.block_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:16:03.719158+00:00
 -- url     : https://prove2.me/theorems/2473465c-3a9d-56ff-9f33-35195919b17b

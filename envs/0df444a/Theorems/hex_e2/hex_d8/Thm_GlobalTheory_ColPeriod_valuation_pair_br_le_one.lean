@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d8.Thm_GlobalTheory_ColPeriod_valuation_pair_br_le_one
 -- name    : GlobalTheory.ColPeriod.valuation_pair_br_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:22.168382+00:00
 -- url     : https://prove2.me/theorems/e2d8840c-03f1-5942-b93d-3089db82db00

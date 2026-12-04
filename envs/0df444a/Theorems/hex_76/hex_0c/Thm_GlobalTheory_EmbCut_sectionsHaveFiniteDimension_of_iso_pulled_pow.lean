@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0c.Thm_GlobalTheory_EmbCut_sectionsHaveFiniteDimension_of_iso_pulled_pow
 -- name    : GlobalTheory.EmbCut.sectionsHaveFiniteDimension_of_iso_pulled_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:46:04.614469+00:00
 -- url     : https://prove2.me/theorems/760c29f8-d0d1-56d4-ad65-36e949fabebd

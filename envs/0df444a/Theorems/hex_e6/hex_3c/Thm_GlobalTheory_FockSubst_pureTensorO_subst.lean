@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3c.Thm_GlobalTheory_FockSubst_pureTensorO_subst
 -- name    : GlobalTheory.FockSubst.pureTensorO_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:41:01.13484+00:00
 -- url     : https://prove2.me/theorems/e63c5d65-c115-5d3c-b8fa-bd59e87ab8dd

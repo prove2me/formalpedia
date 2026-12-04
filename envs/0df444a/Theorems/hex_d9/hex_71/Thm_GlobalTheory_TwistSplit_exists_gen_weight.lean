@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_71.Thm_GlobalTheory_TwistSplit_exists_gen_weight
 -- name    : GlobalTheory.TwistSplit.exists_gen_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:31.540156+00:00
 -- url     : https://prove2.me/theorems/d97188c6-c04b-5482-8cab-45216d8506b9

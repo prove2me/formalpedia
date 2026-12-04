@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c4.Thm_GlobalTheory_T_tangent_le_dim_alt
 -- name    : GlobalTheory.T.tangent_le_dim_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:01.400152+00:00
 -- url     : https://prove2.me/theorems/c4c45eaf-1313-535a-9f64-3ff28fceec79

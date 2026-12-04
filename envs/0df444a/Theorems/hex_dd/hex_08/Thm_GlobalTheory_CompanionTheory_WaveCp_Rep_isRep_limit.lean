@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_08.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_isRep_limit
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.isRep_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:19.589967+00:00
 -- url     : https://prove2.me/theorems/dd08fdf0-806d-5661-b5c2-618b16f3af9f

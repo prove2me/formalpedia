@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_86.Thm_PositivityTheory_Rg_Rs_diffstep_siegel_of_sr
 -- name    : PositivityTheory.Rg.Rs.diffstep.siegel_of_sr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:19.833868+00:00
 -- url     : https://prove2.me/theorems/9586b40f-e913-5059-bdd1-48cd37305cb5

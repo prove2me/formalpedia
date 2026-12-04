@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d9.Thm_GlobalTheory_UU_ExpFUniq_expT_unit_iff
 -- name    : GlobalTheory.UU.ExpFUniq.expT_unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:58.061153+00:00
 -- url     : https://prove2.me/theorems/b8d94c7f-3374-5333-8c8f-e25d38476b5f

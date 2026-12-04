@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7d.Thm_MCTSBandit_NonstatUCB_peeling_event_inclusion
 -- name    : MCTSBandit.NonstatUCB.peeling_event_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:31:55.364895+00:00
 -- url     : https://prove2.me/theorems/087dbe68-0992-44d6-80ed-94256ea51465

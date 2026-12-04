@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_df.Thm_GlobalTheory_PsCo_PcdConjLow_inUJ_toM
 -- name    : GlobalTheory.PsCo.PcdConjLow.inUJ_toM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:38:19.258954+00:00
 -- url     : https://prove2.me/theorems/13dfc064-6365-58f7-a1d5-6f54e228fd14

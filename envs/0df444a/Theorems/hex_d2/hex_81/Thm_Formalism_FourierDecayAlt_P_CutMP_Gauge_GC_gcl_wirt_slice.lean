@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_81.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gcl_wirt_slice
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gcl_wirt_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:19.934363+00:00
 -- url     : https://prove2.me/theorems/d281e368-13f1-55ae-b662-c7384969461b

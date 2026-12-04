@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_51.Thm_Formalism_MainNotions_DIV_HookProducts_RBCompl3_compl3_record
 -- name    : Formalism.MainNotions.DIV.HookProducts.RBCompl3.compl3_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:16:25.270872+00:00
 -- url     : https://prove2.me/theorems/0151759b-350e-53ca-817e-c74662347784

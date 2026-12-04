@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5a.Thm_GroundTheory_Automorphic_MultiplicityOne_whittakerOne_mul_right
 -- name    : GroundTheory.Automorphic.MultiplicityOne.whittakerOne_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:27.753162+00:00
 -- url     : https://prove2.me/theorems/cb5a2fcb-39ee-53c7-80b1-c3d136168c3b

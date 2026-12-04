@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_52.Thm_FunctorialResolution_EmbeddedResolution_comp_eq_of_chartSectionsRingHom_sub_mem
 -- name    : FunctorialResolution.EmbeddedResolution.comp_eq_of_chartSectionsRingHom_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T13:24:55.637875+00:00
 -- url     : https://prove2.me/theorems/b352799b-4aea-4df8-90e0-b9fb78c50b75

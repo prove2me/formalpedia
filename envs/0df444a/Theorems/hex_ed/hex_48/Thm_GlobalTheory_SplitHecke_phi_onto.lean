@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_48.Thm_GlobalTheory_SplitHecke_phi_onto
 -- name    : GlobalTheory.SplitHecke.phi_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:58.027784+00:00
 -- url     : https://prove2.me/theorems/ed48116f-8ac1-5f21-9d17-6bf10ffcf9f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a7.Thm_CompanionTheory_Mirab_Restr_wh_eq_finrank
 -- name    : CompanionTheory.Mirab.Restr.wh_eq_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:49.604202+00:00
 -- url     : https://prove2.me/theorems/08a73110-521b-5798-a03f-9a1441a290fa

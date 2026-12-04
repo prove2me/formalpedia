@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_04.Thm_GlobalTheory_sec_translDiff_eq_zero
 -- name    : GlobalTheory.sec_translDiff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:48:52.0342+00:00
 -- url     : https://prove2.me/theorems/e804e547-e5b6-5222-94b7-fd12434cfbf9

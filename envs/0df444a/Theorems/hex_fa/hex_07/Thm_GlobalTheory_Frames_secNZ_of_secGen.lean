@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_07.Thm_GlobalTheory_Frames_secNZ_of_secGen
 -- name    : GlobalTheory.Frames.secNZ_of_secGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:57:09.203534+00:00
 -- url     : https://prove2.me/theorems/fa07b3dd-0176-56b2-903c-f5b2f9a13bc7

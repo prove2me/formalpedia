@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fe.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCoefPf_colsVm_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCoefPf.colsVm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:33.626933+00:00
 -- url     : https://prove2.me/theorems/75fe4992-3daf-5047-87ee-e427df1e5935

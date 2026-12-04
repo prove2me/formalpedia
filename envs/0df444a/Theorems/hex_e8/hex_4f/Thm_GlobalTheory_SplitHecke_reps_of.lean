@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4f.Thm_GlobalTheory_SplitHecke_reps_of
 -- name    : GlobalTheory.SplitHecke.reps_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:30.628759+00:00
 -- url     : https://prove2.me/theorems/e84fe060-67e2-54e0-8916-11c0e95ba8e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_18.Thm_GlobalTheory_GeoLevel_char_finUnit
 -- name    : GlobalTheory.GeoLevel.char_finUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:41:10.606383+00:00
 -- url     : https://prove2.me/theorems/06186217-f143-5a4d-8104-85d00acdc25c

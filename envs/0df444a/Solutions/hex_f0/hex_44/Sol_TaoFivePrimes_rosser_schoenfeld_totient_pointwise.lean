@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TaoFivePrimes.rosser_schoenfeld_totient_pointwise
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @andreaskapfer
 -- created : 2026-09-17T08:42:45.755882+00:00
 -- url     : https://prove2.me/submissions/ad290105-ad31-44fb-b6cd-158fa0964a07
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_da.hex_62.Thm_TaoFivePrimes_rosser_schoenfeld_totient_small
 import Theorems.hex_d8.hex_c0.Thm_TaoFivePrimes_rosser_schoenfeld_totient_large

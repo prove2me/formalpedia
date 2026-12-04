@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9f.Thm_GlobalTheory_ZM_FamilyScheme_unitInv_fst
 -- name    : GlobalTheory.ZM.FamilyScheme.unitInv_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:59.531186+00:00
 -- url     : https://prove2.me/theorems/f69f4126-50a9-5338-a4a5-7e50959c4db0

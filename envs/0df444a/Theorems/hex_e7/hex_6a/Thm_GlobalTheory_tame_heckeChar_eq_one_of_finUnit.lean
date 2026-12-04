@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6a.Thm_GlobalTheory_tame_heckeChar_eq_one_of_finUnit
 -- name    : GlobalTheory.tame_heckeChar_eq_one_of_finUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:46:41.954713+00:00
 -- url     : https://prove2.me/theorems/e76a21a6-c058-53a8-a0ee-a3beba56a403

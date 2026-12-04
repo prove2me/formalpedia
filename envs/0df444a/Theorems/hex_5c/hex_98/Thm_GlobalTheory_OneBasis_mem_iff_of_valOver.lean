@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_98.Thm_GlobalTheory_OneBasis_mem_iff_of_valOver
 -- name    : GlobalTheory.OneBasis.mem_iff_of_valOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:48.328934+00:00
 -- url     : https://prove2.me/theorems/5c98e91c-c924-5de0-b8b6-fc97be68bd43

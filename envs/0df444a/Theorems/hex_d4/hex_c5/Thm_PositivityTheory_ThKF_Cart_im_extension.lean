@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c5.Thm_PositivityTheory_ThKF_Cart_im_extension
 -- name    : PositivityTheory.ThKF.Cart.im_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:04.127367+00:00
 -- url     : https://prove2.me/theorems/d4c5f7cd-ae09-55ab-94ed-17b0d86c2446

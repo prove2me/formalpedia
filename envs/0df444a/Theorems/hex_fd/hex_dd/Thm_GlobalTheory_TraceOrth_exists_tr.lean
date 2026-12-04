@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_dd.Thm_GlobalTheory_TraceOrth_exists_tr
 -- name    : GlobalTheory.TraceOrth.exists_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:55.336928+00:00
 -- url     : https://prove2.me/theorems/fddddf7e-b4ae-558c-a4f4-ce40054a62d2

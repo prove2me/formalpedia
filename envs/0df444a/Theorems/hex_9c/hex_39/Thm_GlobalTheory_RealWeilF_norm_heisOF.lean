@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_39.Thm_GlobalTheory_RealWeilF_norm_heisOF
 -- name    : GlobalTheory.RealWeilF.norm_heisOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:06:18.213151+00:00
 -- url     : https://prove2.me/theorems/9c39116a-ed2e-50a0-98b7-0014d209ca53

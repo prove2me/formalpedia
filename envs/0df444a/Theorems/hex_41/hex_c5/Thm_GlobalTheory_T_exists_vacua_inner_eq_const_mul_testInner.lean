@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c5.Thm_GlobalTheory_T_exists_vacua_inner_eq_const_mul_testInner
 -- name    : GlobalTheory.T.exists_vacua_inner_eq_const_mul_testInner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:11:51.893757+00:00
 -- url     : https://prove2.me/theorems/41c5919a-44a5-5b54-b195-59b514b74b56

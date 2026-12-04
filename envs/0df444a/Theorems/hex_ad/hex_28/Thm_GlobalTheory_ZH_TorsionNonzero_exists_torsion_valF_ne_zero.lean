@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_28.Thm_GlobalTheory_ZH_TorsionNonzero_exists_torsion_valF_ne_zero
 -- name    : GlobalTheory.ZH.TorsionNonzero.exists_torsion_valF_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:58.447494+00:00
 -- url     : https://prove2.me/theorems/ad285bd2-3439-537c-939c-b80c13f6575a

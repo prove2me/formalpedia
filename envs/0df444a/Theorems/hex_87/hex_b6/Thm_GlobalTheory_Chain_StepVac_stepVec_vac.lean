@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b6.Thm_GlobalTheory_Chain_StepVac_stepVec_vac
 -- name    : GlobalTheory.Chain.StepVac.stepVec_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:55:20.789205+00:00
 -- url     : https://prove2.me/theorems/87b65ee2-bebf-5015-b27a-3ad728394c9e

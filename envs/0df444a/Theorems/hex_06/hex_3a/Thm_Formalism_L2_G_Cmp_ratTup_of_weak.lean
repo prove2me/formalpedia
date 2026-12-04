@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3a.Thm_Formalism_L2_G_Cmp_ratTup_of_weak
 -- name    : Formalism.L2.G.Cmp.ratTup_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:41.919274+00:00
 -- url     : https://prove2.me/theorems/063ab0e3-f8cb-5649-bbca-80fab2696286

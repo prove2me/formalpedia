@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2f.Thm_Formalism_ExponentWindows_E_theorem_E_final_form
 -- name    : Formalism.ExponentWindows.E.theorem_E_final_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:45:08.536067+00:00
 -- url     : https://prove2.me/theorems/682f6c41-3669-52b0-b065-d9db39928d74

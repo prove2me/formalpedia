@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cf.Thm_GlobalTheory_IndexAssembly_three_le_scale_of_pow_bound
 -- name    : GlobalTheory.IndexAssembly.three_le_scale_of_pow_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:58:11.200489+00:00
 -- url     : https://prove2.me/theorems/54cf27ab-e0c6-5a08-bf3e-bd5731c3c020

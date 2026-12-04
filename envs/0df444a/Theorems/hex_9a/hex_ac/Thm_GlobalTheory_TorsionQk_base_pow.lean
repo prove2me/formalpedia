@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ac.Thm_GlobalTheory_TorsionQk_base_pow
 -- name    : GlobalTheory.TorsionQk.base_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:11.998125+00:00
 -- url     : https://prove2.me/theorems/9aac2028-da01-588b-8fd7-8ede777c2c84

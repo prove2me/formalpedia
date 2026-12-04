@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0c.Thm_GlobalTheory_TrivSubscheme_exists_closed_locTriv
 -- name    : GlobalTheory.TrivSubscheme.exists_closed_locTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:02:58.309153+00:00
 -- url     : https://prove2.me/theorems/060c5224-368b-5520-90c8-0134f3440363

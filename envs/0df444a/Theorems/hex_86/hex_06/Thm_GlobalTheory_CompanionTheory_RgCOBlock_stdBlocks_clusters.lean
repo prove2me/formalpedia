@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_06.Thm_GlobalTheory_CompanionTheory_RgCOBlock_stdBlocks_clusters
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.stdBlocks_clusters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:42:11.699765+00:00
 -- url     : https://prove2.me/theorems/8606a375-5c51-521e-a06f-92e98bd0e7b4

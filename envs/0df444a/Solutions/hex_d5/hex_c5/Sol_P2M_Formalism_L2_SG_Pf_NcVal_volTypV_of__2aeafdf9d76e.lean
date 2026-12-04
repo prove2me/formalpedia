@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for P2M_Formalism_L2_SG_Pf_NcVal_volTypV_of__2aeafdf9d76e
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T06:00:27.2502+00:00
+-- url     : https://prove2.me/submissions/974f4344-3ccf-40b6-869f-92f285be7b87
+
+import Mathlib
+import Definitions.hex_aa.hex_5e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_VolTSt
+import Definitions.hex_5e.hex_a5.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_VolumeDeepCongruenceOfFubini
+import Theorems.hex_54.hex_6c.Thm_Formalism_L2_SG_Pf_NcVal_volU_ratio
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.NcVal
+open Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.LocalSplitGroups Formalism.L2.SG.TermDef Formalism.L2.SG.HidaSetting Formalism.L2.SG.AdBridge
+  Formalism.L2.SG.LocVol Formalism.L2.SG.MassDataConc Formalism.L2.SG.TypedSets Formalism.L2.SG.Sub Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes MeasureTheory
+  NumberField IsDedekindDomain
+open scoped ENNReal TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7} (X : HidaSetting D) (u u' : D.what₂.Word) (ψ : AddChar (AF X.B.I.F) ℂ)
+namespace Formalism.L2.SG.Pf.NcVal
+theorem _root_.solution (h : VolUHyp X u u' ψ → ∀ v, TypAt X v → VolTZZAt X u u' ψ v ∧ VolumeDeepCongruenceSubgroup X ψ v) :
+    VolTypV X u u' ψ := by
+  intro h1 h2 h3 v hv
+  obtain ⟨hZ, hU⟩ := h ⟨h1, h2, h3⟩ v hv
+  exact volU_ratio X u u' ψ v hZ hU
+end Formalism.L2.SG.Pf.NcVal

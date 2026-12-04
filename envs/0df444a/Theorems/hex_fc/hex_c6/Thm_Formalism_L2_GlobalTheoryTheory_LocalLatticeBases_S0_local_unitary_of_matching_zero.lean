@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c6.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_local_unitary_of_matching_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.local_unitary_of_matching_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:54.264703+00:00
 -- url     : https://prove2.me/theorems/fcc69d86-9c64-5143-a92c-1ff920f061d2

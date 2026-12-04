@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_35.Thm_GlobalTheory_StdFrame_exists_reframe_vStd
 -- name    : GlobalTheory.StdFrame.exists_reframe_vStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:42.692794+00:00
 -- url     : https://prove2.me/theorems/d4353fb5-e671-509d-9362-f0c6431589f9

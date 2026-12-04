@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ec.Thm_Formalism_L2_Col_monH_norm_single
 -- name    : Formalism.L2.Col.monH_norm_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:58:09.419914+00:00
 -- url     : https://prove2.me/theorems/faecf929-d6f8-5268-ad3d-e3feb5adc08f

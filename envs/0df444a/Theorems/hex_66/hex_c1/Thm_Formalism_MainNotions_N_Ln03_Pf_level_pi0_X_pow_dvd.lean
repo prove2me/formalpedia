@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c1.Thm_Formalism_MainNotions_N_Ln03_Pf_level_pi0_X_pow_dvd
 -- name    : Formalism.MainNotions.N.Ln03.Pf.level_pi0_X_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:28:44.099526+00:00
 -- url     : https://prove2.me/theorems/66c1a19d-4bd1-56d9-a5ca-a4d9ece68fe5

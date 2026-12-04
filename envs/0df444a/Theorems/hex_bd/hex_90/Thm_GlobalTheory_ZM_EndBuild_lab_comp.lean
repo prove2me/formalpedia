@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_90.Thm_GlobalTheory_ZM_EndBuild_lab_comp
 -- name    : GlobalTheory.ZM.EndBuild.lab_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:11.573187+00:00
 -- url     : https://prove2.me/theorems/bd90c9ca-1256-502c-a509-4a54b7aa4029

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d9.Thm_GlobalTheory_ExportSeries_isSBHalf_mul
 -- name    : GlobalTheory.ExportSeries.isSBHalf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:05.991017+00:00
 -- url     : https://prove2.me/theorems/cbd9f64b-5ce7-5d3c-b9bc-6b03be36b488

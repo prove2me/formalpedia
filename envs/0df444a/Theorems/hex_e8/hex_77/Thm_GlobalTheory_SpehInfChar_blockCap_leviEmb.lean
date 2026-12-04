@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_77.Thm_GlobalTheory_SpehInfChar_blockCap_leviEmb
 -- name    : GlobalTheory.SpehInfChar.blockCap_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:03.894415+00:00
 -- url     : https://prove2.me/theorems/e877cc63-beb6-5b68-a585-778304489c7b

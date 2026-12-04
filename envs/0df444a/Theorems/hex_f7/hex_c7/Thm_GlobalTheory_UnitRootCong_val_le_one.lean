@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c7.Thm_GlobalTheory_UnitRootCong_val_le_one
 -- name    : GlobalTheory.UnitRootCong.val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:30.29964+00:00
 -- url     : https://prove2.me/theorems/f7c7d417-e33a-5e61-9201-dd62f0729790

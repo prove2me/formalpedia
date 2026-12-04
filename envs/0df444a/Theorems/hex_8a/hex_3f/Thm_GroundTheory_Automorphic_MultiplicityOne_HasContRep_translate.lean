@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3f.Thm_GroundTheory_Automorphic_MultiplicityOne_HasContRep_translate
 -- name    : GroundTheory.Automorphic.MultiplicityOne.HasContRep.translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:28:55.59929+00:00
 -- url     : https://prove2.me/theorems/8a3fceb5-c13e-5574-8322-0a549b52bcfb

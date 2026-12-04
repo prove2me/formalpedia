@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_89.Thm_GlobalTheory_shape_prim_pull_and_descend
 -- name    : GlobalTheory.shape_prim_pull_and_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:12:27.654152+00:00
 -- url     : https://prove2.me/theorems/9a89ca4b-4908-56da-aae4-946b3f6b6306

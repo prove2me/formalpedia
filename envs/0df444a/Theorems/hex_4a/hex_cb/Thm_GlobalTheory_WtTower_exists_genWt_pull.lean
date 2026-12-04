@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cb.Thm_GlobalTheory_WtTower_exists_genWt_pull
 -- name    : GlobalTheory.WtTower.exists_genWt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:21.618292+00:00
 -- url     : https://prove2.me/theorems/4acb7c0e-d1b6-5264-a7bf-9350da3ca203

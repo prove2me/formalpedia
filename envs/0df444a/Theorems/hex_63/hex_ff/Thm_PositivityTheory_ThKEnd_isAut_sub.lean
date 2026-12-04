@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ff.Thm_PositivityTheory_ThKEnd_isAut_sub
 -- name    : PositivityTheory.ThKEnd.isAut_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:08.202209+00:00
 -- url     : https://prove2.me/theorems/63ff343e-5bcf-569e-89f7-b5a90e29d59a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_6a.Thm_GlobalTheory_ZH_FibTorus_exists_split
 -- name    : GlobalTheory.ZH.FibTorus.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:46:48.444159+00:00
 -- url     : https://prove2.me/theorems/6a6a6bd8-c8db-5e54-9945-5e4f2ae48ff9

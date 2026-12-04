@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_75.Thm_GlobalTheory_ChartForm_lvl_apply
 -- name    : GlobalTheory.ChartForm.lvl_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:35.645281+00:00
 -- url     : https://prove2.me/theorems/8d7568d8-07d1-5cdb-9abc-edb2aa2a7185

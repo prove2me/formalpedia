@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HodgeFr_exists_point
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HodgeFr.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:59:01.153275+00:00
 -- url     : https://prove2.me/theorems/d245a5f4-8811-5997-8b4e-8831aa8bf5c9

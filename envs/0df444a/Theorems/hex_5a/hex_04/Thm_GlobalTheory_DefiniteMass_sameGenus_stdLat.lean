@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_04.Thm_GlobalTheory_DefiniteMass_sameGenus_stdLat
 -- name    : GlobalTheory.DefiniteMass.sameGenus_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:38.984147+00:00
 -- url     : https://prove2.me/theorems/5a04ebec-3d33-5f5f-886e-c1affd7ce675

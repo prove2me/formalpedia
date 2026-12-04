@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b0.Thm_GlobalTheory_T_exists_orderAction_descent_field_extension
 -- name    : GlobalTheory.T.exists_orderAction_descent_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:11.499033+00:00
 -- url     : https://prove2.me/theorems/80b01fe7-abb7-58b5-811f-00f1fba7f384

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fe.Thm_GlobalTheory_Ex_ThetaSeries_coef_eq_txT
 -- name    : GlobalTheory.Ex.ThetaSeries.coef_eq_txT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:21.116255+00:00
 -- url     : https://prove2.me/theorems/81fec634-c4cf-50e7-bd28-3ff0bf66fe2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5a.Thm_PositivityTheory_Rg_Sw_HSt_kappaC
 -- name    : PositivityTheory.Rg.Sw.HSt.kappaC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:21:35.723027+00:00
 -- url     : https://prove2.me/theorems/7b5a05fd-966c-54d7-8748-66337f04274f

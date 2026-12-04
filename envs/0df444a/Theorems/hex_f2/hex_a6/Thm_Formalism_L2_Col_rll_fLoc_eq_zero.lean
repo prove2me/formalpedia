@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a6.Thm_Formalism_L2_Col_rll_fLoc_eq_zero
 -- name    : Formalism.L2.Col.rll_fLoc_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:51.28026+00:00
 -- url     : https://prove2.me/theorems/f2a6a4f5-876d-57e9-aa97-f58c2a7c5ff8

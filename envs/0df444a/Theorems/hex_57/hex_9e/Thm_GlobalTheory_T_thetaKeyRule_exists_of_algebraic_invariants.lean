@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9e.Thm_GlobalTheory_T_thetaKeyRule_exists_of_algebraic_invariants
 -- name    : GlobalTheory.T.thetaKeyRule_exists_of_algebraic_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:37.434371+00:00
 -- url     : https://prove2.me/theorems/579e1c60-d5aa-52cc-ae42-7a3f2e20b5fb

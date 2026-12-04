@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ac.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_majorant_norm_diamond_invariant
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.majorant_norm_diamond_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:36.881354+00:00
 -- url     : https://prove2.me/theorems/97acf010-9774-5655-806b-36e0205b6190

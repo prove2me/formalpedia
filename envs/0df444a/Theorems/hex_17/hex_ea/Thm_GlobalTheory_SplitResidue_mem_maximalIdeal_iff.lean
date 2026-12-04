@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ea.Thm_GlobalTheory_SplitResidue_mem_maximalIdeal_iff
 -- name    : GlobalTheory.SplitResidue.mem_maximalIdeal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:34.505903+00:00
 -- url     : https://prove2.me/theorems/17eaebfa-3cbc-5ff9-a77f-0054bba5fc15

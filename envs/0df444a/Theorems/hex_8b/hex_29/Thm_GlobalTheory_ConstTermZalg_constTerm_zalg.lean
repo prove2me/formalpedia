@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_29.Thm_GlobalTheory_ConstTermZalg_constTerm_zalg
 -- name    : GlobalTheory.ConstTermZalg.constTerm_zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:15.64678+00:00
 -- url     : https://prove2.me/theorems/8b290ea0-9523-5965-8fdc-242d82055fba

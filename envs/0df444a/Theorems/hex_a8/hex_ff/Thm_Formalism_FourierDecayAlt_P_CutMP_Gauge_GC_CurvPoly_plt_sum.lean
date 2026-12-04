@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ff.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvPoly_plt_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvPoly.plt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:47.007071+00:00
 -- url     : https://prove2.me/theorems/a8ffe567-e244-583a-82b3-a354c34c2755

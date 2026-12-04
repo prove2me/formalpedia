@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_sgs_split
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.sgs_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:08.696727+00:00
 -- url     : https://prove2.me/theorems/d60ffee2-b3cb-5c9e-b2dd-c3274579d04d

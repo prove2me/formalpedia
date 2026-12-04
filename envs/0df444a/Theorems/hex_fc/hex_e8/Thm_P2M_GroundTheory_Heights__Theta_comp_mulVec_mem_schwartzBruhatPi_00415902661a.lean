@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e8.Thm_P2M_GroundTheory_Heights__Theta_comp_mulVec_mem_schwartzBruhatPi_00415902661a
 -- name    : P2M_GroundTheory_Heights__Theta_comp_mulVec_mem_schwartzBruhatPi_00415902661a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:20:44.166297+00:00
 -- url     : https://prove2.me/theorems/fce8bbe3-78c7-511f-905c-9fe136b412be

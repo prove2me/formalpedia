@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_67.Thm_OnlineListLabeling_lemma7_subproblemFits
 -- name    : OnlineListLabeling.lemma7_subproblemFits
--- status  : Open
+-- status  : Proved
 -- author  : @ajhconway
 -- created : 2026-12-03T19:36:18.599211+00:00
 -- url     : https://prove2.me/theorems/eb67fdfe-5739-5e95-9a4c-e0eacd36350a

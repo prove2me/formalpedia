@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_79.Thm_GlobalTheory_RawLift_Eig_bop_spec
 -- name    : GlobalTheory.RawLift.Eig.bop_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:07:30.435325+00:00
 -- url     : https://prove2.me/theorems/e1795691-5ff2-5566-b545-fcb748f16bda

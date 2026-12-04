@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_51.Thm_Formalism_L2_Ker_jetInVV_of_wtInVV
 -- name    : Formalism.L2.Ker.jetInVV_of_wtInVV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:57:24.432545+00:00
 -- url     : https://prove2.me/theorems/2451f0e4-2de6-58fa-bf4c-dc37f766b84b

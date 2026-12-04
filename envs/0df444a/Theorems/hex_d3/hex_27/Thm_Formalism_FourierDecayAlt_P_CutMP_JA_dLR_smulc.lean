@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_27.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_dLR_smulc
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.dLR_smulc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:14.527155+00:00
 -- url     : https://prove2.me/theorems/d327134f-7601-5916-8e27-5950de000b1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_49.Thm_P2M_GlobalTheory_ExpImage_actT__root_eq_pow_af7f85c8eb92
 -- name    : P2M_GlobalTheory_ExpImage_actT__root_eq_pow_af7f85c8eb92
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:14.793345+00:00
 -- url     : https://prove2.me/theorems/8e496f77-f582-58d1-95d9-5d574f58264c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_48.Thm_P2M_GlobalTheory_OmPhiInt_intOff_zpow__5cbcdd8dd35a
 -- name    : P2M_GlobalTheory_OmPhiInt_intOff_zpow__5cbcdd8dd35a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:35:04.288531+00:00
 -- url     : https://prove2.me/theorems/dd483cd3-f0d5-5695-a290-5e857ff4da8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9a.Thm_GlobalTheory_GLq_Label_label_unique
 -- name    : GlobalTheory.GLq.Label.label_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:15:09.965925+00:00
 -- url     : https://prove2.me/theorems/589a82bb-8ae5-597e-9423-a7499806c36b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_cjD_phR
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.cjD_phR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:11.46214+00:00
 -- url     : https://prove2.me/theorems/5a1ac8f9-50b9-532a-b750-fefebd7866fe

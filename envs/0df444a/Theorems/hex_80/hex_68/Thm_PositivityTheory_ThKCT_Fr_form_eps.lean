@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_68.Thm_PositivityTheory_ThKCT_Fr_form_eps
 -- name    : PositivityTheory.ThKCT.Fr.form_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:34.871184+00:00
 -- url     : https://prove2.me/theorems/80689d24-fe99-57b2-a81e-9f875ff417c3

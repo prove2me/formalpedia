@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1a.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_framesStep_pos
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.framesStep_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:10:03.113796+00:00
 -- url     : https://prove2.me/theorems/ac1ab9f1-5aea-5a54-b843-63e5eee83869

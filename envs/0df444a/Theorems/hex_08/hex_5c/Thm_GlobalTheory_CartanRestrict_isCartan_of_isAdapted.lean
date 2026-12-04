@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_08.hex_5c.Thm_GlobalTheory_CartanRestrict_isCartan_of_isAdapted
+-- name    : GlobalTheory.CartanRestrict.isCartan_of_isAdapted
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-04T00:11:23.39565+00:00
+-- url     : https://prove2.me/theorems/085c1b73-b41d-5412-b29f-52e6ddf5ec24
+-- title:
+--   Cartan Restrict: is Cartan of is Adapted
+-- statement:
+--   The Cartan Restrict construction uses the is Cartan of is Adapted property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdaptedPlaneCartanInvolution.lean#L37-L52
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdaptedPlaneCartanInvolution.lean#L37-L52
+
+import Mathlib
+import Definitions.hex_05.hex_20.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels
+import Definitions.hex_12.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedPlaneCartanInvolution
+import Theorems.hex_80.hex_2c.Thm_Formalism_FrobeniusOrbits_Cond_emb
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct Matrix
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+open GlobalTheory GlobalTheory.CartanRestrict
+
+theorem GlobalTheory.CartanRestrict.isCartan_of_isAdapted : ∀ (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+    (σ : E →ₐ[F] E) (B : Base F E)
+    (d d₁ r' s' i₀ i₁ : ℕ) (W : Spc F E d) (W₁ : Spc F E d₁) (H' : Plane E d d₁), B.IsGood σ → W.IsSkew σ B r' s' →
+    H'.IsAdapted σ B W W₁ i₀ i₁ → ∀ w : InfinitePlace F,
+    (∃ L : Matrix (Fin d₁) (Fin d) ℂ, L * H'.ι.map (B.emb w).1 = 1) →
+      IsCartan (Complex.I • W₁.J.map (B.emb w).1) (W₁.θ w) := by sorry

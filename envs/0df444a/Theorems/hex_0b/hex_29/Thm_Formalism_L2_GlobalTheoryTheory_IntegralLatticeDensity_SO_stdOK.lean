@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_29.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SO_stdOK
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.SO.stdOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:23:57.314252+00:00
 -- url     : https://prove2.me/theorems/0b29861e-2119-5bf9-aae4-56e1d19a67fd

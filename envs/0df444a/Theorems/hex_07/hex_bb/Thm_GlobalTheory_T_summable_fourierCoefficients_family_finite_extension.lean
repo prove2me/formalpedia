@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_bb.Thm_GlobalTheory_T_summable_fourierCoefficients_family_finite_extension
 -- name    : GlobalTheory.T.summable_fourierCoefficients_family_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:23.626277+00:00
 -- url     : https://prove2.me/theorems/07bb87f7-eb22-55a9-ae30-1f6f06e00762

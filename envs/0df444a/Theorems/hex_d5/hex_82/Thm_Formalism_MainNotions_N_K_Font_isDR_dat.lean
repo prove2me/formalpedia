@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_82.Thm_Formalism_MainNotions_N_K_Font_isDR_dat
 -- name    : Formalism.MainNotions.N.K.Font.isDR_dat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:50:07.16942+00:00
 -- url     : https://prove2.me/theorems/d5821e3e-4506-5035-a283-42d80e540385

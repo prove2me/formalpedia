@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bb.Thm_GlobalTheory_Mem_PsiExist_exists_exponent
 -- name    : GlobalTheory.Mem.PsiExist.exists_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:59:39.969638+00:00
 -- url     : https://prove2.me/theorems/31bb53d4-58e4-572a-96cc-4fdbaabc1866

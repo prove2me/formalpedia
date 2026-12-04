@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_89.Thm_GlobalTheory_ThetaCompare_clnd_iff_of_dvr
 -- name    : GlobalTheory.ThetaCompare.clnd_iff_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:58.594798+00:00
 -- url     : https://prove2.me/theorems/c6894c8c-dcb8-5d61-8115-9e8812ce6e0e

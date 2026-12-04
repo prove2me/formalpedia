@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7d.Thm_GlobalTheory_PerfdLat_CycElem_theta_xiN_facts
 -- name    : GlobalTheory.PerfdLat.CycElem.theta_xiN_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:32.356342+00:00
 -- url     : https://prove2.me/theorems/577dd20a-1d50-547c-b586-d55b6e539c16

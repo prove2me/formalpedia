@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_48.Thm_Formalism_IndefR_Fin_approx_int
 -- name    : Formalism.IndefR.Fin.approx_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:50.26832+00:00
 -- url     : https://prove2.me/theorems/cf48bcfc-8502-51c5-84a1-dc8318f2cc45

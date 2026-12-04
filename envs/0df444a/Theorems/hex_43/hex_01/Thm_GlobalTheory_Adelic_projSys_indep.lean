@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_01.Thm_GlobalTheory_Adelic_projSys_indep
 -- name    : GlobalTheory.Adelic.projSys.indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:13.452259+00:00
 -- url     : https://prove2.me/theorems/43018e97-d5ed-5ed8-8a5b-1bcab7db8ce7

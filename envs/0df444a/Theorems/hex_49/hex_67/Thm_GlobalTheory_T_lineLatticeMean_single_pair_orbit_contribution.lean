@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_67.Thm_GlobalTheory_T_lineLatticeMean_single_pair_orbit_contribution
 -- name    : GlobalTheory.T.lineLatticeMean_single_pair_orbit_contribution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:37.711294+00:00
 -- url     : https://prove2.me/theorems/49679dd4-5376-5471-95ae-d1a247095c6b

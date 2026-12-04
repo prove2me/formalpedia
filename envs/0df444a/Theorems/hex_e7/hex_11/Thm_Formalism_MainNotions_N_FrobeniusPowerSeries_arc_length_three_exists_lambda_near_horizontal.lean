@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_11.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_exists_lambda_near_horizontal
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_exists_lambda_near_horizontal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:37:42.172224+00:00
 -- url     : https://prove2.me/theorems/e711f377-2ea0-5452-884c-676b38347ad7

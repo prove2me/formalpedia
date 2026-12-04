@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7a.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Sl_Transl_FG_pow_zero__82ff86fa067d
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Sl_Transl_FG_pow_zero__82ff86fa067d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:42:50.672306+00:00
 -- url     : https://prove2.me/theorems/877a465e-3e15-559b-8e5d-e7b54ce3a442

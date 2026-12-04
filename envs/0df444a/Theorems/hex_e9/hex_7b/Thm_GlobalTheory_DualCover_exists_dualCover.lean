@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7b.Thm_GlobalTheory_DualCover_exists_dualCover
 -- name    : GlobalTheory.DualCover.exists_dualCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:52:35.802001+00:00
 -- url     : https://prove2.me/theorems/e97bac2b-00f5-5d47-a561-1065d419c407

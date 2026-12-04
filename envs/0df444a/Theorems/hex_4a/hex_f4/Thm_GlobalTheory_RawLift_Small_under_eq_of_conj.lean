@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f4.Thm_GlobalTheory_RawLift_Small_under_eq_of_conj
 -- name    : GlobalTheory.RawLift.Small.under_eq_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:24:30.980494+00:00
 -- url     : https://prove2.me/theorems/4af4007a-1d43-5ab5-b65b-8bf1649f81ee

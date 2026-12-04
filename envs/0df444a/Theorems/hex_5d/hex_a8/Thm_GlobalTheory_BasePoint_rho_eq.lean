@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a8.Thm_GlobalTheory_BasePoint_rho_eq
 -- name    : GlobalTheory.BasePoint.rho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:14:36.984206+00:00
 -- url     : https://prove2.me/theorems/5da8521a-40f5-5ff6-9107-e7969de0a001

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d1.Thm_Formalism_FourierDecayAlt_P_PBO_pStd_of
 -- name    : Formalism.FourierDecayAlt.P.PBO.pStd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:52:12.574976+00:00
 -- url     : https://prove2.me/theorems/74d1990f-0765-5975-a478-aa4ad5ff9835

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_64.Thm_UpperTheory_GalS_inePol_monic
 -- name    : UpperTheory.GalS.inePol_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:31.040339+00:00
 -- url     : https://prove2.me/theorems/1664b6f0-3051-559c-91ab-9f24079e3708

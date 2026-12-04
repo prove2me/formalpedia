@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_fe.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_gram_gg
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.gram_gg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:09.803731+00:00
 -- url     : https://prove2.me/theorems/62fe2598-f62f-5d0f-ac0c-abbe5d69bfd2

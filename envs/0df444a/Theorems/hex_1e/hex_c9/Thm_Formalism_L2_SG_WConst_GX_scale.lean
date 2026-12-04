@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c9.Thm_Formalism_L2_SG_WConst_GX_scale
 -- name    : Formalism.L2.SG.WConst.GX_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:15:34.145744+00:00
 -- url     : https://prove2.me/theorems/1ec98a1e-b74a-53e7-905a-2c226e9324aa

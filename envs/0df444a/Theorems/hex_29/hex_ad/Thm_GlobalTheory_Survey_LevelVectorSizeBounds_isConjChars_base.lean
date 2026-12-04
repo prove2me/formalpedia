@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ad.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_isConjChars_base
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.isConjChars_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:47.342881+00:00
 -- url     : https://prove2.me/theorems/29ad4c81-0b97-5024-b4b4-9e2bed9d2182

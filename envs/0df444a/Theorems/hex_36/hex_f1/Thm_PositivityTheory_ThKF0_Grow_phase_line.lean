@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f1.Thm_PositivityTheory_ThKF0_Grow_phase_line
 -- name    : PositivityTheory.ThKF0.Grow.phase_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:42.186163+00:00
 -- url     : https://prove2.me/theorems/36f149ec-97e2-5386-89f4-f93e713c4443

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_datumCoef_eqv
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.datumCoef_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:43.64958+00:00
 -- url     : https://prove2.me/theorems/46b0f575-f5b7-5d8b-be55-3cc5f73d5571

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_cb.Thm_GlobalTheory_Orb_isGroupCoord_infCoord
 -- name    : GlobalTheory.Orb.isGroupCoord_infCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:00:56.81874+00:00
 -- url     : https://prove2.me/theorems/e4cb62f7-290f-5c0b-9349-50ecfb812ba1

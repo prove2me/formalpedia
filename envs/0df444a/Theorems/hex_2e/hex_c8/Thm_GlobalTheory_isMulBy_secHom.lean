@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c8.Thm_GlobalTheory_isMulBy_secHom
 -- name    : GlobalTheory.isMulBy_secHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:51.313513+00:00
 -- url     : https://prove2.me/theorems/2ec8fe64-73af-57db-9293-0ab87afef264

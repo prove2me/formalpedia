@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_38.Thm_P2M_PositivityTheory_ThKEst_one_le_ht__e1359fd84e61
 -- name    : P2M_PositivityTheory_ThKEst_one_le_ht__e1359fd84e61
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:11.859199+00:00
 -- url     : https://prove2.me/theorems/843839ce-99ba-5e1b-a748-5fcbf97a8516

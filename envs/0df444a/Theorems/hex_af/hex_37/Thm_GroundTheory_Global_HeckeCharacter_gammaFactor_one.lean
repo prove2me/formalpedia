@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_37.Thm_GroundTheory_Global_HeckeCharacter_gammaFactor_one
 -- name    : GroundTheory.Global.HeckeCharacter.gammaFactor_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:16:37.553658+00:00
 -- url     : https://prove2.me/theorems/af371600-e6eb-5953-90b8-047d300b95f5

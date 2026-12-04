@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7c.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_LB_memOf
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.LB.memOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:44.035134+00:00
 -- url     : https://prove2.me/theorems/b87c3fee-7e52-532b-9c2e-3756befbfde3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_61.Thm_GlobalTheory_ZM_tangent_eq_constPt_of_tMap
 -- name    : GlobalTheory.ZM.tangent_eq_constPt_of_tMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:39:10.558155+00:00
 -- url     : https://prove2.me/theorems/e561f728-9d57-5e01-b6ed-86a1167f0844

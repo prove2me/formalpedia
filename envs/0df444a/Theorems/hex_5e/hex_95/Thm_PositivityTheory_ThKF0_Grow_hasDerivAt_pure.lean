@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_95.Thm_PositivityTheory_ThKF0_Grow_hasDerivAt_pure
 -- name    : PositivityTheory.ThKF0.Grow.hasDerivAt_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:53.064161+00:00
 -- url     : https://prove2.me/theorems/5e95e7d9-340a-5f01-92db-87d4a922365d

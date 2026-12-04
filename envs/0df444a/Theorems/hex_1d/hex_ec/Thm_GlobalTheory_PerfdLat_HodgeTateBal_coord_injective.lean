@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ec.Thm_GlobalTheory_PerfdLat_HodgeTateBal_coord_injective
 -- name    : GlobalTheory.PerfdLat.HodgeTateBal.coord_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:00.622364+00:00
 -- url     : https://prove2.me/theorems/1dec305e-fd82-5990-a9b7-29e55d1a7ef7

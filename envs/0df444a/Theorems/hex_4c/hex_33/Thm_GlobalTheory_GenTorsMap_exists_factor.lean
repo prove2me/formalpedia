@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_33.Thm_GlobalTheory_GenTorsMap_exists_factor
 -- name    : GlobalTheory.GenTorsMap.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:12.041229+00:00
 -- url     : https://prove2.me/theorems/4c335b3a-f011-5f1c-a2be-e72b451bb757

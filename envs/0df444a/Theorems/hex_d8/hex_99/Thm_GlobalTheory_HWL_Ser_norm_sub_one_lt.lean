@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_99.Thm_GlobalTheory_HWL_Ser_norm_sub_one_lt
 -- name    : GlobalTheory.HWL.Ser.norm_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:36:56.083957+00:00
 -- url     : https://prove2.me/theorems/d899fa7e-41dd-51bf-9bec-36818c328b71

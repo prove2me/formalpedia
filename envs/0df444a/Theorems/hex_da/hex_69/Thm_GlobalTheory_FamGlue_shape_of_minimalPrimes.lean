@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_69.Thm_GlobalTheory_FamGlue_shape_of_minimalPrimes
 -- name    : GlobalTheory.FamGlue.shape_of_minimalPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:45.354335+00:00
 -- url     : https://prove2.me/theorems/da69f623-668b-5f2d-b499-632c630ec8c7

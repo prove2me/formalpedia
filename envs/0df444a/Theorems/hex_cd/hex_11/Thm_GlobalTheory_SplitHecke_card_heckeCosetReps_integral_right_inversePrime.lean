@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_11.Thm_GlobalTheory_SplitHecke_card_heckeCosetReps_integral_right_inversePrime
 -- name    : GlobalTheory.SplitHecke.card_heckeCosetReps_integral_right_inversePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:56:26.765898+00:00
 -- url     : https://prove2.me/theorems/cd115fca-7f2a-5fc6-8a7a-a1fd8630e970

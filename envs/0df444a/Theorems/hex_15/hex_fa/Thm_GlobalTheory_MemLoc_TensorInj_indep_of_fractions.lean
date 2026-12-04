@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fa.Thm_GlobalTheory_MemLoc_TensorInj_indep_of_fractions
 -- name    : GlobalTheory.MemLoc.TensorInj.indep_of_fractions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:13.809299+00:00
 -- url     : https://prove2.me/theorems/15fa4551-da53-5da4-bc4d-16ec830e0417

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_09.Thm_GlobalTheory_AdTh_VacProj_proj_eq
 -- name    : GlobalTheory.AdTh.VacProj.proj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:45:32.712155+00:00
 -- url     : https://prove2.me/theorems/1d09ee7d-d525-5a19-a632-d338ae31d7b0

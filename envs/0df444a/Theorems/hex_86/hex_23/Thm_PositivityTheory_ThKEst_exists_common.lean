@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_23.Thm_PositivityTheory_ThKEst_exists_common
 -- name    : PositivityTheory.ThKEst.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:33.871159+00:00
 -- url     : https://prove2.me/theorems/86233e8d-8eec-5793-a206-d3b5acdfc26f

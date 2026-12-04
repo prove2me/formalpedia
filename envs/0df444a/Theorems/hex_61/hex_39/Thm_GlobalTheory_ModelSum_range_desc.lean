@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_39.Thm_GlobalTheory_ModelSum_range_desc
 -- name    : GlobalTheory.ModelSum.range_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:53.627423+00:00
 -- url     : https://prove2.me/theorems/6139624f-6e47-56b8-8968-92de0a33ad93

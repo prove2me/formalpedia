@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c2.Thm_GlobalTheory_T_card_ker_subspaces_and_heckePolyOf_convolution
 -- name    : GlobalTheory.T.card_ker_subspaces_and_heckePolyOf_convolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:24.961704+00:00
 -- url     : https://prove2.me/theorems/6ec21b85-8c5f-5804-b13b-6b25f76e9897

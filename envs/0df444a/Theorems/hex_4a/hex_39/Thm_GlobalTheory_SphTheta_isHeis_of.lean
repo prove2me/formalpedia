@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_39.Thm_GlobalTheory_SphTheta_isHeis_of
 -- name    : GlobalTheory.SphTheta.isHeis_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:43.50735+00:00
 -- url     : https://prove2.me/theorems/4a398ab5-7c55-5888-a223-3cdf7f7f8624

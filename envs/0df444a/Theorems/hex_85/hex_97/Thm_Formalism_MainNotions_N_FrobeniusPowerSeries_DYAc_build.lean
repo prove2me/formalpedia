@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_97.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_DYAc_build
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.DYAc.build
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:26:26.148132+00:00
 -- url     : https://prove2.me/theorems/8597ba90-7cf0-5dbc-864c-d312e693132d

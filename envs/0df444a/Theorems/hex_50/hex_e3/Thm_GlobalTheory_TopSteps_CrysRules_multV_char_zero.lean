@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e3.Thm_GlobalTheory_TopSteps_CrysRules_multV_char_zero
 -- name    : GlobalTheory.TopSteps.CrysRules.multV_char_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:17.187157+00:00
 -- url     : https://prove2.me/theorems/50e31d1c-de66-5636-888a-eea41d93f99a

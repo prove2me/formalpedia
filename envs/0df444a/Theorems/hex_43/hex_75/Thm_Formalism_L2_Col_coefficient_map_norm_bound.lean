@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_75.Thm_Formalism_L2_Col_coefficient_map_norm_bound
 -- name    : Formalism.L2.Col.coefficient_map_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:01:04.802347+00:00
 -- url     : https://prove2.me/theorems/4375a70d-381e-5e5a-82ac-0a7e5ec12809

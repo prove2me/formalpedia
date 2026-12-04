@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fe.Thm_Formalism_MainNotions_UnusedSlot80_arc_coordinates_of_frobenius
 -- name    : Formalism.MainNotions.UnusedSlot80.arc_coordinates_of_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:44:01.071205+00:00
 -- url     : https://prove2.me/theorems/60fe8ea0-454c-456d-bea7-3dc4d430c285

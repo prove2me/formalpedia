@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_31.Thm_GlobalTheory_T_orbitalSquare_eq_hilbertSchmidt_normalisedVector
 -- name    : GlobalTheory.T.orbitalSquare_eq_hilbertSchmidt_normalisedVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:46:02.323525+00:00
 -- url     : https://prove2.me/theorems/4d31b8fb-7f83-54b9-8d9a-694599a26523

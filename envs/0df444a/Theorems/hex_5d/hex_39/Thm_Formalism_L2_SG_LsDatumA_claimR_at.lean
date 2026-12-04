@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_39.Thm_Formalism_L2_SG_LsDatumA_claimR_at
 -- name    : Formalism.L2.SG.LsDatumA.claimR_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:21:24.925834+00:00
 -- url     : https://prove2.me/theorems/5d39a88e-295b-5a8c-af8a-75fc5419e45e

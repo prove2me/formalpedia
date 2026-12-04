@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5d.Thm_GlobalTheory_Ex_Arch_of_steps
 -- name    : GlobalTheory.Ex.Arch.of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:58.758887+00:00
 -- url     : https://prove2.me/theorems/755dc35f-168f-5ced-8f54-67c2fe79a316

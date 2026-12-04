@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_96.Thm_GlobalTheory_ParabolicDatum_lowZero_of_tri
 -- name    : GlobalTheory.ParabolicDatum.lowZero_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:10.215609+00:00
 -- url     : https://prove2.me/theorems/e5966195-cafc-5e1a-a766-848111aca2e8

@@ -8511,22 +8511,22 @@
 {"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
 {"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_rad", "via": ["statement"]}
 {"parent": "LightTailBandit.pull_count_concentration", "child": "LightTailBandit_reward", "via": ["statement"]}
-{"parent": "LightTailBandit.se_regret_on_good_event", "child": "FoundationsRL_Bandits_pullCount", "via": ["statement"]}
-{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_IsNoiseModel", "via": ["statement"]}
-{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_IsSERun", "via": ["statement"]}
-{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_IsUCBRun", "via": ["statement"]}
-{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_goodEvent", "via": ["statement"]}
-{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
-{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_rad", "via": ["statement"]}
-{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_reward", "via": ["statement"]}
-{"parent": "LightTailBandit.split_and_conquer", "child": "FoundationsRL_Bandits_pullCount", "via": ["statement"]}
-{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_IsNoiseModel", "via": ["statement"]}
-{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_IsSERun", "via": ["statement"]}
-{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_IsUCBRun", "via": ["statement"]}
-{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_goodEvent", "via": ["statement"]}
-{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
-{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_rad", "via": ["statement"]}
-{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_reward", "via": ["statement"]}
+{"parent": "LightTailBandit.se_regret_on_good_event", "child": "FoundationsRL_Bandits_pullCount", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_IsNoiseModel", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_IsSERun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_IsUCBRun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_goodEvent", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_pseudoRegret", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_rad", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.se_regret_on_good_event", "child": "LightTailBandit_reward", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.split_and_conquer", "child": "FoundationsRL_Bandits_pullCount", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_IsNoiseModel", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_IsSERun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_IsUCBRun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_goodEvent", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_pseudoRegret", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_rad", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.split_and_conquer", "child": "LightTailBandit_reward", "via": ["solution", "statement"]}
 {"parent": "LightTailBandit.theorem_5", "child": "FoundationsRL_Bandits_pullCount", "via": ["statement"]}
 {"parent": "LightTailBandit.theorem_5", "child": "LightTailBandit_IsNoiseModel", "via": ["statement"]}
 {"parent": "LightTailBandit.theorem_5", "child": "LightTailBandit_IsSERun", "via": ["statement"]}
@@ -8535,14 +8535,14 @@
 {"parent": "LightTailBandit.theorem_5", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
 {"parent": "LightTailBandit.theorem_5", "child": "LightTailBandit_rad", "via": ["statement"]}
 {"parent": "LightTailBandit.theorem_5", "child": "LightTailBandit_reward", "via": ["statement"]}
-{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "FoundationsRL_Bandits_pullCount", "via": ["statement"]}
-{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_IsNoiseModel", "via": ["statement"]}
-{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_IsSERun", "via": ["statement"]}
-{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_IsUCBRun", "via": ["statement"]}
-{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_goodEvent", "via": ["statement"]}
-{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_pseudoRegret", "via": ["statement"]}
-{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_rad", "via": ["statement"]}
-{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_reward", "via": ["statement"]}
+{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "FoundationsRL_Bandits_pullCount", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_IsNoiseModel", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_IsSERun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_IsUCBRun", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_goodEvent", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_pseudoRegret", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_rad", "via": ["solution", "statement"]}
+{"parent": "LightTailBandit.ucb_regret_on_good_event", "child": "LightTailBandit_reward", "via": ["solution", "statement"]}
 {"parent": "LightTailBandit_IsSERun", "child": "LightTailBandit_rad", "via": ["statement"]}
 {"parent": "LightTailBandit_IsSERun", "child": "LightTailBandit_reward", "via": ["statement"]}
 {"parent": "LightTailBandit_IsUCBRun", "child": "FoundationsRL_Bandits_pullCount", "via": ["statement"]}
@@ -27756,11 +27756,11 @@
 {"parent": "LowRankIndicator.support_Q_le", "child": "LowRankIndicator_Sets", "via": ["statement"]}
 {"parent": "LowRankIndicator.support_Q_le", "child": "VectorSpaceOpt_support_functional", "via": ["statement"]}
 {"parent": "LowRankIndicator.theorem_1", "child": "LowRankIndicator_Sets", "via": ["statement"]}
-{"parent": "LowRankMEG.eq_11", "child": "LowRankMEG_Setting", "via": ["statement"]}
-{"parent": "LowRankMEG.eq_11", "child": "LowRankMEG_bregman", "via": ["statement"]}
-{"parent": "LowRankMEG.eq_11", "child": "LowRankMEG_megStep", "via": ["statement"]}
-{"parent": "LowRankMEG.eq_11", "child": "LowRankMEG_mlog", "via": ["statement"]}
-{"parent": "LowRankMEG.eq_11", "child": "PSDPolyApprox_densityMatrices", "via": ["statement"]}
+{"parent": "LowRankMEG.eq_11", "child": "LowRankMEG_Setting", "via": ["solution", "statement"]}
+{"parent": "LowRankMEG.eq_11", "child": "LowRankMEG_bregman", "via": ["solution", "statement"]}
+{"parent": "LowRankMEG.eq_11", "child": "LowRankMEG_megStep", "via": ["solution", "statement"]}
+{"parent": "LowRankMEG.eq_11", "child": "LowRankMEG_mlog", "via": ["solution", "statement"]}
+{"parent": "LowRankMEG.eq_11", "child": "PSDPolyApprox_densityMatrices", "via": ["solution", "statement"]}
 {"parent": "LowRankMEG.eq_26", "child": "LowRankMEG_IsOptimal", "via": ["statement"]}
 {"parent": "LowRankMEG.eq_26", "child": "LowRankMEG_Setting", "via": ["statement"]}
 {"parent": "LowRankMEG.eq_26", "child": "LowRankMEG_lam", "via": ["statement"]}
@@ -27923,8 +27923,8 @@
 {"parent": "LowRankMisspec.RankOne.corollary_D_2", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.corollary_D_2", "child": "LowRankMisspec_RankOne_Machine", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.corollary_D_2", "child": "PrefixMixLearn_Proper_Machine", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.eq_10", "child": "LowRankMisspec_RankOne_Divergences", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.eq_10", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
+{"parent": "LowRankMisspec.RankOne.eq_10", "child": "LowRankMisspec_RankOne_Divergences", "via": ["solution", "statement"]}
+{"parent": "LowRankMisspec.RankOne.eq_10", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.eq_4", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.eq_5", "child": "LowRankMisspec_RankOne_Divergences", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.eq_5", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
@@ -30667,10 +30667,10 @@
 {"parent": "MCSustain.WinWin.proposition_2_part_3", "child": "MCSustain_WinWin_Model", "via": ["statement"]}
 {"parent": "MCSustain.WinWin.proposition_3", "child": "MCSustain_WinWin_Model", "via": ["solution", "statement"]}
 {"parent": "MCTSBandit.NonstatUCB.convergence_decomposition", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["statement"]}
-{"parent": "MCTSBandit.NonstatUCB.lemma_1", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["statement"]}
+{"parent": "MCTSBandit.NonstatUCB.lemma_1", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["solution", "statement"]}
 {"parent": "MCTSBandit.NonstatUCB.lemma_2", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["statement"]}
 {"parent": "MCTSBandit.NonstatUCB.lemma_3", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["statement"]}
-{"parent": "MCTSBandit.NonstatUCB.peeling_event_inclusion", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["statement"]}
+{"parent": "MCTSBandit.NonstatUCB.peeling_event_inclusion", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["solution", "statement"]}
 {"parent": "MCTSBandit.NonstatUCB.pull_count_tail", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["statement"]}
 {"parent": "MCTSBandit.NonstatUCB.theorem_3", "child": "MCTSBandit_NonstatUCB_UCB", "via": ["statement"]}
 {"parent": "MCTSBandit_NonstatUCB_UCB", "child": "MCTSBandit_NonstatUCB_Model", "via": ["statement"]}

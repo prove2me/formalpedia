@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_60.Thm_GlobalTheory_SplitPlace_split_local
 -- name    : GlobalTheory.SplitPlace.split_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:46.173559+00:00
 -- url     : https://prove2.me/theorems/4c60df95-bcd3-5682-98f2-95b870b6ae60

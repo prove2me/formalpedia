@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6c.Thm_GlobalTheory_LevCong_fsmul
 -- name    : GlobalTheory.LevCong.fsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:40.592157+00:00
 -- url     : https://prove2.me/theorems/7f6c818f-d7d3-5d2d-b3d0-eb0bfd2ecf8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c9.Thm_GlobalTheory_Survey_SlowDecayFunctions_not_comparison_slow
 -- name    : GlobalTheory.Survey.SlowDecayFunctions.not_comparison_slow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:22.884418+00:00
 -- url     : https://prove2.me/theorems/1ac98691-9e23-5406-ac8f-87d72a886016

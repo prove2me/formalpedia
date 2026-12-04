@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c7.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_om_fix_of_tendsto
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.om_fix_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:42.482154+00:00
 -- url     : https://prove2.me/theorems/eec76900-3ae7-5f0e-ab8c-334b10fe7042

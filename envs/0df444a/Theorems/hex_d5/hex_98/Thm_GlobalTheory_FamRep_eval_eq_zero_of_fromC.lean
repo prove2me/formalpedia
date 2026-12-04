@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_98.Thm_GlobalTheory_FamRep_eval_eq_zero_of_fromC
 -- name    : GlobalTheory.FamRep.eval_eq_zero_of_fromC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:57.902566+00:00
 -- url     : https://prove2.me/theorems/d5985ac6-6d25-514e-8928-39c6592f0de2

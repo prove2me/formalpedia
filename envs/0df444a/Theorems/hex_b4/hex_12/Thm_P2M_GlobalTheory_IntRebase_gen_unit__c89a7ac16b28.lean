@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_12.Thm_P2M_GlobalTheory_IntRebase_gen_unit__c89a7ac16b28
 -- name    : P2M_GlobalTheory_IntRebase_gen_unit__c89a7ac16b28
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:47.021453+00:00
 -- url     : https://prove2.me/theorems/b4128c5d-a10d-5fa5-8262-546ada5a1f23

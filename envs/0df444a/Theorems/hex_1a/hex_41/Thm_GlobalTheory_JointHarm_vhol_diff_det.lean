@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_41.Thm_GlobalTheory_JointHarm_vhol_diff_det
 -- name    : GlobalTheory.JointHarm.vhol_diff_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:55:42.205029+00:00
 -- url     : https://prove2.me/theorems/1a416c1d-8fea-5d22-8e3c-8eb6dd547183

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_00.Thm_GlobalTheory_ColRows_exists_isFrames
 -- name    : GlobalTheory.ColRows.exists_isFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:15.206265+00:00
 -- url     : https://prove2.me/theorems/c000d59a-1656-592f-a8e0-03d6446019bc

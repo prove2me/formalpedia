@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b1.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_abs_archBasis_repr_le
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_abs_archBasis_repr_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:01:58.731165+00:00
 -- url     : https://prove2.me/theorems/c8b16770-d772-56d1-9f1c-88eafa6b54b2

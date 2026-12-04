@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_06.Thm_PositivityTheory_RgBcC_Cxa_sum_symm_anticomm
 -- name    : PositivityTheory.RgBcC.Cxa.sum_symm_anticomm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:57:27.732345+00:00
 -- url     : https://prove2.me/theorems/1806e569-0767-5686-9cd8-51e231b4903f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5d.Thm_PositivityTheory_Xgn_DegreeMultiplicationNorm_cls_tw
 -- name    : PositivityTheory.Xgn.DegreeMultiplicationNorm.cls_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:17.513724+00:00
 -- url     : https://prove2.me/theorems/b85d350b-d96f-5abe-a4a3-b27627fa873a

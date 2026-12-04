@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ae.Thm_Formalism_IndefR_Fin_PDB_exists_finset_half_decomp
 -- name    : Formalism.IndefR.Fin.PDB.exists_finset_half_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:00:07.233922+00:00
 -- url     : https://prove2.me/theorems/1eae288d-920d-4eb9-b48c-ea1962e4e242

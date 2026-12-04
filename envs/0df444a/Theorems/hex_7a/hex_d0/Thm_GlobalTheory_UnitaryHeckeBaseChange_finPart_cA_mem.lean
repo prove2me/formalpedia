@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d0.Thm_GlobalTheory_UnitaryHeckeBaseChange_finPart_cA_mem
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.finPart_cA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:11.520633+00:00
 -- url     : https://prove2.me/theorems/7ad0a44c-6214-5fc2-bf00-963877b86955

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_85.Thm_GlobalTheory_ThK_UnipMat_basM_isUnit
 -- name    : GlobalTheory.ThK.UnipMat.basM_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:59.822157+00:00
 -- url     : https://prove2.me/theorems/dd85ccb9-72c6-5f32-8755-cdb4e8c2e1a8

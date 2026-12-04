@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_55.Thm_GlobalTheory_obbuild_unitS
 -- name    : GlobalTheory.obbuild_unitS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:36.151159+00:00
 -- url     : https://prove2.me/theorems/2b5505f8-2ddb-5c35-8150-21d18ae7a5db

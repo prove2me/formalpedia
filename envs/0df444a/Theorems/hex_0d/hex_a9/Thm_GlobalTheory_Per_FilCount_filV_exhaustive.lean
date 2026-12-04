@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a9.Thm_GlobalTheory_Per_FilCount_filV_exhaustive
 -- name    : GlobalTheory.Per.FilCount.filV_exhaustive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:15:55.400631+00:00
 -- url     : https://prove2.me/theorems/0da9948d-39c6-5417-ac63-edf94d7f2a76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e3.Thm_Formalism_FourierDecayAlt_P_CutMP_CapInv_rho_AA_ck
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapInv.rho_AA_ck
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:47:05.469833+00:00
 -- url     : https://prove2.me/theorems/e0e3805e-7d49-5d27-8492-75ba3d50e903

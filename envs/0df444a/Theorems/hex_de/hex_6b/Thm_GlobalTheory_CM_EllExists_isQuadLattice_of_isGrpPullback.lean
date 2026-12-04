@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6b.Thm_GlobalTheory_CM_EllExists_isQuadLattice_of_isGrpPullback
 -- name    : GlobalTheory.CM.EllExists.isQuadLattice_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:10.085697+00:00
 -- url     : https://prove2.me/theorems/de6b56b4-3d86-5f95-9666-53114445d8d1

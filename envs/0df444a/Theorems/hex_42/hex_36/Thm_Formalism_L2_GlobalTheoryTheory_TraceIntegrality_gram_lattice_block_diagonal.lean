@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_36.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_gram_lattice_block_diagonal
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.gram_lattice_block_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:12.562264+00:00
 -- url     : https://prove2.me/theorems/42368a4b-f293-5432-8feb-09258d492ae0

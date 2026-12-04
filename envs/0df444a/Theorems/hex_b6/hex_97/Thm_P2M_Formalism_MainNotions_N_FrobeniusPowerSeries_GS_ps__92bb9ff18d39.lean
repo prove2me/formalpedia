@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_97.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_GS_ps__92bb9ff18d39
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_GS_ps__92bb9ff18d39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:35:09.733222+00:00
 -- url     : https://prove2.me/theorems/b6970f04-eafc-4b68-8f53-9f88476bc5c3

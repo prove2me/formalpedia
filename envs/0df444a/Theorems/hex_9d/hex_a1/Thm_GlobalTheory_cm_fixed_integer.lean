@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a1.Thm_GlobalTheory_cm_fixed_integer
 -- name    : GlobalTheory.cm_fixed_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:18.524849+00:00
 -- url     : https://prove2.me/theorems/9da1126a-5656-5144-868c-30d03c211121

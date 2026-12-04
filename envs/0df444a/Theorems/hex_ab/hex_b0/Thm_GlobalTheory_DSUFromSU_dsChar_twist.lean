@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b0.Thm_GlobalTheory_DSUFromSU_dsChar_twist
 -- name    : GlobalTheory.DSUFromSU.dsChar_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:22:11.434836+00:00
 -- url     : https://prove2.me/theorems/abb01678-c92e-51a5-8fa0-a3ef717e9b91

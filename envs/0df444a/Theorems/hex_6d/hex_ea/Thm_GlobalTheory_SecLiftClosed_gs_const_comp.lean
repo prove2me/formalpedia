@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ea.Thm_GlobalTheory_SecLiftClosed_gs_const_comp
 -- name    : GlobalTheory.SecLiftClosed.gs_const_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:10.393346+00:00
 -- url     : https://prove2.me/theorems/6deadeca-bfae-5aaf-bd24-8664c4715ad7

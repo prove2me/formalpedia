@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_fa.Thm_GlobalTheory_JSW_htGL_mul_le
 -- name    : GlobalTheory.JSW.htGL_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:25.027156+00:00
 -- url     : https://prove2.me/theorems/78fa527b-1a28-5256-a03f-d746f80f253a

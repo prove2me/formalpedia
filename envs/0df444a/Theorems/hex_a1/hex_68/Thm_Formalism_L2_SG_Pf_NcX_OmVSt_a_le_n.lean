@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_68.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_a_le_n
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.a_le_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:51.429751+00:00
 -- url     : https://prove2.me/theorems/a168d820-ae2e-5db2-b8c4-75786f40bd17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5b.Thm_GlobalTheory_SS_FrobTorsion_card_torsion_le_mul
 -- name    : GlobalTheory.SS.FrobTorsion.card_torsion_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:23.323923+00:00
 -- url     : https://prove2.me/theorems/2c5b5977-9102-5e80-8bb7-0f7de98dd427

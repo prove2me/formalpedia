@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bb.Thm_PositivityTheory_ThKEst_Nice_lin
 -- name    : PositivityTheory.ThKEst.Nice.lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:41:11.258542+00:00
 -- url     : https://prove2.me/theorems/f1bbfd5a-a9d1-5381-8c1d-4452c3b8d2d3

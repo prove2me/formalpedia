@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d7.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_h2_int_equiv_rat_mod_int
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:58:38.056265+00:00
 -- url     : https://prove2.me/theorems/1dd77e7d-16f2-52ba-bd20-ca73afa9dca5

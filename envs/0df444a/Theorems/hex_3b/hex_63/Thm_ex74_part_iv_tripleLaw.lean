@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_63.Thm_ex74_part_iv_tripleLaw
 -- name    : ex74_part_iv_tripleLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:43:25.867678+00:00
 -- url     : https://prove2.me/theorems/3b63f858-dd4c-50c7-9d17-c0886738dfe9

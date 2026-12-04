@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_91.Thm_Formalism_MainNotions_N_K_StA_colLx
 -- name    : Formalism.MainNotions.N.K.StA.colLx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T19:11:35.512763+00:00
 -- url     : https://prove2.me/theorems/ca91b137-8324-5e24-92a7-02645c338a1a

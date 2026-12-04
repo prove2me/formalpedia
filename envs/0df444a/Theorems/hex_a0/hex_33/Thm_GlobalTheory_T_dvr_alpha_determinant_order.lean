@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_33.Thm_GlobalTheory_T_dvr_alpha_determinant_order
 -- name    : GlobalTheory.T.dvr_alpha_determinant_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:35:45.975744+00:00
 -- url     : https://prove2.me/theorems/a033a26b-c08c-5618-9447-5564f4665f3a

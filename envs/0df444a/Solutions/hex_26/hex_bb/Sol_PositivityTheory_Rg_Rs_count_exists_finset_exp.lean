@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Rs.count.exists_finset_exp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T05:49:28.643735+00:00
+-- url     : https://prove2.me/submissions/caa29fbb-0351-4edf-8716-8e9683a39614
+
+import Definitions.hex_9e.hex_c7.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_L2DecayOfCountEscape
+import Definitions.hex_a3.hex_86.Def_GroundTheory_AutomorphicForms_CuspidalDiscreteness_SiegelCount
+import Definitions.hex_39.hex_12.Def_GroundTheory_AutomorphicForms_ReductionSplitting
+import Definitions.hex_f1.hex_df.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsNcardEntrywiseBoxLe
+import Definitions.hex_c8.hex_88.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProdEntrywiseLe
+import Definitions.hex_2b.hex_94.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExponentMemFinset
+import Definitions.hex_9f.hex_58.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_UnipotentVanishing_InfAtUnipInvEqZero
+import Theorems.hex_6e.hex_83.Thm_GlobalTheory_CompanionTheory_Latexp_exponent_mem_finset
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Filter Topology
+open GroundTheory.Global GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.AutomorphicForm
+  GroundTheory.Automorphic.CuspidalSpectrum
+open scoped NumberField.AdeleRing
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Rs
+open PositivityTheory.Rg.Rs.count
+variable {K : Type} [Field K] [NumberField K] {n : ℕ}
+namespace PositivityTheory.Rg.Rs.count
+theorem _root_.solution (r : ℕ) (hn : 0 < n) {Q : Set (AdelicGLn.AdelicGL K n)} (hQ : IsCompact Q) :
+    ∃ M : Finset ℤ, ∀ (t : ℝ) (X Y : UPos n r → 𝔸[K]), ∀ q ∈ Q, ∀ (γ₀ : GL (Fin n) K) (m : ℤ),
+      AdelicGLn.diagonal K n γ₀ * cen K n ^ m =
+        unipGL X * An.aR K n r t * q * (An.aR K n r t)⁻¹ * (unipGL Y)⁻¹ → m ∈ M :=
+  GlobalTheory.CompanionTheory.Latexp.exponent_mem_finset K n r hn Q hQ
+end PositivityTheory.Rg.Rs.count

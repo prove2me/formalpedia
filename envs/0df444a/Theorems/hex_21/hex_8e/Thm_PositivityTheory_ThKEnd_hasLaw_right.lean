@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8e.Thm_PositivityTheory_ThKEnd_hasLaw_right
 -- name    : PositivityTheory.ThKEnd.hasLaw_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:54.880971+00:00
 -- url     : https://prove2.me/theorems/218e2ae1-0771-5835-a0e9-d6eb516a4d43

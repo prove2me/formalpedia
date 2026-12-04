@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_38.Thm_GlobalTheory_CompanionTheory_Ar_Conj_GermInh_chart_of_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.GermInh.chart_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:37.581318+00:00
 -- url     : https://prove2.me/theorems/2338c3a5-04c6-5f60-a689-f507d5807ec7

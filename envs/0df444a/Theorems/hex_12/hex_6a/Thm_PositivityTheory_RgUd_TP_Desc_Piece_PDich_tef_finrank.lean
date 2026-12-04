@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6a.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_tef_finrank
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.tef_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:41:59.100669+00:00
 -- url     : https://prove2.me/theorems/126af899-6be8-5547-b405-5ef03b604541

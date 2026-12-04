@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0e.Thm_Formalism_L2_Col_rll_rho_eq_zero
 -- name    : Formalism.L2.Col.rll_rho_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:39:28.20792+00:00
 -- url     : https://prove2.me/theorems/8a0e09db-02d1-5503-a1df-f45a904f5f63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e8.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_hyp_first
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_hyp_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:29:06.946781+00:00
 -- url     : https://prove2.me/theorems/d9e87f3d-7e55-57f3-ba5a-6ead0dc64cbb

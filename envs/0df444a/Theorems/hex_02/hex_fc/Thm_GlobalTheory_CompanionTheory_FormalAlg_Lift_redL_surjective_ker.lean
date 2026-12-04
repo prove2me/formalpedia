@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_fc.Thm_GlobalTheory_CompanionTheory_FormalAlg_Lift_redL_surjective_ker
 -- name    : GlobalTheory.CompanionTheory.FormalAlg.Lift.redL_surjective_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:45.392975+00:00
 -- url     : https://prove2.me/theorems/02fc96a8-2273-53c6-aff5-99316f230e7d

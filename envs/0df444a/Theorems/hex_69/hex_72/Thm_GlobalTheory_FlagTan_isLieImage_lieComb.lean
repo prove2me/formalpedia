@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_72.Thm_GlobalTheory_FlagTan_isLieImage_lieComb
 -- name    : GlobalTheory.FlagTan.isLieImage_lieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:47.580081+00:00
 -- url     : https://prove2.me/theorems/69724b6a-e0f5-5c7f-ab51-8b0bb7127dd6

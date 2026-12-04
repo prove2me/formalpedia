@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c0.Thm_GlobalTheory_T_exponentialPolynomial_eq_zero_of_eqOn_Ioo
 -- name    : GlobalTheory.T.exponentialPolynomial_eq_zero_of_eqOn_Ioo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:28.68113+00:00
 -- url     : https://prove2.me/theorems/f5c03f32-508f-59f8-9f3c-295b94976f61

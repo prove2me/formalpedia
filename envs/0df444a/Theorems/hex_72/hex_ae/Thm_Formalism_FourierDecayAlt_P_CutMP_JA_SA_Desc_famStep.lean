@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ae.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_Desc_famStep
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.Desc.famStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:39:46.258292+00:00
 -- url     : https://prove2.me/theorems/72ae745e-f4c4-42d8-8476-bb5e0ab1a4ed

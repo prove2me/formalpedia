@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6d.Thm_PositivityTheory_Rg_Sw_HSt_eRed
 -- name    : PositivityTheory.Rg.Sw.HSt.eRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:19:20.535694+00:00
 -- url     : https://prove2.me/theorems/c56d3e3d-2a68-53fa-99a7-43cc3df29a52

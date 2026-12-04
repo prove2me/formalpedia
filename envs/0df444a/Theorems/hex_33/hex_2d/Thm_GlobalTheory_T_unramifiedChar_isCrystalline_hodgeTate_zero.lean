@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2d.Thm_GlobalTheory_T_unramifiedChar_isCrystalline_hodgeTate_zero
 -- name    : GlobalTheory.T.unramifiedChar_isCrystalline_hodgeTate_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:53.879652+00:00
 -- url     : https://prove2.me/theorems/332daee0-0226-5198-9096-eda5ce4453b8

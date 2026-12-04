@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_13.Thm_GlobalTheory_StepLaw_TypeDatum_lowZero_mul
 -- name    : GlobalTheory.StepLaw.TypeDatum.lowZero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:18:09.13758+00:00
 -- url     : https://prove2.me/theorems/a113592c-85e7-562c-b733-214085504739

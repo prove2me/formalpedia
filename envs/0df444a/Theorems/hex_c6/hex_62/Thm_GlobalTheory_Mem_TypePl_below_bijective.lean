@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_62.Thm_GlobalTheory_Mem_TypePl_below_bijective
 -- name    : GlobalTheory.Mem.TypePl.below_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:45:42.175454+00:00
 -- url     : https://prove2.me/theorems/c6628f20-be5b-5747-b118-93ba8d3b626b

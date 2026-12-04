@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d3.Thm_GlobalTheory_ParamLabel_Labels_three_iff
 -- name    : GlobalTheory.ParamLabel.Labels.three_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:06.182684+00:00
 -- url     : https://prove2.me/theorems/6ed3744b-b3b4-5455-989e-aa89ce10e0d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_bd.Thm_GlobalTheory_TorusPull_torus_point_iff
 -- name    : GlobalTheory.TorusPull.torus_point_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:42.213312+00:00
 -- url     : https://prove2.me/theorems/42bda6c2-608f-57fe-bd4f-86a598fba886

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a2.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSC_const_of_wirt
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSC.const_of_wirt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:10.900152+00:00
 -- url     : https://prove2.me/theorems/5ea2d8ae-b026-59fd-8b75-f0584384dab3

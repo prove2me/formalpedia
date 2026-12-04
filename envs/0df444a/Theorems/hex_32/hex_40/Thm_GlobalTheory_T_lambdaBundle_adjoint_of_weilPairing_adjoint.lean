@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_40.Thm_GlobalTheory_T_lambdaBundle_adjoint_of_weilPairing_adjoint
 -- name    : GlobalTheory.T.lambdaBundle_adjoint_of_weilPairing_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:22:30.146695+00:00
 -- url     : https://prove2.me/theorems/3240cfd2-fa95-5a4b-a244-de3b82f08dcc

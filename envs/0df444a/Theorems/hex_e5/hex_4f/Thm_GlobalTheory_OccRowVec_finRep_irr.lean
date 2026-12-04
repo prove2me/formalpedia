@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_4f.Thm_GlobalTheory_OccRowVec_finRep_irr
 -- name    : GlobalTheory.OccRowVec.finRep_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:27.994392+00:00
 -- url     : https://prove2.me/theorems/e54ff973-5a52-5862-8266-b2458f3a5d86

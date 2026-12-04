@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d6.Thm_GroundTheory_Automorphic_frobSq_conj
 -- name    : GroundTheory.Automorphic.frobSq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:41.62793+00:00
 -- url     : https://prove2.me/theorems/7bd6bdbf-d747-5e99-a3b3-01573c4b866a

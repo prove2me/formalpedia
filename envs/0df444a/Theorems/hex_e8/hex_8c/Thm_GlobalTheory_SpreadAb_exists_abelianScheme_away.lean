@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8c.Thm_GlobalTheory_SpreadAb_exists_abelianScheme_away
 -- name    : GlobalTheory.SpreadAb.exists_abelianScheme_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:13.304157+00:00
 -- url     : https://prove2.me/theorems/e88c50e4-8274-506b-80ce-9899969a9fd3

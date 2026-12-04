@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_3d.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_representation
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:04:35.05376+00:00
 -- url     : https://prove2.me/theorems/a83dd12e-74be-5910-9971-968e3a563a30

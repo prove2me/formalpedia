@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_1a.Thm_GlobalTheory_UT_EvalZero_value_comb
 -- name    : GlobalTheory.UT.EvalZero.value_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:41:43.639844+00:00
 -- url     : https://prove2.me/theorems/ff1ab729-7d50-5599-9a24-44d78778f23b

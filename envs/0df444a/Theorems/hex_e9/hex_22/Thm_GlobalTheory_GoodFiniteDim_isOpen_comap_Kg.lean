@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_22.Thm_GlobalTheory_GoodFiniteDim_isOpen_comap_Kg
 -- name    : GlobalTheory.GoodFiniteDim.isOpen_comap_Kg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:22:11.382475+00:00
 -- url     : https://prove2.me/theorems/e922ea55-6621-52e1-a3fa-39d7cd5a4915

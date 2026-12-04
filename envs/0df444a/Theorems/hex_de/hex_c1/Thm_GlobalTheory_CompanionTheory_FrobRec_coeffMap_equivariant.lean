@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c1.Thm_GlobalTheory_CompanionTheory_FrobRec_coeffMap_equivariant
 -- name    : GlobalTheory.CompanionTheory.FrobRec.coeffMap_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:06.408857+00:00
 -- url     : https://prove2.me/theorems/dec1517f-fbd9-59de-b0c3-7946792bdbb3

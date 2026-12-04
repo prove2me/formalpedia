@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d4.Thm_QAlgorithms_Papers_Independent_Intake100_P11_connectionGate_quadraticAlgebra
 -- name    : QAlgorithms.Papers.Independent.Intake100.P11.connectionGate_quadraticAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:55:20.181368+00:00
 -- url     : https://prove2.me/theorems/6cd43aa5-df0d-470c-b93e-12ff5f7989ce

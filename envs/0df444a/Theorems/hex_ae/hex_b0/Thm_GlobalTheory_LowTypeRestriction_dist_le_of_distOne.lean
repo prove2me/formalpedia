@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b0.Thm_GlobalTheory_LowTypeRestriction_dist_le_of_distOne
 -- name    : GlobalTheory.LowTypeRestriction.dist_le_of_distOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:25.464346+00:00
 -- url     : https://prove2.me/theorems/aeb0bde7-1800-505b-b5c1-deedd29aa012

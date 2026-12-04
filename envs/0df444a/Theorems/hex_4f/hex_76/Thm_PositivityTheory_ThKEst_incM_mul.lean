@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_76.Thm_PositivityTheory_ThKEst_incM_mul
 -- name    : PositivityTheory.ThKEst.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:10.625646+00:00
 -- url     : https://prove2.me/theorems/4f767c47-602d-5915-9bd6-aea0a05528e3

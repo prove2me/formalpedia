@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_60.Thm_Formalism_L2_PairingIndexBounds_Rec_eqOffSplit_dvd
 -- name    : Formalism.L2.PairingIndexBounds.Rec.eqOffSplit_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:28:23.607246+00:00
 -- url     : https://prove2.me/theorems/0560ac96-08fa-5133-a884-aa9da056e4f5

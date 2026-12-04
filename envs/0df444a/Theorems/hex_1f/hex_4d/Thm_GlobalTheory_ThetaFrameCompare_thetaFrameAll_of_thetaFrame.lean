@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4d.Thm_GlobalTheory_ThetaFrameCompare_thetaFrameAll_of_thetaFrame
 -- name    : GlobalTheory.ThetaFrameCompare.thetaFrameAll_of_thetaFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:29.895905+00:00
 -- url     : https://prove2.me/theorems/1f4d969f-a7c0-50a5-b05a-f61e47b0f602

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4d.Thm_GlobalTheory_T_exists_integralFrames_model_invertible_pushforward
 -- name    : GlobalTheory.T.exists_integralFrames_model_invertible_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:42.844513+00:00
 -- url     : https://prove2.me/theorems/534d5c0e-97b0-5b3b-8a2b-bdf786898c04

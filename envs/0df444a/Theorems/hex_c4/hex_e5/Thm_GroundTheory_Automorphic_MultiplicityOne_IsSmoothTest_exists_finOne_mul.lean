@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e5.Thm_GroundTheory_Automorphic_MultiplicityOne_IsSmoothTest_exists_finOne_mul
 -- name    : GroundTheory.Automorphic.MultiplicityOne.IsSmoothTest.exists_finOne_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:17:28.35127+00:00
 -- url     : https://prove2.me/theorems/c4e5bbc8-256f-50d7-8b04-6d02d0b51a65

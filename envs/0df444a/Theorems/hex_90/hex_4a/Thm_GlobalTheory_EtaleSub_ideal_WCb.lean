@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4a.Thm_GlobalTheory_EtaleSub_ideal_WCb
 -- name    : GlobalTheory.EtaleSub.ideal_WCb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:04:20.238055+00:00
 -- url     : https://prove2.me/theorems/904a4ca7-7747-5989-b199-4020a5ccab0b

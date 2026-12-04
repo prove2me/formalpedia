@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4d.Thm_GlobalTheory_TrEll_mulMat_intertwine
 -- name    : GlobalTheory.TrEll.mulMat_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:26.5623+00:00
 -- url     : https://prove2.me/theorems/5c4db8ed-261f-56ae-90d8-28c6c8c549ea

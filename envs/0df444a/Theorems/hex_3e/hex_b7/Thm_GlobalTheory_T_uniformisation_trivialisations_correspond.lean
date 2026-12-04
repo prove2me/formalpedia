@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b7.Thm_GlobalTheory_T_uniformisation_trivialisations_correspond
 -- name    : GlobalTheory.T.uniformisation_trivialisations_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:17.489704+00:00
 -- url     : https://prove2.me/theorems/3eb76419-907e-55c7-976e-0d572bf9698e

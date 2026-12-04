@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_13.Thm_GlobalTheory_GKConjScale_v_eq_ofAdd_ordL
 -- name    : GlobalTheory.GKConjScale.v_eq_ofAdd_ordL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:43.391961+00:00
 -- url     : https://prove2.me/theorems/af1396a5-7bcc-5e2c-8f5f-ccc584b2f080

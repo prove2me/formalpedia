@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_55.Thm_GlobalTheory_LocM_FJ_IsExpansion_unique
 -- name    : GlobalTheory.LocM.FJ.IsExpansion.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:02:53.41931+00:00
 -- url     : https://prove2.me/theorems/9a5555c2-f33e-5231-8b40-f611e679d26d

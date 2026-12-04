@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3e.Thm_Formalism_CohomologicalDescent_LR_lri_intQ_inj
 -- name    : Formalism.CohomologicalDescent.LR.lri_intQ_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:34.206824+00:00
 -- url     : https://prove2.me/theorems/ea3e1a25-7ba2-5c31-8a0a-61219318ed15

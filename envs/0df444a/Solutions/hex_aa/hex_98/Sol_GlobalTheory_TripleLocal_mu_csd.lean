@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for GlobalTheory.TripleLocal.mu_csd
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T06:04:16.733598+00:00
+-- url     : https://prove2.me/submissions/b5dd6164-1b0c-49f1-ba68-e9feb40ce213
+
+import Mathlib
+import Definitions.hex_50.hex_81.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CharpolySmulOfProd
+import Definitions.hex_41.hex_aa.Def_Formalism_LocalToGlobal_UnitaryNorms_CharUniq
+import Definitions.hex_d5.hex_93.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AttOfFrobMatch
+import Definitions.hex_e2.hex_77.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_JumpDictCrysAtOfWeights
+import Definitions.hex_7f.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitaryRationalInfTypeSubgroupAndInfTypeUnique
+import Definitions.hex_31.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIntSubMem
+import Definitions.hex_3b.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_GeneralAdmissibleOfIrreducibilityStmt
+import Definitions.hex_73.hex_06.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GaloisHypothesesOfAttached
+import Definitions.hex_82.hex_89.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContinuousNormFin
+import Definitions.hex_cd.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsCSDOfIsEtaT
+import Definitions.hex_0c.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MonodromyTrivialEverywhereStatement
+import Definitions.hex_98.hex_59.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RankOneCuspidalUnitaryCharEquivApplySymm
+import Theorems.hex_12.hex_c6.Thm_GlobalTheory_TripleLocal_isCSD_inv
+import Theorems.hex_46.hex_d2.Thm_GlobalTheory_TripleLocal_isCSD_mul
+import Theorems.hex_0a.hex_8b.Thm_GlobalTheory_CsdTriv_isCSD_of_trivOn
+import Theorems.hex_60.hex_f2.Thm_GlobalTheory_JumpDictionaryFoundation_embOver_true_apply
+import Theorems.hex_c7.hex_9c.Thm_GlobalTheory_JumpDictionaryFoundation_exists_embOver
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.TripleLocal
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.MainNotions.BlochKatoReduction Formalism.MainNotions.BlochKatoReduction.Gen Formalism.ConjugateSelfDual ReciprocityTheory.Gal NumberField IsDedekindDomain Polynomial
+open Formalism.L2.Host Formalism.FrobeniusOrbits Neutral.B1 ReciprocityTheory.Neutral.Bridge.HCFR
+open GlobalTheory.RowTie (WDTie)
+open GlobalTheory.HeightCounting (CharSide)
+open GlobalTheory.GalOfCusp GlobalTheory.TripleGal GlobalTheory.Triple
+open GlobalTheory.TypeLeaf (FrobDense)
+open GlobalTheory.IndefiniteRowSideFullHecke.JumpDictionary (embOver)
+open GlobalTheory.JumpDictionaryFoundation (exists_embOver embOver_true_apply)
+variable {D : D7} (C : CharFrame D) (l : ℕ) (j : Fin D.R.m)
+namespace GlobalTheory.TripleLocal
+theorem _root_.solution : IsCSD D.host (muBase C l j)⁻¹ :=
+  isCSD_inv (isCSD_mul (GlobalTheory.CsdTriv.isCSD_of_trivOn _ _ _ (C.isMu0 j).triv) (GlobalTheory.CsdTriv.isCSD_of_trivOn _ _ _ (isDelta_delAt C l).triv))
+end GlobalTheory.TripleLocal

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_16.Thm_GlobalTheory_SS_FrobTorsion_norm_lt_of_normSq
 -- name    : GlobalTheory.SS.FrobTorsion.norm_lt_of_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:02.515944+00:00
 -- url     : https://prove2.me/theorems/7c1687bc-8173-5bc2-b1ff-f6b09f6b9099

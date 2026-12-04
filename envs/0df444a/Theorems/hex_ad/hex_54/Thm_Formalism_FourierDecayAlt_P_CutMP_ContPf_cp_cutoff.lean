@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_54.Thm_Formalism_FourierDecayAlt_P_CutMP_ContPf_cp_cutoff
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ContPf.cp_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:35.621329+00:00
 -- url     : https://prove2.me/theorems/ad54d542-014c-598a-8ff5-950c0a0cb52d

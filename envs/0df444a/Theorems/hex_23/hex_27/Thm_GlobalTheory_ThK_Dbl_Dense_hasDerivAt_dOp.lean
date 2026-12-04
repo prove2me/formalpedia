@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_27.Thm_GlobalTheory_ThK_Dbl_Dense_hasDerivAt_dOp
 -- name    : GlobalTheory.ThK.Dbl.Dense.hasDerivAt_dOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:37.919519+00:00
 -- url     : https://prove2.me/theorems/2327a434-7a4e-5129-8506-7adf69829e46

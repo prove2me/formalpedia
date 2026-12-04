@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b0.Thm_GlobalTheory_HTPair_exists_quotPDivGroup
 -- name    : GlobalTheory.HTPair.exists_quotPDivGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:38.897399+00:00
 -- url     : https://prove2.me/theorems/97b00b72-0c23-56dc-807e-d378133f04a1

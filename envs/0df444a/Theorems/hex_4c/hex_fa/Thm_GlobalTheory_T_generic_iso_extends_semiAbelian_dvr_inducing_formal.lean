@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_fa.Thm_GlobalTheory_T_generic_iso_extends_semiAbelian_dvr_inducing_formal
 -- name    : GlobalTheory.T.generic_iso_extends_semiAbelian_dvr_inducing_formal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:42.750502+00:00
 -- url     : https://prove2.me/theorems/4cfa1631-65d8-5eb8-b2b4-72aea849df6c

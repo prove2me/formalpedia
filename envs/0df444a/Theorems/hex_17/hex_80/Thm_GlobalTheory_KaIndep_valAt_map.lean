@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_80.Thm_GlobalTheory_KaIndep_valAt_map
 -- name    : GlobalTheory.KaIndep.valAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:52.99372+00:00
 -- url     : https://prove2.me/theorems/1780605c-4192-5f2a-bea9-6c51ea516b84

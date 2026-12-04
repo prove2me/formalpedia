@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_02.Thm_GlobalTheory_SeeConjReord_principalRowLevelCharacter_trivial
 -- name    : GlobalTheory.SeeConjReord.principalRowLevelCharacter_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:53.64008+00:00
 -- url     : https://prove2.me/theorems/41029a01-81fc-5a23-9c09-b48e6ddec549

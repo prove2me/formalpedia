@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_35.Thm_GlobalTheory_exists_bundleIso_extending_generic
 -- name    : GlobalTheory.exists_bundleIso_extending_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:07.050831+00:00
 -- url     : https://prove2.me/theorems/b2354a47-4aa2-5653-94ca-afa4178a584d

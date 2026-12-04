@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b4.Thm_Formalism_L2_G_RelativeIndexFlags_hle_rec
 -- name    : Formalism.L2.G.RelativeIndexFlags.hle_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:36.987625+00:00
 -- url     : https://prove2.me/theorems/6fb4fd21-5ede-53f6-ad35-235823c7bc32

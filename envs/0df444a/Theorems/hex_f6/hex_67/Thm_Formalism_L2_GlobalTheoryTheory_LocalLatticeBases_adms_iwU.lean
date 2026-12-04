@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_67.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_adms_iwU
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.adms_iwU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:47.794362+00:00
 -- url     : https://prove2.me/theorems/f66753b1-5913-5287-94c8-41340a517493

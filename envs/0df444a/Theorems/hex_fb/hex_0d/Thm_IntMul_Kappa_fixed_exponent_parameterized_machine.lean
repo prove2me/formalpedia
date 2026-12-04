@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0d.Thm_IntMul_Kappa_fixed_exponent_parameterized_machine
 -- name    : IntMul.Kappa.fixed_exponent_parameterized_machine
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-12-01T00:02:05.368162+00:00
 -- url     : https://prove2.me/theorems/fb0dae42-83bc-5997-85ce-95b6b20edc92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3c.Thm_GlobalTheory_CharVal_chi_span
 -- name    : GlobalTheory.CharVal.chi_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:10:51.919002+00:00
 -- url     : https://prove2.me/theorems/cf3c8364-7f68-551c-b970-9bb0a24956dc

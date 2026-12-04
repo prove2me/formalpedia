@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_10.Thm_GlobalTheory_LieTensor_map_leviEmb
 -- name    : GlobalTheory.LieTensor.map_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:45.837476+00:00
 -- url     : https://prove2.me/theorems/bf102663-fabb-5768-82ac-87c436a3840a

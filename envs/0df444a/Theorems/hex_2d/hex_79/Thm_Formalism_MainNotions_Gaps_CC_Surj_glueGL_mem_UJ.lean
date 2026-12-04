@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_79.Thm_Formalism_MainNotions_Gaps_CC_Surj_glueGL_mem_UJ
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.glueGL_mem_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:14:51.602931+00:00
 -- url     : https://prove2.me/theorems/2d798460-e855-5bbd-9bcc-6f7716bfdba3

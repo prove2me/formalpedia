@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ba.Thm_Formalism_FourierDecayAlt_P_PBP_raw_eq
 -- name    : Formalism.FourierDecayAlt.P.PBP.raw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:03.496181+00:00
 -- url     : https://prove2.me/theorems/83ba232c-1d49-5130-a93a-b86cb55e2046

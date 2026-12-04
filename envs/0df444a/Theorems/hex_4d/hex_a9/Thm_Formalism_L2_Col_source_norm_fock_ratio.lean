@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a9.Thm_Formalism_L2_Col_source_norm_fock_ratio
 -- name    : Formalism.L2.Col.source_norm_fock_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:58:43.682444+00:00
 -- url     : https://prove2.me/theorems/4da91e70-bdc9-5cc9-a62e-1e7ccc7afce3

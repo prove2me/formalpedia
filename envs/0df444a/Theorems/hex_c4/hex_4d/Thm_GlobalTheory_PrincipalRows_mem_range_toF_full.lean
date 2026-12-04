@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4d.Thm_GlobalTheory_PrincipalRows_mem_range_toF_full
 -- name    : GlobalTheory.PrincipalRows.mem_range_toF_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:03.017563+00:00
 -- url     : https://prove2.me/theorems/c44d1324-8e53-5383-98f0-7c3364e0ec1a

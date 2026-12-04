@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_28.Thm_GlobalTheory_HCChar_IsCartanSub_eq_cent
 -- name    : GlobalTheory.HCChar.IsCartanSub.eq_cent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:18.441701+00:00
 -- url     : https://prove2.me/theorems/8f286421-bd40-541d-8e2d-4d27e235ed92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2a.Thm_PositivityTheory_ThKCT_pair_cont
 -- name    : PositivityTheory.ThKCT.pair_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:14.006659+00:00
 -- url     : https://prove2.me/theorems/3c2aeede-04aa-5201-9c00-ce3399e0d49d

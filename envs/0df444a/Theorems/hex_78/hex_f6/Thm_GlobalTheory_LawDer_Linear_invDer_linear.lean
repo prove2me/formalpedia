@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f6.Thm_GlobalTheory_LawDer_Linear_invDer_linear
 -- name    : GlobalTheory.LawDer.Linear.invDer_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:34.20716+00:00
 -- url     : https://prove2.me/theorems/78f62273-d0b9-516f-a288-4f3bab9467ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f1.Thm_GlobalTheory_LevelUp_formallyUnramified_spMap
 -- name    : GlobalTheory.LevelUp.formallyUnramified_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:28.650002+00:00
 -- url     : https://prove2.me/theorems/f3f1cff4-d7f6-5114-9d1a-4b07c4158b8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_52.Thm_GlobalTheory_StdFrame_exists_gram_ne_one
 -- name    : GlobalTheory.StdFrame.exists_gram_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:34.324793+00:00
 -- url     : https://prove2.me/theorems/7252ddf8-bff4-503c-b918-57f9b92102c0

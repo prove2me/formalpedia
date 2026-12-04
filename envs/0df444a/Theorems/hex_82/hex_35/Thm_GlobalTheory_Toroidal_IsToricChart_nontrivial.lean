@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_35.Thm_GlobalTheory_Toroidal_IsToricChart_nontrivial
 -- name    : GlobalTheory.Toroidal.IsToricChart.nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:00:59.638038+00:00
 -- url     : https://prove2.me/theorems/82355b9c-c092-5d67-a5f0-36f064a7ae3f

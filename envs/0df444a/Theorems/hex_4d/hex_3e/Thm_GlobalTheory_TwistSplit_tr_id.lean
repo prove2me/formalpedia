@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3e.Thm_GlobalTheory_TwistSplit_tr_id
 -- name    : GlobalTheory.TwistSplit.tr_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:53.099236+00:00
 -- url     : https://prove2.me/theorems/4d3e4af3-e40d-531b-8e17-116f8f230a3f

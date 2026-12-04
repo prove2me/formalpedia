@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ed.Thm_GlobalTheory_ArcCM_point_exp_eq_of_isometry
 -- name    : GlobalTheory.ArcCM.point_exp_eq_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:03:15.268675+00:00
 -- url     : https://prove2.me/theorems/96ed9ea0-ad55-501e-b6ac-7c7a3b6fead2

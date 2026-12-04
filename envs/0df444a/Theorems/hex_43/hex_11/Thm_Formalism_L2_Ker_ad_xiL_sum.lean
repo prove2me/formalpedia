@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_11.Thm_Formalism_L2_Ker_ad_xiL_sum
 -- name    : Formalism.L2.Ker.ad_xiL_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:59:22.381913+00:00
 -- url     : https://prove2.me/theorems/4311acc2-cd82-5028-82e9-f5c32e527b16

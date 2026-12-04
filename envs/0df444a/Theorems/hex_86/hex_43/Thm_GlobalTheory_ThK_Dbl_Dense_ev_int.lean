@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_43.Thm_GlobalTheory_ThK_Dbl_Dense_ev_int
 -- name    : GlobalTheory.ThK.Dbl.Dense.ev_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:31.513751+00:00
 -- url     : https://prove2.me/theorems/86431938-d706-5a19-928e-3d64b2f0c68d

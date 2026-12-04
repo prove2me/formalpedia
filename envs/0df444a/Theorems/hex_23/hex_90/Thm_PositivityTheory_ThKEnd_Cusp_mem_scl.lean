@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_90.Thm_PositivityTheory_ThKEnd_Cusp_mem_scl
 -- name    : PositivityTheory.ThKEnd.Cusp.mem_scl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:00.577994+00:00
 -- url     : https://prove2.me/theorems/2390da35-1f73-5bec-b712-bc34c61607fc

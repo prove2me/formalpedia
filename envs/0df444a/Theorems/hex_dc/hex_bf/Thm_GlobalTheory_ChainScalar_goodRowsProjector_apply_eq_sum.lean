@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_bf.Thm_GlobalTheory_ChainScalar_goodRowsProjector_apply_eq_sum
 -- name    : GlobalTheory.ChainScalar.goodRowsProjector_apply_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:59:08.535074+00:00
 -- url     : https://prove2.me/theorems/dcbf7998-5d94-5ef3-91c2-e6af8328fc94

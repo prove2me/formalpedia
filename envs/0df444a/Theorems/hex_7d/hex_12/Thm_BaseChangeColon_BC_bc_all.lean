@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_12.Thm_BaseChangeColon_BC_bc_all
 -- name    : BaseChangeColon.BC.bc_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:25:05.439188+00:00
 -- url     : https://prove2.me/theorems/7d121ac2-c956-5774-a48f-ed56cae4ee52

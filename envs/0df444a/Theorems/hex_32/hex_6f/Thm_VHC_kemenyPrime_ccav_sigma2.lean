@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6f.Thm_VHC_kemenyPrime_ccav_sigma2
 -- name    : VHC.kemenyPrime_ccav_sigma2
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-12-01T00:14:19.086794+00:00
 -- url     : https://prove2.me/theorems/326f7c6f-c7f2-54b0-8088-58e8ae04ffab

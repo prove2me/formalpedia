@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_27.Thm_GlobalTheory_CapHC_two_block
 -- name    : GlobalTheory.CapHC.two_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:03:35.328919+00:00
 -- url     : https://prove2.me/theorems/a127957d-fc2d-54a9-a687-e653cc43471c

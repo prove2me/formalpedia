@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_22.Thm_Formalism_L2_SG_FixedDecomposition_fixedDecompositionZero_holds
 -- name    : Formalism.L2.SG.FixedDecomposition.fixedDecompositionZero_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:56.633191+00:00
 -- url     : https://prove2.me/theorems/0b22897e-14a0-52ad-adc8-a14080c78d61

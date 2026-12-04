@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6d.Thm_GlobalTheory_KTrivSpread_exists_finite_rep
 -- name    : GlobalTheory.KTrivSpread.exists_finite_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:46:12.120639+00:00
 -- url     : https://prove2.me/theorems/9d6d379a-ab54-5812-85b1-9bdfe785602c

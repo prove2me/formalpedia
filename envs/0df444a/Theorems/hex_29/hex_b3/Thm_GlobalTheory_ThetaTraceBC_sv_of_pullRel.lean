@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b3.Thm_GlobalTheory_ThetaTraceBC_sv_of_pullRel
 -- name    : GlobalTheory.ThetaTraceBC.sv_of_pullRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:54.029887+00:00
 -- url     : https://prove2.me/theorems/29b35450-8b5e-524d-97f3-46733879e8e6

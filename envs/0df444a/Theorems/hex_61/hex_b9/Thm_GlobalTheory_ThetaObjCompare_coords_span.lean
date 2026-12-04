@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b9.Thm_GlobalTheory_ThetaObjCompare_coords_span
 -- name    : GlobalTheory.ThetaObjCompare.coords_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:08.370137+00:00
 -- url     : https://prove2.me/theorems/61b94b98-0dd5-5b15-bed8-4b524b21a4b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_48.Thm_Formalism_L2_Col_twisted_ideal_norm_formula
 -- name    : Formalism.L2.Col.twisted_ideal_norm_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:55:48.191127+00:00
 -- url     : https://prove2.me/theorems/98489e39-06cc-56f6-adec-6b1dbc091b59

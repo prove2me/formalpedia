@@ -15138,8 +15138,8 @@
 {"parent": "QPACLarge.Supplement.theorem_4_3", "child": "QPACLarge_SubexpOWFExists", "via": ["statement"]}
 {"parent": "QPACLarge.Supplement.theorem_4_3", "child": "QPACLarge_Supplement_omqSuccess", "via": ["statement"]}
 {"parent": "QPACLarge.Supplement.theorem_4_3", "child": "QPACLarge_agreement", "via": ["statement"]}
-{"parent": "QPACLarge.eq_11", "child": "QPACLarge_mN", "via": ["statement"]}
-{"parent": "QPACLarge.eq_11", "child": "QPACLarge_rN", "via": ["statement"]}
+{"parent": "QPACLarge.eq_11", "child": "QPACLarge_mN", "via": ["solution", "statement"]}
+{"parent": "QPACLarge.eq_11", "child": "QPACLarge_rN", "via": ["solution", "statement"]}
 {"parent": "QPACLarge.eq_12", "child": "QPACLarge_agreement", "via": ["statement"]}
 {"parent": "QPACLarge.eq_12", "child": "QPACLarge_mN", "via": ["statement"]}
 {"parent": "QPACLarge.eq_12", "child": "QPACLarge_padFn", "via": ["statement"]}

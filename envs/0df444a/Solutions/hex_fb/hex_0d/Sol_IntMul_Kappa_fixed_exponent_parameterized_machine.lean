@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntMul.Kappa.fixed_exponent_parameterized_machine
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-02T16:08:22.861151+00:00
 -- url     : https://prove2.me/submissions/3a6a4d91-9c68-4ccb-aec5-6fa8fd98a570
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_14.hex_ed.Thm_IntMul_Kappa_near_sqrt_log_vanishing
 import Theorems.hex_44.hex_51.Thm_IntMul_Kappa_parameterized_lift_of_machine

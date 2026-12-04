@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_05.Thm_Formalism_MainNotions_Inhab_weightedTrivialDatum_mem_base_lattice
 -- name    : Formalism.MainNotions.Inhab.weightedTrivialDatum_mem_base_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:14:48.294155+00:00
 -- url     : https://prove2.me/theorems/54053343-7bc2-576f-bc18-0733ed3e9a36

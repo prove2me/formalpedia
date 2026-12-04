@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b3.Thm_Formalism_MainNotions_N_Ln03_Pf_level_expansion_d_direct
 -- name    : Formalism.MainNotions.N.Ln03.Pf.level_expansion_d_direct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:56:04.515765+00:00
 -- url     : https://prove2.me/theorems/a7b3ed21-9680-52e1-a162-7e137ae3088e

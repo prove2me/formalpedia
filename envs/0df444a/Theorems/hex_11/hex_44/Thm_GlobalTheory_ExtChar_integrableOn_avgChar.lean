@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_44.Thm_GlobalTheory_ExtChar_integrableOn_avgChar
 -- name    : GlobalTheory.ExtChar.integrableOn_avgChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:56.779317+00:00
 -- url     : https://prove2.me/theorems/11447b39-c622-5d2a-ad9e-df300565919e

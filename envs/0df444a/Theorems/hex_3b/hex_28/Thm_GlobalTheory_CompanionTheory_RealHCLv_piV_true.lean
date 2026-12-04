@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_28.Thm_GlobalTheory_CompanionTheory_RealHCLv_piV_true
 -- name    : GlobalTheory.CompanionTheory.RealHCLv.piV_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:49:10.754892+00:00
 -- url     : https://prove2.me/theorems/3b288514-87f6-597f-a483-6b8830de2e18

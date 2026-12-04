@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b6.Thm_GlobalTheory_OntoChain_tiePsi
 -- name    : GlobalTheory.OntoChain.tiePsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:50.94524+00:00
 -- url     : https://prove2.me/theorems/55b66b03-f4b4-52ba-aa58-caa09bad48d8

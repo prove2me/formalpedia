@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ba.Thm_GlobalTheory_T_product_of_sections_expands_to_convolution
 -- name    : GlobalTheory.T.product_of_sections_expands_to_convolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:02:55.972158+00:00
 -- url     : https://prove2.me/theorems/d4ba6138-2b32-5e10-b30e-76cd19bfc01c

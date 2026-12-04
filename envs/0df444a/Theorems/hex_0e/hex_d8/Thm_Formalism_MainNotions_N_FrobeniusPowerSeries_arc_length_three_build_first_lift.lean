@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d8.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_build_first_lift
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_build_first_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:38:49.042998+00:00
 -- url     : https://prove2.me/theorems/0ed8e671-df9c-50f8-922e-e6b6af3d828b

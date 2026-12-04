@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_19.Thm_GlobalTheory_Proof_affine_eigenvalue_eq_one_of_boxSum_ne_zero_eigen_eq_one
 -- name    : GlobalTheory.Proof.affine_eigenvalue_eq_one_of_boxSum_ne_zero.eigen_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:40.220506+00:00
 -- url     : https://prove2.me/theorems/3b19641f-082b-5eed-a0aa-6fcc3d454de9

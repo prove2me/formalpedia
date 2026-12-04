@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e0.Thm_GlobalTheory_KerRangeCount_gaussBin_mul_prod
 -- name    : GlobalTheory.KerRangeCount.gaussBin_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:43.3377+00:00
 -- url     : https://prove2.me/theorems/03e0e94d-4e97-5eee-8fcb-489a6e7a2f13

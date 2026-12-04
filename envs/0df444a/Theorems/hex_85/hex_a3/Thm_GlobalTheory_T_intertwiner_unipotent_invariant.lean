@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a3.Thm_GlobalTheory_T_intertwiner_unipotent_invariant
 -- name    : GlobalTheory.T.intertwiner_unipotent_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:39.145525+00:00
 -- url     : https://prove2.me/theorems/85a395bc-ba85-5400-87de-eed419133ecb

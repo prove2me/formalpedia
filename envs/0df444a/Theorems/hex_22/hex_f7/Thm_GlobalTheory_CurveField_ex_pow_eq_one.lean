@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f7.Thm_GlobalTheory_CurveField_ex_pow_eq_one
 -- name    : GlobalTheory.CurveField.ex_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:05:16.467282+00:00
 -- url     : https://prove2.me/theorems/22f71cdc-bbf8-5248-85c1-6c72623799e0

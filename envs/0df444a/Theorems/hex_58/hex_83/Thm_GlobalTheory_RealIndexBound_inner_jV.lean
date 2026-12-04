@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_83.Thm_GlobalTheory_RealIndexBound_inner_jV
 -- name    : GlobalTheory.RealIndexBound.inner_jV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:33.798172+00:00
 -- url     : https://prove2.me/theorems/5883f323-c65c-5fe9-b215-3417d647c42e

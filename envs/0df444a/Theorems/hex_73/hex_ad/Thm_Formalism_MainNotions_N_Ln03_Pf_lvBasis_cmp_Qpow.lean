@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ad.Thm_Formalism_MainNotions_N_Ln03_Pf_lvBasis_cmp_Qpow
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvBasis_cmp_Qpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:31:25.18914+00:00
 -- url     : https://prove2.me/theorems/73ad6436-f548-5d96-a17c-1425b30dd6df

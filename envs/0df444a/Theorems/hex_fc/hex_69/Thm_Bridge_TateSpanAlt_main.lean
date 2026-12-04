@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_69.Thm_Bridge_TateSpanAlt_main
 -- name    : Bridge.TateSpanAlt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:57:18.869191+00:00
 -- url     : https://prove2.me/theorems/fc691e1a-79a5-501a-bb9c-b0e3a71cb501

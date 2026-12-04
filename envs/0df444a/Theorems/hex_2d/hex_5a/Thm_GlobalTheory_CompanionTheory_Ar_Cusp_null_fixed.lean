@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5a.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_null_fixed
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.null_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:23:19.36672+00:00
 -- url     : https://prove2.me/theorems/2d5a26e7-de48-5f6a-a094-35cd6b2f8abe

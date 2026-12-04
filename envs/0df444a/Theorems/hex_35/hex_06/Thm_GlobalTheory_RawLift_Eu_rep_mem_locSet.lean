@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_06.Thm_GlobalTheory_RawLift_Eu_rep_mem_locSet
 -- name    : GlobalTheory.RawLift.Eu.rep_mem_locSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:24:23.681136+00:00
 -- url     : https://prove2.me/theorems/35060226-cb00-53c9-842a-3f541c83c1ba

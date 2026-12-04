@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b4.Thm_GlobalTheory_TrueTheta_moves_smulLat
 -- name    : GlobalTheory.TrueTheta.moves_smulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:07.421964+00:00
 -- url     : https://prove2.me/theorems/09b456c9-132c-57e3-ba75-22d4280c1b3c

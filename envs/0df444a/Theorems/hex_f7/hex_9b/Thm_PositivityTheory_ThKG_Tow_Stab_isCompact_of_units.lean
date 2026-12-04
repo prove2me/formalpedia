@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9b.Thm_PositivityTheory_ThKG_Tow_Stab_isCompact_of_units
 -- name    : PositivityTheory.ThKG.Tow.Stab.isCompact_of_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:58.232435+00:00
 -- url     : https://prove2.me/theorems/f79bdb7a-c873-55ad-a0f7-f10a389fc027

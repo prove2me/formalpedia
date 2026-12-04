@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ec.Thm_Formalism_L2_Ker_Base_vec_mem_ne
 -- name    : Formalism.L2.Ker.Base.vec_mem_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:02:54.263864+00:00
 -- url     : https://prove2.me/theorems/61ecb909-8323-5f92-82b1-ee1092f49450

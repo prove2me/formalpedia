@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_37.Thm_GlobalTheory_BaseChars_exists_chars
 -- name    : GlobalTheory.BaseChars.exists_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:10:05.708276+00:00
 -- url     : https://prove2.me/theorems/5e37e460-477f-545b-9b76-d87a377c1ffa

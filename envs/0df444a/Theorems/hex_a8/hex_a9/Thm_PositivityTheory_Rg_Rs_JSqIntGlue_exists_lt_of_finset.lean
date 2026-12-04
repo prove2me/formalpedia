@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a9.Thm_PositivityTheory_Rg_Rs_JSqIntGlue_exists_lt_of_finset
 -- name    : PositivityTheory.Rg.Rs.JSqIntGlue.exists_lt_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:40.755585+00:00
 -- url     : https://prove2.me/theorems/a8a97db3-5148-5da1-a19f-dfc06db4dac9

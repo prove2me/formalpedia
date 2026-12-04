@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a6.Thm_GlobalTheory_RigidSections_push_fe
 -- name    : GlobalTheory.RigidSections.push_fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:10.519996+00:00
 -- url     : https://prove2.me/theorems/83a63c0e-9e47-577b-85d6-5fc72f4f6db7

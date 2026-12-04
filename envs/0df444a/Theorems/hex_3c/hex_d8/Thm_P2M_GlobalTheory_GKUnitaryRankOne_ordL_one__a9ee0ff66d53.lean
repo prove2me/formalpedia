@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d8.Thm_P2M_GlobalTheory_GKUnitaryRankOne_ordL_one__a9ee0ff66d53
 -- name    : P2M_GlobalTheory_GKUnitaryRankOne_ordL_one__a9ee0ff66d53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:35:29.92215+00:00
 -- url     : https://prove2.me/theorems/3cd8e074-79bb-518b-befa-7b5f8df96a04

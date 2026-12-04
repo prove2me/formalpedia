@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ea.Thm_GlobalTheory_PolFlatDescent_isCommMonObj_of_pull
 -- name    : GlobalTheory.PolFlatDescent.isCommMonObj_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:43.883436+00:00
 -- url     : https://prove2.me/theorems/faea43b2-7605-5ec0-b9ba-6c7d2bc62c69

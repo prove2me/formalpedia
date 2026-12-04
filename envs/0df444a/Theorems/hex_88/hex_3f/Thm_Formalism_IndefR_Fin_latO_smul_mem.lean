@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_3f.Thm_Formalism_IndefR_Fin_latO_smul_mem
 -- name    : Formalism.IndefR.Fin.latO_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:54:05.160931+00:00
 -- url     : https://prove2.me/theorems/883f4454-65ae-57af-ae7b-acb63970e0cc

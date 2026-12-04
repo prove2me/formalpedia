@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_52.Thm_GlobalTheory_HermTensor_theta_tmul
 -- name    : GlobalTheory.HermTensor.theta_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:56:01.276669+00:00
 -- url     : https://prove2.me/theorems/d752a230-ffa5-5850-95b0-feab32598678

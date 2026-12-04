@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_df.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_Link2_of_UJ
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.Link2_of_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:59:11.982062+00:00
 -- url     : https://prove2.me/theorems/b0dfaaec-3895-5be9-bd46-dbb9fdea6b30

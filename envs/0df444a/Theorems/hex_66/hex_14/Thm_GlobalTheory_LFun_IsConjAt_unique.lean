@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_14.Thm_GlobalTheory_LFun_IsConjAt_unique
 -- name    : GlobalTheory.LFun.IsConjAt.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:00:01.826177+00:00
 -- url     : https://prove2.me/theorems/6614ac94-d022-5774-bd89-f772e9aecbf5

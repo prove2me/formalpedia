@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_df.Thm_GlobalTheory_ZH_GradedCharts_cl_of_test
 -- name    : GlobalTheory.ZH.GradedCharts.cl_of_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:10.600067+00:00
 -- url     : https://prove2.me/theorems/a2dfa834-2d26-533a-bbb5-d79fdae02dad

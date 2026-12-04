@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9b.Thm_Formalism_L2_SG_Pf_RowForm_dFrameMoveHC_holds
 -- name    : Formalism.L2.SG.Pf.RowForm.dFrameMoveHC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:28:14.914481+00:00
 -- url     : https://prove2.me/theorems/1a9b7eaa-f774-5fc2-a81f-43ce1e1c7a73

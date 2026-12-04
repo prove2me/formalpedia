@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a7.Thm_GlobalTheory_RowPar_iotaO_injective
 -- name    : GlobalTheory.RowPar.iotaO_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:52.067734+00:00
 -- url     : https://prove2.me/theorems/8aa7594f-8da4-5aa8-90de-a3d82350d317

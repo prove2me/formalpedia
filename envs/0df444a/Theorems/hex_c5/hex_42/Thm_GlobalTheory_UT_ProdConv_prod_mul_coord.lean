@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_GlobalTheory_UT_ProdConv_prod_mul_coord
 -- name    : GlobalTheory.UT.ProdConv.prod_mul_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:09.62106+00:00
 -- url     : https://prove2.me/theorems/c54272fb-5f73-5c79-9aa5-434624e84f9b

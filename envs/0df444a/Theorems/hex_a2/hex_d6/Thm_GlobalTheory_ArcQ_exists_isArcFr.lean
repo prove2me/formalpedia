@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d6.Thm_GlobalTheory_ArcQ_exists_isArcFr
 -- name    : GlobalTheory.ArcQ.exists_isArcFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:52:36.362867+00:00
 -- url     : https://prove2.me/theorems/a2d649cc-b4be-58cf-abec-5074761b8da2

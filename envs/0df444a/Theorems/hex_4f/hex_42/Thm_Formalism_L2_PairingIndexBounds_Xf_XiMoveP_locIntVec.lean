@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_42.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_locIntVec
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.locIntVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:56.96215+00:00
 -- url     : https://prove2.me/theorems/4f4208bb-e1d1-5d03-ae29-2525c0c32084

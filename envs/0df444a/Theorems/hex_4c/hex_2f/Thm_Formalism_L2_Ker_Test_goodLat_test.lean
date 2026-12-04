@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2f.Thm_Formalism_L2_Ker_Test_goodLat_test
 -- name    : Formalism.L2.Ker.Test.goodLat_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:55:36.454254+00:00
 -- url     : https://prove2.me/theorems/4c2fbe71-f221-5ca4-b01d-92dfc17f1e68

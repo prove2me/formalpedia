@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_25.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_GG_mul_l0_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.GG_mul_l0_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:24.450893+00:00
 -- url     : https://prove2.me/theorems/27254626-3d00-5820-86f3-cb24bb98a598

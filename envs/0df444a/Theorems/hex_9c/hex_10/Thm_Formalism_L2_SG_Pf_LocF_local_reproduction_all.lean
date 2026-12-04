@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_10.Thm_Formalism_L2_SG_Pf_LocF_local_reproduction_all
 -- name    : Formalism.L2.SG.Pf.LocF.local_reproduction_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:20.479357+00:00
 -- url     : https://prove2.me/theorems/9c10074d-eabb-54fe-bc54-88622d8440a4

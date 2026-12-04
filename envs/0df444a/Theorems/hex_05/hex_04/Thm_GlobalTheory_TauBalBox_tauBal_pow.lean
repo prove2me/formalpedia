@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_04.Thm_GlobalTheory_TauBalBox_tauBal_pow
 -- name    : GlobalTheory.TauBalBox.tauBal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:08.931149+00:00
 -- url     : https://prove2.me/theorems/050471bc-fc3a-5267-846a-1d2e89c123f3

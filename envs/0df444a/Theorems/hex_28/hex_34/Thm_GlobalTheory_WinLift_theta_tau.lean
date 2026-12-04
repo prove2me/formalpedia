@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_34.Thm_GlobalTheory_WinLift_theta_tau
 -- name    : GlobalTheory.WinLift.theta_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:32:54.791151+00:00
 -- url     : https://prove2.me/theorems/283454fd-2971-5a77-b17c-333e14ddb943

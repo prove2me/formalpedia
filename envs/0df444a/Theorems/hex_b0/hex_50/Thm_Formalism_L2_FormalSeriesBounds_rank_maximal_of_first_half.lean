@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_50.Thm_Formalism_L2_FormalSeriesBounds_rank_maximal_of_first_half
 -- name    : Formalism.L2.FormalSeriesBounds.rank_maximal_of_first_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:34:53.479131+00:00
 -- url     : https://prove2.me/theorems/b0507d35-7577-5837-abd4-30d3f45bf6ad

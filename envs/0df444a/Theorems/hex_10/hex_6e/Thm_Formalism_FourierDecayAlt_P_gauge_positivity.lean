@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_Formalism_FourierDecayAlt_P_gauge_positivity
 -- name    : Formalism.FourierDecayAlt.P.gauge_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:11:40.600594+00:00
 -- url     : https://prove2.me/theorems/106efc8f-c971-5e73-ba57-4809012783fa

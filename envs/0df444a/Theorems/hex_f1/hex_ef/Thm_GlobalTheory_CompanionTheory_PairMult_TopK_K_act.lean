@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ef.Thm_GlobalTheory_CompanionTheory_PairMult_TopK_K_act
 -- name    : GlobalTheory.CompanionTheory.PairMult.TopK.K_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:53:00.159313+00:00
 -- url     : https://prove2.me/theorems/f1efb772-5385-5ba1-8368-7dc1156a7122

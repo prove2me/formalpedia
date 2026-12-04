@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c7.Thm_GlobalTheory_HL_AbsGenMass_fr_eq
 -- name    : GlobalTheory.HL.AbsGenMass.fr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:42:11.851405+00:00
 -- url     : https://prove2.me/theorems/18c7c685-6d3a-5d96-a4b6-3fd29a23c033

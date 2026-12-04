@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ef.Thm_GlobalTheory_RealPlaceTheta_exists_record_theta
 -- name    : GlobalTheory.RealPlaceTheta.exists_record_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:26:11.195846+00:00
 -- url     : https://prove2.me/theorems/58efe876-4a6a-5f8b-8846-af4b2fc34935

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_32.Thm_Formalism_L2_SG_Pf_WFL_HNL_inN_inv
 -- name    : Formalism.L2.SG.Pf.WFL.HNL.inN_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:47.324496+00:00
 -- url     : https://prove2.me/theorems/8b3228c2-dcca-5e8c-8590-fb1497b1c4db

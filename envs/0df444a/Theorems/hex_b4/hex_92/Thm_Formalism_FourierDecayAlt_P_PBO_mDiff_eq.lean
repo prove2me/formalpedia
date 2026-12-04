@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_92.Thm_Formalism_FourierDecayAlt_P_PBO_mDiff_eq
 -- name    : Formalism.FourierDecayAlt.P.PBO.mDiff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:47:17.576563+00:00
 -- url     : https://prove2.me/theorems/b4920460-f5ee-55c7-99c0-634355050128

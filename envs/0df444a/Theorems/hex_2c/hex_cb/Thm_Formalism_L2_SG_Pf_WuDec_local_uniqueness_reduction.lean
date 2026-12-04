@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_cb.Thm_Formalism_L2_SG_Pf_WuDec_local_uniqueness_reduction
 -- name    : Formalism.L2.SG.Pf.WuDec.local_uniqueness_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:04:19.3753+00:00
 -- url     : https://prove2.me/theorems/2ccbd362-5a98-59c5-9bb7-a01d13f4bf2e

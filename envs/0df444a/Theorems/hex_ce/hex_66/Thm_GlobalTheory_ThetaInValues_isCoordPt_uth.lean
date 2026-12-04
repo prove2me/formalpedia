@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_66.Thm_GlobalTheory_ThetaInValues_isCoordPt_uth
 -- name    : GlobalTheory.ThetaInValues.isCoordPt_uth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:40.300287+00:00
 -- url     : https://prove2.me/theorems/ce66c7bb-44ff-56d8-a5f8-c5cae59cc4b3

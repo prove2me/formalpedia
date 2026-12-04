@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4f.Thm_GlobalTheory_UnramCharUnique_loc_parts
 -- name    : GlobalTheory.UnramCharUnique.loc_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:27.251167+00:00
 -- url     : https://prove2.me/theorems/4a4fe199-3eed-50a3-a072-ee0d25adc44f

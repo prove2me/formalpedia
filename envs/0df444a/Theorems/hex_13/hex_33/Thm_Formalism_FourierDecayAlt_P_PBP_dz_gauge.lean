@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_33.Thm_Formalism_FourierDecayAlt_P_PBP_dz_gauge
 -- name    : Formalism.FourierDecayAlt.P.PBP.dz_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:51.723428+00:00
 -- url     : https://prove2.me/theorems/13336521-f2fa-5a9c-9774-2aaf6155681e

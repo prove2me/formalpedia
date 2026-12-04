@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2d.Thm_GlobalTheory_TwistJump_mul_mem_filV
 -- name    : GlobalTheory.TwistJump.mul_mem_filV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:21.692597+00:00
 -- url     : https://prove2.me/theorems/a52decbc-45bf-5bc1-b9a2-d27d2bb134d7

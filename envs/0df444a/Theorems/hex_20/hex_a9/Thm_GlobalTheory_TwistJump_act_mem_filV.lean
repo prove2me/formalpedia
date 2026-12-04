@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a9.Thm_GlobalTheory_TwistJump_act_mem_filV
 -- name    : GlobalTheory.TwistJump.act_mem_filV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:44.586269+00:00
 -- url     : https://prove2.me/theorems/20a920ff-e44e-5689-be1d-15c0eb1f7f03

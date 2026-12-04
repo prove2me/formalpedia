@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4b.Thm_Formalism_L2_Col_HCShape_c1
 -- name    : Formalism.L2.Col.HCShape.c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:15:39.90357+00:00
 -- url     : https://prove2.me/theorems/9d4b8b8f-664b-50ef-82c7-7038411b3cae

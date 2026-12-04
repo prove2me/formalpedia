@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_dd.Thm_GlobalTheory_Hk3_ResWitt_redL_of_mem
 -- name    : GlobalTheory.Hk3.ResWitt.redL_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:24:39.132622+00:00
 -- url     : https://prove2.me/theorems/b3dd8543-a14a-581d-b4ca-28a79f4dfbeb

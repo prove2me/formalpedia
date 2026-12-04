@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_90.Thm_GlobalTheory_HeckeLabels_exists_div_iff
 -- name    : GlobalTheory.HeckeLabels.exists_div_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:07:34.717314+00:00
 -- url     : https://prove2.me/theorems/5a907a22-1c3b-5d3e-803d-8daac9808bbc

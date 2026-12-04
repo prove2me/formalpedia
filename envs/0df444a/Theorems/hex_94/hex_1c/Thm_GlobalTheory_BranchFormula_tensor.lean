@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1c.Thm_GlobalTheory_BranchFormula_tensor
 -- name    : GlobalTheory.BranchFormula.tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:57:16.141783+00:00
 -- url     : https://prove2.me/theorems/941c0335-428a-5b75-a017-85942bc8eeb7

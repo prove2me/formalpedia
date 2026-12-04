@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_29.Thm_GlobalTheory_PullInt_act_pGl
 -- name    : GlobalTheory.PullInt.act_pGl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:25.48735+00:00
 -- url     : https://prove2.me/theorems/7a29a035-f45a-5010-aa68-feef942f4889

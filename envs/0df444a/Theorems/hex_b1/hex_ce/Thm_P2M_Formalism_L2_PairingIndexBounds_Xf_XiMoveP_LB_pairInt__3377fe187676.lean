@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ce.Thm_P2M_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_LB_pairInt__3377fe187676
 -- name    : P2M_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_LB_pairInt__3377fe187676
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:47:46.590953+00:00
 -- url     : https://prove2.me/theorems/b1cea40a-6493-53ff-a1b7-7ef94de51f88

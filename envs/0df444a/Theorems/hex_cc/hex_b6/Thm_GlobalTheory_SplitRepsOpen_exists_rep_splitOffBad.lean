@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b6.Thm_GlobalTheory_SplitRepsOpen_exists_rep_splitOffBad
 -- name    : GlobalTheory.SplitRepsOpen.exists_rep_splitOffBad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:58.268726+00:00
 -- url     : https://prove2.me/theorems/ccb6ce6b-0b64-59ae-9263-242a123f9470

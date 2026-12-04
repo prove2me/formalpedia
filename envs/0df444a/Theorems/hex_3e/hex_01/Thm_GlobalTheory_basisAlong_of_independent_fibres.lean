@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_01.Thm_GlobalTheory_basisAlong_of_independent_fibres
 -- name    : GlobalTheory.basisAlong_of_independent_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:37:39.061313+00:00
 -- url     : https://prove2.me/theorems/3e011da8-3468-50a6-ae32-8cdd25c601ca

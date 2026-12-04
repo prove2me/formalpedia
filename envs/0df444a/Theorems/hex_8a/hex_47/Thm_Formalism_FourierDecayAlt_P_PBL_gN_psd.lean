@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_47.Thm_Formalism_FourierDecayAlt_P_PBL_gN_psd
 -- name    : Formalism.FourierDecayAlt.P.PBL.gN_psd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:07:41.514683+00:00
 -- url     : https://prove2.me/theorems/8a4749f1-df8c-5a63-94a5-82e0393fc9f9

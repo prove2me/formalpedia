@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_57.Thm_Formalism_IndefR_PHeisFC_countable_ratL
 -- name    : Formalism.IndefR.PHeisFC.countable_ratL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:10.672165+00:00
 -- url     : https://prove2.me/theorems/0f57a5fc-39eb-5807-96fc-242b5d74dad8

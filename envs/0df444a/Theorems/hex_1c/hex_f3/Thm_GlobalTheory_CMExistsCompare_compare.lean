@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f3.Thm_GlobalTheory_CMExistsCompare_compare
 -- name    : GlobalTheory.CMExistsCompare.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:03:20.02942+00:00
 -- url     : https://prove2.me/theorems/1cf38bad-940d-50d5-a41c-f7be2285588c

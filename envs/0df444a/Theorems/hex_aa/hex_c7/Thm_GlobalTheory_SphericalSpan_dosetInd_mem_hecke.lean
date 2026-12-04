@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c7.Thm_GlobalTheory_SphericalSpan_dosetInd_mem_hecke
 -- name    : GlobalTheory.SphericalSpan.dosetInd_mem_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:41.341153+00:00
 -- url     : https://prove2.me/theorems/aac7380b-a6d2-5ada-8dc8-0b94da0cc7d5

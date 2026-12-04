@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a2.Thm_Formalism_L2_Ker_lf_halfB_iff
 -- name    : Formalism.L2.Ker.lf_halfB_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:55:43.707805+00:00
 -- url     : https://prove2.me/theorems/1ba28ab6-c7b3-5445-b0f1-ea7d61089acd

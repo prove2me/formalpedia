@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2a.Thm_Formalism_L2_S_Pv_TauS_psiInfU_one
 -- name    : Formalism.L2.S.Pv.TauS.psiInfU_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:51:11.5114+00:00
 -- url     : https://prove2.me/theorems/da2a6ca0-18fe-5e6d-9bf4-1885d99092e1

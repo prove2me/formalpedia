@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_23.Thm_GlobalTheory_DSUFromSU_Small_concl_detPow
 -- name    : GlobalTheory.DSUFromSU.Small.concl_detPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:54:01.111729+00:00
 -- url     : https://prove2.me/theorems/642300a0-ab7d-5c7d-9adc-f7b4673d97bc

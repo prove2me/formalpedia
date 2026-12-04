@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_94.Thm_GlobalTheory_CompanionTheory_BKTorsion_liftQ_mk
 -- name    : GlobalTheory.CompanionTheory.BKTorsion.liftQ_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:40:03.638483+00:00
 -- url     : https://prove2.me/theorems/ef94f62f-d88f-50c9-9d52-9b8575a7f991

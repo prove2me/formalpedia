@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_08.Thm_GlobalTheory_AmpleStabTorsion_exists_pow_eq_one
 -- name    : GlobalTheory.AmpleStabTorsion.exists_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:02:32.826714+00:00
 -- url     : https://prove2.me/theorems/fe0877e9-99c5-5847-adcc-5455bffaaa79

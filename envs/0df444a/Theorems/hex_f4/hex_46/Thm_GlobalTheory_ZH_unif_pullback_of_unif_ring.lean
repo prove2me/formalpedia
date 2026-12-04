@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_46.Thm_GlobalTheory_ZH_unif_pullback_of_unif_ring
 -- name    : GlobalTheory.ZH.unif_pullback_of_unif_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:49.683281+00:00
 -- url     : https://prove2.me/theorems/f4462c5b-ebc6-56d9-8ba7-6408fb65de04

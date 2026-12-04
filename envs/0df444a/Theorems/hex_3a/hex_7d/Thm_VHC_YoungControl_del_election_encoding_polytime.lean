@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7d.Thm_VHC_YoungControl_del_election_encoding_polytime
 -- name    : VHC.YoungControl.del_election_encoding_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-12-03T17:15:37.416631+00:00
 -- url     : https://prove2.me/theorems/3a7dc5bb-6afe-5c10-96ff-995f0a7e8ac1

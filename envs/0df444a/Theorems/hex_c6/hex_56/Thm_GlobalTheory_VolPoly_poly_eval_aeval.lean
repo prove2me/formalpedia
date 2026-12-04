@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_56.Thm_GlobalTheory_VolPoly_poly_eval_aeval
 -- name    : GlobalTheory.VolPoly.poly_eval_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:14.056468+00:00
 -- url     : https://prove2.me/theorems/c656318b-f53a-5f16-b22a-50c6a20d8c0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3a.Thm_Formalism_L2_AlgTh_KH_p_of
 -- name    : Formalism.L2.AlgTh.KH.p_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:54:16.146157+00:00
 -- url     : https://prove2.me/theorems/7a3a81ec-ffb8-587d-b34b-628c0bd163d6

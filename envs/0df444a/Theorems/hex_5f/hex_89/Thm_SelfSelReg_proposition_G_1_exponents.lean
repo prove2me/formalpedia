@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_89.Thm_SelfSelReg_proposition_G_1_exponents
 -- name    : SelfSelReg.proposition_G_1_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T22:48:54.823202+00:00
 -- url     : https://prove2.me/theorems/5f893c54-90b6-4744-b51e-fc685e83f97e

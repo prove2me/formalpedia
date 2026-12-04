@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_aa.Thm_GlobalTheory_JetBlock_incl_injective
 -- name    : GlobalTheory.JetBlock.incl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:22.578699+00:00
 -- url     : https://prove2.me/theorems/7eaa792c-5551-54a0-a128-239bbc014c6b

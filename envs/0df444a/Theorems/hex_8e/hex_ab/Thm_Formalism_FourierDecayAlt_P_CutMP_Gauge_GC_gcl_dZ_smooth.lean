@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ab.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gcl_dZ_smooth
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gcl_dZ_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:08.428606+00:00
 -- url     : https://prove2.me/theorems/8eab9374-5fcf-5065-9786-fa02dc58adfb

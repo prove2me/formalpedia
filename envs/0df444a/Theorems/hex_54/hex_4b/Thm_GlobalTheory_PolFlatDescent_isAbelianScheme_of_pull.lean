@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4b.Thm_GlobalTheory_PolFlatDescent_isAbelianScheme_of_pull
 -- name    : GlobalTheory.PolFlatDescent.isAbelianScheme_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:14:22.565186+00:00
 -- url     : https://prove2.me/theorems/544b2b8b-7510-579d-a0b6-bf62c10db816

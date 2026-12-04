@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0d.Thm_Formalism_L2_SG_Pf_Carrier_EnergyPfLoc_wloc_unit
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyPfLoc.wloc_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:06.385805+00:00
 -- url     : https://prove2.me/theorems/2d0d855f-2b92-5a02-8327-518e9b424878

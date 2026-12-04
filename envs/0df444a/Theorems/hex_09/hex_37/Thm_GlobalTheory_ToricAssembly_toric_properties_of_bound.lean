@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_37.Thm_GlobalTheory_ToricAssembly_toric_properties_of_bound
 -- name    : GlobalTheory.ToricAssembly.toric_properties_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:58.354039+00:00
 -- url     : https://prove2.me/theorems/0937b795-9c23-5eca-8819-e57e1f1beb4a

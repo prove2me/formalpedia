@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_52.Thm_GlobalTheory_DownLift_SplitSep_symplO_nsmul_swap
 -- name    : GlobalTheory.DownLift.SplitSep.symplO_nsmul_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:06:10.842608+00:00
 -- url     : https://prove2.me/theorems/50525c86-9492-578a-8277-679402dbbd91

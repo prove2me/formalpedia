@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3a.Thm_Formalism_FourierDecayAlt_P_CutMP_cutoff_transport_to_model
 -- name    : Formalism.FourierDecayAlt.P.CutMP.cutoff_transport_to_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:47.405994+00:00
 -- url     : https://prove2.me/theorems/603aaf70-c874-5eeb-a267-2ae2b275d5f5

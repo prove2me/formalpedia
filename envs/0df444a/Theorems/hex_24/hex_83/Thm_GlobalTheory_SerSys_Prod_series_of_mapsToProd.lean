@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_83.Thm_GlobalTheory_SerSys_Prod_series_of_mapsToProd
 -- name    : GlobalTheory.SerSys.Prod.series_of_mapsToProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:01.497584+00:00
 -- url     : https://prove2.me/theorems/248346ca-69b6-56a5-b427-843bfe1b6cf9

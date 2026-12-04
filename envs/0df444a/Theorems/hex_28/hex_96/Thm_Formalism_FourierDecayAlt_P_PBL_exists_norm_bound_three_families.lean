@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_96.Thm_Formalism_FourierDecayAlt_P_PBL_exists_norm_bound_three_families
 -- name    : Formalism.FourierDecayAlt.P.PBL.exists_norm_bound_three_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:51.778821+00:00
 -- url     : https://prove2.me/theorems/28966c12-436f-5a61-948e-1b6d31d797bf

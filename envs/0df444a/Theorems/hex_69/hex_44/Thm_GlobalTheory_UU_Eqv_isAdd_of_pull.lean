@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_44.Thm_GlobalTheory_UU_Eqv_isAdd_of_pull
 -- name    : GlobalTheory.UU.Eqv.isAdd_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:46.54607+00:00
 -- url     : https://prove2.me/theorems/694479c6-630a-5fad-bda1-663ff8de7b84

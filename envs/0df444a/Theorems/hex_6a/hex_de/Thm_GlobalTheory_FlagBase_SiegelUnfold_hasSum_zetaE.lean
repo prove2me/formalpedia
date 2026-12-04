@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_de.Thm_GlobalTheory_FlagBase_SiegelUnfold_hasSum_zetaE
 -- name    : GlobalTheory.FlagBase.SiegelUnfold.hasSum_zetaE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:49.719066+00:00
 -- url     : https://prove2.me/theorems/6aded173-2c2f-54e9-b2cd-99f2846e2a01

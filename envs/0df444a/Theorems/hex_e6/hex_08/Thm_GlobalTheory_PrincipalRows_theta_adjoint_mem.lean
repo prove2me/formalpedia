@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_08.Thm_GlobalTheory_PrincipalRows_theta_adjoint_mem
 -- name    : GlobalTheory.PrincipalRows.theta_adjoint_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:49.519234+00:00
 -- url     : https://prove2.me/theorems/e6086814-ef09-5e6e-aaf4-4d4c0b64c32d

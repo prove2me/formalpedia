@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4b.Thm_GlobalTheory_Frames_framedPoint_field_fromTest
 -- name    : GlobalTheory.Frames.framedPoint_field_fromTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:42:33.581696+00:00
 -- url     : https://prove2.me/theorems/584b3506-3652-555b-a1d2-8723dd7c5399

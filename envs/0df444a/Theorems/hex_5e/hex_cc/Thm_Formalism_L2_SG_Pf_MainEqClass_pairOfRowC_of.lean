@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cc.Thm_Formalism_L2_SG_Pf_MainEqClass_pairOfRowC_of
 -- name    : Formalism.L2.SG.Pf.MainEqClass.pairOfRowC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:14:43.151001+00:00
 -- url     : https://prove2.me/theorems/5ecc4925-6031-530d-8cc8-6734d406a715

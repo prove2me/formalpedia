@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_93.Thm_Formalism_L2_SG_Pf_BDat_m_le_k
 -- name    : Formalism.L2.SG.Pf.BDat.m_le_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:41:03.178447+00:00
 -- url     : https://prove2.me/theorems/2a93fc88-0642-5777-b8f0-737432d42fc7

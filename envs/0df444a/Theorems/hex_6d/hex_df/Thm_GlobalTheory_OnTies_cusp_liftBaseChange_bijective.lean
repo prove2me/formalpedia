@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_df.Thm_GlobalTheory_OnTies_cusp_liftBaseChange_bijective
 -- name    : GlobalTheory.OnTies.cusp_liftBaseChange_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:16:28.761985+00:00
 -- url     : https://prove2.me/theorems/6ddf06b5-b7fc-5549-8476-02aec6b4817d

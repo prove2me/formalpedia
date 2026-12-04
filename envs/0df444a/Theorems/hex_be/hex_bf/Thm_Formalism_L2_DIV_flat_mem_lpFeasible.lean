@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_bf.Thm_Formalism_L2_DIV_flat_mem_lpFeasible
 -- name    : Formalism.L2.DIV.flat_mem_lpFeasible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:13:55.000149+00:00
 -- url     : https://prove2.me/theorems/bebf5def-7bdd-5f9d-bbda-d2acf7ed0bc6

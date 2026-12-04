@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_97.Thm_GlobalTheory_IntTerm_primIn_iff_defectAt
 -- name    : GlobalTheory.IntTerm.primIn_iff_defectAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:39.650794+00:00
 -- url     : https://prove2.me/theorems/479704dc-d5f8-5cb3-af77-85b32f4fc14d

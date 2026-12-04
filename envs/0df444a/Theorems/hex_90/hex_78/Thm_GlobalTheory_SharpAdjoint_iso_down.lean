@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_78.Thm_GlobalTheory_SharpAdjoint_iso_down
 -- name    : GlobalTheory.SharpAdjoint.iso_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:26.474384+00:00
 -- url     : https://prove2.me/theorems/9078e320-0a2c-5483-afcb-b47b67d988f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d9.Thm_GlobalTheory_IntTerm_inS_mul
 -- name    : GlobalTheory.IntTerm.inS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:28.071612+00:00
 -- url     : https://prove2.me/theorems/78d9699f-b725-56c3-9ee4-df7eac98391c

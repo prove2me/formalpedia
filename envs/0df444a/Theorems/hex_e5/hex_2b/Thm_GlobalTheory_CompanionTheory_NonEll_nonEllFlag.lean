@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2b.Thm_GlobalTheory_CompanionTheory_NonEll_nonEllFlag
 -- name    : GlobalTheory.CompanionTheory.NonEll.nonEllFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:19:51.213107+00:00
 -- url     : https://prove2.me/theorems/e52b49f7-7868-589f-96a1-e3bf0905a9b6

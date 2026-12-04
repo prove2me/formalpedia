@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_cf.Thm_GlobalTheory_GKConjScale_inv_offdiag
 -- name    : GlobalTheory.GKConjScale.inv_offdiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:43.250884+00:00
 -- url     : https://prove2.me/theorems/05cf9a20-6a14-5432-9b8f-2209d15a4e22

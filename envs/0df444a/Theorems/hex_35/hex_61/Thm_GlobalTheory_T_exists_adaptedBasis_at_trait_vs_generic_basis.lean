@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_61.Thm_GlobalTheory_T_exists_adaptedBasis_at_trait_vs_generic_basis
 -- name    : GlobalTheory.T.exists_adaptedBasis_at_trait_vs_generic_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:22.902688+00:00
 -- url     : https://prove2.me/theorems/3561f986-ba2f-5662-96e4-f99470cd7d91

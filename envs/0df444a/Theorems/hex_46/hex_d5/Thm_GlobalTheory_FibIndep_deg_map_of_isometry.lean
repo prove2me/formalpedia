@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d5.Thm_GlobalTheory_FibIndep_deg_map_of_isometry
 -- name    : GlobalTheory.FibIndep.deg_map_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:20:46.215245+00:00
 -- url     : https://prove2.me/theorems/46d52912-03d4-59d5-ab1c-03b8ee616518

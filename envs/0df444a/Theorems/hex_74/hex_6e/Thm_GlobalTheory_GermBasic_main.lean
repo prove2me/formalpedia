@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6e.Thm_GlobalTheory_GermBasic_main
 -- name    : GlobalTheory.GermBasic.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:10:44.678744+00:00
 -- url     : https://prove2.me/theorems/746ebf37-82c9-539b-80df-ccb9dd16e978

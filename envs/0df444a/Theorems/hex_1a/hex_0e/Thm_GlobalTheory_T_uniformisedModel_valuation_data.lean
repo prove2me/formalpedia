@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0e.Thm_GlobalTheory_T_uniformisedModel_valuation_data
 -- name    : GlobalTheory.T.uniformisedModel_valuation_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:43:38.675178+00:00
 -- url     : https://prove2.me/theorems/1a0e81da-17cf-59cf-b89b-5dfd610ac3b4

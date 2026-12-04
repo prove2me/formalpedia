@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5b.Thm_GlobalTheory_LowTypeDetermined_translate_mem
 -- name    : GlobalTheory.LowTypeDetermined.translate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:57:23.997767+00:00
 -- url     : https://prove2.me/theorems/b75b9964-c1d7-5eac-b09a-47e3470e81ec

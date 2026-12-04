@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_45.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_kill_single
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.kill_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:12.435651+00:00
 -- url     : https://prove2.me/theorems/7445c494-706c-5113-89aa-85ca70a3f690

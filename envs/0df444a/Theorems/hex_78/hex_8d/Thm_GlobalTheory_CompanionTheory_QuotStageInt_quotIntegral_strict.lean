@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8d.Thm_GlobalTheory_CompanionTheory_QuotStageInt_quotIntegral_strict
 -- name    : GlobalTheory.CompanionTheory.QuotStageInt.quotIntegral_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:09:03.902635+00:00
 -- url     : https://prove2.me/theorems/788d0d1a-f8fd-5ee5-b8fd-14ea77de3d9b

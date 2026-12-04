@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_1f.Thm_GlobalTheory_StabFlat_flat_of_isFinite
 -- name    : GlobalTheory.StabFlat.flat_of_isFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:24.79423+00:00
 -- url     : https://prove2.me/theorems/3a1f0336-b1a0-59bc-9fdd-44f93087e971

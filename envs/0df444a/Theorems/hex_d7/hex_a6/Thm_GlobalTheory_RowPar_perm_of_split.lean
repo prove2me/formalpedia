@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a6.Thm_GlobalTheory_RowPar_perm_of_split
 -- name    : GlobalTheory.RowPar.perm_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:33:59.294802+00:00
 -- url     : https://prove2.me/theorems/d7a68497-d386-5029-89b7-a79de68dcf63

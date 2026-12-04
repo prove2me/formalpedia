@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_aa.Thm_GlobalTheory_AdjDatumMove_red_actO
 -- name    : GlobalTheory.AdjDatumMove.red_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:03:13.511391+00:00
 -- url     : https://prove2.me/theorems/25aae4b6-b1cf-5fc4-8e4d-f051b241be38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_91.Thm_Formalism_L2_G_ktl_le_Sc
 -- name    : Formalism.L2.G.ktl_le_Sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:55:20.932633+00:00
 -- url     : https://prove2.me/theorems/bb91b904-745a-5845-9811-43585ccdbf4b

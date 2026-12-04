@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c1.Thm_GlobalTheory_ZM_FlatFamily_exists_flat_projRep_vanIdeal
 -- name    : GlobalTheory.ZM.FlatFamily.exists_flat_projRep_vanIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:15.576924+00:00
 -- url     : https://prove2.me/theorems/f4c19f4c-376a-5355-af2b-dbb2f5dd0bdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_41.Thm_GlobalTheory_CuspFamilyCompare_separates_iff
 -- name    : GlobalTheory.CuspFamilyCompare.separates_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:06:52.036319+00:00
 -- url     : https://prove2.me/theorems/b341999e-4639-5972-9b68-b04019c99de8

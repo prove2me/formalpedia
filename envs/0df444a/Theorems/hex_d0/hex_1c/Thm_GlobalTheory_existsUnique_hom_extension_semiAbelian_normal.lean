@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1c.Thm_GlobalTheory_existsUnique_hom_extension_semiAbelian_normal
 -- name    : GlobalTheory.existsUnique_hom_extension_semiAbelian_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:56:16.496611+00:00
 -- url     : https://prove2.me/theorems/d01c8072-d936-52e7-8b08-e58a8b408022

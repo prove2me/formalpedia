@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e8.Thm_GlobalTheory_T_exists_finite_closed_subscheme_represents_kernel_ample
 -- name    : GlobalTheory.T.exists_finite_closed_subscheme_represents_kernel_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:44:54.93483+00:00
 -- url     : https://prove2.me/theorems/c9e848ba-8f06-5877-a555-12bdd25e3319

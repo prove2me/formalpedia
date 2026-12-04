@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ea.Thm_Formalism_L2_SG_Pf_Cnt_R1_totally_positive_all
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.totally_positive_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:58.961751+00:00
 -- url     : https://prove2.me/theorems/51ea668b-8245-5b99-bec8-61ec5ecd83ce

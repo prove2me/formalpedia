@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bd.Thm_Formalism_FourierDecayAlt_P_PBG_wv_step
 -- name    : Formalism.FourierDecayAlt.P.PBG.wv_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:49:28.288839+00:00
 -- url     : https://prove2.me/theorems/65bda278-6147-54fd-99b0-9242423a6aad

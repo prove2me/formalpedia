@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_53.Thm_GroundTheory_Automorphic_GJGlobal_Twist_invMod_transposeGL
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.invMod_transposeGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:45.820314+00:00
 -- url     : https://prove2.me/theorems/4853a4cf-6531-521a-a188-d7c68d12c2ab

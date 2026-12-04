@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_20.Thm_GlobalTheory_Frames_TestDescent_exists_descent_of_local
 -- name    : GlobalTheory.Frames.TestDescent.exists_descent_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:45.545051+00:00
 -- url     : https://prove2.me/theorems/ab209658-850c-5ac0-8d4a-3e6336f29e17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_8e.Thm_Formalism_IndefR_Links_RealDat3_zs_updS
 -- name    : Formalism.IndefR.Links.RealDat3.zs_updS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:13.90593+00:00
 -- url     : https://prove2.me/theorems/e68ea8cb-1ec9-57f8-a447-ec100bbd08f5

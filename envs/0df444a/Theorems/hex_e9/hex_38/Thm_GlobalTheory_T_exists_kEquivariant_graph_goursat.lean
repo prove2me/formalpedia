@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_38.Thm_GlobalTheory_T_exists_kEquivariant_graph_goursat
 -- name    : GlobalTheory.T.exists_kEquivariant_graph_goursat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:43.847207+00:00
 -- url     : https://prove2.me/theorems/e9380a3f-c0d9-5a8e-97fa-b0398020af31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_09.Thm_Formalism_FourierDecayAlt_P_jacquet_raising_operator
 -- name    : Formalism.FourierDecayAlt.P.jacquet_raising_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:13.721155+00:00
 -- url     : https://prove2.me/theorems/ed095a31-20cd-55b7-b2e4-dd897006d1a2

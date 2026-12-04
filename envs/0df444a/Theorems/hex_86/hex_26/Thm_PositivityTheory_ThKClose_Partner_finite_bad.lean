@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_26.Thm_PositivityTheory_ThKClose_Partner_finite_bad
 -- name    : PositivityTheory.ThKClose.Partner.finite_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:27.957134+00:00
 -- url     : https://prove2.me/theorems/86266b87-dd8e-5323-b49e-cde128c17155

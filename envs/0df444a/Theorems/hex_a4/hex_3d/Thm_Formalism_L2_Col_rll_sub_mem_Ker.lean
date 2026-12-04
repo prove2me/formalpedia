@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3d.Thm_Formalism_L2_Col_rll_sub_mem_Ker
 -- name    : Formalism.L2.Col.rll_sub_mem_Ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:58:48.385357+00:00
 -- url     : https://prove2.me/theorems/a43d91e4-7a8a-5f25-a149-72b2d189bdc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f6.Thm_SparseWalsh_Approx_lemma_3_1
 -- name    : SparseWalsh.Approx.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:02:19.758639+00:00
 -- url     : https://prove2.me/theorems/02f6ff62-aed4-428d-9ae1-5e7b790751c6

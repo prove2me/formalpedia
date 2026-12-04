@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_69.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_hookProd_pos
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.hookProd_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:25.240154+00:00
 -- url     : https://prove2.me/theorems/4b694232-aebc-5b28-9de0-91e525128531

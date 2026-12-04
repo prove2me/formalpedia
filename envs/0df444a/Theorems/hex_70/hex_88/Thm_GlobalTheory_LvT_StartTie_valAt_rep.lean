@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_88.Thm_GlobalTheory_LvT_StartTie_valAt_rep
 -- name    : GlobalTheory.LvT.StartTie.valAt_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:51.664776+00:00
 -- url     : https://prove2.me/theorems/7088137a-f235-5ddb-b321-d55851ffbf21

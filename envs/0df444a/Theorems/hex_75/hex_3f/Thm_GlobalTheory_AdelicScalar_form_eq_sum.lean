@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3f.Thm_GlobalTheory_AdelicScalar_form_eq_sum
 -- name    : GlobalTheory.AdelicScalar.form_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:46:12.059102+00:00
 -- url     : https://prove2.me/theorems/753fb989-9443-5eeb-ae4a-2c55b2a7f115

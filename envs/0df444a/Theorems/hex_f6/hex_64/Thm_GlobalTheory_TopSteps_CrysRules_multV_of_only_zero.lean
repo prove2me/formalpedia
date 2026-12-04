@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_64.Thm_GlobalTheory_TopSteps_CrysRules_multV_of_only_zero
 -- name    : GlobalTheory.TopSteps.CrysRules.multV_of_only_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:25.95134+00:00
 -- url     : https://prove2.me/theorems/f6642581-84e6-51ca-aa13-a17e3ba6979a

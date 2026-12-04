@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ff.Thm_GlobalTheory_CM_LieBaseChange_isCoord_over
 -- name    : GlobalTheory.CM.LieBaseChange.isCoord_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:16:56.945445+00:00
 -- url     : https://prove2.me/theorems/77fffbb1-ffe9-555a-9e06-a206e8e3aaa7

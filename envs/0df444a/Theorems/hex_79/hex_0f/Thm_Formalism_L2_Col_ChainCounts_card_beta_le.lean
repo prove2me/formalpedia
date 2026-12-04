@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0f.Thm_Formalism_L2_Col_ChainCounts_card_beta_le
 -- name    : Formalism.L2.Col.ChainCounts.card_beta_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:17:54.019158+00:00
 -- url     : https://prove2.me/theorems/790fa6ec-00a2-58a7-a7b1-0eefac885c10

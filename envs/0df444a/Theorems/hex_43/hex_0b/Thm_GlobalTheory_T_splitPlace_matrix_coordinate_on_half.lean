@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0b.Thm_GlobalTheory_T_splitPlace_matrix_coordinate_on_half
 -- name    : GlobalTheory.T.splitPlace_matrix_coordinate_on_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:07.902077+00:00
 -- url     : https://prove2.me/theorems/430b0688-432e-53c3-a33c-72f740f52cc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2a.Thm_PositivityTheory_Rg_Rs_ctstepglue_holds
 -- name    : PositivityTheory.Rg.Rs.ctstepglue_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:04.421547+00:00
 -- url     : https://prove2.me/theorems/3e2ad1de-55f9-594f-8280-2e048055814f

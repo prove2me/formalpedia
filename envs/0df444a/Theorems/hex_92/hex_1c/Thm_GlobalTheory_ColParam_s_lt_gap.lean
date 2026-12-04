@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1c.Thm_GlobalTheory_ColParam_s_lt_gap
 -- name    : GlobalTheory.ColParam.s_lt_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:26.835726+00:00
 -- url     : https://prove2.me/theorems/921ca06f-84a6-50bb-b427-8b9dc15a3d21

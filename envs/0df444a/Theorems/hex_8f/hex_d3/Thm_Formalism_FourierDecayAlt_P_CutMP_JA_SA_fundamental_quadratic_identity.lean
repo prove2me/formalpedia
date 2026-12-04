@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d3.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_fundamental_quadratic_identity
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.fundamental_quadratic_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:54:11.766934+00:00
 -- url     : https://prove2.me/theorems/8fd35cb7-5a87-5dcf-afa4-ea51f7590204

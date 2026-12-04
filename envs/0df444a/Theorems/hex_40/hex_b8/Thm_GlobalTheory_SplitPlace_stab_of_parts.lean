@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b8.Thm_GlobalTheory_SplitPlace_stab_of_parts
 -- name    : GlobalTheory.SplitPlace.stab_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:39.730633+00:00
 -- url     : https://prove2.me/theorems/40b8bc3d-1c3a-50de-97b5-33db5b94d799

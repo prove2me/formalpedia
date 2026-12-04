@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8b.Thm_GlobalTheory_ZH_utest_dim_and_split
 -- name    : GlobalTheory.ZH.utest_dim_and_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:56:51.008921+00:00
 -- url     : https://prove2.me/theorems/078b9914-fd51-55d4-bfbd-31d74fea82cd

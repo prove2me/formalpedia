@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f3.Thm_GlobalTheory_CuspGeo_TrReal_det_ne_zero
 -- name    : GlobalTheory.CuspGeo.TrReal.det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:48:06.26006+00:00
 -- url     : https://prove2.me/theorems/06f33202-96df-5b69-86a4-9508084c3772

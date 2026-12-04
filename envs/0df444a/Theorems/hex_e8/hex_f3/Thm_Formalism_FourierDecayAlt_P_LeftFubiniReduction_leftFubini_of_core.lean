@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f3.Thm_Formalism_FourierDecayAlt_P_LeftFubiniReduction_leftFubini_of_core
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniReduction.leftFubini_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:54:54.795703+00:00
 -- url     : https://prove2.me/theorems/e8f339bc-057e-59ad-b9e7-96afc5426c0a

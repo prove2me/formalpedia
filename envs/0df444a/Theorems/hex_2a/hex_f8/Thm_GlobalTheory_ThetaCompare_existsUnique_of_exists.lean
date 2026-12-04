@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f8.Thm_GlobalTheory_ThetaCompare_existsUnique_of_exists
 -- name    : GlobalTheory.ThetaCompare.existsUnique_of_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:05.905328+00:00
 -- url     : https://prove2.me/theorems/2af8ac6c-fdfe-594f-b91f-5ba678e01d92

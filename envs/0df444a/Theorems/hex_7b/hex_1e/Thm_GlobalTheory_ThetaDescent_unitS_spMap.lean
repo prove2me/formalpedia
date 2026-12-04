@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1e.Thm_GlobalTheory_ThetaDescent_unitS_spMap
 -- name    : GlobalTheory.ThetaDescent.unitS_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:43.025903+00:00
 -- url     : https://prove2.me/theorems/7b1e9d74-33ab-5359-a938-6e32cbb482ed

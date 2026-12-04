@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_55.Thm_Formalism_L2_SG_WConst_nHead_prod
 -- name    : Formalism.L2.SG.WConst.nHead_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:14:49.496524+00:00
 -- url     : https://prove2.me/theorems/a2552ab2-2bb1-5be2-9e32-c3e0e3acd179

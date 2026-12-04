@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_07.Thm_GlobalTheory_HL_GenMass_total_weight_le
 -- name    : GlobalTheory.HL.GenMass.total_weight_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:53:48.911528+00:00
 -- url     : https://prove2.me/theorems/8607494b-8e57-50b7-a509-f7a3e7847c27

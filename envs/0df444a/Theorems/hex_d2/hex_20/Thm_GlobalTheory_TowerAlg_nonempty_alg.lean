@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_20.Thm_GlobalTheory_TowerAlg_nonempty_alg
 -- name    : GlobalTheory.TowerAlg.nonempty_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:17.809797+00:00
 -- url     : https://prove2.me/theorems/d220e544-aab2-54c2-9d17-fbcad4825787

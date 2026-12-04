@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f2.Thm_Formalism_L2_G_Cmp_CmpHypR_hyp
 -- name    : Formalism.L2.G.Cmp.CmpHypR.hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:17:29.238156+00:00
 -- url     : https://prove2.me/theorems/3ff28009-f222-5fc4-80c9-9c78d4ca72d6

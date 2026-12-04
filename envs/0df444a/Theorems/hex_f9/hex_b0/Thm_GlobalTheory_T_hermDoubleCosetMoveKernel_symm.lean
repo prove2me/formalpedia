@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b0.Thm_GlobalTheory_T_hermDoubleCosetMoveKernel_symm
 -- name    : GlobalTheory.T.hermDoubleCosetMoveKernel_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T09:04:07.692893+00:00
 -- url     : https://prove2.me/theorems/f9b08298-7905-5e72-adba-b16eeaa79180

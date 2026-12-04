@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_32.Thm_GlobalTheory_SeesawGlobal_exists_closed_triv
 -- name    : GlobalTheory.SeesawGlobal.exists_closed_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:03.27358+00:00
 -- url     : https://prove2.me/theorems/db320af9-45a1-5c6d-92ad-72f15d96d120

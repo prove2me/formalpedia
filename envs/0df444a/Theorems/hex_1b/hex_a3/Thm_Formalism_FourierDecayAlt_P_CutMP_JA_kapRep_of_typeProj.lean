@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a3.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_kapRep_of_typeProj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.kapRep_of_typeProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:52.959041+00:00
 -- url     : https://prove2.me/theorems/1ba30643-96e7-5281-9c65-7d7d42cdbee4

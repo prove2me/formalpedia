@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bf.Thm_GlobalTheory_T_good_reduction_adapted_basis
 -- name    : GlobalTheory.T.good_reduction_adapted_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:18.549893+00:00
 -- url     : https://prove2.me/theorems/65bf2ed2-a34a-5531-80ba-c8b56c37b8d9

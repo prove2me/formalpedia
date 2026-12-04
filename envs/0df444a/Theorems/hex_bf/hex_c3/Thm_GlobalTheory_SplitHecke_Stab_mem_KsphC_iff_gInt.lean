@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c3.Thm_GlobalTheory_SplitHecke_Stab_mem_KsphC_iff_gInt
 -- name    : GlobalTheory.SplitHecke.Stab.mem_KsphC_iff_gInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:02:43.483728+00:00
 -- url     : https://prove2.me/theorems/bfc34b89-e92a-5b23-9055-3ba40638cf60

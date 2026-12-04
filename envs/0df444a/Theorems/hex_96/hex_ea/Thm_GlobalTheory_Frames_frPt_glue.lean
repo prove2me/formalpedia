@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ea.Thm_GlobalTheory_Frames_frPt_glue
 -- name    : GlobalTheory.Frames.frPt_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:03:51.730332+00:00
 -- url     : https://prove2.me/theorems/96eab53d-028c-5eeb-8e52-d37c3ab746b1

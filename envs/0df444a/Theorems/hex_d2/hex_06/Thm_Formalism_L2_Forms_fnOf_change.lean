@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_06.Thm_Formalism_L2_Forms_fnOf_change
 -- name    : Formalism.L2.Forms.fnOf_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:04:26.057846+00:00
 -- url     : https://prove2.me/theorems/d2063ee6-f3fe-58c5-a964-4b6210af46e3

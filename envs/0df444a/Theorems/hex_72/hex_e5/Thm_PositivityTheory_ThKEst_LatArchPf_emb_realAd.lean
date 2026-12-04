@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e5.Thm_PositivityTheory_ThKEst_LatArchPf_emb_realAd
 -- name    : PositivityTheory.ThKEst.LatArchPf.emb_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:47.904927+00:00
 -- url     : https://prove2.me/theorems/72e5be82-3048-5e63-97cd-4a587b62450e

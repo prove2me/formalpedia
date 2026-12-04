@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a7.Thm_GlobalTheory_TopExt_orthogonalSumProjection_mul_auxiliary
 -- name    : GlobalTheory.TopExt.orthogonalSumProjection_mul_auxiliary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:21:49.94515+00:00
 -- url     : https://prove2.me/theorems/8ca7335d-c110-5bfc-ba26-ee66df72bc27

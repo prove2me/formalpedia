@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_be.Thm_GlobalTheory_LvT_StabOrder_prime_le_and_lt
 -- name    : GlobalTheory.LvT.StabOrder.prime_le_and_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:53.817184+00:00
 -- url     : https://prove2.me/theorems/5ebef12a-c00a-5a62-bd49-cc773735104c

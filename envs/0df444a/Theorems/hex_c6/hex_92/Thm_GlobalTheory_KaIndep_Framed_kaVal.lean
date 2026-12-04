@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_92.Thm_GlobalTheory_KaIndep_Framed_kaVal
 -- name    : GlobalTheory.KaIndep.Framed.kaVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:33.9977+00:00
 -- url     : https://prove2.me/theorems/c6920423-96d4-5f5d-8f6f-00243a4173a6

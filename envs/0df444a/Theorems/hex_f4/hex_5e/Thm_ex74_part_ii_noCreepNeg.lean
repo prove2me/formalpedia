@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5e.Thm_ex74_part_ii_noCreepNeg
 -- name    : ex74_part_ii_noCreepNeg
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:43:25.805139+00:00
 -- url     : https://prove2.me/theorems/f45eb9d0-7e4f-5cc6-a110-4159d62c59f1

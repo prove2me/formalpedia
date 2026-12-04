@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_27.Thm_GlobalTheory_TameProd_resS_idemSum
 -- name    : GlobalTheory.TameProd.resS_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:37:06.055189+00:00
 -- url     : https://prove2.me/theorems/7f2721d8-d6e8-5e26-9436-9c39669f4f05

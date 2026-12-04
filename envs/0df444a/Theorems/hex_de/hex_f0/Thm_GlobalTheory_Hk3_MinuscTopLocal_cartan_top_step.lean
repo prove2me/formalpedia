@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f0.Thm_GlobalTheory_Hk3_MinuscTopLocal_cartan_top_step
 -- name    : GlobalTheory.Hk3.MinuscTopLocal.cartan_top_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:15.187917+00:00
 -- url     : https://prove2.me/theorems/def06421-9933-52f1-9791-8b06c6e663d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ec.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_capAdj_of_int
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.capAdj_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:32:19.153863+00:00
 -- url     : https://prove2.me/theorems/8eec100c-9d46-5811-8c37-cd8f065f12bc

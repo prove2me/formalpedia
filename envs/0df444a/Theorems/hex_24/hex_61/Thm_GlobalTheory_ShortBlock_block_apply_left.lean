@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_61.Thm_GlobalTheory_ShortBlock_block_apply_left
 -- name    : GlobalTheory.ShortBlock.block_apply_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:48.707485+00:00
 -- url     : https://prove2.me/theorems/24618f2e-e7ab-5981-aa96-779cce97c5d1

@@ -27617,7 +27617,7 @@
 {"parent": "P7ThreeColor.Lemma11.X_no_nbr_in_S", "child": "P7ThreeColor_Lemma11_Setting", "via": ["solution", "statement"]}
 {"parent": "P7ThreeColor.Lemma11.claim_12", "child": "P7ThreeColor_Lemma11_Setting", "via": ["solution", "statement"]}
 {"parent": "P7ThreeColor.Lemma11.claim_12", "child": "StrongPerfectGraph_Main_IsInducedPath", "via": ["solution", "statement"]}
-{"parent": "P7ThreeColor.Lemma11.claim_13", "child": "P7ThreeColor_Lemma11_Setting", "via": ["statement"]}
+{"parent": "P7ThreeColor.Lemma11.claim_13", "child": "P7ThreeColor_Lemma11_Setting", "via": ["solution", "statement"]}
 {"parent": "P7ThreeColor.Lemma11.display_1", "child": "P7ThreeColor_Lemma11_Seed", "via": ["solution", "statement"]}
 {"parent": "P7ThreeColor.Lemma11.display_1", "child": "StrongPerfectGraph_Main_IsInducedPath", "via": ["solution", "statement"]}
 {"parent": "P7ThreeColor.Lemma11.list_of_seed_nbr", "child": "P7ThreeColor_Lemma11_Setting", "via": ["solution", "statement"]}
@@ -28364,8 +28364,8 @@
 {"parent": "PDASNewton.Local.lemma_3_1", "child": "PDASNewton_Local_Setting", "via": ["solution", "statement"]}
 {"parent": "PDASNewton.Local.newton_step_iff_step", "child": "PDASNewton_Local_Setting", "via": ["solution", "statement"]}
 {"parent": "PDASNewton.Local.theorem_1_1", "child": "PDASNewton_Local_Setting", "via": ["solution", "statement"]}
-{"parent": "PDASNewton.Local.theorem_3_1", "child": "PDASNewton_Local_Setting", "via": ["statement"]}
-{"parent": "PDASNewton.Local.theorem_3_1", "child": "RobinsonSR_Schur_Setting", "via": ["statement"]}
+{"parent": "PDASNewton.Local.theorem_3_1", "child": "PDASNewton_Local_Setting", "via": ["solution", "statement"]}
+{"parent": "PDASNewton.Local.theorem_3_1", "child": "RobinsonSR_Schur_Setting", "via": ["solution", "statement"]}
 {"parent": "PDASNewton.MMatrix.complementarity_A1", "child": "PDASNewton_MMatrix_Setting", "via": ["solution", "statement"]}
 {"parent": "PDASNewton.MMatrix.lam_eventually_nonneg", "child": "PDASNewton_MMatrix_Setting", "via": ["statement"]}
 {"parent": "PDASNewton.MMatrix.mmatrix_block_signs", "child": "PDASNewton_MMatrix_Setting", "via": ["solution", "statement"]}
@@ -91942,8 +91942,6 @@
 {"parent": "PPSLattice.bgg_hom_eval_v2_efficient", "child": "PPSLattice_HomEval_Efficient", "via": ["statement"]}
 {"parent": "PPSLattice.bgg_hom_eval_v2_valid", "child": "PPSLattice_BGGHomEvalV2", "via": ["statement"]}
 {"parent": "PPSLattice.bgg_hom_eval_v2_valid", "child": "PPSLattice_HomEval_Valid", "via": ["statement"]}
-{"parent": "PPSLattice.bgg_hom_eval_valid", "child": "PPSLattice_BGGHomEval", "via": ["statement"]}
-{"parent": "PPSLattice.bgg_hom_eval_valid", "child": "PPSLattice_HomEval_Valid", "via": ["statement"]}
 {"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_circDepth", "via": ["statement"]}
 {"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_circSize", "via": ["statement"]}
 {"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_encvec", "via": ["statement"]}
@@ -91992,10 +91990,8 @@
 {"parent": "PPSLattice.fig_dynamic_part_compiler", "child": "PPSLattice_FigParts", "via": ["statement"]}
 {"parent": "PPSLattice.fig_part_compiler_join", "child": "PPSLattice_FigParts", "via": ["statement"]}
 {"parent": "PPSLattice.fig_static_part_compiler", "child": "PPSLattice_FigParts", "via": ["statement"]}
-{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice.bgg_hom_eval_efficient", "via": ["solution"]}
-{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice.bgg_hom_eval_valid", "via": ["solution"]}
-{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Efficient", "via": ["solution", "statement"]}
-{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Valid", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Efficient", "via": ["statement"]}
+{"parent": "PPSLattice.homomorphic_evaluation", "child": "PPSLattice_HomEval_Valid", "via": ["statement"]}
 {"parent": "PPSLattice.lemma_3_2", "child": "PPSLattice_dGauss", "via": ["statement"]}
 {"parent": "PPSLattice.lemma_3_3", "child": "NoisyOWMPC_Negligible", "via": ["statement"]}
 {"parent": "PPSLattice.lemma_3_3", "child": "PPSLattice_SD", "via": ["statement"]}

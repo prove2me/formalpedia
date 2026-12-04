@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cc.Thm_GlobalTheory_ProjFlat_formIdeal_le_ker_pt_iff
 -- name    : GlobalTheory.ProjFlat.formIdeal_le_ker_pt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:36.786255+00:00
 -- url     : https://prove2.me/theorems/fdcc45e7-ca9a-5688-834a-4107085adb49

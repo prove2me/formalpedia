@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_98.Thm_GlobalTheory_PiCounts_a_injective
 -- name    : GlobalTheory.PiCounts.a_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:18:57.764929+00:00
 -- url     : https://prove2.me/theorems/6098506b-51d9-5c67-a7e3-cd6687590a8e

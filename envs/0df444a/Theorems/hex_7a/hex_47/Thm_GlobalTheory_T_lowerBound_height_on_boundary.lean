@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_47.Thm_GlobalTheory_T_lowerBound_height_on_boundary
 -- name    : GlobalTheory.T.lowerBound_height_on_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:17.811156+00:00
 -- url     : https://prove2.me/theorems/7a479a1d-b345-5641-a4a0-054803f47038

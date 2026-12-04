@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3a.Thm_GlobalTheory_Frames_ComplexTransfer_exists_common_field
 -- name    : GlobalTheory.Frames.ComplexTransfer.exists_common_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:48.339571+00:00
 -- url     : https://prove2.me/theorems/363a3dd5-d7e4-5198-9c71-ee3f80c44f3c

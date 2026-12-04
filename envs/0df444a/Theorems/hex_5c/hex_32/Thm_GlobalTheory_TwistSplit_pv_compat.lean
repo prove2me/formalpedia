@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_32.Thm_GlobalTheory_TwistSplit_pv_compat
 -- name    : GlobalTheory.TwistSplit.pv_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:44.483939+00:00
 -- url     : https://prove2.me/theorems/5c321168-afd7-5eaa-b5e5-bc91877277d8

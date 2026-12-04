@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3e.Thm_GlobalTheory_T_weilQkIs_iff_commutatorPairing_torsion
 -- name    : GlobalTheory.T.weilQkIs_iff_commutatorPairing_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:46.34416+00:00
 -- url     : https://prove2.me/theorems/893ebbb4-dabc-5673-a86a-8001c2507a8f

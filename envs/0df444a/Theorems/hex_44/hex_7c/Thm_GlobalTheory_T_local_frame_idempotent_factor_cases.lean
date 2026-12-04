@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_7c.Thm_GlobalTheory_T_local_frame_idempotent_factor_cases
 -- name    : GlobalTheory.T.local_frame_idempotent_factor_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:33:59.782186+00:00
 -- url     : https://prove2.me/theorems/447cf5ed-735b-50c8-af5c-a9635e25dca0

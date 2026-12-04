@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_19.Thm_GlobalTheory_TripleGal_noInv_all_places
 -- name    : GlobalTheory.TripleGal.noInv_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:43.693172+00:00
 -- url     : https://prove2.me/theorems/361987de-bf5a-5f8e-afca-de6bf239b0d3

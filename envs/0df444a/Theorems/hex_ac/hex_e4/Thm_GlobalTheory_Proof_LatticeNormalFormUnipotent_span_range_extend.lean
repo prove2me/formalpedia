@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e4.Thm_GlobalTheory_Proof_LatticeNormalFormUnipotent_span_range_extend
 -- name    : GlobalTheory.Proof.LatticeNormalFormUnipotent.span_range_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:12.980394+00:00
 -- url     : https://prove2.me/theorems/ace4d88a-c952-559a-b107-cff686d4b047

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f5.Thm_GlobalTheory_shape_of_generic
 -- name    : GlobalTheory.shape_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:11.692323+00:00
 -- url     : https://prove2.me/theorems/fef5637e-85bf-5108-b7df-b48b16986bf1

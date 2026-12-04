@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_94.Thm_GlobalTheory_RealIndexBound_lPr_eq_zero_of_ker
 -- name    : GlobalTheory.RealIndexBound.lPr_eq_zero_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:16:38.64915+00:00
 -- url     : https://prove2.me/theorems/7a9447da-0622-5c96-be63-191152152a6c

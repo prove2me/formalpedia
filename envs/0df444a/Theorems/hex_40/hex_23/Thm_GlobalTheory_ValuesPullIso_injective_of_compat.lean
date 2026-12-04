@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_23.Thm_GlobalTheory_ValuesPullIso_injective_of_compat
 -- name    : GlobalTheory.ValuesPullIso.injective_of_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:52.367679+00:00
 -- url     : https://prove2.me/theorems/402314f4-a71d-5705-bec8-750a219a69f7

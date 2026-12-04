@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9c.Thm_GlobalTheory_TopSteps_CrysRules_isCrys_iff
 -- name    : GlobalTheory.TopSteps.CrysRules.isCrys_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:28:58.41659+00:00
 -- url     : https://prove2.me/theorems/459cdedf-91e0-5441-8253-7a2c7961c07d

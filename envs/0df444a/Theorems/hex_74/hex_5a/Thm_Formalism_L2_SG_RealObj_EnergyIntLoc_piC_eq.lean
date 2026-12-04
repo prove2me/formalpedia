@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5a.Thm_Formalism_L2_SG_RealObj_EnergyIntLoc_piC_eq
 -- name    : Formalism.L2.SG.RealObj.EnergyIntLoc.piC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:53:10.531488+00:00
 -- url     : https://prove2.me/theorems/745ac73c-2db6-585f-b1ea-aa37f81f2567

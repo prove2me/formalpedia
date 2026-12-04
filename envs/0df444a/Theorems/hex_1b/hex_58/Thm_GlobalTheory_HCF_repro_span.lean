@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_58.Thm_GlobalTheory_HCF_repro_span
 -- name    : GlobalTheory.HCF.repro_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:44.578147+00:00
 -- url     : https://prove2.me/theorems/1b583853-9ada-5290-a832-e14601b06d21

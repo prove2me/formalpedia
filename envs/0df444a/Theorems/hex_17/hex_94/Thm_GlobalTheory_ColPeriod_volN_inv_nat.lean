@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_94.Thm_GlobalTheory_ColPeriod_volN_inv_nat
 -- name    : GlobalTheory.ColPeriod.volN_inv_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:57.583712+00:00
 -- url     : https://prove2.me/theorems/179400fb-be68-58d6-b745-b19f1c73fa98

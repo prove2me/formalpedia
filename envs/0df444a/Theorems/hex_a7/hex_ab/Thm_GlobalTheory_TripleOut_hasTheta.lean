@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ab.Thm_GlobalTheory_TripleOut_hasTheta
 -- name    : GlobalTheory.TripleOut.hasTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:05:37.865508+00:00
 -- url     : https://prove2.me/theorems/a7ab2266-5898-5479-8ecb-73c7db3184e6

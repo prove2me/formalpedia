@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4e.Thm_GlobalTheory_PSer_Laws_l_pos
 -- name    : GlobalTheory.PSer.Laws.l_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:41:35.560399+00:00
 -- url     : https://prove2.me/theorems/414efe95-5aa4-5016-8f66-b38875e9b463

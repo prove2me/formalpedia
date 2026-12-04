@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_97.Thm_GlobalTheory_ThetaPull_thetaSub_thetaSub
 -- name    : GlobalTheory.ThetaPull.thetaSub_thetaSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:00.322442+00:00
 -- url     : https://prove2.me/theorems/379743f2-d5af-55af-a9cc-786cacbea35f

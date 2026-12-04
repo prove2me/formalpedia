@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_21.Thm_GlobalTheory_T_nonempty_mumfordTorusQuotientTower
 -- name    : GlobalTheory.T.nonempty_mumfordTorusQuotientTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:25.405654+00:00
 -- url     : https://prove2.me/theorems/c6214938-25bf-54e7-bc25-fd4a2dd6b7da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7e.Thm_GlobalTheory_T_detNorm_eq_one_of_mem_autGL_var
 -- name    : GlobalTheory.T.detNorm_eq_one_of_mem_autGL_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:21:50.068621+00:00
 -- url     : https://prove2.me/theorems/457e1591-98ac-5df0-87fc-f971f1db2e23

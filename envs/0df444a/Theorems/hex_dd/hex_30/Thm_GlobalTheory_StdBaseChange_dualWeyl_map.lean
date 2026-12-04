@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_30.Thm_GlobalTheory_StdBaseChange_dualWeyl_map
 -- name    : GlobalTheory.StdBaseChange.dualWeyl_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:11.785364+00:00
 -- url     : https://prove2.me/theorems/dd3091d4-2570-5a91-9146-1e3204d2205c

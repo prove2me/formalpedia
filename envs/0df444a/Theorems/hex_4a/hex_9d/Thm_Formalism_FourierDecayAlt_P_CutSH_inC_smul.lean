@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9d.Thm_Formalism_FourierDecayAlt_P_CutSH_inC_smul
 -- name    : Formalism.FourierDecayAlt.P.CutSH.inC_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:58.165328+00:00
 -- url     : https://prove2.me/theorems/4a9df5f6-874b-567d-9822-96898213331a

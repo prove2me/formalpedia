@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_ae.hex_43.Thm_GlobalTheory_Mem_Col2_HostK_conjK_conjK
+-- name    : GlobalTheory.Mem.Col2.HostK.conjK_conjK
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-04T04:43:33.393542+00:00
+-- url     : https://prove2.me/theorems/ae431aac-a8e3-5fc8-a0b9-8622b45acd7a
+-- title:
+--   Host K: conj K conj K
+-- statement:
+--   The Host K construction uses the conj K conj K property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/IsIntegralHalf.lean#L40-L40
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/IsIntegralHalf.lean#L40-L40
+
+import Mathlib
+import Definitions.hex_bf.hex_7e.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_TrueColumnChoicesHeckeCharReferenceEqOne
+import Definitions.hex_d6.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_InducedTypeThetaGenusOnePermutes
+import Definitions.hex_09.hex_43.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeCharacterTrivialNearOne
+import Definitions.hex_ce.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCoordsOfMemAdjoin
+import Definitions.hex_79.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsIntegralHalf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Col2.HostK
+open NumberField Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.UnusedSlot33.HK
+open scoped BigOperators
+variable {R : Ranks} (H : Host R)
+
+theorem GlobalTheory.Mem.Col2.HostK.conjK_conjK (x : H.K) : conjK H (conjK H x) = x := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_61.Thm_GlobalTheory_T_mackey_formula_harishChandra_restriction_induction
 -- name    : GlobalTheory.T.mackey_formula_harishChandra_restriction_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:09.054099+00:00
 -- url     : https://prove2.me/theorems/386177b8-0011-5f6e-bb2e-71029238431a

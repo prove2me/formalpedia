@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_80.Thm_GlobalTheory_Proof_WeightSequenceEntries_lastEntry_eq
 -- name    : GlobalTheory.Proof.WeightSequenceEntries.lastEntry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:50.326239+00:00
 -- url     : https://prove2.me/theorems/f88071eb-d12d-5547-905d-94f2f9db40ff

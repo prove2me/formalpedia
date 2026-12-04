@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fa.Thm_P2M_GroundTheory_Heights__Heights_ComponentsGenericCount_proof_c583c2f1cd53
 -- name    : P2M_GroundTheory_Heights__Heights_ComponentsGenericCount_proof_c583c2f1cd53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:28:15.436971+00:00
 -- url     : https://prove2.me/theorems/40fa415f-2a9f-57f8-9742-21262fcced72

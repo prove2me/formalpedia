@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6a.Thm_GlobalTheory_SatInd_exists_map_isSatVecGL
 -- name    : GlobalTheory.SatInd.exists_map_isSatVecGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:16:19.819375+00:00
 -- url     : https://prove2.me/theorems/5d6a1cdd-71e4-592c-9830-e3076e9a8e36

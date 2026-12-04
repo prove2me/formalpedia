@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6c.Thm_CompanionTheory_D_gk_RF_atM_mul
 -- name    : CompanionTheory.D.gk.RF.atM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:05.739419+00:00
 -- url     : https://prove2.me/theorems/8d6c5851-fe91-5efd-9512-5c396254256b

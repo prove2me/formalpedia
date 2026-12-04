@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_65.Thm_Formalism_L2_SG_Pf_AlTieLG_unit_iff_prime
 -- name    : Formalism.L2.SG.Pf.AlTieLG.unit_iff_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:59:47.247042+00:00
 -- url     : https://prove2.me/theorems/df65c925-0981-5aca-b9de-774c273fff49

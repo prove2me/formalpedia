@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e3.Thm_GlobalTheory_PsCo_PcdConjLow_C3_Jm_eq
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.Jm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:22.483147+00:00
 -- url     : https://prove2.me/theorems/9ce37a5d-95b9-5a3b-bce9-9aebc65e8728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3c.Thm_GlobalTheory_GLp_Supp_InInd_label
 -- name    : GlobalTheory.GLp.Supp.InInd.label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:25:06.0641+00:00
 -- url     : https://prove2.me/theorems/753c9226-d78a-5498-8e12-4624f04ab69f

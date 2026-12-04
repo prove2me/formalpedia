@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b1.Thm_GlobalTheory_ParamLabel_Labels_ne_of
 -- name    : GlobalTheory.ParamLabel.Labels.ne_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:01.236007+00:00
 -- url     : https://prove2.me/theorems/22b15261-ced6-5754-995a-f42423d829a1

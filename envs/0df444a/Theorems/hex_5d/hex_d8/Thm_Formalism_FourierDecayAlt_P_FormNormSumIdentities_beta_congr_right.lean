@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d8.Thm_Formalism_FourierDecayAlt_P_FormNormSumIdentities_beta_congr_right
 -- name    : Formalism.FourierDecayAlt.P.FormNormSumIdentities.beta_congr_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:50.211805+00:00
 -- url     : https://prove2.me/theorems/5dd88597-c829-5c76-bf58-1a1679613588

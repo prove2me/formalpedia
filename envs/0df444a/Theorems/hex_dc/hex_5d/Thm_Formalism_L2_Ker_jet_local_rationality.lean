@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5d.Thm_Formalism_L2_Ker_jet_local_rationality
 -- name    : Formalism.L2.Ker.jet_local_rationality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:37:04.240397+00:00
 -- url     : https://prove2.me/theorems/dc5dfcbd-40dc-5269-9613-04e0bf62e463

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fd.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_stV_mul
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.stV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:00.342848+00:00
 -- url     : https://prove2.me/theorems/b4fd6d5c-4f63-532c-828b-037ea4cd3283

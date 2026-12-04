@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d0.Thm_GlobalTheory_CharVal_half_N
 -- name    : GlobalTheory.CharVal.half_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:52.076999+00:00
 -- url     : https://prove2.me/theorems/9ad04a6c-459e-563a-9f20-5205e95c5eea

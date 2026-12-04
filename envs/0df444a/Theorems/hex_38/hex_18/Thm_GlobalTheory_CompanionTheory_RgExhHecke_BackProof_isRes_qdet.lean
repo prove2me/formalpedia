@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_18.Thm_GlobalTheory_CompanionTheory_RgExhHecke_BackProof_isRes_qdet
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.BackProof.isRes_qdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:07:49.57908+00:00
 -- url     : https://prove2.me/theorems/38184925-17a0-5451-99e2-c2b5e9f8586a

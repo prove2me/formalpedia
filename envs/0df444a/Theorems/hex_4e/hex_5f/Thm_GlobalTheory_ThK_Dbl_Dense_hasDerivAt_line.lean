@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_5f.Thm_GlobalTheory_ThK_Dbl_Dense_hasDerivAt_line
 -- name    : GlobalTheory.ThK.Dbl.Dense.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:37.392755+00:00
 -- url     : https://prove2.me/theorems/4e5fb802-a4eb-59c2-b4f0-87c2ff6b1a8d

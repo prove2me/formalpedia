@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e6.Thm_GlobalTheory_RecordWeightVec_aMi_eq_aMinusQ
 -- name    : GlobalTheory.RecordWeightVec.aMi_eq_aMinusQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:22.367624+00:00
 -- url     : https://prove2.me/theorems/98e65846-6f84-5d05-96af-1f20875d1278

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_40.Thm_Formalism_FourierDecayAlt_P_CutMP_toSm_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.toSm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:02.799038+00:00
 -- url     : https://prove2.me/theorems/5d408a3b-0f79-5ffe-b1fc-a261db37ee28

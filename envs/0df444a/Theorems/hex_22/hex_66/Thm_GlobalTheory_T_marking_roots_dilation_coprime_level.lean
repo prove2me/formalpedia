@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_66.Thm_GlobalTheory_T_marking_roots_dilation_coprime_level
 -- name    : GlobalTheory.T.marking_roots_dilation_coprime_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:27.090176+00:00
 -- url     : https://prove2.me/theorems/2266d636-8f99-5031-a0dd-c55dda73a1bd

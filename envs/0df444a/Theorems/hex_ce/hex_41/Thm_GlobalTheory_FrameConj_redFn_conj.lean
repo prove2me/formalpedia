@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_41.Thm_GlobalTheory_FrameConj_redFn_conj
 -- name    : GlobalTheory.FrameConj.redFn_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:16:57.987187+00:00
 -- url     : https://prove2.me/theorems/ce41494c-e94e-5c93-bda5-00820d63119d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5e.Thm_GlobalTheory_LowTypeDetermined_lowGenerates
 -- name    : GlobalTheory.LowTypeDetermined.lowGenerates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:39.807146+00:00
 -- url     : https://prove2.me/theorems/c75e552c-860f-5977-aaac-c228f85e85ad

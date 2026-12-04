@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3c.Thm_GlobalTheory_ExtCharCont_continuousAt_extChar
 -- name    : GlobalTheory.ExtCharCont.continuousAt_extChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:20.492177+00:00
 -- url     : https://prove2.me/theorems/f23c2946-a44b-5872-b944-53733d38048d

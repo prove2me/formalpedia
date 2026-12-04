@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_44.Thm_Formalism_L2_SG_Pf_CarrierBase_isBaseFrame_of
 -- name    : Formalism.L2.SG.Pf.CarrierBase.isBaseFrame_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:27:50.76248+00:00
 -- url     : https://prove2.me/theorems/7a446071-010e-567d-89be-9ea8bed37525

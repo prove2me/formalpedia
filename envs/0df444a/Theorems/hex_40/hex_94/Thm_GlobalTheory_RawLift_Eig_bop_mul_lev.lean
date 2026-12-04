@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_94.Thm_GlobalTheory_RawLift_Eig_bop_mul_lev
 -- name    : GlobalTheory.RawLift.Eig.bop_mul_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:07:30.181553+00:00
 -- url     : https://prove2.me/theorems/40945faa-750a-5eea-8605-d79fbdc9e89c

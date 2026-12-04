@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_61.Thm_Formalism_L2_Col_padA_mem_UAd
 -- name    : Formalism.L2.Col.padA_mem_UAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:20:59.768617+00:00
 -- url     : https://prove2.me/theorems/71610d62-8781-51ee-a916-c07858277771

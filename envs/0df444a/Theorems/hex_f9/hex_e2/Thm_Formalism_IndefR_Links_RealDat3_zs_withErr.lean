@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e2.Thm_Formalism_IndefR_Links_RealDat3_zs_withErr
 -- name    : Formalism.IndefR.Links.RealDat3.zs_withErr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:08.800251+00:00
 -- url     : https://prove2.me/theorems/f9e23a83-e6f3-5d5d-9534-176eda84eec2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_84.Thm_GlobalTheory_CompanionTheory_GradLine_detOn_mul_line
 -- name    : GlobalTheory.CompanionTheory.GradLine.detOn_mul_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:53:19.760148+00:00
 -- url     : https://prove2.me/theorems/02849fb6-f312-574c-ae8c-e6620ade2e98

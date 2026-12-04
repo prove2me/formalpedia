@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c4.Thm_GlobalTheory_UT_PullDescent_triv_of_thick
 -- name    : GlobalTheory.UT.PullDescent.triv_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:00.669351+00:00
 -- url     : https://prove2.me/theorems/7ac42e3e-a541-5ef0-bd95-5596e77d42a4

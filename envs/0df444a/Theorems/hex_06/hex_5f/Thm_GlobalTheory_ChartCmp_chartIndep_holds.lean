@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5f.Thm_GlobalTheory_ChartCmp_chartIndep_holds
 -- name    : GlobalTheory.ChartCmp.chartIndep_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:05.928022+00:00
 -- url     : https://prove2.me/theorems/065fcbfb-02a0-58b2-acd2-84bda3c54ee7

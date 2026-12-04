@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_91.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_nDim_nonneg
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.nDim_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:49.279161+00:00
 -- url     : https://prove2.me/theorems/a991e159-d648-5965-b280-3444f7a36254

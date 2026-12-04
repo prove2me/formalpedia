@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_66.Thm_GlobalTheory_ThA_TorusJac_aT_mul
 -- name    : GlobalTheory.ThA.TorusJac.aT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:03:32.711541+00:00
 -- url     : https://prove2.me/theorems/f666457a-efcc-59eb-9b5f-1007b63e4802

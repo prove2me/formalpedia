@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4c.Thm_GlobalTheory_CM_Compare_isPolFam_iff_exists
 -- name    : GlobalTheory.CM.Compare.isPolFam_iff_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:39.285098+00:00
 -- url     : https://prove2.me/theorems/b94cb913-0df4-5864-af4c-80062565b6cb

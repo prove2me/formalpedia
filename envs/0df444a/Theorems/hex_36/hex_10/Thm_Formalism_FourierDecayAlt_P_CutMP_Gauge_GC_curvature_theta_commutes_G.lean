@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_10.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curvature_theta_commutes_G
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curvature_theta_commutes_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:43.046154+00:00
 -- url     : https://prove2.me/theorems/361082d6-bea4-50e5-9d9b-88b1673c9e78

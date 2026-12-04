@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ca.Thm_GlobalTheory_GalLift_Transl_transl
 -- name    : GlobalTheory.GalLift.Transl.transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:59.284654+00:00
 -- url     : https://prove2.me/theorems/41ca5e3e-4668-52e0-981d-d3b186aa4b97

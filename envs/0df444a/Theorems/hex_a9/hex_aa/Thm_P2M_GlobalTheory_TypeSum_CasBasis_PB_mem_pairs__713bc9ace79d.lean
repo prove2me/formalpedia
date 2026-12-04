@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_aa.Thm_P2M_GlobalTheory_TypeSum_CasBasis_PB_mem_pairs__713bc9ace79d
 -- name    : P2M_GlobalTheory_TypeSum_CasBasis_PB_mem_pairs__713bc9ace79d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:31.678271+00:00
 -- url     : https://prove2.me/theorems/a9aa392a-c01a-58f6-8f3c-b6669eaf4d0d

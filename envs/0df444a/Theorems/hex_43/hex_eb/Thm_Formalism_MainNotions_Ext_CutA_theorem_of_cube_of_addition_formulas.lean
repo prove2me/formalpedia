@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_eb.Thm_Formalism_MainNotions_Ext_CutA_theorem_of_cube_of_addition_formulas
 -- name    : Formalism.MainNotions.Ext.CutA.theorem_of_cube_of_addition_formulas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:13:20.070127+00:00
 -- url     : https://prove2.me/theorems/43eb6c8d-0028-559c-9eb8-6f131a868b7c

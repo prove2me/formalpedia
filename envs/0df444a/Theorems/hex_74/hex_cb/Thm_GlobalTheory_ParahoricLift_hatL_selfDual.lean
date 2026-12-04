@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cb.Thm_GlobalTheory_ParahoricLift_hatL_selfDual
 -- name    : GlobalTheory.ParahoricLift.hatL_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:11:23.248427+00:00
 -- url     : https://prove2.me/theorems/74cbc5f9-472f-5918-8f7d-10363aa6791d

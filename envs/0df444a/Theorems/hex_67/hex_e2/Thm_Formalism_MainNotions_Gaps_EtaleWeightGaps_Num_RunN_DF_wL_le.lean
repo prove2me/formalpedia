@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e2.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Num_RunN_DF_wL_le
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Num.RunN.DF_wL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:34:11.866479+00:00
 -- url     : https://prove2.me/theorems/67e2cb18-8cf6-5596-937a-7200e42185be

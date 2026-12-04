@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9c.Thm_PositivityTheory_Rg_Sw_HSt_CKC_capelli_determinant_rising_factorial
 -- name    : PositivityTheory.Rg.Sw.HSt.CKC.capelli_determinant_rising_factorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:17:20.989137+00:00
 -- url     : https://prove2.me/theorems/289c15fe-bb1a-525b-bac8-33da8e5059e1

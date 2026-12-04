@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_00.Thm_Formalism_MainNotions_UnusedSlot80_WachFrobeniusLattice_wach_frobenius_divisibility_unique_solution
 -- name    : Formalism.MainNotions.UnusedSlot80.WachFrobeniusLattice.wach_frobenius_divisibility_unique_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:02:29.630547+00:00
 -- url     : https://prove2.me/theorems/3100bf13-c5b6-5816-a489-1a9a1ce03626

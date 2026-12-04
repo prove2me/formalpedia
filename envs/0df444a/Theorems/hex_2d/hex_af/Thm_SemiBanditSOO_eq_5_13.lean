@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_af.Thm_SemiBanditSOO_eq_5_13
 -- name    : SemiBanditSOO.eq_5_13
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T00:01:52.956717+00:00
 -- url     : https://prove2.me/theorems/2daff787-e659-4470-ae1c-5d6785f92051

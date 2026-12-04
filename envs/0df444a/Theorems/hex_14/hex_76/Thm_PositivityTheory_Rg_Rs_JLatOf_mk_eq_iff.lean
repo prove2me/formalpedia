@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_76.Thm_PositivityTheory_Rg_Rs_JLatOf_mk_eq_iff
 -- name    : PositivityTheory.Rg.Rs.JLatOf.mk_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:41.920935+00:00
 -- url     : https://prove2.me/theorems/1476276a-d1b6-55d6-ab31-a28918c54ede

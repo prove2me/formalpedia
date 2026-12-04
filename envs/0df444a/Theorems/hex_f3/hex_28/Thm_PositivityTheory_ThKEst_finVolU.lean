@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_28.Thm_PositivityTheory_ThKEst_finVolU
 -- name    : PositivityTheory.ThKEst.finVolU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:59:59.401549+00:00
 -- url     : https://prove2.me/theorems/f328f039-6bed-5828-a78a-53af12d8093d

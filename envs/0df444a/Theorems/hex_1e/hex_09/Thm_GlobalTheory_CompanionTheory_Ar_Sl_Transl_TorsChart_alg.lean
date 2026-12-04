@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Transl_TorsChart_alg
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Transl.TorsChart.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:47:15.582087+00:00
 -- url     : https://prove2.me/theorems/1e095ef2-3297-5f3c-bec4-5931976e8b19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4f.Thm_Formalism_MainNotions_RamifiedCoefficientChains_Asm_lemmaGs_rec
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.Asm.lemmaGs_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T13:50:55.45021+00:00
 -- url     : https://prove2.me/theorems/ab4f72b3-839f-5902-a2b8-52651536bc0f

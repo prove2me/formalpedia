@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ac.Thm_GlobalTheory_Mem_Col2_LevMod_extE_mem_Cbe
 -- name    : GlobalTheory.Mem.Col2.LevMod.extE_mem_Cbe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:21:11.97559+00:00
 -- url     : https://prove2.me/theorems/98ac9485-dd39-5b97-88af-fc9baef0bd1b

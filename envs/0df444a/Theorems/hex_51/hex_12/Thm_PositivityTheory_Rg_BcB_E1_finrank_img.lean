@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_12.Thm_PositivityTheory_Rg_BcB_E1_finrank_img
 -- name    : PositivityTheory.Rg.BcB.E1.finrank_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:28.122301+00:00
 -- url     : https://prove2.me/theorems/51120e4b-9f10-5f3d-a408-f33f4c99e8fe

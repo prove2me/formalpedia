@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d8.Thm_GlobalTheory_PDivGroup_eq_zero_of_isConn_of_isEt
 -- name    : GlobalTheory.PDivGroup.eq_zero_of_isConn_of_isEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:10.66448+00:00
 -- url     : https://prove2.me/theorems/e0d8d541-0184-5e64-94fc-26bcb6206271

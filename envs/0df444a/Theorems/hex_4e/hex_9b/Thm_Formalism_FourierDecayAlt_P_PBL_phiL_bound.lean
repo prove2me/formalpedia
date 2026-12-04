@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9b.Thm_Formalism_FourierDecayAlt_P_PBL_phiL_bound
 -- name    : Formalism.FourierDecayAlt.P.PBL.phiL_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:05.315155+00:00
 -- url     : https://prove2.me/theorems/4e9bc721-71c4-588a-bfba-a94e77fbfc90

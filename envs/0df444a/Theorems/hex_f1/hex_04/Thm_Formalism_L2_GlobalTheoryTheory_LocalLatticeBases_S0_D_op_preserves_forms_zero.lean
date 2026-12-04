@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_04.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_D_op_preserves_forms_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.D_op_preserves_forms_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:33.203152+00:00
 -- url     : https://prove2.me/theorems/f104a7f3-3eb7-510b-a008-dffa6dc028ea

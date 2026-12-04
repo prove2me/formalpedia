@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_86.Thm_P2M_PositivityTheory_ThKCT_thetaSum_smul__00c347edc12f
 -- name    : P2M_PositivityTheory_ThKCT_thetaSum_smul__00c347edc12f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:54:57.112689+00:00
 -- url     : https://prove2.me/theorems/e486aee5-b994-5017-97ad-344f02721cfd

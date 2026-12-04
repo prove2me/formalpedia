@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_41.Thm_Formalism_L2_G_Pend_rdW_frob_iter
 -- name    : Formalism.L2.G.Pend.rdW_frob_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:57:33.255638+00:00
 -- url     : https://prove2.me/theorems/05413337-2ae9-5897-a491-cfe5ebdba40f

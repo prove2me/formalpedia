@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_e0.hex_bf.Thm_GlobalTheory_HarishChandraCharacterSU_harishChandraCharacters_SU_of_hypotheses
+-- name    : GlobalTheory.HarishChandraCharacterSU.harishChandraCharacters_SU_of_hypotheses
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-12-04T02:09:51.517631+00:00
+-- url     : https://prove2.me/theorems/e0bf89c9-9158-5d0d-990b-964474550cf3
+-- title:
+--   Harish Chandra Character SU: harish Chandra Characters SU of hypotheses
+-- statement:
+--   The Harish Chandra Character SU construction uses the harish Chandra Characters SU of hypotheses property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/HarishChandraCharactersOfInputs.lean#L17-L24
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/HarishChandraCharactersOfInputs.lean#L17-L24
+
+import Mathlib
+import Definitions.hex_a2.hex_70.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacter
+import Definitions.hex_16.hex_63.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_IrreducibleUnitaryAdmissible
+import Definitions.hex_64.hex_38.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_KFiniteCoefficientsAnalytic
+import Definitions.hex_8e.hex_1e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_CharacterRegularityFiniteLength
+import Definitions.hex_5e.hex_58.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacterSUTrivialTwo
+import Definitions.hex_e0.hex_c2.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeylIntegrationSum
+import Definitions.hex_22.hex_ec.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_InducedCharacterVanishing
+import Definitions.hex_44.hex_a4.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_InducedAdmissibleFiniteLength
+import Definitions.hex_e6.hex_1a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesSUIff_172eced74ecd2d8f
+import Definitions.hex_de.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_InducedCharacterSupportOfVanishing
+import Definitions.hex_30.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_DiscreteSeriesClassification
+import Definitions.hex_e9.hex_58.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DiscreteSeriesCharacterOfParameter
+import Definitions.hex_ad.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HarishChandraCharactersOfInputs
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.HarishChandraCharacterSU
+
+theorem GlobalTheory.HarishChandraCharacterSU.harishChandraCharacters_SU_of_hypotheses :
+    GlobalTheory.Published.IrreducibleUnitaryAdmissible → GlobalTheory.Published.KFiniteCoefficientsAnalytic →
+    GlobalTheory.Published.DiscreteSeriesSU → GlobalTheory.Published.CharacterRegularityFiniteLength →
+    GlobalTheory.Published.DiscreteSeriesCharacterSU → GlobalTheory.Published.WeylIntegrationSum →
+    GlobalTheory.Published.InducedCharacterVanishing → GlobalTheory.Published.InducedAdmissibleFiniteLength →
+    GlobalTheory.Published.HarishChandraCharacters := by sorry

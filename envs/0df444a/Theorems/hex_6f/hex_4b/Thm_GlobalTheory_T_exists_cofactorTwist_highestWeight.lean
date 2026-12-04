@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4b.Thm_GlobalTheory_T_exists_cofactorTwist_highestWeight
 -- name    : GlobalTheory.T.exists_cofactorTwist_highestWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:55.690156+00:00
 -- url     : https://prove2.me/theorems/6f4b29c6-cad7-5866-a2aa-8784889ab2a6

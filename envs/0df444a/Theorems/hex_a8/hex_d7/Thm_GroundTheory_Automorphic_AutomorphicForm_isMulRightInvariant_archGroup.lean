@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d7.Thm_GroundTheory_Automorphic_AutomorphicForm_isMulRightInvariant_archGroup
 -- name    : GroundTheory.Automorphic.AutomorphicForm.isMulRightInvariant_archGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:34:57.134726+00:00
 -- url     : https://prove2.me/theorems/a8d7a611-1953-56ee-8ab0-e49d801fd596

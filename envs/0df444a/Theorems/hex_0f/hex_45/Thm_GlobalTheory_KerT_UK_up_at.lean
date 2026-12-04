@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_45.Thm_GlobalTheory_KerT_UK_up_at
 -- name    : GlobalTheory.KerT.UK.up_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:23:37.505437+00:00
 -- url     : https://prove2.me/theorems/0f453a97-2a66-51f9-a986-b0f828e46387

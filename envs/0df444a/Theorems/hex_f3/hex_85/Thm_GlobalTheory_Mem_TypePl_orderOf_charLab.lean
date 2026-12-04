@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_85.Thm_GlobalTheory_Mem_TypePl_orderOf_charLab
 -- name    : GlobalTheory.Mem.TypePl.orderOf_charLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:55.551618+00:00
 -- url     : https://prove2.me/theorems/f385c06c-35fa-53ad-931c-6d36d2fbf867

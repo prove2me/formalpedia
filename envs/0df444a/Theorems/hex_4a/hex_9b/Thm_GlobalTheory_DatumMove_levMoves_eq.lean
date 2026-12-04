@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9b.Thm_GlobalTheory_DatumMove_levMoves_eq
 -- name    : GlobalTheory.DatumMove.levMoves_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:03:13.712943+00:00
 -- url     : https://prove2.me/theorems/4a9b4915-c9e5-5709-b7fc-d999242d9be0

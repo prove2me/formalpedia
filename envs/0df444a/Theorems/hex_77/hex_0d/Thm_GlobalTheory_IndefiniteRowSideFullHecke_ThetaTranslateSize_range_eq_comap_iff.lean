@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0d.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ThetaTranslateSize_range_eq_comap_iff
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ThetaTranslateSize.range_eq_comap_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:04:58.30515+00:00
 -- url     : https://prove2.me/theorems/770d6526-cd6f-5bfa-84bc-e296b2eb3f1e

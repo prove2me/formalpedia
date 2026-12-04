@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_56.Thm_Formalism_MainNotions_Gaps_CC_Surj_conv_locIff
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.conv_locIff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:48.623299+00:00
 -- url     : https://prove2.me/theorems/86562774-26d1-53b7-b9fb-301ec24c867b

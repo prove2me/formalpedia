@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d5.Thm_GlobalTheory_QNormal_sameDC_symm
 -- name    : GlobalTheory.QNormal.sameDC_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:38.828171+00:00
 -- url     : https://prove2.me/theorems/efd50227-ff07-5380-a47b-66f0a4a1bdd2

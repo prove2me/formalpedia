@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e2.Thm_GlobalTheory_TopSteps_CrysRules_crysCalc
 -- name    : GlobalTheory.TopSteps.CrysRules.crysCalc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:32:15.885033+00:00
 -- url     : https://prove2.me/theorems/a6e259e9-ded9-5c80-b09d-543226d78cdb

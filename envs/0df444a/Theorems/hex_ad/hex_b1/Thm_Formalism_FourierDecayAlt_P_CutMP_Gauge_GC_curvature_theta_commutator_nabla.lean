@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b1.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curvature_theta_commutator_nabla
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curvature_theta_commutator_nabla
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:43.055595+00:00
 -- url     : https://prove2.me/theorems/adb1147f-d5ff-5953-b751-a57d33418b02

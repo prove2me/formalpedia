@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_26.Thm_PositivityTheory_ThKF0_Lib_evI_sum
 -- name    : PositivityTheory.ThKF0.Lib.evI_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:21.325558+00:00
 -- url     : https://prove2.me/theorems/3526fbf2-f17f-5aeb-a8d9-5bb4306ef3f5

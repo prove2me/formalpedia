@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_29.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Transl_FG_v_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Transl.FG.v_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:43:04.759152+00:00
 -- url     : https://prove2.me/theorems/8f29aa5d-b4ff-56f5-9872-e92e32843828

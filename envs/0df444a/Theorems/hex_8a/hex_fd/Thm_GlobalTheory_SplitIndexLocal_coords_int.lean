@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fd.Thm_GlobalTheory_SplitIndexLocal_coords_int
 -- name    : GlobalTheory.SplitIndexLocal.coords_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:30:10.746156+00:00
 -- url     : https://prove2.me/theorems/8afdad5e-fdc1-5a57-b682-0d784c4a9e95

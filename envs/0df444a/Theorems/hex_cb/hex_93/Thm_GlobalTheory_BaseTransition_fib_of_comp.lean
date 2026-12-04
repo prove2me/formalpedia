@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_93.Thm_GlobalTheory_BaseTransition_fib_of_comp
 -- name    : GlobalTheory.BaseTransition.fib_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:05:52.496283+00:00
 -- url     : https://prove2.me/theorems/cb93eb78-b507-5c69-b208-4aaa851581cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_36.Thm_GlobalTheory_T_qkToAkU_iff_galois_equivariant
 -- name    : GlobalTheory.T.qkToAkU_iff_galois_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:21.354078+00:00
 -- url     : https://prove2.me/theorems/b336260e-cd99-5705-bb99-7a8bda7e9415

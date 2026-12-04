@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_79.Thm_GlobalTheory_ThetaNeZero_eq_zero_of_im
 -- name    : GlobalTheory.ThetaNeZero.eq_zero_of_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:28.774618+00:00
 -- url     : https://prove2.me/theorems/cf79d699-566b-5b21-8659-2375a1f3c134

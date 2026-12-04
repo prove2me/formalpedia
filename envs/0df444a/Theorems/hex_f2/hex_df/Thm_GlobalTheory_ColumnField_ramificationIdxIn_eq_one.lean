@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_df.Thm_GlobalTheory_ColumnField_ramificationIdxIn_eq_one
 -- name    : GlobalTheory.ColumnField.ramificationIdxIn_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:15:03.239723+00:00
 -- url     : https://prove2.me/theorems/f2df4b2a-e2b1-5bd7-9bcf-a283ad49b912

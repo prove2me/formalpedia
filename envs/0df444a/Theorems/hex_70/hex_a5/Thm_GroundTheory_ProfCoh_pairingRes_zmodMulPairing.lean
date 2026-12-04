@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a5.Thm_GroundTheory_ProfCoh_pairingRes_zmodMulPairing
 -- name    : GroundTheory.ProfCoh.pairingRes_zmodMulPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:55.917327+00:00
 -- url     : https://prove2.me/theorems/70a520d7-485c-5d18-a9e3-87b7412411c6

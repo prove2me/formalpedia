@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f2.Thm_GlobalTheory_CompanionTheory_Ar_Giv_MuLimit_core
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.MuLimit.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:34:31.000868+00:00
 -- url     : https://prove2.me/theorems/eaf25f76-b72c-56d8-a1b6-e54a5c1721b2

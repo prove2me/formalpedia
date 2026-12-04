@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1f.Thm_GlobalTheory_AnPer_Charts_jet_sh
 -- name    : GlobalTheory.AnPer.Charts.jet_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:39:43.242517+00:00
 -- url     : https://prove2.me/theorems/9c1f855f-28dc-5495-b975-e6579e8548b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_71.Thm_GlobalTheory_RowPar_isobaricRigid_of_jacquetShalika
 -- name    : GlobalTheory.RowPar.isobaricRigid_of_jacquetShalika
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:03:00.459171+00:00
 -- url     : https://prove2.me/theorems/a371c63b-cacf-5ea1-8f7a-5a3c50372e82

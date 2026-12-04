@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0f.Thm_Formalism_L2_SG_Pf_WittFlags_gmap_gmap_inv
 -- name    : Formalism.L2.SG.Pf.WittFlags.gmap_gmap_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:15:57.489805+00:00
 -- url     : https://prove2.me/theorems/3a0fe212-26aa-585d-ba6b-38daa1402709

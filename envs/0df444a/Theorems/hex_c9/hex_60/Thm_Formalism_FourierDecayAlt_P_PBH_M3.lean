@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_60.Thm_Formalism_FourierDecayAlt_P_PBH_M3
 -- name    : Formalism.FourierDecayAlt.P.PBH.M3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:52:13.486529+00:00
 -- url     : https://prove2.me/theorems/c96045f9-a626-5f48-9266-320d39ea2bb7

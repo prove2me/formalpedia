@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6f.Thm_GlobalTheory_ThetaPrime_coneIdeal_isPrime
 -- name    : GlobalTheory.ThetaPrime.coneIdeal_isPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:56.71064+00:00
 -- url     : https://prove2.me/theorems/706fc1cb-dee5-5b56-bc05-40279f6b422b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a2.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Num_ka_le
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Num.ka_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:43.575147+00:00
 -- url     : https://prove2.me/theorems/fda261a9-316a-539a-a057-e3cf4410d2da

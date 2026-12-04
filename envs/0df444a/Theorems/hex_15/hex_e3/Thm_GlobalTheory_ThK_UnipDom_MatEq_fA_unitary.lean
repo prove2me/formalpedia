@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e3.Thm_GlobalTheory_ThK_UnipDom_MatEq_fA_unitary
 -- name    : GlobalTheory.ThK.UnipDom.MatEq.fA_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:09.76382+00:00
 -- url     : https://prove2.me/theorems/15e3f7c3-aedd-543d-87b7-a187f8f0b361

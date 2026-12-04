@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d2.Thm_GlobalTheory_AdThSympl_psi_symplOH_eq
 -- name    : GlobalTheory.AdThSympl.psi_symplOH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:45:58.471761+00:00
 -- url     : https://prove2.me/theorems/5ed2c803-8db9-55b4-8ddd-639a916e056c

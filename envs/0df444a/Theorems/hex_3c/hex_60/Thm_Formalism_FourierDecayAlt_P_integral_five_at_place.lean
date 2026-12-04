@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_60.Thm_Formalism_FourierDecayAlt_P_integral_five_at_place
 -- name    : Formalism.FourierDecayAlt.P.integral_five_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:51.962429+00:00
 -- url     : https://prove2.me/theorems/3c60ffd6-7752-530d-becc-e9ffd62589a4

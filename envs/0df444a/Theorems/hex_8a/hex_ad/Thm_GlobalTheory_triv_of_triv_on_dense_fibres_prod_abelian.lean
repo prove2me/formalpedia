@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ad.Thm_GlobalTheory_triv_of_triv_on_dense_fibres_prod_abelian
 -- name    : GlobalTheory.triv_of_triv_on_dense_fibres_prod_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:48:54.509936+00:00
 -- url     : https://prove2.me/theorems/8aad5f0c-a27b-5522-aa7a-7bf0592463f1

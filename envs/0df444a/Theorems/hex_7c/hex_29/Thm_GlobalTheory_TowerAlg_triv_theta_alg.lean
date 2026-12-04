@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_29.Thm_GlobalTheory_TowerAlg_triv_theta_alg
 -- name    : GlobalTheory.TowerAlg.triv_theta_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:37.837301+00:00
 -- url     : https://prove2.me/theorems/7c29135f-0b36-5718-8428-4872851da193

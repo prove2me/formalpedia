@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_de.Thm_GlobalTheory_ThetaLocal_exists_hasTh
 -- name    : GlobalTheory.ThetaLocal.exists_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:11:33.366329+00:00
 -- url     : https://prove2.me/theorems/f5def141-c0af-5e52-92b6-3a79bd9efd27

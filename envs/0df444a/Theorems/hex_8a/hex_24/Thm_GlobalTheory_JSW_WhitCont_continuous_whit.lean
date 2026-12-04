@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_24.Thm_GlobalTheory_JSW_WhitCont_continuous_whit
 -- name    : GlobalTheory.JSW.WhitCont.continuous_whit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:55.959269+00:00
 -- url     : https://prove2.me/theorems/8a24a714-feb7-50b5-8fc1-a5a06fb3ae48

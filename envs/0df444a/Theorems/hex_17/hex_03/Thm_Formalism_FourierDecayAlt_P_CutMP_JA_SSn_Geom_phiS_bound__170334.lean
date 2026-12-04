@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_03.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_phiS_bound__170334
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.phiS_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:55.753179+00:00
 -- url     : https://prove2.me/theorems/170334ff-14c2-5f7c-8d87-5fc99e221774

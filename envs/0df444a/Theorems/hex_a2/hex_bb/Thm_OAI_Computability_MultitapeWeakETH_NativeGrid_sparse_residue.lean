@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_bb.Thm_OAI_Computability_MultitapeWeakETH_NativeGrid_sparse_residue
 -- name    : OAI.Computability.MultitapeWeakETH.NativeGrid.sparse_residue
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T19:40:52.542352+00:00
 -- url     : https://prove2.me/theorems/a2bb305b-70ab-5ec3-bb4e-5c6ab971b5d9

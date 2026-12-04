@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f3.Thm_GlobalTheory_obbuild_adj
 -- name    : GlobalTheory.obbuild_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:27.5323+00:00
 -- url     : https://prove2.me/theorems/8cf39c95-fd18-55d9-8d7a-8cf4ed7ca111

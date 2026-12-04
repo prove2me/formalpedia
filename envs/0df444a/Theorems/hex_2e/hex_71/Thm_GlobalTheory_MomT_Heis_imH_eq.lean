@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_71.Thm_GlobalTheory_MomT_Heis_imH_eq
 -- name    : GlobalTheory.MomT.Heis.imH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:16.48382+00:00
 -- url     : https://prove2.me/theorems/2e719b36-748d-57a8-a96f-3e3970e5506e

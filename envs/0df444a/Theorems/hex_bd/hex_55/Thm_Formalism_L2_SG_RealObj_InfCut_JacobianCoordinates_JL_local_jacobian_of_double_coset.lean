@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_55.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_local_jacobian_of_double_coset
 -- name    : Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.local_jacobian_of_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:19:58.935733+00:00
 -- url     : https://prove2.me/theorems/bd55fb5e-2636-5448-8247-46296472b294

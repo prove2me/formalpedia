@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ee.Thm_GlobalTheory_T_reciprocity_auxiliaryPlaces_secondHalf
 -- name    : GlobalTheory.T.reciprocity_auxiliaryPlaces_secondHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:29.447031+00:00
 -- url     : https://prove2.me/theorems/07ee2617-d3d1-55da-816b-d8931af4fc1b

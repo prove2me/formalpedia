@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_38.Thm_GlobalTheory_JSW_Cut_act_add
 -- name    : GlobalTheory.JSW.Cut.act_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:59.223881+00:00
 -- url     : https://prove2.me/theorems/75388cb2-11b9-55ad-8d86-9b1647a56f7b

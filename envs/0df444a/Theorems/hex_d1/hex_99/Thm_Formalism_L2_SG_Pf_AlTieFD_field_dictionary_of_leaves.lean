@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_99.Thm_Formalism_L2_SG_Pf_AlTieFD_field_dictionary_of_leaves
 -- name    : Formalism.L2.SG.Pf.AlTieFD.field_dictionary_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:57:10.177153+00:00
 -- url     : https://prove2.me/theorems/d1994d04-ceda-5224-8fe1-fdf80f3bab55

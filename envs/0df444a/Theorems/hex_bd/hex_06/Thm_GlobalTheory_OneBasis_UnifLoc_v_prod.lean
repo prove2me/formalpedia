@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_06.Thm_GlobalTheory_OneBasis_UnifLoc_v_prod
 -- name    : GlobalTheory.OneBasis.UnifLoc.v_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:36.673027+00:00
 -- url     : https://prove2.me/theorems/bd063e71-bbd8-5be6-b043-769c92bfb7c5

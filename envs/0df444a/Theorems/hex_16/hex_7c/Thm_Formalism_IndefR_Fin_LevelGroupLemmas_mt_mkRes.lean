@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7c.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_mt_mkRes
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.mt_mkRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:22.059174+00:00
 -- url     : https://prove2.me/theorems/167c1f43-9c87-5bb9-a2a4-cb373d5e3b15

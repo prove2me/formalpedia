@@ -645,10 +645,10 @@
 {"parent": "UndecidableSpectralGap.usg_switch_positive_gap", "child": "usg_three_state_switch", "via": ["solution", "statement"]}
 {"parent": "UndecidableSpectralGap.usg_switch_sector_spectrum_bounds", "child": "UndecidableSpectralGap.usg_switch_entrywise_laplacian", "via": ["solution"]}
 {"parent": "UndecidableSpectralGap.usg_switch_sector_spectrum_bounds", "child": "usg_three_state_switch", "via": ["statement"]}
-{"parent": "Underdogs.condition_6_necessary_not_sufficient", "child": "Underdogs_Condition6", "via": ["statement"]}
-{"parent": "Underdogs.condition_6_necessary_not_sufficient", "child": "Underdogs_Params_Standing", "via": ["statement"]}
-{"parent": "Underdogs.condition_6_necessary_not_sufficient", "child": "Underdogs_Params_posteriorHigh", "via": ["statement"]}
-{"parent": "Underdogs.condition_6_necessary_not_sufficient", "child": "Underdogs_ofResource", "via": ["statement"]}
+{"parent": "Underdogs.condition_6_necessary_not_sufficient", "child": "Underdogs_Condition6", "via": ["solution", "statement"]}
+{"parent": "Underdogs.condition_6_necessary_not_sufficient", "child": "Underdogs_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "Underdogs.condition_6_necessary_not_sufficient", "child": "Underdogs_Params_posteriorHigh", "via": ["solution", "statement"]}
+{"parent": "Underdogs.condition_6_necessary_not_sufficient", "child": "Underdogs_ofResource", "via": ["solution", "statement"]}
 {"parent": "Underdogs.eq12_resource_criterion", "child": "Underdogs_Params_Standing", "via": ["solution", "statement"]}
 {"parent": "Underdogs.eq12_resource_criterion", "child": "Underdogs_Params_posteriorHigh", "via": ["solution", "statement"]}
 {"parent": "Underdogs.eq12_resource_criterion", "child": "Underdogs_ofResource", "via": ["solution", "statement"]}
@@ -36862,11 +36862,11 @@
 {"parent": "VecBalPoly.lemma_D_2", "child": "MatMulTimeLP_RealRAM", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.lemma_D_2", "child": "VecBalPoly_Admissible", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.lemma_D_2", "child": "VecBalPoly_realOps", "via": ["solution", "statement"]}
-{"parent": "VecBalPoly.proposition_2_3", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
-{"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_Admissible", "via": ["statement"]}
-{"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_Alg22Output", "via": ["statement"]}
-{"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_layout", "via": ["statement"]}
-{"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_realOps", "via": ["statement"]}
+{"parent": "VecBalPoly.proposition_2_3", "child": "MatMulTimeLP_RealRAM", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_Admissible", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_Alg22Output", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_layout", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_realOps", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.proposition_4_5", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.proposition_4_5", "child": "VecBalPoly_Phi", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.proposition_5_1", "child": "VecBalPoly_IsPrefixRun", "via": ["solution", "statement"]}
@@ -36921,10 +36921,6 @@
 {"parent": "VecKnapsackMitM.Main.lemma_4_2", "child": "VecKnapsackMitM_Main_VirtualItem", "via": ["statement"]}
 {"parent": "VecKnapsackMitM.Main.lemma_4_4", "child": "VecKnapsackMitM_Main_Geometry", "via": ["solution", "statement"]}
 {"parent": "VecKnapsackMitM.Main.lemma_4_4", "child": "VecKnapsackMitM_Main_Instance", "via": ["solution", "statement"]}
-{"parent": "VecKnapsackMitM.Main.lemma_4_5", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
-{"parent": "VecKnapsackMitM.Main.lemma_4_5", "child": "VecBalPoly_Admissible", "via": ["statement"]}
-{"parent": "VecKnapsackMitM.Main.lemma_4_5", "child": "VecKnapsackMitM_Main_Geometry", "via": ["statement"]}
-{"parent": "VecKnapsackMitM.Main.lemma_4_5", "child": "VecKnapsackMitM_Main_Machine", "via": ["statement"]}
 {"parent": "VecKnapsackMitM.Main.lemma_4_6", "child": "VecKnapsackMitM_Main_Algorithm3", "via": ["solution", "statement"]}
 {"parent": "VecKnapsackMitM.Main.lemma_4_6", "child": "VecKnapsackMitM_Main_Instance", "via": ["solution", "statement"]}
 {"parent": "VecKnapsackMitM.Main.lemma_4_7", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_31.Thm_P2M_GlobalTheory_T_psiRel_of_expT__de1ddc198711
 -- name    : P2M_GlobalTheory_T_psiRel_of_expT__de1ddc198711
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:37.351123+00:00
 -- url     : https://prove2.me/theorems/8831bc43-5f8a-576b-9aa1-f1497c94900d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0d.Thm_GlobalTheory_SharpShape_exists_affine_of_nonpos
 -- name    : GlobalTheory.SharpShape.exists_affine_of_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:24.239971+00:00
 -- url     : https://prove2.me/theorems/3b0db48d-5bfb-554a-89b3-3ebd2993ad4e

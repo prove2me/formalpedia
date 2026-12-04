@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_39.Thm_Formalism_L2_SG_Pf_EquivPf_equivClause
 -- name    : Formalism.L2.SG.Pf.EquivPf.equivClause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:56:08.410377+00:00
 -- url     : https://prove2.me/theorems/ca393746-feac-51a8-848b-906909c6e15c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a2.Thm_Formalism_FourierDecayAlt_P_PBL_form_srC
 -- name    : Formalism.FourierDecayAlt.P.PBL.form_srC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:51.740263+00:00
 -- url     : https://prove2.me/theorems/36a2ea38-943c-5c30-b17d-39013399ca35

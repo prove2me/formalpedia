@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0a.Thm_Bridge_TateSpanAlt_smul_mem
 -- name    : Bridge.TateSpanAlt.smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:57:24.20334+00:00
 -- url     : https://prove2.me/theorems/d90ab248-3450-546d-83e1-f85449eae79f

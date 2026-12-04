@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c1.Thm_VHC_dodgson_ccdc
 -- name    : VHC.dodgson_ccdc
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T17:38:44.791055+00:00
 -- url     : https://prove2.me/theorems/64c1609c-f103-57fb-a405-d60b5ef56d7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a5.Thm_GlobalTheory_ZH_UFib_isLin_pullSec
 -- name    : GlobalTheory.ZH.UFib.isLin_pullSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:31.410389+00:00
 -- url     : https://prove2.me/theorems/7ba5ccfb-bca2-5f94-bb83-0d1a6c53742e

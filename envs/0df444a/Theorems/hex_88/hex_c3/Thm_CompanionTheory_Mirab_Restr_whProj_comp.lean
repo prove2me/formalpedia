@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c3.Thm_CompanionTheory_Mirab_Restr_whProj_comp
 -- name    : CompanionTheory.Mirab.Restr.whProj_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:37.917015+00:00
 -- url     : https://prove2.me/theorems/88c3418d-b910-5bac-bacb-92ea2b4f2b21

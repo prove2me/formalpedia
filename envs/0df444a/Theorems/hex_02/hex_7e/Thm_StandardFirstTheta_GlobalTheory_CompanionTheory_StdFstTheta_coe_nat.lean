@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7e.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_coe_nat
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.coe_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:40.704735+00:00
 -- url     : https://prove2.me/theorems/027e7ba7-a7ea-5c6b-818b-5ffa80c72ac8

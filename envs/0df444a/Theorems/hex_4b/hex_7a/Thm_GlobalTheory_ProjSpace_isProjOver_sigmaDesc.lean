@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7a.Thm_GlobalTheory_ProjSpace_isProjOver_sigmaDesc
 -- name    : GlobalTheory.ProjSpace.isProjOver_sigmaDesc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:26:01.669401+00:00
 -- url     : https://prove2.me/theorems/4b7ab0e0-c4de-55ee-aa2d-e5da8d1dc785

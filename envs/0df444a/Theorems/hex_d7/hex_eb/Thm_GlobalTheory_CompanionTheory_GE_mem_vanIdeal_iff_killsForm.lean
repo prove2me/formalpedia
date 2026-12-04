@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_eb.Thm_GlobalTheory_CompanionTheory_GE_mem_vanIdeal_iff_killsForm
 -- name    : GlobalTheory.CompanionTheory.GE.mem_vanIdeal_iff_killsForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:04:07.628817+00:00
 -- url     : https://prove2.me/theorems/d7ebda8e-c055-539f-a82c-15cae75da41b

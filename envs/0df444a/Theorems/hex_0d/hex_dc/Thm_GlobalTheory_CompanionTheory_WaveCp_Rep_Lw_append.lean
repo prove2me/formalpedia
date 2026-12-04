@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_dc.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_Lw_append
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.Lw_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:18.209852+00:00
 -- url     : https://prove2.me/theorems/0ddc7827-f604-53d7-a563-7432dc247053

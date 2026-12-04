@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_da.Thm_GroundTheory_Global_tendsto_mul_completedDedekindZeta_zero_volume
 -- name    : GroundTheory.Global.tendsto_mul_completedDedekindZeta_zero_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:57.624472+00:00
 -- url     : https://prove2.me/theorems/c7da319e-a1e8-5732-8682-fa7c6ed2ab97

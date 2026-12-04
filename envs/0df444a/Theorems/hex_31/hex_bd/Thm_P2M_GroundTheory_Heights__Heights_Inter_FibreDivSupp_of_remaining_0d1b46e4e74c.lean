@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bd.Thm_P2M_GroundTheory_Heights__Heights_Inter_FibreDivSupp_of_remaining_0d1b46e4e74c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_FibreDivSupp_of_remaining_0d1b46e4e74c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:36:38.51814+00:00
 -- url     : https://prove2.me/theorems/31bdea3c-21ac-5e7c-8064-4264932b5ba7

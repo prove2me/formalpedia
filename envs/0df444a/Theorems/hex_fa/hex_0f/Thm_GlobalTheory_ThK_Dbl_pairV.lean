@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0f.Thm_GlobalTheory_ThK_Dbl_pairV
 -- name    : GlobalTheory.ThK.Dbl.pairV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:28:38.530449+00:00
 -- url     : https://prove2.me/theorems/fa0fb987-5a79-5776-a868-f8f095f54d54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_50.Thm_GlobalTheory_ZM_GenericDim_exists_secCoord_field
 -- name    : GlobalTheory.ZM.GenericDim.exists_secCoord_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:17.353164+00:00
 -- url     : https://prove2.me/theorems/ac5070a3-1b0a-5cf9-a889-6d662ce9ab6c

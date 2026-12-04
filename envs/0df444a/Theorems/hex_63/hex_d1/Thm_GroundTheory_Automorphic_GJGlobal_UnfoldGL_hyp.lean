@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d1.Thm_GroundTheory_Automorphic_GJGlobal_UnfoldGL_hyp
 -- name    : GroundTheory.Automorphic.GJGlobal.UnfoldGL.hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:46:04.641273+00:00
 -- url     : https://prove2.me/theorems/63d13e22-3d25-5db9-9dbc-1a4b2d0d0c4b

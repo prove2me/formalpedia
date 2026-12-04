@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6d.Thm_GlobalTheory_ThetaTranslate_actVal_iff
 -- name    : GlobalTheory.ThetaTranslate.actVal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:27.746647+00:00
 -- url     : https://prove2.me/theorems/696ddb8f-cfd7-561a-bc8b-5edd0f091100

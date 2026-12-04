@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a3.Thm_GlobalTheory_KTypeHighest_mem_orbSpan
 -- name    : GlobalTheory.KTypeHighest.mem_orbSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:20.120486+00:00
 -- url     : https://prove2.me/theorems/6aa3eec8-6670-5297-af29-e71cb1a957d9

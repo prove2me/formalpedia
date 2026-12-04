@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_59.Thm_GlobalTheory_CartanFinite_exists_isEigenbasis_gram
 -- name    : GlobalTheory.CartanFinite.exists_isEigenbasis_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:15:27.186392+00:00
 -- url     : https://prove2.me/theorems/ab590d3d-f09b-5c72-94c0-c72aaf5c6002

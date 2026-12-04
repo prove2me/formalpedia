@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a8.Thm_GlobalTheory_OneForm_imageLe_of_rat
 -- name    : GlobalTheory.OneForm.imageLe_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:09.884315+00:00
 -- url     : https://prove2.me/theorems/24a851b5-4766-5831-bcb2-30923ca5806e

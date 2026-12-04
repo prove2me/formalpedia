@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2d.Thm_P2M_GlobalTheory_ShortBlock_castAdd_inj__173cacd66531
 -- name    : P2M_GlobalTheory_ShortBlock_castAdd_inj__173cacd66531
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:57.692157+00:00
 -- url     : https://prove2.me/theorems/bc2d7276-11b1-5467-9adf-4437435606de

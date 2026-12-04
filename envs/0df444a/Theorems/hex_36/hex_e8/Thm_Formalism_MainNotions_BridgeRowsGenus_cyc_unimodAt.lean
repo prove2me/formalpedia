@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e8.Thm_Formalism_MainNotions_BridgeRowsGenus_cyc_unimodAt
 -- name    : Formalism.MainNotions.BridgeRowsGenus.cyc_unimodAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:44.37706+00:00
 -- url     : https://prove2.me/theorems/36e8ff0f-e157-5655-aede-d0ab8cc8b64b

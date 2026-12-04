@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_75.Thm_GlobalTheory_BranchBasis_isBasisAt_block
 -- name    : GlobalTheory.BranchBasis.isBasisAt_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:46:12.376544+00:00
 -- url     : https://prove2.me/theorems/ae756f09-a38b-5cb0-bcbb-ab02bf95001f

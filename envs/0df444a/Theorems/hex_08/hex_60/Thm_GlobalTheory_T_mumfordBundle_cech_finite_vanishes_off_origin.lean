@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_60.Thm_GlobalTheory_T_mumfordBundle_cech_finite_vanishes_off_origin
 -- name    : GlobalTheory.T.mumfordBundle_cech_finite_vanishes_off_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:48:42.935326+00:00
 -- url     : https://prove2.me/theorems/0860618e-aecd-5ee1-9680-b37495255cc3

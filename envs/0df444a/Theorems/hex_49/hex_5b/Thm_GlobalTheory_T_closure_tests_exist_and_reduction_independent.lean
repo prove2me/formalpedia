@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5b.Thm_GlobalTheory_T_closure_tests_exist_and_reduction_independent
 -- name    : GlobalTheory.T.closure_tests_exist_and_reduction_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:57.465767+00:00
 -- url     : https://prove2.me/theorems/495b6e43-3a0a-54bb-9248-85907d8dc49b

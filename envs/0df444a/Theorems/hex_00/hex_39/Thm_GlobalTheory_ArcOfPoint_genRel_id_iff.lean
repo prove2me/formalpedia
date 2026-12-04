@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_39.Thm_GlobalTheory_ArcOfPoint_genRel_id_iff
 -- name    : GlobalTheory.ArcOfPoint.genRel_id_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:08:51.106055+00:00
 -- url     : https://prove2.me/theorems/0039fbd8-ff1e-5536-bb42-019b113c3843

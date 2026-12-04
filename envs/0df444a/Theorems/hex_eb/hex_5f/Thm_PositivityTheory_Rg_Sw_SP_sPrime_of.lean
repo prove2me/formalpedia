@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5f.Thm_PositivityTheory_Rg_Sw_SP_sPrime_of
 -- name    : PositivityTheory.Rg.Sw.SP.sPrime_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:53:40.708534+00:00
 -- url     : https://prove2.me/theorems/eb5f28eb-d14e-5b06-b130-54ba584b3c99

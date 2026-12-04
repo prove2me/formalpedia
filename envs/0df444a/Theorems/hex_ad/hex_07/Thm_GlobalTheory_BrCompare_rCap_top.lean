@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_07.Thm_GlobalTheory_BrCompare_rCap_top
 -- name    : GlobalTheory.BrCompare.rCap_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:46:50.073846+00:00
 -- url     : https://prove2.me/theorems/ad07ebd6-d85f-51cd-8dbc-c93a1df246ed

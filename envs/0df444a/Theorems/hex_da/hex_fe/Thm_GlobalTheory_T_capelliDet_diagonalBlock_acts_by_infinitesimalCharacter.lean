@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fe.Thm_GlobalTheory_T_capelliDet_diagonalBlock_acts_by_infinitesimalCharacter
 -- name    : GlobalTheory.T.capelliDet_diagonalBlock_acts_by_infinitesimalCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:42.613228+00:00
 -- url     : https://prove2.me/theorems/dafe0c16-bf4b-59e1-884e-f4d15fecdf86

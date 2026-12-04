@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5b.Thm_Formalism_MainNotions_N_Ln03_Pf_lvBasis_kernel
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvBasis_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:31:25.588275+00:00
 -- url     : https://prove2.me/theorems/995b7d88-3900-5518-9601-6c1b98210625

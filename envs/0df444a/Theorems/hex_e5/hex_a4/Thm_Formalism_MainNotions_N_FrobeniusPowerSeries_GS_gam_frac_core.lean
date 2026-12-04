@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a4.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_GS_gam_frac_core
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.GS.gam_frac_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:35:24.948696+00:00
 -- url     : https://prove2.me/theorems/e5a47b1a-fe80-4db4-a216-e0ac316c5f94

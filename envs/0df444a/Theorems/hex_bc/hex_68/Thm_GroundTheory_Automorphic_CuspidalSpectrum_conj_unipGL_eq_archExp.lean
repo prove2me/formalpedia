@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_68.Thm_GroundTheory_Automorphic_CuspidalSpectrum_conj_unipGL_eq_archExp
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.conj_unipGL_eq_archExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T12:48:14.608154+00:00
 -- url     : https://prove2.me/theorems/bc68685c-4d16-5975-9da4-1099e6783a7d

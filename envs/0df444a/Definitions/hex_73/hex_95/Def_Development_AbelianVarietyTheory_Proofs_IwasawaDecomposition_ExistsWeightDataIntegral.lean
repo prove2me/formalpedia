@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_73.hex_95.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsWeightDataIntegral
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsWeightDataIntegral
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-04T03:43:49.530033+00:00
+-- url     : https://prove2.me/theorems/7395acab-14f8-5761-982c-cfb901a338da
+-- title:
+--   Exists Weight Data Integral
+-- statement:
+--   Definitions and structural lemmas for Exists Weight Data Integral, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsWeightDataIntegral.lean
+
+import Mathlib
+import Definitions.hex_92.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExponentAndTwistData
+import Definitions.hex_60.hex_65.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IncludeLInjective
+import Definitions.hex_4e.hex_b6.Def_Formalism_LocalRingCardinality_SpanPowerMembership_ExampleLayerExistsGenerators
+import Definitions.hex_ef.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsAlgWeightFWeightTensorDualRepOfEmbeddingsStatement
+import Definitions.hex_92.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeightTensorDualRepDualHighestWeightAtEmbeddingStatement
+import Definitions.hex_d3.hex_62.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeightTensorRepOfEmbeddingsIsIrreducibleStatement
+import Definitions.hex_cf.hex_51.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContragredientIsIrreducibleFiniteDimensionalStatement
+import Definitions.hex_6a.hex_84.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsIrreducibleBaseChangeWeightTensorDualRepOfEmbeStatement
+import Definitions.hex_44.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HighestWeightDoubleDualCoefficientSpaceUniqueStatement
+import Definitions.hex_4b.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CmTypeEmbeddingAtSideDistinctNonconjugateStatement
+import Definitions.hex_2f.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CharZeroFractionRingCoefficientRingStatement
+import Definitions.hex_b9.hex_18.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InfinitesimalCharacterHalfIntegralStatement
+import Definitions.hex_74.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftWeightParamEqInfinitesimalCharacterOfHalfIntStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal ReciprocityTheory.Aut Formalism.AUTREP Formalism.L2 Formalism.L2.Host Formalism.L2.NT Formalism.IndefR.NX GlobalTheory.HeightCounting GlobalTheory.HeightCounting.FormsStep NumberField IsDedekindDomain Polynomial
+open scoped TensorProduct
+namespace GlobalTheory.HeightCounting.FormsStep
+attribute [local instance] algKkT
+end GlobalTheory.HeightCounting.FormsStep
+
+

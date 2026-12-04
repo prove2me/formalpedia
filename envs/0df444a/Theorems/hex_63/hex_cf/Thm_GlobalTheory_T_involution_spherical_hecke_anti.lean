@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_cf.Thm_GlobalTheory_T_involution_spherical_hecke_anti
 -- name    : GlobalTheory.T.involution_spherical_hecke_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:55:22.223156+00:00
 -- url     : https://prove2.me/theorems/63cf34da-07c5-5ed9-8591-47dac3214c12

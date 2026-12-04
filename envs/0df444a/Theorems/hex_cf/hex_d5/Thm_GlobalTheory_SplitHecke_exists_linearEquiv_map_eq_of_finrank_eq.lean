@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d5.Thm_GlobalTheory_SplitHecke_exists_linearEquiv_map_eq_of_finrank_eq
 -- name    : GlobalTheory.SplitHecke.exists_linearEquiv_map_eq_of_finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:21.266371+00:00
 -- url     : https://prove2.me/theorems/cfd5d3de-82e2-532e-8d61-7cf83fb4e638

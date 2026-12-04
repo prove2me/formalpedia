@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_GlobalTheory_SiegelPower_kTriv_sharp
 -- name    : GlobalTheory.SiegelPower.kTriv_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:20.424294+00:00
 -- url     : https://prove2.me/theorems/05163ac1-acaa-5f8a-b8f6-8d617b0e0875

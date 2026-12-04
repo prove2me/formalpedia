@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_42.Thm_Formalism_L2_SG_Pf_BDatR_jointAmplitudeFactorizationRotated_of
 -- name    : Formalism.L2.SG.Pf.BDatR.jointAmplitudeFactorizationRotated_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:40:23.54526+00:00
 -- url     : https://prove2.me/theorems/0f424682-5e81-58e5-9704-23b7f7b83e3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d8.Thm_GlobalTheory_LevelRespect_sval_of_zero
 -- name    : GlobalTheory.LevelRespect.sval_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:56:05.417099+00:00
 -- url     : https://prove2.me/theorems/1ed8981b-4f73-53fe-8e64-9cf37a1d2734

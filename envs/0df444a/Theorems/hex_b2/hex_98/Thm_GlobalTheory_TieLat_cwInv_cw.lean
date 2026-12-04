@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_98.Thm_GlobalTheory_TieLat_cwInv_cw
 -- name    : GlobalTheory.TieLat.cwInv_cw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:31.809091+00:00
 -- url     : https://prove2.me/theorems/b29830da-6c1b-50cb-9ef8-d6aa2d9b3686

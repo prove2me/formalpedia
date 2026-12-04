@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_52.Thm_Formalism_L2_SG_Pf_NcVal_VolV_absV_det_bigL
 -- name    : Formalism.L2.SG.Pf.NcVal.VolV.absV_det_bigL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:09:02.528616+00:00
 -- url     : https://prove2.me/theorems/61524939-7434-562a-a852-88275e7d91eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e6.Thm_Formalism_MainNotions_UnusedSlot80_arc_coordinates_of_levels
 -- name    : Formalism.MainNotions.UnusedSlot80.arc_coordinates_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:41:22.16418+00:00
 -- url     : https://prove2.me/theorems/0ee6ca0f-7242-57a9-aad8-c32403b8e301

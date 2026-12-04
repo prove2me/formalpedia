@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_75.Thm_GlobalTheory_TorCentTop_torUnit_val
 -- name    : GlobalTheory.TorCentTop.torUnit_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:54.110876+00:00
 -- url     : https://prove2.me/theorems/c5754faa-712a-5dfc-8496-a13e31eb638d

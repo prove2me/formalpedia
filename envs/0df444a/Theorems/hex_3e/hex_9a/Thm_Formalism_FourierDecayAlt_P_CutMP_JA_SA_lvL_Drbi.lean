@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_lvL_Drbi
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.lvL_Drbi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:08.006871+00:00
 -- url     : https://prove2.me/theorems/3e9afd61-d64b-5679-9923-97410956ee2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6b.Thm_Formalism_MainNotions_N_K_Font_dR_of_mat
 -- name    : Formalism.MainNotions.N.K.Font.dR_of_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:55:06.843559+00:00
 -- url     : https://prove2.me/theorems/056b2db3-016f-50a1-b230-6ea1e1d77312

@@ -1,0 +1,160 @@
+-- Prove2me | solution 1 for GlobalTheory.AbelianPDiv.finrank_eq_of_field
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-03T22:54:08.135776+00:00
+-- url     : https://prove2.me/submissions/be0ca98e-823c-4f4f-bc9b-59b7190bdb9c
+
+import Mathlib
+import Definitions.hex_9e.hex_dd.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TorsionTowersOfDivisibleGroup
+import Definitions.hex_71.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFiniteAndFlatTorsion
+import Definitions.hex_83.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_CardTorsionPointsUnconditional
+import Definitions.hex_dd.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_NatCardAlgHomEqFinrankOfIsReducedOfIsFractionRin
+import Definitions.hex_bd.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsPullbackBaseChange
+import Theorems.hex_4f.hex_da.Thm_GlobalTheory_AbelianPDiv_isUnivTorsion_of_isPullback
+import Theorems.hex_71.hex_b8.Thm_GlobalTheory_AbLaw_CechOne_kerEquiv_val
+import Theorems.hex_ef.hex_d3.Thm_GlobalTheory_AbLaw_ExtProd_secMulHom_tmul
+import Theorems.hex_1f.hex_29.Thm_GlobalTheory_AbLaw_SecOnR_baseChangeEquiv_tmul
+import Theorems.hex_90.hex_7a.Thm_GlobalTheory_AbLaw_cechLBBaseChangeIso_hom
+import Theorems.hex_2d.hex_14.Thm_GlobalTheory_AugCot_baseChangeAug_tmul
+import Theorems.hex_c3.hex_22.Thm_GlobalTheory_AugCot_baseChangeEquiv_tmul_d
+import Theorems.hex_7d.hex_50.Thm_GlobalTheory_AugCot_mvPolynomialBasis_apply
+import Theorems.hex_74.hex_c7.Thm_GlobalTheory_Cartier_SecMaps_unique
+import Theorems.hex_5e.hex_69.Thm_GlobalTheory_Descent_freeIso_hom
+import Theorems.hex_f0.hex_d0.Thm_GlobalTheory_FinEt_IsSplitOfRank_of_isPullback
+import Theorems.hex_a3.hex_71.Thm_GlobalTheory_FiniteFlatKilled_postcomp_apply
+import Theorems.hex_e1.hex_54.Thm_GlobalTheory_FormalPoint_HasCoords_unique
+import Theorems.hex_48.hex_af.Thm_GlobalTheory_FormalPoint_IsPointOf_unique
+import Theorems.hex_17.hex_9b.Thm_GlobalTheory_GeneratorLaw_Rep_inv
+import Theorems.hex_64.hex_27.Thm_GlobalTheory_GrSum_map_of
+import Theorems.hex_61.hex_ea.Thm_GlobalTheory_GrpTangent_etale_mulN
+import Theorems.hex_ba.hex_83.Thm_GlobalTheory_HopfQuot_ev_tmul
+import Theorems.hex_46.hex_48.Thm_GlobalTheory_IsBicharacter_map
+import Theorems.hex_29.hex_46.Thm_GlobalTheory_IsHilbertPoly_unique
+import Theorems.hex_f8.hex_c6.Thm_GlobalTheory_KuennethOne_appLE_rs
+import Theorems.hex_1e.hex_6f.Thm_GlobalTheory_KuennethOne_rs_appLE
+import Theorems.hex_58.hex_09.Thm_GlobalTheory_KuennethOne_rs_rs
+import Theorems.hex_d5.hex_c5.Thm_GlobalTheory_KuennethOne_rs_self
+import Theorems.hex_a6.hex_ec.Thm_GlobalTheory_LB_pullbackIso_hom
+import Theorems.hex_b5.hex_44.Thm_GlobalTheory_MulPull_HasGen_inv
+import Theorems.hex_94.hex_66.Thm_GlobalTheory_PDivGroup_muLieGen_dlogT
+import Theorems.hex_5e.hex_ce.Thm_GlobalTheory_PDivGroup_rigExtMap_id
+import Theorems.hex_0a.hex_70.Thm_GlobalTheory_PDivGroup_rigExtMap_mk
+import Theorems.hex_24.hex_51.Thm_GlobalTheory_PDiv_digit_zero
+import Theorems.hex_af.hex_03.Thm_GlobalTheory_PDiv_muChar_muT
+import Theorems.hex_88.hex_17.Thm_GlobalTheory_PairingLevels_Rep_inv
+import Theorems.hex_d7.hex_e1.Thm_GlobalTheory_ProjSpace_gradedMap_apply
+import Theorems.hex_a0.hex_d7.Thm_GlobalTheory_QCoh_Qcqs_appLinearBase_apply
+import Theorems.hex_f3.hex_c6.Thm_GlobalTheory_QCoh_germLinear_apply
+import Theorems.hex_45.hex_23.Thm_GlobalTheory_QCoh_homAppLinear_apply
+import Theorems.hex_7d.hex_4e.Thm_GlobalTheory_QCoh_resBasicOpen_apply
+import Theorems.hex_1b.hex_0a.Thm_GlobalTheory_QCoh_resLinear_apply
+import Theorems.hex_00.hex_fc.Thm_GlobalTheory_Retract_smooth
+import Theorems.hex_5c.hex_2d.Thm_GlobalTheory_SepPoints_SameGerms_symm
+import Theorems.hex_89.hex_89.Thm_GlobalTheory_Serre_IsTensor_ofRetract_tmul
+import Theorems.hex_e4.hex_f5.Thm_GlobalTheory_Serre_mulChar_tmul
+import Theorems.hex_66.hex_da.Thm_GlobalTheory_UU_CubWeil_unique
+import Theorems.hex_f5.hex_be.Thm_GlobalTheory_UU_IsWt_inv
+import Theorems.hex_ae.hex_d9.Thm_GlobalTheory_UU_TorsionCount_card_torsion_points_unconditional
+import Theorems.hex_6a.hex_cf.Thm_GlobalTheory_UU_TorusCompat_trans
+import Theorems.hex_7f.hex_54.Thm_GlobalTheory_UU_TorusCompat_unique
+import Theorems.hex_29.hex_73.Thm_GlobalTheory_UU_mem_kSubgroup
+import Theorems.hex_1a.hex_63.Thm_GlobalTheory_Wick_dividedContraction_one
+import Theorems.hex_8e.hex_d0.Thm_GlobalTheory_locCubeMap_app_toLocCube
+import Theorems.hex_86.hex_4e.Thm_GlobalTheory_locCubeMap_id
+import Theorems.hex_6c.hex_2a.Thm_GlobalTheory_powFn_powSecMk
+import Theorems.hex_ae.hex_7f.Thm_GlobalTheory_powFn_secCast
+import Theorems.hex_e8.hex_e6.Thm_GlobalTheory_powFn_secMul
+import Theorems.hex_af.hex_71.Thm_GlobalTheory_powFn_secOfFn
+import Theorems.hex_d2.hex_d2.Thm_GlobalTheory_powFn_secPow
+import Theorems.hex_90.hex_70.Thm_GlobalTheory_restrictPoints_val
+import Theorems.hex_e2.hex_21.Thm_ReciprocityTheory_ChartRestriction_G_Chart_spMap_id
+import Theorems.hex_69.hex_3a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_IsCub_comm
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_1b.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_trans
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.AbLaw.CechOne.kerEquiv_val
+attribute [local simp] GlobalTheory.AbLaw.ExtProd.secMulHom_tmul
+attribute [local simp] GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul
+attribute [local simp] GlobalTheory.AbLaw.cechLBBaseChangeIso_hom
+attribute [local simp] GlobalTheory.AugCot.baseChangeAug_tmul
+attribute [local simp] GlobalTheory.AugCot.baseChangeEquiv_tmul_d
+attribute [local simp] GlobalTheory.AugCot.mvPolynomialBasis_apply
+attribute [local simp] GlobalTheory.Descent.freeIso_hom
+attribute [local simp] GlobalTheory.FiniteFlatKilled.postcomp_apply
+attribute [local simp] GlobalTheory.GrSum.map_of
+attribute [local simp] GlobalTheory.HopfQuot.ev_tmul
+attribute [local simp] GlobalTheory.KuennethOne.appLE_rs
+attribute [local simp] GlobalTheory.KuennethOne.rs_appLE
+attribute [local simp] GlobalTheory.KuennethOne.rs_rs
+attribute [local simp] GlobalTheory.KuennethOne.rs_self
+attribute [local simp] GlobalTheory.LB.pullbackIso_hom
+attribute [local simp] GlobalTheory.PDiv.digit_zero
+attribute [local simp] GlobalTheory.PDiv.muChar_muT
+attribute [local simp] GlobalTheory.PDivGroup.muLieGen_dlogT
+attribute [local simp] GlobalTheory.PDivGroup.rigExtMap_id
+attribute [local simp] GlobalTheory.PDivGroup.rigExtMap_mk
+attribute [local simp] GlobalTheory.ProjSpace.gradedMap_apply
+attribute [local simp] GlobalTheory.QCoh.Qcqs.appLinearBase_apply
+attribute [local simp] GlobalTheory.QCoh.germLinear_apply
+attribute [local simp] GlobalTheory.QCoh.homAppLinear_apply
+attribute [local simp] GlobalTheory.QCoh.resBasicOpen_apply
+attribute [local simp] GlobalTheory.QCoh.resLinear_apply
+attribute [local simp] GlobalTheory.Serre.IsTensor.ofRetract_tmul
+attribute [local simp] GlobalTheory.Serre.mulChar_tmul
+attribute [local simp] GlobalTheory.UU.mem_kSubgroup
+attribute [local simp] GlobalTheory.Wick.dividedContraction_one
+attribute [local simp] GlobalTheory.locCubeMap_app_toLocCube
+attribute [local simp] GlobalTheory.locCubeMap_id
+attribute [local simp] GlobalTheory.powFn_powSecMk
+attribute [local simp] GlobalTheory.powFn_secCast
+attribute [local simp] GlobalTheory.powFn_secMul
+attribute [local simp] GlobalTheory.powFn_secOfFn
+attribute [local simp] GlobalTheory.powFn_secPow
+attribute [local simp] GlobalTheory.restrictPoints_val
+
+
+
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory
+  CartesianMonoidalCategory MonObj TensorProduct Coalgebra Bialgebra WithConv
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor (Sp spMap)
+open ReciprocityTheory.ChartRestriction.G.Semi (IsAbelianScheme mulN)
+open GlobalTheory.DeRham (spOver spOver_comp)
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.AbelianPDiv
+open PDiv
+variable {O : Type} [CommRing O] {A : Over (Sp O)} [GrpObj A]
+variable {N : ℕ} {R : Type} [CommRing R] [Algebra O R]
+namespace GlobalTheory.AbelianPDiv
+theorem _root_.solution {K : Type} [Field K] [IsAlgClosed K] {B : Over (Sp K)} [GrpObj B]
+    (hB : IsAbelianScheme B) {g : ℕ} (hg : SmoothOfRelativeDimension g B.hom) (hN : (N : K) ≠ 0)
+    {S : Type} [CommRing S] [Algebra K S] (y : SpAlg K S ⟶ B)
+    (h : IsPullback y.left (spMap (algebraMap K S)) (mulN B N).left η[B].left) :
+    Module.finrank K S = N ^ (2 * g) := by
+  have := hB.comm
+  have := hB.smooth
+  have he : Etale (mulN B N).left := GrpTangent.etale_mulN B (by
+    simpa using (Ne.isUnit hN).map (Scheme.ΓSpecIso (CommRingCat.of K)).inv.hom)
+  have : Algebra.Etale K S := RingHom.etale_algebraMap.1 ((HasRingHomProperty.Spec_iff (P := @Etale)).1
+    (MorphismProperty.of_isPullback (P := @Etale) h he))
+  have hy := isUnivTorsion_of_isPullback y h
+  rw [← natCard_algHom_eq_finrank_of_etale K S K,
+    ← UU.TorsionCount.card_torsion_points_unconditional K B g N hB hg hN]
+  let i : SpAlg K K ≅ 𝟙_ (Over (Sp K)) := Over.isoMk (Iso.refl _) (by
+    exact (Category.comp_id _).trans (Cris.spMap_id K).symm)
+  refine Nat.card_eq_of_bijective (fun φ => ⟨i.inv ≫ spOver φ ≫ y, by
+    rw [← MonObj.comp_pow, ← MonObj.comp_pow, hy.1, MonObj.comp_one, MonObj.comp_one]⟩) ⟨fun φ ψ e => ?_, fun x => ?_⟩
+  · exact (hy.2 K (spOver ψ ≫ y) (by rw [← MonObj.comp_pow, hy.1, MonObj.comp_one])).unique
+      ((cancel_epi i.inv).1 (congrArg Subtype.val e)) rfl
+  · obtain ⟨φ, hφ, -⟩ := hy.2 K (i.hom ≫ x.1) (by rw [← MonObj.comp_pow, x.2, MonObj.comp_one])
+    exact ⟨φ, Subtype.ext (by simp only [hφ, Iso.inv_hom_id_assoc])⟩
+end GlobalTheory.AbelianPDiv

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6b.Thm_PositivityTheory_ThKF0_Grow_sob_of
 -- name    : PositivityTheory.ThKF0.Grow.sob_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:05.960019+00:00
 -- url     : https://prove2.me/theorems/2a6bad50-5970-5449-9aa7-f0c27966872d

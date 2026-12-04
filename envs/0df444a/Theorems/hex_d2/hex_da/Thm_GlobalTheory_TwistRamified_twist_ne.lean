@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_da.Thm_GlobalTheory_TwistRamified_twist_ne
 -- name    : GlobalTheory.TwistRamified.twist_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:31.902196+00:00
 -- url     : https://prove2.me/theorems/d2dafc32-25c6-5cbd-b79f-ccf5336c87bf

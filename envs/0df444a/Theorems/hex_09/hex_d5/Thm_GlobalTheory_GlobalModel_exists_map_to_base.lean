@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d5.Thm_GlobalTheory_GlobalModel_exists_map_to_base
 -- name    : GlobalTheory.GlobalModel.exists_map_to_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:06.358081+00:00
 -- url     : https://prove2.me/theorems/09d5ba60-15f0-5500-b2fd-31f0db406c19

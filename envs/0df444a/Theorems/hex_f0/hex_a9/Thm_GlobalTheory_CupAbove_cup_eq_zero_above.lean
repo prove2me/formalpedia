@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a9.Thm_GlobalTheory_CupAbove_cup_eq_zero_above
 -- name    : GlobalTheory.CupAbove.cup_eq_zero_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:32.986095+00:00
 -- url     : https://prove2.me/theorems/f0a97b93-e0f2-5461-9046-f4335b7a7a8b

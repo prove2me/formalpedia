@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_cf.Thm_GlobalTheory_LvT_BuiltChain_brAt_rhoVr
 -- name    : GlobalTheory.LvT.BuiltChain.brAt_rhoVr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:55.653705+00:00
 -- url     : https://prove2.me/theorems/d3cf2dc7-925b-5c3f-9000-ea9aab81025e

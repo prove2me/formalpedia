@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7e.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_standard_basis_z
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.standard_basis_z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:33:20.86427+00:00
 -- url     : https://prove2.me/theorems/647e4c28-c61a-5592-8f80-643b6c67bd43

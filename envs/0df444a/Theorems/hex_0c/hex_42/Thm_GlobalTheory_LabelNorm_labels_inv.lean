@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_42.Thm_GlobalTheory_LabelNorm_labels_inv
 -- name    : GlobalTheory.LabelNorm.labels_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:11.693524+00:00
 -- url     : https://prove2.me/theorems/0c4254be-39ae-5f9f-943f-3d2e6bac4025

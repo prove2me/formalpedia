@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_eb.Thm_GlobalTheory_RatTrace_gauss_mul_integral
 -- name    : GlobalTheory.RatTrace.gauss_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:02:38.821151+00:00
 -- url     : https://prove2.me/theorems/d8ebf882-303b-5480-af9a-32ef608ba17d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_06.Thm_GlobalTheory_ResRecip_red_dual_of_resTriv
 -- name    : GlobalTheory.ResRecip.red_dual_of_resTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:16:33.033625+00:00
 -- url     : https://prove2.me/theorems/f7067e28-4810-5f88-b0ed-aabd39d2de10

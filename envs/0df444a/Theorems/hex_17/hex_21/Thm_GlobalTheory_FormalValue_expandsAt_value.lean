@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_21.Thm_GlobalTheory_FormalValue_expandsAt_value
 -- name    : GlobalTheory.FormalValue.expandsAt_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:45:22.45676+00:00
 -- url     : https://prove2.me/theorems/172149e9-6855-5ece-9adf-12153ab30fa4

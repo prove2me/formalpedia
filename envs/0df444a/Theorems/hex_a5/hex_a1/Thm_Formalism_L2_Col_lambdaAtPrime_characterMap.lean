@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a1.Thm_Formalism_L2_Col_lambdaAtPrime_characterMap
 -- name    : Formalism.L2.Col.lambdaAtPrime_characterMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:16:00.268619+00:00
 -- url     : https://prove2.me/theorems/a5a135dd-eecf-54f9-bce2-812ae1c68813

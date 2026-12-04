@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_98.Thm_GlobalTheory_T_tameHeckeChar_splitSupported_eq_prod_residue
 -- name    : GlobalTheory.T.tameHeckeChar_splitSupported_eq_prod_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:39:54.502082+00:00
 -- url     : https://prove2.me/theorems/5a9824fd-1682-5511-ba23-2bb513196337

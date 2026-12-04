@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a4.Thm_GlobalTheory_PlaceInt_integral_of_frOver
 -- name    : GlobalTheory.PlaceInt.integral_of_frOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:13:14.580151+00:00
 -- url     : https://prove2.me/theorems/cca41914-8a73-555a-be64-0e81d885972c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_25.Thm_GlobalTheory_KaExists_exists_kaVal_complex
 -- name    : GlobalTheory.KaExists.exists_kaVal_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:44:55.320725+00:00
 -- url     : https://prove2.me/theorems/e025c371-fdb1-55a2-908a-34fce6e4dc57

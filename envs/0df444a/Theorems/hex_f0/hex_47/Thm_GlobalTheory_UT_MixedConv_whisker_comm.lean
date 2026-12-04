@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_47.Thm_GlobalTheory_UT_MixedConv_whisker_comm
 -- name    : GlobalTheory.UT.MixedConv.whisker_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:24.68216+00:00
 -- url     : https://prove2.me/theorems/f047bfb4-283e-5a5a-b231-44823afdda48

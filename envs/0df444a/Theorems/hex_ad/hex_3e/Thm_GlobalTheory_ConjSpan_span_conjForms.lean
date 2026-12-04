@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3e.Thm_GlobalTheory_ConjSpan_span_conjForms
 -- name    : GlobalTheory.ConjSpan.span_conjForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:21:33.248157+00:00
 -- url     : https://prove2.me/theorems/ad3eda3b-4c4c-5412-9121-2abb527a8993

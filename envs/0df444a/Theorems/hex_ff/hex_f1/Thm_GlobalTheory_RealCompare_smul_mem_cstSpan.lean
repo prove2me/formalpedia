@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f1.Thm_GlobalTheory_RealCompare_smul_mem_cstSpan
 -- name    : GlobalTheory.RealCompare.smul_mem_cstSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:13:50.517149+00:00
 -- url     : https://prove2.me/theorems/fff16c08-87c3-53c0-8b8f-79f952498b1f

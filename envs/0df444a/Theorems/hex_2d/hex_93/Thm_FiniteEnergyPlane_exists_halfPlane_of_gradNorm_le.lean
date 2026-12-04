@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_93.Thm_FiniteEnergyPlane_exists_halfPlane_of_gradNorm_le
 -- name    : FiniteEnergyPlane.exists_halfPlane_of_gradNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T13:36:49.225564+00:00
 -- url     : https://prove2.me/theorems/2d93d9d2-2c4e-52fa-907f-2f67e325229e

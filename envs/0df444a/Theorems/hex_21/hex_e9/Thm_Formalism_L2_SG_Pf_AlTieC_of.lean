@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e9.Thm_Formalism_L2_SG_Pf_AlTieC_of
 -- name    : Formalism.L2.SG.Pf.AlTieC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:59:05.003246+00:00
 -- url     : https://prove2.me/theorems/21e9d9b8-e656-59ec-b42a-fe1b95122a92

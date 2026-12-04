@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6c.Thm_GlobalTheory_ExportSeries_translate_mem_coefLatFn
 -- name    : GlobalTheory.ExportSeries.translate_mem_coefLatFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:03.929562+00:00
 -- url     : https://prove2.me/theorems/936c1e59-2eb4-5238-b1bb-45eb9627022c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_70.Thm_GlobalTheory_AdTh_ToKer_zR_eq
 -- name    : GlobalTheory.AdTh.ToKer.zR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:47:24.887652+00:00
 -- url     : https://prove2.me/theorems/4470b240-79d4-51d3-bfdf-95b90a9acb35

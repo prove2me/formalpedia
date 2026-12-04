@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_75.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_capAdjInt_of_scalar
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.capAdjInt_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:08:24.359775+00:00
 -- url     : https://prove2.me/theorems/7c75178b-cacc-5463-8f8e-36401376b5eb

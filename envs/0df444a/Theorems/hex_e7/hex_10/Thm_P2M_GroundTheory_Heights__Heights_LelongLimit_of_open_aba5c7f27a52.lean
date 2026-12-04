@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_10.Thm_P2M_GroundTheory_Heights__Heights_LelongLimit_of_open_aba5c7f27a52
 -- name    : P2M_GroundTheory_Heights__Heights_LelongLimit_of_open_aba5c7f27a52
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:40:10.89429+00:00
 -- url     : https://prove2.me/theorems/e71075bf-cf2b-5057-b03f-ca998093626a

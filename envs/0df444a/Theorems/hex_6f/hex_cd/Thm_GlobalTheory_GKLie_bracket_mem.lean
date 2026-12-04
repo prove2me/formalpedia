@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_cd.Thm_GlobalTheory_GKLie_bracket_mem
 -- name    : GlobalTheory.GKLie.bracket_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:03:04.554583+00:00
 -- url     : https://prove2.me/theorems/6fcdd993-786f-5916-84cb-77a7cd183b6d

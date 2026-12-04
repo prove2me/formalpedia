@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d5.Thm_GlobalTheory_CoverHalf_exists_half
 -- name    : GlobalTheory.CoverHalf.exists_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:56:47.610684+00:00
 -- url     : https://prove2.me/theorems/4ed5af66-8193-5348-bc88-b0893053c770

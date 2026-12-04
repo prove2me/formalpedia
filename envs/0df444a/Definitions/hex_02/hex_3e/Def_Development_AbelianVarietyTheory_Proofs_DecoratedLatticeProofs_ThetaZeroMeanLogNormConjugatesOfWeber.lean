@@ -1,0 +1,54 @@
+-- Prove2me | Definitions.hex_02.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaZeroMeanLogNormConjugatesOfWeber
+-- name    : Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaZeroMeanLogNormConjugatesOfWeber
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-04T01:18:41.533993+00:00
+-- url     : https://prove2.me/theorems/023ecfd3-a084-5856-8b6a-6ce6b0fce529
+-- title:
+--   Theta Zero Mean Log Norm Conjugates Of Weber
+-- statement:
+--   Definitions and structural lemmas for Theta Zero Mean Log Norm Conjugates Of Weber, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ThetaZeroMeanLogNormConjugatesOfWeber.lean
+
+import Mathlib
+import Definitions.hex_0a.hex_2f.Def_Formalism_SharpRestriction_GlobalSchurBounds_GL3Theta
+import Definitions.hex_19.hex_65.Def_Development_AbelianVarietyTheory_Definitions_Foundations_LatticeIntegralCoordinates
+import Definitions.hex_b9.hex_5d.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_SignedLogMeans
+import Definitions.hex_a0.hex_99.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_ClassMeanPeriods
+import Definitions.hex_43.hex_a7.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_EquidistributedConjugates
+import Definitions.hex_7f.hex_f5.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_JacobiThetaHalfCharacteristic
+import Definitions.hex_22.hex_40.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_ThetaConstantWeber
+import Definitions.hex_cf.hex_fc.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_PeriodLatticeAgreement
+import Definitions.hex_33.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsPeriodLatticeIff
+import Definitions.hex_06.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ThetaZeroNorm
+import Definitions.hex_ac.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntegralJAndAlgebraicData
+import Definitions.hex_d6.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_InducedTypeThetaGenusOnePermutes
+import Definitions.hex_a1.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ConjugateIdealLatticeDiscrOneHomotheticIdealStatement
+import Definitions.hex_d8.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MeanLogCovolumeConjugateLatticesEqStatement
+import Definitions.hex_95.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsIntegralThetaEtaTwelfthPowerConjugatesStatement
+import Theorems.hex_ab.hex_9e.Thm_GlobalTheory_Theta0MeanProof_bound_le_half
+import Theorems.hex_55.hex_83.Thm_GlobalTheory_Theta0MeanProof_half_le_log_v
+import Theorems.hex_88.hex_04.Thm_GlobalTheory_Theta0MeanProof_lemA
+import Theorems.hex_b6.hex_74.Thm_GlobalTheory_Theta0MeanProof_lemD
+import Theorems.hex_fc.hex_92.Thm_GlobalTheory_Theta0MeanProof_log_area
+import Theorems.hex_41.hex_7c.Thm_GlobalTheory_Theta0MeanProof_log_d_le
+import Theorems.hex_aa.hex_d3.Thm_GlobalTheory_Theta0MeanProof_log_normSq
+import Theorems.hex_99.hex_d7.Thm_GlobalTheory_Theta0MeanProof_sum_log_nonneg
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.Theta0MeanCore
+open NumberField Formalism.BasicNotions Formalism.MainNotions.TaylorLogMetric GlobalTheory.Glob.IntegralWittCoefficients GlobalTheory.IndefiniteRowSideFullHecke
+open scoped nonZeroDivisors
+open GlobalTheory.Theta0MeanProof (lemA lemD log_normSq log_area sum_log_nonneg bound_le_half log_d_le half_le_log_v)
+end GlobalTheory.Theta0MeanCore
+
+

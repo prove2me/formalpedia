@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_46.Thm_AvramDividend_Classical_avram_p4_f4_turn16_infinitecap_mixed_terminal_integrable
 -- name    : AvramDividend.Classical.avram_p4_f4_turn16_infinitecap_mixed_terminal_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T09:02:11.224669+00:00
 -- url     : https://prove2.me/theorems/5d46c021-285f-4c1b-af60-e266836f2552

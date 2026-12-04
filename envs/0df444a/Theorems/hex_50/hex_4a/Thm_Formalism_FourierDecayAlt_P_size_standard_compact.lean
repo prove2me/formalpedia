@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4a.Thm_Formalism_FourierDecayAlt_P_size_standard_compact
 -- name    : Formalism.FourierDecayAlt.P.size_standard_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:23:35.831331+00:00
 -- url     : https://prove2.me/theorems/504a214f-a4ab-5261-a6f1-aa6c84b314c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_03.Thm_GlobalTheory_T_exists_typicalCurve_basis_adapted_to_saturated_frame
 -- name    : GlobalTheory.T.exists_typicalCurve_basis_adapted_to_saturated_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:35:22.484061+00:00
 -- url     : https://prove2.me/theorems/18037683-a31f-5598-b7a9-a89525d844d1

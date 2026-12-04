@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e1.Thm_GlobalTheory_WeilReal_QuadAlg_fc_zero
 -- name    : GlobalTheory.WeilReal.QuadAlg.fc_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:32.698288+00:00
 -- url     : https://prove2.me/theorems/1ee1210b-06f7-5632-97b3-3334152f6ae9

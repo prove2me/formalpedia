@@ -1879,7 +1879,7 @@
 {"parent": "NesterovODE.StrongCvx.eq_26", "child": "NesterovODE_StrongCvx_Setting", "via": ["statement"]}
 {"parent": "NesterovODE.StrongCvx.theorem_5", "child": "NesterovODE_StrongCvx_Setting", "via": ["statement"]}
 {"parent": "NesterovODE.StrongCvx.theorem_8", "child": "NesterovODE_StrongCvx_Setting", "via": ["solution", "statement"]}
-{"parent": "NesterovODE.WellPosed.lemma_14", "child": "NesterovODE_WellPosed_Setting", "via": ["statement"]}
+{"parent": "NesterovODE.WellPosed.lemma_14", "child": "NesterovODE_WellPosed_Setting", "via": ["solution", "statement"]}
 {"parent": "NesterovODE.WellPosed.lemma_15", "child": "NesterovODE_WellPosed_Setting", "via": ["statement"]}
 {"parent": "NesterovODE.WellPosed.lemma_16", "child": "NesterovODE_WellPosed_Setting", "via": ["solution", "statement"]}
 {"parent": "NesterovODE.WellPosed.lemma_17", "child": "NesterovODE_WellPosed_Setting", "via": ["statement"]}

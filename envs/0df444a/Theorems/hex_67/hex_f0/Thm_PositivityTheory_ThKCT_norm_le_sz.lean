@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f0.Thm_PositivityTheory_ThKCT_norm_le_sz
 -- name    : PositivityTheory.ThKCT.norm_le_sz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:42:10.633468+00:00
 -- url     : https://prove2.me/theorems/67f0c655-42d0-5110-9a39-723d1105ec08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7b.Thm_GlobalTheory_SplitDivisors_prod_label
 -- name    : GlobalTheory.SplitDivisors.prod_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:39.649433+00:00
 -- url     : https://prove2.me/theorems/1d7b6453-15de-5967-8248-3c174d0ac220

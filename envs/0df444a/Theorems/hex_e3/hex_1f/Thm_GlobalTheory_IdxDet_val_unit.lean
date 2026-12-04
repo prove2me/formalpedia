@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_1f.Thm_GlobalTheory_IdxDet_val_unit
 -- name    : GlobalTheory.IdxDet.val_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:16:54.736283+00:00
 -- url     : https://prove2.me/theorems/e31f57d3-3df0-5411-b61f-eea160e0949f

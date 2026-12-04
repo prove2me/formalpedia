@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b5.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volume_mass_of_theorem_two
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volume_mass_of_theorem_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:00:48.335425+00:00
 -- url     : https://prove2.me/theorems/58b5a400-1c5f-5a51-8f90-dd5f56f34f21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_67.Thm_GroundTheory_Arith_SchemeCoh_reesSectionsMap_reesInc
 -- name    : GroundTheory.Arith.SchemeCoh.reesSectionsMap_reesInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:41:35.978172+00:00
 -- url     : https://prove2.me/theorems/2367d5c0-5e4a-593c-8e65-cee205a80b0b

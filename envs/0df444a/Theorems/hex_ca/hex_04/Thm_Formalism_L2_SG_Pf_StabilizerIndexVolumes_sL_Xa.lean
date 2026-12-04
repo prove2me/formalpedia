@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_04.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_sL_Xa
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.sL_Xa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:58:48.276284+00:00
 -- url     : https://prove2.me/theorems/ca04fa50-bd45-562d-8cb4-bd23f0494233

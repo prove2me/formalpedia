@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_16.Thm_GlobalTheory_FibreAmple_relAmple_of_geometricFibres
 -- name    : GlobalTheory.FibreAmple.relAmple_of_geometricFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:14.284619+00:00
 -- url     : https://prove2.me/theorems/7a1626ab-9679-58df-a95e-ea5606ccdd22

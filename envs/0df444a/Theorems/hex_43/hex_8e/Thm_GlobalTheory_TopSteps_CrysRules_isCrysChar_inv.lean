@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8e.Thm_GlobalTheory_TopSteps_CrysRules_isCrysChar_inv
 -- name    : GlobalTheory.TopSteps.CrysRules.isCrysChar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:11.355082+00:00
 -- url     : https://prove2.me/theorems/438e670c-331e-5583-a277-4f39ecb80fa1

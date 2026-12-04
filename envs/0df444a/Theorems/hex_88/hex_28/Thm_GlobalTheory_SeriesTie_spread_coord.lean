@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_28.Thm_GlobalTheory_SeriesTie_spread_coord
 -- name    : GlobalTheory.SeriesTie.spread_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:51.27394+00:00
 -- url     : https://prove2.me/theorems/8828acac-a8aa-5c8d-91ed-310668fe8553

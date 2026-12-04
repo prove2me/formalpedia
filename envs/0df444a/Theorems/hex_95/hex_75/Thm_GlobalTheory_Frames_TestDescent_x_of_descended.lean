@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_75.Thm_GlobalTheory_Frames_TestDescent_x_of_descended
 -- name    : GlobalTheory.Frames.TestDescent.x_of_descended
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:15.428849+00:00
 -- url     : https://prove2.me/theorems/95756607-86bb-5020-8321-d471f61c8de8

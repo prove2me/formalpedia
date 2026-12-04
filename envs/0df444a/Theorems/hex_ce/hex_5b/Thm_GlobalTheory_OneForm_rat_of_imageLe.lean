@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5b.Thm_GlobalTheory_OneForm_rat_of_imageLe
 -- name    : GlobalTheory.OneForm.rat_of_imageLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:12.497922+00:00
 -- url     : https://prove2.me/theorems/ce5be603-11ad-5eda-82dc-82f0d8909dc3

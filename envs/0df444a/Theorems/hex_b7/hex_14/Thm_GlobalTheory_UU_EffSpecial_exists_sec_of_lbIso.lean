@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_14.Thm_GlobalTheory_UU_EffSpecial_exists_sec_of_lbIso
 -- name    : GlobalTheory.UU.EffSpecial.exists_sec_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:26.381254+00:00
 -- url     : https://prove2.me/theorems/b7148e3e-fa5e-5630-9efd-c5e4356779eb

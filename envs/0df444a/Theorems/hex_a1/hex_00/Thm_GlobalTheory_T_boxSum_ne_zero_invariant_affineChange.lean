@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_00.Thm_GlobalTheory_T_boxSum_ne_zero_invariant_affineChange
 -- name    : GlobalTheory.T.boxSum_ne_zero_invariant_affineChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:17:37.209156+00:00
 -- url     : https://prove2.me/theorems/a100e376-7e27-5649-801a-0a20cff97959

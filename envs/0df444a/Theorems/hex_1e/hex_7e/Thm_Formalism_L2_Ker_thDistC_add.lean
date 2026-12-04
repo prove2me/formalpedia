@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7e.Thm_Formalism_L2_Ker_thDistC_add
 -- name    : Formalism.L2.Ker.thDistC_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:57:47.541584+00:00
 -- url     : https://prove2.me/theorems/1e7e9933-33e0-50c7-8fd4-bd5e1fc7e6dc

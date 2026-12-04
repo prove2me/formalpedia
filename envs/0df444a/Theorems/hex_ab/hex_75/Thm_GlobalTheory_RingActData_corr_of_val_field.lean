@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_75.Thm_GlobalTheory_RingActData_corr_of_val_field
 -- name    : GlobalTheory.RingActData.corr_of_val_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:43.901235+00:00
 -- url     : https://prove2.me/theorems/ab759a36-cdb9-59d2-b627-32ac8dea593d

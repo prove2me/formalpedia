@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_25.Thm_GlobalTheory_Hk3_CayleyPhase_isIntM_of_small
 -- name    : GlobalTheory.Hk3.CayleyPhase.isIntM_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:09.85736+00:00
 -- url     : https://prove2.me/theorems/4425d560-f1c3-5695-83b4-4c47d9c0512a

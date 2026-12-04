@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c9.Thm_GlobalTheory_WeylMinorDual_aeval_nablaX
 -- name    : GlobalTheory.WeylMinorDual.aeval_nablaX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:35:24.903179+00:00
 -- url     : https://prove2.me/theorems/0ac9f743-b80a-5f41-9503-a81ca815e848

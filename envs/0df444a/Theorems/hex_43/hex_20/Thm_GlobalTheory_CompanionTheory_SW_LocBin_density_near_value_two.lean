@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_20.Thm_GlobalTheory_CompanionTheory_SW_LocBin_density_near_value_two
 -- name    : GlobalTheory.CompanionTheory.SW.LocBin.density_near_value_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:12:31.738034+00:00
 -- url     : https://prove2.me/theorems/432016cf-e60a-5cb1-a6aa-0827bc3c3d18

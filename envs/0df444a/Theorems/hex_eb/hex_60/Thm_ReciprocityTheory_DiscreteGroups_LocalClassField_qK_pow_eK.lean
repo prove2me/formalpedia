@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_60.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_qK_pow_eK
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.qK_pow_eK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:41:57.967934+00:00
 -- url     : https://prove2.me/theorems/eb60f420-3184-422c-896c-9010fdbf2a76

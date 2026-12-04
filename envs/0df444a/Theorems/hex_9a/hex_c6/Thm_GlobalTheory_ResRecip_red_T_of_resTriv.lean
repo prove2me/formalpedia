@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c6.Thm_GlobalTheory_ResRecip_red_T_of_resTriv
 -- name    : GlobalTheory.ResRecip.red_T_of_resTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:30:47.918982+00:00
 -- url     : https://prove2.me/theorems/9ac6fdfa-2dc6-5d32-8ee1-457989f97024

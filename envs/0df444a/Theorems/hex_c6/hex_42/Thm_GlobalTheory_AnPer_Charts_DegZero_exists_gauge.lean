@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_42.Thm_GlobalTheory_AnPer_Charts_DegZero_exists_gauge
 -- name    : GlobalTheory.AnPer.Charts.DegZero.exists_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:59:33.306959+00:00
 -- url     : https://prove2.me/theorems/c642670d-68a6-54e1-8de4-5ece5e575ac6

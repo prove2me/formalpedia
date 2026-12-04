@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_95.Thm_GlobalTheory_OneBasis_UnifLoc_div_mem_iff
 -- name    : GlobalTheory.OneBasis.UnifLoc.div_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:52.307694+00:00
 -- url     : https://prove2.me/theorems/5995644f-0fae-5f3c-aed5-17e4ca87088b

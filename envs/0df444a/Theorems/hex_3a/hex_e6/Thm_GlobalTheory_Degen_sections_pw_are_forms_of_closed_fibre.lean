@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e6.Thm_GlobalTheory_Degen_sections_pw_are_forms_of_closed_fibre
 -- name    : GlobalTheory.Degen.sections_pw_are_forms_of_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:44:50.338862+00:00
 -- url     : https://prove2.me/theorems/3ae65352-c944-56ce-bd5e-7b6846eb1a70

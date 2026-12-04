@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b8.Thm_GlobalTheory_CompanionTheory_LBoundProof_enorm_inner_le
 -- name    : GlobalTheory.CompanionTheory.LBoundProof.enorm_inner_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:04:06.736146+00:00
 -- url     : https://prove2.me/theorems/51b89a4f-241f-54b1-8932-6cbe0da246b7

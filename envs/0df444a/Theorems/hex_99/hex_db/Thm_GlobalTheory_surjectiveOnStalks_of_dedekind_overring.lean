@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_db.Thm_GlobalTheory_surjectiveOnStalks_of_dedekind_overring
 -- name    : GlobalTheory.surjectiveOnStalks_of_dedekind_overring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:39:03.604231+00:00
 -- url     : https://prove2.me/theorems/99db5bea-1a8e-5474-81c2-fce88b02b350

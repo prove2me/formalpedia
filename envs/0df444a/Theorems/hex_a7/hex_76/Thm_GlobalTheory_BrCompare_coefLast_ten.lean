@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_76.Thm_GlobalTheory_BrCompare_coefLast_ten
 -- name    : GlobalTheory.BrCompare.coefLast_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:24:35.901272+00:00
 -- url     : https://prove2.me/theorems/a7764c78-1dfb-5964-b6d7-a9a356bcdc2c

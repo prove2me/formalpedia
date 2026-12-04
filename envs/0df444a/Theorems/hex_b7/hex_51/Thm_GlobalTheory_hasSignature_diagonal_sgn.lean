@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_51.Thm_GlobalTheory_hasSignature_diagonal_sgn
 -- name    : GlobalTheory.hasSignature_diagonal_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:22.381302+00:00
 -- url     : https://prove2.me/theorems/b75127df-2dc1-58e3-a796-22fd4af0ef68

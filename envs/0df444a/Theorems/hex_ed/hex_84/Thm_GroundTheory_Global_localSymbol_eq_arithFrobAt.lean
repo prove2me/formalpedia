@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_84.Thm_GroundTheory_Global_localSymbol_eq_arithFrobAt
 -- name    : GroundTheory.Global.localSymbol_eq_arithFrobAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:16:30.103877+00:00
 -- url     : https://prove2.me/theorems/ed84150a-4713-5065-b050-c68da8997b3e

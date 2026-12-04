@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_42.Thm_CompanionTheory_D_gk_RF_Wv_perp
 -- name    : CompanionTheory.D.gk.RF.Wv_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:22:19.37287+00:00
 -- url     : https://prove2.me/theorems/0d428490-b800-5082-b59d-d39a8a0bf58e

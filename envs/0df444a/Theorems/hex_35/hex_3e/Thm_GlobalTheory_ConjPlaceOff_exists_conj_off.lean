@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3e.Thm_GlobalTheory_ConjPlaceOff_exists_conj_off
 -- name    : GlobalTheory.ConjPlaceOff.exists_conj_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:12.734154+00:00
 -- url     : https://prove2.me/theorems/353ee777-f4d6-52f1-bb1d-9281bfc1531e

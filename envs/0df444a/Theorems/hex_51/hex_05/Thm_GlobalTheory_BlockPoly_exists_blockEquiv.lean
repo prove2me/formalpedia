@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_05.Thm_GlobalTheory_BlockPoly_exists_blockEquiv
 -- name    : GlobalTheory.BlockPoly.exists_blockEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:46:32.797346+00:00
 -- url     : https://prove2.me/theorems/51058256-2682-57c2-b163-4f636b2ca48f

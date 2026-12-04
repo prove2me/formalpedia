@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4a.Thm_GlobalTheory_Orb_eventually_exists_unitary
 -- name    : GlobalTheory.Orb.eventually_exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:34.918873+00:00
 -- url     : https://prove2.me/theorems/464ab0be-386a-5708-9973-07db54344841

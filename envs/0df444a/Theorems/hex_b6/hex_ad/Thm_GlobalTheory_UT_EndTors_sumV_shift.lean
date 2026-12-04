@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ad.Thm_GlobalTheory_UT_EndTors_sumV_shift
 -- name    : GlobalTheory.UT.EndTors.sumV_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:08.079185+00:00
 -- url     : https://prove2.me/theorems/b6ad7542-5aad-51ae-9fac-13891988f739

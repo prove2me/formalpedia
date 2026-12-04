@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_46.Thm_GlobalTheory_Fc_working_classes_frozen
 -- name    : GlobalTheory.Fc.working_classes_frozen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:24:27.404479+00:00
 -- url     : https://prove2.me/theorems/5c467095-a752-5c31-9f1e-81060cf91bad

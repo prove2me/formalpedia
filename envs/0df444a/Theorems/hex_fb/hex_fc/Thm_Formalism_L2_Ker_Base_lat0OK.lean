@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fc.Thm_Formalism_L2_Ker_Base_lat0OK
 -- name    : Formalism.L2.Ker.Base.lat0OK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:02:48.479269+00:00
 -- url     : https://prove2.me/theorems/fbfc1c33-1d02-5b22-98a9-4555590385f1

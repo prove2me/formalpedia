@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_53.Thm_Formalism_L2_SG_NGHTie_hpt_eq
 -- name    : Formalism.L2.SG.NGHTie.hpt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:58:10.036913+00:00
 -- url     : https://prove2.me/theorems/2353347f-5086-59aa-8a4c-789767947f30

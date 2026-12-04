@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_90.Thm_GlobalTheory_AdjBlock_model_form
 -- name    : GlobalTheory.AdjBlock.model_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:57:29.871161+00:00
 -- url     : https://prove2.me/theorems/e390379a-2f1f-5b79-b077-487184c58a31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3c.Thm_GlobalTheory_WachTensor_pairL_tmul
 -- name    : GlobalTheory.WachTensor.pairL_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:24:32.058967+00:00
 -- url     : https://prove2.me/theorems/193c30a8-8f68-5ccd-900f-4806ff310983

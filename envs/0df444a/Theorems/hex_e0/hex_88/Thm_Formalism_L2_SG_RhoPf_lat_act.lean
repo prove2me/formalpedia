@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_88.Thm_Formalism_L2_SG_RhoPf_lat_act
 -- name    : Formalism.L2.SG.RhoPf.lat_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:39:06.650703+00:00
 -- url     : https://prove2.me/theorems/e088f84c-d50b-5816-8139-ffe9368561c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_39.Thm_GlobalTheory_Member_onto_marking_sub
 -- name    : GlobalTheory.Member.onto_marking_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:54.717153+00:00
 -- url     : https://prove2.me/theorems/8239e86f-d325-5207-99c8-237f8d4217c0

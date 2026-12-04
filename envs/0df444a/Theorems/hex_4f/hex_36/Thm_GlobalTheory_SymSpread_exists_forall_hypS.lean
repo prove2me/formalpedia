@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_36.Thm_GlobalTheory_SymSpread_exists_forall_hypS
 -- name    : GlobalTheory.SymSpread.exists_forall_hypS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:26.387001+00:00
 -- url     : https://prove2.me/theorems/4f362b74-94a4-535c-b126-d6d90cfe7e4f

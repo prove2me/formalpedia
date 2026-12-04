@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6d.Thm_GlobalTheory_TameVal_locK_mem
 -- name    : GlobalTheory.TameVal.locK_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:46:13.76426+00:00
 -- url     : https://prove2.me/theorems/7b6db777-6c0d-58f3-bf56-3039bc0682c3

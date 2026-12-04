@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0b.Thm_PositivityTheory_RL_Jm_conjTranspose
 -- name    : PositivityTheory.RL.Jm_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:54.044802+00:00
 -- url     : https://prove2.me/theorems/420b4eed-8581-53da-8f6f-5e0b6216df69

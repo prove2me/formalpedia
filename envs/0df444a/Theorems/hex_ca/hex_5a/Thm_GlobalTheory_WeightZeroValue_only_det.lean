@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5a.Thm_GlobalTheory_WeightZeroValue_only_det
 -- name    : GlobalTheory.WeightZeroValue.only_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:15.695701+00:00
 -- url     : https://prove2.me/theorems/ca5a11cb-c44f-5196-9d1a-86311f20fac2

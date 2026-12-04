@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a7.Thm_PositivityTheory_ThKEst_levelStructure_fst_zero
 -- name    : PositivityTheory.ThKEst.levelStructure.fst_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:12.462904+00:00
 -- url     : https://prove2.me/theorems/aaa7587b-e4a7-5e19-8836-8ee441e3e708

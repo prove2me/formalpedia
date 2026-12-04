@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_16.Thm_GlobalTheory_Proof_LevelCharacterConjugate_levPOf_inv
 -- name    : GlobalTheory.Proof.LevelCharacterConjugate.levPOf_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:26.94469+00:00
 -- url     : https://prove2.me/theorems/c21670bd-fdac-578b-a8bf-f68185b89a51

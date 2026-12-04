@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ad.Thm_GlobalTheory_exists_torsion_lbIso_cubeLB
 -- name    : GlobalTheory.exists_torsion_lbIso_cubeLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:08.980834+00:00
 -- url     : https://prove2.me/theorems/3badf025-78dc-51c5-8cf1-cdf76f15f63e

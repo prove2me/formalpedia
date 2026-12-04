@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ad.Thm_GroundTheory_Automorphic_AutomorphicForm_uActionAF_finRep
 -- name    : GroundTheory.Automorphic.AutomorphicForm.uActionAF_finRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:35.795338+00:00
 -- url     : https://prove2.me/theorems/79ad6a7f-b167-56c2-bc88-3c9473a79e1a

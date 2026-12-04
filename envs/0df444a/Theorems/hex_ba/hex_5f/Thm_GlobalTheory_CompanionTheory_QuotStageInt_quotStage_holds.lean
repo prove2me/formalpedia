@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5f.Thm_GlobalTheory_CompanionTheory_QuotStageInt_quotStage_holds
 -- name    : GlobalTheory.CompanionTheory.QuotStageInt.quotStage_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:08:34.087275+00:00
 -- url     : https://prove2.me/theorems/ba5fc165-ee76-5f9c-a411-cccb42c6b9e5

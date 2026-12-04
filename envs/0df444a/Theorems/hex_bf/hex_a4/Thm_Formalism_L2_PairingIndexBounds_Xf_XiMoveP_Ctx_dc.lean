@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a4.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_Ctx_dc
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.Ctx.dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:46.704698+00:00
 -- url     : https://prove2.me/theorems/bfa415d8-d3a6-5286-b026-b0368dfe13c2

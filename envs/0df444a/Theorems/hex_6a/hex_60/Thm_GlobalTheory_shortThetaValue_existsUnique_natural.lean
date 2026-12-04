@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_60.Thm_GlobalTheory_shortThetaValue_existsUnique_natural
 -- name    : GlobalTheory.shortThetaValue_existsUnique_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:10:20.868249+00:00
 -- url     : https://prove2.me/theorems/6a607e4b-24a0-5945-8f18-1351571dfacc

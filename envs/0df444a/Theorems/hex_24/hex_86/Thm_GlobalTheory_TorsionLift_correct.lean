@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_86.Thm_GlobalTheory_TorsionLift_correct
 -- name    : GlobalTheory.TorsionLift.correct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:11.159805+00:00
 -- url     : https://prove2.me/theorems/2486c437-d5f1-56b6-8a43-e2dee76ba8cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_95.Thm_GlobalTheory_LFun_ExSatGL_exists_esymm_eq
 -- name    : GlobalTheory.LFun.ExSatGL.exists_esymm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:20:30.485195+00:00
 -- url     : https://prove2.me/theorems/b89580b7-5ff8-5305-b698-571d2d2f7f98

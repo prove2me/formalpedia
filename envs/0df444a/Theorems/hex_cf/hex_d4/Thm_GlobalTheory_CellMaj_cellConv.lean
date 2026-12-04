@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d4.Thm_GlobalTheory_CellMaj_cellConv
 -- name    : GlobalTheory.CellMaj.cellConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:13:37.481125+00:00
 -- url     : https://prove2.me/theorems/cfd4b39c-bd7b-5c10-90e8-996aeeaed21b

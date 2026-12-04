@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ed.Thm_GlobalTheory_CharPair_SDown_key
 -- name    : GlobalTheory.CharPair.SDown.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:59:46.084031+00:00
 -- url     : https://prove2.me/theorems/84ed2294-d329-57d3-a64d-9acdbd040928

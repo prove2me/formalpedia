@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_26.Thm_Formalism_L2_SG_Pf_SlabCount_levi_finite_index
 -- name    : Formalism.L2.SG.Pf.SlabCount.levi_finite_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:09:29.798347+00:00
 -- url     : https://prove2.me/theorems/7126a1ae-b717-5272-a57c-176100e847df

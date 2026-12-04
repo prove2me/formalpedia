@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f3.Thm_GlobalTheory_InducingAut_exists_aut
 -- name    : GlobalTheory.InducingAut.exists_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:45.86708+00:00
 -- url     : https://prove2.me/theorems/0af314f7-46e9-5950-909f-db78e744e3bf

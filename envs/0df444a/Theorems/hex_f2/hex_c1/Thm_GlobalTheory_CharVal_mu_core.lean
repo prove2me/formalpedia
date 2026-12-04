@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c1.Thm_GlobalTheory_CharVal_mu_core
 -- name    : GlobalTheory.CharVal.mu_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:10:54.513765+00:00
 -- url     : https://prove2.me/theorems/f2c11c5e-8b8c-5335-b487-269a8d88fcf3

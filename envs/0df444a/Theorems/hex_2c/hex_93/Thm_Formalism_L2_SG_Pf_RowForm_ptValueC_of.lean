@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_93.Thm_Formalism_L2_SG_Pf_RowForm_ptValueC_of
 -- name    : Formalism.L2.SG.Pf.RowForm.ptValueC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:16:49.11616+00:00
 -- url     : https://prove2.me/theorems/2c931e07-7eb2-5e58-aca7-fa31d3935a73

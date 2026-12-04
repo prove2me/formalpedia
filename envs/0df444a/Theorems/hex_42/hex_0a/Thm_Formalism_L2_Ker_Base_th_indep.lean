@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0a.Thm_Formalism_L2_Ker_Base_th_indep
 -- name    : Formalism.L2.Ker.Base.th_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:59:19.940856+00:00
 -- url     : https://prove2.me/theorems/420ab5d0-2d67-5949-84ed-e9895f76568e

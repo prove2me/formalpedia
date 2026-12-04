@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_61.Thm_GlobalTheory_Katz_SmallDeriv_yZero_const
 -- name    : GlobalTheory.Katz.SmallDeriv.yZero_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:20.131836+00:00
 -- url     : https://prove2.me/theorems/b9614353-a456-50f0-8834-ac264ba9d0a4

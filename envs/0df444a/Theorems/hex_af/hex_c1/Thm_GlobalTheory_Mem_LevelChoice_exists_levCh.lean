@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c1.Thm_GlobalTheory_Mem_LevelChoice_exists_levCh
 -- name    : GlobalTheory.Mem.LevelChoice.exists_levCh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:27.965971+00:00
 -- url     : https://prove2.me/theorems/afc12edf-e629-5c3c-92a4-d8ac14b4d9ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_70.Thm_GlobalTheory_SlocCoef_rationalDualPairing_eq_scaledLocalPairing
 -- name    : GlobalTheory.SlocCoef.rationalDualPairing_eq_scaledLocalPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:51.00208+00:00
 -- url     : https://prove2.me/theorems/2570283b-d55b-5430-ba25-b4415b9d8b7d

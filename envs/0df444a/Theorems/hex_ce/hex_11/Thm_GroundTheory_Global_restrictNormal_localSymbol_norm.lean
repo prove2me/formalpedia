@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_11.Thm_GroundTheory_Global_restrictNormal_localSymbol_norm
 -- name    : GroundTheory.Global.restrictNormal_localSymbol_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:18:33.198151+00:00
 -- url     : https://prove2.me/theorems/ce119f76-96ce-540e-b452-415151db5762

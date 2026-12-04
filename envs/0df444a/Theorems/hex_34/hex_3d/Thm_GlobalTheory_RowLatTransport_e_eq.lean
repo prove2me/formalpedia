@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3d.Thm_GlobalTheory_RowLatTransport_e_eq
 -- name    : GlobalTheory.RowLatTransport.e_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:06:33.25414+00:00
 -- url     : https://prove2.me/theorems/343ddfe3-30b7-57b1-81dc-5da00fda47ca

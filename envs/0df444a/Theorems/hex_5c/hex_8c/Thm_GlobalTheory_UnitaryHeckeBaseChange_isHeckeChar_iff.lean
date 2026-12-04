@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8c.Thm_GlobalTheory_UnitaryHeckeBaseChange_isHeckeChar_iff
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.isHeckeChar_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:41.578828+00:00
 -- url     : https://prove2.me/theorems/5c8c5084-3d39-53f2-9178-703f054c08f0

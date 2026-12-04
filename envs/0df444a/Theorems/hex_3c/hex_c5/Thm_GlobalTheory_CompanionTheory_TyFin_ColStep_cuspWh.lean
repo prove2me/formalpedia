@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c5.Thm_GlobalTheory_CompanionTheory_TyFin_ColStep_cuspWh
 -- name    : GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T20:37:53.392919+00:00
 -- url     : https://prove2.me/theorems/3cc5db82-0d56-42f2-926d-2699e8409125

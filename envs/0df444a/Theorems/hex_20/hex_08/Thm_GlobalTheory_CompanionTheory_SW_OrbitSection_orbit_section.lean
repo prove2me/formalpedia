@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_08.Thm_GlobalTheory_CompanionTheory_SW_OrbitSection_orbit_section
 -- name    : GlobalTheory.CompanionTheory.SW.OrbitSection.orbit_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:16:20.380151+00:00
 -- url     : https://prove2.me/theorems/20080390-9fc9-58a2-841d-4fc5d7aed447

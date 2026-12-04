@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d6.Thm_GlobalTheory_TorsionGalois_tw_pow_fix
 -- name    : GlobalTheory.TorsionGalois.tw_pow_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:17.146637+00:00
 -- url     : https://prove2.me/theorems/24d658d5-3925-5b79-84c3-51d3d4847b3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_81.Thm_GlobalTheory_semiAbelian_hom_extends_uniquely_dvr
 -- name    : GlobalTheory.semiAbelian_hom_extends_uniquely_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:09:49.042182+00:00
 -- url     : https://prove2.me/theorems/b681b44e-cb77-5393-bc56-a4900cc59e2a

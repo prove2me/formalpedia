@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_75.Thm_GlobalTheory_CharPair_Down_pderiv_w_detR_pow
 -- name    : GlobalTheory.CharPair.Down.pderiv_w_detR_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:46:07.538051+00:00
 -- url     : https://prove2.me/theorems/99758bac-7fd9-59f4-9d87-c464b7fd9b01

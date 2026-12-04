@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e1.Thm_GlobalTheory_T_exists_weightBundle_torusQuotientTower_algebraisation
 -- name    : GlobalTheory.T.exists_weightBundle_torusQuotientTower_algebraisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:02.266176+00:00
 -- url     : https://prove2.me/theorems/e7e11d61-0fdf-51e3-99de-ea82ad7d9b2a

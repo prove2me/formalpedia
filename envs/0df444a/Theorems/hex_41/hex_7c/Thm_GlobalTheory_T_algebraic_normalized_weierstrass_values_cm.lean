@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7c.Thm_GlobalTheory_T_algebraic_normalized_weierstrass_values_cm
 -- name    : GlobalTheory.T.algebraic_normalized_weierstrass_values_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:17:25.268694+00:00
 -- url     : https://prove2.me/theorems/417cc11b-9bd0-5ea6-bc7e-4cf1971e71f7

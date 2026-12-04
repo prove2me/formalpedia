@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d5.Thm_Formalism_L2_G_RelativeIndexFlags_mem_latS_latB
 -- name    : Formalism.L2.G.RelativeIndexFlags.mem_latS_latB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:28:52.032694+00:00
 -- url     : https://prove2.me/theorems/a0d513e1-bd1e-56ee-a797-2b738fd005cf

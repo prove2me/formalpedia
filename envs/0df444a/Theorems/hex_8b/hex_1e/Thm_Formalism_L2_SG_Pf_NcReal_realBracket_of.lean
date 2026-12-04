@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1e.Thm_Formalism_L2_SG_Pf_NcReal_realBracket_of
 -- name    : Formalism.L2.SG.Pf.NcReal.realBracket_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:11:59.121355+00:00
 -- url     : https://prove2.me/theorems/8b1ee62d-9262-5038-b637-c4509bea1473

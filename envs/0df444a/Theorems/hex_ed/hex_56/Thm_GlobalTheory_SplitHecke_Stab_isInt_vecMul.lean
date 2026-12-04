@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_56.Thm_GlobalTheory_SplitHecke_Stab_isInt_vecMul
 -- name    : GlobalTheory.SplitHecke.Stab.isInt_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:41.738514+00:00
 -- url     : https://prove2.me/theorems/ed562c9e-1b99-5b4c-8b1c-da0cf63b0e7b

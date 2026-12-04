@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b6.Thm_GlobalTheory_exists_genericFibre_iso_of_thickenings
 -- name    : GlobalTheory.exists_genericFibre_iso_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:41.334863+00:00
 -- url     : https://prove2.me/theorems/5db6e4a8-5231-5c46-bf69-66ecdc1e9bc2

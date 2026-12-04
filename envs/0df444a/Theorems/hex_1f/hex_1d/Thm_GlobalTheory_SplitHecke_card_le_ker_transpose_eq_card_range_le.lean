@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1d.Thm_GlobalTheory_SplitHecke_card_le_ker_transpose_eq_card_range_le
 -- name    : GlobalTheory.SplitHecke.card_le_ker_transpose_eq_card_range_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:46.980811+00:00
 -- url     : https://prove2.me/theorems/1f1dd635-36bd-5e59-bdaf-b2a7995cbcea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a9.Thm_GlobalTheory_T_existsUnique_abelianPart_image_adicComplete_point
 -- name    : GlobalTheory.T.existsUnique_abelianPart_image_adicComplete_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:56.10756+00:00
 -- url     : https://prove2.me/theorems/5ba95d96-7df4-59fc-a391-3d91ed0e255e

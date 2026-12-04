@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8a.Thm_GlobalTheory_T_locallyQuasiFinite_of_cubical_pow_iso_pull
 -- name    : GlobalTheory.T.locallyQuasiFinite_of_cubical_pow_iso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:26.150896+00:00
 -- url     : https://prove2.me/theorems/f68ae974-37d1-523d-8bbf-c4fc10573e08

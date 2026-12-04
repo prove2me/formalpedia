@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6b.Thm_GlobalTheory_cutBy_idealOf_torsion
 -- name    : GlobalTheory.cutBy_idealOf_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:50.651311+00:00
 -- url     : https://prove2.me/theorems/b06b18e0-a1aa-5d59-9455-362554bed653

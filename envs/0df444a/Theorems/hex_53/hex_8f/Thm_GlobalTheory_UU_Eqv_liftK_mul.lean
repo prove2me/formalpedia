@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8f.Thm_GlobalTheory_UU_Eqv_liftK_mul
 -- name    : GlobalTheory.UU.Eqv.liftK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:04.307026+00:00
 -- url     : https://prove2.me/theorems/538fc581-5bfc-56c7-b33f-f5b0bed47c22

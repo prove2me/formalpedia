@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b1.Thm_GlobalTheory_LevStab_exists_index_of_endo
 -- name    : GlobalTheory.LevStab.exists_index_of_endo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:31.159147+00:00
 -- url     : https://prove2.me/theorems/d0b11164-417a-5114-8c51-7edfd4183072

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_40.Thm_GlobalTheory_UnitConjFrame_hermA_mulVec
 -- name    : GlobalTheory.UnitConjFrame.hermA_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:45:02.939228+00:00
 -- url     : https://prove2.me/theorems/1740c048-1e42-523f-a4e1-7612aa8aa2bd

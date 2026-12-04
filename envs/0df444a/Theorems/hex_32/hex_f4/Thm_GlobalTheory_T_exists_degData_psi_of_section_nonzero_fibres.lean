@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f4.Thm_GlobalTheory_T_exists_degData_psi_of_section_nonzero_fibres
 -- name    : GlobalTheory.T.exists_degData_psi_of_section_nonzero_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:51.28835+00:00
 -- url     : https://prove2.me/theorems/32f49295-a78c-5b0a-98f1-e0a0675871ee

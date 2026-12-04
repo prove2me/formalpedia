@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_63.Thm_GlobalTheory_OrbitTerm_FixesFirst_inv_col
 -- name    : GlobalTheory.OrbitTerm.FixesFirst.inv_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:22.538231+00:00
 -- url     : https://prove2.me/theorems/fd63cbea-96ac-5247-89df-34413573e20b

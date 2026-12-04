@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f1.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_isIntM_topL
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.isIntM_topL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:17.015642+00:00
 -- url     : https://prove2.me/theorems/d3f18a9a-9159-54ce-a6e8-a8d2ab1ad72e

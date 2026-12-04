@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c4.Thm_GlobalTheory_TorsionLift_finiteRing_sq_sub_mul_sq_eq_of_card
 -- name    : GlobalTheory.TorsionLift.finiteRing_sq_sub_mul_sq_eq_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:19.071261+00:00
 -- url     : https://prove2.me/theorems/4ec45f06-741e-5f8a-9819-adb5909172ec

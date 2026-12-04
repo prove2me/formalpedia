@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_Formalism_IndefR_Eqv_Act_isAbsIrrChar_conj
 -- name    : Formalism.IndefR.Eqv.Act.isAbsIrrChar_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:13.105992+00:00
 -- url     : https://prove2.me/theorems/98d8981d-418f-5e70-8434-7891c8346a0b

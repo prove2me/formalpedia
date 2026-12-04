@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_de.Thm_GlobalTheory_LoopC_RowGlue_StarStable_inv
 -- name    : GlobalTheory.LoopC.RowGlue.StarStable.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:18:12.624133+00:00
 -- url     : https://prove2.me/theorems/bcde2a5b-7645-56c6-9032-ed78cd732fac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b6.Thm_GlobalTheory_ConjIntegral_conj_smul_isIntM
 -- name    : GlobalTheory.ConjIntegral.conj_smul_isIntM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:24:00.645939+00:00
 -- url     : https://prove2.me/theorems/c3b602e0-c647-5b3a-9a02-986cb9534f1b

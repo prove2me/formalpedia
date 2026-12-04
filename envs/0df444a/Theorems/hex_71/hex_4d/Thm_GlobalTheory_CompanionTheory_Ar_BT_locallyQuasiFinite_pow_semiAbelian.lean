@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4d.Thm_GlobalTheory_CompanionTheory_Ar_BT_locallyQuasiFinite_pow_semiAbelian
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.locallyQuasiFinite_pow_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:18:04.965385+00:00
 -- url     : https://prove2.me/theorems/714d526c-cb1d-5ab8-886a-286415161ddd

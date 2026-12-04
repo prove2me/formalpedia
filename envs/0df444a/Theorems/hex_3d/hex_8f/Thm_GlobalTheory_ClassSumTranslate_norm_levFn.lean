@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8f.Thm_GlobalTheory_ClassSumTranslate_norm_levFn
 -- name    : GlobalTheory.ClassSumTranslate.norm_levFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:47:27.344914+00:00
 -- url     : https://prove2.me/theorems/3d8f4111-dd25-5f43-b6d0-5bd4f419eeef

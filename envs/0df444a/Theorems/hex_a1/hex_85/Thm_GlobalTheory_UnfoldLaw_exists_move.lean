@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_85.Thm_GlobalTheory_UnfoldLaw_exists_move
 -- name    : GlobalTheory.UnfoldLaw.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:21:38.903188+00:00
 -- url     : https://prove2.me/theorems/a1858ed3-832d-5a79-a133-a0c46f3b806f

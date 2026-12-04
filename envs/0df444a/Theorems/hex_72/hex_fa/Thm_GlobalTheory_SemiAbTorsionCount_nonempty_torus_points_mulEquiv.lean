@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fa.Thm_GlobalTheory_SemiAbTorsionCount_nonempty_torus_points_mulEquiv
 -- name    : GlobalTheory.SemiAbTorsionCount.nonempty_torus_points_mulEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:15.115644+00:00
 -- url     : https://prove2.me/theorems/72fa05e1-a162-5a3e-9ff3-ed142f9bd632

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c8.Thm_GlobalTheory_VacLoc_exists_unit
 -- name    : GlobalTheory.VacLoc.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:21.162611+00:00
 -- url     : https://prove2.me/theorems/2ec802e6-8ec7-59db-999a-c4a05963e339

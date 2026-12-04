@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4c.Thm_Formalism_L2_Ker_volC_pos_of_laHyp
 -- name    : Formalism.L2.Ker.volC_pos_of_laHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:04:15.004285+00:00
 -- url     : https://prove2.me/theorems/d04cbfea-782f-5299-b0b5-9b927e3cd2a3

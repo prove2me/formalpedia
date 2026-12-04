@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0e.Thm_Formalism_IndefR_TopMult_exists_lift
 -- name    : Formalism.IndefR.TopMult.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:34:10.402573+00:00
 -- url     : https://prove2.me/theorems/c20ebc7c-fb55-5510-8bb0-5e826a44a6f2

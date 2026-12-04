@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ec.Thm_GlobalTheory_DualTwist_dualEquiv_basis
 -- name    : GlobalTheory.DualTwist.dualEquiv_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:45.331143+00:00
 -- url     : https://prove2.me/theorems/20ecd2eb-2b24-5b7a-a123-c3463025906d

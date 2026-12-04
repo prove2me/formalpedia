@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ac.Thm_GlobalTheory_Proof_mem_integralGLAtPrime_of_congruent_one_mod_pow_intAt_mulVec
 -- name    : GlobalTheory.Proof.mem_integralGLAtPrime_of_congruent_one_mod_pow.intAt_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:56:49.401171+00:00
 -- url     : https://prove2.me/theorems/f5ac87de-f54d-50be-92bf-e5e68ffa8b83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ba.Thm_GlobalTheory_AbsTwist_exists_norm_eq_exp
 -- name    : GlobalTheory.AbsTwist.exists_norm_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:23.347157+00:00
 -- url     : https://prove2.me/theorems/bcbac21a-9b23-5cc9-8b89-7b454768b334

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_05.Thm_GlobalTheory_ZonalBound_one_sub_ne_zero
 -- name    : GlobalTheory.ZonalBound.one_sub_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:40.94291+00:00
 -- url     : https://prove2.me/theorems/e80560f1-695f-5b61-b14b-708a85e30ce5

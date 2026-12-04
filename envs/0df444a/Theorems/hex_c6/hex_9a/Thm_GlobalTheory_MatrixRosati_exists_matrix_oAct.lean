@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9a.Thm_GlobalTheory_MatrixRosati_exists_matrix_oAct
 -- name    : GlobalTheory.MatrixRosati.exists_matrix_oAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:14:03.243658+00:00
 -- url     : https://prove2.me/theorems/c69a3005-eaa0-537f-bb96-9dc7143add19

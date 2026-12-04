@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b8.Thm_P2M_PositivityTheory_RgBcC_Cxa_hasDerivAt_entry__2aba517c7eb4
 -- name    : P2M_PositivityTheory_RgBcC_Cxa_hasDerivAt_entry__2aba517c7eb4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:44.140256+00:00
 -- url     : https://prove2.me/theorems/24b858c0-99be-5fce-a2df-9d34ae18b87d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6c.Thm_GlobalTheory_T_finite_torusWeights_finiteDimensional_subspace
 -- name    : GlobalTheory.T.finite_torusWeights_finiteDimensional_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:03.683985+00:00
 -- url     : https://prove2.me/theorems/ef6ccfef-bcd7-50d5-8c57-7921afbde1b4

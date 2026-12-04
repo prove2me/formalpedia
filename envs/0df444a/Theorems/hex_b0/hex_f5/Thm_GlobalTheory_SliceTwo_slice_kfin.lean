@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f5.Thm_GlobalTheory_SliceTwo_slice_kfin
 -- name    : GlobalTheory.SliceTwo.slice_kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:12.591333+00:00
 -- url     : https://prove2.me/theorems/b0f5f935-2a4b-56e0-a36c-1290435b1bdc

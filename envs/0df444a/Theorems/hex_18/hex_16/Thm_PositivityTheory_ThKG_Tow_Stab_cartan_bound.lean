@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_16.Thm_PositivityTheory_ThKG_Tow_Stab_cartan_bound
 -- name    : PositivityTheory.ThKG.Tow.Stab.cartan_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:09.510157+00:00
 -- url     : https://prove2.me/theorems/181642a9-d878-55cb-81ec-6322ad96327c

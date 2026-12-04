@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ab.Thm_Formalism_FourierDecayAlt_P_PBF_transportC
 -- name    : Formalism.FourierDecayAlt.P.PBF.transportC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:07.255776+00:00
 -- url     : https://prove2.me/theorems/60aba894-2a1c-557f-89f9-60e008d2f135

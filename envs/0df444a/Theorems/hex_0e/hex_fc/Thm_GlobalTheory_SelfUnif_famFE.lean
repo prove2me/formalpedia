@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fc.Thm_GlobalTheory_SelfUnif_famFE
 -- name    : GlobalTheory.SelfUnif.famFE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:10.229333+00:00
 -- url     : https://prove2.me/theorems/0efcc74c-978c-59c9-bd8c-69636bc469c2

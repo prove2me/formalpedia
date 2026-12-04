@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1e.Thm_Formalism_FourierDecayAlt_P_left_rule_cell
 -- name    : Formalism.FourierDecayAlt.P.left_rule_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:10:39.8653+00:00
 -- url     : https://prove2.me/theorems/431ee2ce-66d3-540e-bee6-b931002f3f9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7d.Thm_GlobalTheory_T_term_over_relation_uniqueness
 -- name    : GlobalTheory.T.term_over_relation_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:40:03.381345+00:00
 -- url     : https://prove2.me/theorems/257dafb2-ee6d-4716-b066-64c753b20846

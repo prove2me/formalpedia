@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_19.Thm_GlobalTheory_ProjFlat_flat_chart
 -- name    : GlobalTheory.ProjFlat.flat_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:29.340748+00:00
 -- url     : https://prove2.me/theorems/3a197e21-8a4a-51a3-942f-1cfdac2c80c3

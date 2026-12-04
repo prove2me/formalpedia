@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e3.Thm_GlobalTheory_PMon_om_mem_Fil
 -- name    : GlobalTheory.PMon.om_mem_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:44:26.052707+00:00
 -- url     : https://prove2.me/theorems/f1e35f64-30a6-5ad9-ba0e-b5c991e0961c

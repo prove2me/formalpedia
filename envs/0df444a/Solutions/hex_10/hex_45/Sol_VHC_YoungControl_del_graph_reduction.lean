@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VHC.YoungControl.del_graph_reduction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-03T17:16:01.655396+00:00
 -- url     : https://prove2.me/submissions/8896628b-c5ab-415d-80e4-4cb7d97d8209
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_26.hex_f5.Thm_VHC_YoungControl_graphElection_correct
 import Theorems.hex_3a.hex_7d.Thm_VHC_YoungControl_del_election_encoding_polytime

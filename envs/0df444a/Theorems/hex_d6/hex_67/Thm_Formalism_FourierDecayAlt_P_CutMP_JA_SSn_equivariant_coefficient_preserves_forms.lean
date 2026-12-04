@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_67.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_equivariant_coefficient_preserves_forms
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.equivariant_coefficient_preserves_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:09.206445+00:00
 -- url     : https://prove2.me/theorems/d667953b-6fc0-5ba6-bdc2-e3b615628239

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_28.Thm_GlobalTheory_Proof_NormalFormAtPrime_ok_reindex
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.ok_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:15.699309+00:00
 -- url     : https://prove2.me/theorems/3128a46d-3ef8-5464-a9d0-2f2f64a3d79b

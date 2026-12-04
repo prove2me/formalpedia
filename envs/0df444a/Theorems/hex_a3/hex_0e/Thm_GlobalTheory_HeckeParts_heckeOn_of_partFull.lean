@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0e.Thm_GlobalTheory_HeckeParts_heckeOn_of_partFull
 -- name    : GlobalTheory.HeckeParts.heckeOn_of_partFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:48.196998+00:00
 -- url     : https://prove2.me/theorems/a30ec5b9-32ca-5b90-a092-8e7ae990611b

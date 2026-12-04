@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_aa.Thm_Formalism_FourierDecayAlt_P_PBL_T_eq
 -- name    : Formalism.FourierDecayAlt.P.PBL.T_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:21.074208+00:00
 -- url     : https://prove2.me/theorems/a2aa929e-3756-55b4-9ba3-85fb1db99947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8b.Thm_GlobalTheory_sum_valsQ_of_invariant
 -- name    : GlobalTheory.sum_valsQ_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:39.742683+00:00
 -- url     : https://prove2.me/theorems/018b0d9f-93a4-5366-8248-8119ef414f56

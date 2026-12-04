@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6f.Thm_Formalism_MainNotions_RamifiedCoefficientChains_Asm_h2_bound_of_admitted
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.Asm.h2_bound_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T13:50:48.021652+00:00
 -- url     : https://prove2.me/theorems/dc6f16a8-ed04-5acf-ae9a-a3ca42497ad3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_cd.Thm_GlobalTheory_PeriodOnStep_map_pair
 -- name    : GlobalTheory.PeriodOnStep.map_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:49.666911+00:00
 -- url     : https://prove2.me/theorems/29cd475c-0738-5ebd-8b5f-06a7afa74631

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7e.Thm_ReciprocityTheory_Ty_Fin_HCLabelO_mirror
 -- name    : ReciprocityTheory.Ty.Fin.HCLabelO_mirror
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:10:56.870517+00:00
 -- url     : https://prove2.me/theorems/9a7ee5d5-d912-564e-adcd-5f6ec6a20398

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_33.Thm_GlobalTheory_ZH_TestVal_powFrame_one
 -- name    : GlobalTheory.ZH.TestVal.powFrame_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:50.747536+00:00
 -- url     : https://prove2.me/theorems/4433f76b-0952-5c6f-b296-f56ee68e4dbf

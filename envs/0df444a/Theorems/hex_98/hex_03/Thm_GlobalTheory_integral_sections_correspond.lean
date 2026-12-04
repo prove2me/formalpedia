@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_03.Thm_GlobalTheory_integral_sections_correspond
 -- name    : GlobalTheory.integral_sections_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:42:13.007723+00:00
 -- url     : https://prove2.me/theorems/98035a59-dc59-5caf-bcf1-4e2a772cafc9

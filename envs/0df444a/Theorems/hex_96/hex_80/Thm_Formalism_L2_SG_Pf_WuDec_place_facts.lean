@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_80.Thm_Formalism_L2_SG_Pf_WuDec_place_facts
 -- name    : Formalism.L2.SG.Pf.WuDec.place_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:12:44.559647+00:00
 -- url     : https://prove2.me/theorems/96808086-a9dd-57f6-ba1c-5aaa204567d5

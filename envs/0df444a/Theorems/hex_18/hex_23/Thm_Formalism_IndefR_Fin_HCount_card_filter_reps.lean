@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_23.Thm_Formalism_IndefR_Fin_HCount_card_filter_reps
 -- name    : Formalism.IndefR.Fin.HCount.card_filter_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:18:37.979475+00:00
 -- url     : https://prove2.me/theorems/18239fd1-b7bd-5d32-9723-746cbc90929a

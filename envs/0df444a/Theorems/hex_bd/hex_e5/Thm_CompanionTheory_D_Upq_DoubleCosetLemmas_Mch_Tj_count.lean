@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e5.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_Tj_count
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.Tj_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:53.543966+00:00
 -- url     : https://prove2.me/theorems/bde5923d-d514-5af2-af29-78745765f9a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_88.Thm_GlobalTheory_CompanionTheory_LtrFourier_Hd_adelicFourierPi_ltr
 -- name    : GlobalTheory.CompanionTheory.LtrFourier.Hd.adelicFourierPi_ltr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:01:40.199897+00:00
 -- url     : https://prove2.me/theorems/aa8827d5-4a86-5795-9529-0fa6b7a9c130

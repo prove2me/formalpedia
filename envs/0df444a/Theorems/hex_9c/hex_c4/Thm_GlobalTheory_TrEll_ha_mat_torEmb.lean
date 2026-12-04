@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c4.Thm_GlobalTheory_TrEll_ha_mat_torEmb
 -- name    : GlobalTheory.TrEll.ha_mat_torEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:32.234031+00:00
 -- url     : https://prove2.me/theorems/9cc4ccd5-bafe-526c-83bd-74ac1ff138ea

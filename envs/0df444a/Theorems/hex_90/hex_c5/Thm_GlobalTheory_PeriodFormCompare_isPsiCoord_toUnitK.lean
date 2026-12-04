@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c5.Thm_GlobalTheory_PeriodFormCompare_isPsiCoord_toUnitK
 -- name    : GlobalTheory.PeriodFormCompare.isPsiCoord_toUnitK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:41.825129+00:00
 -- url     : https://prove2.me/theorems/90c58ef7-14d6-584e-813d-4652718f9c71

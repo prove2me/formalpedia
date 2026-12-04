@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0a.Thm_GlobalTheory_MumfordAway_acyclic_away
 -- name    : GlobalTheory.MumfordAway.acyclic_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:48:44.784098+00:00
 -- url     : https://prove2.me/theorems/ce0a27bc-b56d-54f7-bec0-7da615561952

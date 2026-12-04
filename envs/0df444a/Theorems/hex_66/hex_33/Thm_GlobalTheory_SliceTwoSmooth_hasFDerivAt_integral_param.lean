@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_33.Thm_GlobalTheory_SliceTwoSmooth_hasFDerivAt_integral_param
 -- name    : GlobalTheory.SliceTwoSmooth.hasFDerivAt_integral_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:01.031182+00:00
 -- url     : https://prove2.me/theorems/66338b2e-1dee-55af-8600-28190cf82019

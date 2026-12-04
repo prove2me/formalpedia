@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_78.Thm_UpperTheory_siegelSet_height_bound
 -- name    : UpperTheory.siegelSet_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:18:06.311055+00:00
 -- url     : https://prove2.me/theorems/8a7878b3-3afa-5209-a030-61210b7e048c

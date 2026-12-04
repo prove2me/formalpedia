@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_10.Thm_GlobalTheory_T_exists_isPELTriple_of_dense_fibres
 -- name    : GlobalTheory.T.exists_isPELTriple_of_dense_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:06:19.197169+00:00
 -- url     : https://prove2.me/theorems/d4108014-3d29-57d0-9bd4-69e4aa5234e9

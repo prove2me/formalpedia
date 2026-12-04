@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d2.Thm_GlobalTheory_Per_AinfComplete_main
 -- name    : GlobalTheory.Per.AinfComplete.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:15:15.578733+00:00
 -- url     : https://prove2.me/theorems/d4d2c834-8eeb-568c-bb91-73b761c844d4

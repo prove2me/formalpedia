@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f1.Thm_GlobalTheory_SectionCount_PolyHom_div
 -- name    : GlobalTheory.SectionCount.PolyHom.div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:13:48.939511+00:00
 -- url     : https://prove2.me/theorems/1bf148b3-a7e4-59a7-af02-8459e41b7459

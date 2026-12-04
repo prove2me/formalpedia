@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_63.Thm_GlobalTheory_ZM_Amp_eq_zero_of_ev
 -- name    : GlobalTheory.ZM.Amp.eq_zero_of_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:38.761516+00:00
 -- url     : https://prove2.me/theorems/1e639461-0e5c-5624-a256-47612d32ed12

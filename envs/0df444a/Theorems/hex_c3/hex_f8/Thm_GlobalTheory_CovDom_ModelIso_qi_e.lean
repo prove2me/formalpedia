@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f8.Thm_GlobalTheory_CovDom_ModelIso_qi_e
 -- name    : GlobalTheory.CovDom.ModelIso.qi_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:15:12.071148+00:00
 -- url     : https://prove2.me/theorems/c3f80adb-abe9-5656-a18d-efffb8c753e6

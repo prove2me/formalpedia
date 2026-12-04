@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_31.Thm_GlobalTheory_T_exists_completedLattice_basis_at_prime
 -- name    : GlobalTheory.T.exists_completedLattice_basis_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:30.096837+00:00
 -- url     : https://prove2.me/theorems/e831627d-51db-5335-916f-001eefdd0ccf

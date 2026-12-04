@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2a.Thm_GlobalTheory_FinAdIdent_good_of_primeIdem
 -- name    : GlobalTheory.FinAdIdent.good_of_primeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:50.965162+00:00
 -- url     : https://prove2.me/theorems/992a0460-e202-5abe-ab5b-ab3e5dabb069

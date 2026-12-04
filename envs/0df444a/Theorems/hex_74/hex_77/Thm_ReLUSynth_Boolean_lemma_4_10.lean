@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_77.Thm_ReLUSynth_Boolean_lemma_4_10
 -- name    : ReLUSynth.Boolean.lemma_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:11:44.503921+00:00
 -- url     : https://prove2.me/theorems/7477b893-5edd-45b0-b4b1-206490e84a40

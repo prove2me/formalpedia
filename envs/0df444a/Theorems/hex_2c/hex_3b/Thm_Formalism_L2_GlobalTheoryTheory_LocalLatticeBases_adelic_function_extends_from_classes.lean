@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3b.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_adelic_function_extends_from_classes
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.adelic_function_extends_from_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:25:31.242606+00:00
 -- url     : https://prove2.me/theorems/2c3beb4c-4e5f-5379-9e96-fd858f92b4a5

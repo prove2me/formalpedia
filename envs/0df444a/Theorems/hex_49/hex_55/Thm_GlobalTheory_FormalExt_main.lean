@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_55.Thm_GlobalTheory_FormalExt_main
 -- name    : GlobalTheory.FormalExt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:02:48.23115+00:00
 -- url     : https://prove2.me/theorems/49552b6b-8d18-5ad7-a558-2915feed675b

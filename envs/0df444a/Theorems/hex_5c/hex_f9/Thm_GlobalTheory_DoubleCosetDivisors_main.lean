@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f9.Thm_GlobalTheory_DoubleCosetDivisors_main
 -- name    : GlobalTheory.DoubleCosetDivisors.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:29:00.674091+00:00
 -- url     : https://prove2.me/theorems/5cf96171-6722-5d23-8d2f-59e14b9f9e14

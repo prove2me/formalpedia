@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f0.Thm_GlobalTheory_StabFin_norm_entry_le_one
 -- name    : GlobalTheory.StabFin.norm_entry_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:19.665888+00:00
 -- url     : https://prove2.me/theorems/65f0511a-1ea1-54c8-9173-72ccb94fa4c4

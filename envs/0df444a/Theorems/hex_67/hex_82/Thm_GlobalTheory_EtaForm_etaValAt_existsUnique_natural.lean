@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_82.Thm_GlobalTheory_EtaForm_etaValAt_existsUnique_natural
 -- name    : GlobalTheory.EtaForm.etaValAt_existsUnique_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:52:30.463091+00:00
 -- url     : https://prove2.me/theorems/67826215-6e1e-545c-836c-4b751d5b8c65

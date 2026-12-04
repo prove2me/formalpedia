@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ae.Thm_GlobalTheory_CompanionTheory_Ar_Fl_Test_isComb_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.Test.isComb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:47:36.478075+00:00
 -- url     : https://prove2.me/theorems/bbaef63f-1cbb-5c03-a825-56dcaca4cde3

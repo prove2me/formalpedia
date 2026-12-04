@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c0.Thm_GlobalTheory_Mem_DefiniteMeasure_exists_isMeasLevW
 -- name    : GlobalTheory.Mem.DefiniteMeasure.exists_isMeasLevW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:16:33.595274+00:00
 -- url     : https://prove2.me/theorems/44c072f4-4580-56bb-9d79-ae3032f4d6e8

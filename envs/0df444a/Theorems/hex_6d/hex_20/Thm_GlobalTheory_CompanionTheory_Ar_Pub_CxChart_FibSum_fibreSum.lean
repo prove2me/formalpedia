@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_20.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_FibSum_fibreSum
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.FibSum.fibreSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:10:07.584341+00:00
 -- url     : https://prove2.me/theorems/6d20ec2a-8f6c-5f73-880c-1b5183344ba8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1b.Thm_TwoEchelonVRP_theorem_2_max_attained
 -- name    : TwoEchelonVRP.theorem_2_max_attained
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:34:57.981834+00:00
 -- url     : https://prove2.me/theorems/6f1b3762-85a6-4aed-a8c8-8959737a1417

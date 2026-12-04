@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1f.Thm_GlobalTheory_SharpShape_posDef_of_int
 -- name    : GlobalTheory.SharpShape.posDef_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:06.283649+00:00
 -- url     : https://prove2.me/theorems/021f2494-0b79-5935-88dd-b4d233694824

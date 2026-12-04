@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d6.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_pow_smul_mem_weight_lattice
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.pow_smul_mem_weight_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:55:41.814245+00:00
 -- url     : https://prove2.me/theorems/ded60244-feef-533a-9986-3a33b9429c90

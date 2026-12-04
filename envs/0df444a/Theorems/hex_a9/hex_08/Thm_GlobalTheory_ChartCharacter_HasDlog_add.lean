@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_08.Thm_GlobalTheory_ChartCharacter_HasDlog_add
 -- name    : GlobalTheory.ChartCharacter.HasDlog.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:07:18.825896+00:00
 -- url     : https://prove2.me/theorems/a9089265-1ea7-573d-aa78-a3461d5f583b

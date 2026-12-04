@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_65.Thm_GlobalTheory_VolPoly_Emb_mul
 -- name    : GlobalTheory.VolPoly.Emb.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:14:19.014682+00:00
 -- url     : https://prove2.me/theorems/4e6565aa-3257-52be-a32e-398252cd3e77

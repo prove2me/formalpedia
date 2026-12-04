@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_41.Thm_Formalism_MainNotions_Ext_CutA_okpSplit_holds
 -- name    : Formalism.MainNotions.Ext.CutA.okpSplit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:01:50.729544+00:00
 -- url     : https://prove2.me/theorems/f041b013-a3d0-5132-82e5-1da6b0463b96

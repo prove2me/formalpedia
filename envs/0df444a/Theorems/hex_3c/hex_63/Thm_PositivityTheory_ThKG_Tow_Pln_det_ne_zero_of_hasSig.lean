@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_63.Thm_PositivityTheory_ThKG_Tow_Pln_det_ne_zero_of_hasSig
 -- name    : PositivityTheory.ThKG.Tow.Pln.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:32.072792+00:00
 -- url     : https://prove2.me/theorems/3c6388f2-ae4f-5582-82b5-daa8dfd6f7f3

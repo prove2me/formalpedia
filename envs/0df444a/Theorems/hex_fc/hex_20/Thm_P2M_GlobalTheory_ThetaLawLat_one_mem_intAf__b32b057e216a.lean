@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_20.Thm_P2M_GlobalTheory_ThetaLawLat_one_mem_intAf__b32b057e216a
 -- name    : P2M_GlobalTheory_ThetaLawLat_one_mem_intAf__b32b057e216a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:33.642867+00:00
 -- url     : https://prove2.me/theorems/fc20cd7e-3916-5587-9e08-955b85c38b44

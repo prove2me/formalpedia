@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fd.Thm_GlobalTheory_TwistFactorCompare_eq_one_of_chrEq_one
 -- name    : GlobalTheory.TwistFactorCompare.eq_one_of_chrEq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:22:16.133991+00:00
 -- url     : https://prove2.me/theorems/89fd797b-3fc4-5052-8dec-197a60f384df

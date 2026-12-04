@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0e.Thm_GlobalTheory_Points_Pts_secondCountableTopology_of_cover
 -- name    : GlobalTheory.Points.Pts.secondCountableTopology_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:07.0473+00:00
 -- url     : https://prove2.me/theorems/9c0ec291-bbd0-5faf-b3ce-6df3f9c09fe9

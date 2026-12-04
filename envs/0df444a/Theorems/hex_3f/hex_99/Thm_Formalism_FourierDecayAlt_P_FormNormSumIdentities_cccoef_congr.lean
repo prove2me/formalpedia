@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_99.Thm_Formalism_FourierDecayAlt_P_FormNormSumIdentities_cccoef_congr
 -- name    : Formalism.FourierDecayAlt.P.FormNormSumIdentities.cccoef_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:25.672839+00:00
 -- url     : https://prove2.me/theorems/3f991672-e664-50b7-a062-4c6db737d786

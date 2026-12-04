@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7a.Thm_GlobalTheory_CrysWD_crysIffWD
 -- name    : GlobalTheory.CrysWD.crysIffWD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:06.461528+00:00
 -- url     : https://prove2.me/theorems/6f7aac42-9b92-59ac-9dbe-95e84bad97d0

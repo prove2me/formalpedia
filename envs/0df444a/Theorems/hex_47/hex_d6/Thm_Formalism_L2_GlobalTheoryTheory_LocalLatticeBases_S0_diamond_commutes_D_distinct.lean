@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d6.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_diamond_commutes_D_distinct
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.diamond_commutes_D_distinct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:29.652631+00:00
 -- url     : https://prove2.me/theorems/47d63b7d-43ec-520b-ad97-2789b2345a0b

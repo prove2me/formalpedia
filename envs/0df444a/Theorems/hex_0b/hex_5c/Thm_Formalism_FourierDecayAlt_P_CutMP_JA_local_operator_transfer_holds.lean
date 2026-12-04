@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_local_operator_transfer_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.local_operator_transfer_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:41.528829+00:00
 -- url     : https://prove2.me/theorems/0b5c2a2a-8334-584e-93cc-dac8fe962659

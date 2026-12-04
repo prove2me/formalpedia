@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8b.Thm_GlobalTheory_KPerp_le_of_forall_irred
 -- name    : GlobalTheory.KPerp.le_of_forall_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:03.058204+00:00
 -- url     : https://prove2.me/theorems/908bb055-126d-5fbf-9688-dea352c677ba

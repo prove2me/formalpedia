@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_13.Thm_GlobalTheory_AdelicScalar_norm_levFn
 -- name    : GlobalTheory.AdelicScalar.norm_levFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:46:04.039195+00:00
 -- url     : https://prove2.me/theorems/141310bc-f901-5f87-a43f-55efe0c13ef8

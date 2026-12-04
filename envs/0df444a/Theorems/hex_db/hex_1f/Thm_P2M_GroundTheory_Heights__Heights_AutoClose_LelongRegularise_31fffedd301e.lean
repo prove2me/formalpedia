@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1f.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_LelongRegularise_31fffedd301e
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_LelongRegularise_31fffedd301e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:40:25.577827+00:00
 -- url     : https://prove2.me/theorems/db1f42af-c4fa-5223-a549-e38018cb1db5

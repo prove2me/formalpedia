@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_29.Thm_GlobalTheory_CompanionTheory_RgCOBlock_lev_stdBlocks
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.lev_stdBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:49:19.420782+00:00
 -- url     : https://prove2.me/theorems/a929f7dd-e63e-5db6-afd0-d0a27ad80fe8

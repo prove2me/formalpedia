@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_54.Thm_GlobalTheory_boxSum_eq_of_funBdd
 -- name    : GlobalTheory.boxSum_eq_of_funBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:56:40.712154+00:00
 -- url     : https://prove2.me/theorems/ac542bd1-aca4-501b-a1a6-2d92d3425ab0

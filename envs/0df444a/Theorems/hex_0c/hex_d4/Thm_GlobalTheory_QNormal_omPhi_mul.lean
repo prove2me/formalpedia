@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d4.Thm_GlobalTheory_QNormal_omPhi_mul
 -- name    : GlobalTheory.QNormal.omPhi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:33.724225+00:00
 -- url     : https://prove2.me/theorems/0cd41a11-05ea-5706-92b2-a55d9e328a44

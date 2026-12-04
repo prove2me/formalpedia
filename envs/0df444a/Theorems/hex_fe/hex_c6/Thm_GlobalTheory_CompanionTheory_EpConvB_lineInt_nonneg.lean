@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c6.Thm_GlobalTheory_CompanionTheory_EpConvB_lineInt_nonneg
 -- name    : GlobalTheory.CompanionTheory.EpConvB.lineInt_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:47:24.588724+00:00
 -- url     : https://prove2.me/theorems/fec6b962-da87-56b2-b6e2-024fc024a7fe

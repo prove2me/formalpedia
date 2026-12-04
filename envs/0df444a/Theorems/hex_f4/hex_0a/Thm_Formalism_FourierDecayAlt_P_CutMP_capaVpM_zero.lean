@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0a.Thm_Formalism_FourierDecayAlt_P_CutMP_capaVpM_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capaVpM_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:52:30.623429+00:00
 -- url     : https://prove2.me/theorems/f40a41d1-b4bc-5a65-b869-320444a5543c

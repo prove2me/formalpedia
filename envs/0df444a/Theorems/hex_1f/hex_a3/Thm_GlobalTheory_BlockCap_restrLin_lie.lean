@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a3.Thm_GlobalTheory_BlockCap_restrLin_lie
 -- name    : GlobalTheory.BlockCap.restrLin_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:03:48.432577+00:00
 -- url     : https://prove2.me/theorems/1fa33f8f-3f98-50cf-b470-64fb0ad9f1d8

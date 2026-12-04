@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9c.Thm_Formalism_L2_SG_DataCut_dom_points
 -- name    : Formalism.L2.SG.DataCut.dom_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:55:22.982054+00:00
 -- url     : https://prove2.me/theorems/9f9cfc2a-41ac-5265-ac35-879e7ce4ef26

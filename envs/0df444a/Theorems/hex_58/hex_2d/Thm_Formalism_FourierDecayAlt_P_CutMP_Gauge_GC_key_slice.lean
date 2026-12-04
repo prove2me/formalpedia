@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2d.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_key_slice
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.key_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:11:36.284272+00:00
 -- url     : https://prove2.me/theorems/582d52f5-fa1d-51cf-89a1-f615b7592f35

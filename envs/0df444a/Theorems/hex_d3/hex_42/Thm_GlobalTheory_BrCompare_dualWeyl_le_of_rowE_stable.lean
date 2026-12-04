@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_42.Thm_GlobalTheory_BrCompare_dualWeyl_le_of_rowE_stable
 -- name    : GlobalTheory.BrCompare.dualWeyl_le_of_rowE_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:27:23.360304+00:00
 -- url     : https://prove2.me/theorems/d34270ec-db79-5b8e-ae32-e784e4c4df23

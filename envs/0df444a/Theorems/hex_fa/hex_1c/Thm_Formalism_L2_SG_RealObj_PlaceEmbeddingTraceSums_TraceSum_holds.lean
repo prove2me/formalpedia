@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1c.Thm_Formalism_L2_SG_RealObj_PlaceEmbeddingTraceSums_TraceSum_holds
 -- name    : Formalism.L2.SG.RealObj.PlaceEmbeddingTraceSums.TraceSum_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:46:48.657597+00:00
 -- url     : https://prove2.me/theorems/fa1ceb73-0e11-5b87-afa9-1abc092d33f4

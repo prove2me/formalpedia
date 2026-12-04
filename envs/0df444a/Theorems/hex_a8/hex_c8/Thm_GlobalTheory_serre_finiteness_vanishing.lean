@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c8.Thm_GlobalTheory_serre_finiteness_vanishing
 -- name    : GlobalTheory.serre_finiteness_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:29.559272+00:00
 -- url     : https://prove2.me/theorems/a8c8dd8d-29c8-5755-b9e6-ff7e231d8f13

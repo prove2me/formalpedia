@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dc.Thm_GlobalTheory_AdelicScalar_upVec_mem
 -- name    : GlobalTheory.AdelicScalar.upVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:47:29.046445+00:00
 -- url     : https://prove2.me/theorems/52dc3544-0d62-520f-8cca-584e98fbcc27

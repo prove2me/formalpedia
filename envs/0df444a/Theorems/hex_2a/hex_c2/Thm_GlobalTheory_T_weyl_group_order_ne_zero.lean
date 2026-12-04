@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c2.Thm_GlobalTheory_T_weyl_group_order_ne_zero
 -- name    : GlobalTheory.T.weyl_group_order_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:36.794582+00:00
 -- url     : https://prove2.me/theorems/2ac28f5d-2191-5165-a13d-d615934fe71a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_10.Thm_GlobalTheory_ChiGrid_SumDual_isSelfDualC_lat
 -- name    : GlobalTheory.ChiGrid.SumDual.isSelfDualC_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:41:11.522368+00:00
 -- url     : https://prove2.me/theorems/5c108100-b523-5b2a-b38b-b3c8f7ec5faa

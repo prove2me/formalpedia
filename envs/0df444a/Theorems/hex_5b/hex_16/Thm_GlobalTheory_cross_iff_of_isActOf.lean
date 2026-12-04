@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_16.Thm_GlobalTheory_cross_iff_of_isActOf
 -- name    : GlobalTheory.cross_iff_of_isActOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:13.899174+00:00
 -- url     : https://prove2.me/theorems/5b16bbb5-b993-5214-880a-dc5ae0cb19ac

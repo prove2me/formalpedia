@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_74.Thm_GlobalTheory_FinConj_exists_conj_unip_mem
 -- name    : GlobalTheory.FinConj.exists_conj_unip_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:40.398343+00:00
 -- url     : https://prove2.me/theorems/4774ba12-b1b2-54cf-8a2a-bb494817d26b

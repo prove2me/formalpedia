@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_90.Thm_GlobalTheory_TypeCharProduct_cuspChar_conj
 -- name    : GlobalTheory.TypeCharProduct.cuspChar_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:03.968144+00:00
 -- url     : https://prove2.me/theorems/d6903aaf-c597-508d-9606-34732b6f6593

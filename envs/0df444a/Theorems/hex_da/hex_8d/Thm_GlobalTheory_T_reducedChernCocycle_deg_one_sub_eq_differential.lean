@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8d.Thm_GlobalTheory_T_reducedChernCocycle_deg_one_sub_eq_differential
 -- name    : GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T01:51:57.607295+00:00
 -- url     : https://prove2.me/theorems/da8da3f3-2486-5a91-9761-03c5a0166de2

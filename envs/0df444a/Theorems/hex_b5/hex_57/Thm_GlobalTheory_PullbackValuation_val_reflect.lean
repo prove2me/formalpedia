@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_57.Thm_GlobalTheory_PullbackValuation_val_reflect
 -- name    : GlobalTheory.PullbackValuation.val_reflect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:46.537305+00:00
 -- url     : https://prove2.me/theorems/b5578521-0807-53da-a7ca-9af1a6152df3

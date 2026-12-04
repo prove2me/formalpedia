@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a3.Thm_CompanionTheory_D_gk_RF_convolution_operator_representation
 -- name    : CompanionTheory.D.gk.RF.convolution_operator_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:12.79356+00:00
 -- url     : https://prove2.me/theorems/8aa30bdf-5f15-5d8e-8fed-5b6061f7b3fc

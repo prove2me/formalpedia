@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ba.Thm_GlobalTheory_ZH_ParTranslate_parAt_translate
 -- name    : GlobalTheory.ZH.ParTranslate.parAt_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:21.651453+00:00
 -- url     : https://prove2.me/theorems/dbbaf747-e353-5938-a33b-591993da6e4d

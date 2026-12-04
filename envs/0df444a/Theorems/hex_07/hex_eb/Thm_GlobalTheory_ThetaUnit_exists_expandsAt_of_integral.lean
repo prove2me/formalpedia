@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_eb.Thm_GlobalTheory_ThetaUnit_exists_expandsAt_of_integral
 -- name    : GlobalTheory.ThetaUnit.exists_expandsAt_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:01.189147+00:00
 -- url     : https://prove2.me/theorems/07ebe930-eae0-5df4-8a09-353ac7e14828

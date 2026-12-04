@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_df.Thm_GlobalTheory_PDivGroup_KerGrp_map_res_kerIdeal
 -- name    : GlobalTheory.PDivGroup.KerGrp.map_res_kerIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:23:35.745122+00:00
 -- url     : https://prove2.me/theorems/b1df63ec-fa65-5514-8fda-b1158fe85447

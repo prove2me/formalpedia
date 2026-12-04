@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_34.Thm_PositivityTheory_Rg_Rs_InductionInStages_val_stdBlocks_const
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.val_stdBlocks_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:01.919913+00:00
 -- url     : https://prove2.me/theorems/b934d6cd-e645-546e-8f3e-984777105127

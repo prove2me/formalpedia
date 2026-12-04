@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_22.Thm_PI_AprimeInfW_gramMeas_holds
 -- name    : PI.AprimeInfW.gramMeas_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:45.408903+00:00
 -- url     : https://prove2.me/theorems/a822c92d-004d-5f87-874f-dec3f0ebaceb

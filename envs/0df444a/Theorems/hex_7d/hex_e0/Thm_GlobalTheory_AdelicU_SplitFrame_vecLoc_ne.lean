@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e0.Thm_GlobalTheory_AdelicU_SplitFrame_vecLoc_ne
 -- name    : GlobalTheory.AdelicU.SplitFrame.vecLoc_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:49:47.100252+00:00
 -- url     : https://prove2.me/theorems/7de0401b-4009-57af-88b1-785dfb4088ec

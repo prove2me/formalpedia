@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_9b.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_core
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:45.681027+00:00
 -- url     : https://prove2.me/theorems/6d9b0e30-2c9a-5750-9eb6-03fefa6ded43

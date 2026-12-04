@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0e.Thm_GlobalTheory_TrueTheta_exists_field
 -- name    : GlobalTheory.TrueTheta.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:06.168875+00:00
 -- url     : https://prove2.me/theorems/220e8147-10f3-5c70-ad40-8b92a03e7bf5

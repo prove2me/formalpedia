@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fa.Thm_GlobalTheory_FockBaseChange_aPlus_dir_sum
 -- name    : GlobalTheory.FockBaseChange.aPlus_dir_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:15:11.22731+00:00
 -- url     : https://prove2.me/theorems/46fa8491-fc50-5a76-9250-e87427b31bc3

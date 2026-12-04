@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_11.Thm_GlobalTheory_Published_CycPerfd_Model_theta_xi
 -- name    : GlobalTheory.Published.CycPerfd.Model.theta_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:56:45.654156+00:00
 -- url     : https://prove2.me/theorems/6411ebeb-97f9-552f-9a3a-e5c9ad2aca32

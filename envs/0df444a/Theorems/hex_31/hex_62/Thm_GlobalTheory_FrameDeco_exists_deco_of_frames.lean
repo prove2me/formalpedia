@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_62.Thm_GlobalTheory_FrameDeco_exists_deco_of_frames
 -- name    : GlobalTheory.FrameDeco.exists_deco_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:20:21.096538+00:00
 -- url     : https://prove2.me/theorems/31622c50-79c2-5c21-9119-58c2e27c2143

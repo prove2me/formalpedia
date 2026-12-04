@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ec.Thm_GlobalTheory_BranchBasis_colLat_block
 -- name    : GlobalTheory.BranchBasis.colLat_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:48:56.877147+00:00
 -- url     : https://prove2.me/theorems/9fecdf85-0213-58a3-8009-a282d7e1ec6c

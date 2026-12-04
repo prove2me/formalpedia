@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_46.Thm_Formalism_L2_SG_RealObj_EnergyIntLoc_dd_sub
 -- name    : Formalism.L2.SG.RealObj.EnergyIntLoc.dd_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:53:09.381402+00:00
 -- url     : https://prove2.me/theorems/bc46df5a-af80-548f-b728-8018873dc9e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8e.Thm_Formalism_L2_FormalSeriesBounds_ZeroPointGroupLaw_eval_commutes_frobenius_twist
 -- name    : Formalism.L2.FormalSeriesBounds.ZeroPointGroupLaw.eval_commutes_frobenius_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:14:53.273153+00:00
 -- url     : https://prove2.me/theorems/a08e93f3-ef2b-5445-af7d-05fe96836d16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4b.Thm_GlobalTheory_RepsCompare_isTransl_iff
 -- name    : GlobalTheory.RepsCompare.isTransl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:16:38.192153+00:00
 -- url     : https://prove2.me/theorems/a04b376e-8d18-5733-b39b-1b27aa683f04

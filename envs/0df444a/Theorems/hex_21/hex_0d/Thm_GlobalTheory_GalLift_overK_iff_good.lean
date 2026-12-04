@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0d.Thm_GlobalTheory_GalLift_overK_iff_good
 -- name    : GlobalTheory.GalLift.overK_iff_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:18.419782+00:00
 -- url     : https://prove2.me/theorems/210db7ba-a348-5ef4-858c-b30a342310c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e6.Thm_GlobalTheory_ThK_Dbl_normZeta_of
 -- name    : GlobalTheory.ThK.Dbl.normZeta_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:10.284779+00:00
 -- url     : https://prove2.me/theorems/59e627ae-f2f4-51b4-a77a-fcf745f1b036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_86.Thm_Formalism_L2_Ker_KS_kappa_norm
 -- name    : Formalism.L2.Ker.KS.kappa_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:07:42.348884+00:00
 -- url     : https://prove2.me/theorems/9886aee9-d1c6-5739-9bbb-9aca9ef0a34e

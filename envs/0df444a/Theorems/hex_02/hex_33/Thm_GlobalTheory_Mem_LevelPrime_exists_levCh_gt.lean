@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_33.Thm_GlobalTheory_Mem_LevelPrime_exists_levCh_gt
 -- name    : GlobalTheory.Mem.LevelPrime.exists_levCh_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:32.99409+00:00
 -- url     : https://prove2.me/theorems/0233dc72-d312-50c2-8560-18d5b8789433

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_af.Thm_GlobalTheory_ExpDef_q_int
 -- name    : GlobalTheory.ExpDef.q_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:19.382279+00:00
 -- url     : https://prove2.me/theorems/8caf9f18-7de7-5c1f-b7f3-9abe3a371027

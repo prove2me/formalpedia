@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d5.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_approx_bound
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_approx_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:17:58.835773+00:00
 -- url     : https://prove2.me/theorems/2bd57bd8-1e8f-5d04-befb-fe08ef36f0ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_da.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_gamma_pi0_eq_pi0_mul_one_add_unit_mul_q
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.gamma_pi0_eq_pi0_mul_one_add_unit_mul_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:17:21.280429+00:00
 -- url     : https://prove2.me/theorems/7fda57f5-f076-5769-aa7b-d93447647feb

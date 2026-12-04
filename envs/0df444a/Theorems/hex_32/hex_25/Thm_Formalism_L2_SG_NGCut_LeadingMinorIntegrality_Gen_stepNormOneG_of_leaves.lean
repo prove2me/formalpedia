@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_25.Thm_Formalism_L2_SG_NGCut_LeadingMinorIntegrality_Gen_stepNormOneG_of_leaves
 -- name    : Formalism.L2.SG.NGCut.LeadingMinorIntegrality.Gen.stepNormOneG_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:23.686095+00:00
 -- url     : https://prove2.me/theorems/32259a15-ddcf-59a6-a212-8212eb37a6ea

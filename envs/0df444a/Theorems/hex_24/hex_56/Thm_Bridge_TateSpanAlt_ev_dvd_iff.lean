@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_56.Thm_Bridge_TateSpanAlt_ev_dvd_iff
 -- name    : Bridge.TateSpanAlt.ev_dvd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:34.043055+00:00
 -- url     : https://prove2.me/theorems/24561659-f096-5a44-944a-b4df0bfabd26

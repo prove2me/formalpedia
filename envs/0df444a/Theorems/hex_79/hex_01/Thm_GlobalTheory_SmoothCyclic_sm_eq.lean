@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_01.Thm_GlobalTheory_SmoothCyclic_sm_eq
 -- name    : GlobalTheory.SmoothCyclic.sm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:55:20.057536+00:00
 -- url     : https://prove2.me/theorems/7901ce32-c29e-51d4-8512-7bc28427a851

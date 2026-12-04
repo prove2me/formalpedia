@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_89.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_ipA_add_right
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.ipA_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:28.365127+00:00
 -- url     : https://prove2.me/theorems/918913e2-968f-5fdd-9dd9-9ae8502fa840

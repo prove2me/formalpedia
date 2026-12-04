@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0e.Thm_GlobalTheory_ColRows_weights_interlace_sameShift
 -- name    : GlobalTheory.ColRows.weights_interlace_sameShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:26.531878+00:00
 -- url     : https://prove2.me/theorems/8d0e3b65-06ca-583d-8646-3d0b1e677bca

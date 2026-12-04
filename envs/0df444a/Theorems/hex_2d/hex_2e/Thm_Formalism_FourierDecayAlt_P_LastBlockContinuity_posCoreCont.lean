@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_2e.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_posCoreCont
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.posCoreCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:19.878878+00:00
 -- url     : https://prove2.me/theorems/2d2ef2f7-cad2-5bcd-a83b-c3c87a93e0ca

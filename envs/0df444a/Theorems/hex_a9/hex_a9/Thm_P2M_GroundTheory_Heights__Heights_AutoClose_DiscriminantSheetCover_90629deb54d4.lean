@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a9.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_DiscriminantSheetCover_90629deb54d4
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_DiscriminantSheetCover_90629deb54d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:37.646+00:00
 -- url     : https://prove2.me/theorems/a9a99a1f-5620-503e-af95-b4b589980948

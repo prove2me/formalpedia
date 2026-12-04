@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_33.Thm_GlobalTheory_TypeCharProduct_finrank_eigenspace_conj
 -- name    : GlobalTheory.TypeCharProduct.finrank_eigenspace_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:39.519575+00:00
 -- url     : https://prove2.me/theorems/39335299-7310-5e34-979a-1a6d248f08b0

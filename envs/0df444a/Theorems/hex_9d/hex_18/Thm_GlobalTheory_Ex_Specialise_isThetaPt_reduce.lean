@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_18.Thm_GlobalTheory_Ex_Specialise_isThetaPt_reduce
 -- name    : GlobalTheory.Ex.Specialise.isThetaPt_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:52.308171+00:00
 -- url     : https://prove2.me/theorems/9d1888e2-b57d-5eef-b488-da1f9198a61e

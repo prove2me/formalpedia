@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_20.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OW_pnorm_nonneg
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OW.pnorm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:33.177355+00:00
 -- url     : https://prove2.me/theorems/5b20dc3a-e732-5ec0-950a-d9898c085954

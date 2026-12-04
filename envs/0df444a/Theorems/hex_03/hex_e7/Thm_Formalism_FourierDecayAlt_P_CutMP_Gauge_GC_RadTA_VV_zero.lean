@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e7.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RadTA_VV_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RadTA.VV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:44.219467+00:00
 -- url     : https://prove2.me/theorems/03e77556-8197-5037-8808-ed5299664959

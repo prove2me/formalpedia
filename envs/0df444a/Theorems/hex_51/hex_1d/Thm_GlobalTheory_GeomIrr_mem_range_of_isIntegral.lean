@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1d.Thm_GlobalTheory_GeomIrr_mem_range_of_isIntegral
 -- name    : GlobalTheory.GeomIrr.mem_range_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:30.878601+00:00
 -- url     : https://prove2.me/theorems/511d20c8-b99d-50d2-a4cd-1a61d6eb3ca0

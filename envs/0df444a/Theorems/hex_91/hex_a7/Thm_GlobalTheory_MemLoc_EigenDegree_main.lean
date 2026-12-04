@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a7.Thm_GlobalTheory_MemLoc_EigenDegree_main
 -- name    : GlobalTheory.MemLoc.EigenDegree.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:52:10.362305+00:00
 -- url     : https://prove2.me/theorems/91a787ac-b4c4-5a51-9198-8eb13da91697

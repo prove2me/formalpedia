@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_34.Thm_GroundTheory_LocalField_localArtinMapOfField_eq_artinOfEmbedding
 -- name    : GroundTheory.LocalField.localArtinMapOfField_eq_artinOfEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:51:57.381352+00:00
 -- url     : https://prove2.me/theorems/e13479ae-6d1f-5b1f-aa54-9c04ef7c282a

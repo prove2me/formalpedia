@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_97.Thm_GlobalTheory_JSW_Cut_act_finset_sum
 -- name    : GlobalTheory.JSW.Cut.act_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:29.286073+00:00
 -- url     : https://prove2.me/theorems/6d978202-ea5e-52c1-a289-f36b5a893931

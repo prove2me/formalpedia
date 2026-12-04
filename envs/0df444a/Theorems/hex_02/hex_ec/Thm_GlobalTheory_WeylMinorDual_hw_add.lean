@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ec.Thm_GlobalTheory_WeylMinorDual_hw_add
 -- name    : GlobalTheory.WeylMinorDual.hw_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:35:24.815691+00:00
 -- url     : https://prove2.me/theorems/02ec65c6-6330-5191-a6ab-f43ab91b38e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5c.Thm_PositivityTheory_Rg_Rs_JSqIntGlue_aR_add
 -- name    : PositivityTheory.Rg.Rs.JSqIntGlue.aR_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:37.301975+00:00
 -- url     : https://prove2.me/theorems/9e5c62d0-51a2-5a92-9537-60093a597451

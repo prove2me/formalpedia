@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_db.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_rowsN_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.rowsN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:30.433592+00:00
 -- url     : https://prove2.me/theorems/2bdb4b59-69d5-5c8c-b054-d899bb5531ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ff.Thm_GlobalTheory_GKClosure_inner_exp_eq_zero
 -- name    : GlobalTheory.GKClosure.inner_exp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:45.264762+00:00
 -- url     : https://prove2.me/theorems/8bff348c-13d6-517e-89e7-e0d79b26388c

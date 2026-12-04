@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b1.Thm_BreakingSample_FiniteHorizon_lemma_9
 -- name    : BreakingSample.FiniteHorizon.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:47:44.91798+00:00
 -- url     : https://prove2.me/theorems/abb1bd75-b2e3-40d4-ae0e-c2b5339cfbe3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c0.Thm_Formalism_RepresentationBoundsCohomology_SF_absDisplaySplit2_of
 -- name    : Formalism.RepresentationBoundsCohomology.SF.absDisplaySplit2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:08:46.540043+00:00
 -- url     : https://prove2.me/theorems/9bc0b05c-246c-524d-88a8-55ebaecd6ffc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_35.Thm_GlobalTheory_ZM_GraphMor_dense_of_veryDense
 -- name    : GlobalTheory.ZM.GraphMor.dense_of_veryDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:06.313846+00:00
 -- url     : https://prove2.me/theorems/2c3555b0-fd4d-5154-9819-412dc988b7cc

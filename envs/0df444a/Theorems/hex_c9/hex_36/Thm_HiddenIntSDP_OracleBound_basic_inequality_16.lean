@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_36.Thm_HiddenIntSDP_OracleBound_basic_inequality_16
 -- name    : HiddenIntSDP.OracleBound.basic_inequality_16
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:05:46.361241+00:00
 -- url     : https://prove2.me/theorems/c93671cc-2b7c-4a85-b8df-794ffd0e8370

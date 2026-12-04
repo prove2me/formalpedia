@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9c.Thm_P2M_GlobalTheory_LeviCut_StepScalarProof_adj_apply__fd966f89d188
 -- name    : P2M_GlobalTheory_LeviCut_StepScalarProof_adj_apply__fd966f89d188
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:21.477987+00:00
 -- url     : https://prove2.me/theorems/d09cac5a-5ece-5024-b453-8e2282b939f1

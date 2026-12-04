@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0d.Thm_GlobalTheory_T_lineBundleSymmetry_hypothesis_base_change
 -- name    : GlobalTheory.T.lineBundleSymmetry_hypothesis_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:31.3259+00:00
 -- url     : https://prove2.me/theorems/8e0d5c1a-8c44-55f4-8812-2adae67d4503

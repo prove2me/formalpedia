@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c5.Thm_GlobalTheory_DualCover_epi_spMap_dualMap
 -- name    : GlobalTheory.DualCover.epi_spMap_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:52:32.597693+00:00
 -- url     : https://prove2.me/theorems/5dc5b74b-b969-50dc-8b79-9563595a5c0b

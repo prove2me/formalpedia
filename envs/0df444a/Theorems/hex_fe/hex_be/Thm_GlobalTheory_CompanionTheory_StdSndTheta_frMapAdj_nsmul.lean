@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_be.Thm_GlobalTheory_CompanionTheory_StdSndTheta_frMapAdj_nsmul
 -- name    : GlobalTheory.CompanionTheory.StdSndTheta.frMapAdj_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:11.891236+00:00
 -- url     : https://prove2.me/theorems/febee3fe-813e-5873-a65f-7796de35c2eb

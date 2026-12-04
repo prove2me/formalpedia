@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e5.Thm_Formalism_L2_SG_Pf_Cnt_jl_dvd_iff
 -- name    : Formalism.L2.SG.Pf.Cnt.jl_dvd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:01:52.555229+00:00
 -- url     : https://prove2.me/theorems/b2e5e368-0b45-58d2-998e-4b7d0ab9bf9e

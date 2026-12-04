@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fd.Thm_Formalism_L2_SG_Pf_MainEqVanish_stepTermVanishG_of_form
 -- name    : Formalism.L2.SG.Pf.MainEqVanish.stepTermVanishG_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:36:43.034146+00:00
 -- url     : https://prove2.me/theorems/44fd93be-540b-5813-87cf-742b82632397

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b5.Thm_GlobalTheory_ModelSum_hasModel_of_isEmpty
 -- name    : GlobalTheory.ModelSum.hasModel_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:47.26972+00:00
 -- url     : https://prove2.me/theorems/acb54828-6686-5a9c-ae31-1d69662e425a

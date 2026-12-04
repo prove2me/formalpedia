@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_50.Thm_GlobalTheory_HeckeParts_SphAt_exists_op
 -- name    : GlobalTheory.HeckeParts.SphAt.exists_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:55:32.393157+00:00
 -- url     : https://prove2.me/theorems/5c507af3-1715-5754-89e1-463502e1b21a

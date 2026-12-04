@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4c.Thm_GlobalTheory_CEval_ext_of_cont
 -- name    : GlobalTheory.CEval.ext_of_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:19.453192+00:00
 -- url     : https://prove2.me/theorems/ce4c5736-125a-522b-acfd-b182460a2430

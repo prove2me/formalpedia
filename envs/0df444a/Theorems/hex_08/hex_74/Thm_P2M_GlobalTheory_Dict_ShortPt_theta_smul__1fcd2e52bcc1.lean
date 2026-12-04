@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_74.Thm_P2M_GlobalTheory_Dict_ShortPt_theta_smul__1fcd2e52bcc1
 -- name    : P2M_GlobalTheory_Dict_ShortPt_theta_smul__1fcd2e52bcc1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:53.99426+00:00
 -- url     : https://prove2.me/theorems/0874b9df-5454-5376-8dac-d68c6b1ce2cd

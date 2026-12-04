@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9e.Thm_GlobalTheory_T_invariant_cochainOne_const_on_degree
 -- name    : GlobalTheory.T.invariant_cochainOne_const_on_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:09:11.207407+00:00
 -- url     : https://prove2.me/theorems/869e4355-c568-4317-ac21-87a51193068b

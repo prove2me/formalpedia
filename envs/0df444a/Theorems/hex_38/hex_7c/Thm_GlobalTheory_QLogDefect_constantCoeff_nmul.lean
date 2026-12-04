@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7c.Thm_GlobalTheory_QLogDefect_constantCoeff_nmul
 -- name    : GlobalTheory.QLogDefect.constantCoeff_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:26:25.821154+00:00
 -- url     : https://prove2.me/theorems/387cb792-c07b-5e76-8e51-327161f3460f

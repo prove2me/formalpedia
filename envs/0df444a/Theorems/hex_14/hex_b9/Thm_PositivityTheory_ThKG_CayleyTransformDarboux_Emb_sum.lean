@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b9.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_Emb_sum
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.Emb.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:36.747157+00:00
 -- url     : https://prove2.me/theorems/14b9692f-f3f2-5442-be41-8802704c2901

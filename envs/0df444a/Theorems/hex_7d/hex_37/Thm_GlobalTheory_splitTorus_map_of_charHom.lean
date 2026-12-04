@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_37.Thm_GlobalTheory_splitTorus_map_of_charHom
 -- name    : GlobalTheory.splitTorus_map_of_charHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:10.39538+00:00
 -- url     : https://prove2.me/theorems/7d37ea7d-cb59-5a63-84d2-9436538c0744

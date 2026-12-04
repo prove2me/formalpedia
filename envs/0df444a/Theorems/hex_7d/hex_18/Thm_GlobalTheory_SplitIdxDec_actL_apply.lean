@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_18.Thm_GlobalTheory_SplitIdxDec_actL_apply
 -- name    : GlobalTheory.SplitIdxDec.actL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:46:16.138009+00:00
 -- url     : https://prove2.me/theorems/7d18c679-77c3-529a-957b-0324b676aa55

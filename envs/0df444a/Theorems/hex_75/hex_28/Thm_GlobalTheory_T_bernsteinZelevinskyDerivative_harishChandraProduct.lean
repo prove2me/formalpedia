@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_28.Thm_GlobalTheory_T_bernsteinZelevinskyDerivative_harishChandraProduct
 -- name    : GlobalTheory.T.bernsteinZelevinskyDerivative_harishChandraProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:09.069154+00:00
 -- url     : https://prove2.me/theorems/7528ff27-9481-5871-9c02-192565f04c8a

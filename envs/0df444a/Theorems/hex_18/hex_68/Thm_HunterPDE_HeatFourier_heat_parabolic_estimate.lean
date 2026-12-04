@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_68.Thm_HunterPDE_HeatFourier_heat_parabolic_estimate
 -- name    : HunterPDE.HeatFourier.heat_parabolic_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T00:01:36.654299+00:00
 -- url     : https://prove2.me/theorems/186844ad-7bc5-40dc-a0e9-86c71fdb39fc

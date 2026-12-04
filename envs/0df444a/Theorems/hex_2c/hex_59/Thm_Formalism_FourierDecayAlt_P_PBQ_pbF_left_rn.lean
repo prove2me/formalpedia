@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_59.Thm_Formalism_FourierDecayAlt_P_PBQ_pbF_left_rn
 -- name    : Formalism.FourierDecayAlt.P.PBQ.pbF_left_rn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:48:48.559337+00:00
 -- url     : https://prove2.me/theorems/2c595c8c-dfcd-5352-9452-21ee3eb6547e

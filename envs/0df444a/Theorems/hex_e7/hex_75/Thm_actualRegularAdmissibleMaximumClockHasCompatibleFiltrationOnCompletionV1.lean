@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_75.Thm_actualRegularAdmissibleMaximumClockHasCompatibleFiltrationOnCompletionV1
 -- name    : actualRegularAdmissibleMaximumClockHasCompatibleFiltrationOnCompletionV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T20:22:16.029363+00:00
 -- url     : https://prove2.me/theorems/e775ed93-82a8-50df-b325-ccdb594a0891

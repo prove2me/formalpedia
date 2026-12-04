@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_35.Thm_CrystallineSemistableComparison_Om_L2_asm_onto
 -- name    : CrystallineSemistableComparison.Om.L2.asm_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:16:39.432333+00:00
 -- url     : https://prove2.me/theorems/fd358f61-bd41-5276-a894-ed35b0725720

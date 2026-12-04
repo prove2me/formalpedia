@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2c.Thm_GlobalTheory_ColAction_signed_sum_mul_transpose
 -- name    : GlobalTheory.ColAction.signed_sum_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:06:19.77532+00:00
 -- url     : https://prove2.me/theorems/992c79aa-6dcb-536e-ad7c-d0842c2798e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_85.Thm_Formalism_L2_FormalSeriesBounds_allStart_of_proj
 -- name    : Formalism.L2.FormalSeriesBounds.allStart_of_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:22:35.731612+00:00
 -- url     : https://prove2.me/theorems/d485a26f-0f38-46eb-9c0a-2a80b77f1048

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_31.Thm_Formalism_L2_SG_Pf_Carrier_EnergyCV_cv_inst
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyCV.cv_inst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:52:22.590648+00:00
 -- url     : https://prove2.me/theorems/cf318381-6725-54e3-be12-6e2e28c06999

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_48.Thm_GlobalTheory_GalLift_BaseEquiv_ev_base
 -- name    : GlobalTheory.GalLift.BaseEquiv.ev_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:28.330779+00:00
 -- url     : https://prove2.me/theorems/12489948-1483-5b04-99be-053f54eba994

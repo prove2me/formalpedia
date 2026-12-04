@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_23.Thm_PositivityTheory_Xgn_DegreeMultiplicationNorm_quad_nat
 -- name    : PositivityTheory.Xgn.DegreeMultiplicationNorm.quad_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:28.218352+00:00
 -- url     : https://prove2.me/theorems/f2232a47-2643-55fa-bdaf-a14298c6863b

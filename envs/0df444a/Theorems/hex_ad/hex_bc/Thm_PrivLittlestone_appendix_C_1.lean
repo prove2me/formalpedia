@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_bc.Thm_PrivLittlestone_appendix_C_1
 -- name    : PrivLittlestone.appendix_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T03:35:33.829144+00:00
 -- url     : https://prove2.me/theorems/adbc6924-c974-4ebd-ad64-aa91e7bb055c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_03.Thm_GlobalTheory_PowerPullback_main
 -- name    : GlobalTheory.PowerPullback.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:57:15.217276+00:00
 -- url     : https://prove2.me/theorems/2903460e-e441-5109-8def-2e08f279f2ed

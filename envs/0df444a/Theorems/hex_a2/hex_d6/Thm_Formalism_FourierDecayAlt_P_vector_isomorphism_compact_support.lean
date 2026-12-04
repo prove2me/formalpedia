@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d6.Thm_Formalism_FourierDecayAlt_P_vector_isomorphism_compact_support
 -- name    : Formalism.FourierDecayAlt.P.vector_isomorphism_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:23:54.046243+00:00
 -- url     : https://prove2.me/theorems/a2d6e608-f44a-50f3-915f-7945984ca458

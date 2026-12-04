@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5e.Thm_GlobalTheory_ZH_GradedCharts_mem_G_iff
 -- name    : GlobalTheory.ZH.GradedCharts.mem_G_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:57.494391+00:00
 -- url     : https://prove2.me/theorems/c05e3962-345b-5ee8-a15a-351a05280749

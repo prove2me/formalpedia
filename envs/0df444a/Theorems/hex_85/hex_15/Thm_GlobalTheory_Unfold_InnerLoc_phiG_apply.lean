@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_15.Thm_GlobalTheory_Unfold_InnerLoc_phiG_apply
 -- name    : GlobalTheory.Unfold.InnerLoc.phiG_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:30.586946+00:00
 -- url     : https://prove2.me/theorems/8515a2c4-f54b-5b7c-a8de-df3c8476f5d4

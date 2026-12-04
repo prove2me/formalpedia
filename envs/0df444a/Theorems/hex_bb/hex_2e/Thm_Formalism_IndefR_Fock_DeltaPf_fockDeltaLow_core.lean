@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2e.Thm_Formalism_IndefR_Fock_DeltaPf_fockDeltaLow_core
 -- name    : Formalism.IndefR.Fock.DeltaPf.fockDeltaLow_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:30:13.090922+00:00
 -- url     : https://prove2.me/theorems/bb2eaa6f-8ab3-5e61-b2ab-1a5d33bda9fd

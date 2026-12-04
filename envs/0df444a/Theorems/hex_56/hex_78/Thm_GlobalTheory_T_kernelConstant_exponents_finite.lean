@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_78.Thm_GlobalTheory_T_kernelConstant_exponents_finite
 -- name    : GlobalTheory.T.kernelConstant_exponents_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:11.284657+00:00
 -- url     : https://prove2.me/theorems/5678ad28-9196-5967-b105-5fe7c12457d3

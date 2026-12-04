@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_18.Thm_GlobalTheory_TUniq_lbIso_of_compat
 -- name    : GlobalTheory.TUniq.lbIso_of_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:13.256784+00:00
 -- url     : https://prove2.me/theorems/0d18e9f7-a953-5f47-9d34-ff38b41daebf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ec.Thm_GlobalTheory_T_fockAct2_eq_symmetrised_heisenbergQuadratic
 -- name    : GlobalTheory.T.fockAct2_eq_symmetrised_heisenbergQuadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:10:52.970617+00:00
 -- url     : https://prove2.me/theorems/d2ec9f40-5020-5b0e-bc15-2789a3a80d65

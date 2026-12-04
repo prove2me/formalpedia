@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ea.Thm_GroundTheory_ProfCoh_compactDualityMap_cohomologyMap
 -- name    : GroundTheory.ProfCoh.compactDualityMap_cohomologyMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:07:32.454156+00:00
 -- url     : https://prove2.me/theorems/69eabea0-7209-5c3d-9410-38d76821b432

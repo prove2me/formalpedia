@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f3.Thm_GlobalTheory_PerfdLat_OmegaProj_frobenius_mu
 -- name    : GlobalTheory.PerfdLat.OmegaProj.frobenius_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:28.131261+00:00
 -- url     : https://prove2.me/theorems/3af3dd94-9f12-5e1c-a4d6-3f65812924ac

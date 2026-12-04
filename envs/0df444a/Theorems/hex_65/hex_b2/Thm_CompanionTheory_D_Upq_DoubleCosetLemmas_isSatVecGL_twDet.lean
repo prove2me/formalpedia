@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b2.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_isSatVecGL_twDet
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.isSatVecGL_twDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:13:42.422152+00:00
 -- url     : https://prove2.me/theorems/65b2f1fc-a93b-533f-b96f-73ea9df0ed42

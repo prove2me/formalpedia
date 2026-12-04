@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f6.Thm_Formalism_L2_SG_Pf_WuBL_reproduction_translation
 -- name    : Formalism.L2.SG.Pf.WuBL.reproduction_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:21:58.488154+00:00
 -- url     : https://prove2.me/theorems/ccf66ec5-ed00-5b95-877b-b0d03592fc1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b7.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_sum_co_bs
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.sum_co_bs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:19.981934+00:00
 -- url     : https://prove2.me/theorems/06b766d0-6bfa-5333-ada5-ffec8b680e61

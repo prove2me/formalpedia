@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_35.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_multiplierPair_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.BStar.multiplierPair_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:20.858151+00:00
 -- url     : https://prove2.me/theorems/72350fc6-a611-5f71-9afb-dc57c3288d7d

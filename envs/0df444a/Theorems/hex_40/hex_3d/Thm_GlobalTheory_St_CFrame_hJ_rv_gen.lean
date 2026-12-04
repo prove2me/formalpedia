@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3d.Thm_GlobalTheory_St_CFrame_hJ_rv_gen
 -- name    : GlobalTheory.St.CFrame.hJ_rv_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:34.011558+00:00
 -- url     : https://prove2.me/theorems/403da905-313c-5b23-86c9-f130723c38ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_11.Thm_GlobalTheory_ThetaFrameCompare_scalSec_f
 -- name    : GlobalTheory.ThetaFrameCompare.scalSec_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:04.572053+00:00
 -- url     : https://prove2.me/theorems/0411498a-6f21-50e5-8fb0-f288a02021e8

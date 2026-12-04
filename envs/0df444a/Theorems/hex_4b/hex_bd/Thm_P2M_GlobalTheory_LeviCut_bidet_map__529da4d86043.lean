@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bd.Thm_P2M_GlobalTheory_LeviCut_bidet_map__529da4d86043
 -- name    : P2M_GlobalTheory_LeviCut_bidet_map__529da4d86043
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:23.565816+00:00
 -- url     : https://prove2.me/theorems/4bbde2d1-af8f-5426-8985-8541a0115f78

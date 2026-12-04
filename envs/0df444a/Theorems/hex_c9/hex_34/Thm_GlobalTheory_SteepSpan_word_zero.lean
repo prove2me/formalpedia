@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_34.Thm_GlobalTheory_SteepSpan_word_zero
 -- name    : GlobalTheory.SteepSpan.word_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:54.594045+00:00
 -- url     : https://prove2.me/theorems/c93458b3-41dd-5a5b-b11b-0189a1a431e5

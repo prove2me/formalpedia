@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b8.Thm_GroundTheory_Global_HeckeCharacter_gammaFactor_ne_zero
 -- name    : GroundTheory.Global.HeckeCharacter.gammaFactor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:08:26.714259+00:00
 -- url     : https://prove2.me/theorems/46b8725d-c631-5084-842f-7a0923fb5ec6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8c.Thm_GlobalTheory_T_conj_archUnipotent_mem_nhds_one
 -- name    : GlobalTheory.T.conj_archUnipotent_mem_nhds_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:32.97826+00:00
 -- url     : https://prove2.me/theorems/928c1e4a-63e3-5ef3-8e26-852d594b756b

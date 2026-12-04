@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ae.Thm_GlobalTheory_SmoothCyclic_translate_mem
 -- name    : GlobalTheory.SmoothCyclic.translate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:55:27.380605+00:00
 -- url     : https://prove2.me/theorems/a6aed77d-3f27-59be-823b-dd51c6da39b6

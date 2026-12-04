@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c6.Thm_Formalism_CohomologicalDescent_LR_rowNu_self
 -- name    : Formalism.CohomologicalDescent.LR.rowNu_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:09.769002+00:00
 -- url     : https://prove2.me/theorems/3dc68e5e-3e0a-563d-9fa2-fdd1e50c1179

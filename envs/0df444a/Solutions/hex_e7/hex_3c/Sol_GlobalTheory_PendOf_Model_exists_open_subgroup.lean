@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.PendOf.Model.exists_open_subgroup
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T00:24:09.92849+00:00
+-- url     : https://prove2.me/submissions/21d39718-9d25-4be0-9da2-914286fc7bf3
+
+import Mathlib
+import Definitions.hex_48.hex_de.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CoeffRingsHaveRootsOfUnity
+import Definitions.hex_38.hex_4b.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsLabOfOrder
+import Definitions.hex_8d.hex_41.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LabelSettingTameGenerator
+import Definitions.hex_d8.hex_fb.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlocksUnique
+import Definitions.hex_a4.hex_60.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsOpenSubgroup
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.PendOf GlobalTheory.PendOf.Model
+open Formalism Formalism.MainNotions Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal
+open Polynomial Module GlobalTheory.WeilDeligne Formalism.CyclotomicNorms
+variable {E Ω : Type} [Field E] [NumberField E] [Field Ω] [Algebra E Ω] [IsAlgClosure E Ω]
+variable {A : ValuationSubring Ω} {w : HeightOneSpectrum (𝓞 E)}
+omit [IsAlgClosure E Ω]
+namespace GlobalTheory.PendOf.Model
+theorem _root_.solution {S : Set (Ine (F := E) A)} (hS : IsOpen S) (h1 : 1 ∈ S) :
+    ∃ U : Subgroup (G E Ω), IsOpen (U : Set (G E Ω)) ∧ ∀ σ : Ine (F := E) A, (σ : G E Ω) ∈ U → σ ∈ S := by
+  obtain ⟨V, hV, rfl⟩ := isOpen_induced_iff.mp hS
+  obtain ⟨K, hK, hKV⟩ := (krullTopology_mem_nhds_one_iff E Ω V).mp (hV.mem_nhds h1)
+  exact ⟨K.fixingSubgroup, K.fixingSubgroup_isOpen, fun σ hσ => hKV hσ⟩
+end GlobalTheory.PendOf.Model

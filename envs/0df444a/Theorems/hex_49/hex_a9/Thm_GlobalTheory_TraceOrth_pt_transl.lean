@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a9.Thm_GlobalTheory_TraceOrth_pt_transl
 -- name    : GlobalTheory.TraceOrth.pt_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:38:02.181679+00:00
 -- url     : https://prove2.me/theorems/49a98de2-d079-5cd0-bac1-b565a8e37a1c

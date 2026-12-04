@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ad.Thm_Formalism_L2_Ker_KS_MM_inter_map
 -- name    : Formalism.L2.Ker.KS.MM.inter_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:27:53.463647+00:00
 -- url     : https://prove2.me/theorems/c6ad4e77-576a-5a84-aca5-3ca5cea2e59b

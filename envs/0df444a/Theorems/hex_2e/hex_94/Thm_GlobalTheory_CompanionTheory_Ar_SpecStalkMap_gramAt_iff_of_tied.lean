@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_SpecStalkMap_gramAt_iff_of_tied
 -- name    : GlobalTheory.CompanionTheory.Ar.SpecStalkMap.gramAt_iff_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:46:56.920526+00:00
 -- url     : https://prove2.me/theorems/2e943752-f2fb-5a24-8476-59feab22dac1

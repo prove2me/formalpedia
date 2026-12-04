@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_86.Thm_Formalism_FourierDecayAlt_P_limit_of_module_forms
 -- name    : Formalism.FourierDecayAlt.P.limit_of_module_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:44:12.224711+00:00
 -- url     : https://prove2.me/theorems/53867a98-a7d6-5998-ad18-f4109a460d72

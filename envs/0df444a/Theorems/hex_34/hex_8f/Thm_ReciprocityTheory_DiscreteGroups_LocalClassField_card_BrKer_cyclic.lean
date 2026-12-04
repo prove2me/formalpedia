@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_card_BrKer_cyclic
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.card_BrKer_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:30:52.043821+00:00
 -- url     : https://prove2.me/theorems/348ff83b-ce18-5cfe-95d4-c127468a51d0

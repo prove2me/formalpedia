@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for Formalism.L2.Ker.sub_mem_of_ybSet
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T01:00:55.746434+00:00
+-- url     : https://prove2.me/submissions/1812c93f-eee9-44d4-aa28-53faf1ab3151
+
+import Mathlib
+import Definitions.hex_a8.hex_04.Def_Formalism_LocalToGlobal_KernelLattices_ColInst
+import Definitions.hex_30.hex_6d.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ColInst
+import Definitions.hex_50.hex_f4.Def_Formalism_LocalToGlobal_Columns_ChainInstY
+import Definitions.hex_d0.hex_de.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerEquivFr
+import Definitions.hex_1f.hex_1b.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerEquivGen
+import Definitions.hex_42.hex_67.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerEquivStmt
+import Definitions.hex_04.hex_38.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ModulusDivPrimePowIntegralBad
+import Theorems.hex_68.hex_15.Thm_Formalism_L2_Col_CoordAt_sub_mem
+import Theorems.hex_55.hex_bd.Thm_UpperTheory_MUQ_mu
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Ker
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.L2.Col
+variable {X : Fields} {Pr : Primes X} {R : Ranks}
+  (sel : HeightOneSpectrum (𝓞 X.F) → HeightOneSpectrum (𝓞 X.E)) {S : Set ℕ}
+  (mu : Tup X.F X.E X.K S) (cst : LocCst X (rowSG Pr sel mu))
+open Classical
+namespace Formalism.L2.Ker
+theorem _root_.solution {n : ℕ} {N : Submodule (𝓞 X.E) (Sp X.E n)} {Y : Set (Sp X.E n)} (hY : Y ∈ ybSet sel mu cst N)
+    {a a' : Sp X.E n} (ha : a ∈ Y) (ha' : a' ∈ Y) :
+    a - a' ∈ locLat (rowSG Pr sel mu) N (fun P => if P.1 ∈ Pr.vGs then 0 else (cst.M : ℤ)) := by
+  obtain ⟨y, -, rfl⟩ := hY
+  have e : a - a' = (a - y) - (a' - y) := by abel
+  rw [e]
+  exact sub_mem ha ha'
+end Formalism.L2.Ker

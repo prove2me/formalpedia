@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_aa.Thm_GlobalTheory_InvariantLift_mem_range_iff
 -- name    : GlobalTheory.InvariantLift.mem_range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:27.757991+00:00
 -- url     : https://prove2.me/theorems/a6aad56c-b729-5765-b5f7-e9b2f2bf48aa

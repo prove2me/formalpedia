@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_92.Thm_GlobalTheory_DefLift_exists_sum_rowSub_eq_rowLie
 -- name    : GlobalTheory.DefLift.exists_sum_rowSub_eq_rowLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:15:15.684836+00:00
 -- url     : https://prove2.me/theorems/f992fe30-45ab-5994-bc14-a19d46c35844

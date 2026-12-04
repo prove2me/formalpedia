@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7c.Thm_GlobalTheory_SplitValuePow_val_pow
 -- name    : GlobalTheory.SplitValuePow.val_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:43.693443+00:00
 -- url     : https://prove2.me/theorems/537c1b43-a01e-59f1-b52c-ffeb64f90128

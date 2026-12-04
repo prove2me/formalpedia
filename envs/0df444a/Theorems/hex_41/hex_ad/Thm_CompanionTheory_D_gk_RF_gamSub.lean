@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ad.Thm_CompanionTheory_D_gk_RF_gamSub
 -- name    : CompanionTheory.D.gk.RF.gamSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:30:08.951584+00:00
 -- url     : https://prove2.me/theorems/41ad89d6-dd93-5495-bf7a-9beee2da992e

@@ -22796,7 +22796,7 @@
 {"parent": "ReLUBinaryDepth_ProductTradeoff_Supplement_Dyadic", "child": "ReLUBinaryDepth_ProductTradeoff_Network", "via": ["statement"]}
 {"parent": "ReLUBinaryDepth_ProductTradeoff_Supplement_Layered", "child": "ReLUBinaryDepth_ProductTradeoff_Network", "via": ["statement"]}
 {"parent": "ReLUBinaryDepth_ProductTradeoff_Supplement_ThresholdCircuit", "child": "ReLUBinaryDepth_ProductTradeoff_Network", "via": ["statement"]}
-{"parent": "ReLUSynth.Boolean.lemma_4_10", "child": "ReLUSynth_Boolean_Calibrated", "via": ["statement"]}
+{"parent": "ReLUSynth.Boolean.lemma_4_10", "child": "ReLUSynth_Boolean_Calibrated", "via": ["solution", "statement"]}
 {"parent": "ReLUSynth.Boolean.lemma_4_11", "child": "ReLUSynth_Boolean_Blocker", "via": ["statement"]}
 {"parent": "ReLUSynth.Boolean.lemma_4_11", "child": "ReLUSynth_Boolean_Calibrated", "via": ["statement"]}
 {"parent": "ReLUSynth.Boolean.lemma_4_5", "child": "ReLUSynth_Boolean_Blocker", "via": ["statement"]}
@@ -96449,9 +96449,9 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_eq_of_norm", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_mono", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_eq_of_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_eq_of_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsC", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_mul_fK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsC", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_mul_fK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_mul_fK", "child": "ReciprocityTheory_NeutralLocalFields_LocalFieldComparison_LocalFieldAutomorphisms_ModelF", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_mul_fK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsC", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_mul_fK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_mul_fK", "child": "ReciprocityTheory_NeutralLocalFields_LocalFieldComparison_LocalFieldAutomorphisms_ModelF", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_Kn", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
@@ -96579,11 +96579,11 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_characters", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_QZDefs", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_characters", "child": "ReciprocityTheory_GroupCohomology_ImportsAlt", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_characters", "child": "ReciprocityTheory_NeutralLocalFields_Duality", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_HSubsingletonOfUniquelyDivisible", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_MemZmultiplesOfAddOrderOf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_QZDefs", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_GroupCohomology_ImportsAlt", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_NeutralLocalFields_Duality", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_HSubsingletonOfUniquelyDivisible", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_MemZmultiplesOfAddOrderOf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_QZDefs", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_GroupCohomology_ImportsAlt", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_h2_int_equiv_rat_mod_int", "child": "ReciprocityTheory_NeutralLocalFields_Duality", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_hom_GKab", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.IsAbLK.normal", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_hom_GKab", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_of_compatible", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_hom_GKab", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.toAbK_eq_iff", "via": ["solution"]}
@@ -97725,9 +97725,9 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_le_pow_finrank", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.UnramifiedExtensions.finrank_fun", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_le_pow_finrank", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_UnrExtA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_le_pow_finrank", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_UnrExtB", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_pow_eK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsC", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_pow_eK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_pow_eK", "child": "ReciprocityTheory_NeutralLocalFields_LocalFieldComparison_LocalFieldAutomorphisms_ModelF", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_pow_eK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsC", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_pow_eK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_pow_eK", "child": "ReciprocityTheory_NeutralLocalFields_LocalFieldComparison_LocalFieldAutomorphisms_ModelF", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.quotient_multiplicative_h1_subsingleton", "child": "ReciprocityTheory.Coh.InflationRestrictionInvariants.inf_inj", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.quotient_multiplicative_h1_subsingleton", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.multiplicative_cochain_h1_subsingleton", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.quotient_multiplicative_h1_subsingleton", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_KbarRepContAction", "via": ["solution", "statement"]}

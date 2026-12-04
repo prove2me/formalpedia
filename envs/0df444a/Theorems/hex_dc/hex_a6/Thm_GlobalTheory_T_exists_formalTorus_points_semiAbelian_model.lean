@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a6.Thm_GlobalTheory_T_exists_formalTorus_points_semiAbelian_model
 -- name    : GlobalTheory.T.exists_formalTorus_points_semiAbelian_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:22.988744+00:00
 -- url     : https://prove2.me/theorems/dca6c2d8-d919-5637-97a8-e7496b047189

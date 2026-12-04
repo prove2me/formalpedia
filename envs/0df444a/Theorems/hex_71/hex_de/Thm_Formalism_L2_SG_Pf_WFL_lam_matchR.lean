@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_de.Thm_Formalism_L2_SG_Pf_WFL_lam_matchR
 -- name    : Formalism.L2.SG.Pf.WFL.lam_matchR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:15:28.127668+00:00
 -- url     : https://prove2.me/theorems/71de4f53-e1f9-546a-ad8e-1c38055e5c50

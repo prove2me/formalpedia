@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_46.Thm_GlobalTheory_ThetaMove_TwistSd_mem_twO_iff
 -- name    : GlobalTheory.ThetaMove.TwistSd.mem_twO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:01.607249+00:00
 -- url     : https://prove2.me/theorems/584697ea-3871-52ee-9722-75e8fb905ef3

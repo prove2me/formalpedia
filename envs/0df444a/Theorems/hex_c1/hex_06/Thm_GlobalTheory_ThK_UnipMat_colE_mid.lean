@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_06.Thm_GlobalTheory_ThK_UnipMat_colE_mid
 -- name    : GlobalTheory.ThK.UnipMat.colE_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:35.368231+00:00
 -- url     : https://prove2.me/theorems/c1062a83-2532-5c78-9e61-aa0d764bb2ae

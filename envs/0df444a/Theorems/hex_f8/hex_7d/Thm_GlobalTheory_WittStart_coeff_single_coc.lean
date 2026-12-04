@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7d.Thm_GlobalTheory_WittStart_coeff_single_coc
 -- name    : GlobalTheory.WittStart.coeff_single_coc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:53:38.443451+00:00
 -- url     : https://prove2.me/theorems/f87d6ba4-3456-5736-a872-4595bae627ce

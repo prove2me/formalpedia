@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9b.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_eqv_left
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.eqv_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:44.554986+00:00
 -- url     : https://prove2.me/theorems/339be3ba-c278-5c6e-9c64-b26be1001b46

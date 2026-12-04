@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a8.Thm_GlobalTheory_TopSteps_CrysRules_card_emb
 -- name    : GlobalTheory.TopSteps.CrysRules.card_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:16.585753+00:00
 -- url     : https://prove2.me/theorems/65a858f3-c615-53c0-9b0c-01517aa35dd4

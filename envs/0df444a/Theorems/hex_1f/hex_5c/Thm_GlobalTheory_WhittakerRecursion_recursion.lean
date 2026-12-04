@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5c.Thm_GlobalTheory_WhittakerRecursion_recursion
 -- name    : GlobalTheory.WhittakerRecursion.recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:48:52.46453+00:00
 -- url     : https://prove2.me/theorems/1f5cbeef-ee18-555d-af70-de539545f0b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b7.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_linear_of_frobenius_power
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.linear_of_frobenius_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:51:45.178126+00:00
 -- url     : https://prove2.me/theorems/34b7fec8-b83e-535e-b407-ccbf79b2beb1

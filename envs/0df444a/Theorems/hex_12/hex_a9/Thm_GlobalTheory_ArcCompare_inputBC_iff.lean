@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a9.Thm_GlobalTheory_ArcCompare_inputBC_iff
 -- name    : GlobalTheory.ArcCompare.inputBC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:44:52.584577+00:00
 -- url     : https://prove2.me/theorems/12a95336-c462-555e-a959-0d5d2115d2ca

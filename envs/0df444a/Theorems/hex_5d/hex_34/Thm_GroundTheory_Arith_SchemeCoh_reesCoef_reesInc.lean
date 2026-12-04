@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_34.Thm_GroundTheory_Arith_SchemeCoh_reesCoef_reesInc
 -- name    : GroundTheory.Arith.SchemeCoh.reesCoef_reesInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:00.809245+00:00
 -- url     : https://prove2.me/theorems/5d34c245-cee7-5e52-96c4-1f6315231c74

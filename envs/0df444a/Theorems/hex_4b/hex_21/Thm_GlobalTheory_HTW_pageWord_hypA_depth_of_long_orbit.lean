@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_21.Thm_GlobalTheory_HTW_pageWord_hypA_depth_of_long_orbit
 -- name    : GlobalTheory.HTW.pageWord_hypA_depth_of_long_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:55:06.900278+00:00
 -- url     : https://prove2.me/theorems/4b2199a5-90a5-5e3d-8531-68b68d4bccad

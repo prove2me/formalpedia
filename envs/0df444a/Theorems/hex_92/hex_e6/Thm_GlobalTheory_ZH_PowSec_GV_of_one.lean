@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e6.Thm_GlobalTheory_ZH_PowSec_GV_of_one
 -- name    : GlobalTheory.ZH.PowSec.GV.of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:38.767965+00:00
 -- url     : https://prove2.me/theorems/92e65cec-459f-5d9c-b9fe-173d447335b6

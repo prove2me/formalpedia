@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_df.Thm_Formalism_L2_SG_Pf_FinXP_scal_map
 -- name    : Formalism.L2.SG.Pf.FinXP.scal_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:13:37.899567+00:00
 -- url     : https://prove2.me/theorems/ebdf5f5b-07ea-5dee-9a78-7dec27c09a67

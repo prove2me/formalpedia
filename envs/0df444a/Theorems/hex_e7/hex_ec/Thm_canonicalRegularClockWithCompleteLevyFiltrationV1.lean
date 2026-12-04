@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ec.Thm_canonicalRegularClockWithCompleteLevyFiltrationV1
 -- name    : canonicalRegularClockWithCompleteLevyFiltrationV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T22:12:44.333971+00:00
 -- url     : https://prove2.me/theorems/e7ece288-ea37-52ac-813d-8a7bef5f6962

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d8.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_exp_smul_herm_83211b1862fb
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_exp_smul_herm_83211b1862fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:00.213519+00:00
 -- url     : https://prove2.me/theorems/aad8eb8d-b06c-5839-b306-22693c1e9a4d

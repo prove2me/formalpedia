@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_30.Thm_GlobalTheory_exists_isRes_of_tameAt
 -- name    : GlobalTheory.exists_isRes_of_tameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:17:49.254438+00:00
 -- url     : https://prove2.me/theorems/1d3045e3-3767-5d49-ac3e-33434c0e52cb

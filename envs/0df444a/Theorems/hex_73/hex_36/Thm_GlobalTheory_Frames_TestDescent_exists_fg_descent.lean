@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_36.Thm_GlobalTheory_Frames_TestDescent_exists_fg_descent
 -- name    : GlobalTheory.Frames.TestDescent.exists_fg_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:51.892182+00:00
 -- url     : https://prove2.me/theorems/73360ad5-18e4-56fb-a85c-12e96f96537b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f8.Thm_Formalism_L2_Col_ChainCounts_countsN_of
 -- name    : Formalism.L2.Col.ChainCounts.countsN_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:18:26.754975+00:00
 -- url     : https://prove2.me/theorems/e5f89e24-9130-5302-9d6b-cf74b52d3740

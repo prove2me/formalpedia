@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a1.Thm_GlobalTheory_CharValCompare_detId_lat
 -- name    : GlobalTheory.CharValCompare.detId_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:13.892393+00:00
 -- url     : https://prove2.me/theorems/6aa16c4a-61d6-59bc-99e3-c22bbd150d72

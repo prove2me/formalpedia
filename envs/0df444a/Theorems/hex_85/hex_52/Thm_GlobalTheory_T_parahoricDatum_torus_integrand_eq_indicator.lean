@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_52.Thm_GlobalTheory_T_parahoricDatum_torus_integrand_eq_indicator
 -- name    : GlobalTheory.T.parahoricDatum_torus_integrand_eq_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:44:09.243596+00:00
 -- url     : https://prove2.me/theorems/8552c22a-b0ee-5457-b18d-d4555b850971

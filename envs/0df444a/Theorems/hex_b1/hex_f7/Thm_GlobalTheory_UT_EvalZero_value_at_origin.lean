@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f7.Thm_GlobalTheory_UT_EvalZero_value_at_origin
 -- name    : GlobalTheory.UT.EvalZero.value_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:49:48.507213+00:00
 -- url     : https://prove2.me/theorems/b1f78aed-63ac-5352-b0a0-ef27a672d410

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d8.Thm_PricingInvCensored_eq_EC17_first_term
 -- name    : PricingInvCensored.eq_EC17_first_term
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:51:16.820823+00:00
 -- url     : https://prove2.me/theorems/65d84093-a786-4450-8079-ff872e6b0d8f

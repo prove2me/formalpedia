@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5a.Thm_GlobalTheory_AdelTranslate_glue_mem_hat
 -- name    : GlobalTheory.AdelTranslate.glue_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:20:16.254653+00:00
 -- url     : https://prove2.me/theorems/ef5a6852-3226-5c11-ac15-723ac049b3da

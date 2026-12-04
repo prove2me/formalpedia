@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_74.Thm_GlobalTheory_T_exists_hom_algebraising_thickenings_projective
 -- name    : GlobalTheory.T.exists_hom_algebraising_thickenings_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:41.523392+00:00
 -- url     : https://prove2.me/theorems/9f7406ea-f2cf-5733-8208-a76c12b79981

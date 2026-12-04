@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_78.Thm_Formalism_IndefR_Fock_IoExist_hOf_unitary
 -- name    : Formalism.IndefR.Fock.IoExist.hOf_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:30.205159+00:00
 -- url     : https://prove2.me/theorems/ba78e763-21da-591f-a417-dfbdc496d83b

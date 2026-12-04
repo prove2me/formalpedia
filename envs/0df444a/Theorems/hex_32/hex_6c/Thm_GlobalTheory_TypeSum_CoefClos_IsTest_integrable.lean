@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6c.Thm_GlobalTheory_TypeSum_CoefClos_IsTest_integrable
 -- name    : GlobalTheory.TypeSum.CoefClos.IsTest.integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:47.621159+00:00
 -- url     : https://prove2.me/theorems/326c2907-f0af-57d6-82a3-10b40f7deade

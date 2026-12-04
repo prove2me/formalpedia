@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_22.Thm_GlobalTheory_LocM_FJ_coefSet_nonempty
 -- name    : GlobalTheory.LocM.FJ.coefSet_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:08:54.979597+00:00
 -- url     : https://prove2.me/theorems/c722ac18-d543-5454-80e1-a1c729f95b5c

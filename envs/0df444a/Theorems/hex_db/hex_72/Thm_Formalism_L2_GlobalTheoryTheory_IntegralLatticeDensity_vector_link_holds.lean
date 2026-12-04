@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_72.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_vector_link_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.vector_link_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:20:19.540958+00:00
 -- url     : https://prove2.me/theorems/db72b776-4a7b-5a6b-abbd-fc46737768fa

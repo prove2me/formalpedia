@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2f.Thm_GlobalTheory_CompanionTheory_PairMult_COU_lF_single
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.lF_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:32.779155+00:00
 -- url     : https://prove2.me/theorems/c22f680e-3bfe-5e7a-b972-17bb3e6db0d8

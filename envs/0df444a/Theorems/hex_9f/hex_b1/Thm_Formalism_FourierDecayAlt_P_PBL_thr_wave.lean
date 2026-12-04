@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b1.Thm_Formalism_FourierDecayAlt_P_PBL_thr_wave
 -- name    : Formalism.FourierDecayAlt.P.PBL.thr_wave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:14.971624+00:00
 -- url     : https://prove2.me/theorems/9fb1ddef-0c5d-5793-99a0-49c3a3967d62

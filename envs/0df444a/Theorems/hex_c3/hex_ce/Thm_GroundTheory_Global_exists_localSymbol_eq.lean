@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ce.Thm_GroundTheory_Global_exists_localSymbol_eq
 -- name    : GroundTheory.Global.exists_localSymbol_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:11.151154+00:00
 -- url     : https://prove2.me/theorems/c3ce7e6b-b984-5481-a1fa-2b7694bf9164

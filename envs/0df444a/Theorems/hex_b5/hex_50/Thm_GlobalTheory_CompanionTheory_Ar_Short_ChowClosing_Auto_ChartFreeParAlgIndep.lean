@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_50.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_Auto_ChartFreeParAlgIndep
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.Auto.ChartFreeParAlgIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:41:11.055883+00:00
 -- url     : https://prove2.me/theorems/b5508f84-e05b-5b0f-855c-f0d78615f346

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6e.Thm_P2M_GroundTheory_Heights__Heights_ConeLocalMass_of_open_d51753ad628e
 -- name    : P2M_GroundTheory_Heights__Heights_ConeLocalMass_of_open_d51753ad628e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T09:40:10.412326+00:00
 -- url     : https://prove2.me/theorems/ca6eee88-670f-53ac-90c5-109a899e87fd

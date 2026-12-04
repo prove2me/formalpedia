@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_78.Thm_GlobalTheory_Grid_isLeast_gap
 -- name    : GlobalTheory.Grid.isLeast_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:22.157087+00:00
 -- url     : https://prove2.me/theorems/3b780149-9070-5ab0-aebd-286af4e39362

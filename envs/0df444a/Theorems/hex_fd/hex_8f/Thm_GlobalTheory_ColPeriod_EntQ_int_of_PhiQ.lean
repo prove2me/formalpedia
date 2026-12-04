@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8f.Thm_GlobalTheory_ColPeriod_EntQ_int_of_PhiQ
 -- name    : GlobalTheory.ColPeriod.EntQ.int_of_PhiQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:17:16.628445+00:00
 -- url     : https://prove2.me/theorems/fd8f1a51-a6e5-5aa4-a1b2-4948da31969c

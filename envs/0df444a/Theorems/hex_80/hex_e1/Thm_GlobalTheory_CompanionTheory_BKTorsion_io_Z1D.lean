@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e1.Thm_GlobalTheory_CompanionTheory_BKTorsion_io_Z1D
 -- name    : GlobalTheory.CompanionTheory.BKTorsion.io_Z1D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:10.349833+00:00
 -- url     : https://prove2.me/theorems/80e1c2e7-0a20-5e73-bc96-b4884e76e419

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_19.Thm_GlobalTheory_T_homogeneous_correction_next_level_alt
 -- name    : GlobalTheory.T.homogeneous_correction_next_level_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:33:29.253242+00:00
 -- url     : https://prove2.me/theorems/a619eb7d-de22-594b-8107-dc5331bcd326

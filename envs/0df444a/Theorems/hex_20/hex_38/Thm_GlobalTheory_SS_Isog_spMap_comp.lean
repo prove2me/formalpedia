@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_38.Thm_GlobalTheory_SS_Isog_spMap_comp
 -- name    : GlobalTheory.SS.Isog.spMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:30.485465+00:00
 -- url     : https://prove2.me/theorems/20382ad7-cd55-56de-8280-2a84be5e483b

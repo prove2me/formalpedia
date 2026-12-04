@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_74.Thm_GlobalTheory_UU_OneDim_eq_zero_of_pullG
 -- name    : GlobalTheory.UU.OneDim.eq_zero_of_pullG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:13.272252+00:00
 -- url     : https://prove2.me/theorems/3374efb1-75b8-5ddf-9c62-dccbf31e756c

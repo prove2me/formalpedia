@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c4.Thm_GlobalTheory_GLp_ParInd_eqv_fin
 -- name    : GlobalTheory.GLp.ParInd.eqv_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:09:13.622547+00:00
 -- url     : https://prove2.me/theorems/89c44ef0-e19d-5438-aaff-e45e5cfde326

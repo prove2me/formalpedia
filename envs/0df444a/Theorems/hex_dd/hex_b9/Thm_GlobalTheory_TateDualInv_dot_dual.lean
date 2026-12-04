@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b9.Thm_GlobalTheory_TateDualInv_dot_dual
 -- name    : GlobalTheory.TateDualInv.dot_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:20.692272+00:00
 -- url     : https://prove2.me/theorems/ddb9edf6-9cee-508c-b065-f71da88b0164

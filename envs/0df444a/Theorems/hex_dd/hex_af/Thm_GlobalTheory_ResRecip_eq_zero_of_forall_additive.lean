@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_af.Thm_GlobalTheory_ResRecip_eq_zero_of_forall_additive
 -- name    : GlobalTheory.ResRecip.eq_zero_of_forall_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:50.886475+00:00
 -- url     : https://prove2.me/theorems/ddaf408e-7983-5280-b5ed-57397f44f3e7

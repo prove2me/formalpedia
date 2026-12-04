@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_40.Thm_GlobalTheory_SharpShape_eq_comp_of_affine
 -- name    : GlobalTheory.SharpShape.eq_comp_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:19.205846+00:00
 -- url     : https://prove2.me/theorems/d640c6f6-346b-5376-b4a2-0ed146ef7693

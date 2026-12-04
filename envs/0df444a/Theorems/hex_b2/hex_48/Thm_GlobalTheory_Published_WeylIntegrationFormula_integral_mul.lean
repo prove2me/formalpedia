@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_48.Thm_GlobalTheory_Published_WeylIntegrationFormula_integral_mul
 -- name    : GlobalTheory.Published.WeylIntegrationFormula.integral_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:02:11.234177+00:00
 -- url     : https://prove2.me/theorems/b24876f9-24e0-5716-b3f1-80eb34a27e6b

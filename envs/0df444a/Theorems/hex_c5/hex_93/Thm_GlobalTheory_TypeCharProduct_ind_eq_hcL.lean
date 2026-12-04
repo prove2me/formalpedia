@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_93.Thm_GlobalTheory_TypeCharProduct_ind_eq_hcL
 -- name    : GlobalTheory.TypeCharProduct.ind_eq_hcL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:22:11.809594+00:00
 -- url     : https://prove2.me/theorems/c593d5e3-1e23-549b-8234-4104c4523a27

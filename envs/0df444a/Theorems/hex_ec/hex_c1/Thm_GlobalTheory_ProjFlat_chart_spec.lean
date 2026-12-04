@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c1.Thm_GlobalTheory_ProjFlat_chart_spec
 -- name    : GlobalTheory.ProjFlat.chart_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:34.249145+00:00
 -- url     : https://prove2.me/theorems/ecc1a04d-1052-5d49-8aae-86e608aed7e1

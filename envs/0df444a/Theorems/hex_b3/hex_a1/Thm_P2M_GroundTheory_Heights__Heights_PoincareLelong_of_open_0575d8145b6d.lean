@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a1.Thm_P2M_GroundTheory_Heights__Heights_PoincareLelong_of_open_0575d8145b6d
 -- name    : P2M_GroundTheory_Heights__Heights_PoincareLelong_of_open_0575d8145b6d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:42:05.634586+00:00
 -- url     : https://prove2.me/theorems/b3a18420-c5c8-59ef-b3af-0c0995d3a972

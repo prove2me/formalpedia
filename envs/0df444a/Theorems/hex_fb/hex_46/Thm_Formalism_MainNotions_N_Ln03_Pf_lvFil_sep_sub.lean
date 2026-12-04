@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_46.Thm_Formalism_MainNotions_N_Ln03_Pf_lvFil_sep_sub
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvFil_sep_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:44:33.551365+00:00
 -- url     : https://prove2.me/theorems/fb46bb86-f85d-4cdd-acb2-4eebbb226368

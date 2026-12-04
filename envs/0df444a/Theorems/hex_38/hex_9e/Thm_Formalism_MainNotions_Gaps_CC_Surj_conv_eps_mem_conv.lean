@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9e.Thm_Formalism_MainNotions_Gaps_CC_Surj_conv_eps_mem_conv
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.conv_eps_mem_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:34.202456+00:00
 -- url     : https://prove2.me/theorems/389e430a-66ea-5e28-8510-4b48e3e237a2

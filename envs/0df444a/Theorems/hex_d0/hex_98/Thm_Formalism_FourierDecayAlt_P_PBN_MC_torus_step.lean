@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_98.Thm_Formalism_FourierDecayAlt_P_PBN_MC_torus_step
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.torus_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:31.14319+00:00
 -- url     : https://prove2.me/theorems/d098ff0d-b044-5b64-bb4e-68a5ff34cec0

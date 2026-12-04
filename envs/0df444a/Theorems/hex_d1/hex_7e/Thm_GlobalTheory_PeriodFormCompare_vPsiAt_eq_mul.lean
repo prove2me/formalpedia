@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7e.Thm_GlobalTheory_PeriodFormCompare_vPsiAt_eq_mul
 -- name    : GlobalTheory.PeriodFormCompare.vPsiAt_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:08:51.071215+00:00
 -- url     : https://prove2.me/theorems/d17eae72-42d0-5efd-b92d-e59639e7b7d5

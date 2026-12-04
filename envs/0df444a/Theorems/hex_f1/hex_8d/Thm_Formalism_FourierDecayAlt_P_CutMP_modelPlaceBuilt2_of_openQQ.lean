@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8d.Thm_Formalism_FourierDecayAlt_P_CutMP_modelPlaceBuilt2_of_openQQ
 -- name    : Formalism.FourierDecayAlt.P.CutMP.modelPlaceBuilt2_of_openQQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:17.63547+00:00
 -- url     : https://prove2.me/theorems/f18d3c48-9eae-576a-94e7-89f3e55d14c7

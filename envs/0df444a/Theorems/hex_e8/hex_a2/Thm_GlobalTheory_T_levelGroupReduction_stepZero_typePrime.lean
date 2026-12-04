@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a2.Thm_GlobalTheory_T_levelGroupReduction_stepZero_typePrime
 -- name    : GlobalTheory.T.levelGroupReduction_stepZero_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:51.632993+00:00
 -- url     : https://prove2.me/theorems/e8a27acd-33fe-5e14-a82f-8b7bdf812eca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_87.Thm_GlobalTheory_BrCoefFock_fockB_zmon_emb
 -- name    : GlobalTheory.BrCoefFock.fockB_zmon_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:29:57.765278+00:00
 -- url     : https://prove2.me/theorems/e78736ec-b44e-5e9f-a092-bb86d820dd98

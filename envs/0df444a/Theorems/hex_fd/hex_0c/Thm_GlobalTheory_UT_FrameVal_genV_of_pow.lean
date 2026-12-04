@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0c.Thm_GlobalTheory_UT_FrameVal_genV_of_pow
 -- name    : GlobalTheory.UT.FrameVal.genV_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:14.090565+00:00
 -- url     : https://prove2.me/theorems/fd0cfb07-606e-5b6b-9337-8ca170f03515

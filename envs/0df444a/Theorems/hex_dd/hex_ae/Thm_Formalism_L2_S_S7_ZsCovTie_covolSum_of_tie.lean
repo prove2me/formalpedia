@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ae.Thm_Formalism_L2_S_S7_ZsCovTie_covolSum_of_tie
 -- name    : Formalism.L2.S.S7.ZsCovTie.covolSum_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:59:06.576639+00:00
 -- url     : https://prove2.me/theorems/ddaed252-e300-5560-a97d-314320f54a5d

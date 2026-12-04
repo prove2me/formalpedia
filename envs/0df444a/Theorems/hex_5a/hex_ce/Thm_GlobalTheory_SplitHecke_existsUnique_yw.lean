@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ce.Thm_GlobalTheory_SplitHecke_existsUnique_yw
 -- name    : GlobalTheory.SplitHecke.existsUnique_yw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:19.475605+00:00
 -- url     : https://prove2.me/theorems/5aced412-77e8-5c67-87bb-2f81e115f504

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_8c.Thm_Formalism_L2_SG_Pf_WFL_psiR_norm
 -- name    : Formalism.L2.SG.Pf.WFL.psiR_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:15:03.804038+00:00
 -- url     : https://prove2.me/theorems/aa8cd60f-44e9-5ace-9c01-09aeacec59c2

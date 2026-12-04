@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_df.Thm_Formalism_L2_G_StabilizerCardinality_stab0Used_of_tie
 -- name    : Formalism.L2.G.StabilizerCardinality.stab0Used_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:58:20.342404+00:00
 -- url     : https://prove2.me/theorems/e9df96c2-e2d6-5062-b411-bd28e5a34865

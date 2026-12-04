@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_48.Thm_GroundTheory_ProfCoh_H0Iso_hom_cohomologyConj
 -- name    : GroundTheory.ProfCoh.H0Iso_hom_cohomologyConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:12:26.978176+00:00
 -- url     : https://prove2.me/theorems/3b484ed7-63cc-5f14-a457-3c78de7b4c66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9a.Thm_GlobalTheory_OneBasis_NormsPf_vge_comb_iff
 -- name    : GlobalTheory.OneBasis.NormsPf.vge_comb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:44:35.124407+00:00
 -- url     : https://prove2.me/theorems/bb9a97f2-b4a2-59ed-8f91-5cb3ed8ce7b1

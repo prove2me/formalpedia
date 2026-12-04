@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ad.Thm_GlobalTheory_KerWt_jetMap_zero
 -- name    : GlobalTheory.KerWt.jetMap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:16.893529+00:00
 -- url     : https://prove2.me/theorems/bdaddc0f-d911-5ca4-9ddb-b0aa7c089c4c

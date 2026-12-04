@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_28.Thm_P2M_Formalism_L2_SG_RhoPf_fmat_mul__8ef298ffaed2
 -- name    : P2M_Formalism_L2_SG_RhoPf_fmat_mul__8ef298ffaed2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:25.228176+00:00
 -- url     : https://prove2.me/theorems/fc283a58-9ffa-5762-bf13-3a92b975b6d5

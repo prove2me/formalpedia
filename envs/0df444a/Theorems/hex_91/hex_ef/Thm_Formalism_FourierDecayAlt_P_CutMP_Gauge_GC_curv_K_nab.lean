@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ef.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curv_K_nab
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curv_K_nab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:47.026813+00:00
 -- url     : https://prove2.me/theorems/91ef7da3-92f6-5130-b7c7-138e3d385121

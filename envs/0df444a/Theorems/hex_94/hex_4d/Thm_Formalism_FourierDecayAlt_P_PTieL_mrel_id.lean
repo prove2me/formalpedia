@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4d.Thm_Formalism_FourierDecayAlt_P_PTieL_mrel_id
 -- name    : Formalism.FourierDecayAlt.P.PTieL.mrel_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:08:34.110667+00:00
 -- url     : https://prove2.me/theorems/944dc201-ea5d-508d-bc52-961a1ae1d47e

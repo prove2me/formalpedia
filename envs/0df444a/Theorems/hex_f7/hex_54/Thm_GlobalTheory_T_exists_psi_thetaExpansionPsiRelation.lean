@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_54.Thm_GlobalTheory_T_exists_psi_thetaExpansionPsiRelation
 -- name    : GlobalTheory.T.exists_psi_thetaExpansionPsiRelation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:56.930335+00:00
 -- url     : https://prove2.me/theorems/f754c283-d068-5f0d-ab24-b207e4c717af

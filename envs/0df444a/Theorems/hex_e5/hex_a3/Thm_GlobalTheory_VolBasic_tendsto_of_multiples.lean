@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a3.Thm_GlobalTheory_VolBasic_tendsto_of_multiples
 -- name    : GlobalTheory.VolBasic.tendsto_of_multiples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:44.166443+00:00
 -- url     : https://prove2.me/theorems/e5a33b5a-491d-5e5b-b97f-d599d820cd28

@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for P2M_PositivityTheory_RgBcC_LfSt_chainOf__holds_531c9d3bfb93
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T06:33:50.198491+00:00
+-- url     : https://prove2.me/submissions/d4be9ec1-1b0b-4139-822c-db08c316496c
+
+import Definitions.hex_80.hex_b9.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_ChainOfFinal
+import Definitions.hex_ef.hex_ea.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LengthFunctionFactsHoldStatement
+import Definitions.hex_73.hex_6f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeneralLinearGroupUnimodularStatement
+import Definitions.hex_f6.hex_87.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RightDerivativeCalculusHoldsStatement
+import Definitions.hex_e3.hex_cb.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_ChainOfHolds
+import Theorems.hex_00.hex_fc.Thm_GlobalTheory_T_general_linear_group_unimodular
+import Theorems.hex_c2.hex_b7.Thm_GlobalTheory_T_length_function_facts_hold
+import Theorems.hex_b0.hex_48.Thm_GlobalTheory_T_right_derivative_calculus_holds
+import Theorems.hex_67.hex_07.Thm_PositivityTheory_RgBcC_LfSt_ChainPf_chain_identity_multiplier_kernels
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgBcC PositivityTheory.RgBcC.LfSt
+namespace PositivityTheory.RgBcC.LfSt
+theorem _root_.solution : PositivityTheory.RgBcC.ChainOf' := ChainPf.chain_identity_multiplier_kernels GlobalTheory.T.general_linear_group_unimodular GlobalTheory.T.right_derivative_calculus_holds GlobalTheory.T.length_function_facts_hold
+end PositivityTheory.RgBcC.LfSt

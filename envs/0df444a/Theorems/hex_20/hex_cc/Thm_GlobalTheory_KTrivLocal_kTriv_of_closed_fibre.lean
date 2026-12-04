@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cc.Thm_GlobalTheory_KTrivLocal_kTriv_of_closed_fibre
 -- name    : GlobalTheory.KTrivLocal.kTriv_of_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:46:17.238871+00:00
 -- url     : https://prove2.me/theorems/20cc141e-8408-50ec-9ae0-f162b2d53602

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_56.Thm_GlobalTheory_KTypeHighest_ktype_highest_weight
 -- name    : GlobalTheory.KTypeHighest.ktype_highest_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:05:36.453401+00:00
 -- url     : https://prove2.me/theorems/a7560bb0-4faf-52aa-90dc-25f494433c98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_71.Thm_GlobalTheory_T_hermitianFramePair_amplitude_mass_reps_eq_orbits
 -- name    : GlobalTheory.T.hermitianFramePair_amplitude_mass_reps_eq_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:34:11.399682+00:00
 -- url     : https://prove2.me/theorems/9a716891-efe3-4828-9bd2-fbaba94a31a1

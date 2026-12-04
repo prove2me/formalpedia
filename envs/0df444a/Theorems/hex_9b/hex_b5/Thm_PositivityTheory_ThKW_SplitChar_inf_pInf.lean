@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b5.Thm_PositivityTheory_ThKW_SplitChar_inf_pInf
 -- name    : PositivityTheory.ThKW.SplitChar.inf_pInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:12.923876+00:00
 -- url     : https://prove2.me/theorems/9bb5d985-5daf-5ef7-b506-5b01b69b51f1

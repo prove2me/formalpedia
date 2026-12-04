@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c8.Thm_GlobalTheory_ClassRefine_sum_classReps_refine
 -- name    : GlobalTheory.ClassRefine.sum_classReps_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:24:10.742148+00:00
 -- url     : https://prove2.me/theorems/cbc8f0a7-1b86-51ed-9873-ace223eab967

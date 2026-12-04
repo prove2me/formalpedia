@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c4.Thm_GlobalTheory_PeriodFormEdge_ordPsi_of_pole
 -- name    : GlobalTheory.PeriodFormEdge.ordPsi_of_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:15.251729+00:00
 -- url     : https://prove2.me/theorems/e6c4a1d5-d1d5-52d2-bbba-0dc1d738d0ee

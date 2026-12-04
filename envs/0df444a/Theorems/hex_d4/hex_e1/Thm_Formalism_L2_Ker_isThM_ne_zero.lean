@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e1.Thm_Formalism_L2_Ker_isThM_ne_zero
 -- name    : Formalism.L2.Ker.isThM_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:55:34.43315+00:00
 -- url     : https://prove2.me/theorems/d4e18082-de33-5950-bc2e-aff8d716fb04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_57.Thm_GlobalTheory_TraceOrth_cf_transl
 -- name    : GlobalTheory.TraceOrth.cf_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:43.559193+00:00
 -- url     : https://prove2.me/theorems/b757890d-e331-55bb-8c9a-de5924554bdf

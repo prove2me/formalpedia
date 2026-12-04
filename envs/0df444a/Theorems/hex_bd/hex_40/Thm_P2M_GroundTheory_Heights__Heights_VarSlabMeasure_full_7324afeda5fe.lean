@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_40.Thm_P2M_GroundTheory_Heights__Heights_VarSlabMeasure_full_7324afeda5fe
 -- name    : P2M_GroundTheory_Heights__Heights_VarSlabMeasure_full_7324afeda5fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:56.7096+00:00
 -- url     : https://prove2.me/theorems/bd401d25-70a4-54fa-8b55-687d728ede28

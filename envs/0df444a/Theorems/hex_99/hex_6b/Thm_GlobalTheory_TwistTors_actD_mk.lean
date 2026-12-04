@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6b.Thm_GlobalTheory_TwistTors_actD_mk
 -- name    : GlobalTheory.TwistTors.actD_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:08:51.737743+00:00
 -- url     : https://prove2.me/theorems/996b3807-34d6-5f2d-b9c6-73de45c52661

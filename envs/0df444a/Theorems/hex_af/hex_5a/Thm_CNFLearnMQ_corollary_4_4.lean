@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5a.Thm_CNFLearnMQ_corollary_4_4
 -- name    : CNFLearnMQ.corollary_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:12:32.11378+00:00
 -- url     : https://prove2.me/theorems/af5a03fb-c8a7-409d-a9be-8ac8c84ad1a1

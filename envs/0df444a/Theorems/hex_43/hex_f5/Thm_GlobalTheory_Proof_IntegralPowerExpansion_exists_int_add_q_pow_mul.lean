@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f5.Thm_GlobalTheory_Proof_IntegralPowerExpansion_exists_int_add_q_pow_mul
 -- name    : GlobalTheory.Proof.IntegralPowerExpansion.exists_int_add_q_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:47:29.834325+00:00
 -- url     : https://prove2.me/theorems/43f50ea1-18bd-536c-bd00-e160acf48bdb

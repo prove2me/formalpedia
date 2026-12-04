@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_25.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivUpPf_bchar_add
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivUpPf.bchar_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:44.751754+00:00
 -- url     : https://prove2.me/theorems/f025a602-a3b2-5c02-866e-aa991d605387

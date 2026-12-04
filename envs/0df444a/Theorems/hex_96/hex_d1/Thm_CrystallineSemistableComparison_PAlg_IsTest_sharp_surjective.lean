@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d1.Thm_CrystallineSemistableComparison_PAlg_IsTest_sharp_surjective
 -- name    : CrystallineSemistableComparison.PAlg.IsTest.sharp_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:59.640722+00:00
 -- url     : https://prove2.me/theorems/96d11a15-5636-592e-b350-1e3191a7e73d

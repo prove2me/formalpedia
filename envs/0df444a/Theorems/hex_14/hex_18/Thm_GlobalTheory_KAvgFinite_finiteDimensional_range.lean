@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_18.Thm_GlobalTheory_KAvgFinite_finiteDimensional_range
 -- name    : GlobalTheory.KAvgFinite.finiteDimensional_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:04:54.896144+00:00
 -- url     : https://prove2.me/theorems/1418e135-c0c2-5fa3-9534-f796205fd6a2

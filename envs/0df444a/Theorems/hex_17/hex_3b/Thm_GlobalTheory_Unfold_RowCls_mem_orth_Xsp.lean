@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3b.Thm_GlobalTheory_Unfold_RowCls_mem_orth_Xsp
 -- name    : GlobalTheory.Unfold.RowCls.mem_orth_Xsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:27:16.774821+00:00
 -- url     : https://prove2.me/theorems/173b98c7-1d07-56cb-b040-dce5fc9dc7cb

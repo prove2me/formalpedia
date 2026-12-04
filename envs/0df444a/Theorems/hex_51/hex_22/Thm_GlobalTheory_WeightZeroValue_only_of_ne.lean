@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_22.Thm_GlobalTheory_WeightZeroValue_only_of_ne
 -- name    : GlobalTheory.WeightZeroValue.only_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:03.062375+00:00
 -- url     : https://prove2.me/theorems/512220ad-43c4-50a4-8317-bdbe28143281

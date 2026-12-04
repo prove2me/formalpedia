@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b5.Thm_GlobalTheory_KaFiniteUnit_isUnit_of_finite_zeros
 -- name    : GlobalTheory.KaFiniteUnit.isUnit_of_finite_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:16:03.814839+00:00
 -- url     : https://prove2.me/theorems/83b54bb6-749a-5dc1-9a40-9f5a6c39a0ec

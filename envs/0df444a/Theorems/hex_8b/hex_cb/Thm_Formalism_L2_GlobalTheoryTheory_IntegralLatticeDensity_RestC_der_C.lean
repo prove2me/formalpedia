@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_cb.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestC_der_C
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestC.der_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:11:44.375825+00:00
 -- url     : https://prove2.me/theorems/8bcb5eda-0435-5874-91e2-059ec94bdf0a

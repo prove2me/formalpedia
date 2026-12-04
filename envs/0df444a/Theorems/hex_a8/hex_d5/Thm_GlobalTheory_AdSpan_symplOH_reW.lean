@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d5.Thm_GlobalTheory_AdSpan_symplOH_reW
 -- name    : GlobalTheory.AdSpan.symplOH_reW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:09:01.554368+00:00
 -- url     : https://prove2.me/theorems/a8d55d9f-429e-54b8-99f2-acb63a9e4460

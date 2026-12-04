@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_74.Thm_GlobalTheory_T_tangentVector_zero_of_object_constant_along
 -- name    : GlobalTheory.T.tangentVector_zero_of_object_constant_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:46.652851+00:00
 -- url     : https://prove2.me/theorems/0e7415ad-44d2-5ce8-8a59-254f1b8efb55

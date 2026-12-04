@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2b.Thm_GlobalTheory_TrOffShift_algebraMap_mem_conjI
 -- name    : GlobalTheory.TrOffShift.algebraMap_mem_conjI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:36.934189+00:00
 -- url     : https://prove2.me/theorems/5d2b6499-c3cf-57b2-8c4c-ec9ef782f106

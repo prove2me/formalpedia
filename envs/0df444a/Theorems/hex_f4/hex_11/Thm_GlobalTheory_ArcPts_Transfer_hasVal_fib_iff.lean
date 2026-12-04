@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_11.Thm_GlobalTheory_ArcPts_Transfer_hasVal_fib_iff
 -- name    : GlobalTheory.ArcPts.Transfer.hasVal_fib_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:56:31.882149+00:00
 -- url     : https://prove2.me/theorems/f411524d-a308-5ffe-bd98-e8598b381b50

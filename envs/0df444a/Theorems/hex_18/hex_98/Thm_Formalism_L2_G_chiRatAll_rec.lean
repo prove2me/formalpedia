@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_98.Thm_Formalism_L2_G_chiRatAll_rec
 -- name    : Formalism.L2.G.chiRatAll_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:10:43.064674+00:00
 -- url     : https://prove2.me/theorems/189897c6-a9db-590a-8611-9385330d3396

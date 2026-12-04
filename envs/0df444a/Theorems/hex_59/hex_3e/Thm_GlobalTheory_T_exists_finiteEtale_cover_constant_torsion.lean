@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3e.Thm_GlobalTheory_T_exists_finiteEtale_cover_constant_torsion
 -- name    : GlobalTheory.T.exists_finiteEtale_cover_constant_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:49.316169+00:00
 -- url     : https://prove2.me/theorems/593e046e-1fdf-5247-b334-0d3b4aaadd9e

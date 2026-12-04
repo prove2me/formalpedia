@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_46.Thm_Formalism_FourierDecayAlt_P_PBN_MC_EA_mem_Tor
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.EA_mem_Tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:24.783516+00:00
 -- url     : https://prove2.me/theorems/204665be-066f-5276-b1ee-4877d7934b01

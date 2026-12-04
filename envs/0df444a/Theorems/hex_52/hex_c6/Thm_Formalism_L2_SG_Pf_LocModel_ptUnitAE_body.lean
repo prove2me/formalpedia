@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c6.Thm_Formalism_L2_SG_Pf_LocModel_ptUnitAE_body
 -- name    : Formalism.L2.SG.Pf.LocModel.ptUnitAE_body
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:01:14.6371+00:00
 -- url     : https://prove2.me/theorems/52c6bc57-1ae4-55ae-a740-662a3964762b

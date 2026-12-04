@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ce.Thm_GlobalTheory_Adelic_projSys_noContract
 -- name    : GlobalTheory.Adelic.projSys.noContract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:24:39.40675+00:00
 -- url     : https://prove2.me/theorems/0cce6e20-875a-5fb2-9001-ee478d4ac081

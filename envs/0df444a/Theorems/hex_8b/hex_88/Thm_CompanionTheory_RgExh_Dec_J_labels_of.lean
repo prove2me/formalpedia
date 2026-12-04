@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_88.Thm_CompanionTheory_RgExh_Dec_J_labels_of
 -- name    : CompanionTheory.RgExh.Dec.J.labels_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:43.650865+00:00
 -- url     : https://prove2.me/theorems/8b880c0c-1679-5045-871f-826b6b95411a

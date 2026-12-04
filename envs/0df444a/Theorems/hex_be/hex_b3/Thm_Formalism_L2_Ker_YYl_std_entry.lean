@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b3.Thm_Formalism_L2_Ker_YYl_std_entry
 -- name    : Formalism.L2.Ker.YYl_std_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:32.834813+00:00
 -- url     : https://prove2.me/theorems/beb3be32-acec-5085-8961-9703c7cb1315

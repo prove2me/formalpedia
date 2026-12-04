@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5c.Thm_GlobalTheory_classPres_basic
 -- name    : GlobalTheory.classPres_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:12:25.851171+00:00
 -- url     : https://prove2.me/theorems/bd5c71cd-3c1e-5c89-83f4-43b2a3a8efba

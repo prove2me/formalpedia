@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ed.Thm_PositivityTheory_ThKEst_levelStructure_pow_near
 -- name    : PositivityTheory.ThKEst.levelStructure.pow_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:39.643958+00:00
 -- url     : https://prove2.me/theorems/fced564e-00e0-50b7-a64a-08fec81d18d7

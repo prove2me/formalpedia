@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_46.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_stepA_core
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.stepA_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:31.256773+00:00
 -- url     : https://prove2.me/theorems/af4627a6-16be-58fb-aa15-4271f4b08731

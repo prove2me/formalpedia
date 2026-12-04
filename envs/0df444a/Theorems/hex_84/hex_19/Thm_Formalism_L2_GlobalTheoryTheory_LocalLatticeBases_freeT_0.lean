@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_19.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_freeT_0
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.freeT_0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:45:48.849657+00:00
 -- url     : https://prove2.me/theorems/84192984-e4c2-533d-a534-d19db13ae892

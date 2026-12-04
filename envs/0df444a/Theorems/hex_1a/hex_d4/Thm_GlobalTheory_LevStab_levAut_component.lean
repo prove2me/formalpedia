@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d4.Thm_GlobalTheory_LevStab_levAut_component
 -- name    : GlobalTheory.LevStab.levAut_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:09:05.073152+00:00
 -- url     : https://prove2.me/theorems/1ad4f7ca-8744-5eb9-80dd-2234658b4ed6

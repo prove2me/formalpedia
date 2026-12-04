@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ba.Thm_GlobalTheory_JSW_measurable_dual
 -- name    : GlobalTheory.JSW.measurable_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:38.193706+00:00
 -- url     : https://prove2.me/theorems/32baf83b-d97b-5090-bcc3-70efa3b05f19

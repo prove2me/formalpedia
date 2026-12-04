@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_98.Thm_GlobalTheory_T_thetaClosureOpenFamily_qproj_flat_reduced_ext
 -- name    : GlobalTheory.T.thetaClosureOpenFamily_qproj_flat_reduced_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:19.215636+00:00
 -- url     : https://prove2.me/theorems/c4983f2d-c958-51d3-8b6a-b5d1069b1ff5

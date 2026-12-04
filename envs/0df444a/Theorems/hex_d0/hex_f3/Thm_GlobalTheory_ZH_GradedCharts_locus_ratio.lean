@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f3.Thm_GlobalTheory_ZH_GradedCharts_locus_ratio
 -- name    : GlobalTheory.ZH.GradedCharts.locus_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:46:19.357239+00:00
 -- url     : https://prove2.me/theorems/d0f3b89f-58ec-550c-93dc-07b1491b7f28

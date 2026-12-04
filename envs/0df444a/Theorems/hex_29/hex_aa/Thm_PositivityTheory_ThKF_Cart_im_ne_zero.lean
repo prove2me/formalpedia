@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_aa.Thm_PositivityTheory_ThKF_Cart_im_ne_zero
 -- name    : PositivityTheory.ThKF.Cart.im_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:03.330166+00:00
 -- url     : https://prove2.me/theorems/29aa9aa1-d847-5d19-a66a-524862f4769f

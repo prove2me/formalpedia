@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8b.Thm_GlobalTheory_KAvgFinite_exists_fix
 -- name    : GlobalTheory.KAvgFinite.exists_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:04:47.785631+00:00
 -- url     : https://prove2.me/theorems/ef8b88d5-e2cb-5d87-b2ad-8b0587dd1746

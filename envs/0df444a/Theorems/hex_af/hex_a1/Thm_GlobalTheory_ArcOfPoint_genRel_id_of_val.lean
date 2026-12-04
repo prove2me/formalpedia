@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a1.Thm_GlobalTheory_ArcOfPoint_genRel_id_of_val
 -- name    : GlobalTheory.ArcOfPoint.genRel_id_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:08:51.107708+00:00
 -- url     : https://prove2.me/theorems/afa1ad1c-0db3-52ee-974e-e1e34f157724

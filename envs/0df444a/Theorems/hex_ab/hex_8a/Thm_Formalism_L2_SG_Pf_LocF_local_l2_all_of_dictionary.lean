@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8a.Thm_Formalism_L2_SG_Pf_LocF_local_l2_all_of_dictionary
 -- name    : Formalism.L2.SG.Pf.LocF.local_l2_all_of_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:08.698032+00:00
 -- url     : https://prove2.me/theorems/ab8a4b89-1aa5-59a3-afc8-35d367c88ffe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a3.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_mass_of_subsingleton
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.mass_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:09:41.648147+00:00
 -- url     : https://prove2.me/theorems/c1a38b80-5694-5acb-8cbe-10abc43685ff

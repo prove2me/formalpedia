@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_39.Thm_GlobalTheory_ZM_GoodFibre_secCoord_of_local
 -- name    : GlobalTheory.ZM.GoodFibre.secCoord_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:09.685635+00:00
 -- url     : https://prove2.me/theorems/483971d5-4997-50fb-a6fa-5054f9938369

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_31.Thm_GlobalTheory_ClassSumTranslate_adInnerIndep
 -- name    : GlobalTheory.ClassSumTranslate.adInnerIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:47:23.636515+00:00
 -- url     : https://prove2.me/theorems/d531a826-a3e6-5632-9b1c-4b33996e56a8

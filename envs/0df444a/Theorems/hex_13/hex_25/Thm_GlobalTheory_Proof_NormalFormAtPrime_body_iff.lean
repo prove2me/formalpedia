@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_25.Thm_GlobalTheory_Proof_NormalFormAtPrime_body_iff
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.body_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:00.216779+00:00
 -- url     : https://prove2.me/theorems/13259435-c515-5e3b-bfe2-31937f9be799

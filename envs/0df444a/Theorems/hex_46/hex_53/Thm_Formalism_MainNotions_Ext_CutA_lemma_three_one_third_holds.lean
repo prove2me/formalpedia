@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_53.Thm_Formalism_MainNotions_Ext_CutA_lemma_three_one_third_holds
 -- name    : Formalism.MainNotions.Ext.CutA.lemma_three_one_third_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:13:02.211452+00:00
 -- url     : https://prove2.me/theorems/4653a516-748f-55bf-a9ac-57a9acf19208

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fa.Thm_GlobalTheory_ThetaCharts_theta_of_chart
 -- name    : GlobalTheory.ThetaCharts.theta_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:41.980261+00:00
 -- url     : https://prove2.me/theorems/c4fa133b-179a-5dc3-ae2a-af3c774e4765

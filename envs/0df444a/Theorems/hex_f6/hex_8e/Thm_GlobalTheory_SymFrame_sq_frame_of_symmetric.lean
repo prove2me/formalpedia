@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8e.Thm_GlobalTheory_SymFrame_sq_frame_of_symmetric
 -- name    : GlobalTheory.SymFrame.sq_frame_of_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:38:47.968549+00:00
 -- url     : https://prove2.me/theorems/f68e43f8-7fb4-56b2-9176-df371f2e0c84

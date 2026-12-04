@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_61.Thm_Formalism_FourierDecayAlt_P_CutMP_En_mem_level_zero_of_mem_group
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.mem_level_zero_of_mem_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:09.52544+00:00
 -- url     : https://prove2.me/theorems/a761fa01-8407-52a7-8833-07e1b0a7fe97

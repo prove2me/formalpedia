@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9c.Thm_Formalism_L2_SG_Pf_WFL_locHNProps_holds
 -- name    : Formalism.L2.SG.Pf.WFL.locHNProps_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:17:08.027918+00:00
 -- url     : https://prove2.me/theorems/429c901c-1e39-5f33-a329-bd8c307fd2ac

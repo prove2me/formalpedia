@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_17.Thm_Formalism_L2_Col_fockSubNorm
 -- name    : Formalism.L2.Col.fockSubNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:55:36.342671+00:00
 -- url     : https://prove2.me/theorems/3a171041-23ec-51bf-b21b-8235b0763f57

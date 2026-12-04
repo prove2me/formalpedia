@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_54.Thm_GlobalTheory_Ex_Specialise_isThetaPt_map
 -- name    : GlobalTheory.Ex.Specialise.isThetaPt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:30:29.349144+00:00
 -- url     : https://prove2.me/theorems/bf54009a-e54d-5240-b96a-3f3843346fb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4a.Thm_Formalism_L2_DIV_lpF_flat
 -- name    : Formalism.L2.DIV.lpF_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:14:14.746295+00:00
 -- url     : https://prove2.me/theorems/584a88ef-3ee6-5946-9183-a49b3ece1ba2

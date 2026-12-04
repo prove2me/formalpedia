@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0e.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_DiffL_isDerivAt0_pt
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.DiffL.isDerivAt0_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:23:04.534552+00:00
 -- url     : https://prove2.me/theorems/bb0e5460-217c-5d67-bc3b-2fd6a1268b6f

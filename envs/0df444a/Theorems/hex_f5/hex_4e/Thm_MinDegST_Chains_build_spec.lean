@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4e.Thm_MinDegST_Chains_build_spec
 -- name    : MinDegST.Chains.build_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:08.941051+00:00
 -- url     : https://prove2.me/theorems/f54e5069-ba1f-54f5-9907-eae6648e059f

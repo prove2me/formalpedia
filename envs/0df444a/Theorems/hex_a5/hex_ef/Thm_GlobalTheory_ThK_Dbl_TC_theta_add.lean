@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ef.Thm_GlobalTheory_ThK_Dbl_TC_theta_add
 -- name    : GlobalTheory.ThK.Dbl.TC.theta_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:52.418052+00:00
 -- url     : https://prove2.me/theorems/a5efca70-700f-5d34-9143-edfca74727ac

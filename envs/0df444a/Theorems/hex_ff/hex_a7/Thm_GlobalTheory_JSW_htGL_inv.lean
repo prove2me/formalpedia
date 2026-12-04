@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a7.Thm_GlobalTheory_JSW_htGL_inv
 -- name    : GlobalTheory.JSW.htGL_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:40.266585+00:00
 -- url     : https://prove2.me/theorems/ffa7e700-7629-5a96-b7cd-446af6444658

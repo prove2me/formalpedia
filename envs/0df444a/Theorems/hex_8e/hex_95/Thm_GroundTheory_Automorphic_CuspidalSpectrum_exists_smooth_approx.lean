@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_95.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_smooth_approx
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_smooth_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:18:23.602501+00:00
 -- url     : https://prove2.me/theorems/8e9545eb-e6fa-5d6f-a911-2f957ed52218

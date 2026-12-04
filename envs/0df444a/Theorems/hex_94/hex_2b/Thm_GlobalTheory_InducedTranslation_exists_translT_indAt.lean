@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2b.Thm_GlobalTheory_InducedTranslation_exists_translT_indAt
 -- name    : GlobalTheory.InducedTranslation.exists_translT_indAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:46:24.550948+00:00
 -- url     : https://prove2.me/theorems/942b33f2-4dbc-54eb-a4a7-c2f20260e622

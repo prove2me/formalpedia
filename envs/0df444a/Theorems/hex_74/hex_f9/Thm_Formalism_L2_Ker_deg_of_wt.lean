@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f9.Thm_Formalism_L2_Ker_deg_of_wt
 -- name    : Formalism.L2.Ker.deg_of_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:00:55.639643+00:00
 -- url     : https://prove2.me/theorems/74f9a618-7463-5f3b-b9e7-9f20412d8f66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_96.Thm_GlobalTheory_GoodFiniteDim_exists_open_subgroup
 -- name    : GlobalTheory.GoodFiniteDim.exists_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:01:29.037147+00:00
 -- url     : https://prove2.me/theorems/b896dba5-5862-572f-a688-06e2d2f35c42

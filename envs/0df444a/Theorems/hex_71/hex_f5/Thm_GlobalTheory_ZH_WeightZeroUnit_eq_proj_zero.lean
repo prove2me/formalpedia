@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f5.Thm_GlobalTheory_ZH_WeightZeroUnit_eq_proj_zero
 -- name    : GlobalTheory.ZH.WeightZeroUnit.eq_proj_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:58.047242+00:00
 -- url     : https://prove2.me/theorems/71f58256-411d-5284-ab76-21bacf6040bf

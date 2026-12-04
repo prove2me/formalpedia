@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_93.Thm_ex74_part_i_noCreep
 -- name    : ex74_part_i_noCreep
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:43:25.727737+00:00
 -- url     : https://prove2.me/theorems/8c93543c-75dd-5af4-b0be-88d2c4e7868a

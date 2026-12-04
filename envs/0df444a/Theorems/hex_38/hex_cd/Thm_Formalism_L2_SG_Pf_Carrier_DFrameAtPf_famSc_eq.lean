@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cd.Thm_Formalism_L2_SG_Pf_Carrier_DFrameAtPf_famSc_eq
 -- name    : Formalism.L2.SG.Pf.Carrier.DFrameAtPf.famSc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:09:11.325234+00:00
 -- url     : https://prove2.me/theorems/38cd53e2-9d80-57b9-adc4-8bcf83db3627

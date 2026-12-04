@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_49.Thm_GlobalTheory_SeqDim_incl_apply
 -- name    : GlobalTheory.SeqDim.incl_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:10.694152+00:00
 -- url     : https://prove2.me/theorems/3049b0d4-301c-5d70-bb37-4fe40facd995

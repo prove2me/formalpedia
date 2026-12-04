@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_54.Thm_GlobalTheory_KeyCountableDescent_keyIn_descends_countable
 -- name    : GlobalTheory.KeyCountableDescent.keyIn_descends_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:28.577387+00:00
 -- url     : https://prove2.me/theorems/df54e5fd-419d-55f2-a29e-ad90abca0e20

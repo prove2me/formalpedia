@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_63.Thm_GlobalTheory_ZH_TorsionValue_exists_torsion_pullback
 -- name    : GlobalTheory.ZH.TorsionValue.exists_torsion_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:24.37079+00:00
 -- url     : https://prove2.me/theorems/9763ed4b-39e0-5853-8b2e-773499f5a0ea

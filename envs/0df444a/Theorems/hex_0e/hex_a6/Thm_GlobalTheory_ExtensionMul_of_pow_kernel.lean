@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a6.Thm_GlobalTheory_ExtensionMul_of_pow_kernel
 -- name    : GlobalTheory.ExtensionMul.of_pow_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:37.794461+00:00
 -- url     : https://prove2.me/theorems/0ea60719-4b53-57dc-8ef2-af3ddb18cbf9

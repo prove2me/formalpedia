@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e5.Thm_GlobalTheory_UU_PointImage_main
 -- name    : GlobalTheory.UU.PointImage.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:55:09.722475+00:00
 -- url     : https://prove2.me/theorems/0be5614e-b874-5a5f-9629-ce9e9b05ae16

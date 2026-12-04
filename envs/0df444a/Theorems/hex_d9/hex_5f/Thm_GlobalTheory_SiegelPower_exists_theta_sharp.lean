@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5f.Thm_GlobalTheory_SiegelPower_exists_theta_sharp
 -- name    : GlobalTheory.SiegelPower.exists_theta_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:46.929873+00:00
 -- url     : https://prove2.me/theorems/d95f0ad7-e808-5de7-a421-38ef94ff929d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_93.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_CAS_lie0
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.CAS.lie0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:08.337828+00:00
 -- url     : https://prove2.me/theorems/a393151a-a9a9-579f-afdb-2b75ff91a8cf

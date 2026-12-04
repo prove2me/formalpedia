@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_34.Thm_Formalism_L2_SG_Pf_wuDecay_of_gap_closed
 -- name    : Formalism.L2.SG.Pf.wuDecay_of_gap_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:53.025643+00:00
 -- url     : https://prove2.me/theorems/9b34df95-4d81-5ccd-82ef-f0c754ce0843

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c0.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_pow_smul_lattice_le_weight_lattice_top
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.pow_smul_lattice_le_weight_lattice_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:01:49.214219+00:00
 -- url     : https://prove2.me/theorems/cbc040bf-c79c-5dde-b172-78b3c00a5d54

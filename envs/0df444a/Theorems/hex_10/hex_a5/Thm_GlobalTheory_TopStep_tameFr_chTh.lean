@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a5.Thm_GlobalTheory_TopStep_tameFr_chTh
 -- name    : GlobalTheory.TopStep.tameFr_chTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:56:23.421423+00:00
 -- url     : https://prove2.me/theorems/10a5a4b0-d039-51cf-861b-f1fdc1f67395

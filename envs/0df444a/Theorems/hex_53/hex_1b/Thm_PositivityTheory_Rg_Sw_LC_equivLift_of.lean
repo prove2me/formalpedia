@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1b.Thm_PositivityTheory_Rg_Sw_LC_equivLift_of
 -- name    : PositivityTheory.Rg.Sw.LC.equivLift_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:26:18.397716+00:00
 -- url     : https://prove2.me/theorems/531b1610-5bdb-4ea0-b0bf-6736c183d819

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_40.Thm_GlobalTheory_AdjMove_uMat_eq
 -- name    : GlobalTheory.AdjMove.uMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:45:39.033152+00:00
 -- url     : https://prove2.me/theorems/8940b2f8-d291-5d74-8cd1-bf1f6084fd10

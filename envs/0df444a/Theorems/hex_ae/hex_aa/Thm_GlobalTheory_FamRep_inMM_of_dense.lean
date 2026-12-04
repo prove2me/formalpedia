@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_aa.Thm_GlobalTheory_FamRep_inMM_of_dense
 -- name    : GlobalTheory.FamRep.inMM_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:54.360155+00:00
 -- url     : https://prove2.me/theorems/aeaa659f-1a27-5cef-b7a8-cfcaf815fedf

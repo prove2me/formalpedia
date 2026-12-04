@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cc.Thm_Formalism_L2_SG_Pf_KernelOfEmbedding_oot_cov
 -- name    : Formalism.L2.SG.Pf.KernelOfEmbedding.oot_cov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:21.583973+00:00
 -- url     : https://prove2.me/theorems/4acc9774-bebf-527e-a193-c54a2d69acf3

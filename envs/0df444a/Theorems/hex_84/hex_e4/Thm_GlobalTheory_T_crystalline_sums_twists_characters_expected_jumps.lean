@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e4.Thm_GlobalTheory_T_crystalline_sums_twists_characters_expected_jumps
 -- name    : GlobalTheory.T.crystalline_sums_twists_characters_expected_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:16.936454+00:00
 -- url     : https://prove2.me/theorems/84e4a1b7-5a00-5f93-94c8-a0a15cb32ff0

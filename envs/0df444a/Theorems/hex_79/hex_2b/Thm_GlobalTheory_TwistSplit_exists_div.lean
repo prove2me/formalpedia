@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2b.Thm_GlobalTheory_TwistSplit_exists_div
 -- name    : GlobalTheory.TwistSplit.exists_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:47:28.814158+00:00
 -- url     : https://prove2.me/theorems/792b848c-ccf7-58a1-8f63-5d7902319c51

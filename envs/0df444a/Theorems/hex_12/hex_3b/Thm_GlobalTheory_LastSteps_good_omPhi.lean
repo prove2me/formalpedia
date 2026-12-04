@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3b.Thm_GlobalTheory_LastSteps_good_omPhi
 -- name    : GlobalTheory.LastSteps.good_omPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:56:01.271987+00:00
 -- url     : https://prove2.me/theorems/123b6b66-3f61-502c-8614-3313bd302af0

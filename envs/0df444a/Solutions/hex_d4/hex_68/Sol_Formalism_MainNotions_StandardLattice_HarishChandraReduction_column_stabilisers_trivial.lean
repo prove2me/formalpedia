@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.StandardLattice.HarishChandraReduction.column_stabilisers_trivial
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T02:14:12.074314+00:00
+-- url     : https://prove2.me/submissions/f5109191-62a3-4ee8-bc26-86ba70a45d11
+
+import Definitions.hex_d9.hex_25.Def_Formalism_SharpRestriction_GlobalSchurBounds_ThickPlacesCorollaryOfAnyTranslate
+import Definitions.hex_d3.hex_d4.Def_Formalism_SharpRestriction_GlobalSchurBounds_MainSup
+import Definitions.hex_08.hex_88.Def_Formalism_SharpRestriction_GlobalSchurBounds_MassRatioUnfoldedOfTheoremTwo
+import Definitions.hex_9c.hex_47.Def_Formalism_SharpRestriction_GlobalSchurBounds_TheoremThreeUnderScaleOfGeneral
+import Definitions.hex_09.hex_67.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_FamilyPartFiveOfExplicitConstants
+import Definitions.hex_6b.hex_ae.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_DivisionRationalLattice
+import Definitions.hex_62.hex_53.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_TheoremThreeHypothesesOfMultiplicity
+import Definitions.hex_be.hex_eb.Def_Formalism_LocalToGlobal_GlobalTheory_GL5_DiscreteSeriesOfFormalDegree
+import Definitions.hex_17.hex_86.Def_Formalism_LocalToGlobal_GlobalTheory_GL5_LocalEndomorphismContinuous
+import Definitions.hex_86.hex_a0.Def_Formalism_SharpRestriction_GlobalSchurBounds_TheoremThreeFamilyOfFormalDegreeInput
+import Theorems.hex_80.hex_8f.Thm_Formalism_MainNotions_StandardLattice_HarishChandraReduction_content_bound_clause
+import Theorems.hex_a7.hex_7f.Thm_Formalism_MainNotions_StandardLattice_HarishChandraReduction_levels_pro_g_on_columns
+import Theorems.hex_c7.hex_eb.Thm_Formalism_L2_G_Triv_SmallOrderPrimeLogSumBound
+import Theorems.hex_7b.hex_59.Thm_Formalism_MainNotions_StandardLattice_levelDimension_of_admissible
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.StandardLattice Formalism.MainNotions.StandardLattice.HarishChandraReduction
+open Formalism.BasicNotions Formalism.MainNotions
+namespace Formalism.MainNotions.StandardLattice.HarishChandraReduction
+theorem _root_.solution (D : D7) (Lv : LevelData D) : SmallOrderPrimeLogSumBound D Lv :=
+  levelDimension_of_admissible D Lv (content_bound_clause D Lv) (levels_pro_g_on_columns D Lv)
+end Formalism.MainNotions.StandardLattice.HarishChandraReduction

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_05.Thm_GlobalTheory_FinZeta_GLSeries_exists_irrSmooth_quot
 -- name    : GlobalTheory.FinZeta.GLSeries.exists_irrSmooth_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:09:42.968317+00:00
 -- url     : https://prove2.me/theorems/c5055cd1-cf24-5c90-9547-1a2fc6869494

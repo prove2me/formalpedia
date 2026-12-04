@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_86.Thm_P2M_GlobalTheory_FundDel_actVdR_tmul__9cfe704e2a27
 -- name    : P2M_GlobalTheory_FundDel_actVdR_tmul__9cfe704e2a27
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:35:26.981163+00:00
 -- url     : https://prove2.me/theorems/7b867b5e-8463-547c-a68f-d685347323cb

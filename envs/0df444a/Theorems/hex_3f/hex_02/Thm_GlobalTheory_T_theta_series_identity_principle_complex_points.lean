@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_02.Thm_GlobalTheory_T_theta_series_identity_principle_complex_points
 -- name    : GlobalTheory.T.theta_series_identity_principle_complex_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:05.234399+00:00
 -- url     : https://prove2.me/theorems/3f025626-6935-5572-8d6d-82347370c385

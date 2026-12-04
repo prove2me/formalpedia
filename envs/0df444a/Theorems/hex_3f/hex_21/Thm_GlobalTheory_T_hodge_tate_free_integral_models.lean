@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_21.Thm_GlobalTheory_T_hodge_tate_free_integral_models
 -- name    : GlobalTheory.T.hodge_tate_free_integral_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:57:39.18218+00:00
 -- url     : https://prove2.me/theorems/3f2131a4-9a4d-5314-8ea3-f1c39deb2737

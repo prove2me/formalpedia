@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e3.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_definite_volume_mass_of_low
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.definite_volume_mass_of_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:01:30.790971+00:00
 -- url     : https://prove2.me/theorems/98e39cf6-9ebb-58d7-b9c7-f69fc0324bba

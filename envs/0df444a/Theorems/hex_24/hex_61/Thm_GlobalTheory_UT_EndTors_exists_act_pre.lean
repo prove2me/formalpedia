@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_61.Thm_GlobalTheory_UT_EndTors_exists_act_pre
 -- name    : GlobalTheory.UT.EndTors.exists_act_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:10.98872+00:00
 -- url     : https://prove2.me/theorems/24610d23-78fc-5c91-b365-eb485934656b

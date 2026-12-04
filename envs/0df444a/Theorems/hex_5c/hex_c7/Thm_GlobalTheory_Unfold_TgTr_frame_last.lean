@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c7.Thm_GlobalTheory_Unfold_TgTr_frame_last
 -- name    : GlobalTheory.Unfold.TgTr.frame_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:55.530148+00:00
 -- url     : https://prove2.me/theorems/5cc7be1e-765e-5615-a54e-78d1e2646cfa

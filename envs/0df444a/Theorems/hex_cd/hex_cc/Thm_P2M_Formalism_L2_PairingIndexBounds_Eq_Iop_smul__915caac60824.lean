@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cc.Thm_P2M_Formalism_L2_PairingIndexBounds_Eq_Iop_smul__915caac60824
 -- name    : P2M_Formalism_L2_PairingIndexBounds_Eq_Iop_smul__915caac60824
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:35:33.006857+00:00
 -- url     : https://prove2.me/theorems/cdcceefd-0964-540c-b00f-0f1a71e9baf4

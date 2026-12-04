@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a5.Thm_GlobalTheory_LieTensor_lie_block_tensor
 -- name    : GlobalTheory.LieTensor.lie_block_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:35.16557+00:00
 -- url     : https://prove2.me/theorems/16a567ed-561d-526f-85db-e86cc782fcc8

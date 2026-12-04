@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_38.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_chart_dim
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.chart_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:10:51.604001+00:00
 -- url     : https://prove2.me/theorems/ac38c18f-5cfc-5588-ba75-f1eba3598032

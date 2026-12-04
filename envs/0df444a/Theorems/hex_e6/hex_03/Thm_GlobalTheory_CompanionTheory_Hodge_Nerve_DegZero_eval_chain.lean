@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_03.Thm_GlobalTheory_CompanionTheory_Hodge_Nerve_DegZero_eval_chain
 -- name    : GlobalTheory.CompanionTheory.Hodge.Nerve.DegZero.eval_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:03:24.310929+00:00
 -- url     : https://prove2.me/theorems/e6030c12-87b7-543f-ba33-760ae60f0c17

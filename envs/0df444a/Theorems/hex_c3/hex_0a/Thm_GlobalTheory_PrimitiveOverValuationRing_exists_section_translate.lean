@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0a.Thm_GlobalTheory_PrimitiveOverValuationRing_exists_section_translate
 -- name    : GlobalTheory.PrimitiveOverValuationRing.exists_section_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:35:25.158153+00:00
 -- url     : https://prove2.me/theorems/c30a2fcc-2b9c-5331-bd33-3322088c1005

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_af.Thm_GlobalTheory_Chain_ItPairCompare_expT_eq_alW
 -- name    : GlobalTheory.Chain.ItPairCompare.expT_eq_alW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:29.211229+00:00
 -- url     : https://prove2.me/theorems/6faf6021-213d-5c39-b13f-812c1ef3beed

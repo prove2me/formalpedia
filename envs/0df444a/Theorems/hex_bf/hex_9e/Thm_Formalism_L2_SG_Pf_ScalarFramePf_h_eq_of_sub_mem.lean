@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9e.Thm_Formalism_L2_SG_Pf_ScalarFramePf_h_eq_of_sub_mem
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.h_eq_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:24:14.092273+00:00
 -- url     : https://prove2.me/theorems/bf9e45c4-3ad0-553e-b0a0-752659680de5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9a.Thm_Formalism_L2_SG_Pf_Cnt_R1_exists_W_vec
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.exists_W_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:59:55.108476+00:00
 -- url     : https://prove2.me/theorems/ac9ae96a-7dc2-5859-b7a5-afc30cf23a29

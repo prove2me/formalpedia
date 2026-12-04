@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4b.Thm_Formalism_L2_SG_NGPin_stepPinExists_of_place
 -- name    : Formalism.L2.SG.NGPin.stepPinExists_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:10:52.96683+00:00
 -- url     : https://prove2.me/theorems/7a4bbfa0-dead-5e71-9342-4bbb26c724a2

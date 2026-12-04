@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d5.Thm_Formalism_FourierDecayAlt_P_PBM_outer_int
 -- name    : Formalism.FourierDecayAlt.P.PBM.outer_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:52:22.593786+00:00
 -- url     : https://prove2.me/theorems/07d5122b-dddd-57a0-b2a8-8fed18376919

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e2.Thm_GlobalTheory_DensitySplit_hasDirichletDensity_splitsFully
 -- name    : GlobalTheory.DensitySplit.hasDirichletDensity_splitsFully
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:48:14.300021+00:00
 -- url     : https://prove2.me/theorems/b7e28ac6-2c91-51b8-af03-873eb3a72b6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_49.Thm_GlobalTheory_ArcCM_isHolTo_exp_of_isPeriod
 -- name    : GlobalTheory.ArcCM.isHolTo_exp_of_isPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:03:05.943373+00:00
 -- url     : https://prove2.me/theorems/9749079c-2776-578e-8945-7ab0a2b7da00

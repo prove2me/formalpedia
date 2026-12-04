@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7d.Thm_GlobalTheory_AmpleGlobal_relAmple_of_polarised_at_points
 -- name    : GlobalTheory.AmpleGlobal.relAmple_of_polarised_at_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:44:23.523591+00:00
 -- url     : https://prove2.me/theorems/687d6ef4-aa46-56bd-be8e-d5f0bb6a3201

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c3.Thm_GlobalTheory_TorsionExt_isoRelM_pull
 -- name    : GlobalTheory.TorsionExt.isoRelM_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:16.96425+00:00
 -- url     : https://prove2.me/theorems/42c342c2-f1ee-533b-a31d-22c084af6ea6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_97.Thm_GlobalTheory_ExportSeries_nabAtr_of_mem_iff
 -- name    : GlobalTheory.ExportSeries.nabAtr_of_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:00.173647+00:00
 -- url     : https://prove2.me/theorems/cb97b8e4-5cdd-58f1-822a-f711a93b66a9

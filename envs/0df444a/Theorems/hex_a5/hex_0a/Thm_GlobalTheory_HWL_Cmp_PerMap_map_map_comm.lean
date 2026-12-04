@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0a.Thm_GlobalTheory_HWL_Cmp_PerMap_map_map_comm
 -- name    : GlobalTheory.HWL.Cmp.PerMap.map_map_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:36:44.81547+00:00
 -- url     : https://prove2.me/theorems/a50a8cf2-c404-56a2-ab4a-1a3528a44166

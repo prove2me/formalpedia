@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_07.Thm_GlobalTheory_JumpRestrict_multV_restrict
 -- name    : GlobalTheory.JumpRestrict.multV_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:16:03.442205+00:00
 -- url     : https://prove2.me/theorems/d707f38a-6f0c-5b6c-9ab2-54f6c02f456c

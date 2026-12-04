@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_50.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_GA_gAJComm_of_adjComm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.GA.gAJComm_of_adjComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:38.813877+00:00
 -- url     : https://prove2.me/theorems/7f508396-6cd5-56ab-86df-f0af8c6955fc

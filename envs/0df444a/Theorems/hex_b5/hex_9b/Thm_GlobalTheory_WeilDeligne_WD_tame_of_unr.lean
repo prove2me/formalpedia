@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_9b.Thm_GlobalTheory_WeilDeligne_WD_tame_of_unr
 -- name    : GlobalTheory.WeilDeligne.WD.tame_of_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:40.633323+00:00
 -- url     : https://prove2.me/theorems/b59ba2ff-8c30-5faa-8b1c-f54531971f60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2a.Thm_GlobalTheory_Grid_parD_entry_int
 -- name    : GlobalTheory.Grid.parD_entry_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:26.616458+00:00
 -- url     : https://prove2.me/theorems/132a5948-91df-5c95-93e4-7d4f5259839f

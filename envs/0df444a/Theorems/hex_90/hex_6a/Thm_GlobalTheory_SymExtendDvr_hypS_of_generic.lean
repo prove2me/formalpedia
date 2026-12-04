@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6a.Thm_GlobalTheory_SymExtendDvr_hypS_of_generic
 -- name    : GlobalTheory.SymExtendDvr.hypS_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:45.154746+00:00
 -- url     : https://prove2.me/theorems/906a957c-7a05-59e0-b309-7fe79f849b15

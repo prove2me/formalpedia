@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_66.Thm_GlobalTheory_T_unitary_compact_preimage
 -- name    : GlobalTheory.T.unitary_compact_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:00.982965+00:00
 -- url     : https://prove2.me/theorems/ea66c977-4c83-5a8c-9d0d-64c17ed2405a

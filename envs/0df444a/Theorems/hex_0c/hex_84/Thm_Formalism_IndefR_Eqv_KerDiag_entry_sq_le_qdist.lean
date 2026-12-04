@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_84.Thm_Formalism_IndefR_Eqv_KerDiag_entry_sq_le_qdist
 -- name    : Formalism.IndefR.Eqv.KerDiag.entry_sq_le_qdist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:57.125086+00:00
 -- url     : https://prove2.me/theorems/0c846e3f-7f2f-5a92-a54c-8948a33a2fe5

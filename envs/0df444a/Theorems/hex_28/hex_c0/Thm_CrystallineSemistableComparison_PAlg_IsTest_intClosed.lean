@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c0.Thm_CrystallineSemistableComparison_PAlg_IsTest_intClosed
 -- name    : CrystallineSemistableComparison.PAlg.IsTest.intClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:38.270759+00:00
 -- url     : https://prove2.me/theorems/28c0574d-91c2-56b1-8baa-5c06c4d48008

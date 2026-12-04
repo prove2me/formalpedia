@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_58.Thm_Formalism_L2_SG_Pf_Cnt_StabilizerQuotient_eq_one_of_fix
 -- name    : Formalism.L2.SG.Pf.Cnt.StabilizerQuotient.eq_one_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:58:29.229155+00:00
 -- url     : https://prove2.me/theorems/a45825b7-0656-5b51-80d2-14bbabd4f4d8

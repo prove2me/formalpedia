@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_19.Thm_GlobalTheory_T_deRhamComponents_crystallineLetters_finrank
 -- name    : GlobalTheory.T.deRhamComponents_crystallineLetters_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:27.278068+00:00
 -- url     : https://prove2.me/theorems/e81974aa-f729-505d-8a8e-27157562016c

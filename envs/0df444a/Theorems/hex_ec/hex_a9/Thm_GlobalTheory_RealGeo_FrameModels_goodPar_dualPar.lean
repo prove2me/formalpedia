@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a9.Thm_GlobalTheory_RealGeo_FrameModels_goodPar_dualPar
 -- name    : GlobalTheory.RealGeo.FrameModels.goodPar_dualPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:56:46.544583+00:00
 -- url     : https://prove2.me/theorems/eca90abf-12c4-5f23-87c3-cd9460785ef4

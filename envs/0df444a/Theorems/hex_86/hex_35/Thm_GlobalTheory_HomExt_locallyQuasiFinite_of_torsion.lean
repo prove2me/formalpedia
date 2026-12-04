@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_35.Thm_GlobalTheory_HomExt_locallyQuasiFinite_of_torsion
 -- name    : GlobalTheory.HomExt.locallyQuasiFinite_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:16.864972+00:00
 -- url     : https://prove2.me/theorems/863517ce-0999-587d-b441-9f8223779e89

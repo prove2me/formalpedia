@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e0.Thm_GlobalTheory_ParamExists_exists_rootPoly
 -- name    : GlobalTheory.ParamExists.exists_rootPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:20:09.590324+00:00
 -- url     : https://prove2.me/theorems/d9e02a76-a01a-5255-bc3a-206fd8c6f9bc

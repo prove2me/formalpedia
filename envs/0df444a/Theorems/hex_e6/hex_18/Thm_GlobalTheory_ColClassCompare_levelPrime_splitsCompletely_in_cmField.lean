@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_18.Thm_GlobalTheory_ColClassCompare_levelPrime_splitsCompletely_in_cmField
 -- name    : GlobalTheory.ColClassCompare.levelPrime_splitsCompletely_in_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:20:01.80016+00:00
 -- url     : https://prove2.me/theorems/e6186b6c-c9d5-5afe-8da4-8f3098208f06

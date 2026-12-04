@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d7.Thm_GlobalTheory_SliceTwoSmooth_slice_mem_Sm
 -- name    : GlobalTheory.SliceTwoSmooth.slice_mem_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:31.766565+00:00
 -- url     : https://prove2.me/theorems/d1d7acac-5449-5526-ae4b-5a1b44ff35f9

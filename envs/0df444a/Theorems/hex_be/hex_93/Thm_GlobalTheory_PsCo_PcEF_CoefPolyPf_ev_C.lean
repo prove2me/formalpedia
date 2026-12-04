@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_93.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_ev_C
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.ev_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:44:53.033087+00:00
 -- url     : https://prove2.me/theorems/be93514f-095c-592f-8d57-4888f067cbe0

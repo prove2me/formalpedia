@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2d.Thm_GlobalTheory_SameInner_isoX
 -- name    : GlobalTheory.SameInner.isoX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:12.622693+00:00
 -- url     : https://prove2.me/theorems/512da2cf-42cc-5a55-8c23-a8691e4def5a

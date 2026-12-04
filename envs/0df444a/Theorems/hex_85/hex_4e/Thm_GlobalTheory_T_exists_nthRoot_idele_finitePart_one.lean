@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4e.Thm_GlobalTheory_T_exists_nthRoot_idele_finitePart_one
 -- name    : GlobalTheory.T.exists_nthRoot_idele_finitePart_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:33.549557+00:00
 -- url     : https://prove2.me/theorems/854e8243-7963-5752-b9ec-8150bfc3d62b

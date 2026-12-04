@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a3.Thm_P2M_GroundTheory_Heights__Heights_Inter_RMul_of_remaining_4b52f565683c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RMul_of_remaining_4b52f565683c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:36:36.907163+00:00
 -- url     : https://prove2.me/theorems/aea3a8f6-1240-5069-9d84-41bb4fc52e95

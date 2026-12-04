@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_56.Thm_GlobalTheory_TransPullCompare_isSymTranslate_iff
 -- name    : GlobalTheory.TransPullCompare.isSymTranslate_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T12:37:24.525149+00:00
 -- url     : https://prove2.me/theorems/c8569f06-9ab0-523d-a10c-d4a6e7b4fdb2

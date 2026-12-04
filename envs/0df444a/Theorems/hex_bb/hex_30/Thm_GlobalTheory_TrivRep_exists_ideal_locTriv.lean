@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_30.Thm_GlobalTheory_TrivRep_exists_ideal_locTriv
 -- name    : GlobalTheory.TrivRep.exists_ideal_locTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:41:39.081889+00:00
 -- url     : https://prove2.me/theorems/bb302727-d8c1-553d-9b80-ccef4d100eb9

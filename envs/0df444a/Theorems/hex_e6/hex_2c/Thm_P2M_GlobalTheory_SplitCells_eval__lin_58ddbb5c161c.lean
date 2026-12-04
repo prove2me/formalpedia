@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2c.Thm_P2M_GlobalTheory_SplitCells_eval__lin_58ddbb5c161c
 -- name    : P2M_GlobalTheory_SplitCells_eval__lin_58ddbb5c161c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:23.092298+00:00
 -- url     : https://prove2.me/theorems/e62c4719-f1f0-5ed7-a67a-d85d75e1cce8

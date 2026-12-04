@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_be.Thm_Formalism_FourierDecayAlt_P_CutMP_hat_lagrange_decay_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.hat_lagrange_decay_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:10:47.824168+00:00
 -- url     : https://prove2.me/theorems/70beed8b-bdac-58f9-a994-f935efc3cb91

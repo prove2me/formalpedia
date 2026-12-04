@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9f.Thm_Formalism_FourierDecayAlt_P_WeylCellAction_pOp_line
 -- name    : Formalism.FourierDecayAlt.P.WeylCellAction.pOp_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:57:14.64575+00:00
 -- url     : https://prove2.me/theorems/199f5ae6-de96-559b-a6ab-174334cd51aa

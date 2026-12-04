@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4c.Thm_Formalism_L2_SG_Pf_StabShape_uniq
 -- name    : Formalism.L2.SG.Pf.StabShape.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:40:55.451241+00:00
 -- url     : https://prove2.me/theorems/cb4c1ecc-8d75-574b-8648-5b42103ab596

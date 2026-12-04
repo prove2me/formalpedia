@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_59.Thm_CrystallineSemistableComparison_Pb_Kap_acris_zero_surjective
 -- name    : CrystallineSemistableComparison.Pb.Kap.acris_zero_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:41.893527+00:00
 -- url     : https://prove2.me/theorems/6d59e449-2366-5aa5-9d9b-95db0d13e036

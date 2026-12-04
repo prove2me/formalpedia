@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_aa.Thm_GlobalTheory_ObjExCompare_fewBad_of_badOK
 -- name    : GlobalTheory.ObjExCompare.fewBad_of_badOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:46.180012+00:00
 -- url     : https://prove2.me/theorems/82aa109b-8466-5385-81a7-fbe31bfd1c0d

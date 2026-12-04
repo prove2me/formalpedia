@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_07.Thm_Formalism_L2_SG_FixedDecomposition_covariantRepZero_of_lemmaV
 -- name    : Formalism.L2.SG.FixedDecomposition.covariantRepZero_of_lemmaV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:58:09.959602+00:00
 -- url     : https://prove2.me/theorems/fc0751f9-f32c-568c-ac02-9b3575914a84

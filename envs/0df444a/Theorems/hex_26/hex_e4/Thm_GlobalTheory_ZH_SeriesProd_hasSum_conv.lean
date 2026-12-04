@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e4.Thm_GlobalTheory_ZH_SeriesProd_hasSum_conv
 -- name    : GlobalTheory.ZH.SeriesProd.hasSum_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:16.902233+00:00
 -- url     : https://prove2.me/theorems/26e477aa-77f9-56a7-8de7-7f8483666b79

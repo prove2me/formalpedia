@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c1.Thm_GlobalTheory_ThetaFrameSpec_exists_smooth_through
 -- name    : GlobalTheory.ThetaFrameSpec.exists_smooth_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:04.353152+00:00
 -- url     : https://prove2.me/theorems/26c1df69-d93b-57fe-8fc6-c5fe1fbd3d9e

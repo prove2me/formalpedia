@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8e.Thm_GlobalTheory_TameQuot_exponent_unique
 -- name    : GlobalTheory.TameQuot.exponent_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:07.27889+00:00
 -- url     : https://prove2.me/theorems/5b8e7539-76c8-59a6-b347-e0e4376214fc

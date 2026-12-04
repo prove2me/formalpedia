@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_02.Thm_GlobalTheory_ExpansionAverage_Dw_kAvg
 -- name    : GlobalTheory.ExpansionAverage.Dw_kAvg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:05.365428+00:00
 -- url     : https://prove2.me/theorems/4a020e05-97f5-5c95-8ede-308d0e017cb3

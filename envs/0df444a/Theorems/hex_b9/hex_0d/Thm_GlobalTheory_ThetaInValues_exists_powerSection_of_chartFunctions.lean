@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0d.Thm_GlobalTheory_ThetaInValues_exists_powerSection_of_chartFunctions
 -- name    : GlobalTheory.ThetaInValues.exists_powerSection_of_chartFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:58.241896+00:00
 -- url     : https://prove2.me/theorems/b90d6ff3-5b14-5f8b-9331-7dc802a44fa3

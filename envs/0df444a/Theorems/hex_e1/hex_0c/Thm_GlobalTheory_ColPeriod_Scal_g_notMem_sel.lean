@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0c.Thm_GlobalTheory_ColPeriod_Scal_g_notMem_sel
 -- name    : GlobalTheory.ColPeriod.Scal.g_notMem_sel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:36:45.462497+00:00
 -- url     : https://prove2.me/theorems/e10cd07b-6e63-5828-a32e-f0e632eabf18

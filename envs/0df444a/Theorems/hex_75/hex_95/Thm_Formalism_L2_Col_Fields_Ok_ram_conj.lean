@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_95.Thm_Formalism_L2_Col_Fields_Ok_ram_conj
 -- name    : Formalism.L2.Col.Fields.Ok.ram_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:17:52.139699+00:00
 -- url     : https://prove2.me/theorems/7595a52c-cb81-5dbc-b6dd-232c19fadae1

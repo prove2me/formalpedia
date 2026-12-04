@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_19.Thm_TaoFivePrimes_theorem51_sharp_transfer_gap_global_cancellation
 -- name    : TaoFivePrimes.theorem51_sharp_transfer_gap_global_cancellation
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-09-25T14:08:55.721426+00:00
 -- url     : https://prove2.me/theorems/7e1955aa-8085-4336-aed6-8f08cf359977

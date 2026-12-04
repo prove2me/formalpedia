@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_60.Thm_GlobalTheory_FrameNorm_Existence_cabs_mul
 -- name    : GlobalTheory.FrameNorm.Existence.cabs_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:04.137255+00:00
 -- url     : https://prove2.me/theorems/5160e98e-d5a0-5736-81d3-f93292cdda0f

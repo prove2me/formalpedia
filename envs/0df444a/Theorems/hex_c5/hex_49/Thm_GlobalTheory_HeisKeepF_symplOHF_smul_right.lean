@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_49.Thm_GlobalTheory_HeisKeepF_symplOHF_smul_right
 -- name    : GlobalTheory.HeisKeepF.symplOHF_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:59:51.189229+00:00
 -- url     : https://prove2.me/theorems/c549022d-c6f2-5c66-b10f-7ceebb9b85a5

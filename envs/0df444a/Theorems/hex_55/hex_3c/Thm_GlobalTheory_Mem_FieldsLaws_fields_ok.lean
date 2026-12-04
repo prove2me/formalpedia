@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3c.Thm_GlobalTheory_Mem_FieldsLaws_fields_ok
 -- name    : GlobalTheory.Mem.FieldsLaws.fields_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:50:19.152922+00:00
 -- url     : https://prove2.me/theorems/553cfb42-f6bd-5fb7-978a-f526a2f9bba7

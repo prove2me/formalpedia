@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6c.Thm_CrystallineSemistableComparison_Pb_rep_cupList
 -- name    : CrystallineSemistableComparison.Pb.rep_cupList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:50:17.882146+00:00
 -- url     : https://prove2.me/theorems/6b6c51b4-1a79-5f4e-b3af-d36633c71d45

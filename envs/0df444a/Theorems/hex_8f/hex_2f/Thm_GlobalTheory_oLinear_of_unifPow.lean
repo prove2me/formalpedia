@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2f.Thm_GlobalTheory_oLinear_of_unifPow
 -- name    : GlobalTheory.oLinear_of_unifPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:42:56.182416+00:00
 -- url     : https://prove2.me/theorems/8f2fa9bc-56ca-58a5-9e78-5580066bf51d

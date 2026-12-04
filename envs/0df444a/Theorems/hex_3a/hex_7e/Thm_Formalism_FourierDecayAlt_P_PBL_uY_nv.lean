@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7e.Thm_Formalism_FourierDecayAlt_P_PBL_uY_nv
 -- name    : Formalism.FourierDecayAlt.P.PBL.uY_nv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:07:42.900072+00:00
 -- url     : https://prove2.me/theorems/3a7eb3ba-b254-5cc7-9357-43115c92931f

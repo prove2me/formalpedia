@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3b.Thm_BaseChangeColon_BC_bc_div
 -- name    : BaseChangeColon.BC.bc_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:27:39.627102+00:00
 -- url     : https://prove2.me/theorems/d93b7a1f-201d-4a18-9306-ed539c6bb422

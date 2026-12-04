@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1d.Thm_Formalism_L2_G_Cmp_span_image_of_surj
 -- name    : Formalism.L2.G.Cmp.span_image_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:47:27.804191+00:00
 -- url     : https://prove2.me/theorems/631d8bfe-4a61-5a22-a7b9-09cf88b8ae96

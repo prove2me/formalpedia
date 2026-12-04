@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e7.Thm_GlobalTheory_ThA_TorusJac_dT_one
 -- name    : GlobalTheory.ThA.TorusJac.dT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:55.916214+00:00
 -- url     : https://prove2.me/theorems/3ae7c242-102c-5e1a-bbb6-c3d1740e262c

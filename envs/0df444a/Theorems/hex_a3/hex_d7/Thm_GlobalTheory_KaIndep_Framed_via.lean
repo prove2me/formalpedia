@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d7.Thm_GlobalTheory_KaIndep_Framed_via
 -- name    : GlobalTheory.KaIndep.Framed.via
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:14:21.290069+00:00
 -- url     : https://prove2.me/theorems/a3d7f712-87ca-5743-a683-017cd6b34c5f

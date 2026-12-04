@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9f.Thm_GlobalTheory_T_exists_compactFinite_approxIdentity
 -- name    : GlobalTheory.T.exists_compactFinite_approxIdentity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:41:31.565466+00:00
 -- url     : https://prove2.me/theorems/9b9f5634-b5e2-50d9-b59c-153034db6366

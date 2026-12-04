@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_eb.Thm_GlobalTheory_Mem_SJ_RowIso_clauses
 -- name    : GlobalTheory.Mem.SJ.RowIso.clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:13:33.813551+00:00
 -- url     : https://prove2.me/theorems/92eb0a9c-7d36-5371-95d4-3c03cf72b6cc

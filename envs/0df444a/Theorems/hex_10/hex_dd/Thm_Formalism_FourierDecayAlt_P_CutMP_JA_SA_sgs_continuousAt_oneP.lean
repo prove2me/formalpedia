@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_dd.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_sgs_continuousAt_oneP
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.sgs_continuousAt_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:29.961097+00:00
 -- url     : https://prove2.me/theorems/10dd5a2d-040c-5726-9422-7b54aebb1eaa

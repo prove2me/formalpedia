@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f6.Thm_GlobalTheory_exists_finiteEtale_level_cover
 -- name    : GlobalTheory.exists_finiteEtale_level_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:43:13.840151+00:00
 -- url     : https://prove2.me/theorems/5bf6db5b-487f-5cbe-825b-de267613bf3f

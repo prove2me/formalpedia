@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_89.Thm_GlobalTheory_ThK_Dbl_sfin
 -- name    : GlobalTheory.ThK.Dbl.sfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:22.925429+00:00
 -- url     : https://prove2.me/theorems/0c897e06-2322-5228-860a-4bee8c2f19b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_69.Thm_GlobalTheory_WeylMinorDual_prod_sizes
 -- name    : GlobalTheory.WeylMinorDual.prod_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:32.563976+00:00
 -- url     : https://prove2.me/theorems/a6693336-a070-5e76-b44f-6768361aaa04

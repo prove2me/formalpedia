@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fe.Thm_Formalism_L2_SG_Pf_Cnt_R3_blat_eq
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.blat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:17:50.978148+00:00
 -- url     : https://prove2.me/theorems/21fe5d35-ea4f-52e7-af63-41a51e71864d

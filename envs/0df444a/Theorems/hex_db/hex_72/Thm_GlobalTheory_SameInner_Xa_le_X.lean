@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_72.Thm_GlobalTheory_SameInner_Xa_le_X
 -- name    : GlobalTheory.SameInner.Xa_le_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:04.484464+00:00
 -- url     : https://prove2.me/theorems/db7261e1-1cd3-58db-9b05-84166e273c7a

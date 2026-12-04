@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6a.Thm_GlobalTheory_T_fontaineBcrisBasicTheorems_proof
 -- name    : GlobalTheory.T.fontaineBcrisBasicTheorems_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:21:09.173961+00:00
 -- url     : https://prove2.me/theorems/0c6a2895-782e-56e7-93c9-8b3243b4528f

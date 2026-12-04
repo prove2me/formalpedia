@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_83.Thm_GlobalTheory_TwistField_Read_ev_base
 -- name    : GlobalTheory.TwistField.Read.ev_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:17.456154+00:00
 -- url     : https://prove2.me/theorems/4483bc51-6696-5ef6-9149-ffa1032188e9

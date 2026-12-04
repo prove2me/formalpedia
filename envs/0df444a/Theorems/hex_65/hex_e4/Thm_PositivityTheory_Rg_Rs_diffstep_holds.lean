@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e4.Thm_PositivityTheory_Rg_Rs_diffstep_holds
 -- name    : PositivityTheory.Rg.Rs.diffstep_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:13.918153+00:00
 -- url     : https://prove2.me/theorems/65e42347-4b2d-53e0-8faa-815f9398025b

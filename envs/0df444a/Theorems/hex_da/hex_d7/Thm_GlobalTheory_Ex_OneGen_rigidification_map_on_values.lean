@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d7.Thm_GlobalTheory_Ex_OneGen_rigidification_map_on_values
 -- name    : GlobalTheory.Ex.OneGen.rigidification_map_on_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:45.470084+00:00
 -- url     : https://prove2.me/theorems/dad7f0f8-e66d-529a-8544-46d4c56bdd8f

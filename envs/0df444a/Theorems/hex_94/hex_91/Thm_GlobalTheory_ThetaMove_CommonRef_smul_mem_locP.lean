@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_91.Thm_GlobalTheory_ThetaMove_CommonRef_smul_mem_locP
 -- name    : GlobalTheory.ThetaMove.CommonRef.smul_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:18.786159+00:00
 -- url     : https://prove2.me/theorems/949135f1-dd77-52b1-9282-271ce335283f

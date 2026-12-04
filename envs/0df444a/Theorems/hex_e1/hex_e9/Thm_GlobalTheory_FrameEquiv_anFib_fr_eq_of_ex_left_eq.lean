@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e9.Thm_GlobalTheory_FrameEquiv_anFib_fr_eq_of_ex_left_eq
 -- name    : GlobalTheory.FrameEquiv.anFib_fr_eq_of_ex_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:25.634596+00:00
 -- url     : https://prove2.me/theorems/e1e93c87-9558-570a-8f48-b510719f1f35

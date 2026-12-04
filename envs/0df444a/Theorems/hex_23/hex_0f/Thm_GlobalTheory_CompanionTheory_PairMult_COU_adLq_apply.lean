@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0f.Thm_GlobalTheory_CompanionTheory_PairMult_COU_adLq_apply
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.adLq_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:44:19.972223+00:00
 -- url     : https://prove2.me/theorems/230f069d-d8ed-5904-ae92-82aa17a25c0b

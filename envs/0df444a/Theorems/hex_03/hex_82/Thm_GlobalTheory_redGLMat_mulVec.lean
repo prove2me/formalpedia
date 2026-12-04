@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_82.Thm_GlobalTheory_redGLMat_mulVec
 -- name    : GlobalTheory.redGLMat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:33.670792+00:00
 -- url     : https://prove2.me/theorems/0382f071-4e69-5f15-b138-64247c60481e

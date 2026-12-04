@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_gv_isClosed
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.gv_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:54:02.360198+00:00
 -- url     : https://prove2.me/theorems/1c7a00c0-a340-5fd7-92a9-51cb3a94f4b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_12.Thm_GlobalTheory_ParamLabel_Labels_dvd_iff
 -- name    : GlobalTheory.ParamLabel.Labels.dvd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:13.532407+00:00
 -- url     : https://prove2.me/theorems/e712536c-d488-564c-819b-13e833df5b11

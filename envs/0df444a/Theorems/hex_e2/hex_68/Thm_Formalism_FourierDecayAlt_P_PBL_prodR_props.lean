@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_68.Thm_Formalism_FourierDecayAlt_P_PBL_prodR_props
 -- name    : Formalism.FourierDecayAlt.P.PBL.prodR_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:53.353768+00:00
 -- url     : https://prove2.me/theorems/e268bcb8-9950-5a72-9fe1-dc9d0ca03273

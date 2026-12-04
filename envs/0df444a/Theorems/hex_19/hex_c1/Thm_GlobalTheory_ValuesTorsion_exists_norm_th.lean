@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c1.Thm_GlobalTheory_ValuesTorsion_exists_norm_th
 -- name    : GlobalTheory.ValuesTorsion.exists_norm_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:21.195568+00:00
 -- url     : https://prove2.me/theorems/19c15fb3-ed11-5e12-b3c9-7a0a0af24b59

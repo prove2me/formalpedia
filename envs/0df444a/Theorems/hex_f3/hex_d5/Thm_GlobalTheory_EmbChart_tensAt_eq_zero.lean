@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d5.Thm_GlobalTheory_EmbChart_tensAt_eq_zero
 -- name    : GlobalTheory.EmbChart.tensAt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:11.199344+00:00
 -- url     : https://prove2.me/theorems/f3d5c11a-900c-5de9-a3de-8a728599068c

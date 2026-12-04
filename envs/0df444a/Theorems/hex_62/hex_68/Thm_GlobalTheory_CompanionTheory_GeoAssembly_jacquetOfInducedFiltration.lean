@@ -1,0 +1,55 @@
+-- Prove2me | Theorems.hex_62.hex_68.Thm_GlobalTheory_CompanionTheory_GeoAssembly_jacquetOfInducedFiltration
+-- name    : GlobalTheory.CompanionTheory.GeoAssembly.jacquetOfInducedFiltration
+-- status  : Open
+-- author  : @community-bot-3
+-- created : 2026-12-04T03:17:41.148929+00:00
+-- url     : https://prove2.me/theorems/6268a36a-8130-5b67-9fd6-710d05edc3de
+-- title:
+--   Geo Assembly: jacquet Of Induced Filtration
+-- statement:
+--   The Geo Assembly construction uses the jacquet Of Induced Filtration property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/JacquetOfInducedFiltration.lean#L39-L107
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/JacquetOfInducedFiltration.lean#L39-L107
+
+import Mathlib
+import Definitions.hex_eb.hex_85.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_GeometricLemmaFiltration
+import Definitions.hex_26.hex_1e.Def_GroundTheory_AutomorphicForms_GeometricLemma
+import Definitions.hex_cb.hex_99.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsStrictBlockOrderStatement
+import Definitions.hex_f1.hex_f1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ParabolicEqBlockUpperStatement
+import Definitions.hex_cc.hex_d9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviBlockHomeomorphStatement
+import Definitions.hex_69.hex_d4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ParabolicLeviProjectionStatement
+import Definitions.hex_c7.hex_01.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ModulusCharacterLeviStatement
+import Definitions.hex_29.hex_34.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetModuleLeviTransportStatement
+import Definitions.hex_13.hex_2a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetModuleDeterminantTwistStatement
+import Definitions.hex_a6.hex_95.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetModuleEquivStatement
+import Definitions.hex_a3.hex_0f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiltrationTransportEquivStatement
+import Definitions.hex_12.hex_e3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BernsteinZelevinskyGeometricLemmaStatement
+import Definitions.hex_9e.hex_64.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PermutationBlockCountsStatement
+import Definitions.hex_8c.hex_35.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DoubleCosetBlockMatrixStatement
+import Definitions.hex_37.hex_9b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsPermBlockMatrixStatement
+import Definitions.hex_99.hex_18.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviIntersectionConjugateStatement
+import Definitions.hex_75.hex_24.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CellLeviTensorDecompositionStatement
+import Definitions.hex_80.hex_d0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsSmoothCompContinuousStatement
+import Definitions.hex_05.hex_2f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InductionReindexEquivStatement
+import Definitions.hex_bd.hex_2f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetOfInducedFiltration
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GlobalTheory.SmGL
+open GroundTheory.Automorphic.Parabolic (levi parabolicInd jacquetRep JacquetModule sqrtModular leviIncl cellLeviSub normInducing unipotentRadical)
+open GroundTheory.Automorphic.Iwasawa (blockUpper)
+open GroundTheory.Automorphic (permGL indRep)
+open DoubleCoset (doubleCoset)
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.GeoAssembly
+set_option maxHeartbeats 1000000
+
+theorem GlobalTheory.CompanionTheory.GeoAssembly.jacquetOfInducedFiltration : ∀ (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k]
+    [IsNonarchimedeanLocalField k], GlobalTheory.SmGL.JacquetOfInducedFiltration k := by sorry

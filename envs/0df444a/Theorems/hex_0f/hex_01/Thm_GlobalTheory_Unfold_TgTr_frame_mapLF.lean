@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_01.Thm_GlobalTheory_Unfold_TgTr_frame_mapLF
 -- name    : GlobalTheory.Unfold.TgTr.frame_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:33:00.347462+00:00
 -- url     : https://prove2.me/theorems/0f01431e-80f4-5912-8a38-9a7c17dc11b3

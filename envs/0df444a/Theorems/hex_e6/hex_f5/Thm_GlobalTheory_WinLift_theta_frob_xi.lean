@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f5.Thm_GlobalTheory_WinLift_theta_frob_xi
 -- name    : GlobalTheory.WinLift.theta_frob_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:46.774198+00:00
 -- url     : https://prove2.me/theorems/e6f560a8-fa8b-5658-bfd0-bca4434cfb64

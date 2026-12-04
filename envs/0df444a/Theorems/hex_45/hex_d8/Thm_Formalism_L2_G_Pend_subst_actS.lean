@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d8.Thm_Formalism_L2_G_Pend_subst_actS
 -- name    : Formalism.L2.G.Pend.subst_actS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:57:37.198092+00:00
 -- url     : https://prove2.me/theorems/45d8409c-2721-5fad-832f-cfe62c4ae0f1

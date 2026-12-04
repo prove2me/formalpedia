@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ac.Thm_Formalism_CohomologicalDescent_LR_liftWeyl
 -- name    : Formalism.CohomologicalDescent.LR.liftWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:26.522249+00:00
 -- url     : https://prove2.me/theorems/0bace87d-7aa7-5017-85e7-10d02ad11613

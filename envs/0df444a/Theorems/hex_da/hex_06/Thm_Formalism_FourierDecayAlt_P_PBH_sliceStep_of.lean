@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_06.Thm_Formalism_FourierDecayAlt_P_PBH_sliceStep_of
 -- name    : Formalism.FourierDecayAlt.P.PBH.sliceStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:46.531863+00:00
 -- url     : https://prove2.me/theorems/da0618d7-abe3-5f90-a159-b4b126d00dde

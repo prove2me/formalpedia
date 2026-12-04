@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7f.Thm_PositivityTheory_Rg_Rs_JLatOf_vv_exists
 -- name    : PositivityTheory.Rg.Rs.JLatOf.vv_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:01.611849+00:00
 -- url     : https://prove2.me/theorems/2d7f856d-d1d9-580d-aaf7-0f33a911fe0b

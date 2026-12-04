@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_bd.Thm_GlobalTheory_LocalGlobalChar_exists_approx
 -- name    : GlobalTheory.LocalGlobalChar.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:30.060284+00:00
 -- url     : https://prove2.me/theorems/98bde6bf-fe15-5402-8047-0c52be9e057a

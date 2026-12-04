@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_33.Thm_GlobalTheory_T_abelian_family_hodge_lattice
 -- name    : GlobalTheory.T.abelian_family_hodge_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:57:23.439362+00:00
 -- url     : https://prove2.me/theorems/9f3395ff-dd84-555c-8e70-561a5d7ed610

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d1.Thm_GlobalTheory_ZH_TestFib_image_over
 -- name    : GlobalTheory.ZH.TestFib.image_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:55.77759+00:00
 -- url     : https://prove2.me/theorems/35d1224c-3af4-51ab-9927-7269066b05a9

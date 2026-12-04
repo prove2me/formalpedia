@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_54.Thm_GlobalTheory_TowerAlg_exists_cp_alg
 -- name    : GlobalTheory.TowerAlg.exists_cp_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:16.85332+00:00
 -- url     : https://prove2.me/theorems/3154402c-0cdd-5fcc-bb9a-c6cbe075519d

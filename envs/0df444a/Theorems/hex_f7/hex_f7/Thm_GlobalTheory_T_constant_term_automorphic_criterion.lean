@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f7.Thm_GlobalTheory_T_constant_term_automorphic_criterion
 -- name    : GlobalTheory.T.constant_term_automorphic_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:54:03.558378+00:00
 -- url     : https://prove2.me/theorems/f7f7a4bb-f73e-5efc-930f-baf8033dbfc7

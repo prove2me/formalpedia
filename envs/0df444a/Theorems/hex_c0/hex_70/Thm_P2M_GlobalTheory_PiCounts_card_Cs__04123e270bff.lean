@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_70.Thm_P2M_GlobalTheory_PiCounts_card_Cs__04123e270bff
 -- name    : P2M_GlobalTheory_PiCounts_card_Cs__04123e270bff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:35:15.339025+00:00
 -- url     : https://prove2.me/theorems/c070b62b-2702-5115-abce-239a72dea0fc

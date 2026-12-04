@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_12.Thm_GlobalTheory_T_abelianScheme_descends_to_finitelyGenerated_subring
 -- name    : GlobalTheory.T.abelianScheme_descends_to_finitelyGenerated_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:58.519725+00:00
 -- url     : https://prove2.me/theorems/b9125402-c953-5c29-bc14-60c7a0181db9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_91.Thm_Formalism_L2_SG_Pf_WuDec_ennreal_mul_le_sq
 -- name    : Formalism.L2.SG.Pf.WuDec.ennreal_mul_le_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:15.802344+00:00
 -- url     : https://prove2.me/theorems/a89143db-9f0a-5466-96d7-418208c1698f

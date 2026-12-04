@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ef.Thm_Tw_VacIndic_indicator_int_mem_SB
 -- name    : Tw.VacIndic.indicator_int_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:46.24963+00:00
 -- url     : https://prove2.me/theorems/caef77db-23f8-5a33-bcf3-c4fc1fa0485f

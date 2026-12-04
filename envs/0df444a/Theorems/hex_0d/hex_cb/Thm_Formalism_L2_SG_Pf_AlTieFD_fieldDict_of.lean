@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cb.Thm_Formalism_L2_SG_Pf_AlTieFD_fieldDict_of
 -- name    : Formalism.L2.SG.Pf.AlTieFD.fieldDict_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:56:05.12021+00:00
 -- url     : https://prove2.me/theorems/0dcb4795-cab4-5553-b16a-f7dd251d1085

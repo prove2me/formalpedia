@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9e.Thm_GlobalTheory_SplitHecke_Cosets_hk_mul
 -- name    : GlobalTheory.SplitHecke.Cosets.hk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:11:23.269363+00:00
 -- url     : https://prove2.me/theorems/049eb695-8e73-5c60-b053-2443592d17a1

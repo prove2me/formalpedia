@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_29.Thm_PositivityTheory_RgGu_NR_conjDual
 -- name    : PositivityTheory.RgGu.NR.conjDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:41:59.16754+00:00
 -- url     : https://prove2.me/theorems/b429c44b-dfe0-5aa2-864b-e76e6c7feb88

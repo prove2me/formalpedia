@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ba.Thm_GlobalTheory_Ker_LevMove_exists_ind
 -- name    : GlobalTheory.Ker.LevMove.exists_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:10.221163+00:00
 -- url     : https://prove2.me/theorems/a7bad399-a6ac-584c-a973-ff0b35ea527e

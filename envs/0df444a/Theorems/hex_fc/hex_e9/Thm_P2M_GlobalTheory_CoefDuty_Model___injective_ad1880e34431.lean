@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e9.Thm_P2M_GlobalTheory_CoefDuty_Model___injective_ad1880e34431
 -- name    : P2M_GlobalTheory_CoefDuty_Model___injective_ad1880e34431
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:44:57.500488+00:00
 -- url     : https://prove2.me/theorems/fce92fe3-9bdf-5038-9721-e26234a6e37c

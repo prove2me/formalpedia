@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b0.Thm_GlobalTheory_OrthoLattice_hasOrtho
 -- name    : GlobalTheory.OrthoLattice.hasOrtho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:08:26.727547+00:00
 -- url     : https://prove2.me/theorems/b6b005f1-a0f4-572f-a9cc-83663ff9f4f5

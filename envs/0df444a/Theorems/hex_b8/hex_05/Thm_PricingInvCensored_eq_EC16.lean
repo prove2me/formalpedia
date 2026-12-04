@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_05.Thm_PricingInvCensored_eq_EC16
 -- name    : PricingInvCensored.eq_EC16
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:51:08.302806+00:00
 -- url     : https://prove2.me/theorems/b805b37d-e505-4a10-917e-0b3d2739c955

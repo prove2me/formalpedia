@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_25.Thm_GlobalTheory_CechPoset_exists_cech_cocycle_cohomologous
 -- name    : GlobalTheory.CechPoset.exists_cech_cocycle_cohomologous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:45:03.731779+00:00
 -- url     : https://prove2.me/theorems/e9259a37-2b4d-5c10-89a5-0ef7ae3d2994

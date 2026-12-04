@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e9.Thm_GlobalTheory_EtaForm_map_eq_of_etaValAt
 -- name    : GlobalTheory.EtaForm.map_eq_of_etaValAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:49:26.79015+00:00
 -- url     : https://prove2.me/theorems/f2e9c3f0-f9ef-5877-9be3-09672ab12323

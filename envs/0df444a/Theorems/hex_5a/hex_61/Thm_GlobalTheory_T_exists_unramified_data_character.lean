@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_61.Thm_GlobalTheory_T_exists_unramified_data_character
 -- name    : GlobalTheory.T.exists_unramified_data_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:09.355171+00:00
 -- url     : https://prove2.me/theorems/5a61120f-fcee-5f09-92b0-04105d1c60ef

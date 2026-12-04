@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a5.Thm_GlobalTheory_UnifConj_val_le_of_mem
 -- name    : GlobalTheory.UnifConj.val_le_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:26:56.111277+00:00
 -- url     : https://prove2.me/theorems/1ba5ff06-5bb2-548c-8e4d-df7d3e565576

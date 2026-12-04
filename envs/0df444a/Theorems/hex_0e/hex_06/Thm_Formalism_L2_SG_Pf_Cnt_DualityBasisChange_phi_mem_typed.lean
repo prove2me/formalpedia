@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_06.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_phi_mem_typed
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.phi_mem_typed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:56:16.967156+00:00
 -- url     : https://prove2.me/theorems/0e064710-51a4-562b-87c5-66dbe54a1979

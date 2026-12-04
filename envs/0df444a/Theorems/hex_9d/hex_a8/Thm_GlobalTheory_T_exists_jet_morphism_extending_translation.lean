@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a8.Thm_GlobalTheory_T_exists_jet_morphism_extending_translation
 -- name    : GlobalTheory.T.exists_jet_morphism_extending_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:49:09.875241+00:00
 -- url     : https://prove2.me/theorems/9da80322-4975-5303-a7f2-c5a5bf3b1026

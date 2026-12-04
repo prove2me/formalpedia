@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for PositivityTheory.ThKH.Iwas.piE_incl
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T03:09:36.852642+00:00
+-- url     : https://prove2.me/submissions/d6d852a5-3568-4693-b244-7be4d9c997e8
+
+import Definitions.hex_d4.hex_06.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_InertDef
+import Definitions.hex_50.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUniqueIsConjAt
+import Definitions.hex_cd.hex_fb.Def_Development_WeilBound_CoreStatements_LocalThetaKernels_IwasAd
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.ThKH PositivityTheory.ThKH.Iwas
+open scoped Matrix TensorProduct
+open NumberField IsDedekindDomain GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.LFun.InertChart GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.UG PositivityTheory.ThK
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {σ : E →ₐ[F] E} {n : ℕ}
+  {v : Pl F} {w : HeightOneSpectrum (𝓞 E)}
+namespace PositivityTheory.ThKH.Iwas
+theorem _root_.solution (h : w.under (𝓞 F) = v) (x : E) : piE h (inclR (F := F) (AF F) x) = algebraMap E _ x := by
+  change toCompl h (evFin F v 1 ⊗ₜ[F] x) = _
+  rw [map_one, toCompl_tmul, map_one, one_mul]
+end PositivityTheory.ThKH.Iwas

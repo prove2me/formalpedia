@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_08.Thm_Formalism_L2_Ker_retrVV_coe
 -- name    : Formalism.L2.Ker.retrVV_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:57:18.610505+00:00
 -- url     : https://prove2.me/theorems/91082fb9-d99a-5c49-b156-d546e8c6ab8c

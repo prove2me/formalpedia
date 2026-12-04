@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_Desc_descended_function_apply_w1_mul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.Desc.descended_function_apply_w1_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:55.304901+00:00
 -- url     : https://prove2.me/theorems/909f3c13-3eeb-5eb0-8da8-5f623f631eb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e8.Thm_PositivityTheory_ThKG_Tow_towerB_of
 -- name    : PositivityTheory.ThKG.Tow.towerB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:03.54815+00:00
 -- url     : https://prove2.me/theorems/2de89fbf-07fd-5e08-96b1-59c3a6cdf650

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_bb.Thm_GlobalTheory_FrobDescent_meet_RW
 -- name    : GlobalTheory.FrobDescent.meet_RW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:08:55.70848+00:00
 -- url     : https://prove2.me/theorems/14bb6bf6-f6f7-5ab8-9c27-3af48129486f

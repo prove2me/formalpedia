@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9e.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_LogIntegrable_66402728277a
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_LogIntegrable_66402728277a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:41:53.384813+00:00
 -- url     : https://prove2.me/theorems/b09e8a46-42f9-5f6e-af48-b6b3a232eb7f

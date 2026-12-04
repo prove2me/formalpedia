@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9d.Thm_GlobalTheory_TypeSum_sm_iterate_onePlusCas
 -- name    : GlobalTheory.TypeSum.sm_iterate_onePlusCas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:29.24359+00:00
 -- url     : https://prove2.me/theorems/db9d7524-f35a-563c-8a9b-4373d6a6c313

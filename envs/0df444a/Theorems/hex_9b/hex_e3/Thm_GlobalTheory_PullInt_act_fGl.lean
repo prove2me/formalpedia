@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e3.Thm_GlobalTheory_PullInt_act_fGl
 -- name    : GlobalTheory.PullInt.act_fGl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:09.305262+00:00
 -- url     : https://prove2.me/theorems/9be30ceb-9ced-5482-8a53-6180ea3d5c11

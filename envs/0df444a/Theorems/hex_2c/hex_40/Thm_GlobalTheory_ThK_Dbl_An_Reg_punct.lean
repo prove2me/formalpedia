@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_GlobalTheory_ThK_Dbl_An_Reg_punct
 -- name    : GlobalTheory.ThK.Dbl.An.Reg.punct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:40.845158+00:00
 -- url     : https://prove2.me/theorems/2c405a47-7c2f-5c3c-88d7-ad3dd6d430a2

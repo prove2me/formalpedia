@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_86.Thm_GlobalTheory_T_height_bounded_of_toL_mem_isCompact
 -- name    : GlobalTheory.T.height_bounded_of_toL_mem_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:13.82365+00:00
 -- url     : https://prove2.me/theorems/1686d7bc-1241-53ff-b013-902f2fb72e07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6e.Thm_GlobalTheory_CompFun_exists_idempotent
 -- name    : GlobalTheory.CompFun.exists_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:54:12.061008+00:00
 -- url     : https://prove2.me/theorems/2a6ec2e4-7964-582e-8104-c1b3dd6c21a3

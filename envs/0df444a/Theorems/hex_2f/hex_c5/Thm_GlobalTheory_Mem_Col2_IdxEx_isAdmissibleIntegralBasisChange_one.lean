@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c5.Thm_GlobalTheory_Mem_Col2_IdxEx_isAdmissibleIntegralBasisChange_one
 -- name    : GlobalTheory.Mem.Col2.IdxEx.isAdmissibleIntegralBasisChange_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:15:02.309064+00:00
 -- url     : https://prove2.me/theorems/2fc5a25d-87c0-5def-b91e-331b59ad2d22

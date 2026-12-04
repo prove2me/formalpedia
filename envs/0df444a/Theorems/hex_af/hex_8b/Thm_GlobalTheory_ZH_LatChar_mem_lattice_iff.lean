@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8b.Thm_GlobalTheory_ZH_LatChar_mem_lattice_iff
 -- name    : GlobalTheory.ZH.LatChar.mem_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:18.258944+00:00
 -- url     : https://prove2.me/theorems/af8b8cde-b14d-529c-a0ab-d8c3859a7d70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8e.Thm_GlobalTheory_UT_EvalLevel_exists_act_value
 -- name    : GlobalTheory.UT.EvalLevel.exists_act_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:15:41.623153+00:00
 -- url     : https://prove2.me/theorems/888e3a19-0e9a-5ee6-bba5-f7c0ac140a3b

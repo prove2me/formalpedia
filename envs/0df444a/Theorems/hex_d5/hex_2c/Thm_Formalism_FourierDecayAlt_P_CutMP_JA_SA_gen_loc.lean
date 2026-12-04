@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_gen_loc
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.gen_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:45:11.10964+00:00
 -- url     : https://prove2.me/theorems/d52c5594-7707-5401-8743-38a8df619d1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_12.Thm_GroundTheory_Automorphic_Parabolic_mk_mk_apply_of_mem_leviUnipotent
 -- name    : GroundTheory.Automorphic.Parabolic.mk_mk_apply_of_mem_leviUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:15:27.510131+00:00
 -- url     : https://prove2.me/theorems/5112d03e-4c6b-50e5-b254-e4a9d720263f

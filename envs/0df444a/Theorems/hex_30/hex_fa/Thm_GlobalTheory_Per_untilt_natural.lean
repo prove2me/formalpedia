@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fa.Thm_GlobalTheory_Per_untilt_natural
 -- name    : GlobalTheory.Per.untilt_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:40.750851+00:00
 -- url     : https://prove2.me/theorems/30fa4345-e053-5cc9-be48-df8b1231b8d3

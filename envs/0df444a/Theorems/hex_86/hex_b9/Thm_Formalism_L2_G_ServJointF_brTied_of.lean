@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b9.Thm_Formalism_L2_G_ServJointF_brTied_of
 -- name    : Formalism.L2.G.ServJointF.brTied_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:42.297251+00:00
 -- url     : https://prove2.me/theorems/86b9500b-6b94-57ef-a87a-a85c8d78db0a

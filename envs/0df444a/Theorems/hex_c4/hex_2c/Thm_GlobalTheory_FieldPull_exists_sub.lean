@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2c.Thm_GlobalTheory_FieldPull_exists_sub
 -- name    : GlobalTheory.FieldPull.exists_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:29.427923+00:00
 -- url     : https://prove2.me/theorems/c42cbc08-dc2a-5c5b-b6ea-974602b4ac4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_07.Thm_Formalism_L2_Ker_local_factor_over_two
 -- name    : Formalism.L2.Ker.local_factor_over_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:33:03.674161+00:00
 -- url     : https://prove2.me/theorems/76077949-21e8-52f4-930a-6bb01f69af6b

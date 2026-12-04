@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_80.Thm_Formalism_L2_SG_RealObj_FormRegularity_psi_of_frame
 -- name    : Formalism.L2.SG.RealObj.FormRegularity.psi_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:19:13.882505+00:00
 -- url     : https://prove2.me/theorems/97802e33-6d62-543f-9b75-8248eef20d91

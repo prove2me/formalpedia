@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_89.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_RayVanish_proof_of_ties_b96e0726663b
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_RayVanish_proof_of_ties_b96e0726663b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:32:14.550165+00:00
 -- url     : https://prove2.me/theorems/c98937d3-7194-5bed-8e6a-5f1ede4e60b3

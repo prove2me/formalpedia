@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_ConeFibreAverage_of_open_5abf249e4d46
 -- name    : P2M_GroundTheory_Heights__Heights_ConeFibreAverage_of_open_5abf249e4d46
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:40.733283+00:00
 -- url     : https://prove2.me/theorems/68c72398-2d2d-5121-8501-3507b4004e98

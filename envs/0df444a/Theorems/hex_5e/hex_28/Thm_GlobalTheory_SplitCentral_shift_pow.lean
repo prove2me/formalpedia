@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_28.Thm_GlobalTheory_SplitCentral_shift_pow
 -- name    : GlobalTheory.SplitCentral.shift_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:32.189651+00:00
 -- url     : https://prove2.me/theorems/5e28351e-a3bb-5106-8040-63eebe00440e

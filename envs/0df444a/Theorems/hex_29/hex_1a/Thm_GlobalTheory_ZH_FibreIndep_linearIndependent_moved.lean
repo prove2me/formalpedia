@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1a.Thm_GlobalTheory_ZH_FibreIndep_linearIndependent_moved
 -- name    : GlobalTheory.ZH.FibreIndep.linearIndependent_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:00.810776+00:00
 -- url     : https://prove2.me/theorems/291ad4d1-ad07-5dea-88de-07b78d11bf6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a5.Thm_GlobalTheory_ArcType_main
 -- name    : GlobalTheory.ArcType.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:02:52.480912+00:00
 -- url     : https://prove2.me/theorems/4ea5436c-e9aa-5d75-a21c-64eb2464efae

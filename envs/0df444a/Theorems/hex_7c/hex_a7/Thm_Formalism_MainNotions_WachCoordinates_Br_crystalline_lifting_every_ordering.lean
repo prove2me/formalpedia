@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a7.Thm_Formalism_MainNotions_WachCoordinates_Br_crystalline_lifting_every_ordering
 -- name    : Formalism.MainNotions.WachCoordinates.Br.crystalline_lifting_every_ordering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:09:34.083278+00:00
 -- url     : https://prove2.me/theorems/7ca7cc34-1bcd-59f5-a500-5233e353adc0

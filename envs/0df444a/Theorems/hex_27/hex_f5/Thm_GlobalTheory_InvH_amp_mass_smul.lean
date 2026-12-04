@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f5.Thm_GlobalTheory_InvH_amp_mass_smul
 -- name    : GlobalTheory.InvH.amp_mass_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:40:30.928296+00:00
 -- url     : https://prove2.me/theorems/27f55bbc-8ecb-49b3-b1a5-fad8246a55f4

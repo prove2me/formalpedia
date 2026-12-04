@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_30.Thm_GlobalTheory_PsCo_Pc3_RangeSh_ev_mul
 -- name    : GlobalTheory.PsCo.Pc3.RangeSh.ev_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:12:10.965151+00:00
 -- url     : https://prove2.me/theorems/a9307123-0acf-54ea-83f6-db659329eb92

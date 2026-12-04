@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_28.Thm_GlobalTheory_AdelicScalar_SizeBounds_sizes
 -- name    : GlobalTheory.AdelicScalar.SizeBounds.sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:45:24.714968+00:00
 -- url     : https://prove2.me/theorems/d528b121-aa49-5cf5-989b-9dbb87003ce3

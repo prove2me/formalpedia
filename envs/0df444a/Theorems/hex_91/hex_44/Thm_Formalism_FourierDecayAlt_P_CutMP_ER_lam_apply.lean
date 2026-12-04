@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_44.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_lam_apply
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.lam_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:09.815701+00:00
 -- url     : https://prove2.me/theorems/91445354-29ed-52f8-8c7a-ba063508b08e

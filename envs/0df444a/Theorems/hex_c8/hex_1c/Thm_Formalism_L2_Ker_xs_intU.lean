@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1c.Thm_Formalism_L2_Ker_xs_intU
 -- name    : Formalism.L2.Ker.xs_intU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:36.870507+00:00
 -- url     : https://prove2.me/theorems/c81cde68-ef69-5f19-b679-130ea97720f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6b.Thm_GlobalTheory_T_exists_neronNeutralComponent_finite_level
 -- name    : GlobalTheory.T.exists_neronNeutralComponent_finite_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:34.525726+00:00
 -- url     : https://prove2.me/theorems/596bedbc-2608-5fa4-a8cc-fef8ab9bda26

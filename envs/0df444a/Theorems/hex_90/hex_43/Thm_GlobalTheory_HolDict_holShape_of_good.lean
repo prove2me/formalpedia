@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_43.Thm_GlobalTheory_HolDict_holShape_of_good
 -- name    : GlobalTheory.HolDict.holShape_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:02:50.95522+00:00
 -- url     : https://prove2.me/theorems/90431165-3f48-5dd0-b2e9-dea8e2289dac

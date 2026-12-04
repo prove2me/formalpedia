@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d8.Thm_GlobalTheory_Proof_unfolding_bounded_integral_intV_inX
 -- name    : GlobalTheory.Proof.unfolding_bounded_integral.intV_inX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:37.814599+00:00
 -- url     : https://prove2.me/theorems/9dd8e044-457c-5a8e-9d46-c666aee48702

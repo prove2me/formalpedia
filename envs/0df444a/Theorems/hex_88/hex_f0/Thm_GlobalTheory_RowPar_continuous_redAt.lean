@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f0.Thm_GlobalTheory_RowPar_continuous_redAt
 -- name    : GlobalTheory.RowPar.continuous_redAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:15:27.468582+00:00
 -- url     : https://prove2.me/theorems/88f0f8d5-8fbb-56fb-8646-b6b9abb596a3

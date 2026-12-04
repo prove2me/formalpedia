@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_25.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_base_link_of_nonzero_delta
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.base_link_of_nonzero_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:58:03.031148+00:00
 -- url     : https://prove2.me/theorems/9d253d25-af96-5db9-a425-5b5bd7b65fe4

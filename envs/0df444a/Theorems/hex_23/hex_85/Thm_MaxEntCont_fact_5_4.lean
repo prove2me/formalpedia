@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_85.Thm_MaxEntCont_fact_5_4
 -- name    : MaxEntCont.fact_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T17:19:02.177747+00:00
 -- url     : https://prove2.me/theorems/2385e00f-b7e7-4406-b873-aa2d63ed11b1

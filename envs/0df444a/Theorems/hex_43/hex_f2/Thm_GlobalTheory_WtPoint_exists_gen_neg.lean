@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f2.Thm_GlobalTheory_WtPoint_exists_gen_neg
 -- name    : GlobalTheory.WtPoint.exists_gen_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:30.06016+00:00
 -- url     : https://prove2.me/theorems/43f2a4c1-c7b5-50ea-94a2-2b73ac78c6f6

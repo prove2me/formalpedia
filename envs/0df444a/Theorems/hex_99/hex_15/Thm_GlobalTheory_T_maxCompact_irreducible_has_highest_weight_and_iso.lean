@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_15.Thm_GlobalTheory_T_maxCompact_irreducible_has_highest_weight_and_iso
 -- name    : GlobalTheory.T.maxCompact_irreducible_has_highest_weight_and_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:49:00.98328+00:00
 -- url     : https://prove2.me/theorems/99156f62-0469-52db-b348-d4349c151bbf

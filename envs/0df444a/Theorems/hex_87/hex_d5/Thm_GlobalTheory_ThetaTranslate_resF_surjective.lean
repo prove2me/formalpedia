@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d5.Thm_GlobalTheory_ThetaTranslate_resF_surjective
 -- name    : GlobalTheory.ThetaTranslate.resF_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:31.45815+00:00
 -- url     : https://prove2.me/theorems/87d5850d-3a60-5618-9e3e-5b98fa4eeee3

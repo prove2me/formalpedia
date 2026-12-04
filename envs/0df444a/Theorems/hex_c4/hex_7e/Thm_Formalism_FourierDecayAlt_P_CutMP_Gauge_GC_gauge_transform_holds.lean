@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gauge_transform_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_transform_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:41.676419+00:00
 -- url     : https://prove2.me/theorems/c47e60b4-8a9c-5b7a-9b26-a7326f7462a4

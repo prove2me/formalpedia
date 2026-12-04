@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_74.Thm_ProdMixedTomo_lemma_4_4
 -- name    : ProdMixedTomo.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:19:23.288498+00:00
 -- url     : https://prove2.me/theorems/1a745180-4e86-4647-9bba-135fe9efe874

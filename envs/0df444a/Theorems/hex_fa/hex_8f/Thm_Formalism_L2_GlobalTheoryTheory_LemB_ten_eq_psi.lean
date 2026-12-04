@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8f.Thm_Formalism_L2_GlobalTheoryTheory_LemB_ten_eq_psi
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.ten_eq_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:32.188337+00:00
 -- url     : https://prove2.me/theorems/fa8ff7fa-3616-5cea-924c-03d7d1003e20

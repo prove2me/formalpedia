@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_68.Thm_GlobalTheory_T_hermitianFrames_complementUnitary_acts_on_terms
 -- name    : GlobalTheory.T.hermitianFrames_complementUnitary_acts_on_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T06:57:46.160544+00:00
 -- url     : https://prove2.me/theorems/8e68ec7a-0bac-46ea-ace8-a862071bd5c7

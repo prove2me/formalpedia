@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_02.Thm_GlobalTheory_Mem_DefiniteMeasure_exists_level
 -- name    : GlobalTheory.Mem.DefiniteMeasure.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:18:15.157306+00:00
 -- url     : https://prove2.me/theorems/c6023f41-adff-5562-b481-bbd6101afa0e

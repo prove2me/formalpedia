@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_90.Thm_Formalism_FourierDecayAlt_P_PBL_cv_zero
 -- name    : Formalism.FourierDecayAlt.P.PBL.cv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:28:09.231156+00:00
 -- url     : https://prove2.me/theorems/2e907efb-6f81-5056-8beb-8e99247cf89f

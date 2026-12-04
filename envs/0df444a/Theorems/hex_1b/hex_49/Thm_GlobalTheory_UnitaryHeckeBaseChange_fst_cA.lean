@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_49.Thm_GlobalTheory_UnitaryHeckeBaseChange_fst_cA
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.fst_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:53.638254+00:00
 -- url     : https://prove2.me/theorems/1b4974d9-1347-5d17-abdf-af48a873b3d6

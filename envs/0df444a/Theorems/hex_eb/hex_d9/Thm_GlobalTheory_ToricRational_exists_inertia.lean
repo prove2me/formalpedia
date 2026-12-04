@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d9.Thm_GlobalTheory_ToricRational_exists_inertia
 -- name    : GlobalTheory.ToricRational.exists_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:53.543037+00:00
 -- url     : https://prove2.me/theorems/ebd9c3e8-2dab-5aa2-ad4c-ad44b2c957aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_45.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_qOf_contOn
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.qOf_contOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:50.057564+00:00
 -- url     : https://prove2.me/theorems/9b45677c-1d2d-5337-a73b-b42e94a9e5f6

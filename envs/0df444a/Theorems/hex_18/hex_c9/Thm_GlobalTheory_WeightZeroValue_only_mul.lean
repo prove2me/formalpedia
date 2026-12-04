@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c9.Thm_GlobalTheory_WeightZeroValue_only_mul
 -- name    : GlobalTheory.WeightZeroValue.only_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:03.445129+00:00
 -- url     : https://prove2.me/theorems/18c9b0bc-5ab0-5459-8c66-5df158b02560

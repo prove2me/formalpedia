@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9f.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_CutOffBoundaryBound_9cfe89746ff3
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_CutOffBoundaryBound_9cfe89746ff3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:28.18161+00:00
 -- url     : https://prove2.me/theorems/019f837a-d91b-580a-ae2d-4800978037af

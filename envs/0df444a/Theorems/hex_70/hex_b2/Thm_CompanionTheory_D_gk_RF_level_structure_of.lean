@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b2.Thm_CompanionTheory_D_gk_RF_level_structure_of
 -- name    : CompanionTheory.D.gk.RF.level_structure_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:55.872793+00:00
 -- url     : https://prove2.me/theorems/70b2670c-a9a2-5502-8595-dc35062b8a8a

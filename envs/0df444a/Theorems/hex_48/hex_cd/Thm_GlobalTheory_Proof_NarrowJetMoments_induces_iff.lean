@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_cd.Thm_GlobalTheory_Proof_NarrowJetMoments_induces_iff
 -- name    : GlobalTheory.Proof.NarrowJetMoments.induces_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:23.28641+00:00
 -- url     : https://prove2.me/theorems/48cd5320-70d5-534b-835b-c65c3bd3f608

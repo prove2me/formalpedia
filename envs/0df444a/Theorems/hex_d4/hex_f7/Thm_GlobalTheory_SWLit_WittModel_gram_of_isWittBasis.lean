@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f7.Thm_GlobalTheory_SWLit_WittModel_gram_of_isWittBasis
 -- name    : GlobalTheory.SWLit.WittModel.gram_of_isWittBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:20.052889+00:00
 -- url     : https://prove2.me/theorems/d4f72861-f5e9-5ae4-82f4-51c44f5c1e55

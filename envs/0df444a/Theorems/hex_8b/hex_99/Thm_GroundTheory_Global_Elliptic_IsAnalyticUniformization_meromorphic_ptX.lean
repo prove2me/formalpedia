@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_99.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_meromorphic_ptX
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.meromorphic_ptX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:45:23.520369+00:00
 -- url     : https://prove2.me/theorems/8b99c25f-8b8a-57e1-8dd8-f6b4fb2bac26

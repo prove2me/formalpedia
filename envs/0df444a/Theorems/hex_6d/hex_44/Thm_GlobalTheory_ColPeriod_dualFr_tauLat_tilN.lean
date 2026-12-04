@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_44.Thm_GlobalTheory_ColPeriod_dualFr_tauLat_tilN
 -- name    : GlobalTheory.ColPeriod.dualFr_tauLat_tilN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:56.030169+00:00
 -- url     : https://prove2.me/theorems/6d4443dd-4d77-58ea-a838-4fb897d1f597

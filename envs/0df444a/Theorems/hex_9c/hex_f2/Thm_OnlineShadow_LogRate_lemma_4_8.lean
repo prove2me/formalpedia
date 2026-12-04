@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f2.Thm_OnlineShadow_LogRate_lemma_4_8
 -- name    : OnlineShadow.LogRate.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T04:04:21.773739+00:00
 -- url     : https://prove2.me/theorems/9cf261bf-7445-4eb3-b80d-7620334f7cb5

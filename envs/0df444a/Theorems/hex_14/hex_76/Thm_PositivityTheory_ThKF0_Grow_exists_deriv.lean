@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_76.Thm_PositivityTheory_ThKF0_Grow_exists_deriv
 -- name    : PositivityTheory.ThKF0.Grow.exists_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:40.153305+00:00
 -- url     : https://prove2.me/theorems/1476cf2f-409d-5b3a-981e-2c901cd5e513

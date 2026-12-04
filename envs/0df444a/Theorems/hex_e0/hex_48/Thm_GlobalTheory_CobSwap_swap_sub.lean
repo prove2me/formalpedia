@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_48.Thm_GlobalTheory_CobSwap_swap_sub
 -- name    : GlobalTheory.CobSwap.swap_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:27.509335+00:00
 -- url     : https://prove2.me/theorems/e0482547-b385-55d0-b45f-e192f98ea5ee

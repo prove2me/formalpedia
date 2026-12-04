@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_93.Thm_GlobalTheory_TrueTheta_approx
 -- name    : GlobalTheory.TrueTheta.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:13:26.41815+00:00
 -- url     : https://prove2.me/theorems/8f93f91b-30c6-5d2a-8ec4-aaf0a0b7d8fc

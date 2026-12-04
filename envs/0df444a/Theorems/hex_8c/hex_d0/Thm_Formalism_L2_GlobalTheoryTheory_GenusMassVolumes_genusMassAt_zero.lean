@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d0.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_genusMassAt_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.genusMassAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:55:55.422616+00:00
 -- url     : https://prove2.me/theorems/8cd0f39e-8918-595d-a55a-c9780c665a9e

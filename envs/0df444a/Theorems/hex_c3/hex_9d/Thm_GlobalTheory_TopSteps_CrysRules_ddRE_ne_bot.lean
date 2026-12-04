@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9d.Thm_GlobalTheory_TopSteps_CrysRules_ddRE_ne_bot
 -- name    : GlobalTheory.TopSteps.CrysRules.ddRE_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:55.038364+00:00
 -- url     : https://prove2.me/theorems/c39d97d7-ef3c-5367-b195-efe811e8e4f8

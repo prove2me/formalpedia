@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_71.Thm_GlobalTheory_HomExtExamples_homExtendsOverDVR_holds
 -- name    : GlobalTheory.HomExtExamples.homExtendsOverDVR_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:46:10.505991+00:00
 -- url     : https://prove2.me/theorems/f5716ffd-c82c-507c-9383-55583d98823f

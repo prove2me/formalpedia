@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e3.Thm_GlobalTheory_BrCompare_capelliDeterminantFirstRows_mem_bmW
 -- name    : GlobalTheory.BrCompare.capelliDeterminantFirstRows_mem_bmW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:26:49.539319+00:00
 -- url     : https://prove2.me/theorems/82e31ec0-a6d3-55a3-9fd5-3e4055f63efb

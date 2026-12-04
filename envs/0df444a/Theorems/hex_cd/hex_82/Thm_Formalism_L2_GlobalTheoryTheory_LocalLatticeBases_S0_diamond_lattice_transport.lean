@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_82.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_diamond_lattice_transport
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.diamond_lattice_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:48.400785+00:00
 -- url     : https://prove2.me/theorems/cd82c3d9-ed8d-53d1-9f9f-4adc00d869fc

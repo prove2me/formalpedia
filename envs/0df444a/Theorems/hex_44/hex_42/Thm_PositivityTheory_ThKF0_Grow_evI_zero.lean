@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_42.Thm_PositivityTheory_ThKF0_Grow_evI_zero
 -- name    : PositivityTheory.ThKF0.Grow.evI_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:51.311157+00:00
 -- url     : https://prove2.me/theorems/4442fab1-7a6c-57a8-9ac7-a2c00bdaeb03

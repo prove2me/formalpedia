@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_aa.Thm_GlobalTheory_ChainScalar_ip_act
 -- name    : GlobalTheory.ChainScalar.ip_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:49:47.65085+00:00
 -- url     : https://prove2.me/theorems/1daaa592-5d78-5692-ae1d-1b027084811a

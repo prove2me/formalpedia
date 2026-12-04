@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f3.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_monW_ge_cNu
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.monW_ge_cNu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:59:00.191829+00:00
 -- url     : https://prove2.me/theorems/2ff3836f-2b3c-5b22-b117-bd6c1f1a1c9d

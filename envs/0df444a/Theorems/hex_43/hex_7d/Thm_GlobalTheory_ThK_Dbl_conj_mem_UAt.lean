@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7d.Thm_GlobalTheory_ThK_Dbl_conj_mem_UAt
 -- name    : GlobalTheory.ThK.Dbl.conj_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:17:23.196454+00:00
 -- url     : https://prove2.me/theorems/437d161c-8108-50e6-af53-122e78288f64

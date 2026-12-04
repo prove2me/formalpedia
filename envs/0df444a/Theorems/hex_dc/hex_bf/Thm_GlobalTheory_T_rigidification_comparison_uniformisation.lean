@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_bf.Thm_GlobalTheory_T_rigidification_comparison_uniformisation
 -- name    : GlobalTheory.T.rigidification_comparison_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:08.728948+00:00
 -- url     : https://prove2.me/theorems/dcbf074c-bc36-5a8d-b452-d2cf7e14210b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_91.Thm_rogozinOppositeFirstPassageKernelV1
 -- name    : rogozinOppositeFirstPassageKernelV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:32:14.680931+00:00
 -- url     : https://prove2.me/theorems/4b91b29c-4477-50ee-a1ef-8ff5e2fc513f

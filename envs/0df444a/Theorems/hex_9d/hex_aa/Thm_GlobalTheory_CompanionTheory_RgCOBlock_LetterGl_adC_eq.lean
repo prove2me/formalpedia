@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_aa.Thm_GlobalTheory_CompanionTheory_RgCOBlock_LetterGl_adC_eq
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.LetterGl.adC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:36:58.220506+00:00
 -- url     : https://prove2.me/theorems/9daa5a10-ca9d-52e0-ac90-d2039cf20708

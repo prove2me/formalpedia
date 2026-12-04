@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5f.Thm_Formalism_MainNotions_N_Ln03_Pf_phiIt_levB
 -- name    : Formalism.MainNotions.N.Ln03.Pf.phiIt_levB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:31:50.28763+00:00
 -- url     : https://prove2.me/theorems/895ff569-4420-59dd-bc23-52964f9e0282

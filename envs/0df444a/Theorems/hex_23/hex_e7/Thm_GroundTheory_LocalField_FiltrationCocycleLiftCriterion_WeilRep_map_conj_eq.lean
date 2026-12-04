@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e7.Thm_GroundTheory_LocalField_FiltrationCocycleLiftCriterion_WeilRep_map_conj_eq
 -- name    : GroundTheory.LocalField.FiltrationCocycleLiftCriterion.WeilRep.map_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:18.939485+00:00
 -- url     : https://prove2.me/theorems/23e7de98-8cfb-5005-a0f3-5e4351397f7a

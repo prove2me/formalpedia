@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_95.Thm_GlobalTheory_ConjPlaceRedGen_redFn_eq_one_of_conj
 -- name    : GlobalTheory.ConjPlaceRedGen.redFn_eq_one_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:24:26.920477+00:00
 -- url     : https://prove2.me/theorems/1c95f384-37c4-568d-872b-3502cb01f3fb

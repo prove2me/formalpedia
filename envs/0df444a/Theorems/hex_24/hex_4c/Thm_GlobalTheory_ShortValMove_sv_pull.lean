@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4c.Thm_GlobalTheory_ShortValMove_sv_pull
 -- name    : GlobalTheory.ShortValMove.sv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:46.721816+00:00
 -- url     : https://prove2.me/theorems/244cab2d-6ce9-5b76-9165-3c76cb3f30b8

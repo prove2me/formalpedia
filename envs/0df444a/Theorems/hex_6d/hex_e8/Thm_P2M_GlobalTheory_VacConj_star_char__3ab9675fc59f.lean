@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e8.Thm_P2M_GlobalTheory_VacConj_star_char__3ab9675fc59f
 -- name    : P2M_GlobalTheory_VacConj_star_char__3ab9675fc59f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:58.324487+00:00
 -- url     : https://prove2.me/theorems/6de8afa8-bb9a-572e-af30-904bf82bb995

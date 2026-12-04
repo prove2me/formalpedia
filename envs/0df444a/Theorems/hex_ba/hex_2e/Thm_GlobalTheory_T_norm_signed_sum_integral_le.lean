@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2e.Thm_GlobalTheory_T_norm_signed_sum_integral_le
 -- name    : GlobalTheory.T.norm_signed_sum_integral_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:18.502931+00:00
 -- url     : https://prove2.me/theorems/ba2ef21b-879b-5f21-aca6-14318ed8923b

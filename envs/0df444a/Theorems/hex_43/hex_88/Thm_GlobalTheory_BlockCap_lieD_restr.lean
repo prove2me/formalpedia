@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_88.Thm_GlobalTheory_BlockCap_lieD_restr
 -- name    : GlobalTheory.BlockCap.lieD_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:07.549766+00:00
 -- url     : https://prove2.me/theorems/43889911-f10b-5f5b-baa6-4405225af2b4

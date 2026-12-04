@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_bd.Thm_SellingData_ListsBinary_proposition1_efficient_monotone
 -- name    : SellingData.ListsBinary.proposition1_efficient_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:20:55.40124+00:00
 -- url     : https://prove2.me/theorems/82bda102-e2ac-4721-8008-83f9fc194f34

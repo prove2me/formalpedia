@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_initial_coefficient_of_start_matrix
 -- name    : Formalism.FourierDecayAlt.P.CutMP.initial_coefficient_of_start_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:49.331926+00:00
 -- url     : https://prove2.me/theorems/970d2ca9-163f-5b6a-a208-37a5ace5aa53

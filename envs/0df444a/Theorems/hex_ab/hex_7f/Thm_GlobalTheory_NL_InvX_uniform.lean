@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7f.Thm_GlobalTheory_NL_InvX_uniform
 -- name    : GlobalTheory.NL.InvX.uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:06.87921+00:00
 -- url     : https://prove2.me/theorems/ab7f75bd-d66f-5f1c-8320-8ae4598b6874

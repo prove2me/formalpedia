@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_83.Thm_GlobalTheory_AdThSympl_psi_symplOH_eq_of_isONFr
 -- name    : GlobalTheory.AdThSympl.psi_symplOH_eq_of_isONFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:46:19.01219+00:00
 -- url     : https://prove2.me/theorems/9583a87f-f3d7-528a-acc9-8b0e4e9cdede

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b6.Thm_BreakingSample_PolicyEval_eq_70
 -- name    : BreakingSample.PolicyEval.eq_70
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:48.866683+00:00
 -- url     : https://prove2.me/theorems/d3b66440-9071-478f-bc9f-7f053dbd1355

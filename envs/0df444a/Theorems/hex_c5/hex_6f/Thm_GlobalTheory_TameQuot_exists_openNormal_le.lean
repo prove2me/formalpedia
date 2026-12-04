@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6f.Thm_GlobalTheory_TameQuot_exists_openNormal_le
 -- name    : GlobalTheory.TameQuot.exists_openNormal_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:42.506141+00:00
 -- url     : https://prove2.me/theorems/c56fa1b5-6dbe-5309-88b1-6819c21ebe4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_56.Thm_PositivityTheory_ThKF0_Lib_heisLine_tens
 -- name    : PositivityTheory.ThKF0.Lib.heisLine_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:49.229784+00:00
 -- url     : https://prove2.me/theorems/425617a3-fd8f-50fd-96b4-2625e14b0e0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e6.Thm_VHC_vc_member_add
 -- name    : VHC.vc_member_add
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T17:38:26.402564+00:00
 -- url     : https://prove2.me/theorems/1ce6929d-c6e4-4481-a320-1cefbd99fe57

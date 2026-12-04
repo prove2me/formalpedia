@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0e.Thm_GlobalTheory_ThK_Dbl_sl_tensor
 -- name    : GlobalTheory.ThK.Dbl.sl_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:31:05.564238+00:00
 -- url     : https://prove2.me/theorems/f90e8bcb-0bdd-5c7b-8e4f-aabc78aad6d1

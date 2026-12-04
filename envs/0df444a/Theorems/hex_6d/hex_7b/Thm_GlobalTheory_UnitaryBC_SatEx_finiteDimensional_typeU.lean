@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7b.Thm_GlobalTheory_UnitaryBC_SatEx_finiteDimensional_typeU
 -- name    : GlobalTheory.UnitaryBC.SatEx.finiteDimensional_typeU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:43.138785+00:00
 -- url     : https://prove2.me/theorems/6d7b345b-884e-5c1b-9b97-461fa63c5543

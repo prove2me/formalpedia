@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2e.Thm_GlobalTheory_IntTerm_defLat_eq_pairLat
 -- name    : GlobalTheory.IntTerm.defLat_eq_pairLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:17:13.725151+00:00
 -- url     : https://prove2.me/theorems/d52ef5e4-2e51-5572-9c01-870711db67aa

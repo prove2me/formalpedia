@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_93.Thm_GlobalTheory_ConjReading_branch_of_pins
 -- name    : GlobalTheory.ConjReading.branch_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:29.771646+00:00
 -- url     : https://prove2.me/theorems/3d936baa-7062-5a73-9a15-ab81696f7034

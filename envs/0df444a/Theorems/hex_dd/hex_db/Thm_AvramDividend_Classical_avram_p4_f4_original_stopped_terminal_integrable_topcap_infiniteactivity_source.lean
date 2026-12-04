@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_db.Thm_AvramDividend_Classical_avram_p4_f4_original_stopped_terminal_integrable_topcap_infiniteactivity_source
 -- name    : AvramDividend.Classical.avram_p4_f4_original_stopped_terminal_integrable_topcap_infiniteactivity_source
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T07:31:11.92937+00:00
 -- url     : https://prove2.me/theorems/dddb939e-45ed-4229-bc13-173dda719f7b

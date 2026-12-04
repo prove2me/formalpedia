@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_aa.Thm_GlobalTheory_BrCompare_rE_comm_rCap
 -- name    : GlobalTheory.BrCompare.rE_comm_rCap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:41:24.974166+00:00
 -- url     : https://prove2.me/theorems/76aa5ff1-c306-513c-beab-75709ad0aeed

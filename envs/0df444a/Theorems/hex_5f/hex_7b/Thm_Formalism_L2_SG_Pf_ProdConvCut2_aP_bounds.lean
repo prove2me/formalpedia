@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7b.Thm_Formalism_L2_SG_Pf_ProdConvCut2_aP_bounds
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.aP_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:21.139337+00:00
 -- url     : https://prove2.me/theorems/5f7b2990-9efb-532f-9f32-702d6c8f5c36

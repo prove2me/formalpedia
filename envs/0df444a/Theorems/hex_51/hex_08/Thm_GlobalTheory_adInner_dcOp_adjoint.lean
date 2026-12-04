@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_08.Thm_GlobalTheory_adInner_dcOp_adjoint
 -- name    : GlobalTheory.adInner_dcOp_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:05.08251+00:00
 -- url     : https://prove2.me/theorems/51082779-45b8-5288-8b00-12c316961b8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1f.Thm_GlobalTheory_T_harishChandraInducedTypeChar_eq_productList
 -- name    : GlobalTheory.T.harishChandraInducedTypeChar_eq_productList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:23.611192+00:00
 -- url     : https://prove2.me/theorems/2f1ff431-b10d-53cf-9e36-30bed336e52c

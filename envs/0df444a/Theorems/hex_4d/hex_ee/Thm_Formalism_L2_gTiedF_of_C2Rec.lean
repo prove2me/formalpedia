@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ee.Thm_Formalism_L2_gTiedF_of_C2Rec
 -- name    : Formalism.L2.gTiedF_of_C2Rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:16:45.863362+00:00
 -- url     : https://prove2.me/theorems/4dee871c-7277-5bf0-8e33-1b3260baaa29

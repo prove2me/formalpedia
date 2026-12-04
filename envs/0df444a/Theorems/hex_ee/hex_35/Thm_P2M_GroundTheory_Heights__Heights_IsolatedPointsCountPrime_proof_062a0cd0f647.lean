@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_35.Thm_P2M_GroundTheory_Heights__Heights_IsolatedPointsCountPrime_proof_062a0cd0f647
 -- name    : P2M_GroundTheory_Heights__Heights_IsolatedPointsCountPrime_proof_062a0cd0f647
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:16:16.371013+00:00
 -- url     : https://prove2.me/theorems/ee351930-e471-5164-b978-fd19785ae7ae

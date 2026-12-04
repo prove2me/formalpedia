@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_68.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_local_basis_change_decomp_compatible
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.local_basis_change_decomp_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:46:31.106018+00:00
 -- url     : https://prove2.me/theorems/1a6863bb-0b68-505b-b48c-d8c1771c139d

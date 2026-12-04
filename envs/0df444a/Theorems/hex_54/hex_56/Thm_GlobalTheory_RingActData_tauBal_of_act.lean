@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_56.Thm_GlobalTheory_RingActData_tauBal_of_act
 -- name    : GlobalTheory.RingActData.tauBal_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:43.155382+00:00
 -- url     : https://prove2.me/theorems/5456845f-4b5c-5959-8726-1a6115e5a504

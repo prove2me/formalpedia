@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_38.Thm_GlobalTheory_IndexAssembly_one_le_b
 -- name    : GlobalTheory.IndexAssembly.one_le_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:58:06.152149+00:00
 -- url     : https://prove2.me/theorems/67380ab5-c356-518b-989c-eababf9cee93

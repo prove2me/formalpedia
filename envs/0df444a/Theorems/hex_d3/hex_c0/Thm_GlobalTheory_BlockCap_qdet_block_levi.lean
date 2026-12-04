@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c0.Thm_GlobalTheory_BlockCap_qdet_block_levi
 -- name    : GlobalTheory.BlockCap.qdet_block_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:03:18.369128+00:00
 -- url     : https://prove2.me/theorems/d3c00ac1-74bf-5d05-a7ff-46deb13f97b3

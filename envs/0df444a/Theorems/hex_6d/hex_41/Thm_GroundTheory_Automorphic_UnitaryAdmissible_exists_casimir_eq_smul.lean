@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_41.Thm_GroundTheory_Automorphic_UnitaryAdmissible_exists_casimir_eq_smul
 -- name    : GroundTheory.Automorphic.UnitaryAdmissible.exists_casimir_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:18:09.081924+00:00
 -- url     : https://prove2.me/theorems/6d41205e-69bf-5a9e-bcd6-bf604b382fd9

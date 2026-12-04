@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_76.Thm_GlobalTheory_MomT_FromComb_chiFac_mem
 -- name    : GlobalTheory.MomT.FromComb.chiFac_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:19:09.275156+00:00
 -- url     : https://prove2.me/theorems/7d764d03-aeb0-51c8-b99e-5e9fd1b9a83b

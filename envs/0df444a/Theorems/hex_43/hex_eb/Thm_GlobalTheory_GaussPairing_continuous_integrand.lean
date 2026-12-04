@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_eb.Thm_GlobalTheory_GaussPairing_continuous_integrand
 -- name    : GlobalTheory.GaussPairing.continuous_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:24:33.684634+00:00
 -- url     : https://prove2.me/theorems/43eb8395-ebec-5b3d-b074-6d3ae1bd2ff9

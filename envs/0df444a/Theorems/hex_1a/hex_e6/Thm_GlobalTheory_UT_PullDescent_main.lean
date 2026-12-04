@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e6.Thm_GlobalTheory_UT_PullDescent_main
 -- name    : GlobalTheory.UT.PullDescent.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:10:03.9389+00:00
 -- url     : https://prove2.me/theorems/1ae6c12b-1a6b-566b-b0f5-632fe87be2f4

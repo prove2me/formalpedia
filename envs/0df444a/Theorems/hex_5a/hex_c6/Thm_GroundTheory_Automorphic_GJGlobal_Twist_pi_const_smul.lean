@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c6.Thm_GroundTheory_Automorphic_GJGlobal_Twist_pi_const_smul
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.pi_const_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:09.807031+00:00
 -- url     : https://prove2.me/theorems/5ac6585a-8682-5f7b-9e27-35e2f717fdd6

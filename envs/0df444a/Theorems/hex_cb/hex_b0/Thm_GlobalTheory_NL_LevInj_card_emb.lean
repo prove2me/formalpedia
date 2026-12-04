@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b0.Thm_GlobalTheory_NL_LevInj_card_emb
 -- name    : GlobalTheory.NL.LevInj.card_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:06:02.739157+00:00
 -- url     : https://prove2.me/theorems/cbb086fc-ccba-5a38-b122-d4d81387d2e5

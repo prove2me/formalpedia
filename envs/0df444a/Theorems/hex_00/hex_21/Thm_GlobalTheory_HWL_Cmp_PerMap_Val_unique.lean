@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_21.Thm_GlobalTheory_HWL_Cmp_PerMap_Val_unique
 -- name    : GlobalTheory.HWL.Cmp.PerMap.Val.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:22:53.879442+00:00
 -- url     : https://prove2.me/theorems/0021d47c-6695-5bdc-99d9-fc5b5734e2e4

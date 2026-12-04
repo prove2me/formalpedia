@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1e.Thm_GlobalTheory_Toroidal_smul_trForm_mem
 -- name    : GlobalTheory.Toroidal.smul_trForm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:59.768894+00:00
 -- url     : https://prove2.me/theorems/3b1ef8f1-62f5-5d5d-903f-2dc702cb422c

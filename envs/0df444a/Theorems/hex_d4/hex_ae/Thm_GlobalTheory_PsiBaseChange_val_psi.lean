@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ae.Thm_GlobalTheory_PsiBaseChange_val_psi
 -- name    : GlobalTheory.PsiBaseChange.val_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:21:14.877239+00:00
 -- url     : https://prove2.me/theorems/d4ae140b-fb90-5e09-8d6c-7acd51ef1450

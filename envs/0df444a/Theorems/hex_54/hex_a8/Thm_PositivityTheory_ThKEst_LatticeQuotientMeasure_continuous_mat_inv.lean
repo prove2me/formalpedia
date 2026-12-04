@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a8.Thm_PositivityTheory_ThKEst_LatticeQuotientMeasure_continuous_mat_inv
 -- name    : PositivityTheory.ThKEst.LatticeQuotientMeasure.continuous_mat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:45.225241+00:00
 -- url     : https://prove2.me/theorems/54a82971-196e-5b44-b8a4-6a5826894b6e

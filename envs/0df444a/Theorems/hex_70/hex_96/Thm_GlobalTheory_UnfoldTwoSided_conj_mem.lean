@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_96.Thm_GlobalTheory_UnfoldTwoSided_conj_mem
 -- name    : GlobalTheory.UnfoldTwoSided.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:23.844685+00:00
 -- url     : https://prove2.me/theorems/7096f274-296d-5e98-a811-55e98af63a95

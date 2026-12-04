@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d1.Thm_GroundTheory_Arith_Abelian_det_endTate
 -- name    : GroundTheory.Arith.Abelian.det_endTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:04:38.265957+00:00
 -- url     : https://prove2.me/theorems/85d11475-9f17-5e96-8f36-0a6ce6bed81a

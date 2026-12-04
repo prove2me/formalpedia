@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_0d.Thm_Formalism_L2_Ker_rf_repsB
 -- name    : Formalism.L2.Ker.rf_repsB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:00:39.30819+00:00
 -- url     : https://prove2.me/theorems/200dce65-d55c-5b1e-8583-417b395372d5

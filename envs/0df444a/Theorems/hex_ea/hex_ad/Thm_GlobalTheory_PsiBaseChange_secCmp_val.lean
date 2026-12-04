@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ad.Thm_GlobalTheory_PsiBaseChange_secCmp_val
 -- name    : GlobalTheory.PsiBaseChange.secCmp_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:59.030927+00:00
 -- url     : https://prove2.me/theorems/eaadc980-08ec-5fbd-a540-53d3c3beb13f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c1.Thm_Formalism_L2_SG_Pf_ProdConvCut2_jac_one
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.jac_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:33.75128+00:00
 -- url     : https://prove2.me/theorems/1bc13baa-f4a5-5040-8426-d61f14de2a60

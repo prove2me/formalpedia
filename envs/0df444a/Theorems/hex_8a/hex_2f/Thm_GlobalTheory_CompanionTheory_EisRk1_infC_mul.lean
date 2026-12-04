@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2f.Thm_GlobalTheory_CompanionTheory_EisRk1_infC_mul
 -- name    : GlobalTheory.CompanionTheory.EisRk1.infC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:46:51.552753+00:00
 -- url     : https://prove2.me/theorems/8a2feaed-4302-515b-8cde-28b66ce1d8a2

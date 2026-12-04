@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_08.Thm_GlobalTheory_Contr_contraction
 -- name    : GlobalTheory.Contr.contraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:38:37.249045+00:00
 -- url     : https://prove2.me/theorems/7f08d614-bda3-5ac9-b0ef-7b599e732fa0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6d.Thm_GlobalTheory_UnipKill_lieD_single_leviEmb
 -- name    : GlobalTheory.UnipKill.lieD_single_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:47.640719+00:00
 -- url     : https://prove2.me/theorems/f26d31da-d2e5-52fd-b0d6-77e05da428f9

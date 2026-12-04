@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f5.Thm_GlobalTheory_ThetaCharts_exists_charts
 -- name    : GlobalTheory.ThetaCharts.exists_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:12:29.640267+00:00
 -- url     : https://prove2.me/theorems/f4f5d0d2-5ead-5e7e-ac9c-d18ee9f9b9b1

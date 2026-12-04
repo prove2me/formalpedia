@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e1.Thm_GlobalTheory_ExportSeries_Frame_isThetaAt_vec
 -- name    : GlobalTheory.ExportSeries.Frame.isThetaAt_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:27:53.81849+00:00
 -- url     : https://prove2.me/theorems/c3e1005c-d005-56b4-a9d7-6349df3da57d

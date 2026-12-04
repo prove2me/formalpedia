@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_1a.Thm_GlobalTheory_T_fockVectorsOfThetaDatum_injective
 -- name    : GlobalTheory.T.fockVectorsOfThetaDatum_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:40:03.586876+00:00
 -- url     : https://prove2.me/theorems/321ab0df-b5e0-5d9b-a2b2-12eaa9698c4d

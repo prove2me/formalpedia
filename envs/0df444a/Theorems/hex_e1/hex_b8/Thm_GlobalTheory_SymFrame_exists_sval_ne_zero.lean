@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b8.Thm_GlobalTheory_SymFrame_exists_sval_ne_zero
 -- name    : GlobalTheory.SymFrame.exists_sval_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:50.116579+00:00
 -- url     : https://prove2.me/theorems/e1b844d3-8d20-5fc1-82eb-10a1f38f397d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_82.Thm_GlobalTheory_translate_unitary_lifts
 -- name    : GlobalTheory.translate_unitary_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:35.567632+00:00
 -- url     : https://prove2.me/theorems/88822abf-8645-54ee-a282-5a5b0a3e0bf2

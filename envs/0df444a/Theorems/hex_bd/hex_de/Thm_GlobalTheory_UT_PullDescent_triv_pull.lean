@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_de.Thm_GlobalTheory_UT_PullDescent_triv_pull
 -- name    : GlobalTheory.UT.PullDescent.triv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:03.312464+00:00
 -- url     : https://prove2.me/theorems/bddec156-1b3b-5b77-bbac-aca50bcb9f0f

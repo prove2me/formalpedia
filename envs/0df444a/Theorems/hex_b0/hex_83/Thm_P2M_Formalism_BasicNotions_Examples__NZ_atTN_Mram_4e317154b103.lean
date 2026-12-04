@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_83.Thm_P2M_Formalism_BasicNotions_Examples__NZ_atTN_Mram_4e317154b103
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_atTN_Mram_4e317154b103
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:55:51.084759+00:00
 -- url     : https://prove2.me/theorems/b0834184-c618-5f19-afac-8ae850c1778c

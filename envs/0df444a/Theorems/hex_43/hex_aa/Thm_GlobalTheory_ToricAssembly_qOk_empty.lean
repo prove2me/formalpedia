@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_aa.Thm_GlobalTheory_ToricAssembly_qOk_empty
 -- name    : GlobalTheory.ToricAssembly.qOk_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:27.412838+00:00
 -- url     : https://prove2.me/theorems/43aa720f-9d4b-591e-a5c6-2396412c9fdc

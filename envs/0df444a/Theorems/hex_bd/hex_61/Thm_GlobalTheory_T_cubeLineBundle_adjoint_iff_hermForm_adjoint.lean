@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_61.Thm_GlobalTheory_T_cubeLineBundle_adjoint_iff_hermForm_adjoint
 -- name    : GlobalTheory.T.cubeLineBundle_adjoint_iff_hermForm_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:24:26.696159+00:00
 -- url     : https://prove2.me/theorems/bd617c76-4d2f-5873-80fa-0bfec86c02b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_63.Thm_Formalism_FourierDecayAlt_P_VandermondePolynomialIntegral_orb_split_pt
 -- name    : Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.orb_split_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:16:51.70723+00:00
 -- url     : https://prove2.me/theorems/ae63fdd9-33f4-5116-87a4-14f75434175e

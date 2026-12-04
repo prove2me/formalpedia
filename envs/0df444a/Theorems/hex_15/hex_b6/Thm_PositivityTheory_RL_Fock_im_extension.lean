@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b6.Thm_PositivityTheory_RL_Fock_im_extension
 -- name    : PositivityTheory.RL.Fock.im_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:47.122502+00:00
 -- url     : https://prove2.me/theorems/15b6a12d-474a-5682-80bf-0bb2b23fd426

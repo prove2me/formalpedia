@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f7.Thm_GlobalTheory_CoefMapRecord_exists_io_record
 -- name    : GlobalTheory.CoefMapRecord.exists_io_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:03:40.460145+00:00
 -- url     : https://prove2.me/theorems/0ff7a246-e158-5062-a618-cbadea7c58aa

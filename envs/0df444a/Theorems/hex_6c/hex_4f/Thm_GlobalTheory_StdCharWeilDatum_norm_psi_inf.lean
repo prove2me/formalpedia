@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4f.Thm_GlobalTheory_StdCharWeilDatum_norm_psi_inf
 -- name    : GlobalTheory.StdCharWeilDatum.norm_psi_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:21:13.085404+00:00
 -- url     : https://prove2.me/theorems/6c4fd23f-43c2-5992-bd35-6f20867aced7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_15.Thm_GlobalTheory_KernelRep_exists_finite_closed_kernel
 -- name    : GlobalTheory.KernelRep.exists_finite_closed_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:20.202966+00:00
 -- url     : https://prove2.me/theorems/77153ce1-24fb-5200-8d5a-ef2d3887ef04

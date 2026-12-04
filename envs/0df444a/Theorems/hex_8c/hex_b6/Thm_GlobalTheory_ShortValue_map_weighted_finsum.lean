@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b6.Thm_GlobalTheory_ShortValue_map_weighted_finsum
 -- name    : GlobalTheory.ShortValue.map_weighted_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:02.239904+00:00
 -- url     : https://prove2.me/theorems/8cb648fa-80fc-5bdc-9821-653777e70d2b

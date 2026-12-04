@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_95.Thm_GlobalTheory_QNormal_unfNe_transfer
 -- name    : GlobalTheory.QNormal.unfNe_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:40.97429+00:00
 -- url     : https://prove2.me/theorems/899534c1-3a71-5879-8f3e-bc2671486c10

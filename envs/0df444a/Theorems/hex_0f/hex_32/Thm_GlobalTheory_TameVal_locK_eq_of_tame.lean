@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_32.Thm_GlobalTheory_TameVal_locK_eq_of_tame
 -- name    : GlobalTheory.TameVal.locK_eq_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:39.48375+00:00
 -- url     : https://prove2.me/theorems/0f32762a-82b5-549f-a3a7-687e9536be60

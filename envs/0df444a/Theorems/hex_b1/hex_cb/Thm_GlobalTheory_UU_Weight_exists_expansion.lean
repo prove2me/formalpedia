@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_cb.Thm_GlobalTheory_UU_Weight_exists_expansion
 -- name    : GlobalTheory.UU.Weight.exists_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:33.839643+00:00
 -- url     : https://prove2.me/theorems/b1cb2f8c-1594-5198-af66-dcf1e5f1a792

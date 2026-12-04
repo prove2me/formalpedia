@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_38.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_lphi_deriv_bdd
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.lphi_deriv_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:02:48.778141+00:00
 -- url     : https://prove2.me/theorems/cd38d3cd-5642-4526-a76d-16b15982dd73

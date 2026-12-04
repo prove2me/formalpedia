@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_da.Thm_GlobalTheory_CobEdges_elim_const
 -- name    : GlobalTheory.CobEdges.elim_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:48.583459+00:00
 -- url     : https://prove2.me/theorems/10daf19d-6009-5d14-852f-12846cf685f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a3.Thm_DiscreteGroups_sglob_DzType_lCusp
 -- name    : DiscreteGroups.sglob.DzType.lCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:23.478067+00:00
 -- url     : https://prove2.me/theorems/ada36cb8-c4f4-564d-8fb9-99fcb1e933fd

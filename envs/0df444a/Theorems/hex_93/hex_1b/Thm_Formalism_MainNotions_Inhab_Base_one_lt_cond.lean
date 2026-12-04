@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1b.Thm_Formalism_MainNotions_Inhab_Base_one_lt_cond
 -- name    : Formalism.MainNotions.Inhab.Base.one_lt_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:41.113265+00:00
 -- url     : https://prove2.me/theorems/931be237-1983-57b8-b1eb-2317be6ee105

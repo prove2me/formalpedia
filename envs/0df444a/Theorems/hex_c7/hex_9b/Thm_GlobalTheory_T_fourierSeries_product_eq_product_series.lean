@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9b.Thm_GlobalTheory_T_fourierSeries_product_eq_product_series
 -- name    : GlobalTheory.T.fourierSeries_product_eq_product_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:39.469594+00:00
 -- url     : https://prove2.me/theorems/c79b3edc-50d4-5d21-b62a-6864fa985f7e

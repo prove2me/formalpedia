@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_22.Thm_GlobalTheory_T_selfDual_hermitianLattice_mass_bounds
 -- name    : GlobalTheory.T.selfDual_hermitianLattice_mass_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:52:41.350853+00:00
 -- url     : https://prove2.me/theorems/7222f3a5-cafe-476a-8b7d-6a37f244fe68

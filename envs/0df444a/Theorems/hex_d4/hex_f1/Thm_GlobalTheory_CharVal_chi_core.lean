@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f1.Thm_GlobalTheory_CharVal_chi_core
 -- name    : GlobalTheory.CharVal.chi_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:09:20.195278+00:00
 -- url     : https://prove2.me/theorems/d4f17ee2-d551-54d5-b477-66651f92455f

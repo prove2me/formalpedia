@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_29.Thm_GlobalTheory_UU_EffSpecial_ne_zero_of_mem
 -- name    : GlobalTheory.UU.EffSpecial.ne_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:49.637396+00:00
 -- url     : https://prove2.me/theorems/2a29dc30-046b-5286-912f-e21da50814c2

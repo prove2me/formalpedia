@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_03.Thm_GlobalTheory_SymLevelMul_superdiag
 -- name    : GlobalTheory.SymLevelMul.superdiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:19.067352+00:00
 -- url     : https://prove2.me/theorems/59036da2-2d7a-54aa-9fec-d5eb8895ce78

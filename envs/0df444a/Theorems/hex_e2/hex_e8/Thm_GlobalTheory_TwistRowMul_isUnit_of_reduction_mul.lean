@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e8.Thm_GlobalTheory_TwistRowMul_isUnit_of_reduction_mul
 -- name    : GlobalTheory.TwistRowMul.isUnit_of_reduction_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:15.455163+00:00
 -- url     : https://prove2.me/theorems/e2e8b7f8-cb5c-5f83-b611-93ccd2dda761

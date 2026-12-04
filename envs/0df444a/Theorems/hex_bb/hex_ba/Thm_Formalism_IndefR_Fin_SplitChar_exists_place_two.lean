@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ba.Thm_Formalism_IndefR_Fin_SplitChar_exists_place_two
 -- name    : Formalism.IndefR.Fin.SplitChar.exists_place_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:57:09.850376+00:00
 -- url     : https://prove2.me/theorems/bbbaed19-4d96-5429-a9c6-d417d38e6924

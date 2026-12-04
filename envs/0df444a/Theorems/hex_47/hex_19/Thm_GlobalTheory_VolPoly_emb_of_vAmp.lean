@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_19.Thm_GlobalTheory_VolPoly_emb_of_vAmp
 -- name    : GlobalTheory.VolPoly.emb_of_vAmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:21.292153+00:00
 -- url     : https://prove2.me/theorems/4719974f-9edb-5ee6-aa9a-f8ba3f6f4698

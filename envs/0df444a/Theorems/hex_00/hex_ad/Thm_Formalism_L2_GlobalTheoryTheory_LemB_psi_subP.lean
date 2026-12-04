@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ad.Thm_Formalism_L2_GlobalTheoryTheory_LemB_psi_subP
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.psi_subP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:56.286868+00:00
 -- url     : https://prove2.me/theorems/00adeec9-85b9-57a4-bb2d-955950a8443e

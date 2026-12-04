@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b4.Thm_PositivityTheory_HtPt_Ge_TwDer_valAt_cst
 -- name    : PositivityTheory.HtPt.Ge.TwDer.valAt_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:48:26.158249+00:00
 -- url     : https://prove2.me/theorems/6fb4cb02-e269-5829-b0e2-94daa964f06f

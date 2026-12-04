@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fe.Thm_GlobalTheory_SS_card_torsion_le
 -- name    : GlobalTheory.SS.card_torsion_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:58.718356+00:00
 -- url     : https://prove2.me/theorems/6cfed7a4-a7e8-562a-86c1-17b41ea13ec8

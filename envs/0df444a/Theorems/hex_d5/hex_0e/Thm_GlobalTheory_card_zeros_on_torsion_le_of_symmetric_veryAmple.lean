@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0e.Thm_GlobalTheory_card_zeros_on_torsion_le_of_symmetric_veryAmple
 -- name    : GlobalTheory.card_zeros_on_torsion_le_of_symmetric_veryAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:37:48.896721+00:00
 -- url     : https://prove2.me/theorems/d50e5bc6-e6f2-51a1-87dd-6e82ebe9a4bd

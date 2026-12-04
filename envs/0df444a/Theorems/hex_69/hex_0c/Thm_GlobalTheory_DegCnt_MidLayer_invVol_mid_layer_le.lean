@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0c.Thm_GlobalTheory_DegCnt_MidLayer_invVol_mid_layer_le
 -- name    : GlobalTheory.DegCnt.MidLayer.invVol_mid_layer_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:46:05.564049+00:00
 -- url     : https://prove2.me/theorems/690c3757-bded-504b-b6ea-690acef13139

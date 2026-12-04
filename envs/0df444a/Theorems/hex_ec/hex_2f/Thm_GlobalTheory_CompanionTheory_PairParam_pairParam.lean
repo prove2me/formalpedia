@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2f.Thm_GlobalTheory_CompanionTheory_PairParam_pairParam
 -- name    : GlobalTheory.CompanionTheory.PairParam.pairParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:19:35.530501+00:00
 -- url     : https://prove2.me/theorems/ec2f8e5e-e4d6-54f9-81f9-3c123e5421e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e8.Thm_GlobalTheory_UnipKill_cornerGL_mem_unipRad
 -- name    : GlobalTheory.UnipKill.cornerGL_mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:33.436148+00:00
 -- url     : https://prove2.me/theorems/dde83437-514b-5a94-a7ac-1225cb950426

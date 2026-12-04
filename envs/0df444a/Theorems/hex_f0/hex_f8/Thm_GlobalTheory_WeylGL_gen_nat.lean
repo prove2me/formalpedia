@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f8.Thm_GlobalTheory_WeylGL_gen_nat
 -- name    : GlobalTheory.WeylGL.gen_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:16:26.949311+00:00
 -- url     : https://prove2.me/theorems/f0f8c7c0-ec81-5adf-af41-1959cc28c82e

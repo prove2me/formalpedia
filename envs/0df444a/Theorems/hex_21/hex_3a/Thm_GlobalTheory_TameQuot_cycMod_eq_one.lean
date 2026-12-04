@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3a.Thm_GlobalTheory_TameQuot_cycMod_eq_one
 -- name    : GlobalTheory.TameQuot.cycMod_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:25.419905+00:00
 -- url     : https://prove2.me/theorems/213a9bd1-d97e-56f0-b990-191a9980869c

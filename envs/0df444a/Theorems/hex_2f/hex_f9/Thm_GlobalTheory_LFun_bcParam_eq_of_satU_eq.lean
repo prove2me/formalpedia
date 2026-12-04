@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f9.Thm_GlobalTheory_LFun_bcParam_eq_of_satU_eq
 -- name    : GlobalTheory.LFun.bcParam_eq_of_satU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:22:20.641876+00:00
 -- url     : https://prove2.me/theorems/2ff949a9-f92f-549e-94b5-d74bfb2ae6ab

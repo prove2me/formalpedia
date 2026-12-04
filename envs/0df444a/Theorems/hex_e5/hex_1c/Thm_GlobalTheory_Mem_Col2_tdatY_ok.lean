@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_GlobalTheory_Mem_Col2_tdatY_ok
 -- name    : GlobalTheory.Mem.Col2.tdatY_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:23.729197+00:00
 -- url     : https://prove2.me/theorems/e51c6533-2dc3-567c-8db5-2f27aa3f4525

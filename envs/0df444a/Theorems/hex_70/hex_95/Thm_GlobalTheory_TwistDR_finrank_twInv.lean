@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_95.Thm_GlobalTheory_TwistDR_finrank_twInv
 -- name    : GlobalTheory.TwistDR.finrank_twInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:33.312635+00:00
 -- url     : https://prove2.me/theorems/7095f575-acea-51e7-ab2d-9cc4cad9e70e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_01.Thm_GlobalTheory_ThetaInValues_isGenSec_of_flat
 -- name    : GlobalTheory.ThetaInValues.isGenSec_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:00.411886+00:00
 -- url     : https://prove2.me/theorems/44010ea6-f285-58fb-9084-c8e397571e1c

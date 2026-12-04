@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9f.Thm_GlobalTheory_UPel_HT_MapComp_cancel
 -- name    : GlobalTheory.UPel.HT.MapComp.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:47.229712+00:00
 -- url     : https://prove2.me/theorems/7d9f6c4f-908d-561c-b5ab-3afcb0f02409

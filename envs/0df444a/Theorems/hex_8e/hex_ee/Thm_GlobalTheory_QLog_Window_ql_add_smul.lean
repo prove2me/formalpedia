@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ee.Thm_GlobalTheory_QLog_Window_ql_add_smul
 -- name    : GlobalTheory.QLog.Window.ql_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:34.425862+00:00
 -- url     : https://prove2.me/theorems/8eee21fb-da8d-5ffc-a414-cd788aca6957

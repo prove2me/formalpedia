@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_41.Thm_GlobalTheory_BrCompare_LiftGen_sum_ab
 -- name    : GlobalTheory.BrCompare.LiftGen.sum_ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:03:56.84676+00:00
 -- url     : https://prove2.me/theorems/b1412eb4-29dc-5372-a5a3-6d949bac24db

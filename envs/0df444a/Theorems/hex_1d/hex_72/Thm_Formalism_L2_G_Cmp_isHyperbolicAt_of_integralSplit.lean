@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_72.Thm_Formalism_L2_G_Cmp_isHyperbolicAt_of_integralSplit
 -- name    : Formalism.L2.G.Cmp.isHyperbolicAt_of_integralSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:57:55.06962+00:00
 -- url     : https://prove2.me/theorems/1d72c394-0176-5533-a89b-5a7ace2c4797

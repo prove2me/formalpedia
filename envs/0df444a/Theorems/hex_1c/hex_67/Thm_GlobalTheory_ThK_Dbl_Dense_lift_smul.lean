@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_67.Thm_GlobalTheory_ThK_Dbl_Dense_lift_smul
 -- name    : GlobalTheory.ThK.Dbl.Dense.lift_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:28:31.231248+00:00
 -- url     : https://prove2.me/theorems/1c67b7fe-57f1-520c-9dfc-65a4cf4d4400

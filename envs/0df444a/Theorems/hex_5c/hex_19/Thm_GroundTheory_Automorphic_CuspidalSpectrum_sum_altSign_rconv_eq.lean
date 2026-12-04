@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_19.Thm_GroundTheory_Automorphic_CuspidalSpectrum_sum_altSign_rconv_eq
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.sum_altSign_rconv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:05.731037+00:00
 -- url     : https://prove2.me/theorems/5c19f7a2-ae6a-524f-a35d-4d94c21d4a55

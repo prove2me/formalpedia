@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a5.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curvature_block_form_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curvature_block_form_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:09.149784+00:00
 -- url     : https://prove2.me/theorems/73a56717-2e78-5b4a-a2ae-16f40612dc75

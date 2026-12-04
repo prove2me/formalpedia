@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0c.Thm_GlobalTheory_T_abelian_quotient_line_bundle_gauge
 -- name    : GlobalTheory.T.abelian_quotient_line_bundle_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:18:57.573832+00:00
 -- url     : https://prove2.me/theorems/ca0cf16a-f71b-5173-a7e2-54997ded0f94

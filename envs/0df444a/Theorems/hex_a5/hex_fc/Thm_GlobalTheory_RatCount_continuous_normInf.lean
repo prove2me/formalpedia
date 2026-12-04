@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fc.Thm_GlobalTheory_RatCount_continuous_normInf
 -- name    : GlobalTheory.RatCount.continuous_normInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:49.678969+00:00
 -- url     : https://prove2.me/theorems/a5fc3ff0-961e-5a81-b185-56eced84dc8e

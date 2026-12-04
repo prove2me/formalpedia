@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d7.Thm_Formalism_L2_SG_Pf_bessel_decay_of_gap
 -- name    : Formalism.L2.SG.Pf.bessel_decay_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:21.674652+00:00
 -- url     : https://prove2.me/theorems/bad7b9b7-31b4-5917-9c37-5cf12bf663c9

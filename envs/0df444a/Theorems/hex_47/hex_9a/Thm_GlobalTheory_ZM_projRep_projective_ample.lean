@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9a.Thm_GlobalTheory_ZM_projRep_projective_ample
 -- name    : GlobalTheory.ZM.projRep_projective_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:55:14.182186+00:00
 -- url     : https://prove2.me/theorems/479ab371-c47d-589b-a7ba-e60b345a5239

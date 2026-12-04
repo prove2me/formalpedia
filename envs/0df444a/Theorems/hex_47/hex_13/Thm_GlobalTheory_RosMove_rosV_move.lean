@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_13.Thm_GlobalTheory_RosMove_rosV_move
 -- name    : GlobalTheory.RosMove.rosV_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:36.216516+00:00
 -- url     : https://prove2.me/theorems/4713e940-8dc0-5bf9-8ee2-bbeab8f5c249

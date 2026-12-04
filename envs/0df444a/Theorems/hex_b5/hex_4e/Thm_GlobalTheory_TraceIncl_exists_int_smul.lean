@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4e.Thm_GlobalTheory_TraceIncl_exists_int_smul
 -- name    : GlobalTheory.TraceIncl.exists_int_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:00.638544+00:00
 -- url     : https://prove2.me/theorems/b54e249f-90a0-5eb7-b0c9-a1c4bc83564e

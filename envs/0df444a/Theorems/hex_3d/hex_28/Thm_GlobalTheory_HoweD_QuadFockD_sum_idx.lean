@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_28.Thm_GlobalTheory_HoweD_QuadFockD_sum_idx
 -- name    : GlobalTheory.HoweD.QuadFockD.sum_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:51.424133+00:00
 -- url     : https://prove2.me/theorems/3d28d72a-e95e-5d69-b4a3-5a35769c54b4

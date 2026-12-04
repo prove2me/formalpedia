@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4f.Thm_QuantumLTF_Membership_Supplement_parallel_clean_inverse_qht
 -- name    : QuantumLTF.Membership.Supplement.parallel_clean_inverse_qht
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T18:55:09.363705+00:00
 -- url     : https://prove2.me/theorems/054f4e13-e62d-5cc9-9691-7d8002f747e1

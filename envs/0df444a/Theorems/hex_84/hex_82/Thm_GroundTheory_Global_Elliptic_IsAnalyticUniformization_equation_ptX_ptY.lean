@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_82.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_equation_ptX_ptY
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.equation_ptX_ptY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:45:17.698151+00:00
 -- url     : https://prove2.me/theorems/8482e48f-02db-54be-be01-f7f0cb53f647

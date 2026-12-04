@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e8.Thm_GlobalTheory_IdealTransport_det_set
 -- name    : GlobalTheory.IdealTransport.det_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:21.136393+00:00
 -- url     : https://prove2.me/theorems/72e891b6-4c34-5e97-8355-77c659952f22

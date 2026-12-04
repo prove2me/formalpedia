@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_79.Thm_GlobalTheory_TopStep_reduction_mul_of_reduction_eq_one
 -- name    : GlobalTheory.TopStep.reduction_mul_of_reduction_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:41.459216+00:00
 -- url     : https://prove2.me/theorems/db796744-0498-5c3f-b770-80d33a48666d

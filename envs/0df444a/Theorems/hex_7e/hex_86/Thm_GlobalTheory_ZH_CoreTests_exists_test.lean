@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_86.Thm_GlobalTheory_ZH_CoreTests_exists_test
 -- name    : GlobalTheory.ZH.CoreTests.exists_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:02:44.523838+00:00
 -- url     : https://prove2.me/theorems/7e861837-2826-56d3-9323-4aedddc60c85

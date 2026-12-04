@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_76.Thm_GlobalTheory_T_hasSum_thetaGenerator_chart_ratio
 -- name    : GlobalTheory.T.hasSum_thetaGenerator_chart_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:04.761722+00:00
 -- url     : https://prove2.me/theorems/8a7628d5-7753-5e48-a394-031940a84e8a

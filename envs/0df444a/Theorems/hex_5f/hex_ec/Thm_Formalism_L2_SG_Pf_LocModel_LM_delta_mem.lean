@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ec.Thm_Formalism_L2_SG_Pf_LocModel_LM_delta_mem
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.delta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:18:01.79216+00:00
 -- url     : https://prove2.me/theorems/5fec79cf-39ae-567c-bcc0-6cc60589c609

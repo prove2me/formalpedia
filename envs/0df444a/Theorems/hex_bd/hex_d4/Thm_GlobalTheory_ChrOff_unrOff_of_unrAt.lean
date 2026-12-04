@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d4.Thm_GlobalTheory_ChrOff_unrOff_of_unrAt
 -- name    : GlobalTheory.ChrOff.unrOff_of_unrAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:03:41.163156+00:00
 -- url     : https://prove2.me/theorems/bdd46a23-f516-560b-a203-3aeab57b6174

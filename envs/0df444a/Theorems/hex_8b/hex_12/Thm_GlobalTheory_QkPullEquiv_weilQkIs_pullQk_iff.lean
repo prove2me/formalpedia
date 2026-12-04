@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_12.Thm_GlobalTheory_QkPullEquiv_weilQkIs_pullQk_iff
 -- name    : GlobalTheory.QkPullEquiv.weilQkIs_pullQk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:02:18.071414+00:00
 -- url     : https://prove2.me/theorems/8b128720-b9e8-598a-ba9e-37ce49a2f15d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_8e.Thm_GlobalTheory_ParahoricLift_mem_St_of_part
 -- name    : GlobalTheory.ParahoricLift.mem_St_of_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:58.507025+00:00
 -- url     : https://prove2.me/theorems/148e0bbe-7e01-57ab-917a-235797414187

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_80.Thm_GlobalTheory_CompanionTheory_QuotProduct_quotProd_holds
 -- name    : GlobalTheory.CompanionTheory.QuotProduct.quotProd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:08:41.811212+00:00
 -- url     : https://prove2.me/theorems/e7805528-181e-5433-98a5-0b639866cfcb

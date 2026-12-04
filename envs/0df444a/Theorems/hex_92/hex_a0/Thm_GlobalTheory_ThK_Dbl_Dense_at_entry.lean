@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a0.Thm_GlobalTheory_ThK_Dbl_Dense_at_entry
 -- name    : GlobalTheory.ThK.Dbl.Dense.at_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:03.473293+00:00
 -- url     : https://prove2.me/theorems/92a0f486-a51a-5a17-8469-13a237bcc5cd

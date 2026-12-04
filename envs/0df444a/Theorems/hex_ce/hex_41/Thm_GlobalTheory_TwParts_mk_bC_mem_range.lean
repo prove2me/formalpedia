@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_41.Thm_GlobalTheory_TwParts_mk_bC_mem_range
 -- name    : GlobalTheory.TwParts.mk_bC_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:57:48.244551+00:00
 -- url     : https://prove2.me/theorems/ce41053b-3734-58ac-998a-c941f6dc04ff

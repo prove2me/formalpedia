@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6f.Thm_GlobalTheory_ThetaIntegrand_eventually_princ_mat
 -- name    : GlobalTheory.ThetaIntegrand.eventually_princ_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:03:26.387288+00:00
 -- url     : https://prove2.me/theorems/ee6ff641-e434-5c47-a599-818ef12a71fc

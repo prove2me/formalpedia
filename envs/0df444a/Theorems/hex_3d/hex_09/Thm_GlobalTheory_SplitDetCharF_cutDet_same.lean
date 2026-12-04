@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_09.Thm_GlobalTheory_SplitDetCharF_cutDet_same
 -- name    : GlobalTheory.SplitDetCharF.cutDet_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:04.960231+00:00
 -- url     : https://prove2.me/theorems/3d090db6-40f3-591d-ab08-56a7c29084bc

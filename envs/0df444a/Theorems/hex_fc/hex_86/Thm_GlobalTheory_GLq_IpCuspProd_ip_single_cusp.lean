@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_86.Thm_GlobalTheory_GLq_IpCuspProd_ip_single_cusp
 -- name    : GlobalTheory.GLq.IpCuspProd.ip_single_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:35.736054+00:00
 -- url     : https://prove2.me/theorems/fc86b7ae-a2aa-5161-b218-8a4d34a99420

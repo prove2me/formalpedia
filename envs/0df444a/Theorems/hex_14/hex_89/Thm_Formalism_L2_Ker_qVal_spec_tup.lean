@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_89.Thm_Formalism_L2_Ker_qVal_spec_tup
 -- name    : Formalism.L2.Ker.qVal_spec_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:01.219388+00:00
 -- url     : https://prove2.me/theorems/14899d5d-1cf9-5f68-a541-9ee539264b8f

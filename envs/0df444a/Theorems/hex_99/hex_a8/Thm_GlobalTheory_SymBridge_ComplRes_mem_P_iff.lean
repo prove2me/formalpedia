@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a8.Thm_GlobalTheory_SymBridge_ComplRes_mem_P_iff
 -- name    : GlobalTheory.SymBridge.ComplRes.mem_P_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:01:55.602945+00:00
 -- url     : https://prove2.me/theorems/99a8b9cd-118f-5d8c-8f82-9fabecea7f1f

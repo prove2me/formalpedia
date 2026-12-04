@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d7.Thm_PositivityTheory_RL_Fock_piInf_realAd
 -- name    : PositivityTheory.RL.Fock.piInf_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:32:54.560285+00:00
 -- url     : https://prove2.me/theorems/e9d72156-0374-5745-acbc-72fdee60ebfb

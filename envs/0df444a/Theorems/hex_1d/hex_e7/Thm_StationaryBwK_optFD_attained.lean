@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e7.Thm_StationaryBwK_optFD_attained
 -- name    : StationaryBwK.optFD_attained
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:51:13.547366+00:00
 -- url     : https://prove2.me/theorems/1de70ccb-0c8a-43cd-bc5e-790c6699da07

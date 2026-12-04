@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c2.Thm_GlobalTheory_KeyFam_SamePeriod_exists_equiv
 -- name    : GlobalTheory.KeyFam.SamePeriod.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:06:08.593572+00:00
 -- url     : https://prove2.me/theorems/7bc2220d-b7aa-5434-bb9a-8760f2d5f4f7

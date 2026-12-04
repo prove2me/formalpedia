@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fe.Thm_GlobalTheory_UniformisedModel_exists_finite_factor
 -- name    : GlobalTheory.UniformisedModel.exists_finite_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:57.075857+00:00
 -- url     : https://prove2.me/theorems/c2fe6f01-d5e8-5dfe-b69e-12b168e6fa92

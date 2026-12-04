@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_13.Thm_OAI_Computability_VPVNP_CompressorRecords_ScheduledTrace_eventually_locatedRuns_at
 -- name    : OAI.Computability.VPVNP.CompressorRecords.ScheduledTrace.eventually_locatedRuns_at
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T20:02:49.607702+00:00
 -- url     : https://prove2.me/theorems/1113a6e1-bc29-5505-8810-a3324065162e

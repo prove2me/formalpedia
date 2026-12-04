@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0d.Thm_GlobalTheory_ThetaExtend_lam_push
 -- name    : GlobalTheory.ThetaExtend.lam_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:59.120308+00:00
 -- url     : https://prove2.me/theorems/020df3f3-f61d-578e-a8ce-9deb5dcaf4b3

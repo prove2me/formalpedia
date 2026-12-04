@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ba.Thm_Formalism_MainNotions_Ext_CutA_cube_first_of_addition_holds
 -- name    : Formalism.MainNotions.Ext.CutA.cube_first_of_addition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:13:35.730646+00:00
 -- url     : https://prove2.me/theorems/94baf97f-0878-576a-8414-6d487a53ca45

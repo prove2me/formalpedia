@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cd.Thm_CompanionTheory_RgExh_Hk_dual_module_facts
 -- name    : CompanionTheory.RgExh.Hk.dual_module_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:00.217264+00:00
 -- url     : https://prove2.me/theorems/f2cd9247-9dc9-5be0-bb68-1e5a03b90fd2

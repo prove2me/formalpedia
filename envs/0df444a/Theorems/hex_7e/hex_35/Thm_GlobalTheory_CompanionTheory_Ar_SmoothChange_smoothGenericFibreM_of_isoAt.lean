@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_SmoothChange_smoothGenericFibreM_of_isoAt
 -- name    : GlobalTheory.CompanionTheory.Ar.SmoothChange.smoothGenericFibreM_of_isoAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:09:41.353057+00:00
 -- url     : https://prove2.me/theorems/7e35d78c-22cf-5bed-ad7c-a75348b9ca71

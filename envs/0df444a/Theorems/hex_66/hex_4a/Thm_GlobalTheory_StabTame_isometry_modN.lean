@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_4a.Thm_GlobalTheory_StabTame_isometry_modN
 -- name    : GlobalTheory.StabTame.isometry_modN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:12.524395+00:00
 -- url     : https://prove2.me/theorems/664ae2e1-99d6-589d-b1e0-5e87811eeaf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_19.Thm_GlobalTheory_OneBasis_exists_closure_map
 -- name    : GlobalTheory.OneBasis.exists_closure_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:48.545151+00:00
 -- url     : https://prove2.me/theorems/e8195609-c03f-5401-b3d0-23c547397bce

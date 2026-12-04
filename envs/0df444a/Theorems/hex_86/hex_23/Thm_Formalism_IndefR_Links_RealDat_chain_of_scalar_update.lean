@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_23.Thm_Formalism_IndefR_Links_RealDat_chain_of_scalar_update
 -- name    : Formalism.IndefR.Links.RealDat.chain_of_scalar_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:52.803063+00:00
 -- url     : https://prove2.me/theorems/8623f3a9-8ae8-564f-9031-0ee99478aed4

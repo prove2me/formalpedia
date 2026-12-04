@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.JA.self_adjoint_pairing_list_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T07:01:41.26383+00:00
+-- url     : https://prove2.me/submissions/f620de19-7cf9-4e44-87d3-978c80dcec91
+
+import Definitions.hex_32.hex_04.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAStarOpOfPair
+import Definitions.hex_b7.hex_6d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAFFStable
+import Definitions.hex_47.hex_2f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASAPairLAsm
+import Definitions.hex_db.hex_86.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASAPairLExhAll
+import Definitions.hex_06.hex_ea.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASAPairLACSmooth
+import Definitions.hex_9e.hex_10.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASAPairLLocal
+import Definitions.hex_f4.hex_3c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASAPairLJCommC
+import Definitions.hex_b2.hex_27.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactSupportInClassGeneral
+import Definitions.hex_ba.hex_e0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAStarOp
+import Theorems.hex_43.hex_1b.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_averaging_smoothness_holds
+import Theorems.hex_c2.hex_e2.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_compact_support_lemma_three
+import Theorems.hex_09.hex_8f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_sAExh_of_smooth
+import Theorems.hex_a6.hex_a0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_sAPairL_of_parts
+import Theorems.hex_4b.hex_67.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_self_adjoint_commutation_compact
+import Theorems.hex_cc.hex_2c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_self_adjoint_locality_holds
+import Theorems.hex_d6.hex_d2.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_smooth_forms_stability_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.JA
+namespace Formalism.FourierDecayAlt.P.CutMP.JA
+theorem _root_.solution : SA.SAPairL :=
+  SA.sAPairL_of_parts smooth_forms_stability_holds SA.self_adjoint_locality_holds (SA.sAExh_of_smooth SA.averaging_smoothness_holds) SA.self_adjoint_commutation_compact
+    SA.compact_support_lemma_three
+end Formalism.FourierDecayAlt.P.CutMP.JA

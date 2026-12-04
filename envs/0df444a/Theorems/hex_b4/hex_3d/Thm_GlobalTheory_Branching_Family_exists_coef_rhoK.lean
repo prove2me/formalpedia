@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3d.Thm_GlobalTheory_Branching_Family_exists_coef_rhoK
 -- name    : GlobalTheory.Branching.Family.exists_coef_rhoK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:39.037337+00:00
 -- url     : https://prove2.me/theorems/b43de419-87d3-5b42-9e9b-e14bac629674

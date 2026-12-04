@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f7.Thm_GlobalTheory_AdelicScalar_integral_eq_classSum
 -- name    : GlobalTheory.AdelicScalar.integral_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:21:33.577325+00:00
 -- url     : https://prove2.me/theorems/5df7b128-758b-51bd-8f02-2b9199819b1e

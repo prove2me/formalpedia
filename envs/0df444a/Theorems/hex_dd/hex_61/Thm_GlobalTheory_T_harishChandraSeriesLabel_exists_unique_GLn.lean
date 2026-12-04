@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_61.Thm_GlobalTheory_T_harishChandraSeriesLabel_exists_unique_GLn
 -- name    : GlobalTheory.T.harishChandraSeriesLabel_exists_unique_GLn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:19.02746+00:00
 -- url     : https://prove2.me/theorems/dd6164c7-6312-52b5-80c9-018b2e98a3ea

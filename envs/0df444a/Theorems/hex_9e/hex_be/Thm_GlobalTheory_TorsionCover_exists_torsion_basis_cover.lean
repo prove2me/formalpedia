@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_be.Thm_GlobalTheory_TorsionCover_exists_torsion_basis_cover
 -- name    : GlobalTheory.TorsionCover.exists_torsion_basis_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:40:13.118406+00:00
 -- url     : https://prove2.me/theorems/9ebe574e-3b24-5f94-a0c6-9cf0c2bc3425

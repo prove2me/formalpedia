@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_69.Thm_Formalism_FourierDecayAlt_P_slice_induction_level
 -- name    : Formalism.FourierDecayAlt.P.slice_induction_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:28:30.871954+00:00
 -- url     : https://prove2.me/theorems/62697063-c0ee-538b-8843-e0db6bd45583

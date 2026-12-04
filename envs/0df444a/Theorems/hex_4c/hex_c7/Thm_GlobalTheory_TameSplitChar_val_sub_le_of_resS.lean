@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c7.Thm_GlobalTheory_TameSplitChar_val_sub_le_of_resS
 -- name    : GlobalTheory.TameSplitChar.val_sub_le_of_resS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:43.05196+00:00
 -- url     : https://prove2.me/theorems/4cc75635-1c9f-5ea3-870c-d7603c3d0893

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7e.Thm_Formalism_FourierDecayAlt_P_PBG_degLift_of
 -- name    : Formalism.FourierDecayAlt.P.PBG.degLift_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:58.292575+00:00
 -- url     : https://prove2.me/theorems/007e690d-e61a-504a-936d-f365919e97c3

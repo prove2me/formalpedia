@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c5.Thm_GlobalTheory_ThK_agree_of_parts
 -- name    : GlobalTheory.ThK.agree_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:09.006898+00:00
 -- url     : https://prove2.me/theorems/7dc56166-7aa3-555e-97e3-9f00e3c19dc6

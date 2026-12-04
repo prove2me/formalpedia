@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ac.Thm_actualAscendingSmallLocalTimeJumpCountMatchesDescendingPotentialV1
 -- name    : actualAscendingSmallLocalTimeJumpCountMatchesDescendingPotentialV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T18:57:57.205322+00:00
 -- url     : https://prove2.me/theorems/cbac79cb-5529-58f9-9ea1-01cd4385b95f

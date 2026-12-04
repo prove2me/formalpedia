@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5b.Thm_P2M_GroundTheory_Arith_SchemeCoh_quotPow__app_eq_zero_iff_9b0cba3c1633
 -- name    : P2M_GroundTheory_Arith_SchemeCoh_quotPow__app_eq_zero_iff_9b0cba3c1633
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:21.645268+00:00
 -- url     : https://prove2.me/theorems/7a5b56f1-1800-5f15-8c53-8a406acf2d47

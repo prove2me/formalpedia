@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_56.Thm_GlobalTheory_PowerTangent_adjoint_and_diag
 -- name    : GlobalTheory.PowerTangent.adjoint_and_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:07.920153+00:00
 -- url     : https://prove2.me/theorems/0f56ccb4-437d-5c91-b42c-8736bf515655

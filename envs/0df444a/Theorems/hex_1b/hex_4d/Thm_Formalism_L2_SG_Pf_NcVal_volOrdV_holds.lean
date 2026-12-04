@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4d.Thm_Formalism_L2_SG_Pf_NcVal_volOrdV_holds
 -- name    : Formalism.L2.SG.Pf.NcVal.volOrdV_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:42:29.28132+00:00
 -- url     : https://prove2.me/theorems/1b4d5e27-0ca7-5941-8eb0-e37ef31394be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c4.Thm_GlobalTheory_Mem_ZeroGrp_extE_mem_JGsym
 -- name    : GlobalTheory.Mem.ZeroGrp.extE_mem_JGsym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:32.230467+00:00
 -- url     : https://prove2.me/theorems/68c4ddd0-618d-5beb-bd07-cde2e59e8946

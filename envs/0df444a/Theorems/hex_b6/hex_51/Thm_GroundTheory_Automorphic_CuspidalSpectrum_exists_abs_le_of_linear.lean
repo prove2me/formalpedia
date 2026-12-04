@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_51.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_abs_le_of_linear
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_abs_le_of_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:17.362227+00:00
 -- url     : https://prove2.me/theorems/b6515778-2c41-50d6-9916-33f3b8871ede

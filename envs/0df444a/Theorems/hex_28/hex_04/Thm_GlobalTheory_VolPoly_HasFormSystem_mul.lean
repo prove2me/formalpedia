@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_04.Thm_GlobalTheory_VolPoly_HasFormSystem_mul
 -- name    : GlobalTheory.VolPoly.HasFormSystem.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:00.084852+00:00
 -- url     : https://prove2.me/theorems/2804512f-c9c6-59fd-a457-f3df0e692bac

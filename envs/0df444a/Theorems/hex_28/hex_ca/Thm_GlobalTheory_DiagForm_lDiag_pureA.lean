@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ca.Thm_GlobalTheory_DiagForm_lDiag_pureA
 -- name    : GlobalTheory.DiagForm.lDiag_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:14:07.826064+00:00
 -- url     : https://prove2.me/theorems/28ca7f26-9428-520c-b61e-7caf3befe949

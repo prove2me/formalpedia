@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3a.Thm_GlobalTheory_PairWeightArith_neg_dRowQ_int
 -- name    : GlobalTheory.PairWeightArith.neg_dRowQ_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:58.945631+00:00
 -- url     : https://prove2.me/theorems/8b3aa57b-f9d0-5fb9-9680-f1cb7b6c2070

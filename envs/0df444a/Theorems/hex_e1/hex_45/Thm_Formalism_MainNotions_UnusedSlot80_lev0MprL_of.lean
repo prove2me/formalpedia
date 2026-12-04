@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_45.Thm_Formalism_MainNotions_UnusedSlot80_lev0MprL_of
 -- name    : Formalism.MainNotions.UnusedSlot80.lev0MprL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:39:18.597809+00:00
 -- url     : https://prove2.me/theorems/e1450264-02f1-54df-a3fe-a90b89c97f01

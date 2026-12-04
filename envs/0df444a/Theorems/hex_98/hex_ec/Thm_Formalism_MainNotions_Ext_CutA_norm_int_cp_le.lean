@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ec.Thm_Formalism_MainNotions_Ext_CutA_norm_int_cp_le
 -- name    : Formalism.MainNotions.Ext.CutA.norm_int_cp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:12.887992+00:00
 -- url     : https://prove2.me/theorems/98ec846c-c7f9-51f9-85bb-1d293b7ffad2

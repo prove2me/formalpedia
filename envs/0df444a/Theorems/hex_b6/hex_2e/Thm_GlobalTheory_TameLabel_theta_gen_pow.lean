@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2e.Thm_GlobalTheory_TameLabel_theta_gen_pow
 -- name    : GlobalTheory.TameLabel.theta_gen_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:28.742425+00:00
 -- url     : https://prove2.me/theorems/b62e77bd-ad42-5ac4-8e18-e2fc4eb439e8

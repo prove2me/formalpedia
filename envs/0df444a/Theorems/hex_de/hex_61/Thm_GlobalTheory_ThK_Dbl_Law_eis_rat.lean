@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_61.Thm_GlobalTheory_ThK_Dbl_Law_eis_rat
 -- name    : GlobalTheory.ThK.Dbl.Law.eis_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:29:41.927017+00:00
 -- url     : https://prove2.me/theorems/de610f8b-1d31-5156-9346-a92193fded19

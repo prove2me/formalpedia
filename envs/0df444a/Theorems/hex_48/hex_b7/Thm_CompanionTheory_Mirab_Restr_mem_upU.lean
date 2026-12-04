@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b7.Thm_CompanionTheory_Mirab_Restr_mem_upU
 -- name    : CompanionTheory.Mirab.Restr.mem_upU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:48:05.053831+00:00
 -- url     : https://prove2.me/theorems/48b7f746-8a97-5d57-9212-11063c63d1bc

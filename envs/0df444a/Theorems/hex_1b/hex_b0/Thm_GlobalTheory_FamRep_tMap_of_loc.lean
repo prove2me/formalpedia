@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b0.Thm_GlobalTheory_FamRep_tMap_of_loc
 -- name    : GlobalTheory.FamRep.tMap_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:45:09.495386+00:00
 -- url     : https://prove2.me/theorems/1bb0df17-c394-53a1-b636-d9ef81543717

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_80.Thm_GlobalTheory_SpecialAmple_relAmple_special_fibre
 -- name    : GlobalTheory.SpecialAmple.relAmple_special_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:51.49246+00:00
 -- url     : https://prove2.me/theorems/ec802e0e-d56b-55c5-bd53-d22bac24c382

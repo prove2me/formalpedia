@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_10.Thm_Formalism_L2_SG_Pf_Bridge_lptOf_toStd
 -- name    : Formalism.L2.SG.Pf.Bridge.lptOf_toStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:20:07.489695+00:00
 -- url     : https://prove2.me/theorems/4010ecaf-9b58-5056-b712-a62426103182

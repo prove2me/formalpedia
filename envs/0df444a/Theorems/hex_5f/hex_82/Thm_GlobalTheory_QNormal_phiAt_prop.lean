@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_82.Thm_GlobalTheory_QNormal_phiAt_prop
 -- name    : GlobalTheory.QNormal.phiAt_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:36.056465+00:00
 -- url     : https://prove2.me/theorems/5f821607-c230-5d94-84de-18f80d1219c2

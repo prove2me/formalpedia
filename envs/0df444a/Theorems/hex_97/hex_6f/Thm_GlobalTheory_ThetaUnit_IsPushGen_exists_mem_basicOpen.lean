@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6f.Thm_GlobalTheory_ThetaUnit_IsPushGen_exists_mem_basicOpen
 -- name    : GlobalTheory.ThetaUnit.IsPushGen.exists_mem_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:57.203744+00:00
 -- url     : https://prove2.me/theorems/976fa659-aba9-5804-862e-61b0c0cfb01f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c6.Thm_P2M_GlobalTheory_LevelProduct___mix_79c8ccab201f
 -- name    : P2M_GlobalTheory_LevelProduct___mix_79c8ccab201f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:19.978199+00:00
 -- url     : https://prove2.me/theorems/b5c619d9-d25c-5dbe-8d44-ab754420e9d0

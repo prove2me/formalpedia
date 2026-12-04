@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ec.Thm_GlobalTheory_ThetaCharts_exists_full_over
 -- name    : GlobalTheory.ThetaCharts.exists_full_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:54.431207+00:00
 -- url     : https://prove2.me/theorems/cfecb850-1513-5abe-97fc-0acb6998424c

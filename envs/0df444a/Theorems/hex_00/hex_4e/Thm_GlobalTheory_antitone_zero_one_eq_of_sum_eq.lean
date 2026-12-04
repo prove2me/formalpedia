@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4e.Thm_GlobalTheory_antitone_zero_one_eq_of_sum_eq
 -- name    : GlobalTheory.antitone_zero_one_eq_of_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:37:20.824439+00:00
 -- url     : https://prove2.me/theorems/004e7053-ddf1-53c1-9f31-2678a46070d1

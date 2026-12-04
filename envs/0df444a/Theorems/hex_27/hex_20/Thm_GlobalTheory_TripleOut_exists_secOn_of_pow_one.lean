@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_20.Thm_GlobalTheory_TripleOut_exists_secOn_of_pow_one
 -- name    : GlobalTheory.TripleOut.exists_secOn_of_pow_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:00.963779+00:00
 -- url     : https://prove2.me/theorems/2720498b-8beb-54d0-b305-17d6db808159

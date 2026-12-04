@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_69.Thm_Formalism_FourierDecayAlt_P_PBFV_vIsoCpt_main
 -- name    : Formalism.FourierDecayAlt.P.PBFV.vIsoCpt_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:31.353808+00:00
 -- url     : https://prove2.me/theorems/fc69161a-ab0c-5d42-b603-c97e8fd00e6a

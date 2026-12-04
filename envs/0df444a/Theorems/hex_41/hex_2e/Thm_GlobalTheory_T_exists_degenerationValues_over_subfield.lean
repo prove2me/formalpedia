@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2e.Thm_GlobalTheory_T_exists_degenerationValues_over_subfield
 -- name    : GlobalTheory.T.exists_degenerationValues_over_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:07.311918+00:00
 -- url     : https://prove2.me/theorems/412e546d-2449-5635-85ad-0935d4a2c19b

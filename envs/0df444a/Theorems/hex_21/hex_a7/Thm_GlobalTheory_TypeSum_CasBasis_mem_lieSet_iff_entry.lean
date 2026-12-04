@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a7.Thm_GlobalTheory_TypeSum_CasBasis_mem_lieSet_iff_entry
 -- name    : GlobalTheory.TypeSum.CasBasis.mem_lieSet_iff_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:55.840842+00:00
 -- url     : https://prove2.me/theorems/21a7828d-f00e-56d7-a8d3-13e413943522

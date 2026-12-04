@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_49.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_class_eq_of_rational_translate
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.class_eq_of_rational_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:28.767328+00:00
 -- url     : https://prove2.me/theorems/80492726-282c-57de-8ff9-00ef44298ea1

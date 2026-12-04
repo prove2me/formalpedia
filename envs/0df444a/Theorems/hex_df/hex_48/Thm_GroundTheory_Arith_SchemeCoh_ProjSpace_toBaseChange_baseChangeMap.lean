@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_48.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_toBaseChange_baseChangeMap
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.toBaseChange_baseChangeMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:13:08.45687+00:00
 -- url     : https://prove2.me/theorems/df4808f4-118c-586a-a0bd-7d20467f5066

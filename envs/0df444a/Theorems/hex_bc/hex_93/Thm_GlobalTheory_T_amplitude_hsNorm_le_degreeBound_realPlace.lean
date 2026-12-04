@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_93.Thm_GlobalTheory_T_amplitude_hsNorm_le_degreeBound_realPlace
 -- name    : GlobalTheory.T.amplitude_hsNorm_le_degreeBound_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:53:11.364144+00:00
 -- url     : https://prove2.me/theorems/bc938efe-38fe-5628-a9ba-b3ef5f18dd45

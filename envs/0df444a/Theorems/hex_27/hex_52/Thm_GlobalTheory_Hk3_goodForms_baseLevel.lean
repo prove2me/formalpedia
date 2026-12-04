@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_52.Thm_GlobalTheory_Hk3_goodForms_baseLevel
 -- name    : GlobalTheory.Hk3.goodForms_baseLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:25.636228+00:00
 -- url     : https://prove2.me/theorems/2752f306-3c11-5237-ac80-f963296c68ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_01.Thm_PositivityTheory_ThKF0_RealL_ph_apply
 -- name    : PositivityTheory.ThKF0.RealL.ph_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:05:46.865177+00:00
 -- url     : https://prove2.me/theorems/6c01b109-8e7c-59e8-b556-19a8746a199d

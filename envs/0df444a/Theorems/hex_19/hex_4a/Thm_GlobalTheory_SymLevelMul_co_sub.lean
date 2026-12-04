@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4a.Thm_GlobalTheory_SymLevelMul_co_sub
 -- name    : GlobalTheory.SymLevelMul.co_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:17.962771+00:00
 -- url     : https://prove2.me/theorems/194ad6f1-ab7f-5fb1-b16a-6d5e3bf42f9d

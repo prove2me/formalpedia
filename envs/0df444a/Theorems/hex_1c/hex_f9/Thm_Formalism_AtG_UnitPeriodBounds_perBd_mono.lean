@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f9.Thm_Formalism_AtG_UnitPeriodBounds_perBd_mono
 -- name    : Formalism.AtG.UnitPeriodBounds.perBd_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:59.682521+00:00
 -- url     : https://prove2.me/theorems/1cf9e76c-61c5-56ac-9cb3-df114be9a79d

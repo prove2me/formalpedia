@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b2.Thm_GlobalTheory_EndData_exists_abelian
 -- name    : GlobalTheory.EndData.exists_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:05:16.334446+00:00
 -- url     : https://prove2.me/theorems/39b2331a-9648-5c54-abd1-a10d01fcb37f

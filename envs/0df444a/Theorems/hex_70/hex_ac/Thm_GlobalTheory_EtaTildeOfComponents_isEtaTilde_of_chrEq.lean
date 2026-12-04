@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ac.Thm_GlobalTheory_EtaTildeOfComponents_isEtaTilde_of_chrEq
 -- name    : GlobalTheory.EtaTildeOfComponents.isEtaTilde_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:27.7195+00:00
 -- url     : https://prove2.me/theorems/70acbcc1-5e61-53ee-8fbc-f29ab401cac8

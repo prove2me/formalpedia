@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f3.Thm_RootFieldNumerics_transport
 -- name    : RootFieldNumerics.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:30.098812+00:00
 -- url     : https://prove2.me/theorems/28f3e04d-d32b-54ac-a7e4-4f1026337f3a

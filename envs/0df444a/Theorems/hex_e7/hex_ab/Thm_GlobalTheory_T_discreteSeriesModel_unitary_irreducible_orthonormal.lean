@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ab.Thm_GlobalTheory_T_discreteSeriesModel_unitary_irreducible_orthonormal
 -- name    : GlobalTheory.T.discreteSeriesModel_unitary_irreducible_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:57:09.481148+00:00
 -- url     : https://prove2.me/theorems/e7ab205e-3bbd-540c-921a-01cd76275d35

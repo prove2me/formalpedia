@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_original_stopped_terminal_integrable_natural_clock
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T07:11:31.612385+00:00
 -- url     : https://prove2.me/submissions/f03a6e02-20a4-483c-9eb0-1b6c0fcbb2c7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_01.hex_17.Thm_AvramDividend_Classical_avram_p4_f5_original_finite_cap_natural_terminal_L1
 import Theorems.hex_8c.hex_35.Thm_AvramDividend_Classical_avram_p4_f5_original_unrestricted_cap_natural_terminal_L1

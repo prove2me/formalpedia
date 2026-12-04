@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9d.Thm_GlobalTheory_HomExt_finite_torsion_points
 -- name    : GlobalTheory.HomExt.finite_torsion_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:56:26.285273+00:00
 -- url     : https://prove2.me/theorems/729dbb7c-ef78-550c-9958-8f01211e9008

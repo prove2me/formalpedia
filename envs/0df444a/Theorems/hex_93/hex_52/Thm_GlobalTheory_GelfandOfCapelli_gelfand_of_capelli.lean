@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_52.Thm_GlobalTheory_GelfandOfCapelli_gelfand_of_capelli
 -- name    : GlobalTheory.GelfandOfCapelli.gelfand_of_capelli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:07.494082+00:00
 -- url     : https://prove2.me/theorems/9352b89e-3955-5e9c-8cbb-a5f52b6635a2

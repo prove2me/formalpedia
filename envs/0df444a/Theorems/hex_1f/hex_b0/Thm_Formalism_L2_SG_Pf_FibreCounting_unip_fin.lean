@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b0.Thm_Formalism_L2_SG_Pf_FibreCounting_unip_fin
 -- name    : Formalism.L2.SG.Pf.FibreCounting.unip_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:02.378247+00:00
 -- url     : https://prove2.me/theorems/1fb044b8-5157-5f79-b2ff-2d38ae689f26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_21.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_gamma_sub_self_mem_pi0_q
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.gamma_sub_self_mem_pi0_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:17:40.439798+00:00
 -- url     : https://prove2.me/theorems/23219528-47ea-513e-b7e8-9d3791e0d0d9

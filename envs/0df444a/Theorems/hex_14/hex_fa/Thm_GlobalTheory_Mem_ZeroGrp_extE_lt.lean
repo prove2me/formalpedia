@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fa.Thm_GlobalTheory_Mem_ZeroGrp_extE_lt
 -- name    : GlobalTheory.Mem.ZeroGrp.extE_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:29.453242+00:00
 -- url     : https://prove2.me/theorems/14fa3c4f-6aac-5183-a1f7-b9d2882ea1c1

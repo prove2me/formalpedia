@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f4.Thm_GlobalTheory_WachTensor_map_pairL
 -- name    : GlobalTheory.WachTensor.map_pairL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:11.047245+00:00
 -- url     : https://prove2.me/theorems/d8f4bb17-60bb-5b30-8d7e-47b90ae65cdd

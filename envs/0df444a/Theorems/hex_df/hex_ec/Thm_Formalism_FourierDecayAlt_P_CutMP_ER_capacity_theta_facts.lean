@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ec.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_capacity_theta_facts
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.capacity_theta_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:22:57.045249+00:00
 -- url     : https://prove2.me/theorems/dfec00dc-b7ca-5112-8312-5d4d40765687

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ce.Thm_GlobalTheory_GenericIso_GenericRel_exists_iso
 -- name    : GlobalTheory.GenericIso.GenericRel.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:27:35.222746+00:00
 -- url     : https://prove2.me/theorems/17cee326-869b-534e-a83d-9e0719b3ff72

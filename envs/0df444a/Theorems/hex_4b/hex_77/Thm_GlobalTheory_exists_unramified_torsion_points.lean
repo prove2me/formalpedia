@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_77.Thm_GlobalTheory_exists_unramified_torsion_points
 -- name    : GlobalTheory.exists_unramified_torsion_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:27.526486+00:00
 -- url     : https://prove2.me/theorems/4b77b107-05cd-5c01-8912-456918cbde13

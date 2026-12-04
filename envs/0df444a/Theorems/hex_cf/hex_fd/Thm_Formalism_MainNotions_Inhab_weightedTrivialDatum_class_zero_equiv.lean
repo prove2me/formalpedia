@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_fd.Thm_Formalism_MainNotions_Inhab_weightedTrivialDatum_class_zero_equiv
 -- name    : Formalism.MainNotions.Inhab.weightedTrivialDatum_class_zero_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:13:15.184371+00:00
 -- url     : https://prove2.me/theorems/cffd31d5-559d-50df-94e9-16e7b72f39c3

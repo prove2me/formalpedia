@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5d.Thm_GlobalTheory_VolPoly_affine_inf_generated
 -- name    : GlobalTheory.VolPoly.affine_inf_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:28.507536+00:00
 -- url     : https://prove2.me/theorems/295d3daf-5755-5d5e-be4d-76d198618309

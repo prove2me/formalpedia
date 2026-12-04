@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e3.Thm_Tw_VacIndic_symp_add_left
 -- name    : Tw.VacIndic.symp_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:33.658374+00:00
 -- url     : https://prove2.me/theorems/2ae3ef03-673d-5b5c-8e50-59f2ef3ac17b

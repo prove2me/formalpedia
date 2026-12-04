@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3c.Thm_GlobalTheory_ThK_UnipMat_cases3
 -- name    : GlobalTheory.ThK.UnipMat.cases3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:55.55993+00:00
 -- url     : https://prove2.me/theorems/ed3ce8c2-29f0-5eda-bb91-e10a2359ecc8

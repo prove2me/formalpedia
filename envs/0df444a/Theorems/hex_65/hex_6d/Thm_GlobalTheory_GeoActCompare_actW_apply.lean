@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6d.Thm_GlobalTheory_GeoActCompare_actW_apply
 -- name    : GlobalTheory.GeoActCompare.actW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:48:05.873157+00:00
 -- url     : https://prove2.me/theorems/656d7f8f-61a4-50f5-a2db-259f65d9edf0

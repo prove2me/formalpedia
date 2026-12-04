@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_27.Thm_GlobalTheory_StdBaseChange_span_map_span
 -- name    : GlobalTheory.StdBaseChange.span_map_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:32.694898+00:00
 -- url     : https://prove2.me/theorems/56275ecb-1448-5b8f-a756-88903a23f6f8

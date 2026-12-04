@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_26.Thm_GlobalTheory_TameQuot_tame_rel
 -- name    : GlobalTheory.TameQuot.tame_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:11.651259+00:00
 -- url     : https://prove2.me/theorems/fd26fb4c-05f3-5318-bd58-c34ccef29b92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a6.Thm_Formalism_MainNotions_UnusedSlot80_LevC_sec_unique
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.sec_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:42:17.763113+00:00
 -- url     : https://prove2.me/theorems/d1a66e37-7dd1-520f-8e7c-0ab82beb723f

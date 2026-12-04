@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_06.Thm_GlobalTheory_ConstTerm_main
 -- name    : GlobalTheory.ConstTerm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:02.606958+00:00
 -- url     : https://prove2.me/theorems/8606b5b5-7a9c-5c7b-bf81-adf8e03c2e33

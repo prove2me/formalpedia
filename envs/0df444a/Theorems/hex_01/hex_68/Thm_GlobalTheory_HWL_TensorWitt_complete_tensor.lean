@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_68.Thm_GlobalTheory_HWL_TensorWitt_complete_tensor
 -- name    : GlobalTheory.HWL.TensorWitt.complete_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:15:29.48421+00:00
 -- url     : https://prove2.me/theorems/0168efa7-a506-5e30-a4e5-023861e45d1b

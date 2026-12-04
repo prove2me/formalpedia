@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_32.Thm_P2M_GlobalTheory_NL_InvX__D_smulA_0bc98b081434
 -- name    : P2M_GlobalTheory_NL_InvX__D_smulA_0bc98b081434
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:44:59.789002+00:00
 -- url     : https://prove2.me/theorems/eb321751-8305-5718-8094-99382023f5a5

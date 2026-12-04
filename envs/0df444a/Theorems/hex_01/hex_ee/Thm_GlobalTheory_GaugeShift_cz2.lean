@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ee.Thm_GlobalTheory_GaugeShift_cz2
 -- name    : GlobalTheory.GaugeShift.cz2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:49.724+00:00
 -- url     : https://prove2.me/theorems/01ee31b6-e5ce-5c9c-b396-65a5b50ae470

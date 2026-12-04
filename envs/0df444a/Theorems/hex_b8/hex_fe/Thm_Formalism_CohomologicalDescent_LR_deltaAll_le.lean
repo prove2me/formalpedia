@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fe.Thm_Formalism_CohomologicalDescent_LR_deltaAll_le
 -- name    : Formalism.CohomologicalDescent.LR.deltaAll_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:00.634431+00:00
 -- url     : https://prove2.me/theorems/b8feb429-bbff-5c12-8e08-48c21da3a260

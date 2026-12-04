@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4d.Thm_GlobalTheory_UT_TwistCompare_twist_through_iso
 -- name    : GlobalTheory.UT.TwistCompare.twist_through_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:02.07392+00:00
 -- url     : https://prove2.me/theorems/5f4d4a25-d4d7-5ae9-9cf0-38f9495eaac8

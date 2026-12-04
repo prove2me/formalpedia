@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d6.Thm_GlobalTheory_LevelTower_exists_inclusion
 -- name    : GlobalTheory.LevelTower.exists_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:44:46.692256+00:00
 -- url     : https://prove2.me/theorems/edd6e12f-73e4-53e7-bd3b-271cac01df07

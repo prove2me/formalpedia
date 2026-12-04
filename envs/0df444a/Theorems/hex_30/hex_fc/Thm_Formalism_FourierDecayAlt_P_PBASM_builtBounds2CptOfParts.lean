@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fc.Thm_Formalism_FourierDecayAlt_P_PBASM_builtBounds2CptOfParts
 -- name    : Formalism.FourierDecayAlt.P.PBASM.builtBounds2CptOfParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:18.289808+00:00
 -- url     : https://prove2.me/theorems/30fc60b8-a9a7-5e34-bb23-4fc462715bf5

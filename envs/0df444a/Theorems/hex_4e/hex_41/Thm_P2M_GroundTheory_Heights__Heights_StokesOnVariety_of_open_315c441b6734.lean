@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_41.Thm_P2M_GroundTheory_Heights__Heights_StokesOnVariety_of_open_315c441b6734
 -- name    : P2M_GroundTheory_Heights__Heights_StokesOnVariety_of_open_315c441b6734
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:40:10.377187+00:00
 -- url     : https://prove2.me/theorems/4e41abd0-d024-522e-a182-a8a43928122c

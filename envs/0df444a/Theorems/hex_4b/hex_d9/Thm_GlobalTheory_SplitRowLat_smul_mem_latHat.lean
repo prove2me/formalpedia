@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d9.Thm_GlobalTheory_SplitRowLat_smul_mem_latHat
 -- name    : GlobalTheory.SplitRowLat.smul_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:05.894727+00:00
 -- url     : https://prove2.me/theorems/4bd9d545-4642-5f43-aef2-bc7b509871f3

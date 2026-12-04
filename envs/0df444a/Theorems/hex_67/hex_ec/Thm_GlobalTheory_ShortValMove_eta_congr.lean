@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ec.Thm_GlobalTheory_ShortValMove_eta_congr
 -- name    : GlobalTheory.ShortValMove.eta_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:13.744995+00:00
 -- url     : https://prove2.me/theorems/67ecbcbb-a460-510b-bfd2-7594ba87f75b

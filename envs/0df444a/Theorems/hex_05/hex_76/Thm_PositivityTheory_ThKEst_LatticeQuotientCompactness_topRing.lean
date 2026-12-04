@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_76.Thm_PositivityTheory_ThKEst_LatticeQuotientCompactness_topRing
 -- name    : PositivityTheory.ThKEst.LatticeQuotientCompactness.topRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:41:54.952177+00:00
 -- url     : https://prove2.me/theorems/0576d4bd-aad9-59ba-947d-7baacc089b66

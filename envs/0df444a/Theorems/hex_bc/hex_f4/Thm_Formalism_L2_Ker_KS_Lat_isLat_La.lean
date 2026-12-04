@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f4.Thm_Formalism_L2_Ker_KS_Lat_isLat_La
 -- name    : Formalism.L2.Ker.KS.Lat.isLat_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:23:17.337138+00:00
 -- url     : https://prove2.me/theorems/bcf4b453-0377-5fa7-9041-0dd4213cfcde

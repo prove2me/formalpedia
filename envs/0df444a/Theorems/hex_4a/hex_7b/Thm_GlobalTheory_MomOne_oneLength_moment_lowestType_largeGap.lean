@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7b.Thm_GlobalTheory_MomOne_oneLength_moment_lowestType_largeGap
 -- name    : GlobalTheory.MomOne.oneLength_moment_lowestType_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:11:40.003544+00:00
 -- url     : https://prove2.me/theorems/4a7b7d25-4c70-5e76-bd02-1c6eb54f0657

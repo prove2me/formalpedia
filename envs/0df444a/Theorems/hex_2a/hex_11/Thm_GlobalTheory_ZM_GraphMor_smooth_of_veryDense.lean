@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_11.Thm_GlobalTheory_ZM_GraphMor_smooth_of_veryDense
 -- name    : GlobalTheory.ZM.GraphMor.smooth_of_veryDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:59.763005+00:00
 -- url     : https://prove2.me/theorems/2a119e11-771b-52ed-b035-beb83b898fe7

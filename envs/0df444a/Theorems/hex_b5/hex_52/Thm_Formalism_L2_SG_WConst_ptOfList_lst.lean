@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_52.Thm_Formalism_L2_SG_WConst_ptOfList_lst
 -- name    : Formalism.L2.SG.WConst.ptOfList_lst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:32:15.95664+00:00
 -- url     : https://prove2.me/theorems/b5522013-669a-597e-a4ad-0704e08327a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6f.Thm_MultiItemRev_KBundling_proposition_11
 -- name    : MultiItemRev.KBundling.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T22:12:04.406731+00:00
 -- url     : https://prove2.me/theorems/196fb17b-b46f-46c6-8b0d-57edfcec921c

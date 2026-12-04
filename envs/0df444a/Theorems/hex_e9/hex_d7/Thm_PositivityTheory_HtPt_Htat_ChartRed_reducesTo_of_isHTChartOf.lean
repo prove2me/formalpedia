@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d7.Thm_PositivityTheory_HtPt_Htat_ChartRed_reducesTo_of_isHTChartOf
 -- name    : PositivityTheory.HtPt.Htat.ChartRed.reducesTo_of_isHTChartOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:30:56.018173+00:00
 -- url     : https://prove2.me/theorems/e9d7d0be-bc18-5362-a9d4-c5a02711c2a2

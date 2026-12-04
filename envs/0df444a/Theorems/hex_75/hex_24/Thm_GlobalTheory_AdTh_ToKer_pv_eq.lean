@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_24.Thm_GlobalTheory_AdTh_ToKer_pv_eq
 -- name    : GlobalTheory.AdTh.ToKer.pv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:47:11.416405+00:00
 -- url     : https://prove2.me/theorems/75244206-7da0-5307-94fa-dfd4bd98a1b7

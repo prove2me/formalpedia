@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_38.Thm_GlobalTheory_LFun_SphComp_hasSatake_of_isLocComp
 -- name    : GlobalTheory.LFun.SphComp.hasSatake_of_isLocComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:16:39.119572+00:00
 -- url     : https://prove2.me/theorems/bd38ce82-8475-59d6-b273-d0e022b9c17d

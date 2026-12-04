@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_40.Thm_NesterovODE_WellPosed_lemma_14
 -- name    : NesterovODE.WellPosed.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T02:42:06.994501+00:00
 -- url     : https://prove2.me/theorems/8e403855-c846-4420-83f6-cea2ae45067a

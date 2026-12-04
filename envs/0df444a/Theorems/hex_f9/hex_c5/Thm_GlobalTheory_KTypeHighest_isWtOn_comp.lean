@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c5.Thm_GlobalTheory_KTypeHighest_isWtOn_comp
 -- name    : GlobalTheory.KTypeHighest.isWtOn_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:56.225141+00:00
 -- url     : https://prove2.me/theorems/f9c53ba4-6eee-52ee-8053-08dc9034e8ce

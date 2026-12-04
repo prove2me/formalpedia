@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8b.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_exists_cutoff
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.exists_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:09.336258+00:00
 -- url     : https://prove2.me/theorems/d58b4caa-f798-52cd-9799-9bc281877898

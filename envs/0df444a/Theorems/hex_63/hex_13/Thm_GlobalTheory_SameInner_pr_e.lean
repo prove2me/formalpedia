@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_13.Thm_GlobalTheory_SameInner_pr_e
 -- name    : GlobalTheory.SameInner.pr_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:07.666404+00:00
 -- url     : https://prove2.me/theorems/63135be1-2800-5702-9bc9-834e11f40f20

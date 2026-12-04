@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ac.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_Emb_cases
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.Emb.cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:11.761204+00:00
 -- url     : https://prove2.me/theorems/76ac483d-74ce-5319-b738-1448f5c5683f

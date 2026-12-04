@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3b.Thm_GlobalTheory_CharVal_finOrder_unifVal
 -- name    : GlobalTheory.CharVal.finOrder_unifVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:09:18.352268+00:00
 -- url     : https://prove2.me/theorems/6a3bf86b-8998-5c72-b1de-049ab8efe545

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_17.Thm_GlobalTheory_ZH_FibTorus_gen
 -- name    : GlobalTheory.ZH.FibTorus.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:45:58.030761+00:00
 -- url     : https://prove2.me/theorems/a3176da8-6d84-56ef-80a2-14aef4192ae5

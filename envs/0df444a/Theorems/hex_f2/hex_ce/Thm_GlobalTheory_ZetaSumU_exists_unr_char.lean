@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ce.Thm_GlobalTheory_ZetaSumU_exists_unr_char
 -- name    : GlobalTheory.ZetaSumU.exists_unr_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:39.227215+00:00
 -- url     : https://prove2.me/theorems/f2ce7d6a-73c4-514e-92c5-4fd6d0e6f911

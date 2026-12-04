@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_65.Thm_Formalism_L2_SG_Pf_JointAmplitudePoints_toPts_injective
 -- name    : Formalism.L2.SG.Pf.JointAmplitudePoints.toPts_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:36:25.533669+00:00
 -- url     : https://prove2.me/theorems/43652bae-6c1b-513b-92d6-912e326e0388

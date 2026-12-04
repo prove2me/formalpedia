@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_92.Thm_GlobalTheory_ThetaPull_map_pull_indForms
 -- name    : GlobalTheory.ThetaPull.map_pull_indForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:33.750806+00:00
 -- url     : https://prove2.me/theorems/ca9223fc-a621-588f-8d2f-6d2dd1e9c53e

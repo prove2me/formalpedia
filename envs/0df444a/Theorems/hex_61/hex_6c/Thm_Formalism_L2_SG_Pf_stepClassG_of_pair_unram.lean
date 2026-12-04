@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6c.Thm_Formalism_L2_SG_Pf_stepClassG_of_pair_unram
 -- name    : Formalism.L2.SG.Pf.stepClassG_of_pair_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:14:42.215467+00:00
 -- url     : https://prove2.me/theorems/616c5bc0-34e2-528c-b80f-385dd04ccdfe

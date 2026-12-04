@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d8.Thm_Formalism_MainNotions_CrystallineLiftingInputs_Tools_FTool_of
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.Tools.FTool_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:17:49.586957+00:00
 -- url     : https://prove2.me/theorems/e7d8e62c-1d55-5834-80a8-3eea1915f35e

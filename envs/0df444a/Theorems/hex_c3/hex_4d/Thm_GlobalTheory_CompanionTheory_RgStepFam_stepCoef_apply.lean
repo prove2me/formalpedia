@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4d.Thm_GlobalTheory_CompanionTheory_RgStepFam_stepCoef_apply
 -- name    : GlobalTheory.CompanionTheory.RgStepFam.stepCoef_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:51.363801+00:00
 -- url     : https://prove2.me/theorems/c34dfd33-a2d7-5107-863d-5542ea61f981

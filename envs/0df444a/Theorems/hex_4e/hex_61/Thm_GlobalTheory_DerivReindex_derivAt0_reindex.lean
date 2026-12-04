@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_61.Thm_GlobalTheory_DerivReindex_derivAt0_reindex
 -- name    : GlobalTheory.DerivReindex.derivAt0_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:48:04.532434+00:00
 -- url     : https://prove2.me/theorems/4e61742e-d856-5b27-82c3-f2db80be0b7f

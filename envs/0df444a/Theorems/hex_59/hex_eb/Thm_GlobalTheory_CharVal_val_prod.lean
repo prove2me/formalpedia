@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_eb.Thm_GlobalTheory_CharVal_val_prod
 -- name    : GlobalTheory.CharVal.val_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:10:58.691398+00:00
 -- url     : https://prove2.me/theorems/59ebe5db-89fa-5116-a629-560cd89805da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5f.Thm_GlobalTheory_GLp_OneLabel_opp
 -- name    : GlobalTheory.GLp.OneLabel.opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:33:36.8799+00:00
 -- url     : https://prove2.me/theorems/fe5ffd1a-11b2-58b6-a9db-cf6569017e38

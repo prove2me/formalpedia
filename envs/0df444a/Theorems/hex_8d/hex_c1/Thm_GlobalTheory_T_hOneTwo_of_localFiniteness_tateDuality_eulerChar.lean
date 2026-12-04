@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c1.Thm_GlobalTheory_T_hOneTwo_of_localFiniteness_tateDuality_eulerChar
 -- name    : GlobalTheory.T.hOneTwo_of_localFiniteness_tateDuality_eulerChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:29:51.33819+00:00
 -- url     : https://prove2.me/theorems/8dc113d8-84a0-5ef1-a7b5-3f4f923e97d4

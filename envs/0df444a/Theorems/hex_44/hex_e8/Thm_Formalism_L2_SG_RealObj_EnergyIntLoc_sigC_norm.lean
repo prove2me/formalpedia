@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e8.Thm_Formalism_L2_SG_RealObj_EnergyIntLoc_sigC_norm
 -- name    : Formalism.L2.SG.RealObj.EnergyIntLoc.sigC_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:53:32.689424+00:00
 -- url     : https://prove2.me/theorems/44e83467-6821-52b5-bf3e-151e676c909d

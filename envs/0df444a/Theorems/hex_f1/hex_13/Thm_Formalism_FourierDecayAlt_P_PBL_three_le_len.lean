@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_13.Thm_Formalism_FourierDecayAlt_P_PBL_three_le_len
 -- name    : Formalism.FourierDecayAlt.P.PBL.three_le_len
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:09.422527+00:00
 -- url     : https://prove2.me/theorems/f113dd28-f0f6-5977-bfca-c927b0a413fc

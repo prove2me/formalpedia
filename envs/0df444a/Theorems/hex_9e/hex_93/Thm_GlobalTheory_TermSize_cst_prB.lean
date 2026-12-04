@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_93.Thm_GlobalTheory_TermSize_cst_prB
 -- name    : GlobalTheory.TermSize.cst_prB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:01.926718+00:00
 -- url     : https://prove2.me/theorems/9e931da5-799a-537e-b02a-96ac1cde8602

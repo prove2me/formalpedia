@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_21.Thm_Formalism_L2_SG_Pf_NcReal_JX_Pu_star
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.Pu_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:07:02.176388+00:00
 -- url     : https://prove2.me/theorems/0621636d-229c-5408-89de-423e05b7f9b1

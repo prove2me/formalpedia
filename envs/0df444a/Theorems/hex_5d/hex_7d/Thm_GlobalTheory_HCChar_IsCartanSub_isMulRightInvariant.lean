@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_7d.Thm_GlobalTheory_HCChar_IsCartanSub_isMulRightInvariant
 -- name    : GlobalTheory.HCChar.IsCartanSub.isMulRightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:02:47.414263+00:00
 -- url     : https://prove2.me/theorems/5d7d4243-f214-5af1-94bd-d31601064ea9

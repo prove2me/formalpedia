@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_02.Thm_GlobalTheory_StepLifts_lifts_exist
 -- name    : GlobalTheory.StepLifts.lifts_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:48:13.087099+00:00
 -- url     : https://prove2.me/theorems/2b022965-de9d-5ec8-b1f9-bb657ebcf71e

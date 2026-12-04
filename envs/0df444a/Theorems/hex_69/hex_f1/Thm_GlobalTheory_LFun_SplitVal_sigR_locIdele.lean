@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f1.Thm_GlobalTheory_LFun_SplitVal_sigR_locIdele
 -- name    : GlobalTheory.LFun.SplitVal.sigR_locIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:30.997459+00:00
 -- url     : https://prove2.me/theorems/69f1fea1-5020-569f-a405-88be660e655b

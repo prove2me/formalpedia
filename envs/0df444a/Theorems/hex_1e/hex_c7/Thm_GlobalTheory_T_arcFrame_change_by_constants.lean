@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c7.Thm_GlobalTheory_T_arcFrame_change_by_constants
 -- name    : GlobalTheory.T.arcFrame_change_by_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:49:14.691148+00:00
 -- url     : https://prove2.me/theorems/1ec71514-f660-510a-90a1-b74b22e74434

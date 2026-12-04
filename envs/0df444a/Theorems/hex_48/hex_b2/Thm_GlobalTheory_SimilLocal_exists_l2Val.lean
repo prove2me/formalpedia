@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b2.Thm_GlobalTheory_SimilLocal_exists_l2Val
 -- name    : GlobalTheory.SimilLocal.exists_l2Val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:02.729197+00:00
 -- url     : https://prove2.me/theorems/48b25e3d-74e6-5354-a300-c5335a58fac2

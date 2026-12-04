@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f6.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_sndA_idem_int
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.sndA_idem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:14.198734+00:00
 -- url     : https://prove2.me/theorems/32f62340-96b7-5b08-b035-c642e5584280

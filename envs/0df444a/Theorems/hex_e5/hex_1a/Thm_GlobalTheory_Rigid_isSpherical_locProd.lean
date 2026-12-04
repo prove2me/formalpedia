@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1a.Thm_GlobalTheory_Rigid_isSpherical_locProd
 -- name    : GlobalTheory.Rigid.isSpherical_locProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:06:57.123879+00:00
 -- url     : https://prove2.me/theorems/e51a9b77-90a9-5b3c-8a8f-c5b71f26fc7b

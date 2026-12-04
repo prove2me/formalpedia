@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e6.Thm_PositivityTheory_ThKG_Tow_Stab_isStab_stabK
 -- name    : PositivityTheory.ThKG.Tow.Stab.isStab_stabK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:27.720173+00:00
 -- url     : https://prove2.me/theorems/1be625ac-aefc-566f-bb03-89e5e37c590e

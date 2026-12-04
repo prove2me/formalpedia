@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_Formalism_L2_SG_Pf_Carrier_EnergyPfLoc_hilbertSchmidt_double_coset_invariant
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyPfLoc.hilbertSchmidt_double_coset_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:33:33.597999+00:00
 -- url     : https://prove2.me/theorems/fad83223-e4ac-572f-895a-926fd296f6cf

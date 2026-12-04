@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_87.Thm_GlobalTheory_QuotCoord_tact_q
 -- name    : GlobalTheory.QuotCoord.tact_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:51.493027+00:00
 -- url     : https://prove2.me/theorems/17873917-2d68-5881-95f1-ff65172de0e4

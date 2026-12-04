@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_16.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curvature_trace_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curvature_trace_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:01.568521+00:00
 -- url     : https://prove2.me/theorems/531614d5-fff0-5204-bc53-ad5166eb21b0

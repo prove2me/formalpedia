@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f6.Thm_GlobalTheory_ProjCoh_subsingleton_coh_top
 -- name    : GlobalTheory.ProjCoh.subsingleton_coh_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:31.048168+00:00
 -- url     : https://prove2.me/theorems/28f689a7-89b9-51cf-b1af-a6ac36dd6cd9

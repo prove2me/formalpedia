@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d5.Thm_GlobalTheory_SteepSpan_nc_mem_wordSpan
 -- name    : GlobalTheory.SteepSpan.nc_mem_wordSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:10.499167+00:00
 -- url     : https://prove2.me/theorems/8fd5e935-16b8-505f-ab6a-e51ef129aea1

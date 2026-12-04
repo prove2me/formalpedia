@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_63.Thm_GlobalTheory_T_exists_endomorphism_algebraising_thickenings
 -- name    : GlobalTheory.T.exists_endomorphism_algebraising_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:29.053646+00:00
 -- url     : https://prove2.me/theorems/ac6312ca-2e11-553d-8706-31ca23e47f88

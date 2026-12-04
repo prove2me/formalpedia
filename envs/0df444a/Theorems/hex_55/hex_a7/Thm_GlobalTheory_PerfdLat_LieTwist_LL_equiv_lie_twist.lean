@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a7.Thm_GlobalTheory_PerfdLat_LieTwist_LL_equiv_lie_twist
 -- name    : GlobalTheory.PerfdLat.LieTwist.LL_equiv_lie_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:10:56.496351+00:00
 -- url     : https://prove2.me/theorems/55a7c02d-3533-5ab7-b220-89fe51c73aeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_af.Thm_GlobalTheory_CompanionTheory_Ar_Fl_Test_isEigFrame_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.Test.isEigFrame_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:11:03.603071+00:00
 -- url     : https://prove2.me/theorems/2daf7349-fa67-5f49-9752-a57110b0b448

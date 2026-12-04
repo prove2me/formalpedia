@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ef.Thm_GlobalTheory_TorsionCut_appLE_surjective
 -- name    : GlobalTheory.TorsionCut.appLE_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:52.239974+00:00
 -- url     : https://prove2.me/theorems/e8ef61b1-852e-5f76-8071-6b8602604cee

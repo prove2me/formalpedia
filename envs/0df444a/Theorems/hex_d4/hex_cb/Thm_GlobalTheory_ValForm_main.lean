@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cb.Thm_GlobalTheory_ValForm_main
 -- name    : GlobalTheory.ValForm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:55:38.589132+00:00
 -- url     : https://prove2.me/theorems/d4cb71d9-27b3-584e-8bff-03fa1c69e745

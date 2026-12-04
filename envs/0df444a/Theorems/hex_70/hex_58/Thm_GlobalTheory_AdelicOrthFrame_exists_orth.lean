@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_58.Thm_GlobalTheory_AdelicOrthFrame_exists_orth
 -- name    : GlobalTheory.AdelicOrthFrame.exists_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:58:10.316582+00:00
 -- url     : https://prove2.me/theorems/705838cf-e5e9-53d5-8a52-3d1d77387118

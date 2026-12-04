@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_70.Thm_GlobalTheory_PrimitiveOverField_exists_point_translate
 -- name    : GlobalTheory.PrimitiveOverField.exists_point_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:19:44.358606+00:00
 -- url     : https://prove2.me/theorems/f1708cd8-168c-5a86-92fb-03ef5e5189e0

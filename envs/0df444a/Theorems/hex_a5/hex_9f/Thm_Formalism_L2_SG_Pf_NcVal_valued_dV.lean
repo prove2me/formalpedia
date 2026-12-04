@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9f.Thm_Formalism_L2_SG_Pf_NcVal_valued_dV
 -- name    : Formalism.L2.SG.Pf.NcVal.valued_dV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:48.566139+00:00
 -- url     : https://prove2.me/theorems/a59fffdd-854c-585f-a4fc-a255e620d72e

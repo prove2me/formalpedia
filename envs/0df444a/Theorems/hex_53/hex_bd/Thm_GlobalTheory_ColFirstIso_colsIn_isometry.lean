@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_bd.Thm_GlobalTheory_ColFirstIso_colsIn_isometry
 -- name    : GlobalTheory.ColFirstIso.colsIn_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:58.350156+00:00
 -- url     : https://prove2.me/theorems/53bd2cb6-aae9-5c0e-ab43-ac391b9c8752

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_32.Thm_Formalism_L2_SG_Pf_BDat_jSqG_le_MM
 -- name    : Formalism.L2.SG.Pf.BDat.jSqG_le_MM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:22.977282+00:00
 -- url     : https://prove2.me/theorems/5c322163-5aa7-5180-b04d-b046bc83800b

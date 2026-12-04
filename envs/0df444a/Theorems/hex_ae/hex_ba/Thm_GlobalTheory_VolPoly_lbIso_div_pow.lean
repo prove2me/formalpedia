@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ba.Thm_GlobalTheory_VolPoly_lbIso_div_pow
 -- name    : GlobalTheory.VolPoly.lbIso_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:19.295785+00:00
 -- url     : https://prove2.me/theorems/aeba2cd5-ac03-5c6d-98be-1244e26d9486

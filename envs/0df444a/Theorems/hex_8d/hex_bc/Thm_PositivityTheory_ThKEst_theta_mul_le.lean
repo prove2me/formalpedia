@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bc.Thm_PositivityTheory_ThKEst_theta_mul_le
 -- name    : PositivityTheory.ThKEst.theta_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:39.308926+00:00
 -- url     : https://prove2.me/theorems/8dbc254a-4ce2-5ae1-84a7-9c6bf5a95867

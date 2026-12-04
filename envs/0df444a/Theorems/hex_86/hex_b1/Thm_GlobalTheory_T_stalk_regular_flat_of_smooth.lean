@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b1.Thm_GlobalTheory_T_stalk_regular_flat_of_smooth
 -- name    : GlobalTheory.T.stalk_regular_flat_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:37.678444+00:00
 -- url     : https://prove2.me/theorems/86b14011-ce76-55c9-8cb2-eaade717397d

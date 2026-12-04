@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a9.Thm_PositivityTheory_ThKEst_FiniteAdelicSupportCompactness_pure_eq
 -- name    : PositivityTheory.ThKEst.FiniteAdelicSupportCompactness.pure_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:58.232717+00:00
 -- url     : https://prove2.me/theorems/0ea95192-b67e-5a8c-9dbd-e436f17cd2ed

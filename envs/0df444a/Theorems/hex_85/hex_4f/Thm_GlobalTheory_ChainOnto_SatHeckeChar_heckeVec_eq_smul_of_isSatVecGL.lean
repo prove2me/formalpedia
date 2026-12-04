@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4f.Thm_GlobalTheory_ChainOnto_SatHeckeChar_heckeVec_eq_smul_of_isSatVecGL
 -- name    : GlobalTheory.ChainOnto.SatHeckeChar.heckeVec_eq_smul_of_isSatVecGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:33:49.0041+00:00
 -- url     : https://prove2.me/theorems/854f4135-a291-5e1c-aaf8-8a8ef703a13f

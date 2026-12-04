@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_03.Thm_GlobalTheory_T_capelli_operators_commute
 -- name    : GlobalTheory.T.capelli_operators_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:20:59.537153+00:00
 -- url     : https://prove2.me/theorems/4603878b-2f57-5bc0-a5f6-ea768771c280

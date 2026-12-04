@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e9.Thm_GlobalTheory_KTypeExists_exp_memK
 -- name    : GlobalTheory.KTypeExists.exp_memK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:03:21.352782+00:00
 -- url     : https://prove2.me/theorems/79e9a129-b221-5af3-b2b7-2557b16dff5a

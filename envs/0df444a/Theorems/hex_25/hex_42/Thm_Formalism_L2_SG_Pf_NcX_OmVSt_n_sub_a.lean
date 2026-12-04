@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_42.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_n_sub_a
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.n_sub_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:57.372552+00:00
 -- url     : https://prove2.me/theorems/25425277-e613-5b09-a26d-748f975bb33b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_00.Thm_Formalism_L2_G_Model_posCore_of_formX
 -- name    : Formalism.L2.G.Model.posCore_of_formX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:19:16.029151+00:00
 -- url     : https://prove2.me/theorems/0100efe4-3e28-5ee5-a32c-2f66a414dc98

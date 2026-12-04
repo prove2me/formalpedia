@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_21.Thm_GlobalTheory_TopExt_coefficient_mul_a_eq_one
 -- name    : GlobalTheory.TopExt.coefficient_mul_a_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:18.750984+00:00
 -- url     : https://prove2.me/theorems/48210c60-d9a7-535d-ba6d-bfd433de3d84

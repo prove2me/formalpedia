@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_69.Thm_DiscreteGroups_sglob_DzType_exists_addChar
 -- name    : DiscreteGroups.sglob.DzType.exists_addChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:00.326728+00:00
 -- url     : https://prove2.me/theorems/4969b1c1-4920-5415-8efd-60d4103e1b24

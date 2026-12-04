@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_87.Thm_GlobalTheory_RepsCompare_suppSplitOff_of_splitOffBad
 -- name    : GlobalTheory.RepsCompare.suppSplitOff_of_splitOffBad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:16:41.042377+00:00
 -- url     : https://prove2.me/theorems/74875c6e-fe0e-554a-8e15-c1de925524c3

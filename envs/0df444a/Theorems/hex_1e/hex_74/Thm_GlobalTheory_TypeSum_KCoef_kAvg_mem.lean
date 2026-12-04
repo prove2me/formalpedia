@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_74.Thm_GlobalTheory_TypeSum_KCoef_kAvg_mem
 -- name    : GlobalTheory.TypeSum.KCoef.kAvg_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:29.566274+00:00
 -- url     : https://prove2.me/theorems/1e74eb6c-fb9a-5593-bab9-974e9af356d9

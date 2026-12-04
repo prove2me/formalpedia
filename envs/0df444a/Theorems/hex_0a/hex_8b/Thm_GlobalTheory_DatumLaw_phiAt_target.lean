@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8b.Thm_GlobalTheory_DatumLaw_phiAt_target
 -- name    : GlobalTheory.DatumLaw.phiAt_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:21:31.751543+00:00
 -- url     : https://prove2.me/theorems/0a8b791a-3bbc-5f29-929e-32c0614da3e5

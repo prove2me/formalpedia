@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_33.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_datumCoef_adj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.datumCoef_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:30.684494+00:00
 -- url     : https://prove2.me/theorems/af3382a2-85cc-5940-b03a-51045198722a

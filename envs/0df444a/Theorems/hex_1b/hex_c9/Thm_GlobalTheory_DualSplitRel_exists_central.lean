@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c9.Thm_GlobalTheory_DualSplitRel_exists_central
 -- name    : GlobalTheory.DualSplitRel.exists_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:21:36.197523+00:00
 -- url     : https://prove2.me/theorems/1bc98c3b-77c8-50de-ac9f-0e45b35049ee

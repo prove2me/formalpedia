@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0f.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_Auto_ChartFracSeparable
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.Auto.ChartFracSeparable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:40:59.253998+00:00
 -- url     : https://prove2.me/theorems/050f892c-3da2-57da-ba60-f0cf7f6037f1

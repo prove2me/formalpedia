@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_98.Thm_GlobalTheory_Toroidal_IsToricChart_centre_mem_iff
 -- name    : GlobalTheory.Toroidal.IsToricChart.centre_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:47.396379+00:00
 -- url     : https://prove2.me/theorems/8798d0a3-45a6-578a-965f-ed4725c7b1fe

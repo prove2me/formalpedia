@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_44.Thm_GlobalTheory_ModelSum_isOpenImmersion_map
 -- name    : GlobalTheory.ModelSum.isOpenImmersion_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:00.845768+00:00
 -- url     : https://prove2.me/theorems/e544f56f-5bdb-5434-9bbd-08328314dd4a

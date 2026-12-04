@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_aa.Thm_GlobalTheory_TiedUnif_jK_apply
 -- name    : GlobalTheory.TiedUnif.jK_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:18.245103+00:00
 -- url     : https://prove2.me/theorems/55aa7392-26c3-52c1-8006-1a4e915953b5

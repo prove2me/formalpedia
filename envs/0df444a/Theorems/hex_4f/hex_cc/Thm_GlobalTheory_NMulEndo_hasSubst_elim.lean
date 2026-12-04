@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cc.Thm_GlobalTheory_NMulEndo_hasSubst_elim
 -- name    : GlobalTheory.NMulEndo.hasSubst_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:49:44.668942+00:00
 -- url     : https://prove2.me/theorems/4fcc94ac-e9ff-5fb3-b513-e8f3b0959ada

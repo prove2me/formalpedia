@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_da.Thm_GlobalTheory_T_cuspidal_norm_le_of_oscillation_scaledUnipFD
 -- name    : GlobalTheory.T.cuspidal_norm_le_of_oscillation_scaledUnipFD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:16.73453+00:00
 -- url     : https://prove2.me/theorems/bedad533-5937-5a0e-b900-9608176fe100

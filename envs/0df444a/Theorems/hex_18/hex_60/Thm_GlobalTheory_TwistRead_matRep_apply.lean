@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_60.Thm_GlobalTheory_TwistRead_matRep_apply
 -- name    : GlobalTheory.TwistRead.matRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:38:26.273202+00:00
 -- url     : https://prove2.me/theorems/1860db4f-3726-5375-a1b3-8819b94d522b

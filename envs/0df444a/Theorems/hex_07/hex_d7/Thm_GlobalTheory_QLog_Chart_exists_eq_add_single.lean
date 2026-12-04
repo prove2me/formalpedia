@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d7.Thm_GlobalTheory_QLog_Chart_exists_eq_add_single
 -- name    : GlobalTheory.QLog.Chart.exists_eq_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:47.597354+00:00
 -- url     : https://prove2.me/theorems/07d76a70-1788-5f9a-8ff2-2509c911ab52

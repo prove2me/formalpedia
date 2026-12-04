@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_67.Thm_Formalism_L2_Ker_Base_qInt0
 -- name    : Formalism.L2.Ker.Base.qInt0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:03:01.575007+00:00
 -- url     : https://prove2.me/theorems/1f67f53c-c108-5f8c-b40d-ff72c6b31e2e

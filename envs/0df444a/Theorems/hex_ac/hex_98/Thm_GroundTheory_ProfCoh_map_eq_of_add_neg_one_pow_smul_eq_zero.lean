@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_98.Thm_GroundTheory_ProfCoh_map_eq_of_add_neg_one_pow_smul_eq_zero
 -- name    : GroundTheory.ProfCoh.map_eq_of_add_neg_one_pow_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:29.482253+00:00
 -- url     : https://prove2.me/theorems/ac987c77-d085-5189-98f2-729b41507920

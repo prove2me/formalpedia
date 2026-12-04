@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3f.Thm_PositivityTheory_ThKF0_Lib_P_smul
 -- name    : PositivityTheory.ThKF0.Lib.P_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:48.810663+00:00
 -- url     : https://prove2.me/theorems/3f3f8f7b-f802-5152-820d-8080a00b2687

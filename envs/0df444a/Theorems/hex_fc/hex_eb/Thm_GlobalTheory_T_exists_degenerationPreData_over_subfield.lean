@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_eb.Thm_GlobalTheory_T_exists_degenerationPreData_over_subfield
 -- name    : GlobalTheory.T.exists_degenerationPreData_over_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:45.446144+00:00
 -- url     : https://prove2.me/theorems/fceb060f-6c2e-51e2-8ec9-9e8b68a05e16

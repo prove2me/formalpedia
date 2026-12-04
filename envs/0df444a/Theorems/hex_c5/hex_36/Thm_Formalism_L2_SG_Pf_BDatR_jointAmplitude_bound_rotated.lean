@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_36.Thm_Formalism_L2_SG_Pf_BDatR_jointAmplitude_bound_rotated
 -- name    : Formalism.L2.SG.Pf.BDatR.jointAmplitude_bound_rotated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:53.108959+00:00
 -- url     : https://prove2.me/theorems/c5361bb4-68b7-5bb8-a08e-0ea4e50aed2b

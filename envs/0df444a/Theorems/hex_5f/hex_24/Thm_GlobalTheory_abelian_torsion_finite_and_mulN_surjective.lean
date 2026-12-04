@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_24.Thm_GlobalTheory_abelian_torsion_finite_and_mulN_surjective
 -- name    : GlobalTheory.abelian_torsion_finite_and_mulN_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:47:43.740891+00:00
 -- url     : https://prove2.me/theorems/5f247267-4a05-591b-947c-9323ce5d9d64

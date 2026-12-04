@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_86.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_infPart_mt_sub_one
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.infPart_mt_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:13.353099+00:00
 -- url     : https://prove2.me/theorems/4786283a-0ee9-500b-b570-fe812ae6142b

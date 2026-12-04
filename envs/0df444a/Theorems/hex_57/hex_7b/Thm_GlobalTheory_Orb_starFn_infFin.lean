@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7b.Thm_GlobalTheory_Orb_starFn_infFin
 -- name    : GlobalTheory.Orb.starFn_infFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:56.354296+00:00
 -- url     : https://prove2.me/theorems/577b6bd3-a192-58d8-be99-2a982cf1a811

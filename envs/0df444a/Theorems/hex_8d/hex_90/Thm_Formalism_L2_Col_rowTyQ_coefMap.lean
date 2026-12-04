@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_90.Thm_Formalism_L2_Col_rowTyQ_coefMap
 -- name    : Formalism.L2.Col.rowTyQ_coefMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:48:53.666167+00:00
 -- url     : https://prove2.me/theorems/8d90f535-7540-5d92-b52b-22326a60118c

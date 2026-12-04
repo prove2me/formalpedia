@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_29.Thm_GlobalTheory_CMCurve_isElliptic_eisensteinCurve
 -- name    : GlobalTheory.CMCurve.isElliptic_eisensteinCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:44:47.139233+00:00
 -- url     : https://prove2.me/theorems/2a298932-2676-5b29-b6ff-52a8c3d7f6c9

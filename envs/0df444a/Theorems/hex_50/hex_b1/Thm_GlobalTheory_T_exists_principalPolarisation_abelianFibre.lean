@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b1.Thm_GlobalTheory_T_exists_principalPolarisation_abelianFibre
 -- name    : GlobalTheory.T.exists_principalPolarisation_abelianFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:49.433971+00:00
 -- url     : https://prove2.me/theorems/50b1cb81-cf02-5c6b-b802-2768f8b4408c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3b.Thm_GlobalTheory_ExtCharCont_isRegSS_smul
 -- name    : GlobalTheory.ExtCharCont.isRegSS_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:04:24.253782+00:00
 -- url     : https://prove2.me/theorems/de3bea37-f381-5213-8119-0c2de9d84c54

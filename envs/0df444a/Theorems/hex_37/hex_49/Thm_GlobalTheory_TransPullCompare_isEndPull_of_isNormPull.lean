@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_49.Thm_GlobalTheory_TransPullCompare_isEndPull_of_isNormPull
 -- name    : GlobalTheory.TransPullCompare.isEndPull_of_isNormPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T12:37:23.915932+00:00
 -- url     : https://prove2.me/theorems/37493981-7f3e-545a-8e11-9a5c32e5ea6a

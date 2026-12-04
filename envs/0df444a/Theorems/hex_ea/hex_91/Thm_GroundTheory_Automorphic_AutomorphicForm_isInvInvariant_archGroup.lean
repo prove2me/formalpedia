@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_91.Thm_GroundTheory_Automorphic_AutomorphicForm_isInvInvariant_archGroup
 -- name    : GroundTheory.Automorphic.AutomorphicForm.isInvInvariant_archGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:34:56.042155+00:00
 -- url     : https://prove2.me/theorems/ea91251b-92ce-5a9d-908f-059bc1a3e2ce

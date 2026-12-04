@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5e.Thm_GlobalTheory_ParahoricCompact_isCompact_flag_and_lift
 -- name    : GlobalTheory.ParahoricCompact.isCompact_flag_and_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:48:26.950135+00:00
 -- url     : https://prove2.me/theorems/405e270c-5faf-5e1f-8262-6d3d2c69a4f9

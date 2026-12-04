@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_49.Thm_Formalism_MainNotions_Inhab_weightedTrivialDatum_lattice_subsingleton
 -- name    : Formalism.MainNotions.Inhab.weightedTrivialDatum_lattice_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:14:52.169358+00:00
 -- url     : https://prove2.me/theorems/9f49a8f6-dc0b-5d98-ad66-e20183ce5608

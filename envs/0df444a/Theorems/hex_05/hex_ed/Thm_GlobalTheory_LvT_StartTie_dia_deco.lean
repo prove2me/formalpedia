@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ed.Thm_GlobalTheory_LvT_StartTie_dia_deco
 -- name    : GlobalTheory.LvT.StartTie.dia_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:45.952175+00:00
 -- url     : https://prove2.me/theorems/05ed2768-f19f-5ab1-85ef-0818e1b7d597

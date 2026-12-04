@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_GlobalTheory_AnPer_Charts_cochain_eq_ptHom
 -- name    : GlobalTheory.AnPer.Charts.cochain_eq_ptHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:33:42.195956+00:00
 -- url     : https://prove2.me/theorems/e51ca344-5126-5202-98f9-b28e3a8142eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_df.Thm_GlobalTheory_PlaceIdem_exists_isPlIdem
 -- name    : GlobalTheory.PlaceIdem.exists_isPlIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:20:44.763813+00:00
 -- url     : https://prove2.me/theorems/73df2ae3-9c5e-5092-81da-6b3b4a3c0f47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0e.Thm_GlobalTheory_LiftResInj_resInjL_toLiftReal
 -- name    : GlobalTheory.LiftResInj.resInjL_toLiftReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:56:14.218036+00:00
 -- url     : https://prove2.me/theorems/cd0e3cc4-8756-5a01-907a-1b21ad8b6b5c

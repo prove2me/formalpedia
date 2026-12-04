@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_68.Thm_GlobalTheory_T_satake_vector_hecke_eigenvalue
 -- name    : GlobalTheory.T.satake_vector_hecke_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:21:50.664155+00:00
 -- url     : https://prove2.me/theorems/5c6836ae-98be-50f1-be20-6083b20acbb9

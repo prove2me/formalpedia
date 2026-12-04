@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_19.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_layerU_Kur_level
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.layerU_Kur_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:14:42.135214+00:00
 -- url     : https://prove2.me/theorems/68195db7-f0e8-5191-a8df-c545e787c09d

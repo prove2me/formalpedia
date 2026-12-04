@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_73.Thm_GlobalTheory_UnipRadUnit_RadCond_add
 -- name    : GlobalTheory.UnipRadUnit.RadCond.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:02.869273+00:00
 -- url     : https://prove2.me/theorems/0e7360a3-c4c2-5e1c-8921-0f10cac05ee4

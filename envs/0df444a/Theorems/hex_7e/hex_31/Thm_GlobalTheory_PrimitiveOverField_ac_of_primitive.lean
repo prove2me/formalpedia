@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_31.Thm_GlobalTheory_PrimitiveOverField_ac_of_primitive
 -- name    : GlobalTheory.PrimitiveOverField.ac_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:19:50.573786+00:00
 -- url     : https://prove2.me/theorems/7e311b14-dd6a-5a23-b80e-5f3815c6b225

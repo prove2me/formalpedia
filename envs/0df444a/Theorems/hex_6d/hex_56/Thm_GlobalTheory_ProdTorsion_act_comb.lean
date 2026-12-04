@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_56.Thm_GlobalTheory_ProdTorsion_act_comb
 -- name    : GlobalTheory.ProdTorsion.act_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:21:43.12507+00:00
 -- url     : https://prove2.me/theorems/6d56e7ba-173b-5520-aebc-5f327e3a485d

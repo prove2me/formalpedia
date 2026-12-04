@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ee.Thm_GlobalTheory_HCChar_weylOrder_ne_zero
 -- name    : GlobalTheory.HCChar.weylOrder_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:25.404947+00:00
 -- url     : https://prove2.me/theorems/12ee93af-fe35-5ca1-9a33-327735ca1b3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a2.Thm_CompanionTheory_D_gk_RF_fundamental_domain_discrete_of
 -- name    : CompanionTheory.D.gk.RF.fundamental_domain_discrete_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:47.30995+00:00
 -- url     : https://prove2.me/theorems/cfa2afbf-11f2-5103-88ac-41e76571e1b1

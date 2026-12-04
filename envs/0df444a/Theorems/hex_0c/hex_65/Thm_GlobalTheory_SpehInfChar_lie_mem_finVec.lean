@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_65.Thm_GlobalTheory_SpehInfChar_lie_mem_finVec
 -- name    : GlobalTheory.SpehInfChar.lie_mem_finVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:42.088906+00:00
 -- url     : https://prove2.me/theorems/0c65ca63-e811-5272-9c53-feba5ac3c49b

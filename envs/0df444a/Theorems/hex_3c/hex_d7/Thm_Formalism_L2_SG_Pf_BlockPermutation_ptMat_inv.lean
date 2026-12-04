@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d7.Thm_Formalism_L2_SG_Pf_BlockPermutation_ptMat_inv
 -- name    : Formalism.L2.SG.Pf.BlockPermutation.ptMat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:09:24.39247+00:00
 -- url     : https://prove2.me/theorems/3cd729f3-8c3a-52fa-ad2b-c788263696c6

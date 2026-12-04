@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b9.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idemUnit_exists
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idemUnit_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:19.135609+00:00
 -- url     : https://prove2.me/theorems/a0b901f3-bc76-59ad-b2ed-9c1bdec3b519

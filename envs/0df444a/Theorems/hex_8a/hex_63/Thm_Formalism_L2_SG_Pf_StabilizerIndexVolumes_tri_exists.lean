@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_63.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_tri_exists
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.tri_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:30:51.27688+00:00
 -- url     : https://prove2.me/theorems/8a636f69-00f9-537a-8f1d-a881c2817498

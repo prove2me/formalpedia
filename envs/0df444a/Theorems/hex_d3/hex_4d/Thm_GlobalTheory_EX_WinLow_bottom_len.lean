@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_4d.Thm_GlobalTheory_EX_WinLow_bottom_len
 -- name    : GlobalTheory.EX.WinLow.bottom_len
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:55.422813+00:00
 -- url     : https://prove2.me/theorems/d34dce51-49d1-5ff1-9b73-fc9bab5055b9

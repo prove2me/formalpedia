@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b3.Thm_Formalism_MainNotions_Gaps_CC_Surj_exists_denom
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.exists_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:07.996626+00:00
 -- url     : https://prove2.me/theorems/abb37a9e-db0f-581b-830b-61ae9cf9fc5f

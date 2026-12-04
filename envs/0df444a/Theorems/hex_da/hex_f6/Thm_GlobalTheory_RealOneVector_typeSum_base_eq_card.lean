@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f6.Thm_GlobalTheory_RealOneVector_typeSum_base_eq_card
 -- name    : GlobalTheory.RealOneVector.typeSum_base_eq_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:39:12.375277+00:00
 -- url     : https://prove2.me/theorems/daf694c3-0ee9-4072-907c-3983b7aa23d5

@@ -42886,11 +42886,11 @@
 {"parent": "ColomboGeneralK2.Odd.knotAt_eq_iff_between", "child": "ColomboGeneralK2_OddTwoFanData", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.knotAt_eq_iff_between", "child": "ColomboGeneralK2_OddBSplineCollocation", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.knotAt_eq_iff_between", "child": "ColomboGeneralK2_OddBSplineRefinement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaPairCoordinatesConjugateBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Formalism.FrobeniusOrbits.DiscrB.rdE", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Formalism_PairingDivisors_StatementH", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaPairCoordinatesConjugateBound", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaPairCoordinatesConjugateBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Formalism.FrobeniusOrbits.DiscrB.rdE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Formalism_PairingDivisors_StatementH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaPair_coordinates_conjugate_bound", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaPairCoordinatesConjugateBound", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.insertReplicate_block", "child": "ColomboGeneralK2_OddCriticalSplitBridge", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.insertReplicate_block", "child": "ColomboGeneralK2_OddFiniteBSpline", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.insertReplicate_block", "child": "ColomboGeneralK2_OddTwoFanData", "via": ["solution", "statement"]}
@@ -43590,14 +43590,14 @@
 {"parent": "Auto.aux_whitney_normalizer_antitone", "child": "LeanNct_Auto_Reduction_OnDiagonalMainArgument", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_whitney_normalizer_antitone", "child": "LeanNct_Auto_Reduction_OnDiagonalOffDiagonal", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_whitney_normalizer_antitone", "child": "LeanNct_Auto_Reduction_WindowsAndPairs", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionRes", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionRes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.defectSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.OneFanWindow.right_diagonalSupported_iff", "child": "ColomboGeneralK2_OddTwoFanKnotOrder", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.OneFanWindow.right_diagonalSupported_iff", "child": "ColomboGeneralK2_OddOneFanMinors", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.OneFanWindow.right_diagonalSupported_iff", "child": "ColomboGeneralK2_OddSlidingRootBasis", "via": ["solution", "statement"]}
@@ -46916,14 +46916,14 @@
 {"parent": "ColomboGeneralK2.selectedPairDetFinset_pfRowTransform", "child": "ColomboGeneralK2_OddPfaffianSquare", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.selectedPairDetFinset_pfRowTransform", "child": "ColomboGeneralK2_PfAgreement", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.selectedPairDetFinset_pfRowTransform", "child": "ColomboGeneralK2_OddMVP1Signatures", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReducedChernCocycleDegOneSubEqDifferential", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReducedChernCocycleDegOneSubEqDifferential", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.red_chern_deg_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.MultiplicativeGroupGlobalSections.pull_spMap_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HZeroPullbackTwistBijective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.MultiplicativeGroupGlobalSections.pull_spMap_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistCohomologyZeroLaurentSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.MultiplicativeGroupGlobalSections.pull_spMap_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullSpMapComp", "via": ["solution", "statement"]}
@@ -50123,15 +50123,15 @@
 {"parent": "Gp91.GlobalTheory.CWDeriv.dsigW_append", "child": "CompanionTheory_AutomorphicTheory_PieriRules_ThetaBesselIsometries_FrechetContinuousContinuousOnOrbitHasDerivAt", "via": ["solution", "statement"]}
 {"parent": "Gp91.GlobalTheory.CWDeriv.dsigW_append", "child": "CompanionTheory_AutomorphicTheory_PieriRules_ThetaBesselIsometries_IsDSOfIsDG", "via": ["solution", "statement"]}
 {"parent": "Gp91.GlobalTheory.CWDeriv.dsigW_append", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdjointInverseTranslate_AnaHpartUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionRes", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionResStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionRes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionResStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefectSection_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.shrunken_linear_fourth_le", "child": "SoberonConvexBody_RadialComparison", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.shrunken_linear_fourth_le", "child": "SoberonConvexBody_WulffVolume", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_mainBumpOneLongOne_psi_fourier", "child": "LeanNct_Auto_Reduction_Miscellany", "via": ["solution", "statement"]}
@@ -50965,15 +50965,15 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionResStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionResStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectSectionResStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReducedChernCocycleDegOneSubEqDifferential", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReducedChernCocycleDegOneSubEqDifferentialStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplittingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReducedChernCocycleDegOneSubEqDifferential", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReducedChernCocycleDegOneSubEqDifferentialStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.reducedChernCocycle_deg_one_sub_eq_differential", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.TwoFanData.openKnot_lt_z_of_lt_mergeOpenIndex", "child": "ColomboGeneralK2_OddTwoFanData", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.TwoFanData.openKnot_lt_z_of_lt_mergeOpenIndex", "child": "ColomboGeneralK2_OddTwoFanKnotOrder", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.selectedPairDetOfList_ne_length", "child": "ColomboGeneralK2_ADPf", "via": ["solution", "statement"]}
@@ -50999,13 +50999,13 @@
 {"parent": "ColomboGeneralK2.Odd.matrixMinor_pos_of_supported_cross_zero_of_lower_order", "child": "ColomboGeneralK2_OddPlucker", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.VandermondeKernel.selectedPairDet_normalizedYpair_eq_rawYpair", "child": "ColomboGeneralK2_VandermondeKernel", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.VandermondeKernel.selectedPairDet_normalizedYpair_eq_rawYpair", "child": "ColomboGeneralK2_ComplementaryMinor", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectEqOfPowEqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrict", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectEqOfPowEqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.RedChern.res_defectSec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.betaConstant_zero", "child": "ColomboGeneralK2_GeneralADMS", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.betaConstant_zero", "child": "ColomboGeneralK2_OddDeBruijnSignatures", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.BallLocalization.leading_term_bound", "child": "SoberonConvexBody_QuantitativeFrame", "via": ["solution", "statement"]}
@@ -51704,14 +51704,14 @@
 {"parent": "ColomboGeneralK2.Odd.matrixMinor_pos_of_supported_cross_zero", "child": "ColomboGeneralK2_OddStaircaseSupport", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.matrixMinor_pos_of_supported_cross_zero", "child": "ColomboGeneralK2_OddStaircasePromotion", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.matrixMinor_pos_of_supported_cross_zero", "child": "ColomboGeneralK2_OddPlucker", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectEqOfPowEqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientReductionFirstChernClassTateTwistAltI", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CorrFamAddTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrictStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectRestrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerReductionChernDefectEqOfPowEqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kummerReductionChernDefect_restrict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPrimitiveRootAndRootsOfUnityStatement", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.BallLocalization.momentMinimum_pos", "child": "SoberonConvexBody_QuantitativeFrame", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.BallLocalization.momentMinimum_pos", "child": "SoberonConvexBody_BallLocalization", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.BallLocalization.momentMinimum_pos", "child": "SoberonConvexBody_BallCompactness", "via": ["solution", "statement"]}
@@ -83992,11 +83992,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.l1_le_card_mul_norm", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_MatrixCoeffBoundsImplyBound", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.l1_le_card_mul_norm", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_RaisingLoweringNormIdentities", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.l1_le_card_mul_norm", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_OneParameterSubgroups_OneParam", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsConstMulEqGeneratorFactorialBase", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "GlobalTheory.UU.IsWt.inv", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsConstMulEqGeneratorFactorialBaseStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsConstMulEqGeneratorFactorialBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "GlobalTheory.UU.IsWt.inv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_const_mul_eq_generator_factorial_base", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsConstMulEqGeneratorFactorialBaseStatement", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Lime.T3.kFiniteWordBound_indefUnitary", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_PropsLowK", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Lime.T3.kFiniteWordBound_indefUnitary", "child": "Development_WeilBound_CoreStatements_BranchingTraces_HeBranching", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Lime.T3.kFiniteWordBound_indefUnitary", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_CasimirGapAtNoncompactWeight", "via": ["solution", "statement"]}
@@ -92762,10 +92762,10 @@
 {"parent": "GlobalTheory.CompanionTheory.LvChainAdj.ip_zero_left", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_InjectiveDecompositionAction", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_TRGap_mul_mem_Kset__cab0419f12b1", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_TsubValInjective", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_TRGap_mul_mem_Kset__cab0419f12b1", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_ProdModeCharExp", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_DiscreteSeriesCharacters_DiscreteSeriesInfinitesimalCharacter", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_SimpleDistinctness_ScalarCharacterOfL2Embedding", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_WeylGroupActions_ExistsIsAlgebraicRatFuncFractionRingDedekind", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsPermOfCapPEq", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_DiscreteSeriesCharacters_DiscreteSeriesInfinitesimalCharacter", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_SimpleDistinctness_ScalarCharacterOfL2Embedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_WeylGroupActions_ExistsIsAlgebraicRatFuncFractionRingDedekind", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsPermOfCapPEq", "via": ["solution", "statement"]}
 {"parent": "B66P0302Schedules6", "child": "B66P0302Classification", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.JSBound.conj_col", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.JSBound.conj_col", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColumnMirabolicHolds", "via": ["solution", "statement"]}

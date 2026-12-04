@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f1.Thm_GlobalTheory_PeriodFormCompare_exists_ord
 -- name    : GlobalTheory.PeriodFormCompare.exists_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:08:51.539431+00:00
 -- url     : https://prove2.me/theorems/09f15158-6091-5fca-a9b5-6c748a5de5f2

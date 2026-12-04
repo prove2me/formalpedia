@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_71.Thm_DualMoments_RiskPremium_eq_3_2
 -- name    : DualMoments.RiskPremium.eq_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:39:28.607324+00:00
 -- url     : https://prove2.me/theorems/3b718350-2320-4582-bd54-2408a40c8807

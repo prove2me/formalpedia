@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ee.Thm_GlobalTheory_surjective_and_ker_of_isBaseChange
 -- name    : GlobalTheory.surjective_and_ker_of_isBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:57.617157+00:00
 -- url     : https://prove2.me/theorems/79ee333b-80e4-51f6-be86-bffac4bb0a6e

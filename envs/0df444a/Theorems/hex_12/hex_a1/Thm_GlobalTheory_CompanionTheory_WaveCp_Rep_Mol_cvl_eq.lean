@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a1.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_Mol_cvl_eq
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.Mol.cvl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:18.904849+00:00
 -- url     : https://prove2.me/theorems/12a1d5c8-f3cc-5e0b-9dc9-5e774af814e8

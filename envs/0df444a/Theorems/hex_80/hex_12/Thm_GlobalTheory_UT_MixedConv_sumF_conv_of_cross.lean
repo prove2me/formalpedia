@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_12.Thm_GlobalTheory_UT_MixedConv_sumF_conv_of_cross
 -- name    : GlobalTheory.UT.MixedConv.sumF_conv_of_cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:09.00568+00:00
 -- url     : https://prove2.me/theorems/801242bf-7064-554a-9732-d099df658d28

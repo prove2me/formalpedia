@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0c.Thm_GlobalTheory_LamTie_nFun_add_one_lt_eExp_add_cen
 -- name    : GlobalTheory.LamTie.nFun_add_one_lt_eExp_add_cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:02:05.432207+00:00
 -- url     : https://prove2.me/theorems/4b0ce5b0-3d26-535a-8700-05a5f27317b6

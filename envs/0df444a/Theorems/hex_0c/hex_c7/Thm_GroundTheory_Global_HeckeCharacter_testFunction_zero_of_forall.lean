@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c7.Thm_GroundTheory_Global_HeckeCharacter_testFunction_zero_of_forall
 -- name    : GroundTheory.Global.HeckeCharacter.testFunction_zero_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:55:28.633921+00:00
 -- url     : https://prove2.me/theorems/0cc7faf4-8dec-5a5e-98eb-74c9efbeaf6b

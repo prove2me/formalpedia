@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_92.Thm_FiniteEnergyPlane_isCompl_range_fderiv_map_jtilde
 -- name    : FiniteEnergyPlane.isCompl_range_fderiv_map_jtilde
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T13:30:37.118401+00:00
 -- url     : https://prove2.me/theorems/fb9236ed-2b6b-5c22-b2fe-0032c15b6192

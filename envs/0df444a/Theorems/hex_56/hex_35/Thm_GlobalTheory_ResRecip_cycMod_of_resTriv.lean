@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_35.Thm_GlobalTheory_ResRecip_cycMod_of_resTriv
 -- name    : GlobalTheory.ResRecip.cycMod_of_resTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:47.23438+00:00
 -- url     : https://prove2.me/theorems/5635ba55-7734-5ec3-8bb7-22942881ed44

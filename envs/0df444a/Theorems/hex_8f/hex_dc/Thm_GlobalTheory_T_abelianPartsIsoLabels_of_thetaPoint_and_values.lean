@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_dc.Thm_GlobalTheory_T_abelianPartsIsoLabels_of_thetaPoint_and_values
 -- name    : GlobalTheory.T.abelianPartsIsoLabels_of_thetaPoint_and_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:38:59.802602+00:00
 -- url     : https://prove2.me/theorems/8fdc6b77-944b-5c5f-bccc-1694e8d80ba5

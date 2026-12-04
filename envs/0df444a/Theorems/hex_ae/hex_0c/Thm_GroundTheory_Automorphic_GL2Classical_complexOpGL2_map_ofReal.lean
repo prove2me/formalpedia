@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0c.Thm_GroundTheory_Automorphic_GL2Classical_complexOpGL2_map_ofReal
 -- name    : GroundTheory.Automorphic.GL2Classical.complexOpGL2_map_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:01:41.535772+00:00
 -- url     : https://prove2.me/theorems/ae0c8c2a-276c-5d2c-af13-f3ac5f2a90a9

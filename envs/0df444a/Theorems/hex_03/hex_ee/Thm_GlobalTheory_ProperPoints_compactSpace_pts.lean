@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ee.Thm_GlobalTheory_ProperPoints_compactSpace_pts
 -- name    : GlobalTheory.ProperPoints.compactSpace_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:11:25.823153+00:00
 -- url     : https://prove2.me/theorems/03ee3a61-dc1f-5b3c-b068-be003171878f

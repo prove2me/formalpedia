@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_63.Thm_Formalism_MainNotions_N_Ln03_Pf_lvFil_finrank_eq
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvFil_finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:31:30.768152+00:00
 -- url     : https://prove2.me/theorems/7463777d-fbce-5027-9d3a-9184aaa0c388

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ba.Thm_GlobalTheory_KerT_UK_mem_dnN_at
 -- name    : GlobalTheory.KerT.UK.mem_dnN_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:23:31.818178+00:00
 -- url     : https://prove2.me/theorems/47ba8257-3a98-57eb-b57f-4b142777e304

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ce.Thm_GlobalTheory_StdBaseChange_image_pureSet
 -- name    : GlobalTheory.StdBaseChange.image_pureSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:34.897709+00:00
 -- url     : https://prove2.me/theorems/a5ce0f8b-6ebe-5187-926c-e025379a7566

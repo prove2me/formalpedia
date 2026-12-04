@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d6.Thm_GlobalTheory_GalLift_Transl_proj
 -- name    : GlobalTheory.GalLift.Transl.proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:22:15.008249+00:00
 -- url     : https://prove2.me/theorems/a1d69cf3-58a2-5c01-bd2d-91418bb09cf8

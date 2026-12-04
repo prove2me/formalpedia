@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b3.Thm_PositivityTheory_Rg_Sw_LC_coreLC_of
 -- name    : PositivityTheory.Rg.Sw.LC.coreLC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:32:00.972912+00:00
 -- url     : https://prove2.me/theorems/f6b38683-e8d6-5899-ac44-b071bfc6053d

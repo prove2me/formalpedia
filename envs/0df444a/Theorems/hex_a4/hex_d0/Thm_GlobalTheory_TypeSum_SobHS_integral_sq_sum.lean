@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d0.Thm_GlobalTheory_TypeSum_SobHS_integral_sq_sum
 -- name    : GlobalTheory.TypeSum.SobHS.integral_sq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:58.724418+00:00
 -- url     : https://prove2.me/theorems/a4d0bc4b-d84b-5ae7-91ef-b3185c50cb1e

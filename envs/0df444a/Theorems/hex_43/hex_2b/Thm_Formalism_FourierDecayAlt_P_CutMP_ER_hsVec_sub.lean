@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2b.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_hsVec_sub
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.hsVec_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:08.661324+00:00
 -- url     : https://prove2.me/theorems/432b7489-e21a-5042-967d-3f6bb33dbf36

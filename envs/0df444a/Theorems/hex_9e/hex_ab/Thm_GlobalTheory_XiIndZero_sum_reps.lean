@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ab.Thm_GlobalTheory_XiIndZero_sum_reps
 -- name    : GlobalTheory.XiIndZero.sum_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:37.84135+00:00
 -- url     : https://prove2.me/theorems/9eab9243-8c1a-527c-960c-e2b67c7c0819

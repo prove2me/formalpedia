@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c7.Thm_PositivityTheory_RL_Up_sw_rai
 -- name    : PositivityTheory.RL.Up.sw_rai
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:40:14.452258+00:00
 -- url     : https://prove2.me/theorems/24c73667-fc3b-50fe-be55-8b71c1b409a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ad.Thm_Formalism_FourierDecayAlt_P_PBG_pairJ_sum_sum
 -- name    : Formalism.FourierDecayAlt.P.PBG.pairJ_sum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:01:19.069529+00:00
 -- url     : https://prove2.me/theorems/c5ad3012-1d76-546f-a581-4fa2d9f27d47

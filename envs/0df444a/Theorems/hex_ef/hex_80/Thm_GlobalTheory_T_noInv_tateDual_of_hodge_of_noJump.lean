@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_80.Thm_GlobalTheory_T_noInv_tateDual_of_hodge_of_noJump
 -- name    : GlobalTheory.T.noInv_tateDual_of_hodge_of_noJump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:16:34.547247+00:00
 -- url     : https://prove2.me/theorems/ef8031f6-1d29-5550-b929-59b6c49eca97

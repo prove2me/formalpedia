@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_51.Thm_GlobalTheory_Proof_unipotentRadicals_act_affine_unfoldingSpaces_affine_action
 -- name    : GlobalTheory.Proof.unipotentRadicals_act_affine_unfoldingSpaces.affine_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:21:51.380055+00:00
 -- url     : https://prove2.me/theorems/655187ac-b0e0-5cf4-b038-1394c552cfc9

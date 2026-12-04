@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9e.Thm_CompanionTheory_RgGu_NR_boundB
 -- name    : CompanionTheory.RgGu.NR.boundB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:35:35.762444+00:00
 -- url     : https://prove2.me/theorems/029e5241-c38f-57c6-9cc8-3f3f049f25ec

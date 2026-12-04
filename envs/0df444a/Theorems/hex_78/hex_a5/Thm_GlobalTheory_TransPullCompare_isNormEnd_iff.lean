@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a5.Thm_GlobalTheory_TransPullCompare_isNormEnd_iff
 -- name    : GlobalTheory.TransPullCompare.isNormEnd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:21:13.216316+00:00
 -- url     : https://prove2.me/theorems/78a52b51-1427-5204-a1f0-a1c98dffa7f8

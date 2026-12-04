@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ec.Thm_GlobalTheory_T_siegel_smoothOfRelativeDimension_charZero
 -- name    : GlobalTheory.T.siegel_smoothOfRelativeDimension_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:20.824935+00:00
 -- url     : https://prove2.me/theorems/e9ec3172-6565-5bc2-aed1-39d501c13021

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6c.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_up_move_natural
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.up_move_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:41.388994+00:00
 -- url     : https://prove2.me/theorems/cf6c2e4f-6e7a-57f4-88c3-ad52ba298c40

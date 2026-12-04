@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_73.Thm_GlobalTheory_EtaConjChar_locK_eq_one
 -- name    : GlobalTheory.EtaConjChar.locK_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:02:23.361407+00:00
 -- url     : https://prove2.me/theorems/207374c9-c8af-5b0e-b21e-f2a94db6ed03

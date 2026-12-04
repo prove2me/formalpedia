@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_da.Thm_GlobalTheory_StdCharWeilDatum_psi_pairA
 -- name    : GlobalTheory.StdCharWeilDatum.psi_pairA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:03:03.362763+00:00
 -- url     : https://prove2.me/theorems/93da0fa1-9049-52ee-a3fb-dabd0d0176d0

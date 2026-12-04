@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4d.Thm_GlobalTheory_AdTh_VecFock_vec_fock
 -- name    : GlobalTheory.AdTh.VecFock.vec_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:21:13.638257+00:00
 -- url     : https://prove2.me/theorems/c04de4fc-393b-59e5-85bf-7db82addb4f0

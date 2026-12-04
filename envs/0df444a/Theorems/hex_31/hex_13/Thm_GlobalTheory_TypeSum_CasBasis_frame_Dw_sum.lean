@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_13.Thm_GlobalTheory_TypeSum_CasBasis_frame_Dw_sum
 -- name    : GlobalTheory.TypeSum.CasBasis.frame_Dw_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:47.319347+00:00
 -- url     : https://prove2.me/theorems/31135757-bcae-5a91-8131-f19510e4bdf8

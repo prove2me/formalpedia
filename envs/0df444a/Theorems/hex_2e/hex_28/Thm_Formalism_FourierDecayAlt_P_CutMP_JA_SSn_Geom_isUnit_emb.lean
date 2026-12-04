@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_28.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_isUnit_emb
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.isUnit_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:45:22.668937+00:00
 -- url     : https://prove2.me/theorems/2e28fac5-8712-5fdb-b412-5756a9a5d580

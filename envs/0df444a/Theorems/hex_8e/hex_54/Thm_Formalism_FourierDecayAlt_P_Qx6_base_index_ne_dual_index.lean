@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_54.Thm_Formalism_FourierDecayAlt_P_Qx6_base_index_ne_dual_index
 -- name    : Formalism.FourierDecayAlt.P.Qx6.base_index_ne_dual_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:55.345297+00:00
 -- url     : https://prove2.me/theorems/8e54e249-3cf9-5dc3-99c4-01924744c4bf

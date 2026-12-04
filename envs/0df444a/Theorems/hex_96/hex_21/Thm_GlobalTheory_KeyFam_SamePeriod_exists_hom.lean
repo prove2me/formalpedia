@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_21.Thm_GlobalTheory_KeyFam_SamePeriod_exists_hom
 -- name    : GlobalTheory.KeyFam.SamePeriod.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:05:56.831539+00:00
 -- url     : https://prove2.me/theorems/9621ea94-5a30-592b-aaa5-13e76be5588c

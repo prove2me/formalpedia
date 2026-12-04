@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f7.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_hsInner_eq_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.hsInner_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:14.577234+00:00
 -- url     : https://prove2.me/theorems/39f763a5-9cb3-5389-b21c-e20d37e92508

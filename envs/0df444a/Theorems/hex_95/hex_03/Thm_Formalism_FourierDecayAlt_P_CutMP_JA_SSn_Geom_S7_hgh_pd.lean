@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_03.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_S7_hgh_pd
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.S7.hgh_pd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:34.087725+00:00
 -- url     : https://prove2.me/theorems/9503e587-96d5-540f-8833-1577cb566024

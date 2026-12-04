@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e8.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_ptEntry_eq
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.ptEntry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:10:39.216823+00:00
 -- url     : https://prove2.me/theorems/dde853d6-4334-5cd5-aa0c-58d644b88e3b

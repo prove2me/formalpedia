@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c8.Thm_Formalism_L2_SG_Pf_BDat_normTie_bdOf
 -- name    : Formalism.L2.SG.Pf.BDat.normTie_bdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:40:21.753605+00:00
 -- url     : https://prove2.me/theorems/7dc89c3a-ba69-54aa-9f08-da4e6720bb02

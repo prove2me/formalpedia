@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_71.Thm_Formalism_IndefR_Links_RealDat_similarity_of_scalar_update
 -- name    : Formalism.IndefR.Links.RealDat.similarity_of_scalar_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:25.073988+00:00
 -- url     : https://prove2.me/theorems/1971c869-e09a-5186-90cf-032a0536a29d

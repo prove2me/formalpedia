@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_de.Thm_GlobalTheory_FinAdIdent_suppF_iff
 -- name    : GlobalTheory.FinAdIdent.suppF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:46.515405+00:00
 -- url     : https://prove2.me/theorems/7ade2f7d-da4a-5fea-b284-75339604624b

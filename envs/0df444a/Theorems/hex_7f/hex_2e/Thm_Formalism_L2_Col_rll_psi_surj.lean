@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_2e.Thm_Formalism_L2_Col_rll_psi_surj
 -- name    : Formalism.L2.Col.rll_psi_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:39:28.240551+00:00
 -- url     : https://prove2.me/theorems/7f2edfa0-fbf8-5fd7-b16b-7dd6143e6e98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_51.Thm_GlobalTheory_T_parabolicHaarVolume_conjIntersection_eq_mul
 -- name    : GlobalTheory.T.parabolicHaarVolume_conjIntersection_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T22:19:47.325444+00:00
 -- url     : https://prove2.me/theorems/6151951c-5d8b-4465-8c65-8e385af7974d

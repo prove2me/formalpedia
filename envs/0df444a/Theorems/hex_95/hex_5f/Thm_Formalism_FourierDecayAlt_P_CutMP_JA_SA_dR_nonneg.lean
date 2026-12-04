@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_dR_nonneg
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.dR_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:54:11.633946+00:00
 -- url     : https://prove2.me/theorems/955f91eb-17b5-5073-88b1-2f48c22f04b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_01.Thm_rogozinActualOneSidedCdfsV1
 -- name    : rogozinActualOneSidedCdfsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:16:37.003951+00:00
 -- url     : https://prove2.me/theorems/bd01dd12-41ee-50cb-93e9-6e9bbb5fb832

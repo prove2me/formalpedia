@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5f.Thm_GlobalTheory_TameQuot_exists_isUnit_kummer
 -- name    : GlobalTheory.TameQuot.exists_isUnit_kummer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:17.435268+00:00
 -- url     : https://prove2.me/theorems/175fb621-ae9e-5b85-ae1c-6f3ecc9eb5d0

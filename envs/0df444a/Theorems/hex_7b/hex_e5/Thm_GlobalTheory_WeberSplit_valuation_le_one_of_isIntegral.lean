@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e5.Thm_GlobalTheory_WeberSplit_valuation_le_one_of_isIntegral
 -- name    : GlobalTheory.WeberSplit.valuation_le_one_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:23.04961+00:00
 -- url     : https://prove2.me/theorems/7be5546c-1260-520e-b195-f31a21cc87f6

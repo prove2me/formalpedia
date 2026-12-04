@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3c.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_cv_smul
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.cv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:22.274616+00:00
 -- url     : https://prove2.me/theorems/e03c6d62-4932-5a9c-bc70-4924e212556b

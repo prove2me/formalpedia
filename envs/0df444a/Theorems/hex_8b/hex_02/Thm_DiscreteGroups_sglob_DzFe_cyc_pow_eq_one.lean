@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_8b.hex_02.Thm_DiscreteGroups_sglob_DzFe_cyc_pow_eq_one
+-- name    : DiscreteGroups.sglob.DzFe.cyc_pow_eq_one
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-03T23:33:59.263737+00:00
+-- url     : https://prove2.me/theorems/8b02a1e1-87e3-5df7-9a94-516489db702f
+-- title:
+--   Dz Fe: cyc pow eq one
+-- statement:
+--   The Dz Fe construction uses the cyc pow eq one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/DiscreteGroups/GlobalIrreducibility/DzFeCyc.lean#L94-L108
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/DiscreteGroups/GlobalIrreducibility/DzFeCyc.lean#L94-L108
+
+import Mathlib
+import Definitions.hex_c4.hex_9a.Def_Development_DiscreteGroups_GlobalIrreducibility_DzFeCut
+import Definitions.hex_cf.hex_19.Def_Development_DiscreteGroups_GlobalIrreducibility_DzRedTil
+import Definitions.hex_f9.hex_57.Def_Development_DiscreteGroups_GlobalIrreducibility_DzFeCyc
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix GlobalTheory.LocLanglands
+open DiscreteGroups DiscreteGroups.sglob DiscreteGroups.sglob.DzFe
+variable {g : ℕ}
+
+theorem DiscreteGroups.sglob.DzFe.cyc_pow_eq_one (m : ℕ) : cyc g (m + 1) ^ (m + 1) = 1 := by sorry

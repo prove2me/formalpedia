@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_8b.Thm_GlobalTheory_AdaptCongr_exists_move_split
 -- name    : GlobalTheory.AdaptCongr.exists_move_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:40.959252+00:00
 -- url     : https://prove2.me/theorems/838b521b-f34d-5bea-b5e3-9be66ff021a8

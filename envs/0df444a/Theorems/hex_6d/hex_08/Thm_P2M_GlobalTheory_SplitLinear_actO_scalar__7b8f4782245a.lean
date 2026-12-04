@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_08.Thm_P2M_GlobalTheory_SplitLinear_actO_scalar__7b8f4782245a
 -- name    : P2M_GlobalTheory_SplitLinear_actO_scalar__7b8f4782245a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:50:04.966004+00:00
 -- url     : https://prove2.me/theorems/6d084d67-4538-515e-b27c-2076c34b2182

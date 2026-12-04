@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e8.Thm_GlobalTheory_ThetaInValues_mulq_map
 -- name    : GlobalTheory.ThetaInValues.mulq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:00.713857+00:00
 -- url     : https://prove2.me/theorems/47e81c7d-6cc0-59a7-b64d-95ee99189204

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_61.Thm_GlobalTheory_ZJ_Assembly_exists_law_splitAll_cubical
 -- name    : GlobalTheory.ZJ.Assembly.exists_law_splitAll_cubical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:09.945753+00:00
 -- url     : https://prove2.me/theorems/1b61e649-8c01-5441-a284-391dc6bf2858

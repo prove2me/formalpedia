@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5b.Thm_GlobalTheory_Proof_NormalFormAtPrime_ok_mono
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.ok_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:03.609155+00:00
 -- url     : https://prove2.me/theorems/ae5b480c-452d-5bbe-a9f7-dc2f19a05a19

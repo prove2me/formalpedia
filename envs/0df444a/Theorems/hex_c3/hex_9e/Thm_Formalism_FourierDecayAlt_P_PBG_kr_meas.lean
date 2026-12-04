@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9e.Thm_Formalism_FourierDecayAlt_P_PBG_kr_meas
 -- name    : Formalism.FourierDecayAlt.P.PBG.kr_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:00.696007+00:00
 -- url     : https://prove2.me/theorems/c39e3c85-d09a-5ee2-a228-68e5733ec969

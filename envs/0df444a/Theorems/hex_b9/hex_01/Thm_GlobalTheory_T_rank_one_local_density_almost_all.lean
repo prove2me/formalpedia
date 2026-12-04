@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_01.Thm_GlobalTheory_T_rank_one_local_density_almost_all
 -- name    : GlobalTheory.T.rank_one_local_density_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:07:45.19933+00:00
 -- url     : https://prove2.me/theorems/b9017473-6b66-48b9-a97f-1bc211a18110

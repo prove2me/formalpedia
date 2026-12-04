@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_36.Thm_GlobalTheory_ZM_EndBuild_cut_fibre
 -- name    : GlobalTheory.ZM.EndBuild.cut_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:48:59.538919+00:00
 -- url     : https://prove2.me/theorems/9e3692b3-2d61-5c83-8eca-9dd783ef2933

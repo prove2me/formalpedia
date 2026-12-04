@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_7a.Thm_GlobalTheory_ConstFrame_main
 -- name    : GlobalTheory.ConstFrame.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:13:07.963747+00:00
 -- url     : https://prove2.me/theorems/bb7ae2b1-87d4-5988-b724-af2a8d2c3bd9

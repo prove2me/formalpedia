@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_eb.Thm_GlobalTheory_HCUnitary_isLinRed_UJset
 -- name    : GlobalTheory.HCUnitary.isLinRed_UJset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:48:30.341153+00:00
 -- url     : https://prove2.me/theorems/deebac21-2b36-5f33-8078-39b37cbb9c2e

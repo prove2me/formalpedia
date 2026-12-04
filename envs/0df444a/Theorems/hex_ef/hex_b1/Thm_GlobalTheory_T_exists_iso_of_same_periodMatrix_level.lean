@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b1.Thm_GlobalTheory_T_exists_iso_of_same_periodMatrix_level
 -- name    : GlobalTheory.T.exists_iso_of_same_periodMatrix_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:42.776987+00:00
 -- url     : https://prove2.me/theorems/efb173e8-2b93-5916-be4f-7ae314f0207b

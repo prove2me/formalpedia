@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_36.Thm_GlobalTheory_SymLevelDatum_maps_iff
 -- name    : GlobalTheory.SymLevelDatum.maps_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:14:26.606137+00:00
 -- url     : https://prove2.me/theorems/4436864e-4a4d-50eb-a68f-a31cbd701563

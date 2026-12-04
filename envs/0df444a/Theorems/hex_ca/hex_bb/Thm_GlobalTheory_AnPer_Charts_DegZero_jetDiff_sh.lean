@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_bb.Thm_GlobalTheory_AnPer_Charts_DegZero_jetDiff_sh
 -- name    : GlobalTheory.AnPer.Charts.DegZero.jetDiff_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:59:33.776873+00:00
 -- url     : https://prove2.me/theorems/cabb04a8-1f1b-45f6-9800-524b627a90a8

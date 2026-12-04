@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1d.Thm_GlobalTheory_ThK_Dbl_Euler_isOpen_int
 -- name    : GlobalTheory.ThK.Dbl.Euler.isOpen_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:14.778381+00:00
 -- url     : https://prove2.me/theorems/f31d0819-2e80-58da-b618-9f64f3769165

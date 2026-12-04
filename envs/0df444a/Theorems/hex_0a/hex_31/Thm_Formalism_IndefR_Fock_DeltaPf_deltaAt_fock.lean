@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_31.Thm_Formalism_IndefR_Fock_DeltaPf_deltaAt_fock
 -- name    : Formalism.IndefR.Fock.DeltaPf.deltaAt_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:30:02.120801+00:00
 -- url     : https://prove2.me/theorems/0a314a63-2545-5df6-bb2a-7856497efc01

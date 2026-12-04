@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b9.Thm_GlobalTheory_nuGe_iff_of_isActOf_of_qkToAkU
 -- name    : GlobalTheory.nuGe_iff_of_isActOf_of_qkToAkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:42:48.59715+00:00
 -- url     : https://prove2.me/theorems/7eb9ed82-f18f-518b-958b-1664ed6921c7

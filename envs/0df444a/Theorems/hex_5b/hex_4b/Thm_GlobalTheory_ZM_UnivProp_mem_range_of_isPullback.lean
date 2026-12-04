@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4b.Thm_GlobalTheory_ZM_UnivProp_mem_range_of_isPullback
 -- name    : GlobalTheory.ZM.UnivProp.mem_range_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:19.822524+00:00
 -- url     : https://prove2.me/theorems/5b4b3939-2cde-52fe-b324-8e37dd71b299

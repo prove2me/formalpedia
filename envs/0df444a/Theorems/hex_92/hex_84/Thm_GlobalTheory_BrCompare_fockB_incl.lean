@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_84.Thm_GlobalTheory_BrCompare_fockB_incl
 -- name    : GlobalTheory.BrCompare.fockB_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:41:05.364407+00:00
 -- url     : https://prove2.me/theorems/9284db8c-a8a3-5efa-bec3-6030539bb3e2

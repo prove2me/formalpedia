@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3f.Thm_Formalism_L2_KerInert_Sigma_sigmaCurveInert_of
 -- name    : Formalism.L2.KerInert.Sigma.sigmaCurveInert_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:56:56.160465+00:00
 -- url     : https://prove2.me/theorems/3d3fad14-b2ca-5ed7-b954-d75132cfe22a

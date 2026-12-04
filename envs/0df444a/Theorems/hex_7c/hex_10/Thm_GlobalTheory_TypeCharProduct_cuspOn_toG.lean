@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_10.Thm_GlobalTheory_TypeCharProduct_cuspOn_toG
 -- name    : GlobalTheory.TypeCharProduct.cuspOn_toG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:07.408557+00:00
 -- url     : https://prove2.me/theorems/7c107aa5-0d3e-541f-8a05-21bd69f50076

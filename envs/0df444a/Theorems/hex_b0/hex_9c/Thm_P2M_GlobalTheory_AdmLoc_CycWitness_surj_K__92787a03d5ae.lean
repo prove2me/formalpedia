@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9c.Thm_P2M_GlobalTheory_AdmLoc_CycWitness_surj_K__92787a03d5ae
 -- name    : P2M_GlobalTheory_AdmLoc_CycWitness_surj_K__92787a03d5ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:22.875158+00:00
 -- url     : https://prove2.me/theorems/b09cef4c-de8a-53be-b2f1-facd50aeb66d

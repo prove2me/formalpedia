@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c3.Thm_GlobalTheory_WeilDeligne_MonodromyThm_near_mem_nhds
 -- name    : GlobalTheory.WeilDeligne.MonodromyThm.near_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:29.527526+00:00
 -- url     : https://prove2.me/theorems/7ac360f5-b417-5f08-a077-f86376148121

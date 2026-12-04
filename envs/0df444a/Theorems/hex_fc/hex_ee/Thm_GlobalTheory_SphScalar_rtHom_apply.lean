@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ee.Thm_GlobalTheory_SphScalar_rtHom_apply
 -- name    : GlobalTheory.SphScalar.rtHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:46.835299+00:00
 -- url     : https://prove2.me/theorems/fcee990d-56bb-5ac8-87e3-14fcfd9cfebb

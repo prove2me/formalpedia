@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_40.Thm_GlobalTheory_TorusOfCharMap_chV_torusMap
 -- name    : GlobalTheory.TorusOfCharMap.chV_torusMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:30.003096+00:00
 -- url     : https://prove2.me/theorems/17400d17-9b7f-58cd-bc97-b47b171f0fc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_08.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_isUnit_mu
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.isUnit_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:11.361772+00:00
 -- url     : https://prove2.me/theorems/5f083b73-4f9b-5ef7-adc7-9a465209b044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_65.Thm_GlobalTheory_ZM_FamilyScheme_isPullback_unitInv
 -- name    : GlobalTheory.ZM.FamilyScheme.isPullback_unitInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:26.450149+00:00
 -- url     : https://prove2.me/theorems/7f65bdc7-4a1e-5294-9acc-f7c37c87fc78

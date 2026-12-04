@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4a.Thm_P2M_GlobalTheory_ArcQ_arc_R_isUnit_mul_6f5b941f57de
 -- name    : P2M_GlobalTheory_ArcQ_arc_R_isUnit_mul_6f5b941f57de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:44:57.781339+00:00
 -- url     : https://prove2.me/theorems/0d4a42a7-d6b4-57ae-8d01-744307e43175

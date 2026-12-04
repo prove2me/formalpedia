@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_09.Thm_PositivityTheory_ThKCT_sz_pos
 -- name    : PositivityTheory.ThKCT.sz_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:35.273741+00:00
 -- url     : https://prove2.me/theorems/680908cb-51b0-56d9-acba-3f244dfd5f41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9b.Thm_GlobalTheory_ExportSeries_Frame_isSBHalf_datumFn
 -- name    : GlobalTheory.ExportSeries.Frame.isSBHalf_datumFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:29:30.140393+00:00
 -- url     : https://prove2.me/theorems/1a9b5415-e23b-51a4-b3db-30d21defcf23

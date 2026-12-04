@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ef.Thm_P2M_GlobalTheory_VacFixInert_unrPl_mul_inv__1d73b65a8b8d
 -- name    : P2M_GlobalTheory_VacFixInert_unrPl_mul_inv__1d73b65a8b8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:57.569452+00:00
 -- url     : https://prove2.me/theorems/25ef6163-138f-578b-bab3-cf51f8368729

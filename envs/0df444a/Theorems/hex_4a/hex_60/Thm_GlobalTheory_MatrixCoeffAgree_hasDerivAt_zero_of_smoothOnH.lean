@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_60.Thm_GlobalTheory_MatrixCoeffAgree_hasDerivAt_zero_of_smoothOnH
 -- name    : GlobalTheory.MatrixCoeffAgree.hasDerivAt_zero_of_smoothOnH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:57.871325+00:00
 -- url     : https://prove2.me/theorems/4a602e92-1fc9-5091-b6e6-0391843f77a4

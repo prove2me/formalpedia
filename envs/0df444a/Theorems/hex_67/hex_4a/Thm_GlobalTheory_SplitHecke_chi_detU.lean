@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_4a.Thm_GlobalTheory_SplitHecke_chi_detU
 -- name    : GlobalTheory.SplitHecke.chi_detU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:19.788905+00:00
 -- url     : https://prove2.me/theorems/674a70e2-b7cd-5197-969d-dc4855000bf7

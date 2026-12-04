@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_77.Thm_Formalism_L2_SG_Pf_Cnt_R1_posW
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.posW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:56:05.939386+00:00
 -- url     : https://prove2.me/theorems/e977d5e5-da53-5cf8-97c2-d5a5c04c5f9e

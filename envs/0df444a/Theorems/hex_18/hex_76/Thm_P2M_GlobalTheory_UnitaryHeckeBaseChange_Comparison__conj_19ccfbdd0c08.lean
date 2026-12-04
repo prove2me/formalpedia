@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_76.Thm_P2M_GlobalTheory_UnitaryHeckeBaseChange_Comparison__conj_19ccfbdd0c08
 -- name    : P2M_GlobalTheory_UnitaryHeckeBaseChange_Comparison__conj_19ccfbdd0c08
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:35:15.620052+00:00
 -- url     : https://prove2.me/theorems/1876d7e8-f280-54d8-a7b0-ce69acea7372

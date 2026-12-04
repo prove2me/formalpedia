@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f6.Thm_CrystallineSemistableComparison_Pb_globSerreSt_h
 -- name    : CrystallineSemistableComparison.Pb.globSerreSt_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:09:27.367545+00:00
 -- url     : https://prove2.me/theorems/2af63348-028a-53db-bd84-c8d1e22c18de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3d.Thm_GlobalTheory_LogGrowth_smoothR_const
 -- name    : GlobalTheory.LogGrowth.smoothR_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:46.617269+00:00
 -- url     : https://prove2.me/theorems/b83dd1f2-1637-5873-95c8-10efdb880213

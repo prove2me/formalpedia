@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_70.Thm_Formalism_L2_PairingIndexBounds_Eq_Iop_smulF
 -- name    : Formalism.L2.PairingIndexBounds.Eq.Iop_smulF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:55:25.598147+00:00
 -- url     : https://prove2.me/theorems/7670a932-71d3-5d3b-aec2-1ad9a19141fa

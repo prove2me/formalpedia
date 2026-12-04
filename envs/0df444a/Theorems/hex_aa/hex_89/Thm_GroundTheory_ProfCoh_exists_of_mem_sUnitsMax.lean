@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_89.Thm_GroundTheory_ProfCoh_exists_of_mem_sUnitsMax
 -- name    : GroundTheory.ProfCoh.exists_of_mem_sUnitsMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:52.59089+00:00
 -- url     : https://prove2.me/theorems/aa893241-cd4a-5cc0-aeaf-c6c675ba3d45

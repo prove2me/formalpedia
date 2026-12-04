@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_db.Thm_GlobalTheory_CompStab_component_mem_St
 -- name    : GlobalTheory.CompStab.component_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:48:56.511141+00:00
 -- url     : https://prove2.me/theorems/96db7533-aee7-503c-865c-65fcc9717b4a

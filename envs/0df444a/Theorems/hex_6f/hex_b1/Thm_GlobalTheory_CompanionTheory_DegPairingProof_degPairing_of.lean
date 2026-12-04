@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b1.Thm_GlobalTheory_CompanionTheory_DegPairingProof_degPairing_of
 -- name    : GlobalTheory.CompanionTheory.DegPairingProof.degPairing_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:58:34.995579+00:00
 -- url     : https://prove2.me/theorems/6fb1d747-5cdb-5e9b-ae6b-b60f9efb4127

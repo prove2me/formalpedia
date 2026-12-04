@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_16.Thm_GlobalTheory_RealIndexBoundProbe_exists_char_not_onto
 -- name    : GlobalTheory.RealIndexBoundProbe.exists_char_not_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:20.322168+00:00
 -- url     : https://prove2.me/theorems/761675d9-634f-5d00-b39d-a659f2c2ec0d

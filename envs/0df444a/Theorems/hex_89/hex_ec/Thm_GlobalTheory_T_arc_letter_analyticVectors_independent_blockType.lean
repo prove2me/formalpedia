@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ec.Thm_GlobalTheory_T_arc_letter_analyticVectors_independent_blockType
 -- name    : GlobalTheory.T.arc_letter_analyticVectors_independent_blockType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:49:40.409964+00:00
 -- url     : https://prove2.me/theorems/89ece50d-9ae3-5453-8dbb-ebe718de1e6d

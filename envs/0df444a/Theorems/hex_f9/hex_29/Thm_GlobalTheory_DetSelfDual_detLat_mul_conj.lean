@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_29.Thm_GlobalTheory_DetSelfDual_detLat_mul_conj
 -- name    : GlobalTheory.DetSelfDual.detLat_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:03:13.174153+00:00
 -- url     : https://prove2.me/theorems/f92980c0-a864-5960-9b6f-e47f53416dc7

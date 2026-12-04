@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f1.Thm_PositivityTheory_RL_Der_schr_pure
 -- name    : PositivityTheory.RL.Der.schr_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:33.694147+00:00
 -- url     : https://prove2.me/theorems/c2f18b19-4b7e-5c1f-8372-8d4c0f5580a7

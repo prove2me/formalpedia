@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4d.Thm_GlobalTheory_TypeSum_CoefClos_cSm_of_contDiff
 -- name    : GlobalTheory.TypeSum.CoefClos.cSm_of_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:28.84937+00:00
 -- url     : https://prove2.me/theorems/5e4dedc9-49e2-598d-ade0-47b2f563df83

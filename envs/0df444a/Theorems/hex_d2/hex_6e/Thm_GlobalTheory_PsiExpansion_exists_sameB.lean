@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6e.Thm_GlobalTheory_PsiExpansion_exists_sameB
 -- name    : GlobalTheory.PsiExpansion.exists_sameB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:26.507414+00:00
 -- url     : https://prove2.me/theorems/d26e500d-1ee8-5842-92d0-a18a327c1e37

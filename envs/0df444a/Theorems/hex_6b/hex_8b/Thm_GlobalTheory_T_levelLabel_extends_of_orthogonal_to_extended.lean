@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_8b.Thm_GlobalTheory_T_levelLabel_extends_of_orthogonal_to_extended
 -- name    : GlobalTheory.T.levelLabel_extends_of_orthogonal_to_extended
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:00.068314+00:00
 -- url     : https://prove2.me/theorems/6b8ba816-d74d-58b3-85df-dcecb80becaf

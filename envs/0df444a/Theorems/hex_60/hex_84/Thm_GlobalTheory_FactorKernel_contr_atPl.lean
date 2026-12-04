@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_84.Thm_GlobalTheory_FactorKernel_contr_atPl
 -- name    : GlobalTheory.FactorKernel.contr_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:36.094142+00:00
 -- url     : https://prove2.me/theorems/6084114b-0e4b-5885-879d-e4b417264ecf

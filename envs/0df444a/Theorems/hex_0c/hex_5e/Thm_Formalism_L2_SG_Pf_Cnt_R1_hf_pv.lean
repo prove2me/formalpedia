@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5e.Thm_Formalism_L2_SG_Pf_Cnt_R1_hf_pv
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.hf_pv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:04.733893+00:00
 -- url     : https://prove2.me/theorems/0c5e0032-b08e-5cbe-8f8e-8c48311fef42

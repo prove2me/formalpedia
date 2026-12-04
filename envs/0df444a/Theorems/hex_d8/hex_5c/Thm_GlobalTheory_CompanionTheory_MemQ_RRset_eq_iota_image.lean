@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5c.Thm_GlobalTheory_CompanionTheory_MemQ_RRset_eq_iota_image
 -- name    : GlobalTheory.CompanionTheory.MemQ.RRset_eq_iota_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:01:41.388154+00:00
 -- url     : https://prove2.me/theorems/d85c10bd-005f-5dde-92b3-1747206c680b

@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for CompanionTheory.RgExh.Hk.dual_module_facts
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T06:31:12.682508+00:00
+-- url     : https://prove2.me/submissions/f3d51a60-cde0-44e3-94df-0961937de124
+
+import Definitions.hex_91.hex_61.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_HeckeAlgebraActions_HeckeDuality_HasCharOfEquiv
+import Definitions.hex_0d.hex_10.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_QuantumDeterminantTauStatement
+import Definitions.hex_60.hex_ab.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CayleyHamiltonStatementStatement
+import Definitions.hex_c0.hex_b3.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_InfinitesimalCharacterStatementStatement
+import Definitions.hex_39.hex_70.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HeckeNonVanishingStatement
+import Definitions.hex_05.hex_46.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_HeckeAlgebraActions_HeckeDuality_DualModuleFacts
+import Theorems.hex_b9.hex_bd.Thm_CompanionTheory_RgExh_Hk_dualfacts_of
+import Theorems.hex_b8.hex_33.Thm_GlobalTheory_T_CayleyHamiltonHk
+import Theorems.hex_fc.hex_cd.Thm_GlobalTheory_T_HeckeNonVanishing
+import Theorems.hex_9d.hex_b2.Thm_GlobalTheory_T_InfinitesimalCharacterStatement
+import Theorems.hex_c4.hex_98.Thm_GlobalTheory_T_QuantumDeterminantTau
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgExh CompanionTheory.RgExh.Hk
+namespace CompanionTheory.RgExh.Hk
+theorem _root_.solution : DualFacts := dualfacts_of GlobalTheory.T.QuantumDeterminantTau GlobalTheory.T.CayleyHamiltonHk GlobalTheory.T.InfinitesimalCharacterStatement GlobalTheory.T.HeckeNonVanishing
+end CompanionTheory.RgExh.Hk

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6d.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestC_der_mul
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestC.der_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:10:59.865156+00:00
 -- url     : https://prove2.me/theorems/166dccd6-c1bd-5f88-a659-055d6542837f

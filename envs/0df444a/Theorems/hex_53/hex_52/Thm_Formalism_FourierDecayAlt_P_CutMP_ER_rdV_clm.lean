@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_52.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_rdV_clm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.rdV_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:25.191162+00:00
 -- url     : https://prove2.me/theorems/5352837c-6000-58e2-bcc1-214d5afe9c58

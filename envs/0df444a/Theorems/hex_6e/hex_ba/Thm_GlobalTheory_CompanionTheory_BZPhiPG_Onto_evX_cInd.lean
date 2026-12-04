@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ba.Thm_GlobalTheory_CompanionTheory_BZPhiPG_Onto_evX_cInd
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.Onto.evX_cInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:39:09.371956+00:00
 -- url     : https://prove2.me/theorems/6ebab657-e6d2-5e5b-b3ba-8515e573ca38

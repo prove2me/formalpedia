@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f5.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_Mol_fld_apply
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.Mol.fld_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:56:19.75064+00:00
 -- url     : https://prove2.me/theorems/20f5d09e-f95c-5adc-8e1e-8cb33f7c2432

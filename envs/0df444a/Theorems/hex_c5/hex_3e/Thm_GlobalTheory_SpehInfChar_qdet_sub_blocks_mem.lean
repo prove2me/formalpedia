@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_3e.Thm_GlobalTheory_SpehInfChar_qdet_sub_blocks_mem
 -- name    : GlobalTheory.SpehInfChar.qdet_sub_blocks_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:43:02.415179+00:00
 -- url     : https://prove2.me/theorems/c53e4e0d-3729-59d8-b5e7-d156ae1eeb1a

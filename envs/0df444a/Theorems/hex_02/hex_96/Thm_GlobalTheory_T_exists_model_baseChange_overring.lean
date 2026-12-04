@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_96.Thm_GlobalTheory_T_exists_model_baseChange_overring
 -- name    : GlobalTheory.T.exists_model_baseChange_overring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:20.160203+00:00
 -- url     : https://prove2.me/theorems/0296e311-7787-548b-9a02-44e436c2e061

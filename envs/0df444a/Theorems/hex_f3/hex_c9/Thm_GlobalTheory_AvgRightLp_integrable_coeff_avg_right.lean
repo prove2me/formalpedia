@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c9.Thm_GlobalTheory_AvgRightLp_integrable_coeff_avg_right
 -- name    : GlobalTheory.AvgRightLp.integrable_coeff_avg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:03:15.754322+00:00
 -- url     : https://prove2.me/theorems/f3c97aa1-c653-566f-bc39-1c5b657c0652

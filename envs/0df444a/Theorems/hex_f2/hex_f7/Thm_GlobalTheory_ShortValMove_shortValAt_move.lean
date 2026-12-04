@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f7.Thm_GlobalTheory_ShortValMove_shortValAt_move
 -- name    : GlobalTheory.ShortValMove.shortValAt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:29.024946+00:00
 -- url     : https://prove2.me/theorems/f2f70792-9c45-5077-b3bc-857308b12826

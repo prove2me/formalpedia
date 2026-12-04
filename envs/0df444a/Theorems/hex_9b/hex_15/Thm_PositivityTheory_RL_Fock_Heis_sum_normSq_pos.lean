@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_15.Thm_PositivityTheory_RL_Fock_Heis_sum_normSq_pos
 -- name    : PositivityTheory.RL.Fock.Heis.sum_normSq_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:36.260155+00:00
 -- url     : https://prove2.me/theorems/9b15226b-4aa2-5ad1-ad74-4c47221a04ab

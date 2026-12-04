@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_67.Thm_GlobalTheory_T_central_translate_det_one_compact
 -- name    : GlobalTheory.T.central_translate_det_one_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:32:34.197655+00:00
 -- url     : https://prove2.me/theorems/58673867-2011-5c36-bf13-64726600cd22

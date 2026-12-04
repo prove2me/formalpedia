@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_length_factor_compatible_forms
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.length_factor_compatible_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:46:31.625677+00:00
 -- url     : https://prove2.me/theorems/d122c571-96da-5c90-bd92-ae368aab1b69

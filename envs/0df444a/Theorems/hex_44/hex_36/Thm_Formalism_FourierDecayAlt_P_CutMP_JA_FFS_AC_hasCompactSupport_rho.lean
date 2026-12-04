@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_36.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_FFS_AC_hasCompactSupport_rho
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.FFS.AC.hasCompactSupport_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:31.376283+00:00
 -- url     : https://prove2.me/theorems/443630b2-9f97-5fb5-9e0e-a96d507bb32b

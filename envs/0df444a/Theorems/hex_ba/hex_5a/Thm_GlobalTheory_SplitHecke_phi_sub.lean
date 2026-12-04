@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5a.Thm_GlobalTheory_SplitHecke_phi_sub
 -- name    : GlobalTheory.SplitHecke.phi_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:02.946046+00:00
 -- url     : https://prove2.me/theorems/ba5ace1e-5ef5-505c-b446-df755b6bc100

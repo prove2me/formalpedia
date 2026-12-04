@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f5.Thm_GlobalTheory_AltConv_shear_symm_apply
 -- name    : GlobalTheory.AltConv.shear_symm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:25.187497+00:00
 -- url     : https://prove2.me/theorems/65f54804-b9c8-5838-82c2-849a8eb7593a

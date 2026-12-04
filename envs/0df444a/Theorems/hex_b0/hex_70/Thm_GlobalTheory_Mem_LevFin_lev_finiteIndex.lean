@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_70.Thm_GlobalTheory_Mem_LevFin_lev_finiteIndex
 -- name    : GlobalTheory.Mem.LevFin.lev_finiteIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:57:20.447155+00:00
 -- url     : https://prove2.me/theorems/b07020f9-4d06-5728-892c-e9d7fd1a9344

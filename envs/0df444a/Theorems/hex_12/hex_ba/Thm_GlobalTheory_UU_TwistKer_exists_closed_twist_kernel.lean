@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ba.Thm_GlobalTheory_UU_TwistKer_exists_closed_twist_kernel
 -- name    : GlobalTheory.UU.TwistKer.exists_closed_twist_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:22:44.513128+00:00
 -- url     : https://prove2.me/theorems/12bab245-6763-50d0-b02c-271fb36afad6

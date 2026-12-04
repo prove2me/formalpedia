@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3d.Thm_Formalism_MainNotions_UnusedSlot80_LevC_good_of_lpow
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.good_of_lpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:41:22.196722+00:00
 -- url     : https://prove2.me/theorems/273dbaab-d3e2-4517-8130-3cde0e0dc957

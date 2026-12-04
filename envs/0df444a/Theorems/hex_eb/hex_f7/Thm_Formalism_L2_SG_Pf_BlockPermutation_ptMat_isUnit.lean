@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f7.Thm_Formalism_L2_SG_Pf_BlockPermutation_ptMat_isUnit
 -- name    : Formalism.L2.SG.Pf.BlockPermutation.ptMat_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:43:21.203191+00:00
 -- url     : https://prove2.me/theorems/ebf7eaea-6269-5d8b-93e9-9c3bdb017d93

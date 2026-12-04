@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fa.Thm_GlobalTheory_SeeConjReord_St_mul_int
 -- name    : GlobalTheory.SeeConjReord.St_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:40:26.539413+00:00
 -- url     : https://prove2.me/theorems/85fa245b-8aa9-5856-a6bd-68145f55d9b7

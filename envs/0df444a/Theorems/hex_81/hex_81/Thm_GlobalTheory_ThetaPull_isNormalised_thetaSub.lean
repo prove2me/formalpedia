@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_81.Thm_GlobalTheory_ThetaPull_isNormalised_thetaSub
 -- name    : GlobalTheory.ThetaPull.isNormalised_thetaSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:06:01.395844+00:00
 -- url     : https://prove2.me/theorems/818183f5-4878-5cf7-8b2d-e5af4a4eece6

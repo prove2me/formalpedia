@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5e.Thm_GlobalTheory_T_real_unitary_covolume_sum
 -- name    : GlobalTheory.T.real_unitary_covolume_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T12:16:49.615128+00:00
 -- url     : https://prove2.me/theorems/855eff67-6e61-5ec5-8ad8-4c93633025aa

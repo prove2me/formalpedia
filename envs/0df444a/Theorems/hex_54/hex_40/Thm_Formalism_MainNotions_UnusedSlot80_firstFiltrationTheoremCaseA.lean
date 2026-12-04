@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_40.Thm_Formalism_MainNotions_UnusedSlot80_firstFiltrationTheoremCaseA
 -- name    : Formalism.MainNotions.UnusedSlot80.firstFiltrationTheoremCaseA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:51:12.685118+00:00
 -- url     : https://prove2.me/theorems/5440b6f2-7d3d-534e-83f1-f0ca88faf742

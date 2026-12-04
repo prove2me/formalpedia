@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_74.Thm_Formalism_L2_Col_decoRaw_carries
 -- name    : Formalism.L2.Col.decoRaw_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:27.338839+00:00
 -- url     : https://prove2.me/theorems/62749c53-df58-5e0e-93e7-7ae7b85153b9

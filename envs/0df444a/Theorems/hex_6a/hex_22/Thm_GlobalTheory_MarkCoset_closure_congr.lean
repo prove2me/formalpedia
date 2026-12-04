@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_22.Thm_GlobalTheory_MarkCoset_closure_congr
 -- name    : GlobalTheory.MarkCoset.closure_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:04.266458+00:00
 -- url     : https://prove2.me/theorems/6a2230e0-dcb3-5b51-8170-0992a6263e75

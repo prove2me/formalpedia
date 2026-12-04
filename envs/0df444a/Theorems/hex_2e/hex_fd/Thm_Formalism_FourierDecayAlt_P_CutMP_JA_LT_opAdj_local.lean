@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fd.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_opAdj_local
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.opAdj_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:09.28015+00:00
 -- url     : https://prove2.me/theorems/2efd3829-38ae-5b9a-b166-30d875b6cf9c

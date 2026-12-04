@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d5.Thm_GlobalTheory_EtaJoin_TypeTieProof_tN_lin
 -- name    : GlobalTheory.EtaJoin.TypeTieProof.tN_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:55:23.945214+00:00
 -- url     : https://prove2.me/theorems/abd5992d-792d-51f5-bceb-adeb1fb023ff

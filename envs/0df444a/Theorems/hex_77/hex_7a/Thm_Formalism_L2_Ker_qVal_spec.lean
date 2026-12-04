@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_7a.Thm_Formalism_L2_Ker_qVal_spec
 -- name    : Formalism.L2.Ker.qVal_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:00:55.721988+00:00
 -- url     : https://prove2.me/theorems/777a4001-ae60-5eea-a119-a103bb3ef252

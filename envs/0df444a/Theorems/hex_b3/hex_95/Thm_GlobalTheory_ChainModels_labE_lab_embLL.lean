@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_95.Thm_GlobalTheory_ChainModels_labE_lab_embLL
 -- name    : GlobalTheory.ChainModels.labE_lab_embLL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:59.010161+00:00
 -- url     : https://prove2.me/theorems/b395f7b4-757e-51ef-ae4d-d80ddcf3ea84

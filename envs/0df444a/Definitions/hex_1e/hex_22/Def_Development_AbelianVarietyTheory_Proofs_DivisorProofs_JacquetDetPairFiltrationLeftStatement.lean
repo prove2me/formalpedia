@@ -1,0 +1,30 @@
+-- Prove2me | Definitions.hex_1e.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JacquetDetPairFiltrationLeftStatement
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_JacquetDetPairFiltrationLeftStatement
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-04T03:31:14.863941+00:00
+-- url     : https://prove2.me/theorems/1e229f7c-e4f8-5ba9-9d11-c4ded8d2c8ce
+-- title:
+--   Jacquet Det Pair Filtration Left Statement
+-- statement:
+--   Definitions and structural lemmas for Jacquet Det Pair Filtration Left Statement, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/JacquetDetPairFiltrationLeftStatement.lean
+
+import Mathlib
+import Definitions.hex_88.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JacquetDetPairFiltrationLeft
+import Mathlib
+import Definitions.hex_eb.hex_85.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_GeometricLemmaFiltration
+import Definitions.hex_c0.hex_5e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible
+import Definitions.hex_97.hex_41.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_BernsteinUnitaryProductIrreducible
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PRep GlobalTheory.SmGL Matrix
+
+

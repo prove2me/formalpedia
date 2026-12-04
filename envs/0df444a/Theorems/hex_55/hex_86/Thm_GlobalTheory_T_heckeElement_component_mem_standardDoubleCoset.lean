@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_86.Thm_GlobalTheory_T_heckeElement_component_mem_standardDoubleCoset
 -- name    : GlobalTheory.T.heckeElement_component_mem_standardDoubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:02:14.92809+00:00
 -- url     : https://prove2.me/theorems/55861a81-e841-58b7-8b7a-8ed12e690db5

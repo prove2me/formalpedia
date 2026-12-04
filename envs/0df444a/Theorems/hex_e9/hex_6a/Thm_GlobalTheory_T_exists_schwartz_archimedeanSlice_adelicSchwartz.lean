@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_6a.Thm_GlobalTheory_T_exists_schwartz_archimedeanSlice_adelicSchwartz
 -- name    : GlobalTheory.T.exists_schwartz_archimedeanSlice_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:13.004632+00:00
 -- url     : https://prove2.me/theorems/e96ace13-90e7-5c66-b15f-a196a1191c0c

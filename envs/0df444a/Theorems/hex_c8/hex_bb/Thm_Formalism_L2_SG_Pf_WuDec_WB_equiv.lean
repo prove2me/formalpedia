@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bb.Thm_Formalism_L2_SG_Pf_WuDec_WB_equiv
 -- name    : Formalism.L2.SG.Pf.WuDec.WB_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:10:11.009768+00:00
 -- url     : https://prove2.me/theorems/c8bb2439-83c7-5bda-8422-ec372eaca7cd

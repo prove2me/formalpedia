@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b2.Thm_GlobalTheory_PowGerm_BoxGerm_psJet_boxSer
 -- name    : GlobalTheory.PowGerm.BoxGerm.psJet_boxSer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:08:50.091836+00:00
 -- url     : https://prove2.me/theorems/9ab2f388-0484-5e24-8bc4-1b590811b26d

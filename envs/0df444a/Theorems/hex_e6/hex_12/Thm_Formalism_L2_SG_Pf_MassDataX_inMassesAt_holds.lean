@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_12.Thm_Formalism_L2_SG_Pf_MassDataX_inMassesAt_holds
 -- name    : Formalism.L2.SG.Pf.MassDataX.inMassesAt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:10:21.163181+00:00
 -- url     : https://prove2.me/theorems/e612ca74-0f23-5554-a7b9-8d26359664f4

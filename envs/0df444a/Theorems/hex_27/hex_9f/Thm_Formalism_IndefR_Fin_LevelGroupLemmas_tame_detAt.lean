@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9f.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_tame_detAt
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.tame_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:45.52561+00:00
 -- url     : https://prove2.me/theorems/279fad3a-bebb-57c7-8371-d5c105af6ab6

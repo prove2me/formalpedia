@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2f.Thm_GlobalTheory_T_padicContinuousEvaluation_existsUnique_subst_natural
 -- name    : GlobalTheory.T.padicContinuousEvaluation_existsUnique_subst_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:59.323947+00:00
 -- url     : https://prove2.me/theorems/a72f0c2e-7b04-5c89-8c0e-3209e459336d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9f.Thm_GlobalTheory_FlagTan_wedge_comb
 -- name    : GlobalTheory.FlagTan.wedge_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:50.493386+00:00
 -- url     : https://prove2.me/theorems/f19f1258-aac4-51ac-a6e0-c4c09ef72ad6

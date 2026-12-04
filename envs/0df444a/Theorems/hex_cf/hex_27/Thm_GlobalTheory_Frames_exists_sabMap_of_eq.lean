@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_27.Thm_GlobalTheory_Frames_exists_sabMap_of_eq
 -- name    : GlobalTheory.Frames.exists_sabMap_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:00:20.841486+00:00
 -- url     : https://prove2.me/theorems/cf2779f1-bce2-5175-a451-c5689ef9a7c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fd.Thm_Formalism_L2_SG_Pf_LocF_exists_const_l2SG_transport_eq_mul_lintegral
 -- name    : Formalism.L2.SG.Pf.LocF.exists_const_l2SG_transport_eq_mul_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:59:01.638667+00:00
 -- url     : https://prove2.me/theorems/35fdc871-9246-5ba4-b0c4-918a92e18197

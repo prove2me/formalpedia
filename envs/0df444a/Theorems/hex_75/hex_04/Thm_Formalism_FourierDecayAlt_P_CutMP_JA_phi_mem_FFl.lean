@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_04.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_phi_mem_FFl
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.phi_mem_FFl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:09.73815+00:00
 -- url     : https://prove2.me/theorems/750443ef-f9f8-5fa7-9b2f-aa9d922e856d

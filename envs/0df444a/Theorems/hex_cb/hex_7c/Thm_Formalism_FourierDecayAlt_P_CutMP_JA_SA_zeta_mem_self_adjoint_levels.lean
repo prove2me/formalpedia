@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_zeta_mem_self_adjoint_levels
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.zeta_mem_self_adjoint_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:10:55.659256+00:00
 -- url     : https://prove2.me/theorems/cb7c1049-973b-5e71-9814-d78adb78f0af

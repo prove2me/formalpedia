@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c7.Thm_GlobalTheory_EtaForm_exists_small_coeff_etaValAt_ne_zero
 -- name    : GlobalTheory.EtaForm.exists_small_coeff_etaValAt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:36:32.491676+00:00
 -- url     : https://prove2.me/theorems/64c7063a-5dfc-580c-8931-dbe2848f5a7d

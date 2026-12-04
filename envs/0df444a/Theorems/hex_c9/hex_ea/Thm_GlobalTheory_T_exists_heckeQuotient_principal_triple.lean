@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ea.Thm_GlobalTheory_T_exists_heckeQuotient_principal_triple
 -- name    : GlobalTheory.T.exists_heckeQuotient_principal_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:31.31884+00:00
 -- url     : https://prove2.me/theorems/c9ea4b8d-459c-51d5-a6db-f6fa525e76e5

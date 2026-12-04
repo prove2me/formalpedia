@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ec.Thm_GlobalTheory_ThK_UnipMat_colE_last
 -- name    : GlobalTheory.ThK.UnipMat.colE_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:59.570427+00:00
 -- url     : https://prove2.me/theorems/efec256a-c6cc-5e07-900a-adcf4bff912b

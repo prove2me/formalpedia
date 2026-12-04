@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_48.Thm_GlobalTheory_CEval_isHausdorff_of_projective
 -- name    : GlobalTheory.CEval.isHausdorff_of_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:08.018715+00:00
 -- url     : https://prove2.me/theorems/c1484b00-fcaf-578c-aac3-4a63752ed607

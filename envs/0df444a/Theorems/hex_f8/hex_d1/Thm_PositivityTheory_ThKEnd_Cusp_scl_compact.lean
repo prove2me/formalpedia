@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d1.Thm_PositivityTheory_ThKEnd_Cusp_scl_compact
 -- name    : PositivityTheory.ThKEnd.Cusp.scl_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:17.138156+00:00
 -- url     : https://prove2.me/theorems/f8d15c10-4730-5a89-a588-0e15a60b95fd

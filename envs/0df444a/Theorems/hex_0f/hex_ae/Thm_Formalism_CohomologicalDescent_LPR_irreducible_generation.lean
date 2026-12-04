@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ae.Thm_Formalism_CohomologicalDescent_LPR_irreducible_generation
 -- name    : Formalism.CohomologicalDescent.LPR.irreducible_generation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:56.918274+00:00
 -- url     : https://prove2.me/theorems/0fae2e70-70cd-5bed-b5e1-16c2437c2af2

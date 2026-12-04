@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_28.Thm_GlobalTheory_ConjPlaceRed_resS_conj_ite
 -- name    : GlobalTheory.ConjPlaceRed.resS_conj_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:02:57.484473+00:00
 -- url     : https://prove2.me/theorems/e3282195-f7b4-55e9-a877-3c2b2dec7bb3

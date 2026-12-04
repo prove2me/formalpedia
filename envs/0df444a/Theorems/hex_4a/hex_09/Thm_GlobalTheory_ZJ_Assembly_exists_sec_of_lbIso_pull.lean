@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_09.Thm_GlobalTheory_ZJ_Assembly_exists_sec_of_lbIso_pull
 -- name    : GlobalTheory.ZJ.Assembly.exists_sec_of_lbIso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:26.06375+00:00
 -- url     : https://prove2.me/theorems/4a09abbd-9ee2-550d-b9c5-0327f92086e9

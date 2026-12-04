@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a7.Thm_GlobalTheory_ZM_BuildAdd_graph_transport
 -- name    : GlobalTheory.ZM.BuildAdd.graph_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:48:57.358132+00:00
 -- url     : https://prove2.me/theorems/26a7ce93-13cd-5617-a2f4-654a2826c2db

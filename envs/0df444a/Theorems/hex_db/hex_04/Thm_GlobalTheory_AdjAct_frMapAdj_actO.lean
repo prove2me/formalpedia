@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_04.Thm_GlobalTheory_AdjAct_frMapAdj_actO
 -- name    : GlobalTheory.AdjAct.frMapAdj_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:20:33.607741+00:00
 -- url     : https://prove2.me/theorems/db043b2d-3d0f-572b-9b18-3950514c287f

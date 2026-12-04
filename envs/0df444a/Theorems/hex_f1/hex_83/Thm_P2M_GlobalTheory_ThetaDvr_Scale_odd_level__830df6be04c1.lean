@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_83.Thm_P2M_GlobalTheory_ThetaDvr_Scale_odd_level__830df6be04c1
 -- name    : P2M_GlobalTheory_ThetaDvr_Scale_odd_level__830df6be04c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:30.568153+00:00
 -- url     : https://prove2.me/theorems/f183eb99-50f3-5e36-a455-a06a06abee93

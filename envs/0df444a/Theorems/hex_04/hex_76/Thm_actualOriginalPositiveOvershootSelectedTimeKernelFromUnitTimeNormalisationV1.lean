@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_76.Thm_actualOriginalPositiveOvershootSelectedTimeKernelFromUnitTimeNormalisationV1
 -- name    : actualOriginalPositiveOvershootSelectedTimeKernelFromUnitTimeNormalisationV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T20:45:13.939155+00:00
 -- url     : https://prove2.me/theorems/04767768-3959-592b-8564-895553bec296

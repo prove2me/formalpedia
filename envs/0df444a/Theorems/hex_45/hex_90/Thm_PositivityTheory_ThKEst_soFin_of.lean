@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_90.Thm_PositivityTheory_ThKEst_soFin_of
 -- name    : PositivityTheory.ThKEst.soFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:27:03.704157+00:00
 -- url     : https://prove2.me/theorems/4590a297-08c6-571f-82b1-09cd05703974

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7a.Thm_GlobalTheory_T_level_automorphism_period_family
 -- name    : GlobalTheory.T.level_automorphism_period_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:30.725254+00:00
 -- url     : https://prove2.me/theorems/3f7a3515-123e-5a85-9b5e-b6d9b8ad751c

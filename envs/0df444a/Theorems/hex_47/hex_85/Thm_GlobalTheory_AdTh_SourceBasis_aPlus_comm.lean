@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_85.Thm_GlobalTheory_AdTh_SourceBasis_aPlus_comm
 -- name    : GlobalTheory.AdTh.SourceBasis.aPlus_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:47:04.797786+00:00
 -- url     : https://prove2.me/theorems/47859219-113c-55f2-8189-9f924db92e4e

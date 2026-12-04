@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_bb.Thm_GlobalTheory_SplitCompositum_ncard_eq_finrank_of_generated
 -- name    : GlobalTheory.SplitCompositum.ncard_eq_finrank_of_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:45:42.703257+00:00
 -- url     : https://prove2.me/theorems/2dbb7faa-acf7-5522-99b2-08645f2c3620

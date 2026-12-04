@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a6.Thm_GlobalTheory_TateDualCrys_fracInv_of_tied
 -- name    : GlobalTheory.TateDualCrys.fracInv_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:52:11.019635+00:00
 -- url     : https://prove2.me/theorems/bca69382-cb4b-5ab4-9237-e4d4fd8b02f4

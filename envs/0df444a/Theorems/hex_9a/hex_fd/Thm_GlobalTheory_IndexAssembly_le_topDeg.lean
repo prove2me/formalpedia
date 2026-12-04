@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fd.Thm_GlobalTheory_IndexAssembly_le_topDeg
 -- name    : GlobalTheory.IndexAssembly.le_topDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:55.486722+00:00
 -- url     : https://prove2.me/theorems/9afd7cd9-988d-586b-8b36-1cfca3ead882

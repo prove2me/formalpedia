@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_be.Thm_Formalism_L2_Ker_qu_eps_mem
 -- name    : Formalism.L2.Ker.qu_eps_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:00:50.476545+00:00
 -- url     : https://prove2.me/theorems/28be9382-0355-524c-839e-2cff424f53c3

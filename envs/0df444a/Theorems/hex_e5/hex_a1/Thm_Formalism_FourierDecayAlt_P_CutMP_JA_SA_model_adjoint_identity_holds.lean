@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a1.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_model_adjoint_identity_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.model_adjoint_identity_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:02.807662+00:00
 -- url     : https://prove2.me/theorems/e5a10336-7a6f-5149-966c-7de28ea1ecb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_98.Thm_GlobalTheory_CM_exists_ellMap
 -- name    : GlobalTheory.CM.exists_ellMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:06.132161+00:00
 -- url     : https://prove2.me/theorems/af989b1e-001b-5662-a831-e8a8554a961a

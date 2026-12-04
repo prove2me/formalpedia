@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_10.Thm_Formalism_CohomologicalDescent_LR_lri_hL
 -- name    : Formalism.CohomologicalDescent.LR.lri_hL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:14.572955+00:00
 -- url     : https://prove2.me/theorems/cb109329-5383-59f7-a369-15f986380359

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_41.Thm_GlobalTheory_ThetaAllFibres_theta_nonzero_on_fibres
 -- name    : GlobalTheory.ThetaAllFibres.theta_nonzero_on_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:21:21.638947+00:00
 -- url     : https://prove2.me/theorems/0341ad8a-516d-5a31-b5a9-eba6b581e404

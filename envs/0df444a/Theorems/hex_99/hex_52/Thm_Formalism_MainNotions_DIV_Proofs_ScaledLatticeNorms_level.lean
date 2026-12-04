@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_52.Thm_Formalism_MainNotions_DIV_Proofs_ScaledLatticeNorms_level
 -- name    : Formalism.MainNotions.DIV.Proofs.ScaledLatticeNorms.level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:40.748371+00:00
 -- url     : https://prove2.me/theorems/9952a8c0-4ef2-5d93-b2f4-d32d1933803c

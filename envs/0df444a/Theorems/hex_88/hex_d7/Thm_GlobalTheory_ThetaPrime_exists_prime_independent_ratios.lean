@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d7.Thm_GlobalTheory_ThetaPrime_exists_prime_independent_ratios
 -- name    : GlobalTheory.ThetaPrime.exists_prime_independent_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:43.907249+00:00
 -- url     : https://prove2.me/theorems/88d7a92e-dd95-5dc7-86c2-9853ac6afeaf

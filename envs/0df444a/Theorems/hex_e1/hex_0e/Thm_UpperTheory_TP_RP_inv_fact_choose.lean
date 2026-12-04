@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0e.Thm_UpperTheory_TP_RP_inv_fact_choose
 -- name    : UpperTheory.TP.RP.inv_fact_choose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:54:18.300433+00:00
 -- url     : https://prove2.me/theorems/e10e76fa-e1b8-5692-9f07-c791497d89b3

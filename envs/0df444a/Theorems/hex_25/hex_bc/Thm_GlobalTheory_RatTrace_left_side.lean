@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bc.Thm_GlobalTheory_RatTrace_left_side
 -- name    : GlobalTheory.RatTrace.left_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:16:04.133134+00:00
 -- url     : https://prove2.me/theorems/25bc6120-8e47-54e1-b127-3d1d573ed0d8

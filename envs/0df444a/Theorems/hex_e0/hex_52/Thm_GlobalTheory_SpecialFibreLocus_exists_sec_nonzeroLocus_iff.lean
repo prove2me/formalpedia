@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_52.Thm_GlobalTheory_SpecialFibreLocus_exists_sec_nonzeroLocus_iff
 -- name    : GlobalTheory.SpecialFibreLocus.exists_sec_nonzeroLocus_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:39.05042+00:00
 -- url     : https://prove2.me/theorems/e05299e0-0125-564e-b1ea-5bb59fcbf71e

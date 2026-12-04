@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_99.Thm_Formalism_FourierDecayAlt_P_SliceIntegralLemmas_fderiv_int
 -- name    : Formalism.FourierDecayAlt.P.SliceIntegralLemmas.fderiv_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:44.386852+00:00
 -- url     : https://prove2.me/theorems/de994892-70e1-52f6-bbae-d6908618cd47

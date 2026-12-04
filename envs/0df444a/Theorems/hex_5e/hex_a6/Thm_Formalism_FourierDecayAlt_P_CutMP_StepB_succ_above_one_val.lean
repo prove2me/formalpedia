@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a6.Thm_Formalism_FourierDecayAlt_P_CutMP_StepB_succ_above_one_val
 -- name    : Formalism.FourierDecayAlt.P.CutMP.StepB.succ_above_one_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:26.739858+00:00
 -- url     : https://prove2.me/theorems/5ea687c4-f7a8-5973-8b40-2dd1ad483eb6

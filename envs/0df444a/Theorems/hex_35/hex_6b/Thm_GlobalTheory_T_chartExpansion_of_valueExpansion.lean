@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6b.Thm_GlobalTheory_T_chartExpansion_of_valueExpansion
 -- name    : GlobalTheory.T.chartExpansion_of_valueExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:43.658592+00:00
 -- url     : https://prove2.me/theorems/356b7a74-5456-5011-a4f6-917bf7814178

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1a.Thm_GlobalTheory_UnitaryAvg_det_unitary_norm
 -- name    : GlobalTheory.UnitaryAvg.det_unitary_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:16.491328+00:00
 -- url     : https://prove2.me/theorems/f01a5f5e-659a-5eef-9dc3-9b2d72538ba1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0b.Thm_DualFramesAlt_eigenRingInvariants_mk_bin
 -- name    : DualFramesAlt.eigenRingInvariants.mk_bin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:22:53.083965+00:00
 -- url     : https://prove2.me/theorems/1e0b7d72-baa6-58bf-878d-0cc504a08235

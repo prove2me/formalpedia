@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_21.Thm_GlobalTheory_SplitCharTrivial_tendsto_inv_inf
 -- name    : GlobalTheory.SplitCharTrivial.tendsto_inv_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:26.778298+00:00
 -- url     : https://prove2.me/theorems/81219f8a-16a8-5e27-9997-36ae0ce521b0

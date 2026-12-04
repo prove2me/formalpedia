@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c5.Thm_Formalism_FourierDecayAlt_P_JCx5_me_approx_one_cpt
 -- name    : Formalism.FourierDecayAlt.P.JCx5.me_approx_one_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:54:50.159654+00:00
 -- url     : https://prove2.me/theorems/c4c53977-d394-54e1-a78e-aa5add8bd9cb

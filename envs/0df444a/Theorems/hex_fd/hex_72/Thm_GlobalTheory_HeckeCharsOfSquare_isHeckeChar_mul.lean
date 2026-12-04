@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_72.Thm_GlobalTheory_HeckeCharsOfSquare_isHeckeChar_mul
 -- name    : GlobalTheory.HeckeCharsOfSquare.isHeckeChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:52.201155+00:00
 -- url     : https://prove2.me/theorems/fd7228ab-9091-54bc-8991-05fe1f0a7003

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e1.Thm_GlobalTheory_SplitFrame_finPart_mul_eq
 -- name    : GlobalTheory.SplitFrame.finPart_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:05.261422+00:00
 -- url     : https://prove2.me/theorems/77e129d4-3599-5b88-a696-2f380d96dde6

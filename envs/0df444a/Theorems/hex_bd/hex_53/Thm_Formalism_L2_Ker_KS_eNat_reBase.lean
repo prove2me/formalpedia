@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_53.Thm_Formalism_L2_Ker_KS_eNat_reBase
 -- name    : Formalism.L2.Ker.KS.eNat_reBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:28:16.643789+00:00
 -- url     : https://prove2.me/theorems/bd534d63-80da-5a09-8ba1-3a880fd0e0c9

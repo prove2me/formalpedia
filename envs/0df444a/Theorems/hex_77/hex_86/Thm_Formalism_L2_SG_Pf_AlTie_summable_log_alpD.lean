@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_86.Thm_Formalism_L2_SG_Pf_AlTie_summable_log_alpD
 -- name    : Formalism.L2.SG.Pf.AlTie.summable_log_alpD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:03.719243+00:00
 -- url     : https://prove2.me/theorems/77866838-77ca-53ba-95f8-176bfbd17cbb

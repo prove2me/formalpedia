@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b2.Thm_Formalism_FourierDecayAlt_P_VandermondePolynomialIntegral_fub
 -- name    : Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.fub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:16:47.815151+00:00
 -- url     : https://prove2.me/theorems/c7b2d7d7-0fa4-584c-9ddb-c9a004d7ec59

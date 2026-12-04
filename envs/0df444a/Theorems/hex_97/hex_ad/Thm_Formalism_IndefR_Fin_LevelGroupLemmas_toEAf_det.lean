@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ad.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_toEAf_det
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.toEAf_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:16.516743+00:00
 -- url     : https://prove2.me/theorems/97adfb98-7599-58de-bbbb-58d033ac68e9

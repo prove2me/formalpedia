@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_74.Thm_CompanionTheory_Mirab_Restr_isCuspidal_of
 -- name    : CompanionTheory.Mirab.Restr.isCuspidal_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:13.530441+00:00
 -- url     : https://prove2.me/theorems/19741374-6ce1-5165-b56b-20031dff82b7

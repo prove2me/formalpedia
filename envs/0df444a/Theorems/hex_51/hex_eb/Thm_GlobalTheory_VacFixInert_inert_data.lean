@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_eb.Thm_GlobalTheory_VacFixInert_inert_data
 -- name    : GlobalTheory.VacFixInert.inert_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:57.939192+00:00
 -- url     : https://prove2.me/theorems/51eb1abf-c2c6-5a8a-83e1-c8beebeca7f9

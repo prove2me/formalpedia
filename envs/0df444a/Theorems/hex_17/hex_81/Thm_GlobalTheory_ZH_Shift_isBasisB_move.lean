@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_81.Thm_GlobalTheory_ZH_Shift_isBasisB_move
 -- name    : GlobalTheory.ZH.Shift.isBasisB_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:56.732291+00:00
 -- url     : https://prove2.me/theorems/1781c349-ec6c-5492-a68d-dd54d06d2bb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6e.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_capacity_adjoint_from_integral
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.capacity_adjoint_from_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:48.754164+00:00
 -- url     : https://prove2.me/theorems/b46eac89-0aeb-5777-8408-1f4ca8b89125

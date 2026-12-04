@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c2.Thm_GlobalTheory_TwistSplit_qv_compat
 -- name    : GlobalTheory.TwistSplit.qv_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:01.352467+00:00
 -- url     : https://prove2.me/theorems/87c27574-cfa7-5731-b5d4-7268c95636e6

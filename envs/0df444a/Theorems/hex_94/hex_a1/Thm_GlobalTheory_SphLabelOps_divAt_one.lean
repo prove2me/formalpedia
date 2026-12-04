@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a1.Thm_GlobalTheory_SphLabelOps_divAt_one
 -- name    : GlobalTheory.SphLabelOps.divAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:42:20.65475+00:00
 -- url     : https://prove2.me/theorems/94a1815a-0f69-5163-b1f5-af9e85b0d499

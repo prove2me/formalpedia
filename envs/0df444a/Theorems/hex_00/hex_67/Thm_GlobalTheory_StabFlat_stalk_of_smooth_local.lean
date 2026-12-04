@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_67.Thm_GlobalTheory_StabFlat_stalk_of_smooth_local
 -- name    : GlobalTheory.StabFlat.stalk_of_smooth_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:56.514224+00:00
 -- url     : https://prove2.me/theorems/0067c997-9360-5967-91bb-5babdaf1b063

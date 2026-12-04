@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_27.Thm_Formalism_L2_SG_RhoPf_ind_mk
 -- name    : Formalism.L2.SG.RhoPf.ind_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:19.313788+00:00
 -- url     : https://prove2.me/theorems/0a271dce-5aa2-5e70-a6e6-f12d7c001789

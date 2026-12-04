@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5b.Thm_Formalism_FourierDecayAlt_P_PBL_uB_cv
 -- name    : Formalism.FourierDecayAlt.P.PBL.uB_cv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:30.735275+00:00
 -- url     : https://prove2.me/theorems/055b03bc-bd71-5d25-af2d-18eca703b8c6

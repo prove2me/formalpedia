@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b1.Thm_GlobalTheory_GLq_Opp_step
 -- name    : GlobalTheory.GLq.Opp.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:35.082659+00:00
 -- url     : https://prove2.me/theorems/90b1ee47-988c-50fe-9d01-ced89cb0a859

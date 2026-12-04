@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_6e.Thm_GlobalTheory_ZH_LinkMatrix_constRing_valR
 -- name    : GlobalTheory.ZH.LinkMatrix.constRing_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:26.830281+00:00
 -- url     : https://prove2.me/theorems/c76e8317-38f0-59db-ad28-865d7d71382a

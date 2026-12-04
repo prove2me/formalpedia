@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4c.Thm_GlobalTheory_TraceOrth_const_ext
 -- name    : GlobalTheory.TraceOrth.const_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:56.268761+00:00
 -- url     : https://prove2.me/theorems/ef4c5226-f307-5f97-a4fc-aa07ada854aa

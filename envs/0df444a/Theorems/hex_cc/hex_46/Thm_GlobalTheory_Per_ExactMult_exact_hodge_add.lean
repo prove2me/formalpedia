@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_46.Thm_GlobalTheory_Per_ExactMult_exact_hodge_add
 -- name    : GlobalTheory.Per.ExactMult.exact_hodge_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:09:36.724175+00:00
 -- url     : https://prove2.me/theorems/cc467c3c-33a0-5216-9bb2-ee9a1b4e9320

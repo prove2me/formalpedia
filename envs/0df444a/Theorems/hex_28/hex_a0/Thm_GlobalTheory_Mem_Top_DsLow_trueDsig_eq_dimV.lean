@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a0.Thm_GlobalTheory_Mem_Top_DsLow_trueDsig_eq_dimV
 -- name    : GlobalTheory.Mem.Top.DsLow.trueDsig_eq_dimV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:24.547815+00:00
 -- url     : https://prove2.me/theorems/28a09774-e068-588f-8c9b-4ba676882943

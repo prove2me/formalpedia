@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f8.Thm_CompanionTheory_D_gk_RF_rowsFinDim_of
 -- name    : CompanionTheory.D.gk.RF.rowsFinDim_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:28.748918+00:00
 -- url     : https://prove2.me/theorems/82f853a5-9703-5c9b-8bdf-4ea64f5e0eec

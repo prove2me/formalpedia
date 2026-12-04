@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d4.Thm_Formalism_L2_SG_Pf_WFL_HNL_inN_mul
 -- name    : Formalism.L2.SG.Pf.WFL.HNL.inN_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:49.429387+00:00
 -- url     : https://prove2.me/theorems/8dd45158-ae6e-5b75-a276-242e80d64296

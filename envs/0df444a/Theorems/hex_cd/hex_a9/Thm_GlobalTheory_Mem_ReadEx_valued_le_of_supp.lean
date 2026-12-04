@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a9.Thm_GlobalTheory_Mem_ReadEx_valued_le_of_supp
 -- name    : GlobalTheory.Mem.ReadEx.valued_le_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:42.799244+00:00
 -- url     : https://prove2.me/theorems/cda9693b-05d3-5512-9c50-110c3776f52c

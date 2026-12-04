@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_dc.Thm_UpperTheory_moderateGrowth_totallyRealModel_of_moderateGrowth
 -- name    : UpperTheory.moderateGrowth_totallyRealModel_of_moderateGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:00:46.918952+00:00
 -- url     : https://prove2.me/theorems/1bdcb08f-2cb2-5dd0-82e8-04d7e0f4aa0f

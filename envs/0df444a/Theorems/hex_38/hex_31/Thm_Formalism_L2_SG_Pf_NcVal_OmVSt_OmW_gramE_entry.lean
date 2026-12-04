@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_31.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmW_gramE_entry
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmW.gramE_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:48:31.796724+00:00
 -- url     : https://prove2.me/theorems/38314e30-a247-5cc4-92f6-fd74c31754a8

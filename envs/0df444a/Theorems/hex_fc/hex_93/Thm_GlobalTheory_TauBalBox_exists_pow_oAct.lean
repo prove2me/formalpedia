@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_93.Thm_GlobalTheory_TauBalBox_exists_pow_oAct
 -- name    : GlobalTheory.TauBalBox.exists_pow_oAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:59.761608+00:00
 -- url     : https://prove2.me/theorems/fc9376e1-820a-5298-9eb0-ec1a1f0502ac

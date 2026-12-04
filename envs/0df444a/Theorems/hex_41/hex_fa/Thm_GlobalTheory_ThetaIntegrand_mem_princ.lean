@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fa.Thm_GlobalTheory_ThetaIntegrand_mem_princ
 -- name    : GlobalTheory.ThetaIntegrand.mem_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:40.611821+00:00
 -- url     : https://prove2.me/theorems/41fa600c-013e-5e84-b474-383759dc0fde

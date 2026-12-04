@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ae.Thm_GlobalTheory_ColPeriod_twistUnit
 -- name    : GlobalTheory.ColPeriod.twistUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:41:18.702288+00:00
 -- url     : https://prove2.me/theorems/2faedbeb-555b-59f2-aee5-da23d9dd640c

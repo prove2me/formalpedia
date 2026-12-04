@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b7.Thm_GlobalTheory_Points_PtsOver_secondCountableTopology
 -- name    : GlobalTheory.Points.PtsOver.secondCountableTopology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:02:29.507639+00:00
 -- url     : https://prove2.me/theorems/96b78469-45d0-52fc-813e-fd4c4885efcc

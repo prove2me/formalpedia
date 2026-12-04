@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f1.Thm_Formalism_L2_SG_Pf_Act_latSpan_gmap
 -- name    : Formalism.L2.SG.Pf.Act.latSpan_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:16:29.519626+00:00
 -- url     : https://prove2.me/theorems/caf1cb91-1bb0-5873-ba93-49eb4e19263c

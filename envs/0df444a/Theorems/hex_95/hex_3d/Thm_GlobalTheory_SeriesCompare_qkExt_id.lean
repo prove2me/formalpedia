@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3d.Thm_GlobalTheory_SeriesCompare_qkExt_id
 -- name    : GlobalTheory.SeriesCompare.qkExt_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:37.365152+00:00
 -- url     : https://prove2.me/theorems/953dfdbd-723c-585b-87ce-a65dd2ce79c3

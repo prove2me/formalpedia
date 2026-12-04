@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6c.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Num_two_mul_order_sq_le_length
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Num.two_mul_order_sq_le_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:45:52.641061+00:00
 -- url     : https://prove2.me/theorems/4a6c0130-a2ba-5cba-85f9-ebd04de23a22

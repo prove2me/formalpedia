@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e1.Thm_Formalism_FourierDecayAlt_P_PBL_xw_nonneg
 -- name    : Formalism.FourierDecayAlt.P.PBL.xw_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:46.287297+00:00
 -- url     : https://prove2.me/theorems/7be15cae-ff22-56ab-9a5a-33555ecdad12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2c.Thm_GlobalTheory_Dict_MarkLift_exists_aut
 -- name    : GlobalTheory.Dict.MarkLift.exists_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:25.571684+00:00
 -- url     : https://prove2.me/theorems/122cdd01-d2dd-5c27-bc20-62234e2da043

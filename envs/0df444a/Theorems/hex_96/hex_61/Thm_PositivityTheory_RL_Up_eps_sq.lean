@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_61.Thm_PositivityTheory_RL_Up_eps_sq
 -- name    : PositivityTheory.RL.Up.eps_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:16.842292+00:00
 -- url     : https://prove2.me/theorems/9661cda7-f13e-53b4-b363-ed57856d442b

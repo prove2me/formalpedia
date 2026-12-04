@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_21.Thm_GlobalTheory_ThetaPowOrder_iter_sval
 -- name    : GlobalTheory.ThetaPowOrder.iter_sval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:21.065593+00:00
 -- url     : https://prove2.me/theorems/df21c04f-79be-5534-ad66-220b34af41b9

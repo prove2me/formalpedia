@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_53.Thm_GlobalTheory_BKCup_cup_coboundary
 -- name    : GlobalTheory.BKCup.cup_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:17.578626+00:00
 -- url     : https://prove2.me/theorems/de53475d-744d-52c0-a32d-4eddab8ba04b

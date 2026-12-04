@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5b.Thm_GlobalTheory_TwistFactorCompare_root_mul_inv
 -- name    : GlobalTheory.TwistFactorCompare.root_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:32.546168+00:00
 -- url     : https://prove2.me/theorems/d85b7502-5b36-5b3c-8f40-68f9435a0dcc

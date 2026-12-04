@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c3.Thm_GlobalTheory_CentralCharSU_charFn_central_mul
 -- name    : GlobalTheory.CentralCharSU.charFn_central_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:15:46.560173+00:00
 -- url     : https://prove2.me/theorems/fdc329dc-443b-5cde-abb3-3fb650a85c30

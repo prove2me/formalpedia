@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e5.Thm_Formalism_FourierDecayAlt_P_CutMP_op_sum_apply
 -- name    : Formalism.FourierDecayAlt.P.CutMP.op_sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:26.280524+00:00
 -- url     : https://prove2.me/theorems/43e551c3-b9cb-5ec9-bf7d-2df53c7630b8

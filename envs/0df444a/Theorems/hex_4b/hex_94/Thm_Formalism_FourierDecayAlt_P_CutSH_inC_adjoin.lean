@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_94.Thm_Formalism_FourierDecayAlt_P_CutSH_inC_adjoin
 -- name    : Formalism.FourierDecayAlt.P.CutSH.inC_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:47.913153+00:00
 -- url     : https://prove2.me/theorems/4b940e07-057f-5663-8c96-72cfffddd92d

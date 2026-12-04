@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4b.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSReal_ibp_dZb
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSReal.ibp_dZb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:56.873314+00:00
 -- url     : https://prove2.me/theorems/464b63f3-216b-56e2-8ac3-5b2e228edda7

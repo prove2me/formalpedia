@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_db.Thm_GlobalTheory_OneForm_imageLe_face
 -- name    : GlobalTheory.OneForm.imageLe_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:15.508807+00:00
 -- url     : https://prove2.me/theorems/e2db9c96-c458-57ef-b5e4-146486eeee1d

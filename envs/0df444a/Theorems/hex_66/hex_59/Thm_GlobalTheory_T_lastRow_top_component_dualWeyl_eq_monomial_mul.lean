@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_59.Thm_GlobalTheory_T_lastRow_top_component_dualWeyl_eq_monomial_mul
 -- name    : GlobalTheory.T.lastRow_top_component_dualWeyl_eq_monomial_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:14:55.669045+00:00
 -- url     : https://prove2.me/theorems/6659cc5c-4cfe-5581-96b1-7ece0650a05c

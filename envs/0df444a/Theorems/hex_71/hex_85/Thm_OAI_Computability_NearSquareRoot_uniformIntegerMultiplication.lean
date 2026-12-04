@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_85.Thm_OAI_Computability_NearSquareRoot_uniformIntegerMultiplication
 -- name    : OAI.Computability.NearSquareRoot.uniformIntegerMultiplication
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-01T21:58:20.222176+00:00
 -- url     : https://prove2.me/theorems/718562d3-00fc-5c14-b8ad-e5031e92e913

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_40.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_phase_curvature_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.phase_curvature_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:48.480157+00:00
 -- url     : https://prove2.me/theorems/28409a83-4bea-543f-914d-5a11758c4b00

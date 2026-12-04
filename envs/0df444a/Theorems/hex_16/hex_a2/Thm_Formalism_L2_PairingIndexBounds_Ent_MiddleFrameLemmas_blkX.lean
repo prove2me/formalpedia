@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a2.Thm_Formalism_L2_PairingIndexBounds_Ent_MiddleFrameLemmas_blkX
 -- name    : Formalism.L2.PairingIndexBounds.Ent.MiddleFrameLemmas.blkX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:41:34.672129+00:00
 -- url     : https://prove2.me/theorems/16a26b75-8fa7-5db2-a2ef-f0bc53c178b7

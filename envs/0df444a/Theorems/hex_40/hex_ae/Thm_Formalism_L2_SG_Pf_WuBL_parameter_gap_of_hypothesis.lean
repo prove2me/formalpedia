@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ae.Thm_Formalism_L2_SG_Pf_WuBL_parameter_gap_of_hypothesis
 -- name    : Formalism.L2.SG.Pf.WuBL.parameter_gap_of_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:42:44.124561+00:00
 -- url     : https://prove2.me/theorems/40aed86e-c6ba-5f11-b8e5-c629b33a9b85

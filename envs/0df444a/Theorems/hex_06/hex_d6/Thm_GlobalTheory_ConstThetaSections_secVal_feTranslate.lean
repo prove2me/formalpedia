@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d6.Thm_GlobalTheory_ConstThetaSections_secVal_feTranslate
 -- name    : GlobalTheory.ConstThetaSections.secVal_feTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:20:19.853538+00:00
 -- url     : https://prove2.me/theorems/06d6255d-6885-5441-98ed-edcf7c28bfd8

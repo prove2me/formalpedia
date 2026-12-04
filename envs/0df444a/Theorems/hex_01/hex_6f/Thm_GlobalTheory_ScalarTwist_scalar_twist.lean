@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6f.Thm_GlobalTheory_ScalarTwist_scalar_twist
 -- name    : GlobalTheory.ScalarTwist.scalar_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:46.087995+00:00
 -- url     : https://prove2.me/theorems/016f3a8c-f864-5a2c-be9b-02f238e68fbf

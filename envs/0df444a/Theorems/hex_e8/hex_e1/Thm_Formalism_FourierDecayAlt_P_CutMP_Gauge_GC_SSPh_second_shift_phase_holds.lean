@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e1.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSPh_second_shift_phase_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSPh.second_shift_phase_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:08.522755+00:00
 -- url     : https://prove2.me/theorems/e8e11b50-9501-5f8c-a55f-0203c5d8baf2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3e.Thm_GlobalTheory_SecDim_sectionsHaveFiniteDimension_unique
 -- name    : GlobalTheory.SecDim.sectionsHaveFiniteDimension_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:53.719145+00:00
 -- url     : https://prove2.me/theorems/f53e1d60-f0de-5b74-a62c-ef8b333c6080

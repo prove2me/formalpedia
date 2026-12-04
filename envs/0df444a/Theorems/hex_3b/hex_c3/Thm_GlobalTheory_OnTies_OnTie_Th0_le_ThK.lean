@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c3.Thm_GlobalTheory_OnTies_OnTie_Th0_le_ThK
 -- name    : GlobalTheory.OnTies.OnTie.Th0_le_ThK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:16:24.909821+00:00
 -- url     : https://prove2.me/theorems/3bc3132a-520d-5283-8887-68da694f674c

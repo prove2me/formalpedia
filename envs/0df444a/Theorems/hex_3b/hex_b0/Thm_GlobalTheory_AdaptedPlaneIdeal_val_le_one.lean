@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b0.Thm_GlobalTheory_AdaptedPlaneIdeal_val_le_one
 -- name    : GlobalTheory.AdaptedPlaneIdeal.val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:23:45.942263+00:00
 -- url     : https://prove2.me/theorems/3bb05a92-26de-517c-abf0-60a141fe038d

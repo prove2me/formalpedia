@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f6.Thm_GlobalTheory_SpecialFibreExt_exists_ext_baseChange
 -- name    : GlobalTheory.SpecialFibreExt.exists_ext_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:45:54.749825+00:00
 -- url     : https://prove2.me/theorems/3af6385f-5788-5789-abc9-0fe9abfe84a5

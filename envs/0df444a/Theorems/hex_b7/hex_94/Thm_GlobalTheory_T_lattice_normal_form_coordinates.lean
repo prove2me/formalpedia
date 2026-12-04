@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_94.Thm_GlobalTheory_T_lattice_normal_form_coordinates
 -- name    : GlobalTheory.T.lattice_normal_form_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:24.076242+00:00
 -- url     : https://prove2.me/theorems/b794d570-80a5-5ad5-bed0-ff32aa05845d

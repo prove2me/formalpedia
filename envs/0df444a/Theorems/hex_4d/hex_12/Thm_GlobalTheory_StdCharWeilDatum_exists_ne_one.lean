@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_12.Thm_GlobalTheory_StdCharWeilDatum_exists_ne_one
 -- name    : GlobalTheory.StdCharWeilDatum.exists_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:14.79738+00:00
 -- url     : https://prove2.me/theorems/4d121118-20cb-5069-a3ad-0228d55d124b

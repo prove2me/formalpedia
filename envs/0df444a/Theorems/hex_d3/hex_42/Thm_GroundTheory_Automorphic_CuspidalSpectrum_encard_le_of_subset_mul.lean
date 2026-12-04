@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_42.Thm_GroundTheory_Automorphic_CuspidalSpectrum_encard_le_of_subset_mul
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.encard_le_of_subset_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:17:53.757334+00:00
 -- url     : https://prove2.me/theorems/d342118e-92b8-504c-94c0-48cb7fd068a0

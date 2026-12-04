@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_21.Thm_Formalism_L2_G_Pend_sig_pow_int
 -- name    : Formalism.L2.G.Pend.sig_pow_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:58:53.0458+00:00
 -- url     : https://prove2.me/theorems/f12143fc-ae5a-55ac-84f6-972eb25e7999

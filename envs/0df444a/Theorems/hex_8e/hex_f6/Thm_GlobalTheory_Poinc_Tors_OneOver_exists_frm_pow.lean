@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f6.Thm_GlobalTheory_Poinc_Tors_OneOver_exists_frm_pow
 -- name    : GlobalTheory.Poinc.Tors.OneOver.exists_frm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:23.977167+00:00
 -- url     : https://prove2.me/theorems/8ef630bf-d5d2-55bc-8713-c4f468d640ea

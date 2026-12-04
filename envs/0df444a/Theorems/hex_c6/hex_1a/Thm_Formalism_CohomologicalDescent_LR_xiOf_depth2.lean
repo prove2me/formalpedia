@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1a.Thm_Formalism_CohomologicalDescent_LR_xiOf_depth2
 -- name    : Formalism.CohomologicalDescent.LR.xiOf_depth2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:48:50.025151+00:00
 -- url     : https://prove2.me/theorems/c61a1713-c8dd-586c-9fcb-dddd0b63b184

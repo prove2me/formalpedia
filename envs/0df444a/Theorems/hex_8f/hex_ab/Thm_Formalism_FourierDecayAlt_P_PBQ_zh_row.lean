@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ab.Thm_Formalism_FourierDecayAlt_P_PBQ_zh_row
 -- name    : Formalism.FourierDecayAlt.P.PBQ.zh_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:49.35423+00:00
 -- url     : https://prove2.me/theorems/8fab8e4d-6f93-53e6-bcc0-cf7601aa7950

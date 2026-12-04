@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d4.Thm_P2M_GroundTheory_Heights__Heights_ConeSlabBound_full_532ab7daf3e5
 -- name    : P2M_GroundTheory_Heights__Heights_ConeSlabBound_full_532ab7daf3e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:32:54.298833+00:00
 -- url     : https://prove2.me/theorems/f5d49ca0-8244-5a07-afa5-24d7e8387f9a

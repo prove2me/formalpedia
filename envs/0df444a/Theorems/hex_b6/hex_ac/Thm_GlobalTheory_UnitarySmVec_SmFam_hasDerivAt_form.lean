@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ac.Thm_GlobalTheory_UnitarySmVec_SmFam_hasDerivAt_form
 -- name    : GlobalTheory.UnitarySmVec.SmFam.hasDerivAt_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:17:08.063529+00:00
 -- url     : https://prove2.me/theorems/b6ac16ab-38a6-57be-867e-c01e88657113

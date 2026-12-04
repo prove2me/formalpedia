@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_cf.Thm_GlobalTheory_FockSubst_dRho_csmul
 -- name    : GlobalTheory.FockSubst.dRho_csmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:38.17585+00:00
 -- url     : https://prove2.me/theorems/41cfb51d-0e68-5f6a-8c13-264e873b8110

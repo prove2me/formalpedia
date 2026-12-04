@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c6.Thm_GlobalTheory_LowHW_cdom_antisymm
 -- name    : GlobalTheory.LowHW.cdom_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:16:13.826835+00:00
 -- url     : https://prove2.me/theorems/63c6c86b-56cf-5ef8-a68f-701a61f4bbd2

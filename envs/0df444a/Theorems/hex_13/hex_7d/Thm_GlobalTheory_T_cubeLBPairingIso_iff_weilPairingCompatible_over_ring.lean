@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7d.Thm_GlobalTheory_T_cubeLBPairingIso_iff_weilPairingCompatible_over_ring
 -- name    : GlobalTheory.T.cubeLBPairingIso_iff_weilPairingCompatible_over_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:18:14.388488+00:00
 -- url     : https://prove2.me/theorems/137d095d-e72b-547c-9731-c180866f3d2c

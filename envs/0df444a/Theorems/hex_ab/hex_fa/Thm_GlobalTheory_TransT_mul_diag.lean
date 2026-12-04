@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fa.Thm_GlobalTheory_TransT_mul_diag
 -- name    : GlobalTheory.TransT.mul_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:45.173238+00:00
 -- url     : https://prove2.me/theorems/abfa5e21-d9d5-5892-875e-f6dacde96846

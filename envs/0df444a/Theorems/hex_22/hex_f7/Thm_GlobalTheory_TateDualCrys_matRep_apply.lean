@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f7.Thm_GlobalTheory_TateDualCrys_matRep_apply
 -- name    : GlobalTheory.TateDualCrys.matRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:02.698624+00:00
 -- url     : https://prove2.me/theorems/22f7fbe6-d8aa-5462-a877-11052c3ae837

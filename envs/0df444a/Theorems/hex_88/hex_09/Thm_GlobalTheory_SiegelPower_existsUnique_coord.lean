@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_09.Thm_GlobalTheory_SiegelPower_existsUnique_coord
 -- name    : GlobalTheory.SiegelPower.existsUnique_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:36.716672+00:00
 -- url     : https://prove2.me/theorems/8809f0d2-4aeb-5c03-9363-4baf00300ea7

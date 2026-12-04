@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_43.Thm_GlobalTheory_WeightZeroValue_only_self
 -- name    : GlobalTheory.WeightZeroValue.only_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:03.336944+00:00
 -- url     : https://prove2.me/theorems/ef43f0c8-e9d9-5c23-a279-3851fab7374f

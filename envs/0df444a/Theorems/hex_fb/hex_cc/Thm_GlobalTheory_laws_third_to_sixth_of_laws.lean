@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cc.Thm_GlobalTheory_laws_third_to_sixth_of_laws
 -- name    : GlobalTheory.laws_third_to_sixth_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:49:50.370036+00:00
 -- url     : https://prove2.me/theorems/fbcc10c1-d677-5fd0-a232-6d5b9e0c505b

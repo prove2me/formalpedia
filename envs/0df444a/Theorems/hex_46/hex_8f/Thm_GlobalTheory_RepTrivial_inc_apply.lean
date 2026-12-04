@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8f.Thm_GlobalTheory_RepTrivial_inc_apply
 -- name    : GlobalTheory.RepTrivial.inc_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:07:40.493464+00:00
 -- url     : https://prove2.me/theorems/468f7b90-c963-53f3-92d2-52b441582d24

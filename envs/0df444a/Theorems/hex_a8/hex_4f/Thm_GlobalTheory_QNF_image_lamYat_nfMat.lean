@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4f.Thm_GlobalTheory_QNF_image_lamYat_nfMat
 -- name    : GlobalTheory.QNF.image_lamYat_nfMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:19.475501+00:00
 -- url     : https://prove2.me/theorems/a84f5296-3fd8-5a13-8919-8b2874b76a30

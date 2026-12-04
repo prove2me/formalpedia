@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6f.Thm_GlobalTheory_T_specialFibre_image_test_independent
 -- name    : GlobalTheory.T.specialFibre_image_test_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:22.250164+00:00
 -- url     : https://prove2.me/theorems/376fdaea-bb59-5549-8dfa-98a010cb69d3

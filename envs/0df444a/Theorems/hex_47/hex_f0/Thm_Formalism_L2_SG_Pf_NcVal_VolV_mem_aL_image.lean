@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f0.Thm_Formalism_L2_SG_Pf_NcVal_VolV_mem_aL_image
 -- name    : Formalism.L2.SG.Pf.NcVal.VolV.mem_aL_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:25.512299+00:00
 -- url     : https://prove2.me/theorems/47f05195-1785-5123-a9e5-3cf1ec71c651

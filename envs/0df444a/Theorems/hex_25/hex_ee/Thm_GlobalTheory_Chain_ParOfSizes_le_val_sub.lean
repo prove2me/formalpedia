@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ee.Thm_GlobalTheory_Chain_ParOfSizes_le_val_sub
 -- name    : GlobalTheory.Chain.ParOfSizes.le_val_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:10:39.908649+00:00
 -- url     : https://prove2.me/theorems/25ee6a99-f4a8-53b5-b83b-28d96123be06

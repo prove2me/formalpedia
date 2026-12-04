@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ff.Thm_GlobalTheory_T_mem_closedSubgroup_of_localStabilizerPairs
 -- name    : GlobalTheory.T.mem_closedSubgroup_of_localStabilizerPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:16:26.275725+00:00
 -- url     : https://prove2.me/theorems/e1ffc703-d3dc-579b-930a-b72aa040c7e5

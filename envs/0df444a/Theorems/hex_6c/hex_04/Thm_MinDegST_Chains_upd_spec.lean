@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_04.Thm_MinDegST_Chains_upd_spec
 -- name    : MinDegST.Chains.upd_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:09.342437+00:00
 -- url     : https://prove2.me/theorems/6c0418af-1caf-584c-a7db-876070656019

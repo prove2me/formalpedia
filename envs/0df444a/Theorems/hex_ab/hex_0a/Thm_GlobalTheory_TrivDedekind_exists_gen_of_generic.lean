@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0a.Thm_GlobalTheory_TrivDedekind_exists_gen_of_generic
 -- name    : GlobalTheory.TrivDedekind.exists_gen_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:15:43.461761+00:00
 -- url     : https://prove2.me/theorems/ab0aa2a5-5cbf-571c-878a-2f1debbe5f1e

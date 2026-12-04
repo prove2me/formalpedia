@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e3.Thm_GlobalTheory_Stabiliser_comp_eq_iff_range_subset
 -- name    : GlobalTheory.Stabiliser.comp_eq_iff_range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:15.177164+00:00
 -- url     : https://prove2.me/theorems/0ce3da98-7a84-5ea6-9ace-8ebe3a154de7

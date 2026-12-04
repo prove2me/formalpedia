@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2f.Thm_GlobalTheory_GaussPairing_norm_integrandDeriv_le
 -- name    : GlobalTheory.GaussPairing.norm_integrandDeriv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:06:31.914676+00:00
 -- url     : https://prove2.me/theorems/2a2f1ce2-cc42-50ce-a29b-817fa1488481

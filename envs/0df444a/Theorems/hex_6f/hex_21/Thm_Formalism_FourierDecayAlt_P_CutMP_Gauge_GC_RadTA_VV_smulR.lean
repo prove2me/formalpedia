@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_21.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RadTA_VV_smulR
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RadTA.VV_smulR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:10:57.33816+00:00
 -- url     : https://prove2.me/theorems/6f21e5dc-b3d0-58db-9973-aa792b8a3004

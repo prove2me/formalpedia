@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_79.Thm_GlobalTheory_RatAut_det_sandw
 -- name    : GlobalTheory.RatAut.det_sandw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:51:44.951546+00:00
 -- url     : https://prove2.me/theorems/e1791237-bcc5-5d1b-aa4c-9ee76852ad13

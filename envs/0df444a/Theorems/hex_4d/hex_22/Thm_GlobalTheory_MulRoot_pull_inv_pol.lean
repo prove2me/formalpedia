@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_22.Thm_GlobalTheory_MulRoot_pull_inv_pol
 -- name    : GlobalTheory.MulRoot.pull_inv_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:06.040295+00:00
 -- url     : https://prove2.me/theorems/4d2282cd-e159-55e2-adfe-6be1d5fe876f

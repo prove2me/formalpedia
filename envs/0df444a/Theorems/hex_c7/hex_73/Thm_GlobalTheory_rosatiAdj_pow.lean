@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_73.Thm_GlobalTheory_rosatiAdj_pow
 -- name    : GlobalTheory.rosatiAdj_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:21.723071+00:00
 -- url     : https://prove2.me/theorems/c7736ed4-0bd0-5594-a58b-cf68af2f95a2

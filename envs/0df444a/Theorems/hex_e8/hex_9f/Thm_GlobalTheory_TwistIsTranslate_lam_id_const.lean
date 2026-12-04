@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9f.Thm_GlobalTheory_TwistIsTranslate_lam_id_const
 -- name    : GlobalTheory.TwistIsTranslate.lam_id_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:36.915747+00:00
 -- url     : https://prove2.me/theorems/e89f6d17-28cb-5cde-a7e5-b38fdcd8ca88

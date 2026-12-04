@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_45.Thm_GlobalTheory_ShapePull_iso_down
 -- name    : GlobalTheory.ShapePull.iso_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:21.10814+00:00
 -- url     : https://prove2.me/theorems/9445d500-b38e-5738-96ac-4ac9e7bb9a4d

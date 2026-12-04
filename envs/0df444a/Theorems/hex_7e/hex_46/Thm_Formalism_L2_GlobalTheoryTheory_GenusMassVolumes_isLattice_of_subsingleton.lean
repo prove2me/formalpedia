@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_46.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_isLattice_of_subsingleton
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.isLattice_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:03:59.723117+00:00
 -- url     : https://prove2.me/theorems/7e4635d5-8af5-5516-a723-be0504c2aaac

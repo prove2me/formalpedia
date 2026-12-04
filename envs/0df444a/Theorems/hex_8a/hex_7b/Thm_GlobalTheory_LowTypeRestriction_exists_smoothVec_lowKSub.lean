@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7b.Thm_GlobalTheory_LowTypeRestriction_exists_smoothVec_lowKSub
 -- name    : GlobalTheory.LowTypeRestriction.exists_smoothVec_lowKSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:16:50.733706+00:00
 -- url     : https://prove2.me/theorems/8a7b73e2-28fe-514c-ad7a-0d2da98fb992

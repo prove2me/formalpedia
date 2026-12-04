@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ab.Thm_GlobalTheory_mono_secHom_iff
 -- name    : GlobalTheory.mono_secHom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:42:34.087314+00:00
 -- url     : https://prove2.me/theorems/33ab5bc8-faf8-518f-a04a-67549aa2a5b8

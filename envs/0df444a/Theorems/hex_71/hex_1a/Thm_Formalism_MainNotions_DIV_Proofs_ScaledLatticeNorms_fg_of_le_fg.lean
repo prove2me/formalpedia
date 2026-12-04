@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1a.Thm_Formalism_MainNotions_DIV_Proofs_ScaledLatticeNorms_fg_of_le_fg
 -- name    : Formalism.MainNotions.DIV.Proofs.ScaledLatticeNorms.fg_of_le_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:14.255434+00:00
 -- url     : https://prove2.me/theorems/711abf37-56b1-51c3-841a-230e59db9205

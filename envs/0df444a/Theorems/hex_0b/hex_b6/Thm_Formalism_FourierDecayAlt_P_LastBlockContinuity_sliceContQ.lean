@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b6.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_sliceContQ
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.sliceContQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:45:12.842226+00:00
 -- url     : https://prove2.me/theorems/0bb66f95-023d-5671-b19d-f91c3e32eaa9

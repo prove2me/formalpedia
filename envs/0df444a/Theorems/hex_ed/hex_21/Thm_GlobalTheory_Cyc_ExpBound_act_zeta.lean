@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_21.Thm_GlobalTheory_Cyc_ExpBound_act_zeta
 -- name    : GlobalTheory.Cyc.ExpBound.act_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:47.881091+00:00
 -- url     : https://prove2.me/theorems/ed21948e-f997-5289-b80a-c259d29618b9

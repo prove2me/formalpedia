@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ef.Thm_GlobalTheory_TwistDR_finrank_DdR_twist
 -- name    : GlobalTheory.TwistDR.finrank_DdR_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:54.158465+00:00
 -- url     : https://prove2.me/theorems/eeefcb03-2d97-5548-8719-dbf5bd1d0dcd

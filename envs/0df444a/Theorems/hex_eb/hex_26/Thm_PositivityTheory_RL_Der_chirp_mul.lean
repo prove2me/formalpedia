@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_26.Thm_PositivityTheory_RL_Der_chirp_mul
 -- name    : PositivityTheory.RL.Der.chirp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:47.142279+00:00
 -- url     : https://prove2.me/theorems/eb262ce9-2518-5d6f-be7a-0a0a9fe69248

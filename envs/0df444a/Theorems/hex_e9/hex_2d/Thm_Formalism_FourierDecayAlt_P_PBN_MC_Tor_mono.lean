@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2d.Thm_Formalism_FourierDecayAlt_P_PBN_MC_Tor_mono
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.Tor_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:26.791973+00:00
 -- url     : https://prove2.me/theorems/e92d99fe-ab35-550d-a5f1-ca6e2f7bf997

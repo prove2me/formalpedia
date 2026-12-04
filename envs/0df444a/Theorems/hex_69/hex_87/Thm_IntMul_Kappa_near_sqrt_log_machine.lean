@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_87.Thm_IntMul_Kappa_near_sqrt_log_machine
 -- name    : IntMul.Kappa.near_sqrt_log_machine
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-11-30T18:36:22.211937+00:00
 -- url     : https://prove2.me/theorems/69879cdf-088e-518b-ab4d-1ec7b8ca607d

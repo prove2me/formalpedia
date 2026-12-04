@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6e.Thm_GlobalTheory_T_exists_level_action_cusp_form_representation
 -- name    : GlobalTheory.T.exists_level_action_cusp_form_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:39.848971+00:00
 -- url     : https://prove2.me/theorems/c26ed0b0-442e-5e1a-8846-e6e9e96cc37c

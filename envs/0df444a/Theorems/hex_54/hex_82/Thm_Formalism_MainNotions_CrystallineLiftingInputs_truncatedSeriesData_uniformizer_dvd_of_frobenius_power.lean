@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_82.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_uniformizer_dvd_of_frobenius_power
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.uniformizer_dvd_of_frobenius_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:51:40.854489+00:00
 -- url     : https://prove2.me/theorems/5482d1ee-702e-5fd6-b13d-9a0415d316b4

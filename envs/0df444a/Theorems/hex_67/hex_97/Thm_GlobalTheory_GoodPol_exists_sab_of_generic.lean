@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_97.Thm_GlobalTheory_GoodPol_exists_sab_of_generic
 -- name    : GlobalTheory.GoodPol.exists_sab_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:33.607302+00:00
 -- url     : https://prove2.me/theorems/67977ba5-cc72-5533-8a54-a6add2b9e7b9

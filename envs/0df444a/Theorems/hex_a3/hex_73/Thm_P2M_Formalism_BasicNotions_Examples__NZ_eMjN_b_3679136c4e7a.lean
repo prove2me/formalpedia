@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_73.Thm_P2M_Formalism_BasicNotions_Examples__NZ_eMjN_b_3679136c4e7a
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_eMjN_b_3679136c4e7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:58:22.694855+00:00
 -- url     : https://prove2.me/theorems/a373b692-723b-5799-8eaa-59035e1f6e45

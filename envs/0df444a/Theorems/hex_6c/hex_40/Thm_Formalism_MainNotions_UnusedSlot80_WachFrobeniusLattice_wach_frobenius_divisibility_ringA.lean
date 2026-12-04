@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_40.Thm_Formalism_MainNotions_UnusedSlot80_WachFrobeniusLattice_wach_frobenius_divisibility_ringA
 -- name    : Formalism.MainNotions.UnusedSlot80.WachFrobeniusLattice.wach_frobenius_divisibility_ringA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:02:23.519793+00:00
 -- url     : https://prove2.me/theorems/6c40ffc8-12b5-5d54-b084-f7bb01985342

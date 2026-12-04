@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_88.Thm_GlobalTheory_QkRationalExt_qkExt_qkExt
 -- name    : GlobalTheory.QkRationalExt.qkExt_qkExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:06:53.830263+00:00
 -- url     : https://prove2.me/theorems/c988b6cf-32de-5615-ae90-6b7be75e7860

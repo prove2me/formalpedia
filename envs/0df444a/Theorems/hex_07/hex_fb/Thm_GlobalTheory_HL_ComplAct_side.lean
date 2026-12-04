@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fb.Thm_GlobalTheory_HL_ComplAct_side
 -- name    : GlobalTheory.HL.ComplAct.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:31:26.903802+00:00
 -- url     : https://prove2.me/theorems/07fb21d3-6d84-5aa0-b28a-3cd0dd7e193f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cb.Thm_GlobalTheory_T_quadraticPowerCharacter_splitPlaces_values_inverse
 -- name    : GlobalTheory.T.quadraticPowerCharacter_splitPlaces_values_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:14:57.513918+00:00
 -- url     : https://prove2.me/theorems/e8cbddfd-3519-53a6-ba27-87d56da9984e

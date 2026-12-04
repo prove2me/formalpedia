@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c2.Thm_GlobalTheory_T_torusPoint_with_characters_iff_pullDeg
 -- name    : GlobalTheory.T.torusPoint_with_characters_iff_pullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:12.613727+00:00
 -- url     : https://prove2.me/theorems/aec263cb-bdc4-51a7-abda-1d4146bb9b81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ba.Thm_PositivityTheory_ThKEnd_Cusp_scl_open
 -- name    : PositivityTheory.ThKEnd.Cusp.scl_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:45:38.181338+00:00
 -- url     : https://prove2.me/theorems/42ba2c43-f11d-55ad-adc0-928cabc9cc4b

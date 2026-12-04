@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c2.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_oo_eq_tens
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.oo_eq_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:22.392669+00:00
 -- url     : https://prove2.me/theorems/50c2994f-5514-5474-8ec2-6e7d5c7a5058

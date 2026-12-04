@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5a.Thm_Formalism_L2_SG_NGCut_LeadingMinorIntegrality_Gen_stepNormOneG_of
 -- name    : Formalism.L2.SG.NGCut.LeadingMinorIntegrality.Gen.stepNormOneG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:30:10.229287+00:00
 -- url     : https://prove2.me/theorems/f35a0064-49c1-5651-9e5d-204688dadf3e

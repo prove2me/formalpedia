@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a5.Thm_PositivityTheory_Rg_Rs_ParabolicProjection_inj_of_irred
 -- name    : PositivityTheory.Rg.Rs.ParabolicProjection.inj_of_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:28.545404+00:00
 -- url     : https://prove2.me/theorems/2ba51816-1211-595f-b3e6-82ba88e2d07d

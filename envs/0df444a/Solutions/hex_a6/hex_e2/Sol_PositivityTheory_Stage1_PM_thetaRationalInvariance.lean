@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for PositivityTheory.Stage1.PM.thetaRationalInvariance
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-04T04:22:58.139485+00:00
+-- url     : https://prove2.me/submissions/52b0fde2-b1b8-43ba-93f9-3300fd41c80b
+
+import Definitions.hex_56.hex_ec.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_HermitianHassePrincipleHolds
+import Definitions.hex_7a.hex_43.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_ThetaRationalInvarianceHolds
+import Definitions.hex_65.hex_d7.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_PlaneFormNondegenerate
+import Definitions.hex_28.hex_e5.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_FiniteDimensionalNablaSq
+import Mathlib
+import Definitions.hex_df.hex_f3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__PageThm_f2e9c9300440fc89
+import Definitions.hex_e0.hex_76.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_OrderNeTop
+import Definitions.hex_d5.hex_90.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RiemannZetaNeZeroOfMemIoo
+import Definitions.hex_8d.hex_73.Def_Development_WeilBound_CoreStatements_StandardPublishedResults_StandardTheoremStatements_HermitianHassePrinciple
+import Theorems.hex_12.hex_13.Thm_GlobalTheory_Published_thetaRationalInvariance_holds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Stage1 PositivityTheory.Stage1.PM
+theorem solution : GlobalTheory.Published.ThetaRationalInvariance := by
+  exact GlobalTheory.Published.thetaRationalInvariance_holds

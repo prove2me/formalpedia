@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d7.Thm_P2M_GlobalTheory_FinalJoin_RecordRun_b__pos_d58e5895f9f1
 -- name    : P2M_GlobalTheory_FinalJoin_RecordRun_b__pos_d58e5895f9f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:35:11.08461+00:00
 -- url     : https://prove2.me/theorems/bdd74f91-dfa3-5649-b121-45993745b535

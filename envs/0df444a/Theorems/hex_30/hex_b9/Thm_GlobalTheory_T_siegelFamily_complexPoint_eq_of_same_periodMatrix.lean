@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b9.Thm_GlobalTheory_T_siegelFamily_complexPoint_eq_of_same_periodMatrix
 -- name    : GlobalTheory.T.siegelFamily_complexPoint_eq_of_same_periodMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:02.698421+00:00
 -- url     : https://prove2.me/theorems/30b93613-9317-5d67-b4ed-7ef1975c22d7

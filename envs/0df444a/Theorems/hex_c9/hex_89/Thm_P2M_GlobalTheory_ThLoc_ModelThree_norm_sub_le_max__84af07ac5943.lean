@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_89.Thm_P2M_GlobalTheory_ThLoc_ModelThree_norm_sub_le_max__84af07ac5943
 -- name    : P2M_GlobalTheory_ThLoc_ModelThree_norm_sub_le_max__84af07ac5943
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:07.78998+00:00
 -- url     : https://prove2.me/theorems/c989a244-a9ba-5599-a246-b3e89ca376c2

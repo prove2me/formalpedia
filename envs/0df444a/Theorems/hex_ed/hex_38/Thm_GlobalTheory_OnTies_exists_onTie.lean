@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_38.Thm_GlobalTheory_OnTies_exists_onTie
 -- name    : GlobalTheory.OnTies.exists_onTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:02.334339+00:00
 -- url     : https://prove2.me/theorems/ed381d69-8c14-5f53-a3d1-2beaa492f464

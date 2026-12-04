@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4c.Thm_PositivityTheory_ThKW_RealC_continuous_theta
 -- name    : PositivityTheory.ThKW.RealC.continuous_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:54:13.130237+00:00
 -- url     : https://prove2.me/theorems/684c7117-0905-5b15-b3bf-fec900ae84ff

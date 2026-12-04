@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ea.Thm_GlobalTheory_ObjExCompare_sum_log_div_le
 -- name    : GlobalTheory.ObjExCompare.sum_log_div_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:29.079825+00:00
 -- url     : https://prove2.me/theorems/18ea2a7f-f836-5f97-a8fe-7b9de57fe657

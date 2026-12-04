@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_33.Thm_GlobalTheory_Chain_StepVac_res_ite
 -- name    : GlobalTheory.Chain.StepVac.res_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:56.842254+00:00
 -- url     : https://prove2.me/theorems/07339c6d-8c70-5950-bdab-5405509b2177

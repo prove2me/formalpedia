@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_75.Thm_GlobalTheory_ArcQ_exists_normalForm
 -- name    : GlobalTheory.ArcQ.exists_normalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:47:42.611605+00:00
 -- url     : https://prove2.me/theorems/6f75ffeb-c9d0-5d71-b160-0115852c6496

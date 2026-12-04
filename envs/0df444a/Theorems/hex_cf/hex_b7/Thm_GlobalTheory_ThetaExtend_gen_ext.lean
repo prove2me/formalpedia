@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b7.Thm_GlobalTheory_ThetaExtend_gen_ext
 -- name    : GlobalTheory.ThetaExtend.gen_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:43:01.626031+00:00
 -- url     : https://prove2.me/theorems/cfb777e2-6854-5e79-9172-170fcf97efff

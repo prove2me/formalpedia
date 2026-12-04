@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_63.Thm_Formalism_L2_SG_Pf_BlockPermutation_ptMat_mul_mono
 -- name    : Formalism.L2.SG.Pf.BlockPermutation.ptMat_mul_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:09:24.677161+00:00
 -- url     : https://prove2.me/theorems/f5635da5-4dc4-5224-a3f7-b45445bd6005

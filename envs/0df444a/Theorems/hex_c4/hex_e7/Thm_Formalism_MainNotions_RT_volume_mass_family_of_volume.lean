@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e7.Thm_Formalism_MainNotions_RT_volume_mass_family_of_volume
 -- name    : Formalism.MainNotions.RT.volume_mass_family_of_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:12.408159+00:00
 -- url     : https://prove2.me/theorems/c4e7da65-8d4e-550a-9292-a4302d7bf270

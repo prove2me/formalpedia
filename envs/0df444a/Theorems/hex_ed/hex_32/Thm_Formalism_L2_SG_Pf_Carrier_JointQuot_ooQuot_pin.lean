@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_32.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_ooQuot_pin
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.ooQuot_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:12.535149+00:00
 -- url     : https://prove2.me/theorems/ed328002-fee8-51ef-9cbb-861928b01e03

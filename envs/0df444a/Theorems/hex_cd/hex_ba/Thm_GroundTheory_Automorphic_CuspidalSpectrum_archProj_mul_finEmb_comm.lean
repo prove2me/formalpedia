@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ba.Thm_GroundTheory_Automorphic_CuspidalSpectrum_archProj_mul_finEmb_comm
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.archProj_mul_finEmb_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:14:46.78018+00:00
 -- url     : https://prove2.me/theorems/cdbaf86e-d052-5f34-8f90-8b3faf8b340c

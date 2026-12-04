@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_af.Thm_Tw_VacIndic_symp_neg_right
 -- name    : Tw.VacIndic.symp_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:41.44438+00:00
 -- url     : https://prove2.me/theorems/88afbc7f-ccd1-5e5d-9723-947e81a822db

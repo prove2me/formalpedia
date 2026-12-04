@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1a.Thm_GlobalTheory_DegCnt_invVol_top_layer_le
 -- name    : GlobalTheory.DegCnt.invVol_top_layer_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:46:36.66058+00:00
 -- url     : https://prove2.me/theorems/861ae498-f750-560a-9d37-2a5841085c81

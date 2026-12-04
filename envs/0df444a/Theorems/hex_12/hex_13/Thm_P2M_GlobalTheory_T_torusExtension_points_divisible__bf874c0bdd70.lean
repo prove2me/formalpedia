@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_13.Thm_P2M_GlobalTheory_T_torusExtension_points_divisible__bf874c0bdd70
 -- name    : P2M_GlobalTheory_T_torusExtension_points_divisible__bf874c0bdd70
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:25.839579+00:00
 -- url     : https://prove2.me/theorems/1213414d-f674-50a0-994f-db5771173786

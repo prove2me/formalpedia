@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_db.Thm_GlobalTheory_UnfoldTwoSided_exists_move_right
 -- name    : GlobalTheory.UnfoldTwoSided.exists_move_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:20.255403+00:00
 -- url     : https://prove2.me/theorems/aadbb1a5-9592-531c-9217-1e37ea54add9

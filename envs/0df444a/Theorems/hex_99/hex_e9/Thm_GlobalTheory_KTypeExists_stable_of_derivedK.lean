@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e9.Thm_GlobalTheory_KTypeExists_stable_of_derivedK
 -- name    : GlobalTheory.KTypeExists.stable_of_derivedK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:11:36.72542+00:00
 -- url     : https://prove2.me/theorems/99e908a2-0411-5298-8d2c-75992726991c

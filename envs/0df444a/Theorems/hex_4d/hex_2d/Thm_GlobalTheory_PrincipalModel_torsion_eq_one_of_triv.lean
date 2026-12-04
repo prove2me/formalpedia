@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2d.Thm_GlobalTheory_PrincipalModel_torsion_eq_one_of_triv
 -- name    : GlobalTheory.PrincipalModel.torsion_eq_one_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:21.097155+00:00
 -- url     : https://prove2.me/theorems/4d2d6f7a-7add-56d5-8de0-3c11d3e06fb4

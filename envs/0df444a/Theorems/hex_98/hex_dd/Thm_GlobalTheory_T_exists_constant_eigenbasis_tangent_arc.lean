@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_dd.Thm_GlobalTheory_T_exists_constant_eigenbasis_tangent_arc
 -- name    : GlobalTheory.T.exists_constant_eigenbasis_tangent_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:33.62867+00:00
 -- url     : https://prove2.me/theorems/98dd39fc-6625-5422-9c7f-130a2af4fb29

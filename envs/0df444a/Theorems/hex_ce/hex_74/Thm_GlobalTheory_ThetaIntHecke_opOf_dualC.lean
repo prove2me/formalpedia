@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_74.Thm_GlobalTheory_ThetaIntHecke_opOf_dualC
 -- name    : GlobalTheory.ThetaIntHecke.opOf_dualC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:55.865942+00:00
 -- url     : https://prove2.me/theorems/ce740045-3287-5ba7-bace-64d054c23118

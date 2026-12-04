@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_34.Thm_PositivityTheory_Xgn_DegreeMultiplicationNorm_eff_of_sec
 -- name    : PositivityTheory.Xgn.DegreeMultiplicationNorm.eff_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:57.516745+00:00
 -- url     : https://prove2.me/theorems/df34c8cd-b2ec-55d7-8ca6-f277447f23f4

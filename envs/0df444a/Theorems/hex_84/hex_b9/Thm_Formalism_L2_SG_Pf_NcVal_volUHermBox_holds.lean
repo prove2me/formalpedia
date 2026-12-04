@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b9.Thm_Formalism_L2_SG_Pf_NcVal_volUHermBox_holds
 -- name    : Formalism.L2.SG.Pf.NcVal.volUHermBox_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:40:24.04202+00:00
 -- url     : https://prove2.me/theorems/84b9749c-6c78-566e-a546-8a8f3540bb60

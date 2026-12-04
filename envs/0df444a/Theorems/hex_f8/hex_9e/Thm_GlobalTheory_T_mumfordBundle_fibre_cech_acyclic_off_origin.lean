@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9e.Thm_GlobalTheory_T_mumfordBundle_fibre_cech_acyclic_off_origin
 -- name    : GlobalTheory.T.mumfordBundle_fibre_cech_acyclic_off_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:48:39.326983+00:00
 -- url     : https://prove2.me/theorems/f89e09a5-084b-5cec-ae3e-6302505ee8db

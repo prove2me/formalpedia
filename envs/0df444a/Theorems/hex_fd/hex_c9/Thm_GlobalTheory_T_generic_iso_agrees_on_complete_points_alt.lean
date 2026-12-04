@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c9.Thm_GlobalTheory_T_generic_iso_agrees_on_complete_points_alt
 -- name    : GlobalTheory.T.generic_iso_agrees_on_complete_points_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:26.80205+00:00
 -- url     : https://prove2.me/theorems/fdc93a8b-7369-5827-963f-6d89fac1d1fd

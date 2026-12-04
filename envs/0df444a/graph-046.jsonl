@@ -27873,7 +27873,7 @@
 {"parent": "Reformulated.TransposeInverseTheory.transposeInv_apply", "child": "Development_AutomorphicArithmetic_IntegralCasts_TransposeInverse_TransposeInv", "via": ["solution", "statement"]}
 {"parent": "Reformulated.TransposeInverseTheory.transposeInv_symm", "child": "Development_AutomorphicArithmetic_IntegralCasts_TransposeInverse_TransposeInv", "via": ["solution", "statement"]}
 {"parent": "Reformulated.TransposeInverseTheory.transposeInv_transposeInv", "child": "Development_AutomorphicArithmetic_IntegralCasts_TransposeInverse_TransposeInv", "via": ["solution", "statement"]}
-{"parent": "RefugeeCash.PDCA.clipped_branches", "child": "RefugeeCash_PDCA_Model", "via": ["statement"]}
+{"parent": "RefugeeCash.PDCA.clipped_branches", "child": "RefugeeCash_PDCA_Model", "via": ["solution", "statement"]}
 {"parent": "RefugeeCash.PDCA.proposition_4_foc", "child": "RefugeeCash_PDCA_Model", "via": ["statement"]}
 {"parent": "RefugeeCash.PDCA.refugee_profit", "child": "RefugeeCash_PDCA_Model", "via": ["solution", "statement"]}
 {"parent": "RefugeeCash.PDCA.refugee_profit_strictConcave", "child": "RefugeeCash_PDCA_Model", "via": ["statement"]}
@@ -30869,13 +30869,13 @@
 {"parent": "ReplParity.Supplement.theorem_7_1", "child": "ReplParity_Supplement_tableLearner", "via": ["statement"]}
 {"parent": "ReplParity.card_subspaces_le", "child": "ReplParity_Vec", "via": ["solution", "statement"]}
 {"parent": "ReplParity.collect_conditional_law", "child": "ReplParity_prIID", "via": ["statement"]}
-{"parent": "ReplParity.consistent_iff_not_mem_span", "child": "ReplParity_parity", "via": ["statement"]}
+{"parent": "ReplParity.consistent_iff_not_mem_span", "child": "ReplParity_parity", "via": ["solution", "statement"]}
 {"parent": "ReplParity.lemma_3_1", "child": "ReplParity_mult", "via": ["statement"]}
 {"parent": "ReplParity.lemma_3_1", "child": "ReplParity_prIID", "via": ["statement"]}
 {"parent": "ReplParity.lemma_3_2", "child": "ReplParity_massOutside", "via": ["statement"]}
 {"parent": "ReplParity.lemma_3_2", "child": "ReplParity_prIID", "via": ["statement"]}
 {"parent": "ReplParity.lemma_3_2", "child": "ReplParity_tokenMinHash", "via": ["statement"]}
-{"parent": "ReplParity.lemma_3_2_truncation", "child": "ReplParity_tokens", "via": ["statement"]}
+{"parent": "ReplParity.lemma_3_2_truncation", "child": "ReplParity_tokens", "via": ["solution", "statement"]}
 {"parent": "ReplParity.lemma_3_3", "child": "ReplParity_gate", "via": ["statement"]}
 {"parent": "ReplParity.lemma_3_3", "child": "ReplParity_massOutside", "via": ["statement"]}
 {"parent": "ReplParity.lemma_3_3", "child": "ReplParity_prIID", "via": ["statement"]}
@@ -30891,9 +30891,9 @@
 {"parent": "ReplParity.theorem_3_6", "child": "ReplParity_IsReplicable", "via": ["statement"]}
 {"parent": "ReplParity.theorem_3_6", "child": "ReplParity_parity", "via": ["statement"]}
 {"parent": "ReplParity.theorem_3_6", "child": "ReplParity_runLearner", "via": ["statement"]}
-{"parent": "ReplParity.theorem_3_6_decoding", "child": "ReplParity_err", "via": ["statement"]}
-{"parent": "ReplParity.theorem_3_6_decoding", "child": "ReplParity_massOutside", "via": ["statement"]}
-{"parent": "ReplParity.theorem_3_6_decoding", "child": "ReplParity_parity", "via": ["statement"]}
+{"parent": "ReplParity.theorem_3_6_decoding", "child": "ReplParity_err", "via": ["solution", "statement"]}
+{"parent": "ReplParity.theorem_3_6_decoding", "child": "ReplParity_massOutside", "via": ["solution", "statement"]}
+{"parent": "ReplParity.theorem_3_6_decoding", "child": "ReplParity_parity", "via": ["solution", "statement"]}
 {"parent": "ReplParity_IsRealizablyPAC", "child": "ReplParity_err", "via": ["statement"]}
 {"parent": "ReplParity_IsRealizablyPAC", "child": "ReplParity_prIID", "via": ["statement"]}
 {"parent": "ReplParity_IsReplicable", "child": "ReplParity_prIID", "via": ["statement"]}
@@ -31076,16 +31076,16 @@
 {"parent": "ReplicableDecisions.Supplement.theorem_6_4", "child": "ReplicableDecisions_Supplement_localDim", "via": ["statement"]}
 {"parent": "ReplicableDecisions.Supplement.theorem_6_4", "child": "ReplicableDecisions_Supplement_strongValidSampleSizes", "via": ["statement"]}
 {"parent": "ReplicableDecisions.Supplement.theorem_6_4", "child": "ReplicableDecisions_hopSeparation", "via": ["statement"]}
-{"parent": "ReplicableDecisions.eq_2_2", "child": "ReplicableDecisions_Experiment", "via": ["statement"]}
-{"parent": "ReplicableDecisions.eq_2_2", "child": "ReplicableDecisions_hellinger", "via": ["statement"]}
+{"parent": "ReplicableDecisions.eq_2_2", "child": "ReplicableDecisions_Experiment", "via": ["solution", "statement"]}
+{"parent": "ReplicableDecisions.eq_2_2", "child": "ReplicableDecisions_hellinger", "via": ["solution", "statement"]}
 {"parent": "ReplicableDecisions.lemma_2_2", "child": "ReplicableDecisions_hopSeparation", "via": ["statement"]}
 {"parent": "ReplicableDecisions.lemma_2_2", "child": "ReplicableDecisions_weakGraph", "via": ["statement"]}
 {"parent": "ReplicableDecisions.lemma_2_3", "child": "ReplicableDecisions_hopSeparation", "via": ["solution", "statement"]}
 {"parent": "ReplicableDecisions.lemma_3_3", "child": "ReplicableDecisions_IsValid", "via": ["statement"]}
 {"parent": "ReplicableDecisions.lemma_3_3", "child": "ReplicableDecisions_profileValues", "via": ["statement"]}
 {"parent": "ReplicableDecisions.lemma_3_3", "child": "ReplicableDecisions_weakGraph", "via": ["statement"]}
-{"parent": "ReplicableDecisions.lemma_3_5", "child": "ReplicableDecisions_IsMaxLikelihood", "via": ["statement"]}
-{"parent": "ReplicableDecisions.lemma_3_5", "child": "ReplicableDecisions_hellinger", "via": ["statement"]}
+{"parent": "ReplicableDecisions.lemma_3_5", "child": "ReplicableDecisions_IsMaxLikelihood", "via": ["solution", "statement"]}
+{"parent": "ReplicableDecisions.lemma_3_5", "child": "ReplicableDecisions_hellinger", "via": ["solution", "statement"]}
 {"parent": "ReplicableDecisions.proposition_3_4", "child": "ReplicableDecisions_IsValid", "via": ["statement"]}
 {"parent": "ReplicableDecisions.proposition_3_4", "child": "ReplicableDecisions_forcedDist", "via": ["statement"]}
 {"parent": "ReplicableDecisions.proposition_3_4", "child": "ReplicableDecisions_weakGraph", "via": ["statement"]}
@@ -38105,7 +38105,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp01_c0021_b6", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp01_c0021_b7", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp01_c0021_b8", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp01_c0021_b9", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp01_c0021_b9", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp01_c0022", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -40562,8 +40562,8 @@
 {"parent": "RobustCtxPricing.definition_3_2_median_exists", "child": "RobustCtxPricing_Model", "via": ["statement"]}
 {"parent": "RobustCtxPricing.lemma_3_3", "child": "RobustCtxPricing_Evidence", "via": ["solution", "statement"]}
 {"parent": "RobustCtxPricing.lemma_3_3", "child": "RobustCtxPricing_Model", "via": ["solution", "statement"]}
-{"parent": "RobustCtxPricing.lemma_3_4", "child": "RobustCtxPricing_Evidence", "via": ["statement"]}
-{"parent": "RobustCtxPricing.lemma_3_4", "child": "RobustCtxPricing_Model", "via": ["statement"]}
+{"parent": "RobustCtxPricing.lemma_3_4", "child": "RobustCtxPricing_Evidence", "via": ["solution", "statement"]}
+{"parent": "RobustCtxPricing.lemma_3_4", "child": "RobustCtxPricing_Model", "via": ["solution", "statement"]}
 {"parent": "RobustCtxPricing.lemma_3_5", "child": "RobustCtxPricing_Algorithm4", "via": ["statement"]}
 {"parent": "RobustCtxPricing.lemma_3_5", "child": "RobustCtxPricing_Density", "via": ["statement"]}
 {"parent": "RobustCtxPricing.lemma_3_5", "child": "RobustCtxPricing_Model", "via": ["statement"]}
@@ -50715,7 +50715,7 @@
 {"parent": "SYKLearn.lemma_3_2", "child": "SYKLearn_Direction", "via": ["statement"]}
 {"parent": "SYKLearn.lemma_3_3", "child": "SYKLearn_Coefficients", "via": ["statement"]}
 {"parent": "SYKLearn.lemma_3_9", "child": "SYKLearn_Hermite", "via": ["statement"]}
-{"parent": "SYKLearn.lemma_4_2", "child": "SYKLearn_Experiment", "via": ["statement"]}
+{"parent": "SYKLearn.lemma_4_2", "child": "SYKLearn_Experiment", "via": ["solution", "statement"]}
 {"parent": "SYKLearn.lemma_4_4", "child": "SYKLearn_Experiment", "via": ["statement"]}
 {"parent": "SYKLearn.lemma_4_5", "child": "SYKLearn_Experiment", "via": ["statement"]}
 {"parent": "SYKLearn.lemma_4_6", "child": "SYKLearn_Experiment", "via": ["statement"]}
@@ -55180,7 +55180,7 @@
 {"parent": "SaysLaw.mill_no_glut_with_excess_money", "child": "SaysLaw_Model", "via": ["solution", "statement"]}
 {"parent": "SaysLaw.monetary_walras_law", "child": "SaysLaw_Model", "via": ["solution", "statement"]}
 {"parent": "SaysLaw.no_general_glut", "child": "SaysLaw_Model", "via": ["solution", "statement"]}
-{"parent": "ScalableMARL.lemma_12_weighted_sum", "child": "ScalableMARL_StepSizes", "via": ["statement"]}
+{"parent": "ScalableMARL.lemma_12_weighted_sum", "child": "ScalableMARL_StepSizes", "via": ["solution", "statement"]}
 {"parent": "ScalableMARL.lemma_13_norm_bounds", "child": "ScalableMARL_Assumptions", "via": ["statement"]}
 {"parent": "ScalableMARL.lemma_13_norm_bounds", "child": "ScalableMARL_NetworkedMDP", "via": ["statement"]}
 {"parent": "ScalableMARL.lemma_13_norm_bounds", "child": "ScalableMARL_SAC", "via": ["statement"]}
@@ -55197,7 +55197,7 @@
 {"parent": "ScalableMARL.lemma_17_projected_bellman", "child": "ScalableMARL_ProjectedBellman", "via": ["statement"]}
 {"parent": "ScalableMARL.lemma_1_policy_gradient", "child": "ScalableMARL_NetworkedMDP", "via": ["statement"]}
 {"parent": "ScalableMARL.lemma_3_truncation", "child": "ScalableMARL_NetworkedMDP", "via": ["statement"]}
-{"parent": "ScalableMARL.lemma_9_stepsize", "child": "ScalableMARL_StepSizes", "via": ["statement"]}
+{"parent": "ScalableMARL.lemma_9_stepsize", "child": "ScalableMARL_StepSizes", "via": ["solution", "statement"]}
 {"parent": "ScalableMARL.sac_stationarity_bound", "child": "ScalableMARL_Assumptions", "via": ["statement"]}
 {"parent": "ScalableMARL.sac_stationarity_bound", "child": "ScalableMARL_NetworkedMDP", "via": ["statement"]}
 {"parent": "ScalableMARL.sac_stationarity_bound", "child": "ScalableMARL_SAC", "via": ["statement"]}
@@ -56506,7 +56506,7 @@
 {"parent": "SchrijverSFM.Alg.marginal_antitone", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "SchrijverSFM.Alg.new_arcs_in_interval", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "SchrijverSFM.Alg.schrijver_algorithm", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
-{"parent": "SchrijverSFM.Alg.step_exists", "child": "SchrijverSFM_Alg_Setting", "via": ["statement"]}
+{"parent": "SchrijverSFM.Alg.step_exists", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "SchrijverSFM.Alg.subroutine_exists", "child": "SchrijverSFM_Alg_Setting", "via": ["statement"]}
 {"parent": "SchrijverSFM.Ring.L_spec", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["solution", "statement"]}
 {"parent": "SchrijverSFM.Ring.L_spec", "child": "SchrijverSFM_Ring_Setting", "via": ["solution", "statement"]}
@@ -62584,7 +62584,7 @@
 {"parent": "SelfSelReg.proposition_5_5", "child": "SelfSelReg_Tensor", "via": ["statement"]}
 {"parent": "SelfSelReg.proposition_5_5", "child": "SelfSelReg_gaussCondLaw", "via": ["statement"]}
 {"parent": "SelfSelReg.proposition_6_8", "child": "SelfSelReg_eigDesc", "via": ["statement"]}
-{"parent": "SelfSelReg.proposition_G_1_exponents", "child": "SelfSelReg_hypK", "via": ["statement"]}
+{"parent": "SelfSelReg.proposition_G_1_exponents", "child": "SelfSelReg_hypK", "via": ["solution", "statement"]}
 {"parent": "SelfSelReg.theorem_1_3", "child": "GaussMixHH_Machine", "via": ["statement"]}
 {"parent": "SelfSelReg.theorem_1_3", "child": "SelfSelReg_ArithmeticCoin", "via": ["statement"]}
 {"parent": "SelfSelReg.theorem_1_3", "child": "SelfSelReg_SatisfiesAssumption", "via": ["statement"]}
@@ -62797,7 +62797,7 @@
 {"parent": "SellingData.AppendsRotation.willingness_to_pay_integrated", "child": "SellingData_AppendsRotation_Setting", "via": ["statement"]}
 {"parent": "SellingData.ListsBinary.benchProfit_cross_difference", "child": "SellingData_ListsBinary_Setting", "via": ["solution", "statement"]}
 {"parent": "SellingData.ListsBinary.benchProfit_hasDerivAt", "child": "SellingData_ListsBinary_Setting", "via": ["solution", "statement"]}
-{"parent": "SellingData.ListsBinary.proposition1_efficient_monotone", "child": "SellingData_ListsBinary_Setting", "via": ["statement"]}
+{"parent": "SellingData.ListsBinary.proposition1_efficient_monotone", "child": "SellingData_ListsBinary_Setting", "via": ["solution", "statement"]}
 {"parent": "SellingData.ListsBinary.proposition2_lists_distortion", "child": "SellingData_ListsBinary_Setting", "via": ["solution", "statement"]}
 {"parent": "SellingData.ListsBinary.reducedProfit_hasDerivAt_H", "child": "SellingData_ListsBinary_Setting", "via": ["solution", "statement"]}
 {"parent": "SellingData.ListsBinary.reduction7", "child": "SellingData_ListsBinary_Setting", "via": ["statement"]}
@@ -63198,11 +63198,11 @@
 {"parent": "SemiBanditSOO.eq_5_12", "child": "SemiBanditSOO_LevelSet", "via": ["statement"]}
 {"parent": "SemiBanditSOO.eq_5_12", "child": "SemiBanditSOO_Model", "via": ["statement"]}
 {"parent": "SemiBanditSOO.eq_5_12", "child": "SemiBanditSOO_OptimisticDP", "via": ["statement"]}
-{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_Algorithm", "via": ["statement"]}
-{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_ConfidenceSet", "via": ["statement"]}
-{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_LevelSet", "via": ["statement"]}
-{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_Model", "via": ["statement"]}
-{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_OptimisticDP", "via": ["statement"]}
+{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_Algorithm", "via": ["solution", "statement"]}
+{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_ConfidenceSet", "via": ["solution", "statement"]}
+{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_LevelSet", "via": ["solution", "statement"]}
+{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_Model", "via": ["solution", "statement"]}
+{"parent": "SemiBanditSOO.eq_5_13", "child": "SemiBanditSOO_OptimisticDP", "via": ["solution", "statement"]}
 {"parent": "SemiBanditSOO.eq_5_14_5_16", "child": "SemiBanditSOO_Algorithm", "via": ["statement"]}
 {"parent": "SemiBanditSOO.eq_5_14_5_16", "child": "SemiBanditSOO_ConfidenceSet", "via": ["statement"]}
 {"parent": "SemiBanditSOO.eq_5_14_5_16", "child": "SemiBanditSOO_LevelSet", "via": ["statement"]}
@@ -64669,9 +64669,9 @@
 {"parent": "SendSplit.DPEquations.minCost_eq_splitCost_of_mem", "child": "SendSplit_DPEquations_Equations", "via": ["statement"]}
 {"parent": "SendSplit.DPEquations.minCost_eq_splitCost_of_mem", "child": "SendSplit_DPEquations_Network", "via": ["statement"]}
 {"parent": "SendSplit.DPEquations.minCost_eq_splitCost_of_mem", "child": "SendSplit_DPEquations_Subproblem", "via": ["statement"]}
-{"parent": "SendSplit.DPEquations.minCost_isSolution", "child": "SendSplit_DPEquations_Equations", "via": ["statement"]}
-{"parent": "SendSplit.DPEquations.minCost_isSolution", "child": "SendSplit_DPEquations_Network", "via": ["statement"]}
-{"parent": "SendSplit.DPEquations.minCost_isSolution", "child": "SendSplit_DPEquations_Subproblem", "via": ["statement"]}
+{"parent": "SendSplit.DPEquations.minCost_isSolution", "child": "SendSplit_DPEquations_Equations", "via": ["solution", "statement"]}
+{"parent": "SendSplit.DPEquations.minCost_isSolution", "child": "SendSplit_DPEquations_Network", "via": ["solution", "statement"]}
+{"parent": "SendSplit.DPEquations.minCost_isSolution", "child": "SendSplit_DPEquations_Subproblem", "via": ["solution", "statement"]}
 {"parent": "SendSplit.DPEquations.subproblem_attainment", "child": "SendSplit_DPEquations_Network", "via": ["statement"]}
 {"parent": "SendSplit.DPEquations.subproblem_attainment", "child": "SendSplit_DPEquations_Subproblem", "via": ["statement"]}
 {"parent": "SendSplit.DPEquations.theorem2_dp_equations", "child": "SendSplit_DPEquations_Equations", "via": ["solution", "statement"]}

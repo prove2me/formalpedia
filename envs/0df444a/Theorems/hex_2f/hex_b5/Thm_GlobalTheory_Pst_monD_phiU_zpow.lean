@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b5.Thm_GlobalTheory_Pst_monD_phiU_zpow
 -- name    : GlobalTheory.Pst.monD_phiU_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:45.094164+00:00
 -- url     : https://prove2.me/theorems/2fb5bfc8-a8f0-5de3-af58-6d151843445a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e3.Thm_GlobalTheory_expandsG_of_genericRel
 -- name    : GlobalTheory.expandsG_of_genericRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:35.099085+00:00
 -- url     : https://prove2.me/theorems/bae308cd-bf3c-5150-8c7e-b9e811ad5b56

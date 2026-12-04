@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3c.Thm_P2M_GlobalTheory_TwPerSelfDual_embH_apply__51f3ca3c03b7
 -- name    : P2M_GlobalTheory_TwPerSelfDual_embH_apply__51f3ca3c03b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:40.507348+00:00
 -- url     : https://prove2.me/theorems/e43c7d33-50a6-5ea7-aae8-bfba42406b34

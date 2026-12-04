@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e8.Thm_GlobalTheory_ChartFree_chartIndep
 -- name    : GlobalTheory.ChartFree.chartIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:41:32.293087+00:00
 -- url     : https://prove2.me/theorems/3fe84005-e587-5254-b99e-ed93f0fe4730

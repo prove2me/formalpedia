@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_35.Thm_MultiItemRev_KBundling_lemma_20
 -- name    : MultiItemRev.KBundling.lemma_20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T22:11:55.314602+00:00
 -- url     : https://prove2.me/theorems/b5353ed5-4918-4036-949d-479eaeebe797

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1b.Thm_Formalism_L2_Ker_Base_nonempty_of
 -- name    : Formalism.L2.Ker.Base.nonempty_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:59:16.060637+00:00
 -- url     : https://prove2.me/theorems/e01b744f-64cb-5af4-8e12-75bb3cab5aea

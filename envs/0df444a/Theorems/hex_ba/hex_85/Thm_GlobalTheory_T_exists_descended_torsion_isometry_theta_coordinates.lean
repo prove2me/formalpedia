@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_85.Thm_GlobalTheory_T_exists_descended_torsion_isometry_theta_coordinates
 -- name    : GlobalTheory.T.exists_descended_torsion_isometry_theta_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:46.388568+00:00
 -- url     : https://prove2.me/theorems/ba85efa4-7fca-534e-8f24-9b54b536669b

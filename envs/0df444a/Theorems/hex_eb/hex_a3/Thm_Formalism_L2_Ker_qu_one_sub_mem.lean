@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a3.Thm_Formalism_L2_Ker_qu_one_sub_mem
 -- name    : Formalism.L2.Ker.qu_one_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:55:39.466183+00:00
 -- url     : https://prove2.me/theorems/eba321e2-2f46-527f-9f8a-7f03954f144b

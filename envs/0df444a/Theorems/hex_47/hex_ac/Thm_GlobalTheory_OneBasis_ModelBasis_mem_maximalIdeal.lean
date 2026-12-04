@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ac.Thm_GlobalTheory_OneBasis_ModelBasis_mem_maximalIdeal
 -- name    : GlobalTheory.OneBasis.ModelBasis.mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:07:55.376532+00:00
 -- url     : https://prove2.me/theorems/47acdea4-6734-5848-aa2f-dd27556983a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_97.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_zd
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.zd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:59:23.495016+00:00
 -- url     : https://prove2.me/theorems/c197897c-711b-5a1c-a199-f15a66f1ab7d

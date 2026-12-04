@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_bc.Thm_GlobalTheory_GenRatio_exists_cut_gen
 -- name    : GlobalTheory.GenRatio.exists_cut_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:16:35.678292+00:00
 -- url     : https://prove2.me/theorems/0ebc0cbd-975e-54b7-86f2-780284952e2c

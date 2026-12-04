@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_77.Thm_GlobalTheory_UU_EffSpecial_isIntegral_special
 -- name    : GlobalTheory.UU.EffSpecial.isIntegral_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:22.958692+00:00
 -- url     : https://prove2.me/theorems/567716d1-4a10-5fc3-978d-665de50e097c

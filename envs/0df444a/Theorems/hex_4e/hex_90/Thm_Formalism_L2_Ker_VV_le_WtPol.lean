@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_90.Thm_Formalism_L2_Ker_VV_le_WtPol
 -- name    : Formalism.L2.Ker.VV_le_WtPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:28:35.611023+00:00
 -- url     : https://prove2.me/theorems/4e907cfb-8201-5ed3-9119-4171e2b58e7b

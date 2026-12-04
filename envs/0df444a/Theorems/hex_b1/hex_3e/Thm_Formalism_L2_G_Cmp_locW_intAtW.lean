@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3e.Thm_Formalism_L2_G_Cmp_locW_intAtW
 -- name    : Formalism.L2.G.Cmp.locW_intAtW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:11.069178+00:00
 -- url     : https://prove2.me/theorems/b13ee21d-b63b-5609-9a3a-1e791940a0e7

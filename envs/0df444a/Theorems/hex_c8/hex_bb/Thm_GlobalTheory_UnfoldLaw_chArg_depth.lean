@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bb.Thm_GlobalTheory_UnfoldLaw_chArg_depth
 -- name    : GlobalTheory.UnfoldLaw.chArg_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:33:27.364608+00:00
 -- url     : https://prove2.me/theorems/c8bb53cc-4e36-56ec-b0e7-8ad66ac6a1ca

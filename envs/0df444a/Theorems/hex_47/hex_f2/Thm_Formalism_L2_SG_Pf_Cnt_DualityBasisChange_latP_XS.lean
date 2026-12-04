@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f2.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_latP_XS
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.latP_XS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:48.121237+00:00
 -- url     : https://prove2.me/theorems/47f22800-14b6-58de-9c5d-a74ea1f9f072

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_LelongLimitOffZero_52e2eb0eff28
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_LelongLimitOffZero_52e2eb0eff28
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:41:52.288783+00:00
 -- url     : https://prove2.me/theorems/efe15976-344a-5df7-9b19-268c27e91d40

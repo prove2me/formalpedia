@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5c.Thm_Formalism_L2_SG_Pf_ScalarFramePf_scalar_frame_w_zero_exists
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.scalar_frame_w_zero_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:55.010756+00:00
 -- url     : https://prove2.me/theorems/ea5c8389-4844-578e-97a5-ec22915e6d8e

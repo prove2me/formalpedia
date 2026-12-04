@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6b.Thm_GlobalTheory_Unfold_Model_fix_X
 -- name    : GlobalTheory.Unfold.Model.fix_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:34.795174+00:00
 -- url     : https://prove2.me/theorems/ae6b87e8-7329-5936-8e4d-bcee37281290

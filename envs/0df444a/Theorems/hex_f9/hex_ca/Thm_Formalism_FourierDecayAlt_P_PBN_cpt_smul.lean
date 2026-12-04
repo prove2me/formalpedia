@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ca.Thm_Formalism_FourierDecayAlt_P_PBN_cpt_smul
 -- name    : Formalism.FourierDecayAlt.P.PBN.cpt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:04:24.808034+00:00
 -- url     : https://prove2.me/theorems/f9ca796e-ccea-518e-96b7-bc6de46bc0e7

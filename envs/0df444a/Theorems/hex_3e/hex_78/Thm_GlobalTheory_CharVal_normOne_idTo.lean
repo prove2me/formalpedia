@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_78.Thm_GlobalTheory_CharVal_normOne_idTo
 -- name    : GlobalTheory.CharVal.normOne_idTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:10:46.857242+00:00
 -- url     : https://prove2.me/theorems/3e78d76f-4244-5465-82ab-f6414aea75f2

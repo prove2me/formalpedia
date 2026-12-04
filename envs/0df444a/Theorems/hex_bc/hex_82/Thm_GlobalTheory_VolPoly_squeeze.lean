@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_82.Thm_GlobalTheory_VolPoly_squeeze
 -- name    : GlobalTheory.VolPoly.squeeze
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:16.330459+00:00
 -- url     : https://prove2.me/theorems/bc822e8e-5251-5fb4-bf53-4e52de343437

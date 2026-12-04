@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_82.Thm_GlobalTheory_UPel_HT_objMap_comp_cancel
 -- name    : GlobalTheory.UPel.HT.objMap_comp_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:17.083152+00:00
 -- url     : https://prove2.me/theorems/c482a9cf-9ad8-51e8-826b-59a7381a8d09

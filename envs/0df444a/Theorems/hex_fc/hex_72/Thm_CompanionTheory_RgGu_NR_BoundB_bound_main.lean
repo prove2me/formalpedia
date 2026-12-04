@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_72.Thm_CompanionTheory_RgGu_NR_BoundB_bound_main
 -- name    : CompanionTheory.RgGu.NR.BoundB.bound_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:34:20.248343+00:00
 -- url     : https://prove2.me/theorems/fc72fd24-6855-5206-913a-0eb803713393

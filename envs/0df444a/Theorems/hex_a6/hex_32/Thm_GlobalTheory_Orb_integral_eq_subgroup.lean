@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_32.Thm_GlobalTheory_Orb_integral_eq_subgroup
 -- name    : GlobalTheory.Orb.integral_eq_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:01.458902+00:00
 -- url     : https://prove2.me/theorems/a6320915-b6a1-5c7b-a1b3-7fe3a7d2f257

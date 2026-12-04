@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a4.Thm_GlobalTheory_ArcCompare_isLetters_iff
 -- name    : GlobalTheory.ArcCompare.isLetters_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:29:39.391245+00:00
 -- url     : https://prove2.me/theorems/1aa4d435-1e31-57a4-bfda-d1e2f38a3cef

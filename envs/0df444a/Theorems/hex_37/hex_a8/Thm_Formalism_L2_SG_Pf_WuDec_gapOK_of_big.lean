@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a8.Thm_Formalism_L2_SG_Pf_WuDec_gapOK_of_big
 -- name    : Formalism.L2.SG.Pf.WuDec.gapOK_of_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:58:17.332075+00:00
 -- url     : https://prove2.me/theorems/37a8789b-16e6-50eb-adc8-3976ddf1a35e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_14.Thm_GlobalTheory_T_siegelUnit_edgeClass_kummer_dlog_congruence
 -- name    : GlobalTheory.T.siegelUnit_edgeClass_kummer_dlog_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:22:11.350027+00:00
 -- url     : https://prove2.me/theorems/1a14df51-8030-5976-bc12-c901f349635e

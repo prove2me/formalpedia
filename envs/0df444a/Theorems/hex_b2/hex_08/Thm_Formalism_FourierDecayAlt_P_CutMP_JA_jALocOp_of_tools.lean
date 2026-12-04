@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_08.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_jALocOp_of_tools
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.jALocOp_of_tools
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:34.729431+00:00
 -- url     : https://prove2.me/theorems/b2080a9f-327b-53a5-b627-2c24faa5e07f

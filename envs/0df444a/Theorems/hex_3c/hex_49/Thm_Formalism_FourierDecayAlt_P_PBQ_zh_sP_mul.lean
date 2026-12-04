@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_49.Thm_Formalism_FourierDecayAlt_P_PBQ_zh_sP_mul
 -- name    : Formalism.FourierDecayAlt.P.PBQ.zh_sP_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:46:41.330577+00:00
 -- url     : https://prove2.me/theorems/3c491eb9-cf30-539b-aa7e-42b370dfc9aa

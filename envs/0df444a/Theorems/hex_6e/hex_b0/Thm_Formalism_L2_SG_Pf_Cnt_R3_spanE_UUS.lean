@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b0.Thm_Formalism_L2_SG_Pf_Cnt_R3_spanE_UUS
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.spanE_UUS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:59:01.777965+00:00
 -- url     : https://prove2.me/theorems/6eb05752-b325-5599-8385-28eeed70d448

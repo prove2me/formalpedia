@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_34.Thm_GlobalTheory_ArcDataDescent_exists_match
 -- name    : GlobalTheory.ArcDataDescent.exists_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:18:04.319375+00:00
 -- url     : https://prove2.me/theorems/bc342a13-ac83-560c-a242-38cfb368102b

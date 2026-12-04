@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_30.Thm_GlobalTheory_PsiAbelian_fixed_of_extends
 -- name    : GlobalTheory.PsiAbelian.fixed_of_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:02.722083+00:00
 -- url     : https://prove2.me/theorems/db308dd5-ac12-5c1a-ae77-4fec9c907af1

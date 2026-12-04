@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c9.Thm_GlobalTheory_TwoLattices_dsum_eq
 -- name    : GlobalTheory.TwoLattices.dsum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:41:03.060143+00:00
 -- url     : https://prove2.me/theorems/afc9947b-04c8-5f8b-8b06-35f323d20756

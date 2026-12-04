@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ba.Thm_P2M_GlobalTheory_ChainStepSupp_emb__mem_parahoric_6b35702fbf18
 -- name    : P2M_GlobalTheory_ChainStepSupp_emb__mem_parahoric_6b35702fbf18
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:44:58.167192+00:00
 -- url     : https://prove2.me/theorems/53baea44-94b3-5c73-8951-7b11ee34ea7d

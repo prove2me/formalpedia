@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fc.Thm_GlobalTheory_T_general_linear_group_unimodular
 -- name    : GlobalTheory.T.general_linear_group_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:06:10.909278+00:00
 -- url     : https://prove2.me/theorems/00fcfffe-5eda-59a1-9e97-d6531dccc9bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c6.Thm_Formalism_FourierDecayAlt_P_pb_radHead_of
 -- name    : Formalism.FourierDecayAlt.P.pb_radHead_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:44:11.898813+00:00
 -- url     : https://prove2.me/theorems/85c69c44-c414-5eb9-94ae-1b7b8a109403

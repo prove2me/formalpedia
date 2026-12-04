@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_47.Thm_Formalism_FourierDecayAlt_P_CutMP_capelli_representation_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capelli_representation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:33:44.56062+00:00
 -- url     : https://prove2.me/theorems/5f474067-2204-5c36-985e-7b147ed4431b

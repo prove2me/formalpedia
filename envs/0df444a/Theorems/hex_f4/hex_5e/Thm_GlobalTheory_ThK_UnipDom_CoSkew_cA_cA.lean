@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5e.Thm_GlobalTheory_ThK_UnipDom_CoSkew_cA_cA
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:35.436705+00:00
 -- url     : https://prove2.me/theorems/f45e5710-d7fb-5334-90f1-04ab47f3484b

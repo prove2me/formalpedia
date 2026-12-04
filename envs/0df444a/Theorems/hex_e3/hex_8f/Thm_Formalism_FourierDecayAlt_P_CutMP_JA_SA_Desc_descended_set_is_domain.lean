@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_Desc_descended_set_is_domain
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.Desc.descended_set_is_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:28.897833+00:00
 -- url     : https://prove2.me/theorems/e38fa8fd-e957-5f11-ba08-b738846c8d3a

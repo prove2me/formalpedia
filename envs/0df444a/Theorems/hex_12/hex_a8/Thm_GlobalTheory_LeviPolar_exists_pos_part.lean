@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a8.Thm_GlobalTheory_LeviPolar_exists_pos_part
 -- name    : GlobalTheory.LeviPolar.exists_pos_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:21.273659+00:00
 -- url     : https://prove2.me/theorems/12a81c5c-a981-59ee-9310-1f85e89e13af

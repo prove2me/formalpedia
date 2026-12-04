@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e2.Thm_GlobalTheory_T_adaptedBasis_terms_at_other_class_members
 -- name    : GlobalTheory.T.adaptedBasis_terms_at_other_class_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:21.455151+00:00
 -- url     : https://prove2.me/theorems/a0e28b29-25ac-53c9-9cec-17e522d48ddf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b8.Thm_GlobalTheory_exists_toric_torsion_cubWeil_one
 -- name    : GlobalTheory.exists_toric_torsion_cubWeil_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:43:45.435515+00:00
 -- url     : https://prove2.me/theorems/d1b81b48-4b48-51b1-bc6d-99afe268bd37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3a.Thm_PositivityTheory_Rg_Rs_C3_Fl_glAf_ext
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.glAf_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:12.070765+00:00
 -- url     : https://prove2.me/theorems/be3a44b0-ecaf-5d04-9b19-692636fc513b

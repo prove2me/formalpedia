@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_3d.Thm_GlobalTheory_CoefModel_pairK_mapVV_int
 -- name    : GlobalTheory.CoefModel.pairK_mapVV_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:59:25.762015+00:00
 -- url     : https://prove2.me/theorems/303d575b-2409-525c-a4e8-4b935cfd8597

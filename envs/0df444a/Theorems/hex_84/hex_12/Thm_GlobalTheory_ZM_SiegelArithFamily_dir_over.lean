@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_12.Thm_GlobalTheory_ZM_SiegelArithFamily_dir_over
 -- name    : GlobalTheory.ZM.SiegelArithFamily.dir_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:58.807665+00:00
 -- url     : https://prove2.me/theorems/84129e93-5847-5802-b147-368005389748

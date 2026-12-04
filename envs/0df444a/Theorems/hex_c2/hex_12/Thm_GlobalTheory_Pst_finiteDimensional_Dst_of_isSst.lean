@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_12.Thm_GlobalTheory_Pst_finiteDimensional_Dst_of_isSst
 -- name    : GlobalTheory.Pst.finiteDimensional_Dst_of_isSst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:13.109424+00:00
 -- url     : https://prove2.me/theorems/c21254d1-18b0-5457-b5b4-4037940427ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6f.Thm_GlobalTheory_T_exists_invertible_adaptedBasis_link_matrix
 -- name    : GlobalTheory.T.exists_invertible_adaptedBasis_link_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:32.883649+00:00
 -- url     : https://prove2.me/theorems/de6f1bb8-730c-5183-abe8-0fa8b5540f82

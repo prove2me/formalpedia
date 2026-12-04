@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2b.Thm_Formalism_FourierDecayAlt_P_pb_radHead_of_headPic
 -- name    : Formalism.FourierDecayAlt.P.pb_radHead_of_headPic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:50:24.510407+00:00
 -- url     : https://prove2.me/theorems/a42b18d6-8cd2-551f-a68d-ee97bb483961

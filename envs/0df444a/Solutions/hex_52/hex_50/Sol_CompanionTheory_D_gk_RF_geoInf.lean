@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for CompanionTheory.D.gk.RF.geoInf
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T00:26:19.590047+00:00
+-- url     : https://prove2.me/submissions/b76e3ec1-5d86-4dcc-a6f1-d9b585101b7b
+
+import Definitions.hex_3b.hex_c8.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_RowsFinDimOf
+import Definitions.hex_07.hex_1b.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_FiniteDimensionalFromLinearForms
+import Definitions.hex_6b.hex_a7.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_ParabolicSubgroupDecomposition
+import Definitions.hex_08.hex_c1.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_PBAdel
+import Definitions.hex_ce.hex_c6.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_CuspidalAtInfinityOf
+import Definitions.hex_b1.hex_ad.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_SecondOrderExpAtInfinitePlace
+import Definitions.hex_ef.hex_ef.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_LocalPointData
+import Definitions.hex_94.hex_f1.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_LogBallEstimates
+import Definitions.hex_f2.hex_73.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_RealParabolicDecomposition
+import Definitions.hex_39.hex_29.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_AutomorphicFormsFiniteDimensional
+import Theorems.hex_4e.hex_1b.Thm_CompanionTheory_D_gk_RF_arithmetic_subgroup_of_transport
+import Theorems.hex_9d.hex_df.Thm_CompanionTheory_D_gk_RF_covolume_orthogonal_complement
+import Theorems.hex_72.hex_aa.Thm_CompanionTheory_D_gk_RF_covolume_span
+import Theorems.hex_3e.hex_53.Thm_CompanionTheory_D_gk_RF_mahler_compactness_of
+import Theorems.hex_f4.hex_a9.Thm_CompanionTheory_D_gk_RF_nilpotent_cover_of
+import Theorems.hex_60.hex_00.Thm_CompanionTheory_D_gk_RF_nilpotent_lie_algebra
+import Theorems.hex_3f.hex_7e.Thm_CompanionTheory_D_gk_RF_nilpotent_subgroup_representation
+import Theorems.hex_f7.hex_7a.Thm_CompanionTheory_D_gk_RF_reduction_geometry_at_infinity
+import Theorems.hex_95.hex_72.Thm_CompanionTheory_D_gk_RF_short_isotropic_vector_of
+import Theorems.hex_6f.hex_9a.Thm_CompanionTheory_D_gk_RF_successive_minima_gap
+import Theorems.hex_e8.hex_ca.Thm_CompanionTheory_D_gk_RF_transport_to_standard_form
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.D CompanionTheory.D.gk CompanionTheory.D.gk.RF
+namespace CompanionTheory.D.gk.RF
+theorem _root_.solution : GeoInf := by
+  have hT : Transp := transport_to_standard_form
+  have hG : GamSub := arithmetic_subgroup_of_transport hT
+  exact reduction_geometry_at_infinity successive_minima_gap (short_isotropic_vector_of hT) covolume_span (covolume_orthogonal_complement hT)
+    (mahler_compactness_of hT hG) (nilpotent_cover_of hT hG nilpotent_lie_algebra nilpotent_subgroup_representation)
+end CompanionTheory.D.gk.RF

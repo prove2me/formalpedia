@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_33.Thm_GlobalTheory_ThetaUnit_exists_theta
 -- name    : GlobalTheory.ThetaUnit.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:06.582479+00:00
 -- url     : https://prove2.me/theorems/2533a6e5-0053-5b57-a568-9929f9f49b80

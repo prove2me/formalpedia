@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_06.Thm_GlobalTheory_CritLevel_sizes_low
 -- name    : GlobalTheory.CritLevel.sizes_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:56:57.867992+00:00
 -- url     : https://prove2.me/theorems/4b062766-d772-543e-8728-45052d659ad2

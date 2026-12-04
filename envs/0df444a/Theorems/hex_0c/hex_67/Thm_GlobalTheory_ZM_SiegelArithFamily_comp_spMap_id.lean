@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_67.Thm_GlobalTheory_ZM_SiegelArithFamily_comp_spMap_id
 -- name    : GlobalTheory.ZM.SiegelArithFamily.comp_spMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:45.627351+00:00
 -- url     : https://prove2.me/theorems/0c675791-bed9-5810-a99e-3f01d90fe0f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_08.Thm_GlobalTheory_T_isogeny_formula_weierstrassP_integral
 -- name    : GlobalTheory.T.isogeny_formula_weierstrassP_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:43:48.951893+00:00
 -- url     : https://prove2.me/theorems/f50844d8-a1a4-5634-b547-5f0b3021c838

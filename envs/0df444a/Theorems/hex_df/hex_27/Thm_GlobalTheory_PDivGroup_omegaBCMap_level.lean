@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_27.Thm_GlobalTheory_PDivGroup_omegaBCMap_level
 -- name    : GlobalTheory.PDivGroup.omegaBCMap_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:19.44445+00:00
 -- url     : https://prove2.me/theorems/df274fe0-e8e7-5a82-a39d-01fdc6707263

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_cjD_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.BStar.cjD_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:04.465466+00:00
 -- url     : https://prove2.me/theorems/bca4fb69-2d8b-5302-b280-36cfdeef9860

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b9.Thm_GlobalTheory_Adelic_projSys_eq_of_sameImage
 -- name    : GlobalTheory.Adelic.projSys.eq_of_sameImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:08.23862+00:00
 -- url     : https://prove2.me/theorems/2ab98081-1544-50e3-b198-c11994b95a59

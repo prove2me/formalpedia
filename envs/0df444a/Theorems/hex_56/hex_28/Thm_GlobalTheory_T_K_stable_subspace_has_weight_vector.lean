@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_28.Thm_GlobalTheory_T_K_stable_subspace_has_weight_vector
 -- name    : GlobalTheory.T.K_stable_subspace_has_weight_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:48.704279+00:00
 -- url     : https://prove2.me/theorems/56281105-a15e-5d41-a349-aa72d398b3b3

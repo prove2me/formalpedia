@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bb.Thm_GlobalTheory_LoopC_rowsLift_orth_iff
 -- name    : GlobalTheory.LoopC.rowsLift_orth_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:13:08.041534+00:00
 -- url     : https://prove2.me/theorems/43bbd5db-9910-5e8e-ae57-e7ff0bee0d90

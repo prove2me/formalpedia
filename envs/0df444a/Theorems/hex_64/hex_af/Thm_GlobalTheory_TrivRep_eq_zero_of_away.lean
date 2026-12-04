@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_af.Thm_GlobalTheory_TrivRep_eq_zero_of_away
 -- name    : GlobalTheory.TrivRep.eq_zero_of_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:53.922176+00:00
 -- url     : https://prove2.me/theorems/64afb14d-d820-5a83-bc0b-ff0cc5ea5945

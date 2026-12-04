@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b9.Thm_GlobalTheory_CompanionTheory_KerUniq_main
 -- name    : GlobalTheory.CompanionTheory.KerUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:34:21.247243+00:00
 -- url     : https://prove2.me/theorems/48b93330-5b24-576e-882b-3894a62b8de0

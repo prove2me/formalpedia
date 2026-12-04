@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_90.Thm_Formalism_MainNotions_Gaps_CC_Surj_conv_eps_mem
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.conv_eps_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:19:38.827429+00:00
 -- url     : https://prove2.me/theorems/2f90de14-2372-57b7-a05a-9f88802235c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b5.Thm_GlobalTheory_VolEx_tendsto_eval_div_pow
 -- name    : GlobalTheory.VolEx.tendsto_eval_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:45.315602+00:00
 -- url     : https://prove2.me/theorems/29b5407e-3f49-584f-b6c6-126a5a09bc31

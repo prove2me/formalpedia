@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c8.Thm_GlobalTheory_TypeSum_admitted_exists_word_clm
 -- name    : GlobalTheory.TypeSum.admitted.exists_word_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:24.627578+00:00
 -- url     : https://prove2.me/theorems/c7c8e698-4db9-556a-9e1c-3c004d8b638a

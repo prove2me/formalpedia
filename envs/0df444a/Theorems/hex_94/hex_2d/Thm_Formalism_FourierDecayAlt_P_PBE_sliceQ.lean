@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2d.Thm_Formalism_FourierDecayAlt_P_PBE_sliceQ
 -- name    : Formalism.FourierDecayAlt.P.PBE.sliceQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:23:16.379575+00:00
 -- url     : https://prove2.me/theorems/942d44f5-e192-560b-89b5-b6ee33baa99d

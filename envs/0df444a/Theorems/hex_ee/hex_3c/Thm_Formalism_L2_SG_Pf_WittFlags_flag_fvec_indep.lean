@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_3c.Thm_Formalism_L2_SG_Pf_WittFlags_flag_fvec_indep
 -- name    : Formalism.L2.SG.Pf.WittFlags.flag_fvec_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:15:40.809302+00:00
 -- url     : https://prove2.me/theorems/ee3ca294-72ae-583d-91a2-1539edd55255

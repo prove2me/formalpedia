@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2d.Thm_GroundTheory_ProfCoh_cohomologyMap_braiding_cup
 -- name    : GroundTheory.ProfCoh.cohomologyMap_braiding_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:31.563135+00:00
 -- url     : https://prove2.me/theorems/392d1d4b-6767-5679-9ee6-041bd0a27037

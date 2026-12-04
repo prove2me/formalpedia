@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a9.Thm_GlobalTheory_AbLaw_exists_free_complex_of_primitive
 -- name    : GlobalTheory.AbLaw.exists_free_complex_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:43:37.515504+00:00
 -- url     : https://prove2.me/theorems/baa9bfdb-30f2-5b83-b5a4-e65a3d368323

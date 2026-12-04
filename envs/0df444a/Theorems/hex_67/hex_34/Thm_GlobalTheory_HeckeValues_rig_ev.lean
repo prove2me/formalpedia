@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_34.Thm_GlobalTheory_HeckeValues_rig_ev
 -- name    : GlobalTheory.HeckeValues.rig_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:15.568105+00:00
 -- url     : https://prove2.me/theorems/6734688e-b2cc-5b57-97ac-b72cf8edd9ff

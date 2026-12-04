@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f5.Thm_GlobalTheory_T_exists_unit_generatingSection_pullback_field
 -- name    : GlobalTheory.T.exists_unit_generatingSection_pullback_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:49.098233+00:00
 -- url     : https://prove2.me/theorems/bef5e2ca-e47d-5ae7-9e56-02e8a560f190

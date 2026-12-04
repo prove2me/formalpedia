@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ba.Thm_GlobalTheory_PullInt_exists_secB
 -- name    : GlobalTheory.PullInt.exists_secB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:31.115389+00:00
 -- url     : https://prove2.me/theorems/32ba518c-79f9-51bd-a72f-4cb0383caaa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d3.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_norm_zcH
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.norm_zcH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:03.715827+00:00
 -- url     : https://prove2.me/theorems/17d31542-e913-5916-ac96-117974757fd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6c.Thm_GlobalTheory_CompanionTheory_UGeo_SpecGrad_nsq_eq_of_gram
 -- name    : GlobalTheory.CompanionTheory.UGeo.SpecGrad.nsq_eq_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:03:49.461659+00:00
 -- url     : https://prove2.me/theorems/2e6c8d82-b8fd-537f-926f-23af3a90346e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b3.Thm_GlobalTheory_obbuild_hf_add_left
 -- name    : GlobalTheory.obbuild_hf_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:02.333631+00:00
 -- url     : https://prove2.me/theorems/c8b34698-c8f6-516b-92ac-bfc6dd0f9006

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_45.Thm_GlobalTheory_Orb_dsRep_eq_comp
 -- name    : GlobalTheory.Orb.dsRep_eq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:59.563621+00:00
 -- url     : https://prove2.me/theorems/a14599ce-0030-5c8e-8c43-e05307ef6e64

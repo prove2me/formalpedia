@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_35.Thm_Formalism_MainNotions_RamifiedCoefficientChains_Asm_frobenius_lift_lemmas_of_admitted
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.Asm.frobenius_lift_lemmas_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T13:50:56.511148+00:00
 -- url     : https://prove2.me/theorems/c535d9dc-0e45-5332-9983-4d28f7bf2225

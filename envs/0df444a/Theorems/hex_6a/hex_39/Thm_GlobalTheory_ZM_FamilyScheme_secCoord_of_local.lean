@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_39.Thm_GlobalTheory_ZM_FamilyScheme_secCoord_of_local
 -- name    : GlobalTheory.ZM.FamilyScheme.secCoord_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:56.336766+00:00
 -- url     : https://prove2.me/theorems/6a399966-5022-5705-a96f-316264bc4129

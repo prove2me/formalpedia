@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_03.Thm_GlobalTheory_DiscLocEx_exists_isLocCompGL
 -- name    : GlobalTheory.DiscLocEx.exists_isLocCompGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:04:09.210582+00:00
 -- url     : https://prove2.me/theorems/b603305c-feb6-5e4a-a13b-4b4f0a9c14b3

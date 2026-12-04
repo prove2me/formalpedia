@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3d.Thm_Formalism_L2_SG_Pf_Cnt_StabilizerQuotient_isomFix_iff
 -- name    : Formalism.L2.SG.Pf.Cnt.StabilizerQuotient.isomFix_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:00:43.02396+00:00
 -- url     : https://prove2.me/theorems/093da892-7120-547e-894d-cf6ef4b713e6

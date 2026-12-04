@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_58.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_jALocCC_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.jALocCC_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:54.947467+00:00
 -- url     : https://prove2.me/theorems/0058f332-6da3-5fe9-bdf3-a88215ba7d59

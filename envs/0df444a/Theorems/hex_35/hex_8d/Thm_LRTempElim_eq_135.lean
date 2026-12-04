@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8d.Thm_LRTempElim_eq_135
 -- name    : LRTempElim.eq_135
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T03:27:12.530013+00:00
 -- url     : https://prove2.me/theorems/358dd5a8-d0df-41cc-ab3a-eba87600c1ee

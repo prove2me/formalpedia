@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_47.Thm_Formalism_L2_SG_Pf_Carrier_dual_frame_at_places
 -- name    : Formalism.L2.SG.Pf.Carrier.dual_frame_at_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:22.301512+00:00
 -- url     : https://prove2.me/theorems/9c479654-8321-566f-985f-29f42111b0e8

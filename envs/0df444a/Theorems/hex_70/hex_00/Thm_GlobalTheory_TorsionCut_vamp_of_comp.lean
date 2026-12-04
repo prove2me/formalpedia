@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_00.Thm_GlobalTheory_TorsionCut_vamp_of_comp
 -- name    : GlobalTheory.TorsionCut.vamp_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:12.525441+00:00
 -- url     : https://prove2.me/theorems/70001629-98ff-5b66-b492-32baaf833290

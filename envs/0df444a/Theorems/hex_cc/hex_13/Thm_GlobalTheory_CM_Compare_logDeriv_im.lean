@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_13.Thm_GlobalTheory_CM_Compare_logDeriv_im
 -- name    : GlobalTheory.CM.Compare.logDeriv_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:05.168034+00:00
 -- url     : https://prove2.me/theorems/cc13543d-f4ef-531e-9ddc-eb721e47db90

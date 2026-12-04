@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_18.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_IsolatedPointsCountPrime_504427ae67f1
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_IsolatedPointsCountPrime_504427ae67f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:58:19.787158+00:00
 -- url     : https://prove2.me/theorems/a018e0a0-e3be-59fb-8279-ecf0576c6025

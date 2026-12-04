@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_32.Thm_Formalism_MainNotions_UnusedSlot80_WachFrobeniusLattice_wach_frobenius_lattice_at_functor
 -- name    : Formalism.MainNotions.UnusedSlot80.WachFrobeniusLattice.wach_frobenius_lattice_at_functor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:51:47.359175+00:00
 -- url     : https://prove2.me/theorems/48328949-af8d-51da-b265-0dc38aeef05c

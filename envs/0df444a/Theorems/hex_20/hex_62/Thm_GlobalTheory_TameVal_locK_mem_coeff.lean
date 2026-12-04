@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_62.Thm_GlobalTheory_TameVal_locK_mem_coeff
 -- name    : GlobalTheory.TameVal.locK_mem_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:40.132657+00:00
 -- url     : https://prove2.me/theorems/20624e69-a3d0-5802-9515-d22ad18d3f52

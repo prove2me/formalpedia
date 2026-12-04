@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8d.Thm_GlobalTheory_CharValCompare_char_det_rank_one_lattice
 -- name    : GlobalTheory.CharValCompare.char_det_rank_one_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:32.577244+00:00
 -- url     : https://prove2.me/theorems/648d2844-f869-5650-947b-d6710767cb0a

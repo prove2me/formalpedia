@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3e.Thm_GlobalTheory_CompRat_exists_coeff_idempotent_functions
 -- name    : GlobalTheory.CompRat.exists_coeff_idempotent_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:53.958452+00:00
 -- url     : https://prove2.me/theorems/8b3e90a6-7be0-514a-9045-30bb45a03763

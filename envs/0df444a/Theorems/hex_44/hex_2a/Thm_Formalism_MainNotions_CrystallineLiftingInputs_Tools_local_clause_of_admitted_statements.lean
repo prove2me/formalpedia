@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2a.Thm_Formalism_MainNotions_CrystallineLiftingInputs_Tools_local_clause_of_admitted_statements
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.Tools.local_clause_of_admitted_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:53:42.083542+00:00
 -- url     : https://prove2.me/theorems/442a2085-51be-505e-8e48-6441d66c4731

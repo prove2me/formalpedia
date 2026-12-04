@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f9.Thm_GlobalTheory_T_vacuum_under_adelic_pair_unit_modulus_factor
 -- name    : GlobalTheory.T.vacuum_under_adelic_pair_unit_modulus_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:52:39.909864+00:00
 -- url     : https://prove2.me/theorems/eff9d050-c8ed-5733-bcfc-4a75e8f8f59d

@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_80.hex_db.Thm_Formalism_FourierDecayAlt_P_right_derivative_operator_class
+-- name    : Formalism.FourierDecayAlt.P.right_derivative_operator_class
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-04T00:27:04.714634+00:00
+-- url     : https://prove2.me/theorems/80dbe4a3-0fd0-5695-80c3-dc30192783f2
+-- title:
+--   P: right derivative operator class
+-- statement:
+--   The P construction uses the right derivative operator class property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/RightDerivativeOperatorClass.lean#L164-L177
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/RightDerivativeOperatorClass.lean#L164-L177
+
+import Definitions.hex_46.hex_e3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ParamCommF
+import Definitions.hex_87.hex_64.Def_Formalism_RealPlaceAnalysis_RealPlaceTaylor_CartanInvolutionConjTransposeMul
+import Definitions.hex_e2.hex_b9.Def_Formalism_RealPlaceAnalysis_RealPlaceTaylor_ComplexifiedDerivativeCommutator
+import Definitions.hex_66.hex_47.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RightDerivativeOperatorClass
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Filter Topology
+open scoped ComplexConjugate ContDiff
+noncomputable section
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.REAL Formalism.FourierDecayAlt.P.WirtingerOperators
+
+theorem Formalism.FourierDecayAlt.P.right_derivative_operator_class : WirtingerOperators.ZOpRd := by sorry

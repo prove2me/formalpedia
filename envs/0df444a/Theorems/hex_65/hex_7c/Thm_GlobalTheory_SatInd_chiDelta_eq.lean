@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7c.Thm_GlobalTheory_SatInd_chiDelta_eq
 -- name    : GlobalTheory.SatInd.chiDelta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:34.365643+00:00
 -- url     : https://prove2.me/theorems/657c2a80-db7d-5048-a83d-dd649eae20b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4c.Thm_GlobalTheory_T_cup_coboundary_alt
 -- name    : GlobalTheory.T.cup_coboundary_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:18.930606+00:00
 -- url     : https://prove2.me/theorems/d24c40a1-43ab-5448-9263-3ab7b8ccdbcf

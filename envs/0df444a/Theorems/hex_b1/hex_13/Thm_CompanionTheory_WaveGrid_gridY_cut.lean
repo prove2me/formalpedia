@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_13.Thm_CompanionTheory_WaveGrid_gridY_cut
 -- name    : CompanionTheory.WaveGrid.gridY_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:17.947497+00:00
 -- url     : https://prove2.me/theorems/b113ac33-845e-5633-a7cb-e9744fedace1

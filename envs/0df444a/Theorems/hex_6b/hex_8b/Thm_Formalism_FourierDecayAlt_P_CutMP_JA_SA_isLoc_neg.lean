@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_8b.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_isLoc_neg
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.isLoc_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:06.628791+00:00
 -- url     : https://prove2.me/theorems/6b8b6e75-bcef-563c-8b76-44e409e4aa72

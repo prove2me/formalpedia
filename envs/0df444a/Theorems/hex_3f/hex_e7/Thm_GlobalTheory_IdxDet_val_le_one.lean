@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e7.Thm_GlobalTheory_IdxDet_val_le_one
 -- name    : GlobalTheory.IdxDet.val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:16:33.0274+00:00
 -- url     : https://prove2.me/theorems/3fe7368c-1789-56e6-a2d2-3afe227081e1

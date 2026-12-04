@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a2.Thm_GlobalTheory_Ker_LevMove_ideal_smul_mem
 -- name    : GlobalTheory.Ker.LevMove.ideal_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:20.659756+00:00
 -- url     : https://prove2.me/theorems/afa25b33-fc52-593d-8150-34e79ce5b2ce

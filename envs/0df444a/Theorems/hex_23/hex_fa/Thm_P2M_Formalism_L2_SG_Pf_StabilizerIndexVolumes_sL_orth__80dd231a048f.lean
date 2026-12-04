@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fa.Thm_P2M_Formalism_L2_SG_Pf_StabilizerIndexVolumes_sL_orth__80dd231a048f
 -- name    : P2M_Formalism_L2_SG_Pf_StabilizerIndexVolumes_sL_orth__80dd231a048f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:47:28.90727+00:00
 -- url     : https://prove2.me/theorems/23fa9800-1746-5bae-ab7b-fbaf22a71b01

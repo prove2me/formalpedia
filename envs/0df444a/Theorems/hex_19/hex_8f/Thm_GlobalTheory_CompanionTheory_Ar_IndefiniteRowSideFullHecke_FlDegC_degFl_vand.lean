@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8f.Thm_GlobalTheory_CompanionTheory_Ar_IndefiniteRowSideFullHecke_FlDegC_degFl_vand
 -- name    : GlobalTheory.CompanionTheory.Ar.IndefiniteRowSideFullHecke.FlDegC.degFl_vand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:37:28.084161+00:00
 -- url     : https://prove2.me/theorems/198f93a1-f490-52b7-ade0-a61cc4ba16ef

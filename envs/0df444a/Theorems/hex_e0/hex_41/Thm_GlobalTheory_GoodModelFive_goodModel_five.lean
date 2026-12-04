@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_41.Thm_GlobalTheory_GoodModelFive_goodModel_five
 -- name    : GlobalTheory.GoodModelFive.goodModel_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:02:54.608714+00:00
 -- url     : https://prove2.me/theorems/e04163bb-0449-5f8f-bc89-1c02fcd053f5

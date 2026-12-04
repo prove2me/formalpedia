@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_99.Thm_Formalism_L2_SG_Pf_CarrierBase_hpk_mulVec_esI
 -- name    : Formalism.L2.SG.Pf.CarrierBase.hpk_mulVec_esI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:27:32.372806+00:00
 -- url     : https://prove2.me/theorems/da997cd1-a118-5526-b8f8-a4525b0ed282

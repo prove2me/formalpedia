@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bf.Thm_GlobalTheory_ThK_Dbl_Law_rmul_eq
 -- name    : GlobalTheory.ThK.Dbl.Law.rmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:39.649155+00:00
 -- url     : https://prove2.me/theorems/4fbfd736-37ee-54e5-a5ec-b12dd9230f41

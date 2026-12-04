@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4a.Thm_GlobalTheory_ZEul_rsTerm_zero
 -- name    : GlobalTheory.ZEul.rsTerm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:51.212095+00:00
 -- url     : https://prove2.me/theorems/2a4a28bd-98da-55e3-b7ae-b4dc1233dbff

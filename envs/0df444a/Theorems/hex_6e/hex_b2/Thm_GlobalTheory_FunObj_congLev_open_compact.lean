@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b2.Thm_GlobalTheory_FunObj_congLev_open_compact
 -- name    : GlobalTheory.FunObj.congLev_open_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:34:12.521626+00:00
 -- url     : https://prove2.me/theorems/6eb27cae-b86d-5b9a-8ee6-848918dacace

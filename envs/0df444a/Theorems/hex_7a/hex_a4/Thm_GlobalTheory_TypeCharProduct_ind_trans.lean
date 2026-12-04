@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a4.Thm_GlobalTheory_TypeCharProduct_ind_trans
 -- name    : GlobalTheory.TypeCharProduct.ind_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:26.149579+00:00
 -- url     : https://prove2.me/theorems/7aa431fe-9649-5e8f-a512-ebc8bab6a274

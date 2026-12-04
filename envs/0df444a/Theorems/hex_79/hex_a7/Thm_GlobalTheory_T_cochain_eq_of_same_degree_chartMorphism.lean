@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a7.Thm_GlobalTheory_T_cochain_eq_of_same_degree_chartMorphism
 -- name    : GlobalTheory.T.cochain_eq_of_same_degree_chartMorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:43:11.005939+00:00
 -- url     : https://prove2.me/theorems/79a7c470-cf43-542c-a315-4afed8d43b35

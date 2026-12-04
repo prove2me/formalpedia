@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4d.Thm_GlobalTheory_UU_NondegGen_card_torsion_ext
 -- name    : GlobalTheory.UU.NondegGen.card_torsion_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:13.203813+00:00
 -- url     : https://prove2.me/theorems/584d09a3-0a59-5cd8-beec-4df4bfff1a20

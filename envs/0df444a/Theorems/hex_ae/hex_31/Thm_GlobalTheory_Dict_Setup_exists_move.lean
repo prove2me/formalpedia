@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_31.Thm_GlobalTheory_Dict_Setup_exists_move
 -- name    : GlobalTheory.Dict.Setup.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:44:42.187232+00:00
 -- url     : https://prove2.me/theorems/ae318839-6186-519c-8027-6e5579bf8406

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9c.Thm_GlobalTheory_SplitHecke_chi_of_unit
 -- name    : GlobalTheory.SplitHecke.chi_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:06.651153+00:00
 -- url     : https://prove2.me/theorems/1c9c9751-478e-563b-9641-53735a598634

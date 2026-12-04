@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_17.Thm_Formalism_FourierDecayAlt_P_CutMP_gaugeExistsQQ_of_gCore
 -- name    : Formalism.FourierDecayAlt.P.CutMP.gaugeExistsQQ_of_gCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:38.409083+00:00
 -- url     : https://prove2.me/theorems/5f17137a-e412-5558-bd89-b7ea8a3ab9f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1f.Thm_DiscreteGroups_sglob_DzLc_twKer_twoBlocks_eq_top
 -- name    : DiscreteGroups.sglob.DzLc.twKer_twoBlocks_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:51:05.100219+00:00
 -- url     : https://prove2.me/theorems/f11fa1f5-2d3a-5168-8039-19456d2c3bb9

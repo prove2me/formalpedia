@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_23.Thm_GlobalTheory_FrameMove_exists_carried_forth
 -- name    : GlobalTheory.FrameMove.exists_carried_forth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:40.752523+00:00
 -- url     : https://prove2.me/theorems/de23bbd1-0fba-5be5-a67a-1155d4251469

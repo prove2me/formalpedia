@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3a.Thm_ContinualHardness_Linear_lemma_A_4
 -- name    : ContinualHardness.Linear.lemma_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:12:43.518727+00:00
 -- url     : https://prove2.me/theorems/b33a4b7d-4e7a-489f-83e6-739fe856a20a

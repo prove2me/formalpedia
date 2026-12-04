@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_35.Thm_Formalism_L2_SG_Pf_AlTieLG_not_prime_of_root
 -- name    : Formalism.L2.SG.Pf.AlTieLG.not_prime_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:56:09.628162+00:00
 -- url     : https://prove2.me/theorems/9135ea02-97c3-511b-9ec9-aa5b7fe4609d

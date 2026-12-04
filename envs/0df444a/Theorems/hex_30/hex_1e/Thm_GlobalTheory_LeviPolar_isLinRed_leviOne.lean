@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1e.Thm_GlobalTheory_LeviPolar_isLinRed_leviOne
 -- name    : GlobalTheory.LeviPolar.isLinRed_leviOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:15:25.943384+00:00
 -- url     : https://prove2.me/theorems/301e14c4-3da4-5f3a-97e3-2242b886d243

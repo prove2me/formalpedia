@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a4.Thm_Formalism_FourierDecayAlt_P_PBN_isRadOf_sub
 -- name    : Formalism.FourierDecayAlt.P.PBN.isRadOf_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:35.101209+00:00
 -- url     : https://prove2.me/theorems/d2a4524c-1471-59c2-ba68-0b30ba884701

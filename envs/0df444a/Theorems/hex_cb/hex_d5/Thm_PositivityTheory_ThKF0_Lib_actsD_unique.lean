@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d5.Thm_PositivityTheory_ThKF0_Lib_actsD_unique
 -- name    : PositivityTheory.ThKF0.Lib.actsD_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:20:17.430944+00:00
 -- url     : https://prove2.me/theorems/cbd58e97-606c-551a-9cdc-14d1d1859270

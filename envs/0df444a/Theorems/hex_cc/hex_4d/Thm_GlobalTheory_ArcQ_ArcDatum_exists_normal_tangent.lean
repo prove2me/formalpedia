@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4d.Thm_GlobalTheory_ArcQ_ArcDatum_exists_normal_tangent
 -- name    : GlobalTheory.ArcQ.ArcDatum.exists_normal_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:24:08.654281+00:00
 -- url     : https://prove2.me/theorems/cc4dd14a-0275-52c6-b87f-3ee4b454db79

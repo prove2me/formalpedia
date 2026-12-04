@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2c.Thm_Formalism_L2_Ker_KS_MM_selfDual_lamM
 -- name    : Formalism.L2.Ker.KS.MM.selfDual_lamM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:08.118431+00:00
 -- url     : https://prove2.me/theorems/9b2c78b7-fcd5-581f-900b-ce359b20a512

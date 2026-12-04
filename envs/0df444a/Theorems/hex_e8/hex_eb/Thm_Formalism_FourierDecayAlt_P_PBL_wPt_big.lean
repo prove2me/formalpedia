@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_eb.Thm_Formalism_FourierDecayAlt_P_PBL_wPt_big
 -- name    : Formalism.FourierDecayAlt.P.PBL.wPt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:44:16.882191+00:00
 -- url     : https://prove2.me/theorems/e8eb34b1-3bdf-5566-9d74-6040da4703bb

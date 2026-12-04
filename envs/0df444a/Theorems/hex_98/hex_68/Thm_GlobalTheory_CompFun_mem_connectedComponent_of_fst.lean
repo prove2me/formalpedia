@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_68.Thm_GlobalTheory_CompFun_mem_connectedComponent_of_fst
 -- name    : GlobalTheory.CompFun.mem_connectedComponent_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:50.086781+00:00
 -- url     : https://prove2.me/theorems/98680a5e-8981-5eba-b6fd-dc746d9e90cd

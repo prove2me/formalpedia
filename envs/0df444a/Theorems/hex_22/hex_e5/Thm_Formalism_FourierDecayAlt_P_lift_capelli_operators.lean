@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e5.Thm_Formalism_FourierDecayAlt_P_lift_capelli_operators
 -- name    : Formalism.FourierDecayAlt.P.lift_capelli_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:52:03.045155+00:00
 -- url     : https://prove2.me/theorems/22e5b4aa-ec47-596a-a957-63296f60698b

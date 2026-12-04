@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_03.Thm_GlobalTheory_exists_provA_of_forall_exists_hasParam
 -- name    : GlobalTheory.exists_provA_of_forall_exists_hasParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:39:03.154128+00:00
 -- url     : https://prove2.me/theorems/9f0365a1-f455-553d-bccf-f5f40ae12da0

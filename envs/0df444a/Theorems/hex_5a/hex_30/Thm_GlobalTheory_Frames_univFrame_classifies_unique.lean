@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_30.Thm_GlobalTheory_Frames_univFrame_classifies_unique
 -- name    : GlobalTheory.Frames.univFrame_classifies_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:57.093525+00:00
 -- url     : https://prove2.me/theorems/5a30d36b-89ee-5e60-89f4-6db7a8ece3cb

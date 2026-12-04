@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_23.Thm_GlobalTheory_ToricRank_le_finrank_eigenSub
 -- name    : GlobalTheory.ToricRank.le_finrank_eigenSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:07:32.586984+00:00
 -- url     : https://prove2.me/theorems/3523d78f-900b-5691-9a4e-4c769f411eab

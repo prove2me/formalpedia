@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1e.Thm_GlobalTheory_exists_tobj_of_cover
 -- name    : GlobalTheory.exists_tobj_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:16.400162+00:00
 -- url     : https://prove2.me/theorems/901e3504-453b-55ca-8c41-e17f589f4c0f

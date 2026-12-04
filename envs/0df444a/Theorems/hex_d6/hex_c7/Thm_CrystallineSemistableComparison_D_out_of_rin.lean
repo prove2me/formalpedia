@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c7.Thm_CrystallineSemistableComparison_D_out_of_rin
 -- name    : CrystallineSemistableComparison.D.out_of_rin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:35:13.181648+00:00
 -- url     : https://prove2.me/theorems/d6c74069-dffa-5753-a13f-0717bcb1569a

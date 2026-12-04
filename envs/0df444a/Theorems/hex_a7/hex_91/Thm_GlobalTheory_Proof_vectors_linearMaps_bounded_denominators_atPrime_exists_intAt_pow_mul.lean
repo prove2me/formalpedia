@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_91.Thm_GlobalTheory_Proof_vectors_linearMaps_bounded_denominators_atPrime_exists_intAt_pow_mul
 -- name    : GlobalTheory.Proof.vectors_linearMaps_bounded_denominators_atPrime.exists_intAt_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:45.418723+00:00
 -- url     : https://prove2.me/theorems/a79147bd-880e-5561-9f3e-efe5402ed900

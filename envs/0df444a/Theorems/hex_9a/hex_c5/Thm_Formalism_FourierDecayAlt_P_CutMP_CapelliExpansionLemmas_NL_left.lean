@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c5.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_NL_left
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.NL_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:30.126501+00:00
 -- url     : https://prove2.me/theorems/9ac5d23e-0208-5dc4-9ddd-c11a02ddfbd8

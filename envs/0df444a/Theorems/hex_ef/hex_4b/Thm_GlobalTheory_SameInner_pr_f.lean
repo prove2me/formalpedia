@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4b.Thm_GlobalTheory_SameInner_pr_f
 -- name    : GlobalTheory.SameInner.pr_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:23:50.563587+00:00
 -- url     : https://prove2.me/theorems/ef4b011f-fd06-56be-877d-779deca55935

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1f.Thm_GroundTheory_PAdicHodge_ACris_exists_eq_pow_mul_of_iota_eq_zero
 -- name    : GroundTheory.PAdicHodge.ACris.exists_eq_pow_mul_of_iota_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:41:20.379099+00:00
 -- url     : https://prove2.me/theorems/091f7665-d13a-4e7f-9b1a-4614f39e50e8

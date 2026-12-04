@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e3.Thm_JointNonManip_sne_swap_inequalities
 -- name    : JointNonManip.sne_swap_inequalities
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:11:30.324197+00:00
 -- url     : https://prove2.me/theorems/92e3ec39-e915-44e2-af81-a1deb2e00400

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2d.Thm_GlobalTheory_CompanionTheory_RgCOBlock_LetterGl_mat_id
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.LetterGl.mat_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:48:35.795548+00:00
 -- url     : https://prove2.me/theorems/d52d9b66-1e15-52fa-8ae0-e82f1e7c0e18

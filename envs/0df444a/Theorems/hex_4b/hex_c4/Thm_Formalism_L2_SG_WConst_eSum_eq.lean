@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c4.Thm_Formalism_L2_SG_WConst_eSum_eq
 -- name    : Formalism.L2.SG.WConst.eSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:16:07.638187+00:00
 -- url     : https://prove2.me/theorems/4bc41907-30e8-5b15-8560-75da46fb541b

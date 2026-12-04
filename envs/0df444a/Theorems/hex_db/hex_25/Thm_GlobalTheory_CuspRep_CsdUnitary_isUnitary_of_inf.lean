@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_25.Thm_GlobalTheory_CuspRep_CsdUnitary_isUnitary_of_inf
 -- name    : GlobalTheory.CuspRep.CsdUnitary.isUnitary_of_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:18.128469+00:00
 -- url     : https://prove2.me/theorems/db255acc-3f47-5c62-9df6-69577616e736

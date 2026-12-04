@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9f.Thm_P2M_GlobalTheory_IntShell_nabs_pow__4ae07cff8011
 -- name    : P2M_GlobalTheory_IntShell_nabs_pow__4ae07cff8011
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:56.841569+00:00
 -- url     : https://prove2.me/theorems/399f9ab3-5ed8-5c4c-8e7f-8a4f95d8d984

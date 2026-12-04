@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c2.Thm_GlobalTheory_DefiniteDecompObj_doubleCosets_mass
 -- name    : GlobalTheory.DefiniteDecompObj.doubleCosets_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:50:33.622048+00:00
 -- url     : https://prove2.me/theorems/54c2e502-9002-5db1-8e5d-7d43a7bc61b1

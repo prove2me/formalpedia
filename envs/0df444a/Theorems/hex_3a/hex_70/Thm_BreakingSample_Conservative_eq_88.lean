@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_70.Thm_BreakingSample_Conservative_eq_88
 -- name    : BreakingSample.Conservative.eq_88
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:55.950788+00:00
 -- url     : https://prove2.me/theorems/3a70be39-711a-421c-ac27-1891922fa61d

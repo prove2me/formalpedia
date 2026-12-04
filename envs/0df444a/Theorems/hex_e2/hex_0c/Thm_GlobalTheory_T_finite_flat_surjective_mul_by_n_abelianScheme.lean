@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0c.Thm_GlobalTheory_T_finite_flat_surjective_mul_by_n_abelianScheme
 -- name    : GlobalTheory.T.finite_flat_surjective_mul_by_n_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:19.19301+00:00
 -- url     : https://prove2.me/theorems/e20c882e-dbae-586e-be1b-81dcc7d7dfc6

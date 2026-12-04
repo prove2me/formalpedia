@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7b.Thm_GlobalTheory_Balanced_exists_add
 -- name    : GlobalTheory.Balanced.exists_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:27:41.873105+00:00
 -- url     : https://prove2.me/theorems/c67bbf46-45d1-5007-8149-3920f8c5d6e4

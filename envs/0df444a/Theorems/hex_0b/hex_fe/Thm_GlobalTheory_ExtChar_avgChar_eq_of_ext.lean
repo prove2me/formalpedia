@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fe.Thm_GlobalTheory_ExtChar_avgChar_eq_of_ext
 -- name    : GlobalTheory.ExtChar.avgChar_eq_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:45.17188+00:00
 -- url     : https://prove2.me/theorems/0bfeff54-3493-5c7b-ba72-cf61ce507c17

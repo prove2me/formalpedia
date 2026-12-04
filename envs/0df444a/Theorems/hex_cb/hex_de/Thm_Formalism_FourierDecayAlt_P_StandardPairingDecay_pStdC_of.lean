@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_de.Thm_Formalism_FourierDecayAlt_P_StandardPairingDecay_pStdC_of
 -- name    : Formalism.FourierDecayAlt.P.StandardPairingDecay.pStdC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:32:34.162379+00:00
 -- url     : https://prove2.me/theorems/cbde5e4f-1a7c-5bd1-ae18-bbae34683706

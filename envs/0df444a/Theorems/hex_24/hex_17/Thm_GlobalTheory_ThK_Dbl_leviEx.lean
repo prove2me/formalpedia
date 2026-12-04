@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_17.Thm_GlobalTheory_ThK_Dbl_leviEx
 -- name    : GlobalTheory.ThK.Dbl.leviEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:34:16.539698+00:00
 -- url     : https://prove2.me/theorems/24172188-1990-56af-b12d-d60bd9717b98

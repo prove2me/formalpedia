@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6a.Thm_GlobalTheory_FiniteGroupLifts_liftsExist_of_twist_empty
 -- name    : GlobalTheory.FiniteGroupLifts.liftsExist_of_twist_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:24:22.910368+00:00
 -- url     : https://prove2.me/theorems/946af077-17de-5731-904f-3d144ee19ba1

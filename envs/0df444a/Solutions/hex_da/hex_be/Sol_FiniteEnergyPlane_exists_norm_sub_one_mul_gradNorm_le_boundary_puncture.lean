@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_norm_sub_one_mul_gradNorm_le_boundary_puncture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-03T15:33:19.641956+00:00
 -- url     : https://prove2.me/submissions/9811ddba-632b-4199-895b-4cfd3ac5de62
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_36.hex_d5.Thm_FiniteEnergyPlane_exists_blowup_points_within

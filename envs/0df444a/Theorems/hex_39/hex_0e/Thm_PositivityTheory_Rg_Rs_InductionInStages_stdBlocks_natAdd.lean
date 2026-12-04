@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0e.Thm_PositivityTheory_Rg_Rs_InductionInStages_stdBlocks_natAdd
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.stdBlocks_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:36.29107+00:00
 -- url     : https://prove2.me/theorems/390eedfd-f83b-5889-aebe-6bed50a37012

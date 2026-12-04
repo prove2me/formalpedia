@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6f.Thm_GlobalTheory_ThK_Dbl_absE_det
 -- name    : GlobalTheory.ThK.Dbl.absE_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:17:27.334359+00:00
 -- url     : https://prove2.me/theorems/a66ff3ce-7399-5ff6-8ead-7a404dcb83d5

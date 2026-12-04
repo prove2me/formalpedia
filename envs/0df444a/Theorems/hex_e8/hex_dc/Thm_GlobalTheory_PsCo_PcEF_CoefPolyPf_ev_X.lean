@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_dc.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_ev_X
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.ev_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:01.036621+00:00
 -- url     : https://prove2.me/theorems/e8dc044e-a5f8-5e7d-a3e6-38599775964d

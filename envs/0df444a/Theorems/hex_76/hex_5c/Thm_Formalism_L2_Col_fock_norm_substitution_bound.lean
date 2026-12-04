@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5c.Thm_Formalism_L2_Col_fock_norm_substitution_bound
 -- name    : Formalism.L2.Col.fock_norm_substitution_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:57.454465+00:00
 -- url     : https://prove2.me/theorems/765c900b-c65e-584c-8666-08479fee260f

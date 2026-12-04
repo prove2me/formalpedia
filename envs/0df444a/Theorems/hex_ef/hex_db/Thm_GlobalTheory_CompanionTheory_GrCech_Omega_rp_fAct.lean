@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_db.Thm_GlobalTheory_CompanionTheory_GrCech_Omega_rp_fAct
 -- name    : GlobalTheory.CompanionTheory.GrCech.Omega.rp_fAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:49.606772+00:00
 -- url     : https://prove2.me/theorems/efdba51c-84c3-52e3-a361-f71c5787863c

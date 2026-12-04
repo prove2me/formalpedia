@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fb.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_clsTie_of
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.clsTie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:24:08.173689+00:00
 -- url     : https://prove2.me/theorems/47fb213e-1acc-57d2-9d7a-edb503af227d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_94.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_Bd_sum
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.Bd.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:47:46.559819+00:00
 -- url     : https://prove2.me/theorems/c494467a-461d-57a0-9c17-6ff3adb60008

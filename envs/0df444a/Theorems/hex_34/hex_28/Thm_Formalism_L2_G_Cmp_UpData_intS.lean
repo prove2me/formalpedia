@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_28.Thm_Formalism_L2_G_Cmp_UpData_intS
 -- name    : Formalism.L2.G.Cmp.UpData.intS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:23:47.597436+00:00
 -- url     : https://prove2.me/theorems/3428b45c-82fc-5a3a-a7e0-81222f7b8945

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_49.Thm_GlobalTheory_SplitHecke_Cosets_intM_of_range_le
 -- name    : GlobalTheory.SplitHecke.Cosets.intM_of_range_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:05.872361+00:00
 -- url     : https://prove2.me/theorems/df49ade3-d46b-5e0b-b3ab-e16e0feab0bb

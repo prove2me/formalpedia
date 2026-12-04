@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a6.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_agreement_on_domain_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.agreement_on_domain_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:04:36.496263+00:00
 -- url     : https://prove2.me/theorems/01a6daf2-7680-5a72-a480-f1ba48005875

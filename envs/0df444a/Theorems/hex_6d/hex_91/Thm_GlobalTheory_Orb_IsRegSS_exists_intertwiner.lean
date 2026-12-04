@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_91.Thm_GlobalTheory_Orb_IsRegSS_exists_intertwiner
 -- name    : GlobalTheory.Orb.IsRegSS.exists_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:23:29.19156+00:00
 -- url     : https://prove2.me/theorems/6d91cc8f-b0df-5e1f-8d3f-e38afb28a998

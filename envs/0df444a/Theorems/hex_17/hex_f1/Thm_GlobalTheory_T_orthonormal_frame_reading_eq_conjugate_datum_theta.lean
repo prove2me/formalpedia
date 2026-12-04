@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f1.Thm_GlobalTheory_T_orthonormal_frame_reading_eq_conjugate_datum_theta
 -- name    : GlobalTheory.T.orthonormal_frame_reading_eq_conjugate_datum_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:20:57.097749+00:00
 -- url     : https://prove2.me/theorems/17f1c65f-6cd6-5d84-b8e2-ad83b847157c

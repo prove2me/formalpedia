@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e3.Thm_GlobalTheory_T_sectionsHaveFiniteDimension_invariance_isomorphisms
 -- name    : GlobalTheory.T.sectionsHaveFiniteDimension_invariance_isomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:53.600431+00:00
 -- url     : https://prove2.me/theorems/ace39434-d684-5c98-ac21-b0e85051180c

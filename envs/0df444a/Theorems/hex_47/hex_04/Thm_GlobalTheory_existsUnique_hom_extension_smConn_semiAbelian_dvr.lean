@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_04.Thm_GlobalTheory_existsUnique_hom_extension_smConn_semiAbelian_dvr
 -- name    : GlobalTheory.existsUnique_hom_extension_smConn_semiAbelian_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:43:20.601156+00:00
 -- url     : https://prove2.me/theorems/47049e50-d42a-51fc-9a60-7dc5cfd957a7

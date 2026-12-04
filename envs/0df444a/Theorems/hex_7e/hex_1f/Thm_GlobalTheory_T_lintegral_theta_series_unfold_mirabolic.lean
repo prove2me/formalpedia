@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1f.Thm_GlobalTheory_T_lintegral_theta_series_unfold_mirabolic
 -- name    : GlobalTheory.T.lintegral_theta_series_unfold_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:53.388457+00:00
 -- url     : https://prove2.me/theorems/7e1ff28c-16c9-5845-b25e-a89bef697f78

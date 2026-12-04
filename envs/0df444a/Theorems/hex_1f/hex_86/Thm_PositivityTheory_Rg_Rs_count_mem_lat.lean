@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_86.Thm_PositivityTheory_Rg_Rs_count_mem_lat
 -- name    : PositivityTheory.Rg.Rs.count.mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:34:56.353305+00:00
 -- url     : https://prove2.me/theorems/1f8656be-113f-5343-ae6e-78439551e8f0

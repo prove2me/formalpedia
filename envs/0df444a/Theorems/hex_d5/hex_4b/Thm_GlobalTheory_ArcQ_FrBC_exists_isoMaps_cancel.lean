@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4b.Thm_GlobalTheory_ArcQ_FrBC_exists_isoMaps_cancel
 -- name    : GlobalTheory.ArcQ.FrBC.exists_isoMaps_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:25:11.485924+00:00
 -- url     : https://prove2.me/theorems/d54b8bca-fb07-5197-96bb-8d0395604453

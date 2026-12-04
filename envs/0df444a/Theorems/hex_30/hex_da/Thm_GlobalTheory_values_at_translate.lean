@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_da.Thm_GlobalTheory_values_at_translate
 -- name    : GlobalTheory.values_at_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:43:08.947852+00:00
 -- url     : https://prove2.me/theorems/30daffc8-c9ba-5ca7-bf11-a955c7ea814b

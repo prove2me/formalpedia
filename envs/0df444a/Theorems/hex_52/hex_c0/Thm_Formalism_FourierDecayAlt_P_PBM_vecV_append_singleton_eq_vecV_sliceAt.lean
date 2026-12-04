@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c0.Thm_Formalism_FourierDecayAlt_P_PBM_vecV_append_singleton_eq_vecV_sliceAt
 -- name    : Formalism.FourierDecayAlt.P.PBM.vecV_append_singleton_eq_vecV_sliceAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:30.153749+00:00
 -- url     : https://prove2.me/theorems/52c0647b-aada-5b6f-9dec-4480065ea3f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_32.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Growth_wt_eq_hs_sq_05829b3ff7fc
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Growth_wt_eq_hs_sq_05829b3ff7fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:47:42.73317+00:00
 -- url     : https://prove2.me/theorems/a3326293-2dfb-56ff-b31f-17aaca8a9a4d

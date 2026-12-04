@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b4.Thm_GlobalTheory_WeylMinorDual_bidet_lead
 -- name    : GlobalTheory.WeylMinorDual.bidet_lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:46:20.885415+00:00
 -- url     : https://prove2.me/theorems/3bb46b76-1468-5831-8269-1e66b750890c

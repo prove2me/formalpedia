@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_65.Thm_GlobalTheory_ThK_Dbl_hecke_div
 -- name    : GlobalTheory.ThK.Dbl.hecke_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:17:45.932803+00:00
 -- url     : https://prove2.me/theorems/8a653a37-fc0a-5b3b-8dfd-7f2831f02fa3

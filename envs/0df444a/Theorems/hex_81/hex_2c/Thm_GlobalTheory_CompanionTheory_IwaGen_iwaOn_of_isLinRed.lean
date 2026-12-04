@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2c.Thm_GlobalTheory_CompanionTheory_IwaGen_iwaOn_of_isLinRed
 -- name    : GlobalTheory.CompanionTheory.IwaGen.iwaOn_of_isLinRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:24.375693+00:00
 -- url     : https://prove2.me/theorems/812cf06f-fe1b-5c10-aa4c-02b7ae2f334c

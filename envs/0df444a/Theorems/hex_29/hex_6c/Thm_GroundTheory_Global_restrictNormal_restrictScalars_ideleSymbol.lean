@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6c.Thm_GroundTheory_Global_restrictNormal_restrictScalars_ideleSymbol
 -- name    : GroundTheory.Global.restrictNormal_restrictScalars_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:56:40.389249+00:00
 -- url     : https://prove2.me/theorems/296c2a1e-6b23-586e-81cd-2b03692b5414

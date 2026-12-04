@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fa.Thm_GlobalTheory_T_exists_principalPolarization_symmetric_squareRoot
 -- name    : GlobalTheory.T.exists_principalPolarization_symmetric_squareRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:01.026133+00:00
 -- url     : https://prove2.me/theorems/d0fa19f9-ccea-503f-8671-8c3b90c216b3

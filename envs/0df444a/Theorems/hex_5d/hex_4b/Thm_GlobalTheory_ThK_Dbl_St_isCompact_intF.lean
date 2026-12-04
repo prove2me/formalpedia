@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4b.Thm_GlobalTheory_ThK_Dbl_St_isCompact_intF
 -- name    : GlobalTheory.ThK.Dbl.St.isCompact_intF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:27.468157+00:00
 -- url     : https://prove2.me/theorems/5d4bc6d0-034c-59b3-8f95-6c795e9874c0

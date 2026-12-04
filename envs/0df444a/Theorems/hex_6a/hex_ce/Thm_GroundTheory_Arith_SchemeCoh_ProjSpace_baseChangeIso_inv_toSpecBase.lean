@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ce.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_baseChangeIso_inv_toSpecBase
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.baseChangeIso_inv_toSpecBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:29.319191+00:00
 -- url     : https://prove2.me/theorems/6ace6058-0928-5a4a-b00e-e07964e142e6

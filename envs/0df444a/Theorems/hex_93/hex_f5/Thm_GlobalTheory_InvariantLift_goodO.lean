@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f5.Thm_GlobalTheory_InvariantLift_goodO
 -- name    : GlobalTheory.InvariantLift.goodO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:03:06.502849+00:00
 -- url     : https://prove2.me/theorems/93f5348b-eab4-5bcc-bd72-ef549ea288db

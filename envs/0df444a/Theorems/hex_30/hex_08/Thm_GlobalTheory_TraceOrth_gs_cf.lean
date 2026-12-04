@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_08.Thm_GlobalTheory_TraceOrth_gs_cf
 -- name    : GlobalTheory.TraceOrth.gs_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:53.845154+00:00
 -- url     : https://prove2.me/theorems/30083847-65ad-5940-9f75-bb154a59d25b

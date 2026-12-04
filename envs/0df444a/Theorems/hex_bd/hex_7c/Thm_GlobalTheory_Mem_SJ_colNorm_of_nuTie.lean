@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7c.Thm_GlobalTheory_Mem_SJ_colNorm_of_nuTie
 -- name    : GlobalTheory.Mem.SJ.colNorm_of_nuTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:01.41136+00:00
 -- url     : https://prove2.me/theorems/bd7c8919-5d63-516a-bcda-e63ece05002e

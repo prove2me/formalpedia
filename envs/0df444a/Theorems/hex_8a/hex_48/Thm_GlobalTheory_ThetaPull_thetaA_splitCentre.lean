@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_48.Thm_GlobalTheory_ThetaPull_thetaA_splitCentre
 -- name    : GlobalTheory.ThetaPull.thetaA_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:08.300869+00:00
 -- url     : https://prove2.me/theorems/8a48a3ff-cd0f-541d-925d-d49168691dc1

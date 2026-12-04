@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a9.Thm_Formalism_MainNotions_N_Ln03_Pf_expansion_at_one
 -- name    : Formalism.MainNotions.N.Ln03.Pf.expansion_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:28:42.635931+00:00
 -- url     : https://prove2.me/theorems/06a94600-13a1-53df-9733-ae8245e6cae1

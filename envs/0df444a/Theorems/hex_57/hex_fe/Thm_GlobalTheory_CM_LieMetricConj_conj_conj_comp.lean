@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fe.Thm_GlobalTheory_CM_LieMetricConj_conj_conj_comp
 -- name    : GlobalTheory.CM.LieMetricConj.conj_conj_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:53.702772+00:00
 -- url     : https://prove2.me/theorems/57fe1a93-2f0d-5335-8a44-3ca72b2096c5

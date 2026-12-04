@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_05.Thm_GlobalTheory_StdReps_localization_conj_le_of_le
 -- name    : GlobalTheory.StdReps.localization_conj_le_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:48:00.748942+00:00
 -- url     : https://prove2.me/theorems/4b05d9ab-a943-556d-80d6-02bba3eeb0ec

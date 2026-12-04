@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_05.Thm_PositivityTheory_ThKCT_Fr_stab_dec
 -- name    : PositivityTheory.ThKCT.Fr.stab_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:45:42.091254+00:00
 -- url     : https://prove2.me/theorems/a405048d-6d0e-51ae-ac81-a950d33d3a0a

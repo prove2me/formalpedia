@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7f.Thm_GlobalTheory_FormalValue_gs_mul_gm_eq
 -- name    : GlobalTheory.FormalValue.gs_mul_gm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:45:33.313017+00:00
 -- url     : https://prove2.me/theorems/467fa526-b62d-5528-95e3-ef434b502ed6

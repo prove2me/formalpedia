@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ea.Thm_GlobalTheory_Frames_TestDescent_exists_chart_cover
 -- name    : GlobalTheory.Frames.TestDescent.exists_chart_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:30.271557+00:00
 -- url     : https://prove2.me/theorems/b3eaedc7-8ae3-5998-a81d-2acc6aa16a95

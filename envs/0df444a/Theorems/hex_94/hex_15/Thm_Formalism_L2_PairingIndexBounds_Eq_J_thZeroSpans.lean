@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_15.Thm_Formalism_L2_PairingIndexBounds_Eq_J_thZeroSpans
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.thZeroSpans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:25:31.674656+00:00
 -- url     : https://prove2.me/theorems/941566cd-64c5-5868-a935-cc70f06d3717

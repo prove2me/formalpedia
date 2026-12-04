@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_04.Thm_GlobalTheory_SteepMult_restrAct_apply
 -- name    : GlobalTheory.SteepMult.restrAct_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:17.643327+00:00
 -- url     : https://prove2.me/theorems/39044c0f-feb5-5ee2-a3fe-6fbd06c43562

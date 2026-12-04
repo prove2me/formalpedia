@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b0.Thm_GlobalTheory_T_thetaLevel_adjoint_primitive_of_dense_eighth_powers
 -- name    : GlobalTheory.T.thetaLevel_adjoint_primitive_of_dense_eighth_powers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:40.624979+00:00
 -- url     : https://prove2.me/theorems/1bb009a7-a06a-5721-9cb8-4e94105ab0e6

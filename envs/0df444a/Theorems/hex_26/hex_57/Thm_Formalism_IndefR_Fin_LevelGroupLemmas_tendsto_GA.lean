@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_57.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_tendsto_GA
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.tendsto_GA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:28.579436+00:00
 -- url     : https://prove2.me/theorems/2657e093-e76c-5c18-838b-d61acd33d3b1

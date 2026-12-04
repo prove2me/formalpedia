@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f2.Thm_GlobalTheory_EX_OB_Bridge_exists_T_of_over
 -- name    : GlobalTheory.EX.OB.Bridge.exists_T_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:37.408171+00:00
 -- url     : https://prove2.me/theorems/5bf27988-7b73-5881-8bfa-07976211b976

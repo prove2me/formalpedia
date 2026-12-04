@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b3.Thm_GlobalTheory_AdTh_Dic_letter
 -- name    : GlobalTheory.AdTh.Dic.letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:57:25.415759+00:00
 -- url     : https://prove2.me/theorems/69b3006a-f5ce-5c2b-89f4-29d56ab7f5c2

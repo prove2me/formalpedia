@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_28.Thm_Formalism_L2_G_Cmp_delta_rat
 -- name    : Formalism.L2.G.Cmp.delta_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:11.453182+00:00
 -- url     : https://prove2.me/theorems/a9285d3d-0551-5984-83d1-e27ab136776f

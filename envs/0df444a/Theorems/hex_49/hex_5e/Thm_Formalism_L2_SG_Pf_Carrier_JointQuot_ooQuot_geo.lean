@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5e.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_ooQuot_geo
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.ooQuot_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:47:08.091736+00:00
 -- url     : https://prove2.me/theorems/495e7f1f-7b71-5ff0-bc38-532feb4ebff9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_64.Thm_GlobalTheory_LowTypeDetermined_eq_zero_of_bumps
 -- name    : GlobalTheory.LowTypeDetermined.eq_zero_of_bumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:42.599146+00:00
 -- url     : https://prove2.me/theorems/20645f49-cec0-5997-973d-6449e0acbbbe

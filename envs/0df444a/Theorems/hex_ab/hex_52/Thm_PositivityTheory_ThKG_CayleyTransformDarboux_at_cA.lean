@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_52.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_at_cA
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.at_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:56.723141+00:00
 -- url     : https://prove2.me/theorems/ab520e16-0da2-57eb-a19d-d260e288788b

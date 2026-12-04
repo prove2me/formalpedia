@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_52.Thm_GlobalTheory_ColPeriod_pairBK_mem_one
 -- name    : GlobalTheory.ColPeriod.pairBK_mem_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:10.210951+00:00
 -- url     : https://prove2.me/theorems/6d52ca51-a381-5983-ab8f-58108dd6b118

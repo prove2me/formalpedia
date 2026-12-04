@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2a.Thm_GlobalTheory_T_torusTorsion_to_abelianTorsion_theta_action
 -- name    : GlobalTheory.T.torusTorsion_to_abelianTorsion_theta_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:39:32.66138+00:00
 -- url     : https://prove2.me/theorems/4f2ac7f7-9988-58df-bc74-dccce2ee4880

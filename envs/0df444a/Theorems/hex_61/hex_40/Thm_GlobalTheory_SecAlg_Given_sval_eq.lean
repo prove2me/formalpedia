@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_40.Thm_GlobalTheory_SecAlg_Given_sval_eq
 -- name    : GlobalTheory.SecAlg.Given.sval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:24.677257+00:00
 -- url     : https://prove2.me/theorems/614013fa-a5f1-59c7-ab99-5f3cabab1ce6

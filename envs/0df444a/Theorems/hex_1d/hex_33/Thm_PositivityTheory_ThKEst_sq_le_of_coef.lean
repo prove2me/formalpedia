@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_33.Thm_PositivityTheory_ThKEst_sq_le_of_coef
 -- name    : PositivityTheory.ThKEst.sq_le_of_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:22.80615+00:00
 -- url     : https://prove2.me/theorems/1d337d22-d9c4-5132-bd03-75c66b668fa6

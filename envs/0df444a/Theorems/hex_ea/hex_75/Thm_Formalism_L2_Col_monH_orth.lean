@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_75.Thm_Formalism_L2_Col_monH_orth
 -- name    : Formalism.L2.Col.monH_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:59:48.918502+00:00
 -- url     : https://prove2.me/theorems/ea751e8a-9ad1-596c-87ec-c978c64363aa

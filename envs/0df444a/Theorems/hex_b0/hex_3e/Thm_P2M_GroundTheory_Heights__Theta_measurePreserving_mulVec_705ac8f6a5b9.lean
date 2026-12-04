@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3e.Thm_P2M_GroundTheory_Heights__Theta_measurePreserving_mulVec_705ac8f6a5b9
 -- name    : P2M_GroundTheory_Heights__Theta_measurePreserving_mulVec_705ac8f6a5b9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:17:19.550673+00:00
 -- url     : https://prove2.me/theorems/b03ec3f6-8e67-57b6-8e12-e227c44efdac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9c.Thm_GlobalTheory_LastSteps_frsF_symm_mem
 -- name    : GlobalTheory.LastSteps.frsF_symm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:54:34.240321+00:00
 -- url     : https://prove2.me/theorems/7a9c42b1-6a69-58e4-8b6a-839d04090b8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a1.Thm_Formalism_L2_SG_Pf_ScalarFramePf_iso_span
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.iso_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:15.713301+00:00
 -- url     : https://prove2.me/theorems/09a1126e-190e-594a-b38e-2cb45c698f6a

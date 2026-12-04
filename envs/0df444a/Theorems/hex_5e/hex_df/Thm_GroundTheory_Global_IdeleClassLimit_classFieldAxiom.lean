@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_df.Thm_GroundTheory_Global_IdeleClassLimit_classFieldAxiom
 -- name    : GroundTheory.Global.IdeleClassLimit.classFieldAxiom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:38.17815+00:00
 -- url     : https://prove2.me/theorems/5edfed8c-24ba-55f6-a6fe-49ccf04607c9

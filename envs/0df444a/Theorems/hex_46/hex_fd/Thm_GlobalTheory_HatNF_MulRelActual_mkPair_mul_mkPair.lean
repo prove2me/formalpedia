@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fd.Thm_GlobalTheory_HatNF_MulRelActual_mkPair_mul_mkPair
 -- name    : GlobalTheory.HatNF.MulRelActual.mkPair_mul_mkPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:15:50.160572+00:00
 -- url     : https://prove2.me/theorems/46fd2a1c-1ef3-5dbd-8722-e6e4081c832a

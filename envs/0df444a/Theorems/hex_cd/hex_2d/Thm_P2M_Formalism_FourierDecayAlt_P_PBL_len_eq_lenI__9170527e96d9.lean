@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2d.Thm_P2M_Formalism_FourierDecayAlt_P_PBL_len_eq_lenI__9170527e96d9
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBL_len_eq_lenI__9170527e96d9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:36:25.869822+00:00
 -- url     : https://prove2.me/theorems/cd2deb8a-dc07-576f-95a5-b4656fba81c8

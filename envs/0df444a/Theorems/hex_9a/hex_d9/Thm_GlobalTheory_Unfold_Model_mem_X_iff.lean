@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d9.Thm_GlobalTheory_Unfold_Model_mem_X_iff
 -- name    : GlobalTheory.Unfold.Model.mem_X_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:37.705686+00:00
 -- url     : https://prove2.me/theorems/9ad91562-fe6e-5f46-a012-5fdc7a130fa9

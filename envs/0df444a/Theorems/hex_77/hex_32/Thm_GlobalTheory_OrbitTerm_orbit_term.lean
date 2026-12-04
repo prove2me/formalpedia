@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_32.Thm_GlobalTheory_OrbitTerm_orbit_term
 -- name    : GlobalTheory.OrbitTerm.orbit_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:16.250811+00:00
 -- url     : https://prove2.me/theorems/77327fc0-7cc0-59ee-ac6b-2cba4e8c65f8

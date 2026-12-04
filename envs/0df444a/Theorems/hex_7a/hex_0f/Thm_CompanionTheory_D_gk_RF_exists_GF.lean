@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0f.Thm_CompanionTheory_D_gk_RF_exists_GF
 -- name    : CompanionTheory.D.gk.RF.exists_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:42.563706+00:00
 -- url     : https://prove2.me/theorems/7a0fb958-b51f-55ac-9d95-0b0e7ec442d9

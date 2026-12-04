@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_25.Thm_GroundTheory_Global_HeckeCharacter_completedLFunction_eq_rootNumber_mul
 -- name    : GroundTheory.Global.HeckeCharacter.completedLFunction_eq_rootNumber_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:15.013038+00:00
 -- url     : https://prove2.me/theorems/fd2517a0-153d-5541-b270-632e6835d05e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7e.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_sqrt_ratio_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.sqrt_ratio_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:33.553259+00:00
 -- url     : https://prove2.me/theorems/977e9d23-344e-5d4d-ac1d-7b140ae7383b

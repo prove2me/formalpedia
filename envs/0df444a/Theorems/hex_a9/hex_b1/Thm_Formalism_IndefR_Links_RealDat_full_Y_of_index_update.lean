@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b1.Thm_Formalism_IndefR_Links_RealDat_full_Y_of_index_update
 -- name    : Formalism.IndefR.Links.RealDat.full_Y_of_index_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:53.501237+00:00
 -- url     : https://prove2.me/theorems/a9b1c923-dc20-5641-9f78-5fc190b2720f

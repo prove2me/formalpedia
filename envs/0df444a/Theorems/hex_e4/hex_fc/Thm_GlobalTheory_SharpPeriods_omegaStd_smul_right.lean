@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fc.Thm_GlobalTheory_SharpPeriods_omegaStd_smul_right
 -- name    : GlobalTheory.SharpPeriods.omegaStd_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:36.100419+00:00
 -- url     : https://prove2.me/theorems/e4fcec50-a34c-5831-9951-5eae64168e64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_14.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_sAExh_of_avgCutoff
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.sAExh_of_avgCutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:49.617841+00:00
 -- url     : https://prove2.me/theorems/8914b6c6-5785-5e86-ba38-769ed9db5d05

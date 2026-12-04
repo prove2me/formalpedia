@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_GA_gAJComm_of_thetaJ
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.GA.gAJComm_of_thetaJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:40.448814+00:00
 -- url     : https://prove2.me/theorems/0e1efcff-4a30-5057-84a3-a6eb70b5bf3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_dd.Thm_GlobalTheory_T_lineBundle_product_acyclic_of_affine_base_acyclic
 -- name    : GlobalTheory.T.lineBundle_product_acyclic_of_affine_base_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:05:04.377211+00:00
 -- url     : https://prove2.me/theorems/15dd82cb-d488-5f27-b3eb-273870988ff2

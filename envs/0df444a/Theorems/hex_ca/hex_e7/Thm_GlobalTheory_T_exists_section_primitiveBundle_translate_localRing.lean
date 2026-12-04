@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e7.Thm_GlobalTheory_T_exists_section_primitiveBundle_translate_localRing
 -- name    : GlobalTheory.T.exists_section_primitiveBundle_translate_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:15:35.072619+00:00
 -- url     : https://prove2.me/theorems/cae764ab-0e24-5f71-8c7c-bcc4d66a18f3

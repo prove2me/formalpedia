@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5d.Thm_GroundTheory_Global_mem_homConstSet
 -- name    : GroundTheory.Global.mem_homConstSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:04.87628+00:00
 -- url     : https://prove2.me/theorems/f55de21c-8749-5bba-8df8-402268aac219

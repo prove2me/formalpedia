@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_17.Thm_GlobalTheory_TwistChoice_exists_readsAt_of_cover
 -- name    : GlobalTheory.TwistChoice.exists_readsAt_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:36:16.124923+00:00
 -- url     : https://prove2.me/theorems/8317ab50-5566-5186-9012-5d61a8afcfaf

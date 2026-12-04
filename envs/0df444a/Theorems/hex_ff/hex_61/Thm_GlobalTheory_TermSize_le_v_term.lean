@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_61.Thm_GlobalTheory_TermSize_le_v_term
 -- name    : GlobalTheory.TermSize.le_v_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:01.90401+00:00
 -- url     : https://prove2.me/theorems/ff6180c8-6372-5a60-b36b-061b6d855cdc

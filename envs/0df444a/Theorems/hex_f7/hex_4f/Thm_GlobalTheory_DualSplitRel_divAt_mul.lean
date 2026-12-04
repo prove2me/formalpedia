@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4f.Thm_GlobalTheory_DualSplitRel_divAt_mul
 -- name    : GlobalTheory.DualSplitRel.divAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:20:38.462174+00:00
 -- url     : https://prove2.me/theorems/f74feab7-b79c-5098-9a26-3d220c908e76

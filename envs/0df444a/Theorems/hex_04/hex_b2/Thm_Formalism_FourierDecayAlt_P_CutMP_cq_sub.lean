@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b2.Thm_Formalism_FourierDecayAlt_P_CutMP_cq_sub
 -- name    : Formalism.FourierDecayAlt.P.CutMP.cq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:11:12.96286+00:00
 -- url     : https://prove2.me/theorems/04b25293-2645-5034-82ed-e5299a72d952

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_72.Thm_GlobalTheory_HCUnitary_isAdmOn_iff
 -- name    : GlobalTheory.HCUnitary.isAdmOn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:05:48.361696+00:00
 -- url     : https://prove2.me/theorems/c2726280-26b2-5935-a7c9-dd472270c965

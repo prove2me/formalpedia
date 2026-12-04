@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_80.Thm_GlobalTheory_T_adjoint_endomorphisms_cubeLB_of_dense_fibres
 -- name    : GlobalTheory.T.adjoint_endomorphisms_cubeLB_of_dense_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:12.816192+00:00
 -- url     : https://prove2.me/theorems/dd802ac8-6ecb-573e-ad7b-079ab97c39c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_2a.Thm_GlobalTheory_Jet_MultGap_orth_of_ne
 -- name    : GlobalTheory.Jet.MultGap.orth_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:58.445151+00:00
 -- url     : https://prove2.me/theorems/cc2a9e3d-02fc-5163-8e1f-ae5964020433

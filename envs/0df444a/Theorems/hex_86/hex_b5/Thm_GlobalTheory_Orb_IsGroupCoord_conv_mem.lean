@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b5.Thm_GlobalTheory_Orb_IsGroupCoord_conv_mem
 -- name    : GlobalTheory.Orb.IsGroupCoord.conv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:00:56.688529+00:00
 -- url     : https://prove2.me/theorems/86b51e9a-9896-515c-a293-154da0e638ce

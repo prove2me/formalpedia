@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_8a.Thm_GlobalTheory_TorusTangent_ext_val
 -- name    : GlobalTheory.TorusTangent.ext_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:35.399324+00:00
 -- url     : https://prove2.me/theorems/2e8a8752-30e0-5940-ac33-57bd37689ec7

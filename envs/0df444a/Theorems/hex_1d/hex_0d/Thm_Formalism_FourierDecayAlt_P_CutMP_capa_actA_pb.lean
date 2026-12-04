@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_capa_actA_pb
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capa_actA_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:37.776657+00:00
 -- url     : https://prove2.me/theorems/1d0df5ce-abe2-54cd-8d32-d6a96c3ce108

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c7.Thm_GlobalTheory_FrameMove_isCombAt_iff
 -- name    : GlobalTheory.FrameMove.isCombAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:47.508767+00:00
 -- url     : https://prove2.me/theorems/15c7988c-630b-5ccc-9a27-7a09636ca98c

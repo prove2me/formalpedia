@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4b.Thm_Formalism_L2_G_RelativeIndexFlags_Core_blk_lhs
 -- name    : Formalism.L2.G.RelativeIndexFlags.Core.blk_lhs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:57:36.613821+00:00
 -- url     : https://prove2.me/theorems/964b5aec-7edd-5459-86ec-e9f8b64128cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c1.Thm_GlobalTheory_T_cofactorTwistRelation_dualWeight_involutive
 -- name    : GlobalTheory.T.cofactorTwistRelation_dualWeight_involutive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:16:24.196308+00:00
 -- url     : https://prove2.me/theorems/6bc1ad06-7a44-57dc-ada8-10a4098169e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3b.Thm_Formalism_FourierDecayAlt_P_PBG_matrix_good_level_resolvent
 -- name    : Formalism.FourierDecayAlt.P.PBG.matrix_good_level_resolvent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:53:21.634723+00:00
 -- url     : https://prove2.me/theorems/723b7412-165e-5a04-a361-13abaf949b89

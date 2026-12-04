@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_26.Thm_GlobalTheory_GO_norm_muInvDet
 -- name    : GlobalTheory.GO.norm_muInvDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:55:46.942698+00:00
 -- url     : https://prove2.me/theorems/dd262987-418f-5d89-abf5-3ffc31c18c71

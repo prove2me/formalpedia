@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_39.Thm_GlobalTheory_ThK_Dbl_TC_theta_smul
 -- name    : GlobalTheory.ThK.Dbl.TC.theta_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:17:34.275402+00:00
 -- url     : https://prove2.me/theorems/7b399951-4149-5146-bc5a-a35c1b994af7

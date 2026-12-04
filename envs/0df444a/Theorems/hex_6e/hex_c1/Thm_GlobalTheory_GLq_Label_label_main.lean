@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c1.Thm_GlobalTheory_GLq_Label_label_main
 -- name    : GlobalTheory.GLq.Label.label_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:58.040366+00:00
 -- url     : https://prove2.me/theorems/6ec1bba9-cab2-5b23-b7eb-42136f5d86a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ee.Thm_GlobalTheory_Hk3_ResWitt_redL_mul
 -- name    : GlobalTheory.Hk3.ResWitt.redL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:58:44.258547+00:00
 -- url     : https://prove2.me/theorems/79ee6e93-d59a-55ec-a548-22cf40129ffe

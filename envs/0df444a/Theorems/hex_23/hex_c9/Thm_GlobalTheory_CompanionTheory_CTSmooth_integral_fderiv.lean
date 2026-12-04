@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c9.Thm_GlobalTheory_CompanionTheory_CTSmooth_integral_fderiv
 -- name    : GlobalTheory.CompanionTheory.CTSmooth.integral_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:24.202078+00:00
 -- url     : https://prove2.me/theorems/23c95539-a4c0-5ad3-9e46-144c24d52a74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_11.Thm_GlobalTheory_DetFields_det_of_stab
 -- name    : GlobalTheory.DetFields.det_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:15:53.572172+00:00
 -- url     : https://prove2.me/theorems/71117b25-bf2d-5d9e-a955-50bbfa349d9e

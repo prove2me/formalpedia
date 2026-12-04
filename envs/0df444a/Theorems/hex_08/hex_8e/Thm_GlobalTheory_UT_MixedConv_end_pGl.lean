@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_8e.Thm_GlobalTheory_UT_MixedConv_end_pGl
 -- name    : GlobalTheory.UT.MixedConv.end_pGl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:28.101788+00:00
 -- url     : https://prove2.me/theorems/088e0455-81e3-5c43-9d3d-6b46af3a9f74

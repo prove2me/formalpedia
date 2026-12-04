@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_80.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_approxK
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.approxK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:34.950223+00:00
 -- url     : https://prove2.me/theorems/57808ad7-5d14-5aea-b073-eaace595eb5c

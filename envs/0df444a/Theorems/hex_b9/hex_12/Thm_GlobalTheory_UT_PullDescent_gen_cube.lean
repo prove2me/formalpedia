@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_12.Thm_GlobalTheory_UT_PullDescent_gen_cube
 -- name    : GlobalTheory.UT.PullDescent.gen_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:23.863675+00:00
 -- url     : https://prove2.me/theorems/b9120caa-f481-5624-81c4-f2528aaf4cde

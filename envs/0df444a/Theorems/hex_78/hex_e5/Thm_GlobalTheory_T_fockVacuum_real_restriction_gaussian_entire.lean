@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e5.Thm_GlobalTheory_T_fockVacuum_real_restriction_gaussian_entire
 -- name    : GlobalTheory.T.fockVacuum_real_restriction_gaussian_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:54:42.714667+00:00
 -- url     : https://prove2.me/theorems/78e56d97-410f-501d-812d-f97f82d4aa87

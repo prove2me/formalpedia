@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_91.Thm_GlobalTheory_CharValCompare_chiDet_vp
 -- name    : GlobalTheory.CharValCompare.chiDet_vp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:45:14.338394+00:00
 -- url     : https://prove2.me/theorems/7a91a1a1-9ca1-5c4c-987c-4e2b8c16ed18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_00.Thm_GlobalTheory_PsCo_Pc3_sgM_pB_sgM
 -- name    : GlobalTheory.PsCo.Pc3.sgM_pB_sgM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:21.13888+00:00
 -- url     : https://prove2.me/theorems/980077d8-7bd1-5c34-85e0-794fd56c8356

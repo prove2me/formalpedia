@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_39.Thm_Formalism_L2_SG_Pf_WFL_interlace_of
 -- name    : Formalism.L2.SG.Pf.WFL.interlace_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:15:09.410261+00:00
 -- url     : https://prove2.me/theorems/ee39e5b1-4432-503f-84d2-69e04ecc89a8

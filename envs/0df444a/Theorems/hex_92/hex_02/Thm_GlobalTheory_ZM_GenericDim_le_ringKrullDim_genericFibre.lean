@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_02.Thm_GlobalTheory_ZM_GenericDim_le_ringKrullDim_genericFibre
 -- name    : GlobalTheory.ZM.GenericDim.le_ringKrullDim_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:24.382025+00:00
 -- url     : https://prove2.me/theorems/9202a2a5-a6eb-529d-b8f1-a3ca438f2f65

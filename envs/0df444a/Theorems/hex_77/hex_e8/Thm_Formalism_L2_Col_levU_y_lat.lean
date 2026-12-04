@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e8.Thm_Formalism_L2_Col_levU_y_lat
 -- name    : Formalism.L2.Col.levU_y_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:59:45.775946+00:00
 -- url     : https://prove2.me/theorems/77e8e05e-ecd2-5191-b0f0-009cb6081efe

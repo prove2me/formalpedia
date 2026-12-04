@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ce.Thm_GlobalTheory_ZH_SecProp_proportional_of_crd
 -- name    : GlobalTheory.ZH.SecProp.proportional_of_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:32.154941+00:00
 -- url     : https://prove2.me/theorems/8cce9a38-44d0-59ad-9935-8917cca5ad98

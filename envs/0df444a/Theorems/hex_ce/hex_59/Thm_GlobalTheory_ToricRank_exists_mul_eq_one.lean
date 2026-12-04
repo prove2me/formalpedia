@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_59.Thm_GlobalTheory_ToricRank_exists_mul_eq_one
 -- name    : GlobalTheory.ToricRank.exists_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:45.887265+00:00
 -- url     : https://prove2.me/theorems/ce592458-8b16-59cf-a956-7eca57f5e42a

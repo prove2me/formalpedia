@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a3.Thm_PrefixMixLearn_Proper_corollary_h_4
 -- name    : PrefixMixLearn.Proper.corollary_h_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:46:24.002984+00:00
 -- url     : https://prove2.me/theorems/9da31ad1-f961-4928-96f1-47b29005c31f

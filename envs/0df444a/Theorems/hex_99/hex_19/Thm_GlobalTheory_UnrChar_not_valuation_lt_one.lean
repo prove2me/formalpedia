@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_19.Thm_GlobalTheory_UnrChar_not_valuation_lt_one
 -- name    : GlobalTheory.UnrChar.not_valuation_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:37.686917+00:00
 -- url     : https://prove2.me/theorems/99198511-c573-59e8-9735-d959ff32b9b4

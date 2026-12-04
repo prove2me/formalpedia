@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8a.Thm_GlobalTheory_FormCorr_exists_form_correction
 -- name    : GlobalTheory.FormCorr.exists_form_correction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:44:51.298155+00:00
 -- url     : https://prove2.me/theorems/7f8acc0a-901e-54ec-99bc-25632a963be3

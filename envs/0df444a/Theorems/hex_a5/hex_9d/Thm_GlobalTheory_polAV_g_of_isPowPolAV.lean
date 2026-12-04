@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9d.Thm_GlobalTheory_polAV_g_of_isPowPolAV
 -- name    : GlobalTheory.polAV_g_of_isPowPolAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:36:48.071882+00:00
 -- url     : https://prove2.me/theorems/a59d7685-ca40-5995-b682-73d0a704dcb2

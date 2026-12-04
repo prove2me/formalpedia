@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3c.Thm_GlobalTheory_ThetaExtend_dim_of_generic
 -- name    : GlobalTheory.ThetaExtend.dim_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:49.753023+00:00
 -- url     : https://prove2.me/theorems/d83c3e79-9508-5cbf-9d10-3c61995008fd

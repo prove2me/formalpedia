@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_46.Thm_GlobalTheory_SecAlg_existsUnique_sec
 -- name    : GlobalTheory.SecAlg.existsUnique_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:16:02.200463+00:00
 -- url     : https://prove2.me/theorems/1546df06-887a-52ce-959b-2ecd2000fb3b

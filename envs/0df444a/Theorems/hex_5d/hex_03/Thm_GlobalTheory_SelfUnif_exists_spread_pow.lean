@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_03.Thm_GlobalTheory_SelfUnif_exists_spread_pow
 -- name    : GlobalTheory.SelfUnif.exists_spread_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:45.073909+00:00
 -- url     : https://prove2.me/theorems/5d037b34-8fbf-5880-ad6d-755326dd3132

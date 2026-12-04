@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a1.Thm_Formalism_FourierDecayAlt_P_CutMP_trJ_foldr
 -- name    : Formalism.FourierDecayAlt.P.CutMP.trJ_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:57.6003+00:00
 -- url     : https://prove2.me/theorems/afa181d3-7657-5b10-94b3-f279759592f6

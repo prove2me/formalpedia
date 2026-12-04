@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_dc.Thm_GlobalTheory_CuspRep_Central_continuous_char
 -- name    : GlobalTheory.CuspRep.Central.continuous_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:46.274932+00:00
 -- url     : https://prove2.me/theorems/2cdc2813-6c19-526f-9fe7-1dea24828ad3

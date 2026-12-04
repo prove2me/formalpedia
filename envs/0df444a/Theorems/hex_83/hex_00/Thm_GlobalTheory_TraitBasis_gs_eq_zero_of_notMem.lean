@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_00.Thm_GlobalTheory_TraitBasis_gs_eq_zero_of_notMem
 -- name    : GlobalTheory.TraitBasis.gs_eq_zero_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:33.973053+00:00
 -- url     : https://prove2.me/theorems/8300262f-9066-513b-a9cc-99b6ca66bd48

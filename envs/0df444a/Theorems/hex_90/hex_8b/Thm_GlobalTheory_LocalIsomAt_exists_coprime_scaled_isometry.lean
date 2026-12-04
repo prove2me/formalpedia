@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8b.Thm_GlobalTheory_LocalIsomAt_exists_coprime_scaled_isometry
 -- name    : GlobalTheory.LocalIsomAt.exists_coprime_scaled_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:39:30.879505+00:00
 -- url     : https://prove2.me/theorems/908b012d-5dcc-5c58-8b02-17a7d123583e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9b.Thm_GlobalTheory_CompanionTheory_ClosedSubgroupUnits_exists_isExpLieAlgebra
 -- name    : GlobalTheory.CompanionTheory.ClosedSubgroupUnits.exists_isExpLieAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:46.850169+00:00
 -- url     : https://prove2.me/theorems/109b8c97-b535-5548-9e99-38b4182e003a

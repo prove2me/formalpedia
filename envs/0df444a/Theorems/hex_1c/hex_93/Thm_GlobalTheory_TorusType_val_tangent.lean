@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_93.Thm_GlobalTheory_TorusType_val_tangent
 -- name    : GlobalTheory.TorusType.val_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:16.343968+00:00
 -- url     : https://prove2.me/theorems/1c930e13-9ebc-5d4d-a926-56e2e87c3a14

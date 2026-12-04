@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3e.Thm_Formalism_L2_SG_Pf_LocJEq_range_smap
 -- name    : Formalism.L2.SG.Pf.LocJEq.range_smap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:43.836723+00:00
 -- url     : https://prove2.me/theorems/953e5371-16a8-5593-b331-10a970a17f52

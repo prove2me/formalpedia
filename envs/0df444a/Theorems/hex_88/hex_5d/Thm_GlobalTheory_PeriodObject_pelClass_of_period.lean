@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5d.Thm_GlobalTheory_PeriodObject_pelClass_of_period
 -- name    : GlobalTheory.PeriodObject.pelClass_of_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:09.143573+00:00
 -- url     : https://prove2.me/theorems/885d6d55-6064-5a91-bbbf-cbed70899b71

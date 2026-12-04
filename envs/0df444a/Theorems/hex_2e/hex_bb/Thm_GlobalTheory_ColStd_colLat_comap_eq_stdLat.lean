@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bb.Thm_GlobalTheory_ColStd_colLat_comap_eq_stdLat
 -- name    : GlobalTheory.ColStd.colLat_comap_eq_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:48:34.650076+00:00
 -- url     : https://prove2.me/theorems/2ebb6053-439d-548b-bd75-51a7659360e4

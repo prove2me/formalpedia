@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d7.Thm_GlobalTheory_TraitBasis_exists_comb_of_independent
 -- name    : GlobalTheory.TraitBasis.exists_comb_of_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:38.642675+00:00
 -- url     : https://prove2.me/theorems/a6d7fe56-2953-5443-806e-05301bdbfa7a

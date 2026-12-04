@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_45.Thm_GlobalTheory_NormHom_lieNormSq_comp
 -- name    : GlobalTheory.NormHom.lieNormSq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:58:57.99614+00:00
 -- url     : https://prove2.me/theorems/bc455627-7e74-5564-86c7-fa39713aa434

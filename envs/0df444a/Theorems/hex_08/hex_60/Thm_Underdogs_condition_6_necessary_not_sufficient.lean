@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_60.Thm_Underdogs_condition_6_necessary_not_sufficient
 -- name    : Underdogs.condition_6_necessary_not_sufficient
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:53:57.361807+00:00
 -- url     : https://prove2.me/theorems/0860d5f0-349b-4b0e-b49d-5443a3f28006

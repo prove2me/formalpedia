@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ce.Thm_NAGFlow_PredCorr_corrector_relation
 -- name    : NAGFlow.PredCorr.corrector_relation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:30:03.496118+00:00
 -- url     : https://prove2.me/theorems/3ecebf62-c0d3-4561-b3c9-53c82789ee03

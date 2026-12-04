@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bf.Thm_GlobalTheory_T_adjointHalfDatum_stabilizerPair_move
 -- name    : GlobalTheory.T.adjointHalfDatum_stabilizerPair_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:52.538277+00:00
 -- url     : https://prove2.me/theorems/9cbf1f65-0c9b-5c6d-a119-26daeee846ee

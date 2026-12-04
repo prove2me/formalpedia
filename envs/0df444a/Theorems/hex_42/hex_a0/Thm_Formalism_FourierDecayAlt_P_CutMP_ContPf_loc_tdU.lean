@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a0.Thm_Formalism_FourierDecayAlt_P_CutMP_ContPf_loc_tdU
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ContPf.loc_tdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:54:17.029002+00:00
 -- url     : https://prove2.me/theorems/42a02eab-502d-54b8-908d-8a83b021ea73

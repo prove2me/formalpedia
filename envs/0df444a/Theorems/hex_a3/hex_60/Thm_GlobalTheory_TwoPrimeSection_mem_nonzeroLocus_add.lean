@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_60.Thm_GlobalTheory_TwoPrimeSection_mem_nonzeroLocus_add
 -- name    : GlobalTheory.TwoPrimeSection.mem_nonzeroLocus_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:51.367751+00:00
 -- url     : https://prove2.me/theorems/a360d6ce-624e-51f3-8efc-fd61fa7e7927

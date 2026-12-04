@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c1.Thm_GlobalTheory_TamePow_exists_pow_locK
 -- name    : GlobalTheory.TamePow.exists_pow_locK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:36.938466+00:00
 -- url     : https://prove2.me/theorems/eec1f5bd-f0b0-5c20-a8b9-8dce4dd0923f

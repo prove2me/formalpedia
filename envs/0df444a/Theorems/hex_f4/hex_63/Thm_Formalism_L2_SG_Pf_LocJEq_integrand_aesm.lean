@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_63.Thm_Formalism_L2_SG_Pf_LocJEq_integrand_aesm
 -- name    : Formalism.L2.SG.Pf.LocJEq.integrand_aesm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:58:09.552292+00:00
 -- url     : https://prove2.me/theorems/f4638143-fd28-5d72-aed9-9f688827d6ce

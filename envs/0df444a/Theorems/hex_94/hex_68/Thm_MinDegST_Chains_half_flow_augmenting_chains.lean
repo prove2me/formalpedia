@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_68.Thm_MinDegST_Chains_half_flow_augmenting_chains
 -- name    : MinDegST.Chains.half_flow_augmenting_chains
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:24.405712+00:00
 -- url     : https://prove2.me/theorems/9468d215-a7e8-5ada-9d2f-01760150c26d

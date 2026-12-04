@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c2.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_GA_group_action_pairing_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.GA.group_action_pairing_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:10:20.841907+00:00
 -- url     : https://prove2.me/theorems/0bc2fbdd-18e9-5f26-b30f-f0627a02e029

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bd.Thm_GlobalTheory_AdaptUnitary_exists_unitary_of_selfDual
 -- name    : GlobalTheory.AdaptUnitary.exists_unitary_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:46:44.694909+00:00
 -- url     : https://prove2.me/theorems/28bdb9ec-d318-5945-93fb-c5d153c5dca6

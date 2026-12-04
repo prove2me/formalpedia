@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8f.Thm_PositivityTheory_ThKEnd_split_trans
 -- name    : PositivityTheory.ThKEnd.split_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:31.68326+00:00
 -- url     : https://prove2.me/theorems/f88f1d72-3cc0-564f-94f1-56213ca6827c

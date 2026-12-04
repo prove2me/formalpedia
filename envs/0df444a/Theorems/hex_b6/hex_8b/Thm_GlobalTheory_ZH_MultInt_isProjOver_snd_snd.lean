@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8b.Thm_GlobalTheory_ZH_MultInt_isProjOver_snd_snd
 -- name    : GlobalTheory.ZH.MultInt.isProjOver_snd_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:21.225191+00:00
 -- url     : https://prove2.me/theorems/b68b0223-063d-52a0-beea-e40b7a3a20fb

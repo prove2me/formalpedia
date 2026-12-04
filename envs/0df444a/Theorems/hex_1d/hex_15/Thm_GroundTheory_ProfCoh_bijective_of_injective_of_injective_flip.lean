@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_15.Thm_GroundTheory_ProfCoh_bijective_of_injective_of_injective_flip
 -- name    : GroundTheory.ProfCoh.bijective_of_injective_of_injective_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:56.367152+00:00
 -- url     : https://prove2.me/theorems/1d156e84-620f-55f2-a4cd-aff15bf67e2c

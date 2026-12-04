@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2e.Thm_GlobalTheory_Ex_Arch_tripleSt_of_laws
 -- name    : GlobalTheory.Ex.Arch.tripleSt_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:11.816729+00:00
 -- url     : https://prove2.me/theorems/212ef125-7228-52ec-890c-fbdff1a1fd4f

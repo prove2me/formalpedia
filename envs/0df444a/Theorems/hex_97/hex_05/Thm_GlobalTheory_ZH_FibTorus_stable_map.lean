@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_05.Thm_GlobalTheory_ZH_FibTorus_stable_map
 -- name    : GlobalTheory.ZH.FibTorus.stable_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:06.507944+00:00
 -- url     : https://prove2.me/theorems/97053a35-9050-51d6-8ccf-7e4d044e39d6

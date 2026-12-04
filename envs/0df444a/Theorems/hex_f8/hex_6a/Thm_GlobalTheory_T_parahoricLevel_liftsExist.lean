@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_6a.Thm_GlobalTheory_T_parahoricLevel_liftsExist
 -- name    : GlobalTheory.T.parahoricLevel_liftsExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:01:53.408813+00:00
 -- url     : https://prove2.me/theorems/f86ae247-a67a-5c69-b6e2-3781d294c145

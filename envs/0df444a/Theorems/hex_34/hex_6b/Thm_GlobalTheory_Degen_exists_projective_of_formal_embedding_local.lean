@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6b.Thm_GlobalTheory_Degen_exists_projective_of_formal_embedding_local
 -- name    : GlobalTheory.Degen.exists_projective_of_formal_embedding_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:28.783497+00:00
 -- url     : https://prove2.me/theorems/346bfd09-12d0-544a-8e40-c71e408e2520

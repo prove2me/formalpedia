@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_54.Thm_PositivityTheory_ThKF0_Grow_Fi_exists_pi
 -- name    : PositivityTheory.ThKF0.Grow.Fi.exists_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:02.933654+00:00
 -- url     : https://prove2.me/theorems/cd5469f3-eb73-5c91-b307-f2378074525d

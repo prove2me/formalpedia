@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d3.Thm_Formalism_L2_KerInert_Dict_phWAll_of
 -- name    : Formalism.L2.KerInert.Dict.phWAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:28:44.386055+00:00
 -- url     : https://prove2.me/theorems/81d3ca32-117e-5c87-9ea7-70501b22f49b

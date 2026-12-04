@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cd.Thm_Formalism_L2_SG_Pf_NcVal_volTypV_of_cnt
 -- name    : Formalism.L2.SG.Pf.NcVal.volTypV_of_cnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:57.997848+00:00
 -- url     : https://prove2.me/theorems/60cd5dc0-92a6-5b8f-b87d-b343789fc690

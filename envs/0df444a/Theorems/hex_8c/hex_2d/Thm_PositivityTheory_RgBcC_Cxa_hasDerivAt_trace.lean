@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2d.Thm_PositivityTheory_RgBcC_Cxa_hasDerivAt_trace
 -- name    : PositivityTheory.RgBcC.Cxa.hasDerivAt_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:09.378876+00:00
 -- url     : https://prove2.me/theorems/8c2deec8-9bba-5625-a425-364a5672ad01

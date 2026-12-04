@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_73.Thm_PositivityTheory_ThKF_mkR_eq_zero
 -- name    : PositivityTheory.ThKF.mkR_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:08.424218+00:00
 -- url     : https://prove2.me/theorems/747383db-e3b0-5931-a9ea-f92473054732

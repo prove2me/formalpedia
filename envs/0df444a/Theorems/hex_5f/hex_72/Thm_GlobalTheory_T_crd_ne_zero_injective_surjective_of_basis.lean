@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_72.Thm_GlobalTheory_T_crd_ne_zero_injective_surjective_of_basis
 -- name    : GlobalTheory.T.crd_ne_zero_injective_surjective_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:43:19.466687+00:00
 -- url     : https://prove2.me/theorems/5f721e66-aaca-5f69-98fe-230f863fbc74

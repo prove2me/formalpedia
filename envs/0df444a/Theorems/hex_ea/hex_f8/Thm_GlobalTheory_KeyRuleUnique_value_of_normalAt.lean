@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f8.Thm_GlobalTheory_KeyRuleUnique_value_of_normalAt
 -- name    : GlobalTheory.KeyRuleUnique.value_of_normalAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:31.541552+00:00
 -- url     : https://prove2.me/theorems/eaf8a1c1-d274-5b48-84ed-b19a09b73f51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_21.Thm_Formalism_L2_Col_host_emb_ne
 -- name    : Formalism.L2.Col.host_emb_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:55:35.240008+00:00
 -- url     : https://prove2.me/theorems/992128d6-e14f-5375-89ee-9be3715a2f8c

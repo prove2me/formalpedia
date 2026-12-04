@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_da.Thm_Formalism_IndefR_Links_exists_localWeil_vacuum_kernel
 -- name    : Formalism.IndefR.Links.exists_localWeil_vacuum_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:09.882179+00:00
 -- url     : https://prove2.me/theorems/07daf587-5e72-5fb9-9a41-2c682773005f

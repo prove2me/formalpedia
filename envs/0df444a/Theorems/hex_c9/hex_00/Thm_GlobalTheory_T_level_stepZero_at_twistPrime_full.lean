@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_00.Thm_GlobalTheory_T_level_stepZero_at_twistPrime_full
 -- name    : GlobalTheory.T.level_stepZero_at_twistPrime_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:55.540162+00:00
 -- url     : https://prove2.me/theorems/c900475e-cba1-575b-8c70-2a775ebcbdf0

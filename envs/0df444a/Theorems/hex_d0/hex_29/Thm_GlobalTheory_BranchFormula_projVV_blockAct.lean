@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_29.Thm_GlobalTheory_BranchFormula_projVV_blockAct
 -- name    : GlobalTheory.BranchFormula.projVV_blockAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:23:37.615154+00:00
 -- url     : https://prove2.me/theorems/d029dbb6-8e42-52d4-96c1-58f641717f1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f5.Thm_GlobalTheory_ObjExCompare_hyp_second_iff
 -- name    : GlobalTheory.ObjExCompare.hyp_second_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:12.252209+00:00
 -- url     : https://prove2.me/theorems/bcf59750-cfb3-5ad7-a59f-376093dda3aa

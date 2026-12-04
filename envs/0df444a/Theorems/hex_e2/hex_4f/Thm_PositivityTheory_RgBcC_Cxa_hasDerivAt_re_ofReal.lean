@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4f.Thm_PositivityTheory_RgBcC_Cxa_hasDerivAt_re_ofReal
 -- name    : PositivityTheory.RgBcC.Cxa.hasDerivAt_re_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:07.38155+00:00
 -- url     : https://prove2.me/theorems/e24fec77-16da-5e44-9d4e-184f9a78d61f

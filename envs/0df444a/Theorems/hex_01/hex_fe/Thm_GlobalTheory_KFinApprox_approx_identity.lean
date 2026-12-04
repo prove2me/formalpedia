@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fe.Thm_GlobalTheory_KFinApprox_approx_identity
 -- name    : GlobalTheory.KFinApprox.approx_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:04:33.814147+00:00
 -- url     : https://prove2.me/theorems/01feb929-27e0-5b2a-ab98-8bcf8feff795

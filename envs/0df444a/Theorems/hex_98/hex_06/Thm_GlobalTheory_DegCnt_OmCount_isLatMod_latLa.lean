@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_06.Thm_GlobalTheory_DegCnt_OmCount_isLatMod_latLa
 -- name    : GlobalTheory.DegCnt.OmCount.isLatMod_latLa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:46:05.633907+00:00
 -- url     : https://prove2.me/theorems/98062468-cf1b-57d7-8c57-35c90d787cee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b3.Thm_GroundTheory_Automorphic_dotProduct_mulVec_single_add
 -- name    : GroundTheory.Automorphic.dotProduct_mulVec_single_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:49.328916+00:00
 -- url     : https://prove2.me/theorems/8eb3727e-27d6-5c19-aaa9-c16cc3a34571

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f8.Thm_GlobalTheory_CompanionTheory_LocSlice_pair_bound
 -- name    : GlobalTheory.CompanionTheory.LocSlice.pair_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:24:13.306974+00:00
 -- url     : https://prove2.me/theorems/adf85803-582c-54de-8781-d025ba722299

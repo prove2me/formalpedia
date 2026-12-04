@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_82.Thm_GlobalTheory_ThK_Dbl_Dense_actsD_dop
 -- name    : GlobalTheory.ThK.Dbl.Dense.actsD_dop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:28:48.804974+00:00
 -- url     : https://prove2.me/theorems/718235f3-1bb4-5455-913e-f7631718f55e

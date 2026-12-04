@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_66.Thm_GlobalTheory_Equiv_StdSpace_lattice_clause_iff
 -- name    : GlobalTheory.Equiv.StdSpace.lattice_clause_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:23.32175+00:00
 -- url     : https://prove2.me/theorems/a1660fd6-3603-5c4b-aaaa-79920cd28355

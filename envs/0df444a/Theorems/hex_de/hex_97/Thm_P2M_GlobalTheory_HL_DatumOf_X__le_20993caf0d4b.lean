@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_97.Thm_P2M_GlobalTheory_HL_DatumOf_X__le_20993caf0d4b
 -- name    : P2M_GlobalTheory_HL_DatumOf_X__le_20993caf0d4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:35:39.371305+00:00
 -- url     : https://prove2.me/theorems/de9798a1-b17e-5895-84e3-ec3612299901

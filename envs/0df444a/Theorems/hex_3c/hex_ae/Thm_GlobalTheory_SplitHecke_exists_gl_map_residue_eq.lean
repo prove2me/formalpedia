@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ae.Thm_GlobalTheory_SplitHecke_exists_gl_map_residue_eq
 -- name    : GlobalTheory.SplitHecke.exists_gl_map_residue_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:39.832567+00:00
 -- url     : https://prove2.me/theorems/3cae8a2b-a931-5c0a-b18d-c7341260637c

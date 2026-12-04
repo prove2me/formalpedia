@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_50.Thm_GlobalTheory_ColNorms_StepRows_weights_rows
 -- name    : GlobalTheory.ColNorms.StepRows.weights_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:45.991147+00:00
 -- url     : https://prove2.me/theorems/4b50cb80-aa0e-59ac-af19-2e70c72154fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_82.Thm_Formalism_L2_Ker_Base_eNat_normSq
 -- name    : Formalism.L2.Ker.Base.eNat_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:03:11.131298+00:00
 -- url     : https://prove2.me/theorems/ed82ed21-b24d-5f50-ab31-05fd498891b2

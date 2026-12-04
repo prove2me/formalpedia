@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_49.Thm_P2M_Formalism_L2_SG_Pf_Cnt_R3_f__mem_MMg_8cb73765513e
 -- name    : P2M_Formalism_L2_SG_Pf_Cnt_R3_f__mem_MMg_8cb73765513e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:29:56.367153+00:00
 -- url     : https://prove2.me/theorems/0c498813-f938-5b1d-acc1-3dc7c1ce1bae

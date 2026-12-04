@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.Computability.VPVNP.CompressorRecords.ScheduledTrace.eventually_locatedRuns_at
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-03T20:19:44.136137+00:00
 -- url     : https://prove2.me/submissions/5c13711d-58fc-4745-a752-850899a65c58
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.Algebra.Basic
 import Mathlib.Algebra.Algebra.Rat

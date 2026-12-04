@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_50.Thm_GlobalTheory_AmpleSubring_relAmple_subring
 -- name    : GlobalTheory.AmpleSubring.relAmple_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:44:33.320015+00:00
 -- url     : https://prove2.me/theorems/d2501533-c9c8-577a-93bf-0f6f09ad77dd

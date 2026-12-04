@@ -1,0 +1,51 @@
+-- Prove2me | Definitions.hex_50.hex_c5.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_HeightShare
+-- name    : Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_HeightShare
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-03T23:33:41.690383+00:00
+-- url     : https://prove2.me/theorems/50c5d2cc-9625-5ab9-95dd-fc8cbb693f1c
+-- title:
+--   Height Share
+-- statement:
+--   Definitions and structural lemmas for Height Share, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/HeightShare.lean
+
+import Mathlib
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_05.hex_a0.Def_Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ConjEMemHostFIff
+import Definitions.hex_d3.hex_78.Def_Formalism_LocalRingCardinality_Params
+import Definitions.hex_ea.hex_43.Def_Formalism_LocalRingCardinality_DataHost
+import Definitions.hex_7d.hex_df.Def_Formalism_FrobeniusOrbits_Statement
+import Definitions.hex_1d.hex_d2.Def_Formalism_SharpRestriction_CuspSpanNormBounds_Point
+import Definitions.hex_2a.hex_d3.Def_Formalism_HermitianLattices_StatementLat
+import Definitions.hex_aa.hex_6d.Def_Formalism_HarderNarasimhan_Statement
+import Definitions.hex_b3.hex_f6.Def_Formalism_FrobeniusOrbits_HostThickExists
+import Definitions.hex_b6.hex_d7.Def_Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection
+import Definitions.hex_28.hex_e3.Def_Formalism_LocalRingCardinality_DataSpaces
+import Definitions.hex_9c.hex_86.Def_Formalism_WeaklyAdmissibleFiltrations_Statement
+import Definitions.hex_f4.hex_e4.Def_Formalism_LocalRingCardinality_DataRows
+import Definitions.hex_1b.hex_42.Def_Formalism_SatakeDualWeyl_Statement
+import Definitions.hex_b8.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_DataNLoc
+import Definitions.hex_28.hex_b2.Def_Formalism_HarderNarasimhan_StatementPl
+import Definitions.hex_49.hex_4e.Def_Formalism_HermitianLattices_StatementMass
+import Definitions.hex_60.hex_bb.Def_Formalism_LocalRingCardinality_DataArith
+import Definitions.hex_6e.hex_d2.Def_Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef
+import Definitions.hex_4d.hex_11.Def_Formalism_LatticeSlopes_Statement
+import Definitions.hex_9e.hex_6b.Def_Formalism_FockGram_StatementHerm
+import Definitions.hex_fa.hex_ab.Def_Formalism_ThetaLiftIndependence_Statement
+import Definitions.hex_74.hex_8a.Def_Formalism_SharpRestriction_CuspSpanNormBounds_DataS
+import Definitions.hex_99.hex_bd.Def_Formalism_LocalRingCardinality_DataKernels
+import Definitions.hex_e4.hex_9d.Def_Formalism_HermitianLattices_StatementMaj
+import Definitions.hex_8c.hex_a4.Def_Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_HenselQuad
+import Definitions.hex_13.hex_db.Def_Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_SecondConstantOfGaussSum
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+

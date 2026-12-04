@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ad.Thm_GlobalTheory_St_G_LinkCheck_embA_rat
 -- name    : GlobalTheory.St.G.LinkCheck.embA_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:19:55.932218+00:00
 -- url     : https://prove2.me/theorems/0cadd31b-0cab-5c22-bbbb-ea3414adf660

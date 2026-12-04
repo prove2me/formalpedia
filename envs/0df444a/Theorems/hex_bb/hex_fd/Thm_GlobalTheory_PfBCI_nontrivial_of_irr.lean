@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fd.Thm_GlobalTheory_PfBCI_nontrivial_of_irr
 -- name    : GlobalTheory.PfBCI.nontrivial_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:58.486615+00:00
 -- url     : https://prove2.me/theorems/bbfd47c7-8f4c-53c6-87da-441c10a5e876

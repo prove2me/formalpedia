@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_25.Thm_PositivityTheory_ThKEst_sum_lam
 -- name    : PositivityTheory.ThKEst.sum_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:02.435243+00:00
 -- url     : https://prove2.me/theorems/d3251d7b-d9e7-50e8-a020-92aecdd3d550

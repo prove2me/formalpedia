@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_91.Thm_GlobalTheory_HatInt_uMat_add_smul
 -- name    : GlobalTheory.HatInt.uMat_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:48:42.149932+00:00
 -- url     : https://prove2.me/theorems/6b91eb62-fd1c-518e-a0f1-77a447792799

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fc.Thm_P2M_Formalism_L2_SG_Pf_StabShape__Of_one_678e82598d8e
 -- name    : P2M_Formalism_L2_SG_Pf_StabShape__Of_one_678e82598d8e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:27:30.455476+00:00
 -- url     : https://prove2.me/theorems/23fc7f2e-7e81-59e1-8bfe-4e8fe1210d74

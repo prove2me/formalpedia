@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a0.Thm_Formalism_L2_Col_rll_rho_one
 -- name    : Formalism.L2.Col.rll_rho_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:26.787161+00:00
 -- url     : https://prove2.me/theorems/84a0bb5a-7423-5eb4-9e91-202f15b29393

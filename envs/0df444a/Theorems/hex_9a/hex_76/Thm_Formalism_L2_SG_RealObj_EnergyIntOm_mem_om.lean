@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_76.Thm_Formalism_L2_SG_RealObj_EnergyIntOm_mem_om
 -- name    : Formalism.L2.SG.RealObj.EnergyIntOm.mem_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:16:40.220904+00:00
 -- url     : https://prove2.me/theorems/9a7623c1-eb30-508d-8b67-1e81720f9f38

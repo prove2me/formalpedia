@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_da.Thm_GlobalTheory_CompanionTheory_TorusMono_torus_unit_eq_char_mul
 -- name    : GlobalTheory.CompanionTheory.TorusMono.torus_unit_eq_char_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:53:05.351501+00:00
 -- url     : https://prove2.me/theorems/05da316b-3455-5da0-802f-9875252cab23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fd.Thm_GlobalTheory_EndAlg_exists_end_of_thickenings
 -- name    : GlobalTheory.EndAlg.exists_end_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:21:15.291717+00:00
 -- url     : https://prove2.me/theorems/fcfdf769-de84-5115-94ce-57eea00777e7

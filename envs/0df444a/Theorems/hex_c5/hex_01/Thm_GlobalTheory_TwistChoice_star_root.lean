@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_01.Thm_GlobalTheory_TwistChoice_star_root
 -- name    : GlobalTheory.TwistChoice.star_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:22.373755+00:00
 -- url     : https://prove2.me/theorems/c5011415-b0bb-5655-8e28-3f2a13834acf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_56.Thm_Formalism_L2_Col_monomial_weight_lower_bound
 -- name    : Formalism.L2.Col.monomial_weight_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:59:59.393887+00:00
 -- url     : https://prove2.me/theorems/a2569d30-e730-5fd9-aa93-2abcfd2245c6

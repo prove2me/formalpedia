@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e7.Thm_GlobalTheory_T_theta_ideal_prime_avoiding_variable
 -- name    : GlobalTheory.T.theta_ideal_prime_avoiding_variable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:52.858802+00:00
 -- url     : https://prove2.me/theorems/24e71cd0-2c70-5798-a7da-58b5cc7b3757

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b1.Thm_GlobalTheory_BundleForm_exists_formIs
 -- name    : GlobalTheory.BundleForm.exists_formIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:44:32.696828+00:00
 -- url     : https://prove2.me/theorems/84b1889b-b440-5057-8e59-bfbe80740d9a

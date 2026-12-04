@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d7.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_lam_opAdj_tail
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.lam_opAdj_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:10.276179+00:00
 -- url     : https://prove2.me/theorems/dad7abfe-255f-500e-91e5-edb5726595b3

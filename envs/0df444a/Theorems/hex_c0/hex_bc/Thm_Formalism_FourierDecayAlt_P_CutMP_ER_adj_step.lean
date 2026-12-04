@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_bc.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_adj_step
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.adj_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:38.629815+00:00
 -- url     : https://prove2.me/theorems/c0bc0f42-153f-5802-a644-1e752baef8d9

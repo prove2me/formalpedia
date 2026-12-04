@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0a.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_volume_index_b_stable
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.volume_index_b_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:31:29.104501+00:00
 -- url     : https://prove2.me/theorems/da0a2879-33b6-5d93-968b-54431e64c467

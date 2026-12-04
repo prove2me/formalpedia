@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_2a.Thm_ex74_part_iii_ladderPotential
 -- name    : ex74_part_iii_ladderPotential
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T19:43:25.009605+00:00
 -- url     : https://prove2.me/theorems/d02a9e35-d249-5895-a2e2-d845b5395115

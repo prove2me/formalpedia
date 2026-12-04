@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5d.Thm_GlobalTheory_semiAbelian_model_determined_by_generic_fibre
 -- name    : GlobalTheory.semiAbelian_model_determined_by_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:53:08.736342+00:00
 -- url     : https://prove2.me/theorems/605d782c-bde3-5a6c-9d02-bb8f6245fd66

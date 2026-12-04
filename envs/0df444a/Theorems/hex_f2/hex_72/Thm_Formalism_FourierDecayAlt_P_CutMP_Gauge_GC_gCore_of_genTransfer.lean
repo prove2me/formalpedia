@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_72.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gCore_of_genTransfer
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gCore_of_genTransfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:05:39.490857+00:00
 -- url     : https://prove2.me/theorems/f272da66-b154-55aa-b676-1423389f249f

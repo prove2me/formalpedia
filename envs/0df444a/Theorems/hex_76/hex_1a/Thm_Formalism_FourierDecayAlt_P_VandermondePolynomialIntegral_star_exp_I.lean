@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1a.Thm_Formalism_FourierDecayAlt_P_VandermondePolynomialIntegral_star_exp_I
 -- name    : Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.star_exp_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:57:04.765492+00:00
 -- url     : https://prove2.me/theorems/761a0482-2acf-5871-8b0e-69030c4fe77f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3e.Thm_GlobalTheory_FieldSize_weberSet_finite_algebraic_permuted
 -- name    : GlobalTheory.FieldSize.weberSet_finite_algebraic_permuted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:28:53.519093+00:00
 -- url     : https://prove2.me/theorems/793ebd02-1b7d-5ae4-8585-aebbc2c7b26c

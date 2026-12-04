@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6a.Thm_GlobalTheory_IdealTransport_transport
 -- name    : GlobalTheory.IdealTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:02:25.114812+00:00
 -- url     : https://prove2.me/theorems/cd6ab60a-1151-5b28-9277-121d905c3a7e

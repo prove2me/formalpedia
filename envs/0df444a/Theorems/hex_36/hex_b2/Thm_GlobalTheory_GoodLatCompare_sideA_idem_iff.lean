@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b2.Thm_GlobalTheory_GoodLatCompare_sideA_idem_iff
 -- name    : GlobalTheory.GoodLatCompare.sideA_idem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:48.079325+00:00
 -- url     : https://prove2.me/theorems/36b2b415-cc76-55ac-8302-74da80e9fe82

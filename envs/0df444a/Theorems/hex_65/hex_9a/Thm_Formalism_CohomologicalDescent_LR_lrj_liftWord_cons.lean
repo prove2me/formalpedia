@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9a.Thm_Formalism_CohomologicalDescent_LR_lrj_liftWord_cons
 -- name    : Formalism.CohomologicalDescent.LR.lrj_liftWord_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:34.690561+00:00
 -- url     : https://prove2.me/theorems/659a9a2e-4cf1-529b-a824-696ba2297ad9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8c.Thm_Formalism_L2_Col_mirabolicLevel_le_stabilizer_base
 -- name    : Formalism.L2.Col.mirabolicLevel_le_stabilizer_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:19.548005+00:00
 -- url     : https://prove2.me/theorems/908c6527-5180-573b-bc11-8fab14b5f75a

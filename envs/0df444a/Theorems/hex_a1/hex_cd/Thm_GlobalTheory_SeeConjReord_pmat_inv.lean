@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cd.Thm_GlobalTheory_SeeConjReord_pmat_inv
 -- name    : GlobalTheory.SeeConjReord.pmat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:57.737155+00:00
 -- url     : https://prove2.me/theorems/a1cd02fd-8c23-5f9c-966d-1cc8c81744be

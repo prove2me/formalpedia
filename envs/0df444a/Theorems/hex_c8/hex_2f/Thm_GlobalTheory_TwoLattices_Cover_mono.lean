@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2f.Thm_GlobalTheory_TwoLattices_Cover_mono
 -- name    : GlobalTheory.TwoLattices.Cover.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:49.982022+00:00
 -- url     : https://prove2.me/theorems/c82f04af-0dfd-512e-a1cc-ae9ed2789a48

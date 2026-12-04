@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_13.Thm_GlobalTheory_KeyKa_exists_kaVal_of_isAlgClosed
 -- name    : GlobalTheory.KeyKa.exists_kaVal_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T13:48:22.142141+00:00
 -- url     : https://prove2.me/theorems/f813c5f7-28ff-5ea5-8048-62d4c1190943

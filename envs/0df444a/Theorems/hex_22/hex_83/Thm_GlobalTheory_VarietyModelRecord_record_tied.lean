@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_83.Thm_GlobalTheory_VarietyModelRecord_record_tied
 -- name    : GlobalTheory.VarietyModelRecord.record_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:03.017104+00:00
 -- url     : https://prove2.me/theorems/22830cf7-ac8e-53b8-addf-79e9826e329c

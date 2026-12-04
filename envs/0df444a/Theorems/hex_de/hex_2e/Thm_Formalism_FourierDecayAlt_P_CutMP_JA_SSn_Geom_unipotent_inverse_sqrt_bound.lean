@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_unipotent_inverse_sqrt_bound
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.unipotent_inverse_sqrt_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:42.12164+00:00
 -- url     : https://prove2.me/theorems/de2e2ef6-1988-5ea5-a871-09a24b1ccd93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9c.Thm_GlobalTheory_ToricRank_finrank_le_of_lieMult
 -- name    : GlobalTheory.ToricRank.finrank_le_of_lieMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:55.698711+00:00
 -- url     : https://prove2.me/theorems/659c6bf8-61e0-5dd1-907d-303ad5ccb29c

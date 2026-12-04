@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_25.Thm_GlobalTheory_SecLifts_exists_compatible_sections_local
 -- name    : GlobalTheory.SecLifts.exists_compatible_sections_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:43:00.487147+00:00
 -- url     : https://prove2.me/theorems/6e254dd2-4b06-51c2-a722-f369001f40e9

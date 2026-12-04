@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4a.Thm_GlobalTheory_Mem_ZeroGrp_extE_maps_scl
 -- name    : GlobalTheory.Mem.ZeroGrp.extE_maps_scl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:28.958723+00:00
 -- url     : https://prove2.me/theorems/154a83b1-8385-58c7-8fa1-3dbb64e839eb

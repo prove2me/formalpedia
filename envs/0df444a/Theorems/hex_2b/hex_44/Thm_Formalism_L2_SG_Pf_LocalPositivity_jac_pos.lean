@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_44.Thm_Formalism_L2_SG_Pf_LocalPositivity_jac_pos
 -- name    : Formalism.L2.SG.Pf.LocalPositivity.jac_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:42.45726+00:00
 -- url     : https://prove2.me/theorems/2b443053-f407-57e0-92cb-886189eecdeb

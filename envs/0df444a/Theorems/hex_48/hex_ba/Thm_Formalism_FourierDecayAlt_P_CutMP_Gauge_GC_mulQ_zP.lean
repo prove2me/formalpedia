@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ba.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_mulQ_zP
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.mulQ_zP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:15:42.988269+00:00
 -- url     : https://prove2.me/theorems/48badea2-8bd3-5906-851f-2cf58258c49f

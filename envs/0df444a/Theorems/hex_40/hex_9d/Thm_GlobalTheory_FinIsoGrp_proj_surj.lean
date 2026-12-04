@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9d.Thm_GlobalTheory_FinIsoGrp_proj_surj
 -- name    : GlobalTheory.FinIsoGrp.proj_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:42.800981+00:00
 -- url     : https://prove2.me/theorems/409dfbf4-6479-5e82-aac7-de2c0e5ae8be

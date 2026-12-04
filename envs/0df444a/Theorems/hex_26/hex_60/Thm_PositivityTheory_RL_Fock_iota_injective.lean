@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_60.Thm_PositivityTheory_RL_Fock_iota_injective
 -- name    : PositivityTheory.RL.Fock.iota_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:13.268792+00:00
 -- url     : https://prove2.me/theorems/266095f1-3427-571c-9634-21dff80a2755

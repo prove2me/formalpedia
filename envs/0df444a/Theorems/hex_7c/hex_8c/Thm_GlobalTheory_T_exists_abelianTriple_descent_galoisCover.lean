@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8c.Thm_GlobalTheory_T_exists_abelianTriple_descent_galoisCover
 -- name    : GlobalTheory.T.exists_abelianTriple_descent_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:11.043282+00:00
 -- url     : https://prove2.me/theorems/7c8ca35e-73a4-5c49-bdcf-596fb6b64c15

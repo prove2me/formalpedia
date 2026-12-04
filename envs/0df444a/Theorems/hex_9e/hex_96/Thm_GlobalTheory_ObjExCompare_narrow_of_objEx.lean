@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_96.Thm_GlobalTheory_ObjExCompare_narrow_of_objEx
 -- name    : GlobalTheory.ObjExCompare.narrow_of_objEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:25.626259+00:00
 -- url     : https://prove2.me/theorems/9e966842-6a41-5ac6-ae26-6cba18082317

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_73.Thm_GroundTheory_Automorphic_GJGlobal_Twist_coe_twistInf
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.coe_twistInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:45.708312+00:00
 -- url     : https://prove2.me/theorems/007389d8-5980-5d52-ba45-69f8f211a003

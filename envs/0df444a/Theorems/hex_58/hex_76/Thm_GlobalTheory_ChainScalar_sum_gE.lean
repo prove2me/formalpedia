@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_76.Thm_GlobalTheory_ChainScalar_sum_gE
 -- name    : GlobalTheory.ChainScalar.sum_gE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:00.296481+00:00
 -- url     : https://prove2.me/theorems/58765a62-27bb-531b-9479-1ff937f18b8a

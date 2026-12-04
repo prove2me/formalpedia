@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d6.Thm_GlobalTheory_Ex_ThetaDescent_exists_spread
 -- name    : GlobalTheory.Ex.ThetaDescent.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:02:48.496793+00:00
 -- url     : https://prove2.me/theorems/68d64003-c79a-570e-9b36-c029804eb633

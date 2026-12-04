@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fc.Thm_GlobalTheory_T_exists_torsion_point_primitive_component_valuation_zero
 -- name    : GlobalTheory.T.exists_torsion_point_primitive_component_valuation_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:45.157316+00:00
 -- url     : https://prove2.me/theorems/ccfcbd7b-b47b-5417-bb48-b4156aa1b050

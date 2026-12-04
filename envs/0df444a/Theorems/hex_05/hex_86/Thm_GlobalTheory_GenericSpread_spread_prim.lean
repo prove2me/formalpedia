@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_86.Thm_GlobalTheory_GenericSpread_spread_prim
 -- name    : GlobalTheory.GenericSpread.spread_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:46:07.570044+00:00
 -- url     : https://prove2.me/theorems/05864cd1-f04c-5c84-accf-3b7de81e3a98

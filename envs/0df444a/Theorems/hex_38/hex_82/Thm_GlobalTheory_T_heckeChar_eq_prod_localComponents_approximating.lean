@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_82.Thm_GlobalTheory_T_heckeChar_eq_prod_localComponents_approximating
 -- name    : GlobalTheory.T.heckeChar_eq_prod_localComponents_approximating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:51.452995+00:00
 -- url     : https://prove2.me/theorems/388231df-385f-5aa6-8d62-b67e52beb49e

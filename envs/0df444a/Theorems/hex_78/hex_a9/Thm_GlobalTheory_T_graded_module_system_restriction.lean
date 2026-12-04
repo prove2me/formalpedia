@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a9.Thm_GlobalTheory_T_graded_module_system_restriction
 -- name    : GlobalTheory.T.graded_module_system_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:34:16.810169+00:00
 -- url     : https://prove2.me/theorems/78a9e002-5a03-5263-9abd-ce44f0b70ec2

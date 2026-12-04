@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_68.Thm_GlobalTheory_ChiDetValues_chiC_mem_coeff
 -- name    : GlobalTheory.ChiDetValues.chiC_mem_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:20:48.53747+00:00
 -- url     : https://prove2.me/theorems/41688c28-f84a-5d32-bfc0-c77e89b0f859

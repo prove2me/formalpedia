@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_cd.Thm_FiniteEnergyPlane_lintegral_norm_fderiv_sq_lt_top_of_energy_lt_top
 -- name    : FiniteEnergyPlane.lintegral_norm_fderiv_sq_lt_top_of_energy_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T13:30:34.843149+00:00
 -- url     : https://prove2.me/theorems/becde036-ea5d-5d3d-9dad-5d9e46c0dfa2

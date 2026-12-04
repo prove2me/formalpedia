@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_10.Thm_GlobalTheory_UnramifiedDegree_exists_degree
 -- name    : GlobalTheory.UnramifiedDegree.exists_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:24:45.908286+00:00
 -- url     : https://prove2.me/theorems/7d107b4b-f46c-501e-8f9f-f4b711a35dff

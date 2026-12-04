@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0c.Thm_GlobalTheory_Ex_Trait_exists_odd_prime
 -- name    : GlobalTheory.Ex.Trait.exists_odd_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:04.354492+00:00
 -- url     : https://prove2.me/theorems/c10ce06e-5f3e-5b79-a03c-9bb28bf914be

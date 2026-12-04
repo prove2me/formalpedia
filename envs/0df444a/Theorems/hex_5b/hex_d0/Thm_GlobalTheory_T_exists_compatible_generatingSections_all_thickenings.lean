@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d0.Thm_GlobalTheory_T_exists_compatible_generatingSections_all_thickenings
 -- name    : GlobalTheory.T.exists_compatible_generatingSections_all_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:24.109906+00:00
 -- url     : https://prove2.me/theorems/5bd07821-84ac-5973-a3d6-3cce6088bd9a

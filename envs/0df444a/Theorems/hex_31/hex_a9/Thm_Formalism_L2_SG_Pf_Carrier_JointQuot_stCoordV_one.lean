@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a9.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_stCoordV_one
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.stCoordV_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:48.639541+00:00
 -- url     : https://prove2.me/theorems/31a96948-02ae-5ba0-b797-cda622325850

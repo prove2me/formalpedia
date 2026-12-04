@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f9.Thm_GlobalTheory_ZM_WFam_qproj_flat_reduced_ext
 -- name    : GlobalTheory.ZM.WFam.qproj_flat_reduced_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:17.894169+00:00
 -- url     : https://prove2.me/theorems/eef94fb5-8669-5c24-9f7c-8a59bc6cc1e2

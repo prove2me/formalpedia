@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_83.Thm_GlobalTheory_ExpDef_div_l
 -- name    : GlobalTheory.ExpDef.div_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:31:58.768823+00:00
 -- url     : https://prove2.me/theorems/34835a64-49b8-5486-92e8-f81cc65b01e1

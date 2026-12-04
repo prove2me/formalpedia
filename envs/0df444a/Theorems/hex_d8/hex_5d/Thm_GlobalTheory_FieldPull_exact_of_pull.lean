@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5d.Thm_GlobalTheory_FieldPull_exact_of_pull
 -- name    : GlobalTheory.FieldPull.exact_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:23.852948+00:00
 -- url     : https://prove2.me/theorems/d85da205-5b54-5f16-b632-38208a6737e0

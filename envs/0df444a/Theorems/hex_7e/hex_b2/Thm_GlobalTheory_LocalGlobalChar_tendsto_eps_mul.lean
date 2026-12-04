@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b2.Thm_GlobalTheory_LocalGlobalChar_tendsto_eps_mul
 -- name    : GlobalTheory.LocalGlobalChar.tendsto_eps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:32.198871+00:00
 -- url     : https://prove2.me/theorems/7eb2eace-914b-5bdc-878e-3b72349b56ad

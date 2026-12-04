@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d8.Thm_GlobalTheory_KTypeHighest_orbSpan_kstable
 -- name    : GlobalTheory.KTypeHighest.orbSpan_kstable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:10.846518+00:00
 -- url     : https://prove2.me/theorems/3ad88478-24a3-5285-85d8-1f3b77615a73

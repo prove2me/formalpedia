@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2d.Thm_Formalism_L2_GlobalTheoryTheory_FiltrationCocycleLiftCriterion_exists_rel_of_class
 -- name    : Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion.exists_rel_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:02:01.455246+00:00
 -- url     : https://prove2.me/theorems/1f2d33cb-fe9f-559f-8ec5-4ed83a9a9ade

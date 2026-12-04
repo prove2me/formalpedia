@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2e.Thm_GlobalTheory_CompanionTheory_Ar_Fl_Test_trace_mul_sesq
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.Test.trace_mul_sesq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:11:25.684271+00:00
 -- url     : https://prove2.me/theorems/e02eef47-6086-59eb-a3ad-996a0f1422ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_06.Thm_PositivityTheory_ThKEst_LatticeQuotientCompactness_continuous_piInf
 -- name    : PositivityTheory.ThKEst.LatticeQuotientCompactness.continuous_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:41:13.581519+00:00
 -- url     : https://prove2.me/theorems/32060074-d6bd-5424-a939-e08cf80eaddb

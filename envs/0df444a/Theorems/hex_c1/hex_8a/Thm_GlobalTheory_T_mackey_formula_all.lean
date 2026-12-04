@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8a.Thm_GlobalTheory_T_mackey_formula_all
 -- name    : GlobalTheory.T.mackey_formula_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T20:53:22.21591+00:00
 -- url     : https://prove2.me/theorems/c18afcc2-1ee1-459b-87de-d46f74f61595

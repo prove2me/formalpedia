@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bc.Thm_GlobalTheory_SmoothCyclic_continuous_word_garding
 -- name    : GlobalTheory.SmoothCyclic.continuous_word_garding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:07.508278+00:00
 -- url     : https://prove2.me/theorems/dbbc881d-e8a6-5b25-8d06-25b580f81596

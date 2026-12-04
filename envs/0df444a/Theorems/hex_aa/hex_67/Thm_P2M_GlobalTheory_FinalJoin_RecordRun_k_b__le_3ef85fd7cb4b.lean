@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_67.Thm_P2M_GlobalTheory_FinalJoin_RecordRun_k_b__le_3ef85fd7cb4b
 -- name    : P2M_GlobalTheory_FinalJoin_RecordRun_k_b__le_3ef85fd7cb4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:44:28.979327+00:00
 -- url     : https://prove2.me/theorems/aa673c19-4215-57b2-849b-8abdf254bc4e

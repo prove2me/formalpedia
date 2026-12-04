@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_14.Thm_PositivityTheory_ThKEst_Sq_major_slack
 -- name    : PositivityTheory.ThKEst.Sq.major_slack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:12.245518+00:00
 -- url     : https://prove2.me/theorems/0914a72c-3577-5a20-be70-cdd044009206

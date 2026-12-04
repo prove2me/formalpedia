@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_eb.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_zjH_det
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.zjH_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:31.733372+00:00
 -- url     : https://prove2.me/theorems/fbeb4e5d-6b43-5144-9f92-93c099be47f9

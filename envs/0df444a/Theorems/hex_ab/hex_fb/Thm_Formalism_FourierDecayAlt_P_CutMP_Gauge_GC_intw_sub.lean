@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fb.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_intw_sub
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.intw_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:40:56.846037+00:00
 -- url     : https://prove2.me/theorems/abfb0356-765b-5038-bc92-1fa843820c21

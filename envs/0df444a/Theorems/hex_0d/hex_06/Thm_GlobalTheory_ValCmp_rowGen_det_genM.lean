@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_06.Thm_GlobalTheory_ValCmp_rowGen_det_genM
 -- name    : GlobalTheory.ValCmp.rowGen_det_genM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:19.911978+00:00
 -- url     : https://prove2.me/theorems/0d066672-9493-5852-8306-501ff919cc6e

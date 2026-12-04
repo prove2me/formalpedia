@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_80.Thm_GlobalTheory_Dict_SameFibre_exists_holUnif
 -- name    : GlobalTheory.Dict.SameFibre.exists_holUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:16:01.121699+00:00
 -- url     : https://prove2.me/theorems/1f80170c-c4aa-5244-a466-e43aafb2d0e5

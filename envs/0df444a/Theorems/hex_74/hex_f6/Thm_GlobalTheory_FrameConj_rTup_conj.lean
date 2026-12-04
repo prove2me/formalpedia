@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f6.Thm_GlobalTheory_FrameConj_rTup_conj
 -- name    : GlobalTheory.FrameConj.rTup_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:01:59.96333+00:00
 -- url     : https://prove2.me/theorems/74f6ab23-de81-5359-8dbc-b69b276620c9

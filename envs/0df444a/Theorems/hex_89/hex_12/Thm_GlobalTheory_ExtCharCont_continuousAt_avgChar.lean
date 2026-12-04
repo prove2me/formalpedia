@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_12.Thm_GlobalTheory_ExtCharCont_continuousAt_avgChar
 -- name    : GlobalTheory.ExtCharCont.continuousAt_avgChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:50.97429+00:00
 -- url     : https://prove2.me/theorems/89121b9b-1baf-5a5f-8118-4db90b5b877c

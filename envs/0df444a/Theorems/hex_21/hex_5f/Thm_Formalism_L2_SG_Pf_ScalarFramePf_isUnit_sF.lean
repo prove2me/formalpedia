@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5f.Thm_Formalism_L2_SG_Pf_ScalarFramePf_isUnit_sF
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.isUnit_sF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:21:03.508241+00:00
 -- url     : https://prove2.me/theorems/215fe596-2c72-5cf4-915e-85e2e3f70ef4

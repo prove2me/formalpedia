@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_95.Thm_GlobalTheory_CompanionTheory_PairMult_TopK_sum_diag
 -- name    : GlobalTheory.CompanionTheory.PairMult.TopK.sum_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:52:54.969712+00:00
 -- url     : https://prove2.me/theorems/09957f13-325d-5926-a540-4d6c685ccf57

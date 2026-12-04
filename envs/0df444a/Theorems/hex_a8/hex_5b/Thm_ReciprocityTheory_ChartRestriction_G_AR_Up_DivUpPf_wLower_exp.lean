@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5b.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivUpPf_wLower_exp
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivUpPf.wLower_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:47.05024+00:00
 -- url     : https://prove2.me/theorems/a85b4007-6385-5d65-8218-1aa23e9cf887

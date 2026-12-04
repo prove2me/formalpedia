@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f3.Thm_GlobalTheory_QLog_Window_hasSubst_X_pow
 -- name    : GlobalTheory.QLog.Window.hasSubst_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:23.991244+00:00
 -- url     : https://prove2.me/theorems/2cf35ce8-c366-5d5c-9d9e-a7bac3a3701d

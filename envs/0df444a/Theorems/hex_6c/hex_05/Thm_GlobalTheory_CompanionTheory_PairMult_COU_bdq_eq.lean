@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_05.Thm_GlobalTheory_CompanionTheory_PairMult_COU_bdq_eq
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.bdq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:03:35.890877+00:00
 -- url     : https://prove2.me/theorems/6c05ba83-1733-5000-952b-69aeedfaa9e6

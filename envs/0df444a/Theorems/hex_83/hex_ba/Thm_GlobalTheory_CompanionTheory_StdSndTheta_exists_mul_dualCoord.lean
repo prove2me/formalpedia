@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ba.Thm_GlobalTheory_CompanionTheory_StdSndTheta_exists_mul_dualCoord
 -- name    : GlobalTheory.CompanionTheory.StdSndTheta.exists_mul_dualCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:11.888795+00:00
 -- url     : https://prove2.me/theorems/83ba2ffd-c102-56ce-b1c1-4b58713893dd

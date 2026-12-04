@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_50.Thm_GlobalTheory_UU_EffSpecial_exists_sec_special
 -- name    : GlobalTheory.UU.EffSpecial.exists_sec_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:33.715689+00:00
 -- url     : https://prove2.me/theorems/ec50fc73-fee0-51a7-9a34-a194dee14a63

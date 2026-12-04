@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6b.Thm_PositivityTheory_RL_Der_hasDerivAt_hl
 -- name    : PositivityTheory.RL.Der.hasDerivAt_hl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:26.476154+00:00
 -- url     : https://prove2.me/theorems/336bb25d-14c7-50be-8d18-08e7aafe4f21

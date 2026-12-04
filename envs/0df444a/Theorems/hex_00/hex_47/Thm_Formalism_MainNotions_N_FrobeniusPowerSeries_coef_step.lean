@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_47.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_coef_step
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.coef_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:40:57.335264+00:00
 -- url     : https://prove2.me/theorems/004734be-e8de-4f9d-ba52-5192eeef2a32

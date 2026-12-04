@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4d.Thm_P2M_GlobalTheory_WachExp_rescale_C__41d70ab9cd3e
 -- name    : P2M_GlobalTheory_WachExp_rescale_C__41d70ab9cd3e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:02.666733+00:00
 -- url     : https://prove2.me/theorems/1b4d0fd3-c2f3-54a4-b6ed-4b342dec42e4

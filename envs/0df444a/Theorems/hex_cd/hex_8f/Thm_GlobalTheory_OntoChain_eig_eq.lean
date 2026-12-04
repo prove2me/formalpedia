@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8f.Thm_GlobalTheory_OntoChain_eig_eq
 -- name    : GlobalTheory.OntoChain.eig_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:28:53.842795+00:00
 -- url     : https://prove2.me/theorems/cd8f547e-16d8-58d1-9548-be8ccd2d7c26

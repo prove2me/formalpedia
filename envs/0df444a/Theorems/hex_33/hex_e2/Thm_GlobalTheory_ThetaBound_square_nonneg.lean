@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e2.Thm_GlobalTheory_ThetaBound_square_nonneg
 -- name    : GlobalTheory.ThetaBound.square_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:08.510591+00:00
 -- url     : https://prove2.me/theorems/33e24bc4-52f8-550d-ab2d-d0e7748d9790

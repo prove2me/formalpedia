@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d7.Thm_GlobalTheory_RowPar_rbarTie
 -- name    : GlobalTheory.RowPar.rbarTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:51.963394+00:00
 -- url     : https://prove2.me/theorems/d7d710bf-cc79-56a5-bae6-d1707c33a28c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9f.Thm_GlobalTheory_exists_sec_primitive_twist
 -- name    : GlobalTheory.exists_sec_primitive_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:58.377707+00:00
 -- url     : https://prove2.me/theorems/c89f5cc5-d4b0-5667-8690-449259cdd798

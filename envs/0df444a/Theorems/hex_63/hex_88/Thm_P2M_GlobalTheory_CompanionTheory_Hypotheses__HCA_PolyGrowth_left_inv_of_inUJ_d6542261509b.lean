@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_88.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_left_inv_of_inUJ_d6542261509b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_left_inv_of_inUJ_d6542261509b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:43.166312+00:00
 -- url     : https://prove2.me/theorems/63888c96-89c1-5b25-8506-175b21de2a49

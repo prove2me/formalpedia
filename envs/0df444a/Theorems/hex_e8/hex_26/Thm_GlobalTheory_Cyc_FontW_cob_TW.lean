@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_26.Thm_GlobalTheory_Cyc_FontW_cob_TW
 -- name    : GlobalTheory.Cyc.FontW.cob_TW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:41:18.60605+00:00
 -- url     : https://prove2.me/theorems/e826f336-5aa1-59e8-859d-07239802b2a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e3.Thm_Formalism_L2_SG_Pf_idMeetVolC_holds
 -- name    : Formalism.L2.SG.Pf.idMeetVolC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:53.008229+00:00
 -- url     : https://prove2.me/theorems/01e35d7d-fd55-530b-9240-aaaec77f8c78

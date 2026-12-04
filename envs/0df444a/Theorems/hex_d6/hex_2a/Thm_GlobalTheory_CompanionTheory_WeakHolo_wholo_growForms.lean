@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2a.Thm_GlobalTheory_CompanionTheory_WeakHolo_wholo_growForms
 -- name    : GlobalTheory.CompanionTheory.WeakHolo.wholo_growForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:30:57.294159+00:00
 -- url     : https://prove2.me/theorems/d62ae31c-2fee-5f16-97de-4ae6c233a0eb

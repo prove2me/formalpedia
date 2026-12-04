@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5c.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_hom_natCast
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.hom_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:59.735614+00:00
 -- url     : https://prove2.me/theorems/335cc4eb-8de7-592c-9eb5-9ea9959c4c9e

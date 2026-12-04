@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_72.Thm_TaoFivePrimes_rosser_schoenfeld_product_log_bound_large_mawia_v2
 -- name    : TaoFivePrimes.rosser_schoenfeld_product_log_bound_large_mawia_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-09-27T14:41:52.229456+00:00
 -- url     : https://prove2.me/theorems/4b7249f2-0580-49fa-b0e7-ac63fb8ad7d1

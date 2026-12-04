@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_48.Thm_GlobalTheory_Orb_IsCharFn_of_isUnitEquiv
 -- name    : GlobalTheory.Orb.IsCharFn.of_isUnitEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:23.564267+00:00
 -- url     : https://prove2.me/theorems/76484077-6c4a-519b-b5e5-ec06fd17de7e

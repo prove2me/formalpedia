@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_83.Thm_GlobalTheory_T_degree_bounded_of_basis
 -- name    : GlobalTheory.T.degree_bounded_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:03:45.863584+00:00
 -- url     : https://prove2.me/theorems/8683016e-b62b-5355-80ca-93781208d7d1

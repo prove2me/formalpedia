@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_BadPrimesPeriodBound_recSeam_emb
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.BadPrimesPeriodBound.recSeam_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:02.205423+00:00
 -- url     : https://prove2.me/theorems/9e3ea90c-545b-5a93-bc2f-cdbbde5c5556

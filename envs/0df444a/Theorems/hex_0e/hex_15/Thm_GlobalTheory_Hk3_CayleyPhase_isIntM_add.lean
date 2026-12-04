@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_15.Thm_GlobalTheory_Hk3_CayleyPhase_isIntM_add
 -- name    : GlobalTheory.Hk3.CayleyPhase.isIntM_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:20:31.414264+00:00
 -- url     : https://prove2.me/theorems/0e151fa4-8793-58de-96bc-007c534fe16d

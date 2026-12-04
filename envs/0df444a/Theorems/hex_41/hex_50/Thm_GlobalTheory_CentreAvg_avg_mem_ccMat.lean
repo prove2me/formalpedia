@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_50.Thm_GlobalTheory_CentreAvg_avg_mem_ccMat
 -- name    : GlobalTheory.CentreAvg.avg_mem_ccMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:07.450317+00:00
 -- url     : https://prove2.me/theorems/41502189-99e5-5166-aaac-a5a0373b9b6f

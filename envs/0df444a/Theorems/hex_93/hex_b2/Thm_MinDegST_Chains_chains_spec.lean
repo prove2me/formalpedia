@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b2.Thm_MinDegST_Chains_chains_spec
 -- name    : MinDegST.Chains.chains_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:09.377757+00:00
 -- url     : https://prove2.me/theorems/93b24b11-616c-5f59-9cbe-1c557125521b

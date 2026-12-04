@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4a.Thm_ProductIntervalSplit_CompanionTheory_Member_UnipotentCardinalityCoefficients_eU_coeff_one
 -- name    : ProductIntervalSplit.CompanionTheory.Member.UnipotentCardinalityCoefficients.eU_coeff_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:22:19.245921+00:00
 -- url     : https://prove2.me/theorems/b84ad713-adff-5840-97ea-ba30b4e91857

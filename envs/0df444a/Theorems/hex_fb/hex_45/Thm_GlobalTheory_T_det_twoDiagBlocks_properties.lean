@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_45.Thm_GlobalTheory_T_det_twoDiagBlocks_properties
 -- name    : GlobalTheory.T.det_twoDiagBlocks_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:57:31.379154+00:00
 -- url     : https://prove2.me/theorems/fb4571e9-9e86-5dbc-b901-76c418de4d03

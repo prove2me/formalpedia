@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_44.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_ShellGroup_inv_mid
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.ShellGroup.inv_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:31:19.362525+00:00
 -- url     : https://prove2.me/theorems/9144fdd9-032c-5d18-a203-078e036c5399

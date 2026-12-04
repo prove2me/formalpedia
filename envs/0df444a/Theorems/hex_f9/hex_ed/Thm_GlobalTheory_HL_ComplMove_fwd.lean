@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ed.Thm_GlobalTheory_HL_ComplMove_fwd
 -- name    : GlobalTheory.HL.ComplMove.fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:46:30.713841+00:00
 -- url     : https://prove2.me/theorems/f9ed3a4d-9962-5457-90ce-60b41975d27b

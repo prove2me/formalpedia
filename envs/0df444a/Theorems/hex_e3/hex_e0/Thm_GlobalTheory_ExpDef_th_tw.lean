@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e0.Thm_GlobalTheory_ExpDef_th_tw
 -- name    : GlobalTheory.ExpDef.th_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:50.459497+00:00
 -- url     : https://prove2.me/theorems/e3e0cf93-1da8-5b72-ade1-1ca924e6544e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a3.Thm_GlobalTheory_ThetaUnit_mem_of_cst_eq_zero
 -- name    : GlobalTheory.ThetaUnit.mem_of_cst_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:28.835468+00:00
 -- url     : https://prove2.me/theorems/30a353a2-bdaf-5157-a686-0a6dcc2677ff

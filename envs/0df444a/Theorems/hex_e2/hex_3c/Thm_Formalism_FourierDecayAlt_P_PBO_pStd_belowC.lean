@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3c.Thm_Formalism_FourierDecayAlt_P_PBO_pStd_belowC
 -- name    : Formalism.FourierDecayAlt.P.PBO.pStd_belowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:52:06.761147+00:00
 -- url     : https://prove2.me/theorems/e23c2116-a113-5879-9e13-3e3bef80766a

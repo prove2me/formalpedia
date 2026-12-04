@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7d.Thm_SmallLossGraph_proof_thm_3_4_unbiased
 -- name    : SmallLossGraph.proof_thm_3_4_unbiased
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:54:35.909269+00:00
 -- url     : https://prove2.me/theorems/fa7d8ee1-e889-42c0-a1d6-bb05387d8b1c

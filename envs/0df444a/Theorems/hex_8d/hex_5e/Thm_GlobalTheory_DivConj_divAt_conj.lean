@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5e.Thm_GlobalTheory_DivConj_divAt_conj
 -- name    : GlobalTheory.DivConj.divAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:41:24.581259+00:00
 -- url     : https://prove2.me/theorems/8d5ed4f9-b6ad-5140-8936-18a994997ab1

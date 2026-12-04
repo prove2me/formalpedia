@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a1.Thm_GlobalTheory_ArcCompare_isArcFrPt_of_isArcFr
 -- name    : GlobalTheory.ArcCompare.isArcFrPt_of_isArcFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:44:57.577515+00:00
 -- url     : https://prove2.me/theorems/7fa1ecc7-c4bd-56c3-bc51-51359f9ec220

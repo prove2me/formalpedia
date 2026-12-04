@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8e.Thm_PositivityTheory_RL_Up_lineSign_eq
 -- name    : PositivityTheory.RL.Up.lineSign_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:21.744484+00:00
 -- url     : https://prove2.me/theorems/f88ed889-a2e6-538b-a949-a9681a435194

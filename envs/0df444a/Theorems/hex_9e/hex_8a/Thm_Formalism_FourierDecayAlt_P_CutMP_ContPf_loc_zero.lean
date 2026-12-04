@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8a.Thm_Formalism_FourierDecayAlt_P_CutMP_ContPf_loc_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ContPf.loc_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:30.15382+00:00
 -- url     : https://prove2.me/theorems/9e8a5d1b-4b0b-50b3-a997-755729065b0a

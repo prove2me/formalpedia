@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_49.Thm_GlobalTheory_HeckeInfExp_eq_inf
 -- name    : GlobalTheory.HeckeInfExp.eq_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:46:41.65415+00:00
 -- url     : https://prove2.me/theorems/004938c3-ba71-518f-b061-eba91d38642d

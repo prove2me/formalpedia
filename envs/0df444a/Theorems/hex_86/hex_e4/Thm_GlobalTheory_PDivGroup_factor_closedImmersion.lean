@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e4.Thm_GlobalTheory_PDivGroup_factor_closedImmersion
 -- name    : GlobalTheory.PDivGroup.factor_closedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:01.204848+00:00
 -- url     : https://prove2.me/theorems/86e45b7d-4e5c-5ca9-b747-a1390657ece2

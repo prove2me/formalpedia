@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a8.Thm_GlobalTheory_LvT_BuiltChain_weights_ok
 -- name    : GlobalTheory.LvT.BuiltChain.weights_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:22:56.135891+00:00
 -- url     : https://prove2.me/theorems/5ca83970-74d6-51f9-89d1-9fd3d641361e

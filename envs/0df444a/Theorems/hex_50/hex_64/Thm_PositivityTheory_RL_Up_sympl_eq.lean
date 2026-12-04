@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_64.Thm_PositivityTheory_RL_Up_sympl_eq
 -- name    : PositivityTheory.RL.Up.sympl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:54.278154+00:00
 -- url     : https://prove2.me/theorems/50640d37-95b0-5ddb-b53b-538b16eda258

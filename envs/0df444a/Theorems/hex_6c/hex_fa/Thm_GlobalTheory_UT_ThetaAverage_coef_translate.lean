@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fa.Thm_GlobalTheory_UT_ThetaAverage_coef_translate
 -- name    : GlobalTheory.UT.ThetaAverage.coef_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:49.898103+00:00
 -- url     : https://prove2.me/theorems/6cfaec03-e03a-545e-b199-f71f86f8e7ab

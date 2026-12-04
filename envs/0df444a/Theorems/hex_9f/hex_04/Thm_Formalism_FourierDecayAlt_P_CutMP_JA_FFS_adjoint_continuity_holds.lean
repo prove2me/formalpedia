@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_04.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_FFS_adjoint_continuity_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.FFS.adjoint_continuity_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:10.198148+00:00
 -- url     : https://prove2.me/theorems/9f046545-b93c-59c1-9cf2-1be62c2688d4

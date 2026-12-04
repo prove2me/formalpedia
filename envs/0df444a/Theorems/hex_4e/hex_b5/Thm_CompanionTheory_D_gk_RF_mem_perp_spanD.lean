@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b5.Thm_CompanionTheory_D_gk_RF_mem_perp_spanD
 -- name    : CompanionTheory.D.gk.RF.mem_perp_spanD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:04.246325+00:00
 -- url     : https://prove2.me/theorems/4eb5f5f3-57c0-5b77-86a0-38662ef7703e

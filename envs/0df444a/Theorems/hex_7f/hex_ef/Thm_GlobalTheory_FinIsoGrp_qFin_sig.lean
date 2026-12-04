@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ef.Thm_GlobalTheory_FinIsoGrp_qFin_sig
 -- name    : GlobalTheory.FinIsoGrp.qFin_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:21:19.186494+00:00
 -- url     : https://prove2.me/theorems/7fef237c-a3d7-5203-9de5-b2dbc84f7d7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_50.Thm_GlobalTheory_T_exists_splitFrame_selfDualLattice_completion
 -- name    : GlobalTheory.T.exists_splitFrame_selfDualLattice_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:21:46.216856+00:00
 -- url     : https://prove2.me/theorems/ec505fae-dd2e-5007-9848-f8b59225144d

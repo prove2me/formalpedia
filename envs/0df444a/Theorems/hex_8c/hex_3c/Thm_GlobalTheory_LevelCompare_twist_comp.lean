@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3c.Thm_GlobalTheory_LevelCompare_twist_comp
 -- name    : GlobalTheory.LevelCompare.twist_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:03:53.869901+00:00
 -- url     : https://prove2.me/theorems/8c3c1f55-ae56-578a-a1bc-0a31cf930f24

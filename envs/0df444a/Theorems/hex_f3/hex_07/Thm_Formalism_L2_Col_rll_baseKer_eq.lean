@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_07.Thm_Formalism_L2_Col_rll_baseKer_eq
 -- name    : Formalism.L2.Col.rll_baseKer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:23:11.121792+00:00
 -- url     : https://prove2.me/theorems/f3078c76-f6ce-5860-be9d-6e2d67c5264d

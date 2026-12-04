@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e9.Thm_Formalism_L2_KerInert_Sigma_inv_good
 -- name    : Formalism.L2.KerInert.Sigma.inv_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:55:15.288808+00:00
 -- url     : https://prove2.me/theorems/f3e936f8-f82c-58ff-a177-e436104fc6fb

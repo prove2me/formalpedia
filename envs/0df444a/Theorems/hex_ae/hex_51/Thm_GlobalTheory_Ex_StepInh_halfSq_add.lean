@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_51.Thm_GlobalTheory_Ex_StepInh_halfSq_add
 -- name    : GlobalTheory.Ex.StepInh.halfSq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:48.072674+00:00
 -- url     : https://prove2.me/theorems/ae51a7ca-88e0-5a86-b820-90fe48a99c87

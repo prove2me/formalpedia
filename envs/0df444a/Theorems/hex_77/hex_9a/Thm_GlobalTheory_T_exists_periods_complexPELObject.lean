@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9a.Thm_GlobalTheory_T_exists_periods_complexPELObject
 -- name    : GlobalTheory.T.exists_periods_complexPELObject
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:45.677256+00:00
 -- url     : https://prove2.me/theorems/779a9bf9-ab8f-5d1f-b0e5-98ac6f89b0ef

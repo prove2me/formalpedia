@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_22.Thm_GlobalTheory_ThetaCompare_secBGenerates_of_expandsAt
 -- name    : GlobalTheory.ThetaCompare.secBGenerates_of_expandsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:34.102622+00:00
 -- url     : https://prove2.me/theorems/e8224136-3d35-55f7-86e8-152faf3e3504

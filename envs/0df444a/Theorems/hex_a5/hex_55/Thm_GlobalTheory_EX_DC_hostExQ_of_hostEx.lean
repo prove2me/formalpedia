@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_55.Thm_GlobalTheory_EX_DC_hostExQ_of_hostEx
 -- name    : GlobalTheory.EX.DC.hostExQ_of_hostEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:20:45.96074+00:00
 -- url     : https://prove2.me/theorems/a5554254-72de-5866-8773-c87ff49689eb

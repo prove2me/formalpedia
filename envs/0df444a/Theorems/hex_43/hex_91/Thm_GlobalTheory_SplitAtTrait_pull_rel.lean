@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_91.Thm_GlobalTheory_SplitAtTrait_pull_rel
 -- name    : GlobalTheory.SplitAtTrait.pull_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:04:01.913657+00:00
 -- url     : https://prove2.me/theorems/4391cb4d-b3e0-5ef6-b390-4fd156fcd380

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3f.Thm_GlobalTheory_UT_EndTors_exists_pre_coef
 -- name    : GlobalTheory.UT.EndTors.exists_pre_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:22:32.942265+00:00
 -- url     : https://prove2.me/theorems/b13f2375-6a96-5dd0-b630-d68eb54c092a

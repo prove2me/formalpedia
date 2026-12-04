@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ea.Thm_GlobalTheory_SS_pow_tame_relation
 -- name    : GlobalTheory.SS.pow_tame_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:53.751149+00:00
 -- url     : https://prove2.me/theorems/26ea4cb5-994c-56b6-8034-983a3e089cdf

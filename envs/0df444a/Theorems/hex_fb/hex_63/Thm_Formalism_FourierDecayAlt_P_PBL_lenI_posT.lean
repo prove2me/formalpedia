@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_63.Thm_Formalism_FourierDecayAlt_P_PBL_lenI_posT
 -- name    : Formalism.FourierDecayAlt.P.PBL.lenI_posT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:07:36.985155+00:00
 -- url     : https://prove2.me/theorems/fb634be6-46a4-55ab-824e-af775733c5a8

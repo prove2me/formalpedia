@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_21.Thm_GlobalTheory_T_framesCoordinateLattice_isTerm_trivialWitnesses
 -- name    : GlobalTheory.T.framesCoordinateLattice_isTerm_trivialWitnesses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:46:54.163481+00:00
 -- url     : https://prove2.me/theorems/8521e3a0-fb93-4be9-b23d-9481f43a3737

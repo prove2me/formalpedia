@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b6.Thm_PositivityTheory_Rg_Rs_count_cen_zpow_comm
 -- name    : PositivityTheory.Rg.Rs.count.cen_zpow_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:17:43.008278+00:00
 -- url     : https://prove2.me/theorems/82b6d451-2baf-5564-b29d-c3df5da63061

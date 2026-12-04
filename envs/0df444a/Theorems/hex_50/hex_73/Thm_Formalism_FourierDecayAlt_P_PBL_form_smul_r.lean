@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_73.Thm_Formalism_FourierDecayAlt_P_PBL_form_smul_r
 -- name    : Formalism.FourierDecayAlt.P.PBL.form_smul_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:04:16.547712+00:00
 -- url     : https://prove2.me/theorems/50736407-1846-5daa-b6a8-6ddae737185b

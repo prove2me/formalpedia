@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f2.Thm_Formalism_FourierDecayAlt_P_PBQ_emb_mu_uni
 -- name    : Formalism.FourierDecayAlt.P.PBQ.emb_mu_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:01.08892+00:00
 -- url     : https://prove2.me/theorems/cef2ac80-a1a8-5e70-899c-ae622a187668

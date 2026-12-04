@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LocOp_opApply_congr_GV
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LocOp.opApply_congr_GV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:12:30.666612+00:00
 -- url     : https://prove2.me/theorems/a79c838b-cf04-5d2e-a0e7-c691e9ddc7db

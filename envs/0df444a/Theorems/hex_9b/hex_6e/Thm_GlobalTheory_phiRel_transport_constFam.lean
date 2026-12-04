@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6e.Thm_GlobalTheory_phiRel_transport_constFam
 -- name    : GlobalTheory.phiRel_transport_constFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:42:41.333996+00:00
 -- url     : https://prove2.me/theorems/9b6e1910-1e04-50e6-a39e-dbf93bb77ec6

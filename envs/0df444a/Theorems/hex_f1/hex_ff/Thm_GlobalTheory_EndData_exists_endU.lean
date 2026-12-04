@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ff.Thm_GlobalTheory_EndData_exists_endU
 -- name    : GlobalTheory.EndData.exists_endU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:05:21.789949+00:00
 -- url     : https://prove2.me/theorems/f1ffd32b-a3e7-56e6-b5fb-3dd2e361fc5c

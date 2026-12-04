@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_37.Thm_GlobalTheory_LeviPolar_neg_keeps
 -- name    : GlobalTheory.LeviPolar.neg_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:10.46023+00:00
 -- url     : https://prove2.me/theorems/8a371aef-07d9-583f-bc6f-5969545893fa

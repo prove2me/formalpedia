@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0a.Thm_GlobalTheory_SplitLinear_absV_pow
 -- name    : GlobalTheory.SplitLinear.absV_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:08.460429+00:00
 -- url     : https://prove2.me/theorems/b80ae2b7-4a24-5feb-bc00-27764da3264a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e4.Thm_Formalism_L2_Col_monH_frameOK
 -- name    : Formalism.L2.Col.monH_frameOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:58:12.570157+00:00
 -- url     : https://prove2.me/theorems/65e4680a-ac19-56c6-b463-9fe06539f107

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_99.Thm_GlobalTheory_PlaceCoord_isCoord_mapCo
 -- name    : GlobalTheory.PlaceCoord.isCoord_mapCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:16:25.00232+00:00
 -- url     : https://prove2.me/theorems/db99bda5-3034-5c55-9aad-c7b67f8aaefe

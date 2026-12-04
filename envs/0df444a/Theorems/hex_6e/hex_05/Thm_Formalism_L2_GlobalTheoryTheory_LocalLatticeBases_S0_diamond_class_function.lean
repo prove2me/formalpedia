@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_05.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_diamond_class_function
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.diamond_class_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:48.835546+00:00
 -- url     : https://prove2.me/theorems/6e0504b9-61c7-5790-a809-f82c2e5fe868

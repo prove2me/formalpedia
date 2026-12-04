@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9f.Thm_UpperTheory_TP_RP_Der_pow_mem
 -- name    : UpperTheory.TP.RP.Der.pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:10.156084+00:00
 -- url     : https://prove2.me/theorems/7b9f307b-1d13-58cd-a8f7-3f45c84f5734

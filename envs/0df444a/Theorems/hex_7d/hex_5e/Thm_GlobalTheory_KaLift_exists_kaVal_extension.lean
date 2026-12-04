@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5e.Thm_GlobalTheory_KaLift_exists_kaVal_extension
 -- name    : GlobalTheory.KaLift.exists_kaVal_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:16:08.061161+00:00
 -- url     : https://prove2.me/theorems/7d5ec5fc-5dcb-5584-afa4-dab7a13a921c

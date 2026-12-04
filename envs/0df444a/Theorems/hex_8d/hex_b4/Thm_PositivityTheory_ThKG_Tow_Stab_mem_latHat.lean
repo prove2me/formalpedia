@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b4.Thm_PositivityTheory_ThKG_Tow_Stab_mem_latHat
 -- name    : PositivityTheory.ThKG.Tow.Stab.mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:27.174732+00:00
 -- url     : https://prove2.me/theorems/8db498f7-b385-5162-985a-1f32cde2230d

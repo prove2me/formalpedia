@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2c.Thm_GlobalTheory_hasTh_unique_unit
 -- name    : GlobalTheory.hasTh_unique_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:10.61374+00:00
 -- url     : https://prove2.me/theorems/bf2cfc6f-c16b-5142-b128-7f20f4ce7793

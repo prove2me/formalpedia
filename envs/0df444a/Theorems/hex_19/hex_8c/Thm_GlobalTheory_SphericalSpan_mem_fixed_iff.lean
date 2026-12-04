@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8c.Thm_GlobalTheory_SphericalSpan_mem_fixed_iff
 -- name    : GlobalTheory.SphericalSpan.mem_fixed_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:42.812087+00:00
 -- url     : https://prove2.me/theorems/198cfb2c-1125-552e-9f4b-2860d7ff2388

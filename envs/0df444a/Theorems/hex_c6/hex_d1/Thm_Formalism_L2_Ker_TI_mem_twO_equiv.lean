@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d1.Thm_Formalism_L2_Ker_TI_mem_twO_equiv
 -- name    : Formalism.L2.Ker.TI.mem_twO_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:28:02.250525+00:00
 -- url     : https://prove2.me/theorems/c6d1ea5d-7553-5161-9d26-3e62ac2df5f4

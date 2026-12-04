@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_30.Thm_GlobalTheory_T_exists_harmonicCoefficientMap_at_weights
 -- name    : GlobalTheory.T.exists_harmonicCoefficientMap_at_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:16:36.704159+00:00
 -- url     : https://prove2.me/theorems/79309505-0ef5-5cf9-8411-435a6fdbe147

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_05.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_polynomial_rep_translate_rho
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.polynomial_rep_translate_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:00:52.254292+00:00
 -- url     : https://prove2.me/theorems/ad055bad-b02d-5aec-8e9c-1103d7fe99bc

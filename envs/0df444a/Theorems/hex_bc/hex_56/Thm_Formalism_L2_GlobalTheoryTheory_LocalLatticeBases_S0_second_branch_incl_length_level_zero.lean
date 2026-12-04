@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_56.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_second_branch_incl_length_level_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.second_branch_incl_length_level_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:02.645917+00:00
 -- url     : https://prove2.me/theorems/bc56431d-9d2b-5d1b-9f16-70f5f0482ae9

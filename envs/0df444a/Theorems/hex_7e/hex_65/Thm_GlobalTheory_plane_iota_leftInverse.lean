@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_65.Thm_GlobalTheory_plane_iota_leftInverse
 -- name    : GlobalTheory.plane_iota_leftInverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:27.098896+00:00
 -- url     : https://prove2.me/theorems/7e65af18-7b4c-527a-89d2-ac3646bd5e09

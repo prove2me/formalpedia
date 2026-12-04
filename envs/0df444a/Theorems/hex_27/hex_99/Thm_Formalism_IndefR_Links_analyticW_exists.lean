@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_99.Thm_Formalism_IndefR_Links_analyticW_exists
 -- name    : Formalism.IndefR.Links.analyticW_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:15.580509+00:00
 -- url     : https://prove2.me/theorems/279975b2-e9ec-51ad-898d-d2f70a43d331

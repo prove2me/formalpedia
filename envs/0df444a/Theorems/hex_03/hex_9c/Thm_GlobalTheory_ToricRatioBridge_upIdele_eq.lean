@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9c.Thm_GlobalTheory_ToricRatioBridge_upIdele_eq
 -- name    : GlobalTheory.ToricRatioBridge.upIdele_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:06.414709+00:00
 -- url     : https://prove2.me/theorems/039c82d3-79ed-54ca-98cc-b3e4a523d52a

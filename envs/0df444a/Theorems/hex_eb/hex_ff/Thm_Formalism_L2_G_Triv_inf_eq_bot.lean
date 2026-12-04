@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ff.Thm_Formalism_L2_G_Triv_inf_eq_bot
 -- name    : Formalism.L2.G.Triv.inf_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:24:07.964381+00:00
 -- url     : https://prove2.me/theorems/ebff4b01-f9f9-59af-976c-32d870dbb0d7

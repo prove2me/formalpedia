@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b4.Thm_GlobalTheory_Decompl_FixL_fixSub_ladic
 -- name    : GlobalTheory.Decompl.FixL.fixSub_ladic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:00:06.931594+00:00
 -- url     : https://prove2.me/theorems/2bb450ee-074d-5f03-8ec9-120c899021ca

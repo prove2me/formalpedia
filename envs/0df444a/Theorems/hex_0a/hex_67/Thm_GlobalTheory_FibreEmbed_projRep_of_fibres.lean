@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_67.Thm_GlobalTheory_FibreEmbed_projRep_of_fibres
 -- name    : GlobalTheory.FibreEmbed.projRep_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:45:08.212732+00:00
 -- url     : https://prove2.me/theorems/0a6701db-b87f-595e-b387-936fba7de9c6

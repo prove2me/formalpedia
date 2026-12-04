@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d6.Thm_GlobalTheory_ThetaPrime_exists_homogenisation
 -- name    : GlobalTheory.ThetaPrime.exists_homogenisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:13.950256+00:00
 -- url     : https://prove2.me/theorems/d6d60165-cf3f-5af5-82a6-513a7a5e262e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1b.Thm_GlobalTheory_FunObj_Std_selfDual
 -- name    : GlobalTheory.FunObj.Std.selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:45:48.889036+00:00
 -- url     : https://prove2.me/theorems/861b3407-9fd0-58cb-8f97-24b511f35444

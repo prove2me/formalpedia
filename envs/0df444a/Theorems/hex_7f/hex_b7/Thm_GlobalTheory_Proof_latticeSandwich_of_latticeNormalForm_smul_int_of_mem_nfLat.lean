@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b7.Thm_GlobalTheory_Proof_latticeSandwich_of_latticeNormalForm_smul_int_of_mem_nfLat
 -- name    : GlobalTheory.Proof.latticeSandwich_of_latticeNormalForm.smul_int_of_mem_nfLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:28.662661+00:00
 -- url     : https://prove2.me/theorems/7fb7ca9d-9a1e-5531-b01f-84cf487aa54c

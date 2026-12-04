@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_93.Thm_GlobalTheory_IntTerm_Transp_trans
 -- name    : GlobalTheory.IntTerm.Transp.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:22:03.682149+00:00
 -- url     : https://prove2.me/theorems/6d93ddd4-2de8-5bb5-a5c8-ef122cd6a848

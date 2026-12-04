@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_68.Thm_GlobalTheory_QLog_Chart_isLie_iff
 -- name    : GlobalTheory.QLog.Chart.isLie_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:10:25.053289+00:00
 -- url     : https://prove2.me/theorems/eb68c498-548a-5935-bfb3-78ebad7766a4

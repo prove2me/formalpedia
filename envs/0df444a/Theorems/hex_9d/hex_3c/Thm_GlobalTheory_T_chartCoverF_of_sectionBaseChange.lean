@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3c.Thm_GlobalTheory_T_chartCoverF_of_sectionBaseChange
 -- name    : GlobalTheory.T.chartCoverF_of_sectionBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:35.577043+00:00
 -- url     : https://prove2.me/theorems/9d3cabf1-eae2-5655-8bec-236719eb9cda

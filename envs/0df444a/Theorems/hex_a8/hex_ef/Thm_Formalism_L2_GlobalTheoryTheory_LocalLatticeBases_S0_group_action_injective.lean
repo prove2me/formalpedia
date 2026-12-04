@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ef.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_group_action_injective
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.group_action_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:12:41.458555+00:00
 -- url     : https://prove2.me/theorems/a8efe805-7751-536e-ba22-1c0bb4008b57

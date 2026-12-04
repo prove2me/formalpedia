@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_59.Thm_GlobalTheory_BundleExt_exists_local_unit
 -- name    : GlobalTheory.BundleExt.exists_local_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:17.72837+00:00
 -- url     : https://prove2.me/theorems/9a5949fb-0107-5509-96ce-b21894ebfaa0

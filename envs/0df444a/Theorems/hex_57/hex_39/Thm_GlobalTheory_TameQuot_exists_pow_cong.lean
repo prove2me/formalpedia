@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_39.Thm_GlobalTheory_TameQuot_exists_pow_cong
 -- name    : GlobalTheory.TameQuot.exists_pow_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:45.72388+00:00
 -- url     : https://prove2.me/theorems/5739f8dc-e914-5219-a15a-1aba267e80b1

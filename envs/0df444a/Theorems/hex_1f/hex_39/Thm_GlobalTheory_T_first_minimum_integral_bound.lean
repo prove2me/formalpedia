@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_39.Thm_GlobalTheory_T_first_minimum_integral_bound
 -- name    : GlobalTheory.T.first_minimum_integral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T03:55:52.249916+00:00
 -- url     : https://prove2.me/theorems/1f396b86-6150-5921-8a7f-e87da4fb3dd7

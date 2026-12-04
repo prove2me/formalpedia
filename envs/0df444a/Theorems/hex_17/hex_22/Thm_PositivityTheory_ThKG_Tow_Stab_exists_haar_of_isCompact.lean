@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_22.Thm_PositivityTheory_ThKG_Tow_Stab_exists_haar_of_isCompact
 -- name    : PositivityTheory.ThKG.Tow.Stab.exists_haar_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:17.430333+00:00
 -- url     : https://prove2.me/theorems/17223805-3c93-557a-973e-13c08228ce5e

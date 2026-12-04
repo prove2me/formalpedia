@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c5.Thm_Formalism_FourierDecayAlt_P_PBO_fsv_sigma
 -- name    : Formalism.FourierDecayAlt.P.PBO.fsv_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:41.023247+00:00
 -- url     : https://prove2.me/theorems/dcc50a78-d5eb-5657-b166-7f95085aa592

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b5.Thm_GlobalTheory_DiagForm_integrable_resD_pureA
 -- name    : GlobalTheory.DiagForm.integrable_resD_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:20:27.733222+00:00
 -- url     : https://prove2.me/theorems/39b54415-2496-5964-b1ee-ea76ba64bb91

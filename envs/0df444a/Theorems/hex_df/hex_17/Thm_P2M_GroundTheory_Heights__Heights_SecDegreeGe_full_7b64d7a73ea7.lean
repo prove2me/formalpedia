@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_17.Thm_P2M_GroundTheory_Heights__Heights_SecDegreeGe_full_7b64d7a73ea7
 -- name    : P2M_GroundTheory_Heights__Heights_SecDegreeGe_full_7b64d7a73ea7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:33:02.102973+00:00
 -- url     : https://prove2.me/theorems/df17c00d-780a-5bab-b734-f1b0123f115d

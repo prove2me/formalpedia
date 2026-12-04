@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fe.Thm_GlobalTheory_ProjComm_gaL_comm
 -- name    : GlobalTheory.ProjComm.gaL_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:16:24.545283+00:00
 -- url     : https://prove2.me/theorems/1dfe4e8a-f024-5e0c-8a2e-1394daa36b3d

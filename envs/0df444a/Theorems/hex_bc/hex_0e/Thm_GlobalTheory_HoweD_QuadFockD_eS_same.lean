@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0e.Thm_GlobalTheory_HoweD_QuadFockD_eS_same
 -- name    : GlobalTheory.HoweD.QuadFockD.eS_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:40.509146+00:00
 -- url     : https://prove2.me/theorems/bc0e0f75-06ee-5cb7-b098-b96a22a100cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_48.Thm_Formalism_FourierDecayAlt_P_CutMP_En_ckOn_of_ffl
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.ckOn_of_ffl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:54.13068+00:00
 -- url     : https://prove2.me/theorems/0a48645b-106b-5014-8d06-3a0244704fa6

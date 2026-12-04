@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1d.Thm_GlobalTheory_ArtinSchreierTilt_tiltDiv
 -- name    : GlobalTheory.ArtinSchreierTilt.tiltDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:47:55.347557+00:00
 -- url     : https://prove2.me/theorems/c61d83ee-5037-5650-8855-b3c645b47e4e

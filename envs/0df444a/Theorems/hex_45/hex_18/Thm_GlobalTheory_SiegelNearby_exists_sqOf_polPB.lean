@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_18.Thm_GlobalTheory_SiegelNearby_exists_sqOf_polPB
 -- name    : GlobalTheory.SiegelNearby.exists_sqOf_polPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:30.906308+00:00
 -- url     : https://prove2.me/theorems/45180e95-c9b2-59ef-98dc-8fc47bd41a93

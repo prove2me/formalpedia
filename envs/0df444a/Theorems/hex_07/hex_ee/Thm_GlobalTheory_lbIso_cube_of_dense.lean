@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ee.Thm_GlobalTheory_lbIso_cube_of_dense
 -- name    : GlobalTheory.lbIso_cube_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:31.665319+00:00
 -- url     : https://prove2.me/theorems/07ee1561-0570-5543-8313-f77b40dd5b1f

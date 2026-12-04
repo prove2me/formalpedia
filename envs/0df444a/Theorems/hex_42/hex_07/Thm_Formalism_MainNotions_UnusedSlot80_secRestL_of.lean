@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_07.Thm_Formalism_MainNotions_UnusedSlot80_secRestL_of
 -- name    : Formalism.MainNotions.UnusedSlot80.secRestL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:40:00.182148+00:00
 -- url     : https://prove2.me/theorems/4207b002-12bd-5ccf-9a77-ff63bdc50279

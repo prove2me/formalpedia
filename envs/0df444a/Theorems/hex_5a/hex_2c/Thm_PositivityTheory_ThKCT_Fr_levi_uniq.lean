@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_PositivityTheory_ThKCT_Fr_levi_uniq
 -- name    : PositivityTheory.ThKCT.Fr.levi_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:29:33.796588+00:00
 -- url     : https://prove2.me/theorems/5a2ce6c2-e0e5-5c3d-9367-caa4991af574

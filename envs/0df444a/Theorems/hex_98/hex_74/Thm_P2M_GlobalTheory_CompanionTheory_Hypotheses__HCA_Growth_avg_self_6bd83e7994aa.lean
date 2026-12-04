@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_74.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Growth_avg_self_6bd83e7994aa
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Growth_avg_self_6bd83e7994aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:44:05.228343+00:00
 -- url     : https://prove2.me/theorems/98748e4d-ad48-5e00-9a6c-8f23ca5adb5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c8.Thm_Formalism_L2_KerInert_SharpPolyP_sp_main
 -- name    : Formalism.L2.KerInert.SharpPolyP.sp_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:18:55.647988+00:00
 -- url     : https://prove2.me/theorems/cec88f10-a46d-5f1b-ab8c-8923689d9f87

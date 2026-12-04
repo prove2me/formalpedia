@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3e.Thm_GlobalTheory_T_exists_cartanInvolution_of_hasHermitianSignature
 -- name    : GlobalTheory.T.exists_cartanInvolution_of_hasHermitianSignature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:21:53.994179+00:00
 -- url     : https://prove2.me/theorems/653e928c-b3ed-547b-8003-fbe412a81598

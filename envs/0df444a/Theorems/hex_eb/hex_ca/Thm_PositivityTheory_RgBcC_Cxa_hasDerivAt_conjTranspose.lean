@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ca.Thm_PositivityTheory_RgBcC_Cxa_hasDerivAt_conjTranspose
 -- name    : PositivityTheory.RgBcC.Cxa.hasDerivAt_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:02.167071+00:00
 -- url     : https://prove2.me/theorems/ebcaf0cc-d94a-580a-9315-94ce3f050585

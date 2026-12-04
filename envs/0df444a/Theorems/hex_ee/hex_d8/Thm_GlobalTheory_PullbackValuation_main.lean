@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d8.Thm_GlobalTheory_PullbackValuation_main
 -- name    : GlobalTheory.PullbackValuation.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:08:27.232748+00:00
 -- url     : https://prove2.me/theorems/eed83b3d-8334-572a-95ad-85be3f6f86d8

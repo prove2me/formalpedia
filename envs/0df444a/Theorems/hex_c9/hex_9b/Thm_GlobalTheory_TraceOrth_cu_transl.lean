@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9b.Thm_GlobalTheory_TraceOrth_cu_transl
 -- name    : GlobalTheory.TraceOrth.cu_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:49:22.097229+00:00
 -- url     : https://prove2.me/theorems/c99b1ab3-694a-5b11-8bc7-67d18d0d2967

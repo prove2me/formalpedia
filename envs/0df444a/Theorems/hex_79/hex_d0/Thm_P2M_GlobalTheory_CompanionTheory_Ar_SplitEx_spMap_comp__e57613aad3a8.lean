@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d0.Thm_P2M_GlobalTheory_CompanionTheory_Ar_SplitEx_spMap_comp__e57613aad3a8
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_SplitEx_spMap_comp__e57613aad3a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:44:01.592052+00:00
 -- url     : https://prove2.me/theorems/79d0ec37-33c8-5f80-8e53-f68b3b7bc7d8

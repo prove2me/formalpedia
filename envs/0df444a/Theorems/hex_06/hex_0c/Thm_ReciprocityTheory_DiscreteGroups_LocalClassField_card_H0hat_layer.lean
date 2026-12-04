@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0c.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_card_H0hat_layer
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.card_H0hat_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:16:30.251177+00:00
 -- url     : https://prove2.me/theorems/060c6bae-95a9-5a3e-af5c-13996363794d

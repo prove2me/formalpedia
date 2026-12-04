@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a8.Thm_GlobalTheory_unit_completion_approx_integer
 -- name    : GlobalTheory.unit_completion_approx_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:07.291083+00:00
 -- url     : https://prove2.me/theorems/22a832db-5313-592e-b705-37042c13647d

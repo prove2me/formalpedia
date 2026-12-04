@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7a.Thm_GlobalTheory_T_coords_after_finite_extension
 -- name    : GlobalTheory.T.coords_after_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:02:59.748926+00:00
 -- url     : https://prove2.me/theorems/b27ac838-e76d-5fe3-a67c-e3efb2dff9e5

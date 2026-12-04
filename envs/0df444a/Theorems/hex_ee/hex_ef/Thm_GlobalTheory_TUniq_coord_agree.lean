@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ef.Thm_GlobalTheory_TUniq_coord_agree
 -- name    : GlobalTheory.TUniq.coord_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:21:29.027549+00:00
 -- url     : https://prove2.me/theorems/eeef7c1b-3d8e-506c-9ae4-b1ad69d39ed5

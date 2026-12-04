@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8d.Thm_GlobalTheory_AdelicScalar_norm_levChi
 -- name    : GlobalTheory.AdelicScalar.norm_levChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:21:10.608973+00:00
 -- url     : https://prove2.me/theorems/698d0507-c54a-5679-8519-965df0af74ff

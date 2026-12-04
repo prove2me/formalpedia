@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_cc.Thm_GlobalTheory_CuspRep_ParLawsT_locParT_ofChar_eq
 -- name    : GlobalTheory.CuspRep.ParLawsT.locParT_ofChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:02:11.960156+00:00
 -- url     : https://prove2.me/theorems/eacc06ee-47c0-5aeb-b789-f4b3783b02c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_db.Thm_GlobalTheory_ConjPermutes_exists_map
 -- name    : GlobalTheory.ConjPermutes.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:04:44.872196+00:00
 -- url     : https://prove2.me/theorems/eadb7fef-f849-51d3-b2bc-f3cb067bf513

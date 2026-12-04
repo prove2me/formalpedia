@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_35.Thm_P2M_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_lyc__dc5564628594
 -- name    : P2M_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_lyc__dc5564628594
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:34.976402+00:00
 -- url     : https://prove2.me/theorems/3a35fd5a-f0dd-5fb5-a83b-883dd8d3ed42

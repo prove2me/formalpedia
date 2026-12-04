@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_5c.Thm_GlobalTheory_SmithValued_vNN_le_one_iff
 -- name    : GlobalTheory.SmithValued.vNN_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:11.739283+00:00
 -- url     : https://prove2.me/theorems/d25c80bd-5da7-53b4-97b1-91991ea38157

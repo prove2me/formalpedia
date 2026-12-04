@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7d.Thm_GlobalTheory_WachTensor_map_mulL
 -- name    : GlobalTheory.WachTensor.map_mulL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:28.780008+00:00
 -- url     : https://prove2.me/theorems/377dae3e-9ce5-55a6-92ad-d44b70cd6f4b

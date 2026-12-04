@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_cxSheetSimpleNull
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.cxSheetSimpleNull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:24:30.142496+00:00
 -- url     : https://prove2.me/theorems/bc7b576c-24e5-58f6-bae5-9f5f8ad237c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f8.Thm_Formalism_FourierDecayAlt_P_FormNormSumIdentities_ccle_comp
 -- name    : Formalism.FourierDecayAlt.P.FormNormSumIdentities.ccle_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:17:05.621306+00:00
 -- url     : https://prove2.me/theorems/1cf88f66-e113-5235-9a9e-b6afdb5d666e

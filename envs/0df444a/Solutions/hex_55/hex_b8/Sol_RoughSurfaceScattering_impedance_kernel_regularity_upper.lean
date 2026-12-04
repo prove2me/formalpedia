@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.impedance_kernel_regularity_upper
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T16:28:15.574793+00:00
 -- url     : https://prove2.me/submissions/d6136df0-e1b8-4706-9284-9e3fd3177a16
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

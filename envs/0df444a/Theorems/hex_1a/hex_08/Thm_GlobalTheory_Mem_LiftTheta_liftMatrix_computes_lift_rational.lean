@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_08.Thm_GlobalTheory_Mem_LiftTheta_liftMatrix_computes_lift_rational
 -- name    : GlobalTheory.Mem.LiftTheta.liftMatrix_computes_lift_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:20:47.113088+00:00
 -- url     : https://prove2.me/theorems/1a08a350-8510-5786-9040-335e840140f7

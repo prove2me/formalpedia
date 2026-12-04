@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a9.Thm_GlobalTheory_Proof_unfolding_bounded_integral_unfoldingAffineLinearMap_add_eq_add_frM
 -- name    : GlobalTheory.Proof.unfolding_bounded_integral.unfoldingAffineLinearMap_add_eq_add_frM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:33.508599+00:00
 -- url     : https://prove2.me/theorems/10a9f141-db48-51c7-8dac-25ac6b529552

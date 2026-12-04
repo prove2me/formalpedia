@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ec.Thm_GlobalTheory_PsiExpansion_exists_lift_frac
 -- name    : GlobalTheory.PsiExpansion.exists_lift_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:02:22.852086+00:00
 -- url     : https://prove2.me/theorems/c7ecb959-790a-501d-94b8-20c7bd3b76ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_40.Thm_GroundTheory_Automorphic_GJGlobal_UnfoldGL_ratOne_injective
 -- name    : GroundTheory.Automorphic.GJGlobal.UnfoldGL.ratOne_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:50.285957+00:00
 -- url     : https://prove2.me/theorems/bd40cd2c-6f73-55b8-85fe-89ce612a9a29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_53.Thm_GlobalTheory_StabTame_modN_of_point_eq
 -- name    : GlobalTheory.StabTame.modN_of_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:40.019573+00:00
 -- url     : https://prove2.me/theorems/ea53b952-0475-5bdb-86fe-de802c44294d

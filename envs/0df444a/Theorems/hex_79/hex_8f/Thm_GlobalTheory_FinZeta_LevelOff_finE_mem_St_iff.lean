@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8f.Thm_GlobalTheory_FinZeta_LevelOff_finE_mem_St_iff
 -- name    : GlobalTheory.FinZeta.LevelOff.finE_mem_St_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:22:01.632497+00:00
 -- url     : https://prove2.me/theorems/798f71e2-75f3-540d-ba19-fa7f1f719ca3

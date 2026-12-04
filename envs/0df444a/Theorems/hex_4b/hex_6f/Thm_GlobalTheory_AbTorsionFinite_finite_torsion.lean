@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_6f.Thm_GlobalTheory_AbTorsionFinite_finite_torsion
 -- name    : GlobalTheory.AbTorsionFinite.finite_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:38:59.891648+00:00
 -- url     : https://prove2.me/theorems/4b6fbd31-47f2-59b8-bba7-f1e80b190ed7

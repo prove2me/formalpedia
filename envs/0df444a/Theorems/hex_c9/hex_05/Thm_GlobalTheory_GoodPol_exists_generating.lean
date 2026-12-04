@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_05.Thm_GlobalTheory_GoodPol_exists_generating
 -- name    : GlobalTheory.GoodPol.exists_generating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:08:40.769231+00:00
 -- url     : https://prove2.me/theorems/c9058495-3ff1-54c4-b49b-473b2c7875ca

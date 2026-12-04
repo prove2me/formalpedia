@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d0.Thm_Formalism_FourierDecayAlt_P_PBO_form_wave_mDiff
 -- name    : Formalism.FourierDecayAlt.P.PBO.form_wave_mDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:30.004204+00:00
 -- url     : https://prove2.me/theorems/bfd0c211-4ba2-55b8-8165-f10495897a24

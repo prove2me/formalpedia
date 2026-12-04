@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1d.Thm_P2M_GroundTheory_Heights__Heights_FormIntLelong_of_open_2f95a46735ed
 -- name    : P2M_GroundTheory_Heights__Heights_FormIntLelong_of_open_2f95a46735ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:40:14.809338+00:00
 -- url     : https://prove2.me/theorems/2d1da9d0-9b46-507f-b2a3-a10c842395bf

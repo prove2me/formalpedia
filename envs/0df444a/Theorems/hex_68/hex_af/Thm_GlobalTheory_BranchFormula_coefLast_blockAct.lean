@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_af.Thm_GlobalTheory_BranchFormula_coefLast_blockAct
 -- name    : GlobalTheory.BranchFormula.coefLast_blockAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:23:54.989476+00:00
 -- url     : https://prove2.me/theorems/68afd92b-f4a6-5512-9c55-2fd9afe3e9cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ba.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_scal_real
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.scal_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:52:45.587766+00:00
 -- url     : https://prove2.me/theorems/35bae5a8-6e05-55de-8e87-1ff5d225a5cf

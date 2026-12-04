@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1d.Thm_GlobalTheory_cut_by_regular_section
 -- name    : GlobalTheory.cut_by_regular_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:43.308256+00:00
 -- url     : https://prove2.me/theorems/dc1ddf28-fdb3-5f52-baae-3e317c495521

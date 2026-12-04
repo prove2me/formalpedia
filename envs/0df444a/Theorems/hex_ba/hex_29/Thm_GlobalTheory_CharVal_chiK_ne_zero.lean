@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_29.Thm_GlobalTheory_CharVal_chiK_ne_zero
 -- name    : GlobalTheory.CharVal.chiK_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:10:52.948541+00:00
 -- url     : https://prove2.me/theorems/ba29c52b-8b5d-5c99-b8d7-358d5366a51c

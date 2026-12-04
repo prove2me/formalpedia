@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1c.Thm_TaoFivePrimes_theorem51_vaughan_split_centred_assembly
 -- name    : TaoFivePrimes.theorem51_vaughan_split_centred_assembly
--- status  : Open
+-- status  : Disproved
 -- author  : @andreaskapfer
 -- created : 2026-09-21T08:24:45.517624+00:00
 -- url     : https://prove2.me/theorems/401c5a3a-444c-450b-818d-ca04af3e7790

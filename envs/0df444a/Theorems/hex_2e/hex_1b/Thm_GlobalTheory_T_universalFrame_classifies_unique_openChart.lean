@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1b.Thm_GlobalTheory_T_universalFrame_classifies_unique_openChart
 -- name    : GlobalTheory.T.universalFrame_classifies_unique_openChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:29:06.871089+00:00
 -- url     : https://prove2.me/theorems/2e1bd391-4a57-52b3-8b50-dd703697993a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_37.Thm_Formalism_MainNotions_RT_volumeY0EqualsMass_of_massRatio_of_genusMass
 -- name    : Formalism.MainNotions.RT.volumeY0EqualsMass_of_massRatio_of_genusMass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:08.843074+00:00
 -- url     : https://prove2.me/theorems/2137e4e9-75b0-5823-9e8c-8bbba28705b1

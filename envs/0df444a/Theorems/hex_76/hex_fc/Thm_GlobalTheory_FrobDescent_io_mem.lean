@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fc.Thm_GlobalTheory_FrobDescent_io_mem
 -- name    : GlobalTheory.FrobDescent.io_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:12:20.925304+00:00
 -- url     : https://prove2.me/theorems/76fcaf2c-73ef-56d5-b1dc-53a1235c7e53

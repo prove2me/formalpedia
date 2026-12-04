@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bf.Thm_GlobalTheory_ConstTerm_core
 -- name    : GlobalTheory.ConstTerm.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:09.054579+00:00
 -- url     : https://prove2.me/theorems/23bfaec5-8b6d-559f-93b8-044f0dde01a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8d.Thm_GlobalTheory_T_admissibleRepresentatives_finite_level_cosets
 -- name    : GlobalTheory.T.admissibleRepresentatives_finite_level_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:08.146156+00:00
 -- url     : https://prove2.me/theorems/448dbca9-95e3-5eee-a4af-0a34195d30cf

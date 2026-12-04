@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_37.Thm_Formalism_FourierDecayAlt_P_PBN_MC_comm_Tor
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.comm_Tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:40.694392+00:00
 -- url     : https://prove2.me/theorems/87371ceb-f855-5587-a4c0-7c610b65f991

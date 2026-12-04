@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c3.Thm_GlobalTheory_ProjFlat_appLE_pt_aeval
 -- name    : GlobalTheory.ProjFlat.appLE_pt_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:25.060316+00:00
 -- url     : https://prove2.me/theorems/abc37b74-0183-552e-ab67-7a90f47fd6ac

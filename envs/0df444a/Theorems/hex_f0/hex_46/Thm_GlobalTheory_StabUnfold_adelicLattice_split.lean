@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_46.Thm_GlobalTheory_StabUnfold_adelicLattice_split
 -- name    : GlobalTheory.StabUnfold.adelicLattice_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:02.249454+00:00
 -- url     : https://prove2.me/theorems/f04669cf-faf3-56c0-993a-01ca32b6fe4a

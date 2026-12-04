@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4a.Thm_GlobalTheory_FiniteLiftNu_vGe_iff_of
 -- name    : GlobalTheory.FiniteLiftNu.vGe_iff_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:02:19.938813+00:00
 -- url     : https://prove2.me/theorems/ce4ae7b4-5a58-5b30-ad97-4088c6e62427

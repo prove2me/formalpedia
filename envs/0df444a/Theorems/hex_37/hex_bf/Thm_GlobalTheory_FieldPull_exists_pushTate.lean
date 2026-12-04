@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bf.Thm_GlobalTheory_FieldPull_exists_pushTate
 -- name    : GlobalTheory.FieldPull.exists_pushTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:25.892064+00:00
 -- url     : https://prove2.me/theorems/37bf0515-a6c1-517f-9ee4-571234082bf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c7.Thm_GlobalTheory_SecAlg_sval_eq_iff
 -- name    : GlobalTheory.SecAlg.sval_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:15:12.52315+00:00
 -- url     : https://prove2.me/theorems/84c7bd43-6856-5d30-8d8e-269d01d9916d

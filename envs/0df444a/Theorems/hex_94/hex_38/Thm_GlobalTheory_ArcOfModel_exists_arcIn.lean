@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_38.Thm_GlobalTheory_ArcOfModel_exists_arcIn
 -- name    : GlobalTheory.ArcOfModel.exists_arcIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:56:51.410712+00:00
 -- url     : https://prove2.me/theorems/94384f73-aec1-5e39-8004-0269c5bf8ae3

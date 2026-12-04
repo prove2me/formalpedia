@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_4e.Thm_GlobalTheory_ThetaIntegrand_ext_continuous
 -- name    : GlobalTheory.ThetaIntegrand.ext_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:55:59.601519+00:00
 -- url     : https://prove2.me/theorems/524e5032-a183-532f-a3d0-640112e0138a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b1.Thm_GlobalTheory_UnitTheta_exists_section
 -- name    : GlobalTheory.UnitTheta.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:07:17.552639+00:00
 -- url     : https://prove2.me/theorems/6bb12b09-2f6f-530b-ac78-5ec7c385e704

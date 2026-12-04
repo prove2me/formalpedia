@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3e.Thm_GlobalTheory_ArcCompare_arcBasis_iff
 -- name    : GlobalTheory.ArcCompare.arcBasis_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:44:50.102185+00:00
 -- url     : https://prove2.me/theorems/9e3e73dd-62e4-5be2-bb51-04b2344cf303

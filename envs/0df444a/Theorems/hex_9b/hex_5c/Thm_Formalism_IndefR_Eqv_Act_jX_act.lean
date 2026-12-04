@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5c.Thm_Formalism_IndefR_Eqv_Act_jX_act
 -- name    : Formalism.IndefR.Eqv.Act.jX_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:18.64213+00:00
 -- url     : https://prove2.me/theorems/9b5cd7f0-19c4-5110-b3ba-98e01f05734d

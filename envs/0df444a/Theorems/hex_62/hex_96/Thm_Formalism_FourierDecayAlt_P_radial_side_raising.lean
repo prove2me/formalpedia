@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_96.Thm_Formalism_FourierDecayAlt_P_radial_side_raising
 -- name    : Formalism.FourierDecayAlt.P.radial_side_raising
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:18.95505+00:00
 -- url     : https://prove2.me/theorems/6296e072-ff7a-5a9b-a79f-9a852ccc19f5

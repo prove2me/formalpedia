@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4d.Thm_GlobalTheory_CompanionTheory_GE_exists_killsForm_X_pow_mul
 -- name    : GlobalTheory.CompanionTheory.GE.exists_killsForm_X_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:22.120956+00:00
 -- url     : https://prove2.me/theorems/ec4dc251-3d5e-591c-967f-77c0de1d8a12

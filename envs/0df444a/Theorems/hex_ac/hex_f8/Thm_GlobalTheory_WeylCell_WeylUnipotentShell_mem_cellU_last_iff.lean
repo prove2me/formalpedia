@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f8.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_mem_cellU_last_iff
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.mem_cellU_last_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:42.656366+00:00
 -- url     : https://prove2.me/theorems/acf8f047-d1e3-5b35-8128-b3a1b1498b79

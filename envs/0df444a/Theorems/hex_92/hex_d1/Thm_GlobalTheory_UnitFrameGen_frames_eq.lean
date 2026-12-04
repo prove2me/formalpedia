@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d1.Thm_GlobalTheory_UnitFrameGen_frames_eq
 -- name    : GlobalTheory.UnitFrameGen.frames_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:40:51.526347+00:00
 -- url     : https://prove2.me/theorems/92d1b573-5e55-59a5-a744-4bf4bbc4e3fd

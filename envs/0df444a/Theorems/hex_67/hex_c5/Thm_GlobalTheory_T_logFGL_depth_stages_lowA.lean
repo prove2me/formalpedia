@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c5.Thm_GlobalTheory_T_logFGL_depth_stages_lowA
 -- name    : GlobalTheory.T.logFGL_depth_stages_lowA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:05:28.044585+00:00
 -- url     : https://prove2.me/theorems/67c50c8f-2637-5493-b690-4e40ed5bf031

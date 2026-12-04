@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_28.Thm_GlobalTheory_UU_KTwist_gen_div_of_gen
 -- name    : GlobalTheory.UU.KTwist.gen_div_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:27.578051+00:00
 -- url     : https://prove2.me/theorems/09286713-a1ab-5daa-a081-5cc944ee1c57

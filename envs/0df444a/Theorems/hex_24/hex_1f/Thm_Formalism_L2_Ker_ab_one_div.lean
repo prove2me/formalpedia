@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1f.Thm_Formalism_L2_Ker_ab_one_div
 -- name    : Formalism.L2.Ker.ab_one_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:09.029147+00:00
 -- url     : https://prove2.me/theorems/241f6213-b59a-5109-b116-9fceaa2276a6

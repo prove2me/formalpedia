@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8e.Thm_GlobalTheory_ForcedWeights_v_strictAnti
 -- name    : GlobalTheory.ForcedWeights.v_strictAnti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:17:42.744365+00:00
 -- url     : https://prove2.me/theorems/5e8ea48f-208a-5e7e-9b3c-6d9f62748887

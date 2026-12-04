@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_57.Thm_Formalism_L2_SG_Pf_WuDec_quot_bruhat
 -- name    : Formalism.L2.SG.Pf.WuDec.quot_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:39.922159+00:00
 -- url     : https://prove2.me/theorems/1c572313-2d21-5305-9928-46375a0351a3

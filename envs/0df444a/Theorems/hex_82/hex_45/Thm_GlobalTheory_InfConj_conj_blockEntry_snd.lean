@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_45.Thm_GlobalTheory_InfConj_conj_blockEntry_snd
 -- name    : GlobalTheory.InfConj.conj_blockEntry_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:26.430994+00:00
 -- url     : https://prove2.me/theorems/824560ac-df33-55c8-b64a-c1f57d3b2333

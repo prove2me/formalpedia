@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e0.Thm_GlobalTheory_ShortValMove_exists_move_baseChange
 -- name    : GlobalTheory.ShortValMove.exists_move_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:38.013789+00:00
 -- url     : https://prove2.me/theorems/8fe09854-f15b-5c8e-b7e4-614e4de51707

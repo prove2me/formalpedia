@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_77.Thm_Formalism_L2_G_Cmp_locWCrit_of
 -- name    : Formalism.L2.G.Cmp.locWCrit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:41.175156+00:00
 -- url     : https://prove2.me/theorems/80779a5c-874c-58b3-be44-02df3dd7a49e

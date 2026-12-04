@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_dd.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_exp_eq
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.exp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:52.864146+00:00
 -- url     : https://prove2.me/theorems/9fdd1cc0-7304-51d7-b408-4d69349f0e7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fa.Thm_MinDegST_Chains_main_spec
 -- name    : MinDegST.Chains.main_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:10.991526+00:00
 -- url     : https://prove2.me/theorems/52fa7de9-c5ea-56e0-b809-6c0a6bdf9b9e

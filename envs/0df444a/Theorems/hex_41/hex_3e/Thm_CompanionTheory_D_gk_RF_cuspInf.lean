@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3e.Thm_CompanionTheory_D_gk_RF_cuspInf
 -- name    : CompanionTheory.D.gk.RF.cuspInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:59.675558+00:00
 -- url     : https://prove2.me/theorems/413e8e87-649d-511b-b2e7-22db6abba798

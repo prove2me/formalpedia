@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d2.Thm_GlobalTheory_ThK_Dbl_An_Reg_remove
 -- name    : GlobalTheory.ThK.Dbl.An.Reg.remove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:03:11.450083+00:00
 -- url     : https://prove2.me/theorems/73d20f55-9f53-5b08-b36e-4066d41bd9ec

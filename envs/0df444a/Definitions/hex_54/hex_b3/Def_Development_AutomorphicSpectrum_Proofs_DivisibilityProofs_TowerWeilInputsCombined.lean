@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_54.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerWeilInputsCombined
+-- name    : Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerWeilInputsCombined
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-04T02:27:25.134376+00:00
+-- url     : https://prove2.me/theorems/54b3a47d-e6e1-5840-95f0-ebf43a715dbc
+-- title:
+--   Tower Weil Inputs Combined
+-- statement:
+--   Definitions and structural lemmas for Tower Weil Inputs Combined, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/DivisibilityProofs/TowerWeilInputsCombined.lean
+
+import Mathlib
+import Definitions.hex_3e.hex_28.Def_Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_RefLinked
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_a7.hex_86.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyBoundaryDimensionDropStatement
+import Definitions.hex_fb.hex_9e.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TestHeightBoundStatement
+import Definitions.hex_be.hex_d3.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagHeightLabelInvariantStatement
+import Definitions.hex_a9.hex_2f.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagHeightTestBoundStatement
+import Definitions.hex_9e.hex_dc.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_MeanSlopeProportionalVolumeStatement
+import Definitions.hex_4f.hex_b7.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerT2Statement
+import Definitions.hex_4d.hex_37.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerTheoremBStatement
+import Definitions.hex_eb.hex_62.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerTheoremBAveragedStatement
+import Definitions.hex_ee.hex_0c.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerWeilTheoremStatement
+import Definitions.hex_d8.hex_99.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerI3OfSemipositiveNefStatement
+import Definitions.hex_00.hex_e9.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagHeightI9PropertiesStatement
+import Definitions.hex_88.hex_5f.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerT1LimitStatement
+import Definitions.hex_f1.hex_e0.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_DivSuppArithHolds
+import Definitions.hex_ca.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsUniqueRationalStatementStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo Filter Topology GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Top
+namespace GlobalTheory.CompanionTheory.Ar.Top
+end GlobalTheory.CompanionTheory.Ar.Top
+
+

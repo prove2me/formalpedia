@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_57.Thm_Formalism_L2_SG_IntegralApproximation_alpBoundU
 -- name    : Formalism.L2.SG.IntegralApproximation.alpBoundU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:57:50.416325+00:00
 -- url     : https://prove2.me/theorems/885782ec-bd02-597e-8f0c-2837a8406b7f

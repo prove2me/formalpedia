@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4c.Thm_GlobalTheory_ColNorms_BadPrimes_bad_primes
 -- name    : GlobalTheory.ColNorms.BadPrimes.bad_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:21:39.439854+00:00
 -- url     : https://prove2.me/theorems/f74cff5e-c845-561c-b453-8e41b170fc68

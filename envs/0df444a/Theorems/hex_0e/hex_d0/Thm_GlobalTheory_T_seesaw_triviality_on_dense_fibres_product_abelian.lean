@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d0.Thm_GlobalTheory_T_seesaw_triviality_on_dense_fibres_product_abelian
 -- name    : GlobalTheory.T.seesaw_triviality_on_dense_fibres_product_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:47:52.629641+00:00
 -- url     : https://prove2.me/theorems/0ed02bd4-f607-5b6f-accf-1a48ea612959

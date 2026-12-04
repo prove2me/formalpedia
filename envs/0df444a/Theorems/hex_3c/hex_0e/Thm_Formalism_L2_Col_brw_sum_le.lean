@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0e.Thm_Formalism_L2_Col_brw_sum_le
 -- name    : Formalism.L2.Col.brw_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:15:54.398925+00:00
 -- url     : https://prove2.me/theorems/3c0ec987-87b0-5a02-aca2-704972479d93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_62.Thm_LeJEPA_hyperspherical_cramer_wold
 -- name    : LeJEPA.hyperspherical_cramer_wold
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-23T11:01:44.700367+00:00
 -- url     : https://prove2.me/theorems/7462e19a-dd42-42d5-a287-4dc881ef517c

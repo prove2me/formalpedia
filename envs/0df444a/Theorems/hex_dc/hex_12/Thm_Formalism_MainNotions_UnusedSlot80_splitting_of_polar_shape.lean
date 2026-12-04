@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_12.Thm_Formalism_MainNotions_UnusedSlot80_splitting_of_polar_shape
 -- name    : Formalism.MainNotions.UnusedSlot80.splitting_of_polar_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:45:08.056728+00:00
 -- url     : https://prove2.me/theorems/dc1211ef-cc9b-5107-b1c6-0be4df47bd06

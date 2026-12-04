@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9e.Thm_GlobalTheory_EtC_RingCont_main
 -- name    : GlobalTheory.EtC.RingCont.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:16:14.76578+00:00
 -- url     : https://prove2.me/theorems/319ed65a-cce5-5137-acb1-b003b8b16c6c

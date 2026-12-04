@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7c.Thm_GlobalTheory_obbuild_hf_add_right
 -- name    : GlobalTheory.obbuild_hf_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:35.299558+00:00
 -- url     : https://prove2.me/theorems/a57c49d9-649a-55b2-bc7d-0b2b8f0631aa

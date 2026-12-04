@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_cd.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_unrOff_detAt
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.unrOff_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:14.57646+00:00
 -- url     : https://prove2.me/theorems/9dcdf603-a1e3-5e49-8482-4857aa2c3415

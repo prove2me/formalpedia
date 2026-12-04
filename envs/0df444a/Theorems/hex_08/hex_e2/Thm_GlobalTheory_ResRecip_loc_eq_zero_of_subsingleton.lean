@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e2.Thm_GlobalTheory_ResRecip_loc_eq_zero_of_subsingleton
 -- name    : GlobalTheory.ResRecip.loc_eq_zero_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:49.885291+00:00
 -- url     : https://prove2.me/theorems/08e2a994-3eb4-55a6-abb0-4deed59e91bc

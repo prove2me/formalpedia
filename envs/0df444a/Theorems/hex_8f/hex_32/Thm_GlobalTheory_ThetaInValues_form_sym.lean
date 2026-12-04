@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_32.Thm_GlobalTheory_ThetaInValues_form_sym
 -- name    : GlobalTheory.ThetaInValues.form_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:51.609027+00:00
 -- url     : https://prove2.me/theorems/8f32f8d5-7514-5e87-a948-967cb0e67cd9

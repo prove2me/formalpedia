@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_14.Thm_GlobalTheory_TopStep_redP_mul_det
 -- name    : GlobalTheory.TopStep.redP_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:49.878346+00:00
 -- url     : https://prove2.me/theorems/5814d41a-649f-5962-a6ad-4abce8d2d390

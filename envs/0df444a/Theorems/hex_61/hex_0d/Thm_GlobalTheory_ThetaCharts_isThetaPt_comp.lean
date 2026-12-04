@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_0d.Thm_GlobalTheory_ThetaCharts_isThetaPt_comp
 -- name    : GlobalTheory.ThetaCharts.isThetaPt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:54.637367+00:00
 -- url     : https://prove2.me/theorems/610d0319-004d-5510-8672-c3dcbb0a4bfc

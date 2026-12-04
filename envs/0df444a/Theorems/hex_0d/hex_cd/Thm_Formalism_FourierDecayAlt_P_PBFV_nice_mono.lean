@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cd.Thm_Formalism_FourierDecayAlt_P_PBFV_nice_mono
 -- name    : Formalism.FourierDecayAlt.P.PBFV.nice_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:18.112951+00:00
 -- url     : https://prove2.me/theorems/0dcd9b10-5018-5b05-8da3-00154a2997a4

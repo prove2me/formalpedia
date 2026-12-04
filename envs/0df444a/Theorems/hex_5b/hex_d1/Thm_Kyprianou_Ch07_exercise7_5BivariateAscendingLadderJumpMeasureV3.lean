@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d1.Thm_Kyprianou_Ch07_exercise7_5BivariateAscendingLadderJumpMeasureV3
 -- name    : Kyprianou.Ch07.exercise7_5BivariateAscendingLadderJumpMeasureV3
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T19:02:01.816077+00:00
 -- url     : https://prove2.me/theorems/5bd12f77-5a69-52f3-9c05-58d184c22a14

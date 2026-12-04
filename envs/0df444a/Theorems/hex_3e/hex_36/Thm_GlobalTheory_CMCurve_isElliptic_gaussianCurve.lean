@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_36.Thm_GlobalTheory_CMCurve_isElliptic_gaussianCurve
 -- name    : GlobalTheory.CMCurve.isElliptic_gaussianCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:47:26.019662+00:00
 -- url     : https://prove2.me/theorems/3e3634db-9a2d-52d5-a2ed-ab37e5571ebd

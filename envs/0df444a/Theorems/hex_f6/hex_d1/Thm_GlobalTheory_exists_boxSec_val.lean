@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d1.Thm_GlobalTheory_exists_boxSec_val
 -- name    : GlobalTheory.exists_boxSec_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:42:54.036385+00:00
 -- url     : https://prove2.me/theorems/f6d137b6-2de1-552e-b6c9-30abc3c55ddf

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.Computability.MultitapeWeakETH.price_of_variable_weakETH
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-03T20:19:24.939156+00:00
 -- url     : https://prove2.me/submissions/27f34786-1d0f-4ab4-abca-34a60074aec4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean.Elab.Tactic.Omega
 import Mathlib.Algebra.Algebra.Basic

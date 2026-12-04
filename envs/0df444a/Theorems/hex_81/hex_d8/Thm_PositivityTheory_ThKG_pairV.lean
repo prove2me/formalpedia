@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d8.Thm_PositivityTheory_ThKG_pairV
 -- name    : PositivityTheory.ThKG.pairV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:20:27.80915+00:00
 -- url     : https://prove2.me/theorems/81d8d383-2d1f-5b11-84e7-0234f72ce9a1

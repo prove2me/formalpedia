@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4d.Thm_GlobalTheory_ArcQ_isArcFr_unique_baseChange
 -- name    : GlobalTheory.ArcQ.isArcFr_unique_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:14:03.69172+00:00
 -- url     : https://prove2.me/theorems/254d588f-ff75-59d9-81ca-bbd755a173c3

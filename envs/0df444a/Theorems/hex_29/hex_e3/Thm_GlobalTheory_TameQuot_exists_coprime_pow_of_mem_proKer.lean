@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e3.Thm_GlobalTheory_TameQuot_exists_coprime_pow_of_mem_proKer
 -- name    : GlobalTheory.TameQuot.exists_coprime_pow_of_mem_proKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:17.240087+00:00
 -- url     : https://prove2.me/theorems/29e34009-c310-561c-b4a2-a43097e09a35

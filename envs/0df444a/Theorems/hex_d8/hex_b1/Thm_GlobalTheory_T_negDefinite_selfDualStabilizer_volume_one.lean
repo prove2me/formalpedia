@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b1.Thm_GlobalTheory_T_negDefinite_selfDualStabilizer_volume_one
 -- name    : GlobalTheory.T.negDefinite_selfDualStabilizer_volume_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:44:46.478856+00:00
 -- url     : https://prove2.me/theorems/d8b1a326-04f5-5703-9e64-dbed50605b8b

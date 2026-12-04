@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.Computability.MultitapeWeakETH.NativeGrid.terminal_enumeration
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-03T19:50:32.48187+00:00
 -- url     : https://prove2.me/submissions/89e749a2-4b99-4634-b2fa-175d46d46332
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.Algebra.Basic
 import Mathlib.Algebra.Algebra.Rat

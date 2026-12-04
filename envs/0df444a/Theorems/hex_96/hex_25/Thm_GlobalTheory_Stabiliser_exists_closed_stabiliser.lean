@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_25.Thm_GlobalTheory_Stabiliser_exists_closed_stabiliser
 -- name    : GlobalTheory.Stabiliser.exists_closed_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:18.784002+00:00
 -- url     : https://prove2.me/theorems/962548ff-8e32-58c0-a53f-8870d0ecfd25

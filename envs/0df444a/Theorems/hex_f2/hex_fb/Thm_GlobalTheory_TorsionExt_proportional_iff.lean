@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_fb.Thm_GlobalTheory_TorsionExt_proportional_iff
 -- name    : GlobalTheory.TorsionExt.proportional_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:20.322527+00:00
 -- url     : https://prove2.me/theorems/f2fb4070-ddb1-51fd-a280-31e653afb33e

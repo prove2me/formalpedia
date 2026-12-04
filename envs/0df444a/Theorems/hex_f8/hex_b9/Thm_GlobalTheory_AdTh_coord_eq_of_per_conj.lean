@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b9.Thm_GlobalTheory_AdTh_coord_eq_of_per_conj
 -- name    : GlobalTheory.AdTh.coord_eq_of_per_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:45:29.269567+00:00
 -- url     : https://prove2.me/theorems/f8b94535-19d8-5982-9f54-e98773ab3988

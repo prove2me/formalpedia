@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_6b.Thm_GlobalTheory_IndexAssembly_four_le_n
 -- name    : GlobalTheory.IndexAssembly.four_le_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:58:12.618846+00:00
 -- url     : https://prove2.me/theorems/e96b2c33-056e-557b-8fc7-4200665c01cc

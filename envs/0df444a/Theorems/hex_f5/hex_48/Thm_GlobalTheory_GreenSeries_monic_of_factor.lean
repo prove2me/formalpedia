@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_48.Thm_GlobalTheory_GreenSeries_monic_of_factor
 -- name    : GlobalTheory.GreenSeries.monic_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:39:24.259052+00:00
 -- url     : https://prove2.me/theorems/f548f829-07e9-532f-9dce-2391b08aa804

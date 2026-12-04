@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_db.Thm_GlobalTheory_T_algClosure_tensor_bcris_to_bdR_injective
 -- name    : GlobalTheory.T.algClosure_tensor_bcris_to_bdR_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:05:56.376862+00:00
 -- url     : https://prove2.me/theorems/bcdbc3d5-e6df-55ac-b530-ba57f44ff073

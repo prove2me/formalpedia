@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_31.Thm_GlobalTheory_SharpShape_shape_of_isSharp
 -- name    : GlobalTheory.SharpShape.shape_of_isSharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:26.386397+00:00
 -- url     : https://prove2.me/theorems/5b31b41e-b947-5605-9419-4fdf660fa4c4

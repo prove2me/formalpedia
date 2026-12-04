@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_de.Thm_GlobalTheory_PowGrp_nonempty_torusExtension_of_isPowGrp
 -- name    : GlobalTheory.PowGrp.nonempty_torusExtension_of_isPowGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:19:57.451154+00:00
 -- url     : https://prove2.me/theorems/04de6abc-530a-54ae-8369-a2abcab57375

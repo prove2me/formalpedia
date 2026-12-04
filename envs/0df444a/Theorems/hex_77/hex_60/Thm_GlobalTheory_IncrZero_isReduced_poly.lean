@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_60.Thm_GlobalTheory_IncrZero_isReduced_poly
 -- name    : GlobalTheory.IncrZero.isReduced_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:30:07.697418+00:00
 -- url     : https://prove2.me/theorems/77606d14-07cf-577b-a06d-407ce66a65e8

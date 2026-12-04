@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3a.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_norm_le_siegel_root
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_norm_le_siegel_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:55:42.658398+00:00
 -- url     : https://prove2.me/theorems/773a0b9e-4974-5e4c-94a1-b40842ee4dca

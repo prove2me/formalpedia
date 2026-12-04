@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d6.Thm_GlobalTheory_TwistChoice_exists_coeff_ext
 -- name    : GlobalTheory.TwistChoice.exists_coeff_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:19.377715+00:00
 -- url     : https://prove2.me/theorems/68d6d1d9-eed5-5abd-ae18-9d7a544db976

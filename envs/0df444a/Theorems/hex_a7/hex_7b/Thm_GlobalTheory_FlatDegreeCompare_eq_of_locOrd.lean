@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7b.Thm_GlobalTheory_FlatDegreeCompare_eq_of_locOrd
 -- name    : GlobalTheory.FlatDegreeCompare.eq_of_locOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:48:24.114409+00:00
 -- url     : https://prove2.me/theorems/a77b9f6c-8ab5-510a-982c-ac47076cd5cd

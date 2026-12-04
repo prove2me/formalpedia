@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_35.Thm_GlobalTheory_exists_finiteEtale_level_cover_of_pow_eq_one
 -- name    : GlobalTheory.exists_finiteEtale_level_cover_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:26.415737+00:00
 -- url     : https://prove2.me/theorems/7535c6c0-20b2-55a3-b7d9-e95d953c6576

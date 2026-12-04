@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_23.Thm_GlobalTheory_CompanionTheory_LinearChangeSchwartzBruhat_ltr_mem
 -- name    : GlobalTheory.CompanionTheory.LinearChangeSchwartzBruhat.ltr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:46:44.410151+00:00
 -- url     : https://prove2.me/theorems/c723a468-b6c6-5f05-a7e0-bb0f54d03521

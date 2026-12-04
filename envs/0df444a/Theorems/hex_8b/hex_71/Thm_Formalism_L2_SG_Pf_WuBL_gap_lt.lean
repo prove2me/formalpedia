@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_71.Thm_Formalism_L2_SG_Pf_WuBL_gap_lt
 -- name    : Formalism.L2.SG.Pf.WuBL.gap_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:16:07.763578+00:00
 -- url     : https://prove2.me/theorems/8b715711-36cb-5282-9358-dff47353687c

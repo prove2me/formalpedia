@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_28.Thm_GlobalTheory_SymLevelMul_unitV_mul
 -- name    : GlobalTheory.SymLevelMul.unitV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:10.022285+00:00
 -- url     : https://prove2.me/theorems/d3282eda-5c50-535b-9a50-33770ce66932

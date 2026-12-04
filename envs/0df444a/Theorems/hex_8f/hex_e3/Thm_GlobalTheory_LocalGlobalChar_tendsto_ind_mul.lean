@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e3.Thm_GlobalTheory_LocalGlobalChar_tendsto_ind_mul
 -- name    : GlobalTheory.LocalGlobalChar.tendsto_ind_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:41.120124+00:00
 -- url     : https://prove2.me/theorems/8fe3a25b-87bc-57bb-a08b-ba8d587c059f

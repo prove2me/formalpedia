@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_68.Thm_GlobalTheory_RealIndexBound_csum_eq_zero
 -- name    : GlobalTheory.RealIndexBound.csum_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:33:52.71073+00:00
 -- url     : https://prove2.me/theorems/c068ce42-1373-5162-b030-a1d35fc441b8

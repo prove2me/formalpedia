@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a3.Thm_GlobalTheory_Ex_ThetaSeries_hasSum_of_sumF
 -- name    : GlobalTheory.Ex.ThetaSeries.hasSum_of_sumF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:47.472589+00:00
 -- url     : https://prove2.me/theorems/4fa37776-ce3e-52da-98b0-0137f6228b71

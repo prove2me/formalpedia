@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7d.Thm_GlobalTheory_TrueChars_roots_of_isPrimitiveRoot
 -- name    : GlobalTheory.TrueChars.roots_of_isPrimitiveRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:12.776868+00:00
 -- url     : https://prove2.me/theorems/817d7cfd-7d15-5a68-9c5c-bb1837a5ef0f

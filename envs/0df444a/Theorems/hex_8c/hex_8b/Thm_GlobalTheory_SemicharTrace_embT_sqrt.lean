@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8b.Thm_GlobalTheory_SemicharTrace_embT_sqrt
 -- name    : GlobalTheory.SemicharTrace.embT_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:08:27.108539+00:00
 -- url     : https://prove2.me/theorems/8c8b9979-325a-5977-9c48-2b3791187135

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_19.Thm_GlobalTheory_ThetaBound_Ext_exists_restrict
 -- name    : GlobalTheory.ThetaBound.Ext.exists_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:12.65727+00:00
 -- url     : https://prove2.me/theorems/17192dd3-2208-5555-bf37-8157fc38b3a2

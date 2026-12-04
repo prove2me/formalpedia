@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_89.Thm_GlobalTheory_TameInertiaCyclic_fix_of_near
 -- name    : GlobalTheory.TameInertiaCyclic.fix_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:31.875455+00:00
 -- url     : https://prove2.me/theorems/ce893ade-f7d0-5743-b663-56bfb694bd54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_42.Thm_CtxSearchTSR_section_2_2_posDef_preserved
 -- name    : CtxSearchTSR.section_2_2_posDef_preserved
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:35:00.730596+00:00
 -- url     : https://prove2.me/theorems/df426c7c-703f-42dd-b221-7baaeca57b5a

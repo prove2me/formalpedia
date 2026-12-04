@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_82.Thm_GlobalTheory_PcrisTwist_mem_eig
 -- name    : GlobalTheory.PcrisTwist.mem_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:18.669855+00:00
 -- url     : https://prove2.me/theorems/d9825783-2175-5ce2-b8b6-8526acf3df65

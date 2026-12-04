@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_93.Thm_AnytimeAdaVR_eq_46
 -- name    : AnytimeAdaVR.eq_46
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:29:37.010234+00:00
 -- url     : https://prove2.me/theorems/7f9353a0-e3e5-49db-b67e-304f42845240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_43.Thm_GlobalTheory_Moduli_exists_point_of_isPeriod
 -- name    : GlobalTheory.Moduli.exists_point_of_isPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:31:13.498389+00:00
 -- url     : https://prove2.me/theorems/99439a97-2c20-5cd2-8254-a88b0470343b

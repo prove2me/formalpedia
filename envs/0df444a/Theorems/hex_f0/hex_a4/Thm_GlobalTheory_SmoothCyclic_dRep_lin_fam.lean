@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a4.Thm_GlobalTheory_SmoothCyclic_dRep_lin_fam
 -- name    : GlobalTheory.SmoothCyclic.dRep_lin_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:14.849218+00:00
 -- url     : https://prove2.me/theorems/f0a42d26-170b-538d-ab61-c0f8f857bdbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ad.Thm_GlobalTheory_BrCompare_rE_lead
 -- name    : GlobalTheory.BrCompare.rE_lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:34:01.618023+00:00
 -- url     : https://prove2.me/theorems/99ad9223-7a0f-5947-8499-76e392f3a262

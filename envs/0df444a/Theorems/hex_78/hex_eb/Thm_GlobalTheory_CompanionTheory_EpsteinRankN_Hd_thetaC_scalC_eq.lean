@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_eb.Thm_GlobalTheory_CompanionTheory_EpsteinRankN_Hd_thetaC_scalC_eq
 -- name    : GlobalTheory.CompanionTheory.EpsteinRankN.Hd.thetaC_scalC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:30.470548+00:00
 -- url     : https://prove2.me/theorems/78eb838a-8574-5101-9aa2-37ff2411271a

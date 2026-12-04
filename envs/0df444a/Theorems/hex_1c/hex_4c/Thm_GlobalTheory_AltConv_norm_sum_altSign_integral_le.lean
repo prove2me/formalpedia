@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_4c.Thm_GlobalTheory_AltConv_norm_sum_altSign_integral_le
 -- name    : GlobalTheory.AltConv.norm_sum_altSign_integral_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:19:07.072182+00:00
 -- url     : https://prove2.me/theorems/1c4cdf8e-95d6-5c98-acac-9dde44547527

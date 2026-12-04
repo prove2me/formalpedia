@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_86.Thm_GlobalTheory_SymTieExists_exists_tame
 -- name    : GlobalTheory.SymTieExists.exists_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:14:25.462156+00:00
 -- url     : https://prove2.me/theorems/b9868c24-5bf8-5320-8196-70791ecb57d4

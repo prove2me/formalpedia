@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_77.Thm_Formalism_MainNotions_UnusedSlot80_arc_coordinates_of_frobenius_levels
 -- name    : Formalism.MainNotions.UnusedSlot80.arc_coordinates_of_frobenius_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:30:24.979699+00:00
 -- url     : https://prove2.me/theorems/6d7737d8-9f75-58f1-9c74-17e38de60407

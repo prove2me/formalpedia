@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_93.Thm_GlobalTheory_ThetaInValues_isThetaPt_uth
 -- name    : GlobalTheory.ThetaInValues.isThetaPt_uth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:50.897171+00:00
 -- url     : https://prove2.me/theorems/3d933154-a9a3-5ac7-b4ef-6d2f873cb250

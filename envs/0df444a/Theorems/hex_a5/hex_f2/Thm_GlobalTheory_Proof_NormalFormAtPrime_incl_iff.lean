@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f2.Thm_GlobalTheory_Proof_NormalFormAtPrime_incl_iff
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.incl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:12:21.094517+00:00
 -- url     : https://prove2.me/theorems/a5f249a4-80c9-5439-8c4f-3b7ceaa85da1

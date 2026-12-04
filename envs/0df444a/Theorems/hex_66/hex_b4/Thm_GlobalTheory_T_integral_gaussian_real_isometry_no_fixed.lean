@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b4.Thm_GlobalTheory_T_integral_gaussian_real_isometry_no_fixed
 -- name    : GlobalTheory.T.integral_gaussian_real_isometry_no_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:01.048269+00:00
 -- url     : https://prove2.me/theorems/66b40640-0b41-5f50-a44d-428eaaf7aca7

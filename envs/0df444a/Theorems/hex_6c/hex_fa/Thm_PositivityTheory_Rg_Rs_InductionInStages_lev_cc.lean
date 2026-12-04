@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fa.Thm_PositivityTheory_Rg_Rs_InductionInStages_lev_cc
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.lev_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:20.611423+00:00
 -- url     : https://prove2.me/theorems/6cfa9a28-26b5-5b7a-8cd5-7d8fd4197db7

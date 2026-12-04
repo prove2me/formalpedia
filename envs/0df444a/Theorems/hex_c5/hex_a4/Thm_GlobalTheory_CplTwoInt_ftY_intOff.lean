@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a4.Thm_GlobalTheory_CplTwoInt_ftY_intOff
 -- name    : GlobalTheory.CplTwoInt.ftY_intOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:09:37.190483+00:00
 -- url     : https://prove2.me/theorems/c5a46719-5080-56e5-a3f5-29fd1ad88b41

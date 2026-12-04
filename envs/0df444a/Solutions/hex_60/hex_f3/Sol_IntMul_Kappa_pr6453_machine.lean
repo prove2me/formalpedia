@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntMul.Kappa.pr6453_machine
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @joaobasso
 -- created : 2026-11-30T22:17:35.590995+00:00
 -- url     : https://prove2.me/submissions/ea083606-8620-43ba-8c0a-98233c6f7847
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_80.hex_75.Thm_IntMul_Kappa_near_sqrt_log_fixed
 

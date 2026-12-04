@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_65.Thm_GlobalTheory_ZH_Shift_shift
 -- name    : GlobalTheory.ZH.Shift.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:45:54.623047+00:00
 -- url     : https://prove2.me/theorems/1e65ada3-b891-5101-95b4-6f1320190171

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7d.Thm_GlobalTheory_theta_generates_along_arc
 -- name    : GlobalTheory.theta_generates_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:43:04.051671+00:00
 -- url     : https://prove2.me/theorems/6e7d41b0-5b23-545e-93cc-9aefa20f9181

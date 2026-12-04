@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_03.Thm_GlobalTheory_RealLocOp_emb_apply
 -- name    : GlobalTheory.RealLocOp.emb_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:13.613157+00:00
 -- url     : https://prove2.me/theorems/fc03216b-0e6b-5efb-9f5b-05db017c3579

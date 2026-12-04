@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ec.Thm_Formalism_FourierDecayAlt_P_PBM_top_unipotent_integral_positive
 -- name    : Formalism.FourierDecayAlt.P.PBM.top_unipotent_integral_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:50.427154+00:00
 -- url     : https://prove2.me/theorems/5aec30d0-2c04-52e0-a2b2-7751356104eb

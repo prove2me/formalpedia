@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_97.Thm_Formalism_MainNotions_N_Ln17_arc_structures_three_hold
 -- name    : Formalism.MainNotions.N.Ln17.arc_structures_three_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:14:25.73186+00:00
 -- url     : https://prove2.me/theorems/de97654a-edac-5d84-82e0-dd59ad75f34e

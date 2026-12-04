@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b5.Thm_GlobalTheory_UT_MixedConv_coreF
 -- name    : GlobalTheory.UT.MixedConv.coreF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:45.926316+00:00
 -- url     : https://prove2.me/theorems/19b50e26-294b-51e0-9eae-044763d5646f

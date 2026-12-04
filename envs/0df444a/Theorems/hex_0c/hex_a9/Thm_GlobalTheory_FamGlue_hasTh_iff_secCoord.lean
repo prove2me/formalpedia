@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a9.Thm_GlobalTheory_FamGlue_hasTh_iff_secCoord
 -- name    : GlobalTheory.FamGlue.hasTh_iff_secCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:33.917888+00:00
 -- url     : https://prove2.me/theorems/0ca96c71-9618-57e7-9906-f2a9141bf841

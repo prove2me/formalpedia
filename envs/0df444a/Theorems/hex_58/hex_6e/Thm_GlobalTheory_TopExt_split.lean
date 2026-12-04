@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_6e.Thm_GlobalTheory_TopExt_split
 -- name    : GlobalTheory.TopExt.split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:02:54.457594+00:00
 -- url     : https://prove2.me/theorems/586e7443-e8af-5542-8285-a96b05cfddde

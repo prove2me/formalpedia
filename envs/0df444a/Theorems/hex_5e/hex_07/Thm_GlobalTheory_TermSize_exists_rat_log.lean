@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_07.Thm_GlobalTheory_TermSize_exists_rat_log
 -- name    : GlobalTheory.TermSize.exists_rat_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:10.827778+00:00
 -- url     : https://prove2.me/theorems/5e0711b1-fe44-5b33-933f-d0eacee0af8a

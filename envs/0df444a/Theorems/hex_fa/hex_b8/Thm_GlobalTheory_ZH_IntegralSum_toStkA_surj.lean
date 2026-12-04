@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b8.Thm_GlobalTheory_ZH_IntegralSum_toStkA_surj
 -- name    : GlobalTheory.ZH.IntegralSum.toStkA_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:08.275187+00:00
 -- url     : https://prove2.me/theorems/fab8aa1d-df49-558a-b00c-9f7bfbcbec0f

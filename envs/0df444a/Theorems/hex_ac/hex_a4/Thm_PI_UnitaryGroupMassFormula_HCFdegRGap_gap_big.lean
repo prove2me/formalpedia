@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a4.Thm_PI_UnitaryGroupMassFormula_HCFdegRGap_gap_big
 -- name    : PI.UnitaryGroupMassFormula.HCFdegRGap.gap_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:25.509679+00:00
 -- url     : https://prove2.me/theorems/aca483b4-b441-58f2-b4f7-ff8de792880b

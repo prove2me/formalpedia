@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bb.Thm_GlobalTheory_Unfold_Model_unitriangular_lattice_stabiliser_sub_frame_automorphisms
 -- name    : GlobalTheory.Unfold.Model.unitriangular_lattice_stabiliser_sub_frame_automorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:11.812663+00:00
 -- url     : https://prove2.me/theorems/8cbb4b74-d42b-540b-b72e-fb6fc941b9cd

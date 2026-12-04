@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0f.Thm_GlobalTheory_heckeElt_inv_divAt_splitLab
 -- name    : GlobalTheory.heckeElt_inv_divAt_splitLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:28.483997+00:00
 -- url     : https://prove2.me/theorems/2a0f5701-6039-5642-92fb-494b5802c8bc

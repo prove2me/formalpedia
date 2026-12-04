@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_30.Thm_P2M_GroundTheory_Heights__Heights_GreenSymmetry_of_open_3453a5285311
 -- name    : P2M_GroundTheory_Heights__Heights_GreenSymmetry_of_open_3453a5285311
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T09:41:52.201207+00:00
 -- url     : https://prove2.me/theorems/ec3002b2-58b9-5bef-bce6-a636be49901d

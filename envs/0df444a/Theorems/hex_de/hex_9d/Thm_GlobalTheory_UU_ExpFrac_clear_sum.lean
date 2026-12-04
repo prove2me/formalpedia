@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9d.Thm_GlobalTheory_UU_ExpFrac_clear_sum
 -- name    : GlobalTheory.UU.ExpFrac.clear_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:53.950975+00:00
 -- url     : https://prove2.me/theorems/de9d5139-738a-5cb4-8b09-6565a4a2c01a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a9.Thm_GlobalTheory_Models_Cpt_exists_above_isIso_of_overring
 -- name    : GlobalTheory.Models.Cpt.exists_above_isIso_of_overring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:12:58.741407+00:00
 -- url     : https://prove2.me/theorems/35a9cf4c-4864-5dd8-a0a3-56b77e7248dc

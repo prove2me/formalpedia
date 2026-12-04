@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_37.Thm_GlobalTheory_ShortBlock_castAdd_ne_natAdd
 -- name    : GlobalTheory.ShortBlock.castAdd_ne_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:47:52.315067+00:00
 -- url     : https://prove2.me/theorems/53372556-d8b1-59e0-9a94-808f0e5fa406

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_16.Thm_GlobalTheory_TraceOrth_val_rig
 -- name    : GlobalTheory.TraceOrth.val_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:19:58.342634+00:00
 -- url     : https://prove2.me/theorems/4f16b0fe-9368-5bb6-b420-355acb5ed114

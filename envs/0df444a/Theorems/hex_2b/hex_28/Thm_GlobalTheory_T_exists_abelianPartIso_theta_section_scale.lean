@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_28.Thm_GlobalTheory_T_exists_abelianPartIso_theta_section_scale
 -- name    : GlobalTheory.T.exists_abelianPartIso_theta_section_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:03.791459+00:00
 -- url     : https://prove2.me/theorems/2b287cd4-0d2d-5e8d-9a48-dea16ee19d1d

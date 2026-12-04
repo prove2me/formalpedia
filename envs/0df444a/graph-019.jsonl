@@ -51450,7 +51450,7 @@
 {"parent": "LRTempElim.Supplement.theorem_B_22", "child": "LRTempElim_Supplement_Norms", "via": ["statement"]}
 {"parent": "LRTempElim.centered_moment_matrix", "child": "LRTempElim_PathEstimator", "via": ["statement"]}
 {"parent": "LRTempElim.eq_10", "child": "LRTempElim_Setting", "via": ["statement"]}
-{"parent": "LRTempElim.eq_135", "child": "LRTempElim_Logistic", "via": ["statement"]}
+{"parent": "LRTempElim.eq_135", "child": "LRTempElim_Logistic", "via": ["solution", "statement"]}
 {"parent": "LRTempElim.eq_136", "child": "LRTempElim_Logistic", "via": ["statement"]}
 {"parent": "LRTempElim.eq_26_29", "child": "LRTempElim_PathEstimator", "via": ["statement"]}
 {"parent": "LRTempElim.eq_53", "child": "LRTempElim_PathEstimator", "via": ["statement"]}
@@ -80737,7 +80737,7 @@
 {"parent": "LatentMixDRO_lowObj", "child": "LatentMixDRO_lpRisk", "via": ["statement"]}
 {"parent": "LatentMixDRO_midObj", "child": "LatentMixDRO_lpRisk", "via": ["statement"]}
 {"parent": "LatentMixDRO_popR", "child": "LatentMixDRO_holderClass", "via": ["statement"]}
-{"parent": "LatentRobust.boundaryRisk_lp_le_l2", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
+{"parent": "LatentRobust.boundaryRisk_lp_le_l2", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
 {"parent": "LatentRobust.closed_form_bound", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
 {"parent": "LatentRobust.closed_form_bound", "child": "LatentRobust_hStar", "via": ["statement"]}
 {"parent": "LatentRobust.corollary_2_3", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
@@ -80753,7 +80753,7 @@
 {"parent": "LatentRobust.pinv_sqrt_opNorm", "child": "LatentRobust_sigmaMin", "via": ["statement"]}
 {"parent": "LatentRobust.proposition_2_2", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
 {"parent": "LatentRobust.proposition_2_2", "child": "LatentRobust_sgn", "via": ["statement"]}
-{"parent": "LatentRobust.rho_ball_subset", "child": "LatentRobust_lpNorm", "via": ["statement"]}
+{"parent": "LatentRobust.rho_ball_subset", "child": "LatentRobust_lpNorm", "via": ["solution", "statement"]}
 {"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
 {"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_hStar", "via": ["statement"]}
 {"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_sigmaMin", "via": ["statement"]}
@@ -82946,11 +82946,11 @@
 {"parent": "LeJEPA.anisotropy_amplifies_bias", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPA.anisotropy_amplifies_variance", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPA.ecfDistance_bias", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
-{"parent": "LeJEPA.ecfDistance_stability", "child": "LeJEPA_Basic", "via": ["statement"]}
-{"parent": "LeJEPA.fisherInfo_ge_trace_inv", "child": "LeJEPA_Basic", "via": ["statement"]}
-{"parent": "LeJEPA.hyperspherical_cramer_wold", "child": "LeJEPA_Basic", "via": ["statement"]}
+{"parent": "LeJEPA.ecfDistance_stability", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
+{"parent": "LeJEPA.fisherInfo_ge_trace_inv", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
+{"parent": "LeJEPA.hyperspherical_cramer_wold", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPA.insufficiency_of_K_moments", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
-{"parent": "LeJEPA.isotropic_gaussian_optimal", "child": "LeJEPA_Basic", "via": ["statement"]}
+{"parent": "LeJEPA.isotropic_gaussian_optimal", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPAWorldModel.approximate_identifiability", "child": "LeJEPAWorldModel_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPAWorldModel.correlation_le_rho", "child": "LeJEPAWorldModel_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPAWorldModel.dirichlet_identifiability", "child": "LeJEPAWorldModel_Basic", "via": ["solution", "statement"]}

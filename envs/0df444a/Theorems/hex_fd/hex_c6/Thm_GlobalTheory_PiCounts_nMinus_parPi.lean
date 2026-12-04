@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c6.Thm_GlobalTheory_PiCounts_nMinus_parPi
 -- name    : GlobalTheory.PiCounts.nMinus_parPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:32.027216+00:00
 -- url     : https://prove2.me/theorems/fdc6ac09-dc0c-566e-adab-3d15abde99df

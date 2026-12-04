@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_52.Thm_P2M_GlobalTheory_LevelProduct_piece_conj__2f16edf92584
 -- name    : P2M_GlobalTheory_LevelProduct_piece_conj__2f16edf92584
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:02.046552+00:00
 -- url     : https://prove2.me/theorems/9252c255-2a7a-5c0b-a203-4b20e41d22d0

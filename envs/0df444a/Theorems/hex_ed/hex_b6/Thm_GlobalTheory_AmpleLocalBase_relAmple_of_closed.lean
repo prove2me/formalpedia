@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b6.Thm_GlobalTheory_AmpleLocalBase_relAmple_of_closed
 -- name    : GlobalTheory.AmpleLocalBase.relAmple_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:36.30325+00:00
 -- url     : https://prove2.me/theorems/edb6c294-979f-583b-8bc8-1aed1de4c373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_03.Thm_Formalism_L2_PairingIndexBounds_Rec_good_rec
 -- name    : Formalism.L2.PairingIndexBounds.Rec.good_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:41.672196+00:00
 -- url     : https://prove2.me/theorems/e703800e-7bfd-5117-9b73-637d728646de

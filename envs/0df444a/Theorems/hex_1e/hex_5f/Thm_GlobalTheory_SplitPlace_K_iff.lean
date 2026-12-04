@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5f.Thm_GlobalTheory_SplitPlace_K_iff
 -- name    : GlobalTheory.SplitPlace.K_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:25.653267+00:00
 -- url     : https://prove2.me/theorems/1e5faf5a-f16c-561a-a6f6-845eb5d3b3e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_81.Thm_GlobalTheory_ShortCompare_shortSum_eq_of_witnesses
 -- name    : GlobalTheory.ShortCompare.shortSum_eq_of_witnesses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:32.165617+00:00
 -- url     : https://prove2.me/theorems/dc815078-84f1-5fff-b74e-6826a43ad999

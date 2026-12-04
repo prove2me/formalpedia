@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_15.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_minimal_vector
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_minimal_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T13:04:13.791626+00:00
 -- url     : https://prove2.me/theorems/c2154c13-24d4-5875-91e1-7ee5b0f86242

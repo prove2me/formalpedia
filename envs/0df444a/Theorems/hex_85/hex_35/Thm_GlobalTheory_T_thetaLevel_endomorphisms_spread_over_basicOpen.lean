@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_35.Thm_GlobalTheory_T_thetaLevel_endomorphisms_spread_over_basicOpen
 -- name    : GlobalTheory.T.thetaLevel_endomorphisms_spread_over_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:07.880008+00:00
 -- url     : https://prove2.me/theorems/85356841-345d-5da2-97df-aa2cfef7e4ec

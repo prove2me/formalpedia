@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_df.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_valuation_unramified_closure_h2_bijective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.valuation_unramified_closure_h2_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:25:11.134131+00:00
 -- url     : https://prove2.me/theorems/58df705b-f6c1-50ea-9fd8-518c74e61d82

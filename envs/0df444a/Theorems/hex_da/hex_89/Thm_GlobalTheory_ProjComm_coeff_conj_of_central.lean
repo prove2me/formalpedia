@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_89.Thm_GlobalTheory_ProjComm_coeff_conj_of_central
 -- name    : GlobalTheory.ProjComm.coeff_conj_of_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:29.073324+00:00
 -- url     : https://prove2.me/theorems/da896f0f-fa7d-5967-b2f0-44f5c2557aae

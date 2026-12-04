@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_36.Thm_GlobalTheory_ResLoc_exists_modulus
 -- name    : GlobalTheory.ResLoc.exists_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:21:18.032149+00:00
 -- url     : https://prove2.me/theorems/f9366989-a7ec-5def-9541-4485f8386b74

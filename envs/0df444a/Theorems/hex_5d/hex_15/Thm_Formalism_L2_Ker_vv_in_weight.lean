@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_15.Thm_Formalism_L2_Ker_vv_in_weight
 -- name    : Formalism.L2.Ker.vv_in_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:28:16.976588+00:00
 -- url     : https://prove2.me/theorems/5d15d772-2373-5c5b-b217-363e26997c82

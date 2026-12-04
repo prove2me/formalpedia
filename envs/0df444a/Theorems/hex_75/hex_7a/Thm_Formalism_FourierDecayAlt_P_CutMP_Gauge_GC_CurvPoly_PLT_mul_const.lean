@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7a.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvPoly_PLT_mul_const
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvPoly.PLT.mul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:09.420161+00:00
 -- url     : https://prove2.me/theorems/757a8a43-e3d8-508a-91b1-e0be29d1a673

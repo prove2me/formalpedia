@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_36.Thm_GlobalTheory_CompanionTheory_GradLine_modA_line
 -- name    : GlobalTheory.CompanionTheory.GradLine.modA_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:53:56.534463+00:00
 -- url     : https://prove2.me/theorems/ab3622af-6460-5db4-b01b-2065999f0311

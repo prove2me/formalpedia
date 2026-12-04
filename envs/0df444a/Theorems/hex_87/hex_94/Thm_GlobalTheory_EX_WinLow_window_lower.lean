@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_94.Thm_GlobalTheory_EX_WinLow_window_lower
 -- name    : GlobalTheory.EX.WinLow.window_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:28.943271+00:00
 -- url     : https://prove2.me/theorems/879485f2-f677-576f-8f75-88aa4e54c6a2

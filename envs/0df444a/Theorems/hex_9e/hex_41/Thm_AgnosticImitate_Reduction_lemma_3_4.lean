@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_41.Thm_AgnosticImitate_Reduction_lemma_3_4
 -- name    : AgnosticImitate.Reduction.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:23:53.624997+00:00
 -- url     : https://prove2.me/theorems/9e4130ab-0918-42f3-b58e-ff5999c2ea64

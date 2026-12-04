@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_74.Thm_GroundTheory_ProfCoh_kummerTorsHom_surjective
 -- name    : GroundTheory.ProfCoh.kummerTorsHom_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:29.294655+00:00
 -- url     : https://prove2.me/theorems/15740219-df71-523d-904f-38c71984ecb9

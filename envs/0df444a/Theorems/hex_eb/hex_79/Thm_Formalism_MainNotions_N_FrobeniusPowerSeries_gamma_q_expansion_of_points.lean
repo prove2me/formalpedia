@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_79.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_gamma_q_expansion_of_points
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.gamma_q_expansion_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:39:13.852125+00:00
 -- url     : https://prove2.me/theorems/eb79fb75-3862-5a9d-9040-142a3dbe1fe8

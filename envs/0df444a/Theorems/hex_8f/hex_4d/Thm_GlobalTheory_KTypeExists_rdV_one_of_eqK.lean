@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4d.Thm_GlobalTheory_KTypeExists_rdV_one_of_eqK
 -- name    : GlobalTheory.KTypeExists.rdV_one_of_eqK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:59.067249+00:00
 -- url     : https://prove2.me/theorems/8f4de1bc-02bd-509e-b85c-89879d9f0b2a

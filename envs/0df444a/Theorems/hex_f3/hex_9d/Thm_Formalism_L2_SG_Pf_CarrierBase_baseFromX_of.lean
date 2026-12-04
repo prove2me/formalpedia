@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9d.Thm_Formalism_L2_SG_Pf_CarrierBase_baseFromX_of
 -- name    : Formalism.L2.SG.Pf.CarrierBase.baseFromX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:27:28.885239+00:00
 -- url     : https://prove2.me/theorems/f39d92c6-0efa-5049-9323-812d5ea53945

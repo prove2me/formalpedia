@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_53.Thm_GlobalTheory_ZH_eq_mul_of_isTwistPull
 -- name    : GlobalTheory.ZH.eq_mul_of_isTwistPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:56.926152+00:00
 -- url     : https://prove2.me/theorems/ae53ccf0-a563-54e1-9724-18633038d932

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ef.Thm_GlobalTheory_LevelForms_avg_mem
 -- name    : GlobalTheory.LevelForms.avg_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:06:39.198841+00:00
 -- url     : https://prove2.me/theorems/40efe8fe-c0eb-5ff3-94ea-1390d825191b

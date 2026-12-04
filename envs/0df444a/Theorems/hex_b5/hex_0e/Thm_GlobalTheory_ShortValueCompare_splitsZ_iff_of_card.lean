@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0e.Thm_GlobalTheory_ShortValueCompare_splitsZ_iff_of_card
 -- name    : GlobalTheory.ShortValueCompare.splitsZ_iff_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:44.242291+00:00
 -- url     : https://prove2.me/theorems/b50e4366-3e72-5091-81a4-d22988f35af2

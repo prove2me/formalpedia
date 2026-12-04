@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ed.Thm_Formalism_FourierDecayAlt_P_PBG_AAvop_clm
 -- name    : Formalism.FourierDecayAlt.P.PBG.AAvop_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:11.258608+00:00
 -- url     : https://prove2.me/theorems/79ed3a6b-ed09-58f8-8c20-dbb09b9ae20b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_92.Thm_GlobalTheory_T_sections_pow_veryAmple_are_forms_of_closedFibre
 -- name    : GlobalTheory.T.sections_pow_veryAmple_are_forms_of_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:36.083698+00:00
 -- url     : https://prove2.me/theorems/ce92dc92-879e-5fc8-b9ec-714814df5b5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d0.Thm_Formalism_L2_SG_Pf_Cnt_jl_latP_le
 -- name    : Formalism.L2.SG.Pf.Cnt.jl_latP_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:06.94806+00:00
 -- url     : https://prove2.me/theorems/35d0fef1-b8ff-569d-b43f-e21e2308d72a

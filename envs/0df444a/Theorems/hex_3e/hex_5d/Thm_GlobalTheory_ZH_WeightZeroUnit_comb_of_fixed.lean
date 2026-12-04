@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5d.Thm_GlobalTheory_ZH_WeightZeroUnit_comb_of_fixed
 -- name    : GlobalTheory.ZH.WeightZeroUnit.comb_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:57.355897+00:00
 -- url     : https://prove2.me/theorems/3e5ddc76-8af8-5845-ba55-db3c2e36ea5f

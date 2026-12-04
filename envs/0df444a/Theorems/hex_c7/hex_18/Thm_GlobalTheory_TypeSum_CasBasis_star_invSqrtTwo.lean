@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_18.Thm_GlobalTheory_TypeSum_CasBasis_star_invSqrtTwo
 -- name    : GlobalTheory.TypeSum.CasBasis.star_invSqrtTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:06.13615+00:00
 -- url     : https://prove2.me/theorems/c7181124-eda3-5d91-b2cb-9c6186306d11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_56.Thm_GlobalTheory_UnifDescent_exists_unif_of_cmp
 -- name    : GlobalTheory.UnifDescent.exists_unif_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:10.368227+00:00
 -- url     : https://prove2.me/theorems/e0567e19-f94f-5d6f-acc9-0e15c10eff13

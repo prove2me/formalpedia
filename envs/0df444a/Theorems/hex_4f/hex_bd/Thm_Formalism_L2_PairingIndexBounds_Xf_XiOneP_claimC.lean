@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bd.Thm_Formalism_L2_PairingIndexBounds_Xf_XiOneP_claimC
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiOneP.claimC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:03:01.333632+00:00
 -- url     : https://prove2.me/theorems/4fbde057-bd93-5427-90f6-032d2332687e

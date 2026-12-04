@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1b.Thm_GroundTheory_LocalField_FiltrationCocycleLiftCriterion_WeilRep_modulus_conj
 -- name    : GroundTheory.LocalField.FiltrationCocycleLiftCriterion.WeilRep.modulus_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:08:05.083265+00:00
 -- url     : https://prove2.me/theorems/281b641d-2d96-5f22-85c6-d00db9a84d97

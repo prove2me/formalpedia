@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_71.Thm_Formalism_L2_SG_Pf_FibreCounting_oot_norm
 -- name    : Formalism.L2.SG.Pf.FibreCounting.oot_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:15:44.906006+00:00
 -- url     : https://prove2.me/theorems/b071f87b-7577-5662-8b5c-1e6e8cea82b6

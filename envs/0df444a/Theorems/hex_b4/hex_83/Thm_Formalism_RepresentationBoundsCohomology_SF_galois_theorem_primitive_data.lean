@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_83.Thm_Formalism_RepresentationBoundsCohomology_SF_galois_theorem_primitive_data
 -- name    : Formalism.RepresentationBoundsCohomology.SF.galois_theorem_primitive_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:28:32.248783+00:00
 -- url     : https://prove2.me/theorems/b48364fb-03fc-5cd6-9b55-43464eff7ca6

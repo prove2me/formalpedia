@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_1a.Thm_GlobalTheory_TameQuot_cup_product_class_eq_zero_iff
 -- name    : GlobalTheory.TameQuot.cup_product_class_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:39.079154+00:00
 -- url     : https://prove2.me/theorems/101a2e5c-fc27-5396-9c67-80124a4acbbd

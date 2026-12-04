@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_36.Thm_GlobalTheory_ColPeriod_integrand_congr
 -- name    : GlobalTheory.ColPeriod.integrand_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:45.093158+00:00
 -- url     : https://prove2.me/theorems/b23631c7-250d-5e7a-b142-c4ed5ca99ee5

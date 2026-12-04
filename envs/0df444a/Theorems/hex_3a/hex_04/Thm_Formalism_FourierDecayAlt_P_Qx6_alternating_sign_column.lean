@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_04.Thm_Formalism_FourierDecayAlt_P_Qx6_alternating_sign_column
 -- name    : Formalism.FourierDecayAlt.P.Qx6.alternating_sign_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:55.099251+00:00
 -- url     : https://prove2.me/theorems/3a049ee4-c5e1-571b-8918-8cace345f119

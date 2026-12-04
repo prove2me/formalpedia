@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e1.Thm_GlobalTheory_GermBasic_exists_jetPt
 -- name    : GlobalTheory.GermBasic.exists_jetPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:55:47.369376+00:00
 -- url     : https://prove2.me/theorems/e8e15891-1dcb-5b46-bef1-2e94c892b051

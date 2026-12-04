@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_79.Thm_PI_AprimeInfW_isClosed_hermR
 -- name    : PI.AprimeInfW.isClosed_hermR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:47.950022+00:00
 -- url     : https://prove2.me/theorems/d1797537-5b72-5837-beec-f99cf2daffa4

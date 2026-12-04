@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d6.Thm_GlobalTheory_CompanionTheory_LocGrInd_jW_eq
 -- name    : GlobalTheory.CompanionTheory.LocGrInd.jW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:13:20.309126+00:00
 -- url     : https://prove2.me/theorems/25d6a395-6738-5117-ac4a-9ca43f0c5d56

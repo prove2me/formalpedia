@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_78.Thm_GlobalTheory_ResEtaFOfPow_sig_invol
 -- name    : GlobalTheory.ResEtaFOfPow.sig_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:21:39.614571+00:00
 -- url     : https://prove2.me/theorems/587860d6-9953-50d4-904a-b69b071d35c5

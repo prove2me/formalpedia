@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_46.Thm_GlobalTheory_WachTensor_exists_frob_inv
 -- name    : GlobalTheory.WachTensor.exists_frob_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:47.976982+00:00
 -- url     : https://prove2.me/theorems/8746e7a1-49e7-52da-b83e-4d122d6c0d4a

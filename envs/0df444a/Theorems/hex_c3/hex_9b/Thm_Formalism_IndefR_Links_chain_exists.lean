@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9b.Thm_Formalism_IndefR_Links_chain_exists
 -- name    : Formalism.IndefR.Links.chain_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:50.242085+00:00
 -- url     : https://prove2.me/theorems/c39b5bf1-f9d5-5893-94e3-c04caa54db45

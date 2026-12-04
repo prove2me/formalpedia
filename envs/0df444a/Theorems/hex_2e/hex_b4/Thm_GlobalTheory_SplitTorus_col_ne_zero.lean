@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b4.Thm_GlobalTheory_SplitTorus_col_ne_zero
 -- name    : GlobalTheory.SplitTorus.col_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:08.568156+00:00
 -- url     : https://prove2.me/theorems/2eb4a103-c3d2-5e76-a3dd-3175efab6309

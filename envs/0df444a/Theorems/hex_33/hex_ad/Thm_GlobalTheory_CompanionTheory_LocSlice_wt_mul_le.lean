@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ad.Thm_GlobalTheory_CompanionTheory_LocSlice_wt_mul_le
 -- name    : GlobalTheory.CompanionTheory.LocSlice.wt_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:24:07.505462+00:00
 -- url     : https://prove2.me/theorems/33ad1df6-38d8-5dd7-a8e7-07ab3f09f9d3

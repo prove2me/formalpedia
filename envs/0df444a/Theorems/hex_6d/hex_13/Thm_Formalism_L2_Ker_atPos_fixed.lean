@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_13.Thm_Formalism_L2_Ker_atPos_fixed
 -- name    : Formalism.L2.Ker.atPos_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:59:41.074148+00:00
 -- url     : https://prove2.me/theorems/6d13436e-b501-5c6f-9c09-8f0e62de3418

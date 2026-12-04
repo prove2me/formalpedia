@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5d.Thm_GlobalTheory_TwistChoice_th_fg
 -- name    : GlobalTheory.TwistChoice.th_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:46:26.976059+00:00
 -- url     : https://prove2.me/theorems/ac5d5c07-2868-5389-9c89-c7a03b90657c

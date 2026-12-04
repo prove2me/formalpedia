@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_32.Thm_GlobalTheory_T_family_exists_unit_product_moment_le_Hsq_pow
 -- name    : GlobalTheory.T.family_exists_unit_product_moment_le_Hsq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:17:35.605627+00:00
 -- url     : https://prove2.me/theorems/5e32f94a-4463-5c2e-b0eb-258fdf73e351

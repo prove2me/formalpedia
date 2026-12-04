@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d0.Thm_GlobalTheory_Frames_exists_openChart_testRing
 -- name    : GlobalTheory.Frames.exists_openChart_testRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:32:51.242264+00:00
 -- url     : https://prove2.me/theorems/e8d0e5c0-5145-569f-863c-5cbf29c0b014

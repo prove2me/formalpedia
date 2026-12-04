@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_12.Thm_GlobalTheory_ZM_LocalGraph_isIso_snd_of_fibre
 -- name    : GlobalTheory.ZM.LocalGraph.isIso_snd_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:44.634896+00:00
 -- url     : https://prove2.me/theorems/2d12c58b-9f71-56e6-beb5-24e928039980

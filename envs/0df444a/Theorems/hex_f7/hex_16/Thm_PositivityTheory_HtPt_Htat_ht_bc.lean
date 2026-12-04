@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_16.Thm_PositivityTheory_HtPt_Htat_ht_bc
 -- name    : PositivityTheory.HtPt.Htat.ht_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:48:50.509169+00:00
 -- url     : https://prove2.me/theorems/f716475b-f72c-5c3f-b16f-ebebc094889c

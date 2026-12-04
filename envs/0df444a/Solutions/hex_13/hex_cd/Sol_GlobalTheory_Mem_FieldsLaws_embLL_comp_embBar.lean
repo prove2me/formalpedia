@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for GlobalTheory.Mem.FieldsLaws.embLL_comp_embBar
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T22:28:21.902149+00:00
+-- url     : https://prove2.me/submissions/23352f61-d73a-4b52-b85f-46908745e641
+
+import Mathlib
+import Definitions.hex_eb.hex_56.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BaseDataEmbeddingConj
+import Definitions.hex_9f.hex_d8.Def_Formalism_LocalToGlobal_Columns_BaseLemmas
+import Definitions.hex_96.hex_a8.Def_Formalism_LocalToGlobal_LatticeGeometry_CmTypeMeetsConjugatePair
+import Definitions.hex_b6.hex_7d.Def_Formalism_LocalRingCardinality_ConjSqrtMinusD
+import Definitions.hex_7f.hex_a6.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_SplitK
+import Definitions.hex_7d.hex_48.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HostCmData
+import Definitions.hex_cd.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HostCmEmbeddingProperties
+import Definitions.hex_3e.hex_59.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BaseFieldsDefiniteLaws
+import Theorems.hex_80.hex_2c.Thm_Formalism_FrobeniusOrbits_Cond_emb
+import Theorems.hex_e1.hex_9f.Thm_Formalism_L2_Geo_emb_mul_cc_comp
+import Theorems.hex_0a.hex_20.Thm_GlobalTheory_Mem_Base_fields_embC
+import Theorems.hex_53.hex_b4.Thm_GlobalTheory_Mem_Base_fields_sig
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions NumberField IsDedekindDomain GlobalTheory.Mem
+open Formalism.L2.Col
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.FieldsLaws
+open Formalism.FrobeniusOrbits
+variable (B : Base)
+namespace GlobalTheory.Mem.FieldsLaws
+theorem _root_.solution (τ : Tau B.R) :
+    B.embLL.comp (B.fields.embBar τ) = B.host.emb ((τ : B.R.GG) * B.R.cc) := by
+  rw [Formalism.L2.Geo.emb_mul_cc_comp, ← B.fields_embC]
+  refine RingHom.ext fun x => ?_
+  exact congrArg (fun y => B.embLL (B.tauLL τ y)) (B.fields_sig x)
+end GlobalTheory.Mem.FieldsLaws

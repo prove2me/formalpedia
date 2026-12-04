@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6c.Thm_GlobalTheory_Mass_UnimodLoc_mem_loc_iff
 -- name    : GlobalTheory.Mass.UnimodLoc.mem_loc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:43.81361+00:00
 -- url     : https://prove2.me/theorems/346c3e17-ff95-5580-8bd0-3fd89ef61062

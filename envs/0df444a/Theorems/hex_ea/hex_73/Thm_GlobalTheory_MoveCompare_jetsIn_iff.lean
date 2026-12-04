@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_73.Thm_GlobalTheory_MoveCompare_jetsIn_iff
 -- name    : GlobalTheory.MoveCompare.jetsIn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:27:38.188023+00:00
 -- url     : https://prove2.me/theorems/ea737bea-0c4a-541c-b3d8-d86e21ac79db

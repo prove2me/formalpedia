@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f4.Thm_GlobalTheory_PadicFourierLattice_exists_rep
 -- name    : GlobalTheory.PadicFourierLattice.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:30:45.968147+00:00
 -- url     : https://prove2.me/theorems/31f4b131-665f-5b0e-a456-fbaa5734b986

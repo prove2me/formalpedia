@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e9.Thm_Formalism_L2_SG_Pf_ProdConvCut2_alX_bounds
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.alX_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:10:04.511374+00:00
 -- url     : https://prove2.me/theorems/5ae99d4b-9cf7-54c6-92b1-e5e0e6a275f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_81.Thm_GlobalTheory_KeyCountableDescent_exists_polAV_descent
 -- name    : GlobalTheory.KeyCountableDescent.exists_polAV_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:24.086096+00:00
 -- url     : https://prove2.me/theorems/6b812547-89b5-55c3-b80b-f45fa67fffcd

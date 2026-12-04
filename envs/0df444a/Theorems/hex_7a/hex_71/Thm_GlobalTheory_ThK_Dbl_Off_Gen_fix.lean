@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_71.Thm_GlobalTheory_ThK_Dbl_Off_Gen_fix
 -- name    : GlobalTheory.ThK.Dbl.Off.Gen.fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:12.28757+00:00
 -- url     : https://prove2.me/theorems/7a712dbc-eddd-54c5-a03c-a65207e9d209

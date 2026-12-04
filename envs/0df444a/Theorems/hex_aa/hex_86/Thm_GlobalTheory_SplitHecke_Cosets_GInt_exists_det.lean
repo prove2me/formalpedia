@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_86.Thm_GlobalTheory_SplitHecke_Cosets_GInt_exists_det
 -- name    : GlobalTheory.SplitHecke.Cosets.GInt.exists_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:40.636254+00:00
 -- url     : https://prove2.me/theorems/aa86a041-ab06-54a6-8ca3-9098e851c5ed

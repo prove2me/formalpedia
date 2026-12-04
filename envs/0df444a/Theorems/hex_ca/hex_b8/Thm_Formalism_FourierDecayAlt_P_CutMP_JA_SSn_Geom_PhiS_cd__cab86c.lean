@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b8.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_PhiS_cd__cab86c
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.PhiS_cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:00.766967+00:00
 -- url     : https://prove2.me/theorems/cab86cee-2b99-54be-a758-3cf4f01e2019

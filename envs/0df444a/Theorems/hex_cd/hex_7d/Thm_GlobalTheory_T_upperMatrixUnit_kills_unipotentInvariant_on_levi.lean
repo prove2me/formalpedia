@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7d.Thm_GlobalTheory_T_upperMatrixUnit_kills_unipotentInvariant_on_levi
 -- name    : GlobalTheory.T.upperMatrixUnit_kills_unipotentInvariant_on_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:57.685398+00:00
 -- url     : https://prove2.me/theorems/cd7d310a-2e6c-5a0e-a1e8-912f942dfd49

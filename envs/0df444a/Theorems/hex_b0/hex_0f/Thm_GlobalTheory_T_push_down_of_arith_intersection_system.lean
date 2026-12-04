@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0f.Thm_GlobalTheory_T_push_down_of_arith_intersection_system
 -- name    : GlobalTheory.T.push_down_of_arith_intersection_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:03:05.788122+00:00
 -- url     : https://prove2.me/theorems/b00f750e-e1a9-5056-a0ac-64b25e5dff50

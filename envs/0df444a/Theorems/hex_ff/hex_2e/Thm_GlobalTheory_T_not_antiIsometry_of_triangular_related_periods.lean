@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2e.Thm_GlobalTheory_T_not_antiIsometry_of_triangular_related_periods
 -- name    : GlobalTheory.T.not_antiIsometry_of_triangular_related_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:59.305356+00:00
 -- url     : https://prove2.me/theorems/ff2e464e-6633-5ea1-a148-bc33e4b5a644

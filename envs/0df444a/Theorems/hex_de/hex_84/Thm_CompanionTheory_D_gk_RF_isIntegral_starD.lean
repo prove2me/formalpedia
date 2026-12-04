@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_84.Thm_CompanionTheory_D_gk_RF_isIntegral_starD
 -- name    : CompanionTheory.D.gk.RF.isIntegral_starD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:04.144247+00:00
 -- url     : https://prove2.me/theorems/de843c18-837f-501f-908d-2dca883f4096

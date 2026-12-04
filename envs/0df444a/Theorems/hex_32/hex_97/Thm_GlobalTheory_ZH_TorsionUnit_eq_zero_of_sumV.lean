@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_97.Thm_GlobalTheory_ZH_TorsionUnit_eq_zero_of_sumV
 -- name    : GlobalTheory.ZH.TorsionUnit.eq_zero_of_sumV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:30.179797+00:00
 -- url     : https://prove2.me/theorems/3297b80e-8555-535f-8af1-12e92916f50f

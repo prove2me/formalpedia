@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2a.Thm_GlobalTheory_BrCompare_xi_raise
 -- name    : GlobalTheory.BrCompare.xi_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:46:50.896849+00:00
 -- url     : https://prove2.me/theorems/b92a79b1-d4d6-5af9-998f-61021b6270d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_90.Thm_P2M_Formalism_FourierDecayAlt_P_PTieL_glue_zero__67bb9cf19695
 -- name    : P2M_Formalism_FourierDecayAlt_P_PTieL_glue_zero__67bb9cf19695
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:36:04.376158+00:00
 -- url     : https://prove2.me/theorems/1290b2a8-0da6-584f-a461-7cedb5946d42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2e.Thm_GlobalTheory_UT_PullDescent_eq_top_of_thick
 -- name    : GlobalTheory.UT.PullDescent.eq_top_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:34.297442+00:00
 -- url     : https://prove2.me/theorems/e52e36a3-4e43-5483-a352-f7878bc32f84

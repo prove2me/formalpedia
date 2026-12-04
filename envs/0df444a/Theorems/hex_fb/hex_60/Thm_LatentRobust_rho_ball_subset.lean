@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_60.Thm_LatentRobust_rho_ball_subset
 -- name    : LatentRobust.rho_ball_subset
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T03:19:16.517055+00:00
 -- url     : https://prove2.me/theorems/fb603c14-f868-42d3-88a8-59142f8dc669

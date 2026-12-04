@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4d.Thm_GlobalTheory_PositiveMeans_exists_conj
 -- name    : GlobalTheory.PositiveMeans.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:16:46.812185+00:00
 -- url     : https://prove2.me/theorems/254d6dfc-d068-53f5-a953-59c8e410dbfa

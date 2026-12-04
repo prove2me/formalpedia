@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_16.Thm_GlobalTheory_ZH_IntegralSum_exists_omega
 -- name    : GlobalTheory.ZH.IntegralSum.exists_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:12:14.436147+00:00
 -- url     : https://prove2.me/theorems/8e167b2e-3f27-5f4c-a540-366d2da5e461

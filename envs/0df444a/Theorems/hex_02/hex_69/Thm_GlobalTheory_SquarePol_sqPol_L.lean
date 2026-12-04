@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_69.Thm_GlobalTheory_SquarePol_sqPol_L
 -- name    : GlobalTheory.SquarePol.sqPol_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:06.829751+00:00
 -- url     : https://prove2.me/theorems/0269a42d-1d60-5472-9089-a99facfb381f

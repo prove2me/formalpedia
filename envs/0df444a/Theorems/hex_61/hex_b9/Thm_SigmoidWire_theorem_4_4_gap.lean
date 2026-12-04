@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b9.Thm_SigmoidWire_theorem_4_4_gap
 -- name    : SigmoidWire.theorem_4_4_gap
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:07:18.702297+00:00
 -- url     : https://prove2.me/theorems/61b93a9f-650d-4a44-ae0a-43766192a08a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b2.Thm_GlobalTheory_SymBridge_Coords_xPos_lt
 -- name    : GlobalTheory.SymBridge.Coords.xPos_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:45.206352+00:00
 -- url     : https://prove2.me/theorems/02b2f299-125d-5731-b50a-48479a3c54a9

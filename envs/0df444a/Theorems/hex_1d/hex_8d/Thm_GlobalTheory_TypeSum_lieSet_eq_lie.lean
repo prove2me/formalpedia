@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8d.Thm_GlobalTheory_TypeSum_lieSet_eq_lie
 -- name    : GlobalTheory.TypeSum.lieSet_eq_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:32.903612+00:00
 -- url     : https://prove2.me/theorems/1d8d90ad-1eea-58ad-92c9-e1070207b685

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_04.Thm_GlobalTheory_countable_addEquiv_of_free_finite
 -- name    : GlobalTheory.countable_addEquiv_of_free_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:19.855487+00:00
 -- url     : https://prove2.me/theorems/69042df0-4c2d-5235-956c-3b719aa67359

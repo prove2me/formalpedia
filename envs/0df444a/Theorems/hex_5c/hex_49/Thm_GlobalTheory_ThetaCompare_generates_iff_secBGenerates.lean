@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_49.Thm_GlobalTheory_ThetaCompare_generates_iff_secBGenerates
 -- name    : GlobalTheory.ThetaCompare.generates_iff_secBGenerates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:25.875597+00:00
 -- url     : https://prove2.me/theorems/5c4930d7-b22e-52da-933d-9a898fa70911

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ef.Thm_Formalism_L2_Ker_lattice_integral_gluing
 -- name    : Formalism.L2.Ker.lattice_integral_gluing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:01:05.276669+00:00
 -- url     : https://prove2.me/theorems/1aef4e36-c92a-5712-8b06-6a17a7ad021b

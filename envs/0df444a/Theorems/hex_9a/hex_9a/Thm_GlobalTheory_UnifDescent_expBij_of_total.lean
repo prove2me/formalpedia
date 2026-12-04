@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9a.Thm_GlobalTheory_UnifDescent_expBij_of_total
 -- name    : GlobalTheory.UnifDescent.expBij_of_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:20.625925+00:00
 -- url     : https://prove2.me/theorems/9a9a54ad-c816-5785-a0e4-3064c0f4302c

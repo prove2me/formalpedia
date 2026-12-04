@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3e.Thm_GlobalTheory_CuspGeneric_WhitEq_blkU_eq_colGL
 -- name    : GlobalTheory.CuspGeneric.WhitEq.blkU_eq_colGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:38:30.659219+00:00
 -- url     : https://prove2.me/theorems/123e8244-a874-5688-8033-586831440d52

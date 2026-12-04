@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_61.Thm_GroundTheory_Automorphic_CuspidalSpectrum_enorm_sum_altSign_rconv_sq_le
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.enorm_sum_altSign_rconv_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:18:04.843393+00:00
 -- url     : https://prove2.me/theorems/e061f7b4-8728-5453-9034-519739fd86ec

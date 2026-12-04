@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_00.Thm_GlobalTheory_StabTame_modN_of_extends
 -- name    : GlobalTheory.StabTame.modN_of_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:44.609542+00:00
 -- url     : https://prove2.me/theorems/8900064b-0cc2-5c42-9e29-ade025f77524

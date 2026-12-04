@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9f.Thm_GlobalTheory_ConjVal_components_and_conj_valuation
 -- name    : GlobalTheory.ConjVal.components_and_conj_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:47:17.82715+00:00
 -- url     : https://prove2.me/theorems/cf9f66bb-e1a6-5850-946c-97a6e66b79d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_14.Thm_Formalism_L2_FormalSeriesBounds_LogEx_logSt_of
 -- name    : Formalism.L2.FormalSeriesBounds.LogEx.logSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:11:28.197515+00:00
 -- url     : https://prove2.me/theorems/e5143421-4523-5d36-82c3-45907549307b

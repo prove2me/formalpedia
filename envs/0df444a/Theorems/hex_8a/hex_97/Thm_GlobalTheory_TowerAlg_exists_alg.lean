@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_97.Thm_GlobalTheory_TowerAlg_exists_alg
 -- name    : GlobalTheory.TowerAlg.exists_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:56.658158+00:00
 -- url     : https://prove2.me/theorems/8a97b8e7-459e-5740-8a24-3eb07be77efd

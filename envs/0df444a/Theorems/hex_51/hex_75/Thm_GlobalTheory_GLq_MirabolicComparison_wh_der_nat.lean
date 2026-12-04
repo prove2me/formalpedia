@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_75.Thm_GlobalTheory_GLq_MirabolicComparison_wh_der_nat
 -- name    : GlobalTheory.GLq.MirabolicComparison.wh_der_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:28.700088+00:00
 -- url     : https://prove2.me/theorems/517503d9-3ddb-5878-9dd0-6d129e7b71e8

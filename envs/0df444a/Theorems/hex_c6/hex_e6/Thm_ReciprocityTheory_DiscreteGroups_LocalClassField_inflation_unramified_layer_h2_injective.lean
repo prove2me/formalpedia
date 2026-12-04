@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e6.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_inflation_unramified_layer_h2_injective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.inflation_unramified_layer_h2_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:26:57.478333+00:00
 -- url     : https://prove2.me/theorems/c6e64125-6fc1-58db-a2e8-ce938b0e9424

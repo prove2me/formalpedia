@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_03.Thm_GlobalTheory_T_standardTraceAddChar_isStandardChar_of_admissibleCMBase
 -- name    : GlobalTheory.T.standardTraceAddChar_isStandardChar_of_admissibleCMBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:59:40.686343+00:00
 -- url     : https://prove2.me/theorems/a303075c-8660-5fd5-a802-b6d3ad590fdf

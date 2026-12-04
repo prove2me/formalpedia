@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gcl_trR_val
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gcl_trR_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:14.705785+00:00
 -- url     : https://prove2.me/theorems/199e185b-ce59-5cf2-9f23-7abea635f452

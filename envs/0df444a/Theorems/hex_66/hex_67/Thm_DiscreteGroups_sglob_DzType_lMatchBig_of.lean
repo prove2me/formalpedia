@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_67.Thm_DiscreteGroups_sglob_DzType_lMatchBig_of
 -- name    : DiscreteGroups.sglob.DzType.lMatchBig_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:54:13.829059+00:00
 -- url     : https://prove2.me/theorems/66675d4c-6c58-5adc-b35f-ffff669be7fd

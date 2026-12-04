@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6e.Thm_GlobalTheory_LowTypeDetermined_prod_mul_eq
 -- name    : GlobalTheory.LowTypeDetermined.prod_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:45.639573+00:00
 -- url     : https://prove2.me/theorems/0c6e8db9-cfb5-575f-a864-5fe3f43a12e0

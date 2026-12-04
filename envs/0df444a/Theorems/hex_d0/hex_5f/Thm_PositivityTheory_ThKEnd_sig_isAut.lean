@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5f.Thm_PositivityTheory_ThKEnd_sig_isAut
 -- name    : PositivityTheory.ThKEnd.sig_isAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:33:50.465151+00:00
 -- url     : https://prove2.me/theorems/d05f2852-3131-5115-83f0-c1405ce5fa5a

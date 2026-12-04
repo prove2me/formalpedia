@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_67.Thm_GlobalTheory_AdelicScalar_isOpen_level
 -- name    : GlobalTheory.AdelicScalar.isOpen_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:04:35.640521+00:00
 -- url     : https://prove2.me/theorems/5e6715ce-17af-5ed1-aae8-9b4b97965b6d

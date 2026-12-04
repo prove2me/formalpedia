@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5d.Thm_BreakingSample_PolicyEval_eq_80
 -- name    : BreakingSample.PolicyEval.eq_80
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:48.076974+00:00
 -- url     : https://prove2.me/theorems/115d27e6-fdfd-463a-9591-0e684bf21c21

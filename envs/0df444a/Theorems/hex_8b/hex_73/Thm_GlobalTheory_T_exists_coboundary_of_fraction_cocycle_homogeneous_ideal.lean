@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_73.Thm_GlobalTheory_T_exists_coboundary_of_fraction_cocycle_homogeneous_ideal
 -- name    : GlobalTheory.T.exists_coboundary_of_fraction_cocycle_homogeneous_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T00:39:38.417448+00:00
 -- url     : https://prove2.me/theorems/8b732406-24bf-4a37-a0cd-3e9055e436ea

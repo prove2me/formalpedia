@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ce.Thm_GlobalTheory_TypeSum_Std_continuousOn_coef
 -- name    : GlobalTheory.TypeSum.Std.continuousOn_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:41:25.396293+00:00
 -- url     : https://prove2.me/theorems/6cce3a96-6071-5049-980e-188d35605ab8

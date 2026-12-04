@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c2.Thm_GlobalTheory_UnifConj_under_eq
 -- name    : GlobalTheory.UnifConj.under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:26:55.36715+00:00
 -- url     : https://prove2.me/theorems/19c221c6-025e-5702-96ac-fe60a58a3618

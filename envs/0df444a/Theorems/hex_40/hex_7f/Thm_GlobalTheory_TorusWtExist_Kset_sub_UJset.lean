@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7f.Thm_GlobalTheory_TorusWtExist_Kset_sub_UJset
 -- name    : GlobalTheory.TorusWtExist.Kset_sub_UJset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:36.272497+00:00
 -- url     : https://prove2.me/theorems/407f6f6c-56f8-55a8-b17a-853ba9f38aa4

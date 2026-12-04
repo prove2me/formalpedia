@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e8.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idemS_idem
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idemS_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:44.861065+00:00
 -- url     : https://prove2.me/theorems/bbe83be1-14e2-5104-881a-be62f133f2e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cc.Thm_GlobalTheory_TopOfFamily_comp_eq_of_dense
 -- name    : GlobalTheory.TopOfFamily.comp_eq_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:21.746463+00:00
 -- url     : https://prove2.me/theorems/bbcceb6b-b68d-5d3d-af48-024a7c541526

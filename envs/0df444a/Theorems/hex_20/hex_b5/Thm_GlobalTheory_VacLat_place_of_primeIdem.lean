@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b5.Thm_GlobalTheory_VacLat_place_of_primeIdem
 -- name    : GlobalTheory.VacLat.place_of_primeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:02:10.607261+00:00
 -- url     : https://prove2.me/theorems/20b5ef19-9a5f-5c18-8ad4-f94f76c95697

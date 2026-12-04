@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a3.Thm_GlobalTheory_T_isomorphismValues_cocycle_eq_bundleIso_value
 -- name    : GlobalTheory.T.isomorphismValues_cocycle_eq_bundleIso_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:56.666568+00:00
 -- url     : https://prove2.me/theorems/3da37efb-4471-52df-b584-d840baec2213

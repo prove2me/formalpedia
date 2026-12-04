@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_fd.Thm_Formalism_L2_G_isHyperbolicAt_rec_of_placeIdentification
 -- name    : Formalism.L2.G.isHyperbolicAt_rec_of_placeIdentification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:12:10.054319+00:00
 -- url     : https://prove2.me/theorems/cefdc26b-2d77-5729-b897-db476378561a

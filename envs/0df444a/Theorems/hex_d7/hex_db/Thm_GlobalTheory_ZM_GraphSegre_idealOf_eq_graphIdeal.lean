@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_db.Thm_GlobalTheory_ZM_GraphSegre_idealOf_eq_graphIdeal
 -- name    : GlobalTheory.ZM.GraphSegre.idealOf_eq_graphIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:25.228339+00:00
 -- url     : https://prove2.me/theorems/d7db822c-78d9-5dbf-a67d-9b3a48e34597

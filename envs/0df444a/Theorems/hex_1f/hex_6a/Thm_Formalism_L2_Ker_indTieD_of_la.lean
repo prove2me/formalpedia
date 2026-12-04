@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6a.Thm_Formalism_L2_Ker_indTieD_of_la
 -- name    : Formalism.L2.Ker.indTieD_of_la
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:45:59.267295+00:00
 -- url     : https://prove2.me/theorems/1f6abdc2-de21-5c9b-afda-bb34cf05920b

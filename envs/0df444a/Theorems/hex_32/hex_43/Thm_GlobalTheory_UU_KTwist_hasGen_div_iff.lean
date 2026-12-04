@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_43.Thm_GlobalTheory_UU_KTwist_hasGen_div_iff
 -- name    : GlobalTheory.UU.KTwist.hasGen_div_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:35.601514+00:00
 -- url     : https://prove2.me/theorems/3243882e-8841-51c9-859c-24b696611b78

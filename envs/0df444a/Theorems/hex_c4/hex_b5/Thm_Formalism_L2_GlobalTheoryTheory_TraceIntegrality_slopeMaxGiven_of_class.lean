@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b5.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_slopeMaxGiven_of_class
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.slopeMaxGiven_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:51:01.166148+00:00
 -- url     : https://prove2.me/theorems/c4b53084-3e90-5896-bbe3-c9982614e887

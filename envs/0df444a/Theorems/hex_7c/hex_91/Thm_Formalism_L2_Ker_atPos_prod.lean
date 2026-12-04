@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_91.Thm_Formalism_L2_Ker_atPos_prod
 -- name    : Formalism.L2.Ker.atPos_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:01:55.150199+00:00
 -- url     : https://prove2.me/theorems/7c9157e9-2508-5a82-bad6-3d488109ce96

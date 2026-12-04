@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6d.Thm_GlobalTheory_RowPar_ties_of_record
 -- name    : GlobalTheory.RowPar.ties_of_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:14.294306+00:00
 -- url     : https://prove2.me/theorems/cc6d066f-2759-51c1-8154-129dc60a4ab6

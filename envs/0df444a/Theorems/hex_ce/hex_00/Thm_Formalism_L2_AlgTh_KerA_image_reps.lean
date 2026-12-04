@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_00.Thm_Formalism_L2_AlgTh_KerA_image_reps
 -- name    : Formalism.L2.AlgTh.KerA.image_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:27:31.855203+00:00
 -- url     : https://prove2.me/theorems/ce00509f-e588-5798-8685-57e612c4a402

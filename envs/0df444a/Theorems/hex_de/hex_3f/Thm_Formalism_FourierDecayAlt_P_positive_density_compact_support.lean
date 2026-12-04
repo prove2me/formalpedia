@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3f.Thm_Formalism_FourierDecayAlt_P_positive_density_compact_support
 -- name    : Formalism.FourierDecayAlt.P.positive_density_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:01.327745+00:00
 -- url     : https://prove2.me/theorems/de3fb914-d731-519d-ae8f-bb0956514292

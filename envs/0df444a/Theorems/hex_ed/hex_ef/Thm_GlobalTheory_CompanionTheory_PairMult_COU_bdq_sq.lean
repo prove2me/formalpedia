@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ef.Thm_GlobalTheory_CompanionTheory_PairMult_COU_bdq_sq
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.bdq_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:03:36.844229+00:00
 -- url     : https://prove2.me/theorems/edef5824-3a12-5584-8132-4e99d01abd48

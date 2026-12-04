@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6f.Thm_GlobalTheory_KeyHouse_keyRule_of_kaSt
 -- name    : GlobalTheory.KeyHouse.keyRule_of_kaSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:46:18.741163+00:00
 -- url     : https://prove2.me/theorems/626f7e5f-3152-5519-9d51-d3deab5e8991

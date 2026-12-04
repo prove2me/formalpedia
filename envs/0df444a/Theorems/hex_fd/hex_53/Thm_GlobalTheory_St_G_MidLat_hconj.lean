@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_53.Thm_GlobalTheory_St_G_MidLat_hconj
 -- name    : GlobalTheory.St.G.MidLat.hconj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:45:47.767312+00:00
 -- url     : https://prove2.me/theorems/fd532a32-3733-50e0-abb4-a4fcc6a4f695

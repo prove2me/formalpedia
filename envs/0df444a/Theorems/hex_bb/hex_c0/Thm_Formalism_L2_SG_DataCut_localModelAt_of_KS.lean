@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c0.Thm_Formalism_L2_SG_DataCut_localModelAt_of_KS
 -- name    : Formalism.L2.SG.DataCut.localModelAt_of_KS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:56:37.830131+00:00
 -- url     : https://prove2.me/theorems/bbc036c7-3a01-5ccf-a517-de7742e53376

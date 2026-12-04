@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_56.Thm_GlobalTheory_UU_scalRingHom_specMap
 -- name    : GlobalTheory.UU.scalRingHom_specMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:13.272451+00:00
 -- url     : https://prove2.me/theorems/1156744a-1337-5a0f-83a7-8cccd5d469f9

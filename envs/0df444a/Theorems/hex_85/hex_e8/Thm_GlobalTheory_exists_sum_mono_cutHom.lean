@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e8.Thm_GlobalTheory_exists_sum_mono_cutHom
 -- name    : GlobalTheory.exists_sum_mono_cutHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:43:26.081165+00:00
 -- url     : https://prove2.me/theorems/85e81e10-1ef4-5bd9-81ef-be6ba269bc95

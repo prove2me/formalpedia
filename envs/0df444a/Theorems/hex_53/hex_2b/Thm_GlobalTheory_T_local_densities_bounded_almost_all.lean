@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2b.Thm_GlobalTheory_T_local_densities_bounded_almost_all
 -- name    : GlobalTheory.T.local_densities_bounded_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:42:31.276685+00:00
 -- url     : https://prove2.me/theorems/532b5579-4881-5ae4-83f0-3d72b1fef994

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c5.Thm_GlobalTheory_AdTh_dict_atComp_markAd
 -- name    : GlobalTheory.AdTh.dict_atComp_markAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:57:58.52075+00:00
 -- url     : https://prove2.me/theorems/78c5b7c2-ac0f-5157-81b1-0ce0080ddc4c

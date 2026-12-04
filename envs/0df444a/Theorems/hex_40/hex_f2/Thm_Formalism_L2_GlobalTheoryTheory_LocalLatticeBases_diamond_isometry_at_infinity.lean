@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f2.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_diamond_isometry_at_infinity
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.diamond_isometry_at_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:59:23.879496+00:00
 -- url     : https://prove2.me/theorems/40f20c69-90c5-54b1-a3e6-04782406af0e

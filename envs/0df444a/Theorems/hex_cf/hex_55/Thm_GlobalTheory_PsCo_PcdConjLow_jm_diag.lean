@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_55.Thm_GlobalTheory_PsCo_PcdConjLow_jm_diag
 -- name    : GlobalTheory.PsCo.PcdConjLow.jm_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:22.647744+00:00
 -- url     : https://prove2.me/theorems/cf55db49-4b90-51f8-9ee0-bfa813922d78

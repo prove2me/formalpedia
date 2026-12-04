@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_96.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_le_span_none
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.le_span_none
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:22.966891+00:00
 -- url     : https://prove2.me/theorems/5e960fa2-a6f9-5195-aef6-4cbda3481b50

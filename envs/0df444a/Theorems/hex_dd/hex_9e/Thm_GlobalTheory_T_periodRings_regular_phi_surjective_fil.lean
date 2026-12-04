@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9e.Thm_GlobalTheory_T_periodRings_regular_phi_surjective_fil
 -- name    : GlobalTheory.T.periodRings_regular_phi_surjective_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:18.1592+00:00
 -- url     : https://prove2.me/theorems/dd9e5770-0e1a-5cf7-b99e-55c3c9635dfa

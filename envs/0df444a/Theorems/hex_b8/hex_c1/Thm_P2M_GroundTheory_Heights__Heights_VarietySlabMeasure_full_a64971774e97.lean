@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c1.Thm_P2M_GroundTheory_Heights__Heights_VarietySlabMeasure_full_a64971774e97
 -- name    : P2M_GroundTheory_Heights__Heights_VarietySlabMeasure_full_a64971774e97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:33:03.625493+00:00
 -- url     : https://prove2.me/theorems/b8c1117c-54cf-5902-9d86-c47c86666a5b

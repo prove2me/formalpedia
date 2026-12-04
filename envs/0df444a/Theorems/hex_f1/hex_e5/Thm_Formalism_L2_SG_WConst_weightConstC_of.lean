@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e5.Thm_Formalism_L2_SG_WConst_weightConstC_of
 -- name    : Formalism.L2.SG.WConst.weightConstC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:06.132841+00:00
 -- url     : https://prove2.me/theorems/f1e539c6-7172-5dd1-9650-3970289f2b29

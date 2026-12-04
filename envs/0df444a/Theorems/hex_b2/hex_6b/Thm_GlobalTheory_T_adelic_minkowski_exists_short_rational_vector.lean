@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6b.Thm_GlobalTheory_T_adelic_minkowski_exists_short_rational_vector
 -- name    : GlobalTheory.T.adelic_minkowski_exists_short_rational_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:17:02.009675+00:00
 -- url     : https://prove2.me/theorems/b26b1f3c-1353-50c7-9b6b-0acc28bb0b37

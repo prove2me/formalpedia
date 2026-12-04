@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6a.Thm_GlobalTheory_exists_datum_pow
 -- name    : GlobalTheory.exists_datum_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:39.860272+00:00
 -- url     : https://prove2.me/theorems/da6af515-3e23-5c77-9259-41005f91088e

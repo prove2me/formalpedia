@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0e.Thm_Formalism_L2_G_evRatRep_rec
 -- name    : Formalism.L2.G.evRatRep_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:47:58.708153+00:00
 -- url     : https://prove2.me/theorems/a70e1f6e-c875-57b6-9ac8-7592011e0f47

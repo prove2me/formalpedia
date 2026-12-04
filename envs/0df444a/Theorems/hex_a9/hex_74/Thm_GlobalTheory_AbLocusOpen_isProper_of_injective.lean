@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_74.Thm_GlobalTheory_AbLocusOpen_isProper_of_injective
 -- name    : GlobalTheory.AbLocusOpen.isProper_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:44:27.64136+00:00
 -- url     : https://prove2.me/theorems/a974e4c4-6afd-559f-8dc3-584467810386

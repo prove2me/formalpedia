@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9f.Thm_GlobalTheory_ZH_WeightZeroUnit_isUnit_of_dvd
 -- name    : GlobalTheory.ZH.WeightZeroUnit.isUnit_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:20.758956+00:00
 -- url     : https://prove2.me/theorems/179f7609-3119-5acb-8168-af01c6d2917b

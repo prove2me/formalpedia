@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f1.Thm_Formalism_FourierDecayAlt_P_CutMP_En_foldCV_append
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.foldCV_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:53.316872+00:00
 -- url     : https://prove2.me/theorems/17f14222-a785-5109-bb05-cdf46cdfb856

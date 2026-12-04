@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e4.Thm_GlobalTheory_Proof_LatticeNormalFormUnipotent_exists_unip
 -- name    : GlobalTheory.Proof.LatticeNormalFormUnipotent.exists_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:42.552002+00:00
 -- url     : https://prove2.me/theorems/96e42a37-1e70-57a9-8cd8-c4d3b229e634

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2e.Thm_DiscreteGroups_sglob_DzType_aut_eps
 -- name    : DiscreteGroups.sglob.DzType.aut_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:11.432557+00:00
 -- url     : https://prove2.me/theorems/332e5d9d-f152-5a8b-9a4d-08623ff2dd67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_22.Thm_UpperTheory_V_Fb_siegelHeight
 -- name    : UpperTheory.V.Fb.siegelHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:34:55.535797+00:00
 -- url     : https://prove2.me/theorems/d42219b4-bc7a-504b-9597-0fbf3fd75363

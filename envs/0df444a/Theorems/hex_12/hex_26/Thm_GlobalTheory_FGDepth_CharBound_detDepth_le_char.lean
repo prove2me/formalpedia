@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_26.Thm_GlobalTheory_FGDepth_CharBound_detDepth_le_char
 -- name    : GlobalTheory.FGDepth.CharBound.detDepth_le_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:59:06.506748+00:00
 -- url     : https://prove2.me/theorems/1226e121-a69e-549a-ac4a-9419c434db10

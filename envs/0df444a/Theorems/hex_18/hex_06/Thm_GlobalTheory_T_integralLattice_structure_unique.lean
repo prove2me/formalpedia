@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_06.Thm_GlobalTheory_T_integralLattice_structure_unique
 -- name    : GlobalTheory.T.integralLattice_structure_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:39.048293+00:00
 -- url     : https://prove2.me/theorems/1806381c-cde5-5563-9516-75bd8a357bdb

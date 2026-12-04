@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_32.Thm_GlobalTheory_ColPeriod_EntQ_entryAtQ
 -- name    : GlobalTheory.ColPeriod.EntQ.entryAtQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:17:18.826211+00:00
 -- url     : https://prove2.me/theorems/ae32f8e3-2b24-55d9-a0a1-98a5c7cc049d

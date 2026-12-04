@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1b.Thm_Formalism_L2_Ker_period_lattice_finitely_generated
 -- name    : Formalism.L2.Ker.period_lattice_finitely_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:27:53.881542+00:00
 -- url     : https://prove2.me/theorems/701b40c8-c030-5a8b-acad-70f723b0c5e3

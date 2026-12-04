@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bf.Thm_GlobalTheory_ChartForm_eq_zero_of_dvd
 -- name    : GlobalTheory.ChartForm.eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:33.848166+00:00
 -- url     : https://prove2.me/theorems/6cbf187d-a51d-5fa5-af44-edb7961bf5ff

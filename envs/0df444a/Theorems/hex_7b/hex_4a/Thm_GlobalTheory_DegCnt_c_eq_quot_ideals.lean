@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4a.Thm_GlobalTheory_DegCnt_c_eq_quot_ideals
 -- name    : GlobalTheory.DegCnt.c_eq_quot_ideals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:46:29.974736+00:00
 -- url     : https://prove2.me/theorems/7b4af8dd-2cc8-5501-a9f7-a3d87689b353

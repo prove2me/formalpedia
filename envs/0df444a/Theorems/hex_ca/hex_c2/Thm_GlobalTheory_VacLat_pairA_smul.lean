@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c2.Thm_GlobalTheory_VacLat_pairA_smul
 -- name    : GlobalTheory.VacLat.pairA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:26:10.264155+00:00
 -- url     : https://prove2.me/theorems/cac29307-cb7f-564d-b149-de2ae019072e

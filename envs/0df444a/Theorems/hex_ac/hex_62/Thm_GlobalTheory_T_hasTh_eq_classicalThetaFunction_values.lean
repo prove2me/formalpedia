@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_62.Thm_GlobalTheory_T_hasTh_eq_classicalThetaFunction_values
 -- name    : GlobalTheory.T.hasTh_eq_classicalThetaFunction_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:50.453572+00:00
 -- url     : https://prove2.me/theorems/ac626d3c-2974-5720-bfc0-4d460880b94d

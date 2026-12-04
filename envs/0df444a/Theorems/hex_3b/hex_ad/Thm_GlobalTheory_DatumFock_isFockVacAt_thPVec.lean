@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ad.Thm_GlobalTheory_DatumFock_isFockVacAt_thPVec
 -- name    : GlobalTheory.DatumFock.isFockVacAt_thPVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:52:04.65105+00:00
 -- url     : https://prove2.me/theorems/3badd4e2-8424-531a-b959-a49bc876c1d3

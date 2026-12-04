@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ef.Thm_DelayedGamesMAO_fact_2
 -- name    : DelayedGamesMAO.fact_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:28:10.640934+00:00
 -- url     : https://prove2.me/theorems/0cef226a-5154-4d48-a13b-f6e888a67b41

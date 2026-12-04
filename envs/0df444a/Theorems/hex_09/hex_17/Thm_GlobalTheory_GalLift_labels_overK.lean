@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_17.Thm_GlobalTheory_GalLift_labels_overK
 -- name    : GlobalTheory.GalLift.labels_overK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:57:58.371149+00:00
 -- url     : https://prove2.me/theorems/09172279-707d-5221-9782-329056f8c7af

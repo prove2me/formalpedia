@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_66.Thm_Formalism_L2_Ker_rf_facts
 -- name    : Formalism.L2.Ker.rf_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:58:16.540255+00:00
 -- url     : https://prove2.me/theorems/3066ee97-225f-51fe-923c-bcbf99bea1e9

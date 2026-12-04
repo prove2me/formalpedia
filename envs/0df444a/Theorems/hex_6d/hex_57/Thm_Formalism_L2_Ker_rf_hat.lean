@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_57.Thm_Formalism_L2_Ker_rf_hat
 -- name    : Formalism.L2.Ker.rf_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:58:37.113404+00:00
 -- url     : https://prove2.me/theorems/6d57bee7-1b64-576b-ac55-8545e4143732

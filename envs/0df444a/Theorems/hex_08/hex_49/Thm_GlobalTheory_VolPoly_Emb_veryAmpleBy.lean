@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_49.Thm_GlobalTheory_VolPoly_Emb_veryAmpleBy
 -- name    : GlobalTheory.VolPoly.Emb.veryAmpleBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:58.807036+00:00
 -- url     : https://prove2.me/theorems/0849b0b2-3fd5-5b74-b4cf-0780ee885d7e

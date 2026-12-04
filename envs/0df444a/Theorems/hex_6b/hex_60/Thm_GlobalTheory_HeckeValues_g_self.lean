@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_60.Thm_GlobalTheory_HeckeValues_g_self
 -- name    : GlobalTheory.HeckeValues.g_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:49:13.143314+00:00
 -- url     : https://prove2.me/theorems/6b6070dc-7327-5b86-9ae8-766986d62e47

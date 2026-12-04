@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8c.Thm_PositivityTheory_ThKEnd_Cusp_LocB_box_SB
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.box_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:40.493146+00:00
 -- url     : https://prove2.me/theorems/768cd110-ba17-5988-8d16-6e1f74e1e608

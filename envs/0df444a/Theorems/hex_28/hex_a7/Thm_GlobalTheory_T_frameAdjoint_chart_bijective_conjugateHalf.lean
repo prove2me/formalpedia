@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a7.Thm_GlobalTheory_T_frameAdjoint_chart_bijective_conjugateHalf
 -- name    : GlobalTheory.T.frameAdjoint_chart_bijective_conjugateHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:13.500486+00:00
 -- url     : https://prove2.me/theorems/28a74ce0-49a7-5c2f-89a2-f8c088f9b3ba

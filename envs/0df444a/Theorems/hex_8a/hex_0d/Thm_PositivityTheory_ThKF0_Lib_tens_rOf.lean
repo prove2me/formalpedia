@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0d.Thm_PositivityTheory_ThKF0_Lib_tens_rOf
 -- name    : PositivityTheory.ThKF0.Lib.tens_rOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:21.495157+00:00
 -- url     : https://prove2.me/theorems/8a0d44d4-01b8-5333-a53b-ec8813dbff15

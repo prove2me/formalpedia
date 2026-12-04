@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e0.Thm_Formalism_CohomologicalDescent_LR_wt_of_hom
 -- name    : Formalism.CohomologicalDescent.LR.wt_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:23.050412+00:00
 -- url     : https://prove2.me/theorems/55e009db-c7d3-59a9-8332-23f4d3ae03ea

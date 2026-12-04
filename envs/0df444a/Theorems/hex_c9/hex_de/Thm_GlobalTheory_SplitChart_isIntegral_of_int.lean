@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_de.Thm_GlobalTheory_SplitChart_isIntegral_of_int
 -- name    : GlobalTheory.SplitChart.isIntegral_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:27.781517+00:00
 -- url     : https://prove2.me/theorems/c9de59a2-243d-556f-a743-1c1537115e3b

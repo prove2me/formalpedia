@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a6.Thm_GlobalTheory_WeilDeligne_isSmooth_sqrtChar
 -- name    : GlobalTheory.WeilDeligne.isSmooth_sqrtChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:53.64184+00:00
 -- url     : https://prove2.me/theorems/c9a683cf-6756-5332-8584-14f1fcbf5ec1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d1.Thm_GlobalTheory_Chain_ItPairCompare_exists_lists
 -- name    : GlobalTheory.Chain.ItPairCompare.exists_lists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:25.648067+00:00
 -- url     : https://prove2.me/theorems/6ed18826-8938-57ee-985c-bfe4a80451bd

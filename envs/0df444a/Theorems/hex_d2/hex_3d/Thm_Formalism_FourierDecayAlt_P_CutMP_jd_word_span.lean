@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3d.Thm_Formalism_FourierDecayAlt_P_CutMP_jd_word_span
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jd_word_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:28:09.159002+00:00
 -- url     : https://prove2.me/theorems/d23d6539-d772-5f55-9063-095f35305cd9

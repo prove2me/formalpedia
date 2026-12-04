@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_df.Thm_GlobalTheory_ThetaIrred_irreducible_of_ringEquiv
 -- name    : GlobalTheory.ThetaIrred.irreducible_of_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:16.440298+00:00
 -- url     : https://prove2.me/theorems/05df088f-213b-54a8-a580-118ccd5676c7

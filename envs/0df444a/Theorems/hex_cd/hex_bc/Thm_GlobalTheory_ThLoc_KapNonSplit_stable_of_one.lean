@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bc.Thm_GlobalTheory_ThLoc_KapNonSplit_stable_of_one
 -- name    : GlobalTheory.ThLoc.KapNonSplit.stable_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:15.159925+00:00
 -- url     : https://prove2.me/theorems/cdbc970e-7a95-5d76-a93e-277c6bd85dc3

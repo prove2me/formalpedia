@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0a.Thm_GlobalTheory_exists_complete_dvr_ext_numberField_sqrt
 -- name    : GlobalTheory.exists_complete_dvr_ext_numberField_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:19.5097+00:00
 -- url     : https://prove2.me/theorems/9d0a71c6-f0a8-55a1-873d-b4c63a68b930

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_7c.Thm_GlobalTheory_ZM_GenericTrdeg_exists_hom_of_ker_eq
 -- name    : GlobalTheory.ZM.GenericTrdeg.exists_hom_of_ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:39:05.560016+00:00
 -- url     : https://prove2.me/theorems/487c9e34-e898-54d9-9719-a01b3db47a04

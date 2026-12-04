@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_da.Thm_GlobalTheory_HoweR_TensQuad_atPlLin_apply
 -- name    : GlobalTheory.HoweR.TensQuad.atPlLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:53.465867+00:00
 -- url     : https://prove2.me/theorems/f3daa4ee-8c80-5b07-bb1e-b705fa63d9db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_42.Thm_GlobalTheory_ZM_LocalGraph_mem_of_forall_map_mem
 -- name    : GlobalTheory.ZM.LocalGraph.mem_of_forall_map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:47.163294+00:00
 -- url     : https://prove2.me/theorems/f2428f20-5f43-55e5-931b-262e86373d68

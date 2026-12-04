@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b1.Thm_GlobalTheory_exists_unif_abelianScheme
 -- name    : GlobalTheory.exists_unif_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:23.853681+00:00
 -- url     : https://prove2.me/theorems/48b18967-63a0-52ff-9d5e-ea5a31d9b4af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7c.Thm_GlobalTheory_TwistIsTranslate_iso_of_formIs
 -- name    : GlobalTheory.TwistIsTranslate.iso_of_formIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:11.874668+00:00
 -- url     : https://prove2.me/theorems/c17c36c8-dfd5-5603-843a-19a2be5a7bc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7a.Thm_GlobalTheory_T_exists_integral_smooth_chart_frame_moduli
 -- name    : GlobalTheory.T.exists_integral_smooth_chart_frame_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:07.202575+00:00
 -- url     : https://prove2.me/theorems/6a7aaa4a-9df0-54e2-8d76-41d5c760d79a

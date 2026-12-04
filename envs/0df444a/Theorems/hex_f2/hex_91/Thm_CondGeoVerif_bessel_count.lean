@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_91.Thm_CondGeoVerif_bessel_count
 -- name    : CondGeoVerif.bessel_count
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T07:14:48.667964+00:00
 -- url     : https://prove2.me/theorems/f291f53d-d754-47ab-b9ad-fca9973bf291

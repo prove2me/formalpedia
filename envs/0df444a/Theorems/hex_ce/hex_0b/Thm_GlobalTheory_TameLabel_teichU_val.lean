@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0b.Thm_GlobalTheory_TameLabel_teichU_val
 -- name    : GlobalTheory.TameLabel.teichU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:47.611072+00:00
 -- url     : https://prove2.me/theorems/ce0b07c2-a36e-511a-bb2b-07495c1f0430

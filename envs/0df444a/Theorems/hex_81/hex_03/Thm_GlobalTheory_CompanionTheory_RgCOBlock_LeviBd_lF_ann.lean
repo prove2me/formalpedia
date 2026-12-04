@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_03.Thm_GlobalTheory_CompanionTheory_RgCOBlock_LeviBd_lF_ann
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.LeviBd.lF_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:48:32.092812+00:00
 -- url     : https://prove2.me/theorems/81039d32-0a59-5088-82af-cb069dade6e4

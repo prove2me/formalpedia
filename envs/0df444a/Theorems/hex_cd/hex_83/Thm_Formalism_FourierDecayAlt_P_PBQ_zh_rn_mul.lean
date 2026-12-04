@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_83.Thm_Formalism_FourierDecayAlt_P_PBQ_zh_rn_mul
 -- name    : Formalism.FourierDecayAlt.P.PBQ.zh_rn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:02.948752+00:00
 -- url     : https://prove2.me/theorems/cd8355d9-75a8-5c79-a8b5-151f314746bd

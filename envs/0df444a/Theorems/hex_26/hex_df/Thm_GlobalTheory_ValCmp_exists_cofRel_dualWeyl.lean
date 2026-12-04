@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_df.Thm_GlobalTheory_ValCmp_exists_cofRel_dualWeyl
 -- name    : GlobalTheory.ValCmp.exists_cofRel_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:32:48.034831+00:00
 -- url     : https://prove2.me/theorems/26df970d-88f9-5070-a862-5e3fc3579603

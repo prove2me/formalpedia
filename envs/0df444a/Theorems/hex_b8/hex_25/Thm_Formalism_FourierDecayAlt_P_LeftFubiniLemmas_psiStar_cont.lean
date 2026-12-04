@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_25.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_psiStar_cont
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.psiStar_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:11:54.23418+00:00
 -- url     : https://prove2.me/theorems/b825bc91-c7e8-5a6b-949b-c3e241941277

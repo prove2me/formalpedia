@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fa.Thm_GlobalTheory_DualCover_isPushout_dualMap
 -- name    : GlobalTheory.DualCover.isPushout_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:52:35.309417+00:00
 -- url     : https://prove2.me/theorems/85fa6792-23a1-543f-b79a-23d6d469e74d

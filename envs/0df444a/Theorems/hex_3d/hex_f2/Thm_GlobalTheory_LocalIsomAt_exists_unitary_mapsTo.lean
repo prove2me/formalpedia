@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f2.Thm_GlobalTheory_LocalIsomAt_exists_unitary_mapsTo
 -- name    : GlobalTheory.LocalIsomAt.exists_unitary_mapsTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:09:06.18763+00:00
 -- url     : https://prove2.me/theorems/3df2dcc0-4bde-5c4c-b949-8555375995b0

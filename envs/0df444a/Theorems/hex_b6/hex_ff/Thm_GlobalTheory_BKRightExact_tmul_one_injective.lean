@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ff.Thm_GlobalTheory_BKRightExact_tmul_one_injective
 -- name    : GlobalTheory.BKRightExact.tmul_one_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:09.516375+00:00
 -- url     : https://prove2.me/theorems/b6ff774e-3a07-53c0-9038-5f9f385753c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a0.Thm_TightQLearning_eq_68_70
 -- name    : TightQLearning.eq_68_70
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T11:31:18.78457+00:00
 -- url     : https://prove2.me/theorems/baa0373e-34f7-4534-b663-62dd1784202e

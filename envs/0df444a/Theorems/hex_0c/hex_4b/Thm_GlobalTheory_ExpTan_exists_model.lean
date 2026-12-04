@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4b.Thm_GlobalTheory_ExpTan_exists_model
 -- name    : GlobalTheory.ExpTan.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:22:02.424832+00:00
 -- url     : https://prove2.me/theorems/0c4b55ad-5ab8-543e-b72a-0e4e82ea67a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_11.Thm_GlobalTheory_UT_PullDescent_val_cub_one
 -- name    : GlobalTheory.UT.PullDescent.val_cub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:06.131185+00:00
 -- url     : https://prove2.me/theorems/d7111a40-8fa3-56fc-a986-a0df3e129664

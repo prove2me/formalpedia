@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f0.Thm_GlobalTheory_OntoChain_j_thetaMat
 -- name    : GlobalTheory.OntoChain.j_thetaMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:47:30.624933+00:00
 -- url     : https://prove2.me/theorems/f2f00d67-f0ad-52e9-ae6d-4a95b394ee8c

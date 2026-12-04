@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8f.Thm_GlobalTheory_CompRat_ConjIsometry_exp_eq_zeta
 -- name    : GlobalTheory.CompRat.ConjIsometry.exp_eq_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:20:24.418423+00:00
 -- url     : https://prove2.me/theorems/888fe54f-de37-5b09-8070-de38eccae3f6

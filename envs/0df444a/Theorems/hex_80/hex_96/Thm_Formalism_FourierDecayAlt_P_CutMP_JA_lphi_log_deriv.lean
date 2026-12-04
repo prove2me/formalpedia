@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_96.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_lphi_log_deriv
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.lphi_log_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:44:37.08436+00:00
 -- url     : https://prove2.me/theorems/809697fd-f52f-50cd-815f-83c88af0985d

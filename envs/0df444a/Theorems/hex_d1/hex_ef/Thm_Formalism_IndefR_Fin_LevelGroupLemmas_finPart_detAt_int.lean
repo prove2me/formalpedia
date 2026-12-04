@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ef.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_finPart_detAt_int
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.finPart_detAt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:11.44848+00:00
 -- url     : https://prove2.me/theorems/d1efce5c-3330-504a-8221-2528326a7e43

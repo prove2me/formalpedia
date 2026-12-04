@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b7.Thm_GlobalTheory_AdaptUnitary_exists_unitary_adapted
 -- name    : GlobalTheory.AdaptUnitary.exists_unitary_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:43:25.461872+00:00
 -- url     : https://prove2.me/theorems/9eb768e7-42c4-5039-a6a7-19ca25ab672a

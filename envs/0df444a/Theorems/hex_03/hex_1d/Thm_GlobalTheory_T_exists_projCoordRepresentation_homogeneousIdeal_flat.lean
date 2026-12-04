@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1d.Thm_GlobalTheory_T_exists_projCoordRepresentation_homogeneousIdeal_flat
 -- name    : GlobalTheory.T.exists_projCoordRepresentation_homogeneousIdeal_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:12.216263+00:00
 -- url     : https://prove2.me/theorems/031d48f5-1d1d-5d7c-9711-bb78e92826bc

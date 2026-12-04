@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_91.Thm_Formalism_IndefR_Fin_idemAt_split
 -- name    : Formalism.IndefR.Fin.idemAt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:22:07.812399+00:00
 -- url     : https://prove2.me/theorems/f9914354-2d05-5493-82b2-423236d0232a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d1.Thm_GlobalTheory_ProjFlat_projRep_emb
 -- name    : GlobalTheory.ProjFlat.projRep_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:34.465277+00:00
 -- url     : https://prove2.me/theorems/77d1835a-fd75-5846-8076-4e6e15553e7d

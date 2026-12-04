@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_90.Thm_GlobalTheory_ThK_Dbl_Law_eis_inv
 -- name    : GlobalTheory.ThK.Dbl.Law.eis_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:09.181151+00:00
 -- url     : https://prove2.me/theorems/cc906c93-6388-53f0-aa29-f0637e0d897c

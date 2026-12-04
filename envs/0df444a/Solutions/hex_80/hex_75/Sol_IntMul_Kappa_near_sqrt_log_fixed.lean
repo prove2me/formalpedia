@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntMul.Kappa.near_sqrt_log_fixed
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @nirsi_math
 -- created : 2026-11-30T22:31:24.883793+00:00
 -- url     : https://prove2.me/submissions/7fe931e3-ab08-4c8c-b46b-9db4b6b46efb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_47.hex_ff.Def_IntMul_MultitapeModel
 import Theorems.hex_14.hex_ed.Thm_IntMul_Kappa_near_sqrt_log_vanishing

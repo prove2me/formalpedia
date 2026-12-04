@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_72.Thm_GlobalTheory_UU_ExpOnto_exists_expF_of_fam
 -- name    : GlobalTheory.UU.ExpOnto.exists_expF_of_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:19.933221+00:00
 -- url     : https://prove2.me/theorems/1a72ee10-703d-5f67-ac60-ca25c62b080f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f2.Thm_Formalism_L2_SG_Pf_WittFlags_WittExists_holds
 -- name    : Formalism.L2.SG.Pf.WittFlags.WittExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:55:19.950724+00:00
 -- url     : https://prove2.me/theorems/7bf2c7c9-8f01-5914-b490-6a2a2591eff9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a0.Thm_GlobalTheory_AbTorsionAnyBase_isFinite_and_flat_mulA
 -- name    : GlobalTheory.AbTorsionAnyBase.isFinite_and_flat_mulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:05:23.787151+00:00
 -- url     : https://prove2.me/theorems/e4a0148d-d3c6-5b76-bac9-90d3db018f21

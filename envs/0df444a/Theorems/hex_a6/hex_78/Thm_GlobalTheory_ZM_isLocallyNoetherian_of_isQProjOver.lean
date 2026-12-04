@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_78.Thm_GlobalTheory_ZM_isLocallyNoetherian_of_isQProjOver
 -- name    : GlobalTheory.ZM.isLocallyNoetherian_of_isQProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:44:09.848873+00:00
 -- url     : https://prove2.me/theorems/a6785e9f-8653-5817-b20b-7cb4218689a5

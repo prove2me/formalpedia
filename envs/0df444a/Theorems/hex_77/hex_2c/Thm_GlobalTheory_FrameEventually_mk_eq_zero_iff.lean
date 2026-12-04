@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2c.Thm_GlobalTheory_FrameEventually_mk_eq_zero_iff
 -- name    : GlobalTheory.FrameEventually.mk_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:52.43851+00:00
 -- url     : https://prove2.me/theorems/772c5635-c399-58de-a123-18e2199cf63d

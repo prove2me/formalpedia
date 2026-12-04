@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_13.Thm_GlobalTheory_Orb_conv_mem_ccAd
 -- name    : GlobalTheory.Orb.conv_mem_ccAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:29.011345+00:00
 -- url     : https://prove2.me/theorems/89136b01-363f-5e43-b684-d781b54813e6

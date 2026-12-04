@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e9.Thm_GlobalTheory_CompanionTheory_LinRedLie_exists_subspace
 -- name    : GlobalTheory.CompanionTheory.LinRedLie.exists_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:34.412162+00:00
 -- url     : https://prove2.me/theorems/80e9f2d6-437c-5658-b7d2-03b1c5f13f76

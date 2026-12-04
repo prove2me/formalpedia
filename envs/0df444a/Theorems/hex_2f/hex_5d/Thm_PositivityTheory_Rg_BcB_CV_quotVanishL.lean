@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5d.Thm_PositivityTheory_Rg_BcB_CV_quotVanishL
 -- name    : PositivityTheory.Rg.BcB.CV.quotVanishL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:20:22.519167+00:00
 -- url     : https://prove2.me/theorems/2f5dd49e-6fef-5763-8747-577294a1627d

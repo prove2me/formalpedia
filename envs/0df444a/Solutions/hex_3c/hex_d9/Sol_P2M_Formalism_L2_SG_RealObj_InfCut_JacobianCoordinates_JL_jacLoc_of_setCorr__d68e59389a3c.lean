@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for P2M_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_jacLoc_of_setCorr__d68e59389a3c
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T05:47:04.309262+00:00
+-- url     : https://prove2.me/submissions/fa1ea8a9-de4c-4826-a200-8fdb99564a0e
+
+import Mathlib
+import Definitions.hex_62.hex_47.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_BigCellMulVecWb
+import Definitions.hex_50.hex_4f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_ExistsPowMulPredGe
+import Definitions.hex_76.hex_2f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_HpkExHolds
+import Definitions.hex_da.hex_72.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_HpkMulVecEs
+import Definitions.hex_1a.hex_5a.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_SecWbHolds
+import Definitions.hex_00.hex_37.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_HermitianZZEqNeg
+import Definitions.hex_f8.hex_ee.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IsClosedSLoc
+import Definitions.hex_29.hex_bc.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_SigmaFiniteOfB
+import Definitions.hex_b2.hex_82.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_ProdIccRange
+import Definitions.hex_ba.hex_d3.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_MulVecMapMem
+import Definitions.hex_b4.hex_2d.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_LocalJacobianOfDoubleCoset
+import Theorems.hex_38.hex_07.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_jacLoc_of_rightInv_setCorr
+import Theorems.hex_07.hex_f3.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_RI_rightInvS_of
+import Theorems.hex_2e.hex_87.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_haarCorr_of
+import Theorems.hex_3a.hex_b1.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_rightInvS_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.RealObj Formalism.L2.SG.RealObj.InfCut Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL
+namespace Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL
+theorem _root_.solution (hSC : SetCorr) (hW : CoordW) : JacLoc :=
+  jacLoc_of_rightInv_setCorr (rightInvS_of hSC (haarCorr_of hSC)) hSC hW
+end Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL

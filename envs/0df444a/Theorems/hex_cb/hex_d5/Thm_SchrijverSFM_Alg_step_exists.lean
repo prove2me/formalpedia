@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d5.Thm_SchrijverSFM_Alg_step_exists
 -- name    : SchrijverSFM.Alg.step_exists
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:07:29.075993+00:00
 -- url     : https://prove2.me/theorems/cbd53912-e8d6-4be6-83f6-e467b1a4fa9b

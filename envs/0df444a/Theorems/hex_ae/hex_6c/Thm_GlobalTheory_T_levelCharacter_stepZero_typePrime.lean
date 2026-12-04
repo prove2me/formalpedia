@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6c.Thm_GlobalTheory_T_levelCharacter_stepZero_typePrime
 -- name    : GlobalTheory.T.levelCharacter_stepZero_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:54.695217+00:00
 -- url     : https://prove2.me/theorems/ae6c6108-a03c-5941-abf9-722750bb3f61

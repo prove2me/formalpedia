@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_62.Thm_GlobalTheory_ZM_isQProjOver_opens_of_noetherian
 -- name    : GlobalTheory.ZM.isQProjOver_opens_of_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:56.34015+00:00
 -- url     : https://prove2.me/theorems/50629882-c32b-5039-a45c-8f3cb012ba7f

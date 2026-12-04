@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f6.Thm_GlobalTheory_TwoLattices_dsum_refine
 -- name    : GlobalTheory.TwoLattices.dsum_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:56.922161+00:00
 -- url     : https://prove2.me/theorems/adf68aaa-46f9-511a-9e95-3a5a87e62a81

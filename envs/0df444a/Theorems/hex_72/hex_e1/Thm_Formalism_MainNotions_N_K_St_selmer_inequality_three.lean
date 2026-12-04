@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e1.Thm_Formalism_MainNotions_N_K_St_selmer_inequality_three
 -- name    : Formalism.MainNotions.N.K.St.selmer_inequality_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T19:09:27.402622+00:00
 -- url     : https://prove2.me/theorems/72e1f877-6763-505d-b81c-87e0570b94d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_30.Thm_GlobalTheory_ThetaFrameCompare_thetaFrame_iff
 -- name    : GlobalTheory.ThetaFrameCompare.thetaFrame_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:30.38212+00:00
 -- url     : https://prove2.me/theorems/d73074f1-aa6d-5c14-a7e2-27d552df9886

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e7.Thm_GlobalTheory_ColPeriod_chainWeights
 -- name    : GlobalTheory.ColPeriod.chainWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:22:59.585047+00:00
 -- url     : https://prove2.me/theorems/4ae79905-dc2a-5205-a59e-3239f4fd9d9b

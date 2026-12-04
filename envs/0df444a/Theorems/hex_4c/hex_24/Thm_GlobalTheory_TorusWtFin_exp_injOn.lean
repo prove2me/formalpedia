@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_24.Thm_GlobalTheory_TorusWtFin_exp_injOn
 -- name    : GlobalTheory.TorusWtFin.exp_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:59.047156+00:00
 -- url     : https://prove2.me/theorems/4c241117-8606-5ff0-987a-aa5961a29b94

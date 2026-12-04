@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f4.Thm_Formalism_L2_SG_Pf_AlTieLG_root_iff
 -- name    : Formalism.L2.SG.Pf.AlTieLG.root_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:09:46.898729+00:00
 -- url     : https://prove2.me/theorems/cbf4db7f-bae2-5602-954b-9b05bbe6c706

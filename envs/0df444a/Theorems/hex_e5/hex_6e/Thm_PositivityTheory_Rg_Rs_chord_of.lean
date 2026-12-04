@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6e.Thm_PositivityTheory_Rg_Rs_chord_of
 -- name    : PositivityTheory.Rg.Rs.chord_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:28:54.382151+00:00
 -- url     : https://prove2.me/theorems/e56ef292-dcf5-5a5d-917e-7824db1d7ac9

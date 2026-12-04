@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6e.Thm_GlobalTheory_WeilReal_QuadAlg_cplxO_conj
 -- name    : GlobalTheory.WeilReal.QuadAlg.cplxO_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:55.667139+00:00
 -- url     : https://prove2.me/theorems/556ea828-1d83-5da0-87dc-543b6b3e60e8

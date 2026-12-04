@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_55.Thm_Formalism_L2_G_Triv_stabZero_rec
 -- name    : Formalism.L2.G.Triv.stabZero_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:18:13.080483+00:00
 -- url     : https://prove2.me/theorems/e85559fe-d669-5ad9-8e42-d1e01ced5b15

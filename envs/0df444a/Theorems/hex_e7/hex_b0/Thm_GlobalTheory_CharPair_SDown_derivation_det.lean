@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b0.Thm_GlobalTheory_CharPair_SDown_derivation_det
 -- name    : GlobalTheory.CharPair.SDown.derivation_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:46:38.323419+00:00
 -- url     : https://prove2.me/theorems/e7b00f11-ec4a-5165-a500-cf8ea257beda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_da.Thm_GlobalTheory_CompanionTheory_StdSndTheta_dualCoord_add
 -- name    : GlobalTheory.CompanionTheory.StdSndTheta.dualCoord_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:17.243537+00:00
 -- url     : https://prove2.me/theorems/b3da9157-ff66-5247-b5b0-fadee9c3c853

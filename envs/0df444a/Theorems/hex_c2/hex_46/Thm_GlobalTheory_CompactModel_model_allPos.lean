@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_46.Thm_GlobalTheory_CompactModel_model_allPos
 -- name    : GlobalTheory.CompactModel.model_allPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:43:04.844699+00:00
 -- url     : https://prove2.me/theorems/c2468d8e-c756-50a1-84ce-cb902ea6f2fc

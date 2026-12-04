@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9a.Thm_Tw_RatDarboux_det_ne_zero_of_isCartan
 -- name    : Tw.RatDarboux.det_ne_zero_of_isCartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:41:53.798678+00:00
 -- url     : https://prove2.me/theorems/e59a5544-35d9-532d-8c16-036fa2167214

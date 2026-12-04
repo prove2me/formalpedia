@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_83.Thm_GlobalTheory_UU_NondegGen_card_hom_lattice
 -- name    : GlobalTheory.UU.NondegGen.card_hom_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:58.510158+00:00
 -- url     : https://prove2.me/theorems/4983e041-4d24-570e-a75b-aa78c9fdfc94

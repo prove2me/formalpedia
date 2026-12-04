@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e4.Thm_GlobalTheory_WeberSplit_valuation_intCast_eq_one
 -- name    : GlobalTheory.WeberSplit.valuation_intCast_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:26:26.676357+00:00
 -- url     : https://prove2.me/theorems/71e47f68-61cf-5926-b9f6-97b755d063fd

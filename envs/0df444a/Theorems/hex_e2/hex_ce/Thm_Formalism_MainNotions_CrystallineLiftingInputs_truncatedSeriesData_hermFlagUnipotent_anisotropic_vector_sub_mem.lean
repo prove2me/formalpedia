@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ce.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_hermFlagUnipotent_anisotropic_vector_sub_mem
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.hermFlagUnipotent_anisotropic_vector_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:50:29.314178+00:00
 -- url     : https://prove2.me/theorems/e2ce5f3c-1232-5222-98f5-20e20c179c09

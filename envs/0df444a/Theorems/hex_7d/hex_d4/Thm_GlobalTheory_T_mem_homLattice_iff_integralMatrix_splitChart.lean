@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d4.Thm_GlobalTheory_T_mem_homLattice_iff_integralMatrix_splitChart
 -- name    : GlobalTheory.T.mem_homLattice_iff_integralMatrix_splitChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:37.796475+00:00
 -- url     : https://prove2.me/theorems/7dd43f18-e626-5e13-8015-bca336d15b11

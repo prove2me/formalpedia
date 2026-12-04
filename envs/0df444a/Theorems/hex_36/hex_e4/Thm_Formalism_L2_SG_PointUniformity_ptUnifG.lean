@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e4.Thm_Formalism_L2_SG_PointUniformity_ptUnifG
 -- name    : Formalism.L2.SG.PointUniformity.ptUnifG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:40:45.113941+00:00
 -- url     : https://prove2.me/theorems/36e485f9-90c6-5cb5-b181-0e0b9a66ea75

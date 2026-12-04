@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ca.Thm_GlobalTheory_UT_TorsionValue_exists_frm_psi
 -- name    : GlobalTheory.UT.TorsionValue.exists_frm_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:23.131613+00:00
 -- url     : https://prove2.me/theorems/17caf06c-4f19-5071-b3ce-30bb148289eb

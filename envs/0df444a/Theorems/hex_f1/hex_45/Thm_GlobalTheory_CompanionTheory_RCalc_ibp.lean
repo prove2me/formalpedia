@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_45.Thm_GlobalTheory_CompanionTheory_RCalc_ibp
 -- name    : GlobalTheory.CompanionTheory.RCalc.ibp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:11:05.477182+00:00
 -- url     : https://prove2.me/theorems/f14528e7-c6f4-5e17-8471-bee86cd5aba6

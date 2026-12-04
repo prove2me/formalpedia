@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8b.Thm_GlobalTheory_UT_SymLiftPhi_phiRel_of_val_eq
 -- name    : GlobalTheory.UT.SymLiftPhi.phiRel_of_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:41.168514+00:00
 -- url     : https://prove2.me/theorems/da8ba2b0-e7b4-5ffd-8f3f-50aabff05b31

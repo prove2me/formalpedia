@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ca.Thm_P2M_GlobalTheory_FundDel_actVB_mul__c7818e94d2f5
 -- name    : P2M_GlobalTheory_FundDel_actVB_mul__c7818e94d2f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:36:27.346723+00:00
 -- url     : https://prove2.me/theorems/f8cab6e2-1cd9-5c9f-97a7-49474e3652ba

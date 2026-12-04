@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0a.Thm_Formalism_FourierDecayAlt_P_PBASM_uInv_zero_eq_self
 -- name    : Formalism.FourierDecayAlt.P.PBASM.uInv_zero_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:52:42.951163+00:00
 -- url     : https://prove2.me/theorems/bc0a0e87-1fc5-5d16-a7be-ea94cbc726ad

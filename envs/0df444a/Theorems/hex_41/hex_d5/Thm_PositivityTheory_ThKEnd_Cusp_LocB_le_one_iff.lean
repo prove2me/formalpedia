@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d5.Thm_PositivityTheory_ThKEnd_Cusp_LocB_le_one_iff
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:18.663075+00:00
 -- url     : https://prove2.me/theorems/41d59533-f5ca-5a25-a15a-c423bed44326

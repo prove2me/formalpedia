@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_77.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_connection_phase_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.connection_phase_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:07:41.2901+00:00
 -- url     : https://prove2.me/theorems/9f774117-eaeb-5776-93ba-63e49c758cf6

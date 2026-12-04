@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_08.Thm_GlobalTheory_ClassSumTranslate_translate_model
 -- name    : GlobalTheory.ClassSumTranslate.translate_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:47:41.061484+00:00
 -- url     : https://prove2.me/theorems/4708574c-f915-5e53-9c5e-bd25d92f7087

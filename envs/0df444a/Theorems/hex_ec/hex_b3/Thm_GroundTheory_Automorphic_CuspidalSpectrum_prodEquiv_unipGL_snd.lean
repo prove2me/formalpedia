@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b3.Thm_GroundTheory_Automorphic_CuspidalSpectrum_prodEquiv_unipGL_snd
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.prodEquiv_unipGL_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:07:23.497882+00:00
 -- url     : https://prove2.me/theorems/ecb39475-222d-53ba-a1a9-8fb6e87e5a8e

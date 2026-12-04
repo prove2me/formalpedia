@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f2.Thm_GlobalTheory_CompanionTheory_KostL_card_parts
 -- name    : GlobalTheory.CompanionTheory.KostL.card_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:03:55.488948+00:00
 -- url     : https://prove2.me/theorems/e5f2956c-256e-5684-bd73-e818f667adb1

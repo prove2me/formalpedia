@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ee.Thm_Formalism_IndefR_Cx_PrincipalLevelLattice_majorant_at_base_place_eq_inner
 -- name    : Formalism.IndefR.Cx.PrincipalLevelLattice.majorant_at_base_place_eq_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:33:16.63115+00:00
 -- url     : https://prove2.me/theorems/deee46de-1ee0-55f9-8fe0-b7d3dcf93afb

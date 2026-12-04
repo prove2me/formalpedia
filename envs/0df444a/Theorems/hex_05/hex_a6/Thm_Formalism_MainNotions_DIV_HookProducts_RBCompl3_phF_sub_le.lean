@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a6.Thm_Formalism_MainNotions_DIV_HookProducts_RBCompl3_phF_sub_le
 -- name    : Formalism.MainNotions.DIV.HookProducts.RBCompl3.phF_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:16:08.464669+00:00
 -- url     : https://prove2.me/theorems/05a63c19-910b-51f1-8527-d7935fae367b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6e.Thm_StatefulPricing_thm_3_4_proof_prices
 -- name    : StatefulPricing.thm_3_4_proof_prices
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T08:26:11.071548+00:00
 -- url     : https://prove2.me/theorems/3b6ebafd-2082-4cd1-85b1-73a007a4283f

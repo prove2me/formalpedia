@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a2.Thm_Formalism_MainNotions_Gaps_CC_Surj_cT_glueM
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.cT_glueM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:20.04364+00:00
 -- url     : https://prove2.me/theorems/67a28662-7c6b-5fee-88ba-2ce3c7298a1a

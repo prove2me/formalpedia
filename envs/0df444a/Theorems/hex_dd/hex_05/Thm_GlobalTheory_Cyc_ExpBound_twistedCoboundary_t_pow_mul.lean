@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_05.Thm_GlobalTheory_Cyc_ExpBound_twistedCoboundary_t_pow_mul
 -- name    : GlobalTheory.Cyc.ExpBound.twistedCoboundary_t_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:49:17.758869+00:00
 -- url     : https://prove2.me/theorems/dd05cedc-1f3d-565b-a437-4f113efe6d1b

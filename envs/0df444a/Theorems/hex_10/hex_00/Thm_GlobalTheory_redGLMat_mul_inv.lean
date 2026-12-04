@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_00.Thm_GlobalTheory_redGLMat_mul_inv
 -- name    : GlobalTheory.redGLMat_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:43.642168+00:00
 -- url     : https://prove2.me/theorems/1000d912-c40e-533a-8f2d-a7f0ecaa0bf0

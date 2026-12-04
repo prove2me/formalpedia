@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a2.Thm_GlobalTheory_exists_action_of_extends
 -- name    : GlobalTheory.exists_action_of_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:39:14.766229+00:00
 -- url     : https://prove2.me/theorems/39a25bab-72ff-5549-a055-edae559d17ee

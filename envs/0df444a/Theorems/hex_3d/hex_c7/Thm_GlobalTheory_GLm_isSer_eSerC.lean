@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c7.Thm_GlobalTheory_GLm_isSer_eSerC
 -- name    : GlobalTheory.GLm.isSer_eSerC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:32.686273+00:00
 -- url     : https://prove2.me/theorems/3dc79004-1340-51f8-804f-31647564f783

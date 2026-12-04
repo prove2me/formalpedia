@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b2.Thm_GlobalTheory_EtaForm_existsUnique_nullVal
 -- name    : GlobalTheory.EtaForm.existsUnique_nullVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:52:46.675548+00:00
 -- url     : https://prove2.me/theorems/d4b22f83-020f-5401-8784-7ea96a3e467f

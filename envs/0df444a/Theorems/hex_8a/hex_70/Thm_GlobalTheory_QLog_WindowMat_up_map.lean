@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_70.Thm_GlobalTheory_QLog_WindowMat_up_map
 -- name    : GlobalTheory.QLog.WindowMat.up_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:47:11.263677+00:00
 -- url     : https://prove2.me/theorems/8a70349b-25df-5908-a579-837724ba11b0

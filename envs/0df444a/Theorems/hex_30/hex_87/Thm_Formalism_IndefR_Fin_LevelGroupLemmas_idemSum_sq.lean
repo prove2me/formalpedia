@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_87.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idemSum_sq
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idemSum_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:21:39.842197+00:00
 -- url     : https://prove2.me/theorems/3087e9cb-f8c2-52f8-ae9b-c738a2f4ebbc

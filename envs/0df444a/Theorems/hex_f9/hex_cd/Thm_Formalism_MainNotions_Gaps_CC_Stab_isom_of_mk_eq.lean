@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cd.Thm_Formalism_MainNotions_Gaps_CC_Stab_isom_of_mk_eq
 -- name    : Formalism.MainNotions.Gaps.CC.Stab.isom_of_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:19:54.328158+00:00
 -- url     : https://prove2.me/theorems/f9cd7b2e-398a-52f5-bd4f-a7773569c07e

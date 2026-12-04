@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_averaging_haar_positivity
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.averaging_haar_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:28.399361+00:00
 -- url     : https://prove2.me/theorems/4d7deef9-12e8-5453-8222-94d60cd45589

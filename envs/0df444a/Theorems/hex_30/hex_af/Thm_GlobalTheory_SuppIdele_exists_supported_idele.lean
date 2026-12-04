@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_af.Thm_GlobalTheory_SuppIdele_exists_supported_idele
 -- name    : GlobalTheory.SuppIdele.exists_supported_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:02:46.519922+00:00
 -- url     : https://prove2.me/theorems/30af9fb6-7da8-532c-aa5e-1536362fb8bb

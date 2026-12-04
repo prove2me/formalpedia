@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_43.Thm_GlobalTheory_MulAmple_finite_flat_surjective_pow
 -- name    : GlobalTheory.MulAmple.finite_flat_surjective_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:19.919633+00:00
 -- url     : https://prove2.me/theorems/8843ba4d-763a-5474-a0a1-149ad28c8482

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a8.Thm_GlobalTheory_TwistDR_exists_unit_of_span
 -- name    : GlobalTheory.TwistDR.exists_unit_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:44.848261+00:00
 -- url     : https://prove2.me/theorems/1fa80224-8daa-5574-8338-6b6b6afff204

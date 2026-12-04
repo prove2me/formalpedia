@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_27.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_Volume_blockHom_injective
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.Volume.blockHom_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:37.754418+00:00
 -- url     : https://prove2.me/theorems/5327690e-6a19-5661-b9b9-eba63cefe74d

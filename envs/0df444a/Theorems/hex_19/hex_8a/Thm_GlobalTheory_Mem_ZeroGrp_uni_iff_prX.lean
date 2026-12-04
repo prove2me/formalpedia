@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8a.Thm_GlobalTheory_Mem_ZeroGrp_uni_iff_prX
 -- name    : GlobalTheory.Mem.ZeroGrp.uni_iff_prX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:36.882121+00:00
 -- url     : https://prove2.me/theorems/198aab6f-331e-5ff6-902e-efc978f513ba

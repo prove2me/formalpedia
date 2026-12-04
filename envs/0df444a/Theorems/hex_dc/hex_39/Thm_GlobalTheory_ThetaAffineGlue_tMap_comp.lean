@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_39.Thm_GlobalTheory_ThetaAffineGlue_tMap_comp
 -- name    : GlobalTheory.ThetaAffineGlue.tMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:38.019656+00:00
 -- url     : https://prove2.me/theorems/dc39b2d6-28e7-5a85-9dd6-a4bdff4e77b7

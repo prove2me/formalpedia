@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c5.Thm_GlobalTheory_UU_ImagePairing_exists_thick_hom
 -- name    : GlobalTheory.UU.ImagePairing.exists_thick_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:51.108888+00:00
 -- url     : https://prove2.me/theorems/52c54c68-9790-57a5-9143-e87a512d47bb

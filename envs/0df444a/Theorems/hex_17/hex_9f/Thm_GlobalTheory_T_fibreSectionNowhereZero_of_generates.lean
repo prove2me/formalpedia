@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9f.Thm_GlobalTheory_T_fibreSectionNowhereZero_of_generates
 -- name    : GlobalTheory.T.fibreSectionNowhereZero_of_generates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:15:06.136543+00:00
 -- url     : https://prove2.me/theorems/179fd03f-97e4-5446-bb40-e55c89b96ab8

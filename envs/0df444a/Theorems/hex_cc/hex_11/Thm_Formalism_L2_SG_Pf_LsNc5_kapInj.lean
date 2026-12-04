@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_11.Thm_Formalism_L2_SG_Pf_LsNc5_kapInj
 -- name    : Formalism.L2.SG.Pf.LsNc5.kapInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:17:06.02795+00:00
 -- url     : https://prove2.me/theorems/cc116315-d904-52c4-a4fb-caae531a79fe

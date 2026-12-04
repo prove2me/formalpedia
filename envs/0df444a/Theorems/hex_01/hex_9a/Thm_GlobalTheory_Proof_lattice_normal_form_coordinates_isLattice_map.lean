@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9a.Thm_GlobalTheory_Proof_lattice_normal_form_coordinates_isLattice_map
 -- name    : GlobalTheory.Proof.lattice_normal_form_coordinates.isLattice_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:00.181782+00:00
 -- url     : https://prove2.me/theorems/019ae8fc-ee78-5b91-a059-a9300f025ae4

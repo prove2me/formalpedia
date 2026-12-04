@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4f.Thm_Formalism_FourierDecayAlt_P_PBN_MC_opL_sub
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.opL_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:17.116629+00:00
 -- url     : https://prove2.me/theorems/294febd9-a120-5388-8c90-d5f6847a5763

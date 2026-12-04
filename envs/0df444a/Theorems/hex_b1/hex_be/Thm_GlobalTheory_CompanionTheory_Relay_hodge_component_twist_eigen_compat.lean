@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_be.Thm_GlobalTheory_CompanionTheory_Relay_hodge_component_twist_eigen_compat
 -- name    : GlobalTheory.CompanionTheory.Relay.hodge_component_twist_eigen_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:04:06.740465+00:00
 -- url     : https://prove2.me/theorems/b1be5d8c-0fab-439b-8904-1cbe3f51f3ac

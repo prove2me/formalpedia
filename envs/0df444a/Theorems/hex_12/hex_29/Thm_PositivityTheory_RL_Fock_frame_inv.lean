@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_29.Thm_PositivityTheory_RL_Fock_frame_inv
 -- name    : PositivityTheory.RL.Fock.frame_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:40.65407+00:00
 -- url     : https://prove2.me/theorems/12298c46-f4f6-5102-8ec1-044ccac2c1ba

@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.WR.wr
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-03T23:38:59.944482+00:00
+-- url     : https://prove2.me/submissions/3b4919df-4fdf-44fd-97d7-1cdf03a7ca1f
+
+import Definitions.hex_a2.hex_fc.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ImportsAlt
+import Definitions.hex_01.hex_bb.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ClsBound
+import Definitions.hex_09.hex_27.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBClose
+import Definitions.hex_33.hex_51.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_IntegrableOfBound
+import Definitions.hex_47.hex_ec.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Integr
+import Definitions.hex_92.hex_b7.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ClsShift
+import Definitions.hex_ee.hex_fb.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_DensOf3
+import Definitions.hex_31.hex_07.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Imports
+import Theorems.hex_e8.hex_71.Thm_PositivityTheory_Rg_Sw_WR_B_clsBound
+import Theorems.hex_fd.hex_6d.Thm_PositivityTheory_Rg_Sw_WR_D_densOf3
+import Theorems.hex_fc.hex_27.Thm_PositivityTheory_Rg_Sw_WR_G_gauss
+import Theorems.hex_d3.hex_68.Thm_PositivityTheory_Rg_Sw_WR_I_integr
+import Theorems.hex_c8.hex_d4.Thm_PositivityTheory_Rg_Sw_WR_Ib_ibp
+import Theorems.hex_34.hex_be.Thm_PositivityTheory_Rg_Sw_WR_K_GB_clsGainB
+import Theorems.hex_0f.hex_43.Thm_PositivityTheory_Rg_Sw_WR_T_wr_of
+import Theorems.hex_88.hex_b4.Thm_PositivityTheory_Rg_Sw_WR_ibp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.WR
+namespace PositivityTheory.Rg.Sw.WR
+theorem _root_.solution : WRSt :=
+  T.wr_of G.gauss B.clsBound K.GB.clsGainB ibp I.integr (D.densOf3 G.gauss K.GB.clsGainB I.integr)
+end PositivityTheory.Rg.Sw.WR

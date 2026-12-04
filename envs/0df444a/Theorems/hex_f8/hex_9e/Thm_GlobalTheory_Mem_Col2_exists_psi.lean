@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9e.Thm_GlobalTheory_Mem_Col2_exists_psi
 -- name    : GlobalTheory.Mem.Col2.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:17:50.237328+00:00
 -- url     : https://prove2.me/theorems/f89e85f3-54e0-59df-a91e-146ccb3c091f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_60.Thm_Formalism_L2_SG_Pf_NcVal_volume_deep_congruence_of_fubini
 -- name    : Formalism.L2.SG.Pf.NcVal.volume_deep_congruence_of_fubini
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:44.873376+00:00
 -- url     : https://prove2.me/theorems/bf60b158-e04f-5e20-ba61-df706aa1bf55

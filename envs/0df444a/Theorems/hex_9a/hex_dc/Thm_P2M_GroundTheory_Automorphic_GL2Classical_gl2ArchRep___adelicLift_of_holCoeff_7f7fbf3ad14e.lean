@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_dc.Thm_P2M_GroundTheory_Automorphic_GL2Classical_gl2ArchRep___adelicLift_of_holCoeff_7f7fbf3ad14e
 -- name    : P2M_GroundTheory_Automorphic_GL2Classical_gl2ArchRep___adelicLift_of_holCoeff_7f7fbf3ad14e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:28:31.761949+00:00
 -- url     : https://prove2.me/theorems/9adca319-4b3d-5ca9-a51e-b6b05b0a3df3

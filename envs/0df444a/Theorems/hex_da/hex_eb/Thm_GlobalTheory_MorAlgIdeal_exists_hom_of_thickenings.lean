@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_eb.Thm_GlobalTheory_MorAlgIdeal_exists_hom_of_thickenings
 -- name    : GlobalTheory.MorAlgIdeal.exists_hom_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:52.471531+00:00
 -- url     : https://prove2.me/theorems/daebbe1a-4331-5f2b-97c0-df70aa37bdf1

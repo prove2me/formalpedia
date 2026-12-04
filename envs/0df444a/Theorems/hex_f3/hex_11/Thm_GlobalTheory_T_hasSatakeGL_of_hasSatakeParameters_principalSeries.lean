@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_11.Thm_GlobalTheory_T_hasSatakeGL_of_hasSatakeParameters_principalSeries
 -- name    : GlobalTheory.T.hasSatakeGL_of_hasSatakeParameters_principalSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:43.242149+00:00
 -- url     : https://prove2.me/theorems/f311e9f9-3fb1-5b03-9e1c-c3e1b188b72d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c5.Thm_GlobalTheory_HaarLin_Gauss_step
 -- name    : GlobalTheory.HaarLin.Gauss.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:48:31.470568+00:00
 -- url     : https://prove2.me/theorems/7cc5527b-5c67-5ff8-9b3f-359dbcc53383

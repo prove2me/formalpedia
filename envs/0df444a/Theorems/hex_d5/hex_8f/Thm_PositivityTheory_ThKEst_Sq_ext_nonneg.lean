@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8f.Thm_PositivityTheory_ThKEst_Sq_ext_nonneg
 -- name    : PositivityTheory.ThKEst.Sq.ext_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:12.208769+00:00
 -- url     : https://prove2.me/theorems/d58fff69-e7b0-5058-bdb3-d3d9234c0912

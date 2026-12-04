@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_bd.Thm_GlobalTheory_SphTheta_IsStd_selfDual
 -- name    : GlobalTheory.SphTheta.IsStd.selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:58:00.123382+00:00
 -- url     : https://prove2.me/theorems/33bd5461-8830-567a-a718-d6ba41b2166a

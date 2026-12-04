@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_1a.Thm_GlobalTheory_SplitDivisors_getD_label
 -- name    : GlobalTheory.SplitDivisors.getD_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:30.125955+00:00
 -- url     : https://prove2.me/theorems/391a1922-ac45-5d96-b569-33fd04ca2b1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_00.Thm_GlobalTheory_T_pseudoUnitary_offDiag_norm_sq_zero_iff_mem_maxCompact
 -- name    : GlobalTheory.T.pseudoUnitary_offDiag_norm_sq_zero_iff_mem_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:19:24.279857+00:00
 -- url     : https://prove2.me/theorems/79007006-a0be-507f-8c86-9ed79220cb82

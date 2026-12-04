@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_82.Thm_Formalism_L2_SG_Pf_KernelOfEmbedding_wRowOf_eq
 -- name    : Formalism.L2.SG.Pf.KernelOfEmbedding.wRowOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:13:55.593152+00:00
 -- url     : https://prove2.me/theorems/f2827e72-1e34-56b2-b440-2fa04c773b30

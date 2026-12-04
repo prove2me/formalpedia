@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d1.Thm_GlobalTheory_LevelRespect_level_eq
 -- name    : GlobalTheory.LevelRespect.level_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:16:46.465948+00:00
 -- url     : https://prove2.me/theorems/b8d132e8-27d3-5fa5-89ae-696a6d50c4d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d2.Thm_GlobalTheory_OntoChain_levelChar_spec
 -- name    : GlobalTheory.OntoChain.levelChar_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:46:23.936288+00:00
 -- url     : https://prove2.me/theorems/90d2db3e-6441-5549-8655-fed406e904a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7d.Thm_GlobalTheory_TypeSum_Std_continuousOn_Dw
 -- name    : GlobalTheory.TypeSum.Std.continuousOn_Dw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:59:19.002688+00:00
 -- url     : https://prove2.me/theorems/6e7d40fc-c42b-5dc3-9831-67baab64897e

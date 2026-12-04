@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_18.Thm_Formalism_L2_AlgTh_level_kills_half_lattice
 -- name    : Formalism.L2.AlgTh.level_kills_half_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:57.793719+00:00
 -- url     : https://prove2.me/theorems/671856b6-4f7e-511f-be87-715be005a269

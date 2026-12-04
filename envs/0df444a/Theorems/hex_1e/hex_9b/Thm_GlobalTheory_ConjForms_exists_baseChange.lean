@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9b.Thm_GlobalTheory_ConjForms_exists_baseChange
 -- name    : GlobalTheory.ConjForms.exists_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:15:19.240179+00:00
 -- url     : https://prove2.me/theorems/1e9b81dc-7b0e-568b-abd0-5d704d1898ca

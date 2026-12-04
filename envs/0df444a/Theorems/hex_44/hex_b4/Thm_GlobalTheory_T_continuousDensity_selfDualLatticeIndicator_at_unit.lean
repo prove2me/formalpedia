@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b4.Thm_GlobalTheory_T_continuousDensity_selfDualLatticeIndicator_at_unit
 -- name    : GlobalTheory.T.continuousDensity_selfDualLatticeIndicator_at_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:20:39.353135+00:00
 -- url     : https://prove2.me/theorems/44b448c2-38a4-5acc-ac70-49241cd525de

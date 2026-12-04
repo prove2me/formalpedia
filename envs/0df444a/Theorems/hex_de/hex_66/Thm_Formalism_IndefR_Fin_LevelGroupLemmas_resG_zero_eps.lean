@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_66.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_resG_zero_eps
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.resG_zero_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:14.618917+00:00
 -- url     : https://prove2.me/theorems/de6613e5-3771-58df-8da5-6763040caf11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ef.Thm_GlobalTheory_MarkCoset_marked_differ
 -- name    : GlobalTheory.MarkCoset.marked_differ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:12.476397+00:00
 -- url     : https://prove2.me/theorems/57efe2ac-d2d7-5cdc-9c57-43f2d6101747

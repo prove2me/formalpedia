@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_96.Thm_GlobalTheory_TransPullCompare_Rel_isGen_iff
 -- name    : GlobalTheory.TransPullCompare.Rel.isGen_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:33:43.630144+00:00
 -- url     : https://prove2.me/theorems/ee969cac-01e1-51a2-bb75-4fd4952ad77f

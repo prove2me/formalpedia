@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_95.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_leadMinor_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.leadMinor_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:29.825456+00:00
 -- url     : https://prove2.me/theorems/3195e600-46cd-5056-9614-efc9b3c8667a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7f.Thm_Formalism_L2_SG_LsDatumA_rgHyp_of
 -- name    : Formalism.L2.SG.LsDatumA.rgHyp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:21:28.162026+00:00
 -- url     : https://prove2.me/theorems/d87fbd88-dc1e-591e-87ef-0052161b1a55

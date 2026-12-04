@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2f.Thm_GlobalTheory_ThK_Dbl_TC_Ker_bd
 -- name    : GlobalTheory.ThK.Dbl.TC.Ker.bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:56.166076+00:00
 -- url     : https://prove2.me/theorems/3a2fdd18-8c63-5710-bbfd-452929a0333a

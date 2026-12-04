@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a1.Thm_GlobalTheory_CompanionTheory_CMAdele_eq_zero_of_piInf
 -- name    : GlobalTheory.CompanionTheory.CMAdele.eq_zero_of_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:58:05.602883+00:00
 -- url     : https://prove2.me/theorems/17a17f57-c680-5561-875c-582e4819e701

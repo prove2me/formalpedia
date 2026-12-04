@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_83.Thm_P2M_GroundTheory_Heights__Theta_mem_schwartzBruhatPoints_iff_8094f61e0e6f
 -- name    : P2M_GroundTheory_Heights__Theta_mem_schwartzBruhatPoints_iff_8094f61e0e6f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:34:37.116509+00:00
 -- url     : https://prove2.me/theorems/1983b949-1b45-5963-914c-39a259ac4d66

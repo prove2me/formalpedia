@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_87.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvPoly_kap_aC
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvPoly.kap_aC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:38.668476+00:00
 -- url     : https://prove2.me/theorems/bc87e100-c993-5df8-a633-54173fa45600

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_80.Thm_GlobalTheory_PMon_BdRTied_tz_eq
 -- name    : GlobalTheory.PMon.BdRTied.tz_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:36:34.501342+00:00
 -- url     : https://prove2.me/theorems/fc808c22-9330-59db-81f9-904b33dccc4b

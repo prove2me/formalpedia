@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d2.Thm_GlobalTheory_OntoChain_tjId
 -- name    : GlobalTheory.OntoChain.tjId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:00.584649+00:00
 -- url     : https://prove2.me/theorems/19d20ae7-aa49-5744-b58f-fc4a80a0e9e5

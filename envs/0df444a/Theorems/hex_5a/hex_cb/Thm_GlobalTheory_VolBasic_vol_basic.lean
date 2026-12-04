@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_cb.Thm_GlobalTheory_VolBasic_vol_basic
 -- name    : GlobalTheory.VolBasic.vol_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:04.388355+00:00
 -- url     : https://prove2.me/theorems/5acbee7b-b083-517c-bb89-e89098766511

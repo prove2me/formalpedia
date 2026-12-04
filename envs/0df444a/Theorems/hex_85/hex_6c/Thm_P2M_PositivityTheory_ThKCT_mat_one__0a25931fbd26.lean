@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6c.Thm_P2M_PositivityTheory_ThKCT_mat_one__0a25931fbd26
 -- name    : P2M_PositivityTheory_ThKCT_mat_one__0a25931fbd26
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:43.560149+00:00
 -- url     : https://prove2.me/theorems/856c8213-e794-5f33-8239-1d3e0c421c64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_24.Thm_GlobalTheory_SymLevelMul_bvec_mem_flagS
 -- name    : GlobalTheory.SymLevelMul.bvec_mem_flagS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:08.082768+00:00
 -- url     : https://prove2.me/theorems/ca2478dd-b4b0-5996-966f-2fe2cb3dfaaa

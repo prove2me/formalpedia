@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_93.Thm_GlobalTheory_SplitCentral_map_mul_scalar
 -- name    : GlobalTheory.SplitCentral.map_mul_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:17.273158+00:00
 -- url     : https://prove2.me/theorems/8e93ec56-5c74-56f2-9754-63c9ce7f4665

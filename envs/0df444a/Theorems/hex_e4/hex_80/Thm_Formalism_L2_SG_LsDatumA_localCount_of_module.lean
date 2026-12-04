@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_80.Thm_Formalism_L2_SG_LsDatumA_localCount_of_module
 -- name    : Formalism.L2.SG.LsDatumA.localCount_of_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:21:27.354604+00:00
 -- url     : https://prove2.me/theorems/e4808147-05df-572a-8a33-a4f2db43475d

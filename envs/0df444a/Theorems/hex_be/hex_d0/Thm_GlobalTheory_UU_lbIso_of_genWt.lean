@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d0.Thm_GlobalTheory_UU_lbIso_of_genWt
 -- name    : GlobalTheory.UU.lbIso_of_genWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:56:54.99542+00:00
 -- url     : https://prove2.me/theorems/bed0a451-0b75-504b-bc72-e8cb82474fa3

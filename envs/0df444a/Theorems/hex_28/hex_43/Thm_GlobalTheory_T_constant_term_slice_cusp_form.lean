@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_43.Thm_GlobalTheory_T_constant_term_slice_cusp_form
 -- name    : GlobalTheory.T.constant_term_slice_cusp_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:04.918927+00:00
 -- url     : https://prove2.me/theorems/28433d45-2716-583a-a521-1bb2ed509dd1

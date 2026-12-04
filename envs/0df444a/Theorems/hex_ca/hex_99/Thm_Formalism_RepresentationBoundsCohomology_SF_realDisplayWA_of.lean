@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_99.Thm_Formalism_RepresentationBoundsCohomology_SF_realDisplayWA_of
 -- name    : Formalism.RepresentationBoundsCohomology.SF.realDisplayWA_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:26:41.185351+00:00
 -- url     : https://prove2.me/theorems/ca993ec8-dc77-575a-80b9-9a4bcd20d682

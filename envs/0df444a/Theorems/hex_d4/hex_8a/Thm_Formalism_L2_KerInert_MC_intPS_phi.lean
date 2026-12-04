@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_8a.Thm_Formalism_L2_KerInert_MC_intPS_phi
 -- name    : Formalism.L2.KerInert.MC.intPS_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:04:11.041151+00:00
 -- url     : https://prove2.me/theorems/d48aae54-85f3-5106-a55c-bd988af62c21

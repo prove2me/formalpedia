@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d3.Thm_GlobalTheory_AlgTower_triv_theta_of_levels
 -- name    : GlobalTheory.AlgTower.triv_theta_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:33:08.666303+00:00
 -- url     : https://prove2.me/theorems/47d306a6-3519-50c1-bf69-602af2b42859

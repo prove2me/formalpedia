@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_34.Thm_GlobalTheory_T_exists_cartan_system
 -- name    : GlobalTheory.T.exists_cartan_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:49.746397+00:00
 -- url     : https://prove2.me/theorems/d9347ea7-489e-5261-ba34-33fe9fc1c516

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fa.Thm_GlobalTheory_SymLevelMul_lamRow_mul
 -- name    : GlobalTheory.SymLevelMul.lamRow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:37:40.079435+00:00
 -- url     : https://prove2.me/theorems/73fa7490-8857-5509-a0d0-5c020f9492b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2d.Thm_P2M_GlobalTheory_WachTensor_ioE__E_83de48f5e60b
 -- name    : P2M_GlobalTheory_WachTensor_ioE__E_83de48f5e60b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:55.281798+00:00
 -- url     : https://prove2.me/theorems/032d9a4d-c073-53b2-90b8-8c9f2255999a

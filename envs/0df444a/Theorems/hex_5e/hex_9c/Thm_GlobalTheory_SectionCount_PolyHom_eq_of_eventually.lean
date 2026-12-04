@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9c.Thm_GlobalTheory_SectionCount_PolyHom_eq_of_eventually
 -- name    : GlobalTheory.SectionCount.PolyHom.eq_of_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:11.939891+00:00
 -- url     : https://prove2.me/theorems/5e9c833b-23d1-53d6-82a3-babde4171ff8

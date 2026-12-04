@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_36.Thm_GlobalTheory_CechPoset_posetTwoCocycle_eq_cechImage_add_coboundary
 -- name    : GlobalTheory.CechPoset.posetTwoCocycle_eq_cechImage_add_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:45:49.088927+00:00
 -- url     : https://prove2.me/theorems/1b362b0a-e2b8-5cae-ab82-bdfcd9771afd

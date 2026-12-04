@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_db.Thm_GlobalTheory_TypeSum_Std_eq_zero_of_orbit
 -- name    : GlobalTheory.TypeSum.Std.eq_zero_of_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:00:14.521185+00:00
 -- url     : https://prove2.me/theorems/bddb7a0c-8b71-510a-b5e5-91b179f90e7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_bc.Thm_GlobalTheory_SiegelPower_eq_one_of_geometric
 -- name    : GlobalTheory.SiegelPower.eq_one_of_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:43.753809+00:00
 -- url     : https://prove2.me/theorems/8abc0a22-72cc-5920-a413-7045e933c49e

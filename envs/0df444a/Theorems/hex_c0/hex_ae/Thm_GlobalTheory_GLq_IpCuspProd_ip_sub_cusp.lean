@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ae.Thm_GlobalTheory_GLq_IpCuspProd_ip_sub_cusp
 -- name    : GlobalTheory.GLq.IpCuspProd.ip_sub_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:30.12907+00:00
 -- url     : https://prove2.me/theorems/c0ae9f3c-f4d4-50d3-b9e1-05d7149eb230

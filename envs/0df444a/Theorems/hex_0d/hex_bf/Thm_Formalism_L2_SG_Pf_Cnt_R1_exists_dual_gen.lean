@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bf.Thm_Formalism_L2_SG_Pf_Cnt_R1_exists_dual_gen
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.exists_dual_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:00:31.370357+00:00
 -- url     : https://prove2.me/theorems/0dbf5e4f-9081-5b4b-9126-308a7049c494

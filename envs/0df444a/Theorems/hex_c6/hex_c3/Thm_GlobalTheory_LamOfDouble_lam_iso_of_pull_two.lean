@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c3.Thm_GlobalTheory_LamOfDouble_lam_iso_of_pull_two
 -- name    : GlobalTheory.LamOfDouble.lam_iso_of_pull_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:45:05.028065+00:00
 -- url     : https://prove2.me/theorems/c6c36695-f7d2-59e7-b8e4-b4a3d0c3a86b

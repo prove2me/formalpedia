@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5e.Thm_P2M_GroundTheory_Heights__Heights_SliceExhaustion_of_open_3dc4c12816ea
 -- name    : P2M_GroundTheory_Heights__Heights_SliceExhaustion_of_open_3dc4c12816ea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:37.429335+00:00
 -- url     : https://prove2.me/theorems/885eece3-444e-558c-b756-cd40eb023cf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a2.Thm_GlobalTheory_ThetaUnit_exists_isPullTerm
 -- name    : GlobalTheory.ThetaUnit.exists_isPullTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:26.958092+00:00
 -- url     : https://prove2.me/theorems/23a2c9f8-fd7d-597f-b7e8-563732a90a8f

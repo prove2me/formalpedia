@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0e.Thm_GlobalTheory_Orb_coe_mem_kerSet
 -- name    : GlobalTheory.Orb.coe_mem_kerSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:56:59.512184+00:00
 -- url     : https://prove2.me/theorems/f90ec2c0-a090-5ea2-9118-3f846a0136e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_49.Thm_GlobalTheory_ThetaPoisson_poisson_vecMul
 -- name    : GlobalTheory.ThetaPoisson.poisson_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:08:57.339651+00:00
 -- url     : https://prove2.me/theorems/b2492b8c-3726-56a2-a1a3-9bd208ea2987

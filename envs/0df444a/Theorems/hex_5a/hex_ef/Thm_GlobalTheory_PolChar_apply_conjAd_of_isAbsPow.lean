@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ef.Thm_GlobalTheory_PolChar_apply_conjAd_of_isAbsPow
 -- name    : GlobalTheory.PolChar.apply_conjAd_of_isAbsPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:39.108944+00:00
 -- url     : https://prove2.me/theorems/5aef199c-9e96-5d39-bb3f-110e11681898

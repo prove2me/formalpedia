@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d0.Thm_GlobalTheory_AdTh_RealCoord_zOf_coordinates
 -- name    : GlobalTheory.AdTh.RealCoord.zOf_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:34:36.868249+00:00
 -- url     : https://prove2.me/theorems/6fd04f53-abb0-5e4b-a860-96b47933575d

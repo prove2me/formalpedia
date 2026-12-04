@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ba.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdLoc_gamO_smooth
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc.gamO_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:11.507628+00:00
 -- url     : https://prove2.me/theorems/f8ba289c-3c10-5dc2-8a84-e3635541b210

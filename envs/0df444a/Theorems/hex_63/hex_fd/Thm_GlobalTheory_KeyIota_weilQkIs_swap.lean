@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fd.Thm_GlobalTheory_KeyIota_weilQkIs_swap
 -- name    : GlobalTheory.KeyIota.weilQkIs_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:03.221153+00:00
 -- url     : https://prove2.me/theorems/63fdf41c-8036-5a70-9387-413b13ae9c9d

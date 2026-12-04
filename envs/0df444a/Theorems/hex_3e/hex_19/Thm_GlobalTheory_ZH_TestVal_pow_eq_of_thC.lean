@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_19.Thm_GlobalTheory_ZH_TestVal_pow_eq_of_thC
 -- name    : GlobalTheory.ZH.TestVal.pow_eq_of_thC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:00.976137+00:00
 -- url     : https://prove2.me/theorems/3e19a90f-c065-5ca3-a2c9-c99a29d8a5e0

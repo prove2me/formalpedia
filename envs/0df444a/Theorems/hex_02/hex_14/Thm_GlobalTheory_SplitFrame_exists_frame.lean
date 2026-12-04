@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_14.Thm_GlobalTheory_SplitFrame_exists_frame
 -- name    : GlobalTheory.SplitFrame.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:53.294155+00:00
 -- url     : https://prove2.me/theorems/02142a78-336d-5c81-8038-2219c4fe0ec0

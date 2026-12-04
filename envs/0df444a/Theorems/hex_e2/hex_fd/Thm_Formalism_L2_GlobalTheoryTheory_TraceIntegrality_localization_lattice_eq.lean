@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fd.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_localization_lattice_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.localization_lattice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:37.28282+00:00
 -- url     : https://prove2.me/theorems/e2fde998-dd11-5f0d-afe3-519fcf8f644d

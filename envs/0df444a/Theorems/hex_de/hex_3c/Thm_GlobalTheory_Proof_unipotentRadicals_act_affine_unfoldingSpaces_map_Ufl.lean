@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3c.Thm_GlobalTheory_Proof_unipotentRadicals_act_affine_unfoldingSpaces_map_Ufl
 -- name    : GlobalTheory.Proof.unipotentRadicals_act_affine_unfoldingSpaces.map_Ufl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:35.22471+00:00
 -- url     : https://prove2.me/theorems/de3c9851-a9d4-5faf-8871-5521fc36508e

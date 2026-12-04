@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b8.Thm_PositivityTheory_ThKEst_frameBasis_of
 -- name    : PositivityTheory.ThKEst.frameBasis_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:41:45.657672+00:00
 -- url     : https://prove2.me/theorems/13b864b1-6ecf-516f-82c8-69c53ad16911

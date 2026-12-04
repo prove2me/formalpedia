@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c4.Thm_Formalism_FourierDecayAlt_P_WeylCellAction_lmul_apply
 -- name    : Formalism.FourierDecayAlt.P.WeylCellAction.lmul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:29.455435+00:00
 -- url     : https://prove2.me/theorems/f3c45dc4-e4a2-50d7-b07d-592b2f23d6f6

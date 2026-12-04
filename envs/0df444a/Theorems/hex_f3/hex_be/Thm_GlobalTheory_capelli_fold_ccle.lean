@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_be.Thm_GlobalTheory_capelli_fold_ccle
 -- name    : GlobalTheory.capelli_fold_ccle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:29.390986+00:00
 -- url     : https://prove2.me/theorems/f3be71e8-bf11-5259-989c-05d65848d920

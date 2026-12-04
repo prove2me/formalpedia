@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3f.Thm_GlobalTheory_UT_EvalZero_alg_value
 -- name    : GlobalTheory.UT.EvalZero.alg_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:06.77146+00:00
 -- url     : https://prove2.me/theorems/4c3f2a31-2fdb-599a-bbe0-7eace053cddc

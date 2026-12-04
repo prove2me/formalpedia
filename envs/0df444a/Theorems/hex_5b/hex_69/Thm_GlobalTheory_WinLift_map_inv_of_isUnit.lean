@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_69.Thm_GlobalTheory_WinLift_map_inv_of_isUnit
 -- name    : GlobalTheory.WinLift.map_inv_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:22.192198+00:00
 -- url     : https://prove2.me/theorems/5b69e757-28d2-58df-9ccd-be798fd06600

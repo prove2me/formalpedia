@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_aa.Thm_CompanionTheory_D_gk_RF_covolume_span
 -- name    : CompanionTheory.D.gk.RF.covolume_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:34:42.700198+00:00
 -- url     : https://prove2.me/theorems/72aa1676-7f63-5846-9f58-3d7d311cadca

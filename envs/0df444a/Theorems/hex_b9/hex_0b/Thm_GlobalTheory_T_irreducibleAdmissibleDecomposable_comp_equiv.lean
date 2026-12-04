@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0b.Thm_GlobalTheory_T_irreducibleAdmissibleDecomposable_comp_equiv
 -- name    : GlobalTheory.T.irreducibleAdmissibleDecomposable_comp_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:14:29.496159+00:00
 -- url     : https://prove2.me/theorems/b90b0c9a-03ae-55fa-a7d5-75326ce2bb8b

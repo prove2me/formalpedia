@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_40.Thm_GlobalTheory_T_hodge_component_twist_frame_compat
 -- name    : GlobalTheory.T.hodge_component_twist_frame_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:20:52.789586+00:00
 -- url     : https://prove2.me/theorems/9c4032f0-0fcf-5b4b-bbdd-eb840042ba9c

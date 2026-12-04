@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e8.Thm_Formalism_FourierDecayAlt_P_PBASM_waveG_zero_eq_self
 -- name    : Formalism.FourierDecayAlt.P.PBASM.waveG_zero_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:36.99324+00:00
 -- url     : https://prove2.me/theorems/55e890bb-1b65-513c-b1d0-cddce3e6bca2

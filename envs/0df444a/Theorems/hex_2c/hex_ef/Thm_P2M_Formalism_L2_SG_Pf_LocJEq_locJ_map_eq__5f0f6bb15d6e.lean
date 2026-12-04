@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ef.Thm_P2M_Formalism_L2_SG_Pf_LocJEq_locJ_map_eq__5f0f6bb15d6e
 -- name    : P2M_Formalism_L2_SG_Pf_LocJEq_locJ_map_eq__5f0f6bb15d6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:19:01.701499+00:00
 -- url     : https://prove2.me/theorems/2cef72bd-4087-57a2-8cb4-7863d703185e

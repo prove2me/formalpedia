@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e9.Thm_GlobalTheory_VolPoly_eq_eval_homogeneousComponent
 -- name    : GlobalTheory.VolPoly.eq_eval_homogeneousComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:42.156182+00:00
 -- url     : https://prove2.me/theorems/68e9268c-71d7-56c7-a05c-a397059a7eca

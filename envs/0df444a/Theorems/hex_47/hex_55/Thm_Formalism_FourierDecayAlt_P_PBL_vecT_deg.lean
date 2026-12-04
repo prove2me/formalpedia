@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_55.Thm_Formalism_FourierDecayAlt_P_PBL_vecT_deg
 -- name    : Formalism.FourierDecayAlt.P.PBL.vecT_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:48.900509+00:00
 -- url     : https://prove2.me/theorems/47556449-3482-55e4-ae80-463c5065fc43

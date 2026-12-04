@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_34.Thm_GlobalTheory_UPel_HT_Hecke_exists_desc_endo
 -- name    : GlobalTheory.UPel.HT.Hecke.exists_desc_endo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:13:45.792204+00:00
 -- url     : https://prove2.me/theorems/7b34d5dd-bba6-536f-9488-42ba9ffdefb0

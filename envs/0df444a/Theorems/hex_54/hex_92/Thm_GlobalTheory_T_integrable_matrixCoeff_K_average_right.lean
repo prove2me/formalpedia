@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_92.Thm_GlobalTheory_T_integrable_matrixCoeff_K_average_right
 -- name    : GlobalTheory.T.integrable_matrixCoeff_K_average_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:35.238937+00:00
 -- url     : https://prove2.me/theorems/54920b4b-50da-584f-837d-41f11e42d18f

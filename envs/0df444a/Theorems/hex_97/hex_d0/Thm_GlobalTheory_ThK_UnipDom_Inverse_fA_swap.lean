@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d0.Thm_GlobalTheory_ThK_UnipDom_Inverse_fA_swap
 -- name    : GlobalTheory.ThK.UnipDom.Inverse.fA_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:30.635465+00:00
 -- url     : https://prove2.me/theorems/97d05486-229b-5edf-b861-c9342666f5a1

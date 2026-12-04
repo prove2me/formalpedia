@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_16.Thm_GlobalTheory_CompanionTheory_SatakeTyping_minusculeSet_eq_doubleCoset
 -- name    : GlobalTheory.CompanionTheory.SatakeTyping.minusculeSet_eq_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:38.519222+00:00
 -- url     : https://prove2.me/theorems/7d164ddb-181c-5913-a7e2-9c447f7f6197

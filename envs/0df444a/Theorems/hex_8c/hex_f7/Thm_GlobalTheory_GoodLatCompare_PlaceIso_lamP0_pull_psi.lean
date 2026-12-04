@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f7.Thm_GlobalTheory_GoodLatCompare_PlaceIso_lamP0_pull_psi
 -- name    : GlobalTheory.GoodLatCompare.PlaceIso.lamP0_pull_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:14.649134+00:00
 -- url     : https://prove2.me/theorems/8cf7942d-78bf-5988-8f1d-f5d98a6e0f58

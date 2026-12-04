@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_35.Thm_PositivityTheory_Rg_Rs_C3_Fl_one_apply_blk
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.one_apply_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:12.313297+00:00
 -- url     : https://prove2.me/theorems/0f352749-c306-593c-8fbd-17762a3b75f1

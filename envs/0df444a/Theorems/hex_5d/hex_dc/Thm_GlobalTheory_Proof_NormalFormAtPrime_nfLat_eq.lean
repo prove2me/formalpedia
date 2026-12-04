@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_dc.Thm_GlobalTheory_Proof_NormalFormAtPrime_nfLat_eq
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.nfLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:12.409161+00:00
 -- url     : https://prove2.me/theorems/5ddc1f5c-b0c5-56e3-9c1f-c016d44f9719

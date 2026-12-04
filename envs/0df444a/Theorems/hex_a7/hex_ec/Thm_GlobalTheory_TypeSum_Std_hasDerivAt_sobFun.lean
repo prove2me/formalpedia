@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ec.Thm_GlobalTheory_TypeSum_Std_hasDerivAt_sobFun
 -- name    : GlobalTheory.TypeSum.Std.hasDerivAt_sobFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:59:20.543274+00:00
 -- url     : https://prove2.me/theorems/a7ec7509-ef8d-5e7a-ac70-99a343a5a62a

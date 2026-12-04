@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ce.Thm_GlobalTheory_FieldPull_exists_up
 -- name    : GlobalTheory.FieldPull.exists_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:57:43.177211+00:00
 -- url     : https://prove2.me/theorems/e1ce6793-0b5d-5488-a345-b63fc8b0b4b9

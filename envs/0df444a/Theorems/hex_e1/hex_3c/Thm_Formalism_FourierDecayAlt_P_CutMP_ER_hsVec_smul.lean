@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3c.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_hsVec_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.hsVec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:06.905927+00:00
 -- url     : https://prove2.me/theorems/e13c20da-c0b7-5c98-bac3-df0cbe168a7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c0.Thm_GlobalTheory_SS_pow_pow_fixed
 -- name    : GlobalTheory.SS.pow_pow_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:01.90008+00:00
 -- url     : https://prove2.me/theorems/32c0b6eb-327a-523a-becc-191eeb67e56b

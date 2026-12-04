@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a3.Thm_PositivityTheory_ThKEnd_Orth_th_int
 -- name    : PositivityTheory.ThKEnd.Orth.th_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:48:10.259653+00:00
 -- url     : https://prove2.me/theorems/cca39ecd-333f-5725-994c-9b98a431aada

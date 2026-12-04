@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e4.Thm_GlobalTheory_Fon_gamEE_ext
 -- name    : GlobalTheory.Fon.gamEE_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:32.049063+00:00
 -- url     : https://prove2.me/theorems/4ee497c5-e3f8-5caa-9047-daee2839759e

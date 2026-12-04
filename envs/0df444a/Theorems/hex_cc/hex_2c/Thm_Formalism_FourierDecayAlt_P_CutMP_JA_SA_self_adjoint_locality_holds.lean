@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_2c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_self_adjoint_locality_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.self_adjoint_locality_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:18.016332+00:00
 -- url     : https://prove2.me/theorems/cc2c24f6-9056-5055-a8a6-a3078816798b

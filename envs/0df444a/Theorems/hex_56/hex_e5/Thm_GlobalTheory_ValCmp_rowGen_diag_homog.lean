@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e5.Thm_GlobalTheory_ValCmp_rowGen_diag_homog
 -- name    : GlobalTheory.ValCmp.rowGen_diag_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:43:52.427145+00:00
 -- url     : https://prove2.me/theorems/56e50d33-b6cd-559b-b49d-22802bfc8311

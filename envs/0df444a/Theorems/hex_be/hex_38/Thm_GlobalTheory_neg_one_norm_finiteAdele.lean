@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_38.Thm_GlobalTheory_neg_one_norm_finiteAdele
 -- name    : GlobalTheory.neg_one_norm_finiteAdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:17.799849+00:00
 -- url     : https://prove2.me/theorems/be387eb8-94be-57b9-9b35-c96def080378

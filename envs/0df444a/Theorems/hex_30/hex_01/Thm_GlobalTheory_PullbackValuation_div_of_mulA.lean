@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_01.Thm_GlobalTheory_PullbackValuation_div_of_mulA
 -- name    : GlobalTheory.PullbackValuation.div_of_mulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:42.025364+00:00
 -- url     : https://prove2.me/theorems/30018ad6-709f-548a-a2b9-fc76f73881fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_97.Thm_GlobalTheory_QLog_Window_frob_add
 -- name    : GlobalTheory.QLog.Window.frob_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:36:44.869726+00:00
 -- url     : https://prove2.me/theorems/3a972698-c653-5f8b-ab39-14cefa3e395f

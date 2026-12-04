@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ce.Thm_GlobalTheory_WachUse_HeightsProof_jumpsOverLetters_of_crysWith
 -- name    : GlobalTheory.WachUse.HeightsProof.jumpsOverLetters_of_crysWith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:24:29.761153+00:00
 -- url     : https://prove2.me/theorems/c3ce5d52-3ad0-50cd-81fd-84ef67f03652

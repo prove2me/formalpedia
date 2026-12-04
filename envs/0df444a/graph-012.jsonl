@@ -11793,9 +11793,9 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_apply", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HasSubstEv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_apply", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_BetaInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_apply", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_HStable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_hom_adjoint", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_hom_adjoint", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalHermitianActionPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_hom_adjoint", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_BilinearPartAx3", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_hom_adjoint", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_hom_adjoint", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalHermitianActionPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rhoH_hom_adjoint", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_BilinearPartAx3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rho_hom", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_FormalGroupActionLinearPartRingHom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rho_hom", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.rho_hom", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalGroupActionRingHom", "via": ["solution", "statement"]}
@@ -21522,13 +21522,13 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.YBase.det_map_mul_submatrix", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ColFlags", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.YBase.full_of_noBlock", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_BasePartYvEqAlgebraMapXb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.YBase.full_of_noBlock", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ColFlags", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DominatesOfCoordsRegularStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsProperIntegralModelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FlagFramesGenericModelRightStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FrameMatrixChartRatiosStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FunctionFieldRatioGeneratorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ColFlags", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HodgeCptFrameLeadingTerm", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DominatesOfCoordsRegularStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsProperIntegralModelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FlagFramesGenericModelRightStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FrameMatrixChartRatiosStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FunctionFieldRatioGeneratorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ColFlags", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.exists_flagTotal", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HodgeCptFrameLeadingTerm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.inO_injective", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ColFlags", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.inO_injective", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HodgeCptIsVectorBundleRank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.FMX.inW_injective", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ColFlags", "via": ["solution", "statement"]}
@@ -24509,20 +24509,20 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosMeas.setSheet_analyticAt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosMeas.setSheet_analyticAt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosMeas.setSheet_analyticAt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsSmoothMetricsNonnegDensity", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MemChartComponents", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsPosDensIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChartProjObjects", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsSmoothMetricsNonnegDensity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MemChartComponents", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsPosDensIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChartProjObjects", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.exists_dominating_twist", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.isSheet_bot_of_isSetSheet", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.isSheet_bot_of_isSetSheet", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxTwist.isSheet_bot_of_isSetSheet", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsSmoothMetricsNonnegDensity", "via": ["solution", "statement"]}
@@ -54224,9 +54224,9 @@
 {"parent": "GlobalTheory.CompanionTheory.TyFin.BlockEmbeddingGL.sum_fin_of_ge_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverse", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.BlockEmbeddingGL.sum_fin_of_ge_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.BlockEmbeddingGL.sum_fin_of_ge_zero", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhatTwo", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BruhatDecompositionTwoBlocks", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhatTwo", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhatTwo", "child": "GroundTheory_AutomorphicForms_FiniteBruhat", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhatTwo", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BruhatDecompositionTwoBlocks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhatTwo", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhatTwo", "child": "GroundTheory_AutomorphicForms_FiniteBruhat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhat_parab_parab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BruhatDecompositionTwoBlocks", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhat_parab_parab", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhat_parab_parab", "child": "GlobalTheory.CompanionTheory.TyFin.Bruhat.conj_mem_parab", "via": ["solution"]}
@@ -54377,17 +54377,17 @@
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.colGeSplit_bijective", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternGroupStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.colGeSplit_bijective", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternSetCardColumnStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.colGeSplit_bijective", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdditiveCharacterSumOrthogonalityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalUnipotentRadicalSumZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalWhittaker", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GLTransitiveNonzeroVectorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternSetCardColumnStepStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerBlockEmbeddingConjStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerColumnRecursionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerVanishesOfRadicalSumsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdditiveCharacterSumOrthogonalityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalUnipotentRadicalSumZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalWhittaker", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GLTransitiveNonzeroVectorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternSetCardColumnStepStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerBlockEmbeddingConjStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerColumnRecursionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerVanishesOfRadicalSumsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.cuspWh", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.isPat_colGe", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.isPat_colGe", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternGroupStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.isPat_colGe", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternSetCardColumnStep", "via": ["solution", "statement"]}
@@ -54415,17 +54415,17 @@
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_one_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerColumnRecursionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_one_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerVanishesOfRadicalSumsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_one_eq", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdditiveCharacterSumOrthogonalityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalUnipotentRadicalSumZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalWhittaker", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GLTransitiveNonzeroVectorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternSetCardColumnStepStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerBlockEmbeddingConjStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerColumnRecursionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerVanishesOfRadicalSumsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdditiveCharacterSumOrthogonalityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalUnipotentRadicalSumZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalWhittaker", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GLTransitiveNonzeroVectorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternSetCardColumnStepStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerBlockEmbeddingConjStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerColumnRecursionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerVanishesOfRadicalSumsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_prod", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_row_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdditiveCharacterSumOrthogonalityStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_row_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_row_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["solution", "statement"]}
@@ -54441,17 +54441,17 @@
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_row_ne_zero", "child": "GlobalTheory.T.GL_transitive_nonzero_vectors", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_row_ne_zero", "child": "GlobalTheory.T.block_embedding_GL_inverse", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_row_ne_zero", "child": "GlobalTheory.T.whittaker_block_embedding_conj", "via": ["solution"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdditiveCharacterSumOrthogonalityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalUnipotentRadicalSumZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalWhittaker", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GLTransitiveNonzeroVectorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternSetCardColumnStepStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerBlockEmbeddingConjStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerColumnRecursionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerVanishesOfRadicalSumsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdditiveCharacterSumOrthogonalityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalUnipotentRadicalSumZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalWhittaker", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GLTransitiveNonzeroVectorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PatternSetCardColumnStepStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerBlockEmbeddingConjStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerColumnRecursionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerVanishesOfRadicalSumsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_step", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_top", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdditiveCharacterSumOrthogonalityStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_top", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockEmbeddingGLInverseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.ColStep.wh_top", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColGeR", "via": ["solution", "statement"]}
@@ -55389,19 +55389,19 @@
 {"parent": "GlobalTheory.CompanionTheory.TyFin.intwIp", "child": "GlobalTheory.CompanionTheory.TyFin.intw_eq_invariants", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.intw_eq_invariants", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntertwinerInnerProduct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.intw_eq_invariants", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BruhatDecompositionTwoBlocksStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BruhatDecompositionUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalVanishingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FrobeniusReciprocityInnerProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HarishChandraCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InnerProductCuspidalIsoStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntertwinerInnerProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MackeyFormulaAll", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MackeyInnerProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PermutationMatrixPropertiesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SamePartitionStatementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_GreenLabelSurjective_Transp", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BruhatDecompositionTwoBlocksStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BruhatDecompositionUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalVanishingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FrobeniusReciprocityInnerProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HarishChandraCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InnerProductCuspidalIsoStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntertwinerInnerProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MackeyFormulaAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MackeyInnerProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PermutationMatrixPropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SamePartitionStatementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Development_WeilBound_CoreStatements_FiniteTypeHarishChandra_SupportExistsAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.TyFin.mackeyAll", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_GreenLabelSurjective_Transp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.nonempty_iso_iff_equiv", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CentralIdempotentAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.nonempty_iso_iff_equiv", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CentralIdempotentProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TyFin.nonempty_iso_iff_equiv", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SeparableIrreducibleStatement", "via": ["solution", "statement"]}

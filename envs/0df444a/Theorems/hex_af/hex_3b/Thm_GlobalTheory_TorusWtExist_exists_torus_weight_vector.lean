@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3b.Thm_GlobalTheory_TorusWtExist_exists_torus_weight_vector
 -- name    : GlobalTheory.TorusWtExist.exists_torus_weight_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:12.994606+00:00
 -- url     : https://prove2.me/theorems/af3b712f-2d46-50d4-8a7c-fc6b874a9239

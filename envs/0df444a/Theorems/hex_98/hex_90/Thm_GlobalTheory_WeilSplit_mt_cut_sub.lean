@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_90.Thm_GlobalTheory_WeilSplit_mt_cut_sub
 -- name    : GlobalTheory.WeilSplit.mt_cut_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:25.919626+00:00
 -- url     : https://prove2.me/theorems/98906a83-ff4f-5ddb-a532-e1c6bef3b703

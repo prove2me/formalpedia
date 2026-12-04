@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_59.Thm_Formalism_L2_FormalSeriesBounds_FunEq_phiP
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.phiP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:13:58.478603+00:00
 -- url     : https://prove2.me/theorems/a5599bbc-90cb-522a-8d8b-5d53758a45f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2e.Thm_Formalism_L2_SG_Pf_ProdConvCut2_AlConvC_holds
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.AlConvC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:20.601446+00:00
 -- url     : https://prove2.me/theorems/4b2e16b5-44f8-5b15-86a4-62e7024782c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_04.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_bounded_scalar_transfer_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.bounded_scalar_transfer_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:52:13.558316+00:00
 -- url     : https://prove2.me/theorems/36041557-b557-54b0-b6c3-a9c32681d261

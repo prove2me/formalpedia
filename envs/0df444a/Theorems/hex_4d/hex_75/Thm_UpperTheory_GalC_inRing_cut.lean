@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_75.Thm_UpperTheory_GalC_inRing_cut
 -- name    : UpperTheory.GalC.inRing_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:44.02515+00:00
 -- url     : https://prove2.me/theorems/4d759ddc-2210-5646-93a0-b79909bfbbf8

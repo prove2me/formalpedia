@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a1.Thm_GlobalTheory_ThetaNoZero_dmin_of_isOrtho
 -- name    : GlobalTheory.ThetaNoZero.dmin_of_isOrtho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:06.171286+00:00
 -- url     : https://prove2.me/theorems/8ba1ed01-0ce6-5b23-882f-5e757e7f03fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a1.Thm_Formalism_FourierDecayAlt_P_PTieH_arel_Vw
 -- name    : Formalism.FourierDecayAlt.P.PTieH.arel_Vw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:32.74781+00:00
 -- url     : https://prove2.me/theorems/a5a1f959-046e-5d25-b5c1-91a3ea135916

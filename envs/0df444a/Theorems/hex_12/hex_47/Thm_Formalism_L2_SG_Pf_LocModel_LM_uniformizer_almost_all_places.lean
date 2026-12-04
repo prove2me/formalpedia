@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_47.Thm_Formalism_L2_SG_Pf_LocModel_LM_uniformizer_almost_all_places
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.uniformizer_almost_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:00:36.967371+00:00
 -- url     : https://prove2.me/theorems/1247c4e1-556d-53b2-b4ce-afe7f5524203

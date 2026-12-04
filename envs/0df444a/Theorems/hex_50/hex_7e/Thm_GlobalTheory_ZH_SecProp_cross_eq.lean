@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7e.Thm_GlobalTheory_ZH_SecProp_cross_eq
 -- name    : GlobalTheory.ZH.SecProp.cross_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:21.897252+00:00
 -- url     : https://prove2.me/theorems/507e0678-82e4-5e47-ad64-8ec40cdae58c

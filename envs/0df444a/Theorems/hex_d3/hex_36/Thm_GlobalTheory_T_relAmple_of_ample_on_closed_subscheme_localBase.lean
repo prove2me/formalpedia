@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_36.Thm_GlobalTheory_T_relAmple_of_ample_on_closed_subscheme_localBase
 -- name    : GlobalTheory.T.relAmple_of_ample_on_closed_subscheme_localBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:08.103856+00:00
 -- url     : https://prove2.me/theorems/d336d8f5-ff21-5a87-8551-90fdc8eae10d

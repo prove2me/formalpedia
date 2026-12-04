@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0c.Thm_Formalism_FourierDecayAlt_P_PBE_lev0Q
 -- name    : Formalism.FourierDecayAlt.P.PBE.lev0Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:06.306642+00:00
 -- url     : https://prove2.me/theorems/c20c6456-e3c8-5851-89aa-a95a92207543

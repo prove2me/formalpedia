@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_96.Thm_GlobalTheory_T_exists_symplecticBlockGenerators_lagrangian_normal_form
 -- name    : GlobalTheory.T.exists_symplecticBlockGenerators_lagrangian_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:02:40.300485+00:00
 -- url     : https://prove2.me/theorems/f9968edb-5a60-5d12-8094-51c06ce011f8

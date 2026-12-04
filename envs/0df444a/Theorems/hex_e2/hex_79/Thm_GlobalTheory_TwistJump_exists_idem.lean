@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_79.Thm_GlobalTheory_TwistJump_exists_idem
 -- name    : GlobalTheory.TwistJump.exists_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:53.879275+00:00
 -- url     : https://prove2.me/theorems/e27956af-ae8d-5b56-93e3-1eb50a331376

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_82.Thm_GlobalTheory_TermSize_exists_comb
 -- name    : GlobalTheory.TermSize.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:10:15.890969+00:00
 -- url     : https://prove2.me/theorems/0682a153-697a-55ca-a39a-1a4609d6a410

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_FormIntSymm_of_open_914e84e78819
 -- name    : P2M_GroundTheory_Heights__Heights_FormIntSymm_of_open_914e84e78819
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:39.763994+00:00
 -- url     : https://prove2.me/theorems/ade16458-012e-5999-b0b1-ca7610e36ac5

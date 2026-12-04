@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8b.Thm_GroundTheory_Automorphic_MultiplicityOne_finProj_mul_archProj_comm
 -- name    : GroundTheory.Automorphic.MultiplicityOne.finProj_mul_archProj_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:58:35.19015+00:00
 -- url     : https://prove2.me/theorems/ed8b12be-565d-5214-9e50-12b833992009

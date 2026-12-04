@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_03.Thm_CompanionTheory_D_gk_RF_congruence_subgroup_compact_open
 -- name    : CompanionTheory.D.gk.RF.congruence_subgroup_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:28:16.235212+00:00
 -- url     : https://prove2.me/theorems/9b032c50-9ecb-5017-8b3b-950cf10fe2b0

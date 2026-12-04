@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d2.Thm_GlobalTheory_ThetaPrime_exists_ratios
 -- name    : GlobalTheory.ThetaPrime.exists_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:47.223282+00:00
 -- url     : https://prove2.me/theorems/d1d246bb-8f1d-5494-b841-1bd9c2e96e10

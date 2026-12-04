@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for GlobalTheory.HeightCounting.LabConjModel.isConjPl_iff
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T00:34:28.525047+00:00
+-- url     : https://prove2.me/submissions/40b57eda-dd8d-4b54-a9b6-fd4111b0ffc7
+
+import Mathlib
+import Definitions.hex_a5.hex_9c.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LabConj
+import Definitions.hex_d8.hex_fb.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlocksUnique
+import Definitions.hex_a7.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BaseChangeNonempty
+import Definitions.hex_c0.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LpUnrNegOneSpec
+import Definitions.hex_f6.hex_6a.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MemPlacesOverOfIsConjPl
+import Theorems.hex_7e.hex_a5.Thm_GlobalTheory_HeightCounting_LabConjModel_coe_conjInt
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.HeightCounting GlobalTheory.HeightCounting.LabConjModel
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.L2.Host NumberField IsDedekindDomain Polynomial
+open GlobalTheory.WeilDeligne Pointwise
+variable {R : Ranks} {H : Host R} {what₂ : Rows.Data R}
+namespace GlobalTheory.HeightCounting.LabConjModel
+theorem _root_.solution {w w' : PlE H} : IsConjPl H w w' ↔ ∀ x, x ∈ w.asIdeal ↔ conjInt H x ∈ w'.asIdeal := by
+  refine ⟨fun h x => h x _ (coe_conjInt x), fun h x y hy => ?_⟩
+  have : y = conjInt H x := RingOfIntegers.ext (hy.trans (coe_conjInt x).symm)
+  rw [this]; exact h x
+end GlobalTheory.HeightCounting.LabConjModel

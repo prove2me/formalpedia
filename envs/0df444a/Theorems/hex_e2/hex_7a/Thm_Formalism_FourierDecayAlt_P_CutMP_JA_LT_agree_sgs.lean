@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_agree_sgs
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.agree_sgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:04:18.851038+00:00
 -- url     : https://prove2.me/theorems/e27a7121-a550-5fde-b167-120a595f9410

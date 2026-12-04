@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_70.Thm_GlobalTheory_ToricValue_exists_heckeL_toricSum
 -- name    : GlobalTheory.ToricValue.exists_heckeL_toricSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:25.918356+00:00
 -- url     : https://prove2.me/theorems/5e70695e-6867-519d-93ac-eb6b7c40d55e

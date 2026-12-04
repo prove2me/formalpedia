@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_83.Thm_GlobalTheory_Frames_TestDescent_frMap_restrict
 -- name    : GlobalTheory.Frames.TestDescent.frMap_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:07.370645+00:00
 -- url     : https://prove2.me/theorems/44839106-877a-5bd7-af94-e49d771a9c3a

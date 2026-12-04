@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_35.Thm_Formalism_L2_Ker_Base_eNat_zero
 -- name    : Formalism.L2.Ker.Base.eNat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:03:07.933394+00:00
 -- url     : https://prove2.me/theorems/42351326-5150-53a0-af76-12da91816460

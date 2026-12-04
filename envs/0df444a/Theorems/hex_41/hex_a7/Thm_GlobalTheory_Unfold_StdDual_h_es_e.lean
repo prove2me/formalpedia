@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a7.Thm_GlobalTheory_Unfold_StdDual_h_es_e
 -- name    : GlobalTheory.Unfold.StdDual.h_es_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:32.284104+00:00
 -- url     : https://prove2.me/theorems/41a712e3-ab36-52fc-9431-93c1f5615c58

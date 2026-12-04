@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3e.Thm_GlobalTheory_NL_PhiD_phi_mem
 -- name    : GlobalTheory.NL.PhiD.phi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:22:34.674123+00:00
 -- url     : https://prove2.me/theorems/773eceb6-58c2-5ed0-a05c-cd302c085d18

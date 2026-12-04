@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_24.Thm_GlobalTheory_FockMinorFunctional_map_int_eq_map_rat
 -- name    : GlobalTheory.FockMinorFunctional.map_int_eq_map_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:04.097958+00:00
 -- url     : https://prove2.me/theorems/59240756-b958-595e-a3c3-b1f63e6e814b

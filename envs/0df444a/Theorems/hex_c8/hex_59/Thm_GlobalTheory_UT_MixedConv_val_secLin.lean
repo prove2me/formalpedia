@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_59.Thm_GlobalTheory_UT_MixedConv_val_secLin
 -- name    : GlobalTheory.UT.MixedConv.val_secLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:33.369145+00:00
 -- url     : https://prove2.me/theorems/c8594cb4-e8c0-57a1-a003-871c19de320b

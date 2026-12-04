@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7a.Thm_GlobalTheory_CechPoset_triVal_rel
 -- name    : GlobalTheory.CechPoset.triVal_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:44:53.866504+00:00
 -- url     : https://prove2.me/theorems/d17ab299-8ce2-56c3-8897-8d23babb24d9

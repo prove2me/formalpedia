@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cb.Thm_GlobalTheory_T_mem_hyperspecial_iff_gInt_of_suppAt_split
 -- name    : GlobalTheory.T.mem_hyperspecial_iff_gInt_of_suppAt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:02:42.981812+00:00
 -- url     : https://prove2.me/theorems/ebcbbcce-6639-503e-ab8c-5c29d42702a1

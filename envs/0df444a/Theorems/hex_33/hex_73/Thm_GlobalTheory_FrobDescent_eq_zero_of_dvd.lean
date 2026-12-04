@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_73.Thm_GlobalTheory_FrobDescent_eq_zero_of_dvd
 -- name    : GlobalTheory.FrobDescent.eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:08:59.878843+00:00
 -- url     : https://prove2.me/theorems/337358b1-2fec-54a0-94d0-9d09de87c36d

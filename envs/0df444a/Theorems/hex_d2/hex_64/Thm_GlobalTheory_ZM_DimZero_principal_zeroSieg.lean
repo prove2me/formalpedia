@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_64.Thm_GlobalTheory_ZM_DimZero_principal_zeroSieg
 -- name    : GlobalTheory.ZM.DimZero.principal_zeroSieg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:41.614941+00:00
 -- url     : https://prove2.me/theorems/d264967e-cc58-52f6-a840-491933e27c8a

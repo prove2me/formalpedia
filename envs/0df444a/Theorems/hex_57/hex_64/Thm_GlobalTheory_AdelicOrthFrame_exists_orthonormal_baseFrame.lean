@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_64.Thm_GlobalTheory_AdelicOrthFrame_exists_orthonormal_baseFrame
 -- name    : GlobalTheory.AdelicOrthFrame.exists_orthonormal_baseFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:41:49.041242+00:00
 -- url     : https://prove2.me/theorems/57642d3d-73d3-589e-866e-3d8a319348b4

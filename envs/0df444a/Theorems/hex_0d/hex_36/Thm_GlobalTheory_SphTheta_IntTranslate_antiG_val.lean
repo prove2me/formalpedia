@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_36.Thm_GlobalTheory_SphTheta_IntTranslate_antiG_val
 -- name    : GlobalTheory.SphTheta.IntTranslate.antiG_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:08:32.524855+00:00
 -- url     : https://prove2.me/theorems/0d367836-7599-536c-9aba-24740836d36e

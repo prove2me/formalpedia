@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_16.Thm_PositivityTheory_RgFd_normDef
 -- name    : PositivityTheory.RgFd.normDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T15:59:07.01043+00:00
 -- url     : https://prove2.me/theorems/8716b315-56e1-574c-8d6d-c57ced21117b

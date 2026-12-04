@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ba.Thm_Formalism_FourierDecayAlt_P_PBG_pairJ_sesq_right
 -- name    : Formalism.FourierDecayAlt.P.PBG.pairJ_sesq_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:54:59.602158+00:00
 -- url     : https://prove2.me/theorems/97baa41f-6611-5bbe-85e8-656240fb5dda

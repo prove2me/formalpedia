@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9b.Thm_GlobalTheory_KeyFam_SameLam_epi_spMap
 -- name    : GlobalTheory.KeyFam.SameLam.epi_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:51.143878+00:00
 -- url     : https://prove2.me/theorems/439b1cb5-967a-5408-b89c-2eaa8906528a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bc.Thm_GlobalTheory_T_bounded_and_eventually_sub_mem_Lat_alt
 -- name    : GlobalTheory.T.bounded_and_eventually_sub_mem_Lat_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:13:53.331885+00:00
 -- url     : https://prove2.me/theorems/0fbc3c46-df8e-5c53-9388-dc2cc3d345a2

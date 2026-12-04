@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_72.Thm_GlobalTheory_AlgTower_exists_alg
 -- name    : GlobalTheory.AlgTower.exists_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:08:28.215682+00:00
 -- url     : https://prove2.me/theorems/d07252ce-c0f5-5e51-b0b8-cebe52c6ed4b

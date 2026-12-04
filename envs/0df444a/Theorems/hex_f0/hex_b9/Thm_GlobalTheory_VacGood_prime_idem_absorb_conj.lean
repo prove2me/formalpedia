@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b9.Thm_GlobalTheory_VacGood_prime_idem_absorb_conj
 -- name    : GlobalTheory.VacGood.prime_idem_absorb_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:25:38.949483+00:00
 -- url     : https://prove2.me/theorems/f0b9f0fb-3064-5022-ae2b-68ee2520e986

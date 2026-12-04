@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_03.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_ptMatN_cont
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.ptMatN_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:04:15.553869+00:00
 -- url     : https://prove2.me/theorems/f303b378-82c5-52c0-a742-c792484e0cae

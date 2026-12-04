@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fe.Thm_GlobalTheory_CuspRep_UnitTwist_norm_loc_eq_one
 -- name    : GlobalTheory.CuspRep.UnitTwist.norm_loc_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:06:21.52542+00:00
 -- url     : https://prove2.me/theorems/65fe6cbb-1a22-5f59-bcce-6e04f7216302

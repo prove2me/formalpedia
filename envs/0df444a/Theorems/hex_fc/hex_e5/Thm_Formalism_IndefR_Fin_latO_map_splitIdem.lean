@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e5.Thm_Formalism_IndefR_Fin_latO_map_splitIdem
 -- name    : Formalism.IndefR.Fin.latO_map_splitIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:02:03.489202+00:00
 -- url     : https://prove2.me/theorems/fce5f002-0156-51c9-8f3b-eafc7e6011c6

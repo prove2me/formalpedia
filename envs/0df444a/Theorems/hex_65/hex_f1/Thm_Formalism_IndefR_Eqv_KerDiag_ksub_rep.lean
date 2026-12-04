@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f1.Thm_Formalism_IndefR_Eqv_KerDiag_ksub_rep
 -- name    : Formalism.IndefR.Eqv.KerDiag.ksub_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:07:22.873412+00:00
 -- url     : https://prove2.me/theorems/65f1e4f1-fa72-5acd-9290-799c2e9b3700

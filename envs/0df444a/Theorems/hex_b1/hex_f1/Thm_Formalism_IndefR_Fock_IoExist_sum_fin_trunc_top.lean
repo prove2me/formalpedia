@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f1.Thm_Formalism_IndefR_Fock_IoExist_sum_fin_trunc_top
 -- name    : Formalism.IndefR.Fock.IoExist.sum_fin_trunc_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:49.939561+00:00
 -- url     : https://prove2.me/theorems/b1f1da7d-1c6c-56fd-aa9b-1eccc5502dfc

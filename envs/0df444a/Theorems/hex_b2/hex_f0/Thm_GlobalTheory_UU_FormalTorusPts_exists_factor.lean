@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f0.Thm_GlobalTheory_UU_FormalTorusPts_exists_factor
 -- name    : GlobalTheory.UU.FormalTorusPts.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:45:42.983368+00:00
 -- url     : https://prove2.me/theorems/b2f082f6-3c08-59a8-b91b-0cd72713d6a3

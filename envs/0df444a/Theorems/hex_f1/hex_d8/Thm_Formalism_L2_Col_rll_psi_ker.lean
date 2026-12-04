@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d8.Thm_Formalism_L2_Col_rll_psi_ker
 -- name    : Formalism.L2.Col.rll_psi_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:40:23.858164+00:00
 -- url     : https://prove2.me/theorems/f1d85dd6-3683-5ea2-9435-5286431a8ae6

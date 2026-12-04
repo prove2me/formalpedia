@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_02.Thm_GlobalTheory_ZH_exists_int_pow
 -- name    : GlobalTheory.ZH.exists_int_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:24.100273+00:00
 -- url     : https://prove2.me/theorems/61023a14-ac67-59e2-bb18-12966a493909

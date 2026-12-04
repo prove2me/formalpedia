@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_38.Thm_GlobalTheory_exists_gtCoord_of_torusQuotient
 -- name    : GlobalTheory.exists_gtCoord_of_torusQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:43:09.258523+00:00
 -- url     : https://prove2.me/theorems/ca388e11-e5c2-52f4-89f8-c1ecada8179f

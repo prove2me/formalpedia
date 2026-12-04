@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7f.Thm_GlobalTheory_FormalTower_nonempty_towerR
 -- name    : GlobalTheory.FormalTower.nonempty_towerR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:45:23.152441+00:00
 -- url     : https://prove2.me/theorems/bd7ff34f-d66b-574c-b8d2-be6e4bdf937b

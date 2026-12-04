@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_08.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmW_omVStd_holds
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmW.omVStd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:45:35.61463+00:00
 -- url     : https://prove2.me/theorems/f208169e-d8d9-51dd-9b47-0d93e90c451c

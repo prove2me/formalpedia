@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4c.Thm_Formalism_MainNotions_Gaps_CC_classCount_host_of
 -- name    : Formalism.MainNotions.Gaps.CC.classCount_host_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:27:17.007152+00:00
 -- url     : https://prove2.me/theorems/b64c33b8-c20d-5774-bcec-084431499fa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fd.Thm_GlobalTheory_UnitaryTrick_hasModel_char
 -- name    : GlobalTheory.UnitaryTrick.hasModel_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:27:24.613317+00:00
 -- url     : https://prove2.me/theorems/9afdd708-3bef-52f5-b762-0523c761c454

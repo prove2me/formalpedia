@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_16.Thm_GlobalTheory_TripleDescent_cubeCls_adj
 -- name    : GlobalTheory.TripleDescent.cubeCls_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:00.993182+00:00
 -- url     : https://prove2.me/theorems/7a16a1c2-4a37-5f72-94a1-55b481c81a83

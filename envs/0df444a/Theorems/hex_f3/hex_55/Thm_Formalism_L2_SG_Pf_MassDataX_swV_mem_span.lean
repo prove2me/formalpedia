@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_55.Thm_Formalism_L2_SG_Pf_MassDataX_swV_mem_span
 -- name    : Formalism.L2.SG.Pf.MassDataX.swV_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:26.669153+00:00
 -- url     : https://prove2.me/theorems/f3552693-f4ba-5ec2-9100-a133c5240807

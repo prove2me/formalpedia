@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_15.Thm_GlobalTheory_VolBasic_cls_pow_pow
 -- name    : GlobalTheory.VolBasic.cls_pow_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:29.885517+00:00
 -- url     : https://prove2.me/theorems/d915af43-5b15-5c7d-9851-a74a395d816a

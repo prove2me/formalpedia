@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_99.Thm_GlobalTheory_ColPeriod_chArg_sub_int
 -- name    : GlobalTheory.ColPeriod.chArg_sub_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:30.565704+00:00
 -- url     : https://prove2.me/theorems/e5990772-b898-5981-950c-3c754dc6ee75

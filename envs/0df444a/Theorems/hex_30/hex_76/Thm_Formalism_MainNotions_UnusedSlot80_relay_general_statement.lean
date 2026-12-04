@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_76.Thm_Formalism_MainNotions_UnusedSlot80_relay_general_statement
 -- name    : Formalism.MainNotions.UnusedSlot80.relay_general_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:09:38.467342+00:00
 -- url     : https://prove2.me/theorems/30760076-fb56-5301-a674-6cce181be464

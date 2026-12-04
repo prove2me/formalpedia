@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fd.Thm_Formalism_L2_Fam_NPC_BaseC_iVC_basis
 -- name    : Formalism.L2.Fam.NPC.BaseC.iVC_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:36.689038+00:00
 -- url     : https://prove2.me/theorems/27fde695-f35c-5cf8-bc0f-fe98e7614fe8

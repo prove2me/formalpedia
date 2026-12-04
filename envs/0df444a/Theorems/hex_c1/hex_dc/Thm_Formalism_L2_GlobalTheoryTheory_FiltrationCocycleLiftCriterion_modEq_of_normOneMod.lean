@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_dc.Thm_Formalism_L2_GlobalTheoryTheory_FiltrationCocycleLiftCriterion_modEq_of_normOneMod
 -- name    : Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion.modEq_of_normOneMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:15.140871+00:00
 -- url     : https://prove2.me/theorems/c1dcbe56-8a74-5b2f-8344-1f32648c8f1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0b.Thm_GlobalTheory_CompanionTheory_Ar_SplitEx_isPreimmersion_fst
 -- name    : GlobalTheory.CompanionTheory.Ar.SplitEx.isPreimmersion_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:07.293164+00:00
 -- url     : https://prove2.me/theorems/460b9b02-1b25-5238-886d-fd62c31d8491

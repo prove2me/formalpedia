@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_59.Thm_GlobalTheory_SymRoot_exists_polAV_sqOf
 -- name    : GlobalTheory.SymRoot.exists_polAV_sqOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:38.696312+00:00
 -- url     : https://prove2.me/theorems/0359955e-728e-5d6d-8445-589ad8fd81ed

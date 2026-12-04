@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6c.Thm_GlobalTheory_LocM_Bdy_tauCls_self
 -- name    : GlobalTheory.LocM.Bdy.tauCls_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:32:39.439155+00:00
 -- url     : https://prove2.me/theorems/096c4dc7-957c-5f65-81b9-c9d9e92cccc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_df.Thm_GlobalTheory_ParahoricLift_swp_hermA
 -- name    : GlobalTheory.ParahoricLift.swp_hermA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:05.640485+00:00
 -- url     : https://prove2.me/theorems/2ddf224d-72e7-5f78-9e29-d2dc025ab321

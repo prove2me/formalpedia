@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e7.Thm_GlobalTheory_ProjCoh_formSec_eq
 -- name    : GlobalTheory.ProjCoh.formSec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:23.099213+00:00
 -- url     : https://prove2.me/theorems/bbe762d8-3325-5b78-8612-c3ee018f5e2f

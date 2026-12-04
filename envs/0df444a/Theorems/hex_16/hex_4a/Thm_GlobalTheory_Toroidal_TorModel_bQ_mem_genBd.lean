@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4a.Thm_GlobalTheory_Toroidal_TorModel_bQ_mem_genBd
 -- name    : GlobalTheory.Toroidal.TorModel.bQ_mem_genBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:46.929708+00:00
 -- url     : https://prove2.me/theorems/164a3f5c-65d8-50ad-a48e-6abc767f57c1

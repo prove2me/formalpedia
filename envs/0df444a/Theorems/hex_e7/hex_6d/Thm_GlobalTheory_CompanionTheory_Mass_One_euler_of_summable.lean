@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6d.Thm_GlobalTheory_CompanionTheory_Mass_One_euler_of_summable
 -- name    : GlobalTheory.CompanionTheory.Mass.One.euler_of_summable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:11:44.315544+00:00
 -- url     : https://prove2.me/theorems/e76de085-6f93-59df-94ec-4440ec51c2c6

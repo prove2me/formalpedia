@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_bf.Thm_GlobalTheory_Unfold_TgTr_e_mem_xflag
 -- name    : GlobalTheory.Unfold.TgTr.e_mem_xflag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:46.118053+00:00
 -- url     : https://prove2.me/theorems/a0bf4d61-68fa-5c2d-905f-a0085d7aadab

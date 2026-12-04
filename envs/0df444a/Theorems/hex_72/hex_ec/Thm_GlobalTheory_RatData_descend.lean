@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ec.Thm_GlobalTheory_RatData_descend
 -- name    : GlobalTheory.RatData.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:56:57.476177+00:00
 -- url     : https://prove2.me/theorems/72ec0854-dd8e-5c14-9cc4-196a3d009a75

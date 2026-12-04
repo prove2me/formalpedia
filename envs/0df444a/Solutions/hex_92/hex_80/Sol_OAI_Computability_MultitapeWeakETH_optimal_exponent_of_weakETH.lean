@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-02T18:18:38.859288+00:00
 -- url     : https://prove2.me/submissions/142d5207-8ef3-4572-92ac-760772ac20f2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.Complex.ExponentialBounds

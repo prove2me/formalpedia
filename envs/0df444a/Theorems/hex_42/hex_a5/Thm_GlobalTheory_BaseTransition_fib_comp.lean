@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a5.Thm_GlobalTheory_BaseTransition_fib_comp
 -- name    : GlobalTheory.BaseTransition.fib_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:03:30.562919+00:00
 -- url     : https://prove2.me/theorems/42a5f417-f3f2-59f9-bbf6-51f9bfdd9159

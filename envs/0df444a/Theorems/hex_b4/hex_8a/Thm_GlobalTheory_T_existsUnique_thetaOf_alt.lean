@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8a.Thm_GlobalTheory_T_existsUnique_thetaOf_alt
 -- name    : GlobalTheory.T.existsUnique_thetaOf_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:15:50.121142+00:00
 -- url     : https://prove2.me/theorems/b48a372b-6313-5667-bdbd-ec490d8a8d09

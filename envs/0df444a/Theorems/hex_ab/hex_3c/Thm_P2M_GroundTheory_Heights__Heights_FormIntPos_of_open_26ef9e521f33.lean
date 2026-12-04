@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_FormIntPos_of_open_26ef9e521f33
 -- name    : P2M_GroundTheory_Heights__Heights_FormIntPos_of_open_26ef9e521f33
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:53.601626+00:00
 -- url     : https://prove2.me/theorems/ab3c28b9-4b5f-5ecf-8c43-33d3bfce2d77

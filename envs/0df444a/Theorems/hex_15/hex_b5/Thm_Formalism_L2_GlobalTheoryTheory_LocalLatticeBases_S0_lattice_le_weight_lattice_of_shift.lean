@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b5.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_lattice_le_weight_lattice_of_shift
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.lattice_le_weight_lattice_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:56:43.876153+00:00
 -- url     : https://prove2.me/theorems/15b52aab-6efa-5ea6-9601-39e8f66be0e1

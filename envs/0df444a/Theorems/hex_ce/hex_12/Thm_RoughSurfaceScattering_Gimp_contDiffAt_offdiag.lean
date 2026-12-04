@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_12.Thm_RoughSurfaceScattering_Gimp_contDiffAt_offdiag
 -- name    : RoughSurfaceScattering.Gimp_contDiffAt_offdiag
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:27:54.527555+00:00
 -- url     : https://prove2.me/theorems/ce128f35-c52c-5345-a23e-9335a6da93b9

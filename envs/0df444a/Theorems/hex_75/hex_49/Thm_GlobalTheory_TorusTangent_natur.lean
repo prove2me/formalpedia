@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_49.Thm_GlobalTheory_TorusTangent_natur
 -- name    : GlobalTheory.TorusTangent.natur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:35.463259+00:00
 -- url     : https://prove2.me/theorems/7549289c-24b7-5181-8fd8-a1ceafe51d2d

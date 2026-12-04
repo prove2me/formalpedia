@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6e.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_tendsto_AE
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.tendsto_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:16.675153+00:00
 -- url     : https://prove2.me/theorems/a96e9024-0535-5bf2-9ad1-3d4ed4008e1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ac.Thm_GlobalTheory_CompanionTheory_PairMult_COU_lift_single
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.lift_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:10.827157+00:00
 -- url     : https://prove2.me/theorems/9eacf035-9834-5d1e-8076-ac54bb065c6c

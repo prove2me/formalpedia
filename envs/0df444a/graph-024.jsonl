@@ -70108,29 +70108,6 @@
 {"parent": "MoranYanPAC.Main.majorities_preserve_avoidance", "child": "PrivLittlestone_localUniverse", "via": ["solution"]}
 {"parent": "MoranYanPAC.Main.majorities_preserve_avoidance", "child": "PrivLittlestone_witnessSpace", "via": ["solution"]}
 {"parent": "MoranYanPAC.Main.majorities_preserve_avoidance", "child": "UnderstandingML_Online", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC.Learner.conditionalSuccess_aemeasurable", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC.Main.dimension_decreases_with_rank", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC.Main.global_local_candidate_counts", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC.Main.small_witnesses_with_soa", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC.Main.structural_exponential_mechanism", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC.Main.vc_generalization", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC_Learner", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC_Main_Candidates", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC_Main_GoodFamily", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "MoranYanPAC_Main_PACExperiment", "via": ["solution", "statement"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone.eq_21", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_IsWitnessAssignment", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_localUniverse", "via": ["solution", "statement"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_rankLayer", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_rankOf", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_restrictCls", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_selD", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_selDesc", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_selT", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_versionCell", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "PrivLittlestone_witnessSpace", "via": ["solution"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "UnderstandingML_Online", "via": ["solution", "statement"]}
-{"parent": "MoranYanPAC.Main.private_pac_nearly_linear", "child": "UnderstandingML_VC", "via": ["solution"]}
 {"parent": "MoranYanPAC.Main.small_witnesses_with_soa", "child": "MoranYanPAC_Main_SOA", "via": ["solution", "statement"]}
 {"parent": "MoranYanPAC.Main.small_witnesses_with_soa", "child": "PrivLittlestone_localUniverse", "via": ["solution"]}
 {"parent": "MoranYanPAC.Main.small_witnesses_with_soa", "child": "PrivLittlestone_rankLayer", "via": ["solution"]}
@@ -71259,16 +71236,16 @@
 {"parent": "MultiItemRev.KBundling.explicit_bound", "child": "MultiItemRev.KBundling.proposition_13_i", "via": ["solution"]}
 {"parent": "MultiItemRev.KBundling.explicit_bound", "child": "MultiItemRev.KBundling.rev_mono_goods", "via": ["solution"]}
 {"parent": "MultiItemRev.KBundling.explicit_bound", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
-{"parent": "MultiItemRev.KBundling.lemma_20", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
-{"parent": "MultiItemRev.KBundling.lemma_20", "child": "MultiItemRev_KSeparate_Model", "via": ["statement"]}
+{"parent": "MultiItemRev.KBundling.lemma_20", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
+{"parent": "MultiItemRev.KBundling.lemma_20", "child": "MultiItemRev_KSeparate_Model", "via": ["solution", "statement"]}
 {"parent": "MultiItemRev.KBundling.lemma_21", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
 {"parent": "MultiItemRev.KBundling.lemma_21", "child": "MultiItemRev_KSeparate_Model", "via": ["statement"]}
 {"parent": "MultiItemRev.KBundling.myerson_one_good", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
 {"parent": "MultiItemRev.KBundling.power_of_two_bound", "child": "MultiItemRev.KBundling.proposition_14_ii", "via": ["solution"]}
 {"parent": "MultiItemRev.KBundling.power_of_two_bound", "child": "MultiItemRev.KBundling.theorem_7", "via": ["solution"]}
 {"parent": "MultiItemRev.KBundling.power_of_two_bound", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
-{"parent": "MultiItemRev.KBundling.proposition_11", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
-{"parent": "MultiItemRev.KBundling.proposition_11", "child": "MultiItemRev_KSeparate_Model", "via": ["statement"]}
+{"parent": "MultiItemRev.KBundling.proposition_11", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
+{"parent": "MultiItemRev.KBundling.proposition_11", "child": "MultiItemRev_KSeparate_Model", "via": ["solution", "statement"]}
 {"parent": "MultiItemRev.KBundling.proposition_13_i", "child": "MultiItemRev.KBundling.myerson_one_good", "via": ["solution"]}
 {"parent": "MultiItemRev.KBundling.proposition_13_i", "child": "MultiItemRev_Decomp_Model", "via": ["solution", "statement"]}
 {"parent": "MultiItemRev.KBundling.proposition_14_ii", "child": "MultiItemRev.KBundling.myerson_one_good", "via": ["solution"]}
@@ -85725,7 +85702,7 @@
 {"parent": "NAGFlow.Nesterov.scheme_96", "child": "NAGFlow_Nesterov_Setting", "via": ["statement"]}
 {"parent": "NAGFlow.Nesterov.theorem_6_1", "child": "NAGFlow_Nesterov_Setting", "via": ["solution", "statement"]}
 {"parent": "NAGFlow.Nesterov.v_formulas", "child": "NAGFlow_Nesterov_Setting", "via": ["statement"]}
-{"parent": "NAGFlow.PredCorr.corrector_relation", "child": "NAGFlow_PredCorr_Setting", "via": ["statement"]}
+{"parent": "NAGFlow.PredCorr.corrector_relation", "child": "NAGFlow_PredCorr_Setting", "via": ["solution", "statement"]}
 {"parent": "NAGFlow.PredCorr.eq_85", "child": "NAGFlow_PredCorr_Setting", "via": ["statement"]}
 {"parent": "NAGFlow.PredCorr.lemma_5_1", "child": "NAGFlow_PredCorr_Setting", "via": ["statement"]}
 {"parent": "NAGFlow.PredCorr.lhat_bound", "child": "NAGFlow_PredCorr_Setting", "via": ["statement"]}
@@ -97727,10 +97704,10 @@
 {"parent": "NashOrTriangle.Supplement.theorem_B_3", "child": "NashOrTriangle_Supplement_Arithmetical", "via": ["statement"]}
 {"parent": "NashOrTriangle.Supplement.theorem_B_3", "child": "NashOrTriangle_Supplement_PMFGame", "via": ["statement"]}
 {"parent": "NashOrTriangle.Supplement.theorem_B_3", "child": "NashOrTriangle_Supplement_TMGame", "via": ["statement"]}
-{"parent": "NashOrTriangle.binary_dH_le", "child": "NashOrTriangle_HasTriangle", "via": ["statement"]}
-{"parent": "NashOrTriangle.binary_dH_le", "child": "NashOrTriangle_IsBinary", "via": ["statement"]}
-{"parent": "NashOrTriangle.binary_dH_le", "child": "NashOrTriangle_IsPayoff", "via": ["statement"]}
-{"parent": "NashOrTriangle.binary_dH_le", "child": "NashOrTriangle_TriangleDimLE", "via": ["statement"]}
+{"parent": "NashOrTriangle.binary_dH_le", "child": "NashOrTriangle_HasTriangle", "via": ["solution", "statement"]}
+{"parent": "NashOrTriangle.binary_dH_le", "child": "NashOrTriangle_IsBinary", "via": ["solution", "statement"]}
+{"parent": "NashOrTriangle.binary_dH_le", "child": "NashOrTriangle_IsPayoff", "via": ["solution", "statement"]}
+{"parent": "NashOrTriangle.binary_dH_le", "child": "NashOrTriangle_TriangleDimLE", "via": ["solution", "statement"]}
 {"parent": "NashOrTriangle.eq_22", "child": "NashOrTriangle_HasTriangle", "via": ["statement"]}
 {"parent": "NashOrTriangle.eq_22", "child": "NashOrTriangle_IsBinary", "via": ["statement"]}
 {"parent": "NashOrTriangle.eq_22", "child": "NashOrTriangle_IsMultisetSize", "via": ["statement"]}
@@ -97750,9 +97727,9 @@
 {"parent": "NashOrTriangle.lemma_C1", "child": "NashOrTriangle_OracleMachine", "via": ["statement"]}
 {"parent": "NashOrTriangle.lemma_C1", "child": "NashOrTriangle_TriangleDimLE", "via": ["statement"]}
 {"parent": "NashOrTriangle.lemma_C1", "child": "NashOrTriangle_inputH", "via": ["statement"]}
-{"parent": "NashOrTriangle.lemma_C2a", "child": "NashOrTriangle_HasTriangle", "via": ["statement"]}
-{"parent": "NashOrTriangle.lemma_C2a", "child": "NashOrTriangle_IsBinary", "via": ["statement"]}
-{"parent": "NashOrTriangle.lemma_C2a", "child": "NatureSLT_GrowthFunction_vcDim", "via": ["statement"]}
+{"parent": "NashOrTriangle.lemma_C2a", "child": "NashOrTriangle_HasTriangle", "via": ["solution", "statement"]}
+{"parent": "NashOrTriangle.lemma_C2a", "child": "NashOrTriangle_IsBinary", "via": ["solution", "statement"]}
+{"parent": "NashOrTriangle.lemma_C2a", "child": "NatureSLT_GrowthFunction_vcDim", "via": ["solution", "statement"]}
 {"parent": "NashOrTriangle.lemma_C3", "child": "NashOrTriangle_HaltsWith", "via": ["statement"]}
 {"parent": "NashOrTriangle.lemma_C3", "child": "NashOrTriangle_HasMarginTriangle", "via": ["statement"]}
 {"parent": "NashOrTriangle.lemma_C3", "child": "NashOrTriangle_HasTriangle", "via": ["statement"]}
@@ -97762,9 +97739,9 @@
 {"parent": "NashOrTriangle.lemma_C4", "child": "NashOrTriangle_FatLE", "via": ["statement"]}
 {"parent": "NashOrTriangle.lemma_C4", "child": "NashOrTriangle_HasMarginTriangle", "via": ["statement"]}
 {"parent": "NashOrTriangle.lemma_C4", "child": "NashOrTriangle_IsPayoff", "via": ["statement"]}
-{"parent": "NashOrTriangle.real_dH_le", "child": "NashOrTriangle_HasMarginTriangle", "via": ["statement"]}
-{"parent": "NashOrTriangle.real_dH_le", "child": "NashOrTriangle_IsPayoff", "via": ["statement"]}
-{"parent": "NashOrTriangle.real_dH_le", "child": "NashOrTriangle_TriangleDimLE", "via": ["statement"]}
+{"parent": "NashOrTriangle.real_dH_le", "child": "NashOrTriangle_HasMarginTriangle", "via": ["solution", "statement"]}
+{"parent": "NashOrTriangle.real_dH_le", "child": "NashOrTriangle_IsPayoff", "via": ["solution", "statement"]}
+{"parent": "NashOrTriangle.real_dH_le", "child": "NashOrTriangle_TriangleDimLE", "via": ["solution", "statement"]}
 {"parent": "NashOrTriangle.theorem_2_1", "child": "NashOrTriangle_HaltsWith", "via": ["statement"]}
 {"parent": "NashOrTriangle.theorem_2_1", "child": "NashOrTriangle_IsBinary", "via": ["statement"]}
 {"parent": "NashOrTriangle.theorem_2_1", "child": "NashOrTriangle_IsNorTAnswerBinary", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_28.Thm_GlobalTheory_exists_generic_iso_of_unif
 -- name    : GlobalTheory.exists_generic_iso_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:43:27.41126+00:00
 -- url     : https://prove2.me/theorems/cf282ec7-be8a-5f96-84e8-8f5679b23700

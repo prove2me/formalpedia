@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ef.Thm_GlobalTheory_T_ringHom_finite_and_isIntegral_of_valuation_scaled
 -- name    : GlobalTheory.T.ringHom_finite_and_isIntegral_of_valuation_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:25.179483+00:00
 -- url     : https://prove2.me/theorems/ebefda9c-49cf-5f93-8a2f-366ab30b64b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c6.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthThreeFiltration_filS_zero_of
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.ArcLengthThreeFiltration.filS_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:31:02.257783+00:00
 -- url     : https://prove2.me/theorems/5fc6a050-0bbe-5750-bb48-b37507d30702

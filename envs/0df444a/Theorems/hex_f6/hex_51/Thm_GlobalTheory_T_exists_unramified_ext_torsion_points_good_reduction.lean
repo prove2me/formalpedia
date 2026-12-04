@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_51.Thm_GlobalTheory_T_exists_unramified_ext_torsion_points_good_reduction
 -- name    : GlobalTheory.T.exists_unramified_ext_torsion_points_good_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:57.842336+00:00
 -- url     : https://prove2.me/theorems/f651716e-57f5-5f8c-9f5b-37b2c736319f

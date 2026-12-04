@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ed.Thm_GlobalTheory_T_unfoldingCharacterArgument_comp_unipotentRadicals
 -- name    : GlobalTheory.T.unfoldingCharacterArgument_comp_unipotentRadicals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:40.446316+00:00
 -- url     : https://prove2.me/theorems/04edbdd0-ed74-514d-9388-033cc0e95106

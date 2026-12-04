@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9f.Thm_GlobalTheory_TransPullCompare_isNormPull_iff_comesFrom
 -- name    : GlobalTheory.TransPullCompare.isNormPull_iff_comesFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:20:49.457866+00:00
 -- url     : https://prove2.me/theorems/ca9f30d5-d22a-5a5f-bab5-e9795fa6d09e

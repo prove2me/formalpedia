@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_db.Thm_GlobalTheory_RowPar_exists_isRbar
 -- name    : GlobalTheory.RowPar.exists_isRbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:44.483689+00:00
 -- url     : https://prove2.me/theorems/afdb89f2-4ca6-5117-bd40-1a546eab9468

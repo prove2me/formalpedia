@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3a.Thm_PI_VolStabS_int_iff
 -- name    : PI.VolStabS.int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:58:02.09379+00:00
 -- url     : https://prove2.me/theorems/4e3a40ae-cdfb-57ee-8127-3c3db217ac0b

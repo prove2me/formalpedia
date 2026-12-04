@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9d.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_CoordinateScalingProducts_wt_cs
 -- name    : Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.CoordinateScalingProducts.wt_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:09:47.757158+00:00
 -- url     : https://prove2.me/theorems/e09d5a8b-4f39-5fac-b7eb-4c40d1281690

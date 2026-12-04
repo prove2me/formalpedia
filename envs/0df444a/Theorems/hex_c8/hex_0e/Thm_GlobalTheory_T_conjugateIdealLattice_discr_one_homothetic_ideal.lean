@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0e.Thm_GlobalTheory_T_conjugateIdealLattice_discr_one_homothetic_ideal
 -- name    : GlobalTheory.T.conjugateIdealLattice_discr_one_homothetic_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:06:47.998421+00:00
 -- url     : https://prove2.me/theorems/c80ef530-6349-5f55-9876-d7785dfb7ec6

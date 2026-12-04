@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_2b.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_archProj_eq_conj
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_archProj_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:17:49.034774+00:00
 -- url     : https://prove2.me/theorems/f22b6512-5e76-51b5-86c5-07faac76ff19

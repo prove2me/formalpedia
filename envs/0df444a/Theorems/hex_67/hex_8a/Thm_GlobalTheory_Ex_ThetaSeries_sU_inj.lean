@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8a.Thm_GlobalTheory_Ex_ThetaSeries_sU_inj
 -- name    : GlobalTheory.Ex.ThetaSeries.sU_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:46.995153+00:00
 -- url     : https://prove2.me/theorems/678acd6c-4aca-5c6b-ad67-4afb551baf6a

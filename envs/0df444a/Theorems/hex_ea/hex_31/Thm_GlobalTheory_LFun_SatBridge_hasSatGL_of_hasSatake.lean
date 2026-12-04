@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_31.Thm_GlobalTheory_LFun_SatBridge_hasSatGL_of_hasSatake
 -- name    : GlobalTheory.LFun.SatBridge.hasSatGL_of_hasSatake
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:59:50.836679+00:00
 -- url     : https://prove2.me/theorems/ea31bd61-bd36-5d2c-aafe-c2ba1e2b2466

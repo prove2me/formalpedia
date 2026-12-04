@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1b.Thm_Formalism_L2_GlobalTheoryTheory_UnramifiedDiagonal_diaFun_same
 -- name    : Formalism.L2.GlobalTheoryTheory.UnramifiedDiagonal.diaFun_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:05.346152+00:00
 -- url     : https://prove2.me/theorems/871bdf0b-f8e6-5a96-9795-f853b00d5de7

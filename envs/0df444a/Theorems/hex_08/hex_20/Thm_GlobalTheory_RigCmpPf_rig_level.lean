@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_20.Thm_GlobalTheory_RigCmpPf_rig_level
 -- name    : GlobalTheory.RigCmpPf.rig_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:43.964263+00:00
 -- url     : https://prove2.me/theorems/0820d122-72fc-5bc1-8a4d-55930e8e0ecf

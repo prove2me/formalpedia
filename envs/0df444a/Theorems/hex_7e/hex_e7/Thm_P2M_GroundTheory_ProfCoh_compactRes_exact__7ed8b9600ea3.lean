@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e7.Thm_P2M_GroundTheory_ProfCoh_compactRes_exact__7ed8b9600ea3
 -- name    : P2M_GroundTheory_ProfCoh_compactRes_exact__7ed8b9600ea3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:15.228626+00:00
 -- url     : https://prove2.me/theorems/7ee79bce-65f8-5654-82fb-f678a671462f

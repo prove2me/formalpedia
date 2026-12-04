@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d8.Thm_Formalism_L2_KerInert_Dict_biaddInert_of
 -- name    : Formalism.L2.KerInert.Dict.biaddInert_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:28:44.090261+00:00
 -- url     : https://prove2.me/theorems/f3d88b82-f720-5839-b2d3-2dc1cda690e3

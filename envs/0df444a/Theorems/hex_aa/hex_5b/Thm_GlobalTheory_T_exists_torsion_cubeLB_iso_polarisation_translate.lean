@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5b.Thm_GlobalTheory_T_exists_torsion_cubeLB_iso_polarisation_translate
 -- name    : GlobalTheory.T.exists_torsion_cubeLB_iso_polarisation_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:40.753166+00:00
 -- url     : https://prove2.me/theorems/aa5bff47-9bcc-58b8-94be-c37976129eda

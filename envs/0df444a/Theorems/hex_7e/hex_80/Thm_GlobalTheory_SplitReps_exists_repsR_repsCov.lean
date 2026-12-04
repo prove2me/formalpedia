@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_80.Thm_GlobalTheory_SplitReps_exists_repsR_repsCov
 -- name    : GlobalTheory.SplitReps.exists_repsR_repsCov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:20:26.680376+00:00
 -- url     : https://prove2.me/theorems/7e80a21e-a0b7-5fe5-a031-ef8df14b2d23

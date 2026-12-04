@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_45.Thm_Formalism_L2_SG_WConst_prod_GX_gamW
 -- name    : Formalism.L2.SG.WConst.prod_GX_gamW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:14:38.110076+00:00
 -- url     : https://prove2.me/theorems/6245b95c-f0e9-516a-8783-5b7aebdffb5e

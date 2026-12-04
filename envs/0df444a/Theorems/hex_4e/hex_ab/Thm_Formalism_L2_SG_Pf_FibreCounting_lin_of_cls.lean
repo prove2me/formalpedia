@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ab.Thm_Formalism_L2_SG_Pf_FibreCounting_lin_of_cls
 -- name    : Formalism.L2.SG.Pf.FibreCounting.lin_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:29.56738+00:00
 -- url     : https://prove2.me/theorems/4eab4a66-c955-512c-b873-4c14341947b1

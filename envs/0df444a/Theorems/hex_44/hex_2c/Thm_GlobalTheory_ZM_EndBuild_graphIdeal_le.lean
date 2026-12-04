@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2c.Thm_GlobalTheory_ZM_EndBuild_graphIdeal_le
 -- name    : GlobalTheory.ZM.EndBuild.graphIdeal_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:29.224442+00:00
 -- url     : https://prove2.me/theorems/442c6b51-0aac-5cfb-a73d-21568ee636ba

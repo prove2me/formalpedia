@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_66.Thm_GlobalTheory_Fon_EE_dense
 -- name    : GlobalTheory.Fon.EE_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:20:35.139533+00:00
 -- url     : https://prove2.me/theorems/5c668087-a826-57ff-8204-3b578d4aed10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f2.Thm_Formalism_IndefR_ModelConjugation_isEnum_parB_rec
 -- name    : Formalism.IndefR.ModelConjugation.isEnum_parB_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:38.063417+00:00
 -- url     : https://prove2.me/theorems/2bf2cba0-d919-50df-a46d-907699cfcf19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_56.Thm_Formalism_MainNotions_UnusedSlot80_LevM_lev0Mpr_of
 -- name    : Formalism.MainNotions.UnusedSlot80.LevM.lev0Mpr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:39:19.016124+00:00
 -- url     : https://prove2.me/theorems/c756069a-0cd3-5b54-9a0d-24ec42ceac6c

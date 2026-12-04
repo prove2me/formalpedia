@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_dd.Thm_PositivityTheory_ThKCT_Fr_levi_conj
 -- name    : PositivityTheory.ThKCT.Fr.levi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:42:27.30083+00:00
 -- url     : https://prove2.me/theorems/67ddda05-e80b-5eef-926a-012428436062

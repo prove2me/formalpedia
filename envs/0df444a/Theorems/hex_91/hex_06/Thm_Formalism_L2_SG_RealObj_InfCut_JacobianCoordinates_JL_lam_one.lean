@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_06.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_lam_one
 -- name    : Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.lam_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:27.364186+00:00
 -- url     : https://prove2.me/theorems/910633e4-a85f-572c-a0d3-21ddb0cb533c

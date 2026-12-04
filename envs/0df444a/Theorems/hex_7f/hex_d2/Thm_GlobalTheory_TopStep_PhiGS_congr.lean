@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d2.Thm_GlobalTheory_TopStep_PhiGS_congr
 -- name    : GlobalTheory.TopStep.PhiGS_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:30.506227+00:00
 -- url     : https://prove2.me/theorems/7fd26c54-1522-5108-8974-6a374fa9635b

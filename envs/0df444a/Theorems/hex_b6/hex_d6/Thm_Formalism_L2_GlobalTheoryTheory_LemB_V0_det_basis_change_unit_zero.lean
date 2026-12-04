@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d6.Thm_Formalism_L2_GlobalTheoryTheory_LemB_V0_det_basis_change_unit_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.LemB.V0.det_basis_change_unit_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:53.008803+00:00
 -- url     : https://prove2.me/theorems/b6d692fc-03c1-5892-adeb-fe2411856ba6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b7.Thm_Formalism_IndefR_Eqv_KerDiag_bumpQ_compact
 -- name    : Formalism.IndefR.Eqv.KerDiag.bumpQ_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:03.30556+00:00
 -- url     : https://prove2.me/theorems/eeb7767e-3b00-5ff4-ac3c-85fc1351e9eb

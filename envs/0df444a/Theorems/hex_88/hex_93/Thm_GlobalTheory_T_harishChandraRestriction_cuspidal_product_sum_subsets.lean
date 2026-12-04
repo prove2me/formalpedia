@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_93.Thm_GlobalTheory_T_harishChandraRestriction_cuspidal_product_sum_subsets
 -- name    : GlobalTheory.T.harishChandraRestriction_cuspidal_product_sum_subsets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:49.038837+00:00
 -- url     : https://prove2.me/theorems/8893cfb1-b0af-5f0f-a96d-a7f8d27419a8

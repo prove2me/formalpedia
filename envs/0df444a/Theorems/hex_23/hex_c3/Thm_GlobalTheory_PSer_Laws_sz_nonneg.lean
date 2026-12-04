@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c3.Thm_GlobalTheory_PSer_Laws_sz_nonneg
 -- name    : GlobalTheory.PSer.Laws.sz_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:16.86238+00:00
 -- url     : https://prove2.me/theorems/23c34c0e-585f-5cbe-a415-181db5384a70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bb.Thm_GlobalTheory_ChainScalar_isInnerProduct_zero_iff_isMultiplicityInner
 -- name    : GlobalTheory.ChainScalar.isInnerProduct_zero_iff_isMultiplicityInner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:39.782793+00:00
 -- url     : https://prove2.me/theorems/c3bb6f77-e13c-5021-8a41-cf5cc7d9bc0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4d.Thm_GlobalTheory_AdaptedBasis_main
 -- name    : GlobalTheory.AdaptedBasis.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:44:41.853396+00:00
 -- url     : https://prove2.me/theorems/c24d9e72-c864-5d9f-ae21-d0e9841bc4a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1e.Thm_GlobalTheory_ExtChar_measurable_extChar
 -- name    : GlobalTheory.ExtChar.measurable_extChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:50.504153+00:00
 -- url     : https://prove2.me/theorems/371e5c03-46dc-5ea6-b813-b5c09f3e53b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_51.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSAdj_shift_block_lower_component
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSAdj.shift_block_lower_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:28.4172+00:00
 -- url     : https://prove2.me/theorems/0a5181fb-9483-51e3-8603-48138998e0b7

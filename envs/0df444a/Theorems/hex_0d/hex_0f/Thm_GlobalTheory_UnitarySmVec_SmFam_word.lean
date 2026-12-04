@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0f.Thm_GlobalTheory_UnitarySmVec_SmFam_word
 -- name    : GlobalTheory.UnitarySmVec.SmFam.word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:58:02.42305+00:00
 -- url     : https://prove2.me/theorems/0d0f061e-975b-5d90-a9f8-313d15e1e8fd

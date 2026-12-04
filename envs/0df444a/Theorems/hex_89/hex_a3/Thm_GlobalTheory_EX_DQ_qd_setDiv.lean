@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a3.Thm_GlobalTheory_EX_DQ_qd_setDiv
 -- name    : GlobalTheory.EX.DQ.qd_setDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T07:12:46.776884+00:00
 -- url     : https://prove2.me/theorems/89a34461-37cb-5e64-bb19-68251d652cce

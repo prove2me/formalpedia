@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a2.Thm_GlobalTheory_T_exists_thetaSection_nonzeroLocus_specialFibre_iff
 -- name    : GlobalTheory.T.exists_thetaSection_nonzeroLocus_specialFibre_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:28.992911+00:00
 -- url     : https://prove2.me/theorems/60a22e4c-0527-5211-b63b-9fb1252e02dc

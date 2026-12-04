@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8f.Thm_PositivityTheory_ThKEnd_diff_data
 -- name    : PositivityTheory.ThKEnd.diff_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:21.856057+00:00
 -- url     : https://prove2.me/theorems/5b8ff24a-127d-5de1-9cbf-7c8ae347378e

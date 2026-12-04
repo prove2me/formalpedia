@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d6.Thm_Formalism_MainNotions_N_K_StB_hRho_rN
 -- name    : Formalism.MainNotions.N.K.StB.hRho_rN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T19:12:55.794429+00:00
 -- url     : https://prove2.me/theorems/5ed635b9-5733-5281-a04c-d5a7b61fa5fa

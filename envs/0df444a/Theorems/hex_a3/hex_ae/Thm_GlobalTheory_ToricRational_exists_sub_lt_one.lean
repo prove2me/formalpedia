@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ae.Thm_GlobalTheory_ToricRational_exists_sub_lt_one
 -- name    : GlobalTheory.ToricRational.exists_sub_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:56.048153+00:00
 -- url     : https://prove2.me/theorems/a3aeb225-e85b-5606-942c-bffa89ea2787

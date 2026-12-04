@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_79.Thm_Formalism_MainNotions_N_Ln03_Pf_expSemi_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.expSemi_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:05:23.807721+00:00
 -- url     : https://prove2.me/theorems/bc790abd-b1c4-5923-aceb-ca8f500a259f

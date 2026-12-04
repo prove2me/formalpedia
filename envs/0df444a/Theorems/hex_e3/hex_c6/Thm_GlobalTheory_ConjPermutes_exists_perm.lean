@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c6.Thm_GlobalTheory_ConjPermutes_exists_perm
 -- name    : GlobalTheory.ConjPermutes.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:04:31.111476+00:00
 -- url     : https://prove2.me/theorems/e3c6c14d-32fd-5627-b162-569ccb74550f

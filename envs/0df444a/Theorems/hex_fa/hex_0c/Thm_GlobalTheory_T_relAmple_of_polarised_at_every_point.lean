@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0c.Thm_GlobalTheory_T_relAmple_of_polarised_at_every_point
 -- name    : GlobalTheory.T.relAmple_of_polarised_at_every_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:23.469487+00:00
 -- url     : https://prove2.me/theorems/fa0c0fc5-8817-5018-b7d9-0152b0ad4b15

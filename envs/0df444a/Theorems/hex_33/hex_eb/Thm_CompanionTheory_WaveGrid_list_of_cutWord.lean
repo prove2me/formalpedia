@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_eb.Thm_CompanionTheory_WaveGrid_list_of_cutWord
 -- name    : CompanionTheory.WaveGrid.list_of_cutWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:28.004313+00:00
 -- url     : https://prove2.me/theorems/33eb2508-9ed6-516b-be5d-bdebd415acba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4e.Thm_GlobalTheory_HomDescent_exists_desc
 -- name    : GlobalTheory.HomDescent.exists_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:11:39.69302+00:00
 -- url     : https://prove2.me/theorems/f64e34e3-59da-5244-853b-f8e80c44bd9d

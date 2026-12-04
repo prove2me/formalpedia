@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e8.Thm_GlobalTheory_CapHC_Tm_levi_mem
 -- name    : GlobalTheory.CapHC.Tm_levi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:49.295+00:00
 -- url     : https://prove2.me/theorems/92e8b767-43c1-5cba-b3d1-874714dde63a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_97.Thm_GlobalTheory_CompanionTheory_Classical_siegelSetsSL2Adelic_tie
 -- name    : GlobalTheory.CompanionTheory.Classical.siegelSetsSL2Adelic_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:58:14.8792+00:00
 -- url     : https://prove2.me/theorems/8797d0d7-b6df-4682-8829-7d3d05c88438

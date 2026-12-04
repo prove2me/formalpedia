@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cb.Thm_GlobalTheory_CubicalQuasiFinite_locallyQuasiFinite_of_pow_iso_pull
 -- name    : GlobalTheory.CubicalQuasiFinite.locallyQuasiFinite_of_pow_iso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:37.61434+00:00
 -- url     : https://prove2.me/theorems/73cbd967-3626-5fc7-bc95-1ccc0cae29b3

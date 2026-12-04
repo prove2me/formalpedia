@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_de.Thm_GlobalTheory_UU_Principal_exists_pow_eq_one
 -- name    : GlobalTheory.UU.Principal.exists_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:51:18.367309+00:00
 -- url     : https://prove2.me/theorems/78deebb3-3731-5159-ad3e-ebf67135064c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1c.Thm_GlobalTheory_Pst_finiteDimensional_letter
 -- name    : GlobalTheory.Pst.finiteDimensional_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:31.721271+00:00
 -- url     : https://prove2.me/theorems/031ca434-0f9d-5b61-8a13-f3ed7cef2adf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_60.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_NC_orth
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.NC_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:55.142873+00:00
 -- url     : https://prove2.me/theorems/90604820-9d29-557e-9268-d32ab6f07c0e

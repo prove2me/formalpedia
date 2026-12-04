@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_dd.Thm_GlobalTheory_Orb_integral_eq_sum_ker
 -- name    : GlobalTheory.Orb.integral_eq_sum_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:39:46.352777+00:00
 -- url     : https://prove2.me/theorems/28dd9fa2-3d35-5920-8012-1ab198655eb1

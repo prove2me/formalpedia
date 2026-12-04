@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8a.Thm_CompanionTheory_D_gk_RF_cuspidal_at_infinity_of
 -- name    : CompanionTheory.D.gk.RF.cuspidal_at_infinity_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:16.876151+00:00
 -- url     : https://prove2.me/theorems/b38abfd5-345e-52ba-a22d-f6923ebf5c3f

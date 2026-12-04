@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2b.Thm_GlobalTheory_GeoActCompare_graph_iff
 -- name    : GlobalTheory.GeoActCompare.graph_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:03:21.649524+00:00
 -- url     : https://prove2.me/theorems/942b2537-56bd-5611-805c-a5c6036f145a

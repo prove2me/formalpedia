@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e3.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_weight_lattice_inclusions
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.weight_lattice_inclusions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:00:01.231809+00:00
 -- url     : https://prove2.me/theorems/5fe3edb9-8415-56ab-89cf-7111a2a051f4

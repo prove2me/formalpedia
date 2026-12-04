@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e4.Thm_GlobalTheory_T_abelianVariety_cut_out_bounded_degree_torsion
 -- name    : GlobalTheory.T.abelianVariety_cut_out_bounded_degree_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:10:57.931181+00:00
 -- url     : https://prove2.me/theorems/6ee4d317-7c26-58b4-9adb-d6c063a3badb

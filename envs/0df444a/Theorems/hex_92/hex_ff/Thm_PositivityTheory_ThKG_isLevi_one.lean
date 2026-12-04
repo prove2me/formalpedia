@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ff.Thm_PositivityTheory_ThKG_isLevi_one
 -- name    : PositivityTheory.ThKG.isLevi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:52.841824+00:00
 -- url     : https://prove2.me/theorems/92ff120f-f384-554c-95e7-b98ac5914e5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2f.Thm_GlobalTheory_GridJoin_princ_isOpen
 -- name    : GlobalTheory.GridJoin.princ_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:23:53.49508+00:00
 -- url     : https://prove2.me/theorems/992f26fc-b5dd-5e59-b8da-a206c5453c1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_99.Thm_GroundTheory_Global_Elliptic_latticeEnd_eq_of_homothetic
 -- name    : GroundTheory.Global.Elliptic.latticeEnd_eq_of_homothetic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:18.955824+00:00
 -- url     : https://prove2.me/theorems/db99b2cb-abd5-580d-ad9f-600bcdd02a41

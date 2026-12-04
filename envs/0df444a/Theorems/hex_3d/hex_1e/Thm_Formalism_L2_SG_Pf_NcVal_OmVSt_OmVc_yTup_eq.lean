@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1e.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmVc_yTup_eq
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmVc.yTup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:40:23.837158+00:00
 -- url     : https://prove2.me/theorems/3d1edc73-6030-59e5-b284-4e94b2aac0e2

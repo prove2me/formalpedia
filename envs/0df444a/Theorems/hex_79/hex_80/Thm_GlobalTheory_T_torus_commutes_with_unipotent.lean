@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_80.Thm_GlobalTheory_T_torus_commutes_with_unipotent
 -- name    : GlobalTheory.T.torus_commutes_with_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:32:19.090624+00:00
 -- url     : https://prove2.me/theorems/7980faa4-53e7-5e1e-9e80-6d9510dc9406

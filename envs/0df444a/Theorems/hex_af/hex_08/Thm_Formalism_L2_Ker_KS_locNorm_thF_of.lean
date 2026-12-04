@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_08.Thm_Formalism_L2_Ker_KS_locNorm_thF_of
 -- name    : Formalism.L2.Ker.KS.locNorm_thF_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:23:23.199081+00:00
 -- url     : https://prove2.me/theorems/af08db1f-ecc7-5561-81eb-c00c22cd7ff7

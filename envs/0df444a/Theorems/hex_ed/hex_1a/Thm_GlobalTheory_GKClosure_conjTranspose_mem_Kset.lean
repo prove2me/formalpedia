@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1a.Thm_GlobalTheory_GKClosure_conjTranspose_mem_Kset
 -- name    : GlobalTheory.GKClosure.conjTranspose_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:28.74016+00:00
 -- url     : https://prove2.me/theorems/ed1aaba4-1be2-52fe-b284-6d4c5d55c225

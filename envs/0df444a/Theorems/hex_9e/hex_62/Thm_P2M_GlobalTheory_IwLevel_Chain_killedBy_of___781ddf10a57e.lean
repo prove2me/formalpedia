@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_62.Thm_P2M_GlobalTheory_IwLevel_Chain_killedBy_of___781ddf10a57e
 -- name    : P2M_GlobalTheory_IwLevel_Chain_killedBy_of___781ddf10a57e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:05.221373+00:00
 -- url     : https://prove2.me/theorems/9e625ec2-8a6e-5dcd-94d3-402c2f75eb38

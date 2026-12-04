@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4b.Thm_GlobalTheory_DatAtCheck_beta_self_pos
 -- name    : GlobalTheory.DatAtCheck.beta_self_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:09.153+00:00
 -- url     : https://prove2.me/theorems/374bec8a-e399-54cc-b1b2-ef2efc4fc35e

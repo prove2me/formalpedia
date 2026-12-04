@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e9.Thm_GlobalTheory_LFun_IsParamVec_unique
 -- name    : GlobalTheory.LFun.IsParamVec.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:59:40.769046+00:00
 -- url     : https://prove2.me/theorems/a2e9adb8-3b8e-53e9-bdca-b6b59ae5fd7a

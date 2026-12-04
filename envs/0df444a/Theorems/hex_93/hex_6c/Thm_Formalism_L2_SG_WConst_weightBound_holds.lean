@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6c.Thm_Formalism_L2_SG_WConst_weightBound_holds
 -- name    : Formalism.L2.SG.WConst.weightBound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:12.370294+00:00
 -- url     : https://prove2.me/theorems/936cdea1-1a27-5ed4-8f6a-53cc1bfaa51b

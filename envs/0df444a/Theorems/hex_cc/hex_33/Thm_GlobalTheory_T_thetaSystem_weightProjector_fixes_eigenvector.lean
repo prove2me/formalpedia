@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_33.Thm_GlobalTheory_T_thetaSystem_weightProjector_fixes_eigenvector
 -- name    : GlobalTheory.T.thetaSystem_weightProjector_fixes_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:59.16729+00:00
 -- url     : https://prove2.me/theorems/cc334992-3b29-5cb2-8a9b-33e41898e5b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_38.Thm_BreakingSample_FiniteHorizon_lemma_12
 -- name    : BreakingSample.FiniteHorizon.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:47:50.433972+00:00
 -- url     : https://prove2.me/theorems/f538f2d3-dd90-44f0-adca-793d9e5ed09c

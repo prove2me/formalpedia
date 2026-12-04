@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_90.Thm_GlobalTheory_TwistRowMul_lamQB_mul
 -- name    : GlobalTheory.TwistRowMul.lamQB_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:05.07015+00:00
 -- url     : https://prove2.me/theorems/ac9098c9-47f6-53d9-bcc6-e86874517809

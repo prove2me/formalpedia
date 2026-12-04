@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_34.Thm_P2M_GroundTheory_Heights__Heights_ConeMassOfFibre_of_open_6f5a63e96ddd
 -- name    : P2M_GroundTheory_Heights__Heights_ConeMassOfFibre_of_open_6f5a63e96ddd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:41:06.87464+00:00
 -- url     : https://prove2.me/theorems/cb34327a-cc47-5ea9-8a37-644bc23caa2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8f.Thm_GlobalTheory_T_exists_principallyPolarizedCM_extension_dvr
 -- name    : GlobalTheory.T.exists_principallyPolarizedCM_extension_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:00.61515+00:00
 -- url     : https://prove2.me/theorems/998f4f10-a649-5fa8-a70e-b8e424168e2c

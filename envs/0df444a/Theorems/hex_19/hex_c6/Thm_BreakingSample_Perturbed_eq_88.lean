@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c6.Thm_BreakingSample_Perturbed_eq_88
 -- name    : BreakingSample.Perturbed.eq_88
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:06:02.351475+00:00
 -- url     : https://prove2.me/theorems/19c660fa-84a7-4955-aa63-07edef42312c

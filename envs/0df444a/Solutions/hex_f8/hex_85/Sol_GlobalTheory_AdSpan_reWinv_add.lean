@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for GlobalTheory.AdSpan.reWinv_add
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T01:08:18.920311+00:00
+-- url     : https://prove2.me/submissions/d8fb13f3-8451-4cb0-82ae-271990da839a
+
+import Mathlib
+import Definitions.hex_22.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_RevPosRevPos
+import Definitions.hex_a7.hex_13.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsVolumeTransportOfLatticeIsometry
+import Definitions.hex_d2.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_TraceInverseGramConjSmulEq
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.L2.Pj
+open MeasureTheory IsDedekindDomain NumberField Matrix Complex
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.FD GlobalTheory GlobalTheory.ThFr GlobalTheory.Ker GlobalTheory.AdSpan
+open GlobalTheory.SW hiding Level
+open scoped TensorProduct ComplexConjugate
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.AdSpan
+variable {D : D7}
+variable (S T : HSp D) (b : Module.Basis (Fin S.rank) D.host.E S.V)
+namespace GlobalTheory.AdSpan
+theorem _root_.solution (x y : WO S T) : reWinv S T b (x + y) = reWinv S T b x + reWinv S T b y :=
+  Matrix.add_mul (x : Matrix (Fin T.rank) (Fin S.rank) (AE D)) y _
+end GlobalTheory.AdSpan

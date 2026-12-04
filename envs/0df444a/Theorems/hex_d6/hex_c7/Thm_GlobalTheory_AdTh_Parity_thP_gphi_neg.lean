@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c7.Thm_GlobalTheory_AdTh_Parity_thP_gphi_neg
 -- name    : GlobalTheory.AdTh.Parity.thP_gphi_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:58:24.122549+00:00
 -- url     : https://prove2.me/theorems/d6c78b07-cb1c-5093-b645-5180456621ee

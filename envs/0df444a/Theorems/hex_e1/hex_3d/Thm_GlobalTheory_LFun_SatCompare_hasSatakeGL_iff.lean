@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3d.Thm_GlobalTheory_LFun_SatCompare_hasSatakeGL_iff
 -- name    : GlobalTheory.LFun.SatCompare.hasSatakeGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:21:53.919919+00:00
 -- url     : https://prove2.me/theorems/e13d42ff-edcc-596c-a907-9c0473ea9da0

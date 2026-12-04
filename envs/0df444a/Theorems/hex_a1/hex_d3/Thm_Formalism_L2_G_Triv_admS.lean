@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d3.Thm_Formalism_L2_G_Triv_admS
 -- name    : Formalism.L2.G.Triv.admS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:23:52.076012+00:00
 -- url     : https://prove2.me/theorems/a1d3bacd-fb94-5de0-9051-5ed98e0315c3

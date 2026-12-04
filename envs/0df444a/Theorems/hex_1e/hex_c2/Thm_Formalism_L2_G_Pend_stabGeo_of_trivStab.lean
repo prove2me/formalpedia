@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c2.Thm_Formalism_L2_G_Pend_stabGeo_of_trivStab
 -- name    : Formalism.L2.G.Pend.stabGeo_of_trivStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:58:53.083396+00:00
 -- url     : https://prove2.me/theorems/1ec254da-fe3a-53f8-b090-15592f2a0853

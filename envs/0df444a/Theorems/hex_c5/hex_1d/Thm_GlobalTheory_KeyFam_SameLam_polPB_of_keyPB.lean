@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1d.Thm_GlobalTheory_KeyFam_SameLam_polPB_of_keyPB
 -- name    : GlobalTheory.KeyFam.SameLam.polPB_of_keyPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:31.689152+00:00
 -- url     : https://prove2.me/theorems/c51db5be-42b6-5277-b2a3-f09df1d8b762

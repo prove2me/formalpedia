@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e7.Thm_GlobalTheory_eq_zero_of_mem_closure_span_of_inner_eq_zero
 -- name    : GlobalTheory.eq_zero_of_mem_closure_span_of_inner_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:19.438435+00:00
 -- url     : https://prove2.me/theorems/c9e728ac-b2d4-5867-b829-d08877a494c6

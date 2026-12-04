@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_43.Thm_GlobalTheory_furtherLaws_of_laws
 -- name    : GlobalTheory.furtherLaws_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:37:07.811724+00:00
 -- url     : https://prove2.me/theorems/2343dcc7-e400-5417-a681-81c6ba08a8aa

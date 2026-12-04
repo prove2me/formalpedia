@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3f.Thm_P2M_GlobalTheory_WeakClosed_TiltUnif__root_sub_pow__fe9078a6f062
 -- name    : P2M_GlobalTheory_WeakClosed_TiltUnif__root_sub_pow__fe9078a6f062
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:31.391481+00:00
 -- url     : https://prove2.me/theorems/f23f1661-4443-56b9-9b14-f93afcbf0a7f

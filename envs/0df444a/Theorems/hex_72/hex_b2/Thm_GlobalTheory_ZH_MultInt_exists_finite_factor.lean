@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b2.Thm_GlobalTheory_ZH_MultInt_exists_finite_factor
 -- name    : GlobalTheory.ZH.MultInt.exists_finite_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:19.418668+00:00
 -- url     : https://prove2.me/theorems/72b2c04f-507f-5c1e-821c-2fe7bafefda9

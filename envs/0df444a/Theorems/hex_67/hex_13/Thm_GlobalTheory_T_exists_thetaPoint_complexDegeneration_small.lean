@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_13.Thm_GlobalTheory_T_exists_thetaPoint_complexDegeneration_small
 -- name    : GlobalTheory.T.exists_thetaPoint_complexDegeneration_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:19.686921+00:00
 -- url     : https://prove2.me/theorems/6713ae56-58ee-5a19-86fb-dc14fccf97ac

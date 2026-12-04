@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a0.Thm_GlobalTheory_PowGrp_isSemiAbelian_pow
 -- name    : GlobalTheory.PowGrp.isSemiAbelian_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:11:29.253035+00:00
 -- url     : https://prove2.me/theorems/17a0216f-8915-5588-a1fb-e10df9d0f136

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8f.Thm_GlobalTheory_ThK_Dbl_Law_diag
 -- name    : GlobalTheory.ThK.Dbl.Law.diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:21:42.339979+00:00
 -- url     : https://prove2.me/theorems/4e8ff96e-62c9-54f6-8703-9c7240236c92

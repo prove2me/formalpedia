@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b1.Thm_GlobalTheory_hasArcData_specialise
 -- name    : GlobalTheory.hasArcData_specialise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:17.115415+00:00
 -- url     : https://prove2.me/theorems/d5b17d68-b2b6-5e44-bb34-cf56e193d385

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d9.Thm_GlobalTheory_ConjPlaceOff_isConjPl_iff
 -- name    : GlobalTheory.ConjPlaceOff.isConjPl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:46.247021+00:00
 -- url     : https://prove2.me/theorems/c9d97b7a-50d0-54d5-a773-ca9d8f1d7f85

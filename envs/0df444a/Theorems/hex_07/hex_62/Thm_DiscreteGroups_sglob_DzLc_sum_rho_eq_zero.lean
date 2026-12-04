@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_62.Thm_DiscreteGroups_sglob_DzLc_sum_rho_eq_zero
 -- name    : DiscreteGroups.sglob.DzLc.sum_rho_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:50:45.515229+00:00
 -- url     : https://prove2.me/theorems/0762cd16-1128-5047-bb91-bab5a8daea24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b6.Thm_GlobalTheory_RatAut_RealInt_inv_unitary
 -- name    : GlobalTheory.RatAut.RealInt.inv_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:44.05085+00:00
 -- url     : https://prove2.me/theorems/c2b69b37-10ab-505c-9fd6-f1bdbd5759a3

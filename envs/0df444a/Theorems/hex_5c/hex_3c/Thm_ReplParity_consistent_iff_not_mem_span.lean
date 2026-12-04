@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3c.Thm_ReplParity_consistent_iff_not_mem_span
 -- name    : ReplParity.consistent_iff_not_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T11:38:31.780034+00:00
 -- url     : https://prove2.me/theorems/5c3c4f47-f7b2-4c81-983e-3c04f3db91e2

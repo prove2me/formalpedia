@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_22.Thm_GlobalTheory_UnramZl_deg_mul
 -- name    : GlobalTheory.UnramZl.deg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:02.247216+00:00
 -- url     : https://prove2.me/theorems/8a2209d1-191c-519f-9d77-0ef35a195869

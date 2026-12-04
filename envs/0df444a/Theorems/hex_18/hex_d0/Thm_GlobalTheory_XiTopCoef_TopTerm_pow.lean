@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d0.Thm_GlobalTheory_XiTopCoef_TopTerm_pow
 -- name    : GlobalTheory.XiTopCoef.TopTerm.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:42.078153+00:00
 -- url     : https://prove2.me/theorems/18d05ded-b910-58a9-94fb-b6d19d26046d

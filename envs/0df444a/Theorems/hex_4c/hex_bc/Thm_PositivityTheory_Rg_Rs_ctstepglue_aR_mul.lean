@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bc.Thm_PositivityTheory_Rg_Rs_ctstepglue_aR_mul
 -- name    : PositivityTheory.Rg.Rs.ctstepglue.aR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:35:11.469561+00:00
 -- url     : https://prove2.me/theorems/4cbc0daf-3008-5ccf-badb-44e8ef7c2a3b

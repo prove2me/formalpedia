@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0a.Thm_GlobalTheory_PsCo_PolyAvg_toMK_mul
 -- name    : GlobalTheory.PsCo.PolyAvg.toMK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:12:09.671099+00:00
 -- url     : https://prove2.me/theorems/c80affa2-ba00-5831-a5a5-b1f398833c15

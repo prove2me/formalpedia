@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a2.Thm_GlobalTheory_AbTriv_triv_of_forall_thick
 -- name    : GlobalTheory.AbTriv.triv_of_forall_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:12:23.078763+00:00
 -- url     : https://prove2.me/theorems/31a22295-c863-582c-aeef-3790000e7456

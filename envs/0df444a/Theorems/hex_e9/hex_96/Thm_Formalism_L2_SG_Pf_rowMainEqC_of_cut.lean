@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_96.Thm_Formalism_L2_SG_Pf_rowMainEqC_of_cut
 -- name    : Formalism.L2.SG.Pf.rowMainEqC_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:53.10215+00:00
 -- url     : https://prove2.me/theorems/e99608b2-c383-5669-a24b-180e028b5c41

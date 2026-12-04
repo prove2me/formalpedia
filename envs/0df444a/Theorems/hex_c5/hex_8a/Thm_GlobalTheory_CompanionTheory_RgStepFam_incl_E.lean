@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_8a.Thm_GlobalTheory_CompanionTheory_RgStepFam_incl_E
 -- name    : GlobalTheory.CompanionTheory.RgStepFam.incl_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:54.852794+00:00
 -- url     : https://prove2.me/theorems/c58ad7a6-5643-59c7-915f-b84f5ff9f835

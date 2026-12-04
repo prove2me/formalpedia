@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2c.Thm_GlobalTheory_ConjSplit_finE_ratPt_units
 -- name    : GlobalTheory.ConjSplit.finE_ratPt_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:47:53.23952+00:00
 -- url     : https://prove2.me/theorems/8c2cdba8-d10f-5bb4-b512-08779ce4b3b7

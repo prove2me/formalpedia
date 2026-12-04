@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_53.Thm_GlobalTheory_MomT_SplitK_rat_int_of_isIntegral
 -- name    : GlobalTheory.MomT.SplitK.rat_int_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:05:15.033642+00:00
 -- url     : https://prove2.me/theorems/a653a740-2492-5af3-bebc-0edb2070745e

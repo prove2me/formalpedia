@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_49.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_qinv_gS_mem
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.qinv_gS_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:57:04.500386+00:00
 -- url     : https://prove2.me/theorems/2549942c-f0eb-55f9-8e91-28abb97d940e

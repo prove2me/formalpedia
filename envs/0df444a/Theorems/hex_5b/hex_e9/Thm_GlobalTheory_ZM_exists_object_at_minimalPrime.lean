@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e9.Thm_GlobalTheory_ZM_exists_object_at_minimalPrime
 -- name    : GlobalTheory.ZM.exists_object_at_minimalPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:09.73256+00:00
 -- url     : https://prove2.me/theorems/5be99b73-7681-58ef-bce2-15f5116e3dcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f3.Thm_UpperTheory_TP_RP_Der_Good_add
 -- name    : UpperTheory.TP.RP.Der.Good.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:10.129977+00:00
 -- url     : https://prove2.me/theorems/11f3313d-0983-50d8-be09-344108747103

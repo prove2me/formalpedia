@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b5.Thm_GlobalTheory_PolChar_resReal_locInf_neg_one
 -- name    : GlobalTheory.PolChar.resReal_locInf_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:43.038259+00:00
 -- url     : https://prove2.me/theorems/02b50591-b01d-58b6-ae98-01dba9f38103

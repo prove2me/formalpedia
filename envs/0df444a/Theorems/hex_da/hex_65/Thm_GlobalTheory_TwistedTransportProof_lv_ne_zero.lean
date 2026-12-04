@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_65.Thm_GlobalTheory_TwistedTransportProof_lv_ne_zero
 -- name    : GlobalTheory.TwistedTransportProof.lv_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:59.710004+00:00
 -- url     : https://prove2.me/theorems/da65b7fb-3723-5434-8a8d-573bafb17b4d

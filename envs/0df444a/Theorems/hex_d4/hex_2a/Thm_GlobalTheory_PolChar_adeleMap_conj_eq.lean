@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2a.Thm_GlobalTheory_PolChar_adeleMap_conj_eq
 -- name    : GlobalTheory.PolChar.adeleMap_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:36.350145+00:00
 -- url     : https://prove2.me/theorems/d42aefda-61c9-51a5-b406-7cdae54c798f

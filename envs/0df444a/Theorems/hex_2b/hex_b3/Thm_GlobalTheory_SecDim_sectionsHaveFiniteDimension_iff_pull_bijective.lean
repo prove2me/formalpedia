@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b3.Thm_GlobalTheory_SecDim_sectionsHaveFiniteDimension_iff_pull_bijective
 -- name    : GlobalTheory.SecDim.sectionsHaveFiniteDimension_iff_pull_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:39.295155+00:00
 -- url     : https://prove2.me/theorems/2bb368d1-4493-523b-8a56-2957c211c8eb

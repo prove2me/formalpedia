@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0b.Thm_GlobalTheory_EtaVal_datAt_of_uniformisation
 -- name    : GlobalTheory.EtaVal.datAt_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:06:59.406248+00:00
 -- url     : https://prove2.me/theorems/6d0b21fb-d314-5ef7-810c-e02e16eb7781

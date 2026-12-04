@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8b.Thm_Formalism_L2_SG_lowerTriangularModel_sum_split
 -- name    : Formalism.L2.SG.lowerTriangularModel.sum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:26:59.50615+00:00
 -- url     : https://prove2.me/theorems/528b7a00-48b2-53c8-9d14-51e0b60bd546

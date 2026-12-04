@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_69.Thm_GlobalTheory_FrameConj_levS_conj_frame
 -- name    : GlobalTheory.FrameConj.levS_conj_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:33.75523+00:00
 -- url     : https://prove2.me/theorems/7f690c89-5889-5aeb-96b6-5c5eb4a02d07

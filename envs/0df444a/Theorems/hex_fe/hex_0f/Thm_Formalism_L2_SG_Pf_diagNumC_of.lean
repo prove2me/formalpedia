@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0f.Thm_Formalism_L2_SG_Pf_diagNumC_of
 -- name    : Formalism.L2.SG.Pf.diagNumC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:14:41.976866+00:00
 -- url     : https://prove2.me/theorems/fe0f25e1-1381-5175-be9f-0d852c55c602

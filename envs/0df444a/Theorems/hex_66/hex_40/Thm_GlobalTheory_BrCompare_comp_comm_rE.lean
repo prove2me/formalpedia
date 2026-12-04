@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_40.Thm_GlobalTheory_BrCompare_comp_comm_rE
 -- name    : GlobalTheory.BrCompare.comp_comm_rE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:27:19.81935+00:00
 -- url     : https://prove2.me/theorems/6640cff8-b333-5dbd-9bab-aecc81e9cf4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9b.Thm_GlobalTheory_PsCo_Pc3_pB_isHermitian
 -- name    : GlobalTheory.PsCo.Pc3.pB_isHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:36:59.98107+00:00
 -- url     : https://prove2.me/theorems/399b66ff-077e-5f72-ae0f-492448da79f9

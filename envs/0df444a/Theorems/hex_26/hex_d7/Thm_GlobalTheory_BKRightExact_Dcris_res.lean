@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d7.Thm_GlobalTheory_BKRightExact_Dcris_res
 -- name    : GlobalTheory.BKRightExact.Dcris_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:02.738294+00:00
 -- url     : https://prove2.me/theorems/26d7fb6b-2724-5af0-ae87-41d743fd2f73

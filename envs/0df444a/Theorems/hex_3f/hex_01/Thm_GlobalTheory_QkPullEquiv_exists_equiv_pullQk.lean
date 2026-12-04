@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_01.Thm_GlobalTheory_QkPullEquiv_exists_equiv_pullQk
 -- name    : GlobalTheory.QkPullEquiv.exists_equiv_pullQk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:07.665151+00:00
 -- url     : https://prove2.me/theorems/3f01f2be-82cc-5214-a187-a534501c4e18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_71.Thm_GlobalTheory_PerfdLat_LatticeBaseChange_map_phiInv
 -- name    : GlobalTheory.PerfdLat.LatticeBaseChange.map_phiInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:02.547081+00:00
 -- url     : https://prove2.me/theorems/5e71e937-f153-58b6-b5c3-642e3065a834

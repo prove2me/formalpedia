@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_42.Thm_Formalism_FourierDecayAlt_P_PTieH_zeta_step
 -- name    : Formalism.FourierDecayAlt.P.PTieH.zeta_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:57.022179+00:00
 -- url     : https://prove2.me/theorems/7642b418-bb8d-5c11-8d50-566a8ada0071

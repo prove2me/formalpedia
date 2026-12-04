@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_eb.Thm_GlobalTheory_PolarisationModuleProof_sandwich_latMod
 -- name    : GlobalTheory.PolarisationModuleProof.sandwich_latMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:47:54.470828+00:00
 -- url     : https://prove2.me/theorems/0beb3122-1fdc-5753-91d5-9f122a482390

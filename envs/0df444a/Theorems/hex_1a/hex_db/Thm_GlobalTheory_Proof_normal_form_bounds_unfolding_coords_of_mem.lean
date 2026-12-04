@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_db.Thm_GlobalTheory_Proof_normal_form_bounds_unfolding_coords_of_mem
 -- name    : GlobalTheory.Proof.normal_form_bounds_unfolding.coords_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:47:24.394359+00:00
 -- url     : https://prove2.me/theorems/1adb02e9-126f-5a8e-96eb-5ca75062d952

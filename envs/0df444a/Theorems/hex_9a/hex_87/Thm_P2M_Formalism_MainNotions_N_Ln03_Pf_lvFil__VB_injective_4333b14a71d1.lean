@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_87.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_lvFil__VB_injective_4333b14a71d1
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_lvFil__VB_injective_4333b14a71d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:04:04.648973+00:00
 -- url     : https://prove2.me/theorems/9a87bfa6-43e5-5cd9-a073-a8c069143d76

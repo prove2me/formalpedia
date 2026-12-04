@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f6.Thm_GlobalTheory_T_thetaGroupK_trivial_of_principal_genericFibre_dvr
 -- name    : GlobalTheory.T.thetaGroupK_trivial_of_principal_genericFibre_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:09.246155+00:00
 -- url     : https://prove2.me/theorems/c0f6b58c-35eb-5a75-9e55-139986ed423e

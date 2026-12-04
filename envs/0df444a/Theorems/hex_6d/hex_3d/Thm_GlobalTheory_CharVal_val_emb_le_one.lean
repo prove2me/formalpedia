@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3d.Thm_GlobalTheory_CharVal_val_emb_le_one
 -- name    : GlobalTheory.CharVal.val_emb_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:00.062606+00:00
 -- url     : https://prove2.me/theorems/6d3d8e0b-7f44-5207-89bb-493abb7b396b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a9.Thm_GlobalTheory_KerRangeCount_triangle_add
 -- name    : GlobalTheory.KerRangeCount.triangle_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:09.293778+00:00
 -- url     : https://prove2.me/theorems/32a9b41d-595b-5d27-9d04-e5db2ba674ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bd.Thm_Formalism_L2_SG_LoopTieOf_gammaFixed_of_hypotheses
 -- name    : Formalism.L2.SG.LoopTieOf.gammaFixed_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:58.955773+00:00
 -- url     : https://prove2.me/theorems/7fbdd55f-99cc-559b-9a59-ad4d570ddda8

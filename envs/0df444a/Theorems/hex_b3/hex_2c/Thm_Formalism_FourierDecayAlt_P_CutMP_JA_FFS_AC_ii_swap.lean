@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_FFS_AC_ii_swap
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.FFS.AC.ii_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:46.168949+00:00
 -- url     : https://prove2.me/theorems/b32cd86e-6e37-5206-924a-27c51064fbdd

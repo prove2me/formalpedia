@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6c.Thm_Formalism_CohomologicalDescent_LR_MW_le_MV
 -- name    : Formalism.CohomologicalDescent.LR.MW_le_MV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:16.299309+00:00
 -- url     : https://prove2.me/theorems/5e6c5178-14c1-583e-a7d1-0cf9ae156747

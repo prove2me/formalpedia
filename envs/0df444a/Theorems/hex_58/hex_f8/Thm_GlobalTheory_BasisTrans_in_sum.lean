@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f8.Thm_GlobalTheory_BasisTrans_in_sum
 -- name    : GlobalTheory.BasisTrans.in_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:10.851636+00:00
 -- url     : https://prove2.me/theorems/58f83cac-fc6a-5ace-8df9-a6268ada616c

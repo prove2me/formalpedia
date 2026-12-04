@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_81.Thm_GlobalTheory_UU_FormalTorusPts_gpt_hom
 -- name    : GlobalTheory.UU.FormalTorusPts.gpt_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:56.451923+00:00
 -- url     : https://prove2.me/theorems/83817cd7-70e1-547a-a0f5-400330275445

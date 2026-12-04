@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_59.Thm_Formalism_L2_PairingIndexBounds_Rec_movesCompose_of_parts
 -- name    : Formalism.L2.PairingIndexBounds.Rec.movesCompose_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:37.098158+00:00
 -- url     : https://prove2.me/theorems/c05964fe-e9ba-52b6-8a0d-e944e7dcdd17

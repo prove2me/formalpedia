@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_95.Thm_GlobalTheory_LastSteps_frsF_mem
 -- name    : GlobalTheory.LastSteps.frsF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:54:22.802892+00:00
 -- url     : https://prove2.me/theorems/3295dd50-e1fc-5e68-9c3b-91ab572207b5

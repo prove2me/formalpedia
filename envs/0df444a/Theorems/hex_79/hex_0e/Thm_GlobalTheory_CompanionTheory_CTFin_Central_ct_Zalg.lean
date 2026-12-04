@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0e.Thm_GlobalTheory_CompanionTheory_CTFin_Central_ct_Zalg
 -- name    : GlobalTheory.CompanionTheory.CTFin.Central.ct_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:25.312126+00:00
 -- url     : https://prove2.me/theorems/790e380a-270e-52ae-9dae-474d6fffc8fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_fe.Thm_GlobalTheory_SymLevelMul_co_sum
 -- name    : GlobalTheory.SymLevelMul.co_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:52.71542+00:00
 -- url     : https://prove2.me/theorems/17feb649-2d6b-5f24-b91a-1ce183e3042d

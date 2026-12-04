@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d5.Thm_GlobalTheory_UnifDescent_fe_of_expandsAt
 -- name    : GlobalTheory.UnifDescent.fe_of_expandsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:24.875152+00:00
 -- url     : https://prove2.me/theorems/1ad52959-aec7-54d5-bd05-bc6a4d540d7d

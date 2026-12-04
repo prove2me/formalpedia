@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_05.Thm_GlobalTheory_SplitPlace_adj_mem
 -- name    : GlobalTheory.SplitPlace.adj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:26.009355+00:00
 -- url     : https://prove2.me/theorems/8f050c75-d988-53c8-b6aa-b41b734e22b4

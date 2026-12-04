@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_74.Thm_Formalism_L2_G_Model_ten_sideX
 -- name    : Formalism.L2.G.Model.ten_sideX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:21.345148+00:00
 -- url     : https://prove2.me/theorems/7974de23-9d1d-50d2-9bd0-faddaae9b5a1

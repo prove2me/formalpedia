@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fb.Thm_GlobalTheory_SplitFrameColumn_toEAf_finEmb
 -- name    : GlobalTheory.SplitFrameColumn.toEAf_finEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:11.406155+00:00
 -- url     : https://prove2.me/theorems/6afbafe5-80e8-5914-a61b-b99f0ddc13c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_04.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_q_pow_mem_of_generator
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.q_pow_mem_of_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:44:05.785825+00:00
 -- url     : https://prove2.me/theorems/5f04ad9a-8c04-582a-a9bf-3c95b28e2154

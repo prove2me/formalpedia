@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_40.Thm_GlobalTheory_HWL_Cmp_PerMap_beta_map
 -- name    : GlobalTheory.HWL.Cmp.PerMap.beta_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:36:45.491227+00:00
 -- url     : https://prove2.me/theorems/1b401814-f84b-5593-ad67-552c72ebcdd2

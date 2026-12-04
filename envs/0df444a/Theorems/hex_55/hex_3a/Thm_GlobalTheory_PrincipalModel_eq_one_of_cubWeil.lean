@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3a.Thm_GlobalTheory_PrincipalModel_eq_one_of_cubWeil
 -- name    : GlobalTheory.PrincipalModel.eq_one_of_cubWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:35.044042+00:00
 -- url     : https://prove2.me/theorems/553a6b57-80b5-5219-9dfc-70a24ba9d5f7

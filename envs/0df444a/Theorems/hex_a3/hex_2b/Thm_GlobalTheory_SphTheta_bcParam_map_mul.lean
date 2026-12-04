@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2b.Thm_GlobalTheory_SphTheta_bcParam_map_mul
 -- name    : GlobalTheory.SphTheta.bcParam_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:41.189306+00:00
 -- url     : https://prove2.me/theorems/a32b0867-8785-5fe0-bf7f-b3d5065d6ec7

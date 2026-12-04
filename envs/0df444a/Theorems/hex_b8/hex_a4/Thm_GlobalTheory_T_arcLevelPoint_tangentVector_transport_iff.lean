@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a4.Thm_GlobalTheory_T_arcLevelPoint_tangentVector_transport_iff
 -- name    : GlobalTheory.T.arcLevelPoint_tangentVector_transport_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:49:26.701133+00:00
 -- url     : https://prove2.me/theorems/b8a4b12c-3a3d-5872-822b-1dc0baeee2f9

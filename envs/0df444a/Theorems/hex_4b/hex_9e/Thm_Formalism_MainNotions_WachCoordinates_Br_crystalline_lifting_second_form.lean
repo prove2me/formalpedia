@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9e.Thm_Formalism_MainNotions_WachCoordinates_Br_crystalline_lifting_second_form
 -- name    : Formalism.MainNotions.WachCoordinates.Br.crystalline_lifting_second_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:51:49.972632+00:00
 -- url     : https://prove2.me/theorems/4b9e8aac-91f1-547f-9c17-e4bd7b962ebd

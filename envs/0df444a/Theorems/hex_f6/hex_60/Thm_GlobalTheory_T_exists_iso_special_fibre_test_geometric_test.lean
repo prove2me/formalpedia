@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_60.Thm_GlobalTheory_T_exists_iso_special_fibre_test_geometric_test
 -- name    : GlobalTheory.T.exists_iso_special_fibre_test_geometric_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:44.376293+00:00
 -- url     : https://prove2.me/theorems/f66012d0-f571-52f0-be69-0f37a9f94f34

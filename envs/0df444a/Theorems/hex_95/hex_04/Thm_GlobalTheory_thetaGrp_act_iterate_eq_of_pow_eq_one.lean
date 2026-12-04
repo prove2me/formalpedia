@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_04.Thm_GlobalTheory_thetaGrp_act_iterate_eq_of_pow_eq_one
 -- name    : GlobalTheory.thetaGrp_act_iterate_eq_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:56:25.501236+00:00
 -- url     : https://prove2.me/theorems/9504404b-6ddc-548e-99d4-6a711a842238

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_14.Thm_GlobalTheory_WeilSplit_stable_iff
 -- name    : GlobalTheory.WeilSplit.stable_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:36:08.332994+00:00
 -- url     : https://prove2.me/theorems/2814b9a1-4c17-5949-9c14-6a9baea5b46a

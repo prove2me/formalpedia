@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_82.Thm_Formalism_MainNotions_UnusedSlot80_LevC_rv_add
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.rv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:52:15.657022+00:00
 -- url     : https://prove2.me/theorems/b782643f-3dbd-52e6-9a35-249ed471c12d

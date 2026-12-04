@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_32.Thm_GlobalTheory_OneForm_imageLe_of_type
 -- name    : GlobalTheory.OneForm.imageLe_of_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:42.475586+00:00
 -- url     : https://prove2.me/theorems/c6323eb1-ae16-594a-9a0c-249aa5c6aa49

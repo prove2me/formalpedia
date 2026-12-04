@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_39.Thm_GlobalTheory_TypeSum_SobHS_sobolev_hilbertSchmidt
 -- name    : GlobalTheory.TypeSum.SobHS.sobolev_hilbertSchmidt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:07.797156+00:00
 -- url     : https://prove2.me/theorems/9539a065-e5d7-5f2b-a0eb-5cf2973057d7

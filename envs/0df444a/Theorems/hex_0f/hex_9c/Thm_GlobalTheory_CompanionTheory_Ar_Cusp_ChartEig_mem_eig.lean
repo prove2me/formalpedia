@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9c.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ChartEig_mem_eig
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ChartEig.mem_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:11.365293+00:00
 -- url     : https://prove2.me/theorems/0f9c0809-47c9-526f-8d34-caa7e1f0ddf7

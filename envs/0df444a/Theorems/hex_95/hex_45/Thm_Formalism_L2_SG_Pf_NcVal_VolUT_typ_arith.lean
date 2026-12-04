@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_45.Thm_Formalism_L2_SG_Pf_NcVal_VolUT_typ_arith
 -- name    : Formalism.L2.SG.Pf.NcVal.VolUT.typ_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:33:20.328321+00:00
 -- url     : https://prove2.me/theorems/954549bd-953a-5d3f-afb1-1ede8af5a2f8

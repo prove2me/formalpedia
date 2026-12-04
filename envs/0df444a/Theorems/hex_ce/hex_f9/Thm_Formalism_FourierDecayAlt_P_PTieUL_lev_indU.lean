@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f9.Thm_Formalism_FourierDecayAlt_P_PTieUL_lev_indU
 -- name    : Formalism.FourierDecayAlt.P.PTieUL.lev_indU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:33.095736+00:00
 -- url     : https://prove2.me/theorems/cef9d607-b839-5ab6-9fb6-7a8fa083f0b5

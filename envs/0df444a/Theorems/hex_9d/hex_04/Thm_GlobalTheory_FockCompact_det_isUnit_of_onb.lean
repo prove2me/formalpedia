@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_04.Thm_GlobalTheory_FockCompact_det_isUnit_of_onb
 -- name    : GlobalTheory.FockCompact.det_isUnit_of_onb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:49.636857+00:00
 -- url     : https://prove2.me/theorems/9d04e6f0-e0a0-509b-ba42-2dfa5da98abd

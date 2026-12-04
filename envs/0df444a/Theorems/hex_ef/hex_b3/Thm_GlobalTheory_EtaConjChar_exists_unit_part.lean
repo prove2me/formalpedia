@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b3.Thm_GlobalTheory_EtaConjChar_exists_unit_part
 -- name    : GlobalTheory.EtaConjChar.exists_unit_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:55:03.111525+00:00
 -- url     : https://prove2.me/theorems/efb36d7e-499d-527c-841a-41ed821385b1

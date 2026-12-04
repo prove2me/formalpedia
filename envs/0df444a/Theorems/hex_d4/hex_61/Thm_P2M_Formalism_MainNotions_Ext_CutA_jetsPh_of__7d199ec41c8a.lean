@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_61.Thm_P2M_Formalism_MainNotions_Ext_CutA_jetsPh_of__7d199ec41c8a
 -- name    : P2M_Formalism_MainNotions_Ext_CutA_jetsPh_of__7d199ec41c8a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:18:06.832178+00:00
 -- url     : https://prove2.me/theorems/d461819c-08b1-5207-93a6-b53abdaef94b

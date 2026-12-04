@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_83.Thm_GlobalTheory_T_twist_ampleBundle_translationBundle_iso_translate
 -- name    : GlobalTheory.T.twist_ampleBundle_translationBundle_iso_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:22.340156+00:00
 -- url     : https://prove2.me/theorems/5f833a31-b6a3-5ae4-b280-b563ec4a3cfd

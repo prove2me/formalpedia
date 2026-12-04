@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_32.Thm_ContinualHardness_Linear_lemma_A_6
 -- name    : ContinualHardness.Linear.lemma_A_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:12:43.843682+00:00
 -- url     : https://prove2.me/theorems/f6323635-8511-4a65-abcc-8dba20a0f427

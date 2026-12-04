@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e3.Thm_GlobalTheory_PairingFibre_lamEq_weilEq_over_ring
 -- name    : GlobalTheory.PairingFibre.lamEq_weilEq_over_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:06:54.841484+00:00
 -- url     : https://prove2.me/theorems/78e30cbb-d334-5567-918c-b51fe49be339

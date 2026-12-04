@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4a.Thm_actualMarkedLadderInfiniteOrIndependentlyKilledWithoutLevyFiltrationV1
 -- name    : actualMarkedLadderInfiniteOrIndependentlyKilledWithoutLevyFiltrationV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T20:44:53.420306+00:00
 -- url     : https://prove2.me/theorems/f44af2a0-52d4-548b-8d6d-c61d480e1bbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_30.Thm_GlobalTheory_QuotCoord_exists_wt_gen
 -- name    : GlobalTheory.QuotCoord.exists_wt_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:24.935704+00:00
 -- url     : https://prove2.me/theorems/2c30c31f-d911-5bb8-b172-33ba5840cb33

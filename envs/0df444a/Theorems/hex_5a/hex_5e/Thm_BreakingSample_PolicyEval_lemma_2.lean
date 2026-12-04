@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5e.Thm_BreakingSample_PolicyEval_lemma_2
 -- name    : BreakingSample.PolicyEval.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:51.811716+00:00
 -- url     : https://prove2.me/theorems/5a5e701f-8775-4631-bbd2-d6f6a41d8520

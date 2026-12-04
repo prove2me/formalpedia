@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_29.Thm_GlobalTheory_WeilDeligne_LabModel_kummer_eq_one_iff
 -- name    : GlobalTheory.WeilDeligne.LabModel.kummer_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:39.924745+00:00
 -- url     : https://prove2.me/theorems/1729db97-3323-5af6-8a14-40176956c1db

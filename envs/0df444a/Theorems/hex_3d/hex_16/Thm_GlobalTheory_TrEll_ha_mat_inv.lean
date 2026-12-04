@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_16.Thm_GlobalTheory_TrEll_ha_mat_inv
 -- name    : GlobalTheory.TrEll.ha_mat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:26.797003+00:00
 -- url     : https://prove2.me/theorems/3d1647a5-9057-554d-b227-0aabf4b73ae2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fd.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_JA_GA_hsVec_zero__f7da61d0f980
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_JA_GA_hsVec_zero__f7da61d0f980
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:35:54.809087+00:00
 -- url     : https://prove2.me/theorems/0efdd435-94bc-56c4-bdc1-3ef5ad6fe90a

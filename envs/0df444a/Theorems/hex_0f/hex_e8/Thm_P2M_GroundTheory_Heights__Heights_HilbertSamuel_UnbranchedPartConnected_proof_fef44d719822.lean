@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_UnbranchedPartConnected_proof_fef44d719822
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_UnbranchedPartConnected_proof_fef44d719822
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:40:43.844072+00:00
 -- url     : https://prove2.me/theorems/0fe83dc2-dbd5-5f3f-9900-c485ba98456b

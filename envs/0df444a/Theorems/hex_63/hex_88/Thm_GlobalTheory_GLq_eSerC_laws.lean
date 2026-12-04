@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_88.Thm_GlobalTheory_GLq_eSerC_laws
 -- name    : GlobalTheory.GLq.eSerC_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:53.018806+00:00
 -- url     : https://prove2.me/theorems/6388e2f1-b260-55a1-b5d3-829da59006fa

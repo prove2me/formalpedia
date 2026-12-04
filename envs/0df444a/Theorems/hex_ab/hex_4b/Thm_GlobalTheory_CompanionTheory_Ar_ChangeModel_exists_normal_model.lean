@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4b.Thm_GlobalTheory_CompanionTheory_Ar_ChangeModel_exists_normal_model
 -- name    : GlobalTheory.CompanionTheory.Ar.ChangeModel.exists_normal_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:01:27.982006+00:00
 -- url     : https://prove2.me/theorems/ab4b7e8a-025a-5fbd-9e0b-85f1b107c208

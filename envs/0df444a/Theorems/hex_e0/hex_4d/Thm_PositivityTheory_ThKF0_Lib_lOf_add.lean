@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4d.Thm_PositivityTheory_ThKF0_Lib_lOf_add
 -- name    : PositivityTheory.ThKF0.Lib.lOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:41.721289+00:00
 -- url     : https://prove2.me/theorems/e04d7d9a-6312-59a8-b74b-20548874a03e

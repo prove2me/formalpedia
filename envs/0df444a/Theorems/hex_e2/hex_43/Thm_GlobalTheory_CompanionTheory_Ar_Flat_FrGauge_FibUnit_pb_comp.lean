@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_43.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_pb_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FrGauge.FibUnit.pb_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:15.295173+00:00
 -- url     : https://prove2.me/theorems/e2431424-9fe7-529f-b7ff-4848f093e127

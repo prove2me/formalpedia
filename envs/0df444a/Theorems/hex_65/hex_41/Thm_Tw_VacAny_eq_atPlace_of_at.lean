@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_41.Thm_Tw_VacAny_eq_atPlace_of_at
 -- name    : Tw.VacAny.eq_atPlace_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:39.829154+00:00
 -- url     : https://prove2.me/theorems/65419e9b-420f-51ca-8f51-a8302436a754

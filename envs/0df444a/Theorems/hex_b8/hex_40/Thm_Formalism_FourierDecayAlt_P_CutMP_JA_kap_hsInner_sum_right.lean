@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_40.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_kap_hsInner_sum_right
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.kap_hsInner_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:10.414934+00:00
 -- url     : https://prove2.me/theorems/b8403280-b261-51bf-895f-0af294da1a6b

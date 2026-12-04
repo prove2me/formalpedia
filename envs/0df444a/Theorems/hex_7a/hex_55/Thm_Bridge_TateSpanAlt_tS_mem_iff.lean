@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_55.Thm_Bridge_TateSpanAlt_tS_mem_iff
 -- name    : Bridge.TateSpanAlt.tS_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:07.490987+00:00
 -- url     : https://prove2.me/theorems/7a552121-0996-5bbb-ab0e-e5bfdac3ca7e

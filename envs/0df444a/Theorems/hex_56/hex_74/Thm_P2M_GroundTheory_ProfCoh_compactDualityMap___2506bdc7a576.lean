@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_74.Thm_P2M_GroundTheory_ProfCoh_compactDualityMap___2506bdc7a576
 -- name    : P2M_GroundTheory_ProfCoh_compactDualityMap___2506bdc7a576
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:58.896508+00:00
 -- url     : https://prove2.me/theorems/5674ab11-2d07-57ac-b3f7-38a6afd58daa

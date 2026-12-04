@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2c.Thm_GlobalTheory_UU_ExpOnto_exists_sec_comb
 -- name    : GlobalTheory.UU.ExpOnto.exists_sec_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:54.239352+00:00
 -- url     : https://prove2.me/theorems/ce2cce4f-d919-513c-bfee-4d057a6c63d9

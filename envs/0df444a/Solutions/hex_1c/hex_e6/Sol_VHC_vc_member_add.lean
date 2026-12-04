@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VHC.vc_member_add
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T20:50:45.540628+00:00
 -- url     : https://prove2.me/submissions/cec8c2af-d9c1-48b2-a300-a38de7a870f6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_4a.hex_8d.Thm_VHC_VCMA_correct
 import Theorems.hex_34.hex_87.Thm_VHC_VCMA_reduction_polytime

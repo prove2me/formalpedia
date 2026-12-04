@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_99.Thm_P2M_Formalism_L2_SG_Pf_frameGenLoc_of__47982faac4f5
 -- name    : P2M_Formalism_L2_SG_Pf_frameGenLoc_of__47982faac4f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:05:25.758267+00:00
 -- url     : https://prove2.me/theorems/b5996d7a-3624-51ca-8e1f-8e9b4ae88929

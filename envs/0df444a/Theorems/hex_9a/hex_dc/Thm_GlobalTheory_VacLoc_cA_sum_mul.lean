@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_dc.Thm_GlobalTheory_VacLoc_cA_sum_mul
 -- name    : GlobalTheory.VacLoc.cA_sum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:29.373669+00:00
 -- url     : https://prove2.me/theorems/9adc30cf-0637-5d88-ad03-bd71ddee47d4

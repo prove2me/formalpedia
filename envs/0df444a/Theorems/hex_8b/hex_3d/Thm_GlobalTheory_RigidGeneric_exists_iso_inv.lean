@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3d.Thm_GlobalTheory_RigidGeneric_exists_iso_inv
 -- name    : GlobalTheory.RigidGeneric.exists_iso_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:07.608931+00:00
 -- url     : https://prove2.me/theorems/8b3dc386-ef55-5273-bba9-98baaf43f381

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_35.Thm_Formalism_IndefR_Eqv_Act_lift_X
 -- name    : Formalism.IndefR.Eqv.Act.lift_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:09.502242+00:00
 -- url     : https://prove2.me/theorems/8f35693b-f82d-5694-9509-2ceac23eaa7a

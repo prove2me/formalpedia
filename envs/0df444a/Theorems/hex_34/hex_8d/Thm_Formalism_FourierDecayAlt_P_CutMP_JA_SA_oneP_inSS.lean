@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_oneP_inSS
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.oneP_inSS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:26.203391+00:00
 -- url     : https://prove2.me/theorems/348db17a-78d8-5c72-a678-86948f506738

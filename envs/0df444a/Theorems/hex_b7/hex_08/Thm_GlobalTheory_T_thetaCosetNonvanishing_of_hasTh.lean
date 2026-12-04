@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_08.Thm_GlobalTheory_T_thetaCosetNonvanishing_of_hasTh
 -- name    : GlobalTheory.T.thetaCosetNonvanishing_of_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:56:29.606967+00:00
 -- url     : https://prove2.me/theorems/b7080e4a-0cef-5fcc-a4c0-47033a24915f

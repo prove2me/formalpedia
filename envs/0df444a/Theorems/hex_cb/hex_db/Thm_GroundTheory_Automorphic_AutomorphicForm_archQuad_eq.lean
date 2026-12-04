@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_db.Thm_GroundTheory_Automorphic_AutomorphicForm_archQuad_eq
 -- name    : GroundTheory.Automorphic.AutomorphicForm.archQuad_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:37.975265+00:00
 -- url     : https://prove2.me/theorems/cbdbbf8b-5e7c-59c1-a15e-392fd2428182

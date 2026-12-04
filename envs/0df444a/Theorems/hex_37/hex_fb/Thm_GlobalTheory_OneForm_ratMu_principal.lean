@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fb.Thm_GlobalTheory_OneForm_ratMu_principal
 -- name    : GlobalTheory.OneForm.ratMu_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:06.241021+00:00
 -- url     : https://prove2.me/theorems/37fbb3a1-bfcb-5737-b800-00470346fd49

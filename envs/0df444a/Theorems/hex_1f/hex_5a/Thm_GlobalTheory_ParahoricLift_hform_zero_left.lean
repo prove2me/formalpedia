@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5a.Thm_GlobalTheory_ParahoricLift_hform_zero_left
 -- name    : GlobalTheory.ParahoricLift.hform_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:34.194019+00:00
 -- url     : https://prove2.me/theorems/1f5a2e7e-5c98-5677-a224-93f50dab83d0

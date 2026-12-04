@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ab.Thm_Formalism_IndefR_Fin_PDB_mat_residues
 -- name    : Formalism.IndefR.Fin.PDB.mat_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:51:50.569186+00:00
 -- url     : https://prove2.me/theorems/28abf1ca-e1a6-555b-a3ea-403f3391eb9e

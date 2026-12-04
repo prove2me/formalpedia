@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b0.Thm_GlobalTheory_KeyFam_exists_iso_of_perLev
 -- name    : GlobalTheory.KeyFam.exists_iso_of_perLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:05.332631+00:00
 -- url     : https://prove2.me/theorems/77b096e9-aa03-556e-a256-0780cd1db707

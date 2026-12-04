@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f8.Thm_GlobalTheory_LieUnif_trace_level
 -- name    : GlobalTheory.LieUnif.trace_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:21:03.279775+00:00
 -- url     : https://prove2.me/theorems/b3f8e40a-fe1b-5212-9256-2230d3c2e7b5

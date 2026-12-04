@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_76.Thm_GlobalTheory_SymLevelMul_eq_sum_co
 -- name    : GlobalTheory.SymLevelMul.eq_sum_co
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:35.322273+00:00
 -- url     : https://prove2.me/theorems/4d76832b-7875-5ffd-b7e3-fb16a8fec4bd

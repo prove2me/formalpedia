@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_92.Thm_GlobalTheory_exists_oAct_of_field_extension
 -- name    : GlobalTheory.exists_oAct_of_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:36:59.896888+00:00
 -- url     : https://prove2.me/theorems/3392720e-3a9c-5f8a-8275-846f9beecb8e

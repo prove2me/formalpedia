@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cb.Thm_GlobalTheory_AdTh_LatOf_mem_latRat_iff
 -- name    : GlobalTheory.AdTh.LatOf.mem_latRat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:57:39.414333+00:00
 -- url     : https://prove2.me/theorems/5ccbbcd8-d20c-5311-8ee9-e159c582e16b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_57.Thm_GlobalTheory_ArcBasisIndep_isEig_iff
 -- name    : GlobalTheory.ArcBasisIndep.isEig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:23:51.409136+00:00
 -- url     : https://prove2.me/theorems/47570c93-16a5-566d-b0c2-f71ef52279a3

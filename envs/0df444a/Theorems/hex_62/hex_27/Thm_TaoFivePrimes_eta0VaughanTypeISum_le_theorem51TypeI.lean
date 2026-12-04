@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_27.Thm_TaoFivePrimes_eta0VaughanTypeISum_le_theorem51TypeI
 -- name    : TaoFivePrimes.eta0VaughanTypeISum_le_theorem51TypeI
--- status  : Open
+-- status  : Disproved
 -- author  : @andreaskapfer
 -- created : 2026-09-21T08:12:44.02977+00:00
 -- url     : https://prove2.me/theorems/62275301-9a4a-4c22-8111-2da44b4cb2f2

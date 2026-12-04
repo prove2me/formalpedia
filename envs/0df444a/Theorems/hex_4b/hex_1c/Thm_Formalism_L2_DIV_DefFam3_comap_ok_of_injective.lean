@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_1c.Thm_Formalism_L2_DIV_DefFam3_comap_ok_of_injective
 -- name    : Formalism.L2.DIV.DefFam3.comap_ok_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:03:49.682301+00:00
 -- url     : https://prove2.me/theorems/4b1ce816-3709-5628-b618-2caaf20228ed

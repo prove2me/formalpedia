@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_61.Thm_GlobalTheory_T_discreteAutomorphicRepGL_localComponent_isUnitarisable
 -- name    : GlobalTheory.T.discreteAutomorphicRepGL_localComponent_isUnitarisable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:21:53.73092+00:00
 -- url     : https://prove2.me/theorems/5861d707-8dd9-58f8-b4b6-e81b8ea03b15

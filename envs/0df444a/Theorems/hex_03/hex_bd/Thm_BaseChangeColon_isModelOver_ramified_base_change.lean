@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bd.Thm_BaseChangeColon_isModelOver_ramified_base_change
 -- name    : BaseChangeColon.isModelOver_ramified_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:25:09.973723+00:00
 -- url     : https://prove2.me/theorems/03bdedf9-4487-59b9-8b5c-ce60c3300701

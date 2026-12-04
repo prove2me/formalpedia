@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a9.Thm_Formalism_FourierDecayAlt_P_CutMP_capBeta_pd
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capBeta_pd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:52:40.518683+00:00
 -- url     : https://prove2.me/theorems/9fa9cfb1-11f2-51b6-a8ca-89d86719da58

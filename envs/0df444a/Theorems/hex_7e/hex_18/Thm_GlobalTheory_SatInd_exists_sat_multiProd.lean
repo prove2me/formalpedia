@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_18.Thm_GlobalTheory_SatInd_exists_sat_multiProd
 -- name    : GlobalTheory.SatInd.exists_sat_multiProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:09:09.233168+00:00
 -- url     : https://prove2.me/theorems/7e188cfe-612a-578c-8385-cfc50143f38c

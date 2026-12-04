@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c7.Thm_GlobalTheory_SymLevelInv_lamGBS_mul_inv
 -- name    : GlobalTheory.SymLevelInv.lamGBS_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:49.227945+00:00
 -- url     : https://prove2.me/theorems/57c755f2-78dd-55d6-8e40-50eeb75e1242

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_22.Thm_GlobalTheory_Ex_ThetaSeries_isThetaPt_of_thC
 -- name    : GlobalTheory.Ex.ThetaSeries.isThetaPt_of_thC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:49.173445+00:00
 -- url     : https://prove2.me/theorems/14222f80-5f9e-5c93-8e7f-c2302010d189

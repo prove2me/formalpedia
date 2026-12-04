@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a1.Thm_Formalism_IndefR_Eqv_KerDiag_bumpQ_eq_zero
 -- name    : Formalism.IndefR.Eqv.KerDiag.bumpQ_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:56:32.477405+00:00
 -- url     : https://prove2.me/theorems/69a1404b-3007-53b4-aee0-d0cee716bbfc

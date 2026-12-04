@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3e.Thm_GlobalTheory_ZM_EmbedLocal_exists_emb_projRep
 -- name    : GlobalTheory.ZM.EmbedLocal.exists_emb_projRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:43:32.693243+00:00
 -- url     : https://prove2.me/theorems/d63eac19-ee18-5eb9-ab71-660c88a33747

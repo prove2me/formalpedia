@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_23.Thm_PositivityTheory_ThKEnd_Cusp_LocB_le_mul_iff
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.le_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:58.743939+00:00
 -- url     : https://prove2.me/theorems/cb236468-fac7-50c4-85eb-0ff5ff9bd388

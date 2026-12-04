@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cb.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_gamma_fraction_in_ideal
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.gamma_fraction_in_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:17:39.297215+00:00
 -- url     : https://prove2.me/theorems/73cb2663-b687-5b45-9425-99124e4ab012

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a7.Thm_GlobalTheory_T_stepDatum_bounded_at_typePrime
 -- name    : GlobalTheory.T.stepDatum_bounded_at_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:46.514686+00:00
 -- url     : https://prove2.me/theorems/c8a730ca-0cf9-5eb5-809f-99bdb4fa9d4a

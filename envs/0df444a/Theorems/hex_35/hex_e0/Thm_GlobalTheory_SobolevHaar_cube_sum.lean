@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e0.Thm_GlobalTheory_SobolevHaar_cube_sum
 -- name    : GlobalTheory.SobolevHaar.cube_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:16:36.207266+00:00
 -- url     : https://prove2.me/theorems/35e0ee8f-d36f-5dd6-9d65-17bcc77f91d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bc.Thm_GlobalTheory_PerfdLat_CycElem_zeta_sub_one_mem_jacobson
 -- name    : GlobalTheory.PerfdLat.CycElem.zeta_sub_one_mem_jacobson
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:37.717656+00:00
 -- url     : https://prove2.me/theorems/9dbce1b7-1adf-5967-bd34-30b8eff900fa

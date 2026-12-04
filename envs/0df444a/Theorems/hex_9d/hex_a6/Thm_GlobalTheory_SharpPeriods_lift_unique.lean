@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a6.Thm_GlobalTheory_SharpPeriods_lift_unique
 -- name    : GlobalTheory.SharpPeriods.lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:46:17.818147+00:00
 -- url     : https://prove2.me/theorems/9da6866c-476c-5b92-87c1-d2ab4264c9cb

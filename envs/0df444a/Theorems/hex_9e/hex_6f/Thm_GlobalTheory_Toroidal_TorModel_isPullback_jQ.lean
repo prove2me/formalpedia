@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6f.Thm_GlobalTheory_Toroidal_TorModel_isPullback_jQ
 -- name    : GlobalTheory.Toroidal.TorModel.isPullback_jQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:47.085294+00:00
 -- url     : https://prove2.me/theorems/9e6f7bb2-ad78-5d5b-854e-e5897ba23e12

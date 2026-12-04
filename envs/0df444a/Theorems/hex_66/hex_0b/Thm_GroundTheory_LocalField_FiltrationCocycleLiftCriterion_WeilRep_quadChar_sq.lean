@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0b.Thm_GroundTheory_LocalField_FiltrationCocycleLiftCriterion_WeilRep_quadChar_sq
 -- name    : GroundTheory.LocalField.FiltrationCocycleLiftCriterion.WeilRep.quadChar_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:47.730378+00:00
 -- url     : https://prove2.me/theorems/660bc152-0f49-5aab-b970-f111b0efe889

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_55.Thm_GlobalTheory_SeamTransport_deriv_transport
 -- name    : GlobalTheory.SeamTransport.deriv_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:01.891963+00:00
 -- url     : https://prove2.me/theorems/325528da-0ead-527c-8519-a27b8b809c97

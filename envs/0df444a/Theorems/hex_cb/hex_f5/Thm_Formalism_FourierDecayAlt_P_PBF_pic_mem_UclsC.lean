@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f5.Thm_Formalism_FourierDecayAlt_P_PBF_pic_mem_UclsC
 -- name    : Formalism.FourierDecayAlt.P.PBF.pic_mem_UclsC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:47.915153+00:00
 -- url     : https://prove2.me/theorems/cbf5ca09-ff32-5c91-b336-e48314801dec

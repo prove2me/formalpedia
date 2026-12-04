@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1f.Thm_Formalism_L2_AlgTh_KH_prod_E
 -- name    : Formalism.L2.AlgTh.KH.prod_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:59.213486+00:00
 -- url     : https://prove2.me/theorems/741fad15-00b3-52a1-b4ca-accc6b293bee

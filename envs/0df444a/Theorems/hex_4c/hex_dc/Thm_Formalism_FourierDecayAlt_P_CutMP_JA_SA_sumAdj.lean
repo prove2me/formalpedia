@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_dc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_sumAdj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.sumAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:07.092485+00:00
 -- url     : https://prove2.me/theorems/4cdc3746-0060-5290-a5d7-35cd315af3d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_73.Thm_GlobalTheory_DownLift_GenFinite_integrableOn_downIntegrand
 -- name    : GlobalTheory.DownLift.GenFinite.integrableOn_downIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:55:08.5557+00:00
 -- url     : https://prove2.me/theorems/c0733f4b-6d92-57a1-9856-981cbd276644

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_91.Thm_GlobalTheory_NL_EvdR_dvd_part_sub
 -- name    : GlobalTheory.NL.EvdR.dvd_part_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:08.452237+00:00
 -- url     : https://prove2.me/theorems/a891b009-20a7-5516-abe0-45b33e374bf3

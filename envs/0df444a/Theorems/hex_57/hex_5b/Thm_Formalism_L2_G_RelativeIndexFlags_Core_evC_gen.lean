@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5b.Thm_Formalism_L2_G_RelativeIndexFlags_Core_evC_gen
 -- name    : Formalism.L2.G.RelativeIndexFlags.Core.evC_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:10:33.193215+00:00
 -- url     : https://prove2.me/theorems/575b792f-77c2-5444-963e-af7b3b18a3af

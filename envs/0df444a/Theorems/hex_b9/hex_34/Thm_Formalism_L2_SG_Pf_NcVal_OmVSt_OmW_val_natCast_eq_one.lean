@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_34.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmW_val_natCast_eq_one
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmW.val_natCast_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:11:45.931525+00:00
 -- url     : https://prove2.me/theorems/b934164b-2bbe-5720-ac73-fe9bd52645a6

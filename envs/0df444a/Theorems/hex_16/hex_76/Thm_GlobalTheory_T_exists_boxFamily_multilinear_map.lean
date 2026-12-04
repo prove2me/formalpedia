@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_76.Thm_GlobalTheory_T_exists_boxFamily_multilinear_map
 -- name    : GlobalTheory.T.exists_boxFamily_multilinear_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:25.644719+00:00
 -- url     : https://prove2.me/theorems/1676d30e-4494-5547-802f-fdc030c3c5a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ed.Thm_GlobalTheory_T_satakeParameter_spherical_product_spehQuotients
 -- name    : GlobalTheory.T.satakeParameter_spherical_product_spehQuotients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:17:56.38759+00:00
 -- url     : https://prove2.me/theorems/89ed575e-5329-5acf-b65a-0c3dca03b4d4

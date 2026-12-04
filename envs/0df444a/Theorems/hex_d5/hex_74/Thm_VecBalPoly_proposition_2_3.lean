@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_74.Thm_VecBalPoly_proposition_2_3
 -- name    : VecBalPoly.proposition_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T23:19:40.139912+00:00
 -- url     : https://prove2.me/theorems/d5740f9c-9b39-488f-ac99-743f0407029e

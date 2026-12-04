@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_50.Thm_GlobalTheory_HTW_RecS_Model_locC_eq_map
 -- name    : GlobalTheory.HTW.RecS.Model.locC_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:23:17.165087+00:00
 -- url     : https://prove2.me/theorems/ff5001be-9381-571c-885b-a479055e9aa2

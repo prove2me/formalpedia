@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a8.Thm_GlobalTheory_AbelianPartNorm_form_eq
 -- name    : GlobalTheory.AbelianPartNorm.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:59:32.406839+00:00
 -- url     : https://prove2.me/theorems/05a8e1d9-1b00-5eae-aed5-ba586c556d73

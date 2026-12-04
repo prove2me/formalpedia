@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_70.Thm_Formalism_L2_SG_LsDatumA_globalCount_of_module
 -- name    : Formalism.L2.SG.LsDatumA.globalCount_of_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:21:29.626127+00:00
 -- url     : https://prove2.me/theorems/8570947e-cd56-58c1-90ff-8cfcddb12269

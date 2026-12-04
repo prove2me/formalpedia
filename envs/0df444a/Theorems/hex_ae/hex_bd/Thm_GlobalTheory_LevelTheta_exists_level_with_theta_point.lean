@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_bd.Thm_GlobalTheory_LevelTheta_exists_level_with_theta_point
 -- name    : GlobalTheory.LevelTheta.exists_level_with_theta_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:44:35.939999+00:00
 -- url     : https://prove2.me/theorems/aebda6af-5b43-5929-9104-49b6c2022356

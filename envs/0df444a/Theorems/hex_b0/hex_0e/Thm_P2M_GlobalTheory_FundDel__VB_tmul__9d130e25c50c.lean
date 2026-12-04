@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0e.Thm_P2M_GlobalTheory_FundDel__VB_tmul__9d130e25c50c
 -- name    : P2M_GlobalTheory_FundDel__VB_tmul__9d130e25c50c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:35:14.468795+00:00
 -- url     : https://prove2.me/theorems/b00ef471-44b2-5f03-8c37-445ecf8f2889

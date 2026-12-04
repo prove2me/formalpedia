@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6e.Thm_GlobalTheory_TameQuot_eq_one_iff_mem_ineKer
 -- name    : GlobalTheory.TameQuot.eq_one_iff_mem_ineKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:33:58.914159+00:00
 -- url     : https://prove2.me/theorems/b86edbd7-a5b1-5d4f-94c6-788e813d4195

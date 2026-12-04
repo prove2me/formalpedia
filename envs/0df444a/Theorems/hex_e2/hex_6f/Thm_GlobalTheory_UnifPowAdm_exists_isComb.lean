@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6f.Thm_GlobalTheory_UnifPowAdm_exists_isComb
 -- name    : GlobalTheory.UnifPowAdm.exists_isComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:44:15.713945+00:00
 -- url     : https://prove2.me/theorems/e26ff1e1-520b-549a-8d27-5d02cdf4513f

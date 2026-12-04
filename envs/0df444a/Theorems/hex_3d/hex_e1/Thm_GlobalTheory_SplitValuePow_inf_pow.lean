@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e1.Thm_GlobalTheory_SplitValuePow_inf_pow
 -- name    : GlobalTheory.SplitValuePow.inf_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:19.328303+00:00
 -- url     : https://prove2.me/theorems/3de1e150-715f-539c-a8f1-032bfadbe2b7

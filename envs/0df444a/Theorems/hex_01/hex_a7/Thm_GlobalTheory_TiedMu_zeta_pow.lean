@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a7.Thm_GlobalTheory_TiedMu_zeta_pow
 -- name    : GlobalTheory.TiedMu.zeta_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:11.67888+00:00
 -- url     : https://prove2.me/theorems/01a75ce7-5a9f-564f-a778-dab5092cec56

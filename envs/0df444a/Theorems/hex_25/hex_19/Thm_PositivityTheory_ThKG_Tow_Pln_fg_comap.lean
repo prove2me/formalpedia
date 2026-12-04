@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_19.Thm_PositivityTheory_ThKG_Tow_Pln_fg_comap
 -- name    : PositivityTheory.ThKG.Tow.Pln.fg_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:51.554528+00:00
 -- url     : https://prove2.me/theorems/25191183-1417-5102-8129-672e199d96ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_31.Thm_GlobalTheory_AbelianPDiv_exists_isPullback
 -- name    : GlobalTheory.AbelianPDiv.exists_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:47:38.129654+00:00
 -- url     : https://prove2.me/theorems/fd3196a2-fc3b-55ea-9041-28ab736ace27

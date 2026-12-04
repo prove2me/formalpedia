@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_HT_TwDer_der_const
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.TwDer.der_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:04:19.717742+00:00
 -- url     : https://prove2.me/theorems/c99400f3-f941-5fe0-87b1-636d44ca8d19

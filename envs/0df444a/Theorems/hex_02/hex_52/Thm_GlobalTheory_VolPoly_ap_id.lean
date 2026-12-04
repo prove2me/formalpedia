@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_52.Thm_GlobalTheory_VolPoly_ap_id
 -- name    : GlobalTheory.VolPoly.ap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:48.547161+00:00
 -- url     : https://prove2.me/theorems/02523a82-4846-57ff-ae58-cdb8b4419580

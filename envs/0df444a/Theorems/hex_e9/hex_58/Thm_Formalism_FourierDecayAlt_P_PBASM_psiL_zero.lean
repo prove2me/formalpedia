@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_58.Thm_Formalism_FourierDecayAlt_P_PBASM_psiL_zero
 -- name    : Formalism.FourierDecayAlt.P.PBASM.psiL_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:50.282525+00:00
 -- url     : https://prove2.me/theorems/e95806a9-9f58-58dd-84b6-f91b6204cc96

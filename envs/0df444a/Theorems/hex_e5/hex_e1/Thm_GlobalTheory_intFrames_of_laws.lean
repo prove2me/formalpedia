@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e1.Thm_GlobalTheory_intFrames_of_laws
 -- name    : GlobalTheory.intFrames_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:23:44.515984+00:00
 -- url     : https://prove2.me/theorems/e5e14b86-8c9d-597c-8406-00b3aaf78b12

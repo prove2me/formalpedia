@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6a.Thm_GlobalTheory_exists_qk_pull_equiv
 -- name    : GlobalTheory.exists_qk_pull_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:00.67216+00:00
 -- url     : https://prove2.me/theorems/ab6a3e3a-79cb-5001-b350-c7e3566c3129

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_9e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_dR_pos
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.dR_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:59.209526+00:00
 -- url     : https://prove2.me/theorems/229e451c-707b-5338-b9f2-4ace8dc3f5e3

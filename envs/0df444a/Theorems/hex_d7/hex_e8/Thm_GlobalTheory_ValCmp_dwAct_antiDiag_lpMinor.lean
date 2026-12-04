@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e8.Thm_GlobalTheory_ValCmp_dwAct_antiDiag_lpMinor
 -- name    : GlobalTheory.ValCmp.dwAct_antiDiag_lpMinor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:32:45.438552+00:00
 -- url     : https://prove2.me/theorems/d7e83dcd-dfca-5ca2-afbb-66c57f5d296c

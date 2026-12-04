@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b3.Thm_GlobalTheory_mul_mul_entry_mem_Ov
 -- name    : GlobalTheory.mul_mul_entry_mem_Ov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:49.520567+00:00
 -- url     : https://prove2.me/theorems/f3b3e428-35d3-5bb4-bfe4-5669cad941be

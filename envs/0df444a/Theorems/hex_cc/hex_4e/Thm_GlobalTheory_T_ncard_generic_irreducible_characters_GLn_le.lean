@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4e.Thm_GlobalTheory_T_ncard_generic_irreducible_characters_GLn_le
 -- name    : GlobalTheory.T.ncard_generic_irreducible_characters_GLn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:44:37.229432+00:00
 -- url     : https://prove2.me/theorems/cc4e6071-477c-5293-ab69-d37ae168d645

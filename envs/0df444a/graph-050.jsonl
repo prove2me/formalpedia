@@ -44682,8 +44682,8 @@
 {"parent": "TightQLearning.eq_34_35", "child": "TightQLearning_qStar", "via": ["statement"]}
 {"parent": "TightQLearning.eq_34_35", "child": "TightQLearning_syncQ", "via": ["statement"]}
 {"parent": "TightQLearning.eq_34_35", "child": "TightQLearning_weight", "via": ["statement"]}
-{"parent": "TightQLearning.eq_68_70", "child": "TightQLearning_RateBand", "via": ["statement"]}
-{"parent": "TightQLearning.eq_68_70", "child": "TightQLearning_weight", "via": ["statement"]}
+{"parent": "TightQLearning.eq_68_70", "child": "TightQLearning_RateBand", "via": ["solution", "statement"]}
+{"parent": "TightQLearning.eq_68_70", "child": "TightQLearning_weight", "via": ["solution", "statement"]}
 {"parent": "TightQLearning.eq_90_94", "child": "TightQLearning_windowMax", "via": ["statement"]}
 {"parent": "TightQLearning.eq_95", "child": "BreakingSample_Perturbed_Model", "via": ["statement"]}
 {"parent": "TightQLearning.eq_95", "child": "TightQLearning_qStar", "via": ["statement"]}
@@ -45255,7 +45255,7 @@
 {"parent": "TimeSpaceMA_tensorEncode", "child": "TimeSpaceMA_SubsetSumCode", "via": ["statement"]}
 {"parent": "TimeVaryingGames.bregman_lower_bound", "child": "TimeVaryingGames_DGF", "via": ["solution", "statement"]}
 {"parent": "TimeVaryingGames.exists_unique_nash", "child": "TimeVaryingGames_ContinuousGame", "via": ["statement"]}
-{"parent": "TimeVaryingGames.lemma_1", "child": "TimeVaryingGames_Weights", "via": ["statement"]}
+{"parent": "TimeVaryingGames.lemma_1", "child": "TimeVaryingGames_Weights", "via": ["solution", "statement"]}
 {"parent": "TimeVaryingGames.lemma_2", "child": "TimeVaryingGames_ContinuousGame", "via": ["statement"]}
 {"parent": "TimeVaryingGames.lemma_2", "child": "TimeVaryingGames_MirrorDescent", "via": ["statement"]}
 {"parent": "TimeVaryingGames.lemma_2", "child": "TimeVaryingGames_Weights", "via": ["statement"]}
@@ -71182,10 +71182,10 @@
 {"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_Instance", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_rfSup", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_zLF", "via": ["solution", "statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_Instance", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_MultFeasible", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_rfSup", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_zRF", "via": ["statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_Instance", "via": ["solution", "statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_MultFeasible", "via": ["solution", "statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_rfSup", "via": ["solution", "statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_zRF", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_Instance", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_rfSup", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_zF", "via": ["solution", "statement"]}
@@ -88523,7 +88523,7 @@
 {"parent": "UCalibDirichlet.lemma_2_3", "child": "UCalibDirichlet_Lam", "via": ["statement"]}
 {"parent": "UCalibDirichlet.lemma_2_3", "child": "UCalibDirichlet_VF", "via": ["statement"]}
 {"parent": "UCalibDirichlet.lemma_A_1", "child": "UCalibDirichlet_bern", "via": ["statement"]}
-{"parent": "UCalibDirichlet.lemma_B_1", "child": "UCalibDirichlet_bern", "via": ["statement"]}
+{"parent": "UCalibDirichlet.lemma_B_1", "child": "UCalibDirichlet_bern", "via": ["solution", "statement"]}
 {"parent": "UCalibDirichlet.lemma_B_2", "child": "UCalibDirichlet_bern", "via": ["statement"]}
 {"parent": "UCalibDirichlet.lemma_D_6", "child": "UCalibDirichlet_bern", "via": ["statement"]}
 {"parent": "UCalibDirichlet.lemma_D_6", "child": "UCalibDirichlet_multBern", "via": ["statement"]}

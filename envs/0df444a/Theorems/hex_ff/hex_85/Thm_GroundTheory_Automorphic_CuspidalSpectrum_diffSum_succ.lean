@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_85.Thm_GroundTheory_Automorphic_CuspidalSpectrum_diffSum_succ
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.diffSum_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:29.785504+00:00
 -- url     : https://prove2.me/theorems/ff85471a-142d-5f30-bec6-ac0e9103f56d

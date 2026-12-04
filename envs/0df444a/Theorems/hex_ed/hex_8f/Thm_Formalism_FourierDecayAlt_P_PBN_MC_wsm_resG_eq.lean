@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8f.Thm_Formalism_FourierDecayAlt_P_PBN_MC_wsm_resG_eq
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.wsm_resG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:19.439053+00:00
 -- url     : https://prove2.me/theorems/ed8f1472-5388-5831-bcdf-749e8258008e

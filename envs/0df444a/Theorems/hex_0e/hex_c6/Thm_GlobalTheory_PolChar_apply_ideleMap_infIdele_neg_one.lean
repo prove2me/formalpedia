@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c6.Thm_GlobalTheory_PolChar_apply_ideleMap_infIdele_neg_one
 -- name    : GlobalTheory.PolChar.apply_ideleMap_infIdele_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:30.013153+00:00
 -- url     : https://prove2.me/theorems/0ec629c9-9c2b-529f-b29d-0b8647915b1e

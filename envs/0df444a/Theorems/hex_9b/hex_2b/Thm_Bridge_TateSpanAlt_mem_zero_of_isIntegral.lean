@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2b.Thm_Bridge_TateSpanAlt_mem_zero_of_isIntegral
 -- name    : Bridge.TateSpanAlt.mem_zero_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:07.49716+00:00
 -- url     : https://prove2.me/theorems/9b2b3782-7b9b-5fba-8a49-b551550ed50e

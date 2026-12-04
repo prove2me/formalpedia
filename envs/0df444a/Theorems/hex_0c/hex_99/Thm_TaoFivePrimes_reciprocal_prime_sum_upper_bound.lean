@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_99.Thm_TaoFivePrimes_reciprocal_prime_sum_upper_bound
 -- name    : TaoFivePrimes.reciprocal_prime_sum_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-09-24T13:46:12.5144+00:00
 -- url     : https://prove2.me/theorems/0c99c729-0600-44b2-9e4c-10e5012a2be3

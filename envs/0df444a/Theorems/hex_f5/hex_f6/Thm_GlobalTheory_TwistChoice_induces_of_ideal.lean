@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f6.Thm_GlobalTheory_TwistChoice_induces_of_ideal
 -- name    : GlobalTheory.TwistChoice.induces_of_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:30.701061+00:00
 -- url     : https://prove2.me/theorems/f5f60d93-c77f-5af6-b919-5241557f513d

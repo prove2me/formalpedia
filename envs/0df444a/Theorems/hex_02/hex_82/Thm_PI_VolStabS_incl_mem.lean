@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_82.Thm_PI_VolStabS_incl_mem
 -- name    : PI.VolStabS.incl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:57.345468+00:00
 -- url     : https://prove2.me/theorems/0282d94c-4fcc-502c-a4ab-409d8081b571

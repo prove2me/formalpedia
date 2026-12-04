@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_42.Thm_GlobalTheory_CompanionTheory_PairMult_COU_MorQ_lF
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.MorQ.lF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:57.290435+00:00
 -- url     : https://prove2.me/theorems/7842edf5-a2da-5a6d-95a4-09b27094238b

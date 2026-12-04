@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a7.Thm_CrystallineSemistableComparison_Pb_globVanSt_h
 -- name    : CrystallineSemistableComparison.Pb.globVanSt_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:09:27.511152+00:00
 -- url     : https://prove2.me/theorems/a5a75ecf-20ba-5390-99da-e105e2f060f0

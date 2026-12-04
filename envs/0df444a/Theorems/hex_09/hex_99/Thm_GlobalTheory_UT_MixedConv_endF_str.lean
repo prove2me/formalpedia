@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_99.Thm_GlobalTheory_UT_MixedConv_endF_str
 -- name    : GlobalTheory.UT.MixedConv.endF_str
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:16.319152+00:00
 -- url     : https://prove2.me/theorems/0999ada3-6927-5e68-b1b7-f7c69e8de0f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f7.Thm_GlobalTheory_FlagBase_SiegelUnfold_tsum_absNorm_pow_inv
 -- name    : GlobalTheory.FlagBase.SiegelUnfold.tsum_absNorm_pow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:05.334857+00:00
 -- url     : https://prove2.me/theorems/c5f7d661-2df1-5935-a240-04a0bfd2b217

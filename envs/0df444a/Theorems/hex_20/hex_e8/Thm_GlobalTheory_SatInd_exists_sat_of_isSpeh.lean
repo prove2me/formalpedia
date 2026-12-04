@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e8.Thm_GlobalTheory_SatInd_exists_sat_of_isSpeh
 -- name    : GlobalTheory.SatInd.exists_sat_of_isSpeh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:07:43.792153+00:00
 -- url     : https://prove2.me/theorems/20e8665a-ae98-5c95-835e-8acb484c638c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_88.Thm_GlobalTheory_exists_pelUnif_of_unifPow
 -- name    : GlobalTheory.exists_pelUnif_of_unifPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:27.916411+00:00
 -- url     : https://prove2.me/theorems/cd881902-e81f-5962-aa69-12b7e93ad80c

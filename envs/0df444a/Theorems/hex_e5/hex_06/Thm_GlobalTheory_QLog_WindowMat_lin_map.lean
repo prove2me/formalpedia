@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_06.Thm_GlobalTheory_QLog_WindowMat_lin_map
 -- name    : GlobalTheory.QLog.WindowMat.lin_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:38.130655+00:00
 -- url     : https://prove2.me/theorems/e506d1fd-3935-59cf-9235-037ab2a37420

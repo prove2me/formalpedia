@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a2.Thm_Formalism_MainNotions_BridgeRowsGenus_rows_one_genus_of_local
 -- name    : Formalism.MainNotions.BridgeRowsGenus.rows_one_genus_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:38.672162+00:00
 -- url     : https://prove2.me/theorems/dda23ec5-0425-592a-9a17-93a3625b438a

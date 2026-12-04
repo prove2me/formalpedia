@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8a.Thm_GlobalTheory_SS_AmpCub_cube_symm
 -- name    : GlobalTheory.SS.AmpCub.cube_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:23.769737+00:00
 -- url     : https://prove2.me/theorems/a18abcde-aafe-5c04-9ea7-3aa9eb00a12f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e1.Thm_GlobalTheory_T_embeddedAbelianVariety_cutOut_by_torsionForms
 -- name    : GlobalTheory.T.embeddedAbelianVariety_cutOut_by_torsionForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:38.468164+00:00
 -- url     : https://prove2.me/theorems/f1e13c0d-bf06-5815-9a8a-cb54fb890c70

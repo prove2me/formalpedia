@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_70.Thm_GlobalTheory_VolEx_vol_of_eventually
 -- name    : GlobalTheory.VolEx.vol_of_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:11.018394+00:00
 -- url     : https://prove2.me/theorems/f07038bc-72ae-51b7-ad3e-9284029a7160

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_26.Thm_GlobalTheory_DefiniteMass_mass_eq_of_sameGenus
 -- name    : GlobalTheory.DefiniteMass.mass_eq_of_sameGenus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:32.193522+00:00
 -- url     : https://prove2.me/theorems/b026aad8-0ea7-587a-8e60-45e668ccb229

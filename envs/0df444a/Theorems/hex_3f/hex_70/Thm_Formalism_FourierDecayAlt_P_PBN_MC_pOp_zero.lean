@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_70.Thm_Formalism_FourierDecayAlt_P_PBN_MC_pOp_zero
 -- name    : Formalism.FourierDecayAlt.P.PBN.MC.pOp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:24.545152+00:00
 -- url     : https://prove2.me/theorems/3f702cc3-61af-564f-b271-0d2ae4fbe117

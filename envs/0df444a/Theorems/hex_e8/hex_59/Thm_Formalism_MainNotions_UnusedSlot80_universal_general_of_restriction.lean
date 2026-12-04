@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_59.Thm_Formalism_MainNotions_UnusedSlot80_universal_general_of_restriction
 -- name    : Formalism.MainNotions.UnusedSlot80.universal_general_of_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:52:52.85927+00:00
 -- url     : https://prove2.me/theorems/e85976c5-1bf6-46fd-aca1-f04a47bd9b2e

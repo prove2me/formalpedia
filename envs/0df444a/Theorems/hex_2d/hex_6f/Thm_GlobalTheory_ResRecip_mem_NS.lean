@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6f.Thm_GlobalTheory_ResRecip_mem_NS
 -- name    : GlobalTheory.ResRecip.mem_NS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:51.326234+00:00
 -- url     : https://prove2.me/theorems/2d6f6760-e77f-5c77-8c0d-e0007ac6c62f

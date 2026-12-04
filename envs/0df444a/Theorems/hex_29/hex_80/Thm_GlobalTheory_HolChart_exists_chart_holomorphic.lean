@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_GlobalTheory_HolChart_exists_chart_holomorphic
 -- name    : GlobalTheory.HolChart.exists_chart_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:19.950689+00:00
 -- url     : https://prove2.me/theorems/2980dca4-916b-59ab-aa46-402ad2051c47

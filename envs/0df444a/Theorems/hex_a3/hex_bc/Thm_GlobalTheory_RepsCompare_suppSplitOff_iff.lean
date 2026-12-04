@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_bc.Thm_GlobalTheory_RepsCompare_suppSplitOff_iff
 -- name    : GlobalTheory.RepsCompare.suppSplitOff_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T12:20:57.599653+00:00
 -- url     : https://prove2.me/theorems/a3bc44af-0554-58b8-bbff-5d390be4c86d

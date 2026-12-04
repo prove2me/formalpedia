@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_99.Thm_GlobalTheory_Proof_LatticeNormalFormUnipotent_exists_adapted
 -- name    : GlobalTheory.Proof.LatticeNormalFormUnipotent.exists_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:41.980964+00:00
 -- url     : https://prove2.me/theorems/0f99df56-2c7e-5953-a918-4e66f836a89f

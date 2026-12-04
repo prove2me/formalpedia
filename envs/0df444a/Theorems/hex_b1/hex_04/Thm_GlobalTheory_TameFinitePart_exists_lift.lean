@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_04.Thm_GlobalTheory_TameFinitePart_exists_lift
 -- name    : GlobalTheory.TameFinitePart.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:37.515938+00:00
 -- url     : https://prove2.me/theorems/b104a676-2b0a-56af-bda3-8e7769d07239

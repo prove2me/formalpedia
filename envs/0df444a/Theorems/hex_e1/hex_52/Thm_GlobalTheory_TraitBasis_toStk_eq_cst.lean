@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_52.Thm_GlobalTheory_TraitBasis_toStk_eq_cst
 -- name    : GlobalTheory.TraitBasis.toStk_eq_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:45.394265+00:00
 -- url     : https://prove2.me/theorems/e152ed45-3e24-5989-9ebe-d1b53fae1fb1

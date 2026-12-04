@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e7.Thm_GlobalTheory_WinLift_isNil_of_map
 -- name    : GlobalTheory.WinLift.isNil_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:16.862038+00:00
 -- url     : https://prove2.me/theorems/e6e7fc4c-d557-5b82-b721-1bdcaf8167de

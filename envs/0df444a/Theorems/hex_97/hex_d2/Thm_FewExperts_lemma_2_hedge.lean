@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d2.Thm_FewExperts_lemma_2_hedge
 -- name    : FewExperts.lemma_2_hedge
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:52:56.01034+00:00
 -- url     : https://prove2.me/theorems/97d24292-2545-4cdf-8471-627046bb0f52

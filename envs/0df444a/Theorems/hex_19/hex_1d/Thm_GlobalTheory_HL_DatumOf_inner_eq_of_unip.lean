@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1d.Thm_GlobalTheory_HL_DatumOf_inner_eq_of_unip
 -- name    : GlobalTheory.HL.DatumOf.inner_eq_of_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:55:12.97772+00:00
 -- url     : https://prove2.me/theorems/191d2c35-beaa-55ec-b571-a87dfc70a967

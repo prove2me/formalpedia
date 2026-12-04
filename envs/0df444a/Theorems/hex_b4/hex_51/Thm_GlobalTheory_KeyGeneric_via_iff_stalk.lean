@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_51.Thm_GlobalTheory_KeyGeneric_via_iff_stalk
 -- name    : GlobalTheory.KeyGeneric.via_iff_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:46:22.163582+00:00
 -- url     : https://prove2.me/theorems/b451eabd-b9a2-56cd-abd6-ba38d47afa26

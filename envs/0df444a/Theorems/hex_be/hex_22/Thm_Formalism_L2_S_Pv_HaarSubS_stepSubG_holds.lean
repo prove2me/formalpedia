@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_22.Thm_Formalism_L2_S_Pv_HaarSubS_stepSubG_holds
 -- name    : Formalism.L2.S.Pv.HaarSubS.stepSubG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:18.687596+00:00
 -- url     : https://prove2.me/theorems/be22fdcb-d1bc-512d-93aa-136c293ce1cf

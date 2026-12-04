@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_60.Thm_GlobalTheory_GoodLatDescent_span_MK_good
 -- name    : GlobalTheory.GoodLatDescent.span_MK_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:22:14.563075+00:00
 -- url     : https://prove2.me/theorems/2b604de4-d4f2-52dc-93d1-c324c2f91edf

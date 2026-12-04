@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_06.Thm_GlobalTheory_SpehInfChar_exists_iwasawa
 -- name    : GlobalTheory.SpehInfChar.exists_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:34:26.78717+00:00
 -- url     : https://prove2.me/theorems/e106cc38-cfa6-5b99-8282-7337b401536c

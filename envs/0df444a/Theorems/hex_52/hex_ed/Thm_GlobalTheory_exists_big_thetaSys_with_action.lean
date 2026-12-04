@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ed.Thm_GlobalTheory_exists_big_thetaSys_with_action
 -- name    : GlobalTheory.exists_big_thetaSys_with_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:37.924522+00:00
 -- url     : https://prove2.me/theorems/52ed3bed-9a03-55a3-b0e6-7fd27be8d105

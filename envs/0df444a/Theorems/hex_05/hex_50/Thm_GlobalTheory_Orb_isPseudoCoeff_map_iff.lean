@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_50.Thm_GlobalTheory_Orb_isPseudoCoeff_map_iff
 -- name    : GlobalTheory.Orb.isPseudoCoeff_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:44.391217+00:00
 -- url     : https://prove2.me/theorems/0550da54-a904-5e7b-a41f-d0d74a24ded2

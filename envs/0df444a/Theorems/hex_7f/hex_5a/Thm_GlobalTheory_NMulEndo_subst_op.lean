@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5a.Thm_GlobalTheory_NMulEndo_subst_op
 -- name    : GlobalTheory.NMulEndo.subst_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:49:44.698156+00:00
 -- url     : https://prove2.me/theorems/7f5abd9d-3e9c-574f-bce6-ac074085150c

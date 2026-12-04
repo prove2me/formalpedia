@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_46.Thm_GroundTheory_Global_invConst_map
 -- name    : GroundTheory.Global.invConst_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:57:31.759054+00:00
 -- url     : https://prove2.me/theorems/2446e548-ab13-5403-aa90-b57fe4c5ed4f

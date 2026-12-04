@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_40.Thm_GlobalTheory_CompanionTheory_Ar_Sl_FrameFn_top_le_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.FrameFn.top_le_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:29.896378+00:00
 -- url     : https://prove2.me/theorems/be40ca4b-0aef-508e-b6c9-a3742c001e8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1f.Thm_Formalism_L2_G_Pend_kapG_ne_zero
 -- name    : Formalism.L2.G.Pend.kapG_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:44:29.846849+00:00
 -- url     : https://prove2.me/theorems/151ff8c7-828f-5ad5-a6eb-c7385e1147e5

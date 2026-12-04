@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c9.Thm_GlobalTheory_FrameMove_exists_isTanAt
 -- name    : GlobalTheory.FrameMove.exists_isTanAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:40.492012+00:00
 -- url     : https://prove2.me/theorems/19c92b4b-8f7f-5b84-905a-a55230dcb2a9

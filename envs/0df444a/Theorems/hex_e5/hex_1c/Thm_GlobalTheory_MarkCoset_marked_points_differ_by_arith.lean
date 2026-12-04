@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_GlobalTheory_MarkCoset_marked_points_differ_by_arith
 -- name    : GlobalTheory.MarkCoset.marked_points_differ_by_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:01.779491+00:00
 -- url     : https://prove2.me/theorems/e51cf3aa-7e3e-5e2a-9c27-5a135b17eff3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ee.Thm_P2M_Formalism_L2_SG_Pf_LocJEq_phi__S_0efcfcc88c3a
 -- name    : P2M_Formalism_L2_SG_Pf_LocJEq_phi__S_0efcfcc88c3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:18:42.652425+00:00
 -- url     : https://prove2.me/theorems/e8ee50ff-0be6-5d46-b43f-88479d111630

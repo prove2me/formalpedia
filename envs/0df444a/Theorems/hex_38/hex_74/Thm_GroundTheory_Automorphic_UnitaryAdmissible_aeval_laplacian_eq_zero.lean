@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_74.Thm_GroundTheory_Automorphic_UnitaryAdmissible_aeval_laplacian_eq_zero
 -- name    : GroundTheory.Automorphic.UnitaryAdmissible.aeval_laplacian_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:18:08.267988+00:00
 -- url     : https://prove2.me/theorems/38744d13-c1c6-50da-9660-52a75919a435

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ed.Thm_GlobalTheory_AbsTwist_eq_zero_of_normOne
 -- name    : GlobalTheory.AbsTwist.eq_zero_of_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:02.733495+00:00
 -- url     : https://prove2.me/theorems/e2edf143-4edb-50b0-b37b-8a27776ef9af

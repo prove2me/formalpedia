@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_81.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_slope_ramified_induced_prime_field
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.slope_ramified_induced_prime_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:58:28.074603+00:00
 -- url     : https://prove2.me/theorems/a781774f-da79-5d5f-afb3-3d92b541cfbb

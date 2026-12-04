@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_56.Thm_GlobalTheory_UnramZl_deg_eq_nat
 -- name    : GlobalTheory.UnramZl.deg_eq_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:52:24.995642+00:00
 -- url     : https://prove2.me/theorems/e2567665-eee9-505b-a332-d084a3fb67aa

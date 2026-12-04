@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_af.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_hsInner_smul_self
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.hsInner_smul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:07.004408+00:00
 -- url     : https://prove2.me/theorems/f6af2b26-a88f-518a-98a1-624b459c16b0

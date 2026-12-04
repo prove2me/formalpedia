@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_56.Thm_GlobalTheory_TrueChars_omK_injective
 -- name    : GlobalTheory.TrueChars.omK_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:36:00.090075+00:00
 -- url     : https://prove2.me/theorems/fc564190-1923-5bc5-95ef-c532a0a91bd5

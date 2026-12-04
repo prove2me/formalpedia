@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_22.Thm_GlobalTheory_CovDom_ModelIso_qi_f
 -- name    : GlobalTheory.CovDom.ModelIso.qi_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:15:25.899565+00:00
 -- url     : https://prove2.me/theorems/59224dfb-f647-5893-a3ba-d6564f962482

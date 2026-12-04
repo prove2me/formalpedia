@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a5.Thm_Formalism_L2_SG_Pf_ProdConvCut2_unramified_factor_eq_one
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.unramified_factor_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:49.797597+00:00
 -- url     : https://prove2.me/theorems/8da52d13-a6d1-5497-b0bd-0b10e6deff04

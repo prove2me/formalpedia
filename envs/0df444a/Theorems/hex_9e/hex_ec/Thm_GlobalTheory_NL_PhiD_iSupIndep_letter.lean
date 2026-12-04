@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ec.Thm_GlobalTheory_NL_PhiD_iSupIndep_letter
 -- name    : GlobalTheory.NL.PhiD.iSupIndep_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:23:10.377295+00:00
 -- url     : https://prove2.me/theorems/9eec88d0-e100-5275-8d0a-56bdcd179d8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fb.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_mu_sum_functor
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.mu_sum_functor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:28.951156+00:00
 -- url     : https://prove2.me/theorems/c7fbb297-2df4-5ff6-a95b-7d5700c842bd

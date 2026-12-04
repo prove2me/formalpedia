@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_04.Thm_GlobalTheory_T_fibreSection_linearComb_exists_unique_thetaAction
 -- name    : GlobalTheory.T.fibreSection_linearComb_exists_unique_thetaAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:16:45.468073+00:00
 -- url     : https://prove2.me/theorems/99048059-a388-5219-a70e-8e2bbb3332bc

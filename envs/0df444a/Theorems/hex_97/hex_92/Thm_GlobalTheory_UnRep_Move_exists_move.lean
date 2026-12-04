@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_92.Thm_GlobalTheory_UnRep_Move_exists_move
 -- name    : GlobalTheory.UnRep.Move.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:44:18.0359+00:00
 -- url     : https://prove2.me/theorems/9792df03-2030-5ef7-97b5-481dc128bb80

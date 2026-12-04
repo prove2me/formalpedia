@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_78.Thm_GlobalTheory_ConjLiftCounterexample_gram_of_conjAt
 -- name    : GlobalTheory.ConjLiftCounterexample.gram_of_conjAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:23:40.12259+00:00
 -- url     : https://prove2.me/theorems/a278e645-216e-5cda-8fdb-491a5807c148

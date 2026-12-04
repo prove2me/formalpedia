@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a1.Thm_AvramDividend_Classical_avram_p4_f4_original_stopped_terminal_integrable_natural_clock
 -- name    : AvramDividend.Classical.avram_p4_f4_original_stopped_terminal_integrable_natural_clock
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:54:39.237718+00:00
 -- url     : https://prove2.me/theorems/e6a1402c-23c9-42db-9953-e3aab4cb7cc9

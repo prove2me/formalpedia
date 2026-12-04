@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6c.Thm_VHC_kemeny_ccdc_star
 -- name    : VHC.kemeny_ccdc_star
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T17:38:56.247066+00:00
 -- url     : https://prove2.me/theorems/bb6c96c7-6b5a-5767-be0c-3f7644584aab

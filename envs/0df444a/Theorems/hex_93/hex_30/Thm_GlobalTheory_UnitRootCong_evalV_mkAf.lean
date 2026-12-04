@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_30.Thm_GlobalTheory_UnitRootCong_evalV_mkAf
 -- name    : GlobalTheory.UnitRootCong.evalV_mkAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:10.308069+00:00
 -- url     : https://prove2.me/theorems/9330b6b3-6bb9-5aa0-add7-a00eafd2425f

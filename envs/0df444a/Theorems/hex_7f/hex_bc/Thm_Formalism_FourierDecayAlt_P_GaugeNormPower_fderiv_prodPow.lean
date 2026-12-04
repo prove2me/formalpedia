@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bc.Thm_Formalism_FourierDecayAlt_P_GaugeNormPower_fderiv_prodPow
 -- name    : Formalism.FourierDecayAlt.P.GaugeNormPower.fderiv_prodPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:07:43.293469+00:00
 -- url     : https://prove2.me/theorems/7fbc0767-2427-5c49-bd96-3aed1237de5f

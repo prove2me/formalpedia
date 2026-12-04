@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c1.Thm_GlobalTheory_ThetaConst_levPt_pow
 -- name    : GlobalTheory.ThetaConst.levPt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:41.469553+00:00
 -- url     : https://prove2.me/theorems/45c1cb38-7a81-5e9b-92d1-7f01c5d3a456

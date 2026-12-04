@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_7b.Thm_GlobalTheory_SplitLinear_exists_scalar
 -- name    : GlobalTheory.SplitLinear.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:13.38053+00:00
 -- url     : https://prove2.me/theorems/317b77f3-4697-547e-a8bb-99e0a0fb817d

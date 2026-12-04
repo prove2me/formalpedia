@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a9.Thm_GlobalTheory_ObjExCompare_level_primes_admissible
 -- name    : GlobalTheory.ObjExCompare.level_primes_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:19:19.171724+00:00
 -- url     : https://prove2.me/theorems/25a9505f-da1f-5925-aef1-c20c27cfc8f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_db.Thm_GlobalTheory_KaIndep_exists_valAt
 -- name    : GlobalTheory.KaIndep.exists_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:32.674637+00:00
 -- url     : https://prove2.me/theorems/82dbb2d1-4533-5b66-b0e3-f3f914c9098a

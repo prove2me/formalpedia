@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_88.Thm_GlobalTheory_T_exists_ne_zero_conj_neg_of_cmExtension
 -- name    : GlobalTheory.T.exists_ne_zero_conj_neg_of_cmExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:25.941694+00:00
 -- url     : https://prove2.me/theorems/a888f611-afcb-5560-b231-4bbbdfb98ec4

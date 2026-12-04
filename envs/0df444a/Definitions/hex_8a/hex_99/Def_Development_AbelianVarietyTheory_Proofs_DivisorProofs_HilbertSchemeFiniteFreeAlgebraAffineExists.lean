@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_8a.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HilbertSchemeFiniteFreeAlgebraAffineExists
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_HilbertSchemeFiniteFreeAlgebraAffineExists
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-03T22:40:45.480489+00:00
+-- url     : https://prove2.me/theorems/8a9956d9-dc7f-52a7-b22f-be758da2af0a
+-- title:
+--   Hilbert Scheme Finite Free Algebra Affine Exists
+-- statement:
+--   Definitions and structural lemmas for Hilbert Scheme Finite Free Algebra Affine Exists, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HilbertSchemeFiniteFreeAlgebraAffineExists.lean
+
+import Mathlib
+import Definitions.hex_e9.hex_46.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CompEqOneIffPush
+import Definitions.hex_ae.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComapBcComp
+import Definitions.hex_3b.hex_05.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_InverseBundleGeneratorPointOfChartUnitsSections
+import Definitions.hex_96.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AffineHilbertSchemeFunctorIsSheafZariskiStatement
+import Definitions.hex_ca.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AffineHilbertChartRepresentableStatement
+import Definitions.hex_ae.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsOpenAffineHilbertChartBasicLocusStatement
+import Definitions.hex_03.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAffineHilbertChartBasicNeighbourhoodStatement
+import Definitions.hex_c4.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AffineHilbertRepresentingUniversalSubschemeStatement
+import Definitions.hex_cc.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AffineHilbertSchemeRepresentingQcQsFiniteTypeStatement
+import Definitions.hex_41.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AffineHilbertSchemeValuativeCriterionExistenceStatement
+import Definitions.hex_72.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AffineHilbertValuativeCriterionUniquenessStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory CategoryTheory.Limits Opposite
+noncomputable section
+namespace GlobalTheory.HilbAff
+end GlobalTheory.HilbAff
+
+

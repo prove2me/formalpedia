@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for GlobalTheory.ChosenPrimes.finite_ram
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T22:39:19.128868+00:00
+-- url     : https://prove2.me/submissions/2786b1f9-1a93-40f3-b58a-cb7415de8625
+
+import Mathlib
+import Definitions.hex_ce.hex_15.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsDualDualRep
+import Definitions.hex_27.hex_21.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__PoitouTateNineTermTransgressionZeroApply_433ca0b5d42a991a
+import Definitions.hex_21.hex_6c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__CohDimTwoLocalOfLocalFiniteness_b2c2e165733ad400
+import Definitions.hex_6b.hex_81.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ContinuousCycMod_abd9886c27059cc0
+import Definitions.hex_8b.hex_b2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ExistsCoprimePowOfMemIneKer_d346f247f6a3e155
+import Definitions.hex_48.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsPlaceOverMoveValCc
+import Definitions.hex_1b.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DenseFrobeniusSplitPlaces
+import Definitions.hex_52.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinitePlacesInertiaNotFixingFiniteExtension
+import Definitions.hex_a7.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_AbsNormPrimeIffInertiaDegEqOneAndFiniteRamified
+import Definitions.hex_c7.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsAuxiliaryPrimesPrescribedFrobenius
+import Theorems.hex_10.hex_85.Thm_GlobalTheory_InertiaAlmostAll_finite_ramified
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.MainNotions.BlochKatoReduction Formalism.MainNotions.BlochKatoReduction.Gen GlobalTheory.TwSys GlobalTheory.SelFun GlobalTheory.Published GlobalTheory.ResSel
+open GlobalTheory.TwistDet
+open scoped Pointwise
+open GlobalTheory GlobalTheory.ChosenPrimes
+variable {F Ω : Type} [Field F] [NumberField F] [Field Ω] [Algebra F Ω]
+namespace GlobalTheory.ChosenPrimes
+theorem _root_.solution [IsAlgClosure F Ω] {H : Subgroup (G F Ω)} (hH : IsOpen (H : Set (G F Ω))) :
+    {v : HeightOneSpectrum (𝓞 F) | ∃ B : ValuationSubring Ω, IsPlaceOver B v ∧ ¬ Ine (F := F) B ≤ H}.Finite := by
+
+  let Hc : ClosedSubgroup (G F Ω) := ⟨H, Subgroup.isClosed_of_isOpen H hH⟩
+  have hfix : (IntermediateField.fixedField Hc.1).fixingSubgroup = H :=
+    InfiniteGalois.fixingSubgroup_fixedField Hc
+  have : FiniteDimensional F (IntermediateField.fixedField Hc.1) :=
+    (InfiniteGalois.isOpen_iff_finite _).mp (by rw [hfix]; exact hH)
+  have := GlobalTheory.InertiaAlmostAll.finite_ramified F Ω (IntermediateField.fixedField Hc.1)
+  rwa [hfix] at this
+end GlobalTheory.ChosenPrimes

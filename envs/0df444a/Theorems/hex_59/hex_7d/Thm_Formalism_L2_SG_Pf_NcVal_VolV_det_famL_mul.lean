@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7d.Thm_Formalism_L2_SG_Pf_NcVal_VolV_det_famL_mul
 -- name    : Formalism.L2.SG.Pf.NcVal.VolV.det_famL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:11.333642+00:00
 -- url     : https://prove2.me/theorems/597db4ec-f1ab-5165-9dd8-a37c49ae77ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_be.Thm_PositivityTheory_Rg_Sw_WR_K_GB_clsGainB
 -- name    : PositivityTheory.Rg.Sw.WR.K.GB.clsGainB
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T05:00:15.286077+00:00
 -- url     : https://prove2.me/theorems/34beab3f-f093-4f9a-949f-479cfdd943fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_72.Thm_GlobalTheory_Decompl_LAdic_ladic_RW
 -- name    : GlobalTheory.Decompl.LAdic.ladic_RW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:47.348158+00:00
 -- url     : https://prove2.me/theorems/9f7214ea-62c3-5a5d-a1d5-fd753410f16a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c4.Thm_GlobalTheory_T_constant_term_unipotent_integral_variant
 -- name    : GlobalTheory.T.constant_term_unipotent_integral_variant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:58.806561+00:00
 -- url     : https://prove2.me/theorems/a7c4aa66-5148-5cbe-b0df-59ce081a2d4a

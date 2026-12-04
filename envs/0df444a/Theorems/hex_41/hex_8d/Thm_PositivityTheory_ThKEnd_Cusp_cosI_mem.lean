@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8d.Thm_PositivityTheory_ThKEnd_Cusp_cosI_mem
 -- name    : PositivityTheory.ThKEnd.Cusp.cosI_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:15.997971+00:00
 -- url     : https://prove2.me/theorems/418dce93-8cfa-5f78-85db-141b4e3a65a1

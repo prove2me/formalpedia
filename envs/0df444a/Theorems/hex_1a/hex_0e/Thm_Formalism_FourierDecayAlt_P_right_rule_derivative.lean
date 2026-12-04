@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0e.Thm_Formalism_FourierDecayAlt_P_right_rule_derivative
 -- name    : Formalism.FourierDecayAlt.P.right_rule_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:08:34.905244+00:00
 -- url     : https://prove2.me/theorems/1a0e6e3f-1051-551a-b654-b4d84d0be190

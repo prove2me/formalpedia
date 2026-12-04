@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f4.Thm_GroundTheory_Automorphic_CuspidalSpectrum_prodEquiv_unipGL_fst
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.prodEquiv_unipGL_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:18:37.719182+00:00
 -- url     : https://prove2.me/theorems/71f4c860-6bf1-520b-9779-34d87b190711

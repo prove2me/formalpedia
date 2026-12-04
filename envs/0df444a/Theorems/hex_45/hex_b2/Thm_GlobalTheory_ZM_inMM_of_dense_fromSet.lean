@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b2.Thm_GlobalTheory_ZM_inMM_of_dense_fromSet
 -- name    : GlobalTheory.ZM.inMM_of_dense_fromSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:08.929341+00:00
 -- url     : https://prove2.me/theorems/45b2a617-8212-5050-84a8-0e6c6d84792a

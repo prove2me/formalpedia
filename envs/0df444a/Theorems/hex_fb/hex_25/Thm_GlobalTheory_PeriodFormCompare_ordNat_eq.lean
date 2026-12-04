@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_25.Thm_GlobalTheory_PeriodFormCompare_ordNat_eq
 -- name    : GlobalTheory.PeriodFormCompare.ordNat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:08:56.01576+00:00
 -- url     : https://prove2.me/theorems/fb2565a7-52dd-54d6-aa69-474e4e4294f1

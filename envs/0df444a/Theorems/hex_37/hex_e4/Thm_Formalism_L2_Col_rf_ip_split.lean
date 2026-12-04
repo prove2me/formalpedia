@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e4.Thm_Formalism_L2_Col_rf_ip_split
 -- name    : Formalism.L2.Col.rf_ip_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:49:01.792546+00:00
 -- url     : https://prove2.me/theorems/37e48702-d187-5302-b916-9477e067ae2b

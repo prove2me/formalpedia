@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_93.Thm_GlobalTheory_KeyGeneric_keyVia_cancel
 -- name    : GlobalTheory.KeyGeneric.keyVia_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:25:01.833857+00:00
 -- url     : https://prove2.me/theorems/6f933990-66e2-59da-beea-43ef0bcb3828

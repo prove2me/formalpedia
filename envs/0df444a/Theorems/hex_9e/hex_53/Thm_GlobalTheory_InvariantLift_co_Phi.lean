@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_53.Thm_GlobalTheory_InvariantLift_co_Phi
 -- name    : GlobalTheory.InvariantLift.co_Phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:02:53.124825+00:00
 -- url     : https://prove2.me/theorems/9e53a3f2-9974-5fff-8102-37858bc47778

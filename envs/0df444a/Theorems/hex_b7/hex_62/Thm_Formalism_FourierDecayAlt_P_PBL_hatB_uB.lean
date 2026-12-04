@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_62.Thm_Formalism_FourierDecayAlt_P_PBL_hatB_uB
 -- name    : Formalism.FourierDecayAlt.P.PBL.hatB_uB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:10:30.278073+00:00
 -- url     : https://prove2.me/theorems/b76266cc-ffca-5d5d-873d-198b9c36571e

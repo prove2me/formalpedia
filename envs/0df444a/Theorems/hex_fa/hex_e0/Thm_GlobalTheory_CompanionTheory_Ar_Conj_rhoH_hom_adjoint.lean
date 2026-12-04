@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e0.Thm_GlobalTheory_CompanionTheory_Ar_Conj_rhoH_hom_adjoint
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.rhoH_hom_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:44:12.520816+00:00
 -- url     : https://prove2.me/theorems/fae088fa-4af8-48ee-8200-43093aa889b3

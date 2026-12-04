@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_57.Thm_GlobalTheory_ThLoc_LatAt_locNorm
 -- name    : GlobalTheory.ThLoc.LatAt.locNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:26.012014+00:00
 -- url     : https://prove2.me/theorems/5057c7fb-041a-5efd-8f01-63d9d4888f60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_70.Thm_BreakingSample_Perturbed_lemma_4
 -- name    : BreakingSample.Perturbed.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:06:13.365711+00:00
 -- url     : https://prove2.me/theorems/c27099a8-24bd-4826-b22f-740fe6e3adbb

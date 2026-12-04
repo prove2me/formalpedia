@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e5.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_OneComponentGeneralPoint_full_835d090ca2db
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_OneComponentGeneralPoint_full_835d090ca2db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:52.710528+00:00
 -- url     : https://prove2.me/theorems/a8e59925-77f3-5123-901d-cb6ef1de5170

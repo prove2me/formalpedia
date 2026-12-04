@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_db.Thm_GlobalTheory_T_unfolding_bounded_integral
 -- name    : GlobalTheory.T.unfolding_bounded_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:30.729337+00:00
 -- url     : https://prove2.me/theorems/acdb4630-62b5-5f74-bf2c-64cbefabf716

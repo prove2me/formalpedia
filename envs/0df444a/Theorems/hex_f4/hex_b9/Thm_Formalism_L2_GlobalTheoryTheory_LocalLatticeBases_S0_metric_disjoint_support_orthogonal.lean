@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b9.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_metric_disjoint_support_orthogonal
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.metric_disjoint_support_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:00:00.875349+00:00
 -- url     : https://prove2.me/theorems/f4b9c166-5649-570d-b458-dfc9a529fd54

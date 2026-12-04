@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_51.Thm_GlobalTheory_FilInv_inv_mem_Fil_neg
 -- name    : GlobalTheory.FilInv.inv_mem_Fil_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:08:55.817541+00:00
 -- url     : https://prove2.me/theorems/a4513ea2-c61f-5514-90b9-0ffab89e2adc

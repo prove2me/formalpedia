@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_44.Thm_GlobalTheory_VolBasic_sectionsDim_le_tensor_of_nonzero_section
 -- name    : GlobalTheory.VolBasic.sectionsDim_le_tensor_of_nonzero_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:35.880485+00:00
 -- url     : https://prove2.me/theorems/1e447b26-03f6-5cde-a47f-e46d10457ef0

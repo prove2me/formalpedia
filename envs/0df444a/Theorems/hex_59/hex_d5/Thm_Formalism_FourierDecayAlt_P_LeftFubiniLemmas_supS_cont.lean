@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d5.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_supS_cont
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.supS_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:28.300463+00:00
 -- url     : https://prove2.me/theorems/59d53455-81e8-5d9f-bd53-5441b6db1caa

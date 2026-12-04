@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_eb.Thm_Formalism_L2_G_Triv_SmallOrderPrimeLogSumBound
 -- name    : Formalism.L2.G.Triv.SmallOrderPrimeLogSumBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:24:06.965591+00:00
 -- url     : https://prove2.me/theorems/c7eb4ac4-a2ed-5e91-9c87-9ed0bc4b4dd5

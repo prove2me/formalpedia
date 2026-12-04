@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_20.Thm_GlobalTheory_ZH_UFib_refines_npw
 -- name    : GlobalTheory.ZH.UFib.refines_npw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:03.826016+00:00
 -- url     : https://prove2.me/theorems/d2205408-8ba5-5635-8067-7f0188657ec8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_23.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_adms_triv
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.adms_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:50.273636+00:00
 -- url     : https://prove2.me/theorems/8a233ba6-ea4e-5519-bf56-1d4a7d534366

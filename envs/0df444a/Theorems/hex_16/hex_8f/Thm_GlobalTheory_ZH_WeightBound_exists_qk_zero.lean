@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8f.Thm_GlobalTheory_ZH_WeightBound_exists_qk_zero
 -- name    : GlobalTheory.ZH.WeightBound.exists_qk_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:14.203809+00:00
 -- url     : https://prove2.me/theorems/168f4c64-5d03-5b97-92c3-b45bb1645bd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ff.Thm_GlobalTheory_MoveCompare_degAt_eq
 -- name    : GlobalTheory.MoveCompare.degAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:07.071476+00:00
 -- url     : https://prove2.me/theorems/fcff75d3-4a02-5bb7-99ab-88e66bac7517

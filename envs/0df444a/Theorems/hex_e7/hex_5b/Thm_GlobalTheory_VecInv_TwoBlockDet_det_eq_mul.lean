@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5b.Thm_GlobalTheory_VecInv_TwoBlockDet_det_eq_mul
 -- name    : GlobalTheory.VecInv.TwoBlockDet.det_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:46.907551+00:00
 -- url     : https://prove2.me/theorems/e75b0139-3c65-51ee-942e-7b3ff44ee8b6

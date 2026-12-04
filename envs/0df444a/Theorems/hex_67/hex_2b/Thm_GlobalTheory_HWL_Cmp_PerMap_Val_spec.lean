@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2b.Thm_GlobalTheory_HWL_Cmp_PerMap_Val_spec
 -- name    : GlobalTheory.HWL.Cmp.PerMap.Val.spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:23:22.917228+00:00
 -- url     : https://prove2.me/theorems/672b5bfd-3215-599c-888d-f28f06828bd0

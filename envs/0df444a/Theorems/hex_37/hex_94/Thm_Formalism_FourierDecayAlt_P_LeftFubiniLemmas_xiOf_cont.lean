@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_94.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_xiOf_cont
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.xiOf_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:35.669315+00:00
 -- url     : https://prove2.me/theorems/3794a1e5-a1be-5c6f-90c3-2b3abdbc2eec

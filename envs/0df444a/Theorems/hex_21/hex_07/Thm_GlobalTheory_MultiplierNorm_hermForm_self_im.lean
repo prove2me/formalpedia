@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_07.Thm_GlobalTheory_MultiplierNorm_hermForm_self_im
 -- name    : GlobalTheory.MultiplierNorm.hermForm_self_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:49.665968+00:00
 -- url     : https://prove2.me/theorems/2107c89e-e7c7-577e-b5a6-6105e51c5d06

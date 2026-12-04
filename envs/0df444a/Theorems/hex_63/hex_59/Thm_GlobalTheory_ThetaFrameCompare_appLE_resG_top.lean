@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_59.Thm_GlobalTheory_ThetaFrameCompare_appLE_resG_top
 -- name    : GlobalTheory.ThetaFrameCompare.appLE_resG_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:38.52287+00:00
 -- url     : https://prove2.me/theorems/635975fe-93ac-5433-853e-481ea3e45fe0

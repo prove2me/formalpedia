@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0f.Thm_GlobalTheory_HalfCoordSB_isSBHalf_iff_pull
 -- name    : GlobalTheory.HalfCoordSB.isSBHalf_iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:24.383751+00:00
 -- url     : https://prove2.me/theorems/5b0f8175-9c34-5cd5-8859-47d4c53e5b18

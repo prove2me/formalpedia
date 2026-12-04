@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_45.Thm_P2M_GlobalTheory_PDivGroup_TorsionTower_torsionIso_hom___d5eddb79201e
 -- name    : P2M_GlobalTheory_PDivGroup_TorsionTower_torsionIso_hom___d5eddb79201e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:46.59818+00:00
 -- url     : https://prove2.me/theorems/ab45cc7b-116e-5d0f-a463-d4fbe6b6d3a6

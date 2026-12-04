@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_05.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_integ
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.integ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:48:44.858208+00:00
 -- url     : https://prove2.me/theorems/83059268-3e0c-591e-9485-0b4b671fee91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a9.Thm_GlobalTheory_ParahoricLift_exists_lift_prod
 -- name    : GlobalTheory.ParahoricLift.exists_lift_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:00:57.331033+00:00
 -- url     : https://prove2.me/theorems/63a99b8d-f53a-5e92-901d-f15ed04414f7

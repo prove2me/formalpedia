@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3c.Thm_GlobalTheory_SplitChoice_splitsCompletely_of_modEq_one
 -- name    : GlobalTheory.SplitChoice.splitsCompletely_of_modEq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:51:26.426822+00:00
 -- url     : https://prove2.me/theorems/403c21d7-6890-5dbf-aa21-4e811deab279

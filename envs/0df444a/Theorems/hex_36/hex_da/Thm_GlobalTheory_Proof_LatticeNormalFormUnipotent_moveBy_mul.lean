@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_da.Thm_GlobalTheory_Proof_LatticeNormalFormUnipotent_moveBy_mul
 -- name    : GlobalTheory.Proof.LatticeNormalFormUnipotent.moveBy_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:15.50107+00:00
 -- url     : https://prove2.me/theorems/36dab9f4-1e37-5085-a943-ff0fa4178f01

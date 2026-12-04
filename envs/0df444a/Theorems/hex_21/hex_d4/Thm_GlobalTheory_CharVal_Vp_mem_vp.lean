@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d4.Thm_GlobalTheory_CharVal_Vp_mem_vp
 -- name    : GlobalTheory.CharVal.Vp.mem_vp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:06.468164+00:00
 -- url     : https://prove2.me/theorems/21d4cdda-c88e-5255-baa1-bee1e0c4d5a9

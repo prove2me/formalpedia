@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_62.Thm_PositivityTheory_RL_Fock_Heis_sum_self_im
 -- name    : PositivityTheory.RL.Fock.Heis.sum_self_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:47.047834+00:00
 -- url     : https://prove2.me/theorems/4962ae21-0616-5415-a6f8-1ea007232912

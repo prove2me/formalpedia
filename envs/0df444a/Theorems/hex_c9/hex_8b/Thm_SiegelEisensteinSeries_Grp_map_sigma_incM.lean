@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8b.Thm_SiegelEisensteinSeries_Grp_map_sigma_incM
 -- name    : SiegelEisensteinSeries.Grp.map_sigma_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:17.919663+00:00
 -- url     : https://prove2.me/theorems/c98ba45f-781a-5c4d-9631-64b7cee13fb9

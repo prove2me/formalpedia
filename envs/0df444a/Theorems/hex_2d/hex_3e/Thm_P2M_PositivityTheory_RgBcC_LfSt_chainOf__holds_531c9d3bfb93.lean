@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3e.Thm_P2M_PositivityTheory_RgBcC_LfSt_chainOf__holds_531c9d3bfb93
 -- name    : P2M_PositivityTheory_RgBcC_LfSt_chainOf__holds_531c9d3bfb93
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:06:27.824269+00:00
 -- url     : https://prove2.me/theorems/2d3ec17a-b040-50cc-99fc-a7539cdad0af

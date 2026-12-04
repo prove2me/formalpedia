@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c7.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_slope_formula_of_compatible_slice
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.slope_formula_of_compatible_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:56:37.622603+00:00
 -- url     : https://prove2.me/theorems/b0c7bfe3-1d25-5565-9e50-f126fd872c6f

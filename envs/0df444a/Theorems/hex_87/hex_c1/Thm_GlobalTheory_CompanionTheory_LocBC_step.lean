@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c1.Thm_GlobalTheory_CompanionTheory_LocBC_step
 -- name    : GlobalTheory.CompanionTheory.LocBC.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:15.198676+00:00
 -- url     : https://prove2.me/theorems/87c18a25-feed-52e8-9101-b62033d077a0

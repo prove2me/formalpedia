@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_77.Thm_GlobalTheory_UnifEvery_stab_latGHat
 -- name    : GlobalTheory.UnifEvery.stab_latGHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:18.416067+00:00
 -- url     : https://prove2.me/theorems/ec77ee80-a437-5937-ac14-3c86571c1ac2

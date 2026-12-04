@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0d.Thm_rogozinBetaPrimeDensityCumulativeV1
 -- name    : rogozinBetaPrimeDensityCumulativeV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T22:17:16.365888+00:00
 -- url     : https://prove2.me/theorems/ac0dd0ea-523b-5e58-b739-2f02b4954b05

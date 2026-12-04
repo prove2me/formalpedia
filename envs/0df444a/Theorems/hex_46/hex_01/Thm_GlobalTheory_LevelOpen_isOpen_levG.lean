@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_01.Thm_GlobalTheory_LevelOpen_isOpen_levG
 -- name    : GlobalTheory.LevelOpen.isOpen_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:23:36.72193+00:00
 -- url     : https://prove2.me/theorems/46014e90-fbef-5155-95c2-0f2b5b964722

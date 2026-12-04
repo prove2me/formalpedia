@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_94.Thm_Formalism_L2_PairingIndexBounds_Eq_J_al_prod
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.al_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:19:13.120758+00:00
 -- url     : https://prove2.me/theorems/76945184-1131-54e1-9e92-283ceeb77e9c

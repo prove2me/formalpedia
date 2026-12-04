@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a1.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_admissible_valuation_layer
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.admissible_valuation_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:25:07.85395+00:00
 -- url     : https://prove2.me/theorems/5ca14620-1c86-5530-b590-9d37a79ba591

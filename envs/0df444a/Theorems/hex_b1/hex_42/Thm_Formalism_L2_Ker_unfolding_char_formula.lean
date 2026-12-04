@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_42.Thm_Formalism_L2_Ker_unfolding_char_formula
 -- name    : Formalism.L2.Ker.unfolding_char_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:57:23.874156+00:00
 -- url     : https://prove2.me/theorems/b1424b95-8d4e-5ba7-944f-1cd983a95e54

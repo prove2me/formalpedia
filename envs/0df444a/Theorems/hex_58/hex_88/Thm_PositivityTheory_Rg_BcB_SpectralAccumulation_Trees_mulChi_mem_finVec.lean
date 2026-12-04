@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_88.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_mulChi_mem_finVec
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.mulChi_mem_finVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:37.978604+00:00
 -- url     : https://prove2.me/theorems/5888bb8d-f3f3-551f-96e6-0f3347238619

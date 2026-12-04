@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9a.Thm_GroundTheory_Global_HeckeCharacter_tendsto_mul_completedLFunction_neg_of_forall
 -- name    : GroundTheory.Global.HeckeCharacter.tendsto_mul_completedLFunction_neg_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:19.461156+00:00
 -- url     : https://prove2.me/theorems/a09a47ef-39e5-55c8-9113-2ba43c7d6c53

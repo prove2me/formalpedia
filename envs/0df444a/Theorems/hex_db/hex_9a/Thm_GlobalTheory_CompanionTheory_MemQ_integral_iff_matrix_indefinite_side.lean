@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9a.Thm_GlobalTheory_CompanionTheory_MemQ_integral_iff_matrix_indefinite_side
 -- name    : GlobalTheory.CompanionTheory.MemQ.integral_iff_matrix_indefinite_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:02:10.436735+00:00
 -- url     : https://prove2.me/theorems/db9a980f-dc5d-5945-ac1b-fa937852caae

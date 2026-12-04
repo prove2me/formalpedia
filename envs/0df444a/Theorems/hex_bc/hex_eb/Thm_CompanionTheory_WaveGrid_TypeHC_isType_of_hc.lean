@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_eb.Thm_CompanionTheory_WaveGrid_TypeHC_isType_of_hc
 -- name    : CompanionTheory.WaveGrid.TypeHC.isType_of_hc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:25.220408+00:00
 -- url     : https://prove2.me/theorems/bcebabac-2182-5924-85ad-324e49511c0c

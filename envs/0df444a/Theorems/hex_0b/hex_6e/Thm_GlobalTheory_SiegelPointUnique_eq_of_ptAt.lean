@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6e.Thm_GlobalTheory_SiegelPointUnique_eq_of_ptAt
 -- name    : GlobalTheory.SiegelPointUnique.eq_of_ptAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:41.002577+00:00
 -- url     : https://prove2.me/theorems/0b6ea060-08a4-5f85-92f2-47bcdd9acff8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a9.Thm_GlobalTheory_ThetaClosed_isThetaPt_of_local
 -- name    : GlobalTheory.ThetaClosed.isThetaPt_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:38.579662+00:00
 -- url     : https://prove2.me/theorems/4ea9cdf8-6e9a-50ec-87d6-1d8114cc6c65

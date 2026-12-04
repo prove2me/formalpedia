@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_56.Thm_P2M_GlobalTheory_SgGlob_LocModel_IsUnitGen_mem_of_int__de84c1242706
 -- name    : P2M_GlobalTheory_SgGlob_LocModel_IsUnitGen_mem_of_int__de84c1242706
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:16.717414+00:00
 -- url     : https://prove2.me/theorems/f956f36c-66c5-5002-aca1-53e69d5f6c6f

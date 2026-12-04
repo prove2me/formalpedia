@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ac.Thm_GroundTheory_ProfCoh_cochainsMapAlong_cupPairingCochains
 -- name    : GroundTheory.ProfCoh.cochainsMapAlong_cupPairingCochains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:48:33.618528+00:00
 -- url     : https://prove2.me/theorems/ecacc55c-169e-54f1-bf2a-07843952192f

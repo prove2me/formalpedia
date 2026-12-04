@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_47.Thm_GlobalTheory_CartanFinite_exists_isCartanSystem
 -- name    : GlobalTheory.CartanFinite.exists_isCartanSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:14:51.744517+00:00
 -- url     : https://prove2.me/theorems/7a47a2d5-9afd-542b-b7ba-f6ef900a3950

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_63.Thm_GlobalTheory_blockAct_diag_mem_VV
 -- name    : GlobalTheory.blockAct_diag_mem_VV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:32.206602+00:00
 -- url     : https://prove2.me/theorems/7e63e5a2-81c5-5628-8bb2-05393c83d463

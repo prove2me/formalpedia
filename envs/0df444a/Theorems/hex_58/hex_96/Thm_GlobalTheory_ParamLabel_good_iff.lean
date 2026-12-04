@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_96.Thm_GlobalTheory_ParamLabel_good_iff
 -- name    : GlobalTheory.ParamLabel.good_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:13:04.391359+00:00
 -- url     : https://prove2.me/theorems/58962368-8e5b-5838-b033-f5970585e770

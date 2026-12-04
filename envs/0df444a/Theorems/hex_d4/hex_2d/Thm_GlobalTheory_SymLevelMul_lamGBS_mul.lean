@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2d.Thm_GlobalTheory_SymLevelMul_lamGBS_mul
 -- name    : GlobalTheory.SymLevelMul.lamGBS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:43.593006+00:00
 -- url     : https://prove2.me/theorems/d42da11c-295d-5553-ae81-aa1aeaf0c9d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_64.Thm_GlobalTheory_LeviCut_lpT_spec
 -- name    : GlobalTheory.LeviCut.lpT_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:24:03.460164+00:00
 -- url     : https://prove2.me/theorems/fa64556b-ed60-58fb-b032-0244594ab5fc

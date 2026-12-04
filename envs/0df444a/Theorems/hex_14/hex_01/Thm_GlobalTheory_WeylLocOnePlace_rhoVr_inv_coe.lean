@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_01.Thm_GlobalTheory_WeylLocOnePlace_rhoVr_inv_coe
 -- name    : GlobalTheory.WeylLocOnePlace.rhoVr_inv_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:58.254015+00:00
 -- url     : https://prove2.me/theorems/1401a223-e226-56f5-be8c-162ed3edf6f5

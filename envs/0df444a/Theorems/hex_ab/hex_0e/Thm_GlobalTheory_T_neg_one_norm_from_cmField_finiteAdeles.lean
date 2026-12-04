@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0e.Thm_GlobalTheory_T_neg_one_norm_from_cmField_finiteAdeles
 -- name    : GlobalTheory.T.neg_one_norm_from_cmField_finiteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:02.574278+00:00
 -- url     : https://prove2.me/theorems/ab0ea39e-0442-51bf-bea5-8cf9644beb17

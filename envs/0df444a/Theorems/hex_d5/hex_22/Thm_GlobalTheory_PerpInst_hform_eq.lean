@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_22.Thm_GlobalTheory_PerpInst_hform_eq
 -- name    : GlobalTheory.PerpInst.hform_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:13:28.73825+00:00
 -- url     : https://prove2.me/theorems/d5221473-2487-528a-9f26-19cd736ac7c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_24.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_gram_Y
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.gram_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:17:43.697553+00:00
 -- url     : https://prove2.me/theorems/3424af85-b977-52d7-b383-ca056faea46b

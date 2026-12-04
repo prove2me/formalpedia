@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_40.Thm_MinDegST_Chains_scan_spec
 -- name    : MinDegST.Chains.scan_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:09.34079+00:00
 -- url     : https://prove2.me/theorems/e040415d-0c2e-5995-914d-cfa6f732ed2d

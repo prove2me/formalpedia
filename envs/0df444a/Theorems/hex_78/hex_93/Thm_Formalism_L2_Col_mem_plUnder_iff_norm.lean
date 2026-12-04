@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_93.Thm_Formalism_L2_Col_mem_plUnder_iff_norm
 -- name    : Formalism.L2.Col.mem_plUnder_iff_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:57:41.842266+00:00
 -- url     : https://prove2.me/theorems/78931711-fece-5603-8e53-6149b6e072db

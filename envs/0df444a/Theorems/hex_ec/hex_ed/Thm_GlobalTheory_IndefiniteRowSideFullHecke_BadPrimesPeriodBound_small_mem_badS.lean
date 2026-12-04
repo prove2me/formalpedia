@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ed.Thm_GlobalTheory_IndefiniteRowSideFullHecke_BadPrimesPeriodBound_small_mem_badS
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.BadPrimesPeriodBound.small_mem_badS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:03.0889+00:00
 -- url     : https://prove2.me/theorems/eced6cd6-07c7-519e-b5d8-8e11b6d54171

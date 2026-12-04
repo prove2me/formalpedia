@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e8.Thm_GlobalTheory_FunObj_exists_meas
 -- name    : GlobalTheory.FunObj.exists_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:33:55.329566+00:00
 -- url     : https://prove2.me/theorems/d7e801eb-9f4f-5f86-bd26-66f6d48249fd

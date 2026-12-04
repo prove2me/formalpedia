@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_59.Thm_GlobalTheory_SplitPlace_hh_fm
 -- name    : GlobalTheory.SplitPlace.hh_fm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:44.120637+00:00
 -- url     : https://prove2.me/theorems/ac590f7f-e18d-5fd6-a06a-52079dd421be

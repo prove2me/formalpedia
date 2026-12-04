@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f6.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_norm_eq_mul_cA
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.norm_eq_mul_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:19.125422+00:00
 -- url     : https://prove2.me/theorems/6ef64130-de5e-5b42-a65d-a51a1fc3f685

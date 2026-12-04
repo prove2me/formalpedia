@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f6.Thm_GroundTheory_Global_tateZeta_eq_globalZeta
 -- name    : GroundTheory.Global.tateZeta_eq_globalZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:03:02.100318+00:00
 -- url     : https://prove2.me/theorems/c3f66ee8-a16a-53ba-bab8-292a01abefb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4e.Thm_Formalism_FourierDecayAlt_P_PBG_qminor_under
 -- name    : Formalism.FourierDecayAlt.P.PBG.qminor_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:54:55.485164+00:00
 -- url     : https://prove2.me/theorems/844e2a74-814a-5589-94fa-779829ec9492

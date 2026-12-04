@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4a.Thm_Formalism_FourierDecayAlt_P_PBASM_psd_of_tendsto
 -- name    : Formalism.FourierDecayAlt.P.PBASM.psd_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:29.907368+00:00
 -- url     : https://prove2.me/theorems/534a097c-23a2-5586-86e6-b7f40fa2e7a9

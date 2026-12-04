@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bb.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_slope_proposition_family
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.slope_proposition_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:59:22.137579+00:00
 -- url     : https://prove2.me/theorems/b6bb8639-8e67-5c40-b304-700e440e2af0

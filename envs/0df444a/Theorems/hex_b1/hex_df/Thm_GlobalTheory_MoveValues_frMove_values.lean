@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_df.Thm_GlobalTheory_MoveValues_frMove_values
 -- name    : GlobalTheory.MoveValues.frMove_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:06:00.318166+00:00
 -- url     : https://prove2.me/theorems/b1df3427-f2c0-5e8b-9773-b382a3de8ca0

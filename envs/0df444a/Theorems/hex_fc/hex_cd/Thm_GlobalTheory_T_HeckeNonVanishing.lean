@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cd.Thm_GlobalTheory_T_HeckeNonVanishing
 -- name    : GlobalTheory.T.HeckeNonVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:43.941651+00:00
 -- url     : https://prove2.me/theorems/fccdcccb-a4e3-5908-a8ff-d7a492e337be

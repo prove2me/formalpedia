@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_53.Thm_GlobalTheory_Mem_FieldsLaws_fields_satisfy_definite_laws
 -- name    : GlobalTheory.Mem.FieldsLaws.fields_satisfy_definite_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:33.046632+00:00
 -- url     : https://prove2.me/theorems/8b53f5e6-a2c8-5f5f-8123-73281cc138bd

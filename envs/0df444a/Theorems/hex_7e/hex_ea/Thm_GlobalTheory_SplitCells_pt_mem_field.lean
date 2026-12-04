@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ea.Thm_GlobalTheory_SplitCells_pt_mem_field
 -- name    : GlobalTheory.SplitCells.pt_mem_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:17:13.762047+00:00
 -- url     : https://prove2.me/theorems/7eeabf4e-ff8a-508a-8c9a-45059f6dc540

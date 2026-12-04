@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8d.Thm_Formalism_L2_SG_Pf_Cnt_StabilizerQuotient_card_quot
 -- name    : Formalism.L2.SG.Pf.Cnt.StabilizerQuotient.card_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:57:47.874914+00:00
 -- url     : https://prove2.me/theorems/7b8d7753-8a6f-588c-83c0-cfc3e4aba386

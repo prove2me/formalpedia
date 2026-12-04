@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3a.Thm_Formalism_L2_SG_DataCut_rowLabelExists_holds
 -- name    : Formalism.L2.SG.DataCut.rowLabelExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:59:16.675093+00:00
 -- url     : https://prove2.me/theorems/223ab632-2136-5e0d-8ff0-58a4d7b69cf3

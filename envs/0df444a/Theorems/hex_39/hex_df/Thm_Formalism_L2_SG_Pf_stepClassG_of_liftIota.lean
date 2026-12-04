@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_df.Thm_Formalism_L2_SG_Pf_stepClassG_of_liftIota
 -- name    : Formalism.L2.SG.Pf.stepClassG_of_liftIota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:53.780445+00:00
 -- url     : https://prove2.me/theorems/39dfa604-819e-5086-8eba-2f23ddd26ac0

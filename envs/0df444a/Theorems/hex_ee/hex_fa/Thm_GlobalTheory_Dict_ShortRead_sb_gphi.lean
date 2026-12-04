@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fa.Thm_GlobalTheory_Dict_ShortRead_sb_gphi
 -- name    : GlobalTheory.Dict.ShortRead.sb_gphi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:08:52.460799+00:00
 -- url     : https://prove2.me/theorems/eefa06c7-d426-56d9-b9f6-11c48d6de565

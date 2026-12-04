@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6d.Thm_GlobalTheory_SelfUnif_exists_genericIso
 -- name    : GlobalTheory.SelfUnif.exists_genericIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:41.685873+00:00
 -- url     : https://prove2.me/theorems/526d210e-0aea-5aa2-a429-71ff134d6b0c

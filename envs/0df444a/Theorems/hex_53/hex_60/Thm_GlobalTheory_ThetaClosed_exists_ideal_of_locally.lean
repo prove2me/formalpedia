@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_60.Thm_GlobalTheory_ThetaClosed_exists_ideal_of_locally
 -- name    : GlobalTheory.ThetaClosed.exists_ideal_of_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:58.757154+00:00
 -- url     : https://prove2.me/theorems/53600d6f-1790-5dd2-ad67-7ed1876431d1

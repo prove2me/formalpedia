@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ce.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_SwapCycles_206383a814f8
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_SwapCycles_206383a814f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:25.670798+00:00
 -- url     : https://prove2.me/theorems/ddce7ea7-86df-537f-98f9-194b92bfa454

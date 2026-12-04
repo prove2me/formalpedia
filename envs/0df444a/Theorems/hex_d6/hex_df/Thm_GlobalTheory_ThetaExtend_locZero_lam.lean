@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_df.Thm_GlobalTheory_ThetaExtend_locZero_lam
 -- name    : GlobalTheory.ThetaExtend.locZero_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:28.448163+00:00
 -- url     : https://prove2.me/theorems/d6dff0da-ce13-5771-ac0b-17f73df9eb8f

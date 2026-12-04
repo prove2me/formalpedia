@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7a.Thm_GlobalTheory_RatTrace_omO_act
 -- name    : GlobalTheory.RatTrace.omO_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:31.202767+00:00
 -- url     : https://prove2.me/theorems/3e7a15e0-6d9d-5766-81d8-d242dbb0e1ad

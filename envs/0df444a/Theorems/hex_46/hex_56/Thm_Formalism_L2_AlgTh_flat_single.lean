@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_56.Thm_Formalism_L2_AlgTh_flat_single
 -- name    : Formalism.L2.AlgTh.flat_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:49.008582+00:00
 -- url     : https://prove2.me/theorems/4656f69c-3870-5191-8c02-ab7d6ee65da2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_14.Thm_GlobalTheory_ThetaUniq_exists_unit_local
 -- name    : GlobalTheory.ThetaUniq.exists_unit_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:46.191149+00:00
 -- url     : https://prove2.me/theorems/2b1488bf-91d6-52cb-ac88-7147512a59a9

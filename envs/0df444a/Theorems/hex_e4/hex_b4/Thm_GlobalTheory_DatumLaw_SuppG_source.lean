@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b4.Thm_GlobalTheory_DatumLaw_SuppG_source
 -- name    : GlobalTheory.DatumLaw.SuppG.source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:58.197186+00:00
 -- url     : https://prove2.me/theorems/e4b42260-031a-5f88-83bb-5da85569aec8

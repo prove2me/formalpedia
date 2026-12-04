@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_28.Thm_Formalism_FourierDecayAlt_P_CutMP_En_besselFoldBuilt_of
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.besselFoldBuilt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:02.947433+00:00
 -- url     : https://prove2.me/theorems/44289b86-025d-54f0-9510-7bd17d410372

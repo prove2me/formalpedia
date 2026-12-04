@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f0.Thm_GlobalTheory_ConjPlaceRed_mem_Lf
 -- name    : GlobalTheory.ConjPlaceRed.mem_Lf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:03:40.532383+00:00
 -- url     : https://prove2.me/theorems/b9f0bd0e-eec5-526d-ad8b-e26f5f546c8a

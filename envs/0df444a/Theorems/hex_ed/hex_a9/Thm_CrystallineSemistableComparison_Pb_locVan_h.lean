@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a9.Thm_CrystallineSemistableComparison_Pb_locVan_h
 -- name    : CrystallineSemistableComparison.Pb.locVan_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:08:06.101154+00:00
 -- url     : https://prove2.me/theorems/eda91ed7-1139-5f5f-a114-c970eb53cf1d

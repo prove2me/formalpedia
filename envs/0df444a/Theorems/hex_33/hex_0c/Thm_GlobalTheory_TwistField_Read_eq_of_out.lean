@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0c.Thm_GlobalTheory_TwistField_Read_eq_of_out
 -- name    : GlobalTheory.TwistField.Read.eq_of_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:17.167155+00:00
 -- url     : https://prove2.me/theorems/330cf02f-7cf0-5382-a48c-19b25a454666

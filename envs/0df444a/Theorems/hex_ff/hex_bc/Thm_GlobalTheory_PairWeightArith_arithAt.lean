@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bc.Thm_GlobalTheory_PairWeightArith_arithAt
 -- name    : GlobalTheory.PairWeightArith.arithAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:54:44.35044+00:00
 -- url     : https://prove2.me/theorems/ffbc9f6e-fa8a-58ac-a663-12fd37cf0c88

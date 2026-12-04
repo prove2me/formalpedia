@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_79.Thm_Formalism_MainNotions_Ext_CutA_cube_second_of_determinant_formula
 -- name    : Formalism.MainNotions.Ext.CutA.cube_second_of_determinant_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:12:56.018836+00:00
 -- url     : https://prove2.me/theorems/3379cd31-6295-5279-9174-9f9a1ac7cfac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_04.Thm_PositivityTheory_ThKG_Tow_Pln_exists_skew
 -- name    : PositivityTheory.ThKG.Tow.Pln.exists_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:46.55538+00:00
 -- url     : https://prove2.me/theorems/e004e0cf-4de6-58d5-89f4-5ecf31ff447f

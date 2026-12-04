@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_8f.Thm_GlobalTheory_StdCharWeilDatum_norm_psi
 -- name    : GlobalTheory.StdCharWeilDatum.norm_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:22.14486+00:00
 -- url     : https://prove2.me/theorems/968f4611-fe74-5998-9881-123efa755f2a

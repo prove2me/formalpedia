@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_eb.Thm_GlobalTheory_Mem_SJ_colNorm_exists_im_ne_zero
 -- name    : GlobalTheory.Mem.SJ.colNorm_exists_im_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:23:33.458163+00:00
 -- url     : https://prove2.me/theorems/12eb5edc-2b42-532d-819a-4724961bb35d

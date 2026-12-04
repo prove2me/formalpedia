@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d6.Thm_GlobalTheory_EX_WinLow_places_ok
 -- name    : GlobalTheory.EX.WinLow.places_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:08:18.364692+00:00
 -- url     : https://prove2.me/theorems/ebd6c0ad-3283-5773-8c75-5dcd111f86a0

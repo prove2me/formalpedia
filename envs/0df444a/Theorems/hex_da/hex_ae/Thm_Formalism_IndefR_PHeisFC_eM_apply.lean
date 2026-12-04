@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ae.Thm_Formalism_IndefR_PHeisFC_eM_apply
 -- name    : Formalism.IndefR.PHeisFC.eM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:53.766336+00:00
 -- url     : https://prove2.me/theorems/daae0478-1ae2-517b-825b-19b18a625812

@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_e1.hex_a1.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentRowsDimension
+-- name    : Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentRowsDimension
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-04T02:07:45.124678+00:00
+-- url     : https://prove2.me/theorems/e1a1ab28-daf4-52b2-934b-c07da1bdd085
+-- title:
+--   Flag Adjacent Rows Dimension
+-- statement:
+--   Definitions and structural lemmas for Flag Adjacent Rows Dimension, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/MetricProofs/FlagAdjacentRowsDimension.lean
+
+import Mathlib
+import Definitions.hex_cb.hex_60.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BasePartFlagPt
+import Definitions.hex_8b.hex_98.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_IsClosedSectionBoundaryStatement
+import Definitions.hex_af.hex_e4.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_LogResolutionFunctorialHolomorphic
+import Definitions.hex_cf.hex_26.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagDimensionComplementEquivStatement
+import Definitions.hex_04.hex_e2.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_LowerUnipotentFamilyAnalyticStatement
+import Definitions.hex_35.hex_28.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticSpaceNonemptyStatement
+import Definitions.hex_28.hex_c4.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentTwistedResolutionThirdStatement
+import Definitions.hex_b9.hex_d3.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticProjectionBijectiveStatement
+import Definitions.hex_9a.hex_40.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BaseVectorPropertiesStatement
+import Definitions.hex_d7.hex_c4.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_LowerUnipotentOrbitEqualityStatement
+import Definitions.hex_3e.hex_69.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentTwistedResolutionFifthStatement
+import Definitions.hex_e4.hex_8e.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticPluckerColumnSwapStatement
+import Definitions.hex_77.hex_31.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentTwistedResolutionFourthStatement
+import Definitions.hex_6d.hex_2d.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_NullSetImageUnderHoloMapStatement
+import Definitions.hex_15.hex_96.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticBadLocusNullStatement
+import Definitions.hex_6b.hex_aa.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentTwistedResolutionSeventhStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial MeasureTheory Filter Topology Matrix ReciprocityTheory.AnForm ReciprocityTheory.AnForm.M ReciprocityTheory.AnForm.P ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.AI.I2 ReciprocityTheory.ChartRestriction.G.AI.I4 GlobalTheory.CompanionTheory.Ar.PB GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.LowerBoundFree
+open scoped ComplexOrder Classical
+open GlobalTheory.CompanionTheory.Ar.PB.WSq
+noncomputable section
+namespace GlobalTheory.CompanionTheory.Ar.PB.WSq.FC
+end GlobalTheory.CompanionTheory.Ar.PB.WSq.FC
+
+

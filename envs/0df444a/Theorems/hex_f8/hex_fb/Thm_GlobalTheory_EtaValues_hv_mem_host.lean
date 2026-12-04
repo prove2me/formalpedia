@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fb.Thm_GlobalTheory_EtaValues_hv_mem_host
 -- name    : GlobalTheory.EtaValues.hv_mem_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:07.397006+00:00
 -- url     : https://prove2.me/theorems/f8fb87e1-eab5-54b5-929c-5ae81c88cd39

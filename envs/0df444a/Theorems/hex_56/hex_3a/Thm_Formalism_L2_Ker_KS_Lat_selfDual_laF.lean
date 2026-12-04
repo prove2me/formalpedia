@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_3a.Thm_Formalism_L2_Ker_KS_Lat_selfDual_laF
 -- name    : Formalism.L2.Ker.KS.Lat.selfDual_laF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:23:26.851008+00:00
 -- url     : https://prove2.me/theorems/563a19e2-14f4-554f-be7f-ebfb7636aae4

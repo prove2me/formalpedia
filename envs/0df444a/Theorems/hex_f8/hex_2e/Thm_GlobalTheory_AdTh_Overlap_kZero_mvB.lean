@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2e.Thm_GlobalTheory_AdTh_Overlap_kZero_mvB
 -- name    : GlobalTheory.AdTh.Overlap.kZero_mvB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:18:57.601816+00:00
 -- url     : https://prove2.me/theorems/f82e3247-ce77-57be-84bd-1b4a51e9ee68

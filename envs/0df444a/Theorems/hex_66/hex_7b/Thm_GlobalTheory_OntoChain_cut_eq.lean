@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7b.Thm_GlobalTheory_OntoChain_cut_eq
 -- name    : GlobalTheory.OntoChain.cut_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:48.395727+00:00
 -- url     : https://prove2.me/theorems/667b80cd-d6c5-5da6-b3ec-30bf172baff9

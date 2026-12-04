@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5b.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Transl_FG_sum_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Transl.FG.sum_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:42:25.180227+00:00
 -- url     : https://prove2.me/theorems/9c5b853b-cd59-5e2c-b0c9-b322dd0e1094

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_65.Thm_GlobalTheory_Orb_conv_smul_smul
 -- name    : GlobalTheory.Orb.conv_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:35.716004+00:00
 -- url     : https://prove2.me/theorems/25653c5c-a0a0-5f2d-a395-2d97d0138b80

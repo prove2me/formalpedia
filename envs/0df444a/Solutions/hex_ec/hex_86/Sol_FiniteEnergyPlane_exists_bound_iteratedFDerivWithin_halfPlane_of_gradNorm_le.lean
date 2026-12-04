@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_bound_iteratedFDerivWithin_halfPlane_of_gradNorm_le
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-03T19:15:19.402169+00:00
 -- url     : https://prove2.me/submissions/d34b1782-7423-4d82-a96d-fcab36d3aea2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_e5.hex_1a.Thm_FiniteEnergyPlane_exists_bound_iteratedFDerivWithin_ball_of_gradNorm_le

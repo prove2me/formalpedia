@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_11.Thm_GlobalTheory_St_G_psiEinf_eq_exp_trace
 -- name    : GlobalTheory.St.G.psiEinf_eq_exp_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:55:35.595521+00:00
 -- url     : https://prove2.me/theorems/b111f7a6-d238-5913-8d43-2153403ed46f

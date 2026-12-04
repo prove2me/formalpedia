@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_45.Thm_GlobalTheory_UnifDescent_expBij_descends
 -- name    : GlobalTheory.UnifDescent.expBij_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:20.287398+00:00
 -- url     : https://prove2.me/theorems/3545c678-915f-53b2-902b-c6c7746ffb7a

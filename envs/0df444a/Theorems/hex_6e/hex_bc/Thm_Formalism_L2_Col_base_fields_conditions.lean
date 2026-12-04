@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bc.Thm_Formalism_L2_Col_base_fields_conditions
 -- name    : Formalism.L2.Col.base_fields_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:48:49.1471+00:00
 -- url     : https://prove2.me/theorems/6ebc5518-7c06-50e2-84ab-de9a3f266ee2

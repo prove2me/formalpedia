@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_60.Thm_GlobalTheory_T_finiteField_character_labels_compat_norm_pow_inv
 -- name    : GlobalTheory.T.finiteField_character_labels_compat_norm_pow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:29.163956+00:00
 -- url     : https://prove2.me/theorems/b0607438-d16b-5336-90a6-2669f0407533

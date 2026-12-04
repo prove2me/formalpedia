@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bc.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_IsSphEig_twist
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.IsSphEig.twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:14.784181+00:00
 -- url     : https://prove2.me/theorems/edbc9cd3-c036-5f9e-9c8e-25bb9948f7c3

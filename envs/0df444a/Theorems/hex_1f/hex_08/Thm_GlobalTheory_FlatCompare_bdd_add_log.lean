@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_08.Thm_GlobalTheory_FlatCompare_bdd_add_log
 -- name    : GlobalTheory.FlatCompare.bdd_add_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:02:00.910913+00:00
 -- url     : https://prove2.me/theorems/1f08324a-5858-5e3c-9f7f-e45286ae4bde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_81.Thm_GlobalTheory_ThetaCrit_subsingleton_of_divisible
 -- name    : GlobalTheory.ThetaCrit.subsingleton_of_divisible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:53.690717+00:00
 -- url     : https://prove2.me/theorems/f7818998-1b41-5134-945b-40df63db3f4c

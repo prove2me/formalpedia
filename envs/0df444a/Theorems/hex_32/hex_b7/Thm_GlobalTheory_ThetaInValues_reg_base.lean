@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b7.Thm_GlobalTheory_ThetaInValues_reg_base
 -- name    : GlobalTheory.ThetaInValues.reg_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:22.059097+00:00
 -- url     : https://prove2.me/theorems/32b7f969-5f8b-5498-a260-bd98a2d50129

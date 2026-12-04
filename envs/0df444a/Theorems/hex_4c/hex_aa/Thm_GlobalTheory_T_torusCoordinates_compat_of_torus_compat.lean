@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_aa.Thm_GlobalTheory_T_torusCoordinates_compat_of_torus_compat
 -- name    : GlobalTheory.T.torusCoordinates_compat_of_torus_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:19.049955+00:00
 -- url     : https://prove2.me/theorems/4caafd56-c519-5d42-a206-74099dee26ba

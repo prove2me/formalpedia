@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ae.Thm_GlobalTheory_SplitLinear_conj_off
 -- name    : GlobalTheory.SplitLinear.conj_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:08.523745+00:00
 -- url     : https://prove2.me/theorems/bcaef80e-a8ff-52f6-88e0-cc0f25bf6203

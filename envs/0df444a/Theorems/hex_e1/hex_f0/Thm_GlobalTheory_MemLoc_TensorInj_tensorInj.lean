@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f0.Thm_GlobalTheory_MemLoc_TensorInj_tensorInj
 -- name    : GlobalTheory.MemLoc.TensorInj.tensorInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:30:16.687009+00:00
 -- url     : https://prove2.me/theorems/e1f0bd8d-7b01-5802-9fa6-c26ef71be4f9

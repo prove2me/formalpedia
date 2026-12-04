@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_86.Thm_GlobalTheory_HWL_MatDecompl_contract
 -- name    : GlobalTheory.HWL.MatDecompl.contract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:36:27.418882+00:00
 -- url     : https://prove2.me/theorems/9086ce38-fecc-5c9c-a756-bcc9bb91302b

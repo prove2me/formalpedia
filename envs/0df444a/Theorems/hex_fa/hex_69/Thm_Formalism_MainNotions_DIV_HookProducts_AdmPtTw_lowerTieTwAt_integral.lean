@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_69.Thm_Formalism_MainNotions_DIV_HookProducts_AdmPtTw_lowerTieTwAt_integral
 -- name    : Formalism.MainNotions.DIV.HookProducts.AdmPtTw.lowerTieTwAt_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:57.570461+00:00
 -- url     : https://prove2.me/theorems/fa69e545-c730-5d92-91fb-eabcc84bee44

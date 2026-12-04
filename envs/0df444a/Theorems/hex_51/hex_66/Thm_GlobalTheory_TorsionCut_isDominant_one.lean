@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_66.Thm_GlobalTheory_TorsionCut_isDominant_one
 -- name    : GlobalTheory.TorsionCut.isDominant_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:53.263103+00:00
 -- url     : https://prove2.me/theorems/5166004d-9508-5e7f-a9c5-146bb8cb58b2

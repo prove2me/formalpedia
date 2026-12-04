@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_28.Thm_GlobalTheory_Mem_ZeroGrp_grpG_zero
 -- name    : GlobalTheory.Mem.ZeroGrp.grpG_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:22.252613+00:00
 -- url     : https://prove2.me/theorems/e128cb7a-d150-5de5-b6ac-18803bf26d41

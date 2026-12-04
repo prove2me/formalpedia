@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_20.Thm_GlobalTheory_ParahoricCompact_isCompact_levG
 -- name    : GlobalTheory.ParahoricCompact.isCompact_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:02:40.440832+00:00
 -- url     : https://prove2.me/theorems/f62092d7-d05f-51d3-b5b0-2aed4ffca538

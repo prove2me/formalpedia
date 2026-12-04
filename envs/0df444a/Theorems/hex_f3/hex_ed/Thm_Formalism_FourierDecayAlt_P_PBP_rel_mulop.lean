@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ed.Thm_Formalism_FourierDecayAlt_P_PBP_rel_mulop
 -- name    : Formalism.FourierDecayAlt.P.PBP.rel_mulop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:13:16.807458+00:00
 -- url     : https://prove2.me/theorems/f3edb433-7966-5ffb-b1f1-36e9c87d04ee

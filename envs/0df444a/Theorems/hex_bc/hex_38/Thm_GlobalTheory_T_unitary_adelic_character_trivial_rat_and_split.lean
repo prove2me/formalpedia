@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_38.Thm_GlobalTheory_T_unitary_adelic_character_trivial_rat_and_split
 -- name    : GlobalTheory.T.unitary_adelic_character_trivial_rat_and_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:04.60752+00:00
 -- url     : https://prove2.me/theorems/bc38e2df-7726-5fe8-8653-d39ffbef96cc

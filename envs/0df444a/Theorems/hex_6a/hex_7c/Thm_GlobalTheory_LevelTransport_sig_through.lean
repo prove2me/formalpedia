@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7c.Thm_GlobalTheory_LevelTransport_sig_through
 -- name    : GlobalTheory.LevelTransport.sig_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:20:57.11183+00:00
 -- url     : https://prove2.me/theorems/6a7cb139-6c38-5dc0-be61-f602bd948d43

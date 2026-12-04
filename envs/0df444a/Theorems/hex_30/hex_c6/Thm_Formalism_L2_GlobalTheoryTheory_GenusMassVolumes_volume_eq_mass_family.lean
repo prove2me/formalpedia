@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c6.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volume_eq_mass_family
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volume_eq_mass_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:10:05.864145+00:00
 -- url     : https://prove2.me/theorems/30c6594d-096a-557d-af59-14e44a725531

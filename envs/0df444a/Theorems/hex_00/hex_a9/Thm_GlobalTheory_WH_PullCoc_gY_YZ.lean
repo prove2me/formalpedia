@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_00.hex_a9.Thm_GlobalTheory_WH_PullCoc_gY_YZ
+-- name    : GlobalTheory.WH.PullCoc.gY_YZ
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-04T05:49:20.014057+00:00
+-- url     : https://prove2.me/theorems/00a99e96-6fad-5f6b-8c10-f0fdd611c774
+-- title:
+--   Pull Coc: g Y YZ
+-- statement:
+--   The Pull Coc construction uses the g Y YZ property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/DeRhamPullbackAlongSecondMapSmulIotaMultiKaehler.lean#L135-L140
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/DeRhamPullbackAlongSecondMapSmulIotaMultiKaehler.lean#L135-L140
+
+import Mathlib
+import Definitions.hex_1d.hex_6b.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_IsCanFam
+import Definitions.hex_5d.hex_85.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_DeRhamPullbackAlongSecondMapSmulIotaMultiKaehler
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.WH GlobalTheory.PD GlobalTheory.W1 GlobalTheory.CechDR KaehlerDifferential
+open scoped TensorProduct
+open GlobalTheory GlobalTheory.WH GlobalTheory.WH.PullCoc
+variable {F K K' : Type} [Field F] [Field K] [Field K'] [Algebra ℂ F] [Algebra ℂ K] [Algebra ℂ K'] [Algebra F K]
+  [IsScalarTower ℂ F K] [Algebra K K'] [IsScalarTower ℂ K K'] [Algebra F K'] [IsScalarTower F K K'] [IsScalarTower ℂ F K']
+  {d : ℕ} (x : Fin (d + 1) → F)
+
+theorem GlobalTheory.WH.PullCoc.gY_YZ (j2 : K →ₐ[ℂ] K') (l : Fin (d + 1)) : gY j2 ∘ₗ YZ F K x l = YY x j2 l ∘ₗ gY j2 := by sorry

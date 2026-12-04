@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ed.Thm_Formalism_FourierDecayAlt_P_module_form_pos_compact_support
 -- name    : Formalism.FourierDecayAlt.P.module_form_pos_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:44:03.823449+00:00
 -- url     : https://prove2.me/theorems/0aed8f0f-d2f0-50df-8221-f7e4f1572a0c

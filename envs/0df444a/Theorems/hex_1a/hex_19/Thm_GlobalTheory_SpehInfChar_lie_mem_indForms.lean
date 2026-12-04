@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_19.Thm_GlobalTheory_SpehInfChar_lie_mem_indForms
 -- name    : GlobalTheory.SpehInfChar.lie_mem_indForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:32:43.446389+00:00
 -- url     : https://prove2.me/theorems/1a19ff0b-1d3e-58ab-8b14-d48e7b2efb43

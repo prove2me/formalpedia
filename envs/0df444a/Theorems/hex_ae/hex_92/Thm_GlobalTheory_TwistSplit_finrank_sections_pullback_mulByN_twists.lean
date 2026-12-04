@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_92.Thm_GlobalTheory_TwistSplit_finrank_sections_pullback_mulByN_twists
 -- name    : GlobalTheory.TwistSplit.finrank_sections_pullback_mulByN_twists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:43.179911+00:00
 -- url     : https://prove2.me/theorems/ae92fc7c-cd77-5dd7-a635-c6aa9c1aab01

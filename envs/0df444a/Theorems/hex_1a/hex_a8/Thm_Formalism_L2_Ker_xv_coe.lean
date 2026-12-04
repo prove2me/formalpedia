@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a8.Thm_Formalism_L2_Ker_xv_coe
 -- name    : Formalism.L2.Ker.xv_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:24.01131+00:00
 -- url     : https://prove2.me/theorems/1aa8a65d-1ed6-556b-b90a-4616f6623bbf

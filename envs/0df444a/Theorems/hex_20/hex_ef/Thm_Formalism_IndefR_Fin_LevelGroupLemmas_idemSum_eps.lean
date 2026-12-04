@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ef.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idemSum_eps
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idemSum_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:16.014148+00:00
 -- url     : https://prove2.me/theorems/20efe716-c2a7-5f95-830a-398faa7fd122

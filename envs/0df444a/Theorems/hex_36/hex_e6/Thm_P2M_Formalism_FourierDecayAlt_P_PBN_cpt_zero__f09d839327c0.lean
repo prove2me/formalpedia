@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e6.Thm_P2M_Formalism_FourierDecayAlt_P_PBN_cpt_zero__f09d839327c0
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBN_cpt_zero__f09d839327c0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:36:15.779545+00:00
 -- url     : https://prove2.me/theorems/36e64331-685f-50fd-88f4-5acdb975e84f

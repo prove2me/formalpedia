@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_30.Thm_GlobalTheory_PendOf_EigSpanProof_onMt_typeSum
 -- name    : GlobalTheory.PendOf.EigSpanProof.onMt_typeSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:46.64843+00:00
 -- url     : https://prove2.me/theorems/f83070ee-cf84-5158-9aa0-ee6463eb692f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e6.Thm_GlobalTheory_Unfold_StdDual_h_sum_right
 -- name    : GlobalTheory.Unfold.StdDual.h_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:31.104289+00:00
 -- url     : https://prove2.me/theorems/69e6ae8a-ae50-59b9-9340-24b38c30bc4b

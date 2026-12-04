@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_16.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Num_fourth_hypothesis_of_params
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Num.fourth_hypothesis_of_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:46:26.237479+00:00
 -- url     : https://prove2.me/theorems/f1161653-b011-57ad-a7b5-707e954f1853

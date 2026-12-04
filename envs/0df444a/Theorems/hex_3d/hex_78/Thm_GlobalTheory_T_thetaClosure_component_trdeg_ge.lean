@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_78.Thm_GlobalTheory_T_thetaClosure_component_trdeg_ge
 -- name    : GlobalTheory.T.thetaClosure_component_trdeg_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:55.605726+00:00
 -- url     : https://prove2.me/theorems/3d78fb33-c593-5935-9ea1-2ff2fd831c53

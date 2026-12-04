@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_49.Thm_Formalism_MainNotions_DIV_HookProducts_AdmPtTw_twisted_chain_integral_of_lowerTieTwAt
 -- name    : Formalism.MainNotions.DIV.HookProducts.AdmPtTw.twisted_chain_integral_of_lowerTieTwAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:49:52.968362+00:00
 -- url     : https://prove2.me/theorems/4849e352-7f99-5b40-a4d7-69ab3a7a2b4f

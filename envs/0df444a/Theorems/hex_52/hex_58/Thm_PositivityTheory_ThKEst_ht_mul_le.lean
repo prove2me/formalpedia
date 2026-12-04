@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_58.Thm_PositivityTheory_ThKEst_ht_mul_le
 -- name    : PositivityTheory.ThKEst.ht_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:04.519143+00:00
 -- url     : https://prove2.me/theorems/5258f307-9b1e-5db0-bdff-71ee204398d0

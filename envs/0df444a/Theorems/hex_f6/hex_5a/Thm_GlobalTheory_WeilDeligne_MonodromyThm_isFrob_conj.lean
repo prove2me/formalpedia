@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5a.Thm_GlobalTheory_WeilDeligne_MonodromyThm_isFrob_conj
 -- name    : GlobalTheory.WeilDeligne.MonodromyThm.isFrob_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:59.295263+00:00
 -- url     : https://prove2.me/theorems/f65afcba-cb26-59ea-be00-c34149321a37

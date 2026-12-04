@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_82.Thm_PositivityTheory_Rg_Rs_InductionInStages_stdBlocks_castAdd
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.stdBlocks_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:37.015159+00:00
 -- url     : https://prove2.me/theorems/318269bf-9e4e-53a8-bc6b-8020e971f21a

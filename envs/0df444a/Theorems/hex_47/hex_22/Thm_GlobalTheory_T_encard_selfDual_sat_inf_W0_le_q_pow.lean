@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_22.Thm_GlobalTheory_T_encard_selfDual_sat_inf_W0_le_q_pow
 -- name    : GlobalTheory.T.encard_selfDual_sat_inf_W0_le_q_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:52:41.331975+00:00
 -- url     : https://prove2.me/theorems/47227458-71b4-529d-82b1-88a34b00df12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_8c.Thm_GlobalTheory_TwistChoice_ReadsAt_l_eq
 -- name    : GlobalTheory.TwistChoice.ReadsAt.l_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:56:24.059158+00:00
 -- url     : https://prove2.me/theorems/238c8ff3-1af5-5787-8bba-e2ffc360f36a

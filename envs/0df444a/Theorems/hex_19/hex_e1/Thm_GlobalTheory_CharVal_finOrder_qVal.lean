@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e1.Thm_GlobalTheory_CharVal_finOrder_qVal
 -- name    : GlobalTheory.CharVal.finOrder_qVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:10:43.983189+00:00
 -- url     : https://prove2.me/theorems/19e13c2a-1d5d-517b-a31e-5e2355551240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_bb.Thm_GlobalTheory_CompanionTheory_BZInd_isSmoothChar_adj
 -- name    : GlobalTheory.CompanionTheory.BZInd.isSmoothChar_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:09:44.219559+00:00
 -- url     : https://prove2.me/theorems/f8bba02e-28b0-59a0-92c5-fd3f7109ccb6

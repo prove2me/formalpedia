@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7b.Thm_GlobalTheory_frameAct_mul_frame
 -- name    : GlobalTheory.frameAct_mul_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:45:16.229773+00:00
 -- url     : https://prove2.me/theorems/567bdd5b-2ce0-551a-9483-404f5c943d34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_07.Thm_Formalism_L2_SG_Pf_LocModel_clK_core
 -- name    : Formalism.L2.SG.Pf.LocModel.clK_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:56:42.709212+00:00
 -- url     : https://prove2.me/theorems/c6074c4a-b94b-54ae-a08a-cb86d74aaaa4

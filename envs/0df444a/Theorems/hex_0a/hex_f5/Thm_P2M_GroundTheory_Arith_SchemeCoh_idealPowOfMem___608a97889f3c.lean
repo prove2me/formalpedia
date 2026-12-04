@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f5.Thm_P2M_GroundTheory_Arith_SchemeCoh_idealPowOfMem___608a97889f3c
 -- name    : P2M_GroundTheory_Arith_SchemeCoh_idealPowOfMem___608a97889f3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:22.198743+00:00
 -- url     : https://prove2.me/theorems/0af51605-ef8e-566b-ac97-41318e6a49d2

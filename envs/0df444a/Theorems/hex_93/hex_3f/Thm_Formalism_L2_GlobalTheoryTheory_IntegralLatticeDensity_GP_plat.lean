@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_GP_plat
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.GP.plat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:57:44.935071+00:00
 -- url     : https://prove2.me/theorems/933fd092-6124-516f-aa6e-b36b15b312f7

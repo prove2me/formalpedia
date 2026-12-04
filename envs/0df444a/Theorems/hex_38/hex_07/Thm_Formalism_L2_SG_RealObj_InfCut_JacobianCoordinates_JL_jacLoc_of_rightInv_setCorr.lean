@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_07.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_jacLoc_of_rightInv_setCorr
 -- name    : Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.jacLoc_of_rightInv_setCorr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:19:59.210028+00:00
 -- url     : https://prove2.me/theorems/38076180-eef0-5a03-a1d1-1ae2888b4aa1

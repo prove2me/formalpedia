@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1d.Thm_GlobalTheory_ThetaTrace_transKer_of_isHkIsog
 -- name    : GlobalTheory.ThetaTrace.transKer_of_isHkIsog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:22:19.517186+00:00
 -- url     : https://prove2.me/theorems/491da64d-60a5-579b-8e9e-210cd244820c

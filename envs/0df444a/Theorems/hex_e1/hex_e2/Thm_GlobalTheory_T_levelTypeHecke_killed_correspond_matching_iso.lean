@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e2.Thm_GlobalTheory_T_levelTypeHecke_killed_correspond_matching_iso
 -- name    : GlobalTheory.T.levelTypeHecke_killed_correspond_matching_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:01:34.627271+00:00
 -- url     : https://prove2.me/theorems/e1e29716-892f-53d8-8bc8-54824f1b7408

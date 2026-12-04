@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d5.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_exists_coeff_of_mem_flagStep
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.exists_coeff_of_mem_flagStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:53.593697+00:00
 -- url     : https://prove2.me/theorems/a0d536cc-49a0-53e7-966b-6be9fc3675fa

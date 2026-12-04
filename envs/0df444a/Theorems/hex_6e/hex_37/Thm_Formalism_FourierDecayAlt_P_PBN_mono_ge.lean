@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_37.Thm_Formalism_FourierDecayAlt_P_PBN_mono_ge
 -- name    : Formalism.FourierDecayAlt.P.PBN.mono_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:30.830096+00:00
 -- url     : https://prove2.me/theorems/6e372008-7317-553d-b480-8a0226d20b76

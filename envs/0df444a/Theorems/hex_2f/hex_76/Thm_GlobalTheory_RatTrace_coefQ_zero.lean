@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_76.Thm_GlobalTheory_RatTrace_coefQ_zero
 -- name    : GlobalTheory.RatTrace.coefQ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:19.167292+00:00
 -- url     : https://prove2.me/theorems/2f766088-e143-5c12-a595-36a1ffc79c3e

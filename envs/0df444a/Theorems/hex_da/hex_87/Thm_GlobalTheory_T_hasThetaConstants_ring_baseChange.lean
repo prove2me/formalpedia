@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_87.Thm_GlobalTheory_T_hasThetaConstants_ring_baseChange
 -- name    : GlobalTheory.T.hasThetaConstants_ring_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:47:33.011162+00:00
 -- url     : https://prove2.me/theorems/da87982d-f554-57c2-aed7-c6457b590379

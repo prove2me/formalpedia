@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f7.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_algebraMap_comp_ofPadicInt_apply
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.algebraMap_comp_ofPadicInt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:33.876171+00:00
 -- url     : https://prove2.me/theorems/24f7d198-1bdb-5328-b525-b24651a92c32

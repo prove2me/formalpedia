@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b9.Thm_GlobalTheory_T_hasSum_heckeEigenvalue_generatingSeries_GL
 -- name    : GlobalTheory.T.hasSum_heckeEigenvalue_generatingSeries_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:15:55.704708+00:00
 -- url     : https://prove2.me/theorems/f4b941b7-bc6f-5bd3-bad3-0891e9a3ac07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4c.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_invariant_of_connecting_map
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_invariant_of_connecting_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:25:19.845408+00:00
 -- url     : https://prove2.me/theorems/1d4c16b0-4927-5d09-984c-16991a1db4c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_42.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_Desc_w1_mul_mem_descended_set_iff
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.Desc.w1_mul_mem_descended_set_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:30.529641+00:00
 -- url     : https://prove2.me/theorems/4a42e29e-22ae-5794-8e26-e7b664fc3d82

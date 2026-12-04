@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_05.Thm_GlobalTheory_TorusType_main
 -- name    : GlobalTheory.TorusType.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:02:28.797157+00:00
 -- url     : https://prove2.me/theorems/1705cf1e-63a3-5e96-961f-0d8516a1d1db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_58.Thm_GlobalTheory_T_selfDualFrame_conj_integral_smul_of_integral
 -- name    : GlobalTheory.T.selfDualFrame_conj_integral_smul_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:43.028215+00:00
 -- url     : https://prove2.me/theorems/8358ceef-c973-547c-806e-760565b49b9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_13.Thm_Formalism_L2_GlobalTheoryTheory_VolumeCarry_gram_frameMat
 -- name    : Formalism.L2.GlobalTheoryTheory.VolumeCarry.gram_frameMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:51:21.576574+00:00
 -- url     : https://prove2.me/theorems/38138586-d5d5-5575-907a-e125585d13d2

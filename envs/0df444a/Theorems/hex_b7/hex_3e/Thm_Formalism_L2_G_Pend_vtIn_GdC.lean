@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3e.Thm_Formalism_L2_G_Pend_vtIn_GdC
 -- name    : Formalism.L2.G.Pend.vtIn_GdC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:33:19.224957+00:00
 -- url     : https://prove2.me/theorems/b73ee0f8-589a-578d-80fe-cedf3a1a33a0

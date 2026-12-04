@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_14.Thm_GlobalTheory_FlagTan_card_TIx
 -- name    : GlobalTheory.FlagTan.card_TIx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:13.993994+00:00
 -- url     : https://prove2.me/theorems/9714af40-18a5-5dab-a48d-1d369590c24c

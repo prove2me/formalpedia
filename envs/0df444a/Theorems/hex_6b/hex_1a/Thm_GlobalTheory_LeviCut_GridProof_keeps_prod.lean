@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1a.Thm_GlobalTheory_LeviCut_GridProof_keeps_prod
 -- name    : GlobalTheory.LeviCut.GridProof.keeps_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:29.394184+00:00
 -- url     : https://prove2.me/theorems/6b1afb9d-1397-5022-ad9d-d26a4286d10f

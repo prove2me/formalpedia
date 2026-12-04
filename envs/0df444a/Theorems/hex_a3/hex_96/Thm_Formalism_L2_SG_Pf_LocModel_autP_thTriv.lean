@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_96.Thm_Formalism_L2_SG_Pf_LocModel_autP_thTriv
 -- name    : Formalism.L2.SG.Pf.LocModel.autP_thTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:18:22.543996+00:00
 -- url     : https://prove2.me/theorems/a396d3d0-a922-54e6-9c4e-b7c9978149e6

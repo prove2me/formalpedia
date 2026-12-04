@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_06.Thm_Formalism_FourierDecayAlt_P_PBO_waveG_comp
 -- name    : Formalism.FourierDecayAlt.P.PBO.waveG_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:46:06.257481+00:00
 -- url     : https://prove2.me/theorems/d706248b-4d17-59ed-9f07-ba2b23707518

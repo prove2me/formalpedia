@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_78.Thm_GlobalTheory_CuspGeneric_WhitEq_colT_eq_stepCoeff
 -- name    : GlobalTheory.CuspGeneric.WhitEq.colT_eq_stepCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:40.254192+00:00
 -- url     : https://prove2.me/theorems/30780c91-61c7-5960-8991-671f05849341

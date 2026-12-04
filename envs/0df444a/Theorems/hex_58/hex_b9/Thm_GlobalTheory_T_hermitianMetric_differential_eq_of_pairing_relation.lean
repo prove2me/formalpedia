@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b9.Thm_GlobalTheory_T_hermitianMetric_differential_eq_of_pairing_relation
 -- name    : GlobalTheory.T.hermitianMetric_differential_eq_of_pairing_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:16:17.057247+00:00
 -- url     : https://prove2.me/theorems/58b96991-fcce-5954-80c6-887bae645a7b

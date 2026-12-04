@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_90.Thm_GlobalTheory_SliceTwoSmooth_eventually_chart_eq
 -- name    : GlobalTheory.SliceTwoSmooth.eventually_chart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:32.113456+00:00
 -- url     : https://prove2.me/theorems/5390f1bb-efe2-538d-9125-cf7c0c72a509

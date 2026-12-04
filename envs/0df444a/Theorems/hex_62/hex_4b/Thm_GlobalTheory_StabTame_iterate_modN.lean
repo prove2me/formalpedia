@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4b.Thm_GlobalTheory_StabTame_iterate_modN
 -- name    : GlobalTheory.StabTame.iterate_modN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:16.310552+00:00
 -- url     : https://prove2.me/theorems/624b9e87-6767-504d-b963-d6e3256c3dc0

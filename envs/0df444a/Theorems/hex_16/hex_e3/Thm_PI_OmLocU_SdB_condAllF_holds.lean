@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e3.Thm_PI_OmLocU_SdB_condAllF_holds
 -- name    : PI.OmLocU.SdB.condAllF_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:22:33.239675+00:00
 -- url     : https://prove2.me/theorems/16e3a4a7-d8e8-5b52-850e-c5f850ef428a

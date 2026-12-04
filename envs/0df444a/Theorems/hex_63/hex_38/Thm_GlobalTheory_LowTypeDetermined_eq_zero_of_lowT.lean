@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_38.Thm_GlobalTheory_LowTypeDetermined_eq_zero_of_lowT
 -- name    : GlobalTheory.LowTypeDetermined.eq_zero_of_lowT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:57:42.528098+00:00
 -- url     : https://prove2.me/theorems/633863e0-2d7d-5227-bae0-ecd5b41e3790

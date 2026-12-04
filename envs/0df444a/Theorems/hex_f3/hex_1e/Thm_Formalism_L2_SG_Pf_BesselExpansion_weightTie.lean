@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1e.Thm_Formalism_L2_SG_Pf_BesselExpansion_weightTie
 -- name    : Formalism.L2.SG.Pf.BesselExpansion.weightTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:15.192777+00:00
 -- url     : https://prove2.me/theorems/f31e58bf-9289-5c5d-8e81-7b4f4c9a29a8

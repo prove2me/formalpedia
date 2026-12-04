@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_bd.Thm_GlobalTheory_ValCmp_cofAct_lpMinor
 -- name    : GlobalTheory.ValCmp.cofAct_lpMinor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:32:37.10987+00:00
 -- url     : https://prove2.me/theorems/48bde39d-a064-5738-a54e-a060e9bbbceb

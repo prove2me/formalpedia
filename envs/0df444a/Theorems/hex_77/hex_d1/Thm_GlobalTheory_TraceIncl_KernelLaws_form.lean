@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d1.Thm_GlobalTheory_TraceIncl_KernelLaws_form
 -- name    : GlobalTheory.TraceIncl.KernelLaws.form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:11.433247+00:00
 -- url     : https://prove2.me/theorems/77d1e4da-a60e-5c1b-88f2-29d16978b98b

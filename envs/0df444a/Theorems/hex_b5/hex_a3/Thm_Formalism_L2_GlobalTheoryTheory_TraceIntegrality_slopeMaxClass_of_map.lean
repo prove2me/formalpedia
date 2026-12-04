@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a3.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_slopeMaxClass_of_map
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.slopeMaxClass_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:11:03.530157+00:00
 -- url     : https://prove2.me/theorems/b5a3c590-ff9c-5eca-99e1-135c17441b83

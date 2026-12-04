@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_25.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdAlg_botA_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdAlg.botA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:40.784161+00:00
 -- url     : https://prove2.me/theorems/c2254553-17a3-5ca4-9b2a-99696c592506

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bb.Thm_GlobalTheory_PowDegData_psiIn_top
 -- name    : GlobalTheory.PowDegData.psiIn_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:28:33.731367+00:00
 -- url     : https://prove2.me/theorems/96bb8a9f-be78-58a8-a65c-1b4893cc9b97

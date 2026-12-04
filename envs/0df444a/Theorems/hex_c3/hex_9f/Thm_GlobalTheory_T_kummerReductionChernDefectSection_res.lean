@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9f.Thm_GlobalTheory_T_kummerReductionChernDefectSection_res
 -- name    : GlobalTheory.T.kummerReductionChernDefectSection_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T01:51:54.110617+00:00
 -- url     : https://prove2.me/theorems/c39f2646-9c58-5a5c-8ea8-d289c52550a3

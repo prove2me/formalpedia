@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e7.Thm_GlobalTheory_flat_of_isFinite_of_flat_localization_maximal
 -- name    : GlobalTheory.flat_of_isFinite_of_flat_localization_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:42:11.757822+00:00
 -- url     : https://prove2.me/theorems/f5e72e6c-c3c3-5a68-a13c-03788b137ec2

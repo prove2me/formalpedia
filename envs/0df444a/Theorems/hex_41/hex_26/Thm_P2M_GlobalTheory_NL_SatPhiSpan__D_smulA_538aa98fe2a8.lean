@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_P2M_GlobalTheory_NL_SatPhiSpan__D_smulA_538aa98fe2a8
 -- name    : P2M_GlobalTheory_NL_SatPhiSpan__D_smulA_538aa98fe2a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:04:24.129821+00:00
 -- url     : https://prove2.me/theorems/4126eeb5-3a3b-5e1b-a249-5fe9b8718a38

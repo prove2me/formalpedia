@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5e.Thm_GlobalTheory_Ker_LevMove_int_smul_mem
 -- name    : GlobalTheory.Ker.LevMove.int_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:47:11.503318+00:00
 -- url     : https://prove2.me/theorems/725e3094-a3a0-5855-b39c-21540ed8fc62

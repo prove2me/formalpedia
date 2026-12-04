@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_02.Thm_Formalism_L2_SG_Pf_Cnt_R1_dual_of_flag
 -- name    : Formalism.L2.SG.Pf.Cnt.R1.dual_of_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:17:59.380618+00:00
 -- url     : https://prove2.me/theorems/ec0225b4-05ef-5cb2-a397-e927c91ef4c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_57.Thm_GlobalTheory_WinLift_frob_mu
 -- name    : GlobalTheory.WinLift.frob_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:18.905155+00:00
 -- url     : https://prove2.me/theorems/6e57cf01-cf50-5a10-be06-f9224b7105fd

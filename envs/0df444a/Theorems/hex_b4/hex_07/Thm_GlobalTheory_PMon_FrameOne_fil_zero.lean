@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_b4.hex_07.Thm_GlobalTheory_PMon_FrameOne_fil_zero
+-- name    : GlobalTheory.PMon.FrameOne.fil_zero
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T06:20:22.26023+00:00
+-- url     : https://prove2.me/theorems/b4074e4e-3642-5591-9496-7c3f74e80c29
+-- title:
+--   Frame One: fil zero
+-- statement:
+--   The Frame One construction uses the fil zero property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsBdRPlusFrameOfPeriodMatrix.lean#L46-L46
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsBdRPlusFrameOfPeriodMatrix.lean#L46-L46
+
+import Mathlib
+import Definitions.hex_4b.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TwistStep
+import Definitions.hex_79.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AntitoneFiltrationExistsAdaptedLinearIndepSet
+import Definitions.hex_15.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DeRhamPeriodRingFieldTPowFiltrationUnitsStatement
+import Definitions.hex_db.hex_19.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsThetaDeRhamFilZeroSurjectiveStatement
+import Definitions.hex_85.hex_26.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LinearIndependentCyclotomicEigenvectorsWeightsStatement
+import Definitions.hex_bd.hex_23.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsBdRPlusFrameOfPeriodMatrix
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations GlobalTheory.Pst GlobalTheory.PMon TensorProduct
+open scoped Formalism.Per
+noncomputable section
+open GlobalTheory GlobalTheory.PMon GlobalTheory.PMon.FrameOne
+variable {l : ℕ} [Fact l.Prime] (P : LocPrime l)
+
+theorem GlobalTheory.PMon.FrameOne.fil_zero (a : ℤ) : (0 : P.R.BdR) ∈ Fil P a := by sorry

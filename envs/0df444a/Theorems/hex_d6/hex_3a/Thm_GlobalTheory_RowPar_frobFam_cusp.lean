@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3a.Thm_GlobalTheory_RowPar_frobFam_cusp
 -- name    : GlobalTheory.RowPar.frobFam_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:22.949598+00:00
 -- url     : https://prove2.me/theorems/d63a183b-2fcc-5211-ba41-bdd3c427b08e

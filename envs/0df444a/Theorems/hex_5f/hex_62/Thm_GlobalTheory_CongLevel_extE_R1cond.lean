@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_62.Thm_GlobalTheory_CongLevel_extE_R1cond
 -- name    : GlobalTheory.CongLevel.extE_R1cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:41.420954+00:00
 -- url     : https://prove2.me/theorems/5f62ea2d-56b8-5f79-8030-7b5bc289dff9

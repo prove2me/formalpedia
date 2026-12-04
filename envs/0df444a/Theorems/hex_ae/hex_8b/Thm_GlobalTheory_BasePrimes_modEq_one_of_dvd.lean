@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8b.Thm_GlobalTheory_BasePrimes_modEq_one_of_dvd
 -- name    : GlobalTheory.BasePrimes.modEq_one_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:47.536989+00:00
 -- url     : https://prove2.me/theorems/ae8b72b0-eecc-50c8-8db0-073ee8d73cde

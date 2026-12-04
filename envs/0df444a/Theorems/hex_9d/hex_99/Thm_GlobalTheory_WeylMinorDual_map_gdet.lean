@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_99.Thm_GlobalTheory_WeylMinorDual_map_gdet
 -- name    : GlobalTheory.WeylMinorDual.map_gdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:29.490319+00:00
 -- url     : https://prove2.me/theorems/9d9965c8-58fb-58cd-a89e-13dfeac9a71e

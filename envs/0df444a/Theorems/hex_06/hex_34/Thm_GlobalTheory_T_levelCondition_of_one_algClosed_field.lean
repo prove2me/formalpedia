@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_34.Thm_GlobalTheory_T_levelCondition_of_one_algClosed_field
 -- name    : GlobalTheory.T.levelCondition_of_one_algClosed_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:25.367342+00:00
 -- url     : https://prove2.me/theorems/063477d7-c8d6-5432-be0d-720510576233

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_60.Thm_GlobalTheory_WachExp_norm_root_sub_one_lt
 -- name    : GlobalTheory.WachExp.norm_root_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:32:40.263871+00:00
 -- url     : https://prove2.me/theorems/9e60e0a8-92fa-5624-8d4f-74430effdf97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_94.Thm_Formalism_FourierDecayAlt_P_Qx6_alternating_sign_row
 -- name    : Formalism.FourierDecayAlt.P.Qx6.alternating_sign_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:19.948191+00:00
 -- url     : https://prove2.me/theorems/f9949eb2-21db-5865-a21a-f937f4af01a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_85.Thm_GlobalTheory_ColAction_mem_symplecticGroup_of_sympl
 -- name    : GlobalTheory.ColAction.mem_symplecticGroup_of_sympl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:06:27.80536+00:00
 -- url     : https://prove2.me/theorems/22855f54-fea6-51bb-ac7a-b093a738a16d

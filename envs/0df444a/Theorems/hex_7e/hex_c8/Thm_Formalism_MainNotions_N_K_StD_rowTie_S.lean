@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c8.Thm_Formalism_MainNotions_N_K_StD_rowTie_S
 -- name    : Formalism.MainNotions.N.K.StD.rowTie_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T19:12:25.425284+00:00
 -- url     : https://prove2.me/theorems/7ec81223-4f21-536a-9de2-d978061b73b1

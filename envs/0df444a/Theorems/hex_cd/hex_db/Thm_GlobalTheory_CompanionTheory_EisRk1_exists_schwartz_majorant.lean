@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_db.Thm_GlobalTheory_CompanionTheory_EisRk1_exists_schwartz_majorant
 -- name    : GlobalTheory.CompanionTheory.EisRk1.exists_schwartz_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:20.186104+00:00
 -- url     : https://prove2.me/theorems/cddb2b93-1ee9-5aca-9b46-9d1597b6b82d

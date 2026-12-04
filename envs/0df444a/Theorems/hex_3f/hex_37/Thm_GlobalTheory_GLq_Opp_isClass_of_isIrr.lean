@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_37.Thm_GlobalTheory_GLq_Opp_isClass_of_isIrr
 -- name    : GlobalTheory.GLq.Opp.isClass_of_isIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:59.160798+00:00
 -- url     : https://prove2.me/theorems/3f371e7e-f227-53e4-9c15-b981be2a4692

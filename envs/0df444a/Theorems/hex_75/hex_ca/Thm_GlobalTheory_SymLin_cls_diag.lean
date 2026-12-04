@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ca.Thm_GlobalTheory_SymLin_cls_diag
 -- name    : GlobalTheory.SymLin.cls_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:10.896531+00:00
 -- url     : https://prove2.me/theorems/75ca4d11-37e7-54f0-b076-5c005e59a12e

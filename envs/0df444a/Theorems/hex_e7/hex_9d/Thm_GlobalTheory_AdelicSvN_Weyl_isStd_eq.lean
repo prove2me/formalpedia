@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9d.Thm_GlobalTheory_AdelicSvN_Weyl_isStd_eq
 -- name    : GlobalTheory.AdelicSvN.Weyl.isStd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:24:36.29118+00:00
 -- url     : https://prove2.me/theorems/e79d3627-4b3d-50d6-bf4d-a5cc31a431a4

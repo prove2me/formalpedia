@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_06.Thm_GlobalTheory_OntoChain_leafMackey
 -- name    : GlobalTheory.OntoChain.leafMackey
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:47:23.369168+00:00
 -- url     : https://prove2.me/theorems/7e06130f-e80c-53cf-9235-893a287d8a08

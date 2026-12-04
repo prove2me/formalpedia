@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d0.Thm_PI_OmLocU_SdB_sdVolW_of_perf
 -- name    : PI.OmLocU.SdB.sdVolW_of_perf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:20.544363+00:00
 -- url     : https://prove2.me/theorems/e8d07f5f-98a8-5741-ba92-41358342f78d

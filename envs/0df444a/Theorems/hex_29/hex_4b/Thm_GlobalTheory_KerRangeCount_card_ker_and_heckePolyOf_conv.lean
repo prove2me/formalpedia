@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4b.Thm_GlobalTheory_KerRangeCount_card_ker_and_heckePolyOf_conv
 -- name    : GlobalTheory.KerRangeCount.card_ker_and_heckePolyOf_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:02:10.106181+00:00
 -- url     : https://prove2.me/theorems/294befdd-20fa-57b8-994c-8dc315c40e17

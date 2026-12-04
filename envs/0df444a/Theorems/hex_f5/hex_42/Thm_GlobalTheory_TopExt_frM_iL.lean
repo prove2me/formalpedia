@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_42.Thm_GlobalTheory_TopExt_frM_iL
 -- name    : GlobalTheory.TopExt.frM_iL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:22:08.464452+00:00
 -- url     : https://prove2.me/theorems/f5426399-48d6-5cb7-9499-6f654edf6501

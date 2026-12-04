@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for rogozinActualOneSidedCdfsV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-03T19:44:18.32877+00:00
 -- url     : https://prove2.me/submissions/6c12ad28-e47f-4c58-a786-c5dc01a6cf19
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e1.hex_30.Def_Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals

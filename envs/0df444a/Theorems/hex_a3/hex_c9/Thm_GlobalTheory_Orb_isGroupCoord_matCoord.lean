@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c9.Thm_GlobalTheory_Orb_isGroupCoord_matCoord
 -- name    : GlobalTheory.Orb.isGroupCoord_matCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:54.637148+00:00
 -- url     : https://prove2.me/theorems/a3c91811-719d-5129-baf7-1cab763ee151

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_09.Thm_GlobalTheory_CompanionTheory_CTSmooth_ct_smooth
 -- name    : GlobalTheory.CompanionTheory.CTSmooth.ct_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:58:12.972323+00:00
 -- url     : https://prove2.me/theorems/7c090446-5411-5670-935c-5883188f0c97

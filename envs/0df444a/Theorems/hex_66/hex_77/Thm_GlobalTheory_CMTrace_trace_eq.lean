@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_77.Thm_GlobalTheory_CMTrace_trace_eq
 -- name    : GlobalTheory.CMTrace.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:12:53.769417+00:00
 -- url     : https://prove2.me/theorems/667721ba-2b21-5a33-9d8c-55202ea827ff

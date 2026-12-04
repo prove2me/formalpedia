@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_42.Thm_GlobalTheory_PsiAbelian_exists_two_le_isUnit
 -- name    : GlobalTheory.PsiAbelian.exists_two_le_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:48.490253+00:00
 -- url     : https://prove2.me/theorems/e742ff65-ed10-5714-ac5b-e0084eb61363

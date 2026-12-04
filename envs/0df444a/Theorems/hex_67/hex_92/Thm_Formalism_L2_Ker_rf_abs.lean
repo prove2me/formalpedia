@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_92.Thm_Formalism_L2_Ker_rf_abs
 -- name    : Formalism.L2.Ker.rf_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:57:28.76648+00:00
 -- url     : https://prove2.me/theorems/679288c4-c1eb-5335-b04b-9fa8e25d2dc0

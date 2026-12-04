@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_75.Thm_GlobalTheory_AdelicScalar_exists_upVec
 -- name    : GlobalTheory.AdelicScalar.exists_upVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:45:42.652151+00:00
 -- url     : https://prove2.me/theorems/9075798c-eb74-5d4b-97af-ea302da5593b

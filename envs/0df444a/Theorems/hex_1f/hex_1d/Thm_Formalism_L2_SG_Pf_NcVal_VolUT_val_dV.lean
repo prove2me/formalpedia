@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1d.Thm_Formalism_L2_SG_Pf_NcVal_VolUT_val_dV
 -- name    : Formalism.L2.SG.Pf.NcVal.VolUT.val_dV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:38.257522+00:00
 -- url     : https://prove2.me/theorems/1f1dcebe-e1b2-5b07-86fe-7009dc0a03e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0b.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdLoc_gauge_split
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc.gauge_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:17.306094+00:00
 -- url     : https://prove2.me/theorems/bc0b924a-d401-5e63-88a8-605ac22d8c60

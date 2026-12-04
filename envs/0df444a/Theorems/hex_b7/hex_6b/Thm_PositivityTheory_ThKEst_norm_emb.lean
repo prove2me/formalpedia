@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6b.Thm_PositivityTheory_ThKEst_norm_emb
 -- name    : PositivityTheory.ThKEst.norm_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:17.399797+00:00
 -- url     : https://prove2.me/theorems/b76ba984-92b2-549f-970a-5a858092c7a9

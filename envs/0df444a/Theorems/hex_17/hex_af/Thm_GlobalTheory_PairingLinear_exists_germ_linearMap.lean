@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_af.Thm_GlobalTheory_PairingLinear_exists_germ_linearMap
 -- name    : GlobalTheory.PairingLinear.exists_germ_linearMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:44:06.628717+00:00
 -- url     : https://prove2.me/theorems/17afded0-bb97-5cc2-9823-e56a497237b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b1.Thm_GlobalTheory_Cyc_Decomp_zetaQ_mem
 -- name    : GlobalTheory.Cyc.Decomp.zetaQ_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:48.129234+00:00
 -- url     : https://prove2.me/theorems/c8b100c2-9954-590f-a909-86689d29d96b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_59.Thm_GlobalTheory_DefiniteAniso_eq_zero_of_hasSig
 -- name    : GlobalTheory.DefiniteAniso.eq_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:48:42.93242+00:00
 -- url     : https://prove2.me/theorems/c8598859-f9eb-5509-aabf-c748d1437eda

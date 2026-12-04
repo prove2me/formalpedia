@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_9e.Thm_GlobalTheory_SmoothCyclic_sobCont_transport
 -- name    : GlobalTheory.SmoothCyclic.sobCont_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:37:03.337165+00:00
 -- url     : https://prove2.me/theorems/189e1d81-480b-5a3f-a60c-5a95aadfb7c5

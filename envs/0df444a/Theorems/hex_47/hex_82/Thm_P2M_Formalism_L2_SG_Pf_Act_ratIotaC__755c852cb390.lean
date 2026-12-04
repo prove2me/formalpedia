@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_82.Thm_P2M_Formalism_L2_SG_Pf_Act_ratIotaC__755c852cb390
 -- name    : P2M_Formalism_L2_SG_Pf_Act_ratIotaC__755c852cb390
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:45:53.340673+00:00
 -- url     : https://prove2.me/theorems/47822cd4-8337-595e-97bd-9076d0f393b4

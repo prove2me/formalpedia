@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_da.Thm_GlobalTheory_UnifConj_iota_toRInt
 -- name    : GlobalTheory.UnifConj.iota_toRInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:26:48.175155+00:00
 -- url     : https://prove2.me/theorems/feda7cd0-89e1-506d-9c41-de39e2ed4ec6

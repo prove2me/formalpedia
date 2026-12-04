@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_05.Thm_GlobalTheory_T_exists_blochKato_cocycle_of_crys_deRham_pair
 -- name    : GlobalTheory.T.exists_blochKato_cocycle_of_crys_deRham_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:09:30.930154+00:00
 -- url     : https://prove2.me/theorems/f5051e11-57fd-5ff8-9285-14d733053908

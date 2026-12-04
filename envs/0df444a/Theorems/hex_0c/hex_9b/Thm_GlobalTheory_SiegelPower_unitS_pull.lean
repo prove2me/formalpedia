@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9b.Thm_GlobalTheory_SiegelPower_unitS_pull
 -- name    : GlobalTheory.SiegelPower.unitS_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:00.924978+00:00
 -- url     : https://prove2.me/theorems/0c9bb9e7-c0d1-5638-889f-5efbd8755f2e

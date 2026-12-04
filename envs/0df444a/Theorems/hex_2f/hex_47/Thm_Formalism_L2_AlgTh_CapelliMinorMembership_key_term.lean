@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_47.Thm_Formalism_L2_AlgTh_CapelliMinorMembership_key_term
 -- name    : Formalism.L2.AlgTh.CapelliMinorMembership.key_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:04.719137+00:00
 -- url     : https://prove2.me/theorems/2f47d15c-3d04-54a7-81c6-1a06afd02423

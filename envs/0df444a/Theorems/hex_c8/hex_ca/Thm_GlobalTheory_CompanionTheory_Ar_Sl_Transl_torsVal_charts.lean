@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ca.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Transl_torsVal_charts
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Transl.torsVal_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:01:33.008509+00:00
 -- url     : https://prove2.me/theorems/c8ca002e-2bf1-5beb-b7d3-4bbed7d2bd3b

@@ -20078,8 +20078,8 @@
 {"parent": "HunterPDE.HeatFourier.heat_Lp_smoothing", "child": "HunterPDE.HeatFourier.heatSolution_tendsto_Lp", "via": ["solution"]}
 {"parent": "HunterPDE.HeatFourier.heat_Lp_smoothing", "child": "HunterPDE_HeatFourier_HeatKernel", "via": ["statement"]}
 {"parent": "HunterPDE.HeatFourier.heat_Lp_smoothing", "child": "MeasureTheory.contDiffOn_integral_of_locally_dominated", "via": ["solution"]}
-{"parent": "HunterPDE.HeatFourier.heat_parabolic_estimate", "child": "HunterPDE_HeatFourier_FourierTransform", "via": ["statement"]}
-{"parent": "HunterPDE.HeatFourier.heat_parabolic_estimate", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["statement"]}
+{"parent": "HunterPDE.HeatFourier.heat_parabolic_estimate", "child": "HunterPDE_HeatFourier_FourierTransform", "via": ["solution", "statement"]}
+{"parent": "HunterPDE.HeatFourier.heat_parabolic_estimate", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["solution", "statement"]}
 {"parent": "HunterPDE.HeatFourier.heat_schwartz_ivp", "child": "HunterPDE_HeatFourier_FourierTransform", "via": ["statement"]}
 {"parent": "HunterPDE.HeatFourier.heat_schwartz_ivp", "child": "HunterPDE_HeatFourier_HeatKernel", "via": ["statement"]}
 {"parent": "HunterPDE.HeatFourier.heat_schwartz_ivp", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["statement"]}
@@ -20750,9 +20750,6 @@
 {"parent": "HypRecov.Supplement.theorem_10_1", "child": "HypRecov_Supplement_FinalRecoveryScheme", "via": ["statement"]}
 {"parent": "HypRecov.Supplement.theorem_3_4", "child": "HypRecov_Supplement_IsCutDegenerate", "via": ["statement"]}
 {"parent": "HypRecov.Supplement.theorem_3_4", "child": "HypRecov_qid", "via": ["statement"]}
-{"parent": "HypRecov.Supplement.theorem_8_1", "child": "HypRecov_SketchGuarantee", "via": ["statement"]}
-{"parent": "HypRecov.Supplement.theorem_8_1", "child": "HypRecov_Supplement_QuerySketchGuarantee", "via": ["statement"]}
-{"parent": "HypRecov.Supplement.theorem_8_1", "child": "HypRecov_qid", "via": ["statement"]}
 {"parent": "HypRecov.Supplement.theorem_9_1", "child": "HypRecov_Supplement_QuerySketchGuarantee", "via": ["statement"]}
 {"parent": "HypRecov.Supplement.theorem_A_3", "child": "HypRecov_Supplement_InnerSyndromeData", "via": ["statement"]}
 {"parent": "HypRecov.Supplement.theorem_A_4", "child": "HypRecov_Supplement_QuerySketchGuarantee", "via": ["statement"]}
@@ -20789,9 +20786,6 @@
 {"parent": "HypRecov.lemma_D_3", "child": "HypRecov_incident", "via": ["solution", "statement"]}
 {"parent": "HypRecov.lemma_D_3", "child": "HypRecov_twoSection", "via": ["solution", "statement"]}
 {"parent": "HypRecov.proposition_2_1", "child": "HypRecov_inclusionMatrix", "via": ["solution", "statement"]}
-{"parent": "HypRecov.theorem_1_1", "child": "HypRecov_IsCorrect", "via": ["statement"]}
-{"parent": "HypRecov.theorem_1_1", "child": "HypRecov_SketchGuarantee", "via": ["statement"]}
-{"parent": "HypRecov.theorem_1_1", "child": "HypRecov_qid", "via": ["statement"]}
 {"parent": "HypRecov.theorem_5_3", "child": "HypRecov_ProcStep", "via": ["solution", "statement"]}
 {"parent": "HypRecov.theorem_5_3", "child": "HypRecov_Safe", "via": ["solution", "statement"]}
 {"parent": "HypRecov.theorem_5_3", "child": "HypRecov_crisp", "via": ["solution", "statement"]}
@@ -20802,12 +20796,6 @@
 {"parent": "HypRecov.theorem_6_2", "child": "HypRecov_Safe", "via": ["solution", "statement"]}
 {"parent": "HypRecov.theorem_6_2", "child": "HypRecov_crisp", "via": ["solution", "statement"]}
 {"parent": "HypRecov.theorem_6_2", "child": "HypRecov_envelope", "via": ["solution", "statement"]}
-{"parent": "HypRecov.theorem_6_4", "child": "HypRecov_IsCorrect", "via": ["statement"]}
-{"parent": "HypRecov.theorem_6_4", "child": "HypRecov_SketchGuarantee", "via": ["statement"]}
-{"parent": "HypRecov.theorem_6_4", "child": "HypRecov_qid", "via": ["statement"]}
-{"parent": "HypRecov.theorem_D_1", "child": "HypRecov_IsCorrect", "via": ["solution", "statement"]}
-{"parent": "HypRecov.theorem_D_1", "child": "HypRecov_SketchGuarantee", "via": ["solution", "statement"]}
-{"parent": "HypRecov.theorem_D_1", "child": "HypRecov_crisp", "via": ["solution", "statement"]}
 {"parent": "HypRecov_IsCorrect", "child": "HypRecov_crisp", "via": ["statement"]}
 {"parent": "HypRecov_IsCorrect", "child": "HypRecov_cutW", "via": ["statement"]}
 {"parent": "HypRecov_IsCorrect", "child": "HypRecov_encOut", "via": ["statement"]}
@@ -33809,8 +33797,8 @@
 {"parent": "IntMul.Kappa.openai_theorem_1", "child": "IntMul_KappaJainData", "via": ["solution"]}
 {"parent": "IntMul.Kappa.openai_theorem_1", "child": "IntMul_MultitapeModel", "via": ["solution", "statement"]}
 {"parent": "IntMul.Kappa.openai_theorem_1", "child": "NLogN.KFTop.kappa_bound", "via": ["solution"]}
-{"parent": "IntMul.Kappa.pr6453_kappaBound_of_RM", "child": "IntMul_HvdH_M_Defs4", "via": ["statement"]}
-{"parent": "IntMul.Kappa.pr6453_kappaBound_of_RM", "child": "IntMul_MultitapeModel", "via": ["statement"]}
+{"parent": "IntMul.Kappa.pr6453_kappaBound_of_RM", "child": "IntMul_HvdH_M_Defs4", "via": ["solution", "statement"]}
+{"parent": "IntMul.Kappa.pr6453_kappaBound_of_RM", "child": "IntMul_MultitapeModel", "via": ["solution", "statement"]}
 {"parent": "IntMul.Kappa.pr6453_machine", "child": "IntMul_MultitapeModel", "via": ["statement"]}
 {"parent": "IntMul.Kappa.round6_certificates", "child": "intmul_certs_arith", "via": ["solution", "statement"]}
 {"parent": "IntMul.Kappa.round8_certificates", "child": "intmul_certs_arith", "via": ["solution", "statement"]}
@@ -48447,12 +48435,12 @@
 {"parent": "JointNonManip.Supplement.theorem_A_5", "child": "JointNonManip_Supplement_UnifiedProtocol", "via": ["statement"]}
 {"parent": "JointNonManip.approx_nash_near_ENE", "child": "JointNonManip_RepeatedPlay", "via": ["statement"]}
 {"parent": "JointNonManip.display_1", "child": "JointNonManip_Algorithm1", "via": ["solution", "statement"]}
-{"parent": "JointNonManip.display_6", "child": "JointNonManip_RepeatedPlay", "via": ["statement"]}
+{"parent": "JointNonManip.display_6", "child": "JointNonManip_RepeatedPlay", "via": ["solution", "statement"]}
 {"parent": "JointNonManip.lemma_3_1", "child": "JointNonManip_RepeatedPlay", "via": ["statement"]}
 {"parent": "JointNonManip.lemma_3_2", "child": "JointNonManip_Algorithm1", "via": ["statement"]}
 {"parent": "JointNonManip.lemma_A_4", "child": "JointNonManip_RepeatedPlay", "via": ["statement"]}
 {"parent": "JointNonManip.sne_extreme_points", "child": "JointNonManip_RepeatedPlay", "via": ["solution", "statement"]}
-{"parent": "JointNonManip.sne_swap_inequalities", "child": "JointNonManip_RepeatedPlay", "via": ["statement"]}
+{"parent": "JointNonManip.sne_swap_inequalities", "child": "JointNonManip_RepeatedPlay", "via": ["solution", "statement"]}
 {"parent": "JointNonManip.theorem_3_3", "child": "JointNonManip_RepeatedPlay", "via": ["statement"]}
 {"parent": "JointNonManip_Algorithm1", "child": "JointNonManip_RepeatedPlay", "via": ["statement"]}
 {"parent": "JointNonManip_RepeatedPlay", "child": "agt_games", "via": ["statement"]}
@@ -50918,7 +50906,7 @@
 {"parent": "KMedianPP.Tight.lemma_4_6", "child": "KMedianPP_Tight_Balancing", "via": ["statement"]}
 {"parent": "KMedianPP.Tight.lemma_4_6", "child": "KMedianPP_Tight_EqualMass", "via": ["statement"]}
 {"parent": "KMedianPP.Tight.lemma_4_6", "child": "KMedianPP_Tight_Sampling", "via": ["statement"]}
-{"parent": "KMedianPP.Tight.lemma_4_7", "child": "KMedianPP_Tight_EqualMass", "via": ["statement"]}
+{"parent": "KMedianPP.Tight.lemma_4_7", "child": "KMedianPP_Tight_EqualMass", "via": ["solution", "statement"]}
 {"parent": "KMedianPP.Tight.theorem_4_5", "child": "KMedianPP_Tight_Balancing", "via": ["statement"]}
 {"parent": "KMedianPP.Tight.theorem_4_5", "child": "KMedianPP_Tight_EqualMass", "via": ["statement"]}
 {"parent": "KMedianPP.Tight.theorem_4_5", "child": "KMedianPP_Tight_Sampling", "via": ["statement"]}

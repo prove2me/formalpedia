@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_85.Thm_GlobalTheory_DefLift_BilFischer_pair_lin
 -- name    : GlobalTheory.DefLift.BilFischer.pair_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:21:38.067067+00:00
 -- url     : https://prove2.me/theorems/b385354a-4653-5df8-8158-da19758ad273

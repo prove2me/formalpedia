@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_78.Thm_Formalism_L2_SG_Pf_FibreCounting_ampFibreConst_of
 -- name    : Formalism.L2.SG.Pf.FibreCounting.ampFibreConst_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:57.240147+00:00
 -- url     : https://prove2.me/theorems/9b785023-6b9c-51e6-8ad4-6c227ad9c880

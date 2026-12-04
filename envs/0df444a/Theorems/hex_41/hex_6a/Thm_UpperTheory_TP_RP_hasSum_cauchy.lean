@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6a.Thm_UpperTheory_TP_RP_hasSum_cauchy
 -- name    : UpperTheory.TP.RP.hasSum_cauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:22.49281+00:00
 -- url     : https://prove2.me/theorems/416afbaf-7c64-507e-9382-f1caa4aa0af5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8b.Thm_Formalism_L2_SG_Pf_BlockPermutation_pinv_lt_iff
 -- name    : Formalism.L2.SG.Pf.BlockPermutation.pinv_lt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:16:42.245569+00:00
 -- url     : https://prove2.me/theorems/e88bb1e8-a163-5cea-89b2-229fc5b250d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7f.Thm_GlobalTheory_ColNorms_BadPrimes_prod_qOf_vGs
 -- name    : GlobalTheory.ColNorms.BadPrimes.prod_qOf_vGs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:06.58123+00:00
 -- url     : https://prove2.me/theorems/007f9c5b-e260-53e4-86b3-01f306624abd

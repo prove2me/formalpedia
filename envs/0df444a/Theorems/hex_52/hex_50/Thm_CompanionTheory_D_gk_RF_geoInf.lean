@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_50.Thm_CompanionTheory_D_gk_RF_geoInf
 -- name    : CompanionTheory.D.gk.RF.geoInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:50.560451+00:00
 -- url     : https://prove2.me/theorems/52506cd2-ab03-56c5-bddc-9cebf865e4de

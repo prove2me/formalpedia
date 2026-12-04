@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ba.Thm_Formalism_L2_SG_Pf_AmpIota_rep_split
 -- name    : Formalism.L2.SG.Pf.AmpIota.rep_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:52.807038+00:00
 -- url     : https://prove2.me/theorems/71ba9495-9683-5852-bac9-4b8f400bc17e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d6.Thm_GlobalTheory_PeriodFormCompare_psiOrd_vw_neg
 -- name    : GlobalTheory.PeriodFormCompare.psiOrd_vw_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:08:57.038155+00:00
 -- url     : https://prove2.me/theorems/e0d6dab2-a8e0-55e0-a372-1b627227c324

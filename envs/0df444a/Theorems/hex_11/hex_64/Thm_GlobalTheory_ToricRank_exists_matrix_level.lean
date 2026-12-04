@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_64.Thm_GlobalTheory_ToricRank_exists_matrix_level
 -- name    : GlobalTheory.ToricRank.exists_matrix_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:22:00.022503+00:00
 -- url     : https://prove2.me/theorems/1164fd7e-20d4-5af4-aa86-dd3dc626d906

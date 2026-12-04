@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c1.Thm_GlobalTheory_CritLevel_cfg_u
 -- name    : GlobalTheory.CritLevel.cfg_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:56:24.419288+00:00
 -- url     : https://prove2.me/theorems/aac19d8b-fd7b-5e3b-9747-09d285e81ce6

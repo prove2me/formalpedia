@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_91.Thm_PositivityTheory_Rg_Sw_AbsSt_genCore_top
 -- name    : PositivityTheory.Rg.Sw.AbsSt.genCore_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:18:41.973132+00:00
 -- url     : https://prove2.me/theorems/9c916ac0-089d-5347-93b5-319ffd9bd42b

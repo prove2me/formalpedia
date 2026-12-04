@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_36.Thm_GlobalTheory_SplitDivisors_divAt_inv_of_isHeckeElt
 -- name    : GlobalTheory.SplitDivisors.divAt_inv_of_isHeckeElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:57:34.284129+00:00
 -- url     : https://prove2.me/theorems/7636fb3b-4101-5495-afda-2d8cc5215cb2

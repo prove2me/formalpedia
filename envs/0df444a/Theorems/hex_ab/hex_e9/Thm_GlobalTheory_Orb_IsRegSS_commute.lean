@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e9.Thm_GlobalTheory_Orb_IsRegSS_commute
 -- name    : GlobalTheory.Orb.IsRegSS.commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:23:11.245348+00:00
 -- url     : https://prove2.me/theorems/abe909d5-9be6-5db5-b4f1-300296e55a3e

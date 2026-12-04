@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c6.Thm_GlobalTheory_FockSplit_fockAct1_Eab_mul
 -- name    : GlobalTheory.FockSplit.fockAct1_Eab_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:06:37.073927+00:00
 -- url     : https://prove2.me/theorems/43c6a996-084c-5853-9e06-96ae8fa3c547

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_80.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_exists_smul_eq_smul_of_mem_ideal_smul
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.exists_smul_eq_smul_of_mem_ideal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:28:18.504559+00:00
 -- url     : https://prove2.me/theorems/03805030-fd65-5a01-a89c-5467476be2ac

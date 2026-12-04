@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_28.Thm_GlobalTheory_HL_StdPlace_vE_G_D_eq_zero
 -- name    : GlobalTheory.HL.StdPlace.vE_G_D_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:37:34.816957+00:00
 -- url     : https://prove2.me/theorems/43283232-26f0-4eca-9a08-ef1459149354

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8d.Thm_GlobalTheory_CompanionTheory_CTSmooth_hasFDerivAt_ct
 -- name    : GlobalTheory.CompanionTheory.CTSmooth.hasFDerivAt_ct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:09:42.458653+00:00
 -- url     : https://prove2.me/theorems/3a8d7422-510c-52e5-9d7d-42ef900248d1

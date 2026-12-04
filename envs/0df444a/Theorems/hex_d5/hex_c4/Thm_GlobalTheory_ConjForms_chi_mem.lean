@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c4.Thm_GlobalTheory_ConjForms_chi_mem
 -- name    : GlobalTheory.ConjForms.chi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:15:19.499153+00:00
 -- url     : https://prove2.me/theorems/d5c453bf-222b-5737-a434-07bb5306b5c1

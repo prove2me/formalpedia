@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c7.Thm_GlobalTheory_ArcQBC_existsUnique_letBC
 -- name    : GlobalTheory.ArcQBC.existsUnique_letBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:56:24.791155+00:00
 -- url     : https://prove2.me/theorems/42c73519-b2fc-50e9-a59d-fe4406169574

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cc.Thm_PositivityTheory_RL_hasDerivAt_oneParam
 -- name    : PositivityTheory.RL.hasDerivAt_oneParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:38.404341+00:00
 -- url     : https://prove2.me/theorems/95cc1e56-b077-50cf-a589-1e5a8e4958e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_93.Thm_Formalism_FourierDecayAlt_P_PBM_gaX_cont
 -- name    : Formalism.FourierDecayAlt.P.PBM.gaX_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:50:12.63866+00:00
 -- url     : https://prove2.me/theorems/c493149c-93a9-5754-8c26-7ec9053f4932

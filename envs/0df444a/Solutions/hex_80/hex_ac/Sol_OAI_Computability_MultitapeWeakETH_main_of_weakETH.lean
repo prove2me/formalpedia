@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.Computability.MultitapeWeakETH.main_of_weakETH
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-03T19:46:39.337465+00:00
 -- url     : https://prove2.me/submissions/157934e2-22ee-42a1-9a0d-266adb5e8f88
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean.Elab.Tactic.Omega
 import Mathlib.Algebra.Algebra.Basic

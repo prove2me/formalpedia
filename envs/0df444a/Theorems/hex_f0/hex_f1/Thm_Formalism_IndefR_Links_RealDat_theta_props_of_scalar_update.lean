@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f1.Thm_Formalism_IndefR_Links_RealDat_theta_props_of_scalar_update
 -- name    : Formalism.IndefR.Links.RealDat.theta_props_of_scalar_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:36:16.893003+00:00
 -- url     : https://prove2.me/theorems/f0f1ff43-9e7f-5539-b2c1-66be71ad5b71

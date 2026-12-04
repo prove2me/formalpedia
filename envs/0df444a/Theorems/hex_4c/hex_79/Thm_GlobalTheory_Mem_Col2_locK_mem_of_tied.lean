@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_79.Thm_GlobalTheory_Mem_Col2_locK_mem_of_tied
 -- name    : GlobalTheory.Mem.Col2.locK_mem_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:09:44.918461+00:00
 -- url     : https://prove2.me/theorems/4c79da0a-e4d3-5715-8f8f-0c2497f10010

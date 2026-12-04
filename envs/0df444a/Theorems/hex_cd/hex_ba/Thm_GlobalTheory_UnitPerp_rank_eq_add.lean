@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ba.Thm_GlobalTheory_UnitPerp_rank_eq_add
 -- name    : GlobalTheory.UnitPerp.rank_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:40.107544+00:00
 -- url     : https://prove2.me/theorems/cdba0153-5917-537b-a49e-3ce1db3a46f6

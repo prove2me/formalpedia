@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ac.Thm_GlobalTheory_SplitHeckeAdj_local_group
 -- name    : GlobalTheory.SplitHeckeAdj.local_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:33:33.021402+00:00
 -- url     : https://prove2.me/theorems/abacfc6a-c9d1-58bb-9ee8-f2ae9a89f420

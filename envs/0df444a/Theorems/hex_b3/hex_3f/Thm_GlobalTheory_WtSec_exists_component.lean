@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3f.Thm_GlobalTheory_WtSec_exists_component
 -- name    : GlobalTheory.WtSec.exists_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:16.466797+00:00
 -- url     : https://prove2.me/theorems/b33f9f73-37ae-51b6-9e95-1d353e692ce0

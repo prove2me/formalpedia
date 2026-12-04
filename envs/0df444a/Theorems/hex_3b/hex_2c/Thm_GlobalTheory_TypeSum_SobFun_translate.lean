@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2c.Thm_GlobalTheory_TypeSum_SobFun_translate
 -- name    : GlobalTheory.TypeSum.SobFun.translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:59:30.260322+00:00
 -- url     : https://prove2.me/theorems/3b2c0141-54e3-5a35-a09a-0ce069764eb4

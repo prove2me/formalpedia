@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ed.Thm_Formalism_L2_SG_RealObj_InfCut_ProductExactness_ProdExact_holds
 -- name    : Formalism.L2.SG.RealObj.InfCut.ProductExactness.ProdExact_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:09.766005+00:00
 -- url     : https://prove2.me/theorems/a7ed0fe3-033a-572f-9639-59818e3136d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_bb.Thm_GlobalTheory_ThetaDescent_countable_gen
 -- name    : GlobalTheory.ThetaDescent.countable_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:58.476254+00:00
 -- url     : https://prove2.me/theorems/e9bb1a25-bf54-5f13-be66-39e3c865632d

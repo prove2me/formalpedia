@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_12.Thm_GlobalTheory_ArcCoeff_evR_eq_and_norm
 -- name    : GlobalTheory.ArcCoeff.evR_eq_and_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:58.048646+00:00
 -- url     : https://prove2.me/theorems/c912b65c-5069-571f-8be4-aa9a545e6ca5

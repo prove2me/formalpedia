@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a7.Thm_GlobalTheory_SphTheta_selfDual_intMat
 -- name    : GlobalTheory.SphTheta.selfDual_intMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:46.907344+00:00
 -- url     : https://prove2.me/theorems/35a7c084-b0ff-53d8-900e-2c73eaa2ebe0

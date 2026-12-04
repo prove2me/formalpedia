@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4d.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_iSup_NC
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.iSup_NC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:15.079329+00:00
 -- url     : https://prove2.me/theorems/814d02ae-4322-525c-ac45-10ce8bc99ace

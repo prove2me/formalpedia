@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_43.Thm_P2M_GroundTheory_Heights__Heights_LelongLimitOffZero_of_open_8eeca826738a
 -- name    : P2M_GroundTheory_Heights__Heights_LelongLimitOffZero_of_open_8eeca826738a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:42:05.598408+00:00
 -- url     : https://prove2.me/theorems/bc43e0f3-7fee-5a15-823d-d3853bc437a6

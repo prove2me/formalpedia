@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5a.Thm_Formalism_CohomologicalDescent_LR_real_nondegenerate
 -- name    : Formalism.CohomologicalDescent.LR.real_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:46:59.494848+00:00
 -- url     : https://prove2.me/theorems/ec5a38d3-3b51-5be7-88ea-9b682af929d0

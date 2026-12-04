@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c2.Thm_GlobalTheory_OneForm_sum_conj_char
 -- name    : GlobalTheory.OneForm.sum_conj_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:50.26676+00:00
 -- url     : https://prove2.me/theorems/bcc241ab-ece8-59b1-b8b2-b50a365cca3e

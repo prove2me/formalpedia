@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_27.Thm_GlobalTheory_ModelUniqueChecks_extV_holds
 -- name    : GlobalTheory.ModelUniqueChecks.extV_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:08:51.871609+00:00
 -- url     : https://prove2.me/theorems/a72730da-0c2e-58c3-9ed5-a50bfb9cab29

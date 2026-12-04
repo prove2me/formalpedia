@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_49.hex_11.Thm_GlobalTheory_CoefDuty_Take_adjoin_eq_span
+-- name    : GlobalTheory.CoefDuty.Take.adjoin_eq_span
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-04T00:07:27.980395+00:00
+-- url     : https://prove2.me/theorems/4911ffb6-5895-5770-9c9e-fdf45f238a2b
+-- title:
+--   Take: adjoin eq span
+-- statement:
+--   The Take construction uses the adjoin eq span property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsCoefRingTakenOfLocalisationCoefficientExte.lean#L157-L177
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsCoefRingTakenOfLocalisationCoefficientExte.lean#L157-L177
+
+import Mathlib
+import Definitions.hex_99.hex_56.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsWildInertiaCyclotomicElement
+import Definitions.hex_4d.hex_ac.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GaloisSideTwistedSelmerAuxiliaryPrimes
+import Definitions.hex_88.hex_16.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SemisimpleOfInjective
+import Definitions.hex_68.hex_ff.Def_Formalism_LocalToGlobal_NormalizedHeckeFactors_CoverStd
+import Definitions.hex_d2.hex_43.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LocalisationCoefficientExtensionIsWildInertiaCyc
+import Definitions.hex_ca.hex_eb.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_SSAscent
+import Definitions.hex_33.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCoefRingTakenOfLocalisationCoefficientExte
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal ReciprocityTheory.Aut Formalism.AUTREP Formalism.L2 NumberField IsDedekindDomain Polynomial GlobalTheory.EtaJoin GlobalTheory.CoefDuty
+noncomputable section
+open GlobalTheory GlobalTheory.CoefDuty GlobalTheory.CoefDuty.Take
+open GlobalTheory.IndefiniteRowSideFullHecke.CongruenceModuleMatrices
+
+theorem GlobalTheory.CoefDuty.Take.adjoin_eq_span {A B X : Type} [CommRing A] [CommRing B] (φ : A →+* B) (s : Set (X → A)) :
+    Subalgebra.toSubmodule (Algebra.adjoin B ((fun f : X → A => fun x => φ (f x)) '' s)) =
+      Submodule.span B ((fun f : X → A => fun x => φ (f x)) '' (Algebra.adjoin A s : Set (X → A))) := by sorry

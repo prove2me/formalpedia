@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_11.Thm_GlobalTheory_ThetaFrameCompare_genericFibre_iff
 -- name    : GlobalTheory.ThetaFrameCompare.genericFibre_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:11.075371+00:00
 -- url     : https://prove2.me/theorems/9e11a151-b539-50a0-9313-a01a5ce7f88f

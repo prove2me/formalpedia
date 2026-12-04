@@ -11189,7 +11189,6 @@
 {"parent": "HGASUndecidable.Main.lemma_7_3", "child": "HGASUndecidable_Main_Fourier", "via": ["statement"]}
 {"parent": "HGASUndecidable.Main.lemma_8_2", "child": "HGASUndecidable_Main_Fourier", "via": ["statement"]}
 {"parent": "HGASUndecidable.Main.manyOneHard_not_computablePred", "child": "HGASUndecidable_Main_Codes", "via": ["solution", "statement"]}
-{"parent": "HGASUndecidable.Main.paddingCode_computable", "child": "HGASUndecidable_Main_PaddingCodes", "via": ["statement"]}
 {"parent": "HGASUndecidable.Main.paddingCode_spec", "child": "HGASUndecidable_Main_PaddingCodes", "via": ["solution", "statement"]}
 {"parent": "HGASUndecidable.Main.proposition_4_4", "child": "HGASUndecidable_Main_Codes", "via": ["statement"]}
 {"parent": "HGASUndecidable.Main.proposition_9_5", "child": "HGASUndecidable_Main_Compactification", "via": ["statement"]}
@@ -11206,10 +11205,6 @@
 {"parent": "HGASUndecidable.Main.theorem_2_1", "child": "HGASUndecidable.Main.validCode_polynomialField_homogeneous", "via": ["solution"]}
 {"parent": "HGASUndecidable.Main.theorem_2_1", "child": "HGASUndecidable_Main_Codes", "via": ["statement"]}
 {"parent": "HGASUndecidable.Main.theorem_2_1_code_reduction", "child": "HGASUndecidable_Main_Codes", "via": ["statement"]}
-{"parent": "HGASUndecidable.Main.theorem_2_1_guarded_padding_codes", "child": "HGASUndecidable.Main.guardedPaddingMap_computable", "via": ["solution"]}
-{"parent": "HGASUndecidable.Main.theorem_2_1_guarded_padding_codes", "child": "HGASUndecidable.Main.paddingCode_computable", "via": ["solution"]}
-{"parent": "HGASUndecidable.Main.theorem_2_1_guarded_padding_codes", "child": "HGASUndecidable.Main.paddingCode_spec", "via": ["solution"]}
-{"parent": "HGASUndecidable.Main.theorem_2_1_guarded_padding_codes", "child": "HGASUndecidable.Main.validCode_computablePred", "via": ["solution"]}
 {"parent": "HGASUndecidable.Main.theorem_2_1_guarded_padding_codes", "child": "HGASUndecidable_Main_Codes", "via": ["statement"]}
 {"parent": "HGASUndecidable.Main.theorem_2_3", "child": "HGASUndecidable.Main.admissiblePower_exists", "via": ["solution"]}
 {"parent": "HGASUndecidable.Main.theorem_2_3", "child": "HGASUndecidable.Main.bounds94_exists", "via": ["solution"]}
@@ -11484,7 +11479,7 @@
 {"parent": "HKOT23.metric_equivalence", "child": "HKOT23_Metrics", "via": ["statement"]}
 {"parent": "HKOT23.precision_bootstrap", "child": "HKOT23_Experiments", "via": ["statement"]}
 {"parent": "HKOT23.probability_ensembles_tpe_born_bound", "child": "HKOT23_TPEContraction", "via": ["solution", "statement"]}
-{"parent": "HKOT23.pure_tomography_finite_precision", "child": "HKOT23_PureTomography", "via": ["statement"]}
+{"parent": "HKOT23.pure_tomography_finite_precision", "child": "HKOT23_PureTomography", "via": ["solution", "statement"]}
 {"parent": "HKOT23.query_lower_bound", "child": "HKOT23_Experiments", "via": ["statement"]}
 {"parent": "HKOT23.unitary_estimation_quantum", "child": "HKOT23_GateResources", "via": ["statement"]}
 {"parent": "HKOT23.unitary_estimation_quantum", "child": "HKOT23_OutputChannel", "via": ["statement"]}
@@ -11938,8 +11933,8 @@
 {"parent": "HScattered.Construction.example_2_5", "child": "HScattered_Construction_IsHScattered", "via": ["statement"]}
 {"parent": "HScattered.Construction.example_2_5", "child": "HScattered_Construction_gabidulinSubspace", "via": ["statement"]}
 {"parent": "HScattered.Construction.proposition_2_1", "child": "HScattered_Construction_IsHScattered", "via": ["solution", "statement"]}
-{"parent": "HScattered.Construction.theorem_2_3", "child": "HScattered_Construction_DefinesSubgeometry", "via": ["statement"]}
-{"parent": "HScattered.Construction.theorem_2_3", "child": "HScattered_Construction_IsHScattered", "via": ["statement"]}
+{"parent": "HScattered.Construction.theorem_2_3", "child": "HScattered_Construction_DefinesSubgeometry", "via": ["solution", "statement"]}
+{"parent": "HScattered.Construction.theorem_2_3", "child": "HScattered_Construction_IsHScattered", "via": ["solution", "statement"]}
 {"parent": "HScattered.Construction.theorem_2_4", "child": "HScattered_Construction_IsHScattered", "via": ["statement"]}
 {"parent": "HScattered.Construction.theorem_2_4_bound", "child": "HScattered_Construction_IsHScattered", "via": ["statement"]}
 {"parent": "HScattered.Construction.theorem_2_6", "child": "HScattered_Construction_IsHScattered", "via": ["solution", "statement"]}
@@ -24100,7 +24095,7 @@
 {"parent": "HeavyTailNV.Tail.theorem_4_1", "child": "HeavyTailNV_Tail_Model", "via": ["statement"]}
 {"parent": "HeavyTailNV.Tail.theorem_4_2_b", "child": "HeavyTailNV_Tail_Model", "via": ["statement"]}
 {"parent": "HeavyTailNV.Tail.theorem_4_3", "child": "HeavyTailNV_Tail_Model", "via": ["solution", "statement"]}
-{"parent": "HeavyTailNV.Tail.theorem_4_3_a", "child": "HeavyTailNV_Tail_Model", "via": ["statement"]}
+{"parent": "HeavyTailNV.Tail.theorem_4_3_a", "child": "HeavyTailNV_Tail_Model", "via": ["solution", "statement"]}
 {"parent": "HeavyTailNV.ZeroOrder.eq_3_10", "child": "HeavyTailNV_ZeroOrder_Model", "via": ["solution", "statement"]}
 {"parent": "HeavyTailNV.ZeroOrder.pi_properties", "child": "HeavyTailNV_ZeroOrder_Model", "via": ["solution", "statement"]}
 {"parent": "HeavyTailNV.ZeroOrder.proposition_3_1", "child": "HeavyTailNV_ZeroOrder_Model", "via": ["solution", "statement"]}
@@ -29316,16 +29311,16 @@
 {"parent": "HiddenHardCoreColoring_Mixing_HardCore", "child": "HiddenHardCoreColoring_Mixing_Chain", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring_Mixing_Hidden", "child": "HiddenHardCoreColoring_Mixing_Coloring", "via": ["statement"]}
 {"parent": "HiddenHardCoreColoring_Mixing_Hidden", "child": "HiddenHardCoreColoring_Mixing_HardCore", "via": ["statement"]}
-{"parent": "HiddenIntSDP.OracleBound.basic_inequality_16", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
+{"parent": "HiddenIntSDP.OracleBound.basic_inequality_16", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
 {"parent": "HiddenIntSDP.OracleBound.deterministic_bound", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
-{"parent": "HiddenIntSDP.OracleBound.fact_2", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
-{"parent": "HiddenIntSDP.OracleBound.lemma_1", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
-{"parent": "HiddenIntSDP.OracleBound.lemma_2", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
+{"parent": "HiddenIntSDP.OracleBound.fact_2", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
+{"parent": "HiddenIntSDP.OracleBound.lemma_1", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
+{"parent": "HiddenIntSDP.OracleBound.lemma_2", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
 {"parent": "HiddenIntSDP.OracleBound.proposition_1", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
 {"parent": "HiddenIntSDP.OracleBound.proposition_1", "child": "HighDimProb_Deviations_SubgaussianVectorNorm_v2", "via": ["statement"]}
 {"parent": "HiddenIntSDP.OracleBound.proposition_2", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
 {"parent": "HiddenIntSDP.OracleBound.proposition_2", "child": "HighDimProb_Deviations_SubgaussianVectorNorm_v2", "via": ["statement"]}
-{"parent": "HiddenIntSDP.OracleBound.proposition_3", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["statement"]}
+{"parent": "HiddenIntSDP.OracleBound.proposition_3", "child": "HiddenIntSDP_OracleBound_Proof", "via": ["solution", "statement"]}
 {"parent": "HiddenIntSDP.OracleBound.theorem_1", "child": "HiddenIntSDP_OracleBound_Model", "via": ["statement"]}
 {"parent": "HiddenIntSDP.OracleBound.theorem_1", "child": "HighDimProb_Deviations_SubgaussianVectorNorm_v2", "via": ["statement"]}
 {"parent": "HiddenIntSDP_OracleBound_Proof", "child": "HiddenIntSDP_OracleBound_Model", "via": ["statement"]}

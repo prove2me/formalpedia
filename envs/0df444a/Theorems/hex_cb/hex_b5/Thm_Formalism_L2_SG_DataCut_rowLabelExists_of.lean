@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b5.Thm_Formalism_L2_SG_DataCut_rowLabelExists_of
 -- name    : Formalism.L2.SG.DataCut.rowLabelExists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:10:45.875148+00:00
 -- url     : https://prove2.me/theorems/cbb5b4d8-6810-5707-9d65-ef6e799683d9

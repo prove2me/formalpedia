@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_46.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_unifAtIntLaSt_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.unifAtIntLaSt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:55:54.56527+00:00
 -- url     : https://prove2.me/theorems/4f46cda2-52f8-58cf-8d6f-ebd3e4de56ac

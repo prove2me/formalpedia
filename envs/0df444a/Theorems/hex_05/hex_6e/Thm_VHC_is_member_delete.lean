@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6e.Thm_VHC_is_member_delete
 -- name    : VHC.is_member_delete
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T17:38:53.962157+00:00
 -- url     : https://prove2.me/theorems/056eef54-0a8f-5270-aa92-92bc387a652c

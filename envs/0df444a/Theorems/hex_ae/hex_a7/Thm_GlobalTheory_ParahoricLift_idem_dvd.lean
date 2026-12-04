@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a7.Thm_GlobalTheory_ParahoricLift_idem_dvd
 -- name    : GlobalTheory.ParahoricLift.idem_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:50.104974+00:00
 -- url     : https://prove2.me/theorems/aea7b12e-33fb-5b0b-96cd-777136cfe3f3

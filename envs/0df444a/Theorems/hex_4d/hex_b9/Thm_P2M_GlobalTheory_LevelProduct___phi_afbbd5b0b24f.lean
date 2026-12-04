@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b9.Thm_P2M_GlobalTheory_LevelProduct___phi_afbbd5b0b24f
 -- name    : P2M_GlobalTheory_LevelProduct___phi_afbbd5b0b24f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:52.220189+00:00
 -- url     : https://prove2.me/theorems/4db92c27-de56-5322-ba53-3a1bb6c0da51

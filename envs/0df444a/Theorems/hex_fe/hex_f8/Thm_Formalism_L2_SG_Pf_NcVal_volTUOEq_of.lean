@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f8.Thm_Formalism_L2_SG_Pf_NcVal_volTUOEq_of
 -- name    : Formalism.L2.SG.Pf.NcVal.volTUOEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:46.928788+00:00
 -- url     : https://prove2.me/theorems/fef85861-bce5-54ec-8c66-8a3c161f806c

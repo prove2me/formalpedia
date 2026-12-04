@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_02.Thm_GlobalTheory_RigidGeneric_exists_iso_of_rel
 -- name    : GlobalTheory.RigidGeneric.exists_iso_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:56.812951+00:00
 -- url     : https://prove2.me/theorems/ba020450-1621-554c-b9c5-60fa817429ab

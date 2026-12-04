@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d1.Thm_GlobalTheory_SymBridge_ComplRes_exists_rep
 -- name    : GlobalTheory.SymBridge.ComplRes.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:13.538469+00:00
 -- url     : https://prove2.me/theorems/c3d1fd5d-0d00-52a2-9b25-932419da64a3

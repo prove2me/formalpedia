@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e9.Thm_GlobalTheory_RayDescent_dvd_intNorm_sub_one
 -- name    : GlobalTheory.RayDescent.dvd_intNorm_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:13:44.050864+00:00
 -- url     : https://prove2.me/theorems/e0e9870f-7a2a-55cd-b257-ff9900e2d433

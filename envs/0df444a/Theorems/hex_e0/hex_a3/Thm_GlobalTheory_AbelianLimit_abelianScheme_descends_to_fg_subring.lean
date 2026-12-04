@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a3.Thm_GlobalTheory_AbelianLimit_abelianScheme_descends_to_fg_subring
 -- name    : GlobalTheory.AbelianLimit.abelianScheme_descends_to_fg_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:09:56.167314+00:00
 -- url     : https://prove2.me/theorems/e0a30578-ed1b-50e0-8d89-5b6621dc8ee4

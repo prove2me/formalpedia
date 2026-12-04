@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_79.Thm_Formalism_L2_S_S7_ZsCovMeas_isVolMeas_muV
 -- name    : Formalism.L2.S.S7.ZsCovMeas.isVolMeas_muV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:10:16.171099+00:00
 -- url     : https://prove2.me/theorems/f7795dfe-75fd-5428-8491-c9dd717b910c

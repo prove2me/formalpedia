@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_89.Thm_GlobalTheory_ThetaFrameCompare_isGenAt_scalSec
 -- name    : GlobalTheory.ThetaFrameCompare.isGenAt_scalSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:35:21.448917+00:00
 -- url     : https://prove2.me/theorems/c389372a-3f1e-56c0-9d9c-f09ad897fa3f

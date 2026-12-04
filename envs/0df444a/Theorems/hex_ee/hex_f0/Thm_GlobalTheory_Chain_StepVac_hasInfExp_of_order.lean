@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f0.Thm_GlobalTheory_Chain_StepVac_hasInfExp_of_order
 -- name    : GlobalTheory.Chain.StepVac.hasInfExp_of_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:56:03.329157+00:00
 -- url     : https://prove2.me/theorems/eef0fc0f-6418-5bdd-b85d-5a8e86e3396f

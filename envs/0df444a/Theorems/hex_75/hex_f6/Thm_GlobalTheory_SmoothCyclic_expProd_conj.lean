@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f6.Thm_GlobalTheory_SmoothCyclic_expProd_conj
 -- name    : GlobalTheory.SmoothCyclic.expProd_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:42:49.213993+00:00
 -- url     : https://prove2.me/theorems/75f67343-d86f-546b-b75c-aea01317c75f

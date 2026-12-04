@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_78.Thm_Formalism_FourierDecayAlt_P_FormNormSumIdentities_GlobalTheory_sliceOmBlock
 -- name    : Formalism.FourierDecayAlt.P.FormNormSumIdentities.GlobalTheory.sliceOmBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:46.203169+00:00
 -- url     : https://prove2.me/theorems/a2785342-d10e-541b-9939-f2b541c1602b

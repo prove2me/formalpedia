@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_97.Thm_GlobalTheory_CompanionTheory_Ar_HodgeMetric_gramAt_change
 -- name    : GlobalTheory.CompanionTheory.Ar.HodgeMetric.gramAt_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:03.823928+00:00
 -- url     : https://prove2.me/theorems/c397d84e-db5e-5bd1-b250-1e14dfbddbc0

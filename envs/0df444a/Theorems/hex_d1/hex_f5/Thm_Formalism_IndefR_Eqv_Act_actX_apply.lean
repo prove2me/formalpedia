@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f5.Thm_Formalism_IndefR_Eqv_Act_actX_apply
 -- name    : Formalism.IndefR.Eqv.Act.actX_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:15.847089+00:00
 -- url     : https://prove2.me/theorems/d1f54e9a-7719-5efd-b159-7a47bac71822

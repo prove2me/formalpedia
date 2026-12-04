@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e7.Thm_GlobalTheory_ArcPts_Transfer_rig_fib_iff
 -- name    : GlobalTheory.ArcPts.Transfer.rig_fib_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:56:38.04816+00:00
 -- url     : https://prove2.me/theorems/a8e77bba-401e-5e51-9c27-9d735fdbcc63

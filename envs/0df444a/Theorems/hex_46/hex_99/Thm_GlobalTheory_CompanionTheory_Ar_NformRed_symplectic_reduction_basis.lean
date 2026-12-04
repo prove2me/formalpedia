@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_99.Thm_GlobalTheory_CompanionTheory_Ar_NformRed_symplectic_reduction_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.NformRed.symplectic_reduction_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:57:36.417131+00:00
 -- url     : https://prove2.me/theorems/4699e0e3-20d4-5615-b9e9-15d0e50317fa

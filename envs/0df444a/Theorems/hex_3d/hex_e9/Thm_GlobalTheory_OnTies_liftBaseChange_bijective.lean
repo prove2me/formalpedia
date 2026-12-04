@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e9.Thm_GlobalTheory_OnTies_liftBaseChange_bijective
 -- name    : GlobalTheory.OnTies.liftBaseChange_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:03.649848+00:00
 -- url     : https://prove2.me/theorems/3de97310-7796-5bce-8e4e-d2b219699fbb

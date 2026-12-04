@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5a.Thm_GlobalTheory_ParahoricCompact_isOpen_comap_lev
 -- name    : GlobalTheory.ParahoricCompact.isOpen_comap_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:48:28.524758+00:00
 -- url     : https://prove2.me/theorems/b95aad87-5f4f-5978-8db4-69b051ce46a5

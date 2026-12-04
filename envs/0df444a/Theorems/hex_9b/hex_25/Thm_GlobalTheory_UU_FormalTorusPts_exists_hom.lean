@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_25.Thm_GlobalTheory_UU_FormalTorusPts_exists_hom
 -- name    : GlobalTheory.UU.FormalTorusPts.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:45:43.318164+00:00
 -- url     : https://prove2.me/theorems/9b2591c2-5954-51f1-977b-d53484155bd1

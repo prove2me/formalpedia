@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_85.Thm_GlobalTheory_CompanionTheory_RealPlaceAdele_exists_adele_piInf
 -- name    : GlobalTheory.CompanionTheory.RealPlaceAdele.exists_adele_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:57:50.557698+00:00
 -- url     : https://prove2.me/theorems/05857930-968f-5f61-85da-595358118962

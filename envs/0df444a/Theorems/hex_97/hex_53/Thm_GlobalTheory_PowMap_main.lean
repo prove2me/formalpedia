@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_53.Thm_GlobalTheory_PowMap_main
 -- name    : GlobalTheory.PowMap.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:45:36.809526+00:00
 -- url     : https://prove2.me/theorems/9753d7b0-35a9-5f54-883a-7b22a60eee59

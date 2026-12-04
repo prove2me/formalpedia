@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_35.Thm_AvramDividend_Classical_avram_p4_f5_original_unrestricted_cap_natural_terminal_L1
 -- name    : AvramDividend.Classical.avram_p4_f5_original_unrestricted_cap_natural_terminal_L1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T07:07:10.349521+00:00
 -- url     : https://prove2.me/theorems/8c359c5b-425d-4145-a075-21972abe3255

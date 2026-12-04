@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_06.Thm_GlobalTheory_H1fGeneratorBoundAlt_h0_mod_uniformizer_le_rank
 -- name    : GlobalTheory.H1fGeneratorBoundAlt.h0_mod_uniformizer_le_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:52.096755+00:00
 -- url     : https://prove2.me/theorems/6d064d05-c4f6-5e03-b94f-09179584a99b

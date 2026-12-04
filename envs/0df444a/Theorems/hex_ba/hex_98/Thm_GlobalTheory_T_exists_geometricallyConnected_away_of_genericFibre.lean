@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_98.Thm_GlobalTheory_T_exists_geometricallyConnected_away_of_genericFibre
 -- name    : GlobalTheory.T.exists_geometricallyConnected_away_of_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:07.250217+00:00
 -- url     : https://prove2.me/theorems/ba98c2b2-b8e2-5a8f-8878-4582b7379d0f

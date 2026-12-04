@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ac.Thm_GlobalTheory_UU_ImagePairing_cubWeil_image
 -- name    : GlobalTheory.UU.ImagePairing.cubWeil_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:18.832852+00:00
 -- url     : https://prove2.me/theorems/eeacf5da-f843-5c67-a77d-cdd7199e3bda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1a.Thm_GlobalTheory_T_idelicCharacter_trivial_baseFiniteIdeles
 -- name    : GlobalTheory.T.idelicCharacter_trivial_baseFiniteIdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:53.625512+00:00
 -- url     : https://prove2.me/theorems/2c1a5736-2270-59fe-ba56-a85e5de26752

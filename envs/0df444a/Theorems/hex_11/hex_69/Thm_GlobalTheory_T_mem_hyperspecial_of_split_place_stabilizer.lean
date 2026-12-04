@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_69.Thm_GlobalTheory_T_mem_hyperspecial_of_split_place_stabilizer
 -- name    : GlobalTheory.T.mem_hyperspecial_of_split_place_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:38.798182+00:00
 -- url     : https://prove2.me/theorems/1169564f-bf39-55aa-9bc4-9c26282e0475

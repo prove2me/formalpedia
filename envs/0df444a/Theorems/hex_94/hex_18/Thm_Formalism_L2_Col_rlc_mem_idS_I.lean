@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_18.Thm_Formalism_L2_Col_rlc_mem_idS_I
 -- name    : Formalism.L2.Col.rlc_mem_idS_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:56:08.024832+00:00
 -- url     : https://prove2.me/theorems/941887d1-246d-5a0f-8a20-50ac929c1f9f

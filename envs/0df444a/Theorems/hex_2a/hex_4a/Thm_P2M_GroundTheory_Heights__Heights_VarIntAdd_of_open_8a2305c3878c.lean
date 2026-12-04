@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4a.Thm_P2M_GroundTheory_Heights__Heights_VarIntAdd_of_open_8a2305c3878c
 -- name    : P2M_GroundTheory_Heights__Heights_VarIntAdd_of_open_8a2305c3878c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:40:11.077526+00:00
 -- url     : https://prove2.me/theorems/2a4a4784-dfb0-5c0f-9c61-74cb52440667

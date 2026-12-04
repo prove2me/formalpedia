@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_af.Thm_Formalism_CohomologicalDescent_LR_lri_LevZ_le
 -- name    : Formalism.CohomologicalDescent.LR.lri_LevZ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:14.351155+00:00
 -- url     : https://prove2.me/theorems/09af536e-888a-5224-95b5-2ad39907696b

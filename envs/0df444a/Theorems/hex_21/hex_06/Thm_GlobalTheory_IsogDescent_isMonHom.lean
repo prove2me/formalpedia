@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_06.Thm_GlobalTheory_IsogDescent_isMonHom
 -- name    : GlobalTheory.IsogDescent.isMonHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:24:23.169476+00:00
 -- url     : https://prove2.me/theorems/2106805a-da87-5701-8163-5f5ddc156c4f

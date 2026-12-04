@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_86.Thm_Formalism_L2_SG_Pf_BesselExpansion_tieTopXk
 -- name    : Formalism.L2.SG.Pf.BesselExpansion.tieTopXk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:28:08.123467+00:00
 -- url     : https://prove2.me/theorems/55860b14-f70d-5e5b-ae96-854000faa0d4

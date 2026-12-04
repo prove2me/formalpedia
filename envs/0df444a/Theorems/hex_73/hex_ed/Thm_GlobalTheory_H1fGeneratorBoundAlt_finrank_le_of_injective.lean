@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ed.Thm_GlobalTheory_H1fGeneratorBoundAlt_finrank_le_of_injective
 -- name    : GlobalTheory.H1fGeneratorBoundAlt.finrank_le_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:41.992199+00:00
 -- url     : https://prove2.me/theorems/73ed7b65-c22c-57b0-8180-46eaebbf29fd

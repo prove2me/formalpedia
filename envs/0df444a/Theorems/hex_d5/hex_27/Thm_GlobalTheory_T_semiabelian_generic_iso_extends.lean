@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_27.Thm_GlobalTheory_T_semiabelian_generic_iso_extends
 -- name    : GlobalTheory.T.semiabelian_generic_iso_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:21.609475+00:00
 -- url     : https://prove2.me/theorems/d5270789-7d67-54f3-bd41-e29667870d7e

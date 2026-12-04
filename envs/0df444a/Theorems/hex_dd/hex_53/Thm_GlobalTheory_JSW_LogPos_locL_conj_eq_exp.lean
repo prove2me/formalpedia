@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_53.Thm_GlobalTheory_JSW_LogPos_locL_conj_eq_exp
 -- name    : GlobalTheory.JSW.LogPos.locL_conj_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T17:48:09.990123+00:00
 -- url     : https://prove2.me/theorems/dd53a02d-0f57-5af8-ab5c-9acb94e3c8ee

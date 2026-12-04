@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_04.Thm_GlobalTheory_Mem_exists_relevel_primes_one_mod
 -- name    : GlobalTheory.Mem.exists_relevel_primes_one_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:38.095808+00:00
 -- url     : https://prove2.me/theorems/830431ef-1f71-5cf9-9947-f51885f4d027

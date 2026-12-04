@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_96.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_norm_rconv_le_uniform
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_norm_rconv_le_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:40:15.660024+00:00
 -- url     : https://prove2.me/theorems/4d96d874-75dc-5bd7-a209-d48ed33ecaaa

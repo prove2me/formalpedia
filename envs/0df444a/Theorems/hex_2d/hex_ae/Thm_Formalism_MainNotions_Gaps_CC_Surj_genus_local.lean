@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ae.Thm_Formalism_MainNotions_Gaps_CC_Surj_genus_local
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.genus_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:14:27.719457+00:00
 -- url     : https://prove2.me/theorems/2daea9fc-7163-54ab-a488-c943a39eb862

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3b.Thm_GlobalTheory_ProdTorsion_qkToAk_box
 -- name    : GlobalTheory.ProdTorsion.qkToAk_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:30.446481+00:00
 -- url     : https://prove2.me/theorems/613b0e22-c439-5bb0-97f8-95f8e935ddbe

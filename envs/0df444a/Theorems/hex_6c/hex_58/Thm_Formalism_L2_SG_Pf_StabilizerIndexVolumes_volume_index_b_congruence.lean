@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_58.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_volume_index_b_congruence
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.volume_index_b_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:39.5529+00:00
 -- url     : https://prove2.me/theorems/6c583d7d-e365-5ebb-80ba-fce6de364245

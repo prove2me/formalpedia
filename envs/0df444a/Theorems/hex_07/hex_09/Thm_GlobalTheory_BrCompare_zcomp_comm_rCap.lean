@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_09.Thm_GlobalTheory_BrCompare_zcomp_comm_rCap
 -- name    : GlobalTheory.BrCompare.zcomp_comm_rCap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:27:30.662894+00:00
 -- url     : https://prove2.me/theorems/0709f4d6-1ea2-5d48-a230-4323bcfad3f7

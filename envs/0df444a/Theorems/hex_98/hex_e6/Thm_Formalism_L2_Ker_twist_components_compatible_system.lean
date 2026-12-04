@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e6.Thm_Formalism_L2_Ker_twist_components_compatible_system
 -- name    : Formalism.L2.Ker.twist_components_compatible_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:01:59.145769+00:00
 -- url     : https://prove2.me/theorems/98e6bac4-6377-542d-8d82-8c97c200f36f

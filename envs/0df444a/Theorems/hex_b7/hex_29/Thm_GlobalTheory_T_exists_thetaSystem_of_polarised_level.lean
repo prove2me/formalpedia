@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_29.Thm_GlobalTheory_T_exists_thetaSystem_of_polarised_level
 -- name    : GlobalTheory.T.exists_thetaSystem_of_polarised_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:30.576984+00:00
 -- url     : https://prove2.me/theorems/b729f1dd-d565-5dd5-bda5-4c2ca4d45a08

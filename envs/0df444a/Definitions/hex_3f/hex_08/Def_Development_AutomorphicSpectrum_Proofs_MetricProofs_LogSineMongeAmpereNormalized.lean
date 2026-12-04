@@ -1,0 +1,50 @@
+-- Prove2me | Definitions.hex_3f.hex_08.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_LogSineMongeAmpereNormalized
+-- name    : Development_AutomorphicSpectrum_Proofs_MetricProofs_LogSineMongeAmpereNormalized
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-03T23:59:10.675607+00:00
+-- url     : https://prove2.me/theorems/3f08665d-c30d-5aee-8f94-47b53071cd9d
+-- title:
+--   Log Sine Monge Ampere Normalized
+-- statement:
+--   Definitions and structural lemmas for Log Sine Monge Ampere Normalized, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/MetricProofs/LogSineMongeAmpereNormalized.lean
+
+import Mathlib
+import Definitions.hex_8b.hex_9c.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsTwiceDifferentiableAt
+import Definitions.hex_19.hex_15.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_CompRightEqZero
+import Definitions.hex_32.hex_13.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_KappaSt
+import Definitions.hex_5f.hex_82.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsFibreLocal
+import Definitions.hex_1b.hex_bf.Def_GroundTheory_HeightsAndTheta_Heights_Antisymmetric_Statements
+import Definitions.hex_e2.hex_23.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PDiagFibreFubini
+import Definitions.hex_d0.hex_2e.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_SphereMeasureStereographicIntegralStatement
+import Definitions.hex_35.hex_cb.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_XiPotentialHessianDecompositionStatement
+import Definitions.hex_8b.hex_e2.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_MixedDiscriminantCofactorExpansionStatement
+import Definitions.hex_89.hex_54.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_EvalW
+import Definitions.hex_2c.hex_18.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_MixedDiscriminantLinearFunctionalStatement
+import Definitions.hex_a0.hex_34.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_MixedDiscriminantTwoRowExpansionStatement
+import Definitions.hex_fd.hex_d3.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_MixedDiscriminantOneRowExpansionStatement
+import Definitions.hex_77.hex_5b.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_WordCoefficientSecondDerivativeStatement
+import Definitions.hex_49.hex_c2.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_RowProductFirstDerivativeStatement
+import Definitions.hex_5b.hex_ed.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ComplexHessianTwoPointCombinationStatement
+import Definitions.hex_ba.hex_58.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ComplexHessianBlockCombinationStatement
+import Definitions.hex_e0.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_SpherePairLogSineMomentStatement
+import Definitions.hex_a0.hex_3f.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_SphereMomentPowerStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial MeasureTheory Filter Topology Matrix ReciprocityTheory.AnForm ReciprocityTheory.AnForm.M ReciprocityTheory.AnForm.P GlobalTheory.CompanionTheory.Ar.PB GroundTheory.Heights₂.Heights
+open scoped ComplexOrder
+open ReciprocityTheory.ChartRestriction.G.AI GroundTheory.Heights₂.Heights.Inter
+namespace GlobalTheory.CompanionTheory.Ar.PB.FibN
+noncomputable section
+end
+end GlobalTheory.CompanionTheory.Ar.PB.FibN
+
+

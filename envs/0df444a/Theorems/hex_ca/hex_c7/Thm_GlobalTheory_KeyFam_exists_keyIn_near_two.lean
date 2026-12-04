@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c7.Thm_GlobalTheory_KeyFam_exists_keyIn_near_two
 -- name    : GlobalTheory.KeyFam.exists_keyIn_near_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:44:54.889592+00:00
 -- url     : https://prove2.me/theorems/cac77057-41b0-52b0-914c-894b9d5a26b9

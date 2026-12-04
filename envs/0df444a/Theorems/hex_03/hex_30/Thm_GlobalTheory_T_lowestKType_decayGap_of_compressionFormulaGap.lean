@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_30.Thm_GlobalTheory_T_lowestKType_decayGap_of_compressionFormulaGap
 -- name    : GlobalTheory.T.lowestKType_decayGap_of_compressionFormulaGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:53:19.987972+00:00
 -- url     : https://prove2.me/theorems/03303696-5313-5e8f-b268-be185767027e

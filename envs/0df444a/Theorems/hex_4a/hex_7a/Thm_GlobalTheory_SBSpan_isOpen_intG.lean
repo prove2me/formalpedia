@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7a.Thm_GlobalTheory_SBSpan_isOpen_intG
 -- name    : GlobalTheory.SBSpan.isOpen_intG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:01.453731+00:00
 -- url     : https://prove2.me/theorems/4a7a9054-a53d-596b-aa20-64b142b3bb14

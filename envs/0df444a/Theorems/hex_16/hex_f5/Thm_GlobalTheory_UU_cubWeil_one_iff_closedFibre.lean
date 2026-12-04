@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f5.Thm_GlobalTheory_UU_cubWeil_one_iff_closedFibre
 -- name    : GlobalTheory.UU.cubWeil_one_iff_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:47.855332+00:00
 -- url     : https://prove2.me/theorems/16f5e22c-454b-5b60-86ec-00c886874baa

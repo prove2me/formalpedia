@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e1.Thm_GlobalTheory_ZM_UnivProp_exists_lift_field
 -- name    : GlobalTheory.ZM.UnivProp.exists_lift_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:05.070192+00:00
 -- url     : https://prove2.me/theorems/bbe10d3d-d93b-5372-919f-375e4b33bccf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b3.Thm_Formalism_IndefR_AutomorphicEvaluation_squareIntegrableTransfer_of_rational_points
 -- name    : Formalism.IndefR.AutomorphicEvaluation.squareIntegrableTransfer_of_rational_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:37:24.145061+00:00
 -- url     : https://prove2.me/theorems/d3b3dc2c-f87e-5a3c-bf21-41d730f8e214

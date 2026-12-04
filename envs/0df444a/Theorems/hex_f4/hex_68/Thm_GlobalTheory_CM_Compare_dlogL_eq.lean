@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_68.Thm_GlobalTheory_CM_Compare_dlogL_eq
 -- name    : GlobalTheory.CM.Compare.dlogL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:45:17.343096+00:00
 -- url     : https://prove2.me/theorems/f4686177-9360-575d-8008-f055bfb09ff0

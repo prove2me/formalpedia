@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_93.Thm_GlobalTheory_ForcedWeights_entry_ne_bblock
 -- name    : GlobalTheory.ForcedWeights.entry_ne_bblock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:14.072198+00:00
 -- url     : https://prove2.me/theorems/2f93cff7-560f-5a1c-b165-3d7e22bbeaf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_39.Thm_GlobalTheory_TorsionFormCompare_isZero_one
 -- name    : GlobalTheory.TorsionFormCompare.isZero_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:20:13.405949+00:00
 -- url     : https://prove2.me/theorems/5f39eebd-faf5-576b-b71a-878b183cbf33

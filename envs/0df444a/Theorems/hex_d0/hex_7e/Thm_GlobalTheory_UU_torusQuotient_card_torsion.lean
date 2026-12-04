@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7e.Thm_GlobalTheory_UU_torusQuotient_card_torsion
 -- name    : GlobalTheory.UU.torusQuotient_card_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:14.690153+00:00
 -- url     : https://prove2.me/theorems/d07eb3e1-d205-584d-9a4c-e52ec04b9854

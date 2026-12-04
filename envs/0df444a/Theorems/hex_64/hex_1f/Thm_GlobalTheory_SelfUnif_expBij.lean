@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1f.Thm_GlobalTheory_SelfUnif_expBij
 -- name    : GlobalTheory.SelfUnif.expBij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:55:43.653253+00:00
 -- url     : https://prove2.me/theorems/641f2256-ea6a-5611-82b4-88a40352b78e

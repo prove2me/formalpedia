@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_79.Thm_GlobalTheory_DetRootCong_char_root_eq_one
 -- name    : GlobalTheory.DetRootCong.char_root_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:16.130004+00:00
 -- url     : https://prove2.me/theorems/8479618f-69fc-5de0-9aed-35fea7cd2e4d

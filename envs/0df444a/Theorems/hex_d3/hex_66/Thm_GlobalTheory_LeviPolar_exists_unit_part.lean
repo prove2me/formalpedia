@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_66.Thm_GlobalTheory_LeviPolar_exists_unit_part
 -- name    : GlobalTheory.LeviPolar.exists_unit_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:26.97532+00:00
 -- url     : https://prove2.me/theorems/d3662a27-dacd-5dfe-aecb-099597019630

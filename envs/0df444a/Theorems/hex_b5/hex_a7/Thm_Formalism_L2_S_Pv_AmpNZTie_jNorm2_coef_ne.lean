@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a7.Thm_Formalism_L2_S_Pv_AmpNZTie_jNorm2_coef_ne
 -- name    : Formalism.L2.S.Pv.AmpNZTie.jNorm2_coef_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:10.646702+00:00
 -- url     : https://prove2.me/theorems/b5a72725-2769-5a3a-b038-58407c307b77

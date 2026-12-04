@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_15.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_IsSphEig_apply
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.IsSphEig.apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:37.242163+00:00
 -- url     : https://prove2.me/theorems/a815231f-05d7-50d2-9504-8b4f7074dd32

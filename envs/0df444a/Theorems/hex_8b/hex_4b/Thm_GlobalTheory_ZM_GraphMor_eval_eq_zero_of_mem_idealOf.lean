@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_4b.Thm_GlobalTheory_ZM_GraphMor_eval_eq_zero_of_mem_idealOf
 -- name    : GlobalTheory.ZM.GraphMor.eval_eq_zero_of_mem_idealOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:14.19424+00:00
 -- url     : https://prove2.me/theorems/8b4b49c6-4f82-54f6-81de-7fd92dc12c42

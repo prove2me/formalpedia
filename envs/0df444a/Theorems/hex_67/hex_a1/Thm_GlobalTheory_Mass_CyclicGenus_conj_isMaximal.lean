@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a1.Thm_GlobalTheory_Mass_CyclicGenus_conj_isMaximal
 -- name    : GlobalTheory.Mass.CyclicGenus.conj_isMaximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:58:48.705353+00:00
 -- url     : https://prove2.me/theorems/67a1f58f-806b-511c-a182-a5ca481db16b

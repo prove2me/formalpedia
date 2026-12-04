@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_46.Thm_PositivityTheory_Xgn_DegreeMultiplicationNorm_exists_injective
 -- name    : PositivityTheory.Xgn.DegreeMultiplicationNorm.exists_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:34.017066+00:00
 -- url     : https://prove2.me/theorems/04469475-92ed-5ce1-b5d7-240b2109e6d1

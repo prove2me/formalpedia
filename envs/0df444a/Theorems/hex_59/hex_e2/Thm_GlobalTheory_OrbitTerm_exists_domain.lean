@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e2.Thm_GlobalTheory_OrbitTerm_exists_domain
 -- name    : GlobalTheory.OrbitTerm.exists_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:47.461483+00:00
 -- url     : https://prove2.me/theorems/59e27e2a-9e16-5fa9-8730-a652989ff5e8

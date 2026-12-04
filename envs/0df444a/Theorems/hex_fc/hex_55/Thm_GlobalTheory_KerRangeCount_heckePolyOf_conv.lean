@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_55.Thm_GlobalTheory_KerRangeCount_heckePolyOf_conv
 -- name    : GlobalTheory.KerRangeCount.heckePolyOf_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:09:02.794207+00:00
 -- url     : https://prove2.me/theorems/fc55412f-32a1-51e5-92b4-e037f3d00101

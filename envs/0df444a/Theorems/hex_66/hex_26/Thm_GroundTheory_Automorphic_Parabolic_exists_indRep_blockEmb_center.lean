@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_26.Thm_GroundTheory_Automorphic_Parabolic_exists_indRep_blockEmb_center
 -- name    : GroundTheory.Automorphic.Parabolic.exists_indRep_blockEmb_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:24:09.517263+00:00
 -- url     : https://prove2.me/theorems/6626063c-1610-5f38-b54c-279d04572996

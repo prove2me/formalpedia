@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_44.Thm_GlobalTheory_MomT_ChiUnit_chi_span
 -- name    : GlobalTheory.MomT.ChiUnit.chi_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:16:45.411006+00:00
 -- url     : https://prove2.me/theorems/33448c40-ac2c-526b-9e22-0d7b0e8cdaa7

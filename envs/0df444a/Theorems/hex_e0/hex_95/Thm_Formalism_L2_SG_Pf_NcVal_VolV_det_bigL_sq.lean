@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_95.Thm_Formalism_L2_SG_Pf_NcVal_VolV_det_bigL_sq
 -- name    : Formalism.L2.SG.Pf.NcVal.VolV.det_bigL_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:05.884175+00:00
 -- url     : https://prove2.me/theorems/e095befa-e2f9-5844-9cad-353dfaa17476

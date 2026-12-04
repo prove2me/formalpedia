@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2a.Thm_GlobalTheory_TorusExtTorsion_finite_torsion_abelian_geomPoint
 -- name    : GlobalTheory.TorusExtTorsion.finite_torsion_abelian_geomPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:30.479244+00:00
 -- url     : https://prove2.me/theorems/f82ae09d-930d-5cfd-af41-5200fddf0009

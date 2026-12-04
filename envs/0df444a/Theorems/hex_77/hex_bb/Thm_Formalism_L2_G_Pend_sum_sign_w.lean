@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bb.Thm_Formalism_L2_G_Pend_sum_sign_w
 -- name    : Formalism.L2.G.Pend.sum_sign_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:58:53.023409+00:00
 -- url     : https://prove2.me/theorems/77bb8f7a-d40e-5e14-89a6-825d966dac62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_77.Thm_GlobalTheory_CompanionTheory_Latexp_detModule_lhs
 -- name    : GlobalTheory.CompanionTheory.Latexp.detModule_lhs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:21:07.310401+00:00
 -- url     : https://prove2.me/theorems/c3779e39-fac0-51ed-8112-13f5aabb2613

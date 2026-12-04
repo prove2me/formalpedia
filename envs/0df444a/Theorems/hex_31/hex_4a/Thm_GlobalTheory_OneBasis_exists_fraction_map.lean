@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_4a.Thm_GlobalTheory_OneBasis_exists_fraction_map
 -- name    : GlobalTheory.OneBasis.exists_fraction_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:05.068386+00:00
 -- url     : https://prove2.me/theorems/314a119a-ca7b-53bc-8c58-86c1d2a7fce5

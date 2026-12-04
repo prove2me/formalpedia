@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_39.Thm_P2M_GlobalTheory_BKRightExact_map__V_a6d875b30f96
 -- name    : P2M_GlobalTheory_BKRightExact_map__V_a6d875b30f96
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:45:52.594997+00:00
 -- url     : https://prove2.me/theorems/1739be2b-5301-58ba-adc6-8c37e526bb71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f9.Thm_GlobalTheory_PeriodFormPos_betaAt_pos
 -- name    : GlobalTheory.PeriodFormPos.betaAt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:14.519148+00:00
 -- url     : https://prove2.me/theorems/92f9e2d5-d5a4-5468-b67b-c5e2b613b1a6

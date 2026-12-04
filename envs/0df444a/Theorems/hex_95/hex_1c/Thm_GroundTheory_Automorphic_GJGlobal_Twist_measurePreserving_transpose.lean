@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1c.Thm_GroundTheory_Automorphic_GJGlobal_Twist_measurePreserving_transpose
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.measurePreserving_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:08.168957+00:00
 -- url     : https://prove2.me/theorems/951ce84a-173e-59d5-8675-09485f10adb4

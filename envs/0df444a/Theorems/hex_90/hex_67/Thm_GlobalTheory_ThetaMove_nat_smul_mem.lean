@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_67.Thm_GlobalTheory_ThetaMove_nat_smul_mem
 -- name    : GlobalTheory.ThetaMove.nat_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:31.630156+00:00
 -- url     : https://prove2.me/theorems/9067d3fa-e2f5-59c8-ab1f-e0d3cc2c88d3

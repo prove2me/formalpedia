@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_76.Thm_GlobalTheory_CEval_eq_of_forall_dvd
 -- name    : GlobalTheory.CEval.eq_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:32.956901+00:00
 -- url     : https://prove2.me/theorems/3e767b06-0151-5460-a50d-8f31479b613a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b0.Thm_Formalism_FourierDecayAlt_P_PBQ_upper_inj
 -- name    : Formalism.FourierDecayAlt.P.PBQ.upper_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:13.946162+00:00
 -- url     : https://prove2.me/theorems/20b023f1-5e2d-5281-9e13-fef341a2dfbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_46.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_eqv_of_FFl
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.eqv_of_FFl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:11:57.633378+00:00
 -- url     : https://prove2.me/theorems/b446faab-9e87-5bd0-af72-d00ed4a057ae

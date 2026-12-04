@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_37.Thm_GlobalTheory_RealGeo_Half_omPins_upd
 -- name    : GlobalTheory.RealGeo.Half.omPins_upd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:57:08.591053+00:00
 -- url     : https://prove2.me/theorems/39374f09-1aa0-52d0-a5f1-e1249c1548c5

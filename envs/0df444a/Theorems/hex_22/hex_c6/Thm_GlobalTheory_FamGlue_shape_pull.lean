@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c6.Thm_GlobalTheory_FamGlue_shape_pull
 -- name    : GlobalTheory.FamGlue.shape_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:31:05.305466+00:00
 -- url     : https://prove2.me/theorems/22c62c6e-12a9-5e31-91cc-6d25cd8835d1

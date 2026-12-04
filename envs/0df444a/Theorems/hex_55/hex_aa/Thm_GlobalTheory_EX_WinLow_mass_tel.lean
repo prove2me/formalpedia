@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_aa.Thm_GlobalTheory_EX_WinLow_mass_tel
 -- name    : GlobalTheory.EX.WinLow.mass_tel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:49.55297+00:00
 -- url     : https://prove2.me/theorems/55aa7cc6-2f7f-5ffe-bbdd-641be9e362a6

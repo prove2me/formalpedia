@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7b.Thm_GlobalTheory_BasisUniv_exists_chart_of_pullback
 -- name    : GlobalTheory.BasisUniv.exists_chart_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:05:05.388565+00:00
 -- url     : https://prove2.me/theorems/067b06c7-eb9c-5415-beb5-8881c6ad3c31

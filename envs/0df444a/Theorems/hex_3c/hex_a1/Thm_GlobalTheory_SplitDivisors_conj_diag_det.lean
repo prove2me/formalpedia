@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a1.Thm_GlobalTheory_SplitDivisors_conj_diag_det
 -- name    : GlobalTheory.SplitDivisors.conj_diag_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:39.844368+00:00
 -- url     : https://prove2.me/theorems/3ca125db-b6f8-58a3-8d9f-09978b0806f0

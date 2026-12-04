@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_63.Thm_GlobalTheory_T_exists_finitePlaceIdempotent_baseChangeAdeles
 -- name    : GlobalTheory.T.exists_finitePlaceIdempotent_baseChangeAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:44.116421+00:00
 -- url     : https://prove2.me/theorems/01631b84-dbbe-5001-b3d0-5662a24c3a35

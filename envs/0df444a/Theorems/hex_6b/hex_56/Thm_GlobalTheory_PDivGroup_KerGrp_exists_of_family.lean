@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_56.Thm_GlobalTheory_PDivGroup_KerGrp_exists_of_family
 -- name    : GlobalTheory.PDivGroup.KerGrp.exists_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:32.384586+00:00
 -- url     : https://prove2.me/theorems/6b568905-9068-5b90-ab76-55bb846164b5

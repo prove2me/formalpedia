@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_33.Thm_Formalism_L2_G_Cmp_mRatSpan_of_rat_inv
 -- name    : Formalism.L2.G.Cmp.mRatSpan_of_rat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:34:50.690394+00:00
 -- url     : https://prove2.me/theorems/1b3384e0-dc76-58a0-8829-fb68d3f6f84a

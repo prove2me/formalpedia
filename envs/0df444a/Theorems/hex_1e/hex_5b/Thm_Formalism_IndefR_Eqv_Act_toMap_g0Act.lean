@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5b.Thm_Formalism_IndefR_Eqv_Act_toMap_g0Act
 -- name    : Formalism.IndefR.Eqv.Act.toMap_g0Act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:09.902767+00:00
 -- url     : https://prove2.me/theorems/1e5b2091-6a1c-57af-a788-eabd6799dc8a

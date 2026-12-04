@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fc.Thm_CompanionTheory_RgGu_NR_BoundB_zval
 -- name    : CompanionTheory.RgGu.NR.BoundB.zval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:35:19.033385+00:00
 -- url     : https://prove2.me/theorems/2dfcf403-7649-52f0-b51e-71503a61a260

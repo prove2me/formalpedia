@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_94.Thm_GlobalTheory_HWL_FixedBasis_small
 -- name    : GlobalTheory.HWL.FixedBasis.small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:52:11.821464+00:00
 -- url     : https://prove2.me/theorems/1394836b-9b3b-561d-9995-5563988935d6

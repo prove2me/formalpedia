@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d7.Thm_Formalism_L2_SG_Pf_Cnt_ratPair_of
 -- name    : Formalism.L2.SG.Pf.Cnt.ratPair_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:01:14.035154+00:00
 -- url     : https://prove2.me/theorems/7fd7cd60-e964-5cdf-b17a-73a48bccb0b3

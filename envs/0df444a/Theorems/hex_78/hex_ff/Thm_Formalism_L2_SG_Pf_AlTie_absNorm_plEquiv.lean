@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ff.Thm_Formalism_L2_SG_Pf_AlTie_absNorm_plEquiv
 -- name    : Formalism.L2.SG.Pf.AlTie.absNorm_plEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:17:34.726626+00:00
 -- url     : https://prove2.me/theorems/78ff2431-c21a-52de-93c4-905edb600e1b

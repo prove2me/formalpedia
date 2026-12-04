@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_34.Thm_GlobalTheory_KerRangeCount_gaussBin_symm
 -- name    : GlobalTheory.KerRangeCount.gaussBin_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:08:32.596817+00:00
 -- url     : https://prove2.me/theorems/5e34cbdd-efbe-5917-aa25-b93d7754076c

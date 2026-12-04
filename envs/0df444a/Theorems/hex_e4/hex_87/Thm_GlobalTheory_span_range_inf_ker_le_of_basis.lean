@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_87.Thm_GlobalTheory_span_range_inf_ker_le_of_basis
 -- name    : GlobalTheory.span_range_inf_ker_le_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:43.69868+00:00
 -- url     : https://prove2.me/theorems/e4874b2a-11b5-5913-8fdd-1646c705bdbd

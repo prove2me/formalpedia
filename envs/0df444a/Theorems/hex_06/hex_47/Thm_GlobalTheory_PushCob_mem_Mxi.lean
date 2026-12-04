@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_47.Thm_GlobalTheory_PushCob_mem_Mxi
 -- name    : GlobalTheory.PushCob.mem_Mxi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:13:36.795154+00:00
 -- url     : https://prove2.me/theorems/06473ed8-2b50-55f6-a377-f1c9bdafc668

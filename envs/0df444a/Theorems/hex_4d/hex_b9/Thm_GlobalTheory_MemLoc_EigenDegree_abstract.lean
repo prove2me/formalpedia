@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b9.Thm_GlobalTheory_MemLoc_EigenDegree_abstract
 -- name    : GlobalTheory.MemLoc.EigenDegree.abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:58:01.680602+00:00
 -- url     : https://prove2.me/theorems/4db9d290-3f7a-5ef0-aea0-6aab0f014b72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0f.Thm_GlobalTheory_T_placeIdempotent_components_conj_valuation
 -- name    : GlobalTheory.T.placeIdempotent_components_conj_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:37:03.913429+00:00
 -- url     : https://prove2.me/theorems/c60fa599-1b94-5be8-8826-3ad6e8d538fd

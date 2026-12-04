@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_43.Thm_GlobalTheory_T_exists_borelPairs_universalFrame_openChart
 -- name    : GlobalTheory.T.exists_borelPairs_universalFrame_openChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:20.748288+00:00
 -- url     : https://prove2.me/theorems/794365b5-91c2-5342-8e92-b0059359dd28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e3.Thm_GlobalTheory_ZM_FamilyScheme_span_theta
 -- name    : GlobalTheory.ZM.FamilyScheme.span_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:48:47.523689+00:00
 -- url     : https://prove2.me/theorems/13e38c0b-93d8-56bc-a17a-c62f8480621f

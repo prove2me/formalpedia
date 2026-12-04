@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_53.Thm_Formalism_L2_Col_resChar_QE_ne
 -- name    : Formalism.L2.Col.resChar_QE_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:54:54.243717+00:00
 -- url     : https://prove2.me/theorems/c653197b-6d8d-50ba-bd5a-24c0a4c85b3f

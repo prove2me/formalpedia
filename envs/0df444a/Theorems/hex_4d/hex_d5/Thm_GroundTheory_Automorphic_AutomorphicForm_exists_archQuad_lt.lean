@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d5.Thm_GroundTheory_Automorphic_AutomorphicForm_exists_archQuad_lt
 -- name    : GroundTheory.Automorphic.AutomorphicForm.exists_archQuad_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:58.757919+00:00
 -- url     : https://prove2.me/theorems/4dd5c671-6fec-5fa2-83da-8ba15a43d3ae

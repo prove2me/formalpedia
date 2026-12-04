@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ae.Thm_GroundTheory_Automorphic_GJGlobal_enorm_mul_lintegral_le
 -- name    : GroundTheory.Automorphic.GJGlobal.enorm_mul_lintegral_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:34.789553+00:00
 -- url     : https://prove2.me/theorems/d9ae1f46-a814-53b3-a7e8-e8387299eb64

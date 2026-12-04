@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ac.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idemS_mul_sA
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idemS_mul_sA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:23.881247+00:00
 -- url     : https://prove2.me/theorems/22acacac-e0ce-5117-86f0-726759ddb640

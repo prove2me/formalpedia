@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a7.Thm_GlobalTheory_WeylCell_U21HeisenbergElement_heis_val
 -- name    : GlobalTheory.WeylCell.U21HeisenbergElement.heis_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:31:32.635822+00:00
 -- url     : https://prove2.me/theorems/3fa73e88-5953-501e-8d2f-3d1e7e7811c7

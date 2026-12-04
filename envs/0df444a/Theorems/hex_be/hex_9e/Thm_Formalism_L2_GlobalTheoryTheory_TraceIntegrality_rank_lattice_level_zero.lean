@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9e.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_rank_lattice_level_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.rank_lattice_level_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:57:39.020815+00:00
 -- url     : https://prove2.me/theorems/be9ee509-8d9e-501b-8b78-ca8885f2b29f

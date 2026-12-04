@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_cd.Thm_GlobalTheory_T_exists_adelic_unitary_translate_standardLattice
 -- name    : GlobalTheory.T.exists_adelic_unitary_translate_standardLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:26.283244+00:00
 -- url     : https://prove2.me/theorems/78cd1c7a-4382-51aa-8b33-02f46a2137ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_18.Thm_GlobalTheory_UPel_isProjOver_of_isQProjOver_of_isProper
 -- name    : GlobalTheory.UPel.isProjOver_of_isQProjOver_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:38:21.904573+00:00
 -- url     : https://prove2.me/theorems/b318d560-a4c9-5ce0-a10c-d96ad7e418af

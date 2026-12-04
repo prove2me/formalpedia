@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_39.Thm_Formalism_MainNotions_UnusedSlot80_wach_frobenius_lattice_unramified_case
 -- name    : Formalism.MainNotions.UnusedSlot80.wach_frobenius_lattice_unramified_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:53:09.951347+00:00
 -- url     : https://prove2.me/theorems/5239512f-e8c7-5a6a-bf38-23d198afdf5f

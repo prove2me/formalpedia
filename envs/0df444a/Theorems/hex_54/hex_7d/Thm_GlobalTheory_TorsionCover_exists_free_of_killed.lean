@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7d.Thm_GlobalTheory_TorsionCover_exists_free_of_killed
 -- name    : GlobalTheory.TorsionCover.exists_free_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:50.454501+00:00
 -- url     : https://prove2.me/theorems/547d86d5-88ce-58e4-a1b5-a65169608ff4

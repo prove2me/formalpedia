@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_96.Thm_GroundTheory_Global_HeckeCharacter_differentiable_const_mul_cpow_half
 -- name    : GroundTheory.Global.HeckeCharacter.differentiable_const_mul_cpow_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:48.581147+00:00
 -- url     : https://prove2.me/theorems/7e965b92-237a-5a17-8e44-14ff8399e90c

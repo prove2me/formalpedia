@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bc.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_lower_slope_inequality_family
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.lower_slope_inequality_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:02:53.524721+00:00
 -- url     : https://prove2.me/theorems/9abc8381-aaa0-5f6e-bcc7-cfa0528715b5

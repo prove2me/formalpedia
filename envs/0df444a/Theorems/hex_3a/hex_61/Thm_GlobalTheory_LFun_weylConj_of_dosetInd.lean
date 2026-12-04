@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_61.Thm_GlobalTheory_LFun_weylConj_of_dosetInd
 -- name    : GlobalTheory.LFun.weylConj_of_dosetInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:59:58.86815+00:00
 -- url     : https://prove2.me/theorems/3a610651-b1b3-596f-86e5-c4a104da1745

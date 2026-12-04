@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8d.Thm_GlobalTheory_T_valuation_thetaRatio_eq_bilinear
 -- name    : GlobalTheory.T.valuation_thetaRatio_eq_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:32.209199+00:00
 -- url     : https://prove2.me/theorems/028d25cf-4db1-59e3-909f-5d8a2f0c06a9

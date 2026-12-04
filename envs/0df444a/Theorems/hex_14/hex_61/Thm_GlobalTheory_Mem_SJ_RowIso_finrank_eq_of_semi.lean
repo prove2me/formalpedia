@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_61.Thm_GlobalTheory_Mem_SJ_RowIso_finrank_eq_of_semi
 -- name    : GlobalTheory.Mem.SJ.RowIso.finrank_eq_of_semi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:13:58.925254+00:00
 -- url     : https://prove2.me/theorems/1461a3bc-5f3d-5271-969a-9418b170f149

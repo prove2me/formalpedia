@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_61.Thm_Tw_VacIndic_symp_neg_left
 -- name    : Tw.VacIndic.symp_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:45.275833+00:00
 -- url     : https://prove2.me/theorems/b4618a72-a24f-5032-a088-5c6d4d4dcb62

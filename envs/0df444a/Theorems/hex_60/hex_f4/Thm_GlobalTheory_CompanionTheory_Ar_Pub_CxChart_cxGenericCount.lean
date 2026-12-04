@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_cxGenericCount
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.cxGenericCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:20:21.896293+00:00
 -- url     : https://prove2.me/theorems/60f445e4-8a69-5777-b002-43ba5b9f13a9

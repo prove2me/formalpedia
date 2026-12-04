@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b6.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_group_mean_logPlus_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.group_mean_logPlus_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:25:49.419146+00:00
 -- url     : https://prove2.me/theorems/2eb6f4a7-c93d-5f69-bd1a-22fc010e8630

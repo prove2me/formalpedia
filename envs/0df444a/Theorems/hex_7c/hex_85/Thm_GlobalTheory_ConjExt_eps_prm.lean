@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_85.Thm_GlobalTheory_ConjExt_eps_prm
 -- name    : GlobalTheory.ConjExt.eps_prm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:40.527155+00:00
 -- url     : https://prove2.me/theorems/7c857335-94ee-5e81-adb7-8259abed671a

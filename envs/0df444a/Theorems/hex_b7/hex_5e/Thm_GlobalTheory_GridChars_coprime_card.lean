@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5e.Thm_GlobalTheory_GridChars_coprime_card
 -- name    : GlobalTheory.GridChars.coprime_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:05:05.357495+00:00
 -- url     : https://prove2.me/theorems/b75e520c-78d3-5a35-90ef-de429a8a3599

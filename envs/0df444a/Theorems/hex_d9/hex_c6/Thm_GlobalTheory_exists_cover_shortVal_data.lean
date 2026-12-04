@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c6.Thm_GlobalTheory_exists_cover_shortVal_data
 -- name    : GlobalTheory.exists_cover_shortVal_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:38.556907+00:00
 -- url     : https://prove2.me/theorems/d9c6909c-6b80-5d64-b69d-bbd8eaede10c

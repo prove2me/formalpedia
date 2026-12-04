@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_6c.Thm_GlobalTheory_EtaleSub_exists_lattice_of_pow_mem
 -- name    : GlobalTheory.EtaleSub.exists_lattice_of_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:50:48.810973+00:00
 -- url     : https://prove2.me/theorems/f46c59e4-a236-585d-83f9-d1511bd15efc

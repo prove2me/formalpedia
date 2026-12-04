@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_82.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_DominantFibreBound_7fdc712ac14d
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_DominantFibreBound_7fdc712ac14d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:41:52.116693+00:00
 -- url     : https://prove2.me/theorems/60826ebf-6e0c-5909-b0e8-b844b9500b57

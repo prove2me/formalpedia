@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7d.Thm_GlobalTheory_TypePrimesRadical_isRadical_span_g_mul
 -- name    : GlobalTheory.TypePrimesRadical.isRadical_span_g_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:03.590985+00:00
 -- url     : https://prove2.me/theorems/3b7d73c0-365b-50f6-bd2d-e4bbc2cc3ecd

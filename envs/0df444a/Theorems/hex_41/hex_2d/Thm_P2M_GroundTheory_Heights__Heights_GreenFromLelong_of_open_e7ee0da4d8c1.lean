@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2d.Thm_P2M_GroundTheory_Heights__Heights_GreenFromLelong_of_open_e7ee0da4d8c1
 -- name    : P2M_GroundTheory_Heights__Heights_GreenFromLelong_of_open_e7ee0da4d8c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:40:17.509167+00:00
 -- url     : https://prove2.me/theorems/412d7f6c-a9dc-5f5f-b86c-09dccea05bea

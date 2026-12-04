@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_94.Thm_Formalism_MainNotions_N_K_StD_row_match_from_comparison
 -- name    : Formalism.MainNotions.N.K.StD.row_match_from_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T19:12:39.71687+00:00
 -- url     : https://prove2.me/theorems/c894146c-5304-5994-812b-b827baa533a2

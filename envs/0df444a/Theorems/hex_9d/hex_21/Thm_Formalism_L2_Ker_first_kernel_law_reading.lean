@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_21.Thm_Formalism_L2_Ker_first_kernel_law_reading
 -- name    : Formalism.L2.Ker.first_kernel_law_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:57:24.756343+00:00
 -- url     : https://prove2.me/theorems/9d21475a-4ada-5b7f-be29-2a11aae58650

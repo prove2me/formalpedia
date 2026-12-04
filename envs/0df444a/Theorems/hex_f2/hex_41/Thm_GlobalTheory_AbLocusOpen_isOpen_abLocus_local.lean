@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_41.Thm_GlobalTheory_AbLocusOpen_isOpen_abLocus_local
 -- name    : GlobalTheory.AbLocusOpen.isOpen_abLocus_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:26:33.046977+00:00
 -- url     : https://prove2.me/theorems/f2411dea-aaf7-5cc0-a4f9-34ba0f47843c

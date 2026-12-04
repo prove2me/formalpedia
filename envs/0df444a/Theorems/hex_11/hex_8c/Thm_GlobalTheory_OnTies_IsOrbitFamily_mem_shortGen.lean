@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8c.Thm_GlobalTheory_OnTies_IsOrbitFamily_mem_shortGen
 -- name    : GlobalTheory.OnTies.IsOrbitFamily.mem_shortGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:15.57616+00:00
 -- url     : https://prove2.me/theorems/118cf8fc-61ab-56a1-b11d-80d53713f8e6

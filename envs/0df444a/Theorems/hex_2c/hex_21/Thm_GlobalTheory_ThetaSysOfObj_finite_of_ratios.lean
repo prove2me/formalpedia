@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_21.Thm_GlobalTheory_ThetaSysOfObj_finite_of_ratios
 -- name    : GlobalTheory.ThetaSysOfObj.finite_of_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:51.148804+00:00
 -- url     : https://prove2.me/theorems/2c219d2b-4d70-5bfe-aca5-3a6ac7805665

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_30.Thm_Formalism_FourierDecayAlt_P_PBN_eq_xR
 -- name    : Formalism.FourierDecayAlt.P.PBN.eq_xR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:52:52.10237+00:00
 -- url     : https://prove2.me/theorems/5a30ed6c-04a6-5918-9a0b-507704079991

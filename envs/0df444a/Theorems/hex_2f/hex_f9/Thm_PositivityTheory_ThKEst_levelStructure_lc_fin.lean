@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f9.Thm_PositivityTheory_ThKEst_levelStructure_lc_fin
 -- name    : PositivityTheory.ThKEst.levelStructure.lc_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:49.250453+00:00
 -- url     : https://prove2.me/theorems/2ff90cb7-e517-5476-86bf-aecacf6872fe

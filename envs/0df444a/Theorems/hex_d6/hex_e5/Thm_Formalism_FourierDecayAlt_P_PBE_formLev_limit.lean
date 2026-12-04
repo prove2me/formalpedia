@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e5.Thm_Formalism_FourierDecayAlt_P_PBE_formLev_limit
 -- name    : Formalism.FourierDecayAlt.P.PBE.formLev_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:14.349158+00:00
 -- url     : https://prove2.me/theorems/d6e51966-7621-52e4-9375-f3190a7d041e

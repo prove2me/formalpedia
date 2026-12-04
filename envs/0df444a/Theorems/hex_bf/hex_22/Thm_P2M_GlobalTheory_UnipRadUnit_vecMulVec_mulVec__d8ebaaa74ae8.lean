@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_22.Thm_P2M_GlobalTheory_UnipRadUnit_vecMulVec_mulVec__d8ebaaa74ae8
 -- name    : P2M_GlobalTheory_UnipRadUnit_vecMulVec_mulVec__d8ebaaa74ae8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:12.414159+00:00
 -- url     : https://prove2.me/theorems/bf226808-a348-56eb-998b-81b96f0dbad7

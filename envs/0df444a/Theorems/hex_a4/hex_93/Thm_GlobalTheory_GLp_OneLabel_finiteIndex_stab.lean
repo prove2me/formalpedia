@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_93.Thm_GlobalTheory_GLp_OneLabel_finiteIndex_stab
 -- name    : GlobalTheory.GLp.OneLabel.finiteIndex_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:04:52.253359+00:00
 -- url     : https://prove2.me/theorems/a4939f2e-b870-5840-b216-26258591888c

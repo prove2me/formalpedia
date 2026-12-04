@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6c.Thm_GlobalTheory_Survey_SlowDecayFunctions_twist_triv
 -- name    : GlobalTheory.Survey.SlowDecayFunctions.twist_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:44.749643+00:00
 -- url     : https://prove2.me/theorems/606cbf2b-80a0-5e3d-b650-f55798ea1e3f

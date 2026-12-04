@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b7.Thm_GlobalTheory_exists_finset_points_extend_valuationSubalgebra
 -- name    : GlobalTheory.exists_finset_points_extend_valuationSubalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:24.881412+00:00
 -- url     : https://prove2.me/theorems/89b708a4-02c9-5164-8ea3-b7765e186929

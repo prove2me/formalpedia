@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f4.Thm_GlobalTheory_T_abelianPartValues_of_expansionLaws
 -- name    : GlobalTheory.T.abelianPartValues_of_expansionLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:31.662248+00:00
 -- url     : https://prove2.me/theorems/6bf43957-e2f2-59f1-afcc-c758245effb1

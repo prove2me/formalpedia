@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_db.Thm_PositivityTheory_ThKEst_latCpt_of
 -- name    : PositivityTheory.ThKEst.latCpt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:28:47.902681+00:00
 -- url     : https://prove2.me/theorems/cedb519f-6831-5e25-a310-add0d92c9b85

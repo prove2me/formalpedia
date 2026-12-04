@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2a.Thm_GlobalTheory_InfConj_continuous_liftMat
 -- name    : GlobalTheory.InfConj.continuous_liftMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:51.865741+00:00
 -- url     : https://prove2.me/theorems/6f2ad28e-f3f8-543c-8fca-4413a75a1de1

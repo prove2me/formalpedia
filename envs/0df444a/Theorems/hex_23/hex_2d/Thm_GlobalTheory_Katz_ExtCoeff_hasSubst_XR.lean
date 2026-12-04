@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_2d.Thm_GlobalTheory_Katz_ExtCoeff_hasSubst_XR
 -- name    : GlobalTheory.Katz.ExtCoeff.hasSubst_XR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:49.056935+00:00
 -- url     : https://prove2.me/theorems/232d6434-d08b-5778-ac0c-670dc94b57be

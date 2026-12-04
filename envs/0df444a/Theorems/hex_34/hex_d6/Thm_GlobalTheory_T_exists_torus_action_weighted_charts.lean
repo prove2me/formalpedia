@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d6.Thm_GlobalTheory_T_exists_torus_action_weighted_charts
 -- name    : GlobalTheory.T.exists_torus_action_weighted_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:47.20155+00:00
 -- url     : https://prove2.me/theorems/34d66651-6a9f-516e-9bd8-91712f548500

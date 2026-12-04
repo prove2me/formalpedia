@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_df.Thm_GlobalTheory_EtaForm_Model_etaExpr_smul
 -- name    : GlobalTheory.EtaForm.Model.etaExpr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:46:30.93125+00:00
 -- url     : https://prove2.me/theorems/e3df32be-c1c0-5ee9-a61e-3c0aa56b8a58

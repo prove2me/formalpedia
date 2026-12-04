@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5d.Thm_OAI_Computability_MultitapeWeakETH_NativeGrid_terminal_branches
 -- name    : OAI.Computability.MultitapeWeakETH.NativeGrid.terminal_branches
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T19:31:29.054138+00:00
 -- url     : https://prove2.me/theorems/065d7186-d687-5a7b-b46c-2535e0f48188

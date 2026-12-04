@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d3.Thm_GlobalTheory_SecTower_isPullback_thickMap
 -- name    : GlobalTheory.SecTower.isPullback_thickMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:30.297788+00:00
 -- url     : https://prove2.me/theorems/cdd364cb-25a0-50b8-9b61-3fef4cbc1b28

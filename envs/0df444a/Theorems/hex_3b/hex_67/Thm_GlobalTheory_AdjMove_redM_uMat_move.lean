@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_67.Thm_GlobalTheory_AdjMove_redM_uMat_move
 -- name    : GlobalTheory.AdjMove.redM_uMat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:20:47.359577+00:00
 -- url     : https://prove2.me/theorems/3b67ea79-48a2-545d-8675-a87a3b4b7793

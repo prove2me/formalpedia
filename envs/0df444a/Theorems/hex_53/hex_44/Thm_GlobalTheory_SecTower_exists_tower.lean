@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_44.Thm_GlobalTheory_SecTower_exists_tower
 -- name    : GlobalTheory.SecTower.exists_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:51:09.183147+00:00
 -- url     : https://prove2.me/theorems/5344441e-a57e-5b74-8f4b-c48ea162eaa5

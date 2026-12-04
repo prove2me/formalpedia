@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_24.Thm_GlobalTheory_T_capelliDet_block_levi_congr_mod_upperBlockIdeal
 -- name    : GlobalTheory.T.capelliDet_block_levi_congr_mod_upperBlockIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:59:47.523149+00:00
 -- url     : https://prove2.me/theorems/be243049-a3e3-5080-808f-478543d74624

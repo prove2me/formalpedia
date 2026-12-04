@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3e.Thm_GlobalTheory_Published_FontaineBcris_holds
 -- name    : GlobalTheory.Published.FontaineBcris_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:18.798072+00:00
 -- url     : https://prove2.me/theorems/373e7112-2a15-5686-ab40-29be95748c26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_29.Thm_DelayedGamesMAO_lemma_3
 -- name    : DelayedGamesMAO.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:27:48.73136+00:00
 -- url     : https://prove2.me/theorems/4c29eabe-d0e5-48e8-87bc-5881774c7d2b

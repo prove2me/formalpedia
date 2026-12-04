@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_74.Thm_Formalism_L2_SG_Pf_typedCountC_holds
 -- name    : Formalism.L2.SG.Pf.typedCountC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:14:42.86515+00:00
 -- url     : https://prove2.me/theorems/d5742581-5322-5143-964e-47a9fcd4c0de

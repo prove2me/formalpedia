@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_69.Thm_Formalism_FourierDecayAlt_P_CutMP_capa_vab_ind
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capa_vab_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:48.871863+00:00
 -- url     : https://prove2.me/theorems/1c69c207-8442-5b70-a6d9-2e79a42bfa44

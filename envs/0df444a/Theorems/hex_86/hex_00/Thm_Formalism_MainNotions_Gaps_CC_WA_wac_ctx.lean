@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_00.Thm_Formalism_MainNotions_Gaps_CC_WA_wac_ctx
 -- name    : Formalism.MainNotions.Gaps.CC.WA.wac_ctx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:49.389318+00:00
 -- url     : https://prove2.me/theorems/8600ad6c-c6e2-5530-a87c-73df567cb3ca

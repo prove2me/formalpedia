@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a8.Thm_Formalism_L2_PairingIndexBounds_Xf_wPh_pow_eq
 -- name    : Formalism.L2.PairingIndexBounds.Xf.wPh_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:06.375559+00:00
 -- url     : https://prove2.me/theorems/b4a8cb9a-7bb6-532e-9a78-7c2e3c0e54b2

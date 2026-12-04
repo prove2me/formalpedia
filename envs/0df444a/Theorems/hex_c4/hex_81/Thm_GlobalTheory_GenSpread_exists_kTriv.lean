@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_81.Thm_GlobalTheory_GenSpread_exists_kTriv
 -- name    : GlobalTheory.GenSpread.exists_kTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:09.620659+00:00
 -- url     : https://prove2.me/theorems/c4816f44-24a3-5907-9e3e-e4ebb7eaa686

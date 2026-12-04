@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d6.Thm_GlobalTheory_VolPoly_vAmp_of_veryAmpleBy
 -- name    : GlobalTheory.VolPoly.vAmp_of_veryAmpleBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:32.776166+00:00
 -- url     : https://prove2.me/theorems/31d673e4-5458-59ad-9ddf-01c27800b330

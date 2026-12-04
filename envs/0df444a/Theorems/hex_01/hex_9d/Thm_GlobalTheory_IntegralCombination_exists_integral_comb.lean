@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9d.Thm_GlobalTheory_IntegralCombination_exists_integral_comb
 -- name    : GlobalTheory.IntegralCombination.exists_integral_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:45:20.404478+00:00
 -- url     : https://prove2.me/theorems/019dbfce-4ea4-5878-af1f-113da8763b4e

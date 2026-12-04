@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_45.Thm_MinDegST_Chains_mols_spec
 -- name    : MinDegST.Chains.mols_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:08.991886+00:00
 -- url     : https://prove2.me/theorems/3845821e-0aa3-5565-ad16-794a885cf899

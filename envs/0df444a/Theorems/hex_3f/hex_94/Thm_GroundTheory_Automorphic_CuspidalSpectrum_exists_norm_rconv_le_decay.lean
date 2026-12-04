@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_94.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_norm_rconv_le_decay
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_norm_rconv_le_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:18:18.146908+00:00
 -- url     : https://prove2.me/theorems/3f940c63-51ed-5b9c-8e97-30437ccdc51f

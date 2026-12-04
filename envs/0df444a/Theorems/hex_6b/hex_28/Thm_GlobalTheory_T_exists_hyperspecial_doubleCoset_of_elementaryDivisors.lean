@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_28.Thm_GlobalTheory_T_exists_hyperspecial_doubleCoset_of_elementaryDivisors
 -- name    : GlobalTheory.T.exists_hyperspecial_doubleCoset_of_elementaryDivisors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:10.285154+00:00
 -- url     : https://prove2.me/theorems/6b284213-f90c-5af8-91d3-b4c451350ae2

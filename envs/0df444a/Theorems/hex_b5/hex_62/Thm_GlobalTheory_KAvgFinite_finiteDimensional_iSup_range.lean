@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_62.Thm_GlobalTheory_KAvgFinite_finiteDimensional_iSup_range
 -- name    : GlobalTheory.KAvgFinite.finiteDimensional_iSup_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:11.102248+00:00
 -- url     : https://prove2.me/theorems/b5629113-0264-55a0-b1de-b81329ff2cd3

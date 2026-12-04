@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c0.Thm_Formalism_L2_SG_Pf_WuBL_meas_rmul
 -- name    : Formalism.L2.SG.Pf.WuBL.meas_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:16:12.59455+00:00
 -- url     : https://prove2.me/theorems/6ac0c7a0-fe7a-5f94-a8a1-be19cafff0d1

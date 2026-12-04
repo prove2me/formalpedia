@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1b.Thm_GlobalTheory_ThKill_gamma1_le_of_dvd
 -- name    : GlobalTheory.ThKill.gamma1_le_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:10.297787+00:00
 -- url     : https://prove2.me/theorems/b31b72e1-dadb-5ccb-a898-1117dc977425

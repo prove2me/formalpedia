@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e3.Thm_GlobalTheory_KTypeExists_proj_comm
 -- name    : GlobalTheory.KTypeExists.proj_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:41.20577+00:00
 -- url     : https://prove2.me/theorems/cce3cadd-8733-57ec-9312-cec408366905

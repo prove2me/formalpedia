@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cb.Thm_GlobalTheory_CobEdges_kill_eq_subst
 -- name    : GlobalTheory.CobEdges.kill_eq_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:31:45.743235+00:00
 -- url     : https://prove2.me/theorems/d4cbffd3-bf0f-5986-8b27-b82dcc446dab

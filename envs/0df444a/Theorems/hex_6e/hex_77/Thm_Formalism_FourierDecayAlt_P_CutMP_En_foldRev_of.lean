@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_77.Thm_Formalism_FourierDecayAlt_P_CutMP_En_foldRev_of
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.foldRev_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:09.352757+00:00
 -- url     : https://prove2.me/theorems/6e77da34-8d3e-5ad6-8298-60fcb2dd22b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_92.Thm_GlobalTheory_T_cubicalWeilPairing_eq_abelianPart_image
 -- name    : GlobalTheory.T.cubicalWeilPairing_eq_abelianPart_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:20.949676+00:00
 -- url     : https://prove2.me/theorems/7292c8d9-2d0d-5957-bf85-6964e1cb9332

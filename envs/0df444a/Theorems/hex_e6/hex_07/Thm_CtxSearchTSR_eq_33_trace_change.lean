@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_07.Thm_CtxSearchTSR_eq_33_trace_change
 -- name    : CtxSearchTSR.eq_33_trace_change
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:35:27.200628+00:00
 -- url     : https://prove2.me/theorems/e607c948-c68c-42bc-a49f-b600a6935671

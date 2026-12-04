@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9f.Thm_GlobalTheory_TowU_LeviModel_inv_diag
 -- name    : GlobalTheory.TowU.LeviModel.inv_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:23.108068+00:00
 -- url     : https://prove2.me/theorems/049f4952-63b2-550d-81e7-a8c472e95c87

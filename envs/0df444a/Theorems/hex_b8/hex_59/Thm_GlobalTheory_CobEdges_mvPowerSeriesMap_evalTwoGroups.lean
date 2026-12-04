@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_59.Thm_GlobalTheory_CobEdges_mvPowerSeriesMap_evalTwoGroups
 -- name    : GlobalTheory.CobEdges.mvPowerSeriesMap_evalTwoGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:22:34.747153+00:00
 -- url     : https://prove2.me/theorems/b859e71b-f507-5fb3-b194-02400c97d68b

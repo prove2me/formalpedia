@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_82.Thm_GlobalTheory_UU_mem_of_orthogonal_of_card
 -- name    : GlobalTheory.UU.mem_of_orthogonal_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:11.210497+00:00
 -- url     : https://prove2.me/theorems/34822018-f464-55a8-bdfa-b3b86038dff7

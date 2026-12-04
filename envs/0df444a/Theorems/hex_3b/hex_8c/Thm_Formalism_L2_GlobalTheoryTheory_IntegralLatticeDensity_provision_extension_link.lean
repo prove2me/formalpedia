@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_8c.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_provision_extension_link
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.provision_extension_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:57:24.555249+00:00
 -- url     : https://prove2.me/theorems/3b8ce94c-370a-5e2d-9c51-631b188c5e80

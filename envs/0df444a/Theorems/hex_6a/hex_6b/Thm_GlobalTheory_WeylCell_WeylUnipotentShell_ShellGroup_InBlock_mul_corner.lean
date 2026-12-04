@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_6b.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_ShellGroup_InBlock_mul_corner
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.ShellGroup.InBlock.mul_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:49.824804+00:00
 -- url     : https://prove2.me/theorems/6a6b8211-5218-5db4-8100-e0ea43e7b054

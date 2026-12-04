@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d4.Thm_GlobalTheory_T_exists_projective_algebraisation_formal_complete_local
 -- name    : GlobalTheory.T.exists_projective_algebraisation_formal_complete_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:10.136199+00:00
 -- url     : https://prove2.me/theorems/c6d495c2-4a77-52df-b2af-95e29f1ee66d

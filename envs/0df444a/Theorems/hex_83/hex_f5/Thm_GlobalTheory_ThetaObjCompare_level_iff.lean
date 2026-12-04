@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f5.Thm_GlobalTheory_ThetaObjCompare_level_iff
 -- name    : GlobalTheory.ThetaObjCompare.level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:40:00.716503+00:00
 -- url     : https://prove2.me/theorems/83f51d91-42e3-515c-ac3e-d725710d03f3

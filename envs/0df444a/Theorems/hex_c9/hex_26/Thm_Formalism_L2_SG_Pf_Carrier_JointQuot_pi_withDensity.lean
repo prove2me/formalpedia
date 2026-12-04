@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_26.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_pi_withDensity
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.pi_withDensity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:20:26.428539+00:00
 -- url     : https://prove2.me/theorems/c92663dd-7551-57ba-9be0-d20e6ed5e0a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_37.Thm_GlobalTheory_IsoValCocycle_cocycle_eq_val
 -- name    : GlobalTheory.IsoValCocycle.cocycle_eq_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:45:03.816347+00:00
 -- url     : https://prove2.me/theorems/39372c4d-c081-540b-8d9b-79bc04143b79

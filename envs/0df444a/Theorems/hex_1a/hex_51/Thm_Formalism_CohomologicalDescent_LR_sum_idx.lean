@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_51.Thm_Formalism_CohomologicalDescent_LR_sum_idx
 -- name    : Formalism.CohomologicalDescent.LR.sum_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:06.88916+00:00
 -- url     : https://prove2.me/theorems/1a51135c-ba8d-522c-8530-7473b1d82f7d

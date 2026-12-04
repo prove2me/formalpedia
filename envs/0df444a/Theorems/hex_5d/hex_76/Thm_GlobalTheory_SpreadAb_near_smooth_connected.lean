@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_76.Thm_GlobalTheory_SpreadAb_near_smooth_connected
 -- name    : GlobalTheory.SpreadAb.near_smooth_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:58.008041+00:00
 -- url     : https://prove2.me/theorems/5d760208-1ef7-51b5-8635-4992dd04093c

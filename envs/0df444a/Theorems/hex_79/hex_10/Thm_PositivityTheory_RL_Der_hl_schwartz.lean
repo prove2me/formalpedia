@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_10.Thm_PositivityTheory_RL_Der_hl_schwartz
 -- name    : PositivityTheory.RL.Der.hl_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:40.711476+00:00
 -- url     : https://prove2.me/theorems/791058d4-4b5e-53d5-a6ed-72e78bb3b8d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_84.Thm_GlobalTheory_SplitPlace_hecke_conj
 -- name    : GlobalTheory.SplitPlace.hecke_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:00.401882+00:00
 -- url     : https://prove2.me/theorems/5084302a-8f2c-560c-8837-1a000a17aaaf

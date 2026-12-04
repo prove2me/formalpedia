@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6a.Thm_GlobalTheory_SphScalar_avg
 -- name    : GlobalTheory.SphScalar.avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:24:32.902924+00:00
 -- url     : https://prove2.me/theorems/1f6a8ab5-23cc-54ce-ab7c-52e9617baba2

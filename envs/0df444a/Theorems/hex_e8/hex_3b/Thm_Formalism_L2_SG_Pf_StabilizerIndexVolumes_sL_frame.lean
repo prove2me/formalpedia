@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3b.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_sL_frame
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.sL_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:14.20928+00:00
 -- url     : https://prove2.me/theorems/e83b1c35-c614-5416-8a81-cb2dca741090

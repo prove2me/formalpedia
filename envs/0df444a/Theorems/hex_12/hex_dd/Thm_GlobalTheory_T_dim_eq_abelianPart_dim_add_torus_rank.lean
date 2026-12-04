@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_dd.Thm_GlobalTheory_T_dim_eq_abelianPart_dim_add_torus_rank
 -- name    : GlobalTheory.T.dim_eq_abelianPart_dim_add_torus_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:32.357752+00:00
 -- url     : https://prove2.me/theorems/12dd7734-5a1d-5db5-a3c3-1fc6a4dec55d

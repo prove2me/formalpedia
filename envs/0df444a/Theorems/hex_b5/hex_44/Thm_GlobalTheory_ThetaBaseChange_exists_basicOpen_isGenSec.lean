@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_44.Thm_GlobalTheory_ThetaBaseChange_exists_basicOpen_isGenSec
 -- name    : GlobalTheory.ThetaBaseChange.exists_basicOpen_isGenSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:18.999439+00:00
 -- url     : https://prove2.me/theorems/b5446220-957a-5823-bd0a-f7299c79c6fa

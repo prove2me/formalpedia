@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2e.Thm_GlobalTheory_TateDualCrys_isCrys_of_isSubOfSums
 -- name    : GlobalTheory.TateDualCrys.isCrys_of_isSubOfSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:01.54492+00:00
 -- url     : https://prove2.me/theorems/c62ebefb-6a3e-5291-8849-77822809d5f5

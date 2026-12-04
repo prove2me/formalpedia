@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2c.Thm_PositivityTheory_ThKF0_Grow_dR_mem
 -- name    : PositivityTheory.ThKF0.Grow.dR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:48:59.802207+00:00
 -- url     : https://prove2.me/theorems/4d2ca476-b4bf-5c42-8771-8ac90b2015d9

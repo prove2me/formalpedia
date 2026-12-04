@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_46.Thm_P2M_Formalism_L2_SG_Pf_Cnt_R3_z__mem_MMg_3057dd389ce8
 -- name    : P2M_Formalism_L2_SG_Pf_Cnt_R3_z__mem_MMg_3057dd389ce8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:19:23.171843+00:00
 -- url     : https://prove2.me/theorems/3c4677aa-6196-514f-b1bf-d239dfac089d

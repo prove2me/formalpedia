@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_fe.Thm_Formalism_L2_Ker_tied_on_models
 -- name    : Formalism.L2.Ker.tied_on_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:59:49.246145+00:00
 -- url     : https://prove2.me/theorems/1afe02ef-7190-5f84-9fe3-f23f895964a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_Auto_ObjectsChow_ChowDegreeClosedPoint
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.Auto.ObjectsChow_ChowDegreeClosedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:40:09.441998+00:00
 -- url     : https://prove2.me/theorems/453c6d4a-8469-5d07-bdc2-fd01bca3358e

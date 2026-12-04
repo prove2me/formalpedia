@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4c.Thm_GlobalTheory_Hk3_MinuscTopLocal_intM_mul
 -- name    : GlobalTheory.Hk3.MinuscTopLocal.intM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:39.384292+00:00
 -- url     : https://prove2.me/theorems/f34cb95c-398f-5a40-b4ff-8cf05a5c9b60

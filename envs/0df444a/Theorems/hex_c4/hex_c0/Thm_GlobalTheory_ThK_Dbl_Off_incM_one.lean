@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c0.Thm_GlobalTheory_ThK_Dbl_Off_incM_one
 -- name    : GlobalTheory.ThK.Dbl.Off.incM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:52.318816+00:00
 -- url     : https://prove2.me/theorems/c4c0c8b5-6f17-500e-a23e-831d7c54df01

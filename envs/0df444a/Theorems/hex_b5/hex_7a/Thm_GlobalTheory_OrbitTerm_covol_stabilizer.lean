@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7a.Thm_GlobalTheory_OrbitTerm_covol_stabilizer
 -- name    : GlobalTheory.OrbitTerm.covol_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:24.208193+00:00
 -- url     : https://prove2.me/theorems/b57a0dac-5a94-56eb-b4fe-ee74594c3cf1

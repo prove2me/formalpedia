@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3a.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curv_top_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curv_top_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:14.730426+00:00
 -- url     : https://prove2.me/theorems/013aa3f2-371b-5d1a-8f41-9993b4248859

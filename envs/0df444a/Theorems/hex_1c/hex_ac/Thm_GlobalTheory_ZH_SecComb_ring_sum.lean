@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ac.Thm_GlobalTheory_ZH_SecComb_ring_sum
 -- name    : GlobalTheory.ZH.SecComb.ring_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:40.173305+00:00
 -- url     : https://prove2.me/theorems/1cac01b7-b0cc-5ceb-b3e6-e314ce59d3d6

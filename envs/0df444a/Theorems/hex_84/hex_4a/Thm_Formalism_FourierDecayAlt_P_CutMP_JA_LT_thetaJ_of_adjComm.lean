@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_thetaJ_of_adjComm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.thetaJ_of_adjComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:51:24.118344+00:00
 -- url     : https://prove2.me/theorems/844a883c-ac22-5699-a048-0ef6937ebe77

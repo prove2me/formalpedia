@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d0.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_wO_stable
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.wO_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:15:46.425561+00:00
 -- url     : https://prove2.me/theorems/d4d0025d-c4d2-5cb4-bd5e-af2f5b9b61e7

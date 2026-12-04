@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_53.Thm_GroundTheory_Automorphic_GJGlobal_lintegral_lintegral_enorm_le
 -- name    : GroundTheory.Automorphic.GJGlobal.lintegral_lintegral_enorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:57.920249+00:00
 -- url     : https://prove2.me/theorems/525311fa-3ca3-5f91-bbeb-5f3248a8b423

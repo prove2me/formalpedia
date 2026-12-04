@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_48.Thm_GlobalTheory_T_right_derivative_calculus_holds
 -- name    : GlobalTheory.T.right_derivative_calculus_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T11:01:28.952555+00:00
 -- url     : https://prove2.me/theorems/b048da1c-c3e0-5d46-9a7e-55099dacec69

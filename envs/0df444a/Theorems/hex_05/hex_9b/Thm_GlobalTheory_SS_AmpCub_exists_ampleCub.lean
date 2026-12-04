@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9b.Thm_GlobalTheory_SS_AmpCub_exists_ampleCub
 -- name    : GlobalTheory.SS.AmpCub.exists_ampleCub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:15:11.276517+00:00
 -- url     : https://prove2.me/theorems/059b7d53-52aa-59d5-b649-436286fe6544

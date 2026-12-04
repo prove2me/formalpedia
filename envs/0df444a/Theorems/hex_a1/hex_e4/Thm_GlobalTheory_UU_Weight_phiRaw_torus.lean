@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e4.Thm_GlobalTheory_UU_Weight_phiRaw_torus
 -- name    : GlobalTheory.UU.Weight.phiRaw_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:23.06003+00:00
 -- url     : https://prove2.me/theorems/a1e47c91-6257-54de-8c07-233b403e8a88

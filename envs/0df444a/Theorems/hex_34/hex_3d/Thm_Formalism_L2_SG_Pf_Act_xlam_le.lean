@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3d.Thm_Formalism_L2_SG_Pf_Act_xlam_le
 -- name    : Formalism.L2.SG.Pf.Act.xlam_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:39.271431+00:00
 -- url     : https://prove2.me/theorems/343dea3e-37b1-5c0a-8d31-84c73f43429a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_13.Thm_GlobalTheory_TrueChars_psiK_one
 -- name    : GlobalTheory.TrueChars.psiK_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:09.039397+00:00
 -- url     : https://prove2.me/theorems/b11365ef-3604-56e2-88ce-57f7e26dccc0

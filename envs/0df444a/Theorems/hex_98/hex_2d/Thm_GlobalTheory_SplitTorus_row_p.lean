@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2d.Thm_GlobalTheory_SplitTorus_row_p
 -- name    : GlobalTheory.SplitTorus.row_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:02.097068+00:00
 -- url     : https://prove2.me/theorems/982d04c7-85f1-5711-8da9-7c64ec97c8aa

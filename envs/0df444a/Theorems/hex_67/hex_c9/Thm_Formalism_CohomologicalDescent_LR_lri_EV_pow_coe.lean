@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c9.Thm_Formalism_CohomologicalDescent_LR_lri_EV_pow_coe
 -- name    : Formalism.CohomologicalDescent.LR.lri_EV_pow_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:22.977728+00:00
 -- url     : https://prove2.me/theorems/67c9ab76-bab2-592a-b3dd-98893ce2cba2

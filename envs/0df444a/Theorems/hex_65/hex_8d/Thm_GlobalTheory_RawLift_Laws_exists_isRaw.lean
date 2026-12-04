@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8d.Thm_GlobalTheory_RawLift_Laws_exists_isRaw
 -- name    : GlobalTheory.RawLift.Laws.exists_isRaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:56.759611+00:00
 -- url     : https://prove2.me/theorems/658dadbe-4a91-55d5-b4af-e03f193ba643

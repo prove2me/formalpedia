@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_de.Thm_GlobalTheory_ExpDef_Small_mul
 -- name    : GlobalTheory.ExpDef.Small.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:11:12.679956+00:00
 -- url     : https://prove2.me/theorems/11dec36b-5c73-5dbf-ab24-5d473f4ad610

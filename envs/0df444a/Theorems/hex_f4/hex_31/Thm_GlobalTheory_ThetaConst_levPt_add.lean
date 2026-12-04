@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_31.Thm_GlobalTheory_ThetaConst_levPt_add
 -- name    : GlobalTheory.ThetaConst.levPt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:27.655304+00:00
 -- url     : https://prove2.me/theorems/f4310ad6-a453-5743-8325-45b06c778dd4

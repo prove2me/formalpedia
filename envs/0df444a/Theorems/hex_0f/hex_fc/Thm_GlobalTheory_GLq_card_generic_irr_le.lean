@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fc.Thm_GlobalTheory_GLq_card_generic_irr_le
 -- name    : GlobalTheory.GLq.card_generic_irr_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:40:20.165981+00:00
 -- url     : https://prove2.me/theorems/0ffc3bc2-0e43-5f09-a9b2-c7fc1994cbb2

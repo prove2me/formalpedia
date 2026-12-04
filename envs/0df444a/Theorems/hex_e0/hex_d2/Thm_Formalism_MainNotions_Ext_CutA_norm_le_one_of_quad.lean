@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d2.Thm_Formalism_MainNotions_Ext_CutA_norm_le_one_of_quad
 -- name    : Formalism.MainNotions.Ext.CutA.norm_le_one_of_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:17.819227+00:00
 -- url     : https://prove2.me/theorems/e0d2a9ba-05a6-50f5-b36a-a6e966ffcdf6

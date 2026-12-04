@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5a.Thm_GlobalTheory_Mem_Col2_IdxEx_det_eq_one_of_mem_unip
 -- name    : GlobalTheory.Mem.Col2.IdxEx.det_eq_one_of_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:36.186161+00:00
 -- url     : https://prove2.me/theorems/985a3d58-743f-592b-a2ce-0a15bb5ec802

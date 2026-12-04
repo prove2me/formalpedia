@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_70.Thm_GlobalTheory_ThetaCompare_Corr_generates_iff
 -- name    : GlobalTheory.ThetaCompare.Corr.generates_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:52.121555+00:00
 -- url     : https://prove2.me/theorems/3e70bd8e-b72e-5d93-9c6a-484d65d8a7a6

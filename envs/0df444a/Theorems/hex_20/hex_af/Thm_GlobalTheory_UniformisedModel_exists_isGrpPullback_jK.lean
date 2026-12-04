@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_af.Thm_GlobalTheory_UniformisedModel_exists_isGrpPullback_jK
 -- name    : GlobalTheory.UniformisedModel.exists_isGrpPullback_jK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:43.123226+00:00
 -- url     : https://prove2.me/theorems/20af120e-1199-55b4-8ec1-c0c19c7737b9

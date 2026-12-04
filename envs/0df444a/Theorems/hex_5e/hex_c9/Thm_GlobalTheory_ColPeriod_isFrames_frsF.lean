@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c9.Thm_GlobalTheory_ColPeriod_isFrames_frsF
 -- name    : GlobalTheory.ColPeriod.isFrames_frsF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:57:58.504151+00:00
 -- url     : https://prove2.me/theorems/5ec9667c-a252-5f2d-9b68-adfc410153d9

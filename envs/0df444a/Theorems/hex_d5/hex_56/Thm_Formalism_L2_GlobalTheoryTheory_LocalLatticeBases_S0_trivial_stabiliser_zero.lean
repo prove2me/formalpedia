@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_56.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_trivial_stabiliser_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.trivial_stabiliser_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:53.408155+00:00
 -- url     : https://prove2.me/theorems/d556595b-7db8-51ec-bd5d-da257f9fe292

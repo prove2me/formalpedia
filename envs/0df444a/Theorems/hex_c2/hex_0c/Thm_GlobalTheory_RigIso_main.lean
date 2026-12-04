@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0c.Thm_GlobalTheory_RigIso_main
 -- name    : GlobalTheory.RigIso.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:20:25.974597+00:00
 -- url     : https://prove2.me/theorems/c20cdcdf-3efe-5285-80ad-1b8c6e5fbe02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_cf.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_real_to_bounded_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.real_to_bounded_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:25:54.24814+00:00
 -- url     : https://prove2.me/theorems/55cf73ec-dd07-515e-99af-1d9237002f4a

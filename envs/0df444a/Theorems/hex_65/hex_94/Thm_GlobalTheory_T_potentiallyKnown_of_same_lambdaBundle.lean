@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_94.Thm_GlobalTheory_T_potentiallyKnown_of_same_lambdaBundle
 -- name    : GlobalTheory.T.potentiallyKnown_of_same_lambdaBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:53.938652+00:00
 -- url     : https://prove2.me/theorems/65948fe6-9038-5ecb-a71f-b765d20cd8ec

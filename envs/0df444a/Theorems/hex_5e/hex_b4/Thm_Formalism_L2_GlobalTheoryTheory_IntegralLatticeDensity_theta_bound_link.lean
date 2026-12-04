@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b4.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_theta_bound_link
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_bound_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:56:31.287905+00:00
 -- url     : https://prove2.me/theorems/5eb40d18-8fa3-5545-85b5-98bf29eb71b9

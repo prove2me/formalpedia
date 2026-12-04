@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_90.Thm_GlobalTheory_AdSpan_RealChar_th_zero_eq
 -- name    : GlobalTheory.AdSpan.RealChar.th_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:49.089268+00:00
 -- url     : https://prove2.me/theorems/39902ce9-f359-5a2a-b140-9d5065cf4ecf

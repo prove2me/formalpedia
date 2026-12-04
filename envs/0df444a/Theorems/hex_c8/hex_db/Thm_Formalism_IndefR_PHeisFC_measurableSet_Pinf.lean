@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_db.Thm_Formalism_IndefR_PHeisFC_measurableSet_Pinf
 -- name    : Formalism.IndefR.PHeisFC.measurableSet_Pinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:59.546704+00:00
 -- url     : https://prove2.me/theorems/c8dba0f0-f4b3-5254-a823-4febd5ecf385

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a9.Thm_SiegelEisensteinSeries_Grp_frame_adelic
 -- name    : SiegelEisensteinSeries.Grp.frame_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:43:02.984323+00:00
 -- url     : https://prove2.me/theorems/3da9e95f-bb41-534b-9f8d-1372394d2ab8

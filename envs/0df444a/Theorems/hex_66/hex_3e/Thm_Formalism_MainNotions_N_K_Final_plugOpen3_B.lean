@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3e.Thm_Formalism_MainNotions_N_K_Final_plugOpen3_B
 -- name    : Formalism.MainNotions.N.K.Final.plugOpen3_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T19:14:26.689431+00:00
 -- url     : https://prove2.me/theorems/663e1c5c-c7cc-591d-8827-a086f712e9d4

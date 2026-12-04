@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_2a.Thm_GlobalTheory_CompanionTheory_CTSmooth_contDiffOn_ct
 -- name    : GlobalTheory.CompanionTheory.CTSmooth.contDiffOn_ct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:58.319093+00:00
 -- url     : https://prove2.me/theorems/ae2a1079-ffaa-599f-8e79-e5f001c97f80

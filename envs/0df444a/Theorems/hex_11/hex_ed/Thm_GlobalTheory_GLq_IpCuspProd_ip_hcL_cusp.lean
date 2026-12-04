@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ed.Thm_GlobalTheory_GLq_IpCuspProd_ip_hcL_cusp
 -- name    : GlobalTheory.GLq.IpCuspProd.ip_hcL_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:13:54.318731+00:00
 -- url     : https://prove2.me/theorems/11ed831e-7e99-5bcb-8794-058d17116c69

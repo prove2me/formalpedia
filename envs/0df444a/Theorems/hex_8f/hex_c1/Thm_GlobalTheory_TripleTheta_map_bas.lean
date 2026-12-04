@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c1.Thm_GlobalTheory_TripleTheta_map_bas
 -- name    : GlobalTheory.TripleTheta.map_bas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:22.378579+00:00
 -- url     : https://prove2.me/theorems/8fc12949-c1a4-591a-858c-f001a70e2d3a

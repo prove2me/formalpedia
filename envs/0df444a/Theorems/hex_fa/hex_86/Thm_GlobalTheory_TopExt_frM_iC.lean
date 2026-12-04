@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_86.Thm_GlobalTheory_TopExt_frM_iC
 -- name    : GlobalTheory.TopExt.frM_iC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:51.159999+00:00
 -- url     : https://prove2.me/theorems/fa86e9e4-4003-5961-b93c-cf2aec6e0b38

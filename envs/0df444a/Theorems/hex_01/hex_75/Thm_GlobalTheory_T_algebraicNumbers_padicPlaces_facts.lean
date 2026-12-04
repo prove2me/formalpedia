@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_75.Thm_GlobalTheory_T_algebraicNumbers_padicPlaces_facts
 -- name    : GlobalTheory.T.algebraicNumbers_padicPlaces_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:37:18.869449+00:00
 -- url     : https://prove2.me/theorems/01754d92-2f7e-5981-9a07-1fae70a17a01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4c.Thm_GlobalTheory_TwistTors_mem_HfD
 -- name    : GlobalTheory.TwistTors.mem_HfD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:36:56.718313+00:00
 -- url     : https://prove2.me/theorems/fc4ccbd6-b970-5add-b88d-e88ce642e3ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8a.Thm_GlobalTheory_UU_ExpOnto_fam_sum_f
 -- name    : GlobalTheory.UU.ExpOnto.fam_sum_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:22.179632+00:00
 -- url     : https://prove2.me/theorems/d58a4495-b75b-5169-991c-51ed6775a658

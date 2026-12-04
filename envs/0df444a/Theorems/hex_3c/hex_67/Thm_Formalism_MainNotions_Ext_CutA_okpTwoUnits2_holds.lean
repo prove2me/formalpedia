@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_67.Thm_Formalism_MainNotions_Ext_CutA_okpTwoUnits2_holds
 -- name    : Formalism.MainNotions.Ext.CutA.okpTwoUnits2_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:34:04.30315+00:00
 -- url     : https://prove2.me/theorems/3c676ad0-7d4d-53ec-9456-30f494f7b3de

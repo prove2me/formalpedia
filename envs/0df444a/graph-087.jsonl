@@ -84901,10 +84901,10 @@
 {"parent": "GlobalTheory.TorsionForm.Gauge.AdjConj.dbarAdj_gauge", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DbarAdjointGaugeReframeCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionForm.Gauge.AdjConj.dbarAdj_gauge", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReframeVerticalDerivativeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionForm.Gauge.AdjConj.dbarAdj_gauge", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameMapContractionStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.tensor_lift_surjective_kernel_level", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_GaloisTwistIdentitySection", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tensor_lift_surjective_kernel_level", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorLiftSurjectiveKernelLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tensor_lift_surjective_kernel_level", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_ConstantCoeffSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tensor_lift_surjective_kernel_level", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorLiftSurjectiveKernelLevel", "via": ["statement"]}
+{"parent": "GlobalTheory.T.tensor_lift_surjective_kernel_level", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_GaloisTwistIdentitySection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tensor_lift_surjective_kernel_level", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorLiftSurjectiveKernelLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tensor_lift_surjective_kernel_level", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_ConstantCoeffSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tensor_lift_surjective_kernel_level", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorLiftSurjectiveKernelLevel", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.WorkerC.renewalCountUniversalLaw", "child": "AvramDividend.Classical.avram_a06_original_cp_count_stationary_increment_law", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.WorkerC.renewalCountUniversalLaw", "child": "AvramDividend.Classical.avram_a06_uniform_driver_on_real_sequence_product", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.WorkerC.renewalCountUniversalLaw", "child": "AvramDividend.Classical.avram_a06_original_cp_disjoint_count_increments_independent", "via": ["solution", "statement"]}
@@ -90667,10 +90667,10 @@
 {"parent": "KRS2010.lemma43", "child": "KRS2010_Model", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c301", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c301", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.growth_of_siegel_height", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelSetInterTranslateFinite", "via": ["statement"]}
-{"parent": "UpperTheory.growth_of_siegel_height", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AdelicHeightGeArchOpNorm", "via": ["statement"]}
-{"parent": "UpperTheory.growth_of_siegel_height", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_SiegelHeight", "via": ["statement"]}
-{"parent": "UpperTheory.growth_of_siegel_height", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_GrowthOfSiegelHeight", "via": ["statement"]}
+{"parent": "UpperTheory.growth_of_siegel_height", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelSetInterTranslateFinite", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.growth_of_siegel_height", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AdelicHeightGeArchOpNorm", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.growth_of_siegel_height", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_SiegelHeight", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.growth_of_siegel_height", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_GrowthOfSiegelHeight", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.SphereGeometry.coordinateCharacter_signChange", "child": "SoberonConvexBody_SphereMeasure", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.SphereGeometry.coordinateCharacter_signChange", "child": "SoberonConvexBody_Walsh4", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.SphereGeometry.coordinateCharacter_signChange", "child": "SoberonConvexBody_TensorParity", "via": ["solution", "statement"]}

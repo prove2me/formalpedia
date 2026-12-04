@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_52.Thm_Formalism_L2_Ker_KS_MM_stable_lamM
 -- name    : Formalism.L2.Ker.KS.MM.stable_lamM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:27:59.777229+00:00
 -- url     : https://prove2.me/theorems/18525d69-923a-583e-a4dc-289a709e7381

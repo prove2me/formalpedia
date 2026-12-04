@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_08.Thm_GlobalTheory_RigidLocal_surjective_app_of_pullback_snd
 -- name    : GlobalTheory.RigidLocal.surjective_app_of_pullback_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:15.352206+00:00
 -- url     : https://prove2.me/theorems/cc08848f-e27d-59f1-a5d6-cbecb7091c1a

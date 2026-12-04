@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_77.Thm_GlobalTheory_MulRoot_lam_eq_zero
 -- name    : GlobalTheory.MulRoot.lam_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:51:46.575015+00:00
 -- url     : https://prove2.me/theorems/09772f4c-b8aa-58ac-b10d-b4900cc8d962

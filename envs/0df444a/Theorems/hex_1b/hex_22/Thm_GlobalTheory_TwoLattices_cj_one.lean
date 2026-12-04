@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_22.Thm_GlobalTheory_TwoLattices_cj_one
 -- name    : GlobalTheory.TwoLattices.cj_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:55.397013+00:00
 -- url     : https://prove2.me/theorems/1b22dcaf-0ec2-54ae-b0e7-fa0b2d3dace5

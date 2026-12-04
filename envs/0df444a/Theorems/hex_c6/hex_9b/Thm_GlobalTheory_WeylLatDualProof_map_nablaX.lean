@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9b.Thm_GlobalTheory_WeylLatDualProof_map_nablaX
 -- name    : GlobalTheory.WeylLatDualProof.map_nablaX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:13.039857+00:00
 -- url     : https://prove2.me/theorems/c69b0a98-05a9-540a-8767-537ebac8883b

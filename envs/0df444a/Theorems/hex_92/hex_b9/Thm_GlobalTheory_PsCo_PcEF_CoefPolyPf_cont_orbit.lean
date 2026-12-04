@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b9.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_cont_orbit
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.cont_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:56.638715+00:00
 -- url     : https://prove2.me/theorems/92b98ee7-935d-5271-8850-e2772991a646

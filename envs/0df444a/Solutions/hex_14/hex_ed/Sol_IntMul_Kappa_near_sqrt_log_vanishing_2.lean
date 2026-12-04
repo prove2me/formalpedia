@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for IntMul.Kappa.near_sqrt_log_vanishing
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-02T16:35:19.284204+00:00
 -- url     : https://prove2.me/submissions/b4f5a4c8-485e-4b35-aaf1-895d1d8b9962
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_cd.hex_fc.Thm_IntMul_Kappa_uniform_multiplier_sequence
 

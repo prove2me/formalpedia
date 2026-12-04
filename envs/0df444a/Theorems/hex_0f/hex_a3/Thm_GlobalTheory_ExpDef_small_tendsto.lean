@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a3.Thm_GlobalTheory_ExpDef_small_tendsto
 -- name    : GlobalTheory.ExpDef.small_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:19.373172+00:00
 -- url     : https://prove2.me/theorems/0fa33412-6d8f-5565-9a1d-4610af5ed38a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_bf.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_exists_liftsAt_arcOf_of_up_eq_false
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.exists_liftsAt_arcOf_of_up_eq_false
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:37:55.167699+00:00
 -- url     : https://prove2.me/theorems/7ebfaed1-4890-58cf-805d-0ed26ed76f01

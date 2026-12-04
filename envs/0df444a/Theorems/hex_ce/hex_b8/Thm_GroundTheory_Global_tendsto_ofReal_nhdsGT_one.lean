@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b8.Thm_GroundTheory_Global_tendsto_ofReal_nhdsGT_one
 -- name    : GroundTheory.Global.tendsto_ofReal_nhdsGT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:00.836461+00:00
 -- url     : https://prove2.me/theorems/ceb88a5e-6353-5120-8a8d-f291a02d4b2d

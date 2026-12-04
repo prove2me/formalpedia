@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7d.Thm_Formalism_L2_Ker_atPos_mul
 -- name    : Formalism.L2.Ker.atPos_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:00:29.652287+00:00
 -- url     : https://prove2.me/theorems/567d09c2-4abb-5e81-a50e-beabdad3308f

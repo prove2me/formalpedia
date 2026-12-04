@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_43.Thm_GlobalTheory_CurveAdjoint_lamEq_act_bar
 -- name    : GlobalTheory.CurveAdjoint.lamEq_act_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:48.135166+00:00
 -- url     : https://prove2.me/theorems/f3433932-7030-52e2-a6d3-90d5d362546c

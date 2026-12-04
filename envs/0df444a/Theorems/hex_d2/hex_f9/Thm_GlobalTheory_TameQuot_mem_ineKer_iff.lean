@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f9.Thm_GlobalTheory_TameQuot_mem_ineKer_iff
 -- name    : GlobalTheory.TameQuot.mem_ineKer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:55.664159+00:00
 -- url     : https://prove2.me/theorems/d2f9afee-1a7a-5f7d-918d-e08d2c03ef92

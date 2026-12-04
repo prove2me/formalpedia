@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_36.Thm_GlobalTheory_PowerTangent_tmap_constPt
 -- name    : GlobalTheory.PowerTangent.tmap_constPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:27.665934+00:00
 -- url     : https://prove2.me/theorems/0f360be5-761d-5cae-a38c-36bfed35775e

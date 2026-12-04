@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_74.Thm_Formalism_FourierDecayAlt_P_PBM_ptMatN_one
 -- name    : Formalism.FourierDecayAlt.P.PBM.ptMatN_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:54:00.460147+00:00
 -- url     : https://prove2.me/theorems/0d74f41b-dbc9-5065-b55d-37157cdce38c

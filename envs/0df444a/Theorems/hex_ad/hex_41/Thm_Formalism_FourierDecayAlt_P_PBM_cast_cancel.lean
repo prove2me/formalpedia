@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_41.Thm_Formalism_FourierDecayAlt_P_PBM_cast_cancel
 -- name    : Formalism.FourierDecayAlt.P.PBM.cast_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:54:00.13316+00:00
 -- url     : https://prove2.me/theorems/ad416abc-3201-5c3f-acaf-ca898236492d

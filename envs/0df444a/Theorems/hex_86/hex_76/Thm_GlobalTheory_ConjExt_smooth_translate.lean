@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_76.Thm_GlobalTheory_ConjExt_smooth_translate
 -- name    : GlobalTheory.ConjExt.smooth_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:29.22935+00:00
 -- url     : https://prove2.me/theorems/86764478-3aa3-5f52-855b-473786c99eaf

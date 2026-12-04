@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_70.Thm_GlobalTheory_IdealTransport_carries_iff
 -- name    : GlobalTheory.IdealTransport.carries_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:17.537133+00:00
 -- url     : https://prove2.me/theorems/057025b9-5888-5842-a213-823b6f6615db

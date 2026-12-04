@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_88.Thm_GlobalTheory_T_isFinite_mulByNat_abelianVariety_algClosed
 -- name    : GlobalTheory.T.isFinite_mulByNat_abelianVariety_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:57.042842+00:00
 -- url     : https://prove2.me/theorems/78882a31-8882-52f6-bd69-dbf28697fcc3

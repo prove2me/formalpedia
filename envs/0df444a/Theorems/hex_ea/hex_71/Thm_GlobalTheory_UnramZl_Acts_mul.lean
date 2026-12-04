@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_71.Thm_GlobalTheory_UnramZl_Acts_mul
 -- name    : GlobalTheory.UnramZl.Acts.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:25.250285+00:00
 -- url     : https://prove2.me/theorems/ea71ddcc-cebd-5931-b3a5-f476c209a9aa

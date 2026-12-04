@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_12.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_framesStep_of_gen
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.framesStep_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:10:02.137771+00:00
 -- url     : https://prove2.me/theorems/8f1261c4-3e56-5530-b67c-9c9f3c00eb7a

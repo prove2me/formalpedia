@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b4.Thm_Formalism_L2_SG_Pf_StabShape_mem_stabIntSet_iff
 -- name    : Formalism.L2.SG.Pf.StabShape.mem_stabIntSet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:16:22.914156+00:00
 -- url     : https://prove2.me/theorems/2bb4d199-c92e-5ddd-96ed-292485aa542f

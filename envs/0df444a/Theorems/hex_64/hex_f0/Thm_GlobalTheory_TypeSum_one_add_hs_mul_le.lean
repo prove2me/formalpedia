@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f0.Thm_GlobalTheory_TypeSum_one_add_hs_mul_le
 -- name    : GlobalTheory.TypeSum.one_add_hs_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:59:29.461309+00:00
 -- url     : https://prove2.me/theorems/64f05c6b-f51e-5807-a8f9-e9a1954fa070

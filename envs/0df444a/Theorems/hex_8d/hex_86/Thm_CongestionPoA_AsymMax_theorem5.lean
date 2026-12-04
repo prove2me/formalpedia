@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_86.Thm_CongestionPoA_AsymMax_theorem5
 -- name    : CongestionPoA.AsymMax.theorem5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T17:33:02.255139+00:00
 -- url     : https://prove2.me/theorems/8d865528-4327-43c1-92f9-4efc75684c64

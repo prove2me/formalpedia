@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8b.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_sglS_mul_self
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.sglS_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:45.045474+00:00
 -- url     : https://prove2.me/theorems/408bfaca-8392-5815-b31c-7c0b0b97c00b

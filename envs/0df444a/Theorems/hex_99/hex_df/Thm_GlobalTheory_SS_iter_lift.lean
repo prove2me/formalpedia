@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_df.Thm_GlobalTheory_SS_iter_lift
 -- name    : GlobalTheory.SS.iter_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:48.099606+00:00
 -- url     : https://prove2.me/theorems/99dfdb75-788b-5eba-941e-f3625ac73e13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_aa.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartRatioImageNull_proof_796661f84d88
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartRatioImageNull_proof_796661f84d88
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:27:41.906382+00:00
 -- url     : https://prove2.me/theorems/6aaaca88-f6a9-5d25-811e-9866c0f46883

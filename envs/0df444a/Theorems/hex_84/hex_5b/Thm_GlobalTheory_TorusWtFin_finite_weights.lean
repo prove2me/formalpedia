@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_5b.Thm_GlobalTheory_TorusWtFin_finite_weights
 -- name    : GlobalTheory.TorusWtFin.finite_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:13.57318+00:00
 -- url     : https://prove2.me/theorems/845b5ac0-be78-5ec6-aa94-33dd9858aaf6

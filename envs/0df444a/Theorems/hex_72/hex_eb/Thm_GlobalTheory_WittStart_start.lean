@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_eb.Thm_GlobalTheory_WittStart_start
 -- name    : GlobalTheory.WittStart.start
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:49:03.105152+00:00
 -- url     : https://prove2.me/theorems/72eba0c6-6343-5b02-a0ca-7d6409874ed3

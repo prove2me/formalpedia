@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d9.Thm_GlobalTheory_ExportSeries_fockGL_mem_harmLat
 -- name    : GlobalTheory.ExportSeries.fockGL_mem_harmLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:30.632523+00:00
 -- url     : https://prove2.me/theorems/6fd9658e-15f2-5ba1-bf80-35b81d671a2a

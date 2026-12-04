@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4f.Thm_P2M_GlobalTheory_FundDel_tmul_one_injective__e8c199e4bf0a
 -- name    : P2M_GlobalTheory_FundDel_tmul_one_injective__e8c199e4bf0a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:35:43.579465+00:00
 -- url     : https://prove2.me/theorems/904f053c-2a72-5728-8509-e8f4bd5e90fe

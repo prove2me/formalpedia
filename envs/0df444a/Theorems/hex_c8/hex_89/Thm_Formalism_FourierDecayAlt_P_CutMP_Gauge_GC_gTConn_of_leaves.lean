@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_89.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gTConn_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gTConn_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:56.74739+00:00
 -- url     : https://prove2.me/theorems/c8893e50-80e2-5e6d-8fac-e3158f83fbff

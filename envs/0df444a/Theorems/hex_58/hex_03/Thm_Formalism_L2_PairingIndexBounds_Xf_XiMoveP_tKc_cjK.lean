@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_03.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_tKc_cjK
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.tKc_cjK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:48:37.354981+00:00
 -- url     : https://prove2.me/theorems/5803f415-f4f2-5fbb-83a0-ec20a744daef

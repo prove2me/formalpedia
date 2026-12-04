@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_68.Thm_RefugeeCash_PDCA_clipped_branches
 -- name    : RefugeeCash.PDCA.clipped_branches
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:45:31.25279+00:00
 -- url     : https://prove2.me/theorems/356810ae-b17e-47ac-807d-1d68630dc18d

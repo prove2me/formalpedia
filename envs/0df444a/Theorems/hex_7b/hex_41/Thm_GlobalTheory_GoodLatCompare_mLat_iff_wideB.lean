@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_41.Thm_GlobalTheory_GoodLatCompare_mLat_iff_wideB
 -- name    : GlobalTheory.GoodLatCompare.mLat_iff_wideB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:20:42.885031+00:00
 -- url     : https://prove2.me/theorems/7b41abb2-4a40-5c79-a1bf-cbc8a6ca3162

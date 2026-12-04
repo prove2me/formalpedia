@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_11.Thm_GlobalTheory_CompanionTheory_RgCOBlock_capelli_coef_commute
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.capelli_coef_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:48:06.348235+00:00
 -- url     : https://prove2.me/theorems/411139d6-cee0-58ae-a0b9-c42cfe69ffaf

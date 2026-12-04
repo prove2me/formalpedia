@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_17.Thm_Formalism_FourierDecayAlt_P_PBN_JA_wsum_clm
 -- name    : Formalism.FourierDecayAlt.P.PBN.JA.wsum_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:07.114012+00:00
 -- url     : https://prove2.me/theorems/891710b0-d85e-594d-83b5-cc92e9e376ef

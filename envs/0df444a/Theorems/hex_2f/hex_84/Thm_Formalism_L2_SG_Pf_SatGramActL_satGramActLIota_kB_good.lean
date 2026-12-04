@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_84.Thm_Formalism_L2_SG_Pf_SatGramActL_satGramActLIota_kB_good
 -- name    : Formalism.L2.SG.Pf.SatGramActL.satGramActLIota_kB_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:50.174513+00:00
 -- url     : https://prove2.me/theorems/2f847dc3-83a5-58e5-afec-e8016aebc032

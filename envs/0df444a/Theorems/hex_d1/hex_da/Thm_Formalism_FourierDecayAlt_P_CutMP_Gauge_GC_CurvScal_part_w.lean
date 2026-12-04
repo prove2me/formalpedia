@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_da.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvScal_part_w
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvScal.part_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:48.601797+00:00
 -- url     : https://prove2.me/theorems/d1daee74-d0e8-5a4a-9a49-931db3d800fb

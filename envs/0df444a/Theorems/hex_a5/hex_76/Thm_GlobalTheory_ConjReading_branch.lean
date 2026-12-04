@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_76.Thm_GlobalTheory_ConjReading_branch
 -- name    : GlobalTheory.ConjReading.branch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:04.554383+00:00
 -- url     : https://prove2.me/theorems/a576f21a-4ddd-5566-885c-c6512e0bb0f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4e.Thm_GlobalTheory_AdelicScalar_ext_law
 -- name    : GlobalTheory.AdelicScalar.ext_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:45:48.655146+00:00
 -- url     : https://prove2.me/theorems/1f4e5f21-cd6a-5e9f-859a-71c06875eec4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_20.Thm_GlobalTheory_T_constantEigenbasis_independent_of_witness
 -- name    : GlobalTheory.T.constantEigenbasis_independent_of_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:48:15.563153+00:00
 -- url     : https://prove2.me/theorems/d02066ea-aafa-5e89-97fb-57dce57a1397

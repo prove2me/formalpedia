@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_13.Thm_GlobalTheory_SemicharTrace_absNorm_ne
 -- name    : GlobalTheory.SemicharTrace.absNorm_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:08:27.69075+00:00
 -- url     : https://prove2.me/theorems/8613bc81-28ca-5381-aa3c-72d1ba15470f

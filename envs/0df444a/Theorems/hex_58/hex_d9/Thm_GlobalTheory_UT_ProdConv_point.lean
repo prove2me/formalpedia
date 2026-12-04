@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d9.Thm_GlobalTheory_UT_ProdConv_point
 -- name    : GlobalTheory.UT.ProdConv.point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:10:36.193188+00:00
 -- url     : https://prove2.me/theorems/58d91fec-99f7-515b-b33a-07d8f80c5b78

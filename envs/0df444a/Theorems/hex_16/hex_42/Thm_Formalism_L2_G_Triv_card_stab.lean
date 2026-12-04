@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_42.Thm_Formalism_L2_G_Triv_card_stab
 -- name    : Formalism.L2.G.Triv.card_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:18:13.640477+00:00
 -- url     : https://prove2.me/theorems/1642fc25-ef92-5066-bc6f-eaf70cfc359a

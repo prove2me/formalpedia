@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_17.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvTr_curvTr_core
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvTr.curvTr_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:09.801895+00:00
 -- url     : https://prove2.me/theorems/52173fe7-df12-5fe4-bf60-027f3e63fe27

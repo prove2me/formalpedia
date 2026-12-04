@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_33.Thm_GlobalTheory_ParamLabel_Congr_eq_and_congr
 -- name    : GlobalTheory.ParamLabel.Congr.eq_and_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:36.138431+00:00
 -- url     : https://prove2.me/theorems/b433c99c-2d42-509a-9ccc-eb36ec9d19ec

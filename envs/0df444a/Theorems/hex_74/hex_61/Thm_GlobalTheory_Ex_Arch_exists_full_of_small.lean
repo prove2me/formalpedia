@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_61.Thm_GlobalTheory_Ex_Arch_exists_full_of_small
 -- name    : GlobalTheory.Ex.Arch.exists_full_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:05:32.188495+00:00
 -- url     : https://prove2.me/theorems/74611d42-041b-5665-9291-5cfe76c2158f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4d.Thm_P2M_GlobalTheory_GLq_Opp_ser_vanish__8a55db2c7a42
 -- name    : P2M_GlobalTheory_GLq_Opp_ser_vanish__8a55db2c7a42
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:24.806749+00:00
 -- url     : https://prove2.me/theorems/cf4d17eb-d44b-5bfb-8bee-63b8bee60809

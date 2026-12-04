@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_10.Thm_GlobalTheory_ThetaAtReframe_isHalf_reWi_iff
 -- name    : GlobalTheory.ThetaAtReframe.isHalf_reWi_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:48.483428+00:00
 -- url     : https://prove2.me/theorems/2310a6a0-d694-5eb8-a09b-63e28ec75c90

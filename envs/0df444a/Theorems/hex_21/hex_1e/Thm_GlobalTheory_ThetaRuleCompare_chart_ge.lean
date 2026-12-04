@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1e.Thm_GlobalTheory_ThetaRuleCompare_chart_ge
 -- name    : GlobalTheory.ThetaRuleCompare.chart_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:08:29.295665+00:00
 -- url     : https://prove2.me/theorems/211ec8a6-9c4e-5fb8-8dbb-4b9ae9a1fe40

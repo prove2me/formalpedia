@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_90.Thm_GlobalTheory_PfBCI_unramB_irr_quot
 -- name    : GlobalTheory.PfBCI.unramB_irr_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:15.394541+00:00
 -- url     : https://prove2.me/theorems/0b903ba6-a439-504f-aea3-235e81b943f7

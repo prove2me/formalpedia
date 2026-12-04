@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_86.Thm_GlobalTheory_ThetaTrace_IsThetaTrace_sv_eq_of_mulT
 -- name    : GlobalTheory.ThetaTrace.IsThetaTrace.sv_eq_of_mulT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:06.134878+00:00
 -- url     : https://prove2.me/theorems/4386a22a-82db-5944-b955-6882127dac30

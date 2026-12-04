@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_82.Thm_GlobalTheory_ThetaDetCompare_exists_frame
 -- name    : GlobalTheory.ThetaDetCompare.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:23.822156+00:00
 -- url     : https://prove2.me/theorems/5e825af8-c05c-54fe-957d-966774007278

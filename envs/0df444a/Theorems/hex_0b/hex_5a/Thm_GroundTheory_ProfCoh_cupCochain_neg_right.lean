@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5a.Thm_GroundTheory_ProfCoh_cupCochain_neg_right
 -- name    : GroundTheory.ProfCoh.cupCochain_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:46.057739+00:00
 -- url     : https://prove2.me/theorems/0b5aeecc-a8e7-5d2c-8e6b-7947db9df23f

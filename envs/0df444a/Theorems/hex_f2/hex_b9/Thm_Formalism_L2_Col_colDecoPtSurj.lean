@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b9.Thm_Formalism_L2_Col_colDecoPtSurj
 -- name    : Formalism.L2.Col.colDecoPtSurj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:01:16.809532+00:00
 -- url     : https://prove2.me/theorems/f2b9b6ec-4c16-58a9-b5d9-c39f9d655eab

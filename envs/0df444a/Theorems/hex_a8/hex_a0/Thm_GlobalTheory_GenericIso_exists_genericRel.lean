@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a0.Thm_GlobalTheory_GenericIso_exists_genericRel
 -- name    : GlobalTheory.GenericIso.exists_genericRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:12.078206+00:00
 -- url     : https://prove2.me/theorems/a8a0e182-6fd9-5e2d-a0bc-8e690b329b3b

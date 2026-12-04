@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_65.Thm_GlobalTheory_HeckeExtend_cA_mem_SE
 -- name    : GlobalTheory.HeckeExtend.cA_mem_SE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:33:14.2178+00:00
 -- url     : https://prove2.me/theorems/806522aa-0b33-501c-9cda-f83379b5b686

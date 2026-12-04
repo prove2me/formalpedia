@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2f.Thm_GlobalTheory_Twist_finite_ratioEval_iff
 -- name    : GlobalTheory.Twist.finite_ratioEval_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:20.784593+00:00
 -- url     : https://prove2.me/theorems/782fc4ba-9d55-5efb-8371-497892f6abd3

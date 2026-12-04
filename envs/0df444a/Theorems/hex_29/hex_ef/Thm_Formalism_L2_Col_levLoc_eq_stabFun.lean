@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ef.Thm_Formalism_L2_Col_levLoc_eq_stabFun
 -- name    : Formalism.L2.Col.levLoc_eq_stabFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:57:17.161157+00:00
 -- url     : https://prove2.me/theorems/29efabe8-d76e-5b58-bcca-df1a5e52498e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_75.Thm_GlobalTheory_exists_mem_mono_cutHom
 -- name    : GlobalTheory.exists_mem_mono_cutHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:39:51.554492+00:00
 -- url     : https://prove2.me/theorems/fd758bd7-6c87-564f-97c7-79544b77f6b6

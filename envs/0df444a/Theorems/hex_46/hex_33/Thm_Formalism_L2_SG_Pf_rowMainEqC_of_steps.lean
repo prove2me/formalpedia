@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_33.Thm_Formalism_L2_SG_Pf_rowMainEqC_of_steps
 -- name    : Formalism.L2.SG.Pf.rowMainEqC_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:16:52.275484+00:00
 -- url     : https://prove2.me/theorems/4633c4d7-99a7-57f3-94fa-a09ff486e297

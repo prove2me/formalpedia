@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_24.Thm_GlobalTheory_ParHeckeSource_val_nmat_mul_dg
 -- name    : GlobalTheory.ParHeckeSource.val_nmat_mul_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:10:35.896144+00:00
 -- url     : https://prove2.me/theorems/9f249d49-e4b3-5b12-95f0-7327604d958b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_86.Thm_GlobalTheory_TorsionFormCompare_exists_unif_pull_of_deg
 -- name    : GlobalTheory.TorsionFormCompare.exists_unif_pull_of_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:58.066732+00:00
 -- url     : https://prove2.me/theorems/f586b373-b872-54d3-b129-de4399550c31

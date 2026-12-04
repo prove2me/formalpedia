@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9e.Thm_GlobalTheory_UnramIdem_aeval_apply
 -- name    : GlobalTheory.UnramIdem.aeval_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:17.388158+00:00
 -- url     : https://prove2.me/theorems/ee9e3068-8c9d-5554-908b-b96a1afc1094

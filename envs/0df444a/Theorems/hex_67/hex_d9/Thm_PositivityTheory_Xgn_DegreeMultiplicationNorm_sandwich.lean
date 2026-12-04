@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d9.Thm_PositivityTheory_Xgn_DegreeMultiplicationNorm_sandwich
 -- name    : PositivityTheory.Xgn.DegreeMultiplicationNorm.sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:47.080514+00:00
 -- url     : https://prove2.me/theorems/67d9423b-0e47-53cb-bf29-547201315429

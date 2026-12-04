@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_7a.Thm_GlobalTheory_MumfordFibre_fibre_acyclic
 -- name    : GlobalTheory.MumfordFibre.fibre_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:46:02.874751+00:00
 -- url     : https://prove2.me/theorems/197a3a9f-370d-5ac4-8b3f-9d6d8c346868

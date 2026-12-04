@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_13.Thm_Formalism_L2_SG_Pf_BlockPermutation_lt_of_blk_lt
 -- name    : Formalism.L2.SG.Pf.BlockPermutation.lt_of_blk_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:27:27.298898+00:00
 -- url     : https://prove2.me/theorems/23135a32-89c2-5a0d-a333-0a7b2da4ce16

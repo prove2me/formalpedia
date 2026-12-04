@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_09.Thm_GlobalTheory_BlockJumps_eq_zero_of_twist_mem
 -- name    : GlobalTheory.BlockJumps.eq_zero_of_twist_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:00.668061+00:00
 -- url     : https://prove2.me/theorems/9b09d826-b7ec-5814-8633-b690fabaf230

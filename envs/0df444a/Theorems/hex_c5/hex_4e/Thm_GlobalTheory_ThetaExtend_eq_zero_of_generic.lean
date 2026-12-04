@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4e.Thm_GlobalTheory_ThetaExtend_eq_zero_of_generic
 -- name    : GlobalTheory.ThetaExtend.eq_zero_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:57.507989+00:00
 -- url     : https://prove2.me/theorems/c54eb838-9ad6-59aa-81bf-9b77c418f08a

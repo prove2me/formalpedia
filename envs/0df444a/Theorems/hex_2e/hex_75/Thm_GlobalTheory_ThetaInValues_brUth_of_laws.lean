@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_75.Thm_GlobalTheory_ThetaInValues_brUth_of_laws
 -- name    : GlobalTheory.ThetaInValues.brUth_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:39:43.64805+00:00
 -- url     : https://prove2.me/theorems/2e754a8e-b7f4-55fc-b8c2-6d445f70272a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_03.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_D_op_eq_move_sum
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.D_op_eq_move_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:23.234523+00:00
 -- url     : https://prove2.me/theorems/ff035f95-e379-5d3e-97f6-1c742d6f878d

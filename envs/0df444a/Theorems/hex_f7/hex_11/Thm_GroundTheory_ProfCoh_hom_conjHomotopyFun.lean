@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_11.Thm_GroundTheory_ProfCoh_hom_conjHomotopyFun
 -- name    : GroundTheory.ProfCoh.hom_conjHomotopyFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:30:55.381794+00:00
 -- url     : https://prove2.me/theorems/f71112dc-cd78-5f36-be37-0ddd32cd460e

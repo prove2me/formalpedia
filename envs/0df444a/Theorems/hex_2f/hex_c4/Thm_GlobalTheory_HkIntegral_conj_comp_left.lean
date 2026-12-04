@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c4.Thm_GlobalTheory_HkIntegral_conj_comp_left
 -- name    : GlobalTheory.HkIntegral.conj_comp_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:56:46.284147+00:00
 -- url     : https://prove2.me/theorems/2fc4f77c-1fd9-5c1b-b657-d0e7dcd195f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_75.Thm_GlobalTheory_KTypeExists_kRel_eabV
 -- name    : GlobalTheory.KTypeExists.kRel_eabV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:37.327233+00:00
 -- url     : https://prove2.me/theorems/857559ea-dc43-548e-ab29-2f0bd564e398

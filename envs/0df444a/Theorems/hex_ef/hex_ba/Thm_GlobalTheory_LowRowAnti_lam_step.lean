@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ba.Thm_GlobalTheory_LowRowAnti_lam_step
 -- name    : GlobalTheory.LowRowAnti.lam_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:43.169185+00:00
 -- url     : https://prove2.me/theorems/efba761e-3378-599c-8c1b-c0682464ebd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_58.Thm_TensorPCAGlauber_OddK_lemma_3_2
 -- name    : TensorPCAGlauber.OddK.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:53:40.902372+00:00
 -- url     : https://prove2.me/theorems/91589bf3-821a-484f-9ffe-eb4ae644b843

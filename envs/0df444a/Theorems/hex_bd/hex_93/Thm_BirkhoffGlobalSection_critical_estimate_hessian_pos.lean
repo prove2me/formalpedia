@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_93.Thm_BirkhoffGlobalSection_critical_estimate_hessian_pos
 -- name    : BirkhoffGlobalSection.critical_estimate_hessian_pos
--- status  : Open
+-- status  : Disproved
 -- author  : @Sneed
 -- created : 2026-09-30T05:57:44.387268+00:00
 -- url     : https://prove2.me/theorems/bd93324d-97f9-4df3-8765-7f79ba5201fd

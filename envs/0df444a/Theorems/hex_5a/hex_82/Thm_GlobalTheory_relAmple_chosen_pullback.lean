@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_82.Thm_GlobalTheory_relAmple_chosen_pullback
 -- name    : GlobalTheory.relAmple_chosen_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:39:30.17135+00:00
 -- url     : https://prove2.me/theorems/5a82cd18-dc8b-5a32-837b-606f2ae42b4b

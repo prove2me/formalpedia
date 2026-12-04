@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a7.Thm_GlobalTheory_PowAdj_lbIso_cube_pow
 -- name    : GlobalTheory.PowAdj.lbIso_cube_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:38:21.500213+00:00
 -- url     : https://prove2.me/theorems/fba79e9e-e9dc-55ee-9285-e05a5e32a4ac

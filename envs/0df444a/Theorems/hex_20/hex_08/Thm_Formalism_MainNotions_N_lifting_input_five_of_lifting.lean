@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_08.Thm_Formalism_MainNotions_N_lifting_input_five_of_lifting
 -- name    : Formalism.MainNotions.N.lifting_input_five_of_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:55:57.935147+00:00
 -- url     : https://prove2.me/theorems/20081020-c5cb-5b36-bb17-96607827ac42

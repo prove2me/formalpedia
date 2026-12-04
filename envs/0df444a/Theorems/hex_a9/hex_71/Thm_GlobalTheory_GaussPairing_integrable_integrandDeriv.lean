@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_71.Thm_GlobalTheory_GaussPairing_integrable_integrandDeriv
 -- name    : GlobalTheory.GaussPairing.integrable_integrandDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:06:29.709095+00:00
 -- url     : https://prove2.me/theorems/a9712806-a8da-5933-8662-f777ba65c081

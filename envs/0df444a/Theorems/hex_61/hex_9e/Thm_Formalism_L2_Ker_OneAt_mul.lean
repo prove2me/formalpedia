@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9e.Thm_Formalism_L2_Ker_OneAt_mul
 -- name    : Formalism.L2.Ker.OneAt.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:40.029663+00:00
 -- url     : https://prove2.me/theorems/619e3e87-ea81-59a1-a494-4ea9979e0b23

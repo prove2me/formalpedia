@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d4.Thm_GlobalTheory_DatumFock_exists_annihLin
 -- name    : GlobalTheory.DatumFock.exists_annihLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:52:00.885257+00:00
 -- url     : https://prove2.me/theorems/f9d47da4-9074-57c1-bd4a-cc19cdd6afc3

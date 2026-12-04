@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4e.Thm_Formalism_FourierDecayAlt_P_PBN_vecV_eq_of_rad
 -- name    : Formalism.FourierDecayAlt.P.PBN.vecV_eq_of_rad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:11:22.357038+00:00
 -- url     : https://prove2.me/theorems/db4e8d85-209c-5d0d-b42c-9ac6bc23ffed

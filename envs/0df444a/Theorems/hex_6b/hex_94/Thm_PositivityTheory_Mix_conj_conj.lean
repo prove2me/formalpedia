@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_94.Thm_PositivityTheory_Mix_conj_conj
 -- name    : PositivityTheory.Mix.conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:32:45.395889+00:00
 -- url     : https://prove2.me/theorems/6b94100e-9a57-599f-a21a-c0612a16f54a

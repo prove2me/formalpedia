@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ef.Thm_Formalism_L2_AlgTh_linear_substitution_diagonal
 -- name    : Formalism.L2.AlgTh.linear_substitution_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:36.205712+00:00
 -- url     : https://prove2.me/theorems/71efd77f-6e39-578c-b085-3dc409215838

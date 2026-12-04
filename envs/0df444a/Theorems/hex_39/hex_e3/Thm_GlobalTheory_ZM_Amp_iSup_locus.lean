@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e3.Thm_GlobalTheory_ZM_Amp_iSup_locus
 -- name    : GlobalTheory.ZM.Amp.iSup_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:48.030048+00:00
 -- url     : https://prove2.me/theorems/39e35365-a7ba-530c-bb68-9ac5b9031e5f

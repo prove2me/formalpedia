@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_20.Thm_GlobalTheory_AdSpan_heisO_reF
 -- name    : GlobalTheory.AdSpan.heisO_reF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:09:14.281044+00:00
 -- url     : https://prove2.me/theorems/fc2048c8-5d4c-5c81-82e6-2d6b753d32ca

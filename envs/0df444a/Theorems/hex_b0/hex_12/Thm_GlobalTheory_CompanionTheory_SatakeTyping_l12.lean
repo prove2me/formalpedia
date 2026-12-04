@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_12.Thm_GlobalTheory_CompanionTheory_SatakeTyping_l12
 -- name    : GlobalTheory.CompanionTheory.SatakeTyping.l12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:07:34.688991+00:00
 -- url     : https://prove2.me/theorems/b012eb71-c2cf-5410-b413-7607d0797080

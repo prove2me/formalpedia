@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_71.Thm_GlobalTheory_QPosCompare_isForm_of_pres
 -- name    : GlobalTheory.QPosCompare.isForm_of_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:05:23.906383+00:00
 -- url     : https://prove2.me/theorems/90719a6e-563b-5e85-8e58-88002d4707c4

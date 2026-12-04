@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0f.Thm_GlobalTheory_T_exists_restriction_extend_by_zero
 -- name    : GlobalTheory.T.exists_restriction_extend_by_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:37:30.688793+00:00
 -- url     : https://prove2.me/theorems/590f1f59-9587-5e5a-b196-fbc6f66b21a9

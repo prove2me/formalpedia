@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_14.Thm_Formalism_L2_Col_frmGSD_stab_dvd_dGamAut
 -- name    : Formalism.L2.Col.frmGSD_stab_dvd_dGamAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:58:00.245574+00:00
 -- url     : https://prove2.me/theorems/40140c7b-e6a4-5c4d-a45d-6f67c76aa825

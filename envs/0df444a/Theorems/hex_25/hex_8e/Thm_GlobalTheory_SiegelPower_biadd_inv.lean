@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_8e.Thm_GlobalTheory_SiegelPower_biadd_inv
 -- name    : GlobalTheory.SiegelPower.biadd_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:30.291922+00:00
 -- url     : https://prove2.me/theorems/258ef733-9f53-5694-afbf-d3c699754c6f

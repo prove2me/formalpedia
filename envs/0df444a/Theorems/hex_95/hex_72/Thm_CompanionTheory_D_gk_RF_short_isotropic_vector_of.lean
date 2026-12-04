@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_72.Thm_CompanionTheory_D_gk_RF_short_isotropic_vector_of
 -- name    : CompanionTheory.D.gk.RF.short_isotropic_vector_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:18:05.55116+00:00
 -- url     : https://prove2.me/theorems/9572e861-668c-59be-b0fd-76a8312560ce

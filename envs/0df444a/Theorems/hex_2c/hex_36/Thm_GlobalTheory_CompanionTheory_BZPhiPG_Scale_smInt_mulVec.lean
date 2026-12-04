@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_36.Thm_GlobalTheory_CompanionTheory_BZPhiPG_Scale_smInt_mulVec
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.Scale.smInt_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:01:52.849351+00:00
 -- url     : https://prove2.me/theorems/2c363b9e-ea7c-594d-b055-465db627fdde

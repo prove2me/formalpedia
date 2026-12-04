@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ea.Thm_GlobalTheory_ThK_Dbl_Dense_star_cs
 -- name    : GlobalTheory.ThK.Dbl.Dense.star_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:19.502589+00:00
 -- url     : https://prove2.me/theorems/13ea1f95-04f8-58ea-bcde-5206d0727433

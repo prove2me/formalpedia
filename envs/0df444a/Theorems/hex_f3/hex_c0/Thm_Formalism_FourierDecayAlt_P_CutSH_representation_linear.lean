@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c0.Thm_Formalism_FourierDecayAlt_P_CutSH_representation_linear
 -- name    : Formalism.FourierDecayAlt.P.CutSH.representation_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:10:45.680504+00:00
 -- url     : https://prove2.me/theorems/f3c0a398-4918-5b88-af54-faa2498bce2f

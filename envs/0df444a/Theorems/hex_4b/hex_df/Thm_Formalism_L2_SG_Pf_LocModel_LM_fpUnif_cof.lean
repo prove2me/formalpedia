@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_df.Thm_Formalism_L2_SG_Pf_LocModel_LM_fpUnif_cof
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.fpUnif_cof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:58:37.541279+00:00
 -- url     : https://prove2.me/theorems/4bdffc35-ef57-5257-bfd9-86d193756ca2

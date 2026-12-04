@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_49.Thm_Formalism_MainNotions_N_Ln17_arc_structures_hold_at
 -- name    : Formalism.MainNotions.N.Ln17.arc_structures_hold_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:26:50.449894+00:00
 -- url     : https://prove2.me/theorems/3d49854b-2f05-5cfe-aa55-f952c197e83a

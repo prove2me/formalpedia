@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_08.Thm_Formalism_FourierDecayAlt_P_PBP_base_point_mem_domain
 -- name    : Formalism.FourierDecayAlt.P.PBP.base_point_mem_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:25.300403+00:00
 -- url     : https://prove2.me/theorems/b90829e6-9a93-5af2-9fd3-ce312511e446

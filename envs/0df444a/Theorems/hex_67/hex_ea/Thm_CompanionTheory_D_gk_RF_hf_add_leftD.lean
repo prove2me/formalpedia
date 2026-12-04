@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ea.Thm_CompanionTheory_D_gk_RF_hf_add_leftD
 -- name    : CompanionTheory.D.gk.RF.hf_add_leftD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:47.913411+00:00
 -- url     : https://prove2.me/theorems/67eaf0f0-a913-5ccb-898c-95958d6dc143

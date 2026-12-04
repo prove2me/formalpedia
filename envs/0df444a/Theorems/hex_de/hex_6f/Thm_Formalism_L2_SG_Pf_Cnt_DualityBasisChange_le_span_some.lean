@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6f.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_le_span_some
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.le_span_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:58.105218+00:00
 -- url     : https://prove2.me/theorems/de6f11ce-fc8a-5529-af4d-d26d48264f15

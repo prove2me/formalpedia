@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8c.Thm_GlobalTheory_MemN_TypesInhab_ten_central
 -- name    : GlobalTheory.MemN.TypesInhab.ten_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:52.578397+00:00
 -- url     : https://prove2.me/theorems/c98cd27e-d5de-585f-82fa-da7ad9a62417

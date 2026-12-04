@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_de.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdAlg_cont_top
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdAlg.cont_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:50.433153+00:00
 -- url     : https://prove2.me/theorems/31de5ea2-bdc9-5995-aa1f-21d5ac12d14c

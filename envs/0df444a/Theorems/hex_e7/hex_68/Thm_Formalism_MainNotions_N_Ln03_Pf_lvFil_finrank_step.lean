@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_68.Thm_Formalism_MainNotions_N_Ln03_Pf_lvFil_finrank_step
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvFil_finrank_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:33:35.066896+00:00
 -- url     : https://prove2.me/theorems/e7680a06-7b40-53e8-9875-d660799aea3a

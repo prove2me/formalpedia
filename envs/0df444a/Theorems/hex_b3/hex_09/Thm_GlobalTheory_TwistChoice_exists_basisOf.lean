@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_09.Thm_GlobalTheory_TwistChoice_exists_basisOf
 -- name    : GlobalTheory.TwistChoice.exists_basisOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:46:26.880474+00:00
 -- url     : https://prove2.me/theorems/b309015c-1c39-50ac-b5db-9cc74621d3bb

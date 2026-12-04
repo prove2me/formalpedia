@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e0.Thm_GlobalTheory_ZM_flat_spMap_of_torsionFree
 -- name    : GlobalTheory.ZM.flat_spMap_of_torsionFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:06.43687+00:00
 -- url     : https://prove2.me/theorems/6ae01f41-040b-5016-8483-64907070eab2

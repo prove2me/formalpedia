@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d6.Thm_Formalism_L2_PairingIndexBounds_Eq_J_mem_standardThetaLattice_iff_adelicIdeal
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.mem_standardThetaLattice_iff_adelicIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:51.897803+00:00
 -- url     : https://prove2.me/theorems/36d6a6e1-b773-5410-babc-1eb8db4963b1

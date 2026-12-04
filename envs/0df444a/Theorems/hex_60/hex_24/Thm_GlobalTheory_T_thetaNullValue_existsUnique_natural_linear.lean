@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_24.Thm_GlobalTheory_T_thetaNullValue_existsUnique_natural_linear
 -- name    : GlobalTheory.T.thetaNullValue_existsUnique_natural_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:32.785927+00:00
 -- url     : https://prove2.me/theorems/60243ba2-e817-5921-9329-ce217ebc1443

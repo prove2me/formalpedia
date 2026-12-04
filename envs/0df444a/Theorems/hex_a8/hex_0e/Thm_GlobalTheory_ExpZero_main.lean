@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0e.Thm_GlobalTheory_ExpZero_main
 -- name    : GlobalTheory.ExpZero.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:23:49.973476+00:00
 -- url     : https://prove2.me/theorems/a80e1864-f24f-51f9-a93c-512a0ed5a6b0

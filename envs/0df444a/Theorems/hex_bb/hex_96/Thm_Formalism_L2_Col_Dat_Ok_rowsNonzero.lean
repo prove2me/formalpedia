@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_96.Thm_Formalism_L2_Col_Dat_Ok_rowsNonzero
 -- name    : Formalism.L2.Col.Dat.Ok.rowsNonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:48:27.184016+00:00
 -- url     : https://prove2.me/theorems/bb96fc82-b58c-5b09-834a-5b48e24d2424

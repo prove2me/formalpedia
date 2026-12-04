@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a4.Thm_Formalism_L2_SG_Pf_ScalarFramePf_mem_perp_span
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.mem_perp_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:24:15.888749+00:00
 -- url     : https://prove2.me/theorems/d5a4feec-4659-56b7-836e-ee47d89b2726

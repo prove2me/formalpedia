@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_99.Thm_Formalism_FourierDecayAlt_P_PBN_firstRow
 -- name    : Formalism.FourierDecayAlt.P.PBN.firstRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:23.380132+00:00
 -- url     : https://prove2.me/theorems/5f99439d-ccdd-5a39-acde-a72512930366

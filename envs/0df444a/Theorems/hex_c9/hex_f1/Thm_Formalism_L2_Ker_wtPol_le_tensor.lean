@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f1.Thm_Formalism_L2_Ker_wtPol_le_tensor
 -- name    : Formalism.L2.Ker.wtPol_le_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:28:36.603347+00:00
 -- url     : https://prove2.me/theorems/c9f1befa-a27d-5bfd-b855-c06999598b9a

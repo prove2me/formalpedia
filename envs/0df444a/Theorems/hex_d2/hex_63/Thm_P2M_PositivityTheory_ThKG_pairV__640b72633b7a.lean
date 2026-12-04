@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_63.Thm_P2M_PositivityTheory_ThKG_pairV__640b72633b7a
 -- name    : P2M_PositivityTheory_ThKG_pairV__640b72633b7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:20:03.538166+00:00
 -- url     : https://prove2.me/theorems/d263c4bf-32b1-5197-bed4-94f29f5d9d6f

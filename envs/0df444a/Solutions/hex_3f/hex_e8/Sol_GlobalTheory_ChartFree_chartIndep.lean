@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for GlobalTheory.ChartFree.chartIndep
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-03T23:54:19.767234+00:00
+-- url     : https://prove2.me/submissions/cd10d28e-bfa1-438b-bdb7-3ac35897c0f9
+
+import Mathlib
+import Definitions.hex_96.hex_22.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_CIndVerb
+import Definitions.hex_e2.hex_ee.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_CIndExp
+import Definitions.hex_0f.hex_72.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpOfPf
+import Definitions.hex_5c.hex_5d.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpChartOf
+import Definitions.hex_c8.hex_ee.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpActOf
+import Definitions.hex_8c.hex_94.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpTiePf
+import Definitions.hex_e5.hex_c9.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpUniqChart
+import Definitions.hex_5f.hex_04.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_GaugeUniqPf
+import Definitions.hex_a5.hex_3a.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_EvalSinglePointId
+import Definitions.hex_29.hex_02.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_KillAddVal
+import Definitions.hex_67.hex_84.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_PsiCover
+import Definitions.hex_b1.hex_52.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_HarmInvPf
+import Definitions.hex_8a.hex_1e.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_CIndFrFixAsm
+import Definitions.hex_b7.hex_8c.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_FrRatio
+import Definitions.hex_98.hex_ed.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpGauge
+import Definitions.hex_34.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralChartDirectionsAreEigenvectors
+import Definitions.hex_5a.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LawsFieldsSeparately
+import Definitions.hex_15.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger
+import Theorems.hex_8d.hex_d4.Thm_GlobalTheory_ExpPiecesCheck_three_hold
+import Theorems.hex_07.hex_60.Thm_GlobalTheory_ChartIndepExpTest_four_claims
+import Theorems.hex_1f.hex_69.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_harmInv_of
+import Theorems.hex_96.hex_75.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_germFix_holds
+import Theorems.hex_a7.hex_4a.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_frTruncFix_holds
+import Theorems.hex_8f.hex_56.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_expActOf_of
+import Theorems.hex_a1.hex_48.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_chartIndep2_of_fix
+import Theorems.hex_2d.hex_00.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_ExpGauge_expGaugeOf_holds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ChartFree
+open NumberField ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj ReciprocityTheory.ChartRestriction.G.TB Formalism.MainNotions.ModuliIntegralCharts.H1
+open scoped ComplexConjugate
+open Matrix
+theorem _root_.solution : ChartIndepSt2 := by
+  first
+  | exact (Formalism.MainNotions.ModuliIntegralCharts.H1.chartIndep2_of_fix ((((GlobalTheory.ChartIndepExpTest.four_claims).2).2).2 (Formalism.MainNotions.ModuliIntegralCharts.H1.ExpGauge.expGaugeOf_holds ((GlobalTheory.ExpPiecesCheck.three_hold).2).1)) Formalism.MainNotions.ModuliIntegralCharts.H1.frTruncFix_holds Formalism.MainNotions.ModuliIntegralCharts.H1.germFix_holds (Formalism.MainNotions.ModuliIntegralCharts.H1.harmInv_of (Formalism.MainNotions.ModuliIntegralCharts.H1.expActOf_of ((GlobalTheory.ExpPiecesCheck.three_hold).2).1)))
+  | (intros; exact (Formalism.MainNotions.ModuliIntegralCharts.H1.chartIndep2_of_fix ((((GlobalTheory.ChartIndepExpTest.four_claims).2).2).2 (Formalism.MainNotions.ModuliIntegralCharts.H1.ExpGauge.expGaugeOf_holds ((GlobalTheory.ExpPiecesCheck.three_hold).2).1)) Formalism.MainNotions.ModuliIntegralCharts.H1.frTruncFix_holds Formalism.MainNotions.ModuliIntegralCharts.H1.germFix_holds (Formalism.MainNotions.ModuliIntegralCharts.H1.harmInv_of (Formalism.MainNotions.ModuliIntegralCharts.H1.expActOf_of ((GlobalTheory.ExpPiecesCheck.three_hold).2).1))))
+  | (apply Formalism.MainNotions.ModuliIntegralCharts.H1.ExpGauge.expGaugeOf_holds <;> first | assumption | infer_instance)

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d0.Thm_GlobalTheory_T_label_unique_of_irreducible
 -- name    : GlobalTheory.T.label_unique_of_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:21:39.307703+00:00
 -- url     : https://prove2.me/theorems/d8d02997-2e48-570a-9a0a-04782d300a7f

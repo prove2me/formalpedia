@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cc.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_base_linkage_at_prime
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.base_linkage_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:59:29.222995+00:00
 -- url     : https://prove2.me/theorems/71cc3baa-a2b7-50ff-9e6d-bda5d9ce1992

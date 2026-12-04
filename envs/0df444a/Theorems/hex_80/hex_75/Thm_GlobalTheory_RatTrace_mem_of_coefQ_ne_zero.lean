@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_75.Thm_GlobalTheory_RatTrace_mem_of_coefQ_ne_zero
 -- name    : GlobalTheory.RatTrace.mem_of_coefQ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:20.23124+00:00
 -- url     : https://prove2.me/theorems/80751957-6002-5f76-9c0f-683c94dd4ae5

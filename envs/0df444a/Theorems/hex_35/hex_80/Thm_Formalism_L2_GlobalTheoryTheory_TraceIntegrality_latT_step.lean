@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_80.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_latT_step
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.latT_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:27:16.787493+00:00
 -- url     : https://prove2.me/theorems/35800cba-990b-4c0f-832a-a626b775cf7e

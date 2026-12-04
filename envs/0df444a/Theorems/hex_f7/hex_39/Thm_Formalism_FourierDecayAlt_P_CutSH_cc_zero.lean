@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_39.Thm_Formalism_FourierDecayAlt_P_CutSH_cc_zero
 -- name    : Formalism.FourierDecayAlt.P.CutSH.cc_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:26.170272+00:00
 -- url     : https://prove2.me/theorems/f739799d-fdcc-5684-b50f-4ec1e3211b4a

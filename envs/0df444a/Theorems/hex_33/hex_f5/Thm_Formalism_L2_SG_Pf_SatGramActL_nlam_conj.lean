@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f5.Thm_Formalism_L2_SG_Pf_SatGramActL_nlam_conj
 -- name    : Formalism.L2.SG.Pf.SatGramActL.nlam_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:44.516247+00:00
 -- url     : https://prove2.me/theorems/33f5bdb4-ca8d-5476-a191-ffae1676845d

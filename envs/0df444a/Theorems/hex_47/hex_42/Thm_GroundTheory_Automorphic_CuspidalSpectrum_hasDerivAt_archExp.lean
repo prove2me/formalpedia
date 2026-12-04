@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_42.Thm_GroundTheory_Automorphic_CuspidalSpectrum_hasDerivAt_archExp
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.hasDerivAt_archExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:21:46.99245+00:00
 -- url     : https://prove2.me/theorems/47428bfb-13ed-5e4e-bc4a-3eb068d5864f

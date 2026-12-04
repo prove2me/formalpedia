@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_89.Thm_GlobalTheory_Adelic_projSys_imageIdeal_eq_bot
 -- name    : GlobalTheory.Adelic.projSys.imageIdeal_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:43:26.643645+00:00
 -- url     : https://prove2.me/theorems/098999d1-7f69-5db8-ab00-8ec3813b6587

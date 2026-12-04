@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_61.Thm_Formalism_MainNotions_DIV_Proofs_ScaledLatticeNorms_scaled_lattice_nonzero_holds
 -- name    : Formalism.MainNotions.DIV.Proofs.ScaledLatticeNorms.scaled_lattice_nonzero_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:35.238471+00:00
 -- url     : https://prove2.me/theorems/c761cd0e-a91b-59c2-b933-9cb2cb8def62

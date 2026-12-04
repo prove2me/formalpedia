@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b4.Thm_GlobalTheory_VolPoly_linComb_eq_gpow
 -- name    : GlobalTheory.VolPoly.linComb_eq_gpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:14.685676+00:00
 -- url     : https://prove2.me/theorems/a5b43b1d-2b88-51cf-b91f-a1ada1c43b41

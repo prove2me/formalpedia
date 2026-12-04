@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d1.Thm_Formalism_AtG_root_of_unity_valuation_zero
 -- name    : Formalism.AtG.root_of_unity_valuation_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:59.679644+00:00
 -- url     : https://prove2.me/theorems/04d11841-c8d1-5a0a-beeb-a240db9c1c5d

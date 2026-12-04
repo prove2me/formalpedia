@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_98.Thm_GlobalTheory_TameLabel_exists_gen
 -- name    : GlobalTheory.TameLabel.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:16:29.167551+00:00
 -- url     : https://prove2.me/theorems/3d98bbfb-117b-502c-9e25-d2c272c998a9

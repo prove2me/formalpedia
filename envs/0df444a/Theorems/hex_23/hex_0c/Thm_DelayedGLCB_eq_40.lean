@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0c.Thm_DelayedGLCB_eq_40
 -- name    : DelayedGLCB.eq_40
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T08:26:54.377883+00:00
 -- url     : https://prove2.me/theorems/230cbe09-d7f6-47a2-a7c3-8f699775c889

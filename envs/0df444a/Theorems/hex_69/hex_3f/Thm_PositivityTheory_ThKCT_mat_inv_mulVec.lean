@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3f.Thm_PositivityTheory_ThKCT_mat_inv_mulVec
 -- name    : PositivityTheory.ThKCT.mat_inv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:54:57.448544+00:00
 -- url     : https://prove2.me/theorems/693fc3b0-70f4-536b-a6ad-d905954efa7d

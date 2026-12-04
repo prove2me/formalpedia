@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7b.Thm_GlobalTheory_SharpShape_not_killed
 -- name    : GlobalTheory.SharpShape.not_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:24.216233+00:00
 -- url     : https://prove2.me/theorems/b47b0473-62c9-58d9-b1e7-02a5de4ec80b

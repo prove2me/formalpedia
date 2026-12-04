@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b2.Thm_GlobalTheory_SecLift_exists_lift
 -- name    : GlobalTheory.SecLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:40:14.925729+00:00
 -- url     : https://prove2.me/theorems/4fb2cdc1-1767-508b-86c0-9f0a98f0ef7b

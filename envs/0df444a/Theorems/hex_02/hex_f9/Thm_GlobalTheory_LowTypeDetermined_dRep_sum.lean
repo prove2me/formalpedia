@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f9.Thm_GlobalTheory_LowTypeDetermined_dRep_sum
 -- name    : GlobalTheory.LowTypeDetermined.dRep_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:57:21.240215+00:00
 -- url     : https://prove2.me/theorems/02f9cd4e-24d3-50ef-bbea-311655e2975c

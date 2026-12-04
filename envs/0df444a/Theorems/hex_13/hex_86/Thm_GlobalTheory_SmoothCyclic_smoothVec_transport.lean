@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_86.Thm_GlobalTheory_SmoothCyclic_smoothVec_transport
 -- name    : GlobalTheory.SmoothCyclic.smoothVec_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:37:00.013738+00:00
 -- url     : https://prove2.me/theorems/13865424-da73-5931-b81e-d3c0fb29a913

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1e.Thm_GlobalTheory_UnfoldTwoSided_chArg_right
 -- name    : GlobalTheory.UnfoldTwoSided.chArg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:20.234271+00:00
 -- url     : https://prove2.me/theorems/891e5970-04b4-5479-bc14-a1756a132307

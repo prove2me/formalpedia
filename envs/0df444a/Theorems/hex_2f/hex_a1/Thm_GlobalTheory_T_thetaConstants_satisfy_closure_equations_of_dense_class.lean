@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a1.Thm_GlobalTheory_T_thetaConstants_satisfy_closure_equations_of_dense_class
 -- name    : GlobalTheory.T.thetaConstants_satisfy_closure_equations_of_dense_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:20.204059+00:00
 -- url     : https://prove2.me/theorems/2fa1282c-e075-59ee-a7df-5682617755bd

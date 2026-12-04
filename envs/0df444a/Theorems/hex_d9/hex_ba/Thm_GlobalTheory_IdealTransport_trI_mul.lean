@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ba.Thm_GlobalTheory_IdealTransport_trI_mul
 -- name    : GlobalTheory.IdealTransport.trI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:04:27.146468+00:00
 -- url     : https://prove2.me/theorems/d9ba23ea-7a4a-577f-a66e-e060030c6878

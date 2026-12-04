@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4d.Thm_GlobalTheory_CM_FamCompare_isLatData_iff
 -- name    : GlobalTheory.CM.FamCompare.isLatData_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:24.916272+00:00
 -- url     : https://prove2.me/theorems/214d5f85-d62f-53dc-8c04-a2db0324d196

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9f.Thm_GlobalTheory_LowTypeRestriction_lowT_ne_bot
 -- name    : GlobalTheory.LowTypeRestriction.lowT_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:28:14.439654+00:00
 -- url     : https://prove2.me/theorems/6f9f995f-7b0b-5894-a679-31f25b1f9ae2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ac.Thm_GlobalTheory_UnipShiftU_unipB_mul_apply_succ
 -- name    : GlobalTheory.UnipShiftU.unipB_mul_apply_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:32.22115+00:00
 -- url     : https://prove2.me/theorems/43aca557-5e90-5bc5-818a-a4e63d59fe6a

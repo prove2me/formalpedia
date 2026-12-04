@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4a.Thm_PositivityTheory_ThKCT_res_low
 -- name    : PositivityTheory.ThKCT.res_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:48:28.936334+00:00
 -- url     : https://prove2.me/theorems/a04a7a50-a541-5e88-9502-42ff74ea5cd8

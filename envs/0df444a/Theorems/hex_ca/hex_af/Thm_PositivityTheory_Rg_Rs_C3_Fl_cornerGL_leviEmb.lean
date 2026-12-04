@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_af.Thm_PositivityTheory_Rg_Rs_C3_Fl_cornerGL_leviEmb
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.cornerGL_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:42:11.598095+00:00
 -- url     : https://prove2.me/theorems/caafc02d-86bf-56ca-8833-cca414ed8699

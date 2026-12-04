@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0d.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUG_locCntUG_holds
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.locCntUG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T16:45:06.443165+00:00
 -- url     : https://prove2.me/theorems/ca0df456-b7ab-5b07-857e-280b39a5ad37

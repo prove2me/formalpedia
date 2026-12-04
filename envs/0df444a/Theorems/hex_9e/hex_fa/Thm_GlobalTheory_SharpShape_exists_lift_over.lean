@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fa.Thm_GlobalTheory_SharpShape_exists_lift_over
 -- name    : GlobalTheory.SharpShape.exists_lift_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:19.862374+00:00
 -- url     : https://prove2.me/theorems/9efa86b6-6b27-58a6-8aab-c5638b478dfd

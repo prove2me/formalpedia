@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7f.Thm_GlobalTheory_T_exists_local_multiplicationPullback_theta_embedding
 -- name    : GlobalTheory.T.exists_local_multiplicationPullback_theta_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:55.854981+00:00
 -- url     : https://prove2.me/theorems/7e7f0f7d-2f11-5722-8a5d-f6bbfe093586

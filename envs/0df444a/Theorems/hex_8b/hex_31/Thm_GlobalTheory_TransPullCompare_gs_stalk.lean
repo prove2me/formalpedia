@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_31.Thm_GlobalTheory_TransPullCompare_gs_stalk
 -- name    : GlobalTheory.TransPullCompare.gs_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:20:43.956246+00:00
 -- url     : https://prove2.me/theorems/8b31c7bb-94e2-5e23-a450-23bb7a3fb502

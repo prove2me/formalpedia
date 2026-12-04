@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_11.Thm_Formalism_L2_SG_EvalTReg_reg_toLp_X
 -- name    : Formalism.L2.SG.EvalTReg.reg_toLp_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:51.625066+00:00
 -- url     : https://prove2.me/theorems/3b117d0b-4b35-5cc7-9c41-e5206dc24b5b

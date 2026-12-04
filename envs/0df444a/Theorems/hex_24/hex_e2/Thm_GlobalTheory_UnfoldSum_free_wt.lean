@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e2.Thm_GlobalTheory_UnfoldSum_free_wt
 -- name    : GlobalTheory.UnfoldSum.free_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:26:53.780874+00:00
 -- url     : https://prove2.me/theorems/24e201eb-0ca5-53bd-b865-824e172e7544

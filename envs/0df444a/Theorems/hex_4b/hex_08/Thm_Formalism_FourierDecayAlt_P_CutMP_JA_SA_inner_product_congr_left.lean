@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_08.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_inner_product_congr_left
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.inner_product_congr_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:07.544167+00:00
 -- url     : https://prove2.me/theorems/4b088f53-709c-56ca-b52a-d3e9f9197c65

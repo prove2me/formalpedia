@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_13.Thm_GlobalTheory_HomExtExamples_homExtSt_holds
 -- name    : GlobalTheory.HomExtExamples.homExtSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:38:55.139253+00:00
 -- url     : https://prove2.me/theorems/0e13f09a-5715-5074-a2e5-42d7aa24d3f6

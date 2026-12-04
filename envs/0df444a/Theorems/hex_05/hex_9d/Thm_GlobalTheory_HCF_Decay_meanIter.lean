@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9d.Thm_GlobalTheory_HCF_Decay_meanIter
 -- name    : GlobalTheory.HCF.Decay.meanIter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:08:58.390158+00:00
 -- url     : https://prove2.me/theorems/059d7ed2-8f3a-5af1-8565-6b2e2f2ff8fa

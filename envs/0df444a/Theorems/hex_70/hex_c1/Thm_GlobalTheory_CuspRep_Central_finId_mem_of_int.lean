@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c1.Thm_GlobalTheory_CuspRep_Central_finId_mem_of_int
 -- name    : GlobalTheory.CuspRep.Central.finId_mem_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:06:07.91916+00:00
 -- url     : https://prove2.me/theorems/70c159aa-b5be-5a14-b64a-2c88b1caecb2

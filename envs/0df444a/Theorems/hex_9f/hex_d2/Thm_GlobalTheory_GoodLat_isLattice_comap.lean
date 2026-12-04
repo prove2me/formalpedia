@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d2.Thm_GlobalTheory_GoodLat_isLattice_comap
 -- name    : GlobalTheory.GoodLat.isLattice_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:21:51.152798+00:00
 -- url     : https://prove2.me/theorems/9fd2477f-e163-59cd-80e5-53ea3310fd09

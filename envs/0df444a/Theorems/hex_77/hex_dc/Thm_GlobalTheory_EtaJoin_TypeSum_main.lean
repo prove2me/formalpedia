@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_dc.Thm_GlobalTheory_EtaJoin_TypeSum_main
 -- name    : GlobalTheory.EtaJoin.TypeSum.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:07.513888+00:00
 -- url     : https://prove2.me/theorems/77dcb9d7-28d8-578a-aca8-88deb931c676

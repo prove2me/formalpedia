@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b9.Thm_PositivityTheory_ThKF0_Grow_Fi_eventually_fix
 -- name    : PositivityTheory.ThKF0.Grow.Fi.eventually_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:00.47804+00:00
 -- url     : https://prove2.me/theorems/eab9bca4-13c8-5562-8aae-4dabd46e9b83

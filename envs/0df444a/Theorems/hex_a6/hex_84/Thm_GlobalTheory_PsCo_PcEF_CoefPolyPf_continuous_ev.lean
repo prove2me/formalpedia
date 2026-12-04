@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_84.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_continuous_ev
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.continuous_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:03.069663+00:00
 -- url     : https://prove2.me/theorems/a68470cc-63b0-5473-9189-0ee659732165

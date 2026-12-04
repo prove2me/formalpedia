@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5d.Thm_GlobalTheory_VolEx_vol_nonneg
 -- name    : GlobalTheory.VolEx.vol_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:59.396149+00:00
 -- url     : https://prove2.me/theorems/7c5d428b-7e83-5303-87f9-1c2bddf4a42f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_44.Thm_Formalism_MainNotions_N_Ln03_K8_rank_eq
 -- name    : Formalism.MainNotions.N.Ln03.K8.rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:28:44.300713+00:00
 -- url     : https://prove2.me/theorems/f9446906-fb74-5ceb-ad48-621258c2240d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b2.Thm_GlobalTheory_secComb_thetaAct
 -- name    : GlobalTheory.secComb_thetaAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:20.532274+00:00
 -- url     : https://prove2.me/theorems/6cb2ca3e-0c8d-5dd7-bcda-6025370a95d5

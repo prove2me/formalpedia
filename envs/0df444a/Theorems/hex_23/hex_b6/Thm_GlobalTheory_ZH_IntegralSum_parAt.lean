@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b6.Thm_GlobalTheory_ZH_IntegralSum_parAt
 -- name    : GlobalTheory.ZH.IntegralSum.parAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:02:53.753748+00:00
 -- url     : https://prove2.me/theorems/23b65673-8b10-5bda-b4e7-9aa9e7a7cb5e

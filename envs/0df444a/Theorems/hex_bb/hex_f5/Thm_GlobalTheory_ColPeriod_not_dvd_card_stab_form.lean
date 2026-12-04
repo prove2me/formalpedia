@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f5.Thm_GlobalTheory_ColPeriod_not_dvd_card_stab_form
 -- name    : GlobalTheory.ColPeriod.not_dvd_card_stab_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:20:15.155488+00:00
 -- url     : https://prove2.me/theorems/bbf55193-5980-5486-bf1b-3c071c46f3ad

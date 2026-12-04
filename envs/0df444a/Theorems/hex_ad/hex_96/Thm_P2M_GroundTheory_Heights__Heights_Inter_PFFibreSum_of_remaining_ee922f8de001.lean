@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_96.Thm_P2M_GroundTheory_Heights__Heights_Inter_PFFibreSum_of_remaining_ee922f8de001
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PFFibreSum_of_remaining_ee922f8de001
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:37:13.640823+00:00
 -- url     : https://prove2.me/theorems/ad96228f-33d8-50f8-bd7e-e2252b44576b

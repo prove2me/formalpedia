@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1a.Thm_GlobalTheory_ColPeriod_standardLattice_restriction_of_freeExtension_mem
 -- name    : GlobalTheory.ColPeriod.standardLattice_restriction_of_freeExtension_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:19.44899+00:00
 -- url     : https://prove2.me/theorems/3f1a883a-d5c4-5715-91e4-bc3513826a27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_12.Thm_LeJEPA_ecfDistance_stability
 -- name    : LeJEPA.ecfDistance_stability
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-23T11:26:22.223389+00:00
 -- url     : https://prove2.me/theorems/ec12b049-6b3f-4608-8690-3934cd71cf2c

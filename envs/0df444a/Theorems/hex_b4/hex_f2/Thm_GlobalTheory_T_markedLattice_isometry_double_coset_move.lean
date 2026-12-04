@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f2.Thm_GlobalTheory_T_markedLattice_isometry_double_coset_move
 -- name    : GlobalTheory.T.markedLattice_isometry_double_coset_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:39.134012+00:00
 -- url     : https://prove2.me/theorems/b4f2c7e6-9ac4-5ea4-a63a-edcbf9b4490b

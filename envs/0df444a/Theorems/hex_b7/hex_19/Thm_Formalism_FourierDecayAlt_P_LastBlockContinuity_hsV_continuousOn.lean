@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_19.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_hsV_continuousOn
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.hsV_continuousOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:54:52.542031+00:00
 -- url     : https://prove2.me/theorems/b719968a-76a6-5a85-8d8a-0f65b4b01425

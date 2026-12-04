@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8f.Thm_GlobalTheory_TateDualInv_local_noInv
 -- name    : GlobalTheory.TateDualInv.local_noInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:55.043388+00:00
 -- url     : https://prove2.me/theorems/028f36bc-31b2-5bc2-a242-8e0a374cfaba

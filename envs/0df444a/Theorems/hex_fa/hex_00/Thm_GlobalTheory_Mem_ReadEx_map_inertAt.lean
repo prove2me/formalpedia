@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_00.Thm_GlobalTheory_Mem_ReadEx_map_inertAt
 -- name    : GlobalTheory.Mem.ReadEx.map_inertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:38.805815+00:00
 -- url     : https://prove2.me/theorems/fa00c00e-db42-5a96-b785-a42fcb9f1930

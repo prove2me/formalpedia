@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fc.Thm_GlobalTheory_Published_FontaineBcris_fund_holds
 -- name    : GlobalTheory.Published.FontaineBcris.fund_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:16.64865+00:00
 -- url     : https://prove2.me/theorems/a5fc84fe-5cfd-5b44-960e-d28b5d25896a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f5.Thm_GlobalTheory_HWL_Ser_evLaw_integers
 -- name    : GlobalTheory.HWL.Ser.evLaw_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:00:24.293486+00:00
 -- url     : https://prove2.me/theorems/60f5662d-abdc-5b9c-a0b0-29a1e3d31d8d

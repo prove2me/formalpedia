@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1c.Thm_GlobalTheory_T_sobolev_inequality_at_one_indefiniteUnitary
 -- name    : GlobalTheory.T.sobolev_inequality_at_one_indefiniteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:38.195143+00:00
 -- url     : https://prove2.me/theorems/6a1ce5c3-bd32-5cf4-8fad-dadabf06bd6c

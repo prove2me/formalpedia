@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f6.Thm_GlobalTheory_T_integrable_matrixCoeff_K_average_left
 -- name    : GlobalTheory.T.integrable_matrixCoeff_K_average_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:22.584665+00:00
 -- url     : https://prove2.me/theorems/c8f66e7e-d703-59ef-86fb-0ee5c6987768

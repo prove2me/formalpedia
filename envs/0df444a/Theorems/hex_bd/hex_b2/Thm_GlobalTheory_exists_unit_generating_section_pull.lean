@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b2.Thm_GlobalTheory_exists_unit_generating_section_pull
 -- name    : GlobalTheory.exists_unit_generating_section_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:44.044216+00:00
 -- url     : https://prove2.me/theorems/bdb2b053-b655-5b8e-a232-54062c67ea87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f7.Thm_GlobalTheory_GivenOfTop_given_of_top
 -- name    : GlobalTheory.GivenOfTop.given_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:57:59.457849+00:00
 -- url     : https://prove2.me/theorems/93f723cf-3bf1-56f3-943c-2ce66edf1160

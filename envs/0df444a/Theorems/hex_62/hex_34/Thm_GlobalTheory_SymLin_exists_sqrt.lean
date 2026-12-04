@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_34.Thm_GlobalTheory_SymLin_exists_sqrt
 -- name    : GlobalTheory.SymLin.exists_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:16.74622+00:00
 -- url     : https://prove2.me/theorems/62340616-5741-5d6b-a7ca-4fb58ee6c6a7

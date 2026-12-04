@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_20.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_curvature_polynomial_of_scalar
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.curvature_polynomial_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:29.489662+00:00
 -- url     : https://prove2.me/theorems/e7206541-cb45-5103-a655-0b83c67068cb

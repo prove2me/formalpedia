@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b7.Thm_GlobalTheory_CompanionTheory_TwUnfold_unfold_abs
 -- name    : GlobalTheory.CompanionTheory.TwUnfold.unfold_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:20:20.096537+00:00
 -- url     : https://prove2.me/theorems/7eb716ac-3e5b-5580-a988-ebe4995ce938

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ff.Thm_GlobalTheory_TypeSum_SobHS_exists_orthonormal_expansion
 -- name    : GlobalTheory.TypeSum.SobHS.exists_orthonormal_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:52.756357+00:00
 -- url     : https://prove2.me/theorems/23ff54cb-c6a3-57f6-a35c-4e23b5968d9f

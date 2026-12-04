@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b2.Thm_GlobalTheory_KTrivSpread_kTriv_of_generic_fibre
 -- name    : GlobalTheory.KTrivSpread.kTriv_of_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:47:54.045341+00:00
 -- url     : https://prove2.me/theorems/bbb2be1e-3ae1-5362-9bce-1abc8e080fdf

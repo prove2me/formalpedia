@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_81.Thm_GlobalTheory_CM_FamCompare_logOm_quadratic
 -- name    : GlobalTheory.CM.FamCompare.logOm_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:23.272263+00:00
 -- url     : https://prove2.me/theorems/5c81d5b1-1003-5fb5-a7e7-3ec25c8af0ed

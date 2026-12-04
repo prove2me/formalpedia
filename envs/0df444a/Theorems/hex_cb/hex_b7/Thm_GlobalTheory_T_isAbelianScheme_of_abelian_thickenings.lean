@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b7.Thm_GlobalTheory_T_isAbelianScheme_of_abelian_thickenings
 -- name    : GlobalTheory.T.isAbelianScheme_of_abelian_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:18.675164+00:00
 -- url     : https://prove2.me/theorems/cbb77844-09ac-5425-87b9-8bec252bf539

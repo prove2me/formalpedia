@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_07.Thm_GroundTheory_Automorphic_CuspidalSpectrum_norm_diffSum_le
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.norm_diffSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:02:14.923074+00:00
 -- url     : https://prove2.me/theorems/5f072901-7807-59b5-a9be-2cafcf2c3906

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d5.Thm_Formalism_L2_SG_NGPin_ptMat_inj
 -- name    : Formalism.L2.SG.NGPin.ptMat_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:01:55.910307+00:00
 -- url     : https://prove2.me/theorems/08d5b2e5-5333-50c2-a427-1bd589d69749

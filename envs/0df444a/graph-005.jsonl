@@ -62218,12 +62218,12 @@
 {"parent": "DelayedBCN.Controllability.trajControllable_iff_irreducible", "child": "DelayedBCN_Controllability_Matrix", "via": ["solution", "statement"]}
 {"parent": "DelayedBCN.Controllability.trajControllable_iff_irreducible", "child": "DelayedBCN_Controllability_Model", "via": ["solution", "statement"]}
 {"parent": "DelayedBCN_Controllability_Matrix", "child": "DelayedBCN_Controllability_Model", "via": ["statement"]}
-{"parent": "DelayedGLCB.eq_35_36", "child": "DelayedGLCB_DUCB", "via": ["statement"]}
-{"parent": "DelayedGLCB.eq_40", "child": "DelayedGLCB_DUCB", "via": ["statement"]}
+{"parent": "DelayedGLCB.eq_35_36", "child": "DelayedGLCB_DUCB", "via": ["solution", "statement"]}
+{"parent": "DelayedGLCB.eq_40", "child": "DelayedGLCB_DUCB", "via": ["solution", "statement"]}
 {"parent": "DelayedGLCB.eq_41", "child": "DelayedGLCB_Vmat", "via": ["statement"]}
 {"parent": "DelayedGLCB.eq_41", "child": "MostlyExplorationFree_GreedyBandit_Matrix", "via": ["statement"]}
-{"parent": "DelayedGLCB.eq_42_first", "child": "DelayedGLCB_DUCB", "via": ["statement"]}
-{"parent": "DelayedGLCB.eq_42_first", "child": "MostlyExplorationFree_GreedyBandit_Matrix", "via": ["statement"]}
+{"parent": "DelayedGLCB.eq_42_first", "child": "DelayedGLCB_DUCB", "via": ["solution", "statement"]}
+{"parent": "DelayedGLCB.eq_42_first", "child": "MostlyExplorationFree_GreedyBandit_Matrix", "via": ["solution", "statement"]}
 {"parent": "DelayedGLCB.proposition_1_1", "child": "DelayedGLCB_TailEnvelope", "via": ["statement"]}
 {"parent": "DelayedGLCB.proposition_1_1", "child": "DelayedGLCB_completeSet", "via": ["statement"]}
 {"parent": "DelayedGLCB.proposition_1_2", "child": "DelayedGLCB_TailEnvelope", "via": ["statement"]}
@@ -62261,26 +62261,26 @@
 {"parent": "DelayedGamesMAO.Supplement.theorem_7", "child": "DelayedGamesMAO_IsConvexConcaveGame", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.Supplement.theorem_7", "child": "DelayedGamesMAO_IsMAOOMDRun", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.Supplement.theorem_7", "child": "DelayedGamesMAO_sigmaMax", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_dtot", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_newObs", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_observed", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_q", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_qmax", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_sigma", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_dtot", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_kappa", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_newObs", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_qmax", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_1", "child": "DelayedGamesMAO_newObs", "via": ["statement"]}
+{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_dtot", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_newObs", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_observed", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_q", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_qmax", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_1", "child": "DelayedGamesMAO_sigma", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_dtot", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_kappa", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_newObs", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_qmax", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_1", "child": "DelayedGamesMAO_newObs", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_2", "child": "DelayedGamesMAO_IsGradientOn", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_2", "child": "TimeVaryingGames_DGF", "via": ["solution", "statement"]}
-{"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_observed", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_qmax", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_sigmaMax", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_4", "child": "DelayedGamesMAO_Assumption2", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_4", "child": "DelayedGamesMAO_observed", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_4", "child": "DelayedGamesMAO_sigmaMax", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_4", "child": "TimeVaryingGames_DGF", "via": ["statement"]}
+{"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_observed", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_qmax", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_sigmaMax", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_4", "child": "DelayedGamesMAO_Assumption2", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_4", "child": "DelayedGamesMAO_observed", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_4", "child": "DelayedGamesMAO_sigmaMax", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_4", "child": "TimeVaryingGames_DGF", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_Ain", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_Aout", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_IsAllocationSchedule", "via": ["solution", "statement"]}
@@ -62288,9 +62288,9 @@
 {"parent": "DelayedGamesMAO.lemma_6", "child": "DelayedGamesMAO_IsAllocationSchedule", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_6", "child": "DelayedGamesMAO_congAlloc", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_7", "child": "DelayedGamesMAO_newObs", "via": ["solution", "statement"]}
-{"parent": "DelayedGamesMAO.lemma_8", "child": "DelayedGamesMAO_newObs", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_8", "child": "DelayedGamesMAO_observed", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_8", "child": "DelayedGamesMAO_q", "via": ["statement"]}
+{"parent": "DelayedGamesMAO.lemma_8", "child": "DelayedGamesMAO_newObs", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_8", "child": "DelayedGamesMAO_observed", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_8", "child": "DelayedGamesMAO_q", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.proposition_2", "child": "DelayedGamesMAO_Ain", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.proposition_2", "child": "DelayedGamesMAO_Aout", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.proposition_2", "child": "DelayedGamesMAO_IsGradientOn", "via": ["statement"]}

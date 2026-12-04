@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f8.Thm_GlobalTheory_EndRosati_loc_gen_of_thickenings
 -- name    : GlobalTheory.EndRosati.loc_gen_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:21.571692+00:00
 -- url     : https://prove2.me/theorems/97f830da-4481-5382-b301-d4b19eb50068

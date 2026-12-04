@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cb.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvScal_xC_leading_terms_alt
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvScal.xC_leading_terms_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:02.196175+00:00
 -- url     : https://prove2.me/theorems/49cbd1de-4962-59f1-a854-f714448d548b

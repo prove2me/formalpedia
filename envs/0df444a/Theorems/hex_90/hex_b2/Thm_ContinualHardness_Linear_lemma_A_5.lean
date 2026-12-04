@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b2.Thm_ContinualHardness_Linear_lemma_A_5
 -- name    : ContinualHardness.Linear.lemma_A_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:12:57.745714+00:00
 -- url     : https://prove2.me/theorems/90b21bfa-bca7-4fdb-a48e-2dfcf067bd26

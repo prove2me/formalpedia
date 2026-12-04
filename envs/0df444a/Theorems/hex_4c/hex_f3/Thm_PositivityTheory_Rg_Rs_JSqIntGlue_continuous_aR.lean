@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f3.Thm_PositivityTheory_Rg_Rs_JSqIntGlue_continuous_aR
 -- name    : PositivityTheory.Rg.Rs.JSqIntGlue.continuous_aR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:51:12.051796+00:00
 -- url     : https://prove2.me/theorems/4cf3a3c8-6432-5a52-bdde-fb75234275e6

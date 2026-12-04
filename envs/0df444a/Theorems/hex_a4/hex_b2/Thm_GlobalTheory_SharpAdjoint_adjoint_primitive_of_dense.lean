@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b2.Thm_GlobalTheory_SharpAdjoint_adjoint_primitive_of_dense
 -- name    : GlobalTheory.SharpAdjoint.adjoint_primitive_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:33.931351+00:00
 -- url     : https://prove2.me/theorems/a4b25ac7-58ea-564d-aebe-d8af342acb53

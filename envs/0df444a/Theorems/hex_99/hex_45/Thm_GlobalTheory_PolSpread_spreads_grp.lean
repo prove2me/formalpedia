@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_45.Thm_GlobalTheory_PolSpread_spreads_grp
 -- name    : GlobalTheory.PolSpread.spreads_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:33.564181+00:00
 -- url     : https://prove2.me/theorems/99458d19-8f70-5157-a706-9bc63f79a114

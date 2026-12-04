@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fa.Thm_GlobalTheory_GLq_MirabolicComparison_tr_tr_list_nat
 -- name    : GlobalTheory.GLq.MirabolicComparison.tr_tr_list_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:11.465472+00:00
 -- url     : https://prove2.me/theorems/71faedff-77cd-5478-a06a-4af63ee74db4

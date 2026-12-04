@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c1.Thm_GlobalTheory_Unfold_InnerLoc_sigP_apply
 -- name    : GlobalTheory.Unfold.InnerLoc.sigP_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:31.02283+00:00
 -- url     : https://prove2.me/theorems/b5c1ddf6-65ef-5de0-a59e-02ffaebb4556

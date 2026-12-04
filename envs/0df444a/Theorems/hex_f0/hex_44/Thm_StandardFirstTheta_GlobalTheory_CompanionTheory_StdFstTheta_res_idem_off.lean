@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_44.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_res_idem_off
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.res_idem_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:14.449304+00:00
 -- url     : https://prove2.me/theorems/f0444e78-5f43-52fc-b27b-4a14b3b7a3f8

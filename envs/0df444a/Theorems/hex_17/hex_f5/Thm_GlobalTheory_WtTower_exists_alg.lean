@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f5.Thm_GlobalTheory_WtTower_exists_alg
 -- name    : GlobalTheory.WtTower.exists_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:04:47.917157+00:00
 -- url     : https://prove2.me/theorems/17f5bea9-95a1-5885-b6ce-447f21d4e360

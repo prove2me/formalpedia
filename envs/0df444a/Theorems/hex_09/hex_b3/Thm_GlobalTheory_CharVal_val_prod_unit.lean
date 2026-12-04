@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b3.Thm_GlobalTheory_CharVal_val_prod_unit
 -- name    : GlobalTheory.CharVal.val_prod_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:09:05.608311+00:00
 -- url     : https://prove2.me/theorems/09b389ff-6a3a-5971-8e53-516b7effb386

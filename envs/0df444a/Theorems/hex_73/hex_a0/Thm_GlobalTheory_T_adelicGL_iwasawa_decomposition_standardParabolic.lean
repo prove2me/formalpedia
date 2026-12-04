@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a0.Thm_GlobalTheory_T_adelicGL_iwasawa_decomposition_standardParabolic
 -- name    : GlobalTheory.T.adelicGL_iwasawa_decomposition_standardParabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:47.026569+00:00
 -- url     : https://prove2.me/theorems/73a0fa91-fac2-500b-80ce-1e21f48761a1

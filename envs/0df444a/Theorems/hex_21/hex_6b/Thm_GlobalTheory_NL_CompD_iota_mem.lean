@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6b.Thm_GlobalTheory_NL_CompD_iota_mem
 -- name    : GlobalTheory.NL.CompD.iota_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:58.968796+00:00
 -- url     : https://prove2.me/theorems/216b3355-872f-55eb-a9a6-06bb9a4227af

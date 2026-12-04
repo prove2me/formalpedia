@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a9.Thm_GlobalTheory_SplitReps_fin_mem_levJ
 -- name    : GlobalTheory.SplitReps.fin_mem_levJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:02:53.681158+00:00
 -- url     : https://prove2.me/theorems/d4a972fc-042d-5125-9932-edd36518c09e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_94.Thm_Formalism_L2_SG_Pf_WFL_loc_norm_inv
 -- name    : Formalism.L2.SG.Pf.WFL.loc_norm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:15:32.841145+00:00
 -- url     : https://prove2.me/theorems/b594bd90-006e-5d78-a138-822021c48181

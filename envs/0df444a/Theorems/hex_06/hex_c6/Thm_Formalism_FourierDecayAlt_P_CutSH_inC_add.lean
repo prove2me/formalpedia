@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c6.Thm_Formalism_FourierDecayAlt_P_CutSH_inC_add
 -- name    : Formalism.FourierDecayAlt.P.CutSH.inC_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:27.277177+00:00
 -- url     : https://prove2.me/theorems/06c6535c-0d17-51bd-b213-7d85fc111298

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_01.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_gamma_level_eq_mul
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.gamma_level_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:43:28.335242+00:00
 -- url     : https://prove2.me/theorems/d7011110-0281-5be2-9a9a-9febfa0b3189

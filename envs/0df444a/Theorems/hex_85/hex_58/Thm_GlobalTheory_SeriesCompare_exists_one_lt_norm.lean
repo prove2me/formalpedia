@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_58.Thm_GlobalTheory_SeriesCompare_exists_one_lt_norm
 -- name    : GlobalTheory.SeriesCompare.exists_one_lt_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:29.643571+00:00
 -- url     : https://prove2.me/theorems/8558b387-9866-5d33-99ad-1d3aa5d5707b

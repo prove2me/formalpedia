@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1f.Thm_GlobalTheory_DecomplPerf_teichW_zero
 -- name    : GlobalTheory.DecomplPerf.teichW_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:17:17.740253+00:00
 -- url     : https://prove2.me/theorems/151f92e5-58d5-5ae3-8309-e4ad2c17f3a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_95.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_ContinuousSectionHolomorphic_full_232aef24081e
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_ContinuousSectionHolomorphic_full_232aef24081e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:32:56.680158+00:00
 -- url     : https://prove2.me/theorems/5695f6f2-be4f-5520-84f3-722ae517eded

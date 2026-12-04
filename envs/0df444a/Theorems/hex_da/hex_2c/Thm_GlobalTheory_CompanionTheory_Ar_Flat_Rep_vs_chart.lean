@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Rep_vs_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Rep.vs_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:41:01.542251+00:00
 -- url     : https://prove2.me/theorems/da2cd3ed-eeb9-5fd3-8bfe-e8d8d6c9563d

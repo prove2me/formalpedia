@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_26.Thm_GlobalTheory_MorAlgTower_final_comm
 -- name    : GlobalTheory.MorAlgTower.final_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:10.739282+00:00
 -- url     : https://prove2.me/theorems/26263661-ab23-5874-96f2-f234bdc78db6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_76.Thm_GlobalTheory_AdjDatumMove_frMapAdj_actO
 -- name    : GlobalTheory.AdjDatumMove.frMapAdj_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:09:22.59915+00:00
 -- url     : https://prove2.me/theorems/e7762f74-2b51-514f-b175-b30c7c265717

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8e.Thm_GlobalTheory_GenusSelfDual_inGenus_of_selfDual
 -- name    : GlobalTheory.GenusSelfDual.inGenus_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:06:17.087265+00:00
 -- url     : https://prove2.me/theorems/6a8e7a59-2fef-531a-9317-4eb73d003998

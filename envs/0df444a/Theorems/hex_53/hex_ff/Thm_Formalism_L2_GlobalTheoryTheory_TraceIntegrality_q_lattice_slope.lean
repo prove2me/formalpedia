@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ff.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_q_lattice_slope
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.q_lattice_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:45:44.343779+00:00
 -- url     : https://prove2.me/theorems/53ffc472-954a-5ced-97bd-309df2df374c

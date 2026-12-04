@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_Formalism_FourierDecayAlt_P_CutMP_StepB_stepB_ring
 -- name    : Formalism.FourierDecayAlt.P.CutMP.StepB.stepB_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:26.495178+00:00
 -- url     : https://prove2.me/theorems/06086491-f0ce-5392-9d3c-988968334aea

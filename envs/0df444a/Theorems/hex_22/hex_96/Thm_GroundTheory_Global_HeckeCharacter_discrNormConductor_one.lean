@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_96.Thm_GroundTheory_Global_HeckeCharacter_discrNormConductor_one
 -- name    : GroundTheory.Global.HeckeCharacter.discrNormConductor_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:02.079637+00:00
 -- url     : https://prove2.me/theorems/22966e97-2786-5974-ba1e-63ef3a96e9c3

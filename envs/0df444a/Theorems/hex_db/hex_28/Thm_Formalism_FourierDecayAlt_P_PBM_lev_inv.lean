@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_28.Thm_Formalism_FourierDecayAlt_P_PBM_lev_inv
 -- name    : Formalism.FourierDecayAlt.P.PBM.lev_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:54:13.997234+00:00
 -- url     : https://prove2.me/theorems/db28c057-eccd-5d07-9b19-fd1fb8b17313

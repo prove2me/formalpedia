@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b4.Thm_GlobalTheory_CoverCharacter_exists_sim_inducing
 -- name    : GlobalTheory.CoverCharacter.exists_sim_inducing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:17:31.936901+00:00
 -- url     : https://prove2.me/theorems/09b48984-5bd1-5a1d-b603-0c8a505cd851

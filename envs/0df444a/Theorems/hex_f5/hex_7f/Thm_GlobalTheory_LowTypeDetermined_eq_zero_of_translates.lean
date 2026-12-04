@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7f.Thm_GlobalTheory_LowTypeDetermined_eq_zero_of_translates
 -- name    : GlobalTheory.LowTypeDetermined.eq_zero_of_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:05:04.047151+00:00
 -- url     : https://prove2.me/theorems/f57fdb04-a65e-5b84-ba23-b688faba8549

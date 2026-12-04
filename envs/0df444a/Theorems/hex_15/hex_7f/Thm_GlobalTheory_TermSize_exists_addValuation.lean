@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7f.Thm_GlobalTheory_TermSize_exists_addValuation
 -- name    : GlobalTheory.TermSize.exists_addValuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:11.105297+00:00
 -- url     : https://prove2.me/theorems/157fc8d6-a2b9-5342-8456-389207bc7bae

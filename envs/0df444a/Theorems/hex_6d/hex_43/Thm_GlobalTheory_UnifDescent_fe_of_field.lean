@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_43.Thm_GlobalTheory_UnifDescent_fe_of_field
 -- name    : GlobalTheory.UnifDescent.fe_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:26.646386+00:00
 -- url     : https://prove2.me/theorems/6d43c6e9-0eb0-5b00-8d2b-a5143447e4b6

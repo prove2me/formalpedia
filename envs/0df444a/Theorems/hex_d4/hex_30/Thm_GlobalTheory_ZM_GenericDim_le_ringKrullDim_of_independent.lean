@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_30.Thm_GlobalTheory_ZM_GenericDim_le_ringKrullDim_of_independent
 -- name    : GlobalTheory.ZM.GenericDim.le_ringKrullDim_of_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:28.765305+00:00
 -- url     : https://prove2.me/theorems/d430494b-9af1-59f0-ab06-78766d5f70eb

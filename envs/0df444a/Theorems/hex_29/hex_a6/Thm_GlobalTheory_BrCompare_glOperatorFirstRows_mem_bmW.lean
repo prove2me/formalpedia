@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a6.Thm_GlobalTheory_BrCompare_glOperatorFirstRows_mem_bmW
 -- name    : GlobalTheory.BrCompare.glOperatorFirstRows_mem_bmW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:27:12.566435+00:00
 -- url     : https://prove2.me/theorems/29a61f67-2e50-5152-973e-1dd88ef9b6c3

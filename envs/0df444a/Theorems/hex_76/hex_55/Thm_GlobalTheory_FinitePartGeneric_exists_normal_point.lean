@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_55.Thm_GlobalTheory_FinitePartGeneric_exists_normal_point
 -- name    : GlobalTheory.FinitePartGeneric.exists_normal_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:44:24.159348+00:00
 -- url     : https://prove2.me/theorems/7655f253-7f4a-542d-b884-95fe62857f0b

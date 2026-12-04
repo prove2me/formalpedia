@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f4.Thm_GlobalTheory_ThetaDescent_existsUnique_transfer
 -- name    : GlobalTheory.ThetaDescent.existsUnique_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:32.347731+00:00
 -- url     : https://prove2.me/theorems/79f4dec9-3023-543a-a04b-26c63c1f7311

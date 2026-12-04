@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d3.Thm_GlobalTheory_sigR_inclE_adic
 -- name    : GlobalTheory.sigR_inclE_adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:32.47336+00:00
 -- url     : https://prove2.me/theorems/b3d35d54-1863-5604-8a14-ee6e0b81f46b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ed.Thm_GlobalTheory_Cyc_ExpBound_graded
 -- name    : GlobalTheory.Cyc.ExpBound.graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:01:51.822197+00:00
 -- url     : https://prove2.me/theorems/eeede457-a6d8-5de0-8591-57968cda59df

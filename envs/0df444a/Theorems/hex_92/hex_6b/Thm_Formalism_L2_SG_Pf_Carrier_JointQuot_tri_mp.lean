@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6b.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_tri_mp
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.tri_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:28:47.40645+00:00
 -- url     : https://prove2.me/theorems/926be93c-034d-5657-9505-b0eca4403184

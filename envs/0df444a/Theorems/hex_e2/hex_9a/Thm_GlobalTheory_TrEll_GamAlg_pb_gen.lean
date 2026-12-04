@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_9a.Thm_GlobalTheory_TrEll_GamAlg_pb_gen
 -- name    : GlobalTheory.TrEll.GamAlg.pb_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:34.356581+00:00
 -- url     : https://prove2.me/theorems/e29a25e4-8fca-541d-92ab-769c445f1600

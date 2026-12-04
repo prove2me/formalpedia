@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_91.Thm_GlobalTheory_T_card_subspaces_ker_transpose_eq_card_range
 -- name    : GlobalTheory.T.card_subspaces_ker_transpose_eq_card_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:26.221164+00:00
 -- url     : https://prove2.me/theorems/9e91bcfc-39e7-5fb8-8b2a-d663ad2ad1ce

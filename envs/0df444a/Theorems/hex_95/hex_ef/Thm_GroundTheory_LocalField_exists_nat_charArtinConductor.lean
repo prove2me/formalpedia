@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ef.Thm_GroundTheory_LocalField_exists_nat_charArtinConductor
 -- name    : GroundTheory.LocalField.exists_nat_charArtinConductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:09:21.835866+00:00
 -- url     : https://prove2.me/theorems/95efbce8-b514-5d70-ac23-b0a2884e9380

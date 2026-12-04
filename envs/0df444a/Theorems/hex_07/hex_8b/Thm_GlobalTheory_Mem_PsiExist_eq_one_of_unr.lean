@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8b.Thm_GlobalTheory_Mem_PsiExist_eq_one_of_unr
 -- name    : GlobalTheory.Mem.PsiExist.eq_one_of_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:21:51.277682+00:00
 -- url     : https://prove2.me/theorems/078ba6d3-f3fc-579a-acef-a9ceec4c30ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a1.Thm_GlobalTheory_Mem_PsiExist_psi_exists
 -- name    : GlobalTheory.Mem.PsiExist.psi_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:28.26632+00:00
 -- url     : https://prove2.me/theorems/f2a16419-d977-5edf-a8f3-b3af37c98b8d

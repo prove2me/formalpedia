@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5b.Thm_GlobalTheory_T_cyc_zpow_crys_dR_jump_alt
 -- name    : GlobalTheory.T.cyc_zpow_crys_dR_jump_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:29:17.5142+00:00
 -- url     : https://prove2.me/theorems/be5b54ef-b747-584a-be7e-83c6563af6ab

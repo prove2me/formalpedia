@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_59.Thm_GlobalTheory_T_finite_not_psiIn_maximalIdeal_pow
 -- name    : GlobalTheory.T.finite_not_psiIn_maximalIdeal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:57.596362+00:00
 -- url     : https://prove2.me/theorems/0c59a055-2297-5ec2-bb7f-2d4bbda6a469

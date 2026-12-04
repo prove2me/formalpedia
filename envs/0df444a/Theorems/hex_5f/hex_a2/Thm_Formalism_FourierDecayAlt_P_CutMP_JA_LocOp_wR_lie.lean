@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a2.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LocOp_wR_lie
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LocOp.wR_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:21.124811+00:00
 -- url     : https://prove2.me/theorems/5fa2985a-64f4-575a-a8fc-0c558734ecc7

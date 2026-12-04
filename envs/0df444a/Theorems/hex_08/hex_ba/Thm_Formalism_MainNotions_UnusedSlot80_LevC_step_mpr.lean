@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ba.Thm_Formalism_MainNotions_UnusedSlot80_LevC_step_mpr
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.step_mpr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T12:18:25.399865+00:00
 -- url     : https://prove2.me/theorems/08bacac2-fa82-5d15-ba2e-3ecdc345e1f8

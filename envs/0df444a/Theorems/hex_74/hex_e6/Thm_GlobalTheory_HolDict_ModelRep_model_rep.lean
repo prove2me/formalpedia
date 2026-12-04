@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e6.Thm_GlobalTheory_HolDict_ModelRep_model_rep
 -- name    : GlobalTheory.HolDict.ModelRep.model_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:46:00.148828+00:00
 -- url     : https://prove2.me/theorems/74e6f304-471d-56cd-9e3e-c51ba4b09e76

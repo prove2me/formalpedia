@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b2.Thm_P2M_GlobalTheory_SteepMult_CasDom_sum4__ebb0c17b52aa
 -- name    : P2M_GlobalTheory_SteepMult_CasDom_sum4__ebb0c17b52aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:09.897254+00:00
 -- url     : https://prove2.me/theorems/96b2300a-caf7-578f-9243-28ac04fb98fe

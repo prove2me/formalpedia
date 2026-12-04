@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_66.Thm_GlobalTheory_TraceAddStar_trace_eq_add_star
 -- name    : GlobalTheory.TraceAddStar.trace_eq_add_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:21.402278+00:00
 -- url     : https://prove2.me/theorems/6766740d-65fc-5b1b-95c6-f9d9b930de0c

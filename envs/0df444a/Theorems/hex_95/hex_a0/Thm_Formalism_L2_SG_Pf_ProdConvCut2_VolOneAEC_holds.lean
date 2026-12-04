@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a0.Thm_Formalism_L2_SG_Pf_ProdConvCut2_VolOneAEC_holds
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.VolOneAEC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:46.503805+00:00
 -- url     : https://prove2.me/theorems/95a0ace1-1907-50cf-ae0d-32096c109a24

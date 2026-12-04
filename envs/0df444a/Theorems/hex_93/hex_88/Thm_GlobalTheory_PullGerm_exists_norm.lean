@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_88.Thm_GlobalTheory_PullGerm_exists_norm
 -- name    : GlobalTheory.PullGerm.exists_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:12.889634+00:00
 -- url     : https://prove2.me/theorems/9388351e-de40-583e-8d16-934e5c00785e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7a.Thm_Formalism_L2_Ker_theta_coset_kernel
 -- name    : Formalism.L2.Ker.theta_coset_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:28:09.183434+00:00
 -- url     : https://prove2.me/theorems/537a6145-8453-5afd-a50b-3b479e486943

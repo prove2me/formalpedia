@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_58.Thm_GlobalTheory_StepVec_phiQ_eq_viaRed_qLoc
 -- name    : GlobalTheory.StepVec.phiQ_eq_viaRed_qLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:14.729877+00:00
 -- url     : https://prove2.me/theorems/0058cc1a-384e-5d08-801a-155d6d60c782

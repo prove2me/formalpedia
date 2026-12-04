@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d8.Thm_GlobalTheory_AdTh_LatOf_isLatOf_tens
 -- name    : GlobalTheory.AdTh.LatOf.isLatOf_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:45:59.648471+00:00
 -- url     : https://prove2.me/theorems/29d8aa53-d544-5ec7-abf8-39727170707c

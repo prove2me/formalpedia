@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_17.Thm_GlobalTheory_SphLabelOps_label_operators
 -- name    : GlobalTheory.SphLabelOps.label_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:55:49.91699+00:00
 -- url     : https://prove2.me/theorems/be178bee-353e-5993-871c-2915fff68781

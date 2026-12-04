@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_85.Thm_GlobalTheory_SteepMult_kpart_of_isKC
 -- name    : GlobalTheory.SteepMult.kpart_of_isKC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:18:14.28457+00:00
 -- url     : https://prove2.me/theorems/d985e679-166b-5af2-aaf8-5680a9e10195

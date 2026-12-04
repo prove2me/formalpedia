@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_22.Thm_GlobalTheory_BigInt_irreducible_unif
 -- name    : GlobalTheory.BigInt.irreducible_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:46:38.420498+00:00
 -- url     : https://prove2.me/theorems/2622f033-aad4-5217-b239-6a55e8cb945b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ea.Thm_GlobalTheory_ResRecip_map_eq_one_of_residue
 -- name    : GlobalTheory.ResRecip.map_eq_one_of_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:53.622293+00:00
 -- url     : https://prove2.me/theorems/65eadd10-f64e-587c-92e5-6f6ccb64f78d

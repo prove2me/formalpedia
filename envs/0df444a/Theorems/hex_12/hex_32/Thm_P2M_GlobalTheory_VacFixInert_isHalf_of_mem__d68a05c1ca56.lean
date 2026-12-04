@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_32.Thm_P2M_GlobalTheory_VacFixInert_isHalf_of_mem__d68a05c1ca56
 -- name    : P2M_GlobalTheory_VacFixInert_isHalf_of_mem__d68a05c1ca56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:05.580328+00:00
 -- url     : https://prove2.me/theorems/12322e03-4cbe-59b6-804a-399cf9b21167

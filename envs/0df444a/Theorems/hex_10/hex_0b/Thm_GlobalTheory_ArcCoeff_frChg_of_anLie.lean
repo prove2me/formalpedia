@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0b.Thm_GlobalTheory_ArcCoeff_frChg_of_anLie
 -- name    : GlobalTheory.ArcCoeff.frChg_of_anLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:22.346375+00:00
 -- url     : https://prove2.me/theorems/100b52ea-c723-5fde-a3f6-63e7f831cb59

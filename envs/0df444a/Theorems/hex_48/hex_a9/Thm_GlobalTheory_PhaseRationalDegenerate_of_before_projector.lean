@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a9.Thm_GlobalTheory_PhaseRationalDegenerate_of_before_projector
 -- name    : GlobalTheory.PhaseRationalDegenerate.of_before_projector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:03:45.865357+00:00
 -- url     : https://prove2.me/theorems/48a93521-e85d-5600-9f88-765cdd331bb1

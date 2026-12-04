@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a7.Thm_LightTailBandit_split_and_conquer
 -- name    : LightTailBandit.split_and_conquer
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:25:53.402436+00:00
 -- url     : https://prove2.me/theorems/f4a7db0d-6e3c-4fb0-90dd-650fe42cecc2

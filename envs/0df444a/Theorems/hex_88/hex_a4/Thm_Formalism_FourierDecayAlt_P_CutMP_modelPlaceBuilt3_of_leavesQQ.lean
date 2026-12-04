@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a4.Thm_Formalism_FourierDecayAlt_P_CutMP_modelPlaceBuilt3_of_leavesQQ
 -- name    : Formalism.FourierDecayAlt.P.CutMP.modelPlaceBuilt3_of_leavesQQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:36.826158+00:00
 -- url     : https://prove2.me/theorems/88a42496-94cc-50db-bb66-ff9c359ce69a

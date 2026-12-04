@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_04.Thm_GlobalTheory_InvariantLift_denom
 -- name    : GlobalTheory.InvariantLift.denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:02:59.705132+00:00
 -- url     : https://prove2.me/theorems/d20471f6-52d0-500d-9b86-765ac17985d4

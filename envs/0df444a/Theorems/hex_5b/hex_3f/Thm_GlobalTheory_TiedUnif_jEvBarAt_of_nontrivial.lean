@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3f.Thm_GlobalTheory_TiedUnif_jEvBarAt_of_nontrivial
 -- name    : GlobalTheory.TiedUnif.jEvBarAt_of_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:27.48815+00:00
 -- url     : https://prove2.me/theorems/5b3fe2a6-7cef-55f5-a6ad-200afe1c367c

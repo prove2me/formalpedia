@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_48.Thm_GlobalTheory_FormsDescent_hasRatBasis_of_act
 -- name    : GlobalTheory.FormsDescent.hasRatBasis_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:26.968497+00:00
 -- url     : https://prove2.me/theorems/a34812d2-dfcd-5af4-9ceb-3417d9ae6298

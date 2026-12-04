@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_72.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_aestronglyMeasurable_germ_integrand
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.aestronglyMeasurable_germ_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:51:01.443614+00:00
 -- url     : https://prove2.me/theorems/da72297a-33d8-5a15-84ea-738292c23404

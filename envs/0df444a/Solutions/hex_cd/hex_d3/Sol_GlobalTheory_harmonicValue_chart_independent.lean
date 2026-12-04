@@ -1,0 +1,65 @@
+-- Prove2me | solution 1 for GlobalTheory.harmonicValue_chart_independent
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-03T23:40:17.621957+00:00
+-- url     : https://prove2.me/submissions/a8e942b3-0621-45ff-862a-140ff254c67c
+
+import Mathlib
+import Definitions.hex_96.hex_22.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_CIndVerb
+import Definitions.hex_0f.hex_72.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpOfPf
+import Definitions.hex_5c.hex_5d.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpChartOf
+import Definitions.hex_c8.hex_ee.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpActOf
+import Definitions.hex_8c.hex_94.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpTiePf
+import Definitions.hex_e5.hex_c9.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpUniqChart
+import Definitions.hex_5f.hex_04.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_GaugeUniqPf
+import Definitions.hex_a5.hex_3a.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_EvalSinglePointId
+import Definitions.hex_29.hex_02.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_KillAddVal
+import Definitions.hex_67.hex_84.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_PsiCover
+import Definitions.hex_b1.hex_52.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_HarmInvPf
+import Definitions.hex_8a.hex_1e.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_CIndFrFixAsm
+import Definitions.hex_b7.hex_8c.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_FrRatio
+import Definitions.hex_98.hex_ed.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpGauge
+import Definitions.hex_34.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralChartDirectionsAreEigenvectors
+import Definitions.hex_3d.hex_7a.Def_Development_AbelianVarietyTheory_Counterexamples_JetSurvey_FrTruncFixIff
+import Definitions.hex_22.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional
+import Definitions.hex_0c.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_HarmonicGermValueChartIndependent
+import Theorems.hex_3c.hex_5a.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_ExpGauge_expGaugeOf_of
+import Theorems.hex_22.hex_6b.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_ExpUniqChart_expUniqTan
+import Theorems.hex_e7.hex_29.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_chartIndep2_verb
+import Theorems.hex_9e.hex_67.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_chartIndepTrunc_of
+import Theorems.hex_f7.hex_ed.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_expActOf_of_eig
+import Theorems.hex_d8.hex_28.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_expChartOf_of
+import Theorems.hex_a7.hex_4a.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_frTruncFix_holds
+import Theorems.hex_1c.hex_75.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_gaugeUniq_of_global
+import Theorems.hex_96.hex_75.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_germFix_holds
+import Theorems.hex_1f.hex_69.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_harmInv_of
+import Theorems.hex_40.hex_db.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_killAddVal_of
+import Theorems.hex_51.hex_89.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_psiCover_holds
+import Theorems.hex_85.hex_d6.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_tie_holds
+import Theorems.hex_ff.hex_bb.Thm_GlobalTheory_BalancedTwist_frTruncFix_iff
+import Theorems.hex_61.hex_01.Thm_GlobalTheory_EigDir_linEig_holds
+import Theorems.hex_ec.hex_9f.Thm_GlobalTheory_globalFns_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory
+open Formalism.MainNotions.ModuliIntegralCharts.H1
+namespace GlobalTheory
+theorem _root_.solution : Formalism.MainNotions.ModuliIntegralCharts.H1.ChartIndepSt2 := by
+  have hAct : ExpActOfSt := by
+    refine expActOf_of_eig ?_
+    intro E _ _ _ H Dw l Xo c _ S _ _ _ y C a ℓ i
+    exact EigDir.linEig_holds E H Dw l Xo c S y C a ℓ i
+  refine chartIndep2_verb ?_ (GlobalTheory.BalancedTwist.frTruncFix_iff.mp frTruncFix_holds) germFix_holds (harmInv_of hAct)
+  refine chartIndepTrunc_of (expChartOf_of hAct) (ExpGauge.expGaugeOf_of hAct) tie_holds ExpUniqChart.expUniqTan
+    (gaugeUniq_of_global globalFns_holds) (killAddVal_of ?_)
+  intro E _ _ _ H
+  exact psiCover_holds H
+end GlobalTheory

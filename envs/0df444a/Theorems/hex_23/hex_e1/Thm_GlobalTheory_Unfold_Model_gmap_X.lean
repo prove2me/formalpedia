@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e1.Thm_GlobalTheory_Unfold_Model_gmap_X
 -- name    : GlobalTheory.Unfold.Model.gmap_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:23.102146+00:00
 -- url     : https://prove2.me/theorems/23e12fd0-fa2f-5c5e-b85a-b28513152b70

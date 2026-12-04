@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_79.Thm_GlobalTheory_EtaForm_finite_levGrp
 -- name    : GlobalTheory.EtaForm.finite_levGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:30.100629+00:00
 -- url     : https://prove2.me/theorems/f379df61-1e0d-527f-884e-259dff98fa6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7d.Thm_GlobalTheory_T_ncard_unitCells_dirichletLZeros_near_one_le
 -- name    : GlobalTheory.T.ncard_unitCells_dirichletLZeros_near_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T11:31:59.035002+00:00
 -- url     : https://prove2.me/theorems/fe7d8734-8a51-51d6-b272-18148ac86cbd

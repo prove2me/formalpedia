@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_97.Thm_Formalism_L2_DIV_BrJ_branching_interlacing_pairs
 -- name    : Formalism.L2.DIV.BrJ.branching_interlacing_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:28:07.243413+00:00
 -- url     : https://prove2.me/theorems/c5971307-7d78-5bf0-bcef-2c43555b3170

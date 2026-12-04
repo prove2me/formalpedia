@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c4.Thm_GlobalTheory_T_eighthPower_shape_depends_only_on_matrices
 -- name    : GlobalTheory.T.eighthPower_shape_depends_only_on_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:32.400723+00:00
 -- url     : https://prove2.me/theorems/29c487ac-90e8-5115-a674-f6d658920d09

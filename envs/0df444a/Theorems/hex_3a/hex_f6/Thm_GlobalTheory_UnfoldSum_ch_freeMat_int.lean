@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f6.Thm_GlobalTheory_UnfoldSum_ch_freeMat_int
 -- name    : GlobalTheory.UnfoldSum.ch_freeMat_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:40.312686+00:00
 -- url     : https://prove2.me/theorems/3af6aabb-3855-54e6-bede-d154062dcea0

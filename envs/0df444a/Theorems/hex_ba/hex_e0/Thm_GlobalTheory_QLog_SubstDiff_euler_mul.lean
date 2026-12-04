@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e0.Thm_GlobalTheory_QLog_SubstDiff_euler_mul
 -- name    : GlobalTheory.QLog.SubstDiff.euler_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:36:36.986155+00:00
 -- url     : https://prove2.me/theorems/bae0925c-4751-593b-af90-f3a2b7f5411f

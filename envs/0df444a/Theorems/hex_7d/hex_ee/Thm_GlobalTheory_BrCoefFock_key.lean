@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ee.Thm_GlobalTheory_BrCoefFock_key
 -- name    : GlobalTheory.BrCoefFock.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:45:22.353452+00:00
 -- url     : https://prove2.me/theorems/7dee32cd-37f0-54d6-96e7-03069bfa8395

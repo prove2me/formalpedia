@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_45.Thm_PositivityTheory_Rg_Rs_PAscAll_regInt_of_le
 -- name    : PositivityTheory.Rg.Rs.PAscAll.regInt_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:14.334505+00:00
 -- url     : https://prove2.me/theorems/dd454417-fdde-5880-92f1-2270c668da43

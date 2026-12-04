@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0f.Thm_GlobalTheory_ZH_exists_sec_pull_of_comp
 -- name    : GlobalTheory.ZH.exists_sec_pull_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:11.753698+00:00
 -- url     : https://prove2.me/theorems/0e0fb8dc-ae27-5dc0-9fd2-4348736b6c3c

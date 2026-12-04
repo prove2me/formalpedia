@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_52.Thm_GlobalTheory_AdTh_coord_eq_of_per_mem
 -- name    : GlobalTheory.AdTh.coord_eq_of_per_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:45:41.420503+00:00
 -- url     : https://prove2.me/theorems/a85272db-7b69-58ce-a599-618e9e5eb18d

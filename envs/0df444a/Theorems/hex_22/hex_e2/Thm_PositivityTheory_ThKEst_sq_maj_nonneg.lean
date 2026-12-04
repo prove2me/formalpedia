@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e2.Thm_PositivityTheory_ThKEst_sq_maj_nonneg
 -- name    : PositivityTheory.ThKEst.sq_maj_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:13.820251+00:00
 -- url     : https://prove2.me/theorems/22e2bd86-35a2-5db2-bbcb-2c3ab0a89e54

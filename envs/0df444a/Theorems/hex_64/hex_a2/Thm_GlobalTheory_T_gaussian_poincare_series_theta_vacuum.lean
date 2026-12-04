@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a2.Thm_GlobalTheory_T_gaussian_poincare_series_theta_vacuum
 -- name    : GlobalTheory.T.gaussian_poincare_series_theta_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:55.290155+00:00
 -- url     : https://prove2.me/theorems/64a29a0d-a6f6-5f6e-9843-c825f8f1aaad

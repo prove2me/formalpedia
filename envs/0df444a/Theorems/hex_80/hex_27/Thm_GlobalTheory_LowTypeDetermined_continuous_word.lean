@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_27.Thm_GlobalTheory_LowTypeDetermined_continuous_word
 -- name    : GlobalTheory.LowTypeDetermined.continuous_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:58.669178+00:00
 -- url     : https://prove2.me/theorems/8027df43-cb55-5475-a5ce-02baeba20ac6

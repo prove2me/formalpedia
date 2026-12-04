@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_48.Thm_P2M_GlobalTheory_WeylCell_U21HeisenbergElement_ordL_one__5d0807c4dce1
 -- name    : P2M_GlobalTheory_WeylCell_U21HeisenbergElement_ordL_one__5d0807c4dce1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:06.777467+00:00
 -- url     : https://prove2.me/theorems/6d48cf5c-bff4-596a-8754-031e8391316c

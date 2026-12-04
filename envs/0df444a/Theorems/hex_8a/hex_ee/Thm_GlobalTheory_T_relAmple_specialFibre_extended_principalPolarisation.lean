@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ee.Thm_GlobalTheory_T_relAmple_specialFibre_extended_principalPolarisation
 -- name    : GlobalTheory.T.relAmple_specialFibre_extended_principalPolarisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:27.362177+00:00
 -- url     : https://prove2.me/theorems/8aeec475-ca79-5265-9715-aba3b236d314

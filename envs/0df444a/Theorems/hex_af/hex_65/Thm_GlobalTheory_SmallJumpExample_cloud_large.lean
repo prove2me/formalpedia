@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_65.Thm_GlobalTheory_SmallJumpExample_cloud_large
 -- name    : GlobalTheory.SmallJumpExample.cloud_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:52.326312+00:00
 -- url     : https://prove2.me/theorems/af656c4b-02d6-580d-a532-11d10eb270d8

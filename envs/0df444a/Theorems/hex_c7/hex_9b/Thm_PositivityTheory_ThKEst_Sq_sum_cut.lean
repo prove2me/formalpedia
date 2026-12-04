@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9b.Thm_PositivityTheory_ThKEst_Sq_sum_cut
 -- name    : PositivityTheory.ThKEst.Sq.sum_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:29.912062+00:00
 -- url     : https://prove2.me/theorems/c79b0889-47fe-5482-b3c9-940721853b0f

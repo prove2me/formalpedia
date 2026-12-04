@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3f.Thm_GlobalTheory_SameLam_exists_two_torsion_translate
 -- name    : GlobalTheory.SameLam.exists_two_torsion_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:25.209142+00:00
 -- url     : https://prove2.me/theorems/3a3f3e71-c634-5a7b-be5a-2f74672ba422

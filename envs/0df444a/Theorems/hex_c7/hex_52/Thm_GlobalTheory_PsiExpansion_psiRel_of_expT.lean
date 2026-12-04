@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_52.Thm_GlobalTheory_PsiExpansion_psiRel_of_expT
 -- name    : GlobalTheory.PsiExpansion.psiRel_of_expT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:27.985699+00:00
 -- url     : https://prove2.me/theorems/c752313d-b2c4-5402-a6b5-02aba8bebac6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_af.Thm_GlobalTheory_PeriodBorel_perFr_conj
 -- name    : GlobalTheory.PeriodBorel.perFr_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:16:39.703811+00:00
 -- url     : https://prove2.me/theorems/eaaf75d4-cce5-5ad2-b6a9-156f5ef45c39

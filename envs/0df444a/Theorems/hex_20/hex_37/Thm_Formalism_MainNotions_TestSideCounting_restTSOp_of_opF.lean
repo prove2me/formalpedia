@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_37.Thm_Formalism_MainNotions_TestSideCounting_restTSOp_of_opF
 -- name    : Formalism.MainNotions.TestSideCounting.restTSOp_of_opF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:34.325319+00:00
 -- url     : https://prove2.me/theorems/203708ea-694a-506c-8579-faddc187f77c

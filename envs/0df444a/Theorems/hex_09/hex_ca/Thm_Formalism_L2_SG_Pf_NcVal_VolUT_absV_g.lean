@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ca.Thm_Formalism_L2_SG_Pf_NcVal_VolUT_absV_g
 -- name    : Formalism.L2.SG.Pf.NcVal.VolUT.absV_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:33.898913+00:00
 -- url     : https://prove2.me/theorems/09cabc40-7073-5182-b857-ace0161fd8dd

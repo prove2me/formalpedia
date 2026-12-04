@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6c.Thm_PositivityTheory_ThKEnd_Cusp_LocB_Le_add
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.Le.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:24.55171+00:00
 -- url     : https://prove2.me/theorems/726c3f6c-1a89-5203-bbb2-b59f17bb73b8

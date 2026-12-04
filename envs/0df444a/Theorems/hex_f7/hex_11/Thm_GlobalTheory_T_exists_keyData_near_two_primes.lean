@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_11.Thm_GlobalTheory_T_exists_keyData_near_two_primes
 -- name    : GlobalTheory.T.exists_keyData_near_two_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:42.890249+00:00
 -- url     : https://prove2.me/theorems/f7116965-cbab-5862-94c1-7019eec62309

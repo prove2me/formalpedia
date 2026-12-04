@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ae.Thm_Gp91_GlobalTheory_BesselOrth_integrable_inner
 -- name    : Gp91.GlobalTheory.BesselOrth.integrable_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:50.470977+00:00
 -- url     : https://prove2.me/theorems/43ae890e-2f01-57d3-bc68-c7e882be3d63

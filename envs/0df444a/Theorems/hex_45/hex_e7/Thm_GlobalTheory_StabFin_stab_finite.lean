@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e7.Thm_GlobalTheory_StabFin_stab_finite
 -- name    : GlobalTheory.StabFin.stab_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:29:16.632399+00:00
 -- url     : https://prove2.me/theorems/45e7bce4-b79c-591f-94bb-ed66b8ba921f

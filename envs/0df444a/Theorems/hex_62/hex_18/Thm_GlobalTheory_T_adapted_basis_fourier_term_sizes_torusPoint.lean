@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_18.Thm_GlobalTheory_T_adapted_basis_fourier_term_sizes_torusPoint
 -- name    : GlobalTheory.T.adapted_basis_fourier_term_sizes_torusPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:30.458141+00:00
 -- url     : https://prove2.me/theorems/6218e604-0e68-512f-b3f4-162d7c352b90

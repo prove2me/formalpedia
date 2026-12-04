@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_66.Thm_Formalism_MainNotions_Gaps_CC_host_theta
 -- name    : Formalism.MainNotions.Gaps.CC.host_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:40.724157+00:00
 -- url     : https://prove2.me/theorems/6866aa0c-3765-5d51-8be4-32d6c3fa451c

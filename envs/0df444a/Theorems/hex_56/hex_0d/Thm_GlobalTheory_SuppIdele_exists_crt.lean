@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0d.Thm_GlobalTheory_SuppIdele_exists_crt
 -- name    : GlobalTheory.SuppIdele.exists_crt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:43.649157+00:00
 -- url     : https://prove2.me/theorems/560d1e3f-fef5-588b-bae9-01db8f5c0004

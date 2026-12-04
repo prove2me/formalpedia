@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_26.Thm_GlobalTheory_AdelicScalar_pet_eq
 -- name    : GlobalTheory.AdelicScalar.pet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:46:48.355186+00:00
 -- url     : https://prove2.me/theorems/f92662fb-2ef2-599a-a868-971f882eabe4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_76.Thm_GlobalTheory_PrimitiveOverValuationRing_exists_geometric_point
 -- name    : GlobalTheory.PrimitiveOverValuationRing.exists_geometric_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:38:09.821155+00:00
 -- url     : https://prove2.me/theorems/5376121e-0d56-5b90-ac34-939be5fd1495

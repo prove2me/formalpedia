@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2d.Thm_Formalism_L2_Ker_psi_monomial
 -- name    : Formalism.L2.Ker.psi_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:59:43.579801+00:00
 -- url     : https://prove2.me/theorems/e02df266-87fa-5746-b9da-216153278064

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_03.Thm_GlobalTheory_powDeg_diagonal_action
 -- name    : GlobalTheory.powDeg_diagonal_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:47:27.410088+00:00
 -- url     : https://prove2.me/theorems/f603865f-929f-5241-b92b-2e725ed3c071

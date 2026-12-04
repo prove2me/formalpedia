@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bd.Thm_GlobalTheory_ZH_IntegralSum_mk_cpt
 -- name    : GlobalTheory.ZH.IntegralSum.mk_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:04.967365+00:00
 -- url     : https://prove2.me/theorems/c9bd8c6e-668e-5c3e-b72b-c6cfd42153ea

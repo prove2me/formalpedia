@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_07.Thm_Formalism_FourierDecayAlt_P_CutMP_ContPf_eS_comm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ContPf.eS_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:38.087354+00:00
 -- url     : https://prove2.me/theorems/1f079b9d-55c0-5b2d-8b13-8cbcd5f19533

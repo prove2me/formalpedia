@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9a.Thm_GlobalTheory_T_exists_section_ne_zero_fibre_of_generic_section
 -- name    : GlobalTheory.T.exists_section_ne_zero_fibre_of_generic_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:38.607+00:00
 -- url     : https://prove2.me/theorems/fe9ab426-3c3c-5ec1-92eb-de3da9c4e6c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3c.Thm_GlobalTheory_T_measure_fundamentalDomain_lt_of_deepPoint_bound
 -- name    : GlobalTheory.T.measure_fundamentalDomain_lt_of_deepPoint_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:09:11.833709+00:00
 -- url     : https://prove2.me/theorems/bb3c45c5-7b76-52da-b271-46148e514ab1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_45.Thm_GlobalTheory_Cyc_UnitGen_fixed_RW
 -- name    : GlobalTheory.Cyc.UnitGen.fixed_RW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:42:07.647196+00:00
 -- url     : https://prove2.me/theorems/4a457e07-c880-539b-9acd-6242f7da54de

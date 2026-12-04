@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d7.Thm_Formalism_FourierDecayAlt_P_raising_cell
 -- name    : Formalism.FourierDecayAlt.P.raising_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:44:32.356382+00:00
 -- url     : https://prove2.me/theorems/c4d70bba-77b7-5193-8381-ad517f34eb60

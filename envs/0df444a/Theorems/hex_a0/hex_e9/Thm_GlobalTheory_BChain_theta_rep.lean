@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e9.Thm_GlobalTheory_BChain_theta_rep
 -- name    : GlobalTheory.BChain.theta_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:26:57.437247+00:00
 -- url     : https://prove2.me/theorems/a0e9a055-0d04-5950-b173-2efa350343c8

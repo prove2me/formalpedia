@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c5.Thm_GlobalTheory_Mem_exists_hcParam_std
 -- name    : GlobalTheory.Mem.exists_hcParam_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:29.065308+00:00
 -- url     : https://prove2.me/theorems/b6c557ba-0713-5557-9c17-fdd7f6733263

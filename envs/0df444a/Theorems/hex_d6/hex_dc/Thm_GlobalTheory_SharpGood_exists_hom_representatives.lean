@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_dc.Thm_GlobalTheory_SharpGood_exists_hom_representatives
 -- name    : GlobalTheory.SharpGood.exists_hom_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:27.591496+00:00
 -- url     : https://prove2.me/theorems/d6dc7e18-ff8d-5874-8abf-5b2ff6136265

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_16.Thm_GlobalTheory_Proof_latticeSandwich_of_latticeNormalForm_mem_nfLat
 -- name    : GlobalTheory.Proof.latticeSandwich_of_latticeNormalForm.mem_nfLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:29.531517+00:00
 -- url     : https://prove2.me/theorems/9b16c0ed-97d5-5050-90a0-f73529b00390

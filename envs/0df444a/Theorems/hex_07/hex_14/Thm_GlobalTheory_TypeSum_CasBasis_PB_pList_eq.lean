@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_14.Thm_GlobalTheory_TypeSum_CasBasis_PB_pList_eq
 -- name    : GlobalTheory.TypeSum.CasBasis.PB.pList_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:34.719421+00:00
 -- url     : https://prove2.me/theorems/07146667-0775-5e1d-8b7c-0f9e6a8a9b9a

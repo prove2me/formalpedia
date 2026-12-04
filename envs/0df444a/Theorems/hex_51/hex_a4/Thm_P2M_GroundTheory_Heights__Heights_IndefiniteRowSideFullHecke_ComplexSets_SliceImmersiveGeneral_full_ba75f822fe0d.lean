@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a4.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_SliceImmersiveGeneral_full_ba75f822fe0d
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_SliceImmersiveGeneral_full_ba75f822fe0d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:59.757339+00:00
 -- url     : https://prove2.me/theorems/51a41aa9-0155-58fe-b909-a3b9067021ef

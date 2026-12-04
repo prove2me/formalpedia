@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a4.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_idem_sum_zero
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.idem_sum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:18.515503+00:00
 -- url     : https://prove2.me/theorems/8ca4c5ce-1a92-59d4-b5ea-f3cc69759d95

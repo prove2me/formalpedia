@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d5.Thm_GlobalTheory_TowerAlg_closedPoint_mem_range
 -- name    : GlobalTheory.TowerAlg.closedPoint_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:29.953155+00:00
 -- url     : https://prove2.me/theorems/1bd5413c-97e0-5d7a-9450-7fc5d89ec5b2

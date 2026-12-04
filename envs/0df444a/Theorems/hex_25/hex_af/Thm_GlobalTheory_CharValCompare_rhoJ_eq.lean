@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_af.Thm_GlobalTheory_CharValCompare_rhoJ_eq
 -- name    : GlobalTheory.CharValCompare.rhoJ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:35.258673+00:00
 -- url     : https://prove2.me/theorems/25af6c05-7806-5352-9292-a67e1699dade

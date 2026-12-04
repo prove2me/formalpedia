@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_50.Thm_Formalism_FourierDecayAlt_P_PBF_pic_mem_K0C
 -- name    : Formalism.FourierDecayAlt.P.PBF.pic_mem_K0C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:45.747191+00:00
 -- url     : https://prove2.me/theorems/2950e6e0-f07a-5880-8c4b-be3141acb2e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_dc.Thm_GlobalTheory_ThetaFrameCompare_isoMaps_mulSec
 -- name    : GlobalTheory.ThetaFrameCompare.isoMaps_mulSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:02.19854+00:00
 -- url     : https://prove2.me/theorems/c1dc2f0d-213a-510b-8d71-4a6636849aaf

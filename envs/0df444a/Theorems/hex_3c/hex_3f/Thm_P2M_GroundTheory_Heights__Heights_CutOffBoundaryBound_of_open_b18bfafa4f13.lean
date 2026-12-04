@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3f.Thm_P2M_GroundTheory_Heights__Heights_CutOffBoundaryBound_of_open_b18bfafa4f13
 -- name    : P2M_GroundTheory_Heights__Heights_CutOffBoundaryBound_of_open_b18bfafa4f13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:42:05.5457+00:00
 -- url     : https://prove2.me/theorems/3c3f0b29-a867-5d36-971f-43e8ecb9cf99

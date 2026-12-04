@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ea.Thm_GlobalTheory_ArcOfPoint_val_of_genRel_id
 -- name    : GlobalTheory.ArcOfPoint.val_of_genRel_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:49:05.653257+00:00
 -- url     : https://prove2.me/theorems/78ea04a7-ddf2-51f1-b1d6-a3bc397c0598

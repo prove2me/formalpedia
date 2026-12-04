@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b0.Thm_GlobalTheory_T_exists_integral_nthRoot_testModel_point
 -- name    : GlobalTheory.T.exists_integral_nthRoot_testModel_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:46.304655+00:00
 -- url     : https://prove2.me/theorems/deb069dd-7dc8-54c9-90ba-20c4785c36d1

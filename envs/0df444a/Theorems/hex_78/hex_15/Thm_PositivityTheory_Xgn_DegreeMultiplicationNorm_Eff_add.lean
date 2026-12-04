@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_15.Thm_PositivityTheory_Xgn_DegreeMultiplicationNorm_Eff_add
 -- name    : PositivityTheory.Xgn.DegreeMultiplicationNorm.Eff.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:45:14.995934+00:00
 -- url     : https://prove2.me/theorems/7815cc29-6bc5-513c-a72e-c11a41ec8f4d

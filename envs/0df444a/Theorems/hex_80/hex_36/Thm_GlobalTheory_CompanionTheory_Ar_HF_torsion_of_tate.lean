@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_36.Thm_GlobalTheory_CompanionTheory_Ar_HF_torsion_of_tate
 -- name    : GlobalTheory.CompanionTheory.Ar.HF.torsion_of_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:45:48.738901+00:00
 -- url     : https://prove2.me/theorems/8036b9b3-01dc-5011-a5ad-a004262f29f0

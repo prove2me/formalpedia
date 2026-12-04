@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_62.Thm_Formalism_L2_Col_levU_open
 -- name    : Formalism.L2.Col.levU_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:58:38.997618+00:00
 -- url     : https://prove2.me/theorems/8662b90a-5a78-514b-999e-656908bd8622

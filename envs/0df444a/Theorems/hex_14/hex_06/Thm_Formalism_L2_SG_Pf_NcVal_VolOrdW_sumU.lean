@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_06.Thm_Formalism_L2_SG_Pf_NcVal_VolOrdW_sumU
 -- name    : Formalism.L2.SG.Pf.NcVal.VolOrdW.sumU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:26.02686+00:00
 -- url     : https://prove2.me/theorems/1406a6a5-05fa-5087-9c1f-098c4ef7820b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3f.Thm_GlobalTheory_T_exists_semiAbelian_split_cubical_extension_closure
 -- name    : GlobalTheory.T.exists_semiAbelian_split_cubical_extension_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:53.410155+00:00
 -- url     : https://prove2.me/theorems/573f4dba-220c-5841-9cc9-3713f42cd169

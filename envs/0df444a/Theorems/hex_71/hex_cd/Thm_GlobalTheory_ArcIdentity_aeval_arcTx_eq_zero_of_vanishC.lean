@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cd.Thm_GlobalTheory_ArcIdentity_aeval_arcTx_eq_zero_of_vanishC
 -- name    : GlobalTheory.ArcIdentity.aeval_arcTx_eq_zero_of_vanishC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:51.129439+00:00
 -- url     : https://prove2.me/theorems/71cd7a67-550d-515d-8dac-ec8ddddeb21f

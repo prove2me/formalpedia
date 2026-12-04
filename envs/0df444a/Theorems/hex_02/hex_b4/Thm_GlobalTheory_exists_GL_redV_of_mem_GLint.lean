@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b4.Thm_GlobalTheory_exists_GL_redV_of_mem_GLint
 -- name    : GlobalTheory.exists_GL_redV_of_mem_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:44.280166+00:00
 -- url     : https://prove2.me/theorems/02b479d8-a593-5946-8a63-ee81b5369ee3

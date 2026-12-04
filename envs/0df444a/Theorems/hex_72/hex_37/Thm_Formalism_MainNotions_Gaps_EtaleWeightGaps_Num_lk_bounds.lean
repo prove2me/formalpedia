@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_37.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Num_lk_bounds
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Num.lk_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:45:23.402239+00:00
 -- url     : https://prove2.me/theorems/7237c6cc-ce66-57d9-8293-df57bfc4d1af

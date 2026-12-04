@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_34.Thm_GlobalTheory_ColPeriod_levelPrimes
 -- name    : GlobalTheory.ColPeriod.levelPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:08:21.485552+00:00
 -- url     : https://prove2.me/theorems/bd34022c-0c58-527d-a850-6c348d1bae7a

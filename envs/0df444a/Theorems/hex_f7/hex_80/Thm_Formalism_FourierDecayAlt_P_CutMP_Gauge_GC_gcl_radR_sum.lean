@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_80.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gcl_radR_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gcl_radR_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:11.648495+00:00
 -- url     : https://prove2.me/theorems/f78007c3-d8f7-563d-a94d-e9d8ae6bb536

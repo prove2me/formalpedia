@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3c.Thm_GlobalTheory_TorsionTranslation_exists_gen_mulA
 -- name    : GlobalTheory.TorsionTranslation.exists_gen_mulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:18.583156+00:00
 -- url     : https://prove2.me/theorems/443cbde8-cd52-5a31-8ef3-004eced53c26

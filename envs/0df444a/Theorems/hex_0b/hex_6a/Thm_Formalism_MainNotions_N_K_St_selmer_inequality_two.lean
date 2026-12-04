@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6a.Thm_Formalism_MainNotions_N_K_St_selmer_inequality_two
 -- name    : Formalism.MainNotions.N.K.St.selmer_inequality_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T19:08:01.360178+00:00
 -- url     : https://prove2.me/theorems/0b6aff3c-7f0e-5c9a-9168-e99dcb2a5db5

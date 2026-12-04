@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_df.Thm_Formalism_L2_SG_Pf_AlTieLG_idem_iff_notPrime
 -- name    : Formalism.L2.SG.Pf.AlTieLG.idem_iff_notPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:09.526238+00:00
 -- url     : https://prove2.me/theorems/65df5f5d-13bd-5f5a-a59c-484fbdabd67b

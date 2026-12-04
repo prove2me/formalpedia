@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d0.Thm_GlobalTheory_WtSec_exists_app_of_isWt
 -- name    : GlobalTheory.WtSec.exists_app_of_isWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:16.33034+00:00
 -- url     : https://prove2.me/theorems/4cd04f3f-1a66-5b20-b296-70914929ef78

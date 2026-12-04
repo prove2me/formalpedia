@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a0.Thm_GlobalTheory_range_lvlOp_idemOf_eq_range_lvlPr_mul_V0E
 -- name    : GlobalTheory.range_lvlOp_idemOf_eq_range_lvlPr_mul_V0E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:11.332311+00:00
 -- url     : https://prove2.me/theorems/26a01e1f-792a-518a-9161-06988ab558d2

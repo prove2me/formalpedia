@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_66.Thm_Formalism_MainNotions_BridgeRowsGenus_cycGenus_of
 -- name    : Formalism.MainNotions.BridgeRowsGenus.cycGenus_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:21.936439+00:00
 -- url     : https://prove2.me/theorems/bd66643b-22fd-58a8-9a13-6913720a0bc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2d.Thm_GlobalTheory_T_isCMPairingFamily_of_polarisationDiagonal_complex
 -- name    : GlobalTheory.T.isCMPairingFamily_of_polarisationDiagonal_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:57.303151+00:00
 -- url     : https://prove2.me/theorems/0e2dd9a1-bf1d-5b8e-ae78-ddd041b5bd72

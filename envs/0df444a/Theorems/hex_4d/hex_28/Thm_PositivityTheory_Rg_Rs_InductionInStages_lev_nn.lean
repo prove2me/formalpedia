@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_28.Thm_PositivityTheory_Rg_Rs_InductionInStages_lev_nn
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.lev_nn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:42.895152+00:00
 -- url     : https://prove2.me/theorems/4d2840e1-1378-51f0-bfaa-b6253b9d0083

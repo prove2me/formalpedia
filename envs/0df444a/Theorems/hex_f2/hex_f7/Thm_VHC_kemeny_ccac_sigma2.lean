@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f7.Thm_VHC_kemeny_ccac_sigma2
 -- name    : VHC.kemeny_ccac_sigma2
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T20:50:27.301842+00:00
 -- url     : https://prove2.me/theorems/f2f74b41-d12f-50ee-8932-0ab3c04692d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2e.Thm_Formalism_FourierDecayAlt_P_PBG_pairJ_congrJ_left
 -- name    : Formalism.FourierDecayAlt.P.PBG.pairJ_congrJ_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:44:46.97715+00:00
 -- url     : https://prove2.me/theorems/ad2edfe2-4980-5b53-9552-33546f1a2c36

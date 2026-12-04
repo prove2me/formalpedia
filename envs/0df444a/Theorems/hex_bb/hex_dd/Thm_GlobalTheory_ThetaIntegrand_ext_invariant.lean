@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_dd.Thm_GlobalTheory_ThetaIntegrand_ext_invariant
 -- name    : GlobalTheory.ThetaIntegrand.ext_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:56:00.384714+00:00
 -- url     : https://prove2.me/theorems/bbdd1d03-175e-537c-a883-681d237cbb67

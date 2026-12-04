@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a6.Thm_GlobalTheory_SymFrame_isTwistPull_of_sym
 -- name    : GlobalTheory.SymFrame.isTwistPull_of_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:54.848888+00:00
 -- url     : https://prove2.me/theorems/76a693ba-f6ea-5d82-95c6-91588e4bd47e

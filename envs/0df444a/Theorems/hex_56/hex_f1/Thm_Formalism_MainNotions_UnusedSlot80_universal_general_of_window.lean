@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f1.Thm_Formalism_MainNotions_UnusedSlot80_universal_general_of_window
 -- name    : Formalism.MainNotions.UnusedSlot80.universal_general_of_window
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:41:18.157956+00:00
 -- url     : https://prove2.me/theorems/56f18f3e-ca3d-5025-ad9d-371946f5c21c

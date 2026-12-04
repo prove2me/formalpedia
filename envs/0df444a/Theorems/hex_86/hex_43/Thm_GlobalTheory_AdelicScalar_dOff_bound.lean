@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_43.Thm_GlobalTheory_AdelicScalar_dOff_bound
 -- name    : GlobalTheory.AdelicScalar.dOff_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:20:27.093899+00:00
 -- url     : https://prove2.me/theorems/8643ec8e-45ba-5caa-a3e5-06d0f841dbe7

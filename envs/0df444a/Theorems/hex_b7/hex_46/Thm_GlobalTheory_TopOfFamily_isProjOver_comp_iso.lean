@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_46.Thm_GlobalTheory_TopOfFamily_isProjOver_comp_iso
 -- name    : GlobalTheory.TopOfFamily.isProjOver_comp_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:44.586171+00:00
 -- url     : https://prove2.me/theorems/b746769c-50aa-50a5-9f79-bfba3b80f430

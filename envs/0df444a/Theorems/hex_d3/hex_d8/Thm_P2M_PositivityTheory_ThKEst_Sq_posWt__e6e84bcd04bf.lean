@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d8.Thm_P2M_PositivityTheory_ThKEst_Sq_posWt__e6e84bcd04bf
 -- name    : P2M_PositivityTheory_ThKEst_Sq_posWt__e6e84bcd04bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:32:52.977778+00:00
 -- url     : https://prove2.me/theorems/d3d81980-d53a-5900-a5f8-ecf56fff9750

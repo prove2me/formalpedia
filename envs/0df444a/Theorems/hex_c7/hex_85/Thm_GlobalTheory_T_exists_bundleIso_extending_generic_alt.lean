@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_85.Thm_GlobalTheory_T_exists_bundleIso_extending_generic_alt
 -- name    : GlobalTheory.T.exists_bundleIso_extending_generic_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:20.396843+00:00
 -- url     : https://prove2.me/theorems/c78536a1-6a35-5a7d-8274-7db861cf540f

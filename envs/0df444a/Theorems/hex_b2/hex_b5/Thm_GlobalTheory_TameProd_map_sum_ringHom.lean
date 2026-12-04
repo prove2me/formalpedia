@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b5.Thm_GlobalTheory_TameProd_map_sum_ringHom
 -- name    : GlobalTheory.TameProd.map_sum_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:42.020082+00:00
 -- url     : https://prove2.me/theorems/b2b51e42-3d94-5a3a-afda-9c87870bb449

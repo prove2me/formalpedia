@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6a.Thm_GlobalTheory_UnifEvery_span_ne
 -- name    : GlobalTheory.UnifEvery.span_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:42.604941+00:00
 -- url     : https://prove2.me/theorems/d76a869d-b82f-5fae-90b3-a4cc5a36c417

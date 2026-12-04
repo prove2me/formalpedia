@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_42.Thm_Formalism_FourierDecayAlt_P_PBG_rho_AA
 -- name    : Formalism.FourierDecayAlt.P.PBG.rho_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:34.926562+00:00
 -- url     : https://prove2.me/theorems/c9428ddb-3fb1-5b2d-a60d-9aed21ed5463

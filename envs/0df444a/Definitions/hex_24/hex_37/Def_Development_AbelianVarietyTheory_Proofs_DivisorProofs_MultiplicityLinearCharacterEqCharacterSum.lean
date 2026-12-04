@@ -1,0 +1,30 @@
+-- Prove2me | Definitions.hex_24.hex_37.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiplicityLinearCharacterEqCharacterSum
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiplicityLinearCharacterEqCharacterSum
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-04T00:57:50.755888+00:00
+-- url     : https://prove2.me/theorems/24370efd-d1dd-5d79-b59f-e0e4be2c2521
+-- title:
+--   Multiplicity Linear Character Eq Character Sum
+-- statement:
+--   Definitions and structural lemmas for Multiplicity Linear Character Eq Character Sum, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MultiplicityLinearCharacterEqCharacterSum.lean
+
+import Mathlib
+import Definitions.hex_5d.hex_ce.Def_Formalism_LocalToGlobal_IndefiniteReal_CxPass
+import Definitions.hex_97.hex_96.Def_Formalism_LocalToGlobal_Divisibility_GoodPartHermitianSpec
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.L2.DIV NumberField Module
+noncomputable section
+namespace GlobalTheory.multiplicity_linearCharacter_eq_characterSum
+end GlobalTheory.multiplicity_linearCharacter_eq_characterSum
+
+

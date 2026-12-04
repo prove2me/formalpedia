@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3d.Thm_GlobalTheory_T_norm_satake_le_of_unitary_spherical_GL
 -- name    : GlobalTheory.T.norm_satake_le_of_unitary_spherical_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:16:56.853053+00:00
 -- url     : https://prove2.me/theorems/193dd290-666d-5230-8463-71cf346303e6

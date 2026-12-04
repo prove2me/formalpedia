@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6d.Thm_PositivityTheory_ThKW_SplitChar_singleV_mul
 -- name    : PositivityTheory.ThKW.SplitChar.singleV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:18.840712+00:00
 -- url     : https://prove2.me/theorems/036d6b22-6c12-5113-bddf-63a78828e257

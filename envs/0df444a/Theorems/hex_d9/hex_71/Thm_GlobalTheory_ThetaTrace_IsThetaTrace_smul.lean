@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_71.Thm_GlobalTheory_ThetaTrace_IsThetaTrace_smul
 -- name    : GlobalTheory.ThetaTrace.IsThetaTrace.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:24:02.643217+00:00
 -- url     : https://prove2.me/theorems/d971a303-4800-57be-af8b-9bc580bf6f3e

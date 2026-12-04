@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0f.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_hpkEx_holds
 -- name    : Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.hpkEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:48:54.375951+00:00
 -- url     : https://prove2.me/theorems/820f0df2-adcc-521c-9a36-e3f86cda2730

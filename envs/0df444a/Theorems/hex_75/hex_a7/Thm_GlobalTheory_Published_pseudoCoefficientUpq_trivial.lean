@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a7.Thm_GlobalTheory_Published_pseudoCoefficientUpq_trivial
 -- name    : GlobalTheory.Published.pseudoCoefficientUpq_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:46.87214+00:00
 -- url     : https://prove2.me/theorems/75a73aec-1f40-5dfa-b9e6-78a1a8be565e

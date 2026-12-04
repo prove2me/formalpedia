@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_89.Thm_GroundTheory_Automorphic_AutomorphicForm_contDiff_archQuad
 -- name    : GroundTheory.Automorphic.AutomorphicForm.contDiff_archQuad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:36:43.216724+00:00
 -- url     : https://prove2.me/theorems/4b892973-4589-594f-ae4d-0bb57dc4ef1c

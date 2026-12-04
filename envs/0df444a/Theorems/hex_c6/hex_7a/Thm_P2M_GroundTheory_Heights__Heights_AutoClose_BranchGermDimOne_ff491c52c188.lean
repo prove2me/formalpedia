@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7a.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_BranchGermDimOne_ff491c52c188
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_BranchGermDimOne_ff491c52c188
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:41:17.37918+00:00
 -- url     : https://prove2.me/theorems/c67a467e-b4ca-59ad-a680-1bff6b2d9e42

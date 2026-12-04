@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_33.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_eK_mul_fK
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.eK_mul_fK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:41:06.071445+00:00
 -- url     : https://prove2.me/theorems/a4331160-bb4b-49a7-a62a-ece2ae6e3149

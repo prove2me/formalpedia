@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_76.Thm_PositivityTheory_ThKG_pure_eq_pureA
 -- name    : PositivityTheory.ThKG.pure_eq_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:20:55.718494+00:00
 -- url     : https://prove2.me/theorems/a97664d2-19fd-51ee-951d-c8ce5f6d05b4

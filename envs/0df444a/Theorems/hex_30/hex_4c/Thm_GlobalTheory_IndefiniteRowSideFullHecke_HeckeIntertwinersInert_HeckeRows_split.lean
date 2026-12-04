@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4c.Thm_GlobalTheory_IndefiniteRowSideFullHecke_HeckeIntertwinersInert_HeckeRows_split
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.HeckeIntertwinersInert.HeckeRows.split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:48:32.114469+00:00
 -- url     : https://prove2.me/theorems/304c8b51-0fc7-5ace-a162-e0202c12bdfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0e.Thm_GlobalTheory_OntoChain_thetaOp_srcGood
 -- name    : GlobalTheory.OntoChain.thetaOp_srcGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:46:40.651445+00:00
 -- url     : https://prove2.me/theorems/cc0ea7e3-e632-5a54-9a25-53c5457adad9

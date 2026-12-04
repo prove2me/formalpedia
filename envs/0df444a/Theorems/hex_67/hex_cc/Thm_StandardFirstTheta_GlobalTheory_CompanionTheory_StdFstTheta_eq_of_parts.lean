@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cc.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_eq_of_parts
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.eq_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:17.549208+00:00
 -- url     : https://prove2.me/theorems/67ccecf0-171d-5e28-bbdc-8ab3d35674b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_16.Thm_GlobalTheory_T_exists_provA_discreteSeries_archimedeanRallis
 -- name    : GlobalTheory.T.exists_provA_discreteSeries_archimedeanRallis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:40:38.728652+00:00
 -- url     : https://prove2.me/theorems/fe167212-0792-548d-8f2e-065a0e08471d

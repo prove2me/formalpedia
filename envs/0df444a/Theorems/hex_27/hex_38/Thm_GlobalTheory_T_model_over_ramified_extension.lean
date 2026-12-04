@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_38.Thm_GlobalTheory_T_model_over_ramified_extension
 -- name    : GlobalTheory.T.model_over_ramified_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:18:11.726465+00:00
 -- url     : https://prove2.me/theorems/273880a9-9724-5133-99c7-dc8a53814d1a

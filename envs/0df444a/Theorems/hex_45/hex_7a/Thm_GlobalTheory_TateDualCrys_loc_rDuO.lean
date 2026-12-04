@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7a.Thm_GlobalTheory_TateDualCrys_loc_rDuO
 -- name    : GlobalTheory.TateDualCrys.loc_rDuO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:18.316342+00:00
 -- url     : https://prove2.me/theorems/457a54b1-cded-52f5-8342-aee05e8deac7

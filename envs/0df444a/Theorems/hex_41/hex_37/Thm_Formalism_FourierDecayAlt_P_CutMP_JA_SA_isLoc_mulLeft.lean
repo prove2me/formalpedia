@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_37.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_isLoc_mulLeft
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.isLoc_mulLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:18.652189+00:00
 -- url     : https://prove2.me/theorems/4137a0cf-8da6-5dab-9ebb-08eea2a11397

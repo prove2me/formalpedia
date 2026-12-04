@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b2.Thm_PositivityTheory_ThKEnd_Orth_th_bd
 -- name    : PositivityTheory.ThKEnd.Orth.th_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:21.616648+00:00
 -- url     : https://prove2.me/theorems/cab2daf0-1a45-5b00-a1b6-6f5731a039c1

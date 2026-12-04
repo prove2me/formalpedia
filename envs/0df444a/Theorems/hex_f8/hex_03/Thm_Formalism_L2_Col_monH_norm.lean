@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_03.Thm_Formalism_L2_Col_monH_norm
 -- name    : Formalism.L2.Col.monH_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:03:20.641602+00:00
 -- url     : https://prove2.me/theorems/f80360d3-0c62-5898-bea6-6ea78ad8a2ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_de.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RadTA_VV_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RadTA.VV_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:03:58.871352+00:00
 -- url     : https://prove2.me/theorems/c1de3d53-e131-5b4f-bf7f-1d6125cc8b8d

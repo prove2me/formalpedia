@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3d.Thm_GlobalTheory_T_kTriv_of_geometric_points_and_tangents
 -- name    : GlobalTheory.T.kTriv_of_geometric_points_and_tangents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:05.260532+00:00
 -- url     : https://prove2.me/theorems/b03de097-6831-50e4-86d2-ceb9f568dc9d

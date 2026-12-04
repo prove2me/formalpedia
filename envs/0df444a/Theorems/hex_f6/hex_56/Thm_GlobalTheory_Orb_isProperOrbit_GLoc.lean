@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_56.Thm_GlobalTheory_Orb_isProperOrbit_GLoc
 -- name    : GlobalTheory.Orb.isProperOrbit_GLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:24:01.067975+00:00
 -- url     : https://prove2.me/theorems/f65635b2-2425-5db0-a3ac-ea2528306916

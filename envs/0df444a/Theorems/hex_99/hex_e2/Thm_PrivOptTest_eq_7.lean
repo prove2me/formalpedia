@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e2.Thm_PrivOptTest_eq_7
 -- name    : PrivOptTest.eq_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:59:21.597788+00:00
 -- url     : https://prove2.me/theorems/99e269c9-5a09-4346-adc2-9189c3f39e5b

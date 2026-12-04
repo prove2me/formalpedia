@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_72.Thm_OAI_Computability_MultitapeWeakETH_NativeGrid_descriptor_replay
 -- name    : OAI.Computability.MultitapeWeakETH.NativeGrid.descriptor_replay
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T19:40:58.830735+00:00
 -- url     : https://prove2.me/theorems/0b720aec-bdd5-50ed-a2fe-b9b154dafda2

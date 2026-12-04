@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_31.Thm_GlobalTheory_T_exists_polarisationForm_of_lineBundle
 -- name    : GlobalTheory.T.exists_polarisationForm_of_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:40:03.169069+00:00
 -- url     : https://prove2.me/theorems/0c31d581-0da2-54ef-bc97-2afe48696803

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_06.Thm_GlobalTheory_StdCharWeilDatum_norm_psi_fin
 -- name    : GlobalTheory.StdCharWeilDatum.norm_psi_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:23.746159+00:00
 -- url     : https://prove2.me/theorems/37061431-e2c3-5d5b-9b20-e85181fb077b

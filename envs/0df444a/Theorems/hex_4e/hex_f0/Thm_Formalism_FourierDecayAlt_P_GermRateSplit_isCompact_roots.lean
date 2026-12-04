@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_4e.hex_f0.Thm_Formalism_FourierDecayAlt_P_GermRateSplit_isCompact_roots
+-- name    : Formalism.FourierDecayAlt.P.GermRateSplit.isCompact_roots
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-04T00:19:40.618118+00:00
+-- url     : https://prove2.me/theorems/4ef08b70-b304-5c6f-be3d-2876f0734e1f
+-- title:
+--   Germ Rate Split: is Compact roots
+-- statement:
+--   The Germ Rate Split construction uses the is Compact roots property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/IsCompactRoots.lean#L15-L28
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/IsCompactRoots.lean#L15-L28
+
+import Definitions.hex_36.hex_73.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_Lam1
+import Definitions.hex_b8.hex_cc.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_IsCompactRoots
+import Theorems.hex_e6.hex_1d.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_L3_Lam1
+import Theorems.hex_68.hex_a9.Thm_Formalism_FourierDecayAlt_P_Mx6_L3_Lam1
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.GermRateSplit
+open Formalism.FourierDecayAlt Finset Filter Topology MeasureTheory NumberField
+open scoped ComplexConjugate InnerProductSpace
+noncomputable section
+
+theorem Formalism.FourierDecayAlt.P.GermRateSplit.isCompact_roots (n : ℕ) (hn : 0 < n) (K : Set ℂ) (hK : IsCompact K) :
+    IsCompact {z : ℂ | z ^ n ∈ K} := by sorry

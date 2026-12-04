@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6b.Thm_VHC_young_ccav
 -- name    : VHC.young_ccav
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T17:38:56.266515+00:00
 -- url     : https://prove2.me/theorems/4a6bcd6d-f724-5fb7-9cc4-fcc2cb644fbe

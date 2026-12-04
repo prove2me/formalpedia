@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_06.Thm_GlobalTheory_Unfold_StdDual_decomp
 -- name    : GlobalTheory.Unfold.StdDual.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:05.793686+00:00
 -- url     : https://prove2.me/theorems/4706bcf6-8218-5b91-84c5-05ab2901886e

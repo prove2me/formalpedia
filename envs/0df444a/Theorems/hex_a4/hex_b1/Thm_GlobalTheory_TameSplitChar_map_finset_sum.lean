@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b1.Thm_GlobalTheory_TameSplitChar_map_finset_sum
 -- name    : GlobalTheory.TameSplitChar.map_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:38.506208+00:00
 -- url     : https://prove2.me/theorems/a4b14e3e-b12a-550f-95ab-16d1a10ce95b

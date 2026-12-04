@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e9.Thm_GlobalTheory_TameQuot_eq_zero_of_unram
 -- name    : GlobalTheory.TameQuot.eq_zero_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:37:03.64063+00:00
 -- url     : https://prove2.me/theorems/bde994e3-eb38-5b0e-9ecc-6764a06e375b

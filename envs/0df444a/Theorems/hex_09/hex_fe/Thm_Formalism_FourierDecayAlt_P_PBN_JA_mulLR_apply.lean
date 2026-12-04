@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_fe.Thm_Formalism_FourierDecayAlt_P_PBN_JA_mulLR_apply
 -- name    : Formalism.FourierDecayAlt.P.PBN.JA.mulLR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:38.333442+00:00
 -- url     : https://prove2.me/theorems/09fe711f-a537-595c-86dd-ce33497b9dc6

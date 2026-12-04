@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_cc.Thm_GlobalTheory_ArcTheta_nonempty_thetaDat
 -- name    : GlobalTheory.ArcTheta.nonempty_thetaDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:14:12.321825+00:00
 -- url     : https://prove2.me/theorems/1dcc6f42-cbe4-541e-820b-0c6558fb95cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_72.Thm_GlobalTheory_WeilDeligne_MonodromyThm_exists_open_normal
 -- name    : GlobalTheory.WeilDeligne.MonodromyThm.exists_open_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:23.320732+00:00
 -- url     : https://prove2.me/theorems/9f72fbfb-7ec7-5a12-b76f-731fbb7b618a

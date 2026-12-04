@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_69.Thm_Formalism_L2_Ker_hk_valued
 -- name    : Formalism.L2.Ker.hk_valued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:14.427621+00:00
 -- url     : https://prove2.me/theorems/906953bf-cc1a-57d9-9195-ed80de4bc5f6

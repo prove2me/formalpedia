@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bd.Thm_GlobalTheory_BasisUniv_eig_iff
 -- name    : GlobalTheory.BasisUniv.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:05:47.702885+00:00
 -- url     : https://prove2.me/theorems/03bd88ef-39dd-5619-be5c-1b00e96f00a2

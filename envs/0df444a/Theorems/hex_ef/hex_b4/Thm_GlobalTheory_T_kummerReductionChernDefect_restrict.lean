@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b4.Thm_GlobalTheory_T_kummerReductionChernDefect_restrict
 -- name    : GlobalTheory.T.kummerReductionChernDefect_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T01:44:40.741634+00:00
 -- url     : https://prove2.me/theorems/efb45e31-1aa0-51b3-809e-fd93297f151f

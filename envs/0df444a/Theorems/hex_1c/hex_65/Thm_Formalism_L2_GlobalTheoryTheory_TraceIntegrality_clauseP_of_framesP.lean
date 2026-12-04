@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_65.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_clauseP_of_framesP
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.clauseP_of_framesP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:04:58.797912+00:00
 -- url     : https://prove2.me/theorems/1c65d96d-5d32-4534-9203-50ae4e3566bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ae.Thm_GlobalTheory_TrueChars_valTw_ne_zero
 -- name    : GlobalTheory.TrueChars.valTw_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:16.333919+00:00
 -- url     : https://prove2.me/theorems/c4ae4650-0580-5c28-bb64-429d76837fdb

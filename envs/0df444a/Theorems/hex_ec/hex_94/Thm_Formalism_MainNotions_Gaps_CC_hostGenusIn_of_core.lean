@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_94.Thm_Formalism_MainNotions_Gaps_CC_hostGenusIn_of_core
 -- name    : Formalism.MainNotions.Gaps.CC.hostGenusIn_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:27:16.43016+00:00
 -- url     : https://prove2.me/theorems/ec94e258-a444-534c-8bdc-9bcfb7aea068

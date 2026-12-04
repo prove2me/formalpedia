@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for TaoFivePrimes.rosser_schoenfeld_product_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @chstdu
 -- created : 2026-09-22T07:37:02.554286+00:00
 -- url     : https://prove2.me/submissions/68c4421e-a57b-4786-83f3-a1a22bc0678b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_21.hex_a3.Thm_TaoFivePrimes_rosser_schoenfeld_product_bound_finite
 import Theorems.hex_18.hex_ef.Thm_TaoFivePrimes_rosser_schoenfeld_product_bound_to_1e8

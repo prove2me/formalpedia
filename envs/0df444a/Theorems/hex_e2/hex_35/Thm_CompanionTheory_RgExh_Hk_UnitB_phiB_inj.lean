@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_35.Thm_CompanionTheory_RgExh_Hk_UnitB_phiB_inj
 -- name    : CompanionTheory.RgExh.Hk.UnitB.phiB_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:21.288944+00:00
 -- url     : https://prove2.me/theorems/e235dd81-6323-592c-9a1a-3e30fd6813e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f3.Thm_OAI_Computability_MultitapeWeakETH_NativeGrid_terminal_enumeration
 -- name    : OAI.Computability.MultitapeWeakETH.NativeGrid.terminal_enumeration
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T19:39:45.399086+00:00
 -- url     : https://prove2.me/theorems/26f362f7-8889-5eed-baf6-3e0a9fa7f128

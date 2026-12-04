@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_72.Thm_GlobalTheory_SpehInfChar_Eop_leviEmb_eq_zero
 -- name    : GlobalTheory.SpehInfChar.Eop_leviEmb_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:45:33.20161+00:00
 -- url     : https://prove2.me/theorems/5b729cea-40a9-51c4-9e3d-cd6b3a5e55b7

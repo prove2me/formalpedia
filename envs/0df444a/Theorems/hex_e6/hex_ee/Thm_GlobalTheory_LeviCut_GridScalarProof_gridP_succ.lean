@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ee.Thm_GlobalTheory_LeviCut_GridScalarProof_gridP_succ
 -- name    : GlobalTheory.LeviCut.GridScalarProof.gridP_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:47.678635+00:00
 -- url     : https://prove2.me/theorems/e6eea6db-6d27-5c1f-947d-845dd5fe4274

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6d.Thm_GlobalTheory_ModelUniqueChecks_existsUnique_map
 -- name    : GlobalTheory.ModelUniqueChecks.existsUnique_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:31:22.730944+00:00
 -- url     : https://prove2.me/theorems/516dde77-f654-5178-b787-004f6b193e1e

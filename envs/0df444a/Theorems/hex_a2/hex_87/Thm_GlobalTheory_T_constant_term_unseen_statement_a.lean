@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_87.Thm_GlobalTheory_T_constant_term_unseen_statement_a
 -- name    : GlobalTheory.T.constant_term_unseen_statement_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:24.235183+00:00
 -- url     : https://prove2.me/theorems/a287b702-8cf4-5d8b-acb1-547795bab848

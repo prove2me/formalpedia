@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ce.Thm_GlobalTheory_T_exists_compatible_sections_thickenings_localRing
 -- name    : GlobalTheory.T.exists_compatible_sections_thickenings_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:13.004759+00:00
 -- url     : https://prove2.me/theorems/d8ce58ec-c8a9-5736-be1c-6ce4e2f1ad7a

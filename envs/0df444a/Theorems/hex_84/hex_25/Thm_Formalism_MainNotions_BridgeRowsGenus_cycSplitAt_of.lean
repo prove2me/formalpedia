@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_25.Thm_Formalism_MainNotions_BridgeRowsGenus_cycSplitAt_of
 -- name    : Formalism.MainNotions.BridgeRowsGenus.cycSplitAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:40.954606+00:00
 -- url     : https://prove2.me/theorems/8425bcf0-b2d7-51fc-bd43-fa9153e4f653

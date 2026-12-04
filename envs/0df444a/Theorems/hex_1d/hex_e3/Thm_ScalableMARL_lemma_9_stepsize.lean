@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e3.Thm_ScalableMARL_lemma_9_stepsize
 -- name    : ScalableMARL.lemma_9_stepsize
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:47:36.50919+00:00
 -- url     : https://prove2.me/theorems/1de3efee-ad69-45e5-9894-ef729d375df2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6f.Thm_GlobalTheory_ThK_UnipDom_MatEq_incV_smul
 -- name    : GlobalTheory.ThK.UnipDom.MatEq.incV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:25:12.271979+00:00
 -- url     : https://prove2.me/theorems/296f86be-7227-50a9-9940-209eacc3bc14

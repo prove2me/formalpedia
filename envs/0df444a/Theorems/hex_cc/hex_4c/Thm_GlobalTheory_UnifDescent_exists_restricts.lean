@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4c.Thm_GlobalTheory_UnifDescent_exists_restricts
 -- name    : GlobalTheory.UnifDescent.exists_restricts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:37.893132+00:00
 -- url     : https://prove2.me/theorems/cc4c8dfa-d43f-5c58-a3f1-5c56d7d19a5b

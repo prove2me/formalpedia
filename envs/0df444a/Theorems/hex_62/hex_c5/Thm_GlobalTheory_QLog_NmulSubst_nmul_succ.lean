@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c5.Thm_GlobalTheory_QLog_NmulSubst_nmul_succ
 -- name    : GlobalTheory.QLog.NmulSubst.nmul_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:18.677313+00:00
 -- url     : https://prove2.me/theorems/62c5bde3-29f8-5295-8723-08a7733dfa2c

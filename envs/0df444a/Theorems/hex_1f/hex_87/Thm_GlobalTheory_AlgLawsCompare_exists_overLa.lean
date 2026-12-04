@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_87.Thm_GlobalTheory_AlgLawsCompare_exists_overLa
 -- name    : GlobalTheory.AlgLawsCompare.exists_overLa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:44:33.889958+00:00
 -- url     : https://prove2.me/theorems/1f87e2de-5f00-56f0-85f1-99ca87bc71af

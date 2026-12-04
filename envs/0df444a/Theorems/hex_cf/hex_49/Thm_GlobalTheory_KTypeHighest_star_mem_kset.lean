@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_49.Thm_GlobalTheory_KTypeHighest_star_mem_kset
 -- name    : GlobalTheory.KTypeHighest.star_mem_kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:41.210207+00:00
 -- url     : https://prove2.me/theorems/cf49655b-4955-5f00-940a-d9124c51be49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_79.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_FFS_form_adjoint_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.FFS.form_adjoint_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:29.573101+00:00
 -- url     : https://prove2.me/theorems/8279bf23-36f1-5245-97a3-4fdd6bac1105

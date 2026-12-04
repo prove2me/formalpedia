@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutHL.headLetter_of_rest
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T03:08:52.388001+00:00
+-- url     : https://prove2.me/submissions/2a1d5493-eee3-4544-ae6c-b6b697eaf112
+
+import Definitions.hex_7f.hex_6b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHLNf
+import Definitions.hex_db.hex_f4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHLFrozen
+import Definitions.hex_83.hex_44.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHLAsm
+import Theorems.hex_03.hex_f9.Thm_Formalism_FourierDecayAlt_P_CutHL_frozen_V_identity
+import Theorems.hex_4f.hex_10.Thm_Formalism_FourierDecayAlt_P_CutHL_frozen_X_identity
+import Theorems.hex_ce.hex_e7.Thm_Formalism_FourierDecayAlt_P_CutHL_headLetter_of_open
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutHL
+namespace Formalism.FourierDecayAlt.P.CutHL
+theorem _root_.solution (hL : LeftActionRuleAtBasePoint) (hT : TorusDirectionAtBasePoint) (hSL : ConjugateActionRuleAtBasePoint) (hST : ConjugateTorusDirectionAtBasePoint)
+    (hPP : PlusPosOfParts) (hPZ : PlusZeroOfParts) (hMP : MinusPosOfParts) (hMZ : MinusZeroOfParts) :
+    LevelPointCoordinates.HeadLetter :=
+  headLetter_of_open hL hT hSL hST frozen_X_identity frozen_V_identity hPP hPZ hMP hMZ
+end Formalism.FourierDecayAlt.P.CutHL

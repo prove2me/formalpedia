@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_41.Thm_GlobalTheory_LowTypeDetermined_continuous_garding
 -- name    : GlobalTheory.LowTypeDetermined.continuous_garding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:39.553371+00:00
 -- url     : https://prove2.me/theorems/f9417a17-b9e3-567c-b41d-a3abc4c11c7d

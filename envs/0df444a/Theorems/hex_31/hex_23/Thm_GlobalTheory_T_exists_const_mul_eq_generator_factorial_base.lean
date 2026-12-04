@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_23.Thm_GlobalTheory_T_exists_const_mul_eq_generator_factorial_base
 -- name    : GlobalTheory.T.exists_const_mul_eq_generator_factorial_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T16:05:35.923173+00:00
 -- url     : https://prove2.me/theorems/31232cb5-154f-5ea0-9898-b9909f0d7775

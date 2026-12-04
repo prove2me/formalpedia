@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b6.Thm_Formalism_FourierDecayAlt_P_PBO_pStd_of_cpt
 -- name    : Formalism.FourierDecayAlt.P.PBO.pStd_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:50:12.978218+00:00
 -- url     : https://prove2.me/theorems/b5b67ee3-c6eb-5cc9-8581-e12623fa0a07

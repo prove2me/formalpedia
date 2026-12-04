@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7c.Thm_GlobalTheory_ZH_SecProp_exists_mem_basicOpen
 -- name    : GlobalTheory.ZH.SecProp.exists_mem_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:19.276148+00:00
 -- url     : https://prove2.me/theorems/7f7cbf97-4458-548b-9122-4afa4d462c06

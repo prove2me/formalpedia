@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ed.Thm_GlobalTheory_T_nonempty_formalUniformisationTower
 -- name    : GlobalTheory.T.nonempty_formalUniformisationTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:08.144749+00:00
 -- url     : https://prove2.me/theorems/d5ed36ab-ff97-588b-bcad-d09fe3a6edce

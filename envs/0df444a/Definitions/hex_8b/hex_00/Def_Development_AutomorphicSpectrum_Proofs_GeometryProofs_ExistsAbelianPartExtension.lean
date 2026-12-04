@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_8b.hex_00.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsAbelianPartExtension
+-- name    : Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsAbelianPartExtension
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-04T02:28:18.323366+00:00
+-- url     : https://prove2.me/theorems/8b003311-87b5-5e60-b3fd-199fc4bfb81b
+-- title:
+--   Exists Abelian Part Extension
+-- statement:
+--   Definitions and structural lemmas for Exists Abelian Part Extension, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/ExistsAbelianPartExtension.lean
+
+import Mathlib
+import Definitions.hex_f1.hex_68.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_SlopeBoundSt
+import Definitions.hex_61.hex_9e.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ArchBetween
+import Definitions.hex_5c.hex_cc.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart
+import Definitions.hex_33.hex_ea.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_ClopenCondOnto
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_f8.hex_01.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement
+import Definitions.hex_f2.hex_e2.Def_Development_AbelianVarietyTheory_PublishedTheorems_SemiabelianTori_GeometricallyConnectedSplitTorusAff
+import Definitions.hex_96.hex_94.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCRing
+import Definitions.hex_4e.hex_e5.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsTorusExtensionFiniteStatement
+import Definitions.hex_69.hex_fc.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorusExtensionAbelianQuotientStatement
+import Definitions.hex_90.hex_31.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_FinrankAbPartTorusPos
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField TensorProduct Filter Topology Matrix
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CompanionTheory.Ar
+open scoped CategoryTheory.Obj
+noncomputable section
+namespace GlobalTheory.CompanionTheory.Ar
+end GlobalTheory.CompanionTheory.Ar
+
+

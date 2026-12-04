@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_08.Thm_GlobalTheory_ValCmp_Eqv_cofRel_rowAct
 -- name    : GlobalTheory.ValCmp.Eqv.cofRel_rowAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:32:11.525101+00:00
 -- url     : https://prove2.me/theorems/6c082a31-903a-53c4-90d8-7b5687f6053b

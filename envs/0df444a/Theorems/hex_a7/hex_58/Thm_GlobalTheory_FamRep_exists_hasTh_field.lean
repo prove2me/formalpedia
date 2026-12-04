@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_58.Thm_GlobalTheory_FamRep_exists_hasTh_field
 -- name    : GlobalTheory.FamRep.exists_hasTh_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:43:26.576019+00:00
 -- url     : https://prove2.me/theorems/a758fcd5-0752-593a-9e80-887a7249e1fa

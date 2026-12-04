@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6a.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_hyp_second
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_hyp_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:29:48.668325+00:00
 -- url     : https://prove2.me/theorems/c26aa7b5-f3b2-5adc-b8a8-2c569847f523

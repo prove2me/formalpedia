@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_halfPlane_of_gradNorm_le
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-03T17:49:15.88047+00:00
 -- url     : https://prove2.me/submissions/4f19c63c-3bfa-4394-8e0c-4a345fe9b518
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_4e.hex_a8.Thm_FiniteEnergyPlane_exists_subseq_tendsto_halfPlane_of_gradNorm_le

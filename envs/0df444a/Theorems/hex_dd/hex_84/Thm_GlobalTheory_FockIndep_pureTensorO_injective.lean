@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_84.Thm_GlobalTheory_FockIndep_pureTensorO_injective
 -- name    : GlobalTheory.FockIndep.pureTensorO_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:48:39.370836+00:00
 -- url     : https://prove2.me/theorems/dd84a327-3f8d-5bad-8048-a4a83aec6006

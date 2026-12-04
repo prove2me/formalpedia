@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_57.Thm_CompanionTheory_D_gk_RF_dense_bdd
 -- name    : CompanionTheory.D.gk.RF.dense_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:19.54282+00:00
 -- url     : https://prove2.me/theorems/915760da-9693-54cb-9ef7-7e343991fc26

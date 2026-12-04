@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_09.Thm_GlobalTheory_BundleExt_exists_iso_of_flat
 -- name    : GlobalTheory.BundleExt.exists_iso_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:44:02.618804+00:00
 -- url     : https://prove2.me/theorems/3609c13c-ccaf-5f1c-9af2-e7332a9e0cbc

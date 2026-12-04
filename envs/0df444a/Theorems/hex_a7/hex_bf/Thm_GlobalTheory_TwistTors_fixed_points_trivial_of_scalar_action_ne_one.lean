@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_bf.Thm_GlobalTheory_TwistTors_fixed_points_trivial_of_scalar_action_ne_one
 -- name    : GlobalTheory.TwistTors.fixed_points_trivial_of_scalar_action_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:36:53.857237+00:00
 -- url     : https://prove2.me/theorems/a7bfa6e7-c296-534a-849d-49cb81e15f66

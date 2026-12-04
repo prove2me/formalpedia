@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f3.Thm_GlobalTheory_LowTypeDetermined_inv_eq_of_mem
 -- name    : GlobalTheory.LowTypeDetermined.inv_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:31.928516+00:00
 -- url     : https://prove2.me/theorems/f0f3f468-71ca-5158-8875-adc09b4544d1

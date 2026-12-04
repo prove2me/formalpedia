@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_dd.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volRatioTrue_of_named
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volRatioTrue_of_named
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:58:35.610246+00:00
 -- url     : https://prove2.me/theorems/13dde2e9-3392-57f3-a4b5-fcfb61e7a114

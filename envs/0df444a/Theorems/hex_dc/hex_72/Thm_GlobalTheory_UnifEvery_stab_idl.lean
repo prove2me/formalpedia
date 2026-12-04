@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_72.Thm_GlobalTheory_UnifEvery_stab_idl
 -- name    : GlobalTheory.UnifEvery.stab_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:59.243251+00:00
 -- url     : https://prove2.me/theorems/dc72cfca-3a7f-5c43-b19d-2cef8453b76f

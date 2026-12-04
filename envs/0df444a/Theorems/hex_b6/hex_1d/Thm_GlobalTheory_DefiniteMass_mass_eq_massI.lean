@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1d.Thm_GlobalTheory_DefiniteMass_mass_eq_massI
 -- name    : GlobalTheory.DefiniteMass.mass_eq_massI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:37.359455+00:00
 -- url     : https://prove2.me/theorems/b61d3433-70dc-5ad0-9b73-7382c5d382fb

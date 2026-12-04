@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_55.Thm_Formalism_L2_SG_Pf_LocModel_bbtop_good
 -- name    : Formalism.L2.SG.Pf.LocModel.bbtop_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:56:54.677621+00:00
 -- url     : https://prove2.me/theorems/b6552ca3-1de6-546b-b502-2a2972964630

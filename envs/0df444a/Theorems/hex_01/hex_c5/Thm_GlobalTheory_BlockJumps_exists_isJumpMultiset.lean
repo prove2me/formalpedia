@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c5.Thm_GlobalTheory_BlockJumps_exists_isJumpMultiset
 -- name    : GlobalTheory.BlockJumps.exists_isJumpMultiset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:15:31.224336+00:00
 -- url     : https://prove2.me/theorems/01c5514f-5ec2-5960-887f-827c4bff67e8

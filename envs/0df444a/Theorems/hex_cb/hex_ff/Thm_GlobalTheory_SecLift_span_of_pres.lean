@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ff.Thm_GlobalTheory_SecLift_span_of_pres
 -- name    : GlobalTheory.SecLift.span_of_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:34:25.671154+00:00
 -- url     : https://prove2.me/theorems/cbffc5ef-eff0-5553-8717-41a90e39346d

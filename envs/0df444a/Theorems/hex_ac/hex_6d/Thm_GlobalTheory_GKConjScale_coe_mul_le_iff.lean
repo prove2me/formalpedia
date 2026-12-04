@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6d.Thm_GlobalTheory_GKConjScale_coe_mul_le_iff
 -- name    : GlobalTheory.GKConjScale.coe_mul_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:43.263997+00:00
 -- url     : https://prove2.me/theorems/ac6d3f9b-d740-5da1-87ee-b92a5ff8e8f8

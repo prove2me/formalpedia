@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d3.Thm_GlobalTheory_CompanionTheory_GrCech_Omega_basis
 -- name    : GlobalTheory.CompanionTheory.GrCech.Omega.basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:14:20.25115+00:00
 -- url     : https://prove2.me/theorems/58d36005-d501-5888-a155-1deed41bde5e

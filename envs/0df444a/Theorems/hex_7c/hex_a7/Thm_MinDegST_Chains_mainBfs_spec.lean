@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a7.Thm_MinDegST_Chains_mainBfs_spec
 -- name    : MinDegST.Chains.mainBfs_spec
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-03T21:43:08.96369+00:00
 -- url     : https://prove2.me/theorems/7ca72ffd-b8ff-59fc-a96d-4f3dc448d3b1

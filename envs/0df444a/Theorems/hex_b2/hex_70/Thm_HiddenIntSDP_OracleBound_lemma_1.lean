@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_70.Thm_HiddenIntSDP_OracleBound_lemma_1
 -- name    : HiddenIntSDP.OracleBound.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:05:52.382987+00:00
 -- url     : https://prove2.me/theorems/b270ece5-ed14-49e8-923a-813b08dca894

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7e.Thm_GlobalTheory_T_finiteDim_continuous_norm_le_on_Icc_of_determined
 -- name    : GlobalTheory.T.finiteDim_continuous_norm_le_on_Icc_of_determined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:22.322759+00:00
 -- url     : https://prove2.me/theorems/c27e6905-45f4-53ca-92fd-0d3abf5bed4b

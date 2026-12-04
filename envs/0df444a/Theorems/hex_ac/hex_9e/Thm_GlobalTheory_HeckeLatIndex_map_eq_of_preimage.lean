@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9e.Thm_GlobalTheory_HeckeLatIndex_map_eq_of_preimage
 -- name    : GlobalTheory.HeckeLatIndex.map_eq_of_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:10:46.447263+00:00
 -- url     : https://prove2.me/theorems/ac9ef84b-b328-51ac-8578-3a1bf6091f00

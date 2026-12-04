@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_56.Thm_GlobalTheory_KeyFam_SameLam_known_of_point
 -- name    : GlobalTheory.KeyFam.SameLam.known_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:20.724789+00:00
 -- url     : https://prove2.me/theorems/3756af7d-de66-5f01-95ba-07823e108c19

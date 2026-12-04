@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ac.Thm_GlobalTheory_Mem_PsiExist_exists_basic
 -- name    : GlobalTheory.Mem.PsiExist.exists_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:16.904389+00:00
 -- url     : https://prove2.me/theorems/80ac6ffb-3757-53b9-be0c-137a68fd4661

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_29.Thm_GlobalTheory_TwistRowType_block_mul
 -- name    : GlobalTheory.TwistRowType.block_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:34:04.524394+00:00
 -- url     : https://prove2.me/theorems/bd29b64c-83c7-5be5-a287-1335827969b5

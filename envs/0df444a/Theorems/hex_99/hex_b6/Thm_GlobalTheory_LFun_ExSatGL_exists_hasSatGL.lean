@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b6.Thm_GlobalTheory_LFun_ExSatGL_exists_hasSatGL
 -- name    : GlobalTheory.LFun.ExSatGL.exists_hasSatGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:55:48.790454+00:00
 -- url     : https://prove2.me/theorems/99b6751d-7e62-580d-8d95-9e75a0dffe07

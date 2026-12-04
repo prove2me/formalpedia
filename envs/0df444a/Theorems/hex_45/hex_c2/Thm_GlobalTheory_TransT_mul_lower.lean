@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c2.Thm_GlobalTheory_TransT_mul_lower
 -- name    : GlobalTheory.TransT.mul_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:13.15874+00:00
 -- url     : https://prove2.me/theorems/45c23380-51c5-5927-839a-97278092202f

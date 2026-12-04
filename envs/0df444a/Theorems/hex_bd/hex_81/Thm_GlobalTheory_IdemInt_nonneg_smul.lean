@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_81.Thm_GlobalTheory_IdemInt_nonneg_smul
 -- name    : GlobalTheory.IdemInt.nonneg_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:00:34.695716+00:00
 -- url     : https://prove2.me/theorems/bd81caa0-2630-5e82-98dc-2fc3ba4ae8cd

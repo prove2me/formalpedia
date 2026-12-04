@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_10.Thm_GlobalTheory_BasePoint_rho_onto
 -- name    : GlobalTheory.BasePoint.rho_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:17:04.748812+00:00
 -- url     : https://prove2.me/theorems/9310621c-e29f-54e1-ad20-a2523327ded3

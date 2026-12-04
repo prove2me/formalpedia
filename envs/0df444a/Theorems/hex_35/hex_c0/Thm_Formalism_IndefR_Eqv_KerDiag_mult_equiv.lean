@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c0.Thm_Formalism_IndefR_Eqv_KerDiag_mult_equiv
 -- name    : Formalism.IndefR.Eqv.KerDiag.mult_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:55.739732+00:00
 -- url     : https://prove2.me/theorems/35c0dcef-d494-5343-9e98-527e78273d63

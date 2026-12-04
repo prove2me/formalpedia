@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_49.Thm_Formalism_L2_Ker_Base_eq_change_left
 -- name    : Formalism.L2.Ker.Base.eq_change_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:58:30.30223+00:00
 -- url     : https://prove2.me/theorems/6b4953fe-3215-5fb1-b41f-4455fdae3351

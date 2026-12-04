@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_27.Thm_GlobalTheory_RowPar_frobFam_twSum
 -- name    : GlobalTheory.RowPar.frobFam_twSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:34:13.303156+00:00
 -- url     : https://prove2.me/theorems/3527e6ec-7c1f-5bb2-b028-bea025c158f9

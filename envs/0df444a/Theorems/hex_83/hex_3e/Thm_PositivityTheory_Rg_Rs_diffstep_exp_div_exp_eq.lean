@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3e.Thm_PositivityTheory_Rg_Rs_diffstep_exp_div_exp_eq
 -- name    : PositivityTheory.Rg.Rs.diffstep.exp_div_exp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:20.146154+00:00
 -- url     : https://prove2.me/theorems/833e2762-d7cd-5796-89cc-9af78581ae6d

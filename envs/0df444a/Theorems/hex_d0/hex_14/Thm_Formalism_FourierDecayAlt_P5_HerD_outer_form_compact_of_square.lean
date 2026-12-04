@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_14.Thm_Formalism_FourierDecayAlt_P5_HerD_outer_form_compact_of_square
 -- name    : Formalism.FourierDecayAlt.P5.HerD.outer_form_compact_of_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:04:36.368916+00:00
 -- url     : https://prove2.me/theorems/d014f700-c778-5fba-8337-fdbfbb5e4c7b

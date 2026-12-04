@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d4.Thm_GlobalTheory_TorusWtExist_dT_add
 -- name    : GlobalTheory.TorusWtExist.dT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:27.815855+00:00
 -- url     : https://prove2.me/theorems/edd48da2-2f0d-5961-9bee-e5dfe1ac3ad5

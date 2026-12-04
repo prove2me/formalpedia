@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fd.Thm_GlobalTheory_BrCompare_hw_weight
 -- name    : GlobalTheory.BrCompare.hw_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:24.34286+00:00
 -- url     : https://prove2.me/theorems/c4fd6385-cad8-5206-81aa-565d09739986

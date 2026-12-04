@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ac.Thm_GlobalTheory_TypeSum_isAvg_zero
 -- name    : GlobalTheory.TypeSum.isAvg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:55.926216+00:00
 -- url     : https://prove2.me/theorems/d0ac554c-7132-5268-ba7b-7ee8ca7b6d3e

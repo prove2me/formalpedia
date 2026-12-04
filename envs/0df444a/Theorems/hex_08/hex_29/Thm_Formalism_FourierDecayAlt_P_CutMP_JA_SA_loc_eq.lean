@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_29.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_loc_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:06.655577+00:00
 -- url     : https://prove2.me/theorems/08291eda-cd52-5c81-9690-39ace64ec837

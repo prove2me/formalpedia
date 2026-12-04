@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a3.Thm_GlobalTheory_SteepSpan_word_mem_wordSpan
 -- name    : GlobalTheory.SteepSpan.word_mem_wordSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:10.866871+00:00
 -- url     : https://prove2.me/theorems/71a33873-7e38-5221-ada7-e19eeb6c1e36

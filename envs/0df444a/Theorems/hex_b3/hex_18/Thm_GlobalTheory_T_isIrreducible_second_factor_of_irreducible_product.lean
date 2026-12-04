@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_18.Thm_GlobalTheory_T_isIrreducible_second_factor_of_irreducible_product
 -- name    : GlobalTheory.T.isIrreducible_second_factor_of_irreducible_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:20:45.216337+00:00
 -- url     : https://prove2.me/theorems/b3180c4d-f497-5852-bf57-5a181f468db9

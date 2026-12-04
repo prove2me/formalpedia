@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_98.Thm_GlobalTheory_SplitLinear_section_range
 -- name    : GlobalTheory.SplitLinear.section_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:46:25.46815+00:00
 -- url     : https://prove2.me/theorems/1a9847a1-e327-58c9-b0a8-c79d306990dd

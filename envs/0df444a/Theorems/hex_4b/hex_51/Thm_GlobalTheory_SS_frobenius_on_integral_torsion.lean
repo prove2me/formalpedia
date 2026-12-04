@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_51.Thm_GlobalTheory_SS_frobenius_on_integral_torsion
 -- name    : GlobalTheory.SS.frobenius_on_integral_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:31.05817+00:00
 -- url     : https://prove2.me/theorems/4b51ebe0-405b-53e7-88b0-3109010523ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_57.Thm_Formalism_L2_SG_Pf_ProdConvCut2_summable_qk
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.summable_qk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:21.349147+00:00
 -- url     : https://prove2.me/theorems/3c572cbd-c51f-54fa-8182-6d8025a973f4

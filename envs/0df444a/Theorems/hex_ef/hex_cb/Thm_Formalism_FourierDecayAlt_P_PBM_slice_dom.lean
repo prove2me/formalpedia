@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_cb.Thm_Formalism_FourierDecayAlt_P_PBM_slice_dom
 -- name    : Formalism.FourierDecayAlt.P.PBM.slice_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:49:40.116243+00:00
 -- url     : https://prove2.me/theorems/efcb4218-7228-53e2-a0d9-270c7540e98e

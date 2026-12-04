@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_59.Thm_GlobalTheory_Models_flat_projSpace
 -- name    : GlobalTheory.Models.flat_projSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:08.491999+00:00
 -- url     : https://prove2.me/theorems/54597827-239e-55ba-b3a5-edc4089225fa

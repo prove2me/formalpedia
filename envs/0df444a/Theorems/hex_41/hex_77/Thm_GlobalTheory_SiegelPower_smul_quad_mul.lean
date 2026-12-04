@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_77.Thm_GlobalTheory_SiegelPower_smul_quad_mul
 -- name    : GlobalTheory.SiegelPower.smul_quad_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:30.241927+00:00
 -- url     : https://prove2.me/theorems/41773f1e-0e50-51d1-95fe-deb391ff247b

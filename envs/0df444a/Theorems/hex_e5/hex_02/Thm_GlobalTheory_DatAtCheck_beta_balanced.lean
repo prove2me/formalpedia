@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_02.Thm_GlobalTheory_DatAtCheck_beta_balanced
 -- name    : GlobalTheory.DatAtCheck.beta_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:55.292153+00:00
 -- url     : https://prove2.me/theorems/e502e3ed-ebcb-587c-a484-7a607b03c24e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_87.Thm_SwapDisk_Main_lemma_B_6
 -- name    : SwapDisk.Main.lemma_B_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:17:48.277492+00:00
 -- url     : https://prove2.me/theorems/e6871ed2-3000-46a2-844c-9cfc81b1e086

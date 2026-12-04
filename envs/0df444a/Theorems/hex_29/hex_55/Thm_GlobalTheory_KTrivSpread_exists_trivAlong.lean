@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_55.Thm_GlobalTheory_KTrivSpread_exists_trivAlong
 -- name    : GlobalTheory.KTrivSpread.exists_trivAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:18.296264+00:00
 -- url     : https://prove2.me/theorems/29552aa2-7293-59af-baab-6b92e86b2780

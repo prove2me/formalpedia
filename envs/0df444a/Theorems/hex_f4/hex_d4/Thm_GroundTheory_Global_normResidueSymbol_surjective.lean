@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d4.Thm_GroundTheory_Global_normResidueSymbol_surjective
 -- name    : GroundTheory.Global.normResidueSymbol_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:12.083967+00:00
 -- url     : https://prove2.me/theorems/f4d4917a-bb8d-51b6-8c6d-2df013d396fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_23.Thm_GlobalTheory_ZH_SeriesProd_exists_back
 -- name    : GlobalTheory.ZH.SeriesProd.exists_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:40.929728+00:00
 -- url     : https://prove2.me/theorems/332327df-5be8-5298-9d95-5b4b983bee3e

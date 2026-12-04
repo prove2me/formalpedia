@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bc.Thm_GlobalTheory_Mass_RowMean_glue_spec
 -- name    : GlobalTheory.Mass.RowMean.glue_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:58:22.009189+00:00
 -- url     : https://prove2.me/theorems/f6bc8c06-4723-5cc1-83f5-1b794c91c56d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_57.Thm_GlobalTheory_TripleTheta_map_unitS
 -- name    : GlobalTheory.TripleTheta.map_unitS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:08.803566+00:00
 -- url     : https://prove2.me/theorems/f25707be-d7e0-5fd9-bd6c-632df2358085

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d5.Thm_GlobalTheory_Cyc_FontW_exists_trace
 -- name    : GlobalTheory.Cyc.FontW.exists_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:41:15.292241+00:00
 -- url     : https://prove2.me/theorems/59d5aab5-82e5-5ff6-b197-05acaa7d8f07

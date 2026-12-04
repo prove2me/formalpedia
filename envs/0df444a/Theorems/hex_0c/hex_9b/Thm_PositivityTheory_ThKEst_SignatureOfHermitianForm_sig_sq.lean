@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9b.Thm_PositivityTheory_ThKEst_SignatureOfHermitianForm_sig_sq
 -- name    : PositivityTheory.ThKEst.SignatureOfHermitianForm.sig_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:29.202299+00:00
 -- url     : https://prove2.me/theorems/0c9bb35f-2d48-5343-b51d-4671807f0546

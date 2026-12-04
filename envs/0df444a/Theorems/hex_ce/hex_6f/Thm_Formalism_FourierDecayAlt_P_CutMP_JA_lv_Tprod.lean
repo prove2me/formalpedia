@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_lv_Tprod
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.lv_Tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:42:56.420278+00:00
 -- url     : https://prove2.me/theorems/ce6f1e69-d0d5-51f0-8e30-7fee8a6390aa

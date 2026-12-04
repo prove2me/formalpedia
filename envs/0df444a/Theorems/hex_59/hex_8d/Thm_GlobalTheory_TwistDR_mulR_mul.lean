@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8d.Thm_GlobalTheory_TwistDR_mulR_mul
 -- name    : GlobalTheory.TwistDR.mulR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:03.200471+00:00
 -- url     : https://prove2.me/theorems/598de480-1789-52b1-be86-ec560e8f1d9d

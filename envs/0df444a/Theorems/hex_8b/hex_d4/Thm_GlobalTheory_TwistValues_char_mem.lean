@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d4.Thm_GlobalTheory_TwistValues_char_mem
 -- name    : GlobalTheory.TwistValues.char_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:15:49.600253+00:00
 -- url     : https://prove2.me/theorems/8bd42610-2279-527b-aeca-37c011f46a8f

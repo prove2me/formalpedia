@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0d.Thm_GlobalTheory_HL_kern_row_sum
 -- name    : GlobalTheory.HL.kern_row_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:02:29.682522+00:00
 -- url     : https://prove2.me/theorems/fa0d4cbd-3f0d-5af5-95e8-d06bce781bea

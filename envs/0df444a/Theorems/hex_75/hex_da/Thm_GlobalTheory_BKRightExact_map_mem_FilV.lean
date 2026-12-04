@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_da.Thm_GlobalTheory_BKRightExact_map_mem_FilV
 -- name    : GlobalTheory.BKRightExact.map_mem_FilV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:30:13.243197+00:00
 -- url     : https://prove2.me/theorems/75da0ded-80c2-5d1c-8279-d826dbb7de88

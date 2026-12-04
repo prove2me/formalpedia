@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_36.Thm_GlobalTheory_CompanionTheory_GradLine_tau_line
 -- name    : GlobalTheory.CompanionTheory.GradLine.tau_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:54:20.30799+00:00
 -- url     : https://prove2.me/theorems/48365ac9-1442-59aa-8e36-f77a2981aa7c

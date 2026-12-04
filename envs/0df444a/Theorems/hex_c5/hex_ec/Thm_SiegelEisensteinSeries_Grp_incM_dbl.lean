@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ec.Thm_SiegelEisensteinSeries_Grp_incM_dbl
 -- name    : SiegelEisensteinSeries.Grp.incM_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:09.749548+00:00
 -- url     : https://prove2.me/theorems/c5ecea76-90ff-50eb-8de1-bd7c63f6c1de

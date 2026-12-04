@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_63.Thm_CtxSearchTSR_lemma_C_1
 -- name    : CtxSearchTSR.lemma_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:34:57.151489+00:00
 -- url     : https://prove2.me/theorems/5a632df5-e3a0-46d6-ac05-02671d24edbb

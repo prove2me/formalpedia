@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_cb.Thm_GlobalTheory_Orb_exists_isTestArchG
 -- name    : GlobalTheory.Orb.exists_isTestArchG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:18.927412+00:00
 -- url     : https://prove2.me/theorems/25cb7eb8-6d35-55ea-86a3-2553309cbe2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5e.Thm_Formalism_FourierDecayAlt_P_PBN_jf_dinv
 -- name    : Formalism.FourierDecayAlt.P.PBN.jf_dinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:52:53.192538+00:00
 -- url     : https://prove2.me/theorems/895ef26e-02e7-5d51-bbcd-da48a4964f65

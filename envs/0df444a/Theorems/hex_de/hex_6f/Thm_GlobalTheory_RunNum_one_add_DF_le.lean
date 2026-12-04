@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6f.Thm_GlobalTheory_RunNum_one_add_DF_le
 -- name    : GlobalTheory.RunNum.one_add_DF_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:26.540076+00:00
 -- url     : https://prove2.me/theorems/de6f7520-9947-50e1-a5a0-b618bb4931ed

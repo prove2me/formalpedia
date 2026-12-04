@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fd.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_theta_transfer_apply_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.theta_transfer_apply_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:48:28.113026+00:00
 -- url     : https://prove2.me/theorems/2efd274b-6e98-5201-bcf7-b628690b95a5

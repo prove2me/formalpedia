@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_01.Thm_GlobalTheory_CompanionTheory_Iwasawa_continuous_parT
 -- name    : GlobalTheory.CompanionTheory.Iwasawa.continuous_parT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:12.134662+00:00
 -- url     : https://prove2.me/theorems/6301bb2c-13b8-53a4-9877-bd624fc7e09b

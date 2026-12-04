@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_19.Thm_GlobalTheory_CM_LieMetricConj_form_conj_of_single
 -- name    : GlobalTheory.CM.LieMetricConj.form_conj_of_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:33:39.103195+00:00
 -- url     : https://prove2.me/theorems/1519e7e7-e8e1-576c-b004-e67ef7bd5f11

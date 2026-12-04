@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ac.Thm_GlobalTheory_UnitaryTrick_position_eq
 -- name    : GlobalTheory.UnitaryTrick.position_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:27:06.059612+00:00
 -- url     : https://prove2.me/theorems/49ac63c8-751c-564c-a11e-99fe7d942cb4

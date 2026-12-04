@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_33.Thm_GlobalTheory_SqRootPairing_pow_eq_one
 -- name    : GlobalTheory.SqRootPairing.pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:51:20.276046+00:00
 -- url     : https://prove2.me/theorems/7b33311f-a1d4-5552-a48b-4e72b165b2ad

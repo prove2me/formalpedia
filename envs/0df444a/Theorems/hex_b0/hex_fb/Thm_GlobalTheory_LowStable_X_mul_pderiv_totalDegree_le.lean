@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fb.Thm_GlobalTheory_LowStable_X_mul_pderiv_totalDegree_le
 -- name    : GlobalTheory.LowStable.X_mul_pderiv_totalDegree_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:02:30.993507+00:00
 -- url     : https://prove2.me/theorems/b0fbe7ef-6c33-52b2-a276-ea4f1ae95057

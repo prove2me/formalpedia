@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2b.Thm_GlobalTheory_ThetaTranslate_exists_isPhiTranslate
 -- name    : GlobalTheory.ThetaTranslate.exists_isPhiTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:39:37.987939+00:00
 -- url     : https://prove2.me/theorems/1c2b09c7-8962-5663-aea8-e8bb04c4e6f3

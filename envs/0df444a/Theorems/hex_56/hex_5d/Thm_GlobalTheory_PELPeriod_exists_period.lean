@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5d.Thm_GlobalTheory_PELPeriod_exists_period
 -- name    : GlobalTheory.PELPeriod.exists_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:46:22.579319+00:00
 -- url     : https://prove2.me/theorems/565d57f8-08f8-5e57-beeb-77a792d4be55

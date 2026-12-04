@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b4.Thm_GlobalTheory_homogeneous_correction_next_level
 -- name    : GlobalTheory.homogeneous_correction_next_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T01:08:37.447585+00:00
 -- url     : https://prove2.me/theorems/25b4f609-a9d8-48e6-9ea3-af13f31a20ef

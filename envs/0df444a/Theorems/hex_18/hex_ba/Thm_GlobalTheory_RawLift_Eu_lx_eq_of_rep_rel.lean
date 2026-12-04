@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ba.Thm_GlobalTheory_RawLift_Eu_lx_eq_of_rep_rel
 -- name    : GlobalTheory.RawLift.Eu.lx_eq_of_rep_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:19.451001+00:00
 -- url     : https://prove2.me/theorems/18ba8cd8-294b-5646-8560-7bb935e68d0b

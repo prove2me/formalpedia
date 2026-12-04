@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0d.Thm_GlobalTheory_ZH_GradedCharts_exists_matrix
 -- name    : GlobalTheory.ZH.GradedCharts.exists_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:23:46.790158+00:00
 -- url     : https://prove2.me/theorems/7b0d5148-719e-5d15-9fda-a79bf3805944

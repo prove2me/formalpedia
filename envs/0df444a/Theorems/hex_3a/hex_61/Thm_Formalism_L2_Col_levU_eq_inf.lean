@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_61.Thm_Formalism_L2_Col_levU_eq_inf
 -- name    : Formalism.L2.Col.levU_eq_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:58:02.883723+00:00
 -- url     : https://prove2.me/theorems/3a61902d-9cfe-5572-ab7e-cf84a5f529b2

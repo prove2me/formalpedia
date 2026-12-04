@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fb.Thm_GlobalTheory_Chain_StepVac_chrStep_exp
 -- name    : GlobalTheory.Chain.StepVac.chrStep_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:17.740061+00:00
 -- url     : https://prove2.me/theorems/5bfb79cf-af0b-51d4-9234-f1103d040175

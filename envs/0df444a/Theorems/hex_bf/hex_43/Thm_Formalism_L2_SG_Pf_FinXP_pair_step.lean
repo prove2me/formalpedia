@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_43.Thm_Formalism_L2_SG_Pf_FinXP_pair_step
 -- name    : Formalism.L2.SG.Pf.FinXP.pair_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:00:51.083008+00:00
 -- url     : https://prove2.me/theorems/bf43ebb3-a2df-5b87-8c6b-226c6da9c0be

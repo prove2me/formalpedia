@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fa.Thm_Formalism_L2_Ker_Base_thZeroSpans
 -- name    : Formalism.L2.Ker.Base.thZeroSpans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:37:59.05743+00:00
 -- url     : https://prove2.me/theorems/cafa7432-bb91-5e72-9b63-b73e1972dc4d

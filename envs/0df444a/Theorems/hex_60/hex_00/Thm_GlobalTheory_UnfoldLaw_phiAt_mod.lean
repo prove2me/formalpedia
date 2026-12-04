@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_00.Thm_GlobalTheory_UnfoldLaw_phiAt_mod
 -- name    : GlobalTheory.UnfoldLaw.phiAt_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:44:02.348153+00:00
 -- url     : https://prove2.me/theorems/6000babb-b2d4-5671-86db-2022513899a1

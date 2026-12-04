@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_08.Thm_GlobalTheory_BoxFamIndep_main
 -- name    : GlobalTheory.BoxFamIndep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:52:16.436568+00:00
 -- url     : https://prove2.me/theorems/1f081dd9-2ebd-5c2d-9864-107d6ca76e96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ef.Thm_GlobalTheory_T_exists_section_linearCombination_of_compatible_thickenings
 -- name    : GlobalTheory.T.exists_section_linearCombination_of_compatible_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:59.305923+00:00
 -- url     : https://prove2.me/theorems/f5efa2f8-7004-5bf5-bb06-fdd5f22f0161

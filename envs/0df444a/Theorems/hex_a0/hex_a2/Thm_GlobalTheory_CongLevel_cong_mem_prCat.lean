@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a2.Thm_GlobalTheory_CongLevel_cong_mem_prCat
 -- name    : GlobalTheory.CongLevel.cong_mem_prCat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:16:16.303153+00:00
 -- url     : https://prove2.me/theorems/a0a26002-d26b-5abe-bbe5-4d818ee9525e

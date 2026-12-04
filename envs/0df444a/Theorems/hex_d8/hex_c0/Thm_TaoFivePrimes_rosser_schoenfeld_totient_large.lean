@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c0.Thm_TaoFivePrimes_rosser_schoenfeld_totient_large
 -- name    : TaoFivePrimes.rosser_schoenfeld_totient_large
--- status  : Open
+-- status  : Proved
 -- author  : @andreaskapfer
 -- created : 2026-09-17T08:41:31.220793+00:00
 -- url     : https://prove2.me/theorems/d8c0e8fa-2390-4abb-bb18-e985968c227b

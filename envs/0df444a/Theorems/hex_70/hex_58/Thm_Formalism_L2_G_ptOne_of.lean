@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_58.Thm_Formalism_L2_G_ptOne_of
 -- name    : Formalism.L2.G.ptOne_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:41:26.88263+00:00
 -- url     : https://prove2.me/theorems/70584379-9449-5409-9615-c1a674370db4

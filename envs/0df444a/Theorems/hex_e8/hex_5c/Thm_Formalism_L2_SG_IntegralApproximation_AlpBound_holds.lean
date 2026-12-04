@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5c.Thm_Formalism_L2_SG_IntegralApproximation_AlpBound_holds
 -- name    : Formalism.L2.SG.IntegralApproximation.AlpBound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:58:01.599265+00:00
 -- url     : https://prove2.me/theorems/e85ccff3-edae-5330-978f-63ad656bf492

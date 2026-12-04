@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b3.Thm_GlobalTheory_SameInner_perp_span
 -- name    : GlobalTheory.SameInner.perp_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:22.649242+00:00
 -- url     : https://prove2.me/theorems/e9b38545-851c-5c84-b26a-b3e7994ddfcb

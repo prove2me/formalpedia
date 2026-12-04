@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_88.Thm_Formalism_L2_SG_Pf_WuDec_cM_eq_of
 -- name    : Formalism.L2.SG.Pf.WuDec.cM_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:16:19.788226+00:00
 -- url     : https://prove2.me/theorems/b38897a1-c951-556c-b270-0204cd5e70fd

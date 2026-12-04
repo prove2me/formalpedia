@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_00.Thm_GroundTheory_Global_homConst_toHom
 -- name    : GroundTheory.Global.homConst_toHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:14.221529+00:00
 -- url     : https://prove2.me/theorems/c40022db-5b6d-5783-adf1-781e37c66d9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_51.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_bc_mu
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.bc_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:55:40.466574+00:00
 -- url     : https://prove2.me/theorems/2c5141d4-5422-5f4e-812b-275aa00952fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1c.Thm_GlobalTheory_CharVal_chiDet_eq
 -- name    : GlobalTheory.CharVal.chiDet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:10:46.122164+00:00
 -- url     : https://prove2.me/theorems/ec1ce757-3ddf-5be8-a804-f1dcbaee06c1

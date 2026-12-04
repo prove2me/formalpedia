@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ae.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_colTieW_of
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.colTieW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:36.546414+00:00
 -- url     : https://prove2.me/theorems/daae530a-d1a7-5599-a3d6-1920372d34f9

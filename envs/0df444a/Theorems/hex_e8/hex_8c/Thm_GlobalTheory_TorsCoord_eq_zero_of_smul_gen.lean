@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8c.Thm_GlobalTheory_TorsCoord_eq_zero_of_smul_gen
 -- name    : GlobalTheory.TorsCoord.eq_zero_of_smul_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:40:57.757795+00:00
 -- url     : https://prove2.me/theorems/e88cb63e-b817-59f0-a288-26e75b26fb4d

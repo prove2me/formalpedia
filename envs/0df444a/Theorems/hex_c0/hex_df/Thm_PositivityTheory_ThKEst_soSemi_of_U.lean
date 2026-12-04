@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_df.Thm_PositivityTheory_ThKEst_soSemi_of_U
 -- name    : PositivityTheory.ThKEst.soSemi_of_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:39:52.135821+00:00
 -- url     : https://prove2.me/theorems/c0df183e-f24a-5c92-8736-517c75343772

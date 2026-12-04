@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f0.Thm_GlobalTheory_HkClopen_Loc_all_mem
 -- name    : GlobalTheory.HkClopen.Loc.all_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:54:54.996039+00:00
 -- url     : https://prove2.me/theorems/c5f01e0c-9543-5f46-9ed0-9fb9658e732c

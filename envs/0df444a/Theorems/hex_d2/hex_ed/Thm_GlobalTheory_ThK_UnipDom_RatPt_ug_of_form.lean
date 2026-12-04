@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ed.Thm_GlobalTheory_ThK_UnipDom_RatPt_ug_of_form
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.ug_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:18:22.115176+00:00
 -- url     : https://prove2.me/theorems/d2ed2a54-08d6-5b1e-adf4-602b718e8eca

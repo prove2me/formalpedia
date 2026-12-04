@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7d.Thm_GlobalTheory_Pst_weilD_monD
 -- name    : GlobalTheory.Pst.weilD_monD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:35.923746+00:00
 -- url     : https://prove2.me/theorems/8c7d5433-5ca1-5382-a5f6-82b68feef2ec

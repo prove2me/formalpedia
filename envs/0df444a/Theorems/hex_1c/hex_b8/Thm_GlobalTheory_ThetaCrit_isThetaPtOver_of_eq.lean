@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b8.Thm_GlobalTheory_ThetaCrit_isThetaPtOver_of_eq
 -- name    : GlobalTheory.ThetaCrit.isThetaPtOver_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:11.865282+00:00
 -- url     : https://prove2.me/theorems/1cb8914a-98b1-544c-940a-e9cc63026c1c

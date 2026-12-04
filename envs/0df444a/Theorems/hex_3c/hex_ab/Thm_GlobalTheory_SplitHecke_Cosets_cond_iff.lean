@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ab.Thm_GlobalTheory_SplitHecke_Cosets_cond_iff
 -- name    : GlobalTheory.SplitHecke.Cosets.cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:02:10.838162+00:00
 -- url     : https://prove2.me/theorems/3cab9b31-282d-5873-953c-2c57b2d58c19

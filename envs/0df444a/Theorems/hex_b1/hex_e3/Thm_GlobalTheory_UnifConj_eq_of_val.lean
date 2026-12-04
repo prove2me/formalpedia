@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e3.Thm_GlobalTheory_UnifConj_eq_of_val
 -- name    : GlobalTheory.UnifConj.eq_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:02.584773+00:00
 -- url     : https://prove2.me/theorems/b1e38366-7631-5d04-8997-f1169405887f

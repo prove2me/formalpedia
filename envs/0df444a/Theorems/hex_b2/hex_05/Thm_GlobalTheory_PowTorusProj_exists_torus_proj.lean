@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_05.Thm_GlobalTheory_PowTorusProj_exists_torus_proj
 -- name    : GlobalTheory.PowTorusProj.exists_torus_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:45.536347+00:00
 -- url     : https://prove2.me/theorems/b2053a8f-d105-579b-bf53-eb4f9e7b3a64

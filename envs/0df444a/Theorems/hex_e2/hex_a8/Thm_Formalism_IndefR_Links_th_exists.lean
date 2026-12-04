@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a8.Thm_Formalism_IndefR_Links_th_exists
 -- name    : Formalism.IndefR.Links.th_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:36:17.656639+00:00
 -- url     : https://prove2.me/theorems/e2a8a5a8-07a9-58ed-8998-deb51fbcafb7

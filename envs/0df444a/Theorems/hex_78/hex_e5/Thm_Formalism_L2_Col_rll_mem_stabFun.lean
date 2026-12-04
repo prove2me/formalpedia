@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e5.Thm_Formalism_L2_Col_rll_mem_stabFun
 -- name    : Formalism.L2.Col.rll_mem_stabFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:06.752337+00:00
 -- url     : https://prove2.me/theorems/78e51b33-86b4-5667-8006-0ac238940d57

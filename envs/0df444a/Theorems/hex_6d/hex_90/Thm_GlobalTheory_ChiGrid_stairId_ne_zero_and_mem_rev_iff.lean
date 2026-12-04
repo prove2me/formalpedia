@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_90.Thm_GlobalTheory_ChiGrid_stairId_ne_zero_and_mem_rev_iff
 -- name    : GlobalTheory.ChiGrid.stairId_ne_zero_and_mem_rev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:48:23.65315+00:00
 -- url     : https://prove2.me/theorems/6d90de1e-9de4-5298-910e-540d924934c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e6.Thm_GlobalTheory_TwoPrimeSection_main
 -- name    : GlobalTheory.TwoPrimeSection.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:51:56.51715+00:00
 -- url     : https://prove2.me/theorems/9ce64608-765c-5ee1-a03d-7ac2d0df65e1

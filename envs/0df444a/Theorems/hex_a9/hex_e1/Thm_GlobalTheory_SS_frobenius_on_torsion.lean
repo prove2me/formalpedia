@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e1.Thm_GlobalTheory_SS_frobenius_on_torsion
 -- name    : GlobalTheory.SS.frobenius_on_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:40.373858+00:00
 -- url     : https://prove2.me/theorems/a9e1a18f-2de5-52b5-89f8-d9c5af2b4fad

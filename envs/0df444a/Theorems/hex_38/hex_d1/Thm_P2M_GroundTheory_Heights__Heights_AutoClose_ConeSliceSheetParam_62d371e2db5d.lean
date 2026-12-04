@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d1.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_ConeSliceSheetParam_62d371e2db5d
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_ConeSliceSheetParam_62d371e2db5d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:05:10.610149+00:00
 -- url     : https://prove2.me/theorems/38d1f05c-edc4-526d-ad49-efc4f526ce31

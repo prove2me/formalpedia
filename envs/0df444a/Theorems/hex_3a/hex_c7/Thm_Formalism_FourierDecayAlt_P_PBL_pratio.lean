@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c7.Thm_Formalism_FourierDecayAlt_P_PBL_pratio
 -- name    : Formalism.FourierDecayAlt.P.PBL.pratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:43.131243+00:00
 -- url     : https://prove2.me/theorems/3ac79a12-3480-5103-8aec-e91253997066

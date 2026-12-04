@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ba.Thm_PositivityTheory_Mix_cA_inc
 -- name    : PositivityTheory.Mix.cA_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:32:25.820359+00:00
 -- url     : https://prove2.me/theorems/93bab0cd-8386-5e37-962f-0d9d2e5eaafc

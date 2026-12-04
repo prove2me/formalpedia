@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5e.Thm_GlobalTheory_LevelMeasure_exists_isMeasFD
 -- name    : GlobalTheory.LevelMeasure.exists_isMeasFD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:16:51.02633+00:00
 -- url     : https://prove2.me/theorems/285e2337-9601-5674-8af4-418458cb68eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_18.Thm_GlobalTheory_SplitCells_mulVec_inv
 -- name    : GlobalTheory.SplitCells.mulVec_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:51:09.162376+00:00
 -- url     : https://prove2.me/theorems/48184260-1349-578b-ab5f-d9ecf5fc54fa

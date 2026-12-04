@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6e.Thm_Formalism_L2_SG_Pf_MainEqPoints_stepPointsG_of_leaves
 -- name    : Formalism.L2.SG.Pf.MainEqPoints.stepPointsG_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:25.538908+00:00
 -- url     : https://prove2.me/theorems/2b6e57f0-35b3-5ca4-90a2-dcc1e10f35ea

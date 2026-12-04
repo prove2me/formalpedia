@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f6.Thm_GlobalTheory_TripleTheta_exists_under
 -- name    : GlobalTheory.TripleTheta.exists_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:04:41.448255+00:00
 -- url     : https://prove2.me/theorems/26f6b048-8a31-5b1f-9940-83e538eb4b38

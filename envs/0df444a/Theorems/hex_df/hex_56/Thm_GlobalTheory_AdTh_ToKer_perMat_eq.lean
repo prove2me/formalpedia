@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_56.Thm_GlobalTheory_AdTh_ToKer_perMat_eq
 -- name    : GlobalTheory.AdTh.ToKer.perMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:47:11.656152+00:00
 -- url     : https://prove2.me/theorems/df561d66-4774-52b9-be26-bc67ab49d5e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_88.Thm_Formalism_L2_SG_TermOp_Vanish_rational_cocompact_holds
 -- name    : Formalism.L2.SG.TermOp.Vanish.rational_cocompact_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:36:51.186307+00:00
 -- url     : https://prove2.me/theorems/1b881871-0e86-51e0-b8f1-8b947d125dba

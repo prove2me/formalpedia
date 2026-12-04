@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_96.Thm_GlobalTheory_GenusSelfDual_exists_norm_one_isUnit
 -- name    : GlobalTheory.GenusSelfDual.exists_norm_one_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:04:49.529624+00:00
 -- url     : https://prove2.me/theorems/c3967d54-152c-5563-a928-e59a4c037a88

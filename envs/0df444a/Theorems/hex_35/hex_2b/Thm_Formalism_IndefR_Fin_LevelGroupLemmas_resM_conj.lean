@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2b.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_resM_conj
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.resM_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:20.357407+00:00
 -- url     : https://prove2.me/theorems/352bcb7b-2af4-531f-9bcc-f9c2ba709f37

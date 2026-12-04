@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f0.Thm_Formalism_CohomologicalDescent_LR_lri_coe_zsmul
 -- name    : Formalism.CohomologicalDescent.LR.lri_coe_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:04.045418+00:00
 -- url     : https://prove2.me/theorems/64f06b8f-dea2-5736-84a8-4679afa942d3

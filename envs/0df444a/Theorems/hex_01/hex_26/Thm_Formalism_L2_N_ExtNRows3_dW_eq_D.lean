@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_26.Thm_Formalism_L2_N_ExtNRows3_dW_eq_D
 -- name    : Formalism.L2.N.ExtNRows3.dW_eq_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:12:43.792497+00:00
 -- url     : https://prove2.me/theorems/01264670-6416-5812-a50d-facadd68f718

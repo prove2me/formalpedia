@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d7.Thm_GroundTheory_Automorphic_AutomorphicForm_AdelicDecomposition_nonempty_equiv_local
 -- name    : GroundTheory.Automorphic.AutomorphicForm.AdelicDecomposition.nonempty_equiv_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:52.366927+00:00
 -- url     : https://prove2.me/theorems/fbd79a5a-60bb-5d83-8f1d-1f595754a03d

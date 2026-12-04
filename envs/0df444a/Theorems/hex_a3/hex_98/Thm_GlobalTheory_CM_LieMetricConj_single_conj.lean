@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_98.Thm_GlobalTheory_CM_LieMetricConj_single_conj
 -- name    : GlobalTheory.CM.LieMetricConj.single_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:21:04.576426+00:00
 -- url     : https://prove2.me/theorems/a3989e81-483c-5504-9a32-f5cda387e748

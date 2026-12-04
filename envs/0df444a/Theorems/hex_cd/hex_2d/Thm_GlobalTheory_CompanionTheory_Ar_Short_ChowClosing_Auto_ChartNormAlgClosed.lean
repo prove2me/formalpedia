@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2d.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_Auto_ChartNormAlgClosed
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.Auto.ChartNormAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:41:14.271022+00:00
 -- url     : https://prove2.me/theorems/cd2d6763-5778-5470-a35e-6202200d6242

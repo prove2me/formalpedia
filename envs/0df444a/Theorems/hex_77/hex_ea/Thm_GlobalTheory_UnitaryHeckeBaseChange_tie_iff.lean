@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ea.Thm_GlobalTheory_UnitaryHeckeBaseChange_tie_iff
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.tie_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:05:17.526488+00:00
 -- url     : https://prove2.me/theorems/77ea5aa7-9eb2-57f6-9cf9-2470513b9d52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_1f.Thm_Formalism_FourierDecayAlt_P_CutMP_capelli_invariance_criterion
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capelli_invariance_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:05.890187+00:00
 -- url     : https://prove2.me/theorems/321f19a1-823d-55a1-8e6a-ee277e9f1c22

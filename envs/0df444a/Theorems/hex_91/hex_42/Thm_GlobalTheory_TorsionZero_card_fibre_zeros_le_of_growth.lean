@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_42.Thm_GlobalTheory_TorsionZero_card_fibre_zeros_le_of_growth
 -- name    : GlobalTheory.TorsionZero.card_fibre_zeros_le_of_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:25.698628+00:00
 -- url     : https://prove2.me/theorems/9142abde-d18f-5acd-a61b-dd4048c65193

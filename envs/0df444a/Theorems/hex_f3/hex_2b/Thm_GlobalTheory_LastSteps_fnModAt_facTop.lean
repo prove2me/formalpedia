@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2b.Thm_GlobalTheory_LastSteps_fnModAt_facTop
 -- name    : GlobalTheory.LastSteps.fnModAt_facTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:04.9045+00:00
 -- url     : https://prove2.me/theorems/f32becca-46f1-547b-b410-962adb1fb470

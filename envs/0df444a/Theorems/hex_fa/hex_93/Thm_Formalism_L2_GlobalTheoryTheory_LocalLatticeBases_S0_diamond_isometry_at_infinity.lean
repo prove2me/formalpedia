@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_93.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_diamond_isometry_at_infinity
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.diamond_isometry_at_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:02.05895+00:00
 -- url     : https://prove2.me/theorems/fa939993-ecf1-55ee-9825-d1f8b6e9aca3

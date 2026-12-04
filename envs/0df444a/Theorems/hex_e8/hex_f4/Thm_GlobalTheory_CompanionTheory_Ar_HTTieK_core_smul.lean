@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_HTTieK_core_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.HTTieK.core_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:07:57.938531+00:00
 -- url     : https://prove2.me/theorems/e8f4d434-9b09-5263-a401-a9bd45844d04

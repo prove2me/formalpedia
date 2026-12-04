@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5c.Thm_GroundTheory_ProfCoh_zmodToCyclic_comp_cyclicToZMod
 -- name    : GroundTheory.ProfCoh.zmodToCyclic_comp_cyclicToZMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:35.205267+00:00
 -- url     : https://prove2.me/theorems/f75cb6e7-9b43-5f91-8cee-5b6cf06694e4

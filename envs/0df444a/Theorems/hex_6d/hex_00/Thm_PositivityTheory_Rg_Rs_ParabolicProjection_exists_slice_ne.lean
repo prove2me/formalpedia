@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_00.Thm_PositivityTheory_Rg_Rs_ParabolicProjection_exists_slice_ne
 -- name    : PositivityTheory.Rg.Rs.ParabolicProjection.exists_slice_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:58:59.697284+00:00
 -- url     : https://prove2.me/theorems/6d00ef61-2e6e-501e-bf8b-a950118f0e11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6c.Thm_GlobalTheory_MemN_HalfPlaces_exists_places_cover
 -- name    : GlobalTheory.MemN.HalfPlaces.exists_places_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:20.225146+00:00
 -- url     : https://prove2.me/theorems/996c414b-4689-51fe-9f35-9f0b897c9371

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_38.Thm_GlobalTheory_CoefModel_exists_coef_lift
 -- name    : GlobalTheory.CoefModel.exists_coef_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:04:08.634162+00:00
 -- url     : https://prove2.me/theorems/dc380a74-571c-5473-b422-8c2e77f9b8f8

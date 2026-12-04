@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f4.Thm_PositivityTheory_ThKG_Tow_Pln_psi_int
 -- name    : PositivityTheory.ThKG.Tow.Pln.psi_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:11.020008+00:00
 -- url     : https://prove2.me/theorems/7af485a2-5c60-525d-8586-8560b3a9db33

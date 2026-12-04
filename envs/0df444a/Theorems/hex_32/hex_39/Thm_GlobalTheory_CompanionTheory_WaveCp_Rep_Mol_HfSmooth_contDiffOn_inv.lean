@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_39.Thm_GlobalTheory_CompanionTheory_WaveCp_Rep_Mol_HfSmooth_contDiffOn_inv
 -- name    : GlobalTheory.CompanionTheory.WaveCp.Rep.Mol.HfSmooth.contDiffOn_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:53:25.743495+00:00
 -- url     : https://prove2.me/theorems/3239974a-32c8-5ae7-a3a6-5456b4780a68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c9.Thm_GlobalTheory_T_reproducingIdentity_extends_harishChandraSpan
 -- name    : GlobalTheory.T.reproducingIdentity_extends_harishChandraSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:22.009368+00:00
 -- url     : https://prove2.me/theorems/46c9c069-d0b3-5fb3-ba4c-b3312d3bbac2

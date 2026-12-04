@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_28.Thm_EffRobustLearn_eq_A_3
 -- name    : EffRobustLearn.eq_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:37:46.789803+00:00
 -- url     : https://prove2.me/theorems/5128c90b-44c8-45e0-9eb6-f6c9158f392c

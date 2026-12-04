@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f9.Thm_GlobalTheory_T_isAbelianScheme_of_compatible_thickenings
 -- name    : GlobalTheory.T.isAbelianScheme_of_compatible_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:49.90339+00:00
 -- url     : https://prove2.me/theorems/73f997a1-1af4-556a-bca4-1f38006e5224

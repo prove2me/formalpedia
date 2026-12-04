@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_dd.Thm_GlobalTheory_CharVal_muOff_ne_zero
 -- name    : GlobalTheory.CharVal.muOff_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:11.516598+00:00
 -- url     : https://prove2.me/theorems/20dd5735-6565-55e4-9e5c-deaca4fac02c

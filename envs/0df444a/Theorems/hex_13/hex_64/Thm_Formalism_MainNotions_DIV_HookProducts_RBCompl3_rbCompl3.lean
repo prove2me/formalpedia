@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_64.Thm_Formalism_MainNotions_DIV_HookProducts_RBCompl3_rbCompl3
 -- name    : Formalism.MainNotions.DIV.HookProducts.RBCompl3.rbCompl3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:21:44.999574+00:00
 -- url     : https://prove2.me/theorems/13648031-06c8-5dfc-b566-95e47bfb2121

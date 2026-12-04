@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cb.Thm_GlobalTheory_KeyFam_exists_known_point
 -- name    : GlobalTheory.KeyFam.exists_known_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:45:11.586695+00:00
 -- url     : https://prove2.me/theorems/49cb6942-4002-531a-a664-661efd6c6b4e

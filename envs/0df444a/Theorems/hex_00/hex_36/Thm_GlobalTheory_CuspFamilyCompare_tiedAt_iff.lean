@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_36.Thm_GlobalTheory_CuspFamilyCompare_tiedAt_iff
 -- name    : GlobalTheory.CuspFamilyCompare.tiedAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:06:55.926218+00:00
 -- url     : https://prove2.me/theorems/0036d1d7-9733-5e3f-a6af-2950a69eeb66

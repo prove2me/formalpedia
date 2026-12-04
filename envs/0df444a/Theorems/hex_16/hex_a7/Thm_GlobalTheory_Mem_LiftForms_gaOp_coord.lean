@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a7.Thm_GlobalTheory_Mem_LiftForms_gaOp_coord
 -- name    : GlobalTheory.Mem.LiftForms.gaOp_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:33:05.719017+00:00
 -- url     : https://prove2.me/theorems/16a727f0-27c9-5e60-9b07-5f83f27d5fe2

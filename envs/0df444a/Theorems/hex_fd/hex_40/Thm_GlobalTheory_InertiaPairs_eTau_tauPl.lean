@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_40.Thm_GlobalTheory_InertiaPairs_eTau_tauPl
 -- name    : GlobalTheory.InertiaPairs.eTau_tauPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:05:06.824411+00:00
 -- url     : https://prove2.me/theorems/fd402616-739b-5613-a40d-cc71489889bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c4.Thm_GlobalTheory_CompIdem_const_of_section
 -- name    : GlobalTheory.CompIdem.const_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:59.294661+00:00
 -- url     : https://prove2.me/theorems/21c47777-f1a9-5be4-8199-a57e87f5f77c

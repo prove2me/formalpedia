@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_48.Thm_UpperTheory_Host_nonempty_host_over_cyclic_two_power
 -- name    : UpperTheory.Host.nonempty_host_over_cyclic_two_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:42.956927+00:00
 -- url     : https://prove2.me/theorems/c548850d-ea4b-501c-8a45-21b2d8a52c05

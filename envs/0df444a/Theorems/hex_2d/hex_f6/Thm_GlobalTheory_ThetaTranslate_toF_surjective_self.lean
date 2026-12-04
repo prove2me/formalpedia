@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f6.Thm_GlobalTheory_ThetaTranslate_toF_surjective_self
 -- name    : GlobalTheory.ThetaTranslate.toF_surjective_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:29.681179+00:00
 -- url     : https://prove2.me/theorems/2df6ff2f-3e04-5398-ace6-ee65d2a46764

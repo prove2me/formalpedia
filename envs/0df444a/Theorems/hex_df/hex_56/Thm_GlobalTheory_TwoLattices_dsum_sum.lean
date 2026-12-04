@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_56.Thm_GlobalTheory_TwoLattices_dsum_sum
 -- name    : GlobalTheory.TwoLattices.dsum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:54.951279+00:00
 -- url     : https://prove2.me/theorems/df561944-79f8-55c4-81e8-c1a639586d72

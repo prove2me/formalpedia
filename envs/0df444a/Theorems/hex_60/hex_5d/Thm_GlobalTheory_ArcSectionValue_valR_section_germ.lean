@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5d.Thm_GlobalTheory_ArcSectionValue_valR_section_germ
 -- name    : GlobalTheory.ArcSectionValue.valR_section_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:13:59.023669+00:00
 -- url     : https://prove2.me/theorems/605d410c-b0dd-5a14-b4f9-71e07ee22112

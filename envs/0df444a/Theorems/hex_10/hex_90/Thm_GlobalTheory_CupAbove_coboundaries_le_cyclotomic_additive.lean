@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_90.Thm_GlobalTheory_CupAbove_coboundaries_le_cyclotomic_additive
 -- name    : GlobalTheory.CupAbove.coboundaries_le_cyclotomic_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:56.326288+00:00
 -- url     : https://prove2.me/theorems/10905011-c859-581f-98f4-b7f3c7ace2af

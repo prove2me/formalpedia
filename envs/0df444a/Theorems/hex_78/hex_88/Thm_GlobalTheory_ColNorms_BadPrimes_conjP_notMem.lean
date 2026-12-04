@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_88.Thm_GlobalTheory_ColNorms_BadPrimes_conjP_notMem
 -- name    : GlobalTheory.ColNorms.BadPrimes.conjP_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:47:25.104954+00:00
 -- url     : https://prove2.me/theorems/7888b4ff-50f4-58c8-9dc8-a1fff62b9f47

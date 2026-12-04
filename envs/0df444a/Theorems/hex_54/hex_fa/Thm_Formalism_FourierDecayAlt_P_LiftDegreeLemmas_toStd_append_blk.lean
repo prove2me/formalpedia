@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_fa.Thm_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_toStd_append_blk
 -- name    : Formalism.FourierDecayAlt.P.LiftDegreeLemmas.toStd_append_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:28.310772+00:00
 -- url     : https://prove2.me/theorems/54faca80-c6a1-555a-871f-f8d7a96e296d

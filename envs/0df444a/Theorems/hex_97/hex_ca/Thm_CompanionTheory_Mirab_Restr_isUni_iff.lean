@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ca.Thm_CompanionTheory_Mirab_Restr_isUni_iff
 -- name    : CompanionTheory.Mirab.Restr.isUni_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:48.769144+00:00
 -- url     : https://prove2.me/theorems/97ca1678-940d-58e8-878f-425540e19789

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_57.Thm_GlobalTheory_WachTensor_exists_bases
 -- name    : GlobalTheory.WachTensor.exists_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:59.221064+00:00
 -- url     : https://prove2.me/theorems/81570736-6e5f-574b-8775-f4b09c8693bd

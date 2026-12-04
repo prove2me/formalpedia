@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_67.Thm_GlobalTheory_ParameterRoot_parAt_of_parAt_mul
 -- name    : GlobalTheory.ParameterRoot.parAt_of_parAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:05.991225+00:00
 -- url     : https://prove2.me/theorems/01679f38-2c4d-506c-bf61-621024348d26

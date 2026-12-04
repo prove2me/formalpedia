@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7e.Thm_Formalism_IndefR_Fin_twoSplitIdem
 -- name    : Formalism.IndefR.Fin.twoSplitIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:15:53.352313+00:00
 -- url     : https://prove2.me/theorems/2f7e7457-86d3-59e6-91da-f99dc5f19f9c

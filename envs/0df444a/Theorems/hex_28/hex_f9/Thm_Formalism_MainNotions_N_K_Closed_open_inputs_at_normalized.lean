@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f9.Thm_Formalism_MainNotions_N_K_Closed_open_inputs_at_normalized
 -- name    : Formalism.MainNotions.N.K.Closed.open_inputs_at_normalized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T19:15:24.870152+00:00
 -- url     : https://prove2.me/theorems/28f9c1e2-4836-5d49-a98e-9727b6225744

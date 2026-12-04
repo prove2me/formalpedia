@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_94.Thm_CrystallineSemistableComparison_D_des_Fil
 -- name    : CrystallineSemistableComparison.D.des_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:43.094755+00:00
 -- url     : https://prove2.me/theorems/f494bfe0-908c-5673-bfd3-03c1b77a0804

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a8.Thm_GlobalTheory_LevelMeasure_exists_isMeasLev
 -- name    : GlobalTheory.LevelMeasure.exists_isMeasLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:16:43.645916+00:00
 -- url     : https://prove2.me/theorems/55a89511-21a2-5311-9aa1-5e48d76cdeed

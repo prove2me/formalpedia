@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_fc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_rwG
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.rwG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:23.843228+00:00
 -- url     : https://prove2.me/theorems/13fcc38a-8497-552f-b52d-f5aaed7306bd

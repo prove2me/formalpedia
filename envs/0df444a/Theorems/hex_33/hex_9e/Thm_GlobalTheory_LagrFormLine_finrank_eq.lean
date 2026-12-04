@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9e.Thm_GlobalTheory_LagrFormLine_finrank_eq
 -- name    : GlobalTheory.LagrFormLine.finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:29:49.178989+00:00
 -- url     : https://prove2.me/theorems/339efd82-aa4a-509e-baaf-3b6810411561

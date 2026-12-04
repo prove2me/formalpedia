@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_dd.Thm_Formalism_L2_SG_Pf_FinXP_Th_move
 -- name    : Formalism.L2.SG.Pf.FinXP.Th_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:55:09.911175+00:00
 -- url     : https://prove2.me/theorems/05ddc879-9896-5e16-a951-bce1688160ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_46.Thm_GlobalTheory_KTypeHighest_idxSum_nonpos_of_cdom
 -- name    : GlobalTheory.KTypeHighest.idxSum_nonpos_of_cdom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:26.009333+00:00
 -- url     : https://prove2.me/theorems/9a46b360-7ac0-543c-92b6-827cb47832f6

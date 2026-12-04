@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9c.Thm_GlobalTheory_Orb_IsPseudoCoeff_of_isUnitEquiv
 -- name    : GlobalTheory.Orb.IsPseudoCoeff.of_isUnitEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:25.490305+00:00
 -- url     : https://prove2.me/theorems/779cd744-571c-5f7b-9faf-da76bcce534f

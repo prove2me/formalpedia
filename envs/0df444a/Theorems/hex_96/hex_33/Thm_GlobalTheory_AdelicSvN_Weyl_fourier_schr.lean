@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_33.Thm_GlobalTheory_AdelicSvN_Weyl_fourier_schr
 -- name    : GlobalTheory.AdelicSvN.Weyl.fourier_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:26.454189+00:00
 -- url     : https://prove2.me/theorems/96332279-7d61-5aae-b670-e9d34d89a94b

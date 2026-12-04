@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_67.Thm_GlobalTheory_MulAmple_isFinite_pow
 -- name    : GlobalTheory.MulAmple.isFinite_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:44:41.983848+00:00
 -- url     : https://prove2.me/theorems/6167ea32-3e94-5829-8c5b-7da0dee54958

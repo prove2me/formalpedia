@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e4.Thm_P2M_GlobalTheory_T_psiCmp_of_secCmp__eef776e36cde
 -- name    : P2M_GlobalTheory_T_psiCmp_of_secCmp__eef776e36cde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:38.004941+00:00
 -- url     : https://prove2.me/theorems/39e474d7-58b5-5597-b301-dd692ebf1f6c

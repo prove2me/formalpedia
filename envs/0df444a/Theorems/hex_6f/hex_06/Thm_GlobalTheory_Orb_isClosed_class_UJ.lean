@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_06.Thm_GlobalTheory_Orb_isClosed_class_UJ
 -- name    : GlobalTheory.Orb.isClosed_class_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:00.17304+00:00
 -- url     : https://prove2.me/theorems/6f060a95-5700-5b04-9967-2179ed943e7a

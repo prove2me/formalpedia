@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b3.Thm_CompanionTheory_Mirab_Restr_sdSum_eq_edgeSum
 -- name    : CompanionTheory.Mirab.Restr.sdSum_eq_edgeSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:12.953022+00:00
 -- url     : https://prove2.me/theorems/1eb335ee-0c52-5116-b14e-f055c5074bba

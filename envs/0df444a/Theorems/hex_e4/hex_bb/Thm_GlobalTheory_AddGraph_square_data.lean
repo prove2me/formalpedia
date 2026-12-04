@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bb.Thm_GlobalTheory_AddGraph_square_data
 -- name    : GlobalTheory.AddGraph.square_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T12:32:34.484459+00:00
 -- url     : https://prove2.me/theorems/e4bb1c0f-0247-59b7-b536-28e30d974446

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_eb.Thm_Formalism_L2_Ker_KS_norm_eq_one_of_not_mem
 -- name    : Formalism.L2.Ker.KS.norm_eq_one_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:28:31.248284+00:00
 -- url     : https://prove2.me/theorems/19eb42c4-5dd0-597f-b643-c6ee6e070f04

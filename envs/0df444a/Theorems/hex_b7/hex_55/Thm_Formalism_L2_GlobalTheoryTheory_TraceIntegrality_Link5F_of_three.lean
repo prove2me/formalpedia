@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_55.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_Link5F_of_three
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.Link5F_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:01:21.566476+00:00
 -- url     : https://prove2.me/theorems/b75582ca-0dcc-5201-bcc5-ff95667e19c4

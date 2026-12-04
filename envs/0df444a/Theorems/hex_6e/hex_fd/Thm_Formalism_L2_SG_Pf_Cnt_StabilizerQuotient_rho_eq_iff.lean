@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fd.Thm_Formalism_L2_SG_Pf_Cnt_StabilizerQuotient_rho_eq_iff
 -- name    : Formalism.L2.SG.Pf.Cnt.StabilizerQuotient.rho_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:56:00.398152+00:00
 -- url     : https://prove2.me/theorems/6efd5939-50fa-5e3b-806f-d1249e31f509

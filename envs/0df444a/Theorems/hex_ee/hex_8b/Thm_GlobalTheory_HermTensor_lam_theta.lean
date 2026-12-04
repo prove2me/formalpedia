@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8b.Thm_GlobalTheory_HermTensor_lam_theta
 -- name    : GlobalTheory.HermTensor.lam_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T12:34:30.708058+00:00
 -- url     : https://prove2.me/theorems/ee8b9d87-ca2b-5732-a29a-92c8ae13b4ee

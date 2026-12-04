@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3e.Thm_GlobalTheory_ParahoricLift_exists_idem_int
 -- name    : GlobalTheory.ParahoricLift.exists_idem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:12:51.913383+00:00
 -- url     : https://prove2.me/theorems/033eb753-2177-5af9-9811-ff145efdf09a

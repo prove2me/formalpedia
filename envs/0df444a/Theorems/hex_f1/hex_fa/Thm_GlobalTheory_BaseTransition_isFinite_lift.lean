@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fa.Thm_GlobalTheory_BaseTransition_isFinite_lift
 -- name    : GlobalTheory.BaseTransition.isFinite_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:05:37.419362+00:00
 -- url     : https://prove2.me/theorems/f1fa8efb-ec52-5795-9842-14161695af30

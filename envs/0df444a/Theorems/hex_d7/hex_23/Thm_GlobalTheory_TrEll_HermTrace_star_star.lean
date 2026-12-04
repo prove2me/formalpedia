@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_23.Thm_GlobalTheory_TrEll_HermTrace_star_star
 -- name    : GlobalTheory.TrEll.HermTrace.star_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:43:05.04767+00:00
 -- url     : https://prove2.me/theorems/d7231638-370b-58c1-951b-8f47cd0aec90

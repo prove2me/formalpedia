@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_91.Thm_Formalism_FourierDecayAlt_P_PBO_cutWord_sub
 -- name    : Formalism.FourierDecayAlt.P.PBO.cutWord_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:25.587584+00:00
 -- url     : https://prove2.me/theorems/e49144af-2405-5515-a9a3-8945e207a8ed

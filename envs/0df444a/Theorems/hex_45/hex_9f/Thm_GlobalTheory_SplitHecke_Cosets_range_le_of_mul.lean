@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9f.Thm_GlobalTheory_SplitHecke_Cosets_range_le_of_mul
 -- name    : GlobalTheory.SplitHecke.Cosets.range_le_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:04.616185+00:00
 -- url     : https://prove2.me/theorems/459fedbf-1fb9-57c2-bd21-25b78664b268

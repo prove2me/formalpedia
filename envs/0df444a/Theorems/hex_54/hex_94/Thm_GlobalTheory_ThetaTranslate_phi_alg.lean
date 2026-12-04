@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_94.Thm_GlobalTheory_ThetaTranslate_phi_alg
 -- name    : GlobalTheory.ThetaTranslate.phi_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:31.50536+00:00
 -- url     : https://prove2.me/theorems/5494210d-8197-57b2-83d2-731e3e01d00a

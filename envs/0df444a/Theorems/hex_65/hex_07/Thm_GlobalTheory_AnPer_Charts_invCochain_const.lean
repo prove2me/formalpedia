@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_07.Thm_GlobalTheory_AnPer_Charts_invCochain_const
 -- name    : GlobalTheory.AnPer.Charts.invCochain_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:57:51.702413+00:00
 -- url     : https://prove2.me/theorems/65070d77-f0ed-522f-a020-941ad8be4680

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_94.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_splitting_matrix
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_splitting_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T13:00:08.02923+00:00
 -- url     : https://prove2.me/theorems/de94d22f-85eb-56c8-ba7b-733f4e1b9a56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bf.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_flag_expand
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.flag_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:10:05.815467+00:00
 -- url     : https://prove2.me/theorems/f1bf7348-0a4a-59ac-be4f-d3598a3aa66a

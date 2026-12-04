@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_bd.Thm_Formalism_L2_Ker_stepC_ok
 -- name    : Formalism.L2.Ker.stepC_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:48:53.823869+00:00
 -- url     : https://prove2.me/theorems/46bd1434-9c77-5e5d-a35f-8d27246fb387

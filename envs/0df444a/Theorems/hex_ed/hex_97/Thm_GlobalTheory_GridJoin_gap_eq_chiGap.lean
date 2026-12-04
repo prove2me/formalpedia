@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_97.Thm_GlobalTheory_GridJoin_gap_eq_chiGap
 -- name    : GlobalTheory.GridJoin.gap_eq_chiGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:23:01.078012+00:00
 -- url     : https://prove2.me/theorems/ed97047a-6cce-5234-832a-3dad7356f1be

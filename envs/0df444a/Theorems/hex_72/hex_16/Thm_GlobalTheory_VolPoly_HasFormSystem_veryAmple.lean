@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_16.Thm_GlobalTheory_VolPoly_HasFormSystem_veryAmple
 -- name    : GlobalTheory.VolPoly.HasFormSystem.veryAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:42:58.39127+00:00
 -- url     : https://prove2.me/theorems/721653a9-e728-5635-bd6d-af8b2ba6235c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_0b.Thm_GlobalTheory_UT_PullDescent_aV_even
 -- name    : GlobalTheory.UT.PullDescent.aV_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:41.798953+00:00
 -- url     : https://prove2.me/theorems/ed0b7726-c790-5e1f-84b8-e698e691e1cf

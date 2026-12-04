@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_6f.Thm_GlobalTheory_RigidGeneric_exists_compare
 -- name    : GlobalTheory.RigidGeneric.exists_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:07.938974+00:00
 -- url     : https://prove2.me/theorems/f76f187a-3969-567d-87e6-8046d697f74d

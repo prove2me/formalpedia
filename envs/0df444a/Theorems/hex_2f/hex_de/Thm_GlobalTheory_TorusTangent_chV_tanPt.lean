@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_de.Thm_GlobalTheory_TorusTangent_chV_tanPt
 -- name    : GlobalTheory.TorusTangent.chV_tanPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:12.434801+00:00
 -- url     : https://prove2.me/theorems/2fde663c-4a0e-55c3-a80b-3be5f7fe38d7

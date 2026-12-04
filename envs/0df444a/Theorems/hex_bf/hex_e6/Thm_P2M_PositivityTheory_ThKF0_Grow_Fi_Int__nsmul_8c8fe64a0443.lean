@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e6.Thm_P2M_PositivityTheory_ThKF0_Grow_Fi_Int__nsmul_8c8fe64a0443
 -- name    : P2M_PositivityTheory_ThKF0_Grow_Fi_Int__nsmul_8c8fe64a0443
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:15.233157+00:00
 -- url     : https://prove2.me/theorems/bfe6b3d8-fb12-5aa2-b03e-41740e03c5d9

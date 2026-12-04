@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_50.Thm_Formalism_FourierDecayAlt_P_PBL_slv_nv
 -- name    : Formalism.FourierDecayAlt.P.PBL.slv_nv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:43:17.126209+00:00
 -- url     : https://prove2.me/theorems/1250369b-5550-59db-bffe-95836aa6d625

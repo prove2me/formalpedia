@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_db.Thm_GlobalTheory_CompFun_const_on_component_of_closed
 -- name    : GlobalTheory.CompFun.const_on_component_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:57:08.605601+00:00
 -- url     : https://prove2.me/theorems/68db77c5-2da3-5f8b-b6dd-a7bd86c49c95

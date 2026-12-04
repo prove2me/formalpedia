@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_74.Thm_GlobalTheory_SeeConjReord_rankBlock_val_eq_submatrix_of_le_rank
 -- name    : GlobalTheory.SeeConjReord.rankBlock_val_eq_submatrix_of_le_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:06.13584+00:00
 -- url     : https://prove2.me/theorems/f17470bb-8c75-57dd-b19a-e7143c11ca99

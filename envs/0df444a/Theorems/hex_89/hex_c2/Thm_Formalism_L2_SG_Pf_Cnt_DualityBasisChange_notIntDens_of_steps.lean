@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c2.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_notIntDens_of_steps
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.notIntDens_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:00:10.720878+00:00
 -- url     : https://prove2.me/theorems/89c22d5c-bc56-5c0f-b8cb-46351c88cf8a

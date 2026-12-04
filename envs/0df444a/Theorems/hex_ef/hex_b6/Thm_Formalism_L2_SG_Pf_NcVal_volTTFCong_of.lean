@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b6.Thm_Formalism_L2_SG_Pf_NcVal_volTTFCong_of
 -- name    : Formalism.L2.SG.Pf.NcVal.volTTFCong_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:49.666833+00:00
 -- url     : https://prove2.me/theorems/efb6e2ca-fa15-5f3b-a93b-544f3243992d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_98.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_fold_adj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.fold_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:03:33.999171+00:00
 -- url     : https://prove2.me/theorems/b09844bf-45b0-5976-a01d-2bcc13fc1ff3

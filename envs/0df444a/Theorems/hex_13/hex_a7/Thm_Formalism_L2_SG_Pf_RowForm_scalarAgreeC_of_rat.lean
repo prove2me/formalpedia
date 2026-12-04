@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a7.Thm_Formalism_L2_SG_Pf_RowForm_scalarAgreeC_of_rat
 -- name    : Formalism.L2.SG.Pf.RowForm.scalarAgreeC_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:53:47.09951+00:00
 -- url     : https://prove2.me/theorems/13a7b2c1-394f-5f83-a6b5-04e221951da6

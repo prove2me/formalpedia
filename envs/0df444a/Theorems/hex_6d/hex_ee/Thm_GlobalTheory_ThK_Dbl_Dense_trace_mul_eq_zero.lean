@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ee.Thm_GlobalTheory_ThK_Dbl_Dense_trace_mul_eq_zero
 -- name    : GlobalTheory.ThK.Dbl.Dense.trace_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:34:45.818277+00:00
 -- url     : https://prove2.me/theorems/6deeaf3a-7eca-5834-8938-3a794006c3a7

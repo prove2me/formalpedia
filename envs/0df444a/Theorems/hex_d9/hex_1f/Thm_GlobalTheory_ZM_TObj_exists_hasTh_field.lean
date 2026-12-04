@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1f.Thm_GlobalTheory_ZM_TObj_exists_hasTh_field
 -- name    : GlobalTheory.ZM.TObj.exists_hasTh_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:49:14.17349+00:00
 -- url     : https://prove2.me/theorems/d91ff9fd-47a0-5733-935b-c8849aa12c70

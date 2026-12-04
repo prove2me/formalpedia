@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cb.Thm_GlobalTheory_ThetaTrace_isPointed_of_isHkIsog
 -- name    : GlobalTheory.ThetaTrace.isPointed_of_isHkIsog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:38.961926+00:00
 -- url     : https://prove2.me/theorems/dccbc2a6-e6cf-526f-b6e1-6dbf57b9d2a3

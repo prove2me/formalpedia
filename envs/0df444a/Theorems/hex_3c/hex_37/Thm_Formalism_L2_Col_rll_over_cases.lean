@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_37.Thm_Formalism_L2_Col_rll_over_cases
 -- name    : Formalism.L2.Col.rll_over_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:57:32.380828+00:00
 -- url     : https://prove2.me/theorems/3c376f84-d7d2-53fc-aa8c-c04aafbe1a73

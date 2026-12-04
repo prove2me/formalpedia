@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_21.Thm_SiegelEisensteinSeries_Grp_isPar_iff
 -- name    : SiegelEisensteinSeries.Grp.isPar_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:09.044872+00:00
 -- url     : https://prove2.me/theorems/eb2134b4-a0d7-5bb0-b68e-7d8f394baf32

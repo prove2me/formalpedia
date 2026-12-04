@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1c.Thm_PositivityTheory_Rg_Rs_JSqIntGlue_continuous_tor
 -- name    : PositivityTheory.Rg.Rs.JSqIntGlue.continuous_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:34.37805+00:00
 -- url     : https://prove2.me/theorems/7f1cee8c-b3e0-58a5-9410-758709dab2fb

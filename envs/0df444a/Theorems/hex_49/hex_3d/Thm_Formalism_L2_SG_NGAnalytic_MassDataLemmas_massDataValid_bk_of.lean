@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3d.Thm_Formalism_L2_SG_NGAnalytic_MassDataLemmas_massDataValid_bk_of
 -- name    : Formalism.L2.SG.NGAnalytic.MassDataLemmas.massDataValid_bk_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:20.018366+00:00
 -- url     : https://prove2.me/theorems/493d03f5-913f-54df-aa2d-93505364b0d0

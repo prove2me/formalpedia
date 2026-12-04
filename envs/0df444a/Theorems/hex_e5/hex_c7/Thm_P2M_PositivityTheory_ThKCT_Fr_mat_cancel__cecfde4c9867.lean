@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c7.Thm_P2M_PositivityTheory_ThKCT_Fr_mat_cancel__cecfde4c9867
 -- name    : P2M_PositivityTheory_ThKCT_Fr_mat_cancel__cecfde4c9867
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:12.432683+00:00
 -- url     : https://prove2.me/theorems/e5c78229-65b7-5702-b8c8-4d902f14471c

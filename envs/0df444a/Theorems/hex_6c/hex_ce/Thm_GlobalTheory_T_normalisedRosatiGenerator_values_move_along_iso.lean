@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ce.Thm_GlobalTheory_T_normalisedRosatiGenerator_values_move_along_iso
 -- name    : GlobalTheory.T.normalisedRosatiGenerator_values_move_along_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:48.470353+00:00
 -- url     : https://prove2.me/theorems/6cce67ef-044f-592b-96db-2e8b4936f13f

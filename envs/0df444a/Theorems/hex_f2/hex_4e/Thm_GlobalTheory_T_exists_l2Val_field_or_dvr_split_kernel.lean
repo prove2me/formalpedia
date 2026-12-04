@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4e.Thm_GlobalTheory_T_exists_l2Val_field_or_dvr_split_kernel
 -- name    : GlobalTheory.T.exists_l2Val_field_or_dvr_split_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:23:51.093054+00:00
 -- url     : https://prove2.me/theorems/f24e6964-d912-5aec-8199-6483e73f88d0

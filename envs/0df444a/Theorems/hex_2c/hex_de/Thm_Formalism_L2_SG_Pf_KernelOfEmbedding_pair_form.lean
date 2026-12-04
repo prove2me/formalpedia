@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_de.Thm_Formalism_L2_SG_Pf_KernelOfEmbedding_pair_form
 -- name    : Formalism.L2.SG.Pf.KernelOfEmbedding.pair_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:14:08.770146+00:00
 -- url     : https://prove2.me/theorems/2cde3606-a2ff-56ac-9113-3cb258d0a5b4

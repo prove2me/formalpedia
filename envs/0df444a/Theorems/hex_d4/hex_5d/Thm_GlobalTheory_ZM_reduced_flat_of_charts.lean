@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5d.Thm_GlobalTheory_ZM_reduced_flat_of_charts
 -- name    : GlobalTheory.ZM.reduced_flat_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:29.620816+00:00
 -- url     : https://prove2.me/theorems/d45d354e-086d-5a67-a6fb-97b07694ad1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_17.Thm_Formalism_L2_SG_Pf_BDat_locOk_locB
 -- name    : Formalism.L2.SG.Pf.BDat.locOk_locB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:40:22.104259+00:00
 -- url     : https://prove2.me/theorems/ff1781ab-9456-52aa-b7be-c8c3f6589f3a

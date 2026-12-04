@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c5.Thm_GlobalTheory_ThetaPRead_isThetaP_toLiftReal
 -- name    : GlobalTheory.ThetaPRead.isThetaP_toLiftReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:23.143326+00:00
 -- url     : https://prove2.me/theorems/00c53daa-6234-5d4d-afe5-9eb8cf28c1d7

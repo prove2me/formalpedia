@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_60.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_column_exact_slope_family
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.column_exact_slope_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:57:36.576681+00:00
 -- url     : https://prove2.me/theorems/9c60c886-21c5-5d4e-81a1-8870322e836f

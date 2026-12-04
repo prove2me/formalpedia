@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_42.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_gamma_first_lift
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_gamma_first_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:42:15.422162+00:00
 -- url     : https://prove2.me/theorems/67428798-c040-5aae-ae30-c01fda18f775

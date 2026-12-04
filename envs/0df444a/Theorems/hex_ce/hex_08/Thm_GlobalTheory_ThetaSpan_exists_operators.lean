@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_08.Thm_GlobalTheory_ThetaSpan_exists_operators
 -- name    : GlobalTheory.ThetaSpan.exists_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:57:01.602969+00:00
 -- url     : https://prove2.me/theorems/ce080af7-5382-5211-aac1-1ea3aeffa0ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_76.Thm_GlobalTheory_CobEdges_up_unit
 -- name    : GlobalTheory.CobEdges.up_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:26.094263+00:00
 -- url     : https://prove2.me/theorems/d87643ab-e7ce-52dd-909f-10345f9e1194

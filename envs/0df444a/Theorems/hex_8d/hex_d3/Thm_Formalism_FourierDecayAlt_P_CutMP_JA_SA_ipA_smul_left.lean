@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d3.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_ipA_smul_left
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.ipA_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:33.068091+00:00
 -- url     : https://prove2.me/theorems/8dd3bf92-a781-5461-8266-00a8f07f7e66

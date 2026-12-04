@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e4.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FrameDeriv_isDerivAt0_pt
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FrameDeriv.isDerivAt0_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:11:31.055929+00:00
 -- url     : https://prove2.me/theorems/2ce46d9e-44fd-5df3-bc5e-0708c2bcd06d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_98.Thm_GlobalTheory_PerfdLat_OmegaProj_mu_regular
 -- name    : GlobalTheory.PerfdLat.OmegaProj.mu_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:12:22.921171+00:00
 -- url     : https://prove2.me/theorems/80981ca1-47d8-5414-8cd5-8b2e530615be

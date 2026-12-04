@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_64.Thm_GlobalTheory_SymVeryAmple_exists_iso_pull_of_triv
 -- name    : GlobalTheory.SymVeryAmple.exists_iso_pull_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:35.180433+00:00
 -- url     : https://prove2.me/theorems/f264aaef-127e-5890-80e6-6b7d33c40991

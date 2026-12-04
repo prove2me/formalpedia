@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ef.Thm_UpperTheory_TP_RP_Der_Good_mul
 -- name    : UpperTheory.TP.RP.Der.Good.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:15.84823+00:00
 -- url     : https://prove2.me/theorems/58ef57fd-8ed3-5d9e-9a3f-9ca9b896049e

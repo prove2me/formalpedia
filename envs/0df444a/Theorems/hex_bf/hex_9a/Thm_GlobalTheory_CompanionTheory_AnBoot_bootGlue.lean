@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9a.Thm_GlobalTheory_CompanionTheory_AnBoot_bootGlue
 -- name    : GlobalTheory.CompanionTheory.AnBoot.bootGlue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:17:49.014248+00:00
 -- url     : https://prove2.me/theorems/bf9ae62c-371d-5ae6-a54b-8bbecab73d34

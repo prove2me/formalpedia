@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e3.Thm_P2M_GroundTheory_Heights__Heights_Inter_GenericPointsInAffineChart_of_remaining_3286388ee008
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_GenericPointsInAffineChart_of_remaining_3286388ee008
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:36:42.153744+00:00
 -- url     : https://prove2.me/theorems/28e3a179-810d-52c6-8027-42f8319a94e4

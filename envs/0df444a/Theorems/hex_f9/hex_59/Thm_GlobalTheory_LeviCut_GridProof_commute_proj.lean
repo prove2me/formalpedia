@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_59.Thm_GlobalTheory_LeviCut_GridProof_commute_proj
 -- name    : GlobalTheory.LeviCut.GridProof.commute_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:40.721901+00:00
 -- url     : https://prove2.me/theorems/f95986b5-f60d-56bb-ba88-5818d167cef2

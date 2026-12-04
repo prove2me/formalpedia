@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3a.Thm_GlobalTheory_T_exists_kernelPolarisation_trivial_spread_localisation
 -- name    : GlobalTheory.T.exists_kernelPolarisation_trivial_spread_localisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:03.407019+00:00
 -- url     : https://prove2.me/theorems/bf3a3863-79dc-5b6a-99f2-73b44b5363f9

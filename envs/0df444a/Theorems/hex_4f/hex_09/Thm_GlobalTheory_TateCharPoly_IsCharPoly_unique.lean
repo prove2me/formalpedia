@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_09.Thm_GlobalTheory_TateCharPoly_IsCharPoly_unique
 -- name    : GlobalTheory.TateCharPoly.IsCharPoly.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:44:14.818006+00:00
 -- url     : https://prove2.me/theorems/4f099bd5-6dd7-59bc-8546-6602951ac777

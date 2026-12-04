@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a9.Thm_GlobalTheory_KJInf_evalAt_frDet
 -- name    : GlobalTheory.KJInf.evalAt_frDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:09.552153+00:00
 -- url     : https://prove2.me/theorems/46a9ea6e-7e11-58de-88d2-8ab3f4aafab3

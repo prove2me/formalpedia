@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_97.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_upper_zero
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.upper_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:21.794063+00:00
 -- url     : https://prove2.me/theorems/88972301-e685-5cd5-aac1-156aa40c2778

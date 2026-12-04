@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a3.Thm_GlobalTheory_SphericalSpan_fixed_eq_smul
 -- name    : GlobalTheory.SphericalSpan.fixed_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:17:26.79922+00:00
 -- url     : https://prove2.me/theorems/c4a3b325-5205-55a6-9755-20d207b94f42

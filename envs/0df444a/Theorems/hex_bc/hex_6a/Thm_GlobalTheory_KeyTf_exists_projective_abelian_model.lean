@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6a.Thm_GlobalTheory_KeyTf_exists_projective_abelian_model
 -- name    : GlobalTheory.KeyTf.exists_projective_abelian_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:46:16.165456+00:00
 -- url     : https://prove2.me/theorems/bc6a6762-ffca-550a-8340-c1bf6dbae137

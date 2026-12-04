@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f1.Thm_GlobalTheory_FunObj_VecEx_isSBHalf_of_lattices
 -- name    : GlobalTheory.FunObj.VecEx.isSBHalf_of_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:55:16.293051+00:00
 -- url     : https://prove2.me/theorems/d8f14d0f-899e-53ce-9173-8e96875082ef

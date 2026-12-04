@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_03.Thm_GlobalTheory_IntTerm_Transp_unip_iff
 -- name    : GlobalTheory.IntTerm.Transp.unip_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:22:53.84609+00:00
 -- url     : https://prove2.me/theorems/a903c6e8-9bfa-51e2-9d88-f1a8706a71c9

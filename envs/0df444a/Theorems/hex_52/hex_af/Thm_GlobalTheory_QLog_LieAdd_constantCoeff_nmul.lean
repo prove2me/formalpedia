@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_af.Thm_GlobalTheory_QLog_LieAdd_constantCoeff_nmul
 -- name    : GlobalTheory.QLog.LieAdd.constantCoeff_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:28.084792+00:00
 -- url     : https://prove2.me/theorems/52af7b93-3ff0-5088-8b6a-090dcfc48252

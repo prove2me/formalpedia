@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_98.Thm_Bl_KappaIntegralBound_goal1
 -- name    : Bl.KappaIntegralBound.goal1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:28:33.9684+00:00
 -- url     : https://prove2.me/theorems/44988d26-a2e1-53d4-870b-5f8b0c587b37

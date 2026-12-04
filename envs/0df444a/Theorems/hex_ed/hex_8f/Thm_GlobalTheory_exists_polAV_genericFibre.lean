@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8f.Thm_GlobalTheory_exists_polAV_genericFibre
 -- name    : GlobalTheory.exists_polAV_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:34.259479+00:00
 -- url     : https://prove2.me/theorems/ed8fd675-298c-578c-bf84-ec38901b9464

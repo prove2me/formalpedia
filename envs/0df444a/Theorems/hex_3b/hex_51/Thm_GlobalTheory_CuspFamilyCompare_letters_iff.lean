@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_51.Thm_GlobalTheory_CuspFamilyCompare_letters_iff
 -- name    : GlobalTheory.CuspFamilyCompare.letters_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:06:52.171178+00:00
 -- url     : https://prove2.me/theorems/3b51dd08-1dfa-5adf-9cd0-7228915c29ab

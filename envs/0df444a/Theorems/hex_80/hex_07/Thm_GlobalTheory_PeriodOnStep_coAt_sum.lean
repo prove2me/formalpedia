@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_07.Thm_GlobalTheory_PeriodOnStep_coAt_sum
 -- name    : GlobalTheory.PeriodOnStep.coAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:38.662044+00:00
 -- url     : https://prove2.me/theorems/8007fa1b-8cde-5aa6-b3e1-d29412bc5d5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2f.Thm_GlobalTheory_ThetaMove_isSBHalf_comp
 -- name    : GlobalTheory.ThetaMove.isSBHalf_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:02:29.501244+00:00
 -- url     : https://prove2.me/theorems/092f47af-94e3-5330-8116-963ac877589f

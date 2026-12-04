@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_35.Thm_GlobalTheory_ThK_Dbl_sch_eq
 -- name    : GlobalTheory.ThK.Dbl.sch_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:29:58.493565+00:00
 -- url     : https://prove2.me/theorems/12359afc-f110-5bd9-ba6b-9148e2e58ce4

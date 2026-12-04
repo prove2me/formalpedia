@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_68.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_coefficient_vector_support
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.coefficient_vector_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:20:17.109002+00:00
 -- url     : https://prove2.me/theorems/5b68e518-10dc-55f0-a6bc-e5d619d58eec

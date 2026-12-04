@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_76.Thm_GlobalTheory_EtaForm_exists_etaValAt
 -- name    : GlobalTheory.EtaForm.exists_etaValAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:51.603641+00:00
 -- url     : https://prove2.me/theorems/2a7637be-e592-5baa-99e3-0a7279d91160

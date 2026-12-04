@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cc.Thm_Formalism_L2_GlobalTheoryTheory_FiltrationCocycleLiftCriterion_splits_of_modEq
 -- name    : Formalism.L2.GlobalTheoryTheory.FiltrationCocycleLiftCriterion.splits_of_modEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:19:43.60285+00:00
 -- url     : https://prove2.me/theorems/24ccb90a-6b4f-5f5d-b8bb-c1bb33f05a61

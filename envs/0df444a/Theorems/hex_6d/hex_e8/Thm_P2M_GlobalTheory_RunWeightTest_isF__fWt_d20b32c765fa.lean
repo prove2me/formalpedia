@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e8.Thm_P2M_GlobalTheory_RunWeightTest_isF__fWt_d20b32c765fa
 -- name    : P2M_GlobalTheory_RunWeightTest_isF__fWt_d20b32c765fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:19.822162+00:00
 -- url     : https://prove2.me/theorems/6de8a79a-9e84-5873-af6b-0f0105743f4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_41.Thm_GlobalTheory_VolPoly_HasFormSystem_eventually_surj
 -- name    : GlobalTheory.VolPoly.HasFormSystem.eventually_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:43.793547+00:00
 -- url     : https://prove2.me/theorems/df410a97-0dba-5e96-9c53-e9bb5fb085c7

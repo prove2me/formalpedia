@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_22.Thm_GlobalTheory_T_exists_rigidifiedIso_agree_abelianFibres
 -- name    : GlobalTheory.T.exists_rigidifiedIso_agree_abelianFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:16:05.865174+00:00
 -- url     : https://prove2.me/theorems/77226d37-5094-5848-9947-21640dbb3575

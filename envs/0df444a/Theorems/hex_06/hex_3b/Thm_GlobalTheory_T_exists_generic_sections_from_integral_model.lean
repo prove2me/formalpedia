@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3b.Thm_GlobalTheory_T_exists_generic_sections_from_integral_model
 -- name    : GlobalTheory.T.exists_generic_sections_from_integral_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:59.368573+00:00
 -- url     : https://prove2.me/theorems/063b71af-eef5-5bf9-afd3-6170351b92d9

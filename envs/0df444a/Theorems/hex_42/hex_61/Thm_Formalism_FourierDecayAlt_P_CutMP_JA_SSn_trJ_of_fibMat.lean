@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_61.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_trJ_of_fibMat
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.trJ_of_fibMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:52.748264+00:00
 -- url     : https://prove2.me/theorems/42618823-604d-5878-bd2d-c827d8879b36

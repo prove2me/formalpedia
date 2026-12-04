@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cf.Thm_GlobalTheory_SecTower_exists_test_maps
 -- name    : GlobalTheory.SecTower.exists_test_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:13.93647+00:00
 -- url     : https://prove2.me/theorems/95cfa910-8671-5f1e-b24b-bfbb312666a7

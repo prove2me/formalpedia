@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7e.Thm_GlobalTheory_LeviPolar_tsum_mem_keepAlg
 -- name    : GlobalTheory.LeviPolar.tsum_mem_keepAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:07:55.833306+00:00
 -- url     : https://prove2.me/theorems/577e81c1-fb4f-5205-a905-82ae70822df3

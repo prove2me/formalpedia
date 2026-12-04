@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_05.Thm_GlobalTheory_BranchLogBound_spread_eq
 -- name    : GlobalTheory.BranchLogBound.spread_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:34.177258+00:00
 -- url     : https://prove2.me/theorems/b105debd-faa5-5412-b354-7f6f0b3814b1

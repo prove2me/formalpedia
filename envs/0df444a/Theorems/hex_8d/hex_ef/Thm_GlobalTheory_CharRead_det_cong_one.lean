@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ef.Thm_GlobalTheory_CharRead_det_cong_one
 -- name    : GlobalTheory.CharRead.det_cong_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:18.233331+00:00
 -- url     : https://prove2.me/theorems/8def4d99-ff83-5800-97f9-be72ef2b173b

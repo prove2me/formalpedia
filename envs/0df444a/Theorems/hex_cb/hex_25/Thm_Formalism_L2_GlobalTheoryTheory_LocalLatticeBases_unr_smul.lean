@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_25.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_unr_smul
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.unr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:28:02.631185+00:00
 -- url     : https://prove2.me/theorems/cb25fdaf-f26c-57e9-8ff5-ce5b89ff2ba2

@@ -1,0 +1,55 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.AbsSt.absThm_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T23:34:19.210173+00:00
+-- url     : https://prove2.me/submissions/ae90d8f5-dfe4-4328-af4a-d894d841de68
+
+import Definitions.hex_f9.hex_9d.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_RowsBlocks
+import Definitions.hex_c5.hex_2c.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_CayleyInverseConjTransposeMulApply
+import Definitions.hex_b4.hex_97.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_NormDetFirstBlockCompact
+import Definitions.hex_53.hex_63.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_SecZero
+import Definitions.hex_09.hex_ea.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_DerivativeVacuumSection
+import Definitions.hex_1c.hex_17.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_SecDerFin
+import Definitions.hex_93.hex_75.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_SphericalCharacterInvMul
+import Definitions.hex_63.hex_57.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_LocOpC
+import Definitions.hex_29.hex_00.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_HolParam
+import Definitions.hex_bc.hex_0b.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_RightConn
+import Definitions.hex_55.hex_34.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_ThSphOf
+import Definitions.hex_a4.hex_5f.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_CompactUnitaryT2Space
+import Definitions.hex_91.hex_9b.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_GenTop
+import Definitions.hex_2f.hex_5e.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_GenCoreTop
+import Theorems.hex_54.hex_3b.Thm_P2M_PositivityTheory_Rg_Sw_AbsSt_absThm_of__2ac4152edee5
+import Theorems.hex_d5.hex_05.Thm_P2M_PositivityTheory_Rg_Sw_AbsSt_vacOut_of__3ee9c9b3de2a
+import Theorems.hex_94.hex_01.Thm_PositivityTheory_Rg_Sw_AbsSt_cycSec_of
+import Theorems.hex_c6.hex_be.Thm_PositivityTheory_Rg_Sw_AbsSt_derivative_vacuum_section
+import Theorems.hex_ea.hex_de.Thm_PositivityTheory_Rg_Sw_AbsSt_detU1
+import Theorems.hex_e6.hex_33.Thm_PositivityTheory_Rg_Sw_AbsSt_glue
+import Theorems.hex_07.hex_97.Thm_PositivityTheory_Rg_Sw_AbsSt_holParam
+import Theorems.hex_0e.hex_f4.Thm_PositivityTheory_Rg_Sw_AbsSt_iwa
+import Theorems.hex_fa.hex_49.Thm_PositivityTheory_Rg_Sw_AbsSt_kAK
+import Theorems.hex_d9.hex_07.Thm_PositivityTheory_Rg_Sw_AbsSt_locOp
+import Theorems.hex_45.hex_07.Thm_PositivityTheory_Rg_Sw_AbsSt_mult
+import Theorems.hex_3e.hex_ab.Thm_PositivityTheory_Rg_Sw_AbsSt_secDer
+import Theorems.hex_10.hex_c6.Thm_PositivityTheory_Rg_Sw_AbsSt_secZero
+import Theorems.hex_3f.hex_ea.Thm_PositivityTheory_Rg_Sw_AbsSt_sph
+import Theorems.hex_b9.hex_e1.Thm_PositivityTheory_Rg_Sw_AbsSt_thSph_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.AbsSt
+open PositivityTheory.Rg.Sw
+namespace PositivityTheory.Rg.Sw.AbsSt
+theorem _root_.solution (hLV : LV) (hC : Cyc) (hLC : LC) (hN : NullIff) : AbsThm := by
+  have hZ := secZero hN
+  have hS := sph iwa mult
+  have hT := thSph_of kAK mult derivative_vacuum_section hS hZ holParam hLC hN
+  have hV := vacOut_of' detU1 (locOp hLV iwa mult holParam) holParam hT
+  exact absThm_of' hV iwa detU1 kAK mult hZ derivative_vacuum_section (cycSec_of hC hZ secDer) hS holParam glue hLC hN
+end PositivityTheory.Rg.Sw.AbsSt

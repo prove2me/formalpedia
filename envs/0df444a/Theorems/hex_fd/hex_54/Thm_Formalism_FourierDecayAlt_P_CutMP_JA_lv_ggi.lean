@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_54.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_lv_ggi
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.lv_ggi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:43:18.501559+00:00
 -- url     : https://prove2.me/theorems/fd54e121-697b-5071-8900-b76f29a85e26

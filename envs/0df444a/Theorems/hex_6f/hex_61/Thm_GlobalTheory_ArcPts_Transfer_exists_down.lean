@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_61.Thm_GlobalTheory_ArcPts_Transfer_exists_down
 -- name    : GlobalTheory.ArcPts.Transfer.exists_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:56:36.174289+00:00
 -- url     : https://prove2.me/theorems/6f61ab3f-d20c-5e53-a21a-c12f947f02b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6f.Thm_GlobalTheory_T_iteratedDepthOneLevel_character_closed_form
 -- name    : GlobalTheory.T.iteratedDepthOneLevel_character_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:14:59.077892+00:00
 -- url     : https://prove2.me/theorems/926fe64f-2f67-5433-9485-cac56a5f66ed

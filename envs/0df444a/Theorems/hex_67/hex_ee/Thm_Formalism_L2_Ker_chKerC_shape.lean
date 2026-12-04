@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ee.Thm_Formalism_L2_Ker_chKerC_shape
 -- name    : Formalism.L2.Ker.chKerC_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:57:08.558855+00:00
 -- url     : https://prove2.me/theorems/67ee4893-6ddd-57fa-8bb0-c1a4c72c2792

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_44.Thm_GlobalTheory_T_weilAction_schrodingerModel_finiteIdempotent
 -- name    : GlobalTheory.T.weilAction_schrodingerModel_finiteIdempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:14.785332+00:00
 -- url     : https://prove2.me/theorems/42442cda-4b08-5158-82b4-fefa53c71b10

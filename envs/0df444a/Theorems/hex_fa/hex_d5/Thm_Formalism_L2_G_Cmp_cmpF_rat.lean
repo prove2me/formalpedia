@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d5.Thm_Formalism_L2_G_Cmp_cmpF_rat
 -- name    : Formalism.L2.G.Cmp.cmpF_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:59.861383+00:00
 -- url     : https://prove2.me/theorems/fad53aa4-426e-57a8-8484-933439cdb7b1

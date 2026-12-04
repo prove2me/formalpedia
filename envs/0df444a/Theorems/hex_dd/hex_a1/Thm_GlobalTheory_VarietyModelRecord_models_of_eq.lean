@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a1.Thm_GlobalTheory_VarietyModelRecord_models_of_eq
 -- name    : GlobalTheory.VarietyModelRecord.models_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:51.769656+00:00
 -- url     : https://prove2.me/theorems/dda19b7a-5211-5c9e-8d60-12c4cdb9891d

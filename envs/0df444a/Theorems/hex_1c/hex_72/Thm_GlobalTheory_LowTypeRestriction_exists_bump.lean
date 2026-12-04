@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_72.Thm_GlobalTheory_LowTypeRestriction_exists_bump
 -- name    : GlobalTheory.LowTypeRestriction.exists_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:28:25.509874+00:00
 -- url     : https://prove2.me/theorems/1c729817-53ec-503c-8595-80561c22cfcc

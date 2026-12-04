@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4a.Thm_GlobalTheory_ThetaPowOrder_translT_comp_left
 -- name    : GlobalTheory.ThetaPowOrder.translT_comp_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:26.657478+00:00
 -- url     : https://prove2.me/theorems/9d4a1a02-2879-5e0b-be5d-95dd70af81a9

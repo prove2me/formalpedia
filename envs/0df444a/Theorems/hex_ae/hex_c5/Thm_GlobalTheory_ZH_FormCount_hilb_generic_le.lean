@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c5.Thm_GlobalTheory_ZH_FormCount_hilb_generic_le
 -- name    : GlobalTheory.ZH.FormCount.hilb_generic_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:08.019811+00:00
 -- url     : https://prove2.me/theorems/aec5cd5f-8afd-57ca-ae38-8fff8ae3b555

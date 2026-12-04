@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2a.Thm_GlobalTheory_TUniq_emb_fibre
 -- name    : GlobalTheory.TUniq.emb_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:13.189261+00:00
 -- url     : https://prove2.me/theorems/fe2a63e9-f265-59e8-89e9-e149d8e04003

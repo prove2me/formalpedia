@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a4.Thm_GlobalTheory_T_psi_relation_descends_field_extension
 -- name    : GlobalTheory.T.psi_relation_descends_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:17.368495+00:00
 -- url     : https://prove2.me/theorems/c4a4d775-d367-5a92-bd89-e4e4d96b944c

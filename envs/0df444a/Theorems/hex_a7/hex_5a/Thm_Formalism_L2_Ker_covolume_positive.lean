@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5a.Thm_Formalism_L2_Ker_covolume_positive
 -- name    : Formalism.L2.Ker.covolume_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:58:00.024168+00:00
 -- url     : https://prove2.me/theorems/a75a09e3-6332-5c80-9a3a-cf66007d5ed6

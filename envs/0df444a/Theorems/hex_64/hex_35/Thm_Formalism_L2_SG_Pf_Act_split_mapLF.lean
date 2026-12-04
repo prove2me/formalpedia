@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_35.Thm_Formalism_L2_SG_Pf_Act_split_mapLF
 -- name    : Formalism.L2.SG.Pf.Act.split_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:14:44.533742+00:00
 -- url     : https://prove2.me/theorems/6435acb9-1fcc-5f0e-add6-c8c328dde2b0

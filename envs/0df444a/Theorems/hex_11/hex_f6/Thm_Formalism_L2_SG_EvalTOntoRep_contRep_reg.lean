@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f6.Thm_Formalism_L2_SG_EvalTOntoRep_contRep_reg
 -- name    : Formalism.L2.SG.EvalTOntoRep.contRep_reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:55:01.611871+00:00
 -- url     : https://prove2.me/theorems/11f6d76d-b336-5020-b390-8f59ce9a25aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_32.Thm_GlobalTheory_ExtChar_aestronglyMeasurable_extChar
 -- name    : GlobalTheory.ExtChar.aestronglyMeasurable_extChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:27.782297+00:00
 -- url     : https://prove2.me/theorems/db32d140-99b0-5e25-b786-7a6ae28ae7c1

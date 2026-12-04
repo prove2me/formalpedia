@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_34.Thm_GlobalTheory_CompanionTheory_SlabGlue_abs_y_le
 -- name    : GlobalTheory.CompanionTheory.SlabGlue.abs_y_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:21:14.471155+00:00
 -- url     : https://prove2.me/theorems/0f34955d-4d72-5db3-b48b-ec264a774160

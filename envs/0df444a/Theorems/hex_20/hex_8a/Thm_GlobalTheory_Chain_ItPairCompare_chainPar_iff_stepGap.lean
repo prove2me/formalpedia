@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8a.Thm_GlobalTheory_Chain_ItPairCompare_chainPar_iff_stepGap
 -- name    : GlobalTheory.Chain.ItPairCompare.chainPar_iff_stepGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:16:20.592461+00:00
 -- url     : https://prove2.me/theorems/208a7676-0aba-59ce-b30f-f3d619967b84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e7.Thm_GlobalTheory_Per_CrysSubQuot_crys_sub_quot
 -- name    : GlobalTheory.Per.CrysSubQuot.crys_sub_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:28:55.623475+00:00
 -- url     : https://prove2.me/theorems/98e70f77-3aab-5090-8017-48a93130910d

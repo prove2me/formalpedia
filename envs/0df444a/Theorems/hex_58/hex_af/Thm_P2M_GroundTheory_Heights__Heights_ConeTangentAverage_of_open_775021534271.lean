@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_af.Thm_P2M_GroundTheory_Heights__Heights_ConeTangentAverage_of_open_775021534271
 -- name    : P2M_GroundTheory_Heights__Heights_ConeTangentAverage_of_open_775021534271
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T09:40:55.87514+00:00
 -- url     : https://prove2.me/theorems/58affed4-824c-510b-9eee-5cbba1923a05

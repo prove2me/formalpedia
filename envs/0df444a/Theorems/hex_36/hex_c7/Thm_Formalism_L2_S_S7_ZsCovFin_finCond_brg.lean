@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c7.Thm_Formalism_L2_S_S7_ZsCovFin_finCond_brg
 -- name    : Formalism.L2.S.S7.ZsCovFin.finCond_brg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:09.122146+00:00
 -- url     : https://prove2.me/theorems/36c7bec0-d66a-5676-bc71-ee0be5e8ae3b

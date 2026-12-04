@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_97.Thm_GlobalTheory_DefiniteOps_hkF_eq
 -- name    : GlobalTheory.DefiniteOps.hkF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:43:27.375142+00:00
 -- url     : https://prove2.me/theorems/23971894-f34a-5ca8-9c1e-9278e8605f74

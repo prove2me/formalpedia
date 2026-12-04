@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_87.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_classItemsAt_of_UJ
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.classItemsAt_of_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:41:21.209707+00:00
 -- url     : https://prove2.me/theorems/85876780-efc5-5ad0-94a1-6bb6587c5828

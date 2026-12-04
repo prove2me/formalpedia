@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_44.Thm_GlobalTheory_T_arc_model_witness_extension
 -- name    : GlobalTheory.T.arc_model_witness_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:49:27.825197+00:00
 -- url     : https://prove2.me/theorems/06446e87-fc41-5222-a80a-36523a066a33

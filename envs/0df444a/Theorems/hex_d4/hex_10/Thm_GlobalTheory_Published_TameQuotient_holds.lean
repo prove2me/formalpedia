@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_10.Thm_GlobalTheory_Published_TameQuotient_holds
 -- name    : GlobalTheory.Published.TameQuotient_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:33:42.212655+00:00
 -- url     : https://prove2.me/theorems/d4107891-8dcb-573d-8f75-e24bbd7763ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1b.Thm_GlobalTheory_ConjPlaceOff_mem_conjPl
 -- name    : GlobalTheory.ConjPlaceOff.mem_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:41.712155+00:00
 -- url     : https://prove2.me/theorems/f31b64ac-598a-5ae1-8202-06d193abde59

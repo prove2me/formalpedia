@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2c.Thm_PositivityTheory_RL_Up_upq_entry
 -- name    : PositivityTheory.RL.Up.upq_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:47.707275+00:00
 -- url     : https://prove2.me/theorems/882c3a34-97a4-5020-8e8c-c0700ffc6a98

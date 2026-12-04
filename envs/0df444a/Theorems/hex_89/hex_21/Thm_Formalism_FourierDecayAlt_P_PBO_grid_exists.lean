@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_21.Thm_Formalism_FourierDecayAlt_P_PBO_grid_exists
 -- name    : Formalism.FourierDecayAlt.P.PBO.grid_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:38.794942+00:00
 -- url     : https://prove2.me/theorems/8921a7a1-a570-5bf7-91be-651f4d86a9fd

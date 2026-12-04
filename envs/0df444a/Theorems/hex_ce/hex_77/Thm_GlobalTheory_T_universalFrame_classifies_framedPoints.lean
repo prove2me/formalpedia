@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_77.Thm_GlobalTheory_T_universalFrame_classifies_framedPoints
 -- name    : GlobalTheory.T.universalFrame_classifies_framedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:44:57.882534+00:00
 -- url     : https://prove2.me/theorems/ce776130-8ad0-5674-b4bb-1e5339c35642

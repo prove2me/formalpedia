@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8d.Thm_Formalism_IndefR_TopMult_toMap_cont
 -- name    : Formalism.IndefR.TopMult.toMap_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:10.232933+00:00
 -- url     : https://prove2.me/theorems/438dccf7-13b2-5800-bde6-99614e4afd81

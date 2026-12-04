@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e8.Thm_UpperTheory_V_FieldIso_hasSatGL_of_equiv
 -- name    : UpperTheory.V.FieldIso.hasSatGL_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:22:39.682067+00:00
 -- url     : https://prove2.me/theorems/71e82db3-f188-5c72-9582-d50b0f0ec53c

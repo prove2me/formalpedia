@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ea.Thm_CtxSearchTSR_inverse_identity
 -- name    : CtxSearchTSR.inverse_identity
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:35:03.575886+00:00
 -- url     : https://prove2.me/theorems/5bea1662-4934-4efa-bb2d-4f073115debd

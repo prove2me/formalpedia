@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b2.Thm_GlobalTheory_T_crystalline_coboundary_lift
 -- name    : GlobalTheory.T.crystalline_coboundary_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:45:24.300427+00:00
 -- url     : https://prove2.me/theorems/24b27ddf-a5a6-5c36-9688-e0b0ed1a818d

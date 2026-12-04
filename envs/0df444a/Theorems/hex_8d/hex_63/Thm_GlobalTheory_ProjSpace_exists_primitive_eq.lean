@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_63.Thm_GlobalTheory_ProjSpace_exists_primitive_eq
 -- name    : GlobalTheory.ProjSpace.exists_primitive_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:57.651704+00:00
 -- url     : https://prove2.me/theorems/8d63885a-be41-57e5-a51a-4f342b3ac374

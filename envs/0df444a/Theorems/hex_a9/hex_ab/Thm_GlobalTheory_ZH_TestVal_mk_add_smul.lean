@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ab.Thm_GlobalTheory_ZH_TestVal_mk_add_smul
 -- name    : GlobalTheory.ZH.TestVal.mk_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:59.825884+00:00
 -- url     : https://prove2.me/theorems/a9abf745-8f7e-52e2-9b8e-80526a03542c

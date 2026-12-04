@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6f.Thm_GlobalTheory_T_rows_congr_of_trivial_at_level
 -- name    : GlobalTheory.T.rows_congr_of_trivial_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:49:24.327715+00:00
 -- url     : https://prove2.me/theorems/566ff7ca-f509-5554-81d8-08985b865d80

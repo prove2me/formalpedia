@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_15.Thm_GlobalTheory_SplitHecke_om_pair
 -- name    : GlobalTheory.SplitHecke.om_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:11.81716+00:00
 -- url     : https://prove2.me/theorems/1c15d8dd-4d13-59c4-bb58-5781d22cdf96

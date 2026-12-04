@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_22.Thm_GlobalTheory_FinZeta_GLSeries_isIrreducible_quoRep
 -- name    : GlobalTheory.FinZeta.GLSeries.isIrreducible_quoRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:48.54478+00:00
 -- url     : https://prove2.me/theorems/3b225494-9b40-5e33-a8f7-ffcb1900e9c0

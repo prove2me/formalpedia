@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_39.hex_57.Thm_CompanionTheory_RgExh_Dec_L_back_of_inputs
+-- name    : CompanionTheory.RgExh.Dec.L.back_of_inputs
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T01:42:05.003018+00:00
+-- url     : https://prove2.me/theorems/3957ed90-587a-5c4f-9983-8927de836d38
+-- title:
+--   L: back of inputs
+-- statement:
+--   The L construction uses the back of inputs property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/RealGroups/DiscreteSeries/DiscreteSeriesClassification/DiscreteSeriesExhaustion/MatrixCoefficientDecay/HilbertSchmidtDecay/BackwardOfLineFormula.lean#L16-L18
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/RealGroups/DiscreteSeries/DiscreteSeriesClassification/DiscreteSeriesExhaustion/MatrixCoefficientDecay/HilbertSchmidtDecay/BackwardOfLineFormula.lean#L16-L18
+
+import Definitions.hex_d4.hex_64.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_HilbertSchmidtDecay_BackOf
+import Definitions.hex_3e.hex_31.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_HilbertSchmidtDecay_DecayAssembly_HasCharPath
+import Definitions.hex_6b.hex_24.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_HilbertSchmidtDecay_HilbertSchmidtNorms_AbsoluteL2Bound
+import Definitions.hex_12.hex_10.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_GeometricStatementStatement
+import Definitions.hex_93.hex_61.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HaarExistenceStatement
+import Definitions.hex_66.hex_22.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_NilpotentRightRuleStatement
+import Definitions.hex_a3.hex_0d.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_NilpotentLeftRuleStatement
+import Definitions.hex_3d.hex_ad.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_HilbertSchmidtDecay_RightKTypes_KrDom
+import Definitions.hex_c4.hex_c5.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_GrowthStatementStatement
+import Definitions.hex_91.hex_7b.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ToL2CongrOnUnitaryBisStatement
+import Definitions.hex_0e.hex_8e.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_PolynomialNilpotentPathStatement
+import Definitions.hex_a7.hex_75.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_LineFormulas_LineFinal
+import Definitions.hex_12.hex_0f.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_HilbertSchmidtDecay_BackwardOfLineFormula
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgExh CompanionTheory.RgExh.Dec CompanionTheory.RgExh.Dec.L
+
+theorem CompanionTheory.RgExh.Dec.L.back_of_inputs (hLF : LineFormula) (hPN : PolyNilPath) : Back := by sorry

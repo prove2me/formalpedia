@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_51.Thm_GlobalTheory_T_exists_cofactorTwist_dualWeyl
 -- name    : GlobalTheory.T.exists_cofactorTwist_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:16:44.3963+00:00
 -- url     : https://prove2.me/theorems/ff51f9ee-8f68-528f-9310-ca7b84c87026

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b0.Thm_GlobalTheory_T_classNumber_finite_integralLevel_closedSubgroupGL
 -- name    : GlobalTheory.T.classNumber_finite_integralLevel_closedSubgroupGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T20:36:13.672408+00:00
 -- url     : https://prove2.me/theorems/67b0803f-7ef3-4cf0-be8e-427b8a2fdec8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4d.Thm_PositivityTheory_ThKEnd_Cusp_LocB_val_zpow
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.val_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:35.908159+00:00
 -- url     : https://prove2.me/theorems/534dc88e-e92c-5bf6-b80e-d7caff986fbc

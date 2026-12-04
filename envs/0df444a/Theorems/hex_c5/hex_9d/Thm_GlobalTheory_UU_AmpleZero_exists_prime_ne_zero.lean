@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9d.Thm_GlobalTheory_UU_AmpleZero_exists_prime_ne_zero
 -- name    : GlobalTheory.UU.AmpleZero.exists_prime_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:40.410156+00:00
 -- url     : https://prove2.me/theorems/c59dcbf1-42f6-5459-86f8-1a803bf73577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2c.Thm_GlobalTheory_IotaReal_infMat_of_mem_GfC
 -- name    : GlobalTheory.IotaReal.infMat_of_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:53.952023+00:00
 -- url     : https://prove2.me/theorems/d52c520b-beae-50a4-b10e-aed9bc996871

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_08.Thm_GlobalTheory_SmGL_ProdIrr_exists_indSp_apply_one
 -- name    : GlobalTheory.SmGL.ProdIrr.exists_indSp_apply_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:02:41.684516+00:00
 -- url     : https://prove2.me/theorems/9208f953-336e-58b4-85eb-682da1696b78

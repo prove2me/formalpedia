@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_90.Thm_CompanionTheory_D_gk_RF_automorphic_forms_finite_dimensional
 -- name    : CompanionTheory.D.gk.RF.automorphic_forms_finite_dimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:43:28.81031+00:00
 -- url     : https://prove2.me/theorems/59901682-26c4-594a-9ca6-844ba8670325

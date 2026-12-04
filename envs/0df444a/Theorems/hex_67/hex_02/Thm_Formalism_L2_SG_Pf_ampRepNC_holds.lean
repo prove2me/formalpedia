@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_02.Thm_Formalism_L2_SG_Pf_ampRepNC_holds
 -- name    : Formalism.L2.SG.Pf.ampRepNC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:03:07.06488+00:00
 -- url     : https://prove2.me/theorems/6702d854-b988-5034-b76f-1d5316bbded8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_56.Thm_GlobalTheory_QNormalShape_irreducible_of_notMem_sq
 -- name    : GlobalTheory.QNormalShape.irreducible_of_notMem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:28.650168+00:00
 -- url     : https://prove2.me/theorems/25562e7d-fb1f-59bb-977e-7bc0ab45636e

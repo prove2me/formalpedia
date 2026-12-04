@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c3.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmW_hR_smul_left
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmW.hR_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:09:16.801423+00:00
 -- url     : https://prove2.me/theorems/04c32f17-d310-5ec7-9b66-0d87b1158589

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_86.Thm_GlobalTheory_CompanionTheory_Ar_Tw_Main_isArithVar_twist
 -- name    : GlobalTheory.CompanionTheory.Ar.Tw.Main.isArithVar_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:13.389809+00:00
 -- url     : https://prove2.me/theorems/2386ab3b-9b05-5008-a986-719896f30d31

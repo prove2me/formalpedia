@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a0.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_NumTie_sig
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.NumTie.sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:06.121177+00:00
 -- url     : https://prove2.me/theorems/5aa011f4-ae27-5007-9537-280052ba66a1

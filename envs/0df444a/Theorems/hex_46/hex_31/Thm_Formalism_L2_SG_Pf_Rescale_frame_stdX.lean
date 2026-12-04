@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_31.Thm_Formalism_L2_SG_Pf_Rescale_frame_stdX
 -- name    : Formalism.L2.SG.Pf.Rescale.frame_stdX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:10:29.821183+00:00
 -- url     : https://prove2.me/theorems/46317718-9e0a-56b8-b2d2-6ccebaf188f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e1.Thm_GlobalTheory_CompanionTheory_LinRec_recBound
 -- name    : GlobalTheory.CompanionTheory.LinRec.recBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:21:36.740667+00:00
 -- url     : https://prove2.me/theorems/39e16fa2-2a56-5ee7-b7b7-3ff6531525cb

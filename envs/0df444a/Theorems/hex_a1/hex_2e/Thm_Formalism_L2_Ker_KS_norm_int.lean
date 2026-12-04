@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2e.Thm_Formalism_L2_Ker_KS_norm_int
 -- name    : Formalism.L2.Ker.KS.norm_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:16:55.471421+00:00
 -- url     : https://prove2.me/theorems/a12e6790-9de6-53e0-9650-a58ee85cefff

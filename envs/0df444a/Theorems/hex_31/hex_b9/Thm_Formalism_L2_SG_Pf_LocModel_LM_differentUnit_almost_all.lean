@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b9.Thm_Formalism_L2_SG_Pf_LocModel_LM_differentUnit_almost_all
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.differentUnit_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:57:37.599921+00:00
 -- url     : https://prove2.me/theorems/31b9ada6-aaed-55a9-be21-f4d983024093

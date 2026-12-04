@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f3.Thm_GroundTheory_Automorphic_GJGlobal_Twist_tensor_comp_twistCoord
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.tensor_comp_twistCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:33.46925+00:00
 -- url     : https://prove2.me/theorems/1ff3b6a1-8536-537e-aa6c-7b8cdf532940

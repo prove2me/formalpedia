@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_fd.Thm_Formalism_MainNotions_Gaps_CC_Stab_mass_eq_sum
 -- name    : Formalism.MainNotions.Gaps.CC.Stab.mass_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:15.398422+00:00
 -- url     : https://prove2.me/theorems/e9fd614c-796d-5bba-a23f-c378796e27b0

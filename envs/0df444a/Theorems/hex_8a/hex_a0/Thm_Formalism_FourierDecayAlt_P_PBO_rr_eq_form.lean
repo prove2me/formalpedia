@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a0.Thm_Formalism_FourierDecayAlt_P_PBO_rr_eq_form
 -- name    : Formalism.FourierDecayAlt.P.PBO.rr_eq_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:40.416493+00:00
 -- url     : https://prove2.me/theorems/8aa0edfa-07c6-5cec-8539-09577dce158c

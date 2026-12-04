@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b7.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_CurvPoly_polyIn_of_plt
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.CurvPoly.polyIn_of_plt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:49.131154+00:00
 -- url     : https://prove2.me/theorems/ffb733e5-0f3a-513c-af6d-6eff6cb0ff0b

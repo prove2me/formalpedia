@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6d.Thm_GlobalTheory_GenericIso_GenericRel_one
 -- name    : GlobalTheory.GenericIso.GenericRel.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:22:31.960328+00:00
 -- url     : https://prove2.me/theorems/266d4343-3a08-5bfe-95b2-111b77defebd

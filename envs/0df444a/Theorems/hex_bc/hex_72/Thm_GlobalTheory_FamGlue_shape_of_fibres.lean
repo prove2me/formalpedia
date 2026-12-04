@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_72.Thm_GlobalTheory_FamGlue_shape_of_fibres
 -- name    : GlobalTheory.FamGlue.shape_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:10.282923+00:00
 -- url     : https://prove2.me/theorems/bc725c22-3ef8-5d8b-be38-9947d730281b

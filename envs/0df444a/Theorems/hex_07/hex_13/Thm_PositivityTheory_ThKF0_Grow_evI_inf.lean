@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_13.Thm_PositivityTheory_ThKF0_Grow_evI_inf
 -- name    : PositivityTheory.ThKF0.Grow.evI_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:50.664147+00:00
 -- url     : https://prove2.me/theorems/071302fd-4d62-5937-8b7c-6bc1d99e88fd

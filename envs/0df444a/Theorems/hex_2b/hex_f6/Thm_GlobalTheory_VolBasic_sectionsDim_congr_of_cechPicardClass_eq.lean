@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f6.Thm_GlobalTheory_VolBasic_sectionsDim_congr_of_cechPicardClass_eq
 -- name    : GlobalTheory.VolBasic.sectionsDim_congr_of_cechPicardClass_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:42:46.608919+00:00
 -- url     : https://prove2.me/theorems/2bf6479b-57eb-58f0-8d62-1835328dc1bf

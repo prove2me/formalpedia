@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_af.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_FinProj_chartProj_finite
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.FinProj.chartProj_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:20:34.406514+00:00
 -- url     : https://prove2.me/theorems/9eaf8706-fcba-53e7-80cd-a584a8f30500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c8.Thm_GlobalTheory_FamGlue_hasTh_pull
 -- name    : GlobalTheory.FamGlue.hasTh_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:55:00.735262+00:00
 -- url     : https://prove2.me/theorems/bac84f16-f21c-5ecb-9f72-0555a1708890

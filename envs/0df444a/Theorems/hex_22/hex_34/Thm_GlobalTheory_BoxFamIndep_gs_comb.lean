@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_34.Thm_GlobalTheory_BoxFamIndep_gs_comb
 -- name    : GlobalTheory.BoxFamIndep.gs_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:42:56.18874+00:00
 -- url     : https://prove2.me/theorems/2234ed2d-3c50-5a4b-b538-fd6c6dbd6b2c

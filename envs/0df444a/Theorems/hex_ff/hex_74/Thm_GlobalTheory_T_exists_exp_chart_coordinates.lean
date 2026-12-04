@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_74.Thm_GlobalTheory_T_exists_exp_chart_coordinates
 -- name    : GlobalTheory.T.exists_exp_chart_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:57.99666+00:00
 -- url     : https://prove2.me/theorems/ff74cde0-e908-5ba0-a344-8baa6dcf05ab

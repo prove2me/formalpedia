@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fe.Thm_GlobalTheory_T_exists_thetaPoint_shape_primitivity_near_generic
 -- name    : GlobalTheory.T.exists_thetaPoint_shape_primitivity_near_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:37.752653+00:00
 -- url     : https://prove2.me/theorems/52fe4c4f-c13b-5eb3-a110-d9786e11b646

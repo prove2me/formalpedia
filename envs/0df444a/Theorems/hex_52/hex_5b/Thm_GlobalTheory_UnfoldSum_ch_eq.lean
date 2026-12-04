@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5b.Thm_GlobalTheory_UnfoldSum_ch_eq
 -- name    : GlobalTheory.UnfoldSum.ch_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:41.118331+00:00
 -- url     : https://prove2.me/theorems/525bc34f-c919-5fd6-8d63-f39bab434cff

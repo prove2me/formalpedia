@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_62.Thm_GlobalTheory_EX_OB_exists_levCh_of_levelPrime
 -- name    : GlobalTheory.EX.OB.exists_levCh_of_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:14:13.425948+00:00
 -- url     : https://prove2.me/theorems/7862c40c-1195-55cf-acf4-e05f82bdef9f

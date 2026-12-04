@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cc.Thm_Formalism_L2_Ker_ab_conj_conj
 -- name    : Formalism.L2.Ker.ab_conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:07.749369+00:00
 -- url     : https://prove2.me/theorems/15cc14d1-52f7-5848-8edf-5bbdd07585f6

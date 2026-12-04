@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_40.Thm_GlobalTheory_MarkCoset_half_marked
 -- name    : GlobalTheory.MarkCoset.half_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:06.272801+00:00
 -- url     : https://prove2.me/theorems/0c40e68a-f23e-5d76-ad9f-54b3a294b0e6

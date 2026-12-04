@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f0.Thm_Formalism_MainNotions_DIV_Proofs_ScaledLatticeNorms_map_le_cutE
 -- name    : Formalism.MainNotions.DIV.Proofs.ScaledLatticeNorms.map_le_cutE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:14.55671+00:00
 -- url     : https://prove2.me/theorems/d0f06df2-34ab-5419-9a16-464de83ed5e7

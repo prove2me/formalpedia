@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_36.Thm_GlobalTheory_T_local_densities_block_one_almost_all
 -- name    : GlobalTheory.T.local_densities_block_one_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T15:26:56.589177+00:00
 -- url     : https://prove2.me/theorems/af364bbc-d409-4cb1-b942-e66fecf668cd

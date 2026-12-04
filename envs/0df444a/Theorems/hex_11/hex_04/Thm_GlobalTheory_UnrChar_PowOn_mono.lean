@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_04.Thm_GlobalTheory_UnrChar_PowOn_mono
 -- name    : GlobalTheory.UnrChar.PowOn.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:10.4969+00:00
 -- url     : https://prove2.me/theorems/110420db-174a-5aeb-addb-d951f10ace29

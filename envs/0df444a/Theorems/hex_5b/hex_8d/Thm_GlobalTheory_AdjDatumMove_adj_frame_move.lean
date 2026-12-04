@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8d.Thm_GlobalTheory_AdjDatumMove_adj_frame_move
 -- name    : GlobalTheory.AdjDatumMove.adj_frame_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:09:39.461146+00:00
 -- url     : https://prove2.me/theorems/5b8d0467-3cbf-5762-8be7-d8c415d3f1ad

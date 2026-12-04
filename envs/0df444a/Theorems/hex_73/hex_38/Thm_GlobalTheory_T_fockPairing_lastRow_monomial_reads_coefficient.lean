@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_38.Thm_GlobalTheory_T_fockPairing_lastRow_monomial_reads_coefficient
 -- name    : GlobalTheory.T.fockPairing_lastRow_monomial_reads_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:29:24.917956+00:00
 -- url     : https://prove2.me/theorems/7338224c-b649-5600-8381-dbcdf207e043

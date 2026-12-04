@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f6.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_UU_isom
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.UU_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:14.691128+00:00
 -- url     : https://prove2.me/theorems/71f623e7-65c1-5bf5-8ac3-b639fe5473ff

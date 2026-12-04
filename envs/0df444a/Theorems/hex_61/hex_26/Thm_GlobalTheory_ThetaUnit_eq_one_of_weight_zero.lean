@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_26.Thm_GlobalTheory_ThetaUnit_eq_one_of_weight_zero
 -- name    : GlobalTheory.ThetaUnit.eq_one_of_weight_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:01.768549+00:00
 -- url     : https://prove2.me/theorems/61263e3f-ecbb-58fe-9279-c26ac2deab19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f2.Thm_GlobalTheory_UT_PrimPull_CoefPull_vge
 -- name    : GlobalTheory.UT.PrimPull.CoefPull.vge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:04.105596+00:00
 -- url     : https://prove2.me/theorems/abf2fef8-38c6-5807-be48-fdca8f9c03d5

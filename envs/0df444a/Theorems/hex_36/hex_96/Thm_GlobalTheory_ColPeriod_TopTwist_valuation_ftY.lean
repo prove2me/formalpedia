@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_96.Thm_GlobalTheory_ColPeriod_TopTwist_valuation_ftY
 -- name    : GlobalTheory.ColPeriod.TopTwist.valuation_ftY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:15:32.916605+00:00
 -- url     : https://prove2.me/theorems/3696d8d6-e6a7-53f4-8c2d-906e133b89a0

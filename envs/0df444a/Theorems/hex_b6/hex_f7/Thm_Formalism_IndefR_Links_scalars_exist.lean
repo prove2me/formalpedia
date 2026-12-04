@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f7.Thm_Formalism_IndefR_Links_scalars_exist
 -- name    : Formalism.IndefR.Links.scalars_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:50:14.64119+00:00
 -- url     : https://prove2.me/theorems/b6f74ead-8369-57ca-b049-13522f377f42

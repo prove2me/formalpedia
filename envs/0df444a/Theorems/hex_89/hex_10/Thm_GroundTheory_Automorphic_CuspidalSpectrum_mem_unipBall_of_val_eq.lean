@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_10.Thm_GroundTheory_Automorphic_CuspidalSpectrum_mem_unipBall_of_val_eq
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.mem_unipBall_of_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:05:56.161413+00:00
 -- url     : https://prove2.me/theorems/89104261-d68f-5d1a-9da4-57c53ae2e50e

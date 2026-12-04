@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_24.Thm_Formalism_FourierDecayAlt_P_PBO_pStdOfHeads
 -- name    : Formalism.FourierDecayAlt.P.PBO.pStdOfHeads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:53:13.407598+00:00
 -- url     : https://prove2.me/theorems/4524b03b-9df0-552d-8f4c-dd4e5c4b2dc6

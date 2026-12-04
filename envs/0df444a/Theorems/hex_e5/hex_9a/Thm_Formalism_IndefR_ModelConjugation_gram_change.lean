@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9a.Thm_Formalism_IndefR_ModelConjugation_gram_change
 -- name    : Formalism.IndefR.ModelConjugation.gram_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:37.814846+00:00
 -- url     : https://prove2.me/theorems/e59a643c-8e5c-5be1-ad59-327eb26331b6

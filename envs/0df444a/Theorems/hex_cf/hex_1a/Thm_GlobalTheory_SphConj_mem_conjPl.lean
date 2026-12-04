@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1a.Thm_GlobalTheory_SphConj_mem_conjPl
 -- name    : GlobalTheory.SphConj.mem_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:15.323155+00:00
 -- url     : https://prove2.me/theorems/cf1ae53a-2fb4-597b-8570-10d48a31d308

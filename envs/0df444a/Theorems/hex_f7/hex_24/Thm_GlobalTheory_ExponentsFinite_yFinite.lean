@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_24.Thm_GlobalTheory_ExponentsFinite_yFinite
 -- name    : GlobalTheory.ExponentsFinite.yFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:15:53.766156+00:00
 -- url     : https://prove2.me/theorems/f724b876-2098-5c28-8cb9-fadac436b6f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e4.Thm_Formalism_FourierDecayAlt_P_PBL_pj_srC
 -- name    : Formalism.FourierDecayAlt.P.PBL.pj_srC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:29:42.245725+00:00
 -- url     : https://prove2.me/theorems/78e4f3b8-98af-5b92-b8c4-3faa252997bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cc.Thm_Formalism_RepresentationBoundsCohomology_SF_realDisplay2_of
 -- name    : Formalism.RepresentationBoundsCohomology.SF.realDisplay2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:26:53.205749+00:00
 -- url     : https://prove2.me/theorems/46ccb281-a857-51df-a03c-7e8e4811270e

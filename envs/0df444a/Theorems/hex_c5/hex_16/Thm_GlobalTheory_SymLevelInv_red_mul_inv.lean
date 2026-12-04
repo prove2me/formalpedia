@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_16.Thm_GlobalTheory_SymLevelInv_red_mul_inv
 -- name    : GlobalTheory.SymLevelInv.red_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:25:00.539492+00:00
 -- url     : https://prove2.me/theorems/c516cdac-2797-53a0-be97-443ed0ec9a2f

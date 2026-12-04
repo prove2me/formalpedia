@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a6.Thm_GlobalTheory_Proof_latticeSandwich_of_latticeNormalForm_intV_glue
 -- name    : GlobalTheory.Proof.latticeSandwich_of_latticeNormalForm.intV_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:03.969351+00:00
 -- url     : https://prove2.me/theorems/3aa6c7fa-5204-5f69-a08b-5b0eca7a67db

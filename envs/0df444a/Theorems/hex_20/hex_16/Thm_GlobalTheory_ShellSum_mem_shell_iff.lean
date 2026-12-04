@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_16.Thm_GlobalTheory_ShellSum_mem_shell_iff
 -- name    : GlobalTheory.ShellSum.mem_shell_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:45:19.438701+00:00
 -- url     : https://prove2.me/theorems/2016394c-b4a1-5738-970d-154d7ff98273

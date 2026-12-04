@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_12.Thm_GlobalTheory_LFun_SatCompare_hasSatakeGL_of_isSatVecGL
 -- name    : GlobalTheory.LFun.SatCompare.hasSatakeGL_of_isSatVecGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:23:08.959415+00:00
 -- url     : https://prove2.me/theorems/b7123346-031a-5528-a635-c86088659d82

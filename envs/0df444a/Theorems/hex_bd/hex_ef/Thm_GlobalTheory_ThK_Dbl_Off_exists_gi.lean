@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ef.Thm_GlobalTheory_ThK_Dbl_Off_exists_gi
 -- name    : GlobalTheory.ThK.Dbl.Off.exists_gi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:11.738829+00:00
 -- url     : https://prove2.me/theorems/bdef2c5d-3c92-56a5-946b-5742aaf3b651

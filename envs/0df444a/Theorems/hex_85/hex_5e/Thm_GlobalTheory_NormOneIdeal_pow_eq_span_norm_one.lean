@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5e.Thm_GlobalTheory_NormOneIdeal_pow_eq_span_norm_one
 -- name    : GlobalTheory.NormOneIdeal.pow_eq_span_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:02:32.771223+00:00
 -- url     : https://prove2.me/theorems/855eff44-735a-50d0-bf07-f78e73e6f982

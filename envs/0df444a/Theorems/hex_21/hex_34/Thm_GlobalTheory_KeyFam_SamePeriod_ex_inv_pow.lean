@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_34.Thm_GlobalTheory_KeyFam_SamePeriod_ex_inv_pow
 -- name    : GlobalTheory.KeyFam.SamePeriod.ex_inv_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:56.3091+00:00
 -- url     : https://prove2.me/theorems/21342a38-e4b0-52ee-a35d-ebbdd915ebf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_06.Thm_GlobalTheory_T_exists_summable_majorant_lattice_sum
 -- name    : GlobalTheory.T.exists_summable_majorant_lattice_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:26:33.794712+00:00
 -- url     : https://prove2.me/theorems/d606ef20-61ac-5c55-a0a7-489645b6ea00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_61.Thm_GlobalTheory_Mem_ZeroGrp_autOf_inv
 -- name    : GlobalTheory.Mem.ZeroGrp.autOf_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:20.606268+00:00
 -- url     : https://prove2.me/theorems/3561dda7-e41f-53c9-8f28-68b81e859e9e

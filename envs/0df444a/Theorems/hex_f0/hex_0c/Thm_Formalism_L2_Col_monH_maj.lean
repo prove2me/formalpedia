@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_0c.Thm_Formalism_L2_Col_monH_maj
 -- name    : Formalism.L2.Col.monH_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:58:50.283011+00:00
 -- url     : https://prove2.me/theorems/f00cb903-c361-5066-989f-92a7b7d86069

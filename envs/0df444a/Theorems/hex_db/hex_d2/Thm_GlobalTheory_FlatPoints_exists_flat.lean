@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d2.Thm_GlobalTheory_FlatPoints_exists_flat
 -- name    : GlobalTheory.FlatPoints.exists_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:10:30.76447+00:00
 -- url     : https://prove2.me/theorems/dbd2b916-37b0-502f-b772-966cae88ea73

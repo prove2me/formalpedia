@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c0.Thm_GlobalTheory_PsCo_PolyAvg_apply_avg
 -- name    : GlobalTheory.PsCo.PolyAvg.apply_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:12:09.3869+00:00
 -- url     : https://prove2.me/theorems/fbc04a17-630e-5ba1-a025-af2be3999250

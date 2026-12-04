@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_38.Thm_GlobalTheory_RationalValues_xiR_mem
 -- name    : GlobalTheory.RationalValues.xiR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:34:12.443396+00:00
 -- url     : https://prove2.me/theorems/fd38e23a-2888-5e5e-b2f3-3b54381f2177

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1a.Thm_GlobalTheory_BlockJumps_jumps_of_split
 -- name    : GlobalTheory.BlockJumps.jumps_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:05:45.728667+00:00
 -- url     : https://prove2.me/theorems/0e1abaa3-d582-5e6c-a290-a4e874cfbb97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_34.Thm_PositivityTheory_Rg_Rs_C3_Fl_cornerGL_mem_unipRad
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.cornerGL_mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:57.018842+00:00
 -- url     : https://prove2.me/theorems/8134735b-797b-5952-a8a2-da9a0672d342

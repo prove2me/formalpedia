@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7a.Thm_Formalism_L2_Col_ChainCounts_redIdx_inj
 -- name    : Formalism.L2.Col.ChainCounts.redIdx_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:18:34.876324+00:00
 -- url     : https://prove2.me/theorems/877abdc2-916e-5a1d-8945-b42b29410dc5

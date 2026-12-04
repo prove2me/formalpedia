@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e6.Thm_GlobalTheory_DatumLaw_phiAt_source
 -- name    : GlobalTheory.DatumLaw.phiAt_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:21:30.080512+00:00
 -- url     : https://prove2.me/theorems/74e66425-c068-5258-9a6c-d8433b2f7799

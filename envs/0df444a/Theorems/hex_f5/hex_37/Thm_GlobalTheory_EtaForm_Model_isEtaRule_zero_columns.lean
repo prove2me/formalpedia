@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_37.Thm_GlobalTheory_EtaForm_Model_isEtaRule_zero_columns
 -- name    : GlobalTheory.EtaForm.Model.isEtaRule_zero_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:46:32.425434+00:00
 -- url     : https://prove2.me/theorems/f537a0f7-41b7-5438-9b2d-27f3b01e75c7

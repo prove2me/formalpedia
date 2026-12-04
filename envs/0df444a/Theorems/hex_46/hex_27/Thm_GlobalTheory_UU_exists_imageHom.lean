@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_27.Thm_GlobalTheory_UU_exists_imageHom
 -- name    : GlobalTheory.UU.exists_imageHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:59.638962+00:00
 -- url     : https://prove2.me/theorems/46274fa0-9cfb-537a-bfb3-e7c6fe8edb72

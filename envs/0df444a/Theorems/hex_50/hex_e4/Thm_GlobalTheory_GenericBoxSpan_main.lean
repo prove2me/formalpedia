@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e4.Thm_GlobalTheory_GenericBoxSpan_main
 -- name    : GlobalTheory.GenericBoxSpan.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:43:16.028552+00:00
 -- url     : https://prove2.me/theorems/50e4ed5e-0968-5d95-9e4a-e35c09168ed4

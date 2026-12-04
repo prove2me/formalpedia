@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d1.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Num_RunN_isL
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Num.RunN.isL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:41:01.203134+00:00
 -- url     : https://prove2.me/theorems/70d1df94-d6f0-5c03-b9e9-f153f6721cfe

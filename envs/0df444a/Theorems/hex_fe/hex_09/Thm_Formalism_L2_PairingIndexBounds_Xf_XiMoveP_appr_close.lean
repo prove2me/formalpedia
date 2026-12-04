@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_09.Thm_Formalism_L2_PairingIndexBounds_Xf_XiMoveP_appr_close
 -- name    : Formalism.L2.PairingIndexBounds.Xf.XiMoveP.appr_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:38.481153+00:00
 -- url     : https://prove2.me/theorems/fe096295-1429-56a4-918d-cbbdd516fee5

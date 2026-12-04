@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5a.Thm_GlobalTheory_TiedUnif_rhoIs_of_form
 -- name    : GlobalTheory.TiedUnif.rhoIs_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:10.495291+00:00
 -- url     : https://prove2.me/theorems/ab5a688a-6f15-5d2d-9140-abdbf95a9b21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_82.Thm_GlobalTheory_CM_Compare_logOm_eq_logOmCurve
 -- name    : GlobalTheory.CM.Compare.logOm_eq_logOmCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:20:56.345595+00:00
 -- url     : https://prove2.me/theorems/7c820c2e-373d-5060-b9e4-e1d55db15942

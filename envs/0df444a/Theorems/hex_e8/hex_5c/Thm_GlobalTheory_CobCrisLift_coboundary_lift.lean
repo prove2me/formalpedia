@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5c.Thm_GlobalTheory_CobCrisLift_coboundary_lift
 -- name    : GlobalTheory.CobCrisLift.coboundary_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:28:11.65117+00:00
 -- url     : https://prove2.me/theorems/e85c62ef-03e6-5469-89d6-fcb8ebb23919

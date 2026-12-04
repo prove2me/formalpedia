@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e7.Thm_GlobalTheory_ProjComm_proj_comm
 -- name    : GlobalTheory.ProjComm.proj_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:03:57.188669+00:00
 -- url     : https://prove2.me/theorems/74e73cfb-0d81-5ec3-8eaf-8ebbe66eaba0

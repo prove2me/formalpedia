@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b5.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_colSlopeEq_of_Q
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.colSlopeEq_of_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:56:37.487258+00:00
 -- url     : https://prove2.me/theorems/acb5bead-3d40-59cf-8a9b-3cf75677d978

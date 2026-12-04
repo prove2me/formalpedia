@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ec.Thm_Formalism_L2_SG_Pf_Cnt_R3_xs_locGen
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.xs_locGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:50.993541+00:00
 -- url     : https://prove2.me/theorems/13ec9800-cb3b-5d18-9130-01aa586f03f9

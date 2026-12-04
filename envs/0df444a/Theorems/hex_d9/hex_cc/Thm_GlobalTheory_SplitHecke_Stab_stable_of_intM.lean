@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_cc.Thm_GlobalTheory_SplitHecke_Stab_stable_of_intM
 -- name    : GlobalTheory.SplitHecke.Stab.stable_of_intM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:44.610837+00:00
 -- url     : https://prove2.me/theorems/d9cce199-0fb8-51dd-b049-d78b818f14c5

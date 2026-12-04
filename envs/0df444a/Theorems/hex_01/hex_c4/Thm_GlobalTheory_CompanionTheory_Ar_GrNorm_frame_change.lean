@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c4.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_frame_change
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:54.104181+00:00
 -- url     : https://prove2.me/theorems/01c4a132-c9ee-5cae-96f1-e141319c806e

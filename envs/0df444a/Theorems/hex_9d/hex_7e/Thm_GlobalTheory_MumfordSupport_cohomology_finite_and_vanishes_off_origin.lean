@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7e.Thm_GlobalTheory_MumfordSupport_cohomology_finite_and_vanishes_off_origin
 -- name    : GlobalTheory.MumfordSupport.cohomology_finite_and_vanishes_off_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:08:27.922819+00:00
 -- url     : https://prove2.me/theorems/9d7ed947-0a47-5d98-96d1-3e8214e6e756

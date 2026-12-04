@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f2.Thm_FiniteEnergyPlane_exists_lintegral_norm_fderiv_sq_lt_top_boundary_puncture
 -- name    : FiniteEnergyPlane.exists_lintegral_norm_fderiv_sq_lt_top_boundary_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T15:08:12.826062+00:00
 -- url     : https://prove2.me/theorems/71f2d374-49ac-5449-b610-da7f9d58d277

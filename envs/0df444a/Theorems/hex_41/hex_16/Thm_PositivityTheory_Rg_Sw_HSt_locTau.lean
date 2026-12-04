@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_16.Thm_PositivityTheory_Rg_Sw_HSt_locTau
 -- name    : PositivityTheory.Rg.Sw.HSt.locTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:20:27.506358+00:00
 -- url     : https://prove2.me/theorems/4116eef0-3448-5ee9-9723-e6ca34a4d250

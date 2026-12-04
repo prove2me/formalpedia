@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f5.Thm_GlobalTheory_FunObj_card_Cs
 -- name    : GlobalTheory.FunObj.card_Cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:04:40.247131+00:00
 -- url     : https://prove2.me/theorems/abf58fe7-495a-5dfa-b53c-bce430dbd454

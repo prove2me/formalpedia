@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_40.Thm_GroundTheory_Global_differentiable_discr_cpow_mul_gamma_inv
 -- name    : GroundTheory.Global.differentiable_discr_cpow_mul_gamma_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:16:32.420173+00:00
 -- url     : https://prove2.me/theorems/e140319b-c2a2-56c4-8377-375ef45f4aee

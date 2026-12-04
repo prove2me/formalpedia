@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4f.Thm_Formalism_IndefR_Eqv_KerDiag_bumpQ_contDiff
 -- name    : Formalism.IndefR.Eqv.KerDiag.bumpQ_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:18.230888+00:00
 -- url     : https://prove2.me/theorems/e04f9362-f7d4-5465-8bbd-b61db22ac4ad

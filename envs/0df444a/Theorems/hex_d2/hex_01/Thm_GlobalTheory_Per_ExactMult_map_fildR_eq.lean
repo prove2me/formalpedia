@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_01.Thm_GlobalTheory_Per_ExactMult_map_fildR_eq
 -- name    : GlobalTheory.Per.ExactMult.map_fildR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:29.545562+00:00
 -- url     : https://prove2.me/theorems/d2018401-0029-5727-a803-8a73ce405276

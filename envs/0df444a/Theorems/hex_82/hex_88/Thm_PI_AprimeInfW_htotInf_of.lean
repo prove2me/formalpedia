@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_88.Thm_PI_AprimeInfW_htotInf_of
 -- name    : PI.AprimeInfW.htotInf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:28.74843+00:00
 -- url     : https://prove2.me/theorems/8288c0d6-c4dc-513d-b7b9-4117872c26b2

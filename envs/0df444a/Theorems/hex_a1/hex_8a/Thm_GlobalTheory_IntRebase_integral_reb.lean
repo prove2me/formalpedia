@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8a.Thm_GlobalTheory_IntRebase_integral_reb
 -- name    : GlobalTheory.IntRebase.integral_reb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:23:28.083499+00:00
 -- url     : https://prove2.me/theorems/a18afda3-c31b-5229-8bed-87d811670152

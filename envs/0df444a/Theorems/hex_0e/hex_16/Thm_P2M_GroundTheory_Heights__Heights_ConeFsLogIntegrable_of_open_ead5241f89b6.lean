@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_16.Thm_P2M_GroundTheory_Heights__Heights_ConeFsLogIntegrable_of_open_ead5241f89b6
 -- name    : P2M_GroundTheory_Heights__Heights_ConeFsLogIntegrable_of_open_ead5241f89b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:52.176766+00:00
 -- url     : https://prove2.me/theorems/0e16f0a5-487c-5ee8-aef8-08e081e3929a

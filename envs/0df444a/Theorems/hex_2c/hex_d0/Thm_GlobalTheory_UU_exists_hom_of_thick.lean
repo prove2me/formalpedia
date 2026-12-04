@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d0.Thm_GlobalTheory_UU_exists_hom_of_thick
 -- name    : GlobalTheory.UU.exists_hom_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:55.640128+00:00
 -- url     : https://prove2.me/theorems/2cd013ee-0452-5693-9576-93bea1605876

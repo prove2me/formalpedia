@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ae.Thm_GlobalTheory_TopStep_liftFr_spec
 -- name    : GlobalTheory.TopStep.liftFr_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:46:17.9323+00:00
 -- url     : https://prove2.me/theorems/45ae48f5-bbdb-504e-ac82-21ba07a00f91

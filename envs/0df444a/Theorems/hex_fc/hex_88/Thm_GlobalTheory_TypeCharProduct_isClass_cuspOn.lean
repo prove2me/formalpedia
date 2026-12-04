@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_88.Thm_GlobalTheory_TypeCharProduct_isClass_cuspOn
 -- name    : GlobalTheory.TypeCharProduct.isClass_cuspOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:54.769401+00:00
 -- url     : https://prove2.me/theorems/fc880279-8f95-5b28-b768-2b1a6d8078ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e2.Thm_PositivityTheory_Stage1_PM_thetaRationalInvariance
 -- name    : PositivityTheory.Stage1.PM.thetaRationalInvariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:39:17.307904+00:00
 -- url     : https://prove2.me/theorems/a6e28139-0dd4-50f8-af52-1dce703f065d

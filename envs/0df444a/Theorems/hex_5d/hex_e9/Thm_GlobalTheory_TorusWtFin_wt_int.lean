@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e9.Thm_GlobalTheory_TorusWtFin_wt_int
 -- name    : GlobalTheory.TorusWtFin.wt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:16.734929+00:00
 -- url     : https://prove2.me/theorems/5de9bc50-f485-571f-9e2b-04c8b14775ef

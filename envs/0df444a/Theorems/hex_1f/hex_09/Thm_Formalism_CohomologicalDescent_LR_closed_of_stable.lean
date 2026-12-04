@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_09.Thm_Formalism_CohomologicalDescent_LR_closed_of_stable
 -- name    : Formalism.CohomologicalDescent.LR.closed_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:04.504356+00:00
 -- url     : https://prove2.me/theorems/1f09f6e6-1584-5c39-ae65-b43121be2902

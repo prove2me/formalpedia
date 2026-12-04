@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_71.Thm_Formalism_MainNotions_Ext_CutA_okp_norm_le
 -- name    : Formalism.MainNotions.Ext.CutA.okp_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:40:53.574603+00:00
 -- url     : https://prove2.me/theorems/7871c1fd-581d-57c1-bb8b-daa973e80b1c

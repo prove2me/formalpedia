@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5b.Thm_GlobalTheory_QLog_WindowMat_hasPeriod_zero
 -- name    : GlobalTheory.QLog.WindowMat.hasPeriod_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:50:17.707156+00:00
 -- url     : https://prove2.me/theorems/895b5269-1af7-5a96-b75d-e834d12ef3d8

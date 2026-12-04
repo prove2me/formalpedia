@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e0.Thm_GlobalTheory_SplitValue_val_map_eq_one
 -- name    : GlobalTheory.SplitValue.val_map_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:18.587468+00:00
 -- url     : https://prove2.me/theorems/d2e077f9-28aa-5b7d-ad0f-c3d43a8d124c

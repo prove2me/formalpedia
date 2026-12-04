@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a7.Thm_UpperTheory_Lit_Cusp_isCompact_ball
 -- name    : UpperTheory.Lit.Cusp.isCompact_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:54:00.005158+00:00
 -- url     : https://prove2.me/theorems/34a73347-b8f8-55e1-8243-e0f6e1d35264

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fe.Thm_GlobalTheory_KTypeExists_exists_smooth_restrict
 -- name    : GlobalTheory.KTypeExists.exists_smooth_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:24.636607+00:00
 -- url     : https://prove2.me/theorems/19fea242-a816-5454-a0da-6ea306fbbc4d

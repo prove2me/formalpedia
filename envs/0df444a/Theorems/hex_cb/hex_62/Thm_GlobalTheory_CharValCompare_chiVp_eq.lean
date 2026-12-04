@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_62.Thm_GlobalTheory_CharValCompare_chiVp_eq
 -- name    : GlobalTheory.CharValCompare.chiVp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:32:32.52933+00:00
 -- url     : https://prove2.me/theorems/cb62611e-fcd3-571b-910a-71d36475cec0

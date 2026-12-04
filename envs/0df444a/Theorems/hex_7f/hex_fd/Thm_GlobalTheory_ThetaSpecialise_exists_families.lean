@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fd.Thm_GlobalTheory_ThetaSpecialise_exists_families
 -- name    : GlobalTheory.ThetaSpecialise.exists_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:38.143593+00:00
 -- url     : https://prove2.me/theorems/7ffdb0d4-778b-5044-9797-8d630377f7dd

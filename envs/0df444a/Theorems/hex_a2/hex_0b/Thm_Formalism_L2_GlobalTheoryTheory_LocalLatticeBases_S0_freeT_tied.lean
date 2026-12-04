@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0b.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_freeT_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.freeT_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:01:15.027665+00:00
 -- url     : https://prove2.me/theorems/a20b5f52-e012-5249-972f-f2c35f02d0b2

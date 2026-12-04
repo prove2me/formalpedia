@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_67.Thm_GlobalTheory_SplitHeckeLabel_opOf_single
 -- name    : GlobalTheory.SplitHeckeLabel.opOf_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:24.916706+00:00
 -- url     : https://prove2.me/theorems/56675689-1b6e-540d-bca6-c5936c77d234

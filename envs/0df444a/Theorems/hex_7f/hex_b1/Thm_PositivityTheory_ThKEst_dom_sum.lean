@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b1.Thm_PositivityTheory_ThKEst_dom_sum
 -- name    : PositivityTheory.ThKEst.dom_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:40:26.002559+00:00
 -- url     : https://prove2.me/theorems/7fb10c98-2e56-5e59-ba2b-9b82994d3e96

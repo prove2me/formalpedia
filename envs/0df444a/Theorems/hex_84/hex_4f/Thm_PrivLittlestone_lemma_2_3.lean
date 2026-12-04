@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4f.Thm_PrivLittlestone_lemma_2_3
 -- name    : PrivLittlestone.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T03:36:44.203613+00:00
 -- url     : https://prove2.me/theorems/844ff8dc-00c3-4e1b-9392-d814e44beded

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_59.Thm_GlobalTheory_Proof_twistPrimeDatum_integral_support_and_invariant_phiQ_bdd
 -- name    : GlobalTheory.Proof.twistPrimeDatum_integral_support_and_invariant.phiQ_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:47:57.224058+00:00
 -- url     : https://prove2.me/theorems/e6590163-f2f3-5147-96a7-d9d7afe62122

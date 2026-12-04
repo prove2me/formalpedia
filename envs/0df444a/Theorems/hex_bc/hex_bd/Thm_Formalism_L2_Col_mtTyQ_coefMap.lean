@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bd.Thm_Formalism_L2_Col_mtTyQ_coefMap
 -- name    : Formalism.L2.Col.mtTyQ_coefMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:48:39.588937+00:00
 -- url     : https://prove2.me/theorems/bcbda89f-e714-56bf-b83f-ccc00fcc6ec2

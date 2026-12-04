@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_55.Thm_GlobalTheory_LevelCompare_isLaurent_twist
 -- name    : GlobalTheory.LevelCompare.isLaurent_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:57.570444+00:00
 -- url     : https://prove2.me/theorems/495512c5-cf1c-5af8-96c8-9533a677ebed

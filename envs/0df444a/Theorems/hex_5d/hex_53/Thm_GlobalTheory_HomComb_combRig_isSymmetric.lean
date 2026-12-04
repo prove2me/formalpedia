@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_53.Thm_GlobalTheory_HomComb_combRig_isSymmetric
 -- name    : GlobalTheory.HomComb.combRig_isSymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:07:33.487992+00:00
 -- url     : https://prove2.me/theorems/5d537a09-0132-55f2-99bf-cef90b8d0aad

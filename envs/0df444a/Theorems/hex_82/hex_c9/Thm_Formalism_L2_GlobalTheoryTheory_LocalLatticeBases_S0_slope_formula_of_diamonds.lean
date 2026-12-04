@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c9.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slope_formula_of_diamonds
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slope_formula_of_diamonds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:00:01.667304+00:00
 -- url     : https://prove2.me/theorems/82c9a714-f883-51ea-a8dd-7eaad57612cf

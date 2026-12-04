@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_50.Thm_PositivityTheory_ThKEst_ParityOfCoefficients_neg_mem_schA
 -- name    : PositivityTheory.ThKEst.ParityOfCoefficients.neg_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:56.120413+00:00
 -- url     : https://prove2.me/theorems/55507e9d-6f32-5301-89c1-6a3738201cf4

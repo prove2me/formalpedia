@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_87.Thm_GlobalTheory_WeilReal_QuadAlg_adX_conj
 -- name    : GlobalTheory.WeilReal.QuadAlg.adX_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:51.701209+00:00
 -- url     : https://prove2.me/theorems/40879a8a-3694-5ba3-a3c8-7a6728d5729a

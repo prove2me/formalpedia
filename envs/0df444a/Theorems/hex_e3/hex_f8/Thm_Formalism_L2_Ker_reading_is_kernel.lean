@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f8.Thm_Formalism_L2_Ker_reading_is_kernel
 -- name    : Formalism.L2.Ker.reading_is_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:56:16.973231+00:00
 -- url     : https://prove2.me/theorems/e3f8a111-974c-5925-9ed5-09e55904028b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_df.Thm_GlobalTheory_PowGerm_BoxGerm_exists_lift
 -- name    : GlobalTheory.PowGerm.BoxGerm.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:47.947401+00:00
 -- url     : https://prove2.me/theorems/73df1253-2541-5750-9e42-bda8dc2fef04

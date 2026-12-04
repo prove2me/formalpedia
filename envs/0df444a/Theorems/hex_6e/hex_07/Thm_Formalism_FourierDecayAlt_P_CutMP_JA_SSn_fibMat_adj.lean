@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_07.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_fibMat_adj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.fibMat_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:33.960261+00:00
 -- url     : https://prove2.me/theorems/6e07dca3-6e20-54a9-bd68-bf36ea649ea5

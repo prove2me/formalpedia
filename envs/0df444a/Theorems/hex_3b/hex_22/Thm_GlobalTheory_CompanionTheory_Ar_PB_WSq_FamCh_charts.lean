@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_22.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_charts
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:42.191797+00:00
 -- url     : https://prove2.me/theorems/3b225d54-cfc8-5671-92e8-4f9fdb81d344

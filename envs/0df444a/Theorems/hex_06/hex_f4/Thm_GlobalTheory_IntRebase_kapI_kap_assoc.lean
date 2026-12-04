@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f4.Thm_GlobalTheory_IntRebase_kapI_kap_assoc
 -- name    : GlobalTheory.IntRebase.kapI_kap_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:25:18.084578+00:00
 -- url     : https://prove2.me/theorems/06f42dfc-840f-55db-90ac-6c7719e05a92

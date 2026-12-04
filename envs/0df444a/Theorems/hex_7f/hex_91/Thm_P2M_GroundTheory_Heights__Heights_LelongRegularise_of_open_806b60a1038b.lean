@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_91.Thm_P2M_GroundTheory_Heights__Heights_LelongRegularise_of_open_806b60a1038b
 -- name    : P2M_GroundTheory_Heights__Heights_LelongRegularise_of_open_806b60a1038b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:40:11.143426+00:00
 -- url     : https://prove2.me/theorems/7f9105d9-d86c-511a-9bc1-aacb9d69e4ba

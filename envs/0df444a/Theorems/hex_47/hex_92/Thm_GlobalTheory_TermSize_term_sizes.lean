@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_92.Thm_GlobalTheory_TermSize_term_sizes
 -- name    : GlobalTheory.TermSize.term_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:13.743649+00:00
 -- url     : https://prove2.me/theorems/479275d5-95ca-52f1-929c-e49d399dc87f

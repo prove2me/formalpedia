@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_da.Thm_GlobalTheory_T_siegelWeil_formula_degree_succ
 -- name    : GlobalTheory.T.siegelWeil_formula_degree_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T07:57:50.423063+00:00
 -- url     : https://prove2.me/theorems/cfdaaaff-3c14-52b5-922a-68a879a9c505

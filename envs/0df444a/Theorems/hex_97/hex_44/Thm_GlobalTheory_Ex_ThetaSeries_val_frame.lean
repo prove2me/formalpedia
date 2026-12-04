@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_44.Thm_GlobalTheory_Ex_ThetaSeries_val_frame
 -- name    : GlobalTheory.Ex.ThetaSeries.val_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:57:27.521151+00:00
 -- url     : https://prove2.me/theorems/97441f11-10d5-5314-974d-f2de70fc57ed

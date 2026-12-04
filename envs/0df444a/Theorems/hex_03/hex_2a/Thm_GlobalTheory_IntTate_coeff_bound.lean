@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2a.Thm_GlobalTheory_IntTate_coeff_bound
 -- name    : GlobalTheory.IntTate.coeff_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:27:02.916324+00:00
 -- url     : https://prove2.me/theorems/032a0a5c-ef0d-5bc4-8254-d69ef1a75d83

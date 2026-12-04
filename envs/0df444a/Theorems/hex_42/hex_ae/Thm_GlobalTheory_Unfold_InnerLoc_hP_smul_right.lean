@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ae.Thm_GlobalTheory_Unfold_InnerLoc_hP_smul_right
 -- name    : GlobalTheory.Unfold.InnerLoc.hP_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:34.40065+00:00
 -- url     : https://prove2.me/theorems/42ae3070-377c-55c2-81e5-7b73dcbcd4d9

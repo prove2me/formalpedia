@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3a.Thm_GlobalTheory_T_exists_reps_latticeQuotient_conjugateHalf_orthogonal
 -- name    : GlobalTheory.T.exists_reps_latticeQuotient_conjugateHalf_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:26.693782+00:00
 -- url     : https://prove2.me/theorems/293ab78b-575a-546e-bc8f-abc0aadc8e2f

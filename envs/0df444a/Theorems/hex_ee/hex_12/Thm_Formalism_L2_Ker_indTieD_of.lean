@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_12.Thm_Formalism_L2_Ker_indTieD_of
 -- name    : Formalism.L2.Ker.indTieD_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:00:00.954202+00:00
 -- url     : https://prove2.me/theorems/ee126449-1d6e-5a74-8963-1d2b650e22a9

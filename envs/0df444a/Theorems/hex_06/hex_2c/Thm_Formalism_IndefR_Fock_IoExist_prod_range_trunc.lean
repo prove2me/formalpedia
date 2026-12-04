@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2c.Thm_Formalism_IndefR_Fock_IoExist_prod_range_trunc
 -- name    : Formalism.IndefR.Fock.IoExist.prod_range_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:50.074051+00:00
 -- url     : https://prove2.me/theorems/062c8b00-23a8-5473-9c0d-f5ed99d302aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ad.Thm_PositivityTheory_UnitarySelfGeneration_twisted_gram_matrices_match
 -- name    : PositivityTheory.UnitarySelfGeneration.twisted_gram_matrices_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:56:24.551406+00:00
 -- url     : https://prove2.me/theorems/33ad6db9-5f32-578f-95f1-cdd84183a43c

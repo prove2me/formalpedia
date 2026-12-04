@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_40.Thm_GlobalTheory_CompanionTheory_IwaGen_alg
 -- name    : GlobalTheory.CompanionTheory.IwaGen.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:24.350731+00:00
 -- url     : https://prove2.me/theorems/8840537d-a1c9-505a-ad9a-4671724218e6

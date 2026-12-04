@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4f.Thm_GlobalTheory_T_galois_uniformizer_ring_stable
 -- name    : GlobalTheory.T.galois_uniformizer_ring_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:13:07.830082+00:00
 -- url     : https://prove2.me/theorems/9c4f7eae-91cb-472a-a34f-363ddee86bc7

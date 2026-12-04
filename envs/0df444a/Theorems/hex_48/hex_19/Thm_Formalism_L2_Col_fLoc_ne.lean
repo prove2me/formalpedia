@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_19.Thm_Formalism_L2_Col_fLoc_ne
 -- name    : Formalism.L2.Col.fLoc_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:36.557353+00:00
 -- url     : https://prove2.me/theorems/48196b68-eace-50ae-839d-42b3b2504eff

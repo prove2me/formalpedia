@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0f.Thm_GlobalTheory_TypeSum_isAvg_closure
 -- name    : GlobalTheory.TypeSum.isAvg_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:16:39.660012+00:00
 -- url     : https://prove2.me/theorems/230fef3a-6dec-5f7d-99f3-cad016bfa8db

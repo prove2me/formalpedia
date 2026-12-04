@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_86.Thm_GlobalTheory_CompanionTheory_EpConvB_tw_nonneg
 -- name    : GlobalTheory.CompanionTheory.EpConvB.tw_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:46:31.431306+00:00
 -- url     : https://prove2.me/theorems/d18629e3-9453-501c-9fbf-85104292a88a

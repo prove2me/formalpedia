@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_12.Thm_GlobalTheory_TorsionZero_card_zeros_le_of_growth
 -- name    : GlobalTheory.TorsionZero.card_zeros_le_of_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:19.667259+00:00
 -- url     : https://prove2.me/theorems/da128aa3-4715-5d02-a44e-c31e918fb313

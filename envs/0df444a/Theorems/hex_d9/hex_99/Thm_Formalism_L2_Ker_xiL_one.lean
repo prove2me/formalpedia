@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_99.Thm_Formalism_L2_Ker_xiL_one
 -- name    : Formalism.L2.Ker.xiL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:56:27.152263+00:00
 -- url     : https://prove2.me/theorems/d9992702-35c5-5b1e-8c4f-4c0f86917d2a

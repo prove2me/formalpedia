@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9f.Thm_Formalism_L2_Ker_colSub1_good
 -- name    : Formalism.L2.Ker.colSub1_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:56:23.286517+00:00
 -- url     : https://prove2.me/theorems/829fa75b-009a-5576-9ec3-a45d2aa73a04

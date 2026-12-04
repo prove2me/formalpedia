@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.ER.energyReal_of_capAdj
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T01:20:41.929495+00:00
+-- url     : https://prove2.me/submissions/65ebbd65-d828-4e86-88ba-0c8569433717
+
+import Definitions.hex_cb.hex_f4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutER
+import Definitions.hex_7e.hex_b3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutERCap
+import Definitions.hex_31.hex_74.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutERCV
+import Definitions.hex_4e.hex_f1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutERComm
+import Definitions.hex_1f.hex_91.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutERCapAdjFrom
+import Definitions.hex_d9.hex_44.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutERAsm
+import Theorems.hex_de.hex_46.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_beta_form_congr_holds
+import Theorems.hex_df.hex_ec.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_capacity_theta_facts
+import Theorems.hex_25.hex_14.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_coefficient_vector_commutation
+import Theorems.hex_df.hex_80.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_coefficient_vector_congr
+import Theorems.hex_7f.hex_a0.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_coefficient_vector_in_class
+import Theorems.hex_4c.hex_e4.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_coefficient_vector_smoothness
+import Theorems.hex_5b.hex_68.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_coefficient_vector_support
+import Theorems.hex_d3.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_energyReal_of_leaves
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.ER
+namespace Formalism.FourierDecayAlt.P.CutMP.ER
+theorem _root_.solution (hA : CapAdj) : Formalism.FourierDecayAlt.P.CutMP.EnergyReal :=
+  energyReal_of_leaves hA capacity_theta_facts coefficient_vector_smoothness coefficient_vector_in_class coefficient_vector_support coefficient_vector_congr coefficient_vector_commutation
+    beta_form_congr_holds
+end Formalism.FourierDecayAlt.P.CutMP.ER

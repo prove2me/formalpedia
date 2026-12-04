@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for VHC.YoungControl.del_election_encoding_polytime
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-03T21:07:23.432983+00:00
 -- url     : https://prove2.me/submissions/a2905506-1009-41f0-a21f-002650c3170e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_bc.hex_7b.Thm_CookPvsNP_stack_copy
 import Definitions.hex_69.hex_ed.Def_VHC_YoungGraphElection

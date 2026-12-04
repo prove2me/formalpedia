@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a4.Thm_GlobalTheory_ZH_FormCount_gPt_j
 -- name    : GlobalTheory.ZH.FormCount.gPt_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:07.079355+00:00
 -- url     : https://prove2.me/theorems/6ca449f1-db29-51a8-87e7-6d23f7db0c27

@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_1d.hex_42.Thm_UpperTheory_Gal_W2_tanExists_of
+-- name    : UpperTheory.Gal.W2.tanExists_of
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-04T05:43:33.663746+00:00
+-- url     : https://prove2.me/theorems/1d4297bf-9cbe-5c40-80a8-944a3e45773e
+-- title:
+--   W2: tan Exists of
+-- statement:
+--   The W2 construction uses the tan Exists of property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SphericalCoordinates/PTanExists.lean#L61-L122
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SphericalCoordinates/PTanExists.lean#L61-L122
+
+import Definitions.hex_79.hex_ee.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SphericalCoordinates_DetOfCharpoly
+import Definitions.hex_bf.hex_9b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DetJacMatCoordsEqTransitionJacobianDet
+import Definitions.hex_5e.hex_4b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SphericalCoordinates_PTanExists
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory GlobalTheory.PELU Filter Topology
+open scoped Matrix
+open GlobalTheory.HodgeCoh GlobalTheory.CechDR Polynomial UpperTheory.Gal.W2
+
+theorem UpperTheory.Gal.W2.tanExists_of :
+    UpperTheory.Gal.W2.TanExists := by sorry

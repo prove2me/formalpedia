@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b8.Thm_GlobalTheory_ThetaRuleCompare_pullS_comp
 -- name    : GlobalTheory.ThetaRuleCompare.pullS_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:11:17.664441+00:00
 -- url     : https://prove2.me/theorems/49b87424-eb9c-5651-a161-ba36219e70b5

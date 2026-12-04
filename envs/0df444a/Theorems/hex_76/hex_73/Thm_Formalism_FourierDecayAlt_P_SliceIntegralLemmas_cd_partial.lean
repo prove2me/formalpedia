@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_73.Thm_Formalism_FourierDecayAlt_P_SliceIntegralLemmas_cd_partial
 -- name    : Formalism.FourierDecayAlt.P.SliceIntegralLemmas.cd_partial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:29.178924+00:00
 -- url     : https://prove2.me/theorems/7673f7f4-d664-52fb-a818-2f1a7df565ba

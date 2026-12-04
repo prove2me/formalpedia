@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1e.Thm_GlobalTheory_T_exists_torsionPair_descent_algClosed_subfield
 -- name    : GlobalTheory.T.exists_torsionPair_descent_algClosed_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:45.559144+00:00
 -- url     : https://prove2.me/theorems/d61e4e5c-a6ae-5e9c-be93-17ed7a888f98

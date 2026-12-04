@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_4c.Thm_GlobalTheory_TypeSum_sm_onePlusCas
 -- name    : GlobalTheory.TypeSum.sm_onePlusCas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:30.151507+00:00
 -- url     : https://prove2.me/theorems/df4c7560-b6d7-5419-a76e-a18ba467c345

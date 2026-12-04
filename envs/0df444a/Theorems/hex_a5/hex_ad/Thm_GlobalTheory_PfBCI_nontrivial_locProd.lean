@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ad.Thm_GlobalTheory_PfBCI_nontrivial_locProd
 -- name    : GlobalTheory.PfBCI.nontrivial_locProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:23:06.113658+00:00
 -- url     : https://prove2.me/theorems/a5adc8d6-bf67-54ed-9a3b-0b5e7f25df14

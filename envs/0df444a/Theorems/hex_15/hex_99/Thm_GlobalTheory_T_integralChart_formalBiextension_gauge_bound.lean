@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_99.Thm_GlobalTheory_T_integralChart_formalBiextension_gauge_bound
 -- name    : GlobalTheory.T.integralChart_formalBiextension_gauge_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:31:19.182719+00:00
 -- url     : https://prove2.me/theorems/1599b782-375e-5696-8101-084d4bf36789

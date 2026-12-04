@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1b.Thm_PositivityTheory_Rg_Rs_count_exists_inf_bound
 -- name    : PositivityTheory.Rg.Rs.count.exists_inf_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:17:43.122368+00:00
 -- url     : https://prove2.me/theorems/b31b14dd-4ff6-56f3-a000-927f946a6ec1

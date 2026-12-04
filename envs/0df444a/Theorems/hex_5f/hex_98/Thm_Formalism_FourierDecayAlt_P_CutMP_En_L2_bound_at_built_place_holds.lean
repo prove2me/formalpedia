@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_98.Thm_Formalism_FourierDecayAlt_P_CutMP_En_L2_bound_at_built_place_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.L2_bound_at_built_place_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:52.564651+00:00
 -- url     : https://prove2.me/theorems/5f98d2c2-ef68-53de-8ce1-3fbbd95e094b

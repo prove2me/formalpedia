@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_29.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SA_haar_pos_nhds_one
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SA.haar_pos_nhds_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:48:17.21529+00:00
 -- url     : https://prove2.me/theorems/b029f25e-9031-5854-954d-137274c83b35

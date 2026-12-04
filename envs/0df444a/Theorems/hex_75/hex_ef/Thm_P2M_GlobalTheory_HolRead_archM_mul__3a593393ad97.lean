@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ef.Thm_P2M_GlobalTheory_HolRead_archM_mul__3a593393ad97
 -- name    : P2M_GlobalTheory_HolRead_archM_mul__3a593393ad97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:28.178198+00:00
 -- url     : https://prove2.me/theorems/75efac3e-5b43-5ae8-9f4f-17f6e115917e

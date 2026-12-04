@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a8.Thm_GlobalTheory_LevelChoices_exists_levCh
 -- name    : GlobalTheory.LevelChoices.exists_levCh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:55:58.064566+00:00
 -- url     : https://prove2.me/theorems/91a8b3c4-26e4-5cf6-8111-edf0caed5d12

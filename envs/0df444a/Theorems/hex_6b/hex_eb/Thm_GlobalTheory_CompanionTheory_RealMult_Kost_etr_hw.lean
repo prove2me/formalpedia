@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_eb.Thm_GlobalTheory_CompanionTheory_RealMult_Kost_etr_hw
 -- name    : GlobalTheory.CompanionTheory.RealMult.Kost.etr_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:48:32.949847+00:00
 -- url     : https://prove2.me/theorems/6beb8f8e-9d62-5582-b275-d90e6f2b18d0

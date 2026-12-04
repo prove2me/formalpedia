@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_55.Thm_GlobalTheory_T_exists_pullDeg_cancel_tower_of_fields
 -- name    : GlobalTheory.T.exists_pullDeg_cancel_tower_of_fields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:02.152853+00:00
 -- url     : https://prove2.me/theorems/45555191-c01f-557a-8a7a-f98b7b0b8347

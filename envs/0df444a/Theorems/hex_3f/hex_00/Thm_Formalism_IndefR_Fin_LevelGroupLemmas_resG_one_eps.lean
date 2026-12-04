@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_00.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_resG_one_eps
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.resG_one_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:56:08.495595+00:00
 -- url     : https://prove2.me/theorems/3f00ae34-4dae-5149-a9f5-1e4464665a16

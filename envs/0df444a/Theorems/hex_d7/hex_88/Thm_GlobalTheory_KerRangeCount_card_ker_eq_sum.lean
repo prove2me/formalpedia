@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_88.Thm_GlobalTheory_KerRangeCount_card_ker_eq_sum
 -- name    : GlobalTheory.KerRangeCount.card_ker_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:33.188146+00:00
 -- url     : https://prove2.me/theorems/d7883cf6-7eca-512c-b36c-951a9f280e6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d4.Thm_Formalism_IndefR_TopMult_toMap_lev
 -- name    : Formalism.IndefR.TopMult.toMap_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:14.622161+00:00
 -- url     : https://prove2.me/theorems/2cd4e605-dca5-5212-8d71-7d5c28e8778c

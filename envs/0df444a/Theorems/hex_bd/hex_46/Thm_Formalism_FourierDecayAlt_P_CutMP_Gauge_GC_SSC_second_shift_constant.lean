@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_46.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSC_second_shift_constant
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSC.second_shift_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:37.585098+00:00
 -- url     : https://prove2.me/theorems/bd4674b2-4c63-54b0-898c-67bdf5ace913

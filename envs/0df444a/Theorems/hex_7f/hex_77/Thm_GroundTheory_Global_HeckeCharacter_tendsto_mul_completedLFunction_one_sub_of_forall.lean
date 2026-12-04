@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_77.Thm_GroundTheory_Global_HeckeCharacter_tendsto_mul_completedLFunction_one_sub_of_forall
 -- name    : GroundTheory.Global.HeckeCharacter.tendsto_mul_completedLFunction_one_sub_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:43.323167+00:00
 -- url     : https://prove2.me/theorems/7f77699d-85dc-5a35-b744-1cdaf975285e

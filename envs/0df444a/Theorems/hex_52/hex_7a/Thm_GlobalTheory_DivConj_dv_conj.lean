@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_52.hex_7a.Thm_GlobalTheory_DivConj_dv_conj
+-- name    : GlobalTheory.DivConj.dv_conj
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-04T01:35:10.56955+00:00
+-- url     : https://prove2.me/theorems/527afca0-35ae-5ad5-80e0-477c4eb27701
+-- title:
+--   Div Conj: dv conj
+-- statement:
+--   The Div Conj construction uses the dv conj property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ElementaryDivisorsConjPrimeEqDualLabel.lean#L140-L273
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ElementaryDivisorsConjPrimeEqDualLabel.lean#L140-L273
+
+import Mathlib
+import Definitions.hex_c8.hex_01.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam
+import Definitions.hex_f5.hex_5e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965
+import Definitions.hex_b6.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil
+import Definitions.hex_3f.hex_f5.Def_Formalism_SatakeDualWeyl_KpqSubgroupCompact
+import Definitions.hex_c5.hex_89.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalLabelOperatorsOnHyperspecialFixedVector
+import Definitions.hex_8c.hex_83.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SupportedSubgroupSplitCommutePrimeIdempotents
+import Definitions.hex_d2.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_InertPlaceHeckeDoubleCosetsInverseRepsLabel
+import Definitions.hex_e8.hex_06.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_DivisorsAtInvDualLabelAndStabilizerMul
+import Definitions.hex_bd.hex_50.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_MemHyperspecialOfSplitPlaceStabilizer
+import Definitions.hex_a7.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ConjMemCompletedLatticeIffDualSplitPlace
+import Definitions.hex_46.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CompletedLatticeIntegralityFacts
+import Definitions.hex_f2.hex_09.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CompletedLatticeEqAdelicCompletionAndGram
+import Definitions.hex_3c.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ElementaryDivisorsConjPrimeEqDualLabel
+import Theorems.hex_7f.hex_fe.Thm_Formalism_UG_Final_KpqSubgroupCompact
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S MeasureTheory IsDedekindDomain NumberField Matrix
+open Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Indef Formalism.DivisionValues Polynomial
+open Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Lev Formalism.IndefR.Mult Formalism.IndefR.Datum Formalism.IndefR.Cx
+open scoped TensorProduct InnerProductSpace
+open GlobalTheory.Hk3
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.DivConj
+variable {A : Type} [CommRing A] {n : ℕ}
+set_option maxHeartbeats 1000000
+
+theorem GlobalTheory.DivConj.dv_conj (σ : A →+* A) (hσ : ∀ x, σ (σ x) = x) {J Ji : Matrix (Fin n) (Fin n) A} (hJ : J * Ji = 1)
+    (hJh : Formalism.UG.cT σ J = J) {I : AddSubgroup A} (hI : ∀ x ∈ I, ∀ y ∈ I, x * y ∈ I)
+    (hIσ : ∀ x ∈ I, σ x ∈ I) (hI1 : (1 : A) ∈ I) {Λ : (Fin n → A) → Prop}
+    (hL : ∀ y, Λ y ↔ ∀ z, Λ z → Formalism.UG.hform σ J z y ∈ I) {ε : A} (hε : ε * ε = ε) (hεI : ε ∈ I)
+    {g g' : Matrix (Fin n) (Fin n) A} (hgg : g * g' = 1) (hg : Formalism.UG.cT σ g * J * g = J)
+    {u v : Fin n → A} (huv : ∀ i, u i * v i = 1)
+    (hC : ∀ B : Matrix (Fin n) (Fin n) A, (∀ y, Λ y → ∃ z : Fin n → A, (∀ i, z i ∈ I) ∧ ε • y = ε • B *ᵥ z) →
+      ∃ C : Matrix (Fin n) (Fin n) A, ε • (B * C) = ε • 1 ∧ ε • (C * B) = ε • 1)
+    (h : GlobalTheory.DivDual.Dv Λ (· ∈ I) ε u g) : GlobalTheory.DivDual.Dv Λ (· ∈ I) (σ ε) (fun i => σ (v i)) g := by sorry

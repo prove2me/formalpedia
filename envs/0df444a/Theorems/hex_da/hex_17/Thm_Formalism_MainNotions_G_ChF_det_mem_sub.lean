@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_17.Thm_Formalism_MainNotions_G_ChF_det_mem_sub
 -- name    : Formalism.MainNotions.G.ChF.det_mem_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:19.608966+00:00
 -- url     : https://prove2.me/theorems/da17bced-d888-5d05-b753-53bb0a28f611

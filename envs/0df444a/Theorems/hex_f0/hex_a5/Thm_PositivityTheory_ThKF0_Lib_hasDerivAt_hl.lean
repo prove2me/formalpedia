@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a5.Thm_PositivityTheory_ThKF0_Lib_hasDerivAt_hl
 -- name    : PositivityTheory.ThKF0.Lib.hasDerivAt_hl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:48.770661+00:00
 -- url     : https://prove2.me/theorems/f0a5e9a1-2825-5caa-91b5-cfaa5e616834

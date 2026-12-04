@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_76.Thm_GlobalTheory_EighthPower_exists_isSharp
 -- name    : GlobalTheory.EighthPower.exists_isSharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:45:32.056481+00:00
 -- url     : https://prove2.me/theorems/9d76a1d4-ca0e-5797-b5dc-3091ec91922d

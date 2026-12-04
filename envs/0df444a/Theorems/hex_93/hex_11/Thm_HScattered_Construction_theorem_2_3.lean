@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_11.Thm_HScattered_Construction_theorem_2_3
 -- name    : HScattered.Construction.theorem_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T02:29:16.036172+00:00
 -- url     : https://prove2.me/theorems/93114e04-be3d-4db9-8b00-3db15dfa623c

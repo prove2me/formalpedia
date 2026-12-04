@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b0.Thm_GlobalTheory_StabDense_tendsto_of_mt
 -- name    : GlobalTheory.StabDense.tendsto_of_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:10.811143+00:00
 -- url     : https://prove2.me/theorems/05b01b41-ca83-5fc0-b6d9-06bf975821f6

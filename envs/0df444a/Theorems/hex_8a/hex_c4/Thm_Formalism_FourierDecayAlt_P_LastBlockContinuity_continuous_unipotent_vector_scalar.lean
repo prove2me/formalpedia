@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c4.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_continuous_unipotent_vector_scalar
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.continuous_unipotent_vector_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:19.353145+00:00
 -- url     : https://prove2.me/theorems/8ac442c9-929d-5f29-9cdc-2a6c73009f37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8a.Thm_GroundTheory_Automorphic_AutomorphicForm_archQuad_smul
 -- name    : GroundTheory.Automorphic.AutomorphicForm.archQuad_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:38:26.760122+00:00
 -- url     : https://prove2.me/theorems/b98a2e31-4b7b-565b-b027-6d151ab7f3ec

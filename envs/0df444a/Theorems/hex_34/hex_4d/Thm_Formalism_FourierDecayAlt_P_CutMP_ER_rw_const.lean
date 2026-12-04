@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4d.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_rw_const
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.rw_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:18.624535+00:00
 -- url     : https://prove2.me/theorems/344d76d9-5bfc-597a-a562-0755bcffaed3

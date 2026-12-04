@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8b.Thm_GlobalTheory_Unfold_Inter_mem_orth
 -- name    : GlobalTheory.Unfold.Inter.mem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:43:41.166738+00:00
 -- url     : https://prove2.me/theorems/798be5f4-6869-554e-aae5-86038fe6412b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9d.Thm_Formalism_IndefR_Fin_idemSum_orth
 -- name    : Formalism.IndefR.Fin.idemSum_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:50:00.727267+00:00
 -- url     : https://prove2.me/theorems/ac9dc7b3-2322-563f-8497-a1931138bf13

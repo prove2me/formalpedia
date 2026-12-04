@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9a.Thm_Formalism_MainNotions_Gaps_CC_WA_genusIn
 -- name    : Formalism.MainNotions.Gaps.CC.WA.genusIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:49.782189+00:00
 -- url     : https://prove2.me/theorems/219aa8a8-15b7-5323-8301-8f0d5fd039b9

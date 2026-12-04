@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b7.Thm_GlobalTheory_CompanionTheory_Ar_TwistInterior_interior_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.TwistInterior.interior_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:01:48.23313+00:00
 -- url     : https://prove2.me/theorems/c9b7a43b-f878-57e2-9cf5-9e420d973d87

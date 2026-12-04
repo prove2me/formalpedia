@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_31.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Rep_expand
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Rep.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:41:17.665973+00:00
 -- url     : https://prove2.me/theorems/5d31878f-de15-5d1d-91f9-582bcde6dfc6

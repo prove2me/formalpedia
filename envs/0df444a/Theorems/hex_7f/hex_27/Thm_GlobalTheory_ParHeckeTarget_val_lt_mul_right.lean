@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_27.Thm_GlobalTheory_ParHeckeTarget_val_lt_mul_right
 -- name    : GlobalTheory.ParHeckeTarget.val_lt_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:19.932039+00:00
 -- url     : https://prove2.me/theorems/7f277d5a-e3a4-552c-9e0f-eb89de26335f

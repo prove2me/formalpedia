@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_53.Thm_GlobalTheory_TiltInvariants_zeta_primitive
 -- name    : GlobalTheory.TiltInvariants.zeta_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:20.692156+00:00
 -- url     : https://prove2.me/theorems/5d53400a-f315-5d14-b5a1-af73ae84688c

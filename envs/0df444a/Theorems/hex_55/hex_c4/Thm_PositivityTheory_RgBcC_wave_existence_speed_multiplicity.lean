@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c4.Thm_PositivityTheory_RgBcC_wave_existence_speed_multiplicity
 -- name    : PositivityTheory.RgBcC.wave_existence_speed_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:39:49.796548+00:00
 -- url     : https://prove2.me/theorems/55c46116-cf67-55ec-ae52-e2cfd75855b7

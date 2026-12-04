@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b1.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_one_le_rank
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.one_le_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:10.252613+00:00
 -- url     : https://prove2.me/theorems/4bb18f49-4913-5283-ac41-a791e911e917

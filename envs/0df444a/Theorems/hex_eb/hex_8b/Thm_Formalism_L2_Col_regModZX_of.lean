@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8b.Thm_Formalism_L2_Col_regModZX_of
 -- name    : Formalism.L2.Col.regModZX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:53:47.300718+00:00
 -- url     : https://prove2.me/theorems/eb8bba12-96cc-51ac-966f-025e56d4dc29

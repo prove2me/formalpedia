@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3f.Thm_GlobalTheory_MoveCompare_inRange_indicator
 -- name    : GlobalTheory.MoveCompare.inRange_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:20.097222+00:00
 -- url     : https://prove2.me/theorems/ba3f3b5b-8d48-5edb-afe5-53fcf75a3029

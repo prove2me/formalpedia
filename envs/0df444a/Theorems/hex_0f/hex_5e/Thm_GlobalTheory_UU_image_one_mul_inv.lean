@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5e.Thm_GlobalTheory_UU_image_one_mul_inv
 -- name    : GlobalTheory.UU.image_one_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:01.516821+00:00
 -- url     : https://prove2.me/theorems/0f5e7faa-a081-5bf4-a22e-a9eabbb4f340

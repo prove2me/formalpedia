@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_32.Thm_Formalism_FourierDecayAlt_P_PBFV_waveG_bs
 -- name    : Formalism.FourierDecayAlt.P.PBFV.waveG_bs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:33.466334+00:00
 -- url     : https://prove2.me/theorems/5a323ad2-d174-5e75-9327-81abbe613d9b

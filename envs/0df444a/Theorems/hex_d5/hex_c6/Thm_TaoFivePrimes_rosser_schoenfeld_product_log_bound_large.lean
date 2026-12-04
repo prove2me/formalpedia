@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c6.Thm_TaoFivePrimes_rosser_schoenfeld_product_log_bound_large
 -- name    : TaoFivePrimes.rosser_schoenfeld_product_log_bound_large
--- status  : Open
+-- status  : Proved
 -- author  : @chstdu
 -- created : 2026-09-20T18:59:03.74731+00:00
 -- url     : https://prove2.me/theorems/d5c69ba9-5a40-495b-a728-e7d11107a438

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a8.Thm_Formalism_L2_SG_Pf_NcVal_volU_steps_of
 -- name    : Formalism.L2.SG.Pf.NcVal.volU_steps_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:36.393215+00:00
 -- url     : https://prove2.me/theorems/a3a8288f-4105-599f-91aa-ae090854de2d

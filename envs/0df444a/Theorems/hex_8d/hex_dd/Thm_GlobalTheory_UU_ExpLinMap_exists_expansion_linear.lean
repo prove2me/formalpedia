@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_dd.Thm_GlobalTheory_UU_ExpLinMap_exists_expansion_linear
 -- name    : GlobalTheory.UU.ExpLinMap.exists_expansion_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:43:10.885587+00:00
 -- url     : https://prove2.me/theorems/8ddd0ca6-b853-50ff-a8c9-34e089c5f8b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2d.Thm_GlobalTheory_SplitIndexLocal_finV_apply
 -- name    : GlobalTheory.SplitIndexLocal.finV_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:16:52.205243+00:00
 -- url     : https://prove2.me/theorems/ca2d35b0-2ac3-58c2-ac78-7f542f5537cd

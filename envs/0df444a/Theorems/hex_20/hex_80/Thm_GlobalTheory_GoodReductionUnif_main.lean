@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_80.Thm_GlobalTheory_GoodReductionUnif_main
 -- name    : GlobalTheory.GoodReductionUnif.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:50:47.802514+00:00
 -- url     : https://prove2.me/theorems/20807bce-4ba1-536b-9d48-9477a95937d6

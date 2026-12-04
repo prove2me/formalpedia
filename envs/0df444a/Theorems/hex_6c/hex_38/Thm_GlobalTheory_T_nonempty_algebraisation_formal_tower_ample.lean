@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_38.Thm_GlobalTheory_T_nonempty_algebraisation_formal_tower_ample
 -- name    : GlobalTheory.T.nonempty_algebraisation_formal_tower_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:40:15.009916+00:00
 -- url     : https://prove2.me/theorems/6c382bcb-5000-5e11-bdb9-f95fe57ef8d0

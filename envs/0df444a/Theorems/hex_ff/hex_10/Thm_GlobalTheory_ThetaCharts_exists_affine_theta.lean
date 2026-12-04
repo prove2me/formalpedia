@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_10.Thm_GlobalTheory_ThetaCharts_exists_affine_theta
 -- name    : GlobalTheory.ThetaCharts.exists_affine_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:40:42.768939+00:00
 -- url     : https://prove2.me/theorems/ff1070b9-f93f-5031-a64a-c816360f3347

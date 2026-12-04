@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0d.Thm_GlobalTheory_GenericIso_GenericRel_point
 -- name    : GlobalTheory.GenericIso.GenericRel.point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:22:41.560156+00:00
 -- url     : https://prove2.me/theorems/af0d0b52-e12b-583b-a5a6-f3549186fbee

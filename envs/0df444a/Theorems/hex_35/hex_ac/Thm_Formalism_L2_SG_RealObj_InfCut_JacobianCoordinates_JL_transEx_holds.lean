@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ac.Thm_Formalism_L2_SG_RealObj_InfCut_JacobianCoordinates_JL_transEx_holds
 -- name    : Formalism.L2.SG.RealObj.InfCut.JacobianCoordinates.JL.transEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:19:59.211721+00:00
 -- url     : https://prove2.me/theorems/35accde7-bbbc-558e-99c9-5a0b6a57491e

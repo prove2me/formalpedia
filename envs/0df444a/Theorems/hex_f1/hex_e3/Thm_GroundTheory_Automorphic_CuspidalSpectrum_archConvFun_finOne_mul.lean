@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e3.Thm_GroundTheory_Automorphic_CuspidalSpectrum_archConvFun_finOne_mul
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.archConvFun_finOne_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:42.160792+00:00
 -- url     : https://prove2.me/theorems/f1e30836-4086-51c2-bf9e-4391351c9f5d

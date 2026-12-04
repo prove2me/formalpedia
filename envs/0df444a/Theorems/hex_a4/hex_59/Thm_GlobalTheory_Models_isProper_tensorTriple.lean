@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_59.Thm_GlobalTheory_Models_isProper_tensorTriple
 -- name    : GlobalTheory.Models.isProper_tensorTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:40.129574+00:00
 -- url     : https://prove2.me/theorems/a459a903-6f03-503f-9ad7-9ea71f1eb437

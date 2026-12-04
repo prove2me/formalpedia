@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_76.Thm_GlobalTheory_T_levelCharacters_unramified_off_levelPlaces
 -- name    : GlobalTheory.T.levelCharacters_unramified_off_levelPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:20:35.399546+00:00
 -- url     : https://prove2.me/theorems/7c76c4ad-7bc4-5c25-a744-0d5a127023e0

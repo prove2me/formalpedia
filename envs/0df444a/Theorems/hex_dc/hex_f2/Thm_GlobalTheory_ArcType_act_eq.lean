@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f2.Thm_GlobalTheory_ArcType_act_eq
 -- name    : GlobalTheory.ArcType.act_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:07:23.54688+00:00
 -- url     : https://prove2.me/theorems/dcf24b4f-c60b-58b4-a51c-e0e8c44fef86

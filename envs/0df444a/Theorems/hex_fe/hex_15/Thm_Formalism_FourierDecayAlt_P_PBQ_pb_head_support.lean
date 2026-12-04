@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_15.Thm_Formalism_FourierDecayAlt_P_PBQ_pb_head_support
 -- name    : Formalism.FourierDecayAlt.P.PBQ.pb_head_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:36.163181+00:00
 -- url     : https://prove2.me/theorems/fe15acae-bd6d-5e4d-8737-aa46614132e2

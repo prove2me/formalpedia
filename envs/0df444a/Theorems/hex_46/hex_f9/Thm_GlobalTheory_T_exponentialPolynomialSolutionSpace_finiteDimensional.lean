@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f9.Thm_GlobalTheory_T_exponentialPolynomialSolutionSpace_finiteDimensional
 -- name    : GlobalTheory.T.exponentialPolynomialSolutionSpace_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:25.087158+00:00
 -- url     : https://prove2.me/theorems/46f960ec-0467-54ae-a0f5-e86ba9a9e67f

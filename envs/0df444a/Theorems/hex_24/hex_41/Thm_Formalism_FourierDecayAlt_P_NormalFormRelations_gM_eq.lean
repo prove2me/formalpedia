@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_41.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_gM_eq
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.gM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:28:58.646362+00:00
 -- url     : https://prove2.me/theorems/244155f6-3a05-5ae8-8fb9-0e33b1d50c4b

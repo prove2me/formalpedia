@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4d.Thm_Formalism_L2_Ker_TI_mem_perO_gmap
 -- name    : Formalism.L2.Ker.TI.mem_perO_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:28:24.49215+00:00
 -- url     : https://prove2.me/theorems/724d7b84-20cb-59b4-8159-8d72224e95c3

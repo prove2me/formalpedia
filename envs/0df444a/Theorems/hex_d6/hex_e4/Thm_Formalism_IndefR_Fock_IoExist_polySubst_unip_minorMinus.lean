@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e4.Thm_Formalism_IndefR_Fock_IoExist_polySubst_unip_minorMinus
 -- name    : Formalism.IndefR.Fock.IoExist.polySubst_unip_minorMinus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:32.162195+00:00
 -- url     : https://prove2.me/theorems/d6e4e8cd-4d6e-5db8-9a09-1da770bfac7c

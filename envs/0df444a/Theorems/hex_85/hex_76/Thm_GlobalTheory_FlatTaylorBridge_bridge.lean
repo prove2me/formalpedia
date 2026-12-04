@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_76.Thm_GlobalTheory_FlatTaylorBridge_bridge
 -- name    : GlobalTheory.FlatTaylorBridge.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:15:32.251149+00:00
 -- url     : https://prove2.me/theorems/8576978b-764d-5b24-a893-52926e69948c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c0.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdAlg_cont_one
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdAlg.cont_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:30.975151+00:00
 -- url     : https://prove2.me/theorems/4cc0f567-0a84-5038-a7f8-47328927b4ea

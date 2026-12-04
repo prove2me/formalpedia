@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ef.Thm_PositivityTheory_Rg_Rs_C3_Fl_cornerGL_apply
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.cornerGL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:18.704188+00:00
 -- url     : https://prove2.me/theorems/d8ef8b68-6e0f-560c-aff7-dce997f43b81

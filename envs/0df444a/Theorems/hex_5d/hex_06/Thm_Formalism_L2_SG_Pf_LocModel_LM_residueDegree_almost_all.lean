@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_06.Thm_Formalism_L2_SG_Pf_LocModel_LM_residueDegree_almost_all
 -- name    : Formalism.L2.SG.Pf.LocModel.LM.residueDegree_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:59:47.664164+00:00
 -- url     : https://prove2.me/theorems/5d068ba3-b806-59a4-b845-92b4dab001f3

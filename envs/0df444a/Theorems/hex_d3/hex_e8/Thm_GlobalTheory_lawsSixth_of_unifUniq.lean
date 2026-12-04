@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e8.Thm_GlobalTheory_lawsSixth_of_unifUniq
 -- name    : GlobalTheory.lawsSixth_of_unifUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:34.305307+00:00
 -- url     : https://prove2.me/theorems/d3e8749e-fe5d-54be-9daa-c0cf13d93ebb

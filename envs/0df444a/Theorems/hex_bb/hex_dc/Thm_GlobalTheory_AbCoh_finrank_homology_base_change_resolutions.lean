@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_dc.Thm_GlobalTheory_AbCoh_finrank_homology_base_change_resolutions
 -- name    : GlobalTheory.AbCoh.finrank_homology_base_change_resolutions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T12:31:55.55318+00:00
 -- url     : https://prove2.me/theorems/bbdc1707-1b73-5493-9f52-3e08ef19c8b2

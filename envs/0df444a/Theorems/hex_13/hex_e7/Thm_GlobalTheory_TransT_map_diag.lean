@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e7.Thm_GlobalTheory_TransT_map_diag
 -- name    : GlobalTheory.TransT.map_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:45.630094+00:00
 -- url     : https://prove2.me/theorems/13e7c149-c516-5e6e-8e0b-a08ee7dbb715

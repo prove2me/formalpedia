@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4c.Thm_GlobalTheory_QNormal_omScal_ne_zero
 -- name    : GlobalTheory.QNormal.omScal_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:39.15352+00:00
 -- url     : https://prove2.me/theorems/814c05a3-448b-5add-9e19-b50c2aca84fd

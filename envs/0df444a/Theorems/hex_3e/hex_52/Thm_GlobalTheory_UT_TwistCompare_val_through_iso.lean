@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_52.Thm_GlobalTheory_UT_TwistCompare_val_through_iso
 -- name    : GlobalTheory.UT.TwistCompare.val_through_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:33.054557+00:00
 -- url     : https://prove2.me/theorems/3e52cfd7-7cab-5eed-8eea-33c7aa0dd682

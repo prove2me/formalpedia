@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1a.Thm_GlobalTheory_Mem_exists_host_level_primes_one_mod
 -- name    : GlobalTheory.Mem.exists_host_level_primes_one_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:27.921155+00:00
 -- url     : https://prove2.me/theorems/111a5ea3-62ae-52e7-8850-4b2c206a45d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_56.Thm_GlobalTheory_finiteDim_norm_le_on_Icc_of_determined
 -- name    : GlobalTheory.finiteDim_norm_le_on_Icc_of_determined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:44.624656+00:00
 -- url     : https://prove2.me/theorems/04566cbe-4cf2-5c80-b2fd-4e2f3dc8581d

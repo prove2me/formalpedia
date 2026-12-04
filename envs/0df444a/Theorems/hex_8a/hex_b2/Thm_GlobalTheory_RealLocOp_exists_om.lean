@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b2.Thm_GlobalTheory_RealLocOp_exists_om
 -- name    : GlobalTheory.RealLocOp.exists_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:02.355262+00:00
 -- url     : https://prove2.me/theorems/8ab29e9d-fe9a-5b6b-8d27-9f9283f2b296

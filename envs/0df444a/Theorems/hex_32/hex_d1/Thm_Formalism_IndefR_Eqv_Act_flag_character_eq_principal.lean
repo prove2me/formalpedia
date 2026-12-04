@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d1.Thm_Formalism_IndefR_Eqv_Act_flag_character_eq_principal
 -- name    : Formalism.IndefR.Eqv.Act.flag_character_eq_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:55.833383+00:00
 -- url     : https://prove2.me/theorems/32d1a321-08d3-5385-9c18-f2d1fba799fb

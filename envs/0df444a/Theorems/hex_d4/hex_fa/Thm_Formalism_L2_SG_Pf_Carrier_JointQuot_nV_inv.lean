@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fa.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_nV_inv
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.nV_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:59.762168+00:00
 -- url     : https://prove2.me/theorems/d4faa8cc-2a24-5006-a20d-e9d4b36988b5

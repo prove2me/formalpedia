@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_eb.Thm_GlobalTheory_FockInj_pure_X_mul
 -- name    : GlobalTheory.FockInj.pure_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:51.137655+00:00
 -- url     : https://prove2.me/theorems/5aeb4e41-390f-59f2-95b6-d4cdd3a18406

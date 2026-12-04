@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ca.Thm_Formalism_FourierDecayAlt_P_CutMP_star_site_vector_eq_tensor
 -- name    : Formalism.FourierDecayAlt.P.CutMP.star_site_vector_eq_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:14.311232+00:00
 -- url     : https://prove2.me/theorems/86ca55c3-0df4-51f1-b81c-b6e4a31f2c90

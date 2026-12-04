@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_22.Thm_GlobalTheory_CoverRead_CompIndep_ratio_mul_mem
 -- name    : GlobalTheory.CoverRead.CompIndep.ratio_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:40.456941+00:00
 -- url     : https://prove2.me/theorems/ad229cca-641a-5ef5-9dfb-b0e76fe36554

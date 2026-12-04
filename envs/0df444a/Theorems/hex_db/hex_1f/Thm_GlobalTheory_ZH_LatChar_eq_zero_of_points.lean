@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1f.Thm_GlobalTheory_ZH_LatChar_eq_zero_of_points
 -- name    : GlobalTheory.ZH.LatChar.eq_zero_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:19.549397+00:00
 -- url     : https://prove2.me/theorems/db1fbc56-5334-58f7-b829-28247b748642

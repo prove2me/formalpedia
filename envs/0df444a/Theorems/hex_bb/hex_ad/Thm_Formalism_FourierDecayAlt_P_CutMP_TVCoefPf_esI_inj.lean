@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ad.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCoefPf_esI_inj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVCoefPf.esI_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:03.245187+00:00
 -- url     : https://prove2.me/theorems/bbadf904-459a-5080-89a7-db71464cacba

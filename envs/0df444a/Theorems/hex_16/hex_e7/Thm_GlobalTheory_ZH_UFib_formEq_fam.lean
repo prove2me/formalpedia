@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e7.Thm_GlobalTheory_ZH_UFib_formEq_fam
 -- name    : GlobalTheory.ZH.UFib.formEq_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:28.40899+00:00
 -- url     : https://prove2.me/theorems/16e71126-d6d8-5e13-9305-ebb62f07fe1a

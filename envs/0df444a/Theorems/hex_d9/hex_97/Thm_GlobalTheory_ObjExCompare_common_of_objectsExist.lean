@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_97.Thm_GlobalTheory_ObjExCompare_common_of_objectsExist
 -- name    : GlobalTheory.ObjExCompare.common_of_objectsExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:12.433415+00:00
 -- url     : https://prove2.me/theorems/d9976a64-b423-587a-b7ed-5118fcc2f632

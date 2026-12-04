@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9a.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_not_integral_density_of_self_dual
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.not_integral_density_of_self_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:55:57.517261+00:00
 -- url     : https://prove2.me/theorems/499a95b5-ca99-5121-8420-ce643965b156

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_31.Thm_GlobalTheory_TorsionExt_expandsG_pull
 -- name    : GlobalTheory.TorsionExt.expandsG_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:54.978156+00:00
 -- url     : https://prove2.me/theorems/5a31e297-7c57-53df-8abc-0213a2c641e4

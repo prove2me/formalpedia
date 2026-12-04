@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d1.Thm_Formalism_L2_Col_coefficient_map_height_bound
 -- name    : Formalism.L2.Col.coefficient_map_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:00:28.092593+00:00
 -- url     : https://prove2.me/theorems/14d1a0f9-31bf-5ca4-a6a9-3c85d384c509

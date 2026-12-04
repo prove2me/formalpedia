@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f4.Thm_GlobalTheory_PolFlatDescent_exists_gen_pull_of_sym
 -- name    : GlobalTheory.PolFlatDescent.exists_gen_pull_of_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:18.319157+00:00
 -- url     : https://prove2.me/theorems/6cf482cf-401b-529b-b37a-223adb11a00a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7d.Thm_Formalism_L2_SG_Pf_NcVal_volU_gAt_pos
 -- name    : Formalism.L2.SG.Pf.NcVal.volU_gAt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:24.481181+00:00
 -- url     : https://prove2.me/theorems/2a7db155-8c79-5e7b-8592-c2f91f6a9d8b

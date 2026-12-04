@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_49.Thm_Tw_VacIndic_symp_zero_left
 -- name    : Tw.VacIndic.symp_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:39.397246+00:00
 -- url     : https://prove2.me/theorems/524910f6-03f5-533a-9fc9-e9bcfee47910

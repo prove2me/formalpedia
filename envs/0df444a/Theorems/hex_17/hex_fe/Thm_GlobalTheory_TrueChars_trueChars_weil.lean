@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_fe.Thm_GlobalTheory_TrueChars_trueChars_weil
 -- name    : GlobalTheory.TrueChars.trueChars_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:14.670326+00:00
 -- url     : https://prove2.me/theorems/17feee2d-f830-5801-a8c6-dfc33fafeadd

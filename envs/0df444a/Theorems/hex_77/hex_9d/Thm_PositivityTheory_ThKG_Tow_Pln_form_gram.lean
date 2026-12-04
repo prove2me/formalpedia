@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9d.Thm_PositivityTheory_ThKG_Tow_Pln_form_gram
 -- name    : PositivityTheory.ThKG.Tow.Pln.form_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:44.191533+00:00
 -- url     : https://prove2.me/theorems/779de120-c1d5-5dda-a386-779f8de3c807

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_99.Thm_Formalism_FourierDecayAlt_P_PBL_ofFn_split
 -- name    : Formalism.FourierDecayAlt.P.PBL.ofFn_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:53:43.809328+00:00
 -- url     : https://prove2.me/theorems/b3997798-ef4a-5192-99c1-f63256c707f8

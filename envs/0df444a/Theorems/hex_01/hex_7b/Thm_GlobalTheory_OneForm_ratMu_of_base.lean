@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7b.Thm_GlobalTheory_OneForm_ratMu_of_base
 -- name    : GlobalTheory.OneForm.ratMu_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:16:22.348818+00:00
 -- url     : https://prove2.me/theorems/017bb0db-c424-5b04-ad36-fda8dd5ec637

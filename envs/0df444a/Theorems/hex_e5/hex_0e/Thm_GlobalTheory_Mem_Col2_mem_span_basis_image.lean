@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0e.Thm_GlobalTheory_Mem_Col2_mem_span_basis_image
 -- name    : GlobalTheory.Mem.Col2.mem_span_basis_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:23.250259+00:00
 -- url     : https://prove2.me/theorems/e50ecf3e-5701-5e28-b4e1-730964fdf067

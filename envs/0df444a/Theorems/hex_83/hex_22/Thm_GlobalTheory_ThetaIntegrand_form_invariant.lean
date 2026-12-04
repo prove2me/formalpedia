@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_22.Thm_GlobalTheory_ThetaIntegrand_form_invariant
 -- name    : GlobalTheory.ThetaIntegrand.form_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:18.710782+00:00
 -- url     : https://prove2.me/theorems/83222798-13a2-54e5-91f2-b906c04c87b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_79.Thm_GlobalTheory_ThK_Dbl_unfold0
 -- name    : GlobalTheory.ThK.Dbl.unfold0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:00:12.857542+00:00
 -- url     : https://prove2.me/theorems/f7793ad7-e708-5163-83f2-23901c408877

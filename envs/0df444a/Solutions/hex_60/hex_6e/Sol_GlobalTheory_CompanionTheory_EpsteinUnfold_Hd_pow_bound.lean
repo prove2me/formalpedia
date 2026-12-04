@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.pow_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T02:18:58.91043+00:00
+-- url     : https://prove2.me/submissions/ba7548ea-68a5-43b2-ada3-d3b2af79e712
+
+import Mathlib
+import Definitions.hex_c1.hex_da.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_EisensteinSeriesG2_HeisenbergTheta_HeisenbergThetaConstant_ThetaC
+import Definitions.hex_3c.hex_a5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsNormTheta2TailLeOfLeOne
+import Definitions.hex_aa.hex_55.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearChangeMemSchwartzBruhatPiStatement
+import Definitions.hex_ab.hex_b6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsSummableMajorantLatticeSumStatement
+import Definitions.hex_5a.hex_fe.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaSubValueZeroRapidDecayStatement
+import Definitions.hex_bd.hex_4d.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_ThetaCScalCEq
+import Definitions.hex_c1.hex_fd.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_ExistsSchwartzBruhatPiMajorant
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+set_option synthInstance.maxSize 1000
+open NumberField Matrix MeasureTheory Filter Topology
+open scoped NumberField.AdeleRing
+open PositivityTheory.He2M1 GroundTheory.Global GroundTheory.Automorphic GroundTheory.Automorphic.GJMatrix IdeleGroup PositivityTheory.RgEis
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.EpsteinUnfold GlobalTheory.CompanionTheory.EpsteinUnfold.Hd
+open NumberField.mixedEmbedding
+open scoped SchwartzMap Classical
+variable {k : Type} [Field k] [NumberField k] {ι : Type} [Fintype ι] [DecidableEq ι]
+namespace GlobalTheory.CompanionTheory.EpsteinUnfold.Hd
+theorem _root_.solution {σ δ : ℝ} {r n : ℕ} (hδ1 : δ ≤ 1) (hδ2 : δ ≤ σ - n) (hδ : 0 < δ)
+    (hr : σ + 1 ≤ r) {t : ℝ} (ht : 0 < t) :
+    (1 ≤ t → (t ^ r)⁻¹ * t ^ σ ≤ Real.exp (-(δ * |Real.log t|))) ∧
+    (t ≤ 1 → (t ^ n)⁻¹ * t ^ σ ≤ Real.exp (-(δ * |Real.log t|))) := by
+  constructor
+  · intro h1
+    have hL : 0 ≤ Real.log t := Real.log_nonneg h1
+    rw [← Real.rpow_natCast, ← Real.rpow_neg ht.le, ← Real.rpow_add ht, Real.rpow_def_of_pos ht,
+      Real.exp_le_exp, abs_of_nonneg hL]
+    nlinarith
+  · intro h1
+    have hL : Real.log t ≤ 0 := Real.log_nonpos ht.le h1
+    rw [← Real.rpow_natCast, ← Real.rpow_neg ht.le, ← Real.rpow_add ht, Real.rpow_def_of_pos ht,
+      Real.exp_le_exp, abs_of_nonpos hL]
+    nlinarith
+end GlobalTheory.CompanionTheory.EpsteinUnfold.Hd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_59.Thm_PositivityTheory_ThKF0_Grow_hasDerivAt_dR
 -- name    : PositivityTheory.ThKF0.Grow.hasDerivAt_dR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:56.809126+00:00
 -- url     : https://prove2.me/theorems/485921ce-7e33-5fd4-922e-2cbe6668de6e

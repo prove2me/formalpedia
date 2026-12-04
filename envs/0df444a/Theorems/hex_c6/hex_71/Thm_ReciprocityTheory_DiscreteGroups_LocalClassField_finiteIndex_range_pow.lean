@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_71.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_finiteIndex_range_pow
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.finiteIndex_range_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:25:07.688716+00:00
 -- url     : https://prove2.me/theorems/c671f8cf-8a85-5eba-84b9-dcca36ca9fe5

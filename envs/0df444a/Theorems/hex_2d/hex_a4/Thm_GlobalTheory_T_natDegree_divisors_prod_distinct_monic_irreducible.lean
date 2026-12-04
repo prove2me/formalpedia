@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a4.Thm_GlobalTheory_T_natDegree_divisors_prod_distinct_monic_irreducible
 -- name    : GlobalTheory.T.natDegree_divisors_prod_distinct_monic_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:50.180285+00:00
 -- url     : https://prove2.me/theorems/2da41074-a086-5b74-a284-7f2b226ca06f

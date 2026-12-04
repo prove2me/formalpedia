@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ed.Thm_Formalism_L2_G_RelativeIndexFlags_valIntAt_of
 -- name    : Formalism.L2.G.RelativeIndexFlags.valIntAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:20.892697+00:00
 -- url     : https://prove2.me/theorems/6cedc005-0b82-561f-9595-ac758e136332

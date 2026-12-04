@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_aa.Thm_GlobalTheory_T_normalForm_entries_commutator_multiplier
 -- name    : GlobalTheory.T.normalForm_entries_commutator_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:45:19.01353+00:00
 -- url     : https://prove2.me/theorems/2daac77c-40ff-58f3-9d0a-7cc16fabfb99

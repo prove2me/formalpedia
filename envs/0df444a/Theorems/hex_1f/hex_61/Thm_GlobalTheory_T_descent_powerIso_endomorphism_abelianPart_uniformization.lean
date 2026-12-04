@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_61.Thm_GlobalTheory_T_descent_powerIso_endomorphism_abelianPart_uniformization
 -- name    : GlobalTheory.T.descent_powerIso_endomorphism_abelianPart_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:53.47902+00:00
 -- url     : https://prove2.me/theorems/1f610b5f-4b36-5e94-8298-39407b0a8317

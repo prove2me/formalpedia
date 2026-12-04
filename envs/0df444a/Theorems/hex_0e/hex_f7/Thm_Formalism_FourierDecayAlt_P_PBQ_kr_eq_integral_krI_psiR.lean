@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f7.Thm_Formalism_FourierDecayAlt_P_PBQ_kr_eq_integral_krI_psiR
 -- name    : Formalism.FourierDecayAlt.P.PBQ.kr_eq_integral_krI_psiR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:41.722505+00:00
 -- url     : https://prove2.me/theorems/0ef733ef-ec00-5eb6-9043-44a9a4b0fb76

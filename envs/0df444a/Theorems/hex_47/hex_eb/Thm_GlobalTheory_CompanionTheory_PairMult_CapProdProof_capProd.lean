@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_eb.Thm_GlobalTheory_CompanionTheory_PairMult_CapProdProof_capProd
 -- name    : GlobalTheory.CompanionTheory.PairMult.CapProdProof.capProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:34.492339+00:00
 -- url     : https://prove2.me/theorems/47eb2656-282e-5a4e-a5bb-6bee84e0c36b

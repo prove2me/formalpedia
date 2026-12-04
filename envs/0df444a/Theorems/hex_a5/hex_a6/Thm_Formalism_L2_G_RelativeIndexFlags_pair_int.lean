@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a6.Thm_Formalism_L2_G_RelativeIndexFlags_pair_int
 -- name    : Formalism.L2.G.RelativeIndexFlags.pair_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:23:27.712612+00:00
 -- url     : https://prove2.me/theorems/a5a6c534-1dbe-5e5d-9090-a5e113f26cb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_97.Thm_P2M_GroundTheory_Automorphic_CuspidalSpectrum_continuous_unipGL__679a76cf7555
 -- name    : P2M_GroundTheory_Automorphic_CuspidalSpectrum_continuous_unipGL__679a76cf7555
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:18:12.53565+00:00
 -- url     : https://prove2.me/theorems/29974ea4-6be1-5f1f-a467-582807ce967e

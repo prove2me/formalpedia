@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_3a.Thm_GlobalTheory_TopSteps_CrysRules_crysWith_inv
 -- name    : GlobalTheory.TopSteps.CrysRules.crysWith_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:27.680192+00:00
 -- url     : https://prove2.me/theorems/563ad7fb-8307-584c-9743-550855362fc4

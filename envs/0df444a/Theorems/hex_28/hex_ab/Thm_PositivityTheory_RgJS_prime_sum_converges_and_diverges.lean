@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ab.Thm_PositivityTheory_RgJS_prime_sum_converges_and_diverges
 -- name    : PositivityTheory.RgJS.prime_sum_converges_and_diverges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:17:26.955359+00:00
 -- url     : https://prove2.me/theorems/28ab1aad-1e8e-5077-9acf-68562d6ab415

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_cd.Thm_PositivityTheory_ThKEst_levelStructure_schr_near
 -- name    : PositivityTheory.ThKEst.levelStructure.schr_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:59.498152+00:00
 -- url     : https://prove2.me/theorems/edcded23-80a5-5448-a242-0c524effee3b

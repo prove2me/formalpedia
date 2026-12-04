@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_38.Thm_GlobalTheory_EtC_RedChern_res_defectSec
 -- name    : GlobalTheory.EtC.RedChern.res_defectSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T01:33:51.816485+00:00
 -- url     : https://prove2.me/theorems/ea38648c-2820-4f71-a570-2c116f57aff0

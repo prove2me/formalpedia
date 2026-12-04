@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f2.Thm_PositivityTheory_ThKEst_exp_le_ht
 -- name    : PositivityTheory.ThKEst.exp_le_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:51.271363+00:00
 -- url     : https://prove2.me/theorems/23f2fa0f-ab71-5c10-b7b2-94fc6f72d6aa

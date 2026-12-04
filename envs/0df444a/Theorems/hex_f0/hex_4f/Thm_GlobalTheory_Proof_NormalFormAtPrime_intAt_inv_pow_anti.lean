@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4f.Thm_GlobalTheory_Proof_NormalFormAtPrime_intAt_inv_pow_anti
 -- name    : GlobalTheory.Proof.NormalFormAtPrime.intAt_inv_pow_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:22:00.292638+00:00
 -- url     : https://prove2.me/theorems/f04fc0b4-561e-5ff8-904d-41d5c2cd218f

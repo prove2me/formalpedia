@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b4.Thm_GlobalTheory_ExpansionAverage_continuousOn_and_hasSum_kAvg
 -- name    : GlobalTheory.ExpansionAverage.continuousOn_and_hasSum_kAvg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:28.472439+00:00
 -- url     : https://prove2.me/theorems/c1b41373-485e-56ff-b411-3a5d5e7fc709

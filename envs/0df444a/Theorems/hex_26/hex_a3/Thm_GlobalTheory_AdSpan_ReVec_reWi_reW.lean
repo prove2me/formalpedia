@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a3.Thm_GlobalTheory_AdSpan_ReVec_reWi_reW
 -- name    : GlobalTheory.AdSpan.ReVec.reWi_reW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:21:37.282135+00:00
 -- url     : https://prove2.me/theorems/26a31827-727e-5d46-b12a-656384817d71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_21.Thm_GlobalTheory_FockSplit_omE_rename_mul
 -- name    : GlobalTheory.FockSplit.omE_rename_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:06:40.990156+00:00
 -- url     : https://prove2.me/theorems/9e21f174-04cf-5dce-a611-8d93bf35a05c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_dc.Thm_Formalism_MainNotions_N_K_StB_hRho_full
 -- name    : Formalism.MainNotions.N.K.StB.hRho_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T19:13:00.077133+00:00
 -- url     : https://prove2.me/theorems/e4dc344b-c1fe-5115-a53a-85bbc6b70611

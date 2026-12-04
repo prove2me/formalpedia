@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_04.Thm_P2M_GroundTheory_Heights__Heights_ConeFibreDegree_full_485787ef1c0e
 -- name    : P2M_GroundTheory_Heights__Heights_ConeFibreDegree_full_485787ef1c0e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:32:08.435028+00:00
 -- url     : https://prove2.me/theorems/e204601b-4119-5fd7-a92a-b2f691da6b61

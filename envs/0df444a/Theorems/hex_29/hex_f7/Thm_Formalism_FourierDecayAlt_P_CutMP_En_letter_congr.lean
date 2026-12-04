@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f7.Thm_Formalism_FourierDecayAlt_P_CutMP_En_letter_congr
 -- name    : Formalism.FourierDecayAlt.P.CutMP.En.letter_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:05.058044+00:00
 -- url     : https://prove2.me/theorems/29f72782-9602-5543-b19e-f8f6acf3d2ec

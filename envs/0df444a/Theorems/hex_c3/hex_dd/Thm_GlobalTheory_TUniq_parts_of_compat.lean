@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_dd.Thm_GlobalTheory_TUniq_parts_of_compat
 -- name    : GlobalTheory.TUniq.parts_of_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:33.761244+00:00
 -- url     : https://prove2.me/theorems/c3ddb5e2-48c1-558a-9bc6-f9596a15463e

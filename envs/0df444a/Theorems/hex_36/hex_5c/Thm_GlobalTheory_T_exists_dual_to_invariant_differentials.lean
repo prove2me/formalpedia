@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_5c.Thm_GlobalTheory_T_exists_dual_to_invariant_differentials
 -- name    : GlobalTheory.T.exists_dual_to_invariant_differentials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:32:14.678549+00:00
 -- url     : https://prove2.me/theorems/365cea2c-4389-5b33-a8f2-9310dac53f3d

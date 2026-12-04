@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c1.Thm_GlobalTheory_EtaleSub_exists_sublattice
 -- name    : GlobalTheory.EtaleSub.exists_sublattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:04:18.16242+00:00
 -- url     : https://prove2.me/theorems/44c16071-eb2d-5ef1-8088-c3be863665cf

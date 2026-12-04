@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ab.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_cjD_alg
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.BStar.cjD_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:35.926794+00:00
 -- url     : https://prove2.me/theorems/bdab9274-edf0-53cb-82e7-07bec52ec297

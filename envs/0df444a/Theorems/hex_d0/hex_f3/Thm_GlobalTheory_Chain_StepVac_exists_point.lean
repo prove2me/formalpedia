@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f3.Thm_GlobalTheory_Chain_StepVac_exists_point
 -- name    : GlobalTheory.Chain.StepVac.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:55:39.979693+00:00
 -- url     : https://prove2.me/theorems/d0f353a7-b769-57c0-874d-922010097af1

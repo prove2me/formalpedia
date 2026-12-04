@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ad.Thm_GlobalTheory_T_matrixEntrywiseProductMeasure_uniformizer_power_box
 -- name    : GlobalTheory.T.matrixEntrywiseProductMeasure_uniformizer_power_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:52:20.881638+00:00
 -- url     : https://prove2.me/theorems/a7ad7483-ea81-5abc-a94a-ade676e9d965

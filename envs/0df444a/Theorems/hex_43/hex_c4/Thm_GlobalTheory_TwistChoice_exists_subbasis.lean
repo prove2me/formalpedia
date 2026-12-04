@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c4.Thm_GlobalTheory_TwistChoice_exists_subbasis
 -- name    : GlobalTheory.TwistChoice.exists_subbasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:20.502871+00:00
 -- url     : https://prove2.me/theorems/43c40a79-f198-56d3-8138-5c80ada28d85

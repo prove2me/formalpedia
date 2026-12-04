@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8c.Thm_GlobalTheory_GenericSpread_spread_hasTh
 -- name    : GlobalTheory.GenericSpread.spread_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:45:53.661972+00:00
 -- url     : https://prove2.me/theorems/3e8c70d0-8020-5734-ac45-1215f305181f

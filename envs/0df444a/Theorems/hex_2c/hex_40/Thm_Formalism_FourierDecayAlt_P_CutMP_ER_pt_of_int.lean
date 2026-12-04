@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_pt_of_int
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.pt_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:33:15.249235+00:00
 -- url     : https://prove2.me/theorems/2c401709-55e8-5272-b12b-626fb3db091b

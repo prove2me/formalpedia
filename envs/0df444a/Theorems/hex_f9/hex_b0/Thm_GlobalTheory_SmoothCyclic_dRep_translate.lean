@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b0.Thm_GlobalTheory_SmoothCyclic_dRep_translate
 -- name    : GlobalTheory.SmoothCyclic.dRep_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:19.999197+00:00
 -- url     : https://prove2.me/theorems/f9b00821-a7d7-5cdd-8298-bb76d01c376e

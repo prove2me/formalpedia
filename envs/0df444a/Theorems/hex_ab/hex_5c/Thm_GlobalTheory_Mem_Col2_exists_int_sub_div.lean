@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5c.Thm_GlobalTheory_Mem_Col2_exists_int_sub_div
 -- name    : GlobalTheory.Mem.Col2.exists_int_sub_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:46:45.328241+00:00
 -- url     : https://prove2.me/theorems/ab5cb7ba-355e-5ad6-82d5-f122ae96660f

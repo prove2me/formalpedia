@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a1.Thm_Formalism_FourierDecayAlt_P_PBN_row_sum
 -- name    : Formalism.FourierDecayAlt.P.PBN.row_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:04.080148+00:00
 -- url     : https://prove2.me/theorems/33a17e66-994f-5c3e-9e55-b19cc8ba712a

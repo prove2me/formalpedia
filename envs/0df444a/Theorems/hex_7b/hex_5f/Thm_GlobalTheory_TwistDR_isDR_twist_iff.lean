@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5f.Thm_GlobalTheory_TwistDR_isDR_twist_iff
 -- name    : GlobalTheory.TwistDR.isDR_twist_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:30:52.971332+00:00
 -- url     : https://prove2.me/theorems/7b5ff8ec-7831-5faf-bd48-30133d846225

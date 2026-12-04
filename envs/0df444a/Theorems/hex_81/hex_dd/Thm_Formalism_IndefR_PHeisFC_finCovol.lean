@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_dd.Thm_Formalism_IndefR_PHeisFC_finCovol
 -- name    : Formalism.IndefR.PHeisFC.finCovol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:58.55241+00:00
 -- url     : https://prove2.me/theorems/81ddfae5-9520-50ff-b82d-37afb543c473

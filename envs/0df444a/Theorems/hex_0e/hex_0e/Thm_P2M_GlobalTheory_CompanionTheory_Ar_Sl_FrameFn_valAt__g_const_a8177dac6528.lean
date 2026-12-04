@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0e.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Sl_FrameFn_valAt__g_const_a8177dac6528
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Sl_FrameFn_valAt__g_const_a8177dac6528
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:45:20.282292+00:00
 -- url     : https://prove2.me/theorems/0e0eb451-c962-5e89-83b4-f99bae619b4d

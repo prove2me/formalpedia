@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d9.Thm_GlobalTheory_EtaForm_map_etaExpr
 -- name    : GlobalTheory.EtaForm.map_etaExpr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:06:55.921054+00:00
 -- url     : https://prove2.me/theorems/99d9ffe9-6823-5227-8f54-f910d1e847a5

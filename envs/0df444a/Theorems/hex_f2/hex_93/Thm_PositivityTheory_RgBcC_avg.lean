@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_93.Thm_PositivityTheory_RgBcC_avg
 -- name    : PositivityTheory.RgBcC.avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:52:00.736913+00:00
 -- url     : https://prove2.me/theorems/f293cc87-d37d-598d-b9c6-4c6c0d04a0cc

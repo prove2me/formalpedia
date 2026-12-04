@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f1.Thm_GlobalTheory_T_frameLattice_unimodular_generators_exponent_zero
 -- name    : GlobalTheory.T.frameLattice_unimodular_generators_exponent_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:51:21.096724+00:00
 -- url     : https://prove2.me/theorems/2df1676f-ac50-59ea-af5e-9f6f833ab861

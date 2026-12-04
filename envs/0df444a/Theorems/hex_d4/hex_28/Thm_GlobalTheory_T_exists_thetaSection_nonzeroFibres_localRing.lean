@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_28.Thm_GlobalTheory_T_exists_thetaSection_nonzeroFibres_localRing
 -- name    : GlobalTheory.T.exists_thetaSection_nonzeroFibres_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:38.272585+00:00
 -- url     : https://prove2.me/theorems/d428bac7-db4f-575d-a2b0-0203e46f5d45

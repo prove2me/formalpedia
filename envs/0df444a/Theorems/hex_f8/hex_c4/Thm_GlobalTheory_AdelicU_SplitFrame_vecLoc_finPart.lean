@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c4.Thm_GlobalTheory_AdelicU_SplitFrame_vecLoc_finPart
 -- name    : GlobalTheory.AdelicU.SplitFrame.vecLoc_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:49:19.089592+00:00
 -- url     : https://prove2.me/theorems/f8c45b8a-d9d8-5b7c-8f6a-5a9689bf5fd0

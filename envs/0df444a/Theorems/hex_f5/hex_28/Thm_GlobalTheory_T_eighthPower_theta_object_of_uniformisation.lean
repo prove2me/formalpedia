@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_28.Thm_GlobalTheory_T_eighthPower_theta_object_of_uniformisation
 -- name    : GlobalTheory.T.eighthPower_theta_object_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:35.748281+00:00
 -- url     : https://prove2.me/theorems/f528015b-bf6e-5e5b-8834-38a18e523a77

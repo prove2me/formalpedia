@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d5.Thm_GlobalTheory_Mem_ErrTies_embLL_tauLL
 -- name    : GlobalTheory.Mem.ErrTies.embLL_tauLL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:24.168409+00:00
 -- url     : https://prove2.me/theorems/dbd585aa-df7e-581f-976e-f8f7459977a0

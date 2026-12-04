@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4d.Thm_GlobalTheory_T_degreeFormsDimension_genericFibre_le
 -- name    : GlobalTheory.T.degreeFormsDimension_genericFibre_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:30.398837+00:00
 -- url     : https://prove2.me/theorems/384dbab3-08ae-59a2-bf0d-88a5070270d6

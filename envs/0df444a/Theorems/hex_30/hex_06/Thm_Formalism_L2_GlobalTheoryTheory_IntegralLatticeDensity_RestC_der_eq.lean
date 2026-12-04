@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_06.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestC_der_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestC.der_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:03:19.586082+00:00
 -- url     : https://prove2.me/theorems/3006ebd9-4333-519c-9c93-729d0bdcbc2b

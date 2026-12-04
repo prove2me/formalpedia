@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7a.Thm_GlobalTheory_T_lattice_twist_exact_sequence_cohomology
 -- name    : GlobalTheory.T.lattice_twist_exact_sequence_cohomology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:00:51.337555+00:00
 -- url     : https://prove2.me/theorems/9b7a75ef-60df-51a9-992b-a322dbd6e691

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_61.Thm_GlobalTheory_RunDepth_run_weights_sum
 -- name    : GlobalTheory.RunDepth.run_weights_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:20:17.348726+00:00
 -- url     : https://prove2.me/theorems/7a612095-cd9a-57a9-acfb-6de5fed7cffb

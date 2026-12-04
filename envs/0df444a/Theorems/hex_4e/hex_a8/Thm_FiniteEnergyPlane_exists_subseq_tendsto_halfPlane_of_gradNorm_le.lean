@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a8.Thm_FiniteEnergyPlane_exists_subseq_tendsto_halfPlane_of_gradNorm_le
 -- name    : FiniteEnergyPlane.exists_subseq_tendsto_halfPlane_of_gradNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T17:44:25.191881+00:00
 -- url     : https://prove2.me/theorems/4ea867b9-6b7d-552d-9d42-83575167a0f6

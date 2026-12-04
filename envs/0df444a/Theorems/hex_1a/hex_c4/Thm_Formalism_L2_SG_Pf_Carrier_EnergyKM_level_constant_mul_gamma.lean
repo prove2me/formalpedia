@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c4.Thm_Formalism_L2_SG_Pf_Carrier_EnergyKM_level_constant_mul_gamma
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyKM.level_constant_mul_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:05.598238+00:00
 -- url     : https://prove2.me/theorems/1ac44626-cf76-55e9-915d-5fed560c20b0

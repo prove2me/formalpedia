@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e5.Thm_GlobalTheory_T_formal_hermitian_action_pairing
 -- name    : GlobalTheory.T.formal_hermitian_action_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:32:36.170246+00:00
 -- url     : https://prove2.me/theorems/c5e50d90-36f4-54de-8ab2-5f2cc59ec633

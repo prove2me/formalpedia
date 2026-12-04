@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_70.Thm_GroundTheory_Global_normOneClassMeasure_univ_toReal_ne_zero
 -- name    : GroundTheory.Global.normOneClassMeasure_univ_toReal_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:54:22.848809+00:00
 -- url     : https://prove2.me/theorems/c4700c9b-28d2-5401-ba23-3f43ec8e32bb

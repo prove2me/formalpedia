@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ae.Thm_GlobalTheory_T_latticeSandwich_of_latticeNormalForm
 -- name    : GlobalTheory.T.latticeSandwich_of_latticeNormalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:18.915398+00:00
 -- url     : https://prove2.me/theorems/07aed892-7794-5c2d-b9cc-204389c2104a

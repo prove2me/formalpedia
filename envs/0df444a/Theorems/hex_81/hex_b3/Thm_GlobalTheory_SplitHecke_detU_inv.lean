@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b3.Thm_GlobalTheory_SplitHecke_detU_inv
 -- name    : GlobalTheory.SplitHecke.detU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:20.33035+00:00
 -- url     : https://prove2.me/theorems/81b33af7-09d0-5ec1-8ece-9eb97fae1679

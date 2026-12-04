@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_78.Thm_Formalism_L2_AlgTh_KH_half_of
 -- name    : Formalism.L2.AlgTh.KH.half_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:29.20715+00:00
 -- url     : https://prove2.me/theorems/2478198e-045b-594b-a30a-a1269e4e29fd

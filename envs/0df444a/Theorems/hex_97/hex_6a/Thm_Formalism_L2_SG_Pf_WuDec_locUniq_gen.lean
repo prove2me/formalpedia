@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6a.Thm_Formalism_L2_SG_Pf_WuDec_locUniq_gen
 -- name    : Formalism.L2.SG.Pf.WuDec.locUniq_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:04:39.110519+00:00
 -- url     : https://prove2.me/theorems/976a6b01-4680-5624-b162-3c393df0d281

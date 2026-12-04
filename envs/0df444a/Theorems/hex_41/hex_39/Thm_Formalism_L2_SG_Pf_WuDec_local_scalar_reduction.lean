@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_39.Thm_Formalism_L2_SG_Pf_WuDec_local_scalar_reduction
 -- name    : Formalism.L2.SG.Pf.WuDec.local_scalar_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:16:53.62243+00:00
 -- url     : https://prove2.me/theorems/41399880-6707-5ce3-b0d4-debe98c4714e

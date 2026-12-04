@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9e.Thm_GlobalTheory_GeoLevel_four_dvd_finrank_and_det_eq_pm_one
 -- name    : GlobalTheory.GeoLevel.four_dvd_finrank_and_det_eq_pm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:17:44.934499+00:00
 -- url     : https://prove2.me/theorems/509eadd9-c475-513d-bfe2-954f43b8bc70

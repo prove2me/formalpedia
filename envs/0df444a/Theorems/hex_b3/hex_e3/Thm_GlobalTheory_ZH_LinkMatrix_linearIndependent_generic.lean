@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e3.Thm_GlobalTheory_ZH_LinkMatrix_linearIndependent_generic
 -- name    : GlobalTheory.ZH.LinkMatrix.linearIndependent_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:34.414032+00:00
 -- url     : https://prove2.me/theorems/b3e37111-9812-5cbb-870f-dc9315f837ab

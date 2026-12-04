@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_82.Thm_GlobalTheory_WtTower_exists_genWt_of_lbIso
 -- name    : GlobalTheory.WtTower.exists_genWt_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:29.760297+00:00
 -- url     : https://prove2.me/theorems/d98281ee-7512-50af-8df9-f751ea3401c1

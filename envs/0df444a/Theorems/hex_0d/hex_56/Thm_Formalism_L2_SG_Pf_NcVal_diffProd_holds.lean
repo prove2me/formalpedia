@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_56.Thm_Formalism_L2_SG_Pf_NcVal_diffProd_holds
 -- name    : Formalism.L2.SG.Pf.NcVal.diffProd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:08:35.1587+00:00
 -- url     : https://prove2.me/theorems/0d56372c-208c-5bb4-8919-e44f5b5d9e97

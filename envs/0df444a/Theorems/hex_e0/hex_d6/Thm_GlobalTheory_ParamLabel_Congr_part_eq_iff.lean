@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d6.Thm_GlobalTheory_ParamLabel_Congr_part_eq_iff
 -- name    : GlobalTheory.ParamLabel.Congr.part_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:20:39.737227+00:00
 -- url     : https://prove2.me/theorems/e0d644ce-8d6a-5021-82a6-29565258d334

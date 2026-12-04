@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3d.Thm_GlobalTheory_WtSec_exists_sec_div
 -- name    : GlobalTheory.WtSec.exists_sec_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:58:05.524388+00:00
 -- url     : https://prove2.me/theorems/c73d7e9b-2dc3-5fec-bebd-412e1df85f70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c3.Thm_GlobalTheory_GenericSpread_exists_hasTh_away
 -- name    : GlobalTheory.GenericSpread.exists_hasTh_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:38:16.377432+00:00
 -- url     : https://prove2.me/theorems/b2c3e9a7-7a9a-5b01-975a-3cffe5fbdc25

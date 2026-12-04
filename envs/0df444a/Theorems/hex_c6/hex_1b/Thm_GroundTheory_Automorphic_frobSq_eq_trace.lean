@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1b.Thm_GroundTheory_Automorphic_frobSq_eq_trace
 -- name    : GroundTheory.Automorphic.frobSq_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:06.636326+00:00
 -- url     : https://prove2.me/theorems/c61b2d52-bc80-5d4f-89f1-66d1069be75f

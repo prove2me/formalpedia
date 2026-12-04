@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_1a.Thm_Formalism_FourierDecayAlt_P_CutMP_ER_lam_wordSum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.ER.lam_wordSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:23.755037+00:00
 -- url     : https://prove2.me/theorems/ef1a864a-636b-5880-b0d3-d0fb288330ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9b.Thm_GlobalTheory_CompanionTheory_Ar_GrNorm_scale_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.GrNorm.scale_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:32.283232+00:00
 -- url     : https://prove2.me/theorems/599b9a6b-6361-560c-9a50-181a2a162695

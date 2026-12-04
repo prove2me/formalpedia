@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e1.Thm_GroundTheory_ProfCoh_conjCochainFun_comp_apply
 -- name    : GroundTheory.ProfCoh.conjCochainFun_comp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:37:43.083807+00:00
 -- url     : https://prove2.me/theorems/7fe1173e-4ff2-5eb2-a89d-6cde2503bd06

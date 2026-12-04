@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_79.Thm_GlobalTheory_QNF_nf_iff_matNF
 -- name    : GlobalTheory.QNF.nf_iff_matNF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:47:17.777931+00:00
 -- url     : https://prove2.me/theorems/15797c96-6834-51a3-9bb9-de110139ddf7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fb.Thm_Formalism_L2_SG_Pf_FinXP_rp_pair
 -- name    : Formalism.L2.SG.Pf.FinXP.rp_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:13:33.751706+00:00
 -- url     : https://prove2.me/theorems/83fb2b11-f69f-5b3c-af7e-dce84b68cb8e

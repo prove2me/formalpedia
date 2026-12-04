@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c6.Thm_P2M_GlobalTheory_HeckeLifts__twE_smul_9f236cec7785
 -- name    : P2M_GlobalTheory_HeckeLifts__twE_smul_9f236cec7785
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:44:08.126069+00:00
 -- url     : https://prove2.me/theorems/35c60525-c3ae-5813-a9b9-ae86edeaa39c

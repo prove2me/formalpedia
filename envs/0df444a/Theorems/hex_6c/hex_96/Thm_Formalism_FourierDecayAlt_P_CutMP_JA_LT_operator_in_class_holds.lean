@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_96.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_LT_operator_in_class_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.LT.operator_in_class_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:10:31.941177+00:00
 -- url     : https://prove2.me/theorems/6c96d66b-e4d8-5651-ad7c-4058033c4732

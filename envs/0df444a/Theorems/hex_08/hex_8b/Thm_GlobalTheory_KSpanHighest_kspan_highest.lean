@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_8b.Thm_GlobalTheory_KSpanHighest_kspan_highest
 -- name    : GlobalTheory.KSpanHighest.kspan_highest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:18.604505+00:00
 -- url     : https://prove2.me/theorems/088b67e2-0b7a-50b9-ac08-5016f8d1aa1b

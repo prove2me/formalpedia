@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_24.Thm_GlobalTheory_Mem_exists_preCh_of_prescribed
 -- name    : GlobalTheory.Mem.exists_preCh_of_prescribed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:07:46.408676+00:00
 -- url     : https://prove2.me/theorems/c524bf4b-3ae4-5c5d-9bba-19dc286371d2

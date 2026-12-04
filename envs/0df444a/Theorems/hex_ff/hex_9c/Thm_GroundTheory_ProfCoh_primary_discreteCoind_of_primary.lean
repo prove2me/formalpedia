@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9c.Thm_GroundTheory_ProfCoh_primary_discreteCoind_of_primary
 -- name    : GroundTheory.ProfCoh.primary_discreteCoind_of_primary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:06.252272+00:00
 -- url     : https://prove2.me/theorems/ff9c6be6-8d69-5e34-872e-91172c6e07fe

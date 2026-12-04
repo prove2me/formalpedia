@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_78.Thm_GlobalTheory_CompanionTheory_KostL_card_split
 -- name    : GlobalTheory.CompanionTheory.KostL.card_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:04:02.61485+00:00
 -- url     : https://prove2.me/theorems/1f78fdf4-c5d6-5d91-809b-f3eda92991df

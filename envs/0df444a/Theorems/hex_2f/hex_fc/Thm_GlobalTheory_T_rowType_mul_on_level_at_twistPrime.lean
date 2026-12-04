@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fc.Thm_GlobalTheory_T_rowType_mul_on_level_at_twistPrime
 -- name    : GlobalTheory.T.rowType_mul_on_level_at_twistPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:46.245805+00:00
 -- url     : https://prove2.me/theorems/2ffc4262-02f8-5a8c-899a-70c4f646c64e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1a.Thm_GlobalTheory_PiCounts_card_cloudHalf
 -- name    : GlobalTheory.PiCounts.card_cloudHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:06.264696+00:00
 -- url     : https://prove2.me/theorems/9e1a0270-d050-542e-a208-9ebeaf6ae98a

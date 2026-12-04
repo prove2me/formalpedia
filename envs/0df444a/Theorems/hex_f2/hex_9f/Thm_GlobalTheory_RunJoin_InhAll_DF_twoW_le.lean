@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9f.Thm_GlobalTheory_RunJoin_InhAll_DF_twoW_le
 -- name    : GlobalTheory.RunJoin.InhAll.DF_twoW_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:17.541038+00:00
 -- url     : https://prove2.me/theorems/f29fcac0-2923-52b2-8d66-37afd2961ec0

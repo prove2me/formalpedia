@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f4.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_group_action_injective
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.group_action_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:00:36.836987+00:00
 -- url     : https://prove2.me/theorems/c3f4b94a-e85f-50d9-97e1-9fee9f73c2eb

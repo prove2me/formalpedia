@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0d.Thm_GlobalTheory_ConjReading_parAt_conj
 -- name    : GlobalTheory.ConjReading.parAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:19:30.722892+00:00
 -- url     : https://prove2.me/theorems/270d5245-3661-544c-84bd-98738b4a98a8

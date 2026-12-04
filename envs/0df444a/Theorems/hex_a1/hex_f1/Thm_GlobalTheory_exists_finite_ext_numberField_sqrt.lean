@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f1.Thm_GlobalTheory_exists_finite_ext_numberField_sqrt
 -- name    : GlobalTheory.exists_finite_ext_numberField_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:19.911638+00:00
 -- url     : https://prove2.me/theorems/a1f1489d-2005-5a83-ae0b-1f709c79c775

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d6.Thm_GlobalTheory_AdelicScalar_dLoc_bound
 -- name    : GlobalTheory.AdelicScalar.dLoc_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:45:37.644151+00:00
 -- url     : https://prove2.me/theorems/69d62155-be11-5cea-bcc8-7c83a532148d

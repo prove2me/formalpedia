@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a5.Thm_GlobalTheory_PullbackValuation_cst_prB
 -- name    : GlobalTheory.PullbackValuation.cst_prB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:27:59.350169+00:00
 -- url     : https://prove2.me/theorems/05a52853-3778-5ec9-a13c-969d9dda29d2

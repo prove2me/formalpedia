@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ad.Thm_Formalism_MainNotions_N_K_StD_rowDR_of_fontaine
 -- name    : Formalism.MainNotions.N.K.StD.rowDR_of_fontaine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T19:12:41.407592+00:00
 -- url     : https://prove2.me/theorems/05ad5a7f-14f3-5c76-9c7e-0b48dd6c162b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_cc.Thm_GlobalTheory_HomogCob_coeff_prod_addLaw
 -- name    : GlobalTheory.HomogCob.coeff_prod_addLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:39:00.345695+00:00
 -- url     : https://prove2.me/theorems/fecc5bae-fb1c-59aa-8ff6-78d4df83dbaf

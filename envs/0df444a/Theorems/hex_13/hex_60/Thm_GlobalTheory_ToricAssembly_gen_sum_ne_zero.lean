@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_60.Thm_GlobalTheory_ToricAssembly_gen_sum_ne_zero
 -- name    : GlobalTheory.ToricAssembly.gen_sum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:39.079479+00:00
 -- url     : https://prove2.me/theorems/13601027-aadc-5278-803b-6b77acb80574

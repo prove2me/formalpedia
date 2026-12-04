@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e6.Thm_GlobalTheory_PsiRing_exists_degData_of_thetaNZ
 -- name    : GlobalTheory.PsiRing.exists_degData_of_thetaNZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:28.070131+00:00
 -- url     : https://prove2.me/theorems/d7e6e155-1acd-51bd-92a8-90afb7f502f0

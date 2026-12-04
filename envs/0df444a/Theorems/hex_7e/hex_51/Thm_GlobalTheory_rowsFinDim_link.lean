@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_51.Thm_GlobalTheory_rowsFinDim_link
 -- name    : GlobalTheory.rowsFinDim_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:09:16.967173+00:00
 -- url     : https://prove2.me/theorems/7e51cbee-a190-5d1b-8e84-4d1c70a5ae4c

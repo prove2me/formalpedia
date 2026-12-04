@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2b.Thm_Formalism_L2_SG_EvalTIota_brg_mem_GfC_i
 -- name    : Formalism.L2.SG.EvalTIota.brg_mem_GfC_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:54:49.781086+00:00
 -- url     : https://prove2.me/theorems/4f2bd13a-7070-5012-95fe-1762d2cd9c1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9d.Thm_GlobalTheory_Mem_PsiExist_tendsto_prod_local
 -- name    : GlobalTheory.Mem.PsiExist.tendsto_prod_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:35.986533+00:00
 -- url     : https://prove2.me/theorems/419d8ac2-f91d-5bee-a767-8a16bff8cdc3

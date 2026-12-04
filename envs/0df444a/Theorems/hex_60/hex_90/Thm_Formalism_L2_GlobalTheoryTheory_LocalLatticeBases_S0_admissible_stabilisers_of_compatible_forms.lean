@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_90.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_admissible_stabilisers_of_compatible_forms
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.admissible_stabilisers_of_compatible_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:45:25.357053+00:00
 -- url     : https://prove2.me/theorems/609061ec-e6ad-561c-b6a7-720d72a74601

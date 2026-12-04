@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a5.Thm_PositivityTheory_ThKCT_SchI_int_J
 -- name    : PositivityTheory.ThKCT.SchI.int_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:52.225883+00:00
 -- url     : https://prove2.me/theorems/efa5fcd1-45a1-5ec5-b3e3-3cfb7048055f

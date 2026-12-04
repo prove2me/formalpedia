@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a0.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSAdjH_ss_pt
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSAdjH.ss_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:27:49.757572+00:00
 -- url     : https://prove2.me/theorems/dca03649-8198-52e7-8106-dab6a7262a47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ce.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_inv_at
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.inv_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:48.935287+00:00
 -- url     : https://prove2.me/theorems/70ce7f27-bb1d-5135-b13b-72fecfa13d3e

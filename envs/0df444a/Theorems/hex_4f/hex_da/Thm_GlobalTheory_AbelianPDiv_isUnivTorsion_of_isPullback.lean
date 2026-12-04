@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_da.Thm_GlobalTheory_AbelianPDiv_isUnivTorsion_of_isPullback
 -- name    : GlobalTheory.AbelianPDiv.isUnivTorsion_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:55:20.6156+00:00
 -- url     : https://prove2.me/theorems/4fda012f-ca19-56d4-885d-90e268be35a2

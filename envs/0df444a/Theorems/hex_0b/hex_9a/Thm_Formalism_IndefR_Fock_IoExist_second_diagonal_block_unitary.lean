@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9a.Thm_Formalism_IndefR_Fock_IoExist_second_diagonal_block_unitary
 -- name    : Formalism.IndefR.Fock.IoExist.second_diagonal_block_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:32.002489+00:00
 -- url     : https://prove2.me/theorems/0b9a73e1-2285-58e2-adf8-d4daadcff0ca

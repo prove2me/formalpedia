@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d9.Thm_Formalism_MainNotions_DIV_HookProducts_RBCompl3_nuRow_eq_of_not_mid
 -- name    : Formalism.MainNotions.DIV.HookProducts.RBCompl3.nuRow_eq_of_not_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:16:04.965266+00:00
 -- url     : https://prove2.me/theorems/d4d9dbc7-2c95-5564-b26c-d6bd2cf705b6

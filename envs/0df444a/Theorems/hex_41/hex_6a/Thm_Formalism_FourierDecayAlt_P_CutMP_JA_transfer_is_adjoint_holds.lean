@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_transfer_is_adjoint_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.transfer_is_adjoint_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:10:36.040276+00:00
 -- url     : https://prove2.me/theorems/416ad964-2804-5d7b-b39f-b9befa7e449d

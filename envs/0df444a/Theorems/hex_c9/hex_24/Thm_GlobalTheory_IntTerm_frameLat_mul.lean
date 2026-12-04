@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_24.Thm_GlobalTheory_IntTerm_frameLat_mul
 -- name    : GlobalTheory.IntTerm.frameLat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:03:09.170224+00:00
 -- url     : https://prove2.me/theorems/c924c7c6-d5c8-5c60-9cae-66cba3d8b259
