@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2f.Thm_Formalism_L2_Col_baseLb_fin
 -- name    : Formalism.L2.Col.baseLb_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:38.996748+00:00
 -- url     : https://prove2.me/theorems/dd2f6e37-a4dc-5016-a094-69e19a5fdd97

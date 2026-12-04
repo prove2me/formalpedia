@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5e.Thm_GlobalTheory_ThetaVeryAmple_formallyUnramified_of_fderiv
 -- name    : GlobalTheory.ThetaVeryAmple.formallyUnramified_of_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:00:29.625148+00:00
 -- url     : https://prove2.me/theorems/665e9442-0f16-4b1f-9b8e-663d0935383f

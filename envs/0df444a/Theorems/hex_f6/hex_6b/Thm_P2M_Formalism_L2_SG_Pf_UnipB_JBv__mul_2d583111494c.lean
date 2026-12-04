@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6b.Thm_P2M_Formalism_L2_SG_Pf_UnipB_JBv__mul_2d583111494c
 -- name    : P2M_Formalism_L2_SG_Pf_UnipB_JBv__mul_2d583111494c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:13:24.55742+00:00
 -- url     : https://prove2.me/theorems/f66ba1cb-2496-50b0-8f19-7288c3c9ca6a

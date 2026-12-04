@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_28.Thm_Formalism_L2_SG_Pf_NormSteps_LeviFramePf_lf_cf_eq
 -- name    : Formalism.L2.SG.Pf.NormSteps.LeviFramePf.lf_cf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:10.132143+00:00
 -- url     : https://prove2.me/theorems/812865d8-eb64-5e8b-8745-e0db457657f2

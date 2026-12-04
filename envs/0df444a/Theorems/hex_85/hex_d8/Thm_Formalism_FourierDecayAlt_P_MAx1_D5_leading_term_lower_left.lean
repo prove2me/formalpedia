@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d8.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_leading_term_lower_left
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.leading_term_lower_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:15.015704+00:00
 -- url     : https://prove2.me/theorems/85d8be65-d698-5d02-9346-41b7a9180d6d

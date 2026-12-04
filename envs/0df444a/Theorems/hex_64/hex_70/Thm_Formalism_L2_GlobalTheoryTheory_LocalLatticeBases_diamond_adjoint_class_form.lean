@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_70.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_diamond_adjoint_class_form
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.diamond_adjoint_class_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:27:48.54113+00:00
 -- url     : https://prove2.me/theorems/6470bfa5-ddea-5594-9e4b-6f8a2db07af3

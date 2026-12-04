@@ -1,0 +1,211 @@
+-- Prove2me | solution 1 for GlobalTheory.AbLaw.AllLaws.laws_of_h0_eq_one
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-03T14:57:23.273483+00:00
+-- url     : https://prove2.me/submissions/467d96db-f307-4077-a689-433accdf02c7
+
+import Mathlib
+import Definitions.hex_3c.hex_ea.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt
+import Definitions.hex_e5.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical
+import Definitions.hex_49.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_UnramExtLaw
+import Definitions.hex_f3.hex_40.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SmoothDense
+import Definitions.hex_87.hex_14.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueSecEqMulGen
+import Definitions.hex_56.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart
+import Definitions.hex_bd.hex_97.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase
+import Definitions.hex_9c.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm
+import Definitions.hex_90.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial
+import Definitions.hex_90.hex_42.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural
+import Definitions.hex_da.hex_24.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUnique
+import Definitions.hex_d5.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant
+import Definitions.hex_3e.hex_52.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NatCardEqOfEquivPiField
+import Definitions.hex_1f.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FinrankSectionsLineBundlePowEqPow
+import Definitions.hex_ae.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_EqOneOfPowEqOneOfCongrOne
+import Definitions.hex_c0.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsEqPowOfTorsionCompEqOne
+import Definitions.hex_32.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsHasProjectiveDimensionLEOfResidueField
+import Definitions.hex_aa.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsPrincipalMapAwayOfHasProjectiveDimensionLE
+import Definitions.hex_9e.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_UniqueFactorizationMonoidOfIsRegularRingOfIsLoca
+import Definitions.hex_c0.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsRegularRingOfSmooth
+import Definitions.hex_13.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsLineBundleExtension
+import Definitions.hex_13.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsRegularRingOfIsDiscreteValuationRing
+import Definitions.hex_c9.hex_77.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_EqCompSectionOfSurjectiveAppTop
+import Definitions.hex_a3.hex_56.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ThetaGrpActsLinearly
+import Definitions.hex_5a.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton
+import Definitions.hex_17.hex_59.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LinearIndependentOfCommSmul
+import Definitions.hex_46.hex_be.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsFieldGlobalFnsSpec
+import Definitions.hex_b3.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate
+import Definitions.hex_b7.hex_71.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SecMInvariantEqBotOrUnivAtGeometricPoint
+import Definitions.hex_7e.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsSecValueIsUnit
+import Definitions.hex_0e.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GoodPtOfIrredOfMulPull
+import Definitions.hex_8f.hex_43.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfAssociated
+import Definitions.hex_e4.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsSectionsSpanAffine
+import Definitions.hex_3c.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsUnitIffMem
+import Definitions.hex_65.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SpanEqTopOfFunctionals
+import Definitions.hex_b6.hex_79.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_EqIdOfFixesTorsion
+import Definitions.hex_cf.hex_16.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MemRangeOfSumEqZero
+import Definitions.hex_e9.hex_39.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsOddNeZero
+import Definitions.hex_4d.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CompAutEqOfSerreBaseChange
+import Definitions.hex_52.hex_28.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsMulEqSmulOneOfMulVecInjective
+import Definitions.hex_bf.hex_55.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_VeryAmpleByOfRelAmple
+import Definitions.hex_9a.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FirstCohomologyVanishesOfIsoOfIsGen
+import Definitions.hex_bd.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FirstCohomologyVanishesDescent
+import Definitions.hex_60.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SecBaseChangeOfPerf
+import Definitions.hex_09.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FinrankOfIsSecBasis
+import Definitions.hex_fa.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyPerfectSectionsComplexOfSmoothProjStatement
+import Definitions.hex_17.hex_95.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SerreVanishingVeryAmpleStatement
+import Definitions.hex_04.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIdPowEqOneOfIsFiniteOfFlat
+import Definitions.hex_77.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsBasisMemOfSpanEqTopOfSemilocal
+import Definitions.hex_18.hex_00.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FiniteFaithfullyFlatKer
+import Definitions.hex_d0.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsQuotientSchemeOfFiniteFlatSubgroup
+import Definitions.hex_1d.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_QuotientIsAbelianSchemeOfQuotientScheme
+import Definitions.hex_65.hex_99.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomology
+import Definitions.hex_9e.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator
+import Definitions.hex_cb.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubeTheoremAndSectionsFiniteGrowthAbelianVariety
+import Definitions.hex_f9.hex_03.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LawsOfH0EqOneClosedFields
+import Theorems.hex_3d.hex_46.Thm_GlobalTheory_AbLaw_CubeAssembly_cube_and_sections
+import Theorems.hex_2c.hex_5a.Thm_GlobalTheory_AbLaw_FromCube_all_of_cubeGen
+import Theorems.hex_37.hex_d9.Thm_GlobalTheory_AbLaw_FromCube_charPair
+import Theorems.hex_9a.hex_8d.Thm_GlobalTheory_AbLaw_FromCube_cube
+import Theorems.hex_f6.hex_ec.Thm_GlobalTheory_AbLaw_FromCube_kerPow
+import Theorems.hex_9c.hex_d8.Thm_GlobalTheory_AbLaw_FromCube_mulPull
+import Theorems.hex_2b.hex_27.Thm_GlobalTheory_AbLaw_FromCube_square
+import Theorems.hex_d8.hex_33.Thm_GlobalTheory_AbLaw_FromCube_symLift
+import Theorems.hex_f5.hex_63.Thm_GlobalTheory_AbLaw_FromCube_weil
+import Theorems.hex_e4.hex_22.Thm_GlobalTheory_AbLaw_PowVanish_first_cohomology_vanishes_powers
+import Theorems.hex_0a.hex_68.Thm_GlobalTheory_AbLaw_SecBC_secBaseChange_of_perf
+import Theorems.hex_70.hex_5d.Thm_GlobalTheory_AbLaw_h1Zero_of_isIso
+import Theorems.hex_56.hex_43.Thm_GlobalTheory_AbLaw_polAV_veryAmpleBy
+import Theorems.hex_c9.hex_7c.Thm_GlobalTheory_AbSquare_square_of_cube
+import Theorems.hex_31.hex_97.Thm_GlobalTheory_AmpleLocal_Gen_mono
+import Theorems.hex_5b.hex_81.Thm_GlobalTheory_AmpleLocal_Pack_mono
+import Theorems.hex_5b.hex_11.Thm_GlobalTheory_AmpleLocal_Sc_mono
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_8f.hex_3f.Thm_GlobalTheory_DivisibleHom_exists_eq_pow_of_torsion_comp_eq_one
+import Theorems.hex_64.hex_bb.Thm_GlobalTheory_EndDivisible_eq_one_of_forall_pow_dvd
+import Theorems.hex_c7.hex_df.Thm_GlobalTheory_EvVal_evValSt
+import Theorems.hex_29.hex_e5.Thm_GlobalTheory_ExtendRig_extend_exists
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_3f.hex_0d.Thm_GlobalTheory_FinrankGrowthBounds_finrank_sections_lineBundlePow_eq_pow
+import Theorems.hex_77.hex_0f.Thm_GlobalTheory_GoodPoint_goodPt_of_irred
+import Theorems.hex_8b.hex_5c.Thm_GlobalTheory_HopfQuot_affine_quotient
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_ac.hex_ab.Thm_GlobalTheory_IsGradedMap_neg
+import Theorems.hex_34.hex_f8.Thm_GlobalTheory_MulPull_mulPull_of_cube_of_symm
+import Theorems.hex_33.hex_fa.Thm_GlobalTheory_NoBasePoint_exists_sec_value_isUnit
+import Theorems.hex_3e.hex_00.Thm_GlobalTheory_PairingLevels_Rep_cube
+import Theorems.hex_6b.hex_c5.Thm_GlobalTheory_SecTwist_secTwist_of_perf
+import Theorems.hex_43.hex_cf.Thm_GlobalTheory_SepPoints_eq_of_forall_value_eq
+import Theorems.hex_97.hex_b4.Thm_GlobalTheory_SerreField_serre_algClosed
+import Theorems.hex_6c.hex_e5.Thm_GlobalTheory_SmallExtLift_Rel_gen
+import Theorems.hex_e8.hex_1f.Thm_GlobalTheory_T_nonempty_perfectSectionsComplex_of_smooth_proj
+import Theorems.hex_88.hex_35.Thm_GlobalTheory_T_serre_vanishing_very_ample
+import Theorems.hex_13.hex_31.Thm_GlobalTheory_TorsionFixedAut_eq_id_of_fixes_torsion
+import Theorems.hex_cf.hex_61.Thm_GlobalTheory_VVRank_vvRank
+import Theorems.hex_91.hex_03.Thm_GlobalTheory_VeryAmplePow_ample
+import Theorems.hex_44.hex_eb.Thm_GlobalTheory_eq_one_of_pow_eq_one_of_congr_one
+import Theorems.hex_08.hex_fb.Thm_GlobalTheory_exists_basis_mem_of_span_eq_top_of_semilocal
+import Theorems.hex_a2.hex_7d.Thm_GlobalTheory_exists_gen_negLB
+import Theorems.hex_28.hex_f3.Thm_GlobalTheory_exists_hasProjectiveDimensionLE_of_isRegularLocalRing
+import Theorems.hex_11.hex_e4.Thm_GlobalTheory_exists_lineBundle_extension
+import Theorems.hex_1f.hex_d0.Thm_GlobalTheory_exists_matrix_basis_ker_of_exact_at_point
+import Theorems.hex_14.hex_b8.Thm_GlobalTheory_exists_quotient_scheme_of_finite_flat_subgroup
+import Theorems.hex_de.hex_7e.Thm_GlobalTheory_exists_sections_span_affine
+import Theorems.hex_fa.hex_9e.Thm_GlobalTheory_forall_geometricallyIntegral_of_smooth_of_geometricallyConnected
+import Theorems.hex_b8.hex_e7.Thm_GlobalTheory_heisenberg_family_irreducible
+import Theorems.hex_96.hex_b8.Thm_GlobalTheory_irredSt_of_heis
+import Theorems.hex_9a.hex_3d.Thm_GlobalTheory_isPrincipal_map_away_of_hasProjectiveDimensionLE
+import Theorems.hex_30.hex_a8.Thm_GlobalTheory_isRegularRing_of_smooth
+import Theorems.hex_f6.hex_eb.Thm_GlobalTheory_kerPow_of_square
+import Theorems.hex_63.hex_b4.Thm_GlobalTheory_laws_without_cohomology
+import Theorems.hex_b8.hex_0e.Thm_GlobalTheory_local_rigidity
+import Theorems.hex_03.hex_df.Thm_GlobalTheory_mulN_of_decomposition
+import Theorems.hex_11.hex_99.Thm_GlobalTheory_quotient_isAbelianScheme_of_quotientScheme
+import Theorems.hex_23.hex_a6.Thm_GlobalTheory_secM_invariant_eq_bot_or_univ_at_geometric_point
+import Theorems.hex_b7.hex_3e.Thm_GlobalTheory_serre_of_algClosed
+import Theorems.hex_fd.hex_3f.Thm_GlobalTheory_smoothDense
+import Theorems.hex_67.hex_8d.Thm_GlobalTheory_symLift_odd
+import Theorems.hex_04.hex_af.Thm_GlobalTheory_thetaGrp_acts_linearly
+import Theorems.hex_d0.hex_f5.Thm_GlobalTheory_torsion_invariant_descends
+import Theorems.hex_ee.hex_6f.Thm_GlobalTheory_twisted_pow_translate
+import Theorems.hex_2a.hex_e9.Thm_GlobalTheory_uniqueFactorizationMonoid_of_isRegularRing_of_isLocalRing
+import Theorems.hex_cb.hex_b5.Thm_GlobalTheory_unramExt_law
+import Theorems.hex_bf.hex_d9.Thm_GlobalTheory_weilIs_alternating_skew_natural
+import Theorems.hex_21.hex_0c.Thm_GlobalTheory_weilIs_iff_commIsOf_and_lift_subsingleton
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+import Theorems.hex_e4.hex_fe.Thm_P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed
+import Theorems.hex_46.hex_eb.Thm_P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019
+import Theorems.hex_be.hex_bf.Thm_ReciprocityTheory_ChartRestriction_G_DVR_NuGe_mono
+import Theorems.hex_f5.hex_db.Thm_ReciprocityTheory_ChartRestriction_G_DVR_VGe_mono
+import Theorems.hex_89.hex_d0.Thm_ReciprocityTheory_ChartRestriction_G_Semi_Transport_cg
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Semi
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.AbLaw GlobalTheory.AbLaw.AllLaws
+namespace GlobalTheory.AbLaw.AllLaws
+theorem _root_.solution :
+    (∀ (K : Type) [Field K] [IsAlgClosed K] (P : PolAV (Spec (CommRingCat.of K))), Module.finrank Γ((baseOver (Spec (CommRingCat.of K))).left, ⊤) (SecM P.A P.L 1 (baseOver (Spec (CommRingCat.of K)))) = 1) → Laws ∧ Laws2 := by
+  intro h1
+  have gi := GlobalTheory.forall_geometricallyIntegral_of_smooth_of_geometricallyConnected
+  obtain ⟨g, rig, pbc, lemB, cext⟩ := GlobalTheory.laws_without_cohomology
+  obtain ⟨cg, fin, grow⟩ := GlobalTheory.AbLaw.CubeAssembly.cube_and_sections
+  obtain ⟨cube, square, mulPull, kerPow, weil, symLift, nondeg, charPair, mulq, rel⟩ :=
+    GlobalTheory.AbLaw.FromCube.all_of_cubeGen cg
+  have sq := (GlobalTheory.AbSquare.square_of_cube cg).1
+  have neg := GlobalTheory.exists_gen_negLB g
+  have mp := (GlobalTheory.MulPull.mulPull_of_cube_of_symm cg neg).1
+  have ker := (GlobalTheory.kerPow_of_square sq).1
+  have lft := (GlobalTheory.kerPow_of_square sq).2.2
+  have sym := (GlobalTheory.symLift_odd g lft neg).1
+  have wc := GlobalTheory.weilIs_iff_commIsOf_and_lift_subsingleton g lft sym
+  have w₃ := GlobalTheory.weilIs_alternating_skew_natural g lft
+  have act := GlobalTheory.thetaGrp_acts_linearly g
+  have gal := GlobalTheory.torsion_invariant_descends mulq
+  have tw := GlobalTheory.twisted_pow_translate sq mulq
+  have proj := GlobalTheory.AbLaw.polAV_veryAmpleBy pbc
+  have h0 : GlobalSectionsRankAlgClosed := GlobalTheory.FinrankGrowthBounds.finrank_sections_lineBundlePow_eq_pow gi h1 rel grow mulq
+  have mulN : MulNSt := GlobalTheory.mulN_of_decomposition mulq rel h0 pbc
+  have h0T := (GlobalTheory.secM_invariant_eq_bot_or_univ_at_geometric_point pbc).1 h0
+  have van := GlobalTheory.AbLaw.PowVanish.first_cohomology_vanishes_powers proj GlobalTheory.T.serre_vanishing_very_ample.1 GlobalTheory.AbLaw.h1Zero_of_isIso mp mulq gal
+  obtain ⟨sbcAny, sbc⟩ := GlobalTheory.AbLaw.SecBC.secBaseChange_of_perf GlobalTheory.T.nonempty_perfectSectionsComplex_of_smooth_proj proj van
+    GlobalTheory.AbLaw.h1Zero_of_isIso GlobalTheory.exists_matrix_basis_ker_of_exact_at_point pbc h0T
+  have stw : SecTwistSt := GlobalTheory.SecTwist.secTwist_of_perf GlobalTheory.T.nonempty_perfectSectionsComplex_of_smooth_proj proj van
+    GlobalTheory.AbLaw.h1Zero_of_isIso GlobalTheory.exists_matrix_basis_ker_of_exact_at_point pbc h0T tw
+  have irred : IrredSt :=
+    GlobalTheory.irredSt_of_heis act wc GlobalTheory.heisenberg_family_irreducible weil w₃ nondeg mulN h0
+  have irrT := (GlobalTheory.secM_invariant_eq_bot_or_univ_at_geometric_point pbc).2 irred
+  have gen := GlobalTheory.NoBasePoint.exists_sec_value_isUnit gi sq h0T mulq
+  have mono := GlobalTheory.SepPoints.eq_of_forall_value_eq gi cg sbc mulq
+  have ample : AmpleSt :=
+    GlobalTheory.VeryAmplePow.ample (GlobalTheory.exists_sections_span_affine sbc) gen mono
+  have goodPt : GoodPtSt := GlobalTheory.GoodPoint.goodPt_of_irred gi irred act ker mp mulq gen
+  have vv := GlobalTheory.VVRank.vvRank sbcAny irrT mp lft act ker pbc mulq
+  have finOrd := GlobalTheory.TorsionFixedAut.eq_id_of_fixes_torsion g symLift act wc irred h0 ample kerPow
+  have sep := GlobalTheory.EndDivisible.eq_one_of_forall_pow_dvd gi mp fin
+  have serreK := GlobalTheory.SerreField.serre_algClosed mulq
+    (GlobalTheory.DivisibleHom.exists_eq_pow_of_torsion_comp_eq_one mulq) sep finOrd
+    GlobalTheory.eq_one_of_pow_eq_one_of_congr_one
+  have serre : SerreSt := GlobalTheory.serre_of_algClosed pbc g GlobalTheory.local_rigidity serreK
+  have ext : Semi.extend_existsSt.{0} :=
+    GlobalTheory.ExtendRig.extend_exists gi GlobalTheory.isRegularRing_of_smooth
+      (GlobalTheory.uniqueFactorizationMonoid_of_isRegularRing_of_isLocalRing
+        GlobalTheory.exists_hasProjectiveDimensionLE_of_isRegularLocalRing
+        GlobalTheory.isPrincipal_map_away_of_hasProjectiveDimensionLE)
+      GlobalTheory.exists_lineBundle_extension
+  have quot : QuotientSt :=
+    GlobalTheory.quotient_isAbelianScheme_of_quotientScheme gi
+      (GlobalTheory.exists_quotient_scheme_of_finite_flat_subgroup GlobalTheory.FiniteFlatKilled.main
+        (GlobalTheory.HopfQuot.affine_quotient GlobalTheory.exists_basis_mem_of_span_eq_top_of_semilocal) mulq)
+  exact ⟨⟨h0, sbc, ample, kerPow, mulPull, mulN, cube, square, rig, weil, nondeg, symLift, irred,
+    goodPt, serre, ext, cext, lemB, GlobalTheory.EvVal.evValSt, vv, g, pbc, quot, GlobalTheory.unramExt_law⟩,
+    ⟨sbcAny, stw, charPair, GlobalTheory.smoothDense⟩⟩
+end GlobalTheory.AbLaw.AllLaws

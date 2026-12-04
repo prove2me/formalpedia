@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_58.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_sIntFin
 -- name    : ReciprocityTheory.ChartRestriction.DS.Mult1.S0.sIntFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:03:49.111362+00:00
 -- url     : https://prove2.me/theorems/c5586b57-c02c-5d4c-8056-322d208d6d2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d1.Thm_Formalism_MainNotions_BigCellDensity_ptEntry_swap
 -- name    : Formalism.MainNotions.BigCellDensity.ptEntry_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:52.163454+00:00
 -- url     : https://prove2.me/theorems/d3d1a630-aa3f-585b-a1d5-126c991b7610

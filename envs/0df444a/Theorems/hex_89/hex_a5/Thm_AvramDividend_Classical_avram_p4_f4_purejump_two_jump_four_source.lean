@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a5.Thm_AvramDividend_Classical_avram_p4_f4_purejump_two_jump_four_source
 -- name    : AvramDividend.Classical.avram_p4_f4_purejump_two_jump_four_source
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-05T23:58:56.124141+00:00
 -- url     : https://prove2.me/theorems/89a5a3b7-fd3f-4b42-b84d-e5527580eb0f

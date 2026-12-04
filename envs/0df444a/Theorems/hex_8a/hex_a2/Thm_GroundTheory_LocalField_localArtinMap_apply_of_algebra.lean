@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a2.Thm_GroundTheory_LocalField_localArtinMap_apply_of_algebra
 -- name    : GroundTheory.LocalField.localArtinMap_apply_of_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:42:20.866162+00:00
 -- url     : https://prove2.me/theorems/8aa23bcf-5c21-539e-b4ff-b00f3f8e4082

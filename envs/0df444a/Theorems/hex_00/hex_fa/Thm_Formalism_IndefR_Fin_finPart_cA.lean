@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fa.Thm_Formalism_IndefR_Fin_finPart_cA
 -- name    : Formalism.IndefR.Fin.finPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:25:54.86287+00:00
 -- url     : https://prove2.me/theorems/00fa432a-d44c-5670-af4e-7a00311c3a37

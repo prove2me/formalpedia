@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4e.Thm_Formalism_L2_G_p_inv_notMem_Oc
 -- name    : Formalism.L2.G.p_inv_notMem_Oc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:03.832834+00:00
 -- url     : https://prove2.me/theorems/4e4e1bf6-c91c-5310-b6ed-03a1cc928c3f

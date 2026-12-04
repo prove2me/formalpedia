@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_63.Thm_GlobalTheory_FlagMeas_gaugeSubEx
 -- name    : GlobalTheory.FlagMeas.gaugeSubEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:03:50.073753+00:00
 -- url     : https://prove2.me/theorems/7a6369fe-bcd5-5d34-b20a-eb479f0407c8

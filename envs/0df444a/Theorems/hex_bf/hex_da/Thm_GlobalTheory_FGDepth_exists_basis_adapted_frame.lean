@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_da.Thm_GlobalTheory_FGDepth_exists_basis_adapted_frame
 -- name    : GlobalTheory.FGDepth.exists_basis_adapted_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T20:38:30.958903+00:00
 -- url     : https://prove2.me/theorems/bfda9dd7-6604-467b-b853-9cf223d37506

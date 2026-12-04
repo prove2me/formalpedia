@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_02.Thm_GlobalTheory_polarisedTorus_algebraic
 -- name    : GlobalTheory.polarisedTorus_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:51:23.902144+00:00
 -- url     : https://prove2.me/theorems/62026dfd-6b47-5601-9df7-dec25f951999

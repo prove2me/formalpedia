@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5a.Thm_QAlgorithms_Papers_Independent_Dependency50_P26_normalized_isometricRealization
 -- name    : QAlgorithms.Papers.Independent.Dependency50.P26.normalized_isometricRealization
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T14:32:21.118295+00:00
 -- url     : https://prove2.me/theorems/eb5aa0ec-4e94-46fd-a1a3-d4763b76d0e0

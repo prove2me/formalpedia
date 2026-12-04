@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_10.Thm_Formalism_L2_G_Cmp_cmpC_mem_funMod
 -- name    : Formalism.L2.G.Cmp.cmpC_mem_funMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:15:09.99167+00:00
 -- url     : https://prove2.me/theorems/0a10d36f-22be-5239-ad12-50ce36667968

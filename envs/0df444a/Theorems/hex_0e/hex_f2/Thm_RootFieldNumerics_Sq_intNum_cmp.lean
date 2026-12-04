@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f2.Thm_RootFieldNumerics_Sq_intNum_cmp
 -- name    : RootFieldNumerics.Sq.intNum_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:12:09.351317+00:00
 -- url     : https://prove2.me/theorems/0ef27a6a-cc7c-58b3-a0b0-346dda48ec08

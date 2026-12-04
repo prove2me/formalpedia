@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_GlobalTheory_T_orbitStabilizerMass_subspace_cyclicDiscriminant_le
 -- name    : GlobalTheory.T.orbitStabilizerMass_subspace_cyclicDiscriminant_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:40:59.382453+00:00
 -- url     : https://prove2.me/theorems/41104fd4-a37d-5cb8-983b-a9558a4c4c9b

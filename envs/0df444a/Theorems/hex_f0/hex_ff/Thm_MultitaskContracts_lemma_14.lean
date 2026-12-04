@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ff.Thm_MultitaskContracts_lemma_14
 -- name    : MultitaskContracts.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T22:32:37.424391+00:00
 -- url     : https://prove2.me/theorems/f0ff6de0-7b93-4bd2-a124-761b5427331f

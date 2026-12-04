@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8f.Thm_GlobalTheory_AdelicU_mem_princ_iff
 -- name    : GlobalTheory.AdelicU.mem_princ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:18.301942+00:00
 -- url     : https://prove2.me/theorems/bb8f5217-03c2-54ee-8c14-a20be205e055

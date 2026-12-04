@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_70.Thm_GlobalTheory_RigidGeneric_Pulls_comb
 -- name    : GlobalTheory.RigidGeneric.Pulls.comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:50:16.500011+00:00
 -- url     : https://prove2.me/theorems/727067d9-75dc-541f-a09c-2f7e113cfe3c

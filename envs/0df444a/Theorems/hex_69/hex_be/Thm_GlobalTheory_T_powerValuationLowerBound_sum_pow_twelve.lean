@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_be.Thm_GlobalTheory_T_powerValuationLowerBound_sum_pow_twelve
 -- name    : GlobalTheory.T.powerValuationLowerBound_sum_pow_twelve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:42:19.994236+00:00
 -- url     : https://prove2.me/theorems/69bedd6f-69c9-5e28-8a61-5df7c2e2ebe4

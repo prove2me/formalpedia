@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f3.Thm_GlobalTheory_RaisedAmple_exists_cover
 -- name    : GlobalTheory.RaisedAmple.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:01:22.520121+00:00
 -- url     : https://prove2.me/theorems/e6f33af7-a81f-5803-b7d5-34e246d93ec0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c6.Thm_Formalism_L2_SG_Pf_posW_holds
 -- name    : Formalism.L2.SG.Pf.posW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:20.986901+00:00
 -- url     : https://prove2.me/theorems/ebc6cc16-8812-516b-9b49-30c22df77c71

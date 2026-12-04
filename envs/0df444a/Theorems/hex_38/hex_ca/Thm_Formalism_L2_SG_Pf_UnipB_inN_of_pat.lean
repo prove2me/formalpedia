@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ca.Thm_Formalism_L2_SG_Pf_UnipB_inN_of_pat
 -- name    : Formalism.L2.SG.Pf.UnipB.inN_of_pat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:23:49.344682+00:00
 -- url     : https://prove2.me/theorems/38ca1aa1-b688-5965-ba23-bb532a172468

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fb.Thm_Formalism_MainNotions_BigCellDensity_isHaarOn_smul
 -- name    : Formalism.MainNotions.BigCellDensity.isHaarOn_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:17.761488+00:00
 -- url     : https://prove2.me/theorems/a7fb72f9-3886-56b7-afba-91a0f9c403a8

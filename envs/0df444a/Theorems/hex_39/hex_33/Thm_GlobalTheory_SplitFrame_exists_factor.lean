@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_33.Thm_GlobalTheory_SplitFrame_exists_factor
 -- name    : GlobalTheory.SplitFrame.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:10:59.417146+00:00
 -- url     : https://prove2.me/theorems/39331f7d-b4a4-516c-9885-8fd1063fd1d4

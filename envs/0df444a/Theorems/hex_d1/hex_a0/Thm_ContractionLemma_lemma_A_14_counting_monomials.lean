@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a0.Thm_ContractionLemma_lemma_A_14_counting_monomials
 -- name    : ContractionLemma.lemma_A_14_counting_monomials
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T20:56:33.617006+00:00
 -- url     : https://prove2.me/theorems/d1a08754-4865-472f-98eb-cfcc608991bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f7.Thm_GlobalTheory_Ker_ipO_Th_self_eq
 -- name    : GlobalTheory.Ker.ipO_Th_self_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:29:07.657582+00:00
 -- url     : https://prove2.me/theorems/aef7e636-0ff7-56a8-b971-c0bb5b87db62

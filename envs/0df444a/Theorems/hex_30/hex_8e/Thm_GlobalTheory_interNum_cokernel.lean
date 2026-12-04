@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8e.Thm_GlobalTheory_interNum_cokernel
 -- name    : GlobalTheory.interNum_cokernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:31:23.118653+00:00
 -- url     : https://prove2.me/theorems/308e41f4-a4d1-5c88-a640-88ff45626215

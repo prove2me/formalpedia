@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e1.Thm_GroundTheory_PAdicHodge_TeichLift_exists_adjusted
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_adjusted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T06:49:24.678156+00:00
 -- url     : https://prove2.me/theorems/07e1d3de-c279-5fd7-90e6-e82bb49c9831

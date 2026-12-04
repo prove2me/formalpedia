@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9d.Thm_Formalism_L2_SG_NormCut_levi_coe
 -- name    : Formalism.L2.SG.NormCut.levi_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:50.363501+00:00
 -- url     : https://prove2.me/theorems/149dd455-e717-5597-9519-a157fe2228b6

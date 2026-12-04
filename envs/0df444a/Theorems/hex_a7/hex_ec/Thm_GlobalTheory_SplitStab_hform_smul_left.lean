@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ec.Thm_GlobalTheory_SplitStab_hform_smul_left
 -- name    : GlobalTheory.SplitStab.hform_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:35.291584+00:00
 -- url     : https://prove2.me/theorems/a7ec80a7-0010-583c-b89f-c9419ddeffd3

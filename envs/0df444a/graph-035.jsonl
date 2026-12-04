@@ -21926,8 +21926,8 @@
 {"parent": "ParallelLotteries.theorem_2", "child": "ParallelLotteries_Model", "via": ["statement"]}
 {"parent": "ParallelLotteries.two_item_case_structure", "child": "ParallelLotteries_Budget", "via": ["statement"]}
 {"parent": "ParallelLotteries.two_item_welfare_bound", "child": "ParallelLotteries_Model", "via": ["solution", "statement"]}
-{"parent": "ParallelLpSCO.EpochDA.fact_6", "child": "ParallelLpSCO_EpochDA_Algorithms", "via": ["statement"]}
-{"parent": "ParallelLpSCO.EpochDA.fact_6", "child": "ParallelLpSCO_EpochDA_Basics", "via": ["statement"]}
+{"parent": "ParallelLpSCO.EpochDA.fact_6", "child": "ParallelLpSCO_EpochDA_Algorithms", "via": ["solution", "statement"]}
+{"parent": "ParallelLpSCO.EpochDA.fact_6", "child": "ParallelLpSCO_EpochDA_Basics", "via": ["solution", "statement"]}
 {"parent": "ParallelLpSCO.EpochDA.lemma_1", "child": "ParallelLpSCO_EpochDA_Basics", "via": ["statement"]}
 {"parent": "ParallelLpSCO.EpochDA.lemma_1_moment", "child": "ParallelLpSCO_EpochDA_Basics", "via": ["statement"]}
 {"parent": "ParallelLpSCO.EpochDA.lemma_21", "child": "ParallelLpSCO_EpochDA_Algorithms", "via": ["statement"]}
@@ -29767,7 +29767,7 @@
 {"parent": "PegProtect.Equilibrium.equation_3_3", "child": "PegProtect_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "PegProtect.Equilibrium.equation_3_5", "child": "PegProtect_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "PegProtect.Equilibrium.equation_3_9", "child": "PegProtect_Equilibrium_Model", "via": ["solution", "statement"]}
-{"parent": "PegProtect.Equilibrium.proposition_3_1", "child": "PegProtect_Equilibrium_Model", "via": ["statement"]}
+{"parent": "PegProtect.Equilibrium.proposition_3_1", "child": "PegProtect_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "PegProtect.Equilibrium.proposition_3_2", "child": "PegProtect_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "PegProtect.Equilibrium.tail_sums", "child": "PegProtect_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "PegProtect.Equilibrium.zero_profit", "child": "PegProtect_Equilibrium_Model", "via": ["solution", "statement"]}
@@ -34882,7 +34882,7 @@
 {"parent": "PetzMix.proposition_2_9", "child": "QDSGibbs_IsChannel", "via": ["statement"]}
 {"parent": "PetzMix.proposition_3_2", "child": "PetzMix_HasExtInfluence", "via": ["statement"]}
 {"parent": "PetzMix.proposition_3_2", "child": "QDSGibbs_w1", "via": ["statement"]}
-{"parent": "PetzMix.proposition_3_3", "child": "PetzMix_HasExtInfluence", "via": ["statement"]}
+{"parent": "PetzMix.proposition_3_3", "child": "PetzMix_HasExtInfluence", "via": ["solution", "statement"]}
 {"parent": "PetzMix.theorem_1_1", "child": "PetzMix_heatBathGen", "via": ["statement"]}
 {"parent": "PetzMix.theorem_1_1", "child": "QDSGibbs_tmix", "via": ["statement"]}
 {"parent": "PetzMix.theorem_3_4", "child": "PetzMix_HasExtInfluence", "via": ["statement"]}
@@ -39402,7 +39402,7 @@
 {"parent": "PinningSync.Strong.display_3_4", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
 {"parent": "PinningSync.Strong.lemma_2_11", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
 {"parent": "PinningSync.Strong.lemma_2_12", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
-{"parent": "PinningSync.Strong.lemma_2_5", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
+{"parent": "PinningSync.Strong.lemma_2_5", "child": "PinningSync_Strong_Setting", "via": ["solution", "statement"]}
 {"parent": "PinningSync.Strong.lemma_2_9", "child": "PinningSync_Strong_Setting", "via": ["solution", "statement"]}
 {"parent": "PinningSync.Tree.display_4_10", "child": "PinningSync_Tree_Setting", "via": ["statement"]}
 {"parent": "PinningSync.Tree.lemma_4_4", "child": "PinningSync_Tree_Setting", "via": ["statement"]}
@@ -40422,7 +40422,7 @@
 {"parent": "PlatformLeakage.Perfect.a9_i", "child": "PlatformLeakage_Perfect_Model", "via": ["solution", "statement"]}
 {"parent": "PlatformLeakage.Perfect.a9_ii", "child": "PlatformLeakage_Perfect_Model", "via": ["statement"]}
 {"parent": "PlatformLeakage.Perfect.g2_strictMono", "child": "PlatformLeakage_Perfect_Model", "via": ["solution", "statement"]}
-{"parent": "PlatformLeakage.Perfect.lemma_1", "child": "PlatformLeakage_Perfect_Model", "via": ["statement"]}
+{"parent": "PlatformLeakage.Perfect.lemma_1", "child": "PlatformLeakage_Perfect_Model", "via": ["solution", "statement"]}
 {"parent": "PlatformLeakage.Perfect.lemma_2", "child": "PlatformLeakage_Perfect_Model", "via": ["statement"]}
 {"parent": "PlatformLeakage.Perfect.proposition_2", "child": "PlatformLeakage_Perfect_Model", "via": ["statement"]}
 {"parent": "PlatformPreannouncement.SHNSW.proposition_1", "child": "PlatformPreannouncement_SHNSW_Equilibrium", "via": ["statement"]}
@@ -47272,8 +47272,8 @@
 {"parent": "PositivityTheory.KReal.Delta.dl_mulR", "child": "PositivityTheory.KReal.Delta.mulR", "via": ["solution"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_omL", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_omL", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.KReal.Delta.dl_omR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.Delta.dl_omR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.Delta.dl_omR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.Delta.dl_omR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_pdL", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_pdL", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_pdR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
@@ -47730,8 +47730,8 @@
 {"parent": "PositivityTheory.KReal.homogeneous_stable_first_action", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreHarm", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.homogeneous_stable_first_action", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.homogeneous_stable_first_action", "child": "PositivityTheory.KReal.Harm.homogComponent_comm_first_action", "via": ["solution"]}
-{"parent": "PositivityTheory.KReal.homogeneous_stable_second_action", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreHarm", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.homogeneous_stable_second_action", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.homogeneous_stable_second_action", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreHarm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.homogeneous_stable_second_action", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.hwExist2", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreCyc", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.hwExist2", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.hwK_of_hwSub", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreCyc", "via": ["solution", "statement"]}
@@ -48008,9 +48008,9 @@
 {"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["statement"]}
 {"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["statement"]}
 {"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["statement"]}
 {"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["statement"]}
 {"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["statement"]}
@@ -48018,8 +48018,8 @@
 {"parent": "PositivityTheory.KReal.sum_upd", "child": "PositivityTheory.KReal.updInv", "via": ["solution"]}
 {"parent": "PositivityTheory.KReal.supp2", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["statement"]}
 {"parent": "PositivityTheory.KReal.supp2", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.supp_col_neg", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.supp_col_neg", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.supp_col_neg", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.supp_col_neg", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.supp_col_pos", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.supp_col_pos", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.supp_gR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
@@ -48473,12 +48473,12 @@
 {"parent": "PositivityTheory.PfBern.Frob.fap_smul", "child": "PositivityTheory.PfBern.Frob.rtr_apply", "via": ["solution"]}
 {"parent": "PositivityTheory.PfBern.Frob.fap_smul", "child": "PositivityTheory.PfBern.Frob.triv_apply", "via": ["solution"]}
 {"parent": "PositivityTheory.PfBern.Frob.fap_smul", "child": "PositivityTheory.PfBern.Frob.triv_symm_apply", "via": ["solution"]}
-{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsContinuousSectionQuotientStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsSchwartzBruhatCharacterIntegralOneStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnimodularHaarRightInvariantStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_BernsteinUnitaryProducts_BernsteinTheoremA_FrobeniusReciprocity_TrivSymmApply", "via": ["statement"]}
-{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_FrobeniusReciprocity_FrobProof", "via": ["statement"]}
-{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_FrobeniusReciprocity_HaarDistr", "via": ["statement"]}
+{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsContinuousSectionQuotientStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsSchwartzBruhatCharacterIntegralOneStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnimodularHaarRightInvariantStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_BernsteinUnitaryProducts_BernsteinTheoremA_FrobeniusReciprocity_TrivSymmApply", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_FrobeniusReciprocity_FrobProof", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfBern.Frob.frobeniusReciprocity", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_FrobeniusReciprocity_HaarDistr", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfBern.Frob.intB_apply", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InvariantFunctionalEqHaarMultipleStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfBern.Frob.intB_apply", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PartialIntegralMemSchwartzBruhatStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfBern.Frob.intB_apply", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzBruhatProdSpanTensorsStatement", "via": ["solution", "statement"]}
@@ -54829,8 +54829,8 @@
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_add", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PolyExpBound", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_dPhi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_NullOperatorEvaluation", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_dPhi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PolyExpBound", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_mul_dPhi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PartialDerivQuadraticPairing", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_mul_dPhi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SumPderivXMem", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_mul_dPhi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PartialDerivQuadraticPairing", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_mul_dPhi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SumPderivXMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_sub", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_NullOperatorEvaluation", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_sub", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PolyExpBound", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.mom_sum", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_NullOperatorEvaluation", "via": ["solution", "statement"]}
@@ -54843,8 +54843,8 @@
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.norm_gs_le", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PolyExpBound", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.norm_gs_le", "child": "PositivityTheory.Rg.Sw.LC.NullS.sq_norm_le", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.norm_gs_le", "child": "UpperTheory.Reformulated.B.SquareNormBound.sq_norm_le", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.NullS.nullStable", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PartialDerivQuadraticPairing", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.NullS.nullStable", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SumPderivXMem", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.NullS.nullStable", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PartialDerivQuadraticPairing", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.NullS.nullStable", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SumPderivXMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.null_operator_evaluation", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_NullOperatorEvaluation", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.null_operator_evaluation", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PolyExpBound", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.NullS.null_operator_evaluation", "child": "PositivityTheory.Rg.Sw.LC.NullS.crd_apply", "via": ["solution"]}
@@ -57212,8 +57212,8 @@
 {"parent": "PositivityTheory.Rg.Sw.SP.lcp_sum", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.lcp_sum", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivOf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.lcp_sum", "child": "PositivityTheory.Rg.Sw.SP.lcp_add", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.line_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeB", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.line_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.line_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeB", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.line_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.list_prod_eq_foldr", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDiv", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.list_prod_eq_foldr", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.mX", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeH", "via": ["solution", "statement"]}
@@ -58614,8 +58614,8 @@
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.herm_spectral", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBFinal", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.herm_spectral", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.herm_spectral", "child": "PositivityTheory.Rg.Sw.WR.K.GB.herm_isHermitian", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.invar", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ClsGainBSt", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.invar", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBInvar", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.invar", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ClsGainBSt", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.invar", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBInvar", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.iterate_herm", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ClsGainBSt", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.iterate_herm", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBLink", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.iterate_herm", "child": "PositivityTheory.Rg.Sw.WR.K.GB.deltaC_contDiffOn", "via": ["solution"]}
@@ -58737,8 +58737,8 @@
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.shift_sub", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ClsGainBSt", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.shift_sub", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBCauchy", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.shift_sub", "child": "PositivityTheory.Rg.Sw.WR.K.GB.shift_apply", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.twist", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.twist", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.twist", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.twist", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.vkl_im", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ClsGainBSt", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.vkl_im", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBLink", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.vkl_re", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_ClsGainBSt", "via": ["solution", "statement"]}
@@ -65276,7 +65276,7 @@
 {"parent": "PostedPriceLimits.FullRevelation.Supplement.proposition_4_9", "child": "PostedPriceLimits_FullRevelation_Supplement_Analysis", "via": ["statement"]}
 {"parent": "PostedPriceLimits.FullRevelation.Supplement.theorem_2_1", "child": "PostedPriceLimits_FullRevelation_Supplement_Analysis", "via": ["statement"]}
 {"parent": "PostedPriceLimits.FullRevelation.corollary_3_10", "child": "PostedPriceLimits_FullRevelation_Prelim", "via": ["statement"]}
-{"parent": "PostedPriceLimits.FullRevelation.lemma_3_14", "child": "PostedPriceLimits_FullRevelation_Prelim", "via": ["statement"]}
+{"parent": "PostedPriceLimits.FullRevelation.lemma_3_14", "child": "PostedPriceLimits_FullRevelation_Prelim", "via": ["solution", "statement"]}
 {"parent": "PostedPriceLimits.FullRevelation.lemma_3_15", "child": "PostedPriceLimits_FullRevelation_Prelim", "via": ["statement"]}
 {"parent": "PostedPriceLimits.FullRevelation.lemma_5_1", "child": "PostedPriceLimits_FullRevelation_Construction", "via": ["statement"]}
 {"parent": "PostedPriceLimits.FullRevelation.lemma_5_14", "child": "PostedPriceLimits_FullRevelation_Analysis", "via": ["statement"]}
@@ -79033,45 +79033,45 @@
 {"parent": "PrivAcq.Central.proposition_1", "child": "PrivAcq_Central_Model", "via": ["solution", "statement"]}
 {"parent": "PrivAcq.Central.proposition_2", "child": "PrivAcq_Central_Model", "via": ["solution", "statement"]}
 {"parent": "PrivAcq.Central.theorem_3", "child": "PrivAcq_Central_Model", "via": ["solution", "statement"]}
-{"parent": "PrivBayesTest.Supplement.theorem_1_7", "child": "PrivBayesTest_Supplement_dEps", "via": ["statement"]}
-{"parent": "PrivBayesTest.Supplement.theorem_1_7", "child": "PrivBayesTest_Supplement_exactRecoveryProb", "via": ["statement"]}
-{"parent": "PrivBayesTest.Supplement.theorem_1_7", "child": "PrivBayesTest_Supplement_sbmWeight", "via": ["statement"]}
-{"parent": "PrivBayesTest.Supplement.theorem_4_8", "child": "PrivBayesTest_Supplement_dEps", "via": ["statement"]}
-{"parent": "PrivBayesTest.Supplement.theorem_4_8", "child": "PrivBayesTest_Supplement_exactRecoveryProb", "via": ["statement"]}
-{"parent": "PrivBayesTest.Supplement.theorem_4_8", "child": "PrivBayesTest_Supplement_fourQ", "via": ["statement"]}
-{"parent": "PrivBayesTest.Supplement.theorem_4_8", "child": "PrivBayesTest_Supplement_sbmWeight", "via": ["statement"]}
+{"parent": "PrivBayesTest.Supplement.theorem_1_7", "child": "PrivBayesTest_Supplement_dEps", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.Supplement.theorem_1_7", "child": "PrivBayesTest_Supplement_exactRecoveryProb", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.Supplement.theorem_1_7", "child": "PrivBayesTest_Supplement_sbmWeight", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.Supplement.theorem_4_8", "child": "PrivBayesTest_Supplement_dEps", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.Supplement.theorem_4_8", "child": "PrivBayesTest_Supplement_exactRecoveryProb", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.Supplement.theorem_4_8", "child": "PrivBayesTest_Supplement_fourQ", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.Supplement.theorem_4_8", "child": "PrivBayesTest_Supplement_sbmWeight", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.corollary_2_7", "child": "KLSModular_FunctionalInequalities_Probability_Line_Laplace", "via": ["solution"]}
 {"parent": "PrivBayesTest.corollary_2_7", "child": "PrivBayesTest_chernoff", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.corollary_2_7", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.corollary_2_7", "child": "PrivBayesTest_lapLaw", "via": ["solution", "statement"]}
-{"parent": "PrivBayesTest.corollary_C_2", "child": "FoundationsRL_DECLower_tvDist", "via": ["statement"]}
-{"parent": "PrivBayesTest.corollary_C_2", "child": "PrivBayesTest_klTvValue", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_2_1", "child": "PrivBayesTest_klTvValue", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_2_1", "child": "PrivBayesTest_privChernoff", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_2_1", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_2_2", "child": "FoundationsRL_DECLower_tvDist", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_2_2", "child": "PrivBayesTest_outLaw", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_2_2", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_2_4", "child": "PrivBayesTest_dualObj", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_2_4", "child": "PrivBayesTest_klTvValue", "via": ["statement"]}
+{"parent": "PrivBayesTest.corollary_C_2", "child": "FoundationsRL_DECLower_tvDist", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.corollary_C_2", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_2_1", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_2_1", "child": "PrivBayesTest_privChernoff", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_2_1", "child": "PrivLearn_Generic_Privacy", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_2_2", "child": "FoundationsRL_DECLower_tvDist", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_2_2", "child": "PrivBayesTest_outLaw", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_2_2", "child": "PrivLearn_Generic_Privacy", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_2_4", "child": "PrivBayesTest_dualObj", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_2_4", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.lemma_2_6", "child": "KLSModular_FunctionalInequalities_Probability_Line_Laplace", "via": ["solution"]}
 {"parent": "PrivBayesTest.lemma_2_6", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.lemma_2_6", "child": "PrivBayesTest_lapLaw", "via": ["solution", "statement"]}
-{"parent": "PrivBayesTest.lemma_3_2", "child": "PrivBayesTest_bayesRisk", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_3_2", "child": "PrivBayesTest_privChernoff", "via": ["statement"]}
-{"parent": "PrivBayesTest.lemma_3_2", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
+{"parent": "PrivBayesTest.lemma_3_2", "child": "PrivBayesTest_bayesRisk", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_3_2", "child": "PrivBayesTest_privChernoff", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.lemma_3_2", "child": "PrivLearn_Generic_Privacy", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.lemma_3_3", "child": "PrivBayesTest_bayesRisk", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.lemma_3_3", "child": "PrivBayesTest_privChernoff", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.lemma_3_3", "child": "PrivLearn_Generic_Privacy", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.lemma_B_1", "child": "PrivLearn_Generic_Privacy", "via": ["solution", "statement"]}
-{"parent": "PrivBayesTest.lemma_B_3", "child": "PrivBayesTest_chernoff", "via": ["statement"]}
+{"parent": "PrivBayesTest.lemma_B_3", "child": "PrivBayesTest_chernoff", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.lemma_C_1", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.lemma_C_1", "child": "PrivBayesTest_saddleObj", "via": ["solution", "statement"]}
-{"parent": "PrivBayesTest.proposition_2_3", "child": "FoundationsRL_DECLower_tvDist", "via": ["statement"]}
-{"parent": "PrivBayesTest.proposition_2_3", "child": "PrivBayesTest_klTvValue", "via": ["statement"]}
-{"parent": "PrivBayesTest.proposition_2_5", "child": "PrivBayesTest_clipLLR", "via": ["statement"]}
-{"parent": "PrivBayesTest.proposition_2_5", "child": "PrivBayesTest_dualObj", "via": ["statement"]}
-{"parent": "PrivBayesTest.proposition_2_5", "child": "PrivBayesTest_klTvValue", "via": ["statement"]}
+{"parent": "PrivBayesTest.proposition_2_3", "child": "FoundationsRL_DECLower_tvDist", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.proposition_2_3", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.proposition_2_5", "child": "PrivBayesTest_clipLLR", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.proposition_2_5", "child": "PrivBayesTest_dualObj", "via": ["solution", "statement"]}
+{"parent": "PrivBayesTest.proposition_2_5", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.theorem_1_3", "child": "PrivBayesTest_klTvValue", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.theorem_1_3", "child": "PrivBayesTest_privChernoff", "via": ["solution", "statement"]}
 {"parent": "PrivBayesTest.theorem_3_1", "child": "PrivBayesTest_errExp", "via": ["solution", "statement"]}
@@ -79853,7 +79853,7 @@
 {"parent": "PrivateRelease.Continuous.theorem_5_1", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
 {"parent": "PrivateRelease.Continuous.theorem_5_1", "child": "PrivateRelease_Continuous_Queries", "via": ["statement"]}
 {"parent": "PrivateRelease.Distributional.theorem_7_3", "child": "PrivateRelease_Distributional_Privacy", "via": ["solution", "statement"]}
-{"parent": "PrivateRelease.Distributional.theorem_7_3_fixed_n", "child": "PrivateRelease_Distributional_Privacy", "via": ["statement"]}
+{"parent": "PrivateRelease.Distributional.theorem_7_3_fixed_n", "child": "PrivateRelease_Distributional_Privacy", "via": ["solution", "statement"]}
 {"parent": "PrivateRelease.NetMechanism.corollary_3_5", "child": "PrivateRelease_NetMechanism_ExpMech", "via": ["solution", "statement"]}
 {"parent": "PrivateRelease.NetMechanism.lemma_3_7", "child": "PrivateRelease_NetMechanism_Queries", "via": ["solution", "statement"]}
 {"parent": "PrivateRelease.NetMechanism.lemma_3_8", "child": "HighDimProb_Chaining_VcDim", "via": ["solution", "statement"]}
@@ -88372,8 +88372,8 @@
 {"parent": "ProcureAssort.Hotelling.Supplement.lemma_G_2", "child": "ProcureAssort_Hotelling_Supplement_Affine", "via": ["solution", "statement"]}
 {"parent": "ProcureAssort.Hotelling.Supplement.lemma_G_4", "child": "ProcureAssort_Hotelling_Supplement_Affine", "via": ["solution", "statement"]}
 {"parent": "ProcureAssort.Hotelling.Supplement.lemma_G_7", "child": "ProcureAssort_Hotelling_Supplement_Affine", "via": ["solution", "statement"]}
-{"parent": "ProcureAssort.Hotelling.Supplement.lemma_L_2", "child": "ProcureAssort_Hotelling_Supplement_CommonHotelling", "via": ["statement"]}
-{"parent": "ProcureAssort.Hotelling.Supplement.lemma_L_3", "child": "ProcureAssort_Hotelling_Supplement_CommonHotelling", "via": ["statement"]}
+{"parent": "ProcureAssort.Hotelling.Supplement.lemma_L_2", "child": "ProcureAssort_Hotelling_Supplement_CommonHotelling", "via": ["solution", "statement"]}
+{"parent": "ProcureAssort.Hotelling.Supplement.lemma_L_3", "child": "ProcureAssort_Hotelling_Supplement_CommonHotelling", "via": ["solution", "statement"]}
 {"parent": "ProcureAssort.Hotelling.Supplement.proposition_L_2", "child": "ProcureAssort_Hotelling_Supplement_CommonHotelling", "via": ["solution", "statement"]}
 {"parent": "ProcureAssort.Hotelling.Supplement.proposition_L_3", "child": "ProcureAssort_Hotelling_Supplement_CommonHotelling", "via": ["solution", "statement"]}
 {"parent": "ProcureAssort.Hotelling.Supplement.proposition_L_4", "child": "ProcureAssort_Hotelling_Supplement_CommonHotelling", "via": ["solution", "statement"]}
@@ -92126,14 +92126,14 @@
 {"parent": "PunctSketch_samplerOutput", "child": "PunctSketch_subsampled", "via": ["statement"]}
 {"parent": "PunctSketch_signedAdj", "child": "PunctSketch_sgn", "via": ["statement"]}
 {"parent": "PunctSketch_sketch", "child": "PunctSketch_signedAdj", "via": ["statement"]}
-{"parent": "PureDPQR.lemma_12", "child": "PureDPQR_tvDist", "via": ["statement"]}
-{"parent": "PureDPQR.lemma_13", "child": "PureDPQR_tvDist", "via": ["statement"]}
+{"parent": "PureDPQR.lemma_12", "child": "PureDPQR_tvDist", "via": ["solution", "statement"]}
+{"parent": "PureDPQR.lemma_13", "child": "PureDPQR_tvDist", "via": ["solution", "statement"]}
 {"parent": "PureDPQR.lemma_14", "child": "PureDPQR_smoothed", "via": ["statement"]}
 {"parent": "PureDPQR.lemma_14", "child": "PureDPQR_tvDist", "via": ["statement"]}
 {"parent": "PureDPQR.lemma_17", "child": "PureDPQR_transcriptProb", "via": ["statement"]}
 {"parent": "PureDPQR.lemma_19", "child": "PureDPQR_IsDP", "via": ["statement"]}
 {"parent": "PureDPQR.lemma_19", "child": "PureDPQR_transcriptProb", "via": ["statement"]}
-{"parent": "PureDPQR.lemma_5", "child": "PureDPQR_IsDP", "via": ["statement"]}
+{"parent": "PureDPQR.lemma_5", "child": "PureDPQR_IsDP", "via": ["solution", "statement"]}
 {"parent": "PureDPQR.proposition_21", "child": "PureDPQR_IsDP", "via": ["statement"]}
 {"parent": "PureDPQR.proposition_21", "child": "PureDPQR_errQ", "via": ["statement"]}
 {"parent": "PureDPQR.proposition_21", "child": "PureDPQR_transcriptProb", "via": ["statement"]}
@@ -94212,7 +94212,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P50.proposition3", "child": "QAlgorithms_Papers_Independent_Advance50_P50", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P50.proposition4", "child": "QAlgorithms_Papers_Independent_Advance50_P50", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P50.qgcnn_automorphism_invariance", "child": "QAlgorithms_Papers_Independent_Advance50_P50", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P50.site_impurity", "child": "QAlgorithms_Papers_Independent_Advance50_P50", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P50.site_impurity", "child": "QAlgorithms_Papers_Independent_Advance50_P50", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P50.subsystem_impurity", "child": "QAlgorithms_Papers_Independent_Advance50_P50", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P50.theorem1", "child": "QAlgorithms_Papers_Independent_Advance50_P50", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P50.theorem2", "child": "QAlgorithms_Papers_Independent_Advance50_P50", "via": ["solution", "statement"]}
@@ -95897,7 +95897,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P26.network_lastNormalization", "child": "QAlgorithms_Papers_Independent_Dependency50_P26", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P26.network_recursiveNormalization", "child": "QAlgorithms.Papers.Independent.Dependency50.P26.network_lastNormalization", "via": ["solution"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P26.network_recursiveNormalization", "child": "QAlgorithms_Papers_Independent_Dependency50_P26", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Dependency50.P26.normalized_isometricRealization", "child": "QAlgorithms_Papers_Independent_Dependency50_P26", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Dependency50.P26.normalized_isometricRealization", "child": "QAlgorithms_Papers_Independent_Dependency50_P26", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P26.oneTester_realization", "child": "QAlgorithms_Papers_Independent_Dependency50_P26", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P26.oneTooth_distance", "child": "QAlgorithms_Papers_Independent_Dependency50_P26", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Dependency50.P26.positiveCone_generated", "child": "QAlgorithms_Papers_Independent_Dependency50_P26", "via": ["solution", "statement"]}
@@ -96457,7 +96457,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P12.tripartite_positivity_iff", "child": "QAlgorithms_Papers_Independent_Extend50_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P12.walledBrauer_positive_multilinear", "child": "QAlgorithms_Papers_Independent_Extend50_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P12.werner_permutation_coefficients_corrected", "child": "QAlgorithms_Papers_Independent_Extend50_P12", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P13.alternating_tensor_identity_two_by_two", "child": "QAlgorithms_Papers_Independent_Extend50_P13", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P13.alternating_tensor_identity_two_by_two", "child": "QAlgorithms_Papers_Independent_Extend50_P13", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P13.antisymmetric_three_example", "child": "QAlgorithms_Papers_Independent_Extend50_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P13.bilinear_tensor_power_example", "child": "QAlgorithms_Papers_Independent_Extend50_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P13.character_cycle_expansion", "child": "QAlgorithms_Papers_Independent_Extend50_P13", "via": ["statement"]}
@@ -96733,7 +96733,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P30.cliffordPolynomialCharacterization", "child": "QAlgorithms_Papers_Independent_Extend50_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P30.cliffordTensorCommutant", "child": "QAlgorithms_Papers_Independent_Extend50_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P30.cliffordTesting", "child": "QAlgorithms_Papers_Independent_Extend50_P30", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P30.commutantDimension", "child": "QAlgorithms_Papers_Independent_Extend50_P30", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P30.commutantDimension", "child": "QAlgorithms_Papers_Independent_Extend50_P30", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P30.cssCodeRelation", "child": "QAlgorithms_Papers_Independent_Extend50_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P30.cssComposition", "child": "QAlgorithms_Papers_Independent_Extend50_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P30.defectClassification", "child": "QAlgorithms_Papers_Independent_Extend50_P30", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bc.Thm_Formalism_FourierDecayAlt_P5_HerC_jfCptLocAll
 -- name    : Formalism.FourierDecayAlt.P5.HerC.jfCptLocAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:54:42.706651+00:00
 -- url     : https://prove2.me/theorems/bcbc4ace-498e-44cf-80b9-44013b1768f0

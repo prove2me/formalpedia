@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_31.Thm_GlobalTheory_KeyLine_IsLinePt_trans
 -- name    : GlobalTheory.KeyLine.IsLinePt.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:25:33.835383+00:00
 -- url     : https://prove2.me/theorems/4431424c-55fd-51aa-992c-7b4889f27bc9

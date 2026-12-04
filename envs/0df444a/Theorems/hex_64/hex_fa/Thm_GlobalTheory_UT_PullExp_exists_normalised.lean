@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fa.Thm_GlobalTheory_UT_PullExp_exists_normalised
 -- name    : GlobalTheory.UT.PullExp.exists_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:17:33.674723+00:00
 -- url     : https://prove2.me/theorems/64fa2c02-f5ba-5d1e-ab1a-7af82ddd2d51

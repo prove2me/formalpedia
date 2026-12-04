@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3b.Thm_GlobalTheory_TateTopCompare_tateLocalDualityGood_of_adm3
 -- name    : GlobalTheory.TateTopCompare.tateLocalDualityGood_of_adm3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:34:54.666029+00:00
 -- url     : https://prove2.me/theorems/503b7772-54ff-570b-b2f7-f038cadc9483

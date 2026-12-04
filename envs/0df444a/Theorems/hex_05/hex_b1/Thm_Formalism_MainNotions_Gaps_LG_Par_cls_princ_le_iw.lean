@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b1.Thm_Formalism_MainNotions_Gaps_LG_Par_cls_princ_le_iw
 -- name    : Formalism.MainNotions.Gaps.LG.Par.cls_princ_le_iw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:41:22.788283+00:00
 -- url     : https://prove2.me/theorems/05b1efbe-89c4-5649-a4f1-eb2359b4887c

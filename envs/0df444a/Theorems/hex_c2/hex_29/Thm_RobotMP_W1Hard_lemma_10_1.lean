@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_29.Thm_RobotMP_W1Hard_lemma_10_1
 -- name    : RobotMP.W1Hard.lemma_10_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:42:41.947316+00:00
 -- url     : https://prove2.me/theorems/c2298713-cf22-41cd-8533-63f82a8ef802

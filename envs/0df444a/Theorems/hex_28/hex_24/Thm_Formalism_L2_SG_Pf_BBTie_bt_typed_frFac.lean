@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_24.Thm_Formalism_L2_SG_Pf_BBTie_bt_typed_frFac
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_typed_frFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:21:48.7922+00:00
 -- url     : https://prove2.me/theorems/2824bc49-40fb-5b4b-8259-b01c4e8d5a66

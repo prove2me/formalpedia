@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_6e.Thm_GlobalTheory_T_only_stable_subspaces
 -- name    : GlobalTheory.T.only_stable_subspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:10:12.267135+00:00
 -- url     : https://prove2.me/theorems/766e0234-bb44-55c2-abef-77b374ac9b75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9c.Thm_P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_FM__0_bound_8280a6795a86
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_FM__0_bound_8280a6795a86
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:14:30.285202+00:00
 -- url     : https://prove2.me/theorems/479c60d5-71c3-4529-a9d7-22f157e11602

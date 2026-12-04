@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f3.Thm_NetworkSumSecure_Solvability_Supplement_theorem_2
 -- name    : NetworkSumSecure.Solvability.Supplement.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:09:20.877324+00:00
 -- url     : https://prove2.me/theorems/8af3ae9f-2466-41db-a49d-9890fe4916c7

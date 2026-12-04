@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_36.Thm_GoodHypotheses_Proper_theorem_3_4
 -- name    : GoodHypotheses.Proper.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:15:12.826439+00:00
 -- url     : https://prove2.me/theorems/aa36e164-a915-4db5-9571-c80e0a89625d

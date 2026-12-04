@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a8.Thm_Formalism_L2_SG_NormCut_colGood
 -- name    : Formalism.L2.SG.NormCut.colGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:06.679924+00:00
 -- url     : https://prove2.me/theorems/8ca87b25-cf45-5a4c-b59e-771d4121a2b5

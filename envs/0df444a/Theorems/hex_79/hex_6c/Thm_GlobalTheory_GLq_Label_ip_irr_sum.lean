@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6c.Thm_GlobalTheory_GLq_Label_ip_irr_sum
 -- name    : GlobalTheory.GLq.Label.ip_irr_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:53.604808+00:00
 -- url     : https://prove2.me/theorems/796c4ad8-0d13-5b58-acf2-3b8fbdbd89dd

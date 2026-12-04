@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c6.Thm_GlobalTheory_PDivGroup_TorsionTower_LieCorr_semi
 -- name    : GlobalTheory.PDivGroup.TorsionTower.LieCorr.semi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:37:00.274784+00:00
 -- url     : https://prove2.me/theorems/30c61498-42f2-52fe-bbf6-8b5bb03e0150

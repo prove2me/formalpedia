@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e1.Thm_CompanionTheory_PlacePermOperatorBicommutantSpan_witt_tuple
 -- name    : CompanionTheory.PlacePermOperatorBicommutantSpan.witt_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:32:09.885249+00:00
 -- url     : https://prove2.me/theorems/6be1acee-00e8-5beb-a77c-5f38265832ec

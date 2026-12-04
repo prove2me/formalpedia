@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_91.Thm_Formalism_FourierDecayAlt_P_head_types_at_of_weight
 -- name    : Formalism.FourierDecayAlt.P.head_types_at_of_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:02:55.134782+00:00
 -- url     : https://prove2.me/theorems/a7917e86-ba24-5262-a13a-25bdb2a38336

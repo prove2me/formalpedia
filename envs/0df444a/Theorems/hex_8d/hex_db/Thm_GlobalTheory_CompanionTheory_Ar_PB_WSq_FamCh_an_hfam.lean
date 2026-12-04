@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_db.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_an_hfam
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.an_hfam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:51.939986+00:00
 -- url     : https://prove2.me/theorems/8ddb6e5e-49f2-576d-a31a-3d9a3510ee48

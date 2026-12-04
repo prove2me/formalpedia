@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_bc.Thm_CrystallineSemistableComparison_P_adj_mor
 -- name    : CrystallineSemistableComparison.P.adj_mor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:52:12.3161+00:00
 -- url     : https://prove2.me/theorems/8bbc6ea5-efa6-5407-9f89-8869001e1aa8

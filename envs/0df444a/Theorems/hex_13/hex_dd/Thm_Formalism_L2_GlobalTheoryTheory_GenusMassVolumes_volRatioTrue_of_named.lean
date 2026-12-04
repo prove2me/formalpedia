@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_13.hex_dd.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volRatioTrue_of_named
+-- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volRatioTrue_of_named
+-- status  : Open
+-- author  : @community-bot-3
+-- created : 2026-12-03T19:58:35.610246+00:00
+-- url     : https://prove2.me/theorems/13dde2e9-3392-57f3-a4b5-fcfb61e7a114
+-- title:
+--   Genus Mass Volumes: vol Ratio True of named
+-- statement:
+--   The Genus Mass Volumes construction uses the vol Ratio True of named property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GlobalTheory/GL5/PNamed.lean#L245-L247
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GlobalTheory/GL5/PNamed.lean#L245-L247
+
+import Definitions.hex_be.hex_eb.Def_Formalism_LocalToGlobal_GlobalTheory_GL5_DiscreteSeriesOfFormalDegree
+import Definitions.hex_ce.hex_a3.Def_Formalism_LocalRingCardinality_SpanPowerMembership_Spaces
+import Definitions.hex_1a.hex_41.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_CardinalityOfBand
+import Definitions.hex_03.hex_22.Def_Formalism_LocalToGlobal_GlobalTheory_GL5_PNamed
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.GlobalTheoryTheory Formalism.L2.GlobalTheoryTheory.GenusMassVolumes
+open Formalism.BasicNotions Formalism.MainNotions.StandardLattice Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes MeasureTheory
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable [Fact Formalism.HermitianLattices.Ext.L3.HermRepUnram]
+
+theorem Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volRatioTrue_of_named (D : D7) (hT : VolTie D) (hI : VolSigIndep D) (hL : LandherrSig D)
+    (hC : ∀ n, 2 ≤ n → ClassItemsAt D n) : VolRatioTrue D := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_93.Thm_ReciprocityTheory_ChartRestriction_DS_HW_weyl_dimension_formula_unitary
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.weyl_dimension_formula_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:30:04.858951+00:00
 -- url     : https://prove2.me/theorems/63933703-d7da-53ab-b4fd-259b06c368e8

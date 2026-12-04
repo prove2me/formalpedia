@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_86.Thm_GlobalTheory_GLq_ResCuspProd_hcT_sum
 -- name    : GlobalTheory.GLq.ResCuspProd.hcT_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:34.698745+00:00
 -- url     : https://prove2.me/theorems/3d86514d-e89f-59e7-b358-2a05618b1704

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ef.Thm_GlobalTheory_UT_EndBaseChange_exists_end
 -- name    : GlobalTheory.UT.EndBaseChange.exists_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:13:08.514949+00:00
 -- url     : https://prove2.me/theorems/57ef575b-4f84-5b0f-a3d3-2458c3339aca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8a.Thm_Formalism_L2_SG_Pf_WFL_HNL_mulVec_mem_of
 -- name    : Formalism.L2.SG.Pf.WFL.HNL.mulVec_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:22.953011+00:00
 -- url     : https://prove2.me/theorems/368ab4e0-5e86-5d07-90c2-7ad42a092077

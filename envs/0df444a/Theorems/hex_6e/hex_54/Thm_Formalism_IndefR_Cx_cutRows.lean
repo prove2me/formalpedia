@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_54.Thm_Formalism_IndefR_Cx_cutRows
 -- name    : Formalism.IndefR.Cx.cutRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:23:41.883371+00:00
 -- url     : https://prove2.me/theorems/6e54c2ce-48b7-590f-98a1-4363518adcf6

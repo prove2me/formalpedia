@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3e.Thm_GlobalTheory_DoubleCosetComm_card_pairs
 -- name    : GlobalTheory.DoubleCosetComm.card_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:43.846829+00:00
 -- url     : https://prove2.me/theorems/123e31de-6a75-51fc-851c-3656c542eff3

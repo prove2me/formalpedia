@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_87.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_Link2_of_items
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.Link2_of_items
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:18:45.435659+00:00
 -- url     : https://prove2.me/theorems/dd871664-b8b6-5433-9234-69daf265e900

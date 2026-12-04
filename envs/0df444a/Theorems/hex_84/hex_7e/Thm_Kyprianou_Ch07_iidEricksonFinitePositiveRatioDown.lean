@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7e.Thm_Kyprianou_Ch07_iidEricksonFinitePositiveRatioDown
 -- name    : Kyprianou.Ch07.iidEricksonFinitePositiveRatioDown
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T05:18:32.878462+00:00
 -- url     : https://prove2.me/theorems/847ef9fe-7c05-5dd7-bbcb-d8560478771e

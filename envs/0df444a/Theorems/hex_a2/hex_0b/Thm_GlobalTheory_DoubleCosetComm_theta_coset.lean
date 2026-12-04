@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0b.Thm_GlobalTheory_DoubleCosetComm_theta_coset
 -- name    : GlobalTheory.DoubleCosetComm.theta_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:45.046335+00:00
 -- url     : https://prove2.me/theorems/a20b8174-b5ab-5260-bcea-60dbc6a6ece5

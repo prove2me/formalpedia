@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_67.Thm_Formalism_L2_Th1_F2_lambda_conj_theta_uniform
 -- name    : Formalism.L2.Th1.F2.lambda_conj_theta_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:47:05.392161+00:00
 -- url     : https://prove2.me/theorems/98676dd4-fc7d-5df5-a822-3e4bd3967e1c

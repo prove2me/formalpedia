@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2e.Thm_Formalism_L2_SG_Pf_BBTie_bt_isTerm
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_isTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:52.461598+00:00
 -- url     : https://prove2.me/theorems/2f2e9511-efdb-5897-af31-f172c111ce8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f7.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_general_linear_lattice_bound
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T11:51:07.143559+00:00
 -- url     : https://prove2.me/theorems/7cf72fe4-58b3-5e1a-bacf-a0231ccf1561

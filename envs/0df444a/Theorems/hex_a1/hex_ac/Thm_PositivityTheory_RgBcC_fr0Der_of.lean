@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ac.Thm_PositivityTheory_RgBcC_fr0Der_of
 -- name    : PositivityTheory.RgBcC.fr0Der_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:08:19.842844+00:00
 -- url     : https://prove2.me/theorems/a1ac8376-ca2b-5824-8262-14448ed4ca7a

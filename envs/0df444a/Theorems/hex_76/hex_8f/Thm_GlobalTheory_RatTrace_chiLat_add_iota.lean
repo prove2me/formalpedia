@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8f.Thm_GlobalTheory_RatTrace_chiLat_add_iota
 -- name    : GlobalTheory.RatTrace.chiLat_add_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:16:04.197413+00:00
 -- url     : https://prove2.me/theorems/768f96be-0839-50e9-889e-4b8169ae24fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9a.Thm_Formalism_L2_G_iC_le
 -- name    : Formalism.L2.G.iC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:49:50.734454+00:00
 -- url     : https://prove2.me/theorems/129af347-ef4d-5d77-ac72-372b00fcf489

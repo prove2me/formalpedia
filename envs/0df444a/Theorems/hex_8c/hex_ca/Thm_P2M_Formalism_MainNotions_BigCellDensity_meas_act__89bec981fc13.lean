@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ca.Thm_P2M_Formalism_MainNotions_BigCellDensity_meas_act__89bec981fc13
 -- name    : P2M_Formalism_MainNotions_BigCellDensity_meas_act__89bec981fc13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:56:44.756712+00:00
 -- url     : https://prove2.me/theorems/8cca9599-5ac4-523b-b8bc-06a9a231bed2

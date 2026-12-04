@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cc.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_eq_liftI_add_lift
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.eq_liftI_add_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T09:40:30.652819+00:00
 -- url     : https://prove2.me/theorems/68cc71b4-7584-5f79-8381-f34131005a57

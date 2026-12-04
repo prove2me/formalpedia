@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for Formalism.ExponentWindows.E.small_lemmas_all_hold
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-03T16:00:47.804068+00:00
+-- url     : https://prove2.me/submissions/355ec7bc-4b34-4e1b-a869-0a308554bfb7
+
+import Mathlib
+import Definitions.hex_1e.hex_fe.Def_Formalism_DistinguishedUnitIdeals_PhiFreeOfBasis
+import Definitions.hex_fa.hex_24.Def_Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_GoodOf
+import Definitions.hex_98.hex_ed.Def_Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_Graded
+import Definitions.hex_97.hex_b6.Def_Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_ThmEPrim
+import Definitions.hex_87.hex_fb.Def_Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_Descent
+import Definitions.hex_1d.hex_35.Def_Formalism_WindowSums_PowerSeriesRelationList
+import Definitions.hex_6e.hex_68.Def_Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_PolynomialEvaluationValuation
+import Theorems.hex_53.hex_65.Thm_Formalism_ExponentWindows_E_factorial_valuation_holds
+import Theorems.hex_27.hex_3e.Thm_Formalism_ExponentWindows_E_factorial_bound_holds
+import Theorems.hex_c9.hex_c5.Thm_Formalism_ExponentWindows_E_polynomial_evaluation_valuation
+import Theorems.hex_b2.hex_dd.Thm_Formalism_ExponentWindows_E_polynomial_valuation_holds
+import Theorems.hex_2a.hex_33.Thm_Formalism_ExponentWindows_E_window_sum_bound
+import Theorems.hex_49.hex_44.Thm_Formalism_ExponentWindows_E_kappa_exponent_in_window
+import Theorems.hex_b3.hex_1c.Thm_Formalism_ExponentWindows_E_polynomial_valuation_window
+import Theorems.hex_1e.hex_b3.Thm_Formalism_ExponentWindows_E_polynomial_valuation_kappa
+import Theorems.hex_1e.hex_9a.Thm_Formalism_ExponentWindows_E_phi_free_of_basis
+import Theorems.hex_0a.hex_69.Thm_Formalism_ExponentWindows_E_phi_free_holds
+import Theorems.hex_79.hex_9d.Thm_Formalism_ExponentWindows_E_X_regular_of_unit
+import Theorems.hex_41.hex_d4.Thm_Formalism_ExponentWindows_E_phi_X_shape_holds
+import Theorems.hex_a8.hex_32.Thm_Formalism_ExponentWindows_E_phi_basis_holds
+import Theorems.hex_5e.hex_85.Thm_Formalism_ExponentWindows_E_phi_basis_of_maximal
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.ExponentWindows Formalism.ExponentWindows.E
+open PowerSeries
+open PolynomialValuationLemmas
+namespace Formalism.ExponentWindows.E
+theorem _root_.solution : SmallAll := by
+  exact ⟨factorial_valuation_holds, factorial_bound_holds, polynomial_evaluation_valuation, polynomial_valuation_holds, window_sum_bound, kappa_exponent_in_window,
+    polynomial_valuation_window, polynomial_valuation_kappa, phi_free_of_basis, phi_free_holds, X_regular_of_unit, phi_X_shape_holds,
+    phi_basis_holds, phi_basis_of_maximal⟩
+end Formalism.ExponentWindows.E

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0e.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResBridge_resFib_finite_e08725ceb254
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResBridge_resFib_finite_e08725ceb254
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:21:01.787087+00:00
 -- url     : https://prove2.me/theorems/e30edd7d-7cec-4e12-90a7-2db3242c653f

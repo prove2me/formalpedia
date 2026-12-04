@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c9.Thm_GlobalTheory_CuspRep_ParLaws_isLocComp_flip
 -- name    : GlobalTheory.CuspRep.ParLaws.isLocComp_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:10.896944+00:00
 -- url     : https://prove2.me/theorems/cac92b2d-2f5e-5b1f-97dc-40006715e60c

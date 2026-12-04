@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b9.Thm_GroundTheory_Global_adelicFourier_adelicFourier
 -- name    : GroundTheory.Global.adelicFourier_adelicFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:45:20.019141+00:00
 -- url     : https://prove2.me/theorems/0bb9e203-0d94-52c4-a7d5-b1755e27bcff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_58.Thm_Formalism_FourierDecayAlt_P_MAx1_levPb
 -- name    : Formalism.FourierDecayAlt.P.MAx1.levPb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:10:50.035223+00:00
 -- url     : https://prove2.me/theorems/07581af4-1916-5e01-af1d-b26b907a22dc

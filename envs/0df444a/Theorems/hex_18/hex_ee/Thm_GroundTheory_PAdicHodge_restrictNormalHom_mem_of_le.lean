@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ee.Thm_GroundTheory_PAdicHodge_restrictNormalHom_mem_of_le
 -- name    : GroundTheory.PAdicHodge.restrictNormalHom_mem_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:25:28.854931+00:00
 -- url     : https://prove2.me/theorems/18ee19c1-bd3b-4405-82f9-ad2732b57e23

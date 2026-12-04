@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_00.Thm_Formalism_FourierDecayAlt_P_MAx1_lower_left_commute
 -- name    : Formalism.FourierDecayAlt.P.MAx1.lower_left_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:53:47.56825+00:00
 -- url     : https://prove2.me/theorems/9000c67a-f193-5325-83f0-e83eef95ff36

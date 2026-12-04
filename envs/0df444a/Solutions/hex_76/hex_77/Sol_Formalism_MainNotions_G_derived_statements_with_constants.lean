@@ -1,0 +1,94 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.derived_statements_with_constants
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T11:04:34.515421+00:00
+-- url     : https://prove2.me/submissions/fd82379b-0b5c-42eb-9ef9-2bff40ad61a5
+
+import Definitions.hex_59.hex_40.Def_Formalism_SharpRestriction_GlobalTheoremInputs
+import Definitions.hex_4a.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities
+import Definitions.hex_8a.hex_4f.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths
+import Definitions.hex_b6.hex_54.Def_Formalism_SharpRestriction_GrowthBounds_MonomialOrderSegments
+import Definitions.hex_35.hex_bc.Def_Formalism_SharpRestriction_GrowthBounds_CountingStatementReduction
+import Definitions.hex_18.hex_ed.Def_Formalism_SharpRestriction_GrowthBounds_PathWeight
+import Definitions.hex_ab.hex_1a.Def_Formalism_SharpRestriction_GrowthBounds_PolBridge
+import Definitions.hex_35.hex_d3.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_CMFieldLemmas
+import Definitions.hex_b8.hex_f5.Def_Formalism_SharpRestriction_ParConsts
+import Definitions.hex_b3.hex_81.Def_Formalism_SharpRestriction_ParamsHeightRankConstant
+import Definitions.hex_44.hex_cd.Def_Formalism_SharpRestriction_GrowthBounds_SmallOrderPrimes
+import Definitions.hex_bd.hex_05.Def_Formalism_SharpRestriction_GrowthBounds_IsResidueClassZero
+import Definitions.hex_ec.hex_c5.Def_Formalism_SharpRestriction_GrowthBounds_Joints
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_e2.hex_e2.Def_Formalism_LocalRingCardinality_Lemmas
+import Definitions.hex_6a.hex_73.Def_Formalism_SharpRestriction_GrowthBounds_GLWeightTheory
+import Definitions.hex_98.hex_86.Def_Formalism_SharpRestriction_GrowthBounds_TopChoiceBounds
+import Definitions.hex_ae.hex_6b.Def_Formalism_SharpRestriction_GrowthBounds_CornerGLContinuity
+import Definitions.hex_1b.hex_09.Def_Formalism_SharpRestriction_GrowthBounds_FormalGroupSystem
+import Definitions.hex_93.hex_83.Def_Formalism_SharpRestriction_GrowthBounds_ProofLW
+import Definitions.hex_cb.hex_46.Def_Formalism_SharpRestriction_GrowthBounds_SelectionLemmas
+import Definitions.hex_3c.hex_60.Def_Formalism_SharpRestriction_GrowthBounds_LatticeSystems
+import Definitions.hex_ee.hex_dc.Def_Formalism_SharpRestriction_AdmissibleParameterJoins_GandSk
+import Definitions.hex_f1.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition
+import Definitions.hex_ef.hex_5e.Def_Formalism_SharpRestriction_GrowthBounds_ValuationLowestDegreeMapFractionField
+import Definitions.hex_f1.hex_71.Def_Formalism_LocalRingCardinality_HostCls
+import Definitions.hex_57.hex_36.Def_Development_AutomorphicArithmetic_OrbitLabellings_EvenAddOrderOfHPOfPowLe
+import Definitions.hex_ab.hex_63.Def_Development_AutomorphicArithmetic_OrbitLabellings_GalEArithFrobEqIotaHP
+import Definitions.hex_49.hex_5e.Def_Development_AutomorphicArithmetic_PrimeDiscriminants_SplitLow
+import Definitions.hex_a4.hex_eb.Def_Lemmata_GeneralBFactUpperBis_Imports
+import Definitions.hex_47.hex_cd.Def_Formalism_SharpRestriction_GrowthBounds_PlaneCountTheoremWithConstants
+import Theorems.hex_0f.hex_ea.Thm_Formalism_MainNotions_G_tool_statements_hold
+import Theorems.hex_aa.hex_d8.Thm_Formalism_MainNotions_G_ColumnFamilies_Top_Conclusion2
+import Theorems.hex_f4.hex_5e.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_space_criterion_of_standard_basis
+import Theorems.hex_48.hex_c7.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_valuation_transport_of_lemma
+import Theorems.hex_9d.hex_3d.Thm_Formalism_MainNotions_G_Joints_corollary_base_gives_localiser
+import Theorems.hex_f9.hex_dd.Thm_Formalism_MainNotions_G_Joints_corollary_denominator_gives_localiser
+import Theorems.hex_81.hex_d2.Thm_Formalism_MainNotions_G_Joints_corollary_zero_gives_localiser_hypothesis
+import Theorems.hex_35.hex_02.Thm_Formalism_MainNotions_G_Joints_first_degree_bound_gives_localiser
+import Theorems.hex_3a.hex_d3.Thm_Formalism_MainNotions_G_Joints_first_isotypic_gives_localiser
+import Theorems.hex_c1.hex_15.Thm_Formalism_MainNotions_G_Joints_integral_corollary_gives_localiser
+import Theorems.hex_8f.hex_66.Thm_Formalism_MainNotions_G_Joints_integral_invariants_give_localiser
+import Theorems.hex_47.hex_84.Thm_Formalism_MainNotions_G_Joints_invariant_denominator_gives_localiser
+import Theorems.hex_b4.hex_64.Thm_Formalism_MainNotions_G_Joints_invariant_projection_gives_localiser
+import Theorems.hex_72.hex_be.Thm_Formalism_MainNotions_G_Joints_lattice_index_gives_localiser
+import Theorems.hex_fa.hex_f2.Thm_Formalism_MainNotions_G_Joints_multiplicity_decomposition_gives_localiser
+import Theorems.hex_2f.hex_43.Thm_Formalism_MainNotions_G_Joints_rank_degree_bounds_give_localiser
+import Theorems.hex_16.hex_b8.Thm_Formalism_MainNotions_G_Joints_reducibility_gives_localiser
+import Theorems.hex_76.hex_bb.Thm_Formalism_MainNotions_G_Joints_second_decomposition_gives_localiser
+import Theorems.hex_e8.hex_3f.Thm_Formalism_MainNotions_G_Joints_second_degree_bound_gives_localiser
+import Theorems.hex_eb.hex_48.Thm_Formalism_MainNotions_G_Joints_second_isotypic_gives_localiser
+import Theorems.hex_06.hex_44.Thm_Formalism_MainNotions_G_Joints_space_criterion_of_standard_basis
+import Theorems.hex_89.hex_ff.Thm_Formalism_MainNotions_G_Joints_support_lemma_gives_localiser
+import Theorems.hex_6c.hex_52.Thm_Formalism_MainNotions_G_Joints_third_degree_bound_gives_localiser
+import Theorems.hex_04.hex_c3.Thm_Formalism_MainNotions_G_Joints_third_isotypic_gives_localiser
+import Theorems.hex_dd.hex_50.Thm_Formalism_MainNotions_G_Joints_valuation_transport_of_lemma
+import Theorems.hex_f1.hex_8e.Thm_Formalism_MainNotions_G_TopChoiceBounds_localiser_orbit_holds
+import Theorems.hex_da.hex_cf.Thm_Formalism_MainNotions_G_TopChoiceBounds_symbol_space_orbit_holds
+import Theorems.hex_6b.hex_80.Thm_Formalism_MainNotions_G_symbolGeneratorData_stmtE_proved
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open NumberField Formalism.FrobeniusOrbits Formalism.BasicNotions
+open Formalism Formalism.MainNotions Formalism.MainNotions.G
+variable {D : D7} {L : SizeData₂ D}
+open Formalism.BasicNotions
+namespace Formalism.MainNotions.G
+theorem _root_.solution (h70 : ExtremalProjectorTools) (h : Loc6) (D : D7) (CLa Ck Crk Cdeg : ℝ) (h39 : SelectionLemmas.Conclusion2 D CLa Ck Crk Cdeg) :
+    ∃ CLa' CD Csz : ℝ, 0 < CLa' ∧ 0 < CD ∧ 0 < Csz ∧ SourceCleaning.aux₃ D CLa' CD Csz := by
+  obtain ⟨⟨⟨hT11, hT12, hT13, hC14, hC15⟩, hV, hE, ⟨hL51, hL52⟩, hL61⟩, ⟨hA1, hA3, hB1, hB2, hB3, hC0, hC1⟩, hA2⟩ :=
+    tool_statements_hold h70 D
+  exact symbolGeneratorData.stmtE_proved D CLa Ck Crk Cdeg ⟨TopChoiceBounds.localiser_orbit_holds D, h70.extremalProjectorAlt D, Joints.invariant_projection_gives_localiser D hT11,
+    Joints.invariant_denominator_gives_localiser D hT12, Joints.integral_invariants_give_localiser D hT13, Joints.corollary_denominator_gives_localiser D hC14,
+    Joints.integral_corollary_gives_localiser D hC15, Joints.reducibility_gives_localiser D hV, Joints.first_degree_bound_gives_localiser D hA1, Joints.second_degree_bound_gives_localiser D hA2,
+    Joints.third_degree_bound_gives_localiser D hA3, Joints.first_isotypic_gives_localiser D hB1, Joints.second_isotypic_gives_localiser D hB2, Joints.third_isotypic_gives_localiser D hB3,
+    Joints.corollary_base_gives_localiser D hC0, Joints.corollary_zero_gives_localiser_hypothesis D hC1, Joints.support_lemma_gives_localiser D hE, Joints.multiplicity_decomposition_gives_localiser D hL51,
+    Joints.second_decomposition_gives_localiser D hL52, Joints.lattice_index_gives_localiser D hL61, TopChoiceBounds.symbol_space_orbit_holds D,
+    Joints.valuation_transport_of_lemma D hV.1, Joints.space_criterion_of_standard_basis D hA3, Joints.rank_degree_bounds_give_localiser D CLa Ck Crk Cdeg h39⟩
+end Formalism.MainNotions.G

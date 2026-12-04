@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1d.Thm_TightPQRepetition_Main_claim_5_4_1
 -- name    : TightPQRepetition.Main.claim_5_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T23:40:12.019921+00:00
 -- url     : https://prove2.me/theorems/df1d68db-bdff-46ef-997c-7fb471657b15

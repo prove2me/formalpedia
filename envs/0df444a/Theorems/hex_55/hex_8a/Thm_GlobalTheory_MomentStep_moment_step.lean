@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8a.Thm_GlobalTheory_MomentStep_moment_step
 -- name    : GlobalTheory.MomentStep.moment_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:56:35.394131+00:00
 -- url     : https://prove2.me/theorems/558ad1fb-6cb8-5f22-bcd1-26f2d7748063

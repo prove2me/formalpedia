@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e6.Thm_Formalism_MainNotions_Ext_Lw_splitsF_T_all
 -- name    : Formalism.MainNotions.Ext.Lw.splitsF_T_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:25:07.890148+00:00
 -- url     : https://prove2.me/theorems/22e654bc-c89e-597c-918f-39840448e5f0

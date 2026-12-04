@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c5.Thm_GlobalTheory_BiextTriv_exists_char_of_rep
 -- name    : GlobalTheory.BiextTriv.exists_char_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:00:09.644045+00:00
 -- url     : https://prove2.me/theorems/a7c5ec26-14c1-5bec-81ce-1183b4e5a252

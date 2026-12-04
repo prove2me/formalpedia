@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_31.Thm_P2M_GroundTheory_Heights__Heights_AreaGraph_full_d251f8c175f1
 -- name    : P2M_GroundTheory_Heights__Heights_AreaGraph_full_d251f8c175f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:55.651193+00:00
 -- url     : https://prove2.me/theorems/3b3103f0-716e-5492-bfd8-6dd387f8dcbe

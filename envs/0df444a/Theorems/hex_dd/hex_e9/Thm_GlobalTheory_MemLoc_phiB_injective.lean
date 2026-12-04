@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e9.Thm_GlobalTheory_MemLoc_phiB_injective
 -- name    : GlobalTheory.MemLoc.phiB_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:24:44.189678+00:00
 -- url     : https://prove2.me/theorems/dde9d729-5e04-59d8-b809-6395e21f77e7

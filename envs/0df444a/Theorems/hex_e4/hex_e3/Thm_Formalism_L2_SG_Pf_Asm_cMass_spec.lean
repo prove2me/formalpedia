@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e3.Thm_Formalism_L2_SG_Pf_Asm_cMass_spec
 -- name    : Formalism.L2.SG.Pf.Asm.cMass_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T08:10:35.528967+00:00
 -- url     : https://prove2.me/theorems/e4e3031e-c3cd-5385-bafb-9c076e5b3b1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2f.Thm_GlobalTheory_T_equivalence_generated_torus_rel
 -- name    : GlobalTheory.T.equivalence_generated_torus_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:18:21.818833+00:00
 -- url     : https://prove2.me/theorems/332f74ec-c9f5-44da-98de-c5496abbc83d

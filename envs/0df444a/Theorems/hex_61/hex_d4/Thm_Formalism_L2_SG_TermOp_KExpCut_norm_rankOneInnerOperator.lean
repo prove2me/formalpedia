@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d4.Thm_Formalism_L2_SG_TermOp_KExpCut_norm_rankOneInnerOperator
 -- name    : Formalism.L2.SG.TermOp.KExpCut.norm_rankOneInnerOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:25.064103+00:00
 -- url     : https://prove2.me/theorems/61d436f1-5b15-5d06-bb91-417a2a316f96

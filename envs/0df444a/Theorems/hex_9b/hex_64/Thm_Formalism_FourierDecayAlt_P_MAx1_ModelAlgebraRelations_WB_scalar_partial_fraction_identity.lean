@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_64.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_WB_scalar_partial_fraction_identity
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.WB.scalar_partial_fraction_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:54:24.65631+00:00
 -- url     : https://prove2.me/theorems/9b64260a-9223-5e8f-a261-b840f4d1ee5b

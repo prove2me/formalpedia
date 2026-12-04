@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e9.Thm_GlobalTheory_VeryAmpleGrowth_finite_monotone_growth
 -- name    : GlobalTheory.VeryAmpleGrowth.finite_monotone_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T12:13:21.441803+00:00
 -- url     : https://prove2.me/theorems/93e92655-c940-5cfd-b441-808df3b24d23

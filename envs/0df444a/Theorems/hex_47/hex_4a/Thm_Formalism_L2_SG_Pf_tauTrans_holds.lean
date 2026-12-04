@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4a.Thm_Formalism_L2_SG_Pf_tauTrans_holds
 -- name    : Formalism.L2.SG.Pf.tauTrans_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T15:24:34.230585+00:00
 -- url     : https://prove2.me/theorems/474a6452-2828-5341-b6ba-9d091ab7445e

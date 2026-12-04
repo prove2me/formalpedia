@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6c.Thm_GlobalTheory_T_families_values_correspond
 -- name    : GlobalTheory.T.families_values_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:12:01.100687+00:00
 -- url     : https://prove2.me/theorems/496c24f7-c3a5-5936-aeda-f6345336a349

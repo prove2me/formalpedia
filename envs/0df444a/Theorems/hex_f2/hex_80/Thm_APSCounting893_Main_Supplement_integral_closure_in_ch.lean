@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_80.Thm_APSCounting893_Main_Supplement_integral_closure_in_ch
 -- name    : APSCounting893.Main.Supplement.integral_closure_in_ch
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:08:24.133609+00:00
 -- url     : https://prove2.me/theorems/f280e14d-ffef-408a-ad8a-7fd54267b490

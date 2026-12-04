@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b1.Thm_Formalism_FourierDecayAlt_P_PBG_entrywise_good_transfer_word
 -- name    : Formalism.FourierDecayAlt.P.PBG.entrywise_good_transfer_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:53:06.81111+00:00
 -- url     : https://prove2.me/theorems/3bb1fb31-a822-58bd-88c2-f06554c51464

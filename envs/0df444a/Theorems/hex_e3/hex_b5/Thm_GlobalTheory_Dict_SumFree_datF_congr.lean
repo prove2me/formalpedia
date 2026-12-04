@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_b5.Thm_GlobalTheory_Dict_SumFree_datF_congr
 -- name    : GlobalTheory.Dict.SumFree.datF_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:33:09.6699+00:00
 -- url     : https://prove2.me/theorems/e3b5b514-3964-5718-9040-143e93486950

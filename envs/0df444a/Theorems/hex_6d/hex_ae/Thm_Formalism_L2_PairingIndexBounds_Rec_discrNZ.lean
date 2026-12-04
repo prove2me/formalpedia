@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ae.Thm_Formalism_L2_PairingIndexBounds_Rec_discrNZ
 -- name    : Formalism.L2.PairingIndexBounds.Rec.discrNZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:23:46.109748+00:00
 -- url     : https://prove2.me/theorems/6dae4a62-1b36-537a-900a-ff9191c16912

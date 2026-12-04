@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_99.Thm_GlobalTheory_T_resolution_exists_of_resolution_statement
 -- name    : GlobalTheory.T.resolution_exists_of_resolution_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T23:02:45.646568+00:00
 -- url     : https://prove2.me/theorems/a399d24e-b1bc-587e-b8fd-bbadced95c6d

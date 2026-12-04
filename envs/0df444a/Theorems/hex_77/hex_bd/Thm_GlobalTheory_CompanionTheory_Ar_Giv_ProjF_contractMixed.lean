@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ProjF_contractMixed
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.ProjF.contractMixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:50:19.596941+00:00
 -- url     : https://prove2.me/theorems/77bdb407-82c0-5fd4-b6bb-0d660651c818

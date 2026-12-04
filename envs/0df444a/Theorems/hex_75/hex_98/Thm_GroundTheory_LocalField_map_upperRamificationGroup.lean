@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_98.Thm_GroundTheory_LocalField_map_upperRamificationGroup
 -- name    : GroundTheory.LocalField.map_upperRamificationGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:53:10.877961+00:00
 -- url     : https://prove2.me/theorems/7598aba3-eeae-4f56-8a7a-a1a503a36927

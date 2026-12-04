@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0a.Thm_CrystallineSemistableComparison_RelativeAugmentedComplex_cmp_d
 -- name    : CrystallineSemistableComparison.RelativeAugmentedComplex.cmp_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:22.377785+00:00
 -- url     : https://prove2.me/theorems/fd0ab711-793e-5524-b1b8-24b774a9de1d

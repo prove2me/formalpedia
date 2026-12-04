@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c6.Thm_TwinWidthI_BallGraph_twinWidth_induce_le
 -- name    : TwinWidthI.BallGraph.twinWidth_induce_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:44:11.194193+00:00
 -- url     : https://prove2.me/theorems/4bc6d73c-9f38-4806-9177-e678bbcda146

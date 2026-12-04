@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1b.Thm_GlobalTheory_T_thetaTestFunction_no_coinvariants_isotropic
 -- name    : GlobalTheory.T.thetaTestFunction_no_coinvariants_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:53:25.507135+00:00
 -- url     : https://prove2.me/theorems/ed1b4019-1b4a-5f89-b59e-653eb6fcd6e4

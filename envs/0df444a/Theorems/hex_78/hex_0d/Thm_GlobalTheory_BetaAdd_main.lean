@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0d.Thm_GlobalTheory_BetaAdd_main
 -- name    : GlobalTheory.BetaAdd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:13:27.173167+00:00
 -- url     : https://prove2.me/theorems/780d7321-b0f2-50ab-b1cf-3847ec7848e5

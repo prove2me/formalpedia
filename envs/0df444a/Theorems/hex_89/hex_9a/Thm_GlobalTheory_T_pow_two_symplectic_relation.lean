@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9a.Thm_GlobalTheory_T_pow_two_symplectic_relation
 -- name    : GlobalTheory.T.pow_two_symplectic_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:46:47.619078+00:00
 -- url     : https://prove2.me/theorems/899aa6e6-eb01-539b-bb7a-a1e27a50b550

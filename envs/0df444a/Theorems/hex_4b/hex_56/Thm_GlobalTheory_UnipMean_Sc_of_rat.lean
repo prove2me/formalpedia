@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_56.Thm_GlobalTheory_UnipMean_Sc_of_rat
 -- name    : GlobalTheory.UnipMean.Sc_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:14:27.781441+00:00
 -- url     : https://prove2.me/theorems/4b566f5b-21a1-5b81-b1eb-0d819f75b843

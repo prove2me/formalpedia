@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0e.Thm_GlobalTheory_T_idempotent_quotient_datum_compat
 -- name    : GlobalTheory.T.idempotent_quotient_datum_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:51:54.758945+00:00
 -- url     : https://prove2.me/theorems/1e0ebd6e-b723-53db-b423-3227419a0987

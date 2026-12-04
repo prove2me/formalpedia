@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.model_frame_algebra
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T12:11:29.863041+00:00
+-- url     : https://prove2.me/submissions/1677b514-f82b-4282-a934-9d70a97ac70d
+
+import Definitions.hex_89.hex_10.Def_Formalism_HermitianCurvature_StatementMA
+import Definitions.hex_8b.hex_a5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LowerLevelsSameScalar
+import Definitions.hex_51.hex_2b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant
+import Theorems.hex_c9.hex_04.Thm_Formalism_FourierDecayAlt_P_level_exists_alt
+import Theorems.hex_10.hex_02.Thm_Formalism_FourierDecayAlt_P_level_star_holds
+import Theorems.hex_87.hex_23.Thm_Formalism_FourierDecayAlt_P_start_admissible
+import Theorems.hex_bd.hex_46.Thm_Formalism_FourierDecayAlt_P_admissible_joint_alt
+import Theorems.hex_45.hex_bb.Thm_Formalism_FourierDecayAlt_P_model_frame_of_parts
+import Theorems.hex_12.hex_f1.Thm_Formalism_FourierDecayAlt_P_cPos_true
+import Theorems.hex_a3.hex_12.Thm_Formalism_FourierDecayAlt_P_c_diagonal
+import Theorems.hex_19.hex_0d.Thm_Formalism_FourierDecayAlt_P_c_pos_truncated
+import Theorems.hex_dc.hex_a8.Thm_Formalism_FourierDecayAlt_P_cut_admissible
+import Theorems.hex_43.hex_94.Thm_Formalism_FourierDecayAlt_P_frame_eq_word_module
+import Theorems.hex_07.hex_2d.Thm_Formalism_FourierDecayAlt_P_frame_of_admissible_word
+import Theorems.hex_aa.hex_91.Thm_Formalism_FourierDecayAlt_P_interlacing_sign
+import Theorems.hex_d2.hex_a7.Thm_Formalism_FourierDecayAlt_P_q_positive_interlacing
+import Theorems.hex_d4.hex_ca.Thm_Formalism_FourierDecayAlt_P_q_positive_shift
+import Theorems.hex_3d.hex_b8.Thm_Formalism_FourierDecayAlt_P_realPoints_statement
+import Theorems.hex_2b.hex_8f.Thm_Formalism_FourierDecayAlt_P_types_interlace
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedVariables false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.MA MAx1
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Formalism.FourierDecayAlt.MA.ModelFrameD :=
+  model_frame_of_parts interlacing_sign q_positive_interlacing q_positive_shift cPos_true
+    c_pos_truncated frame_of_admissible_word frame_eq_word_module c_diagonal types_interlace realPoints_statement
+    cut_admissible admissible_joint_alt level_exists_alt level_star_holds start_admissible
+end Formalism.FourierDecayAlt.P

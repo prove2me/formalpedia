@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e3.Thm_Formalism_MainNotions_Ext_Lw_weyl_dimension_formula_holds
 -- name    : Formalism.MainNotions.Ext.Lw.weyl_dimension_formula_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:24:21.647162+00:00
 -- url     : https://prove2.me/theorems/11e3429b-8aed-599d-a697-26536b3167bb

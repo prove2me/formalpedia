@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_06.Thm_GlobalTheory_GLq_Opp_eN_comm
 -- name    : GlobalTheory.GLq.Opp.eN_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:15.250457+00:00
 -- url     : https://prove2.me/theorems/030676f4-d277-59ce-bf94-b49ff40d99ab

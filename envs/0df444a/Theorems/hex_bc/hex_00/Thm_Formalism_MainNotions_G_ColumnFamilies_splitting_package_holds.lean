@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_00.Thm_Formalism_MainNotions_G_ColumnFamilies_splitting_package_holds
 -- name    : Formalism.MainNotions.G.ColumnFamilies.splitting_package_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:05:07.278713+00:00
 -- url     : https://prove2.me/theorems/bc004906-9863-5c1f-b381-e28f8d57ecdf

@@ -21689,38 +21689,38 @@
 {"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_five_witness_given_original_generator_split", "child": "AvramDividend.Classical.avram_wave7_05_original_controlled_finite_mesh_gaussian_generator_split_all_nu", "via": ["solution"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_five_witness_given_original_generator_split", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_five_witness_given_original_generator_split", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_natclock_given_true_discounted_terminal_envelopes", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_natclock_given_true_discounted_terminal_envelopes", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_original_source_given_clipped_finitegrid_HJB_controls", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_original_source_given_clipped_finitegrid_HJB_controls", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_natclock_given_true_discounted_terminal_envelopes", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_natclock_given_true_discounted_terminal_envelopes", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_original_source_given_clipped_finitegrid_HJB_controls", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_UBV_original_source_given_clipped_finitegrid_HJB_controls", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261122_bv_contact_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261122_bv_contact_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_cofinal_compensator_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_cofinal_compensator_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_dividend_right_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_dividend_right_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_hinge_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_hinge_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_nested_clipping_time_sample_expected_L2", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_nested_clipping_time_sample_expected_L2", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_smoothing_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_smoothing_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_two_noise_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_two_noise_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_cofinal_compensator_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_cofinal_compensator_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_dividend_right_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_dividend_right_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_hinge_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_hinge_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_nested_clipping_time_sample_expected_L2", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_nested_clipping_time_sample_expected_L2", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_smoothing_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_smoothing_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_two_noise_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_gaussian_two_noise_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261122_original_infiniteactivity_reward_given_UI_four_export_heads", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261122_original_infiniteactivity_reward_given_UI_four_export_heads", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_original_stopped_ito_given_finite_sampled_driver_upcrossing_clocks", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_original_stopped_ito_given_finite_sampled_driver_upcrossing_clocks", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_original_stopped_source_given_bounded_levy_exponential_clock_calculus", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_original_stopped_source_given_bounded_levy_exponential_clock_calculus", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_original_trueband_given_compensated_Lp2_and_gaussian_caplinear", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_original_trueband_given_compensated_Lp2_and_gaussian_caplinear", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_original_two_noise_L1_public_error_cash_tools", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_original_two_noise_L1_public_error_cash_tools", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_original_stopped_ito_given_finite_sampled_driver_upcrossing_clocks", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_original_stopped_ito_given_finite_sampled_driver_upcrossing_clocks", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_original_stopped_source_given_bounded_levy_exponential_clock_calculus", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_original_stopped_source_given_bounded_levy_exponential_clock_calculus", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_original_trueband_given_compensated_Lp2_and_gaussian_caplinear", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_original_trueband_given_compensated_Lp2_and_gaussian_caplinear", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_original_two_noise_L1_public_error_cash_tools", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_original_two_noise_L1_public_error_cash_tools", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261122_restricted_negative_mark_proved_sources_for_original", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261122_restricted_negative_mark_proved_sources_for_original", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_source_cap_slack_actual_w", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_bridge20261122_source_cap_slack_actual_w", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_source_cap_slack_actual_w", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_bridge20261122_source_cap_slack_actual_w", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261123_A27_iid_marks_of_physical_dirac_enumeration", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261123_A27_original_physical_independent_mark_stream", "child": "AvramDividend.Classical.avram_a104_original_given_poisson_count_independent_physical_negative_mark_stream_20261114", "via": ["solution"]}
 {"parent": "AvramDividend.Classical.avram_bridge20261123_A27_original_physical_independent_mark_stream", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
@@ -35026,8 +35026,8 @@
 {"parent": "AvramDividend.Classical.avram_mathfin22_original_finiteband_simple_mark_L2dom_ae_convergence", "child": "AvramDividend.Classical.avram_wave7_06_original_separated_negative_band_count_finite_every_path", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_mathfin22_original_finiteband_simple_mark_L2dom_ae_convergence", "child": "AvramDividend.Classical.avram_workerB_original_reciprocal_band_count_L1_Campbell_20261122", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_mathfin22_original_finiteband_simple_mark_L2dom_ae_convergence", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
-{"parent": "AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_and_predictable_stopped_grid", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_and_predictable_stopped_grid", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_and_predictable_stopped_grid", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_and_predictable_stopped_grid", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_countable_stopped_martingale", "child": "AvramDividend.Classical.avram_bridge20261122_original_trueband_given_compensated_Lp2_and_gaussian_caplinear", "via": ["solution"]}
 {"parent": "AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_countable_stopped_martingale", "child": "AvramDividend.Classical.avram_gbB136_original_upperstrip_positive_drift_finitegrid_sum_bound", "via": ["solution"]}
 {"parent": "AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_countable_stopped_martingale", "child": "AvramDividend.Classical.avram_gbB140_original_stopped_upperstrip_undiscounted_occupation_charge", "via": ["solution"]}
@@ -98506,12 +98506,12 @@
 {"parent": "BayesOptStop.Scheme.claim_6", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
 {"parent": "BayesOptStop.Scheme.claim_7", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
 {"parent": "BayesOptStop.Scheme.lemma_2", "child": "BayesOptStop_Scheme_Martingale", "via": ["solution", "statement"]}
-{"parent": "BayesOptStop.Scheme.lemma_4", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.lemma_4", "child": "BayesOptStop_Scheme_Machine", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.lemma_5", "child": "BayesOptStop_Scheme_Algorithms", "via": ["statement"]}
+{"parent": "BayesOptStop.Scheme.lemma_4", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
+{"parent": "BayesOptStop.Scheme.lemma_4", "child": "BayesOptStop_Scheme_Machine", "via": ["solution", "statement"]}
+{"parent": "BayesOptStop.Scheme.lemma_5", "child": "BayesOptStop_Scheme_Algorithms", "via": ["solution", "statement"]}
 {"parent": "BayesOptStop.Scheme.lemma_6", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
-{"parent": "BayesOptStop.Scheme.theorem_3", "child": "BayesOptStop_Scheme_Machine", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.theorem_3", "child": "PredAdvice_logStar", "via": ["statement"]}
+{"parent": "BayesOptStop.Scheme.theorem_3", "child": "BayesOptStop_Scheme_Machine", "via": ["solution", "statement"]}
+{"parent": "BayesOptStop.Scheme.theorem_3", "child": "PredAdvice_logStar", "via": ["solution", "statement"]}
 {"parent": "BayesOptStop_Scheme_Algorithms", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
 {"parent": "BayesOptStop_Scheme_Improvement", "child": "BayesOptStop_Scheme_Martingale", "via": ["statement"]}
 {"parent": "BayesOptStop_Scheme_Machine", "child": "BayesOptStop_Scheme_Model", "via": ["statement"]}
@@ -99130,50 +99130,50 @@
 {"parent": "BealeConvexMin_QuadSimplex_Tableau", "child": "BealeConvexMin_QuadSimplex_pivotC", "via": ["statement"]}
 {"parent": "BealeConvexMin_RandomLP_expectedCost", "child": "BealeConvexMin_RandomLP_secondStageValue", "via": ["statement"]}
 {"parent": "BealeConvexMin_SumLargest_Forms", "child": "BealeConvexMin_SumLargest_sumLargest", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_10", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_IsAsympOptimal", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_Psi", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_classNumber", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_degClasses", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_goppaCode", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_truncWE", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_2", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_2", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_2", "child": "BeatingGV42_degClasses", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_4", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_4", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_4", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_4", "child": "BeatingGV42_degClasses", "via": ["statement"]}
-{"parent": "BeatingGV42.claim_4_4", "child": "BeatingGV42_divOf", "via": ["statement"]}
-{"parent": "BeatingGV42.corollary_4_5", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "BeatingGV42.corollary_4_5", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_classNumber", "via": ["statement"]}
-{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_degClasses", "via": ["statement"]}
-{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_goppaCode", "via": ["statement"]}
-{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_truncWE", "via": ["statement"]}
-{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_zeta", "via": ["statement"]}
-{"parent": "BeatingGV42.eq_4_10", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "BeatingGV42.eq_4_10", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "BeatingGV42.eq_4_10", "child": "BeatingGV42_zeta", "via": ["statement"]}
-{"parent": "BeatingGV42.exists_asymp_optimal", "child": "BeatingGV42_IsAsympOptimal", "via": ["statement"]}
-{"parent": "BeatingGV42.goppa_params", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "BeatingGV42.goppa_params", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "BeatingGV42.goppa_params", "child": "BeatingGV42_goppaCode", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_1", "child": "BeatingGV42_MinDistAtLeast", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_1", "child": "BeatingGV42_truncWE", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_3", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_3", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_classNumber", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_degClasses", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_goppaCode", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_truncWE", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_zeta", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_8", "child": "BeatingGV42_IsAsympOptimal", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_8", "child": "BeatingGV42_classNumber", "via": ["statement"]}
-{"parent": "BeatingGV42.lemma_4_8", "child": "BeatingGV42_zeta", "via": ["statement"]}
-{"parent": "BeatingGV42.proposition_4_9", "child": "BeatingGV42_HasCodeFamily", "via": ["statement"]}
-{"parent": "BeatingGV42.proposition_4_9", "child": "BeatingGV42_Psi", "via": ["statement"]}
-{"parent": "BeatingGV42.proposition_4_9", "child": "BeatingGV42_rateR", "via": ["statement"]}
+{"parent": "BeatingGV42.claim_4_10", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_IsAsympOptimal", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_Psi", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_classNumber", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_degClasses", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_goppaCode", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_10", "child": "BeatingGV42_truncWE", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_2", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_2", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_2", "child": "BeatingGV42_degClasses", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_4", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_4", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_4", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_4", "child": "BeatingGV42_degClasses", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.claim_4_4", "child": "BeatingGV42_divOf", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.corollary_4_5", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.corollary_4_5", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_classNumber", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_degClasses", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_goppaCode", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_truncWE", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.corollary_4_5", "child": "BeatingGV42_zeta", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.eq_4_10", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.eq_4_10", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.eq_4_10", "child": "BeatingGV42_zeta", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.exists_asymp_optimal", "child": "BeatingGV42_IsAsympOptimal", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.goppa_params", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.goppa_params", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.goppa_params", "child": "BeatingGV42_goppaCode", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_1", "child": "BeatingGV42_MinDistAtLeast", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_1", "child": "BeatingGV42_truncWE", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_3", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_3", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_classNumber", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_degClasses", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_goppaCode", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_truncWE", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_3", "child": "BeatingGV42_zeta", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_8", "child": "BeatingGV42_IsAsympOptimal", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_8", "child": "BeatingGV42_classNumber", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.lemma_4_8", "child": "BeatingGV42_zeta", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.proposition_4_9", "child": "BeatingGV42_HasCodeFamily", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.proposition_4_9", "child": "BeatingGV42_Psi", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.proposition_4_9", "child": "BeatingGV42_rateR", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42.sec_4_5_identities", "child": "BeatingGV42_Fgap", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42.sec_4_5_identities", "child": "BeatingGV42_Hq", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42.sec_4_5_identities", "child": "BeatingGV42_Psi", "via": ["solution", "statement"]}
@@ -99183,9 +99183,9 @@
 {"parent": "BeatingGV42.sec_4_5_inequalities", "child": "BeatingGV42_aGV", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42.sec_4_5_uniform", "child": "BeatingGV42_Psi", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42.sec_4_5_uniform", "child": "BeatingGV42_aGV", "via": ["solution", "statement"]}
-{"parent": "BeatingGV42.theorem_1_1", "child": "BeatingGV42_HasCodeFamily", "via": ["statement"]}
-{"parent": "BeatingGV42.theorem_1_1", "child": "BeatingGV42_Hq", "via": ["statement"]}
-{"parent": "BeatingGV42.theorem_4_7", "child": "BeatingGV42_IsAsympExact", "via": ["statement"]}
+{"parent": "BeatingGV42.theorem_1_1", "child": "BeatingGV42_HasCodeFamily", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.theorem_1_1", "child": "BeatingGV42_Hq", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.theorem_4_7", "child": "BeatingGV42_IsAsympExact", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42_FunctionFieldOver", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
 {"parent": "BeatingGV42_FunctionFieldOver", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
 {"parent": "BeatingGV42_HasCodeFamily", "child": "BeatingGV42_MinDistAtLeast", "via": ["statement"]}

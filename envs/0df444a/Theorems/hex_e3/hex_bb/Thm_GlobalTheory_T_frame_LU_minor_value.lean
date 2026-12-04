@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bb.Thm_GlobalTheory_T_frame_LU_minor_value
 -- name    : GlobalTheory.T.frame_LU_minor_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:02:59.569283+00:00
 -- url     : https://prove2.me/theorems/e3bb55ee-9a6b-5d93-bf3f-ccc40171c6f7

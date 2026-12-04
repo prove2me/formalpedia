@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_57.Thm_GlobalTheory_T_word_m_decomposition_self_adjoint
 -- name    : GlobalTheory.T.word_m_decomposition_self_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:55:00.06371+00:00
 -- url     : https://prove2.me/theorems/e557978a-ecc3-557f-96a9-03513ba0b268

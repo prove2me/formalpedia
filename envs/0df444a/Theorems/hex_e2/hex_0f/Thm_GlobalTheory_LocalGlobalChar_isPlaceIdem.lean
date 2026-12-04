@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0f.Thm_GlobalTheory_LocalGlobalChar_isPlaceIdem
 -- name    : GlobalTheory.LocalGlobalChar.isPlaceIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:12:57.790875+00:00
 -- url     : https://prove2.me/theorems/e20f45d8-5822-58b3-bd25-ef20cf02d38e

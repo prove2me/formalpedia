@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_70.Thm_Gp91_GlobalTheory_BesselNorm_good_meas
 -- name    : Gp91.GlobalTheory.BesselNorm.good_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T04:05:03.108056+00:00
 -- url     : https://prove2.me/theorems/0f70f199-e08f-585b-85de-4906ee1d8f58

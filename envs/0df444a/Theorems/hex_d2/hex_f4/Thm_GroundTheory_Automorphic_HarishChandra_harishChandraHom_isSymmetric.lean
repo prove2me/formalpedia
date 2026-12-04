@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f4.Thm_GroundTheory_Automorphic_HarishChandra_harishChandraHom_isSymmetric
 -- name    : GroundTheory.Automorphic.HarishChandra.harishChandraHom_isSymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:55:28.677885+00:00
 -- url     : https://prove2.me/theorems/d2f4e456-6f8a-402b-a8ca-154b1cdf0a27

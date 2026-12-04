@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e7.Thm_Formalism_FourierDecayAlt_P_PBI_gen_ecOp_intertwine
 -- name    : Formalism.FourierDecayAlt.P.PBI.gen_ecOp_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:08:14.794898+00:00
 -- url     : https://prove2.me/theorems/b8e76201-24f0-4f8c-ad85-1e8e0de82686

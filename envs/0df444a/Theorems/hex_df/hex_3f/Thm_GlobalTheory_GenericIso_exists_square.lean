@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3f.Thm_GlobalTheory_GenericIso_exists_square
 -- name    : GlobalTheory.GenericIso.exists_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:43.418815+00:00
 -- url     : https://prove2.me/theorems/df3ff900-5bf5-54b1-9437-d67b160720cd

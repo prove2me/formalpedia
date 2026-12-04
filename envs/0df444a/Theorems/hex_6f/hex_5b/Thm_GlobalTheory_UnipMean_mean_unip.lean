@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5b.Thm_GlobalTheory_UnipMean_mean_unip
 -- name    : GlobalTheory.UnipMean.mean_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:26:10.453157+00:00
 -- url     : https://prove2.me/theorems/6f5bfc98-cbbc-5ddd-8103-bce01b692248

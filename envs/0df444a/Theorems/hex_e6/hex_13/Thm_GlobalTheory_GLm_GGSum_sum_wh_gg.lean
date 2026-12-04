@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_13.Thm_GlobalTheory_GLm_GGSum_sum_wh_gg
 -- name    : GlobalTheory.GLm.GGSum.sum_wh_gg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:40:10.706851+00:00
 -- url     : https://prove2.me/theorems/e613af91-e2c0-54ee-8817-920b37cc6970

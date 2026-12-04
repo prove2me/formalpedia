@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5c.Thm_MinDegST_AddOne_lemma_16_12_k_ge_two
 -- name    : MinDegST.AddOne.lemma_16_12_k_ge_two
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T16:17:19.264958+00:00
 -- url     : https://prove2.me/theorems/ef5c157f-368e-47ae-8d49-facc99780c38

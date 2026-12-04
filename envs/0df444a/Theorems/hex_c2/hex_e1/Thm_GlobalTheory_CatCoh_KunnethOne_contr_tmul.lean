@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e1.Thm_GlobalTheory_CatCoh_KunnethOne_contr_tmul
 -- name    : GlobalTheory.CatCoh.KunnethOne.contr_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:17.328492+00:00
 -- url     : https://prove2.me/theorems/c2e1b85e-9edb-56b4-988d-8c9b58b7db48

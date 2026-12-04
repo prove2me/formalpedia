@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_20.Thm_GlobalTheory_ThA_OrbSq_hs_orbJ
 -- name    : GlobalTheory.ThA.OrbSq.hs_orbJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:57:36.290492+00:00
 -- url     : https://prove2.me/theorems/3b206597-3005-52f8-8576-06e81658f7ed

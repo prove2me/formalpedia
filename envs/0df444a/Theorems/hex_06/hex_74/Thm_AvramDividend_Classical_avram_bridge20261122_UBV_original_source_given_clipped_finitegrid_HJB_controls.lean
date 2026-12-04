@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_74.Thm_AvramDividend_Classical_avram_bridge20261122_UBV_original_source_given_clipped_finitegrid_HJB_controls
 -- name    : AvramDividend.Classical.avram_bridge20261122_UBV_original_source_given_clipped_finitegrid_HJB_controls
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:13:04.846969+00:00
 -- url     : https://prove2.me/theorems/06740f72-9dcc-4a1c-a886-1197cea97e1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ec.Thm_GlobalTheory_Per_AinfComplete_nilpotent_of_not_isUnit
 -- name    : GlobalTheory.Per.AinfComplete.nilpotent_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:12:39.799929+00:00
 -- url     : https://prove2.me/theorems/45ec989f-3569-54f4-810d-94b9ce772540

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ad.Thm_GlobalTheory_nullValue_existsUnique_natural_linear
 -- name    : GlobalTheory.nullValue_existsUnique_natural_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:21:32.071165+00:00
 -- url     : https://prove2.me/theorems/8cadbcd6-269f-5e1b-8bfb-ea16fac38c7c

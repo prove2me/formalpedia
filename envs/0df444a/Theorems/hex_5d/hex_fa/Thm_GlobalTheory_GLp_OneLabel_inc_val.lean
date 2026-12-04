@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fa.Thm_GlobalTheory_GLp_OneLabel_inc_val
 -- name    : GlobalTheory.GLp.OneLabel.inc_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:09:55.210705+00:00
 -- url     : https://prove2.me/theorems/5dfa38c8-4c3c-5991-a191-2e41b9ebfca2

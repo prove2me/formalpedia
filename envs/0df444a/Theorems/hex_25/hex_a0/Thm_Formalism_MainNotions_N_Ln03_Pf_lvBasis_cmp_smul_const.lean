@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a0.Thm_Formalism_MainNotions_N_Ln03_Pf_lvBasis_cmp_smul_const
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvBasis_cmp_smul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:53:41.926058+00:00
 -- url     : https://prove2.me/theorems/25a08d35-0ce6-448f-a758-806c4cf08c5c

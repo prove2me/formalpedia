@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_54.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_measInv_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.measInv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T05:59:59.505926+00:00
 -- url     : https://prove2.me/theorems/10545b0a-fd1f-4109-bbea-b02d439e27bd

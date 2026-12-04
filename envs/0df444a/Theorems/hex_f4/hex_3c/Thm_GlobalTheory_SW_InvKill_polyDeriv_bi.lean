@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3c.Thm_GlobalTheory_SW_InvKill_polyDeriv_bi
 -- name    : GlobalTheory.SW.InvKill.polyDeriv_bi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:44:38.257658+00:00
 -- url     : https://prove2.me/theorems/f43cbf60-688b-56ac-b098-d32ffca2ad52

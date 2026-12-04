@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4e.Thm_Formalism_IndefR_Bridge_ClassPres_linInd
 -- name    : Formalism.IndefR.Bridge.ClassPres.linInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:14:58.512672+00:00
 -- url     : https://prove2.me/theorems/f34eed8d-f339-590c-858f-1eba02103432

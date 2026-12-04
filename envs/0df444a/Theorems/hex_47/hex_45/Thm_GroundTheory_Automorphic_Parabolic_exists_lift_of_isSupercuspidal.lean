@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_45.Thm_GroundTheory_Automorphic_Parabolic_exists_lift_of_isSupercuspidal
 -- name    : GroundTheory.Automorphic.Parabolic.exists_lift_of_isSupercuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:26:14.094423+00:00
 -- url     : https://prove2.me/theorems/47450a4e-5266-5516-8c00-94cc9f285292

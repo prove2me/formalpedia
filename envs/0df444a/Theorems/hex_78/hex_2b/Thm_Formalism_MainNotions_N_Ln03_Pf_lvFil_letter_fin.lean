@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2b.Thm_Formalism_MainNotions_N_Ln03_Pf_lvFil_letter_fin
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvFil_letter_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:58:00.484074+00:00
 -- url     : https://prove2.me/theorems/782b6611-c6b0-5403-b38f-789a716c9e3c

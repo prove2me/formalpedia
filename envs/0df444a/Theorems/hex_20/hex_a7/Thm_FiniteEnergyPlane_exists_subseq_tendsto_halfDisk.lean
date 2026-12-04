@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a7.Thm_FiniteEnergyPlane_exists_subseq_tendsto_halfDisk
 -- name    : FiniteEnergyPlane.exists_subseq_tendsto_halfDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-25T20:34:56.083059+00:00
 -- url     : https://prove2.me/theorems/20a716d1-0739-4766-a655-240087aa5cb0

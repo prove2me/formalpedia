@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a0.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_liftE_smul_mem
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.liftE_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:47:19.920854+00:00
 -- url     : https://prove2.me/theorems/40a0bb99-038a-5a68-bd9a-822d08833cf1

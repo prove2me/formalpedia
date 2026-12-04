@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_69.Thm_GlobalTheory_T_torusExtension_over_completeLocal_dvr
 -- name    : GlobalTheory.T.torusExtension_over_completeLocal_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:50:57.869425+00:00
 -- url     : https://prove2.me/theorems/f269c28d-ab18-5aae-9b68-454fa07bd092

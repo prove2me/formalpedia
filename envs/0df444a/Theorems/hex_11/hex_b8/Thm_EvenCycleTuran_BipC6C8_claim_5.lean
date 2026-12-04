@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b8.Thm_EvenCycleTuran_BipC6C8_claim_5
 -- name    : EvenCycleTuran.BipC6C8.claim_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:10.327127+00:00
 -- url     : https://prove2.me/theorems/11b8dbe2-2cc3-4f0c-8e49-535ef046738a

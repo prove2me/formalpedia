@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7f.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_RatioAlgDep_fce539607ef4
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_RatioAlgDep_fce539607ef4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:52.114826+00:00
 -- url     : https://prove2.me/theorems/da7fc74c-e12e-5256-afbf-46847177b018

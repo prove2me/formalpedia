@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_24.Thm_GlobalTheory_CompanionTheory_TensOne_hK
 -- name    : GlobalTheory.CompanionTheory.TensOne.hK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T21:58:01.264692+00:00
 -- url     : https://prove2.me/theorems/7d247280-00b5-574a-ab22-37015a6e2de8

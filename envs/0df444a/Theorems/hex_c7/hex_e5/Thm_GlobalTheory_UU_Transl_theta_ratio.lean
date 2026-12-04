@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e5.Thm_GlobalTheory_UU_Transl_theta_ratio
 -- name    : GlobalTheory.UU.Transl.theta_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:03.482752+00:00
 -- url     : https://prove2.me/theorems/c7e5f316-bbf8-5171-98b0-bbbdd7f88448

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3e.Thm_GlobalTheory_T_harishChandraSeriesCentralIdempotent_ne_zero
 -- name    : GlobalTheory.T.harishChandraSeriesCentralIdempotent_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:25.236723+00:00
 -- url     : https://prove2.me/theorems/3e3e6401-440e-5c6f-8f0b-74fc91614b47

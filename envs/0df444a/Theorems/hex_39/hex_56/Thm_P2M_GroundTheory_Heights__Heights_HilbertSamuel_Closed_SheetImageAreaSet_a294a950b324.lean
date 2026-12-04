@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_56.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_SheetImageAreaSet_a294a950b324
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_SheetImageAreaSet_a294a950b324
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:12:23.684059+00:00
 -- url     : https://prove2.me/theorems/3956efe3-daaf-53f1-8e1f-e4a9778ad150

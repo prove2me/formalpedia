@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_65.Thm_P2M_Formalism_MainNotions_S_Pv_LemmaJ_exists_orbQuot__9166c5fefa2c
 -- name    : P2M_Formalism_MainNotions_S_Pv_LemmaJ_exists_orbQuot__9166c5fefa2c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T13:55:50.219562+00:00
 -- url     : https://prove2.me/theorems/a065a711-cd6a-5bb6-9855-523f703a624f

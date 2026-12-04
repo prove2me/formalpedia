@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_93.Thm_GlobalTheory_AbLaw_exists_h1Zero_tw_of_veryAmpleBy
 -- name    : GlobalTheory.AbLaw.exists_h1Zero_tw_of_veryAmpleBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:37:27.926829+00:00
 -- url     : https://prove2.me/theorems/8593b696-8bca-5f7d-9846-cfc624f912ca

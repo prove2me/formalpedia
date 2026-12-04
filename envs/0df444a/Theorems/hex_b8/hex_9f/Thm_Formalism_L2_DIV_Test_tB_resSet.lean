@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9f.Thm_Formalism_L2_DIV_Test_tB_resSet
 -- name    : Formalism.L2.DIV.Test.tB_resSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:57:16.762157+00:00
 -- url     : https://prove2.me/theorems/b89f13b3-1405-59e4-883e-d04c1b126176

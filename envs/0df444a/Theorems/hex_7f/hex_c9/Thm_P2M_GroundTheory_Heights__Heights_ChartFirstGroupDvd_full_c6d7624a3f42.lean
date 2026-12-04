@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c9.Thm_P2M_GroundTheory_Heights__Heights_ChartFirstGroupDvd_full_c6d7624a3f42
 -- name    : P2M_GroundTheory_Heights__Heights_ChartFirstGroupDvd_full_c6d7624a3f42
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:33:00.678445+00:00
 -- url     : https://prove2.me/theorems/7fc97970-b55f-5501-ab61-89e51e65178a

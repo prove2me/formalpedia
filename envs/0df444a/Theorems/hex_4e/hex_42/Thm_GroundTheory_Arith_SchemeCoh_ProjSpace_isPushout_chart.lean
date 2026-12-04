@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_42.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_isPushout_chart
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.isPushout_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:35:36.265488+00:00
 -- url     : https://prove2.me/theorems/4e42bcca-4458-43ea-8e30-bdda58af25ed

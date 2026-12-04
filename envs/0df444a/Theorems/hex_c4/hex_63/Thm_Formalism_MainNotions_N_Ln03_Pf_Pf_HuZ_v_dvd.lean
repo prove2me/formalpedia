@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_63.Thm_Formalism_MainNotions_N_Ln03_Pf_Pf_HuZ_v_dvd
 -- name    : Formalism.MainNotions.N.Ln03.Pf.Pf_HuZ_v_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:55:51.893366+00:00
 -- url     : https://prove2.me/theorems/c463db81-a0df-50c4-9978-20a3ada4ce3c

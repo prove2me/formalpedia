@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_real_lattice_bound_le_two
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:24:18.638861+00:00
 -- url     : https://prove2.me/theorems/29805b06-e1b3-465b-834e-84c7bb98a297

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_04.Thm_P2M_GlobalTheory_T_nonempty_torusExtension_of_surjective_points__5b4d36b98e8e
 -- name    : P2M_GlobalTheory_T_nonempty_torusExtension_of_surjective_points__5b4d36b98e8e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:11:04.171838+00:00
 -- url     : https://prove2.me/theorems/4b0401dc-87ba-5ff3-b380-1af9209e2406

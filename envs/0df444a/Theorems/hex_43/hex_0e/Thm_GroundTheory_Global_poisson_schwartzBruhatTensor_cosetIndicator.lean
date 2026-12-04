@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0e.Thm_GroundTheory_Global_poisson_schwartzBruhatTensor_cosetIndicator
 -- name    : GroundTheory.Global.poisson_schwartzBruhatTensor_cosetIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:53:17.746751+00:00
 -- url     : https://prove2.me/theorems/430e9609-3285-4510-b824-83402273290a

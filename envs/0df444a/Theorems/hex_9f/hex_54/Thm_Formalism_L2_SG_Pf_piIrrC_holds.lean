@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_54.Thm_Formalism_L2_SG_Pf_piIrrC_holds
 -- name    : Formalism.L2.SG.Pf.piIrrC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:22.173544+00:00
 -- url     : https://prove2.me/theorems/9f54a8e5-ac3c-549a-9f80-a03ce8db9210

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_36.Thm_Formalism_MainNotions_Gaps_LevGap_latT_index
 -- name    : Formalism.MainNotions.Gaps.LevGap.latT_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:41:00.364419+00:00
 -- url     : https://prove2.me/theorems/35369763-e0ff-59a4-91bb-b4ca3c0e1f05

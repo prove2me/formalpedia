@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumHMMR.eq_17
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Jesko
 -- created : 2026-11-13T20:44:54.451801+00:00
 -- url     : https://prove2.me/submissions/d3d879fd-30d3-42ee-aaf2-3226d29236f3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.Matrix.Spectrum
 import Mathlib.Analysis.Matrix.PosDef

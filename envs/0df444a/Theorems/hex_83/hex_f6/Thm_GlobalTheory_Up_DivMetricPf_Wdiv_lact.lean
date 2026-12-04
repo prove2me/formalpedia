@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f6.Thm_GlobalTheory_Up_DivMetricPf_Wdiv_lact
 -- name    : GlobalTheory.Up.DivMetricPf.Wdiv_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T15:50:42.188819+00:00
 -- url     : https://prove2.me/theorems/83f6bda7-33d5-4446-83e7-e1c7cfa13638

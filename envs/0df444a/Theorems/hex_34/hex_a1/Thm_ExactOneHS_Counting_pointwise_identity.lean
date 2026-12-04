@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a1.Thm_ExactOneHS_Counting_pointwise_identity
 -- name    : ExactOneHS.Counting.pointwise_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:13:03.188284+00:00
 -- url     : https://prove2.me/theorems/34a175a3-9bc7-4c55-b21f-b71a26394af0

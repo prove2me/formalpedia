@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5f.Thm_Formalism_FourierDecayAlt_P_PBN_lifted_m
 -- name    : Formalism.FourierDecayAlt.P.PBN.lifted_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:57:50.340721+00:00
 -- url     : https://prove2.me/theorems/e75fd456-3d90-5749-aefa-4ea91d4b805f

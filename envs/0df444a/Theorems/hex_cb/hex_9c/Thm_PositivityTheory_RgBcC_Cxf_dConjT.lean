@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9c.Thm_PositivityTheory_RgBcC_Cxf_dConjT
 -- name    : PositivityTheory.RgBcC.Cxf.dConjT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:06:08.169084+00:00
 -- url     : https://prove2.me/theorems/cb9c22cd-19ce-5352-bbb0-b01357cbd989

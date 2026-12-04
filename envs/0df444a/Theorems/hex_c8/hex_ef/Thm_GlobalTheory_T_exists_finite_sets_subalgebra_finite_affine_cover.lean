@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ef.Thm_GlobalTheory_T_exists_finite_sets_subalgebra_finite_affine_cover
 -- name    : GlobalTheory.T.exists_finite_sets_subalgebra_finite_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T20:35:38.998228+00:00
 -- url     : https://prove2.me/theorems/c8ef0e5d-882c-4206-8786-0a677a395332

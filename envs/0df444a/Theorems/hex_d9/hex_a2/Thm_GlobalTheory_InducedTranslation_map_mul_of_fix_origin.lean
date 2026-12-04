@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a2.Thm_GlobalTheory_InducedTranslation_map_mul_of_fix_origin
 -- name    : GlobalTheory.InducedTranslation.map_mul_of_fix_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:13.784607+00:00
 -- url     : https://prove2.me/theorems/d9a27c5e-c4a7-58ae-98f2-fe9e29526bb2

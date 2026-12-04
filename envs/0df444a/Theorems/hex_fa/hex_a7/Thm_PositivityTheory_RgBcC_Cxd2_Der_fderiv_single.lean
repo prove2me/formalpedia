@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a7.Thm_PositivityTheory_RgBcC_Cxd2_Der_fderiv_single
 -- name    : PositivityTheory.RgBcC.Cxd2.Der.fderiv_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:01:47.659448+00:00
 -- url     : https://prove2.me/theorems/faa70f58-f6d5-5473-9812-da22cb0d4dd4

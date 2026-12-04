@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0b.Thm_GlobalTheory_HermHom_form_eq
 -- name    : GlobalTheory.HermHom.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:06.437566+00:00
 -- url     : https://prove2.me/theorems/e40b7829-5e84-5cd6-bd9d-68356c36cf57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c0.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveVertPointChart_proof_04c21ec01d6b
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveVertPointChart_proof_04c21ec01d6b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T12:58:49.685212+00:00
 -- url     : https://prove2.me/theorems/95c017db-f4a8-55bb-b588-b15522da7d2e

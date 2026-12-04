@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6d.Thm_Kyprianou_Ch07_heavyTailRuinAsymptoticAllParts
 -- name    : Kyprianou.Ch07.heavyTailRuinAsymptoticAllParts
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:54:59.764577+00:00
 -- url     : https://prove2.me/theorems/356dccb0-7890-47ae-8c8c-17297f2edcfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_FourB_flagPs_smul_f31e9d73e759
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_flagPs_smul_f31e9d73e759
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:45:49.7896+00:00
 -- url     : https://prove2.me/theorems/60cbb397-968c-4dc4-9ddd-30f20619e81e

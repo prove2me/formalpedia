@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_43.Thm_Formalism_FourierDecayAlt_P_sites_admissible
 -- name    : Formalism.FourierDecayAlt.P.sites_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:12:28.917675+00:00
 -- url     : https://prove2.me/theorems/0943768f-14de-5f04-9dc5-7ce78ee82985

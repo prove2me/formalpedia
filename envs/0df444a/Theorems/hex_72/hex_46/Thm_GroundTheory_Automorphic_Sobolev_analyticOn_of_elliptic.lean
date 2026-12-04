@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_46.Thm_GroundTheory_Automorphic_Sobolev_analyticOn_of_elliptic
 -- name    : GroundTheory.Automorphic.Sobolev.analyticOn_of_elliptic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T12:59:21.441583+00:00
 -- url     : https://prove2.me/theorems/72468db5-64ce-55e3-bc34-f2a423e738d9

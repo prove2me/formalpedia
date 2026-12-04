@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_03.Thm_GlobalTheory_T_tensor_lift_kernel_mod_prime
 -- name    : GlobalTheory.T.tensor_lift_kernel_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T22:41:24.423137+00:00
 -- url     : https://prove2.me/theorems/44031dfe-77e3-468b-a7b4-fb5a483c21c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_51.Thm_GlobalTheory_CuspRep_ParLaws_invRevT_eq
 -- name    : GlobalTheory.CuspRep.ParLaws.invRevT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:02.158789+00:00
 -- url     : https://prove2.me/theorems/3e51380b-074d-5d8a-beab-e0496fa0ed00

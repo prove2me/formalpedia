@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FrobeniusCharacterFormula_full_d57cb132c1c2
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FrobeniusCharacterFormula_full_d57cb132c1c2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:09:48.347802+00:00
 -- url     : https://prove2.me/theorems/fbc70514-b6a0-59d2-bb03-24970ab6a83a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_9c.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_symmetric_dims
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_symmetric_dims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:50:34.331157+00:00
 -- url     : https://prove2.me/theorems/0d9c371e-9f72-5abe-8269-a6f3358c3cf8

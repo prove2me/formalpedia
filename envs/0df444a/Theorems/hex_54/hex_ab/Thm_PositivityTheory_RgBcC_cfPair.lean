@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ab.Thm_PositivityTheory_RgBcC_cfPair
 -- name    : PositivityTheory.RgBcC.cfPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:08:23.841955+00:00
 -- url     : https://prove2.me/theorems/54ab73f3-aa01-5a6b-a10d-3ff2fad93d2f

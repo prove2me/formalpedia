@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7e.Thm_GlobalTheory_DoubleCosetComm_theta_inv
 -- name    : GlobalTheory.DoubleCosetComm.theta_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:53.252497+00:00
 -- url     : https://prove2.me/theorems/0f7e86fb-0d61-5de4-ab72-ecba4c414f7c

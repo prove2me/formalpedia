@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_53.Thm_GlobalTheory_Orb_repOp_smul_measure
 -- name    : GlobalTheory.Orb.repOp_smul_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:37.570645+00:00
 -- url     : https://prove2.me/theorems/84539968-dfa8-5ad5-9ce4-ab6242dc2019

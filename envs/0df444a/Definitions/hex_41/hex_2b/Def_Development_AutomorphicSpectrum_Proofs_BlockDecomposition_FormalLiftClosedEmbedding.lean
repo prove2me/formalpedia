@@ -1,0 +1,59 @@
+-- Prove2me | Definitions.hex_41.hex_2b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FormalLiftClosedEmbedding
+-- name    : Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FormalLiftClosedEmbedding
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-03T21:00:41.563839+00:00
+-- url     : https://prove2.me/theorems/412bc8c5-e50b-5de1-a854-3bb19052d0b7
+-- title:
+--   Formal Lift Closed Embedding
+-- statement:
+--   Definitions and structural lemmas for Formal Lift Closed Embedding, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/FormalLiftClosedEmbedding.lean
+
+import Mathlib
+import Definitions.hex_2e.hex_3a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SubPairRight
+import Definitions.hex_9f.hex_5e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningAffinePreimageStatement
+import Definitions.hex_58.hex_87.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningCechCoverCompatible
+import Definitions.hex_a6.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningCechRestrictionCommutesStatement
+import Definitions.hex_0f.hex_fc.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningTwistedSectionTransition
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory GlobalTheory.AbLaw PositivityTheory.FormalThickening
+open GlobalTheory.ProjSpace GlobalTheory.QCoh.Qcqs GlobalTheory.Cartier GlobalTheory.CompanionTheory.FormalAlg GlobalTheory.CompanionTheory.FormalAlg.Lift
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.CompanionTheory.FormalAlg.Lift
+section Shift
+variable {ι R : Type} [CommRing R] {A : ℤ → Type} [∀ n, AddCommGroup (A n)] [∀ n, Module R (A n)]
+  {x : ι → ∀ n, A n →ₗ[R] A (n + 1)} (hx : OperatorsCommute x)
+end Shift
+section Chart
+variable {X : Scheme.{0}} {R : Type} [CommRing R] (f : X ⟶ Spec (CommRingCat.of R)) {N : LB X}
+  (d : ℤ) {V : X.Opens} {ι : Type}
+end Chart
+section Step
+variable (R : Type) [CommRing R] (I : Ideal R) (Y : ∀ e : ℕ, Over (Spec (CommRingCat.of (R ⧸ I ^ (e + 1)))))
+  (β : ∀ e, (Y e).left ⟶ (Y (e + 1)).left)
+  (hβ : ∀ e, IsPullback (β e) (Y e).hom (Y (e + 1)).hom (thickTrans R I e))
+  (N : ∀ e, LB (Y e).left) (v : ∀ e, LB.Iso (N e) ((N (e + 1)).pull (β e)))
+  (hN : ∀ e, (N e).IsLB ∧ (v e).IsGen) (d : ℤ) {ι : Type}
+  (D : ∀ e, Finset ι → (Y e).left.Opens) (hDβ : ∀ e S, β e ⁻¹ᵁ D (e + 1) S = D e S)
+  (S : Finset ι) (hDa : ∀ e, IsAffineOpen (D e S))
+  (sh : ∀ e (_ : ι), SecOn (pw (N e) d) (D e S))
+  (hshp : ∀ e j, red I Y N D β hβ v hN (fun e S => (hDβ e S).ge) d e S (SecOnR.of _ _ _ (sh (e + 1) j)) =
+    SecOnR.of _ _ _ (sh e j))
+  (hc : ∀ e, OperatorsCommute (ι := ι) (R := R) (A := fun t => Tm I Y N D d e t S)
+    fun j t => mulT I Y N D d e t S (sh e j))
+end Step
+end GlobalTheory.CompanionTheory.FormalAlg.Lift
+
+

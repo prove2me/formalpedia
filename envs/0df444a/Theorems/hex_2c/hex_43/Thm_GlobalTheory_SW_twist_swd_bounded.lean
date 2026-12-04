@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_43.Thm_GlobalTheory_SW_twist_swd_bounded
 -- name    : GlobalTheory.SW.twist_swd_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:26:12.302494+00:00
 -- url     : https://prove2.me/theorems/2c436849-38fc-4b3f-aedd-9209ceb28729

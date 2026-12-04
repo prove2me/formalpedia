@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9c.Thm_GlobalTheory_SphJet_ps_exp_pos_bound_analytic
 -- name    : GlobalTheory.SphJet.ps_exp_pos_bound_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:05:58.298663+00:00
 -- url     : https://prove2.me/theorems/f19cf90d-10ab-5795-9980-252600d387bc

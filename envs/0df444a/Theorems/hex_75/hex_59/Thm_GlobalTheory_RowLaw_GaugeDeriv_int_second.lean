@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_59.Thm_GlobalTheory_RowLaw_GaugeDeriv_int_second
 -- name    : GlobalTheory.RowLaw.GaugeDeriv.int_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T05:20:48.362948+00:00
 -- url     : https://prove2.me/theorems/75594ff9-6aba-4310-aef2-e29d81898f6c

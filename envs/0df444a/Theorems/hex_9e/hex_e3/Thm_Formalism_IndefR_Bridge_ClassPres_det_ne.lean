@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e3.Thm_Formalism_IndefR_Bridge_ClassPres_det_ne
 -- name    : Formalism.IndefR.Bridge.ClassPres.det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:55:22.033152+00:00
 -- url     : https://prove2.me/theorems/9ee35d8d-1736-5239-b5dc-0fc2d01f7ad9

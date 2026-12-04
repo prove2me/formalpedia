@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_92.Thm_QuantumLTF_Majority_odd_exact_to_bounded_dual_log_cost
 -- name    : QuantumLTF.Majority.odd_exact_to_bounded_dual_log_cost
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-11-17T00:19:05.904609+00:00
 -- url     : https://prove2.me/theorems/06920bf9-a2e2-45c2-a47a-07dc55768fd0

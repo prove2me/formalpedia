@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d2.Thm_GlobalTheory_IntegralCombination_sum_eq_zero
 -- name    : GlobalTheory.IntegralCombination.sum_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:44.33754+00:00
 -- url     : https://prove2.me/theorems/68d207d3-b209-5037-8538-55ebf58dfbb3

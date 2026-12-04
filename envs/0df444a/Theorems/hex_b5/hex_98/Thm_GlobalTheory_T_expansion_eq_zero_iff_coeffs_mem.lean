@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_98.Thm_GlobalTheory_T_expansion_eq_zero_iff_coeffs_mem
 -- name    : GlobalTheory.T.expansion_eq_zero_iff_coeffs_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:56:50.656273+00:00
 -- url     : https://prove2.me/theorems/b59874af-597f-52f4-aac0-96669b3afe4f

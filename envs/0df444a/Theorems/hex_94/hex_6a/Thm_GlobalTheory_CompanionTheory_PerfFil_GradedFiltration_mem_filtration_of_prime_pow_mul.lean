@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6a.Thm_GlobalTheory_CompanionTheory_PerfFil_GradedFiltration_mem_filtration_of_prime_pow_mul
 -- name    : GlobalTheory.CompanionTheory.PerfFil.GradedFiltration.mem_filtration_of_prime_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:08:00.459305+00:00
 -- url     : https://prove2.me/theorems/946a2a45-b630-5a9f-813f-6db9ccd5cc34

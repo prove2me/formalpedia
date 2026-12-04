@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e0.Thm_GlobalTheory_ProjSelf_exists_pair
 -- name    : GlobalTheory.ProjSelf.exists_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:19:10.301058+00:00
 -- url     : https://prove2.me/theorems/f9e0c3d0-f4e0-5b53-9c7a-807e9c57499a

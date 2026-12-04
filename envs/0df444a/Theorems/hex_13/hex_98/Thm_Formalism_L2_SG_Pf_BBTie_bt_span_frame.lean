@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_98.Thm_Formalism_L2_SG_Pf_BBTie_bt_span_frame
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_span_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:58:22.888089+00:00
 -- url     : https://prove2.me/theorems/1398c1a4-002b-5700-9e9e-f9d1bd292700

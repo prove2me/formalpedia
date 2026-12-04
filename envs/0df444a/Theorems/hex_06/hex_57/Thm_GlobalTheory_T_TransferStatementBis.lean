@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_57.Thm_GlobalTheory_T_TransferStatementBis
 -- name    : GlobalTheory.T.TransferStatementBis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:26:20.570049+00:00
 -- url     : https://prove2.me/theorems/0657ed4c-b73b-44d9-b9ae-85bf53eb995f

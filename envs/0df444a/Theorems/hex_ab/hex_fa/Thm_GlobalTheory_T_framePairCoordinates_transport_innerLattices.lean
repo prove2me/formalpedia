@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fa.Thm_GlobalTheory_T_framePairCoordinates_transport_innerLattices
 -- name    : GlobalTheory.T.framePairCoordinates_transport_innerLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T06:15:41.259072+00:00
 -- url     : https://prove2.me/theorems/abfa537a-5213-4d91-9644-567aa98b4811

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_6c.Thm_GlobalTheory_CompanionTheory_CTFin_QdetCoeff_qdet_shift_coeff
 -- name    : GlobalTheory.CompanionTheory.CTFin.QdetCoeff.qdet_shift_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:15:16.750215+00:00
 -- url     : https://prove2.me/theorems/e96c3c4e-103d-5e47-858e-b70a584d5b23

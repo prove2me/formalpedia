@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d4.Thm_GlobalTheory_CompanionTheory_AdeleModule_distribHaarChar_principal
 -- name    : GlobalTheory.CompanionTheory.AdeleModule.distribHaarChar_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:21:48.68838+00:00
 -- url     : https://prove2.me/theorems/1bd49c22-5bec-437a-ae59-eb7b0dd11b16

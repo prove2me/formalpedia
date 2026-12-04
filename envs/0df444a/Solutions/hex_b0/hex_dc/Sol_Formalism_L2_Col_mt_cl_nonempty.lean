@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for Formalism.L2.Col.mt_cl_nonempty
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T10:38:20.561126+00:00
+-- url     : https://prove2.me/submissions/4f8ad92b-2a07-4107-87ea-4e34eb2a795c
+
+import Mathlib
+import Definitions.hex_ba.hex_73.Def_Formalism_LocalToGlobal_Columns_RowForms
+import Definitions.hex_5c.hex_f4.Def_Formalism_LocalToGlobal_Columns_GSetLemmas
+import Definitions.hex_b8.hex_35.Def_Formalism_LocalToGlobal_Columns_CoefColLemmas
+import Definitions.hex_4a.hex_f4.Def_Formalism_LocalToGlobal_Columns_ColFormsLemmas
+import Definitions.hex_df.hex_2d.Def_Formalism_LocalToGlobal_Columns_RowFormsLemmas
+import Theorems.hex_ac.hex_a4.Thm_Formalism_L2_Col_nV_pos
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Module
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.DivisionValues
+variable {X : Fields} {Pr : Primes X} {R : Ranks} (W : Wts X Pr.Word R) (Ch : Chars X Pr R.m)
+  (sel : HeightOneSpectrum (𝓞 X.F) → HeightOneSpectrum (𝓞 X.E)) {S : Set ℕ} (mu : Tup X.F X.E X.K S)
+namespace Formalism.L2.Col
+theorem _root_.solution (P : LevFam X.E X.K R.r Pr.vGs) (j : ℕ) : Nonempty (mtGSD W Ch sel mu P j).Cl :=
+  have : NeZero R.nV := ⟨(nV_pos R).ne'⟩
+  ⟨(mtGSD W Ch sel mu P j).cls (DecoSet.base X.E R.nV ∅ (rowSG Pr sel mu))⟩
+end Formalism.L2.Col

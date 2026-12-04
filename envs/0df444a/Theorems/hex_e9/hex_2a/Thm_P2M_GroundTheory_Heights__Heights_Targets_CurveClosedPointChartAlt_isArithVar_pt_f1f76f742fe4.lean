@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2a.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveClosedPointChartAlt_isArithVar_pt_f1f76f742fe4
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveClosedPointChartAlt_isArithVar_pt_f1f76f742fe4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:02:41.897153+00:00
 -- url     : https://prove2.me/theorems/e92a340b-74be-5a8c-9a78-053c95c22575

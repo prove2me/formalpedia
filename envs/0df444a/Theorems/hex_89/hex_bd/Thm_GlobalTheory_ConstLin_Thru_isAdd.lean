@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_bd.Thm_GlobalTheory_ConstLin_Thru_isAdd
 -- name    : GlobalTheory.ConstLin.Thru.isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:12:34.759718+00:00
 -- url     : https://prove2.me/theorems/89bd187a-c60e-50f0-89d6-f901e42b00f6

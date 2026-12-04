@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_99.Thm_GlobalTheory_Cohom_exists_finite_projective_complex_cechLB
 -- name    : GlobalTheory.Cohom.exists_finite_projective_complex_cechLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T10:06:58.417798+00:00
 -- url     : https://prove2.me/theorems/c299f80e-2ae1-49d5-b353-31b81788a30a

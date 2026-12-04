@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0e.Thm_GRH_primitive_dirichlet_grids_outside_character_moments
 -- name    : GRH.primitive_dirichlet_grids_outside_character_moments
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-26T17:22:10.289279+00:00
 -- url     : https://prove2.me/theorems/dd0e053a-d042-4f4a-80d9-5e7a0bcc4ee8

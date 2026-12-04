@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4c.Thm_GlobalTheory_SpreadAb_grpObj_of_dominant
 -- name    : GlobalTheory.SpreadAb.grpObj_of_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:16:17.558397+00:00
 -- url     : https://prove2.me/theorems/474c18a6-be62-5045-bf69-ce2586e20748

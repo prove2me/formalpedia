@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9e.Thm_GlobalTheory_T_doublingIntegral_jointHarmonic_pos
 -- name    : GlobalTheory.T.doublingIntegral_jointHarmonic_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:15:16.712461+00:00
 -- url     : https://prove2.me/theorems/969e54c8-8ab8-5243-8fd0-30f77b0a3280

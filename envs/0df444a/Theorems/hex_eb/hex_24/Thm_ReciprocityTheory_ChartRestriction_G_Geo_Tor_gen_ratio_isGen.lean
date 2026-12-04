@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_24.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_gen_ratio_isGen
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.gen_ratio_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:17:54.932268+00:00
 -- url     : https://prove2.me/theorems/eb24f974-187f-4484-ab2d-ca0d89228cea

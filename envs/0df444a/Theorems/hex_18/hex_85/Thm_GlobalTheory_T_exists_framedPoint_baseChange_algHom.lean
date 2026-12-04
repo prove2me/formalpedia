@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_85.Thm_GlobalTheory_T_exists_framedPoint_baseChange_algHom
 -- name    : GlobalTheory.T.exists_framedPoint_baseChange_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:23.271017+00:00
 -- url     : https://prove2.me/theorems/18853dc2-bca4-5ffe-888f-9496b8b2b3ae

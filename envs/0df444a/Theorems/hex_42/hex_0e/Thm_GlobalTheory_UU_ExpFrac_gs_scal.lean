@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0e.Thm_GlobalTheory_UU_ExpFrac_gs_scal
 -- name    : GlobalTheory.UU.ExpFrac.gs_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:01:58.458765+00:00
 -- url     : https://prove2.me/theorems/420e625b-2e50-5188-a4ae-c5c893d7d0c6

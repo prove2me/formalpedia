@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_54.Thm_Formalism_IndefR_Fin_PDB_finite_part_finite_embedding
 -- name    : Formalism.IndefR.Fin.PDB.finite_part_finite_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:08:32.870715+00:00
 -- url     : https://prove2.me/theorems/fc54d6d2-b1ef-557f-bc1b-b2b2306537b7

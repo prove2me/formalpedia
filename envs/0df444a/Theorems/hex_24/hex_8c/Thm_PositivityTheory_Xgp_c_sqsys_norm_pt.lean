@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8c.Thm_PositivityTheory_Xgp_c_sqsys_norm_pt
 -- name    : PositivityTheory.Xgp.c_sqsys.norm_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T03:55:35.192578+00:00
 -- url     : https://prove2.me/theorems/248c0461-8837-58b5-a4ff-739a5404e9f0

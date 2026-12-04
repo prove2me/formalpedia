@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1b.Thm_GlobalTheory_KaIndep_exists_framed
 -- name    : GlobalTheory.KaIndep.exists_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:12:39.528965+00:00
 -- url     : https://prove2.me/theorems/de1b47eb-a7c7-5486-9d83-1b1a115a7118

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_99.Thm_Gp91_GlobalTheory_ComplexifiedAction_complexified_action
 -- name    : Gp91.GlobalTheory.ComplexifiedAction.complexified_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T00:06:19.841044+00:00
 -- url     : https://prove2.me/theorems/85996d02-21ef-5dc4-a1a7-5917133282c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4e.Thm_CompanionTheory_rg_gu_whit_whitLeOne_of_dict
 -- name    : CompanionTheory.rg.gu.whit.whitLeOne_of_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:09:05.317144+00:00
 -- url     : https://prove2.me/theorems/f44ec478-64af-5b03-bf35-16d73437a8a8

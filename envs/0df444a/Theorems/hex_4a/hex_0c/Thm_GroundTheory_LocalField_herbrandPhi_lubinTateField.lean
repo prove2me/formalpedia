@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0c.Thm_GroundTheory_LocalField_herbrandPhi_lubinTateField
 -- name    : GroundTheory.LocalField.herbrandPhi_lubinTateField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:20:07.931868+00:00
 -- url     : https://prove2.me/theorems/4a0cc973-e440-5a73-93b7-473fbb08fb64

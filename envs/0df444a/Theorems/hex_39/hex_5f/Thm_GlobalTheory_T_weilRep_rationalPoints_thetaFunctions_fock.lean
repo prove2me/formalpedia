@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5f.Thm_GlobalTheory_T_weilRep_rationalPoints_thetaFunctions_fock
 -- name    : GlobalTheory.T.weilRep_rationalPoints_thetaFunctions_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:12:07.224475+00:00
 -- url     : https://prove2.me/theorems/395f852d-c3da-5fae-b089-763b63639ff5

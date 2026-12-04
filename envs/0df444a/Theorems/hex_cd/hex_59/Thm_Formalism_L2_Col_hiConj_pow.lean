@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_59.Thm_Formalism_L2_Col_hiConj_pow
 -- name    : Formalism.L2.Col.hiConj_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:00.883072+00:00
 -- url     : https://prove2.me/theorems/cd594d6d-49b7-5fdc-8d19-10e67b4c7bfd

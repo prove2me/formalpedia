@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a0.Thm_GlobalTheory_T_exists_regularRep_besselBigCellVector_eq_bessel
 -- name    : GlobalTheory.T.exists_regularRep_besselBigCellVector_eq_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:08:57.982399+00:00
 -- url     : https://prove2.me/theorems/6da01a8a-5df4-5c3b-81df-f9730772f743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_20.Thm_Formalism_L2_SG_Pf_AtPt_ptMat_transpose
 -- name    : Formalism.L2.SG.Pf.AtPt.ptMat_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:11.30458+00:00
 -- url     : https://prove2.me/theorems/c3204b26-ef1c-5f8b-bc92-439b8f7b55be

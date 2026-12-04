@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3e.Thm_GlobalTheory_ThetaNu_exists_isActOf
 -- name    : GlobalTheory.ThetaNu.exists_isActOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:12.708642+00:00
 -- url     : https://prove2.me/theorems/e43e1238-f012-5781-9e5d-90457b8660dd

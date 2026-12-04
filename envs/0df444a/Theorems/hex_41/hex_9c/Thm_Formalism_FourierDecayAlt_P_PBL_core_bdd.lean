@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9c.Thm_Formalism_FourierDecayAlt_P_PBL_core_bdd
 -- name    : Formalism.FourierDecayAlt.P.PBL.core_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:04:01.601568+00:00
 -- url     : https://prove2.me/theorems/419c6b1c-1a06-52d1-aac6-eef860d37b38

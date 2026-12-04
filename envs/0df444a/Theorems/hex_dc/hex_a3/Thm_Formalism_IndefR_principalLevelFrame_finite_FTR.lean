@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a3.Thm_Formalism_IndefR_principalLevelFrame_finite_FTR
 -- name    : Formalism.IndefR.principalLevelFrame.finite_FTR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:33:28.014485+00:00
 -- url     : https://prove2.me/theorems/dca37017-abcd-59a8-b9b4-276c7cabd1de

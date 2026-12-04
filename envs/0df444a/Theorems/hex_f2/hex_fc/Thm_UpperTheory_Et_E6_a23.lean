@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_fc.Thm_UpperTheory_Et_E6_a23
 -- name    : UpperTheory.Et.E6.a23
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:53:21.84891+00:00
 -- url     : https://prove2.me/theorems/f2fccf18-a1db-5b83-9c8a-fff6e84f18b8

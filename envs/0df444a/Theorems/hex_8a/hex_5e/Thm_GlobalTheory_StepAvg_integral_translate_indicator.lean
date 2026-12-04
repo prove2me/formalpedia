@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5e.Thm_GlobalTheory_StepAvg_integral_translate_indicator
 -- name    : GlobalTheory.StepAvg.integral_translate_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T22:10:04.929725+00:00
 -- url     : https://prove2.me/theorems/8a5e5af3-3174-4b6d-9859-91ce28dcb6df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_54.Thm_GlobalTheory_MemLoc_gauss_ne_zero
 -- name    : GlobalTheory.MemLoc.gauss_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:55.16244+00:00
 -- url     : https://prove2.me/theorems/08541a7c-09f6-562a-b623-804a677ffbea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5a.Thm_GlobalTheory_GLq_HcClass_cnd_iff
 -- name    : GlobalTheory.GLq.HcClass.cnd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:27.502048+00:00
 -- url     : https://prove2.me/theorems/925ae341-a471-574e-88fb-e42558d71a40

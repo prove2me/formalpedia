@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f4.Thm_GlobalTheory_T_oddness_condition_holds
 -- name    : GlobalTheory.T.oddness_condition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:45:27.774071+00:00
 -- url     : https://prove2.me/theorems/4df4cd26-759c-53dd-b3d5-ddacccfcbc2f

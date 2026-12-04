@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b7.Thm_GlobalTheory_T_thickSet_density_le_inv_four_Lw
 -- name    : GlobalTheory.T.thickSet_density_le_inv_four_Lw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:54:27.379076+00:00
 -- url     : https://prove2.me/theorems/c7b7074a-3c36-4330-b523-98968fd70a76

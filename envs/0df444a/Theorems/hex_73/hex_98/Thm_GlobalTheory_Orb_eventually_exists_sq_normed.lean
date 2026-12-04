@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_98.Thm_GlobalTheory_Orb_eventually_exists_sq_normed
 -- name    : GlobalTheory.Orb.eventually_exists_sq_normed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:55.541258+00:00
 -- url     : https://prove2.me/theorems/7398dbd9-0696-5b47-9ab6-3cd1c944d902

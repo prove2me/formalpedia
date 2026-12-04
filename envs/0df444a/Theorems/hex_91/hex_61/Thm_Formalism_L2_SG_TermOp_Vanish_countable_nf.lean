@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_61.Thm_Formalism_L2_SG_TermOp_Vanish_countable_nf
 -- name    : Formalism.L2.SG.TermOp.Vanish.countable_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:36.195567+00:00
 -- url     : https://prove2.me/theorems/916137f7-46b5-5340-812f-68f7b3c6f90f

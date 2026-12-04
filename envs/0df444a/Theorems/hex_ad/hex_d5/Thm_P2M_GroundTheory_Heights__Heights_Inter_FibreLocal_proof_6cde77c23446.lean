@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d5.Thm_P2M_GroundTheory_Heights__Heights_Inter_FibreLocal_proof_6cde77c23446
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_FibreLocal_proof_6cde77c23446
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T12:22:55.677134+00:00
 -- url     : https://prove2.me/theorems/add590bf-cc9a-5898-9e65-8e6210244eaa

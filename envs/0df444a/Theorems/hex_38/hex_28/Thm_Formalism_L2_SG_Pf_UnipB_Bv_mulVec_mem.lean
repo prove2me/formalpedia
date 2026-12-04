@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_28.Thm_Formalism_L2_SG_Pf_UnipB_Bv_mulVec_mem
 -- name    : Formalism.L2.SG.Pf.UnipB.Bv_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:14.948184+00:00
 -- url     : https://prove2.me/theorems/38284681-3660-56f2-8da1-d6647e624556

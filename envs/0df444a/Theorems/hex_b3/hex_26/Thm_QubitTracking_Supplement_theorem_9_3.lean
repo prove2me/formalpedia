@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_26.Thm_QubitTracking_Supplement_theorem_9_3
 -- name    : QubitTracking.Supplement.theorem_9_3
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-16T00:16:17.71352+00:00
 -- url     : https://prove2.me/theorems/b32654ca-bbbf-4498-b40c-cc9c536feb84

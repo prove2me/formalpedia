@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a8.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pieriDual
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.pieriDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:46:37.061079+00:00
 -- url     : https://prove2.me/theorems/0da81e52-e006-5544-af0c-f4dde0323947

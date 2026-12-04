@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_20.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchRootOfUnityBialternant_full_abe2801d1258
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchRootOfUnityBialternant_full_abe2801d1258
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:12:32.819019+00:00
 -- url     : https://prove2.me/theorems/8120313e-874b-4838-8e1b-7ae2043ffdb8

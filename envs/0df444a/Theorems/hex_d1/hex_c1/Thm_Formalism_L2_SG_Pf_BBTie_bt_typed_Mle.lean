@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c1.Thm_Formalism_L2_SG_Pf_BBTie_bt_typed_Mle
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_typed_Mle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:57:54.33943+00:00
 -- url     : https://prove2.me/theorems/d1c176a4-8997-596a-8b8e-ea5fcc64726f

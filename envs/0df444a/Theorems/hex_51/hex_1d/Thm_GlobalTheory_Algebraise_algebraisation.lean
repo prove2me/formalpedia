@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1d.Thm_GlobalTheory_Algebraise_algebraisation
 -- name    : GlobalTheory.Algebraise.algebraisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:50:31.267155+00:00
 -- url     : https://prove2.me/theorems/511df12c-cae7-50b6-a63b-a0e1f7f2b915

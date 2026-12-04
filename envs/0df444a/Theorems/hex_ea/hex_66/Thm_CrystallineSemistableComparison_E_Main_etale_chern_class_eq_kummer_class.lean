@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_66.Thm_CrystallineSemistableComparison_E_Main_etale_chern_class_eq_kummer_class
 -- name    : CrystallineSemistableComparison.E.Main.etale_chern_class_eq_kummer_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:22.846216+00:00
 -- url     : https://prove2.me/theorems/ea66fc0b-5a27-552a-9a5e-c4236f629777

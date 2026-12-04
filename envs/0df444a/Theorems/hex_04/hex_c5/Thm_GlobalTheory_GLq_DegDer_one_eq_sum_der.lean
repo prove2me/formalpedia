@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c5.Thm_GlobalTheory_GLq_DegDer_one_eq_sum_der
 -- name    : GlobalTheory.GLq.DegDer.one_eq_sum_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:38:59.128691+00:00
 -- url     : https://prove2.me/theorems/04c5a36f-788a-5912-86e7-95c3f599be46

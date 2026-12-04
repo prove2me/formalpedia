@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bf.Thm_Formalism_L2_G_Cmp_evRatPt_of
 -- name    : Formalism.L2.G.Cmp.evRatPt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:15:38.278537+00:00
 -- url     : https://prove2.me/theorems/4bbf47e3-ef8a-5de4-8ebb-4a92fac19285

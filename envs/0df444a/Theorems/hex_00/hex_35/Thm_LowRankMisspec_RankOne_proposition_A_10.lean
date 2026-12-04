@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_35.Thm_LowRankMisspec_RankOne_proposition_A_10
 -- name    : LowRankMisspec.RankOne.proposition_A_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:18:06.555388+00:00
 -- url     : https://prove2.me/theorems/0035f670-cec0-492f-ad93-1070e1ccfaa6

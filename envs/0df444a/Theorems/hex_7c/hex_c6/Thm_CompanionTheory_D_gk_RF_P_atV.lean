@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c6.Thm_CompanionTheory_D_gk_RF_P_atV
 -- name    : CompanionTheory.D.gk.RF.P_atV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:12:49.696975+00:00
 -- url     : https://prove2.me/theorems/7cc6358f-2c43-5e3b-b785-98be2d1fc952

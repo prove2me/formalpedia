@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bd.Thm_GlobalTheory_T_definitePair_term_eq_centraliser_orbit_sum
 -- name    : GlobalTheory.T.definitePair_term_eq_centraliser_orbit_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T19:41:37.960025+00:00
 -- url     : https://prove2.me/theorems/79bd248b-1226-57c7-9208-9b202577bd7a

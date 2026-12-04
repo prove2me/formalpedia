@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cb.Thm_GlobalTheory_finiteCohTwists_of_isAffine_of_finite
 -- name    : GlobalTheory.finiteCohTwists_of_isAffine_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:37.030583+00:00
 -- url     : https://prove2.me/theorems/afcb37f9-cbab-565a-9fb4-d6190c7deef3

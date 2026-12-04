@@ -21458,14 +21458,14 @@
 {"parent": "BlockchainTFM_Mechanism3", "child": "BlockchainTFM_Sampling", "via": ["statement"]}
 {"parent": "BlockchainTFM_Properties", "child": "BlockchainTFM_Model", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.comparison_inequality", "child": "BlottoFPTAS_Main_Learning", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.eq_14", "child": "BlottoFPTAS_Main_Learning", "via": ["statement"]}
+{"parent": "BlottoFPTAS.Main.eq_14", "child": "BlottoFPTAS_Main_Learning", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.eq_3", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
-{"parent": "BlottoFPTAS.Main.lemma_2_1", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
+{"parent": "BlottoFPTAS.Main.lemma_2_1", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_4_2", "child": "BlottoFPTAS_Main_Lotto", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_4_2", "child": "BlottoFPTAS_Main_RealRAM", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_3", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.lemma_5_4", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.lemma_5_4", "child": "BlottoFPTAS_Main_Thresholds", "via": ["statement"]}
+{"parent": "BlottoFPTAS.Main.lemma_5_4", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
+{"parent": "BlottoFPTAS.Main.lemma_5_4", "child": "BlottoFPTAS_Main_Thresholds", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_5", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_5", "child": "BlottoFPTAS_Main_Params", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_5_6", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
@@ -21477,8 +21477,8 @@
 {"parent": "BlottoFPTAS.Main.lemma_5_9", "child": "BlottoFPTAS_Main_Reduction", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_E_1", "child": "BlottoFPTAS_Main_Anchors", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_E_2", "child": "BlottoFPTAS_Main_Anchors", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.lotto_equilibrium", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.lotto_equilibrium", "child": "BlottoFPTAS_Main_Lotto", "via": ["statement"]}
+{"parent": "BlottoFPTAS.Main.lotto_equilibrium", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
+{"parent": "BlottoFPTAS.Main.lotto_equilibrium", "child": "BlottoFPTAS_Main_Lotto", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.theorem_5_1", "child": "BlottoFPTAS_Main_Inputs", "via": ["statement"]}
 {"parent": "BlottoFPTAS_Main_Anchors", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
 {"parent": "BlottoFPTAS_Main_Anchors", "child": "BlottoFPTAS_Main_Params", "via": ["statement"]}
@@ -21590,11 +21590,11 @@
 {"parent": "BoltzmannConstruction.local_branching", "child": "BoltzmannFiniteInterval", "via": ["statement"]}
 {"parent": "BoltzmannContinuation.global_extension", "child": "BoltzmannFiniteInterval", "via": ["statement"]}
 {"parent": "BoltzmannFiniteInterval", "child": "BoltzmannNonuniqueness", "via": ["statement"]}
-{"parent": "BondVoting.Sybil.bondVote_properties", "child": "BondVoting_Sybil_Model", "via": ["statement"]}
-{"parent": "BondVoting.Sybil.equation_5", "child": "BondVoting_Sybil_Model", "via": ["statement"]}
-{"parent": "BondVoting.Sybil.proposition_1", "child": "BondVoting_Sybil_Model", "via": ["statement"]}
+{"parent": "BondVoting.Sybil.bondVote_properties", "child": "BondVoting_Sybil_Model", "via": ["solution", "statement"]}
+{"parent": "BondVoting.Sybil.equation_5", "child": "BondVoting_Sybil_Model", "via": ["solution", "statement"]}
+{"parent": "BondVoting.Sybil.proposition_1", "child": "BondVoting_Sybil_Model", "via": ["solution", "statement"]}
 {"parent": "BondVoting.Sybil.proposition_2", "child": "BondVoting_Sybil_Model", "via": ["solution", "statement"]}
-{"parent": "BondVoting.Sybil.sybil_step", "child": "BondVoting_Sybil_Model", "via": ["statement"]}
+{"parent": "BondVoting.Sybil.sybil_step", "child": "BondVoting_Sybil_Model", "via": ["solution", "statement"]}
 {"parent": "BondVoting.Sybil.theorem_1_if", "child": "BondVoting_Sybil_Model", "via": ["solution", "statement"]}
 {"parent": "BondySimonovits.adj_levels", "child": "BondySimonovits.dist_le_of_adj", "via": ["solution"]}
 {"parent": "BondySimonovits.adj_levels", "child": "BondySimonovits.dist_ne_of_adj", "via": ["solution"]}
@@ -71466,17 +71466,17 @@
 {"parent": "BudgetedAffine_NetworkGap_Supplement_Setting", "child": "BudgetedAffine_Budget_Model", "via": ["statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.Supplement.bse_strictly_exceeds_single_pair", "child": "BudgetedAuctionLearning_Robustness_Supplement_BudgetedGame", "via": ["solution", "statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.bellman_potential_bound", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.bse_strong_duality", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.bse_strong_duality", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.dual_separate_convexity", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_at_zero", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_eventually_zero", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_monotone", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_eventually_zero", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_monotone", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.pacing_budget_identity", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.pacing_non_manipulability", "child": "BudgetedAuctionLearning_Robustness_Benchmark", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.pacing_non_manipulability", "child": "BudgetedAuctionLearning_Robustness_RepeatedRun", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.shifted_dual_bound", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.smoothed_dual_properties", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.smoothed_potential_certificate", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.pacing_non_manipulability", "child": "BudgetedAuctionLearning_Robustness_RepeatedRun", "via": ["solution", "statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.shifted_dual_bound", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.smoothed_dual_properties", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.smoothed_potential_certificate", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
 {"parent": "BudgetedAuctionLearning_Robustness_Benchmark", "child": "BudgetedAuctionLearning_Robustness_AuctionModel", "via": ["statement"]}
 {"parent": "BudgetedAuctionLearning_Robustness_DualPotential", "child": "BudgetedAuctionLearning_Robustness_Benchmark", "via": ["statement"]}
 {"parent": "BudgetedAuctionLearning_Robustness_RepeatedRun", "child": "BudgetedAuctionLearning_Robustness_AuctionModel", "via": ["statement"]}

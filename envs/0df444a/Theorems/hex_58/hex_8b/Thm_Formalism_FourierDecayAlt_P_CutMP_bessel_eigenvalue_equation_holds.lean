@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8b.Thm_Formalism_FourierDecayAlt_P_CutMP_bessel_eigenvalue_equation_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.bessel_eigenvalue_equation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:41:01.461202+00:00
 -- url     : https://prove2.me/theorems/588b303a-e408-5a30-b056-26fa99383a54

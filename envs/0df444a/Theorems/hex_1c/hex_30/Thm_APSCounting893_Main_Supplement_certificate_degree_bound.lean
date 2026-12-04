@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_30.Thm_APSCounting893_Main_Supplement_certificate_degree_bound
 -- name    : APSCounting893.Main.Supplement.certificate_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:12:24.363446+00:00
 -- url     : https://prove2.me/theorems/1c304985-0a18-486a-8e96-7b7a4895588a

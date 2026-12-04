@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fb.Thm_QAlgorithms_Papers_Independent_Intakenext100_P59_twisting_equivalence
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P59.twisting_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:48:26.648182+00:00
 -- url     : https://prove2.me/theorems/75fbd1e1-a598-42e4-a07f-bdd866497647

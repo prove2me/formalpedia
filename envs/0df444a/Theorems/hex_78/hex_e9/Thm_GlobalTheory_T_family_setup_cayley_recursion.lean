@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e9.Thm_GlobalTheory_T_family_setup_cayley_recursion
 -- name    : GlobalTheory.T.family_setup_cayley_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:06:47.759361+00:00
 -- url     : https://prove2.me/theorems/78e9c857-124a-57d9-aa31-89eb767c205f

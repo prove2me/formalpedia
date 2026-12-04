@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_37.Thm_Arxiv2003_13288_qca_dipole_self_energy
 -- name    : Arxiv2003_13288.qca_dipole_self_energy
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T09:07:09.500082+00:00
 -- url     : https://prove2.me/theorems/56376f2d-989c-5110-9eda-c3a65b74a21d

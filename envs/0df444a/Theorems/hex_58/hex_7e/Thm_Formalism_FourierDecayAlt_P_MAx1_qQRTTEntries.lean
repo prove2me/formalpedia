@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7e.Thm_Formalism_FourierDecayAlt_P_MAx1_qQRTTEntries
 -- name    : Formalism.FourierDecayAlt.P.MAx1.qQRTTEntries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:53:49.888143+00:00
 -- url     : https://prove2.me/theorems/587e25ea-e621-5e35-85d5-65498d34b48a

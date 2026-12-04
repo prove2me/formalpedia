@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7f.Thm_GlobalTheory_Mem_PeriodTie_ties_of_data
 -- name    : GlobalTheory.Mem.PeriodTie.ties_of_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T22:37:45.118066+00:00
 -- url     : https://prove2.me/theorems/de7f9cff-86d5-552e-a365-443e4bec925f

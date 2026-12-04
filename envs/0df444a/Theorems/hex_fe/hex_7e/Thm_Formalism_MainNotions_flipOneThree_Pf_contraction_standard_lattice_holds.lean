@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7e.Thm_Formalism_MainNotions_flipOneThree_Pf_contraction_standard_lattice_holds
 -- name    : Formalism.MainNotions.flipOneThree.Pf.contraction_standard_lattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:46:18.734134+00:00
 -- url     : https://prove2.me/theorems/fe7e6557-bc2c-538f-877e-919b14b21ca7

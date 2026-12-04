@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_18.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_branching_link_family
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:12:14.380625+00:00
 -- url     : https://prove2.me/theorems/1818a892-eeb4-5d79-a9e1-42e366a4e806

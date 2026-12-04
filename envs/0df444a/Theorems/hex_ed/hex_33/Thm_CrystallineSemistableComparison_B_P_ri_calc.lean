@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_33.Thm_CrystallineSemistableComparison_B_P_ri_calc
 -- name    : CrystallineSemistableComparison.B.P.ri_calc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:20.223382+00:00
 -- url     : https://prove2.me/theorems/ed33a7d3-68fd-5476-82d9-d399e04548d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2f.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_schmid_casimir
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T15:54:23.567124+00:00
 -- url     : https://prove2.me/theorems/902fb9cd-b8a5-5de5-bd89-d49d51f9e8b0

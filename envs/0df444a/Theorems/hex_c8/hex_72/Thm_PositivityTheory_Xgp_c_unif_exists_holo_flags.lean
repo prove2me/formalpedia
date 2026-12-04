@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_72.Thm_PositivityTheory_Xgp_c_unif_exists_holo_flags
 -- name    : PositivityTheory.Xgp.c_unif.exists_holo_flags
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:02:50.110462+00:00
 -- url     : https://prove2.me/theorems/c872749a-c2c0-55b4-bb5d-7e72e7ab4710

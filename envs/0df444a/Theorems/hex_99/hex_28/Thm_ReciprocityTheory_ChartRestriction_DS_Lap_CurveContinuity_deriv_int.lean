@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_28.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_CurveContinuity_deriv_int
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.deriv_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T14:35:14.388876+00:00
 -- url     : https://prove2.me/theorems/9928dec6-fb29-58a7-ad95-6d605448ca47

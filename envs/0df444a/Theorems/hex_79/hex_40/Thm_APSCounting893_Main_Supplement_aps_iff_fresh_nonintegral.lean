@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_40.Thm_APSCounting893_Main_Supplement_aps_iff_fresh_nonintegral
 -- name    : APSCounting893.Main.Supplement.aps_iff_fresh_nonintegral
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:09:06.96459+00:00
 -- url     : https://prove2.me/theorems/79402db3-8668-4a22-a64f-7829154f6e58

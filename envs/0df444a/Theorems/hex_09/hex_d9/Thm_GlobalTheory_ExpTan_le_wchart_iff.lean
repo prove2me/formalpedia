@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d9.Thm_GlobalTheory_ExpTan_le_wchart_iff
 -- name    : GlobalTheory.ExpTan.le_wchart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:32.001456+00:00
 -- url     : https://prove2.me/theorems/09d9069e-e054-50da-88ed-e19e59bc0ef4

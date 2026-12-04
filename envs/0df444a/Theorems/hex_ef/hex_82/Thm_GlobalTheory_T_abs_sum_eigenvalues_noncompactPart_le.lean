@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_82.Thm_GlobalTheory_T_abs_sum_eigenvalues_noncompactPart_le
 -- name    : GlobalTheory.T.abs_sum_eigenvalues_noncompactPart_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:26:42.004016+00:00
 -- url     : https://prove2.me/theorems/ef823f21-8ae7-4165-a794-985a3c46018d

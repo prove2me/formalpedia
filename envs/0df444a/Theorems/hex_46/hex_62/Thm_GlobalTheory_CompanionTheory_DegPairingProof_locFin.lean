@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_62.Thm_GlobalTheory_CompanionTheory_DegPairingProof_locFin
 -- name    : GlobalTheory.CompanionTheory.DegPairingProof.locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:56:07.890143+00:00
 -- url     : https://prove2.me/theorems/466299f1-4353-52f6-8ea7-bd7c25b067eb

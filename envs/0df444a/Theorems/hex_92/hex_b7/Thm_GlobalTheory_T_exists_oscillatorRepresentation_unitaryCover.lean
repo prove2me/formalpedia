@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b7.Thm_GlobalTheory_T_exists_oscillatorRepresentation_unitaryCover
 -- name    : GlobalTheory.T.exists_oscillatorRepresentation_unitaryCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:50:58.270587+00:00
 -- url     : https://prove2.me/theorems/92b7ce1a-a93e-5f94-bb3d-7037b4d7ff3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_44.Thm_ModelDimension_Near_diag_mul
 -- name    : ModelDimension.Near.diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:23:51.854228+00:00
 -- url     : https://prove2.me/theorems/3044c876-363e-4db6-b918-899ea2b88ce0

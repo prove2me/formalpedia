@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c6.Thm_GlobalTheory_Orb_strictTorus_nonempty
 -- name    : GlobalTheory.Orb.strictTorus_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:41.644425+00:00
 -- url     : https://prove2.me/theorems/4bc661fe-4f8c-5c5e-a34b-abd226c9af64

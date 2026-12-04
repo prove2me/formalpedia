@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1a.Thm_GroundTheory_PAdicHodge_TeichLift_step_estimate
 -- name    : GroundTheory.PAdicHodge.TeichLift.step_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:24.514779+00:00
 -- url     : https://prove2.me/theorems/d91a8808-a664-5c36-ac37-420e153ffc0a

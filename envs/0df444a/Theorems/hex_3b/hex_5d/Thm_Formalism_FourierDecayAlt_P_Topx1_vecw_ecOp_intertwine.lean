@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5d.Thm_Formalism_FourierDecayAlt_P_Topx1_vecw_ecOp_intertwine
 -- name    : Formalism.FourierDecayAlt.P.Topx1.vecw_ecOp_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:41:30.969129+00:00
 -- url     : https://prove2.me/theorems/3b5d0787-2a6d-562c-824f-1a6143f92395

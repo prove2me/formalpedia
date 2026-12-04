@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0b.Thm_GlobalTheory_BlockCharInf_block_hasInfQ
 -- name    : GlobalTheory.BlockCharInf.block_hasInfQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:34:05.286421+00:00
 -- url     : https://prove2.me/theorems/5e0b3320-eff5-59c8-87e0-361789df1098

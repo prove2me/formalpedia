@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6d.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Onto_norm
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Onto.norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:55:47.67494+00:00
 -- url     : https://prove2.me/theorems/d06d1563-8c23-57fa-83a0-ce31ecf371d2

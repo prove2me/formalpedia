@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_75.Thm_P2M_GroundTheory_Heights__Heights_Inter_FibreLocal_integrable_kernel_d5d02e714d78
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_FibreLocal_integrable_kernel_d5d02e714d78
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:29:39.275127+00:00
 -- url     : https://prove2.me/theorems/8075b2a5-9d6c-5c6a-b702-a00ecb2c8cf5

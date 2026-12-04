@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ac.Thm_GlobalTheory_SplitPlace_unit_iff
 -- name    : GlobalTheory.SplitPlace.unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:56.45164+00:00
 -- url     : https://prove2.me/theorems/e5ac4d98-f427-5870-9ab7-72fd04c5a73c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e9.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_group_realization
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.lie_group_realization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T07:24:35.862581+00:00
 -- url     : https://prove2.me/theorems/51e926ff-791f-5d85-a7a1-c6dede67cc35

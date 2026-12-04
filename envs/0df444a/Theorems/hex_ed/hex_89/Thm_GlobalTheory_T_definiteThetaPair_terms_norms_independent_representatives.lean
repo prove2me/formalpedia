@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_89.Thm_GlobalTheory_T_definiteThetaPair_terms_norms_independent_representatives
 -- name    : GlobalTheory.T.definiteThetaPair_terms_norms_independent_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:06:29.918223+00:00
 -- url     : https://prove2.me/theorems/ed89c0cd-8405-5d40-80a6-2ac8760f0237

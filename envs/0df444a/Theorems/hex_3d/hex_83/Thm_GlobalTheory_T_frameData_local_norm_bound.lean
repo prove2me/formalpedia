@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_83.Thm_GlobalTheory_T_frameData_local_norm_bound
 -- name    : GlobalTheory.T.frameData_local_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T03:56:00.166876+00:00
 -- url     : https://prove2.me/theorems/3d83dc53-9eeb-54ff-8b01-9e68b73c11b3

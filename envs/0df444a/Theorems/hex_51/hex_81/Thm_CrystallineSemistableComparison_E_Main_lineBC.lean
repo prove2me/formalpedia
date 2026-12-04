@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_81.Thm_CrystallineSemistableComparison_E_Main_lineBC
 -- name    : CrystallineSemistableComparison.E.Main.lineBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:18.733464+00:00
 -- url     : https://prove2.me/theorems/51812a27-798b-59f9-abbd-701d3afc1092

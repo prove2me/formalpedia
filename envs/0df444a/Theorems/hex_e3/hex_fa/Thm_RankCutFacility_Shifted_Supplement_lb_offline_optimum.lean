@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_fa.Thm_RankCutFacility_Shifted_Supplement_lb_offline_optimum
 -- name    : RankCutFacility.Shifted.Supplement.lb_offline_optimum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:22:30.096859+00:00
 -- url     : https://prove2.me/theorems/e3fa72b6-5bc5-4d92-9d2b-c096c0b391bb

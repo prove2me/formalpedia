@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_69.Thm_OrderSelProphet_Kernel_lemma_5_7
 -- name    : OrderSelProphet.Kernel.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T01:58:04.105636+00:00
 -- url     : https://prove2.me/theorems/996934e2-baff-4196-9405-6684c42a08a5

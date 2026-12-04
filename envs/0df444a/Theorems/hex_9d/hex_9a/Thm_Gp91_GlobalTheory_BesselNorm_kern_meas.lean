@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9a.Thm_Gp91_GlobalTheory_BesselNorm_kern_meas
 -- name    : Gp91.GlobalTheory.BesselNorm.kern_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T04:05:03.011192+00:00
 -- url     : https://prove2.me/theorems/9d9a8a4f-e6a3-567a-a59c-7d05f58643a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_89.Thm_GlobalTheory_UU_flatGen_isGen
 -- name    : GlobalTheory.UU.flatGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:56:57.301037+00:00
 -- url     : https://prove2.me/theorems/b5899430-709b-549c-b887-ae7ca9a44084

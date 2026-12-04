@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9d.Thm_KellyRSN_PartialBalance_scaleOutward_equilibrium_iff
 -- name    : KellyRSN.PartialBalance.scaleOutward_equilibrium_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:44:55.085833+00:00
 -- url     : https://prove2.me/theorems/a59d9f9d-5e43-4ff4-9a27-935d019135e4

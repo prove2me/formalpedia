@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_08.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pPlus
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.pPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:30:41.386426+00:00
 -- url     : https://prove2.me/theorems/3308871f-a957-591d-bd11-bc7485b1e57b

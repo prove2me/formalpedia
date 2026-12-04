@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d2.Thm_GlobalTheory_CellMaj_polyProper5
 -- name    : GlobalTheory.CellMaj.polyProper5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:13:39.295622+00:00
 -- url     : https://prove2.me/theorems/45d24998-a477-5be6-a61a-373b1af22b35

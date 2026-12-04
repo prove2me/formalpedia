@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_67.Thm_GlobalTheory_SW_kern_invariant_symm_pos
 -- name    : GlobalTheory.SW.kern_invariant_symm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:37:11.349887+00:00
 -- url     : https://prove2.me/theorems/72675ad6-0f5b-5192-90ce-858c9573fc6d

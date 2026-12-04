@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_29.Thm_PositivityTheory_Xgp_plurisubharmonic_charts_isPshOn_stepPot
 -- name    : PositivityTheory.Xgp.plurisubharmonic_charts.isPshOn_stepPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:31:21.183069+00:00
 -- url     : https://prove2.me/theorems/95290ace-178c-50f5-9dc3-57e94a82b8cd

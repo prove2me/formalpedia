@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_eLpNorm_fderiv_fderiv_halfBall_lt_top_of_isJHolomorphicOn
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-11-30T15:56:27.885514+00:00
 -- url     : https://prove2.me/submissions/045fb258-53d3-421f-9466-e1aa3102cf6e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_15.hex_9a.Def_JHolomorphic_Setting
 import Theorems.hex_0d.hex_4f.Thm_FiniteEnergyPlane_exists_eLpNorm_diffQuot_fderiv_halfBall_le_of_isJHolomorphicOn

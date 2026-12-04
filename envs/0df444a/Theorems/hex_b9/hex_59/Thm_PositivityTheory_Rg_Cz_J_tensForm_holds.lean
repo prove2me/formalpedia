@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_59.Thm_PositivityTheory_Rg_Cz_J_tensForm_holds
 -- name    : PositivityTheory.Rg.Cz.J.tensForm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:29:28.586026+00:00
 -- url     : https://prove2.me/theorems/b9593cbc-4eb6-5fe3-818f-42210f73867c

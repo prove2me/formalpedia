@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2c.Thm_ThreshRankBIS_eq_16
 -- name    : ThreshRankBIS.eq_16
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:13:46.587203+00:00
 -- url     : https://prove2.me/theorems/e92c9cef-6df5-42a2-9dd4-936598c47c12

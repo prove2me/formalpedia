@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_12.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_real_localisation_exponent_bound
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T23:07:54.549592+00:00
 -- url     : https://prove2.me/theorems/44127b82-5ccb-41be-876f-3548f02ffb41

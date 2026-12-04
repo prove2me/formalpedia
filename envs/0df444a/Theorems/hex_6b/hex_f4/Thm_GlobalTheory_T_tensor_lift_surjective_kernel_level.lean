@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f4.Thm_GlobalTheory_T_tensor_lift_surjective_kernel_level
 -- name    : GlobalTheory.T.tensor_lift_surjective_kernel_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T23:02:23.158565+00:00
 -- url     : https://prove2.me/theorems/6bf450bc-f66d-5c2f-b26a-60460a68e362

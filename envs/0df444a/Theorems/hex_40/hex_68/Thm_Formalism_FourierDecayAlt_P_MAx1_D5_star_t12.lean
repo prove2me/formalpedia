@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_68.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_star_t12
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.star_t12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:54:26.405839+00:00
 -- url     : https://prove2.me/theorems/406869a9-d12f-5ad2-9229-714ceda3605f

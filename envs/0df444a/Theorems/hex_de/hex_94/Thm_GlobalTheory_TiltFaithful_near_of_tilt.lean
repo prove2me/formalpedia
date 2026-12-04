@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_94.Thm_GlobalTheory_TiltFaithful_near_of_tilt
 -- name    : GlobalTheory.TiltFaithful.near_of_tilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:28:49.688614+00:00
 -- url     : https://prove2.me/theorems/de94dddd-ad50-58fd-999e-8dfa62599898

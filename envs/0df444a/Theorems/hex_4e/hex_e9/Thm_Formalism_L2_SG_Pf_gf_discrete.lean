@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e9.Thm_Formalism_L2_SG_Pf_gf_discrete
 -- name    : Formalism.L2.SG.Pf.gf_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:23:53.49164+00:00
 -- url     : https://prove2.me/theorems/4ee99cc4-d0be-5a28-9d69-af9000c80d49

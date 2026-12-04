@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ab.Thm_GlobalTheory_GeoActCompare_TameConj_mul_mem_intAE
 -- name    : GlobalTheory.GeoActCompare.TameConj.mul_mem_intAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:33.111242+00:00
 -- url     : https://prove2.me/theorems/55ab28f9-29c2-5623-bacf-be6334dccf44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a0.Thm_UpperTheory_Gal_G3_jHAffine
 -- name    : UpperTheory.Gal.G3.jHAffine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:47:27.337972+00:00
 -- url     : https://prove2.me/theorems/e6a091dd-1e5e-54da-901e-47301a9a2a64

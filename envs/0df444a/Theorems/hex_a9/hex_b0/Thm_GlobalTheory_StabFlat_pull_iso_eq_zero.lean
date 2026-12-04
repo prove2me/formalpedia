@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b0.Thm_GlobalTheory_StabFlat_pull_iso_eq_zero
 -- name    : GlobalTheory.StabFlat.pull_iso_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:09:41.174252+00:00
 -- url     : https://prove2.me/theorems/a9b0a5fd-3441-52e8-b475-2f32d6c964ec

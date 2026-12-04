@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4e.Thm_GlobalTheory_GLq_ResCuspProd_hcT_left_zero
 -- name    : GlobalTheory.GLq.ResCuspProd.hcT_left_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:31.757318+00:00
 -- url     : https://prove2.me/theorems/714e956b-fb1d-5a5c-9df0-3766e2a9a0b6

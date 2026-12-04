@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_59.Thm_GlobalTheory_finite_grCech_homology
 -- name    : GlobalTheory.finite_grCech_homology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T00:40:31.138014+00:00
 -- url     : https://prove2.me/theorems/08598db0-0447-4852-bae1-7d19e0ec9a46

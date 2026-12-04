@@ -1,0 +1,67 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.MAx2.J0.good_zi
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T11:08:04.493166+00:00
+-- url     : https://prove2.me/submissions/42cd65e3-00aa-4a28-9b59-f0390614d020
+
+import Definitions.hex_89.hex_10.Def_Formalism_HermitianCurvature_StatementMA
+import Definitions.hex_51.hex_2b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant
+import Definitions.hex_45.hex_85.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_WordStatementsAllHold
+import Definitions.hex_b1.hex_97.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_AdmissibleRecOfAdmissibleWord
+import Definitions.hex_49.hex_c9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_InterlaceSignTwo
+import Definitions.hex_f4.hex_00.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_Interlace
+import Definitions.hex_2b.hex_68.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DerivedCoefficientIntegrable
+import Definitions.hex_ed.hex_c4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SquareIntegrableGammaZetabarInv
+import Theorems.hex_b1.hex_5c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_ev_zi
+import Theorems.hex_b7.hex_4b.Thm_Formalism_FourierDecayAlt_P_MAx2_J0_ev_zi
+import Theorems.hex_57.hex_bd.Thm_Formalism_FourierDecayAlt_P_MAx2_J0_th_zi
+import Theorems.hex_36.hex_d6.Thm_Formalism_FourierDecayAlt_P_MAx2_J0_thb_zi
+import Theorems.hex_92.hex_f5.Thm_Formalism_FourierDecayAlt_P_MAx2_J0_L2_neg
+import Theorems.hex_67.hex_15.Thm_Formalism_FourierDecayAlt_P_MAx2_J0_Bdd_neg
+import Theorems.hex_df.hex_e9.Thm_Formalism_FourierDecayAlt_P_MAx2_J0_bdd_zero
+import Theorems.hex_57.hex_7b.Thm_Formalism_FourierDecayAlt_P_MAx2_J0_inv_norm_le
+import Theorems.hex_b8.hex_ce.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_IsPoly_neg
+import Theorems.hex_26.hex_47.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_IsPoly_neg
+import Theorems.hex_25.hex_62.Thm_Formalism_FourierDecayAlt_P_Mx6_PC_IsPoly_neg
+import Theorems.hex_a9.hex_c2.Thm_Formalism_FourierDecayAlt_P_Mx7_IsPoly_neg
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.MAx2 Formalism.FourierDecayAlt.P.MAx2.J0
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.MA Formalism.FourierDecayAlt.R Formalism.FourierDecayAlt.P.MAx1.An MeasureTheory Finset
+open scoped ComplexConjugate
+noncomputable section
+variable {τ : ℝ}
+namespace Formalism.FourierDecayAlt.P.MAx2.J0
+theorem _root_.solution (hτ : 0 ≤ τ) {δ : ℝ} (hδ : 0 < δ) : Good δ (zi : S τ) := by
+  have b : Bdd δ (zi : S τ) := ⟨1 + δ⁻¹, by positivity, fun q hq => by
+    rw [ev_zi hτ, norm_inv]; exact inv_norm_le hτ hδ q hq⟩
+  exact ⟨b, by rw [th_zi hτ]; exact b.neg, by rw [thb_zi hτ]; exact bdd_zero δ⟩
+end Formalism.FourierDecayAlt.P.MAx2.J0

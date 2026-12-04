@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_db.Thm_GlobalTheory_T_semisimple_matrixRep_isInternal_irreducible
 -- name    : GlobalTheory.T.semisimple_matrixRep_isInternal_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:51:10.205004+00:00
 -- url     : https://prove2.me/theorems/86db26a4-76d2-5226-a4bf-25ef2a773357

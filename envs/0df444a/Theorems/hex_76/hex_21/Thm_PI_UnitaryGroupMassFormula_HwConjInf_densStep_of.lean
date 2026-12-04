@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_21.Thm_PI_UnitaryGroupMassFormula_HwConjInf_densStep_of
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.densStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:28:27.990487+00:00
 -- url     : https://prove2.me/theorems/762134b4-e19b-45b6-aabd-a30eb90737e9

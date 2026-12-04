@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d7.Thm_CoarseMatching_LowerBound_lemma_4_2
 -- name    : CoarseMatching.LowerBound.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T16:37:41.172198+00:00
 -- url     : https://prove2.me/theorems/88d7c40c-7e0c-41cc-be5f-c2ccdbe781f5

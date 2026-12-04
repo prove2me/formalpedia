@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumHMMR.eq_18
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Jesko
 -- created : 2026-11-13T20:34:46.327081+00:00
 -- url     : https://prove2.me/submissions/fc4028d0-eabf-4118-a60d-0d95c35b18a1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.LinearAlgebra.Eigenspace.Matrix
 import Theorems.hex_4d.hex_31.Thm_QuantumHMMR_lemma_4_3

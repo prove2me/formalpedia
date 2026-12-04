@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_dc.Thm_GlobalTheory_LatticeLocal_af_ext
 -- name    : GlobalTheory.LatticeLocal.af_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:25:26.732892+00:00
 -- url     : https://prove2.me/theorems/4cdc651e-6304-5ddb-a257-a8239625b20a

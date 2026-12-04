@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_98.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_TotalIdentity_full_af5938e1a76c
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_TotalIdentity_full_af5938e1a76c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:04:42.406284+00:00
 -- url     : https://prove2.me/theorems/1f982258-e480-5caa-b962-1d95f8dcfc26

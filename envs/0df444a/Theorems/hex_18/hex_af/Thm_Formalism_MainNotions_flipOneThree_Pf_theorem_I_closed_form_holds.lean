@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_af.Thm_Formalism_MainNotions_flipOneThree_Pf_theorem_I_closed_form_holds
 -- name    : Formalism.MainNotions.flipOneThree.Pf.theorem_I_closed_form_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:46:21.995714+00:00
 -- url     : https://prove2.me/theorems/18af684a-a871-520f-8fbc-da21f611fc7b

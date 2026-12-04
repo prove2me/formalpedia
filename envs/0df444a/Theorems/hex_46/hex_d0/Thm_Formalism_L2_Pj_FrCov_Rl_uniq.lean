@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d0.Thm_Formalism_L2_Pj_FrCov_Rl_uniq
 -- name    : Formalism.L2.Pj.FrCov.Rl.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:11:14.950824+00:00
 -- url     : https://prove2.me/theorems/46d0799f-8d44-556e-b734-7374c7cef34e

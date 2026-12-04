@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a1.Thm_GlobalTheory_CompanionTheory_AltForm_cx_mem
 -- name    : GlobalTheory.CompanionTheory.AltForm.cx_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:15:05.43122+00:00
 -- url     : https://prove2.me/theorems/21a1d327-53bb-599f-83e5-5ad728949923

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_20.Thm_CrystallineSemistableComparison_E_Main_fEqui
 -- name    : CrystallineSemistableComparison.E.Main.fEqui
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:28.019592+00:00
 -- url     : https://prove2.me/theorems/66202a48-888d-577d-9795-2a20ad3e80ec

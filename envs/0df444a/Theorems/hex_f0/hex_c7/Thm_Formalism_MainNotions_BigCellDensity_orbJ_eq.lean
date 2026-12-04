@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c7.Thm_Formalism_MainNotions_BigCellDensity_orbJ_eq
 -- name    : Formalism.MainNotions.BigCellDensity.orbJ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:49.456209+00:00
 -- url     : https://prove2.me/theorems/f0c7f44a-328b-5216-8615-1c3186b2f714

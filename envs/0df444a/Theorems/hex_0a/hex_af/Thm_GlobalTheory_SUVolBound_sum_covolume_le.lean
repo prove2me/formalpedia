@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_af.Thm_GlobalTheory_SUVolBound_sum_covolume_le
 -- name    : GlobalTheory.SUVolBound.sum_covolume_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:10:21.827604+00:00
 -- url     : https://prove2.me/theorems/0aafff04-5e6e-5098-9f31-b52b010468bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_70.Thm_GlobalTheory_DepthStages_exists_stageInv_zero
 -- name    : GlobalTheory.DepthStages.exists_stageInv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:58:47.674133+00:00
 -- url     : https://prove2.me/theorems/de70030c-274d-5602-a6a7-a9f5be0bc126

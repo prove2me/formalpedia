@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ad.Thm_GlobalTheory_Ker_LevCong_cong_of_act
 -- name    : GlobalTheory.Ker.LevCong.cong_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:16:10.648084+00:00
 -- url     : https://prove2.me/theorems/e6ad1f5b-35b4-56c2-8228-5654a0c9e552

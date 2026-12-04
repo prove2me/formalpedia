@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cc.Thm_GlobalTheory_CompanionTheory_Ar_PB_PerDiag_exists_cell_coords
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.PerDiag.exists_cell_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T10:16:57.070255+00:00
 -- url     : https://prove2.me/theorems/0bccd03b-5422-4d69-8f64-a6e6906df3ae

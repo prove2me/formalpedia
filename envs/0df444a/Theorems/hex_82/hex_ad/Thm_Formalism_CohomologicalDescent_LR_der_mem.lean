@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ad.Thm_Formalism_CohomologicalDescent_LR_der_mem
 -- name    : Formalism.CohomologicalDescent.LR.der_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:41:43.41014+00:00
 -- url     : https://prove2.me/theorems/82adf25a-c054-4d0b-ac0c-5a1089aa16a8

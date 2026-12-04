@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c7.Thm_GlobalTheory_RowLaw_GaugeDeriv_int_first
 -- name    : GlobalTheory.RowLaw.GaugeDeriv.int_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T05:18:55.257938+00:00
 -- url     : https://prove2.me/theorems/6dc798b2-a6b2-58ec-aadb-fbefbf3bda1f

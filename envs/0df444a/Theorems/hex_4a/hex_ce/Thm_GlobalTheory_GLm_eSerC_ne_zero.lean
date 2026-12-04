@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ce.Thm_GlobalTheory_GLm_eSerC_ne_zero
 -- name    : GlobalTheory.GLm.eSerC_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:38:59.094938+00:00
 -- url     : https://prove2.me/theorems/4ace7c71-c10e-56a7-bdec-629105b05ad2

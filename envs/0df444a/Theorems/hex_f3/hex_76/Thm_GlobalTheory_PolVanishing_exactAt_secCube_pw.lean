@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_76.Thm_GlobalTheory_PolVanishing_exactAt_secCube_pw
 -- name    : GlobalTheory.PolVanishing.exactAt_secCube_pw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:52:47.652996+00:00
 -- url     : https://prove2.me/theorems/f3760287-7496-5ace-b7a7-ac8b08050415

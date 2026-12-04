@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6c.Thm_GlobalTheory_KeyKa_KaHol_exists_kaVal
 -- name    : GlobalTheory.KeyKa.KaHol.exists_kaVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:18:54.470627+00:00
 -- url     : https://prove2.me/theorems/396cc8e2-b6b3-5dab-8747-eb3dff2ad994

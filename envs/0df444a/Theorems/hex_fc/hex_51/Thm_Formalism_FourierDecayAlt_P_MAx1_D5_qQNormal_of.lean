@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_51.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_qQNormal_of
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.qQNormal_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:45.802759+00:00
 -- url     : https://prove2.me/theorems/fc51c7ff-0995-5fee-988b-22416b991c1d

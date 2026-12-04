@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_GlobalTheory_FBDescent_exists_fb_gauge
 -- name    : GlobalTheory.FBDescent.exists_fb_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:07:49.061158+00:00
 -- url     : https://prove2.me/theorems/948e3cd8-6c4d-5af6-8a8a-7ba554271d74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1f.Thm_weylForK_closed
 -- name    : weylForK_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:11:51.849075+00:00
 -- url     : https://prove2.me/theorems/881fc4c7-26f9-4823-a96a-e9e149c0476c

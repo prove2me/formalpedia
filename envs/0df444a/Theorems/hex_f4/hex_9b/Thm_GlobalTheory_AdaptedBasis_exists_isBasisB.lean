@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9b.Thm_GlobalTheory_AdaptedBasis_exists_isBasisB
 -- name    : GlobalTheory.AdaptedBasis.exists_isBasisB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:37.45105+00:00
 -- url     : https://prove2.me/theorems/f49b575f-776c-5758-b2cc-976d9abe494c

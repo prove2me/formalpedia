@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ad.Thm_GlobalTheory_HCXi_ConeZero_exists_coneMeasure
 -- name    : GlobalTheory.HCXi.ConeZero.exists_coneMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T05:10:51.535629+00:00
 -- url     : https://prove2.me/theorems/4badab92-f7ce-415f-aa05-0f0c949024de

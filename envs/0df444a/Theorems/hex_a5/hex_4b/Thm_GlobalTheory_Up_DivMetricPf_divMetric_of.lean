@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4b.Thm_GlobalTheory_Up_DivMetricPf_divMetric_of
 -- name    : GlobalTheory.Up.DivMetricPf.divMetric_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T15:52:45.960709+00:00
 -- url     : https://prove2.me/theorems/a54b4f67-be63-5a06-a1ab-355796906b35

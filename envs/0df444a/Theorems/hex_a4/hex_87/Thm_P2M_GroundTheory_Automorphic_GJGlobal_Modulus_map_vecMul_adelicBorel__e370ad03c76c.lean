@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_87.Thm_P2M_GroundTheory_Automorphic_GJGlobal_Modulus_map_vecMul_adelicBorel__e370ad03c76c
 -- name    : P2M_GroundTheory_Automorphic_GJGlobal_Modulus_map_vecMul_adelicBorel__e370ad03c76c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:14:40.35718+00:00
 -- url     : https://prove2.me/theorems/a487d7e6-603e-558f-ae47-bcb76dc50ead

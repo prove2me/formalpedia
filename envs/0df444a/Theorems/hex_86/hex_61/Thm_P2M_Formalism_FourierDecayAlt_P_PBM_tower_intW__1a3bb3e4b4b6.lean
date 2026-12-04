@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_61.Thm_P2M_Formalism_FourierDecayAlt_P_PBM_tower_intW__1a3bb3e4b4b6
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBM_tower_intW__1a3bb3e4b4b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:18:49.330446+00:00
 -- url     : https://prove2.me/theorems/86612334-ac40-53bc-a8bc-1b214426dacb

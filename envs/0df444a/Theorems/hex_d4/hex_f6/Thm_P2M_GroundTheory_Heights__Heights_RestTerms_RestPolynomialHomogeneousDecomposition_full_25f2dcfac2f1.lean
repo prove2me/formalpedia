@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f6.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_RestPolynomialHomogeneousDecomposition_full_25f2dcfac2f1
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_RestPolynomialHomogeneousDecomposition_full_25f2dcfac2f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:29:05.127173+00:00
 -- url     : https://prove2.me/theorems/d4f6e582-ad16-55e8-b393-f0cb7adcc1fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_64.Thm_Formalism_L2_SG_NormCut_phaseAt_of
 -- name    : Formalism.L2.SG.NormCut.phaseAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:40.221357+00:00
 -- url     : https://prove2.me/theorems/3f6424d6-6545-563f-ad56-deeb1709af8d

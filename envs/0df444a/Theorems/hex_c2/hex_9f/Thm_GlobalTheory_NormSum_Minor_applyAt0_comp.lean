@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9f.Thm_GlobalTheory_NormSum_Minor_applyAt0_comp
 -- name    : GlobalTheory.NormSum.Minor.applyAt0_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:33:38.056238+00:00
 -- url     : https://prove2.me/theorems/c29ffe9a-59cb-405e-94e0-aca0d4b4c79a

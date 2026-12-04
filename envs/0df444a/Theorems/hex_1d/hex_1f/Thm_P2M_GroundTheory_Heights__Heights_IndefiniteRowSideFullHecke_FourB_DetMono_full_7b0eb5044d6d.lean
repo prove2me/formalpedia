@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1f.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_DetMono_full_7b0eb5044d6d
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_DetMono_full_7b0eb5044d6d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:19:46.457053+00:00
 -- url     : https://prove2.me/theorems/1d1f3f9d-9406-5077-bf8d-c7e40d1a6790

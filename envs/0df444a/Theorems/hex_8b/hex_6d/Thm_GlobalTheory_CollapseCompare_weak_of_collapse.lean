@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6d.Thm_GlobalTheory_CollapseCompare_weak_of_collapse
 -- name    : GlobalTheory.CollapseCompare.weak_of_collapse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T22:19:44.533571+00:00
 -- url     : https://prove2.me/theorems/8b6dc524-7af3-4248-9003-6f41ac2080a1

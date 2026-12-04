@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b0.Thm_GlobalTheory_MemLoc_InvDR_j_alg
 -- name    : GlobalTheory.MemLoc.InvDR.j_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:27.935365+00:00
 -- url     : https://prove2.me/theorems/68b0fe0c-3945-5a3a-9491-14ec757b9fb4

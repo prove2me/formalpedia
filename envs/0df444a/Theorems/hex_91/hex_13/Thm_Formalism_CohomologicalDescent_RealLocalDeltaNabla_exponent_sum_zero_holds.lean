@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_13.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_exponent_sum_zero_holds
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:24:08.672545+00:00
 -- url     : https://prove2.me/theorems/91136565-e12c-4357-a64c-a9b0c138afd6

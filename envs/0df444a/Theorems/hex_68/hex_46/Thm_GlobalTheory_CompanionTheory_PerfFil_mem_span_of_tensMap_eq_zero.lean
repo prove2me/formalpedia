@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_46.Thm_GlobalTheory_CompanionTheory_PerfFil_mem_span_of_tensMap_eq_zero
 -- name    : GlobalTheory.CompanionTheory.PerfFil.mem_span_of_tensMap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T22:38:44.370515+00:00
 -- url     : https://prove2.me/theorems/68466187-efee-5b04-96e4-6bb069fca5f7

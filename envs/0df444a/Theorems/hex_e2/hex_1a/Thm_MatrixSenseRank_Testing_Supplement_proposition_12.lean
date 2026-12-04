@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1a.Thm_MatrixSenseRank_Testing_Supplement_proposition_12
 -- name    : MatrixSenseRank.Testing.Supplement.proposition_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:12:31.442206+00:00
 -- url     : https://prove2.me/theorems/e21ab08f-067e-484c-b096-395c25b49d1d

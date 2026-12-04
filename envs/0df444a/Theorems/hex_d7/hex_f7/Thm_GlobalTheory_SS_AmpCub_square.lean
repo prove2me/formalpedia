@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f7.Thm_GlobalTheory_SS_AmpCub_square
 -- name    : GlobalTheory.SS.AmpCub.square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:11:19.089623+00:00
 -- url     : https://prove2.me/theorems/d7f76c95-dad5-5dc1-bd40-bcd01fe19197

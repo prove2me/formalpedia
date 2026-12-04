@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_84.Thm_Formalism_FourierDecayAlt_P5_HerB_dZ_mul
 -- name    : Formalism.FourierDecayAlt.P5.HerB.dZ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:01:59.173172+00:00
 -- url     : https://prove2.me/theorems/d184f6a4-dddc-5768-9cc5-1893ecbc944f

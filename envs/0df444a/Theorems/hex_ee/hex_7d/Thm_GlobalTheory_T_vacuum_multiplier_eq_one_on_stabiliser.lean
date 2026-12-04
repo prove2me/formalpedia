@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_7d.Thm_GlobalTheory_T_vacuum_multiplier_eq_one_on_stabiliser
 -- name    : GlobalTheory.T.vacuum_multiplier_eq_one_on_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:14:14.989626+00:00
 -- url     : https://prove2.me/theorems/ee7de147-e4cb-5cfb-8faa-59632ee4db74

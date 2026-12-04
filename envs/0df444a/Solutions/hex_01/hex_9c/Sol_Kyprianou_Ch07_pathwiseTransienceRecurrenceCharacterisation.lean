@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.pathwiseTransienceRecurrenceCharacterisation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-16T21:22:31.291313+00:00
 -- url     : https://prove2.me/submissions/4d2f3f08-533f-40dc-9c5c-15f726b94bec
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_49.hex_60.Thm_Kyprianou_Ch07_pathwiseTransienceIffEscapesCompacts

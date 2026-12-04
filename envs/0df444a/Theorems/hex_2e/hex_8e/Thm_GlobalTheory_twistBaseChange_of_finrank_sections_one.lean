@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_8e.Thm_GlobalTheory_twistBaseChange_of_finrank_sections_one
 -- name    : GlobalTheory.twistBaseChange_of_finrank_sections_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:16:00.225869+00:00
 -- url     : https://prove2.me/theorems/2e8e2518-230c-55d7-9dcb-6c2a9dc4f06a

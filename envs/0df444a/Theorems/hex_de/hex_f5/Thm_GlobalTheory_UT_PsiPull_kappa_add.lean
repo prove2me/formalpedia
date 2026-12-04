@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f5.Thm_GlobalTheory_UT_PsiPull_kappa_add
 -- name    : GlobalTheory.UT.PsiPull.kappa_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:22.619306+00:00
 -- url     : https://prove2.me/theorems/def5e5bf-1982-52bc-b373-5b0b8463d152

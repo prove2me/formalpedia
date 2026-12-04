@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3f.Thm_PIRLB_spir_batch
 -- name    : PIRLB.spir_batch
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:55:16.953868+00:00
 -- url     : https://prove2.me/theorems/573fa7cc-40d9-54cf-b6de-41e112e76898

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d9.Thm_Formalism_L2_SG_Pf_UnipB_hermitian_basis_e_z_orthogonal
 -- name    : Formalism.L2.SG.Pf.UnipB.hermitian_basis_e_z_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:09.202154+00:00
 -- url     : https://prove2.me/theorems/2ad9f336-1689-5957-a558-3e457f72ff56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ad.Thm_GlobalTheory_T_uniformisation_generic_fibre_cartesian_to_model_bundleIso
 -- name    : GlobalTheory.T.uniformisation_generic_fibre_cartesian_to_model_bundleIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:33.569151+00:00
 -- url     : https://prove2.me/theorems/38ad818d-57f2-567a-a44c-836ea576c224

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_09.Thm_GlobalTheory_CompanionTheory_Untilt_toAcr_mem_fil_iff
 -- name    : GlobalTheory.CompanionTheory.Untilt.toAcr_mem_fil_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T21:32:54.906192+00:00
 -- url     : https://prove2.me/theorems/54094682-ab44-538a-9e5b-56c548084791

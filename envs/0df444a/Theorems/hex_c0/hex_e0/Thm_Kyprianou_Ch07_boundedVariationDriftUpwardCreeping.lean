@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e0.Thm_Kyprianou_Ch07_boundedVariationDriftUpwardCreeping
 -- name    : Kyprianou.Ch07.boundedVariationDriftUpwardCreeping
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:32:59.800192+00:00
 -- url     : https://prove2.me/theorems/c0e02bc1-7ecf-49be-9c4a-850ae07e0488

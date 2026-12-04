@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_80.Thm_GlobalTheory_LoopC_FrEx_orth_frame_of_mem_Thp
 -- name    : GlobalTheory.LoopC.FrEx.orth_frame_of_mem_Thp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:37:07.319808+00:00
 -- url     : https://prove2.me/theorems/3280da60-d01d-55fa-8945-e359fd736754

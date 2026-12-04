@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a3.Thm_GlobalTheory_Ker_LevelMove_Th_sum_heis
 -- name    : GlobalTheory.Ker.LevelMove.Th_sum_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:25:31.554885+00:00
 -- url     : https://prove2.me/theorems/b7a31e69-b69e-5d6a-9000-6b3f79b1f9b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b4.Thm_Kyprianou_Ch01_sequenceBranchingLevelSetMeasurable
 -- name    : Kyprianou.Ch01.sequenceBranchingLevelSetMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T01:56:07.413236+00:00
 -- url     : https://prove2.me/theorems/87b437b1-66ac-4afb-9a4a-3088eb95c5a8

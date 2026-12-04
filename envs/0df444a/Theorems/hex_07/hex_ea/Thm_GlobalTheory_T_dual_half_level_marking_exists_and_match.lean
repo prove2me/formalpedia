@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ea.Thm_GlobalTheory_T_dual_half_level_marking_exists_and_match
 -- name    : GlobalTheory.T.dual_half_level_marking_exists_and_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:49:31.468279+00:00
 -- url     : https://prove2.me/theorems/07ea3f4a-52fc-5f8c-9584-c193102bac2d

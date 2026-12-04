@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_54.Thm_GlobalTheory_CechPoset_CechPosetH2Surjective_wv_cocycle
 -- name    : GlobalTheory.CechPoset.CechPosetH2Surjective.wv_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:10:56.034291+00:00
 -- url     : https://prove2.me/theorems/2c5493df-17f9-5a40-bdd5-b7e6b4ef36ce

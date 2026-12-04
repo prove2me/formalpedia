@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ed.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_extV_grp
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.extV_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:10:39.387724+00:00
 -- url     : https://prove2.me/theorems/82ed081d-e6e6-4934-86a2-264ebbdb6105

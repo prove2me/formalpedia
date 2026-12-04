@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_64.Thm_GlobalTheory_StabFlat_cls_eq_dcl
 -- name    : GlobalTheory.StabFlat.cls_eq_dcl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:12:07.89426+00:00
 -- url     : https://prove2.me/theorems/456417f4-21d9-5891-942f-e6ca22c50818

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a4.Thm_Kyprianou_Ch07_quintupleFirstPassageLaw
 -- name    : Kyprianou.Ch07.quintupleFirstPassageLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T15:01:12.380388+00:00
 -- url     : https://prove2.me/theorems/aea4c7ed-4d67-448e-b38c-170a239bddcd

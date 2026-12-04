@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e1.Thm_GlobalTheory_T_gelfandGraevCharacterGLn_norm_and_reciprocity
 -- name    : GlobalTheory.T.gelfandGraevCharacterGLn_norm_and_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T14:25:03.427726+00:00
 -- url     : https://prove2.me/theorems/26e1ea95-0197-540c-bfb9-3ac152fbe88a

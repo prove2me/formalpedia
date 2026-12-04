@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_63.Thm_GroundTheory_Automorphic_GJMatrix_adelicMatrixFourier_adelicMatrixFourier
 -- name    : GroundTheory.Automorphic.GJMatrix.adelicMatrixFourier_adelicMatrixFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:18:37.800159+00:00
 -- url     : https://prove2.me/theorems/6a635e41-f3b0-5b77-a03a-59a82e7037da

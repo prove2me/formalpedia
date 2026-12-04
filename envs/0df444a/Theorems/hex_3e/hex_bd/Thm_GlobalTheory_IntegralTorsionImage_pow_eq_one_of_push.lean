@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bd.Thm_GlobalTheory_IntegralTorsionImage_pow_eq_one_of_push
 -- name    : GlobalTheory.IntegralTorsionImage.pow_eq_one_of_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:12.833154+00:00
 -- url     : https://prove2.me/theorems/3ebd49be-7f7e-57d3-8904-914f05c8ae1b

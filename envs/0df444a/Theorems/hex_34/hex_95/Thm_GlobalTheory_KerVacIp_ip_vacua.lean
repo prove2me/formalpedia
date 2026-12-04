@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_95.Thm_GlobalTheory_KerVacIp_ip_vacua
 -- name    : GlobalTheory.KerVacIp.ip_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:10:26.285284+00:00
 -- url     : https://prove2.me/theorems/34954c63-5201-568d-ba7e-b073b9d531ab

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PrivBayesTest.theorem_1_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-02T00:03:40.778543+00:00
 -- url     : https://prove2.me/submissions/2203cbed-6d46-49a5-913d-eccba5970f52
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_74.hex_2e.Def_PrivBayesTest_lapLaw

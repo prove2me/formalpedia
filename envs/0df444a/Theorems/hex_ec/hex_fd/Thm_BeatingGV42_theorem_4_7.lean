@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fd.Thm_BeatingGV42_theorem_4_7
 -- name    : BeatingGV42.theorem_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:34:14.767203+00:00
 -- url     : https://prove2.me/theorems/ecfd1c57-7570-459d-bd20-09a92dac86ae

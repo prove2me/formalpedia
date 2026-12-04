@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ef.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage2_fcoord_mulVec
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage2.fcoord_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:24.823261+00:00
 -- url     : https://prove2.me/theorems/6bef3887-f81c-5dd4-92f9-a95e4ce20039

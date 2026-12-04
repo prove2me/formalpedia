@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8e.Thm_GlobalTheory_LocalGlobalChar_eps_mul_self
 -- name    : GlobalTheory.LocalGlobalChar.eps_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:13:14.506156+00:00
 -- url     : https://prove2.me/theorems/648efa4e-5e98-56ee-b4d5-138c1db6f01e

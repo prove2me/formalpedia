@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_82.Thm_GlobalTheory_PullIntegral_main
 -- name    : GlobalTheory.PullIntegral.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:14.452166+00:00
 -- url     : https://prove2.me/theorems/94826ce9-a796-597d-a062-5da9ba536bc6

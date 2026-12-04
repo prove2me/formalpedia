@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_78.Thm_GroundTheory_ProfCoh_isTorsion_cohomology
 -- name    : GroundTheory.ProfCoh.isTorsion_cohomology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:34:07.306341+00:00
 -- url     : https://prove2.me/theorems/b1789e44-fcb8-580a-abd9-a91774d0b413

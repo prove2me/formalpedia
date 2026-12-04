@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c5.Thm_GlobalTheory_DecGapBound_decGap_of_formulaGap
 -- name    : GlobalTheory.DecGapBound.decGap_of_formulaGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:08:55.259333+00:00
 -- url     : https://prove2.me/theorems/29c593f7-65c9-5f79-a779-ca2426207335

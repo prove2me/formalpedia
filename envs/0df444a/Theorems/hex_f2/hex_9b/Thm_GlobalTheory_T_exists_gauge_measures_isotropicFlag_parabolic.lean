@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9b.Thm_GlobalTheory_T_exists_gauge_measures_isotropicFlag_parabolic
 -- name    : GlobalTheory.T.exists_gauge_measures_isotropicFlag_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:12:43.40441+00:00
 -- url     : https://prove2.me/theorems/f29bace4-f9a2-5d99-b2e0-81ea92f27614

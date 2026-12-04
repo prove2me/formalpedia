@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ab.Thm_GlobalTheory_RatTrace_coe_ratEquiv
 -- name    : GlobalTheory.RatTrace.coe_ratEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:44.66956+00:00
 -- url     : https://prove2.me/theorems/feabceb6-8233-568e-9076-6ad5b3e97360

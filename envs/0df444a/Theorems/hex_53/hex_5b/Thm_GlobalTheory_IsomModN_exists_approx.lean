@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5b.Thm_GlobalTheory_IsomModN_exists_approx
 -- name    : GlobalTheory.IsomModN.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:39:39.710293+00:00
 -- url     : https://prove2.me/theorems/535b71c9-a011-5f83-8573-485f056162fd

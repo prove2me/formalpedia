@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for Formalism.CohomologicalDescent.LC.columns_from_pieri
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-03T21:01:45.33849+00:00
+-- url     : https://prove2.me/submissions/319d80e3-d320-413f-99af-c6f98c909bd6
+
+import Definitions.hex_e3.hex_a6.Def_Formalism_PieriBlockIdeals_StatementLC
+import Definitions.hex_4d.hex_c5.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_PathEqOfContentSequence
+import Definitions.hex_54.hex_32.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_AntitoneShapes
+import Definitions.hex_cb.hex_95.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_PermutationWeightInvariant
+import Definitions.hex_1e.hex_53.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_MeasureSwapInvariant
+import Definitions.hex_c7.hex_32.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_LemmaDSkeletonFour
+import Theorems.hex_5a.hex_f0.Thm_Formalism_CohomologicalDescent_LC_antitone_increment
+import Theorems.hex_59.hex_ea.Thm_Formalism_CohomologicalDescent_LC_ColumnsFromPieri_of
+import Theorems.hex_4c.hex_59.Thm_Formalism_CohomologicalDescent_LC_antitone_shapes
+import Theorems.hex_30.hex_ac.Thm_Formalism_CohomologicalDescent_LC_good_swap_exists
+import Theorems.hex_82.hex_1c.Thm_Formalism_CohomologicalDescent_LC_measure_swap_invariant
+import Theorems.hex_14.hex_ed.Thm_Formalism_CohomologicalDescent_LC_monotone_run
+import Theorems.hex_05.hex_b9.Thm_Formalism_CohomologicalDescent_LC_same_column
+import Theorems.hex_60.hex_fb.Thm_Formalism_CohomologicalDescent_LC_swap_path_exists
+import Theorems.hex_b7.hex_a3.Thm_Formalism_CohomologicalDescent_LC_weight_iff_condition
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.CohomologicalDescent Formalism.CohomologicalDescent.LC
+open Formalism.CohomologicalDescent.Symmetrization Formalism.CohomologicalDescent.BinaryFormsExample
+namespace Formalism.CohomologicalDescent.LC
+theorem _root_.solution : ColumnsFromPieri :=
+  ColumnsFromPieri_of swap_path_exists same_column measure_swap_invariant monotone_run weight_iff_condition good_swap_exists
+    antitone_increment antitone_shapes
+end Formalism.CohomologicalDescent.LC

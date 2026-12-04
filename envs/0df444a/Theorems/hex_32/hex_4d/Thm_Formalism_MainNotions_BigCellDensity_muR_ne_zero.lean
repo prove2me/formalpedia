@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4d.Thm_Formalism_MainNotions_BigCellDensity_muR_ne_zero
 -- name    : Formalism.MainNotions.BigCellDensity.muR_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:46.011746+00:00
 -- url     : https://prove2.me/theorems/324d40fc-98d3-5bba-8ab2-8e9c4a0f5260

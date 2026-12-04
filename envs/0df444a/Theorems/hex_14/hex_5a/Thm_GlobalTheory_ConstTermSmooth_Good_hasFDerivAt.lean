@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5a.Thm_GlobalTheory_ConstTermSmooth_Good_hasFDerivAt
 -- name    : GlobalTheory.ConstTermSmooth.Good.hasFDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:03:09.300769+00:00
 -- url     : https://prove2.me/theorems/145a14d6-dd2a-5215-bfe4-0d6abab64b9e

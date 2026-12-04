@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9d.Thm_Formalism_HermitianLattices_Ext_PrimesInProgressions_pnt_progressions_relative_weak_holds
 -- name    : Formalism.HermitianLattices.Ext.PrimesInProgressions.pnt_progressions_relative_weak_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:48:55.179965+00:00
 -- url     : https://prove2.me/theorems/7f9da9c7-7265-4c76-8c22-bea2f801a2e8

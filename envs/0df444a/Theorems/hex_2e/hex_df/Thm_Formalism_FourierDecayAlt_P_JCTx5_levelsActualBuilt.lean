@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_df.Thm_Formalism_FourierDecayAlt_P_JCTx5_levelsActualBuilt
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.levelsActualBuilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:37:03.543216+00:00
 -- url     : https://prove2.me/theorems/2edfc32e-3c4d-55e4-901b-d1f6f7b7c486

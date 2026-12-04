@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_98.hex_b4.Thm_Formalism_FourierDecayAlt_P_PBQ_castM_mul
+-- name    : Formalism.FourierDecayAlt.P.PBQ.castM_mul
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-03T15:16:12.173491+00:00
+-- url     : https://prove2.me/theorems/98b46449-08ac-52b4-aff2-495457c20d41
+-- title:
+--   PBQ: cast M mul
+-- statement:
+--   The PBQ construction uses the cast M mul property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/NegMulCCancel.lean#L273-L274
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/NegMulCCancel.lean#L273-L274
+
+import Definitions.hex_f6.hex_ec.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CornerBlockActionInvariant
+import Definitions.hex_30.hex_ea.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SigmaFiniteOfHaar
+import Definitions.hex_02.hex_65.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormRankZeroApply
+import Definitions.hex_2f.hex_1a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StrictUpperNeg
+import Definitions.hex_ba.hex_47.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_NegMulCCancel
+import Theorems.hex_d2.hex_a3.Thm_Formalism_FourierDecayAlt_P_Dx2_Split_castM_mul
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix MeasureTheory
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.PBQ
+open Formalism.FourierDecayAlt Formalism.REAL Formalism.QuantumDeterminants
+variable {k p ρ n : ℕ} {Wp Wq : Type} [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [NormedAddCommGroup Wq]
+  [InnerProductSpace ℂ Wq]
+variable {Bj : B.RealPlaceData k ρ Wp Wq}
+
+theorem Formalism.FourierDecayAlt.P.PBQ.castM_mul {a b : ℕ} (e : a = b) (g h : B.Mat k a) : D.castM e (g * h) = D.castM e g * D.castM e h := by sorry

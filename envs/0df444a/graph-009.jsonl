@@ -43420,8 +43420,8 @@
 {"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.relIndex_ne_zero_of_map", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RelIndexEqOfCover", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.repRatio_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_NuGmapLocF", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.repRatio_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.repRatio_eq_zero", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_NuGmapLocF", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.repRatio_eq_zero", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.repRatio_eq_zero", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_NuGmapLocF", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.repRatio_eq_zero", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.sub_mem_of_redA_eq", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.sub_mem_of_redA_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ApplyMemSmulOfMemAutSub", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.LIOrb.sub_mem_of_redA_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMulDvdUnif", "via": ["solution", "statement"]}
@@ -44886,11 +44886,11 @@
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.normD_pos", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.normD_pos", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoBallCount", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.normD_pos", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoSingSSum", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_AbsNormSpanEqProd", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_FactorIdentity", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LamGEqOneOfOrtho", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoSingSSum", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_AbsNormSpanEqProd", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_FactorIdentity", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LamGEqOneOfOrtho", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.repMass_eq", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoSingSSum", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_left", "child": "Formalism.HermitianLattices.Ext.L3.BallSum.integral_of_mem_genus", "via": ["solution"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_left", "child": "Formalism.HermitianLattices.Ext.L3.OrbitRepresentatives.integral_of_mem_genus", "via": ["solution"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_left", "child": "Formalism.HermitianLattices.Ext.L3.RankOne.mass_eq_sum", "via": ["solution"]}
@@ -44904,14 +44904,14 @@
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_left", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_left", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoBallCount", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_left", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoSingSSum", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_FactorIdentity", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsClassRepsMap", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LamGEqOneOfOrtho", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassRatioEqLvalue", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoBallCount", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoSingSSum", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_FactorIdentity", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsClassRepsMap", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LamGEqOneOfOrtho", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassRatioEqLvalue", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoBallCount", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.Step.tendsto_right", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoSingSSum", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tprod_localPsi_eq", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tprod_localPsi_eq", "child": "Formalism.HermitianLattices.Ext.L3.A5.eFac_pos", "via": ["solution"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.Step.tprod_localPsi_eq", "child": "Formalism.HermitianLattices.Ext.L3.FiniteUnitaryColumns.emb_succ_succ", "via": ["solution"]}
@@ -47081,17 +47081,17 @@
 {"parent": "Formalism.HermitianLattices.Ext.L3.landherrUnram", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLandA", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.landherrUnram", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLandD", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.landherrUnram", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLandLA", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsIsomLocFOfVdZero", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsTotPosDefOfSmul", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LamGEqOneOfOrtho", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiPin", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_NuGmapLocF", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liStat", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiPin", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liStat", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liStat", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensityRatioHolds", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.liStat", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsIsomLocFOfVdZero", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsTotPosDefOfSmul", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LamGEqOneOfOrtho", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiPin", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liPin", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_NuGmapLocF", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liStat", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiPin", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liStat", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liStat", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensityRatioHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.liStat", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.liStat_of", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiPin", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.liStat_of", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.liStat_of", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensityRatioHolds", "via": ["solution", "statement"]}
@@ -47233,20 +47233,20 @@
 {"parent": "Formalism.HermitianLattices.Ext.L3.localizedQuotients.vd_locF", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsBasisLocF", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.localizedQuotients.vd_locF", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExtPPowLeSpanSup", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.localizedQuotients.vd_locF", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MemSmulOfMemSmulLocF", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsFixF", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMassConstOne", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLand", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SiegelMassRatioOfLI", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_FactorIdentity", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsClassRepsMap", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LamGEqOneOfOrtho", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassRatioEqLvalue", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoBallCount", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoSingSSum", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsFixF", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMassConstOne", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLand", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_all", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SiegelMassRatioOfLI", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_FactorIdentity", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsClassRepsMap", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LamGEqOneOfOrtho", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassRatioEqLvalue", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoBallCount", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.massConst_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_TendstoSingSSum", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.massRatio_eq_lvalue", "child": "Formalism.HermitianLattices.Ext.L3.lValEta_eq_lValEtaF", "via": ["solution"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.massRatio_eq_lvalue", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_CovolumeIntegerLatticeEq", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.massRatio_eq_lvalue", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_DifferentIdealEqTop", "via": ["solution", "statement"]}
@@ -47421,25 +47421,25 @@
 {"parent": "Formalism.HermitianLattices.Ext.L3.reductionMapsOfForms.map_form", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensitySeventh", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.reductionMapsOfForms.map_map_piQ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensityEighth", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.reductionMapsOfForms.map_map_piQ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensitySeventh", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_prod_psi", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_CardFibGEqProd", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_prod_psi", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_prod_psi", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SumRegroup", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_prod_psi", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_CardFibGEqProd", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_prod_psi", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepMassEqProdPsi", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_prod_psi", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SumRegroup", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_sum_fib", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsClassReps", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_sum_fib", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsVecOfHermRep", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_sum_fib", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_FiniteRepSetOfOrtho", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.repMass_eq_sum_fib", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SumOrbitsEquivariant", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsFixF", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMassConstOne", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLand", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SiegelMassRatioOfLI", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsFixF", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMassConstOne", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLand", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SiegelMassRatioOfLI", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsFixF", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMassConstOne", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLand", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SiegelMassRatioOfLI", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsFixF", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMassConstOne", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LiStatOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassConstSucc", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLand", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SiegelMassRatioOfLI", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.sigmaCount_succ", "child": "Formalism.HermitianLattices.Ext.L3.HU.isE_eA", "via": ["solution"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.sigmaCount_succ", "child": "Formalism.HermitianLattices.Ext.L3.HU.sigmaCount_succ_basis", "via": ["solution"]}
 {"parent": "Formalism.HermitianLattices.Ext.L3.sigmaCount_succ", "child": "Formalism.HermitianLattices.Ext.L3.LocF.aniso_of_totPosDef", "via": ["solution"]}
@@ -51456,11 +51456,11 @@
 {"parent": "Formalism.HermitianLattices.RamifiedLatticeOperators.lemmaB_length_statement", "child": "Formalism_GL3MeanSquares_AffineFibreCountComparison", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.RamifiedLatticeOperators.lemmaB_length_statement", "child": "Formalism_GL3MeanSquares_HookFormulaTorsion_DoubleCosetDecompositionAll", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.RamifiedLatticeOperators.lemmaB_length_statement", "child": "Formalism_LogVandermondeBounds_LogVandermondeProofs_RamifiedLatticeOperatorIdentity", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SiegelMassRatioOfLI", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_GL3MeanSquares_HookFormulaTorsion_MassUpperBoundClosed", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_GL3MeanSquares_MassLowerBoundClosed", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_MassTelescope", "via": ["statement"]}
-{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_LogVandermondeBounds_HookGammaAmgmMultinomialBounds", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SiegelMassRatioOfLI", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_GL3MeanSquares_HookFormulaTorsion_MassUpperBoundClosed", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_GL3MeanSquares_MassLowerBoundClosed", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_MassTelescope", "via": ["solution", "statement"]}
+{"parent": "Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio", "child": "Formalism_LogVandermondeBounds_HookGammaAmgmMultinomialBounds", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.StabilizerLevels.PfB.act_zeta", "child": "Formalism_FrobeniusOrbits_HostCorollaries", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.StabilizerLevels.PfB.act_zeta", "child": "Formalism_GL3MeanSquares_CongruenceTorsion", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.StabilizerLevels.PfB.act_zeta", "child": "Formalism_GL3MeanSquares_HookFormulaTorsion_CongruenceSubgroupTorsionFree", "via": ["solution", "statement"]}
@@ -98516,9 +98516,9 @@
 {"parent": "Formalism.L2.SG.Pf.Cnt.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DualFLeOfInv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DualFormInverse", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LinearIndependentOrth", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLast", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NormUnits", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLast", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NormUnits", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyMeetHolds", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfBasis", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLocal", "via": ["solution", "statement"]}
@@ -98527,16 +98527,16 @@
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_fam", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfBasis", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_fam", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLocal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_fam", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_IsLatticeSpanO", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyDualHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLast", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLastDual", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyGramHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfBasis", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLastDual", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GluingVectorsExist", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_JordanSplittingExists", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LastRescaleOf", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LinearIndependentOrth", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyDualHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLast", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLastDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyGramHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfBasis", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLastDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GluingVectorsExist", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_JordanSplittingExists", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LastRescaleOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LinearIndependentOrth", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueLoc_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_BigLineBundleMoriwaki", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueLoc_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DiscIsoOfProj", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Cnt.glueLoc_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GmapEqSelfOfFix", "via": ["solution", "statement"]}

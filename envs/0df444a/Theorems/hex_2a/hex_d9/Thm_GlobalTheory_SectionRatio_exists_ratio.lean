@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d9.Thm_GlobalTheory_SectionRatio_exists_ratio
 -- name    : GlobalTheory.SectionRatio.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:45:39.874422+00:00
 -- url     : https://prove2.me/theorems/2ad922ed-e927-5ada-8412-2c9d92053986

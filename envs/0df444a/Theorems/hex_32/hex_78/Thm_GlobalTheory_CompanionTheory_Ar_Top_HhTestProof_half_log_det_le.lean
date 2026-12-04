@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_78.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_half_log_det_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.half_log_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:42.39782+00:00
 -- url     : https://prove2.me/theorems/3278bc5d-1928-58a6-8dd2-aaf69a71d68f

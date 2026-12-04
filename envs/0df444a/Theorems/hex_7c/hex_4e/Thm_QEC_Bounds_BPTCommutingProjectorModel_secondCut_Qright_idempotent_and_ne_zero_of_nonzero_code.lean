@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4e.Thm_QEC_Bounds_BPTCommutingProjectorModel_secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code
 -- name    : QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-05T14:39:32.888488+00:00
 -- url     : https://prove2.me/theorems/7c4e872e-b672-4933-8d83-839e6828387b

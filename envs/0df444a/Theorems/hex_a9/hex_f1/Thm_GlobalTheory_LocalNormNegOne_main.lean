@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
 -- name    : GlobalTheory.LocalNormNegOne.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:55:02.24641+00:00
 -- url     : https://prove2.me/theorems/a9f19918-bbd5-52e4-958d-f5715e41997d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_03.Thm_GlobalTheory_CompanionTheory_PerfFil_tens_base_change
 -- name    : GlobalTheory.CompanionTheory.PerfFil.tens_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T22:38:34.799905+00:00
 -- url     : https://prove2.me/theorems/0d03dd9c-603a-5bff-8d95-fa561af90e08

@@ -9,7 +9,7 @@
 -- statement:
 --   For variables $x,y,z$ and any two sign patterns $(s_1,s_2,s_3)$ and $(t_1,t_2,t_3)$, the clause on the literals $(x,s_1),(y,s_2),(z,s_3)$ is on three distinct variables if and only if the clause on $(x,t_1),(y,t_2),(z,t_3)$ is. This is the free-literal-polarity precondition of Håstad's theorem checked in the paper.
 -- source:
---   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L137, Proposition 6 (Precondition Satisfaction and Quantitative Comparison with Håstad's 3/4 Threshold), free literal polarity; repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
+--   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L142, Proposition 6 (Precondition Satisfaction and Quantitative Comparison with Håstad's 3/4 Threshold), free literal polarity; repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
 
 import Mathlib
 import Definitions.hex_94.hex_29.Def_PNP_ThmMain_Defs

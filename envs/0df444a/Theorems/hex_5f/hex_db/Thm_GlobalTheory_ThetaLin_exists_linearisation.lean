@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_db.Thm_GlobalTheory_ThetaLin_exists_linearisation
 -- name    : GlobalTheory.ThetaLin.exists_linearisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T11:34:26.49823+00:00
 -- url     : https://prove2.me/theorems/5fdb83f4-a174-4afc-87cc-a3a33d379875

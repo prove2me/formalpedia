@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ac.Thm_SparseCCE_ThreePlayer_lemma_2_3
 -- name    : SparseCCE.ThreePlayer.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:05:18.102982+00:00
 -- url     : https://prove2.me/theorems/61ac503e-2282-4d3a-91a7-46f646210e9c

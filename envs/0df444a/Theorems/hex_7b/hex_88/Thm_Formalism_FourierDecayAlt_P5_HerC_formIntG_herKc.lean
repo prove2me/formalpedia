@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_88.Thm_Formalism_FourierDecayAlt_P5_HerC_formIntG_herKc
 -- name    : Formalism.FourierDecayAlt.P5.HerC.formIntG_herKc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:03:45.592519+00:00
 -- url     : https://prove2.me/theorems/7b88b080-d564-5de0-8877-72adf41ce042

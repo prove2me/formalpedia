@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_54.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_thmM
 -- name    : ReciprocityTheory.ChartRestriction.DS.Mult1.thmM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:17:12.068287+00:00
 -- url     : https://prove2.me/theorems/7954e02b-ef4a-5fd3-852e-5eea4838b641

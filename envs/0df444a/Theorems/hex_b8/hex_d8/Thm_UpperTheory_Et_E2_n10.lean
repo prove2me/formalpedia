@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d8.Thm_UpperTheory_Et_E2_n10
 -- name    : UpperTheory.Et.E2.n10
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:06:13.334472+00:00
 -- url     : https://prove2.me/theorems/b8d89e1a-ff5e-5dc1-89b0-f53f08a745cd

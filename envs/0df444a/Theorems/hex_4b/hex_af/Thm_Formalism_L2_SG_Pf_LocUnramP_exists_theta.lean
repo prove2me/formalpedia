@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_af.Thm_Formalism_L2_SG_Pf_LocUnramP_exists_theta
 -- name    : Formalism.L2.SG.Pf.LocUnramP.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:22:28.62602+00:00
 -- url     : https://prove2.me/theorems/4bafb525-b37f-5966-afad-8636368d9318

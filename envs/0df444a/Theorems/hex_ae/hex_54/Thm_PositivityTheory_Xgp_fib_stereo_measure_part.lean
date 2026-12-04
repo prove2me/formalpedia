@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_54.Thm_PositivityTheory_Xgp_fib_stereo_measure_part
 -- name    : PositivityTheory.Xgp.fib_stereo.measure_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:56:31.060447+00:00
 -- url     : https://prove2.me/theorems/ae542472-caf8-4e2d-9a61-b6f119b0e5ba

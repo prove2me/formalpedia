@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9e.Thm_Formalism_L2_SG_Pf_BBTie_bt_Mplus_le_locP
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_Mplus_le_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:13.985911+00:00
 -- url     : https://prove2.me/theorems/199ecb8e-44a6-5731-a8ee-4b0e5b377801

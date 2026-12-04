@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_81.Thm_Formalism_MainNotions_UnusedSlot80_Relay2_mkTr
 -- name    : Formalism.MainNotions.UnusedSlot80.Relay2.mkTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:09:37.594707+00:00
 -- url     : https://prove2.me/theorems/99811473-57d4-5a7a-954a-5c4ffefdb20f

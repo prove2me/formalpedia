@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d9.Thm_Formalism_L2_G_Pend_sum_parity
 -- name    : Formalism.L2.G.Pend.sum_parity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:49:39.264166+00:00
 -- url     : https://prove2.me/theorems/bbd9f325-c8a8-5cd9-9925-35bd62d63cc3

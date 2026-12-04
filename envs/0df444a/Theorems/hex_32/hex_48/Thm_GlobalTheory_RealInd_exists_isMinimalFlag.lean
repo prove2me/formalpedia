@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_48.Thm_GlobalTheory_RealInd_exists_isMinimalFlag
 -- name    : GlobalTheory.RealInd.exists_isMinimalFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:49.262125+00:00
 -- url     : https://prove2.me/theorems/324804e5-87c6-5a46-939f-4c4b9119c9a3

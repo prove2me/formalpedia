@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_25.Thm_GlobalTheory_Ker_Base_level_base_fam
 -- name    : GlobalTheory.Ker.Base.level_base_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T20:07:43.64651+00:00
 -- url     : https://prove2.me/theorems/15258d85-ea8a-4d8d-99e2-c8c7a0562f2f

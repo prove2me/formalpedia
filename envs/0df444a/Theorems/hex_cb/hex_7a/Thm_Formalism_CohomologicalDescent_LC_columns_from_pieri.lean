@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7a.Thm_Formalism_CohomologicalDescent_LC_columns_from_pieri
 -- name    : Formalism.CohomologicalDescent.LC.columns_from_pieri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:29:14.233101+00:00
 -- url     : https://prove2.me/theorems/cb7a3f01-b97f-5004-b304-b2676d72c1f4

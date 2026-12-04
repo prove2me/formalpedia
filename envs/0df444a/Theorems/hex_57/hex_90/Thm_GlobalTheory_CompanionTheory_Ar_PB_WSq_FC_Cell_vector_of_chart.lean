@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_90.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FC_Cell_vector_of_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FC.Cell.vector_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T04:02:40.960238+00:00
 -- url     : https://prove2.me/theorems/57907a8d-14c9-5f13-b5a3-9f7bcc701614

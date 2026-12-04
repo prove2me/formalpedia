@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_25.Thm_AvramDividend_Classical_avram_bridge20261122_UBV_natclock_given_true_discounted_terminal_envelopes
 -- name    : AvramDividend.Classical.avram_bridge20261122_UBV_natclock_given_true_discounted_terminal_envelopes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:12:11.242+00:00
 -- url     : https://prove2.me/theorems/a92538ef-310b-48fe-b50f-2a8b5a6ffe6c

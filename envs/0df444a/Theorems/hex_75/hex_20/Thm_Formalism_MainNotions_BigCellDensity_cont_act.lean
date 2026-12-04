@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_20.Thm_Formalism_MainNotions_BigCellDensity_cont_act
 -- name    : Formalism.MainNotions.BigCellDensity.cont_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:54.285146+00:00
 -- url     : https://prove2.me/theorems/75200b8c-2aba-5393-96a1-3cf394a2f6db

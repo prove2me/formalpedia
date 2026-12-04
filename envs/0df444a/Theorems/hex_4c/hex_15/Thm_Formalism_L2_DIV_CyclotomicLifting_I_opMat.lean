@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_15.Thm_Formalism_L2_DIV_CyclotomicLifting_I_opMat
 -- name    : Formalism.L2.DIV.CyclotomicLifting.I_opMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:48.698235+00:00
 -- url     : https://prove2.me/theorems/4c151f91-a209-57c5-b53d-c1569f0135a9

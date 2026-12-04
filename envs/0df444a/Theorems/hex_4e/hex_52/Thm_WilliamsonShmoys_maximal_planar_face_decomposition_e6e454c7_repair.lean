@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_52.Thm_WilliamsonShmoys_maximal_planar_face_decomposition_e6e454c7_repair
 -- name    : WilliamsonShmoys.maximal_planar_face_decomposition_e6e454c7_repair
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T08:10:54.969304+00:00
 -- url     : https://prove2.me/theorems/4e5213d4-3311-4131-b1b0-93796a306a5d

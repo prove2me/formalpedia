@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c7.Thm_Kyprianou_Ch01_sequenceBranchingCountMeasurable
 -- name    : Kyprianou.Ch01.sequenceBranchingCountMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T02:31:09.987143+00:00
 -- url     : https://prove2.me/theorems/35c73a42-0ba8-4cd2-8efc-6dcfbc90e1c2

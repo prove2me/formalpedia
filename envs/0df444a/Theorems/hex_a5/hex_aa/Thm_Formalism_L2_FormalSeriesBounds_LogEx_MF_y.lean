@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_aa.Thm_Formalism_L2_FormalSeriesBounds_LogEx_MF_y
 -- name    : Formalism.L2.FormalSeriesBounds.LogEx.MF_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:11:27.496198+00:00
 -- url     : https://prove2.me/theorems/a5aa728c-3c01-58ac-96e1-8446466eb6bd

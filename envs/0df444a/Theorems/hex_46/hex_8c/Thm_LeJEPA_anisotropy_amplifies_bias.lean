@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8c.Thm_LeJEPA_anisotropy_amplifies_bias
 -- name    : LeJEPA.anisotropy_amplifies_bias
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-23T11:00:27.874596+00:00
 -- url     : https://prove2.me/theorems/468cf432-a9ca-4297-b589-4805e11d043b

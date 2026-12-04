@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c1.Thm_GlobalTheory_TorsionBoundCompare_fixed_eq
 -- name    : GlobalTheory.TorsionBoundCompare.fixed_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:21:42.735327+00:00
 -- url     : https://prove2.me/theorems/2ac1ba47-d7b4-4abc-a45c-5e48c77ae252

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5b.Thm_GlobalTheory_SplitHomLattice_mem_latO_iff_intM
 -- name    : GlobalTheory.SplitHomLattice.mem_latO_iff_intM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:20:56.923727+00:00
 -- url     : https://prove2.me/theorems/6b5bec60-dbbd-5f41-9ce0-7575e73f4c49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0c.Thm_GlobalTheory_SplitStab_finMat_unitary
 -- name    : GlobalTheory.SplitStab.finMat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:40.397527+00:00
 -- url     : https://prove2.me/theorems/270cc394-5e79-5ffd-bbd0-bcbbc1c9d0cc

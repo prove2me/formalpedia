@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d6.Thm_Formalism_L2_DIV_FunSharpTop_closed_largeE
 -- name    : Formalism.L2.DIV.FunSharpTop.closed_largeE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:11:59.622835+00:00
 -- url     : https://prove2.me/theorems/48d6c63d-df49-5574-bf80-d22feccb6e69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b7.Thm_LevelTowerAlt_ii_cst_int
 -- name    : LevelTowerAlt.ii_cst_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:50.564158+00:00
 -- url     : https://prove2.me/theorems/62b7d9b3-4b2a-5f34-becc-7cd581bd70b1

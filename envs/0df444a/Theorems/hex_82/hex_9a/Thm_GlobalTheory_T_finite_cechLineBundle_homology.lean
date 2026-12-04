@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9a.Thm_GlobalTheory_T_finite_cechLineBundle_homology
 -- name    : GlobalTheory.T.finite_cechLineBundle_homology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:44:35.879821+00:00
 -- url     : https://prove2.me/theorems/829acd7c-5c05-437c-a760-ad6f9702c565

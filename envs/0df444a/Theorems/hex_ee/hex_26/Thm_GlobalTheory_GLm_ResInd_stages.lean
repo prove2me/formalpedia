@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_26.Thm_GlobalTheory_GLm_ResInd_stages
 -- name    : GlobalTheory.GLm.ResInd.stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:13:48.088374+00:00
 -- url     : https://prove2.me/theorems/ee268492-b9c9-5275-b64d-5680969c339c

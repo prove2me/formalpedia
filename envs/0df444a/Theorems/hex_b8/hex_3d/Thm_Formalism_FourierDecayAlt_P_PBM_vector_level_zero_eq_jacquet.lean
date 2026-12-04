@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3d.Thm_Formalism_FourierDecayAlt_P_PBM_vector_level_zero_eq_jacquet
 -- name    : Formalism.FourierDecayAlt.P.PBM.vector_level_zero_eq_jacquet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:50:57.78134+00:00
 -- url     : https://prove2.me/theorems/b83de718-cad9-5d05-9a68-5ac4eed061ce

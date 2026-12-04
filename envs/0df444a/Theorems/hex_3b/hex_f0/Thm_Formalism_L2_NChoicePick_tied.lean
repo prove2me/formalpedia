@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f0.Thm_Formalism_L2_NChoicePick_tied
 -- name    : Formalism.L2.NChoicePick.tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:10:19.778166+00:00
 -- url     : https://prove2.me/theorems/3bf0fa14-b353-57e2-ad37-1506fc002426

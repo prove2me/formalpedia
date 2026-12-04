@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_92.Thm_ComplexityUnpred_Catalytic_theorem_1_5
 -- name    : ComplexityUnpred.Catalytic.theorem_1_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:03:27.38195+00:00
 -- url     : https://prove2.me/theorems/7f92a7f3-82da-49ab-99b3-22d00e97b506

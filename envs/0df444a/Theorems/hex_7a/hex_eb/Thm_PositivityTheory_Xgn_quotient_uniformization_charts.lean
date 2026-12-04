@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_eb.Thm_PositivityTheory_Xgn_quotient_uniformization_charts
 -- name    : PositivityTheory.Xgn.quotient_uniformization_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:02:12.335153+00:00
 -- url     : https://prove2.me/theorems/7aebe361-cd66-5fdc-a5a4-a78321dc9c54

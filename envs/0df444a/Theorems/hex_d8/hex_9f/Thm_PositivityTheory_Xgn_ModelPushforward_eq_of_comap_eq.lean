@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_9f.Thm_PositivityTheory_Xgn_ModelPushforward_eq_of_comap_eq
 -- name    : PositivityTheory.Xgn.ModelPushforward.eq_of_comap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:36:31.157453+00:00
 -- url     : https://prove2.me/theorems/d89f755c-ada7-5596-bb7f-e34b03facb81

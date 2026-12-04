@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_71.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_mem_intOE_of_inclE
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.mem_intOE_of_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:36:31.279074+00:00
 -- url     : https://prove2.me/theorems/bc71e079-0a31-57a6-b2de-998d5df3b2b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a5.Thm_Formalism_L2_SG_Pf_MassDataX_finJac_holds
 -- name    : Formalism.L2.SG.Pf.MassDataX.finJac_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T13:21:05.054576+00:00
 -- url     : https://prove2.me/theorems/cea51a14-bf8d-5734-98fc-edb7f90ff99d

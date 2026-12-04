@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_aa.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchSchurAtRootsOfUnity_full_3fc58ddee4ff
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchSchurAtRootsOfUnity_full_3fc58ddee4ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:02:51.149797+00:00
 -- url     : https://prove2.me/theorems/a2aa5e74-e44a-5150-8910-054feaf25332

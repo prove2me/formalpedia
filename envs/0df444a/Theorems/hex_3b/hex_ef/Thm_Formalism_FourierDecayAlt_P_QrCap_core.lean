@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ef.Thm_Formalism_FourierDecayAlt_P_QrCap_core
 -- name    : Formalism.FourierDecayAlt.P.QrCap.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:58:11.609077+00:00
 -- url     : https://prove2.me/theorems/3befd6cf-e493-5103-a4c7-a32699074baf

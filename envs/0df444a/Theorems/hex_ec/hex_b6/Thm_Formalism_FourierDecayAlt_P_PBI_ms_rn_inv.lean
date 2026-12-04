@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b6.Thm_Formalism_FourierDecayAlt_P_PBI_ms_rn_inv
 -- name    : Formalism.FourierDecayAlt.P.PBI.ms_rn_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:04:59.418838+00:00
 -- url     : https://prove2.me/theorems/ecb640cb-28da-5521-9374-1042965ee38b

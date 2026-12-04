@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d1.Thm_RandProdExp_TwoSided_corollary_3_26
 -- name    : RandProdExp.TwoSided.corollary_3_26
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:17:51.390198+00:00
 -- url     : https://prove2.me/theorems/02d14559-e0b4-4951-b6ae-c2a21ecfa15c

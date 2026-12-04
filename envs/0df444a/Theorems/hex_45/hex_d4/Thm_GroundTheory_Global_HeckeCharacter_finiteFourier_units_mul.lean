@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d4.Thm_GroundTheory_Global_HeckeCharacter_finiteFourier_units_mul
 -- name    : GroundTheory.Global.HeckeCharacter.finiteFourier_units_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:52:15.772059+00:00
 -- url     : https://prove2.me/theorems/45d4803b-8322-5c1e-8c4e-9a64e005ad0a

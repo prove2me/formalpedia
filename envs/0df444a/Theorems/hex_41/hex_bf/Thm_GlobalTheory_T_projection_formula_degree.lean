@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_bf.Thm_GlobalTheory_T_projection_formula_degree
 -- name    : GlobalTheory.T.projection_formula_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:08:07.702939+00:00
 -- url     : https://prove2.me/theorems/41bf4a24-e00d-5ba1-a982-f9c59c271243

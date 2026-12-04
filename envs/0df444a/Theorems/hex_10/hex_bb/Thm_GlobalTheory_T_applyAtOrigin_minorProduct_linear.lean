@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bb.Thm_GlobalTheory_T_applyAtOrigin_minorProduct_linear
 -- name    : GlobalTheory.T.applyAtOrigin_minorProduct_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:36:44.366035+00:00
 -- url     : https://prove2.me/theorems/10bb3064-aa45-5bbc-85f1-3fe409446948

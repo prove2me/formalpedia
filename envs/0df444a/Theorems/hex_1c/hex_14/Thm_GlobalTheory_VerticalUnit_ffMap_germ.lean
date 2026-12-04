@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_14.Thm_GlobalTheory_VerticalUnit_ffMap_germ
 -- name    : GlobalTheory.VerticalUnit.ffMap_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:38:03.664038+00:00
 -- url     : https://prove2.me/theorems/1c14ffc7-92a5-40f9-b9a6-b0f0167fe735

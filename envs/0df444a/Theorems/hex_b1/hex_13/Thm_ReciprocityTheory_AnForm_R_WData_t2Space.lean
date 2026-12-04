@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_13.Thm_ReciprocityTheory_AnForm_R_WData_t2Space
 -- name    : ReciprocityTheory.AnForm.R.WData.t2Space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:28:26.175134+00:00
 -- url     : https://prove2.me/theorems/b11360bb-a70e-5e88-b2ec-339e55fa9ff0

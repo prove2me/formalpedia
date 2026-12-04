@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ac.Thm_Formalism_L2_SG_NormCut_hA_adj
 -- name    : Formalism.L2.SG.NormCut.hA_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:11.494849+00:00
 -- url     : https://prove2.me/theorems/7eac67ce-41d6-59db-acba-1245cd55df04

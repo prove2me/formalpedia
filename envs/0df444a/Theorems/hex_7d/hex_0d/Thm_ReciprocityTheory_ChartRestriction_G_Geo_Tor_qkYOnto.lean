@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0d.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_qkYOnto
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.qkYOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T02:25:51.047038+00:00
 -- url     : https://prove2.me/theorems/7d0df459-6f55-45d1-83e1-f643e53f9ff5

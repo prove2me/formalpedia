@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_5c.Thm_GlobalTheory_InsepDescent_torus_eq
 -- name    : GlobalTheory.InsepDescent.torus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T08:40:48.974164+00:00
 -- url     : https://prove2.me/theorems/d55c0bd7-5069-41d6-bb0a-3769265ccabe

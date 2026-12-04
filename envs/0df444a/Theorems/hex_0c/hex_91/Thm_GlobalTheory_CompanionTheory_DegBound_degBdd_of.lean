@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_91.Thm_GlobalTheory_CompanionTheory_DegBound_degBdd_of
 -- name    : GlobalTheory.CompanionTheory.DegBound.degBdd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:54:18.612249+00:00
 -- url     : https://prove2.me/theorems/0c91fc28-562c-559e-b64f-29c4ae972014

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_eb.Thm_PI_HwFix_UnitaryGroupMassFormula_hwFixedEx_main
 -- name    : PI.HwFix.UnitaryGroupMassFormula.hwFixedEx_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:38:20.560812+00:00
 -- url     : https://prove2.me/theorems/3beb127e-47bf-4867-9c83-f31c7004319c

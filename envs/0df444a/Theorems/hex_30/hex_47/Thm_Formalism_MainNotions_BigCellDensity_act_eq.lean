@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_47.Thm_Formalism_MainNotions_BigCellDensity_act_eq
 -- name    : Formalism.MainNotions.BigCellDensity.act_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:54.778501+00:00
 -- url     : https://prove2.me/theorems/30473a4b-aa16-54bb-ac28-c0f6b41fad45

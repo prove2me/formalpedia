@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_37.Thm_Formalism_FourierDecayAlt_P5_HerA_formInt_of_cls
 -- name    : Formalism.FourierDecayAlt.P5.HerA.formInt_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:09:02.221254+00:00
 -- url     : https://prove2.me/theorems/b4375759-21d1-5210-ac93-d9a381971fc6

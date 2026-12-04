@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7d.Thm_GlobalTheory_CompanionTheory_Ar_FlagBun_Sm_flag_smooth
 -- name    : GlobalTheory.CompanionTheory.Ar.FlagBun.Sm.flag_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:03:51.527184+00:00
 -- url     : https://prove2.me/theorems/c87da0a8-7f45-5d62-930a-100772e6cc96

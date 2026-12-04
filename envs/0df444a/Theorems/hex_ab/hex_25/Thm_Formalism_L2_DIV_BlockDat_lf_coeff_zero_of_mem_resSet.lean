@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_25.Thm_Formalism_L2_DIV_BlockDat_lf_coeff_zero_of_mem_resSet
 -- name    : Formalism.L2.DIV.BlockDat.lf_coeff_zero_of_mem_resSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:05:35.402314+00:00
 -- url     : https://prove2.me/theorems/ab25062c-0d51-53e7-a772-4b055191d5f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2c.Thm_GlobalTheory_CompanionTheory_SW_UnitVal_density_near_unit
 -- name    : GlobalTheory.CompanionTheory.SW.UnitVal.density_near_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:13:28.727888+00:00
 -- url     : https://prove2.me/theorems/572c6beb-9a81-5601-a524-aa00722bc37d

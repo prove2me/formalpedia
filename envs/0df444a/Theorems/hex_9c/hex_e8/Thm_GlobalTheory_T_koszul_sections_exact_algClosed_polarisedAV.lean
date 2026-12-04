@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e8.Thm_GlobalTheory_T_koszul_sections_exact_algClosed_polarisedAV
 -- name    : GlobalTheory.T.koszul_sections_exact_algClosed_polarisedAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:16:04.819059+00:00
 -- url     : https://prove2.me/theorems/9ce8d49e-d264-4e8f-afb8-68a0e6b33001

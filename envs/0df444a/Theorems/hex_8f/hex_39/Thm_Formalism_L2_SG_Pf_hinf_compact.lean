@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_39.Thm_Formalism_L2_SG_Pf_hinf_compact
 -- name    : Formalism.L2.SG.Pf.hinf_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:11:39.747303+00:00
 -- url     : https://prove2.me/theorems/8f399fdd-5c4a-532d-a8e6-cc53085075bd

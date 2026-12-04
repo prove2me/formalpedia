@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b9.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_sharp_bound_exponent_one
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:31:16.489535+00:00
 -- url     : https://prove2.me/theorems/5bb9c1cf-c1e3-5056-8a02-5798dc216896

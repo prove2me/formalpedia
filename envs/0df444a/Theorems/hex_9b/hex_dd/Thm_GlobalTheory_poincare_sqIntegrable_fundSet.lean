@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_dd.Thm_GlobalTheory_poincare_sqIntegrable_fundSet
 -- name    : GlobalTheory.poincare_sqIntegrable_fundSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:55:39.597523+00:00
 -- url     : https://prove2.me/theorems/9bddac2a-5f13-5792-8b72-52535ca09c03

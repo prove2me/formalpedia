@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5c.Thm_P2M_GlobalTheory_ZH_IntegralSum_level_O__a9c94c350561
 -- name    : P2M_GlobalTheory_ZH_IntegralSum_level_O__a9c94c350561
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:04:40.05623+00:00
 -- url     : https://prove2.me/theorems/ae5cf662-9c74-5017-9509-8e27040118b0

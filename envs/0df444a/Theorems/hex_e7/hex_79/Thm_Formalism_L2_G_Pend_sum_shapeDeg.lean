@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_79.Thm_Formalism_L2_G_Pend_sum_shapeDeg
 -- name    : Formalism.L2.G.Pend.sum_shapeDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:01.781578+00:00
 -- url     : https://prove2.me/theorems/e7791df7-e523-5166-b15b-82eedc332d6f

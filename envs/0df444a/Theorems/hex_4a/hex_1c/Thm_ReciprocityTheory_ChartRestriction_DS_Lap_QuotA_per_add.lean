@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_1c.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_QuotA_per_add
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T15:31:28.096871+00:00
 -- url     : https://prove2.me/theorems/4a1cc36c-0a64-5cc6-a46a-a359d46ce771

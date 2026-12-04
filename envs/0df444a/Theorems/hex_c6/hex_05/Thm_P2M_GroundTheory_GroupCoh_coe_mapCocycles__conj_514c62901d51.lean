@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_05.Thm_P2M_GroundTheory_GroupCoh_coe_mapCocycles__conj_514c62901d51
 -- name    : P2M_GroundTheory_GroupCoh_coe_mapCocycles__conj_514c62901d51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:08:07.770884+00:00
 -- url     : https://prove2.me/theorems/c6050149-5b89-5e85-a24a-91ec0349ac28

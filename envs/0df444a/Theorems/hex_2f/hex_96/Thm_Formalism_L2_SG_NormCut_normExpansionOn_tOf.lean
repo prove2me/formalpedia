@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_96.Thm_Formalism_L2_SG_NormCut_normExpansionOn_tOf
 -- name    : Formalism.L2.SG.NormCut.normExpansionOn_tOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:33.753791+00:00
 -- url     : https://prove2.me/theorems/2f96329d-3417-51ed-87fd-017f8db42fe0

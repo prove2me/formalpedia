@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_58.Thm_PI_VolStabSW_DeterminantAdmissible_detAdm_gen
 -- name    : PI.VolStabSW.DeterminantAdmissible.detAdm_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:26:30.533959+00:00
 -- url     : https://prove2.me/theorems/97587866-fdac-4643-80f6-6c8a7588990a

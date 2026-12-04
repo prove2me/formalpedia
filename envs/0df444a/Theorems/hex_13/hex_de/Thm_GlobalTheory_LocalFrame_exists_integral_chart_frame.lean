@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_de.Thm_GlobalTheory_LocalFrame_exists_integral_chart_frame
 -- name    : GlobalTheory.LocalFrame.exists_integral_chart_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:00:09.874995+00:00
 -- url     : https://prove2.me/theorems/13dea15d-33a9-5b7e-8245-5065050dacbb

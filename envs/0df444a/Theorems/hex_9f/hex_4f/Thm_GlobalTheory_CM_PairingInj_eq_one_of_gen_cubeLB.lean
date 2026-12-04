@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4f.Thm_GlobalTheory_CM_PairingInj_eq_one_of_gen_cubeLB
 -- name    : GlobalTheory.CM.PairingInj.eq_one_of_gen_cubeLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:35:09.12714+00:00
 -- url     : https://prove2.me/theorems/9f4ff1ba-1cdb-5c53-942d-17cb1f458885

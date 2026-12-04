@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_46.Thm_ReciprocityTheory_ChartRestriction_DS_HW_count_weylK_eq
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.count_weylK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:37:02.84108+00:00
 -- url     : https://prove2.me/theorems/4a46bf87-2246-5cbb-8fa6-26a4b995b2dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bb.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_AdelicCovolumeFinite_full_a3241745ead3
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_AdelicCovolumeFinite_full_a3241745ead3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T17:28:08.09978+00:00
 -- url     : https://prove2.me/theorems/77bbc155-92c6-5ab2-91ad-68a2dd08ca1a

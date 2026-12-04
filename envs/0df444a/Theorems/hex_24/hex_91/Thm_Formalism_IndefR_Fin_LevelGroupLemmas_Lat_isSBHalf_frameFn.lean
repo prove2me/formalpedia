@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_91.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_isSBHalf_frameFn
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.isSBHalf_frameFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:33:21.763704+00:00
 -- url     : https://prove2.me/theorems/2491f612-385d-5b83-8481-6f45d4bda801

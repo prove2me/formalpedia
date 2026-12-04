@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ca.Thm_GroundTheory_Global_HeckeCharacter_map_units_mul_finiteAdeleMeasure
 -- name    : GroundTheory.Global.HeckeCharacter.map_units_mul_finiteAdeleMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:45:24.47094+00:00
 -- url     : https://prove2.me/theorems/e8caa975-a52d-5e39-9fc8-ee3bae023c11

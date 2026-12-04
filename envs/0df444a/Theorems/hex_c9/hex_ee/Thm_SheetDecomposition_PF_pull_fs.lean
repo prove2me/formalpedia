@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ee.Thm_SheetDecomposition_PF_pull_fs
 -- name    : SheetDecomposition.PF.pull_fs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:03:20.968286+00:00
 -- url     : https://prove2.me/theorems/c9eedb26-b8c4-52c6-a422-211ec50669b3

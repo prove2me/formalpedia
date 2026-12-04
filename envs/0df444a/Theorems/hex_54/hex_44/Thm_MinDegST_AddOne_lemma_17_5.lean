@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_44.Thm_MinDegST_AddOne_lemma_17_5
 -- name    : MinDegST.AddOne.lemma_17_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:53:01.158119+00:00
 -- url     : https://prove2.me/theorems/54448cba-5831-4d54-bd02-80f1c932f910

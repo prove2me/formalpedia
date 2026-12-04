@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_78.Thm_PIRLB_dual_pir_bound
 -- name    : PIRLB.dual_pir_bound
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:54:16.447687+00:00
 -- url     : https://prove2.me/theorems/ac78bc36-9780-5ca2-98bf-c16bc9ad6766

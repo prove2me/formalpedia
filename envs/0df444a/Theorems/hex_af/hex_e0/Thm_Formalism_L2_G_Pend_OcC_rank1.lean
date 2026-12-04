@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e0.Thm_Formalism_L2_G_Pend_OcC_rank1
 -- name    : Formalism.L2.G.Pend.OcC_rank1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:12:52.30021+00:00
 -- url     : https://prove2.me/theorems/afe0e0e5-9ec8-5536-b525-86cbf46aa6b7

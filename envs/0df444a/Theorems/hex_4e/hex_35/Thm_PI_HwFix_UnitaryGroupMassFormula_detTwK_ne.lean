@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_35.Thm_PI_HwFix_UnitaryGroupMassFormula_detTwK_ne
 -- name    : PI.HwFix.UnitaryGroupMassFormula.detTwK_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:46:18.600178+00:00
 -- url     : https://prove2.me/theorems/4e350314-3a88-5d7c-879e-84fc45459ce4

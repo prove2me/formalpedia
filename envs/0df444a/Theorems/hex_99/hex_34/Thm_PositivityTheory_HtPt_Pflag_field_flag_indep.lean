@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_34.Thm_PositivityTheory_HtPt_Pflag_field_flag_indep
 -- name    : PositivityTheory.HtPt.Pflag.field_flag_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:04:01.546166+00:00
 -- url     : https://prove2.me/theorems/993494f3-ce7c-57d6-a98d-67fa1a202afb

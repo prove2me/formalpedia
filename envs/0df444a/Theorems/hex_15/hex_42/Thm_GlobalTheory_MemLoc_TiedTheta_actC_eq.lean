@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_42.Thm_GlobalTheory_MemLoc_TiedTheta_actC_eq
 -- name    : GlobalTheory.MemLoc.TiedTheta.actC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:09:32.333996+00:00
 -- url     : https://prove2.me/theorems/1542e150-3726-5227-b985-a82343ea79ff

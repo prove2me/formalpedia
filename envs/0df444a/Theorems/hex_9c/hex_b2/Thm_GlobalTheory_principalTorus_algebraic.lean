@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b2.Thm_GlobalTheory_principalTorus_algebraic
 -- name    : GlobalTheory.principalTorus_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T05:13:06.738306+00:00
 -- url     : https://prove2.me/theorems/9cb2694c-0520-45e1-93f3-3e1edd6f0e36

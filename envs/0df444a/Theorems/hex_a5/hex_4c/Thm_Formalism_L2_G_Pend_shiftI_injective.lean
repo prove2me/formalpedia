@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4c.Thm_Formalism_L2_G_Pend_shiftI_injective
 -- name    : Formalism.L2.G.Pend.shiftI_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:01.875578+00:00
 -- url     : https://prove2.me/theorems/a54c3109-f8f0-59b2-8217-d19ea574bcc8

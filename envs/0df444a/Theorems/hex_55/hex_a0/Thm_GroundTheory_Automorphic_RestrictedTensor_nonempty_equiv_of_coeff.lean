@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a0.Thm_GroundTheory_Automorphic_RestrictedTensor_nonempty_equiv_of_coeff
 -- name    : GroundTheory.Automorphic.RestrictedTensor.nonempty_equiv_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T01:03:50.473621+00:00
 -- url     : https://prove2.me/theorems/55a0760d-e91f-4b34-a618-62d6d4368974

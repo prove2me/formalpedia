@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_31.Thm_GlobalTheory_T_exists_ksMatrix_alt
 -- name    : GlobalTheory.T.exists_ksMatrix_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:29:21.532509+00:00
 -- url     : https://prove2.me/theorems/3c310600-6b79-5e8e-aa58-3c7702b494a3

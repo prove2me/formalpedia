@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a3.Thm_P2M_GroundTheory_Heights__Heights_KeyFormula_exactField_hyps_bb4b3bd98d17
 -- name    : P2M_GroundTheory_Heights__Heights_KeyFormula_exactField_hyps_bb4b3bd98d17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:09:08.374074+00:00
 -- url     : https://prove2.me/theorems/68a32868-15e3-550d-9e15-162640fa30d5

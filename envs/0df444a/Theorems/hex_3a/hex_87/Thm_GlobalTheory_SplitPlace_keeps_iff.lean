@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_87.Thm_GlobalTheory_SplitPlace_keeps_iff
 -- name    : GlobalTheory.SplitPlace.keeps_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:16:04.217656+00:00
 -- url     : https://prove2.me/theorems/3a874a4d-7ee8-5ff5-89e3-466c784c604d

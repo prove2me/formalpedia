@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_18.Thm_GlobalTheory_T_thetaFrame_value_eq_unit_smooth_connected_base
 -- name    : GlobalTheory.T.thetaFrame_value_eq_unit_smooth_connected_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:50:55.318152+00:00
 -- url     : https://prove2.me/theorems/0718b52b-d895-525f-a164-ce113edc1ea7

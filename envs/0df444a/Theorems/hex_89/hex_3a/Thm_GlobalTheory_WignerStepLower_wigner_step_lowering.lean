@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3a.Thm_GlobalTheory_WignerStepLower_wigner_step_lowering
 -- name    : GlobalTheory.WignerStepLower.wigner_step_lowering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:33:45.299744+00:00
 -- url     : https://prove2.me/theorems/893a5657-b713-50a7-958d-abd11408d04e

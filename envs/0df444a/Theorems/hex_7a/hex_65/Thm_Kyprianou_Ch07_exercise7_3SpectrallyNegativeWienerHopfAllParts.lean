@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_65.Thm_Kyprianou_Ch07_exercise7_3SpectrallyNegativeWienerHopfAllParts
 -- name    : Kyprianou.Ch07.exercise7_3SpectrallyNegativeWienerHopfAllParts
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T15:02:07.037042+00:00
 -- url     : https://prove2.me/theorems/7a657ef2-186f-41ac-a1f0-9e61fc7c5431

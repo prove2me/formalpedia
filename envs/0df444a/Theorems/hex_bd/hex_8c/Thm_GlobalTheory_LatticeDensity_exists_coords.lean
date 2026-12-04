@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8c.Thm_GlobalTheory_LatticeDensity_exists_coords
 -- name    : GlobalTheory.LatticeDensity.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:28:25.186132+00:00
 -- url     : https://prove2.me/theorems/bd8c5ee3-6900-5bb8-83fe-68ebc5224c6f

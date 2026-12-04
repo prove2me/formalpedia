@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_27.Thm_Kyprianou_Ch01_sequenceDirectBranchingZMeasurable
 -- name    : Kyprianou.Ch01.sequenceDirectBranchingZMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T02:50:31.339498+00:00
 -- url     : https://prove2.me/theorems/69275d26-7727-406e-be6b-c73128de2eb8

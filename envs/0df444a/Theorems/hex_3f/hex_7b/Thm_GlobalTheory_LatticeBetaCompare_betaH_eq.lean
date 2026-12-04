@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7b.Thm_GlobalTheory_LatticeBetaCompare_betaH_eq
 -- name    : GlobalTheory.LatticeBetaCompare.betaH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T17:29:51.284623+00:00
 -- url     : https://prove2.me/theorems/3f7b0217-9c09-5220-b1b9-cbd884aa23f7

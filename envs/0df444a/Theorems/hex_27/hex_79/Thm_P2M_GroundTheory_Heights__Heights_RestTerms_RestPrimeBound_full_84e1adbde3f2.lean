@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_79.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_RestPrimeBound_full_84e1adbde3f2
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_RestPrimeBound_full_84e1adbde3f2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T08:01:27.960955+00:00
 -- url     : https://prove2.me/theorems/2779a2e3-60e5-4b7a-82eb-f4311c83fa94

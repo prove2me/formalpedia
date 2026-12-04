@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_34.Thm_RoundOptVSS_Supplement_theorem_7_1
 -- name    : RoundOptVSS.Supplement.theorem_7_1
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-16T12:13:49.486585+00:00
 -- url     : https://prove2.me/theorems/6934cbe6-24be-4f6d-943c-d4763e53d167

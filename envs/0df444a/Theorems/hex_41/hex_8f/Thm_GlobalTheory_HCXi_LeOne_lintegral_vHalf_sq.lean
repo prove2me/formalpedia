@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8f.Thm_GlobalTheory_HCXi_LeOne_lintegral_vHalf_sq
 -- name    : GlobalTheory.HCXi.LeOne.lintegral_vHalf_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T07:10:43.046051+00:00
 -- url     : https://prove2.me/theorems/418f6e5d-8898-56dd-b0d2-6b0dcede553e

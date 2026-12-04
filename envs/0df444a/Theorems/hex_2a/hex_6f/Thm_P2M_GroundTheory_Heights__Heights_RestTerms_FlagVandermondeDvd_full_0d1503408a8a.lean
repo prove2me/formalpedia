@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagVandermondeDvd_full_0d1503408a8a
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagVandermondeDvd_full_0d1503408a8a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:01:20.414453+00:00
 -- url     : https://prove2.me/theorems/2a6fec81-99fb-5f5f-8def-5d257e67bd87

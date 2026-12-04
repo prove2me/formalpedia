@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_12.Thm_GlobalTheory_Orb_conv_infFin
 -- name    : GlobalTheory.Orb.conv_infFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:53.003909+00:00
 -- url     : https://prove2.me/theorems/931209fc-8890-5324-a6e7-06b9adebb855

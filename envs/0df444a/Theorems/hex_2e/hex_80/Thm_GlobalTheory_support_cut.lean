@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_80.Thm_GlobalTheory_support_cut
 -- name    : GlobalTheory.support_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:50:18.603681+00:00
 -- url     : https://prove2.me/theorems/2e80e4ea-8660-5f18-8b9e-453adc13e982

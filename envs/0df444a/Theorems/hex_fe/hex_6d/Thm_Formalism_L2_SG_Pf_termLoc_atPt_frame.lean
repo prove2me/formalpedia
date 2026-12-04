@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6d.Thm_Formalism_L2_SG_Pf_termLoc_atPt_frame
 -- name    : Formalism.L2.SG.Pf.termLoc_atPt_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:50.799295+00:00
 -- url     : https://prove2.me/theorems/fe6dfaea-b374-5a4d-9a8d-e69facd6ff38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d8.Thm_GlobalTheory_CompanionTheory_Untilt_ker_uToQ
 -- name    : GlobalTheory.CompanionTheory.Untilt.ker_uToQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T21:32:56.118394+00:00
 -- url     : https://prove2.me/theorems/1bd8b4c3-8ff1-5ede-babe-980dc0e2fede

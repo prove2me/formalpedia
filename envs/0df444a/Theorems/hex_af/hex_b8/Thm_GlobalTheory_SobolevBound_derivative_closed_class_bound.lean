@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b8.Thm_GlobalTheory_SobolevBound_derivative_closed_class_bound
 -- name    : GlobalTheory.SobolevBound.derivative_closed_class_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:35:24.190136+00:00
 -- url     : https://prove2.me/theorems/afb82797-3639-551d-b27b-6c4002c53520

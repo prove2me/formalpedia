@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9f.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombTableauOfWord_full_f2e7dc495617
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombTableauOfWord_full_f2e7dc495617
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:02:26.726845+00:00
 -- url     : https://prove2.me/theorems/9a9fe98a-d036-54fa-8414-b98a0e834b59

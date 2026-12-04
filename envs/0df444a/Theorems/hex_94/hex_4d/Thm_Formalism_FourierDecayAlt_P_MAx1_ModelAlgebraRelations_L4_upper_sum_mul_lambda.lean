@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4d.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_L4_upper_sum_mul_lambda
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L4.upper_sum_mul_lambda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:28.958817+00:00
 -- url     : https://prove2.me/theorems/944db16a-fb7b-5c5a-848e-1bf447a70db9

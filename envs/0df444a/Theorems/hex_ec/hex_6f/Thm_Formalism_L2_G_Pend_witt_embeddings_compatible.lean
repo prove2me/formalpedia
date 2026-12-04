@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6f.Thm_Formalism_L2_G_Pend_witt_embeddings_compatible
 -- name    : Formalism.L2.G.Pend.witt_embeddings_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:33:43.951919+00:00
 -- url     : https://prove2.me/theorems/ec6f0181-2400-5e05-8190-6f69eafb40c2

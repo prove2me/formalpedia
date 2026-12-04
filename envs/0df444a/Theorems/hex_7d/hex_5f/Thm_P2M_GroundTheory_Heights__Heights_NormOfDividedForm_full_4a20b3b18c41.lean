@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5f.Thm_P2M_GroundTheory_Heights__Heights_NormOfDividedForm_full_4a20b3b18c41
 -- name    : P2M_GroundTheory_Heights__Heights_NormOfDividedForm_full_4a20b3b18c41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:32:45.722916+00:00
 -- url     : https://prove2.me/theorems/7d5fee28-7b81-5623-a069-e0254cb1f969

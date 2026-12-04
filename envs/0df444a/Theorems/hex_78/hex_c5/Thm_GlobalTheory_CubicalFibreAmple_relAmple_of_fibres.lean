@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c5.Thm_GlobalTheory_CubicalFibreAmple_relAmple_of_fibres
 -- name    : GlobalTheory.CubicalFibreAmple.relAmple_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:36.262765+00:00
 -- url     : https://prove2.me/theorems/78c572a3-7cc4-5725-a7f2-ace4ad00dc6e

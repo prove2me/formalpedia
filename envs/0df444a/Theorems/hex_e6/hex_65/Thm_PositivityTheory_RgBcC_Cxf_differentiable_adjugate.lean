@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_65.Thm_PositivityTheory_RgBcC_Cxf_differentiable_adjugate
 -- name    : PositivityTheory.RgBcC.Cxf.differentiable_adjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:06:08.257966+00:00
 -- url     : https://prove2.me/theorems/e6655990-0666-587c-8a17-fcd91926df42

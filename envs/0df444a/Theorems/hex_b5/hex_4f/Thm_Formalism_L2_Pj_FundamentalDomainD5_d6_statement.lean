@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4f.Thm_Formalism_L2_Pj_FundamentalDomainD5_d6_statement
 -- name    : Formalism.L2.Pj.FundamentalDomainD5.d6_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T11:06:06.13317+00:00
 -- url     : https://prove2.me/theorems/b54f58b0-4f0c-5ba1-8029-0529ee93b0f0

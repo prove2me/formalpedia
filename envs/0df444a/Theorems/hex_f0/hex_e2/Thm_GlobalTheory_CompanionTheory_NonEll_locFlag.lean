@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e2.Thm_GlobalTheory_CompanionTheory_NonEll_locFlag
 -- name    : GlobalTheory.CompanionTheory.NonEll.locFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:15:38.091237+00:00
 -- url     : https://prove2.me/theorems/f0e2d498-29ca-5b9d-b1ab-123f08e21847

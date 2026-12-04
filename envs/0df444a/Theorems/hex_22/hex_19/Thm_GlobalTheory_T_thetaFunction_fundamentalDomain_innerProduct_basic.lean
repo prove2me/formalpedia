@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_19.Thm_GlobalTheory_T_thetaFunction_fundamentalDomain_innerProduct_basic
 -- name    : GlobalTheory.T.thetaFunction_fundamentalDomain_innerProduct_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:51:08.248853+00:00
 -- url     : https://prove2.me/theorems/22194200-c08b-58dc-8e4b-91a7f33efbf8

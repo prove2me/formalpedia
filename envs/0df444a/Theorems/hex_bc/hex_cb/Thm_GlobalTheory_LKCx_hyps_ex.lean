@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cb.Thm_GlobalTheory_LKCx_hyps_ex
 -- name    : GlobalTheory.LKCx.hyps_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T19:05:17.441282+00:00
 -- url     : https://prove2.me/theorems/bccb87b4-e47b-55ad-b70f-96144009036b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_14.Thm_GlobalTheory_gram_exp_submatrix_logDet_and_signature
 -- name    : GlobalTheory.gram_exp_submatrix_logDet_and_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T09:17:59.585076+00:00
 -- url     : https://prove2.me/theorems/c014feeb-ea22-52c2-b6ec-ab380199b608

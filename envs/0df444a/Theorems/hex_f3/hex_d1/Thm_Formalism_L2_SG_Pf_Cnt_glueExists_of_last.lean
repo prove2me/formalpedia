@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d1.Thm_Formalism_L2_SG_Pf_Cnt_glueExists_of_last
 -- name    : Formalism.L2.SG.Pf.Cnt.glueExists_of_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T09:51:40.101252+00:00
 -- url     : https://prove2.me/theorems/f3d1b374-9816-408d-bcd3-85151057706e

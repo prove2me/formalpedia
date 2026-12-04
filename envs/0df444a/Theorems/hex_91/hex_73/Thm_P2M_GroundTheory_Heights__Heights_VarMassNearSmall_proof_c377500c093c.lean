@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_73.Thm_P2M_GroundTheory_Heights__Heights_VarMassNearSmall_proof_c377500c093c
 -- name    : P2M_GroundTheory_Heights__Heights_VarMassNearSmall_proof_c377500c093c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T13:42:25.673824+00:00
 -- url     : https://prove2.me/theorems/9173861f-e68d-4820-b601-5298729873d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_df.Thm_Formalism_L2_GlobalTheoryTheory_latT_of_full
 -- name    : Formalism.L2.GlobalTheoryTheory.latT_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:35:26.623442+00:00
 -- url     : https://prove2.me/theorems/79df9ea4-8af0-5f4f-bdcd-29535faaefb3

@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.ColumnFamilies.externalProductHyps
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-03T09:47:46.780253+00:00
+-- url     : https://prove2.me/submissions/e603fb8e-e588-48b7-95a3-9450e3bb00b6
+
+import Definitions.hex_2d.hex_d7.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_AdmissibleExternalProductOfHyps
+import Definitions.hex_b5.hex_74.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_DisjointRestrictSupportOfDisjoint
+import Definitions.hex_59.hex_1c.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_RenameMulRenameMemSpanProductBasis
+import Definitions.hex_85.hex_cb.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_DominantOfIsHighestWeightVectorPolynomial
+import Definitions.hex_7e.hex_42.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_IsotypicSumInfStandardWordsOutsideEqBot
+import Definitions.hex_af.hex_c5.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_SubProjectorProductMemStrict
+import Definitions.hex_21.hex_ab.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_AdmissibleExternalProduct
+import Theorems.hex_8c.hex_6e.Thm_Formalism_MainNotions_G_ColumnFamilies_externalProduct_basis
+import Theorems.hex_d2.hex_56.Thm_Formalism_InvariantFactorPaths_GelfandTsetlinBases_A1_LeadAt_sum
+import Theorems.hex_4b.hex_21.Thm_Formalism_MainNotions_G_ColumnFamilies_determinant_divisibility
+import Theorems.hex_9c.hex_ad.Thm_Formalism_MainNotions_G_ColumnFamilies_polynomialHighestWeight_dominant
+import Theorems.hex_ee.hex_de.Thm_Formalism_MainNotions_G_ColumnFamilies_polynomialProjectors_commute_disjoint
+import Theorems.hex_a1.hex_09.Thm_Formalism_MainNotions_G_ColumnFamilies_polynomialProjectors_commute_nested
+import Theorems.hex_aa.hex_2c.Thm_Formalism_MainNotions_G_ColumnFamilies_polynomialTypeSums_by_evaluation
+import Theorems.hex_4b.hex_14.Thm_Formalism_MainNotions_G_ColumnFamilies_projectors_preserve_multidegree
+import Theorems.hex_cb.hex_54.Thm_Formalism_MainNotions_G_ColumnFamilies_restJointSum
+import Theorems.hex_ce.hex_25.Thm_Formalism_MainNotions_G_ColumnFamilies_restLowPl_of
+import Theorems.hex_dd.hex_1c.Thm_Formalism_MainNotions_G_ColumnFamilies_restLowTan_of
+import Theorems.hex_54.hex_a4.Thm_Formalism_MainNotions_G_Joints_HomD_sum
+import Theorems.hex_ee.hex_84.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_SuppIn_sum
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.ColumnFamilies
+namespace Formalism.MainNotions.G.ColumnFamilies
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : ExternalProductHyps where
+  p16 := externalProduct_basis
+  e1 := determinant_divisibility
+  e2 := polynomialHighestWeight_dominant D
+  e3 := projectors_preserve_multidegree
+  e5a := polynomialProjectors_commute_nested
+  e5b := polynomialProjectors_commute_disjoint
+  lowPl := restLowPl_of D (polynomialTypeSums_by_evaluation D) externalProduct_basis
+  lowTan := restLowTan_of D (polynomialTypeSums_by_evaluation D) externalProduct_basis
+  sum := restJointSum
+end Formalism.MainNotions.G.ColumnFamilies

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ae.Thm_GlobalTheory_AlgGroup_exists_word
 -- name    : GlobalTheory.AlgGroup.exists_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:24:37.081152+00:00
 -- url     : https://prove2.me/theorems/7baeecc8-5c52-56b1-a3f0-8cffda36b896

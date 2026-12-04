@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fb.Thm_GlobalTheory_CompanionTheory_Ar_SmoothChange_smooth_chRing
 -- name    : GlobalTheory.CompanionTheory.Ar.SmoothChange.smooth_chRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:09:08.397058+00:00
 -- url     : https://prove2.me/theorems/3ffb15c8-d009-5d62-ad2d-dc5249ee7abc

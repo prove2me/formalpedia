@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_24.Thm_PositivityTheory_Xgp_c_smooth_exists_res
 -- name    : PositivityTheory.Xgp.c_smooth.exists_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T04:05:00.721721+00:00
 -- url     : https://prove2.me/theorems/60244a5e-2bf3-50b2-bc1c-a0eaa2eb49b5

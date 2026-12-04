@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_56.Thm_GroundTheory_LocalField_exists_nat_artinConductor_of_mem_spanZ
 -- name    : GroundTheory.LocalField.exists_nat_artinConductor_of_mem_spanZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:08:40.609897+00:00
 -- url     : https://prove2.me/theorems/a1567a9d-e4f1-5aba-9760-9368efca5830

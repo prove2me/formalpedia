@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7d.Thm_Formalism_FourierDecayAlt_P_PBM_integrand_pw
 -- name    : Formalism.FourierDecayAlt.P.PBM.integrand_pw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:36:17.331192+00:00
 -- url     : https://prove2.me/theorems/b27d4a7f-f151-54da-8225-3a353a102338

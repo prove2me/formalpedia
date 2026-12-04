@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_71.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_gauge_transition_chain_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.gauge_transition_chain_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:40:58.590198+00:00
 -- url     : https://prove2.me/theorems/bf71f9ef-3246-5b53-87d2-f00141f430a6

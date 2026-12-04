@@ -62272,8 +62272,8 @@
 {"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_newObs", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.fact_2", "child": "DelayedGamesMAO_qmax", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.lemma_1", "child": "DelayedGamesMAO_newObs", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_2", "child": "DelayedGamesMAO_IsGradientOn", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_2", "child": "TimeVaryingGames_DGF", "via": ["statement"]}
+{"parent": "DelayedGamesMAO.lemma_2", "child": "DelayedGamesMAO_IsGradientOn", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_2", "child": "TimeVaryingGames_DGF", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_observed", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_qmax", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.lemma_3", "child": "DelayedGamesMAO_sigmaMax", "via": ["statement"]}
@@ -62281,10 +62281,10 @@
 {"parent": "DelayedGamesMAO.lemma_4", "child": "DelayedGamesMAO_observed", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.lemma_4", "child": "DelayedGamesMAO_sigmaMax", "via": ["statement"]}
 {"parent": "DelayedGamesMAO.lemma_4", "child": "TimeVaryingGames_DGF", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_Ain", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_Aout", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_IsAllocationSchedule", "via": ["statement"]}
-{"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_coef", "via": ["statement"]}
+{"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_Ain", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_Aout", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_IsAllocationSchedule", "via": ["solution", "statement"]}
+{"parent": "DelayedGamesMAO.lemma_5", "child": "DelayedGamesMAO_coef", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_6", "child": "DelayedGamesMAO_IsAllocationSchedule", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_6", "child": "DelayedGamesMAO_congAlloc", "via": ["solution", "statement"]}
 {"parent": "DelayedGamesMAO.lemma_7", "child": "DelayedGamesMAO_newObs", "via": ["solution", "statement"]}
@@ -69015,7 +69015,7 @@
 {"parent": "DenseLanguageGeneration_PatientScope_density", "child": "DenseLanguageGeneration_PatientScope_algorithm", "via": ["statement"]}
 {"parent": "DenseMatching.IPM.lemma_2_3", "child": "DenseMatching_IPM_Tools", "via": ["statement"]}
 {"parent": "DenseMatching.IPM.lemma_2_3", "child": "EffResSparsify_Sampling_Defs", "via": ["statement"]}
-{"parent": "DenseMatching.IPM.lemma_2_6", "child": "DenseMatching_IPM_Tools", "via": ["statement"]}
+{"parent": "DenseMatching.IPM.lemma_2_6", "child": "DenseMatching_IPM_Tools", "via": ["solution", "statement"]}
 {"parent": "DenseMatching.IPM.lemma_3_5", "child": "DenseMatching_IPM_Tools", "via": ["statement"]}
 {"parent": "DenseMatching.IPM.lemma_4_14", "child": "DenseMatching_IPM_FlowLP", "via": ["solution", "statement"]}
 {"parent": "DenseMatching.IPM.lemma_4_15", "child": "DenseMatching_IPM_FlowLP", "via": ["statement"]}
@@ -69470,7 +69470,7 @@
 {"parent": "DepthOptQC.Synth.corollary_1", "child": "DepthOptQC_Synth_gqacfGateSet", "via": ["statement"]}
 {"parent": "DepthOptQC.Synth.corollary_1", "child": "DepthOptQC_Synth_precLog", "via": ["statement"]}
 {"parent": "DepthOptQC.Synth.corollary_1", "child": "DepthOptQC_Synth_rzQ", "via": ["statement"]}
-{"parent": "DepthOptQC.Synth.eq_61", "child": "DepthOptQC_Synth_amp", "via": ["statement"]}
+{"parent": "DepthOptQC.Synth.eq_61", "child": "DepthOptQC_Synth_amp", "via": ["solution", "statement"]}
 {"parent": "DepthOptQC.Synth.gqacf_to_wide", "child": "DepthOptQC_Synth_LayeredCircuit", "via": ["statement"]}
 {"parent": "DepthOptQC.Synth.gqacf_to_wide", "child": "DepthOptQC_Synth_gqacfGateSet", "via": ["statement"]}
 {"parent": "DepthOptQC.Synth.gqacf_to_wide", "child": "DepthOptQC_Synth_wideGateSet", "via": ["statement"]}

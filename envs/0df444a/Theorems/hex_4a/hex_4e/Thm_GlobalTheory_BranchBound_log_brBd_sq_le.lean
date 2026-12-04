@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4e.Thm_GlobalTheory_BranchBound_log_brBd_sq_le
 -- name    : GlobalTheory.BranchBound.log_brBd_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:33:47.375199+00:00
 -- url     : https://prove2.me/theorems/4a4efd78-9b00-524d-972b-a0bfcf0920f6

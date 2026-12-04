@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_bounded_iteratedFDerivWithin_two_halfDisk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-11-30T14:43:32.250356+00:00
 -- url     : https://prove2.me/submissions/2a227ce0-fcf5-4cab-881b-faf379c7057f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_15.hex_9a.Def_JHolomorphic_Setting
 import Theorems.hex_fe.hex_0a.Thm_FiniteEnergyPlane_exists_eLpNorm_fderiv_fderiv_halfDisk_le

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0c.Thm_Formalism_L2_Col_rlt_isCompact_intAd
 -- name    : Formalism.L2.Col.rlt_isCompact_intAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:08.11401+00:00
 -- url     : https://prove2.me/theorems/b90cc98d-40a1-53f7-85bf-7bf9219d338f

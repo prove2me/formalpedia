@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_59.Thm_GroundTheory_PAdicHodge_TeichLift_exists_annEval_eq
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_annEval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:46:25.597924+00:00
 -- url     : https://prove2.me/theorems/5059f463-502e-522d-a202-3ba9aaccf9af

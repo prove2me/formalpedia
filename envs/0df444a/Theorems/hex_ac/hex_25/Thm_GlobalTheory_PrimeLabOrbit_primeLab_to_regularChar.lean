@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_25.Thm_GlobalTheory_PrimeLabOrbit_primeLab_to_regularChar
 -- name    : GlobalTheory.PrimeLabOrbit.primeLab_to_regularChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T21:59:06.660656+00:00
 -- url     : https://prove2.me/theorems/ac254500-f9bd-422f-bdaa-9e845c8f3997

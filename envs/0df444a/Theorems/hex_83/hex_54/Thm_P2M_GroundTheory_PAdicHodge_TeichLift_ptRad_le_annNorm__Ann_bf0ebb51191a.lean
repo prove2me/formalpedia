@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_54.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_ptRad_le_annNorm__Ann_bf0ebb51191a
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_ptRad_le_annNorm__Ann_bf0ebb51191a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:46:27.64534+00:00
 -- url     : https://prove2.me/theorems/8354ccf2-44da-55c4-b202-99032719dd77

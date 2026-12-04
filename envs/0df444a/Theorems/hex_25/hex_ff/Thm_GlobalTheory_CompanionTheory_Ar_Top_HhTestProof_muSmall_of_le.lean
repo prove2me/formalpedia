@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_muSmall_of_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.muSmall_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T23:04:47.987454+00:00
 -- url     : https://prove2.me/theorems/25ff631e-7b58-5a01-a2fd-03827c1689a3

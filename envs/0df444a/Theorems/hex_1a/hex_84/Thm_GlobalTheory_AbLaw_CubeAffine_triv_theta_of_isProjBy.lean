@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_84.Thm_GlobalTheory_AbLaw_CubeAffine_triv_theta_of_isProjBy
 -- name    : GlobalTheory.AbLaw.CubeAffine.triv_theta_of_isProjBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:11:43.380491+00:00
 -- url     : https://prove2.me/theorems/1a849acd-c4c3-562b-b08f-e7ee91debefc

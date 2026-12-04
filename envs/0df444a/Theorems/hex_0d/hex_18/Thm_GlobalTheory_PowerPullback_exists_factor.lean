@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_18.Thm_GlobalTheory_PowerPullback_exists_factor
 -- name    : GlobalTheory.PowerPullback.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:01:00.933787+00:00
 -- url     : https://prove2.me/theorems/0d1889a2-60e8-50ca-aa2a-74d760fd48f6

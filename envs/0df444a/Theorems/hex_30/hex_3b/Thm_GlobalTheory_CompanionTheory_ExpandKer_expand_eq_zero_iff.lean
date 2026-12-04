@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_3b.Thm_GlobalTheory_CompanionTheory_ExpandKer_expand_eq_zero_iff
 -- name    : GlobalTheory.CompanionTheory.ExpandKer.expand_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:31:25.209557+00:00
 -- url     : https://prove2.me/theorems/303b70c9-8c1b-447f-a03c-9fd7f2f6b779

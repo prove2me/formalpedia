@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_30.Thm_PI_UnitaryGroupMassFormula_HwConjInf_inV_ratPt
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.inV_ratPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:58:40.882865+00:00
 -- url     : https://prove2.me/theorems/9f30f953-8358-4193-ad86-963ea3c3be11

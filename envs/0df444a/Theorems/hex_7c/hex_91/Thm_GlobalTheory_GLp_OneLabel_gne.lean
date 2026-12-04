@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_91.Thm_GlobalTheory_GLp_OneLabel_gne
 -- name    : GlobalTheory.GLp.OneLabel.gne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:10:43.971212+00:00
 -- url     : https://prove2.me/theorems/7c917a91-f9e0-5870-991b-a252c702d0c4

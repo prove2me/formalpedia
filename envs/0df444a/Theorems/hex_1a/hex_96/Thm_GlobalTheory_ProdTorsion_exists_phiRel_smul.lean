@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_96.Thm_GlobalTheory_ProdTorsion_exists_phiRel_smul
 -- name    : GlobalTheory.ProdTorsion.exists_phiRel_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:38.327158+00:00
 -- url     : https://prove2.me/theorems/1a96d022-5708-565f-b148-482b9644e63e

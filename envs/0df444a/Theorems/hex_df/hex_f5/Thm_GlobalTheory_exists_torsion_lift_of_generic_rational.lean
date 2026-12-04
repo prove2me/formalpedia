@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f5.Thm_GlobalTheory_exists_torsion_lift_of_generic_rational
 -- name    : GlobalTheory.exists_torsion_lift_of_generic_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:37:27.526543+00:00
 -- url     : https://prove2.me/theorems/dff5c08d-c91d-476b-b7c5-a074043cef7c

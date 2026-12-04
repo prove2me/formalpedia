@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_02.Thm_P2M_GroundTheory_Heights__Heights_ConePolar_of_open_816848f05ab7
 -- name    : P2M_GroundTheory_Heights__Heights_ConePolar_of_open_816848f05ab7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:42:07.67883+00:00
 -- url     : https://prove2.me/theorems/a00269cd-15fe-5c9e-90b0-c4a0bfb06025

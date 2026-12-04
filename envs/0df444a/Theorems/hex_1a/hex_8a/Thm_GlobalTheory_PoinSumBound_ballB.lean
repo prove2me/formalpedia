@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8a.Thm_GlobalTheory_PoinSumBound_ballB
 -- name    : GlobalTheory.PoinSumBound.ballB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:16:23.998133+00:00
 -- url     : https://prove2.me/theorems/1a8a7229-27af-5d45-9bb5-9578c7cc1679

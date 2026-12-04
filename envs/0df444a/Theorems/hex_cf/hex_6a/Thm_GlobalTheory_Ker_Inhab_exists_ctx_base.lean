@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6a.Thm_GlobalTheory_Ker_Inhab_exists_ctx_base
 -- name    : GlobalTheory.Ker.Inhab.exists_ctx_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:13:59.522613+00:00
 -- url     : https://prove2.me/theorems/cf6a1c9e-ea7a-5584-bb20-1fbdd33d9d2e

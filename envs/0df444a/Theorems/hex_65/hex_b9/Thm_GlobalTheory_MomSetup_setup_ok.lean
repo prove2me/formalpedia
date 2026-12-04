@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b9.Thm_GlobalTheory_MomSetup_setup_ok
 -- name    : GlobalTheory.MomSetup.setup_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:55:05.003772+00:00
 -- url     : https://prove2.me/theorems/65b94d6d-8dc2-5071-9a2d-4fa24e504820

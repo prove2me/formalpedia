@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_81.Thm_GlobalTheory_IndefiniteRowSideFullHecke_SignatureFrame_exists_signFrame
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.SignatureFrame.exists_signFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:52:56.183056+00:00
 -- url     : https://prove2.me/theorems/3881ad08-2d2f-4650-bc71-3c8aa910a8f8

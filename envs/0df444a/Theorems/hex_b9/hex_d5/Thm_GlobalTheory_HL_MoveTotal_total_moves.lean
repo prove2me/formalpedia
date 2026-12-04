@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d5.Thm_GlobalTheory_HL_MoveTotal_total_moves
 -- name    : GlobalTheory.HL.MoveTotal.total_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:39:01.865268+00:00
 -- url     : https://prove2.me/theorems/b9d50618-0dcd-5c6e-9f30-4f2465516b9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e1.Thm_Formalism_HermitianLattices_Ext_L3_liStat
 -- name    : Formalism.HermitianLattices.Ext.L3.liStat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:40:05.675859+00:00
 -- url     : https://prove2.me/theorems/11e1d7ce-45e6-4061-b91d-fbc3e60f45d5

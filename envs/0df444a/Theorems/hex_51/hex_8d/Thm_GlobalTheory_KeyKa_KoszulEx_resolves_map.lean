@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8d.Thm_GlobalTheory_KeyKa_KoszulEx_resolves_map
 -- name    : GlobalTheory.KeyKa.KoszulEx.resolves_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:18:49.24725+00:00
 -- url     : https://prove2.me/theorems/518d2d6f-7a75-57de-ad80-9da58af0b5e2

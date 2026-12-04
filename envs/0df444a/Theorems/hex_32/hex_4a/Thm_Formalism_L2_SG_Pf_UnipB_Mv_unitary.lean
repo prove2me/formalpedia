@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4a.Thm_Formalism_L2_SG_Pf_UnipB_Mv_unitary
 -- name    : Formalism.L2.SG.Pf.UnipB.Mv_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:23:56.882959+00:00
 -- url     : https://prove2.me/theorems/324ac3b4-8a30-56b5-910b-6cd321956036

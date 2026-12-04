@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ed.Thm_GlobalTheory_ConstTan_IsJet_sum
 -- name    : GlobalTheory.ConstTan.IsJet.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:13:27.418155+00:00
 -- url     : https://prove2.me/theorems/cded631e-1071-5d2a-824f-81688b2bdb53

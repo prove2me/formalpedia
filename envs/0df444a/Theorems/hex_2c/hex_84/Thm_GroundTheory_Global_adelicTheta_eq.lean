@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_84.Thm_GroundTheory_Global_adelicTheta_eq
 -- name    : GroundTheory.Global.adelicTheta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:45:23.587909+00:00
 -- url     : https://prove2.me/theorems/2c84e17b-b31c-55dd-b659-dccafa42f897

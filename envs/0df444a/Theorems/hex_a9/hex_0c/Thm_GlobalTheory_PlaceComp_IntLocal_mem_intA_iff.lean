@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0c.Thm_GlobalTheory_PlaceComp_IntLocal_mem_intA_iff
 -- name    : GlobalTheory.PlaceComp.IntLocal.mem_intA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:26:09.533128+00:00
 -- url     : https://prove2.me/theorems/a90c9bf1-f996-5592-bca8-fa66a42cee72

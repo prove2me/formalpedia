@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_70.Thm_Formalism_L2_SG_Pf_formulaExplicit_of
 -- name    : Formalism.L2.SG.Pf.formulaExplicit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:40:26.307935+00:00
 -- url     : https://prove2.me/theorems/8070dd63-2f2f-5c5f-97ff-25b9e740ebbe

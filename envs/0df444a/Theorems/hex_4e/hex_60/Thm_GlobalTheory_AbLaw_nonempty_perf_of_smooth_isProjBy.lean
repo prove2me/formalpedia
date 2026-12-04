@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_60.Thm_GlobalTheory_AbLaw_nonempty_perf_of_smooth_isProjBy
 -- name    : GlobalTheory.AbLaw.nonempty_perf_of_smooth_isProjBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:55:34.217941+00:00
 -- url     : https://prove2.me/theorems/4e60f890-36c4-5362-a092-2590bc437e77

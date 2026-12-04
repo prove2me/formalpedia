@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ff.Thm_Formalism_FourierDecayAlt_P_qx_chainAllBoth
 -- name    : Formalism.FourierDecayAlt.P.qx_chainAllBoth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:41:25.425074+00:00
 -- url     : https://prove2.me/theorems/24ff7506-57f7-51c1-af8c-804e493fb8c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fd.Thm_GlobalTheory_HL_CoordInnerSnd_isInner_iff
 -- name    : GlobalTheory.HL.CoordInnerSnd.isInner_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:28:21.929815+00:00
 -- url     : https://prove2.me/theorems/a2fd73c1-c3ce-5381-8ee4-eb69c202fec5

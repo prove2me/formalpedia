@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_29.Thm_VAS5Reach_corollary_4_4
 -- name    : VAS5Reach.corollary_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T22:25:39.570719+00:00
 -- url     : https://prove2.me/theorems/4929811c-2f55-487b-8425-634cf23044e1

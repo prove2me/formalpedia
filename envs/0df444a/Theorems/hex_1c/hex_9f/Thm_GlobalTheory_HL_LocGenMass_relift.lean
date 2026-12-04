@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9f.Thm_GlobalTheory_HL_LocGenMass_relift
 -- name    : GlobalTheory.HL.LocGenMass.relift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:53:51.075432+00:00
 -- url     : https://prove2.me/theorems/1c9f1b4b-845f-5179-ade3-daa09508e352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_15.Thm_GlobalTheory_CompanionTheory_DegPairingProof_det_bound
 -- name    : GlobalTheory.CompanionTheory.DegPairingProof.det_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:55:27.932324+00:00
 -- url     : https://prove2.me/theorems/97150437-f0aa-55b3-b77d-f477d0093838

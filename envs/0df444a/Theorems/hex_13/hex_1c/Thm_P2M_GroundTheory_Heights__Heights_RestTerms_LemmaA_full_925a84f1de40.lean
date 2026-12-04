@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1c.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_LemmaA_full_925a84f1de40
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_LemmaA_full_925a84f1de40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:08:22.00406+00:00
 -- url     : https://prove2.me/theorems/131c58eb-7ca9-4054-95fb-fa3f192d355e

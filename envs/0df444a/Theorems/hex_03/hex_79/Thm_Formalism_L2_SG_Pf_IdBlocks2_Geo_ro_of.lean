@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_79.Thm_Formalism_L2_SG_Pf_IdBlocks2_Geo_ro_of
 -- name    : Formalism.L2.SG.Pf.IdBlocks2.Geo.ro_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:17.719702+00:00
 -- url     : https://prove2.me/theorems/0379b9e5-5744-56d3-a2ab-16ea1ba6f967

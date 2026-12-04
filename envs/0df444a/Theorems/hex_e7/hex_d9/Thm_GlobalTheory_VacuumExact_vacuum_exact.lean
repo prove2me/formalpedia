@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d9.Thm_GlobalTheory_VacuumExact_vacuum_exact
 -- name    : GlobalTheory.VacuumExact.vacuum_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:20:28.818075+00:00
 -- url     : https://prove2.me/theorems/e7d92b24-942c-5d98-bb02-bd20071edfd5

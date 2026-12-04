@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_47.Thm_GlobalTheory_CompanionTheory_Relay_flag_frame_point_dimension
 -- name    : GlobalTheory.CompanionTheory.Relay.flag_frame_point_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:48:20.091074+00:00
 -- url     : https://prove2.me/theorems/44473bd7-f1d9-523e-b8b4-b93d77ad5db1

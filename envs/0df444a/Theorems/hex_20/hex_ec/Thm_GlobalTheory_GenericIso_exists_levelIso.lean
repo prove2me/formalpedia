@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ec.Thm_GlobalTheory_GenericIso_exists_levelIso
 -- name    : GlobalTheory.GenericIso.exists_levelIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:57.164404+00:00
 -- url     : https://prove2.me/theorems/20ec17b7-8989-5531-bf04-1f28e9a810b1

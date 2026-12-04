@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2a.Thm_Formalism_FourierDecayAlt_P_DiagonalScalarMatrices_dw_pt
 -- name    : Formalism.FourierDecayAlt.P.DiagonalScalarMatrices.dw_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:47:35.580156+00:00
 -- url     : https://prove2.me/theorems/a72a0892-3ba2-49df-955e-8f0a1b578b9a

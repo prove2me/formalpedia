@@ -1,0 +1,148 @@
+-- Prove2me | solution 1 for GlobalTheory.HeckeSym.descended_symm
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T16:37:50.481917+00:00
+-- url     : https://prove2.me/submissions/2608a196-a396-4016-8bb7-2987fa41b7ef
+
+import Mathlib
+import Definitions.hex_56.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompEqOneOfTransl
+import Definitions.hex_aa.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackProdInjectiveBirigidifiedGaloisIsogenyStatement
+import Definitions.hex_1a.hex_23.Def_Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_ExistsRigidTranslatePrincipalPolarisationOrderTw
+import Definitions.hex_ed.hex_22.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_LbIsoLinComb
+import Definitions.hex_06.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_PolBaseChangeOfRelAmpleLocal
+import Definitions.hex_99.hex_e4.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocal
+import Definitions.hex_38.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DescendedBirigidifiedBundleSymmetric
+import Theorems.hex_e4.hex_17.Thm_GlobalTheory_HeckeSym_grpSchemeSquareProductMap_comm_swap
+import Theorems.hex_71.hex_b8.Thm_GlobalTheory_AbLaw_CechOne_kerEquiv_val
+import Theorems.hex_1f.hex_29.Thm_GlobalTheory_AbLaw_SecOnR_baseChangeEquiv_tmul
+import Theorems.hex_90.hex_7a.Thm_GlobalTheory_AbLaw_cechLBBaseChangeIso_hom
+import Theorems.hex_5e.hex_69.Thm_GlobalTheory_Descent_freeIso_hom
+import Theorems.hex_64.hex_27.Thm_GlobalTheory_GrSum_map_of
+import Theorems.hex_f8.hex_c6.Thm_GlobalTheory_KuennethOne_appLE_rs
+import Theorems.hex_1e.hex_6f.Thm_GlobalTheory_KuennethOne_rs_appLE
+import Theorems.hex_58.hex_09.Thm_GlobalTheory_KuennethOne_rs_rs
+import Theorems.hex_d5.hex_c5.Thm_GlobalTheory_KuennethOne_rs_self
+import Theorems.hex_a6.hex_ec.Thm_GlobalTheory_LB_pullbackIso_hom
+import Theorems.hex_13.hex_ab.Thm_GlobalTheory_PeriodVol_reImCoord_inl
+import Theorems.hex_5c.hex_ba.Thm_GlobalTheory_PeriodVol_reImCoord_inr
+import Theorems.hex_45.hex_6f.Thm_GlobalTheory_PeriodVol_reImCoord_symm_im
+import Theorems.hex_65.hex_28.Thm_GlobalTheory_PeriodVol_reImCoord_symm_re
+import Theorems.hex_8d.hex_80.Thm_GlobalTheory_PolBaseChange_lbIso_refl
+import Theorems.hex_96.hex_f1.Thm_GlobalTheory_PowPrimitive_lbIso_linComb
+import Theorems.hex_f3.hex_c6.Thm_GlobalTheory_QCoh_germLinear_apply
+import Theorems.hex_45.hex_23.Thm_GlobalTheory_QCoh_homAppLinear_apply
+import Theorems.hex_7d.hex_4e.Thm_GlobalTheory_QCoh_resBasicOpen_apply
+import Theorems.hex_1b.hex_0a.Thm_GlobalTheory_QCoh_resLinear_apply
+import Theorems.hex_b8.hex_a8.Thm_GlobalTheory_RigidTranslate_gen_of_lbIso
+import Theorems.hex_94.hex_0d.Thm_GlobalTheory_SqZero_IsAway_ext
+import Theorems.hex_20.hex_3d.Thm_GlobalTheory_SqZero_IsAway_lift
+import Theorems.hex_da.hex_ba.Thm_GlobalTheory_SqZero_ptsMap_apply
+import Theorems.hex_9f.hex_42.Thm_GlobalTheory_T_pullback_prod_injective_birigidified_galois_isogeny
+import Theorems.hex_ba.hex_ef.Thm_GlobalTheory_TorusCoord_IsPointOf_pull
+import Theorems.hex_74.hex_24.Thm_GlobalTheory_WeierstrassCurve_affineMap_affineX
+import Theorems.hex_0a.hex_35.Thm_GlobalTheory_WeierstrassCurve_affineMap_affineY
+import Theorems.hex_98.hex_04.Thm_GlobalTheory_WeierstrassCurve_affineMap_algebraMap
+import Theorems.hex_24.hex_29.Thm_GlobalTheory_WeierstrassCurve_originMap_algebraMap
+import Theorems.hex_91.hex_17.Thm_GlobalTheory_WeierstrassCurve_originMap_originW
+import Theorems.hex_f1.hex_d7.Thm_GlobalTheory_WeierstrassCurve_originMap_originZ
+import Theorems.hex_1a.hex_63.Thm_GlobalTheory_Wick_dividedContraction_one
+import Theorems.hex_8f.hex_63.Thm_GlobalTheory_coe_modNEquivTorsion_mk
+import Theorems.hex_8e.hex_d0.Thm_GlobalTheory_locCubeMap_app_toLocCube
+import Theorems.hex_86.hex_4e.Thm_GlobalTheory_locCubeMap_id
+import Theorems.hex_52.hex_f0.Thm_GlobalTheory_orthogonalQuotientForm_mk
+import Theorems.hex_90.hex_70.Thm_GlobalTheory_restrictPoints_val
+import Theorems.hex_10.hex_f8.Thm_GlobalTheory_thetaLevelBasis_apply
+import Theorems.hex_f7.hex_04.Thm_GlobalTheory_thetaLevelCharBasis_apply
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+import Theorems.hex_e4.hex_fe.Thm_P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed
+import Theorems.hex_e9.hex_7c.Thm_ReciprocityTheory_ChartRestriction_G_DVR_HasGen_pull
+import Theorems.hex_c0.hex_42.Thm_ReciprocityTheory_ChartRestriction_G_DVR_linComb_isLB
+import Theorems.hex_ca.hex_11.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_chartPull
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_1b.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_trans
+import Theorems.hex_9f.hex_68.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_pull_isLB
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.AbLaw.CechOne.kerEquiv_val
+attribute [local simp] GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul
+attribute [local simp] GlobalTheory.AbLaw.cechLBBaseChangeIso_hom
+attribute [local simp] GlobalTheory.Descent.freeIso_hom
+attribute [local simp] GlobalTheory.GrSum.map_of
+attribute [local simp] GlobalTheory.KuennethOne.appLE_rs
+attribute [local simp] GlobalTheory.KuennethOne.rs_appLE
+attribute [local simp] GlobalTheory.KuennethOne.rs_rs
+attribute [local simp] GlobalTheory.KuennethOne.rs_self
+attribute [local simp] GlobalTheory.LB.pullbackIso_hom
+attribute [local simp] GlobalTheory.PeriodVol.reImCoord_inl
+attribute [local simp] GlobalTheory.PeriodVol.reImCoord_inr
+attribute [local simp] GlobalTheory.PeriodVol.reImCoord_symm_im
+attribute [local simp] GlobalTheory.PeriodVol.reImCoord_symm_re
+attribute [local simp] GlobalTheory.QCoh.germLinear_apply
+attribute [local simp] GlobalTheory.QCoh.homAppLinear_apply
+attribute [local simp] GlobalTheory.QCoh.resBasicOpen_apply
+attribute [local simp] GlobalTheory.QCoh.resLinear_apply
+attribute [local simp] GlobalTheory.SqZero.ptsMap_apply
+attribute [local simp] GlobalTheory.WeierstrassCurve.affineMap_affineX
+attribute [local simp] GlobalTheory.WeierstrassCurve.affineMap_affineY
+attribute [local simp] GlobalTheory.WeierstrassCurve.affineMap_algebraMap
+attribute [local simp] GlobalTheory.WeierstrassCurve.originMap_algebraMap
+attribute [local simp] GlobalTheory.WeierstrassCurve.originMap_originW
+attribute [local simp] GlobalTheory.WeierstrassCurve.originMap_originZ
+attribute [local simp] GlobalTheory.Wick.dividedContraction_one
+attribute [local simp] GlobalTheory.coe_modNEquivTorsion_mk
+attribute [local simp] GlobalTheory.locCubeMap_app_toLocCube
+attribute [local simp] GlobalTheory.locCubeMap_id
+attribute [local simp] GlobalTheory.orthogonalQuotientForm_mk
+attribute [local simp] GlobalTheory.restrictPoints_val
+attribute [local simp] GlobalTheory.thetaLevelBasis_apply
+attribute [local simp] GlobalTheory.thetaLevelCharBasis_apply
+
+
+
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.UPel.HT
+open GlobalTheory GlobalTheory.HeckeSym
+namespace GlobalTheory.HeckeSym
+theorem _root_.solution : ∀ (p : ℕ) [Fact p.Prime] (D : GlobalTheory.UPel.HT.Datum p) (R : Type) [CommRing R] (b : Base D R) (M : ℕ) (S : Scheme.{0}) (s : S ⟶ Sp R) (o : Obj b M s) (A' : Over S) [GrpObj A'] [IsCommMonObj A'] (ψ : o.A ⟶ A') (G : Subgroup (𝟙_ (Over S) ⟶ o.A)), IsAbelianScheme A' → IsMonHom ψ → GlobalTheory.ZM.IsGaloisCover G (fun h => (GlobalTheory.UPel.HT.Hecke.transl h.1).left) ψ.left → ∀ (m : ℕ) (P' : LB (G2 A').left), P'.IsLB → LBIso (GlobalTheory.UPel.HT.Hecke.lbPow o.P m) (P'.pull (GlobalTheory.UPel.HT.Hecke.sq2 ψ)) → (∃ t : (P'.pull (lift (1 : A' ⟶ A') (𝟙 A')).left).Gen, t.IsGen) → (∃ t : (P'.pull (lift (𝟙 A') (1 : A' ⟶ A')).left).Gen, t.IsGen) → LBIso P' (P'.pull (lift (snd A' A') (fst A' A')).left) := by
+  intro p _ D R _ b M S s o A' _ _ ψ G hA' hψ hG m P' hP' H r₁ r₂
+  set sw' := (lift (snd A' A') (fst A' A')).left with hsw'
+  set sw := (lift (snd o.A o.A) (fst o.A o.A)).left with hsw
+  set q := GlobalTheory.UPel.HT.Hecke.sq2 ψ with hq
+  have hQ : (P'.pull sw').IsLB := pull_isLB hP' sw'
+
+  have ax : ∀ (e₁ e₂ : A' ⟶ G2 A'), e₁ ≫ lift (snd A' A') (fst A' A') = e₂ →
+      (∃ t : (P'.pull e₂.left).Gen, t.IsGen) → ∃ t : ((P'.pull sw').pull e₁.left).Gen, t.IsGen := by
+    intro e₁ e₂ he ⟨t, ht⟩
+    have hc : ∀ k : PUnit, (fun _ : PUnit => e₁.left) k ≫ sw' = 𝟙 _ ≫ (fun _ : PUnit => e₂.left) k := by
+      intro _
+      rw [Category.id_comp, hsw', ← Over.comp_left, he]
+    have iso : LBIso ((P'.pull sw').pull e₁.left) (P'.pull e₂.left) :=
+      LBIso.chartPull (chartPullLinComb P' sw' (fun _ => e₁.left) (fun _ => e₂.left) (fun _ => 1) (𝟙 _) hc)
+        (chartPullId _) (GlobalTheory.PolBaseChange.lbIso_refl (pull_isLB hP' _))
+    exact GlobalTheory.RigidTranslate.gen_of_lbIso (pull_isLB hP' _) (pull_isLB hQ _) iso.symm t ht
+  have a₁ := ax (lift (1 : A' ⟶ A') (𝟙 A')) (lift (𝟙 A') (1 : A' ⟶ A')) (by ext <;> simp) r₂
+  have a₂ := ax (lift (𝟙 A') (1 : A' ⟶ A')) (lift (1 : A' ⟶ A') (𝟙 A')) (by ext <;> simp) r₁
+
+  have E := grpSchemeSquareProductMap_comm_swap ψ
+  have hPow : (GlobalTheory.UPel.HT.Hecke.lbPow o.P m).IsLB := DVR.linComb_isLB _ o.isLB _ _
+  have step1 : LBIso (GlobalTheory.UPel.HT.Hecke.lbPow o.P m)
+      (LB.LinComb (o.P.pull sw) (K := Fin m) (fun _ => 𝟙 _) (fun _ => 1)) :=
+    GlobalTheory.PowPrimitive.lbIso_linComb o.symm _ _
+  have step2 : LBIso (LB.LinComb (o.P.pull sw) (K := Fin m) (fun _ => 𝟙 _) (fun _ => 1))
+      ((P'.pull sw').pull q) := by
+    refine LBIso.chartPull (h := sw)
+      (chartPullLinComb o.P sw (fun _ => 𝟙 _) (fun _ => 𝟙 _) (fun _ => 1) sw (fun _ => by simp))
+      (chartPullLinComb P' sw' (fun _ : PUnit => q) (fun _ : PUnit => q) (fun _ => 1) sw (fun _ => E)) H
+  have hmid : (LB.LinComb (o.P.pull sw) (K := Fin m) (fun _ => 𝟙 _) (fun _ => 1)).IsLB :=
+    DVR.linComb_isLB _ (pull_isLB o.isLB _) _ _
+  have key : LBIso (P'.pull q) ((P'.pull sw').pull q) :=
+    LBIso.trans (pull_isLB hP' q) hPow (pull_isLB hQ q) H.symm
+      (LBIso.trans hPow hmid (pull_isLB hQ q) step1 step2)
+  exact GlobalTheory.T.pullback_prod_injective_birigidified_galois_isogeny S o.A A' G ψ o.ab hA' hψ hG P' (P'.pull sw') hP' hQ r₁ r₂ a₁ a₂ key
+end GlobalTheory.HeckeSym

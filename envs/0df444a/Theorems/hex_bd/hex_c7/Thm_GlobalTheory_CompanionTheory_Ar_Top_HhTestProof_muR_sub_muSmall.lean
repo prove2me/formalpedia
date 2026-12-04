@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_muR_sub_muSmall
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.muR_sub_muSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:05:01.855491+00:00
 -- url     : https://prove2.me/theorems/bdc747bf-a185-5041-ac5f-932589b0f0e5

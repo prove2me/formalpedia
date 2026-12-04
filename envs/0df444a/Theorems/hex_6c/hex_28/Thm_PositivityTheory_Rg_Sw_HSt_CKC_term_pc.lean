@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_28.Thm_PositivityTheory_Rg_Sw_HSt_CKC_term_pc
 -- name    : PositivityTheory.Rg.Sw.HSt.CKC.term_pc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:17:20.54757+00:00
 -- url     : https://prove2.me/theorems/6c287feb-413e-56c0-9913-f30fd3623b60

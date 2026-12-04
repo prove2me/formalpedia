@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_01.Thm_P2M_Formalism_L2_G_Cmp_valEx_of_rep__73d6ba696d7b
 -- name    : P2M_Formalism_L2_G_Cmp_valEx_of_rep__73d6ba696d7b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T14:57:59.132623+00:00
 -- url     : https://prove2.me/theorems/6601ae7d-c58f-5ca8-ae42-23d3e7d28254

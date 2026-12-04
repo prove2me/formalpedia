@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d5.Thm_Formalism_ExponentWindows_E_small_lemmas_all_hold
 -- name    : Formalism.ExponentWindows.E.small_lemmas_all_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:25:08.96292+00:00
 -- url     : https://prove2.me/theorems/60d52adb-f8aa-59f9-bcc6-3eaa56945bd0

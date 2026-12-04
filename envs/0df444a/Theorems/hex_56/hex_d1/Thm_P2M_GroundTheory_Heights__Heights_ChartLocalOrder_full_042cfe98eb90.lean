@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d1.Thm_P2M_GroundTheory_Heights__Heights_ChartLocalOrder_full_042cfe98eb90
 -- name    : P2M_GroundTheory_Heights__Heights_ChartLocalOrder_full_042cfe98eb90
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:33:00.039376+00:00
 -- url     : https://prove2.me/theorems/56d15c85-254a-5ec9-b66f-8d5c367c9782

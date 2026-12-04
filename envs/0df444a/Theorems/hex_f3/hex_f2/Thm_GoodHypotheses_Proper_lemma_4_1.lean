@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f2.Thm_GoodHypotheses_Proper_lemma_4_1
 -- name    : GoodHypotheses.Proper.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:15:54.448648+00:00
 -- url     : https://prove2.me/theorems/f3f2392f-a357-4501-9da3-33e9f839c765

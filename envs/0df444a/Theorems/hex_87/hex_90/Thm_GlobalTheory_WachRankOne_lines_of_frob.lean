@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_90.Thm_GlobalTheory_WachRankOne_lines_of_frob
 -- name    : GlobalTheory.WachRankOne.lines_of_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:31:59.982594+00:00
 -- url     : https://prove2.me/theorems/8790c65a-218f-5925-a74a-41c7e72a8b28

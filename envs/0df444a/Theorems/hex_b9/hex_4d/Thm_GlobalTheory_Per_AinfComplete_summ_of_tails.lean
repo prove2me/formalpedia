@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4d.Thm_GlobalTheory_Per_AinfComplete_summ_of_tails
 -- name    : GlobalTheory.Per.AinfComplete.summ_of_tails
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:40.811869+00:00
 -- url     : https://prove2.me/theorems/b94d42b9-7d80-5de2-abbc-cdf8413fa500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_70.Thm_GlobalTheory_SharpShape_cls_shape
 -- name    : GlobalTheory.SharpShape.cls_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:52.151232+00:00
 -- url     : https://prove2.me/theorems/6170443b-7406-5e93-ba23-c0bf6996317c

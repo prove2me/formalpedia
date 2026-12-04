@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a8.Thm_Formalism_MainNotions_ColumnSystems_Pf_restBlockForm_of
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.restBlockForm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:07:42.156155+00:00
 -- url     : https://prove2.me/theorems/16a89550-2225-5d45-b396-5434dd405b14

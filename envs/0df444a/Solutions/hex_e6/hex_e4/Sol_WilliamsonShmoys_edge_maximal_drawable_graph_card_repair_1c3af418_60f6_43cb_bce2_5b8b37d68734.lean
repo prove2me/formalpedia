@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.edge_maximal_drawable_graph_card_repair_1c3af418_60f6_43cb_bce2_5b8b37d68734
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-28T08:13:33.977586+00:00
 -- url     : https://prove2.me/submissions/ebcd89eb-7d73-4e7c-8ab6-3b7488fecbdc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn
 import Theorems.hex_de.hex_ba.Thm_WilliamsonShmoys_planarDrawingOn_edgeMaximal_extension_e6e454c7_repair

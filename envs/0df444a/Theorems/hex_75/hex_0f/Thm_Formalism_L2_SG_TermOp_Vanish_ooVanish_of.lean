@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0f.Thm_Formalism_L2_SG_TermOp_Vanish_ooVanish_of
 -- name    : Formalism.L2.SG.TermOp.Vanish.ooVanish_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:55:25.389518+00:00
 -- url     : https://prove2.me/theorems/750fb33b-0e94-57df-a8d5-a5d6389448eb

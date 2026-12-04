@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d7.Thm_Formalism_FourierDecayAlt_P5_HerC_thmPActualCpt_of_parts
 -- name    : Formalism.FourierDecayAlt.P5.HerC.thmPActualCpt_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:19:48.001494+00:00
 -- url     : https://prove2.me/theorems/4dd76c59-4fb9-50c8-b886-8136f879fc96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_00.Thm_Gp91_GlobalTheory_T_k_finite_derivatives_finite_span
 -- name    : Gp91.GlobalTheory.T.k_finite_derivatives_finite_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T03:57:37.998471+00:00
 -- url     : https://prove2.me/theorems/b00075ff-fee7-5e51-89fe-913d3677aa3c

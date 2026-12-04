@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7b.Thm_GlobalTheory_CompanionTheory_TorusCh_SgRing_sg_algebraMap
 -- name    : GlobalTheory.CompanionTheory.TorusCh.SgRing.sg_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:01:11.725257+00:00
 -- url     : https://prove2.me/theorems/fb7bb26e-289f-54aa-864a-329648b1ca1e

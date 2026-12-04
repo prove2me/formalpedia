@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_38.Thm_GlobalTheory_AmpleDescent_proper_relAmple_kTriv_of_fieldExtension
 -- name    : GlobalTheory.AmpleDescent.proper_relAmple_kTriv_of_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:11:28.064086+00:00
 -- url     : https://prove2.me/theorems/bc389dc1-be61-5d36-8f20-4aab6e07249e

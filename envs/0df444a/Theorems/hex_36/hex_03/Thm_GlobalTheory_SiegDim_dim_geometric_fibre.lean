@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_03.Thm_GlobalTheory_SiegDim_dim_geometric_fibre
 -- name    : GlobalTheory.SiegDim.dim_geometric_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:27:47.679963+00:00
 -- url     : https://prove2.me/theorems/36039b11-388a-51ad-893f-4ae2783d1e04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1a.Thm_DoublyEffIP_Supplement_theorem_7
 -- name    : DoublyEffIP.Supplement.theorem_7
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-16T01:47:10.451544+00:00
 -- url     : https://prove2.me/theorems/e01a7c69-12e8-4ac6-9b1e-d9704e32c00d

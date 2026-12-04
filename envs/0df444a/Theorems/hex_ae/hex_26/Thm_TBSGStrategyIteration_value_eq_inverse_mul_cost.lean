@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_26.Thm_TBSGStrategyIteration_value_eq_inverse_mul_cost
 -- name    : TBSGStrategyIteration.value_eq_inverse_mul_cost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-02T00:41:13.941167+00:00
 -- url     : https://prove2.me/theorems/ae2645d1-3755-468f-8308-16d60c122c77

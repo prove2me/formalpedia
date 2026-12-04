@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_87.Thm_GlobalTheory_RigidGeneric_exists_pulls
 -- name    : GlobalTheory.RigidGeneric.exists_pulls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:27:44.99715+00:00
 -- url     : https://prove2.me/theorems/d2874e4a-283a-5a95-892a-624b618f46fa

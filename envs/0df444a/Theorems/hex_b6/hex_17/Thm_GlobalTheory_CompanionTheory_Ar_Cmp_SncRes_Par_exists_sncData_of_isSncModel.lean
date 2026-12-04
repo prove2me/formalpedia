@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_17.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_SncRes_Par_exists_sncData_of_isSncModel
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Par.exists_sncData_of_isSncModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:36:31.164166+00:00
 -- url     : https://prove2.me/theorems/b617a031-116f-5421-9d55-48f5ea03da34

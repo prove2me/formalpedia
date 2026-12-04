@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f6.Thm_Formalism_FourierDecayAlt_P_PBH_PsiL_mp
 -- name    : Formalism.FourierDecayAlt.P.PBH.PsiL_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:13.348595+00:00
 -- url     : https://prove2.me/theorems/abf62912-51ef-524b-bbcf-5c511819dfef

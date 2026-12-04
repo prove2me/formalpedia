@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_42.Thm_Formalism_MainNotions_Gaps_LevGap_factLb
 -- name    : Formalism.MainNotions.Gaps.LevGap.factLb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:41:01.028297+00:00
 -- url     : https://prove2.me/theorems/7b42a831-acfa-5c47-b989-919536407c0d

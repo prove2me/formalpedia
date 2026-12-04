@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_27.Thm_GlobalTheory_T_flagPairDefiniteThetaLattice_le_fixed_index_bound
 -- name    : GlobalTheory.T.flagPairDefiniteThetaLattice_le_fixed_index_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:35:57.103283+00:00
 -- url     : https://prove2.me/theorems/8c273a54-d9b2-5c1a-ae9c-565e09fd0504

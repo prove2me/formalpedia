@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c9.Thm_GlobalTheory_OscGauss_inner_vec
 -- name    : GlobalTheory.OscGauss.inner_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:41:08.142231+00:00
 -- url     : https://prove2.me/theorems/e0c95fde-5fc4-5b7b-82f3-aa9bba097177

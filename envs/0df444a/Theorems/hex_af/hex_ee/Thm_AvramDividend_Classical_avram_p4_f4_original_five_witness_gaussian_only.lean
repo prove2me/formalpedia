@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ee.Thm_AvramDividend_Classical_avram_p4_f4_original_five_witness_gaussian_only
 -- name    : AvramDividend.Classical.avram_p4_f4_original_five_witness_gaussian_only
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:52:28.226196+00:00
 -- url     : https://prove2.me/theorems/afee17a3-2b98-4bc0-a84a-ed7fa741063b

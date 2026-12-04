@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_78.Thm_GlobalTheory_T_badRows_share_bound_two_primes
 -- name    : GlobalTheory.T.badRows_share_bound_two_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:43:18.373635+00:00
 -- url     : https://prove2.me/theorems/da785b4a-490b-557a-9ed5-6c155e90893f

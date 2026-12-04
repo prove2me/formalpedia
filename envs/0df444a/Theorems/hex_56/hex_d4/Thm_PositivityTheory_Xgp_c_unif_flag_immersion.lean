@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d4.Thm_PositivityTheory_Xgp_c_unif_flag_immersion
 -- name    : PositivityTheory.Xgp.c_unif.flag_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T04:04:23.500681+00:00
 -- url     : https://prove2.me/theorems/56d42cb5-ac64-5ffb-ac6f-e21990d066a9

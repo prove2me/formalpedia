@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_22.Thm_GlobalTheory_T_level_hyperspecial_trivialCharacter_splits_off_places
 -- name    : GlobalTheory.T.level_hyperspecial_trivialCharacter_splits_off_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:55:24.932303+00:00
 -- url     : https://prove2.me/theorems/29227be7-6fc7-50b8-acd2-ac341a13e5db

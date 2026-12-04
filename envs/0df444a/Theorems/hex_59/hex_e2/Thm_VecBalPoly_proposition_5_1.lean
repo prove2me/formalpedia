@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e2.Thm_VecBalPoly_proposition_5_1
 -- name    : VecBalPoly.proposition_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T23:18:57.133517+00:00
 -- url     : https://prove2.me/theorems/59e2ab01-8744-41d4-8d49-bd12ed9a763d

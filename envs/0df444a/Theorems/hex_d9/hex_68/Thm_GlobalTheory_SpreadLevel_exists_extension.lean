@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_68.Thm_GlobalTheory_SpreadLevel_exists_extension
 -- name    : GlobalTheory.SpreadLevel.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:10:06.319178+00:00
 -- url     : https://prove2.me/theorems/d968c600-cdf2-5eee-9fcc-1dfe9c8b0e06

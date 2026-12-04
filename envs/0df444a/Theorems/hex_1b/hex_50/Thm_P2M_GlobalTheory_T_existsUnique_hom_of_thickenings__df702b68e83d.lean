@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_50.Thm_P2M_GlobalTheory_T_existsUnique_hom_of_thickenings__df702b68e83d
 -- name    : P2M_GlobalTheory_T_existsUnique_hom_of_thickenings__df702b68e83d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:14:46.207123+00:00
 -- url     : https://prove2.me/theorems/1b501ecc-4e48-5542-8945-33b6bb654385

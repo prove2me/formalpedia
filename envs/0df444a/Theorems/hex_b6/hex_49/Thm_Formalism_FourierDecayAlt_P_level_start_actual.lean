@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_49.Thm_Formalism_FourierDecayAlt_P_level_start_actual
 -- name    : Formalism.FourierDecayAlt.P.level_start_actual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T06:27:22.277439+00:00
 -- url     : https://prove2.me/theorems/b649876d-f24d-49aa-898d-0fd1e41f5112

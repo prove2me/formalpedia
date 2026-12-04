@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c7.Thm_Formalism_L2_SG_TermOp_IdBlocks_fund_vol
 -- name    : Formalism.L2.SG.TermOp.IdBlocks.fund_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:54.084601+00:00
 -- url     : https://prove2.me/theorems/4cc72de5-8443-54f5-92b5-ee5a16ad5742

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_hhTestBound_hhFl
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.hhTestBound_hhFl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:05:13.286401+00:00
 -- url     : https://prove2.me/theorems/5f415fd7-1b74-5e33-9420-d2d11c76d503

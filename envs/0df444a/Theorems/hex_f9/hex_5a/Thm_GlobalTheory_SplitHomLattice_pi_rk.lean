@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5a.Thm_GlobalTheory_SplitHomLattice_pi_rk
 -- name    : GlobalTheory.SplitHomLattice.pi_rk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:23:53.80456+00:00
 -- url     : https://prove2.me/theorems/f95a7f27-d83d-556c-b04a-e6ea1f252db9

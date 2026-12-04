@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9f.Thm_OptLocalHamSim_theorem_5
 -- name    : OptLocalHamSim.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:35:07.161552+00:00
 -- url     : https://prove2.me/theorems/749f85ff-2a37-4957-b78e-8ae8d07027a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_17.Thm_Formalism_L2_twInOf_ok_iff
 -- name    : Formalism.L2.twInOf_ok_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:44.165235+00:00
 -- url     : https://prove2.me/theorems/6917f228-a0f7-55b7-a006-e080953cb85f

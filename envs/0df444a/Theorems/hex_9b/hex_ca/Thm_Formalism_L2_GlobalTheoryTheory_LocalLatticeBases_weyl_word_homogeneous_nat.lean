@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ca.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_word_homogeneous_nat
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_word_homogeneous_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:45:02.409322+00:00
 -- url     : https://prove2.me/theorems/9bca7eb3-6fbd-5079-a013-d47489f2bc06

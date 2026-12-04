@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_72.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_adjO_actO
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.adjO_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T09:40:38.66543+00:00
 -- url     : https://prove2.me/theorems/187217c6-093c-5ec6-bd4f-3f3d0f38937e

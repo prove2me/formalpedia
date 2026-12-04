@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fa.Thm_Formalism_L2_DIV_NumDatum_FOrb_step
 -- name    : Formalism.L2.DIV.NumDatum.FOrb_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:37.55016+00:00
 -- url     : https://prove2.me/theorems/3dfa789b-8387-5e92-9541-d9c74030b3da

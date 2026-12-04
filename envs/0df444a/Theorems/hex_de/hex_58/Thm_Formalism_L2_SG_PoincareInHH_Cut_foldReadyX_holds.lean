@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_58.Thm_Formalism_L2_SG_PoincareInHH_Cut_foldReadyX_holds
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.foldReadyX_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:11:44.672275+00:00
 -- url     : https://prove2.me/theorems/de58099d-7c7a-532b-9f1f-97fd94c0f36d

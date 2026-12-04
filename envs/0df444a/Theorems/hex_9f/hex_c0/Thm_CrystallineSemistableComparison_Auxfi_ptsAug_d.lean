@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c0.Thm_CrystallineSemistableComparison_Auxfi_ptsAug_d
 -- name    : CrystallineSemistableComparison.Auxfi.ptsAug_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:19.21582+00:00
 -- url     : https://prove2.me/theorems/9fc0fb08-573d-5842-82ba-85e77cabb36c

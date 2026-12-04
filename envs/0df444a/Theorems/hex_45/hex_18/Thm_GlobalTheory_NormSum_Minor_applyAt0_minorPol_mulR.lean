@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_18.Thm_GlobalTheory_NormSum_Minor_applyAt0_minorPol_mulR
 -- name    : GlobalTheory.NormSum.Minor.applyAt0_minorPol_mulR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:01:00.702133+00:00
 -- url     : https://prove2.me/theorems/45187e24-0f45-5eb3-8bdb-84d242d8c1a4

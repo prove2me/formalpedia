@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_60.Thm_HlawkaSchatten_DiagonalCutoff4_real_three_310_to_320
 -- name    : HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-11-30T07:26:56.891755+00:00
 -- url     : https://prove2.me/theorems/be60fcb0-0a4e-59b7-8f11-3060270a91cf

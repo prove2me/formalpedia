@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_16.Thm_Formalism_L2_SG_Closed_ClassFin_holds
 -- name    : Formalism.L2.SG.Closed.ClassFin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:59.691744+00:00
 -- url     : https://prove2.me/theorems/83166da4-d9b0-55fb-be3e-bf4c4c84fa5d

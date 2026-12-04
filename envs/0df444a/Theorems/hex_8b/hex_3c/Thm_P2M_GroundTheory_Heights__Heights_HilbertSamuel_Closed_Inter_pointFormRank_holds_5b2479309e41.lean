@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pointFormRank_holds_5b2479309e41
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pointFormRank_holds_5b2479309e41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:33.232133+00:00
 -- url     : https://prove2.me/theorems/8b3c3940-9551-5ee5-bf02-14f8c3ae2ad3

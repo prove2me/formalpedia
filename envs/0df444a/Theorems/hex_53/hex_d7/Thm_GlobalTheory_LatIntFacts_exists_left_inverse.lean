@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d7.Thm_GlobalTheory_LatIntFacts_exists_left_inverse
 -- name    : GlobalTheory.LatIntFacts.exists_left_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:38.172669+00:00
 -- url     : https://prove2.me/theorems/53d796b7-ec97-5b98-9901-22869b448ed7

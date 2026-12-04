@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e2.Thm_QPSpinProfile_corollary_2_4
 -- name    : QPSpinProfile.corollary_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T03:26:44.22603+00:00
 -- url     : https://prove2.me/theorems/7ce26aa5-5d6d-46f8-a9f5-8d9819db82a8

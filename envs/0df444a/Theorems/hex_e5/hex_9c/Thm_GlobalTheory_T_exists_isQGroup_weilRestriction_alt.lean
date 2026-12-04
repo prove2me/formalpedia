@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9c.Thm_GlobalTheory_T_exists_isQGroup_weilRestriction_alt
 -- name    : GlobalTheory.T.exists_isQGroup_weilRestriction_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:20:09.263909+00:00
 -- url     : https://prove2.me/theorems/e59cef5b-14b4-488f-bfe8-2c371831205d

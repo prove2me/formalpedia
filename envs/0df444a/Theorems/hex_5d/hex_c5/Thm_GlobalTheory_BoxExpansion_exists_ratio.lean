@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c5.Thm_GlobalTheory_BoxExpansion_exists_ratio
 -- name    : GlobalTheory.BoxExpansion.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:45:17.65305+00:00
 -- url     : https://prove2.me/theorems/5dc5248a-5e25-5941-9140-6245b60056e1

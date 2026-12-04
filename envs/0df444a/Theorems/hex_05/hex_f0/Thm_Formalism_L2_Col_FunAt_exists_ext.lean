@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f0.Thm_Formalism_L2_Col_FunAt_exists_ext
 -- name    : Formalism.L2.Col.FunAt.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:16:19.01205+00:00
 -- url     : https://prove2.me/theorems/05f0b6a6-c7c1-5331-ac54-15a51a1344ff

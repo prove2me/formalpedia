@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_48.Thm_GlobalTheory_ShortValue_finite_levelQuotient
 -- name    : GlobalTheory.ShortValue.finite_levelQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:18.611254+00:00
 -- url     : https://prove2.me/theorems/7b48d08e-4ac1-57e0-bcfc-e0d10d452d54

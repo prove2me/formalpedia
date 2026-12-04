@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_88.Thm_PositivityTheory_JacquetShalikaLocal_minuscule_eigenvalue
 -- name    : PositivityTheory.JacquetShalikaLocal.minuscule_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T15:51:59.468157+00:00
 -- url     : https://prove2.me/theorems/1e88e63a-602b-58a4-879a-db33a8d9603a

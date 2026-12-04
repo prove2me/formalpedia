@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a1.Thm_GlobalTheory_interNum_pushforward_of_isClosedImmersion
 -- name    : GlobalTheory.interNum_pushforward_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:31:04.494494+00:00
 -- url     : https://prove2.me/theorems/76a15ab3-897e-5512-b89a-0959e72d337e

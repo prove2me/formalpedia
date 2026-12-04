@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c9.Thm_Formalism_IndefR_Fin_idem_class
 -- name    : Formalism.IndefR.Fin.idem_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:25:56.555219+00:00
 -- url     : https://prove2.me/theorems/36c918a7-2b36-5a84-a99b-21f9b808c0d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_9a.Thm_GlobalTheory_FibreEmbed_secCoord_iff_of_secMaps
 -- name    : GlobalTheory.FibreEmbed.secCoord_iff_of_secMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:59:08.985522+00:00
 -- url     : https://prove2.me/theorems/0e9a4e68-c13c-59d9-abf6-cd1278828c2b

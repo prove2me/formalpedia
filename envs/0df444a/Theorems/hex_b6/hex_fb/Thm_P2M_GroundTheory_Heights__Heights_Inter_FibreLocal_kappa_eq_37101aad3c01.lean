@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fb.Thm_P2M_GroundTheory_Heights__Heights_Inter_FibreLocal_kappa_eq_37101aad3c01
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_FibreLocal_kappa_eq_37101aad3c01
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:30:05.436084+00:00
 -- url     : https://prove2.me/theorems/b6fb1b76-4b6e-4a3f-992a-49692557a992

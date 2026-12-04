@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3b.Thm_Formalism_L2_lowPr_ne_zero
 -- name    : Formalism.L2.lowPr_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:09:29.11255+00:00
 -- url     : https://prove2.me/theorems/ab3bfb13-40af-52ee-b441-1ad8bfaaf72d

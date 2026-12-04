@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ee.Thm_GlobalTheory_UU_TowerEx_nonempty_tower
 -- name    : GlobalTheory.UU.TowerEx.nonempty_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:04:54.175992+00:00
 -- url     : https://prove2.me/theorems/73ee20a9-76f5-5a0d-ac97-2f58a9c75f20

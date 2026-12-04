@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_81.Thm_GlobalTheory_T_existsUnique_twistedSection_of_compatible_levels
 -- name    : GlobalTheory.T.existsUnique_twistedSection_of_compatible_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T06:26:16.299399+00:00
 -- url     : https://prove2.me/theorems/4081b758-0bf5-5c05-a654-f86bd49ff1f3

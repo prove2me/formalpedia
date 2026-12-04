@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_15.Thm_Formalism_L2_SG_Pf_idempotent_fixes_invariant_L2
 -- name    : Formalism.L2.SG.Pf.idempotent_fixes_invariant_L2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:41.864324+00:00
 -- url     : https://prove2.me/theorems/2115e1af-de24-514a-a849-e513151a7f3b

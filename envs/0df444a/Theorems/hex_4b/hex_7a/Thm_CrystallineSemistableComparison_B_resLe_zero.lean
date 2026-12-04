@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7a.Thm_CrystallineSemistableComparison_B_resLe_zero
 -- name    : CrystallineSemistableComparison.B.resLe_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:25.473293+00:00
 -- url     : https://prove2.me/theorems/4b7ac1c1-05a3-5abb-b225-8d1e956f3441

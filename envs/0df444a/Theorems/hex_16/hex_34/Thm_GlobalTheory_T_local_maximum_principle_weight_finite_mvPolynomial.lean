@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_34.Thm_GlobalTheory_T_local_maximum_principle_weight_finite_mvPolynomial
 -- name    : GlobalTheory.T.local_maximum_principle_weight_finite_mvPolynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T20:52:41.053585+00:00
 -- url     : https://prove2.me/theorems/163465f2-eb56-480a-96f6-14af8f89e146

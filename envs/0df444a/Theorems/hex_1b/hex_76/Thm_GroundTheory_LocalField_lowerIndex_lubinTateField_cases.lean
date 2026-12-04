@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_76.Thm_GroundTheory_LocalField_lowerIndex_lubinTateField_cases
 -- name    : GroundTheory.LocalField.lowerIndex_lubinTateField_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:20:05.977344+00:00
 -- url     : https://prove2.me/theorems/1b768c74-2d1e-5a56-9fc5-8e6c1aca20e5

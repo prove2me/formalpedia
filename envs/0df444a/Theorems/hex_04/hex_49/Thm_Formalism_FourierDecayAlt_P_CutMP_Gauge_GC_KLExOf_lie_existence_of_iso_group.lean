@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_49.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_KLExOf_lie_existence_of_iso_group
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.KLExOf.lie_existence_of_iso_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T10:53:08.392734+00:00
 -- url     : https://prove2.me/theorems/04491ba1-46e5-5392-915d-ea5fa5fc65a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_db.Thm_GlobalTheory_support_cut_eq_inter
 -- name    : GlobalTheory.support_cut_eq_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:40.409394+00:00
 -- url     : https://prove2.me/theorems/3ddb459b-df8d-5ba1-a645-b554a9eb5ca9

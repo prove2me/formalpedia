@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a9.Thm_PI_UnitaryGroupMassFormula_UJClassMass_hermitian_approximation
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.hermitian_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T06:20:40.67839+00:00
 -- url     : https://prove2.me/theorems/a7a92219-a22d-5e1f-8e80-81b0a54de54b

@@ -1,0 +1,51 @@
+-- Prove2me | Definitions.hex_f4.hex_00.Def_Development_EtaleCohomology_CohomologicalPurity_LeafAWCut
+-- name    : Development_EtaleCohomology_CohomologicalPurity_LeafAWCut
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-03T16:46:29.093302+00:00
+-- url     : https://prove2.me/theorems/f4000bb3-cb27-55db-a617-994d1ed411d1
+-- title:
+--   Leaf AWCut
+-- statement:
+--   Definitions and structural lemmas for Leaf AWCut, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/CohomologicalPurity/LeafAWCut.lean
+
+import Definitions.hex_fb.hex_aa.Def_Development_EtaleCohomology_CohomologicalPurity_LeafIndExc
+import Definitions.hex_8f.hex_c8.Def_Development_EtaleCohomology_KummerTheory_CupAWCut
+import Definitions.hex_15.hex_af.Def_Development_EtaleCohomology_EtaleSheaves_LeafTwPairExistsPfExt
+import Definitions.hex_9f.hex_3c.Def_Development_EtaleCohomology_EtaleSheaves_LeafTwTensExPf
+import Definitions.hex_e3.hex_7a.Def_Development_EtaleCohomology_EtaleSheaves_LeafTwTensResPf
+import Definitions.hex_ca.hex_3c.Def_Development_EtaleCohomology_TateTwists_EtaleTwistedResolutionExistsOfFlatSections
+import Definitions.hex_fb.hex_b4.Def_Development_EtaleCohomology_TateTwists_EtaleTensorProductSheafExistsOfComponents
+import Definitions.hex_c2.hex_fa.Def_Development_EtaleCohomology_TateTwists_EtaleTensorComplexUniversalOfDegreewise
+import Definitions.hex_c9.hex_21.Def_Development_EtaleCohomology_TateTwists_EtaleRootsOfUnityTwistFlatOfLocalFree
+import Definitions.hex_7c.hex_74.Def_Development_EtaleCohomology_TateTwists_EtaleCupProductFlipExistsOfComponents
+import Definitions.hex_c7.hex_cd.Def_Development_EtaleCohomology_TateTwists_TtResSidePf
+import Definitions.hex_2f.hex_69.Def_Development_EtaleCohomology_TateTwists_TtTwistSidePf
+import Definitions.hex_95.hex_1a.Def_Development_EtaleCohomology_TateTwists_conePf
+import Definitions.hex_34.hex_c7.Def_Development_EtaleCohomology_TateTwists_acycIffPf
+import Definitions.hex_1d.hex_6f.Def_Development_EtaleCohomology_TateTwists_ColumnOf
+import Definitions.hex_a6.hex_49.Def_Development_EtaleCohomology_TateTwists_EtaleTensorCycleLocallyLowersTopDegreeOfRowExact
+import Definitions.hex_a8.hex_a1.Def_Development_EtaleCohomology_TateTwists_EtaleShortComplexExactIffLocallySurjectiveOnKernel
+import Definitions.hex_04.hex_18.Def_Development_EtaleCohomology_TateTwists_EtaleTateTwistMultiplicationTensorExistsOfComple
+import Definitions.hex_5a.hex_1e.Def_Development_EtaleCohomology_TateTwists_EtaleTateTwistLocalGenerationAndRootCompatOfPart
+import Definitions.hex_3f.hex_a1.Def_Development_EtaleCohomology_TateTwists_EtaleTateTwistMultiplicationGeneratorMapOfSectio
+import Definitions.hex_38.hex_7e.Def_Development_EtaleCohomology_TateTwists_EtaleSheafMonoEpiIffSectionsOfSeparation
+import Definitions.hex_ba.hex_9f.Def_Development_EtaleCohomology_TateTwists_EtaleTateTwistGeneratorMapInjectiveOfSectionsGlu
+import Definitions.hex_f3.hex_30.Def_Development_EtaleCohomology_TateTwists_EtaleTorsionCohomologyLocalizationBasic
+import Definitions.hex_8b.hex_d9.Def_Development_EtaleCohomology_TateTwists_EtaleSectionsGlueOverCoverOfComponents
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex CochainComplex.HomComplex GlobalTheory.EtC LateralTheory.EtaleFoundations
+namespace LateralTheory.CohomologicalPurity.LeafAWCut
+def LeafTwSec : Prop := EtaleTateTwistSectionsLocallyGenerated
+end LateralTheory.CohomologicalPurity.LeafAWCut
+
+

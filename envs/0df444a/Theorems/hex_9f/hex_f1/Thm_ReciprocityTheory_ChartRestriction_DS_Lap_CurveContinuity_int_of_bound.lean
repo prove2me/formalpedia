@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f1.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_CurveContinuity_int_of_bound
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T14:35:16.868845+00:00
 -- url     : https://prove2.me/theorems/9ff1e666-9b2d-5210-b7d6-e89127a93ab5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_dd.Thm_GlobalTheory_MemLoc_TiedTheta_nonempty_thetaL
 -- name    : GlobalTheory.MemLoc.TiedTheta.nonempty_thetaL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:09:37.360291+00:00
 -- url     : https://prove2.me/theorems/21dd5084-d00f-5588-b6c1-10cfb7add07a

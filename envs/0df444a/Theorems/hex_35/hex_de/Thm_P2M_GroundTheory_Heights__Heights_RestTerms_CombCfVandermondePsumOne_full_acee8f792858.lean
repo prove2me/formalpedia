@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_de.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCfVandermondePsumOne_full_acee8f792858
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCfVandermondePsumOne_full_acee8f792858
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:06:59.32307+00:00
 -- url     : https://prove2.me/theorems/35de8e6f-21c8-4229-9300-37d2289ad561

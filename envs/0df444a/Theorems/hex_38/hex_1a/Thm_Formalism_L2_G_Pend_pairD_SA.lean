@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1a.Thm_Formalism_L2_G_Pend_pairD_SA
 -- name    : Formalism.L2.G.Pend.pairD_SA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T11:35:38.311239+00:00
 -- url     : https://prove2.me/theorems/381a06f4-eb37-5d48-84b9-2013de013070

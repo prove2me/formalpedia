@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_eLpNorm_diffQuot_fderiv_halfBall_le_of_isJHolomorphicOn
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-11-30T17:44:05.646005+00:00
 -- url     : https://prove2.me/submissions/57a0ffa1-1a9b-41f4-9cd6-5da9a5d5fe8e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_15.hex_9a.Def_JHolomorphic_Setting
 import Theorems.hex_57.hex_ec.Thm_JHolomorphic_eLpNorm_partials_le_halfPlane_of_hasCompactSupport

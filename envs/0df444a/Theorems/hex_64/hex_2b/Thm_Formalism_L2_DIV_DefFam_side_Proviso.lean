@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2b.Thm_Formalism_L2_DIV_DefFam_side_Proviso
 -- name    : Formalism.L2.DIV.DefFam.side_Proviso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:05:44.11278+00:00
 -- url     : https://prove2.me/theorems/642bb45a-9b8a-512f-8180-14bf4fb3709c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e9.Thm_GlobalTheory_T_symmetric_lift_odd_order_acts_as_translation
 -- name    : GlobalTheory.T.symmetric_lift_odd_order_acts_as_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T05:31:54.991183+00:00
 -- url     : https://prove2.me/theorems/f4e98b36-3d8b-528a-9372-dec117b87981

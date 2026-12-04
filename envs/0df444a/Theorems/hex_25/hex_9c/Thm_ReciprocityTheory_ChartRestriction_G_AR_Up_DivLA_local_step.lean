@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9c.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivLA_local_step
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivLA.local_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T09:57:49.512426+00:00
 -- url     : https://prove2.me/theorems/259c3b15-def8-5eea-aa64-d1447c3ab466

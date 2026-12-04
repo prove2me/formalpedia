@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_44.Thm_GlobalTheory_UnitaryBC_Model_isBaseChange_const
 -- name    : GlobalTheory.UnitaryBC.Model.isBaseChange_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T05:28:18.028568+00:00
 -- url     : https://prove2.me/theorems/15446875-dae2-50a2-a6d7-2eec6b18643f

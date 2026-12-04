@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_20.Thm_GlobalTheory_CoordSep_eq_of_span
 -- name    : GlobalTheory.CoordSep.eq_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:24:44.413041+00:00
 -- url     : https://prove2.me/theorems/68206294-1b4d-5111-9c90-b33d2258fc15

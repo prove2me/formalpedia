@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6e.Thm_GlobalTheory_T_discriminant_eq_jacobian_complete_intersection_dvr
 -- name    : GlobalTheory.T.discriminant_eq_jacobian_complete_intersection_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:21:49.721239+00:00
 -- url     : https://prove2.me/theorems/ec6e9fbd-37df-5f61-a867-d5d1069c5d16

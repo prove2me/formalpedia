@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3d.Thm_BudgetedAuctionLearning_Robustness_dual_threshold_monotone
 -- name    : BudgetedAuctionLearning.Robustness.dual_threshold_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:33.530889+00:00
 -- url     : https://prove2.me/theorems/7b3d5629-8156-4601-b5fe-914700c609ff

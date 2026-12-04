@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5c.Thm_GlobalTheory_MemLoc_PhiInj_approx_mem
 -- name    : GlobalTheory.MemLoc.PhiInj.approx_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:30:04.339154+00:00
 -- url     : https://prove2.me/theorems/975c7ec3-004e-515d-a0ac-230a4d59b748

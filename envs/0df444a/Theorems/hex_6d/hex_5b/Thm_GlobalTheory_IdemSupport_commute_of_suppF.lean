@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5b.Thm_GlobalTheory_IdemSupport_commute_of_suppF
 -- name    : GlobalTheory.IdemSupport.commute_of_suppF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:51.084147+00:00
 -- url     : https://prove2.me/theorems/6d5baea0-6c98-5867-892b-4f02d53b2c8e

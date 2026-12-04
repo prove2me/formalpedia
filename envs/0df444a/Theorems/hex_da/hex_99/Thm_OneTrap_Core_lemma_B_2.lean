@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_99.Thm_OneTrap_Core_lemma_B_2
 -- name    : OneTrap.Core.lemma_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:45:34.432987+00:00
 -- url     : https://prove2.me/theorems/da9905bf-f99d-473a-844b-488724f98ea4

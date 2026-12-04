@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f8.Thm_PositivityTheory_Xgp_fib_stereo_map_stereo
 -- name    : PositivityTheory.Xgp.fib_stereo.map_stereo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:07:46.617214+00:00
 -- url     : https://prove2.me/theorems/c5f8aa82-f57b-42db-90e0-f17191403f63

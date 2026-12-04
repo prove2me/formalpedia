@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_64.Thm_Formalism_L2_DIV_lf_eW_eq_ramw
 -- name    : Formalism.L2.DIV.lf_eW_eq_ramw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:21:29.290733+00:00
 -- url     : https://prove2.me/theorems/f16467d4-c888-55b9-b545-170adf0919a7

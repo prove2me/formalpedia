@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_6d.Thm_GlobalTheory_Core_Int_ProdPrimePow_vAdd_ge_of_mem_prod_zpow
 -- name    : GlobalTheory.Core.Int.ProdPrimePow.vAdd_ge_of_mem_prod_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:53:57.347126+00:00
 -- url     : https://prove2.me/theorems/6f6d14e0-1154-4143-8a39-cbd5d6016400

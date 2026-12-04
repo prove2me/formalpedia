@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9e.Thm_GlobalTheory_Ker_KernelCompare_isTh_uVec
 -- name    : GlobalTheory.Ker.KernelCompare.isTh_uVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:10:51.839863+00:00
 -- url     : https://prove2.me/theorems/4d9e3d88-4307-5adc-a34a-61c54f071251

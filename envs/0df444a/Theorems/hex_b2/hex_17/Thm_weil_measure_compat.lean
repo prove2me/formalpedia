@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_17.Thm_weil_measure_compat
 -- name    : weil_measure_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:32:29.947362+00:00
 -- url     : https://prove2.me/theorems/b217b34e-1544-54a7-9a4c-3c4dd296c1f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_75.Thm_Formalism_RepresentationBoundsCohomology_SF_realization_basic_form
 -- name    : Formalism.RepresentationBoundsCohomology.SF.realization_basic_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:05:48.812282+00:00
 -- url     : https://prove2.me/theorems/8c75f450-e33f-58f0-85e3-f0a65d52881b

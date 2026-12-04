@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0e.Thm_Formalism_FourierDecayAlt_P_word_recursion
 -- name    : Formalism.FourierDecayAlt.P.word_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T10:17:32.339193+00:00
 -- url     : https://prove2.me/theorems/cf0e1883-3683-5e4e-b0ed-fc9d8ec38275

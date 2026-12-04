@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_14.Thm_GlobalTheory_GLp_OneLabel_red_val
 -- name    : GlobalTheory.GLp.OneLabel.red_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:09:51.085166+00:00
 -- url     : https://prove2.me/theorems/f214d9e9-99b0-58ef-ba33-5b5bce30fff4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_51.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_HookTableauCount_full_5361d7e54478
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_HookTableauCount_full_5361d7e54478
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:03:54.762848+00:00
 -- url     : https://prove2.me/theorems/ec51ae11-bf62-57f3-88f5-4ad822c91dee

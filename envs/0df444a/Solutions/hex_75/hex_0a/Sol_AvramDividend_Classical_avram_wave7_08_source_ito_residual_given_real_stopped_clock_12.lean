@@ -1,10 +1,8 @@
 -- Prove2me | solution 12 for AvramDividend.Classical.avram_wave7_08_source_ito_residual_given_real_stopped_clock
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-22T22:28:10.828802+00:00
 -- url     : https://prove2.me/submissions/f677507a-6f92-44f2-89f0-797b4e9f8168
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_c7.hex_61.Thm_AvramDividend_Classical_avram_bridge20261122_original_stopped_ito_given_finite_sampled_driver_upcrossing_clocks

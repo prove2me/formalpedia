@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_db.Thm_GlobalTheory_MatchRigid_lattice_eq
 -- name    : GlobalTheory.MatchRigid.lattice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:35.141159+00:00
 -- url     : https://prove2.me/theorems/5cdb8d60-2e06-5446-9c3e-9b4625e5ec64

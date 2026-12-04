@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PIRLB.no_depir
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T20:03:07.66966+00:00
 -- url     : https://prove2.me/submissions/9c40ece8-1baf-43be-8d28-41c23f7400e5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a0.hex_9e.Thm_PIRLB_compress
 import Theorems.hex_89.hex_58.Thm_PIRLB_index_bound

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b4.Thm_GlobalTheory_EmbChart_finPart_tensAt_mem_iff
 -- name    : GlobalTheory.EmbChart.finPart_tensAt_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:18.513144+00:00
 -- url     : https://prove2.me/theorems/2bb485ba-6ff4-5035-8b23-b9c892046966

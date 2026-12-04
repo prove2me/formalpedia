@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b5.Thm_GlobalTheory_T_riemannian_lie_volume_formula
 -- name    : GlobalTheory.T.riemannian_lie_volume_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:03:31.255135+00:00
 -- url     : https://prove2.me/theorems/06b585c8-41e8-5ae2-8b52-d86da6278a83

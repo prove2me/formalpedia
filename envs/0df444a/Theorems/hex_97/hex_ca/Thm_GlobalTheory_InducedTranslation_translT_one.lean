@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ca.Thm_GlobalTheory_InducedTranslation_translT_one
 -- name    : GlobalTheory.InducedTranslation.translT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:21.729123+00:00
 -- url     : https://prove2.me/theorems/97ca4cd9-2822-500e-9144-0b58d8818d0d

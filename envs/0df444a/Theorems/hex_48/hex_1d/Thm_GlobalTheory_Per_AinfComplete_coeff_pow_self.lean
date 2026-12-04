@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1d.Thm_GlobalTheory_Per_AinfComplete_coeff_pow_self
 -- name    : GlobalTheory.Per.AinfComplete.coeff_pow_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:39.572363+00:00
 -- url     : https://prove2.me/theorems/481d08c7-ac10-5b59-bda6-2c4174708a76

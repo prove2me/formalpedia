@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a5.Thm_GlobalTheory_LatticeLocal_wAt_zero
 -- name    : GlobalTheory.LatticeLocal.wAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:25:06.925151+00:00
 -- url     : https://prove2.me/theorems/bba5dbed-a4c8-5769-86eb-8a438fae8c8e

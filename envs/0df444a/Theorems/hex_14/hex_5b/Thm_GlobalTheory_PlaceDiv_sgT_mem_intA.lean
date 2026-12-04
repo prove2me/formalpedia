@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5b.Thm_GlobalTheory_PlaceDiv_sgT_mem_intA
 -- name    : GlobalTheory.PlaceDiv.sgT_mem_intA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:14:02.17495+00:00
 -- url     : https://prove2.me/theorems/145b4031-2ee9-552b-ac9d-af91c89e427e

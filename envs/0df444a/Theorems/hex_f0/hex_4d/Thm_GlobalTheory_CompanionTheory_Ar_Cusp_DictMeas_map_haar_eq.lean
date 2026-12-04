@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4d.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_DictMeas_map_haar_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.DictMeas.map_haar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:15:00.259917+00:00
 -- url     : https://prove2.me/theorems/f04d26b6-1c3f-57cf-b37e-df0cf4acdf39

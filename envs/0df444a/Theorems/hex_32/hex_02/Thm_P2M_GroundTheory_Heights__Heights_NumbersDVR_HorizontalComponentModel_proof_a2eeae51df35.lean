@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_02.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_HorizontalComponentModel_proof_a2eeae51df35
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_HorizontalComponentModel_proof_a2eeae51df35
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:25:13.408276+00:00
 -- url     : https://prove2.me/theorems/3202ce0e-25b0-5abc-963e-565ffc77a6c3

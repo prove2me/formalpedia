@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b5.Thm_GlobalTheory_GLq_HCFrobWeight_ip_hc_eq_right
 -- name    : GlobalTheory.GLq.HCFrobWeight.ip_hc_eq_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:38:55.135161+00:00
 -- url     : https://prove2.me/theorems/afb543a4-0d01-5677-af01-c1751db4e104

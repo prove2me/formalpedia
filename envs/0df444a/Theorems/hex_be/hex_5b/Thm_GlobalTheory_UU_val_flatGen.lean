@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5b.Thm_GlobalTheory_UU_val_flatGen
 -- name    : GlobalTheory.UU.val_flatGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:16:17.934527+00:00
 -- url     : https://prove2.me/theorems/be5bf74f-68fb-5a8c-9a3d-36a5dea1e943

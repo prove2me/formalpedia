@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_19.Thm_PositivityTheory_Xgn_QuotientUniformizationCharts_exists_arith
 -- name    : PositivityTheory.Xgn.QuotientUniformizationCharts.exists_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:02:15.317843+00:00
 -- url     : https://prove2.me/theorems/eb19ff18-8fcf-5320-be0a-b3d5b279b9e8

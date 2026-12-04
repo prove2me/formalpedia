@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3e.Thm_Formalism_FourierDecayAlt_P_PBG_entrywise_good_mul
 -- name    : Formalism.FourierDecayAlt.P.PBG.entrywise_good_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:01:28.450407+00:00
 -- url     : https://prove2.me/theorems/103e5631-d339-58d9-9ec5-56d5bdf8b41f

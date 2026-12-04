@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_49.Thm_NodeStableProj_Main_lemma_3_6
 -- name    : NodeStableProj.Main.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:58:51.507195+00:00
 -- url     : https://prove2.me/theorems/7849a07c-12be-4c95-9dc9-ad7eb62ff4cc

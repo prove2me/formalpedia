@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fa.Thm_GlobalTheory_AbelianProjective_isProjBy_of_isAbelianScheme
 -- name    : GlobalTheory.AbelianProjective.isProjBy_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:47:07.291082+00:00
 -- url     : https://prove2.me/theorems/46faee7a-8118-51b6-8331-80bd89773bea

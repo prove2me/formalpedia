@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_df.Thm_Formalism_L2_Host_CharEx_continuous_of_unit
 -- name    : Formalism.L2.Host.CharEx.continuous_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:12:54.366557+00:00
 -- url     : https://prove2.me/theorems/03df12c2-eb5f-5a2f-bae7-f9f4704ac8de

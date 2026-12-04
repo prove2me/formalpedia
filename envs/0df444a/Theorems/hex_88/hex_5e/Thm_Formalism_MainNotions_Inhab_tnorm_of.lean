@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5e.Thm_Formalism_MainNotions_Inhab_tnorm_of
 -- name    : Formalism.MainNotions.Inhab.tnorm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:49.763208+00:00
 -- url     : https://prove2.me/theorems/885e08d9-2efd-5092-b8de-9a9b3d557829

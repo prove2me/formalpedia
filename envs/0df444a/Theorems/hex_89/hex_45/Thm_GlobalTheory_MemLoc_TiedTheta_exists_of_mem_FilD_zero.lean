@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_45.Thm_GlobalTheory_MemLoc_TiedTheta_exists_of_mem_FilD_zero
 -- name    : GlobalTheory.MemLoc.TiedTheta.exists_of_mem_FilD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:39.56634+00:00
 -- url     : https://prove2.me/theorems/8945f010-bb22-5b66-9393-e52ccc2371d9

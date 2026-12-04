@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ed.Thm_GlobalTheory_mem_span_of_saturating_of_le
 -- name    : GlobalTheory.mem_span_of_saturating_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T00:49:21.048726+00:00
 -- url     : https://prove2.me/theorems/51ed5959-2981-4eb8-967f-32a5628bec61

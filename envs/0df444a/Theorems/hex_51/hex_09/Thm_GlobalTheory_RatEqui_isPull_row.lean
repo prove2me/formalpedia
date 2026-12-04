@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_09.Thm_GlobalTheory_RatEqui_isPull_row
 -- name    : GlobalTheory.RatEqui.isPull_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:50:02.453595+00:00
 -- url     : https://prove2.me/theorems/51093d87-7e1c-5bc4-b9d5-bfee1d6de6a4

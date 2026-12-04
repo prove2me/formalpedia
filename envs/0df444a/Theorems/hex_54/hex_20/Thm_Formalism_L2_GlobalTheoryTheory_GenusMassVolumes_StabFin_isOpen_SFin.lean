@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_20.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_isOpen_SFin
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.isOpen_SFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:19:13.018446+00:00
 -- url     : https://prove2.me/theorems/5420d086-f6a3-5c23-a52e-97644b90ca99

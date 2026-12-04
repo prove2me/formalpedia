@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_75.Thm_GlobalTheory_T_ball_automorphism_inverse_exists
 -- name    : GlobalTheory.T.ball_automorphism_inverse_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T17:31:05.578145+00:00
 -- url     : https://prove2.me/theorems/d075b6c6-9a93-561f-a65d-c498525a04fe

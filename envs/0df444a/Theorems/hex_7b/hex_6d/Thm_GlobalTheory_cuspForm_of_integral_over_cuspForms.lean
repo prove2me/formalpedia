@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6d.Thm_GlobalTheory_cuspForm_of_integral_over_cuspForms
 -- name    : GlobalTheory.cuspForm_of_integral_over_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:14:19.322278+00:00
 -- url     : https://prove2.me/theorems/7b6dc7ed-00a5-5596-9db4-8129f3cc2201

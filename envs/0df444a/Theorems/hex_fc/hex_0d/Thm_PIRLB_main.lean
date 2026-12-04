@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0d.Thm_PIRLB_main
 -- name    : PIRLB.main
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:55:48.616749+00:00
 -- url     : https://prove2.me/theorems/fc0d1529-2915-52aa-b6cb-afa53b2769a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_91.Thm_GlobalTheory_PsiEvenBox_main
 -- name    : GlobalTheory.PsiEvenBox.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:50:09.461753+00:00
 -- url     : https://prove2.me/theorems/e091b95d-cf16-5002-84bb-42892679e454

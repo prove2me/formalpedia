@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8e.Thm_GlobalTheory_IsMulBy_support_cokernel
 -- name    : GlobalTheory.IsMulBy.support_cokernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:47.511832+00:00
 -- url     : https://prove2.me/theorems/688e3da2-0c2a-58e0-b068-9a97ca0851c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_59.Thm_Formalism_FourierDecayAlt_P_PBN_lifted_ofWord
 -- name    : Formalism.FourierDecayAlt.P.PBN.lifted_ofWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:35:27.340411+00:00
 -- url     : https://prove2.me/theorems/315999f3-76bc-5074-aa8f-dd75f8ccde8e

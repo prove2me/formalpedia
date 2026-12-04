@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_65.Thm_GlobalTheory_ZJ_GenericSplit_split_generic
 -- name    : GlobalTheory.ZJ.GenericSplit.split_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:55:31.752202+00:00
 -- url     : https://prove2.me/theorems/0b65bfa1-f25e-5950-8877-e333a4715e44

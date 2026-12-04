@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cb.Thm_Formalism_FourierDecayAlt_P_PBF_mat_cons
 -- name    : Formalism.FourierDecayAlt.P.PBF.mat_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:56:10.562361+00:00
 -- url     : https://prove2.me/theorems/5ccbff1a-d64c-5e27-9a91-b7bbc5330891

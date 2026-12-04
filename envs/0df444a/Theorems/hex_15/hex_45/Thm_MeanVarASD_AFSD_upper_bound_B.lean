@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_45.Thm_MeanVarASD_AFSD_upper_bound_B
 -- name    : MeanVarASD.AFSD.upper_bound_B
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:20:37.654033+00:00
 -- url     : https://prove2.me/theorems/15452f60-236d-4a83-908e-807f8ee83446

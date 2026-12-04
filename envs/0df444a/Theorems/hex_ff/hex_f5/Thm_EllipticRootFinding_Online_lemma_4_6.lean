@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f5.Thm_EllipticRootFinding_Online_lemma_4_6
 -- name    : EllipticRootFinding.Online.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T19:02:07.526736+00:00
 -- url     : https://prove2.me/theorems/fff52df2-0872-4027-9a3f-ed902e477ea0

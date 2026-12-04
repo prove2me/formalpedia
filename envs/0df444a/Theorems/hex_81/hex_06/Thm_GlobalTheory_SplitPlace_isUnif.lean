@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_06.Thm_GlobalTheory_SplitPlace_isUnif
 -- name    : GlobalTheory.SplitPlace.isUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:59.426318+00:00
 -- url     : https://prove2.me/theorems/810684b5-1ae8-5b6d-a7bb-d0687cc008d1

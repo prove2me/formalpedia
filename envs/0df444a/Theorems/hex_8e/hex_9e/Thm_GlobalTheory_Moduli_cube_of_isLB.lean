@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9e.Thm_GlobalTheory_Moduli_cube_of_isLB
 -- name    : GlobalTheory.Moduli.cube_of_isLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:01:35.935482+00:00
 -- url     : https://prove2.me/theorems/8e9e4208-f23f-5345-bc49-94b4c2aa7482

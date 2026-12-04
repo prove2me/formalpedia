@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_98.Thm_GlobalTheory_T_exists_sections_basis_baseChange_h1Vanishing
 -- name    : GlobalTheory.T.exists_sections_basis_baseChange_h1Vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:24.481416+00:00
 -- url     : https://prove2.me/theorems/e598a347-732b-5a45-a8a7-e4ce525adec8

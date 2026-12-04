@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c7.Thm_GlobalTheory_CompanionTheory_JSSmooth_g3
 -- name    : GlobalTheory.CompanionTheory.JSSmooth.g3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T15:53:20.088148+00:00
 -- url     : https://prove2.me/theorems/f3c75023-8571-5105-9f9b-a95e76757dce

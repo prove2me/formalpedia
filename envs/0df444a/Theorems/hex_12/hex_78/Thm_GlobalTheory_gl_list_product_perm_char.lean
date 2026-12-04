@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_78.Thm_GlobalTheory_gl_list_product_perm_char
 -- name    : GlobalTheory.gl_list_product_perm_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:50:29.876053+00:00
 -- url     : https://prove2.me/theorems/1278a7f3-1a26-583e-b805-c2b629cf252f

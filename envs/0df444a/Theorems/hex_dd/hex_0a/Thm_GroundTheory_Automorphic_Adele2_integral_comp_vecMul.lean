@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0a.Thm_GroundTheory_Automorphic_Adele2_integral_comp_vecMul
 -- name    : GroundTheory.Automorphic.Adele2.integral_comp_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:41:05.020131+00:00
 -- url     : https://prove2.me/theorems/dd0a4661-409d-5fee-8bdb-1fe01d4be510

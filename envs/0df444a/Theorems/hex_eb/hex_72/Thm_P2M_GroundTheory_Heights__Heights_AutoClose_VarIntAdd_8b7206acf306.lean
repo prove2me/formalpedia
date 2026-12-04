@@ -1,0 +1,52 @@
+-- Prove2me | Theorems.hex_eb.hex_72.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_VarIntAdd_8b7206acf306
+-- name    : P2M_GroundTheory_Heights__Heights_AutoClose_VarIntAdd_8b7206acf306
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-12-03T11:41:52.725284+00:00
+-- url     : https://prove2.me/theorems/eb72776e-4b8e-538e-9568-a09cdc10e176
+-- title:
+--   P2 M Ground Theory Heights  Heights Auto Close Var Int Add 8b7206acf306: P2 M Ground Theory Heights  Heights Auto Close Var Int Add 8b7206acf306
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Auto Close Var Int Add 8b7206acf306 construction uses the P2 M Ground Theory Heights  Heights Auto Close Var Int Add 8b7206acf306 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/CentredDiscCoverCurveHolds.lean#L32-L33
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/CentredDiscCoverCurveHolds.lean#L32-L33
+
+import Definitions.hex_c8.hex_2a.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_Assembly
+import Definitions.hex_5b.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly
+import Definitions.hex_2b.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchFillDimension
+import Definitions.hex_e5.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchGermDimOne
+import Definitions.hex_0b.hex_3a.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchOffHypersurface
+import Definitions.hex_5f.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCentredDiscCoverCurve
+import Definitions.hex_ce.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCurveMinimalPrimeQuotient
+import Definitions.hex_fb.hex_64.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDiscriminantSheetCover
+import Definitions.hex_cf.hex_d5.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDominantFibreBound
+import Definitions.hex_51.hex_47.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolomorphicFibreInfinite
+import Definitions.hex_e0.hex_b1.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLelongLimitOffZero
+import Definitions.hex_a1.hex_6e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalDimComponentBound
+import Definitions.hex_05.hex_53.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLogIntegrable
+import Definitions.hex_09.hex_7e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPlaceOnComponent
+import Definitions.hex_7d.hex_f9.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PReducedNormalisationPlace
+import Definitions.hex_fb.hex_33.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegConeLimit
+import Definitions.hex_18.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetImageArea
+import Definitions.hex_23.hex_88.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable
+import Definitions.hex_8f.hex_44.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PVarIntAdd
+import Definitions.hex_36.hex_1b.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PVarMassNearSmall
+import Definitions.hex_34.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PZeroDimIsolated
+import Definitions.hex_5e.hex_a8.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_HausdorffMeasureEuclideanSpaceEqVolume
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_fb.hex_65.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_CentredDiscCoverCurveHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+
+theorem P2M_GroundTheory_Heights__Heights_AutoClose_VarIntAdd_8b7206acf306 : GroundTheory.Heights₂.Heights.VarIntAdd.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«AutoClose».«VarIntAdd» := P2M_GroundTheory_Heights__Heights_AutoClose_VarIntAdd_8b7206acf306

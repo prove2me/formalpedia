@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_5c.Thm_GlobalTheory_T_gelfand_kazhdan_local
 -- name    : GlobalTheory.T.gelfand_kazhdan_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:07:00.786554+00:00
 -- url     : https://prove2.me/theorems/865c6881-b772-5949-8636-3c451fabf483

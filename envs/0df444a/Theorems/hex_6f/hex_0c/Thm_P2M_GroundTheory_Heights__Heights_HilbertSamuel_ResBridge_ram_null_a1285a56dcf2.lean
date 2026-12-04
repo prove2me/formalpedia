@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0c.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResBridge_ram_null_a1285a56dcf2
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResBridge_ram_null_a1285a56dcf2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T16:33:15.331191+00:00
 -- url     : https://prove2.me/theorems/6f0c4452-e2f8-5167-adcc-b5c5fd2a3dcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0d.Thm_GlobalTheory_GaugeSubExists_exists_isGaugeSub
 -- name    : GlobalTheory.GaugeSubExists.exists_isGaugeSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:46:32.273315+00:00
 -- url     : https://prove2.me/theorems/ea0dbcf4-ac58-5de7-8afa-74ed19b05be6

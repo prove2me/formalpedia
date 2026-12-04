@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_77.Thm_FiniteEnergyPlane_contDiffOn_one_halfDisk_of_eLpNorm_fderiv_fderiv_lt_top
 -- name    : FiniteEnergyPlane.contDiffOn_one_halfDisk_of_eLpNorm_fderiv_fderiv_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T15:11:06.819072+00:00
 -- url     : https://prove2.me/theorems/ec776068-efb6-5f55-ab89-48371cbec43a

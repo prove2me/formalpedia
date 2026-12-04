@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e7.Thm_CompanionTheory_rg_gu_whit_whitLeOne
 -- name    : CompanionTheory.rg.gu.whit.whitLeOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:16:49.691442+00:00
 -- url     : https://prove2.me/theorems/09e749a0-f742-5b87-97a0-1ed31daae6d4

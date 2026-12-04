@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b3.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_uniqInv_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.uniqInv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:46:45.618156+00:00
 -- url     : https://prove2.me/theorems/14b300ff-79a4-5675-ad8d-fd7cddb54237

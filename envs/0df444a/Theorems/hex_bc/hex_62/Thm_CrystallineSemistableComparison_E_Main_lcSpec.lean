@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_62.Thm_CrystallineSemistableComparison_E_Main_lcSpec
 -- name    : CrystallineSemistableComparison.E.Main.lcSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:10.442199+00:00
 -- url     : https://prove2.me/theorems/bc623fa5-df9a-549d-aa02-9ba32bd25a12

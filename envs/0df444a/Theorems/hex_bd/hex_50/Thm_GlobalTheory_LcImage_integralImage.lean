@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_50.Thm_GlobalTheory_LcImage_integralImage
 -- name    : GlobalTheory.LcImage.integralImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T22:58:24.42928+00:00
 -- url     : https://prove2.me/theorems/bd50addc-d148-5b7b-8810-ebf58f2cb035

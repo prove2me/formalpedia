@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_55.Thm_Formalism_L2_SG_Pf_qEquiv_mk
 -- name    : Formalism.L2.SG.Pf.qEquiv_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:20.2193+00:00
 -- url     : https://prove2.me/theorems/90554fa9-eb4d-5929-b659-c709d5713772

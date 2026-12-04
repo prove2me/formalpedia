@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_12.Thm_Formalism_MainNotions_Gaps_LevGap_dualSet_diagLat
 -- name    : Formalism.MainNotions.Gaps.LevGap.dualSet_diagLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:41:20.640219+00:00
 -- url     : https://prove2.me/theorems/bf12b0fa-414f-57b2-8bb0-3a3dcd6d8d2a

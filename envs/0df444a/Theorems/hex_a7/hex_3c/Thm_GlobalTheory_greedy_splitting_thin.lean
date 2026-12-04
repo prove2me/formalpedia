@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3c.Thm_GlobalTheory_greedy_splitting_thin
 -- name    : GlobalTheory.greedy_splitting_thin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T01:02:56.717584+00:00
 -- url     : https://prove2.me/theorems/a73c8d35-4dd1-4a73-9f1d-63ca001f4450

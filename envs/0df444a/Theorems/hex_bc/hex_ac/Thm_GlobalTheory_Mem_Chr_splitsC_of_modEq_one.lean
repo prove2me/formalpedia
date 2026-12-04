@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ac.Thm_GlobalTheory_Mem_Chr_splitsC_of_modEq_one
 -- name    : GlobalTheory.Mem.Chr.splitsC_of_modEq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:01.43166+00:00
 -- url     : https://prove2.me/theorems/bcac83cb-6c57-5ddf-8a5e-27226539eb78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5a.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gvPair_of_orbitDerivCont
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gvPair_of_orbitDerivCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:50.402959+00:00
 -- url     : https://prove2.me/theorems/975a6571-a1d2-5741-8c7f-674f73154f11

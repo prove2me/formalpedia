@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_25.Thm_GlobalTheory_WeylDimU_finrank_space
 -- name    : GlobalTheory.WeylDimU.finrank_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:27:22.89076+00:00
 -- url     : https://prove2.me/theorems/b42519a5-86a5-5705-9671-8242e90bace6

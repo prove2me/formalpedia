@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2f.Thm_Formalism_MainNotions_StandardLattice_weylForK_holds
 -- name    : Formalism.MainNotions.StandardLattice.weylForK_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:34:21.181761+00:00
 -- url     : https://prove2.me/theorems/642fcaeb-7794-4f91-95fd-696a24a4b68f

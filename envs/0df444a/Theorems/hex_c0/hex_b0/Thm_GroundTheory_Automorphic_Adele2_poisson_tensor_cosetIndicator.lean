@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b0.Thm_GroundTheory_Automorphic_Adele2_poisson_tensor_cosetIndicator
 -- name    : GroundTheory.Automorphic.Adele2.poisson_tensor_cosetIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:41:28.774111+00:00
 -- url     : https://prove2.me/theorems/c0b01faa-1c90-51c8-9d4e-00886a263af5

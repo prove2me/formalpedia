@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_66.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exp_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exp_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:45:09.211056+00:00
 -- url     : https://prove2.me/theorems/c166e1a6-6053-40ce-bb16-bd63a9c37304

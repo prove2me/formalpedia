@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8a.Thm_ExpanderBIS_Potts_lemma_14
 -- name    : ExpanderBIS.Potts.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:34:29.626902+00:00
 -- url     : https://prove2.me/theorems/9c8a0249-e424-442d-8a71-1e24742b0430

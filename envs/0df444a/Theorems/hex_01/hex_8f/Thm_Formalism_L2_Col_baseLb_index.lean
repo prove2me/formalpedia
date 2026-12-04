@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8f.Thm_Formalism_L2_Col_baseLb_index
 -- name    : Formalism.L2.Col.baseLb_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:15.413304+00:00
 -- url     : https://prove2.me/theorems/018f68bf-5406-57e9-82cc-daf204be0049

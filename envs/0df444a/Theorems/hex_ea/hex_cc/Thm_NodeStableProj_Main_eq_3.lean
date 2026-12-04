@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_cc.Thm_NodeStableProj_Main_eq_3
 -- name    : NodeStableProj.Main.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:58:48.282317+00:00
 -- url     : https://prove2.me/theorems/eacca181-1d4f-49d2-9877-34e0d9cf1656

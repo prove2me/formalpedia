@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_77.Thm_GlobalTheory_CompanionTheory_PerfFil_mem_filtration_of_factorial_mul_eq_pow
 -- name    : GlobalTheory.CompanionTheory.PerfFil.mem_filtration_of_factorial_mul_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:07:58.232291+00:00
 -- url     : https://prove2.me/theorems/f9773e37-7b8f-55dd-acb8-c7c38724c71b

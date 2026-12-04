@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3d.Thm_Formalism_MainNotions_Gaps_CC_Surj_conv_bc_mulVec
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.conv_bc_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:45.939287+00:00
 -- url     : https://prove2.me/theorems/c83d448c-897b-5537-ab5d-d25a296e01a9

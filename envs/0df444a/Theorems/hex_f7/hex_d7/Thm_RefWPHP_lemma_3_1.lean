@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d7.Thm_RefWPHP_lemma_3_1
 -- name    : RefWPHP.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:09:48.972189+00:00
 -- url     : https://prove2.me/theorems/f7d774ed-b212-4253-a4f4-6ba5c89841d7

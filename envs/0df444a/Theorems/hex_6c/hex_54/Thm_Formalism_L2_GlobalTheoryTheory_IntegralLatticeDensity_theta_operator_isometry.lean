@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_54.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_theta_operator_isometry
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_operator_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:40:40.392093+00:00
 -- url     : https://prove2.me/theorems/6c54cd01-94fa-5f2e-add6-5ce7879a6642

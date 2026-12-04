@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_cd.Thm_GlobalTheory_ConnOpen_geometricallyConnected_near
 -- name    : GlobalTheory.ConnOpen.geometricallyConnected_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:00:48.273021+00:00
 -- url     : https://prove2.me/theorems/39cd5673-cc9f-573a-a074-8ad17faecb46

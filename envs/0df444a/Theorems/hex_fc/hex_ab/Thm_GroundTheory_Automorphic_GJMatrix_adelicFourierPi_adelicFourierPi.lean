@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ab.Thm_GroundTheory_Automorphic_GJMatrix_adelicFourierPi_adelicFourierPi
 -- name    : GroundTheory.Automorphic.GJMatrix.adelicFourierPi_adelicFourierPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T12:02:21.639039+00:00
 -- url     : https://prove2.me/theorems/fcab0964-60aa-5f29-bd45-073c6cca4ca5

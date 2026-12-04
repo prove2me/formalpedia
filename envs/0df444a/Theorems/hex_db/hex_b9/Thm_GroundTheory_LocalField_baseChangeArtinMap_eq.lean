@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b9.Thm_GroundTheory_LocalField_baseChangeArtinMap_eq
 -- name    : GroundTheory.LocalField.baseChangeArtinMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:34:32.156031+00:00
 -- url     : https://prove2.me/theorems/dbb95747-1647-4082-a6fd-b3462b5baeec

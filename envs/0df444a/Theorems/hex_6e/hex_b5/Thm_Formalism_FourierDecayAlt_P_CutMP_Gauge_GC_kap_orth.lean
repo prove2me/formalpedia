@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b5.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_kap_orth
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.kap_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:17:10.984036+00:00
 -- url     : https://prove2.me/theorems/6eb51890-b41a-57c4-b30b-cecef7606dd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_49.Thm_CompanionTheory_Zuck_zuckerman_ingredients
 -- name    : CompanionTheory.Zuck.zuckerman_ingredients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:47:08.643772+00:00
 -- url     : https://prove2.me/theorems/0249f099-6f83-5b17-abfc-ddd2471e1f36

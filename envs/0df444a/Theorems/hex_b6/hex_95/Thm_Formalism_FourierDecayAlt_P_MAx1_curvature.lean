@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_95.Thm_Formalism_FourierDecayAlt_P_MAx1_curvature
 -- name    : Formalism.FourierDecayAlt.P.MAx1.curvature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:09:57.174615+00:00
 -- url     : https://prove2.me/theorems/b69573a7-4244-5c10-8e36-502819911f68

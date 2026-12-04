@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a6.Thm_GlobalTheory_TateTopCompare_tateLocalDualityGood_iff_forall_coreClause
 -- name    : GlobalTheory.TateTopCompare.tateLocalDualityGood_iff_forall_coreClause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:33:31.641465+00:00
 -- url     : https://prove2.me/theorems/d6a6cac4-ba34-45dd-a35f-489e93806cb3

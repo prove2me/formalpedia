@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b8.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_MAComparison_full_c863c675abce
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_MAComparison_full_c863c675abce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:32:56.661229+00:00
 -- url     : https://prove2.me/theorems/f8b854f4-d8a1-5173-b982-3ae2d1077185

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_50.Thm_GlobalTheory_CompanionTheory_Size_logSizeM_locBdd
 -- name    : GlobalTheory.CompanionTheory.Size.logSizeM_locBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:19:24.937125+00:00
 -- url     : https://prove2.me/theorems/1850fe0e-c618-54fc-a6b4-d38a68d7a209

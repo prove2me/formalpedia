@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a4.Thm_Formalism_L2_SG_NormCut_leviCols_of
 -- name    : Formalism.L2.SG.NormCut.leviCols_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:06:48.510491+00:00
 -- url     : https://prove2.me/theorems/c8a431da-a0bd-599a-a16f-1645662e8ea8

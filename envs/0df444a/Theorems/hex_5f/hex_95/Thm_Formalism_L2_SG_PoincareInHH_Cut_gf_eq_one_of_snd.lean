@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_95.Thm_Formalism_L2_SG_PoincareInHH_Cut_gf_eq_one_of_snd
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.gf_eq_one_of_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:40.981024+00:00
 -- url     : https://prove2.me/theorems/5f95099d-bd1e-5858-8908-b64c4fecb5ba

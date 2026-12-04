@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1a.Thm_GroundTheory_LocalField_artinConductor_charRep_eq_conductor
 -- name    : GroundTheory.LocalField.artinConductor_charRep_eq_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:01:44.418182+00:00
 -- url     : https://prove2.me/theorems/5c1a8bba-30be-58a2-b0e8-0c2efca1e304

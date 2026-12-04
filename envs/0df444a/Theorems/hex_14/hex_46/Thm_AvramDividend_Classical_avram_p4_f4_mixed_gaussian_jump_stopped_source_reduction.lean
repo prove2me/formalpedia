@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_46.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_stopped_source_reduction
 -- name    : AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_stopped_source_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-05T23:54:20.416172+00:00
 -- url     : https://prove2.me/theorems/1446b785-e627-406e-90f6-d146b5508b5d

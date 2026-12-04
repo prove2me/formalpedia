@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_62.Thm_Formalism_L2_G_Model_lpBaseChange
 -- name    : Formalism.L2.G.Model.lpBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:47:27.899055+00:00
 -- url     : https://prove2.me/theorems/aa624095-2cec-525a-bf70-9852cf4548b4

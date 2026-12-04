@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d4.Thm_Formalism_MainNotions_flipOneThree_Pf_theorem_I_family_form_holds
 -- name    : Formalism.MainNotions.flipOneThree.Pf.theorem_I_family_form_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:11:39.249347+00:00
 -- url     : https://prove2.me/theorems/bad42390-76d3-57df-9d92-568e98b4638a

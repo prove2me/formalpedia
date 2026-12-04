@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_1b.Thm_GlobalTheory_CuspRep_ParLaws_csd_unr
 -- name    : GlobalTheory.CuspRep.ParLaws.csd_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:11:13.785876+00:00
 -- url     : https://prove2.me/theorems/5d1b8f56-0c03-5acb-9ffd-bc2a262a87ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_05.Thm_ReciprocityTheory_ChartRestriction_L1_velu_series
 -- name    : ReciprocityTheory.ChartRestriction.L1.velu_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:59:38.674006+00:00
 -- url     : https://prove2.me/theorems/7005f19d-89ec-4c87-bcae-5b58a11b855f

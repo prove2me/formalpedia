@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e4.Thm_GlobalTheory_IndefiniteRowSideFullHecke_PlusPolynomialRoots_exists_isTorusMeas
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.PlusPolynomialRoots.exists_isTorusMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:09:16.645895+00:00
 -- url     : https://prove2.me/theorems/d1e4be25-9157-524e-b232-c5d605035a74

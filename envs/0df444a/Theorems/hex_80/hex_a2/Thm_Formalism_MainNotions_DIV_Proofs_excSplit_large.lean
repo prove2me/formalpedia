@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a2.Thm_Formalism_MainNotions_DIV_Proofs_excSplit_large
 -- name    : Formalism.MainNotions.DIV.Proofs.excSplit_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:19:17.815637+00:00
 -- url     : https://prove2.me/theorems/80a26ac7-0399-5e42-983c-ac5f8ebb6e4c

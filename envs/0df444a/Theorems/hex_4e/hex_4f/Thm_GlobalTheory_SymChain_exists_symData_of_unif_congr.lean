@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4f.Thm_GlobalTheory_SymChain_exists_symData_of_unif_congr
 -- name    : GlobalTheory.SymChain.exists_symData_of_unif_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:24:54.75539+00:00
 -- url     : https://prove2.me/theorems/4e4f48a7-e778-58bc-bf82-55e9b612341a

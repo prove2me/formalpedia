@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bd.Thm_Formalism_L2_SG_Pf_NormSteps_LeviOntoSPf_MatLiftPf_right_inv
 -- name    : Formalism.L2.SG.Pf.NormSteps.LeviOntoSPf.MatLiftPf.right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:20.924757+00:00
 -- url     : https://prove2.me/theorems/90bd4277-6126-5c31-8a62-38065cc4ba60

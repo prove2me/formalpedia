@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e2.Thm_MultitaskContracts_lemma_1
 -- name    : MultitaskContracts.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T22:33:29.755105+00:00
 -- url     : https://prove2.me/theorems/40e29cd2-bfd3-4020-9ed8-6f2487872de8

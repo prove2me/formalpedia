@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_0a.Thm_GlobalTheory_AdelicU_IsLatticeFrame_isSplitBasis
 -- name    : GlobalTheory.AdelicU.IsLatticeFrame.isSplitBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:19.904975+00:00
 -- url     : https://prove2.me/theorems/f80a0d64-71c0-5501-a765-9d578b6ef4f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_23.Thm_Formalism_FourierDecayAlt_P_start_admissible
 -- name    : Formalism.FourierDecayAlt.P.start_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:15:38.580342+00:00
 -- url     : https://prove2.me/theorems/87239bc2-62d6-5bee-9eb7-cfb047cd1181

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_be.Thm_GlobalTheory_BoxExpansion_isoRel_of_val
 -- name    : GlobalTheory.BoxExpansion.isoRel_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:40.369681+00:00
 -- url     : https://prove2.me/theorems/74beaeac-25c8-52e1-ae78-b18cc1069386

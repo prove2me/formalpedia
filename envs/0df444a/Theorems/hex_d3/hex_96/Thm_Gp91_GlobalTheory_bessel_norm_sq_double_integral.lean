@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_96.Thm_Gp91_GlobalTheory_bessel_norm_sq_double_integral
 -- name    : Gp91.GlobalTheory.bessel_norm_sq_double_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:02:58.881898+00:00
 -- url     : https://prove2.me/theorems/d396f0ac-cf47-58bc-89ad-3d1a66ff8d9d

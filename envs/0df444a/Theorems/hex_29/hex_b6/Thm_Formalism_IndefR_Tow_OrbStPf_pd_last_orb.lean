@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b6.Thm_Formalism_IndefR_Tow_OrbStPf_pd_last_orb
 -- name    : Formalism.IndefR.Tow.OrbStPf.pd_last_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:10:55.476741+00:00
 -- url     : https://prove2.me/theorems/29b6005a-bda2-5d91-a2a5-167c4b76279d

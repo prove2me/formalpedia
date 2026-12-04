@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_81.Thm_FiniteEnergyPlane_exists_bounded_iteratedFDerivWithin_halfDisk_of_contDiffOn
 -- name    : FiniteEnergyPlane.exists_bounded_iteratedFDerivWithin_halfDisk_of_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T10:29:00.169436+00:00
 -- url     : https://prove2.me/theorems/698172d9-8de4-5003-9178-446c4d1609f7

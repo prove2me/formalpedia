@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b6.Thm_Formalism_L2_SG_Pf_UnipB_Bv_gram
 -- name    : Formalism.L2.SG.Pf.UnipB.Bv_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:32.526456+00:00
 -- url     : https://prove2.me/theorems/f1b67c28-33a0-52e8-bd6b-8191c463ee78

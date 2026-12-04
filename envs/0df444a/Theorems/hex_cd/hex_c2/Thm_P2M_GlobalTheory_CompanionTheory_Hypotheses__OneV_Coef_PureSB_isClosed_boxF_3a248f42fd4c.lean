@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c2.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_PureSB_isClosed_boxF_3a248f42fd4c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_PureSB_isClosed_boxF_3a248f42fd4c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:58:52.131771+00:00
 -- url     : https://prove2.me/theorems/cdc2bbbf-df2e-5b5d-ae90-43cc36ae5664

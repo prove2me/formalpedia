@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_dd.Thm_GlobalTheory_Mass_massRatio_all_unramified_cmFields
 -- name    : GlobalTheory.Mass.massRatio_all_unramified_cmFields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:07:57.089476+00:00
 -- url     : https://prove2.me/theorems/60dd164b-1c00-48a6-a84e-6452405409a8

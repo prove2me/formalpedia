@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6f.Thm_CompanionTheory_D_gk_RF_am_mem
 -- name    : CompanionTheory.D.gk.RF.am_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:27:32.071054+00:00
 -- url     : https://prove2.me/theorems/606f6c08-f8c6-5676-9b49-e141957cfc42

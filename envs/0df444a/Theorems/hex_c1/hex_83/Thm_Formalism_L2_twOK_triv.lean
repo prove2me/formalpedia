@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_83.Thm_Formalism_L2_twOK_triv
 -- name    : Formalism.L2.twOK_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:50.498186+00:00
 -- url     : https://prove2.me/theorems/c1838d16-6977-5e19-9e75-931eb48f5955

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7c.Thm_GeomDL_Filters_spectral_eq_polynomial_filter
 -- name    : GeomDL.Filters.spectral_eq_polynomial_filter
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T18:14:16.611291+00:00
 -- url     : https://prove2.me/theorems/677c3005-56b2-462f-88e1-bb6e3c344f5a

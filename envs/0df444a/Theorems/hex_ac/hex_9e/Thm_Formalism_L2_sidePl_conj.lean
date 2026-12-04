@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9e.Thm_Formalism_L2_sidePl_conj
 -- name    : Formalism.L2.sidePl_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:42.267179+00:00
 -- url     : https://prove2.me/theorems/ac9ee5f7-e14a-5f83-880f-80d877a3b73b

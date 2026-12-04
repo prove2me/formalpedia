@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2d.Thm_GlobalTheory_Ker_th_bij_fock
 -- name    : GlobalTheory.Ker.th_bij_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:22:21.826571+00:00
 -- url     : https://prove2.me/theorems/db2d3eb8-66df-5fad-a0cb-2e322a08f82b

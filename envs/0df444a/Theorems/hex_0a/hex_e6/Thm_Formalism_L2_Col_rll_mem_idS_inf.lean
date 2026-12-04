@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e6.Thm_Formalism_L2_Col_rll_mem_idS_inf
 -- name    : Formalism.L2.Col.rll_mem_idS_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:56.438267+00:00
 -- url     : https://prove2.me/theorems/0ae606c1-0a20-5cbf-aba1-d498e51f0c0c

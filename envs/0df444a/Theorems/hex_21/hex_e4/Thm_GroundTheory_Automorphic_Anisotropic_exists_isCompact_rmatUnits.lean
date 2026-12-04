@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e4.Thm_GroundTheory_Automorphic_Anisotropic_exists_isCompact_rmatUnits
 -- name    : GroundTheory.Automorphic.Anisotropic.exists_isCompact_rmatUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:42:54.960135+00:00
 -- url     : https://prove2.me/theorems/21e4f090-ab0b-591c-afe0-f6f576efe92f

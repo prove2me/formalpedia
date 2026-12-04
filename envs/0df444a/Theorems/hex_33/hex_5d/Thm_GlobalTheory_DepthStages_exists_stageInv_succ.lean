@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5d.Thm_GlobalTheory_DepthStages_exists_stageInv_succ
 -- name    : GlobalTheory.DepthStages.exists_stageInv_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:58:46.442474+00:00
 -- url     : https://prove2.me/theorems/335d7131-7a76-5a1d-8a93-88f4e5e8afbc

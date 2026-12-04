@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9d.Thm_GlobalTheory_SiegelDescent_principal_of_fieldExtension
 -- name    : GlobalTheory.SiegelDescent.principal_of_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:34.461154+00:00
 -- url     : https://prove2.me/theorems/6e9dbf55-d0d1-5711-a147-4fdb6d38ca03

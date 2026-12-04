@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_98.Thm_AvramDividend_Classical_avram_bridge20261122_original_two_noise_L1_public_error_cash_tools
 -- name    : AvramDividend.Classical.avram_bridge20261122_original_two_noise_L1_public_error_cash_tools
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T23:03:14.048143+00:00
 -- url     : https://prove2.me/theorems/18984437-2e5f-43c5-a089-61d5f38a243c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e6.Thm_GlobalTheory_ConstTermSmooth_chart_integral
 -- name    : GlobalTheory.ConstTermSmooth.chart_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:08:06.994046+00:00
 -- url     : https://prove2.me/theorems/36e66480-f9df-55f4-a7d4-14899d7c15de

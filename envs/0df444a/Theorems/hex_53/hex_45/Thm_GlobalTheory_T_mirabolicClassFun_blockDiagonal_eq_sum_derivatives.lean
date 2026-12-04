@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_45.Thm_GlobalTheory_T_mirabolicClassFun_blockDiagonal_eq_sum_derivatives
 -- name    : GlobalTheory.T.mirabolicClassFun_blockDiagonal_eq_sum_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:50:59.170824+00:00
 -- url     : https://prove2.me/theorems/534577da-e458-4aed-b7cf-b994b0156930

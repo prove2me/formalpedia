@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9d.Thm_Formalism_MainNotions_N_K_tensor_lattice_facts
 -- name    : Formalism.MainNotions.N.K.tensor_lattice_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:36:17.649012+00:00
 -- url     : https://prove2.me/theorems/0c9dc199-2fec-5342-873b-61f18b242074

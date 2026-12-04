@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c9.Thm_Formalism_L2_Geo_Def_TensorFock_holds
 -- name    : Formalism.L2.Geo.Def.TensorFock_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:18:55.017163+00:00
 -- url     : https://prove2.me/theorems/39c96783-d930-5895-913d-937731eab049

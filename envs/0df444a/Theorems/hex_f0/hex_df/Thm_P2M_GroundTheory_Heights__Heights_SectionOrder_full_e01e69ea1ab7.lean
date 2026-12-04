@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_df.Thm_P2M_GroundTheory_Heights__Heights_SectionOrder_full_e01e69ea1ab7
 -- name    : P2M_GroundTheory_Heights__Heights_SectionOrder_full_e01e69ea1ab7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:32:55.527001+00:00
 -- url     : https://prove2.me/theorems/f0dfb93c-9d4b-55ee-b010-e43d1e613121

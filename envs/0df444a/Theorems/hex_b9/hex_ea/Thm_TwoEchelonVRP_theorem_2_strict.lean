@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ea.Thm_TwoEchelonVRP_theorem_2_strict
 -- name    : TwoEchelonVRP.theorem_2_strict
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:35:57.857323+00:00
 -- url     : https://prove2.me/theorems/b9eaa28a-1af9-4426-b295-477ca69f3592

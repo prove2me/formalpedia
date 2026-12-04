@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f4.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_GS_gam_A_core
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.GS.gam_A_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:52:51.691596+00:00
 -- url     : https://prove2.me/theorems/78f49405-42b6-5c48-983d-695c6eedfa4c

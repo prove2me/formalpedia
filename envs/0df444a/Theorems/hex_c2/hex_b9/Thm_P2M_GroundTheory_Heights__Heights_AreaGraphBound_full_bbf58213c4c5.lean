@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_AreaGraphBound_full_bbf58213c4c5
 -- name    : P2M_GroundTheory_Heights__Heights_AreaGraphBound_full_bbf58213c4c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:52.817892+00:00
 -- url     : https://prove2.me/theorems/c2b9dca4-16e1-57a5-bf48-05799a9e93d1

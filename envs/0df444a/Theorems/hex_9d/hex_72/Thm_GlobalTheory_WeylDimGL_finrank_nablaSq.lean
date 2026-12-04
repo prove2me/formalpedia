@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_72.Thm_GlobalTheory_WeylDimGL_finrank_nablaSq
 -- name    : GlobalTheory.WeylDimGL.finrank_nablaSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:26:44.332044+00:00
 -- url     : https://prove2.me/theorems/9d7202b9-2b6b-5e7d-8735-ab53796780ec

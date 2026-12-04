@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a6.Thm_BondVoting_Sybil_equation_5
 -- name    : BondVoting.Sybil.equation_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:52:41.154688+00:00
 -- url     : https://prove2.me/theorems/47a6cd04-5de8-4247-b52d-bf46414f41f6

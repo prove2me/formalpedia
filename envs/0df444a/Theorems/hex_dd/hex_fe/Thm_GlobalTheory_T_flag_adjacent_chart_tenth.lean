@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fe.Thm_GlobalTheory_T_flag_adjacent_chart_tenth
 -- name    : GlobalTheory.T.flag_adjacent_chart_tenth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T03:57:03.84215+00:00
 -- url     : https://prove2.me/theorems/ddfedf8b-8c74-595f-aff9-2967f32ff4a4

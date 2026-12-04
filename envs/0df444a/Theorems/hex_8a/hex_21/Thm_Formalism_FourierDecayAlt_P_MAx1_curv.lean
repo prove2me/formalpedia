@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_21.Thm_Formalism_FourierDecayAlt_P_MAx1_curv
 -- name    : Formalism.FourierDecayAlt.P.MAx1.curv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:54:32.911171+00:00
 -- url     : https://prove2.me/theorems/8a21fa58-91cc-5f71-a83f-e8aeab6df848

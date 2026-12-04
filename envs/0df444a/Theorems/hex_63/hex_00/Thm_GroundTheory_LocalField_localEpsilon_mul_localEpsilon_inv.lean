@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_00.Thm_GroundTheory_LocalField_localEpsilon_mul_localEpsilon_inv
 -- name    : GroundTheory.LocalField.localEpsilon_mul_localEpsilon_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:29:46.323512+00:00
 -- url     : https://prove2.me/theorems/63003ba5-e78c-5713-bd8b-a82cde58419f

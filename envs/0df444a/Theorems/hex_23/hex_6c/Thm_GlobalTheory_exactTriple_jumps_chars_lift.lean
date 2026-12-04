@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6c.Thm_GlobalTheory_exactTriple_jumps_chars_lift
 -- name    : GlobalTheory.exactTriple_jumps_chars_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:18:51.870119+00:00
 -- url     : https://prove2.me/theorems/236c26af-efb9-48b0-a2be-cfaa810a5056

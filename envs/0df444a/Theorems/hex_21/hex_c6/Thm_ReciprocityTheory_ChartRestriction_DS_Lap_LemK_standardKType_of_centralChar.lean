@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c6.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_standardKType_of_centralChar
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.standardKType_of_centralChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:40:05.776351+00:00
 -- url     : https://prove2.me/theorems/21c62065-bc3e-5a2b-88b2-f5ce3d0c2c6f

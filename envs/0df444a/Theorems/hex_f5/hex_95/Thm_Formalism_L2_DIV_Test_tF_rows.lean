@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_95.Thm_Formalism_L2_DIV_Test_tF_rows
 -- name    : Formalism.L2.DIV.Test.tF_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:19.679663+00:00
 -- url     : https://prove2.me/theorems/f595e895-bc5b-5976-aba2-a0583386866f

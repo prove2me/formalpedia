@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_71.Thm_GlobalTheory_T_supported_subgroup_split_commute_primeIdempotents
 -- name    : GlobalTheory.T.supported_subgroup_split_commute_primeIdempotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:45:35.508806+00:00
 -- url     : https://prove2.me/theorems/5f718524-65ff-502c-a067-006b2e2cd78a

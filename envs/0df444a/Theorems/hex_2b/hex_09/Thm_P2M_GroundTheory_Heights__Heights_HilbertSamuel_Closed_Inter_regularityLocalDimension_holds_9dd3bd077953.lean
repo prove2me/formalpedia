@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_09.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityLocalDimension_holds_9dd3bd077953
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityLocalDimension_holds_9dd3bd077953
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:42.760436+00:00
 -- url     : https://prove2.me/theorems/2b09fc3c-23bf-541c-bfcc-dde482c88400

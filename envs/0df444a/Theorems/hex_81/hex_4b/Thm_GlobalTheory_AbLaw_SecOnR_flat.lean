@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4b.Thm_GlobalTheory_AbLaw_SecOnR_flat
 -- name    : GlobalTheory.AbLaw.SecOnR.flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:14.489154+00:00
 -- url     : https://prove2.me/theorems/814bd4ee-52e5-5d29-b2fc-1398ae3cfdcc

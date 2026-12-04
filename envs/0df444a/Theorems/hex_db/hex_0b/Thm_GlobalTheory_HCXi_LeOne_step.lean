@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0b.Thm_GlobalTheory_HCXi_LeOne_step
 -- name    : GlobalTheory.HCXi.LeOne.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T07:13:23.549422+00:00
 -- url     : https://prove2.me/theorems/db0ba11a-a810-4791-975f-d510cfc99180

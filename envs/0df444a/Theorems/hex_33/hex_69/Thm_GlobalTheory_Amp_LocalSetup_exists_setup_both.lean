@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_69.Thm_GlobalTheory_Amp_LocalSetup_exists_setup_both
 -- name    : GlobalTheory.Amp.LocalSetup.exists_setup_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:30:56.295173+00:00
 -- url     : https://prove2.me/theorems/33692724-36e8-5d89-9f90-92ddaf27b131

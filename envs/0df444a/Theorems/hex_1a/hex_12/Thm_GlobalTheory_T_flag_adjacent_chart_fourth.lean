@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_12.Thm_GlobalTheory_T_flag_adjacent_chart_fourth
 -- name    : GlobalTheory.T.flag_adjacent_chart_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T03:56:58.002455+00:00
 -- url     : https://prove2.me/theorems/1a126688-5ce0-5877-bdd9-1acb59e4ca0f

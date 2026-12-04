@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5b.Thm_Formalism_FourierDecayAlt_P_MAx1_WeylSymmetry_lowerCommutes
 -- name    : Formalism.FourierDecayAlt.P.MAx1.WeylSymmetry.lowerCommutes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:11.283029+00:00
 -- url     : https://prove2.me/theorems/fc5b315a-0848-5aba-9913-c71c66cc74d6

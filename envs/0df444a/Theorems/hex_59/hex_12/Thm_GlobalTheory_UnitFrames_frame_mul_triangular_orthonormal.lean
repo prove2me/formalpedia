@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_12.Thm_GlobalTheory_UnitFrames_frame_mul_triangular_orthonormal
 -- name    : GlobalTheory.UnitFrames.frame_mul_triangular_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:41.624026+00:00
 -- url     : https://prove2.me/theorems/59129396-70aa-51bb-8848-14aaa74c0c5e

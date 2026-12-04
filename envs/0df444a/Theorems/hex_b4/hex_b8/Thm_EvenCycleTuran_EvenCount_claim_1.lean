@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b8.Thm_EvenCycleTuran_EvenCount_claim_1
 -- name    : EvenCycleTuran.EvenCount.claim_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:43.790147+00:00
 -- url     : https://prove2.me/theorems/b4b863c6-05c3-4e8c-b074-7bac5598dfb4

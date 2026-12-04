@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9d.Thm_GlobalTheory_PolSection_exists_sec_ne_zero
 -- name    : GlobalTheory.PolSection.exists_sec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:51.619152+00:00
 -- url     : https://prove2.me/theorems/149dc848-ce26-5409-9be8-b5e88b530257

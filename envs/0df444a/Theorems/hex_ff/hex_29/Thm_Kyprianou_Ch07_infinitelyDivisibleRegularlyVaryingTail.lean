@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_29.Thm_Kyprianou_Ch07_infinitelyDivisibleRegularlyVaryingTail
 -- name    : Kyprianou.Ch07.infinitelyDivisibleRegularlyVaryingTail
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:49:53.547993+00:00
 -- url     : https://prove2.me/theorems/ff29232b-5a51-4f6f-807f-1781250a5ee0

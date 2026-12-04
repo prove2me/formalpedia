@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_45.Thm_Formalism_FourierDecayAlt_P_right_transfer_all_levels
 -- name    : Formalism.FourierDecayAlt.P.right_transfer_all_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:49:46.406+00:00
 -- url     : https://prove2.me/theorems/8145aa08-ecb8-410f-9ea6-d39ecc1060b0

@@ -9,7 +9,7 @@
 -- statement:
 --   If $o$ is the maximum number of clauses of the MAX NAE-3SAT instance $\Phi$ (with $m$ clauses) satisfiable by one assignment, then $3m+o$ is the maximum number of clauses of $\Xi(\Phi)$ satisfiable by one assignment, for every choice of the signs of the fresh literals.
 -- source:
---   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L102, Lemma 4 (Composition), part (3); repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
+--   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L107, Lemma 4 (Composition), part (3); repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
 
 import Mathlib
 import Definitions.hex_94.hex_29.Def_PNP_ThmMain_Defs

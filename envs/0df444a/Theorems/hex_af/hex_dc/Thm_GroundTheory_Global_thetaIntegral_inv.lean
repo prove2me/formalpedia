@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_dc.Thm_GroundTheory_Global_thetaIntegral_inv
 -- name    : GroundTheory.Global.thetaIntegral_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:47:38.103539+00:00
 -- url     : https://prove2.me/theorems/afdc1b14-1a17-5590-bda6-4a8a2c176db5

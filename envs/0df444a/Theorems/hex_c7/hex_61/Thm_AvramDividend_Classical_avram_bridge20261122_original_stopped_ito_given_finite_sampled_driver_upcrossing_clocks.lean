@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_61.Thm_AvramDividend_Classical_avram_bridge20261122_original_stopped_ito_given_finite_sampled_driver_upcrossing_clocks
 -- name    : AvramDividend.Classical.avram_bridge20261122_original_stopped_ito_given_finite_sampled_driver_upcrossing_clocks
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:26:26.699834+00:00
 -- url     : https://prove2.me/theorems/c7612032-6301-40e1-932e-06148bdf5cdd

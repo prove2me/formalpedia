@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c6.Thm_Gp91_GlobalTheory_TensOrth_tensH_of_raw
 -- name    : Gp91.GlobalTheory.TensOrth.tensH_of_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:01:14.960828+00:00
 -- url     : https://prove2.me/theorems/93c60b2f-474a-59be-a8e2-e48669732170

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_87.Thm_GlobalTheory_MemLoc_FundOnto_norm_theta_j_le
 -- name    : GlobalTheory.MemLoc.FundOnto.norm_theta_j_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:26.478988+00:00
 -- url     : https://prove2.me/theorems/7e87bbd4-9b79-5fc5-8b0d-e69706ff4bd0

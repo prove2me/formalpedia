@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e2.Thm_GlobalTheory_QuotCoord_exists_const
 -- name    : GlobalTheory.QuotCoord.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:47:24.883685+00:00
 -- url     : https://prove2.me/theorems/18e22658-3ccf-537b-a291-2564c0f2ede4

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_top_cap_source
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T00:50:26.705501+00:00
 -- url     : https://prove2.me/submissions/2f7a7224-fca7-45ca-a13a-6eaaeb9c36b8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_de.hex_68.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_top_cap_ennreal_expected_budget
 import Theorems.hex_9b.hex_1b.Thm_AvramDividend_Classical_avram_p4_f4_original_natural_clock_three_signs

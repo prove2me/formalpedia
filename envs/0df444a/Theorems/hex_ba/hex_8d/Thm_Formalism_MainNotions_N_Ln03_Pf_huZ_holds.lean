@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8d.Thm_Formalism_MainNotions_N_Ln03_Pf_huZ_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.huZ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:07:35.365136+00:00
 -- url     : https://prove2.me/theorems/ba8d8574-213f-59d7-b88f-d15acf1ebab4

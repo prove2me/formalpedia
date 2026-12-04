@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9e.Thm_GroundTheory_LocalField_artinConductor_charRep_comp_restrictAut_eq_conductor
 -- name    : GroundTheory.LocalField.artinConductor_charRep_comp_restrictAut_eq_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:00:49.646344+00:00
 -- url     : https://prove2.me/theorems/0c9e7e59-5c0b-55a0-8d23-f7c8f2a1d025

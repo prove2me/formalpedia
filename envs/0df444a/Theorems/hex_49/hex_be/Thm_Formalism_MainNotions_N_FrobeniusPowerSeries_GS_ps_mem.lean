@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_be.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_GS_ps_mem
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.GS.ps_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:55:31.147545+00:00
 -- url     : https://prove2.me/theorems/49be87b6-fa54-4425-8a11-2cdac311b39e

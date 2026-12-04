@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_43.Thm_Formalism_MainNotions_Gaps_LevGap_finrank_F
 -- name    : Formalism.MainNotions.Gaps.LevGap.finrank_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:15:20.06691+00:00
 -- url     : https://prove2.me/theorems/524396df-a691-5188-b860-ed7573a30270

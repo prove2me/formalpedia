@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_11.Thm_PI_UnitaryGroupMassFormula_ScalEquivGen_scalarEquivG_holds
 -- name    : PI.UnitaryGroupMassFormula.ScalEquivGen.scalarEquivG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:58:03.275278+00:00
 -- url     : https://prove2.me/theorems/ab110c8b-5ab8-594d-8be4-98fbcd8fa2ce

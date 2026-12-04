@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bb.Thm_Formalism_L2_DIV_LiftTest_reg_const
 -- name    : Formalism.L2.DIV.LiftTest.reg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:16:01.448154+00:00
 -- url     : https://prove2.me/theorems/2ebbcb64-a2fa-50ef-8f73-3ead1be7fbe1

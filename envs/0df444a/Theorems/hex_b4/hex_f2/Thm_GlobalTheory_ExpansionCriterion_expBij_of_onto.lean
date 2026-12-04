@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f2.Thm_GlobalTheory_ExpansionCriterion_expBij_of_onto
 -- name    : GlobalTheory.ExpansionCriterion.expBij_of_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:56.03794+00:00
 -- url     : https://prove2.me/theorems/b4f27585-1052-55c2-9fc9-768d7f474976

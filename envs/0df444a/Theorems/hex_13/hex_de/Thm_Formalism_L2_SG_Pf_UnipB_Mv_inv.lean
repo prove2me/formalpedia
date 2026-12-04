@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_de.Thm_Formalism_L2_SG_Pf_UnipB_Mv_inv
 -- name    : Formalism.L2.SG.Pf.UnipB.Mv_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:18.550412+00:00
 -- url     : https://prove2.me/theorems/13de3f8a-ec62-585e-bb4a-dcf83e306d4d

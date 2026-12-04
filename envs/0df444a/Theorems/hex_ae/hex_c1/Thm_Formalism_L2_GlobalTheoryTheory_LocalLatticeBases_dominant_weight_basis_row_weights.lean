@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c1.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_dominant_weight_basis_row_weights
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.dominant_weight_basis_row_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:45:00.691186+00:00
 -- url     : https://prove2.me/theorems/aec10c0c-30b5-5f19-9ee4-4305cf0b84a3

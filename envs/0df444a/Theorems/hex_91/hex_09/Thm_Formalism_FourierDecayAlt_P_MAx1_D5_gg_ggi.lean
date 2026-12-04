@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_09.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_gg_ggi
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.gg_ggi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:11:51.893161+00:00
 -- url     : https://prove2.me/theorems/9109965f-c63c-54b4-ac01-c68e14c48ecc

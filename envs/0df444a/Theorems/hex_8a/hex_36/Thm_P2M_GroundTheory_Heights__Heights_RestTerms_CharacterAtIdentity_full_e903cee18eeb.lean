@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_36.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CharacterAtIdentity_full_e903cee18eeb
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CharacterAtIdentity_full_e903cee18eeb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:25:52.33442+00:00
 -- url     : https://prove2.me/theorems/8a36da46-bac9-4722-9318-69a39e01a286

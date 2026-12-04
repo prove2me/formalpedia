@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8f.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_onto_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.onto_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:48:22.984144+00:00
 -- url     : https://prove2.me/theorems/d18fe951-7a7f-544e-be4c-9cef30347c35

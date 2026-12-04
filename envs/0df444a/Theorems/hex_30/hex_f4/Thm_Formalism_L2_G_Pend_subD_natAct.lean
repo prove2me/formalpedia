@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f4.Thm_Formalism_L2_G_Pend_subD_natAct
 -- name    : Formalism.L2.G.Pend.subD_natAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:17:54.081514+00:00
 -- url     : https://prove2.me/theorems/30f4700d-fa05-5a5c-a8d7-2b7ec024627d

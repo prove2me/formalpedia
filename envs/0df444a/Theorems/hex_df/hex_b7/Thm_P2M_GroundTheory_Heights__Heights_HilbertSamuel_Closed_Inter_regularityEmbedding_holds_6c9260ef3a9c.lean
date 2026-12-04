@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b7.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityEmbedding_holds_6c9260ef3a9c
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityEmbedding_holds_6c9260ef3a9c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:48.122332+00:00
 -- url     : https://prove2.me/theorems/dfb78654-a39f-5d1d-8a59-b98fa6fc39d1

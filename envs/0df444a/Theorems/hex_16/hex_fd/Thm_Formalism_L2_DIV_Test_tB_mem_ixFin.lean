@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fd.Thm_Formalism_L2_DIV_Test_tB_mem_ixFin
 -- name    : Formalism.L2.DIV.Test.tB_mem_ixFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:05:50.719152+00:00
 -- url     : https://prove2.me/theorems/16fd5981-dd82-5626-b833-da95190d478d

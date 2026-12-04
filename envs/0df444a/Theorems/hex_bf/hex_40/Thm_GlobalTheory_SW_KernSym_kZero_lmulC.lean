@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_40.Thm_GlobalTheory_SW_KernSym_kZero_lmulC
 -- name    : GlobalTheory.SW.KernSym.kZero_lmulC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:45:23.191968+00:00
 -- url     : https://prove2.me/theorems/bf40023f-e55d-5b4b-9be7-eca635642298

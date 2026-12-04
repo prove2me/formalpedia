@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6e.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombTableEqWords_full_3e3924a87954
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombTableEqWords_full_3e3924a87954
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:02:32.800382+00:00
 -- url     : https://prove2.me/theorems/a86eceea-87f2-53da-b2e9-181e2d268258

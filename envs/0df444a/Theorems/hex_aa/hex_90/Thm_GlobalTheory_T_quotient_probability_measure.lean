@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_90.Thm_GlobalTheory_T_quotient_probability_measure
 -- name    : GlobalTheory.T.quotient_probability_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:49:27.070163+00:00
 -- url     : https://prove2.me/theorems/aa90e0bd-a2e9-5de3-8466-f1b3c802d3bf

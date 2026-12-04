@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_49.Thm_GlobalTheory_CM_PairingInj_eq_of_lamEq
 -- name    : GlobalTheory.CM.PairingInj.eq_of_lamEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:35:08.821388+00:00
 -- url     : https://prove2.me/theorems/2549eff9-7906-5539-924d-a1fff924a0e7

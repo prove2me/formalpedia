@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_13.Thm_Formalism_L2_Host_split_prime_splits_completely
 -- name    : Formalism.L2.Host.split_prime_splits_completely
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:34.281014+00:00
 -- url     : https://prove2.me/theorems/7613ef49-6c75-552e-8547-612af2a31040

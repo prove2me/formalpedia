@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_27.Thm_P2M_GlobalTheory_MemLoc_PhiInj__B_inj_ded00345624e
 -- name    : P2M_GlobalTheory_MemLoc_PhiInj__B_inj_ded00345624e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:29:50.927389+00:00
 -- url     : https://prove2.me/theorems/b2277347-7aef-5ace-b0dd-8716835bbb5a

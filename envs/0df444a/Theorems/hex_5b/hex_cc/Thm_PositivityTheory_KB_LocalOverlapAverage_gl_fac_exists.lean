@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cc.Thm_PositivityTheory_KB_LocalOverlapAverage_gl_fac_exists
 -- name    : PositivityTheory.KB.LocalOverlapAverage.gl_fac_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:28:18.092415+00:00
 -- url     : https://prove2.me/theorems/5bcc2ba4-798a-49f2-aa27-8020d969a224

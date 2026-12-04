@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d9.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_RestBound_full_9b54a3883cda
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_RestBound_full_9b54a3883cda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T13:36:26.508738+00:00
 -- url     : https://prove2.me/theorems/bad9e37a-dd92-53b6-8685-920792818323

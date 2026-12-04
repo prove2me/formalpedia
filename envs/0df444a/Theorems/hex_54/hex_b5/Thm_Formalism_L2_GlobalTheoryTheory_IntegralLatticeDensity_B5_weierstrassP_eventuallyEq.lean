@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b5.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_weierstrassP_eventuallyEq
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.weierstrassP_eventuallyEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:26:00.542236+00:00
 -- url     : https://prove2.me/theorems/54b52d51-07fe-5898-b7b3-676591b8ae8d

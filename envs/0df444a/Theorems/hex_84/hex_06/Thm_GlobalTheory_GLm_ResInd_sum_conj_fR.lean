@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_06.Thm_GlobalTheory_GLm_ResInd_sum_conj_fR
 -- name    : GlobalTheory.GLm.ResInd.sum_conj_fR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:39:46.779531+00:00
 -- url     : https://prove2.me/theorems/84064ff5-3b29-4580-9bf9-64114ebcaf08

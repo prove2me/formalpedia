@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_26.Thm_GlobalTheory_T_pow_mul_mem_subalgebra_of_res_basicOpen
 -- name    : GlobalTheory.T.pow_mul_mem_subalgebra_of_res_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T20:55:17.569287+00:00
 -- url     : https://prove2.me/theorems/cb26cc16-207f-455e-a832-73934581fcda

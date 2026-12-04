@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_44.Thm_Gp91_GlobalTheory_CoefDecay_sum_mem
 -- name    : Gp91.GlobalTheory.CoefDecay.sum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:05:10.471264+00:00
 -- url     : https://prove2.me/theorems/9844a070-860a-5cdf-b04b-1eb06fb80fe5

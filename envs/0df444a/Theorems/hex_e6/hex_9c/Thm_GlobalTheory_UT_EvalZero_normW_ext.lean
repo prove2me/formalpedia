@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9c.Thm_GlobalTheory_UT_EvalZero_normW_ext
 -- name    : GlobalTheory.UT.EvalZero.normW_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:03:09.725964+00:00
 -- url     : https://prove2.me/theorems/e69c78e6-0d25-5d2c-889d-ba07e145ffd3

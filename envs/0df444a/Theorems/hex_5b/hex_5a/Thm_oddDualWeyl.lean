@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5a.Thm_oddDualWeyl
 -- name    : oddDualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T11:14:39.185922+00:00
 -- url     : https://prove2.me/theorems/5b5a48b0-b664-4f72-bbbe-6172363c9cbc

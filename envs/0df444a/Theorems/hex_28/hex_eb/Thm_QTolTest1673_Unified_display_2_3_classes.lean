@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_eb.Thm_QTolTest1673_Unified_display_2_3_classes
 -- name    : QTolTest1673.Unified.display_2_3_classes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:21:51.270795+00:00
 -- url     : https://prove2.me/theorems/28eb22cb-3920-4b77-82ff-0034919934f4

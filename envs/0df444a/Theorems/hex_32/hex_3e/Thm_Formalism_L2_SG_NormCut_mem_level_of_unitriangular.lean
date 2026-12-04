@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3e.Thm_Formalism_L2_SG_NormCut_mem_level_of_unitriangular
 -- name    : Formalism.L2.SG.NormCut.mem_level_of_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:12.559764+00:00
 -- url     : https://prove2.me/theorems/323e735f-8df6-56e5-84af-f9a9db1d30ef

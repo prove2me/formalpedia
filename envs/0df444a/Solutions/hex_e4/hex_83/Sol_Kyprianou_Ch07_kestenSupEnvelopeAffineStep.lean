@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.kestenSupEnvelopeAffineStep
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-16T23:43:48.843962+00:00
 -- url     : https://prove2.me/submissions/953a5268-5dd4-4374-af9e-e850c65572ea
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_49.hex_99.Def_Kyprianou_Ch07_ConvolutionLargeJumpLaw

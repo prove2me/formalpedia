@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ec.Thm_GroundTheory_Automorphic_CuspidalSpectrum_continuous_finOne
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.continuous_finOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:05.122241+00:00
 -- url     : https://prove2.me/theorems/51ecbd59-3c12-51ea-9660-fda349873b8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_83.Thm_IntQuotHNP_tail_integral_identity
 -- name    : IntQuotHNP.tail_integral_identity
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T10:52:30.373939+00:00
 -- url     : https://prove2.me/theorems/0b830948-9549-41c6-936c-7b19bcb1c5e3

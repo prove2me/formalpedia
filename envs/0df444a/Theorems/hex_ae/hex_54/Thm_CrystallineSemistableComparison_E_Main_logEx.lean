@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_54.Thm_CrystallineSemistableComparison_E_Main_logEx
 -- name    : CrystallineSemistableComparison.E.Main.logEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:10:14.354778+00:00
 -- url     : https://prove2.me/theorems/ae548b82-db6f-5d50-ba9a-ffce804ae724

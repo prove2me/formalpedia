@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ed.Thm_Formalism_MainNotions_Gaps_LevGap_conj_conj
 -- name    : Formalism.MainNotions.Gaps.LevGap.conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:15:42.468612+00:00
 -- url     : https://prove2.me/theorems/bbeded96-ec7a-576d-b001-713d1a288ee4

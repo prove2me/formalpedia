@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_12.Thm_TIESched_lemma_5_5
 -- name    : TIESched.lemma_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T00:44:28.659208+00:00
 -- url     : https://prove2.me/theorems/b412e919-3e4e-4453-8010-a1fb024ef9f8

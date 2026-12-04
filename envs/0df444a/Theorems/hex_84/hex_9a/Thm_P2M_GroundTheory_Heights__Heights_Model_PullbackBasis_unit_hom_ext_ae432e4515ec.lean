@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9a.Thm_P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_unit_hom_ext_ae432e4515ec
 -- name    : P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_unit_hom_ext_ae432e4515ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T10:13:51.782542+00:00
 -- url     : https://prove2.me/theorems/849a3ff6-35d2-5187-b759-c7aa90240ee7

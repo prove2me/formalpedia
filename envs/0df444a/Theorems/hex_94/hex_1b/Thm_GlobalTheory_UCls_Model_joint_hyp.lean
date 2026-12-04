@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1b.Thm_GlobalTheory_UCls_Model_joint_hyp
 -- name    : GlobalTheory.UCls.Model.joint_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:12:47.507662+00:00
 -- url     : https://prove2.me/theorems/941b0db7-2373-5c1c-afcb-7e7c71a883da

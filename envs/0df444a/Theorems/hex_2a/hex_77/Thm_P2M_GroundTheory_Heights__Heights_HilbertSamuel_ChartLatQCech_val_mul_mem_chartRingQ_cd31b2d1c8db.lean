@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_77.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartLatQCech_val_mul_mem_chartRingQ_cd31b2d1c8db
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartLatQCech_val_mul_mem_chartRingQ_cd31b2d1c8db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:32:28.199519+00:00
 -- url     : https://prove2.me/theorems/2a7766b8-c912-5be8-b458-525c8ca9bfbf

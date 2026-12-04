@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_08.Thm_GlobalTheory_T_chainStepVectors_and_adjointVectors_areTheta
 -- name    : GlobalTheory.T.chainStepVectors_and_adjointVectors_areTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:18:58.220519+00:00
 -- url     : https://prove2.me/theorems/e5080a7c-2975-5fd1-a1ca-3fb460012a67

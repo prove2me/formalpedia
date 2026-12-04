@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d5.Thm_GroundTheory_Automorphic_harishChandra_regularity_GL_complex
 -- name    : GroundTheory.Automorphic.harishChandra_regularity_GL_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:51:47.679667+00:00
 -- url     : https://prove2.me/theorems/b3d5849f-de14-49f6-89f0-48ed4bd61654

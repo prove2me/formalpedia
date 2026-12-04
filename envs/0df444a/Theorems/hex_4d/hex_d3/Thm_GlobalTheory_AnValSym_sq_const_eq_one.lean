@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d3.Thm_GlobalTheory_AnValSym_sq_const_eq_one
 -- name    : GlobalTheory.AnValSym.sq_const_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T05:11:29.321731+00:00
 -- url     : https://prove2.me/theorems/4dd3cafe-8812-5d66-868e-74a1ef59453d

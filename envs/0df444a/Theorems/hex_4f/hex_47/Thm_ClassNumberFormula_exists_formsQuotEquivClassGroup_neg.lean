@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_47.Thm_ClassNumberFormula_exists_formsQuotEquivClassGroup_neg
 -- name    : ClassNumberFormula.exists_formsQuotEquivClassGroup_neg
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:22.953151+00:00
 -- url     : https://prove2.me/theorems/4f47a4c9-1845-5e55-9b25-582b9640406a

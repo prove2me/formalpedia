@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f6.Thm_Gp91_GlobalTheory_BesselNorm_quot_ae
 -- name    : Gp91.GlobalTheory.BesselNorm.quot_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T04:05:10.622421+00:00
 -- url     : https://prove2.me/theorems/c2f6d35c-470d-5262-a08d-4699bf8e7f19

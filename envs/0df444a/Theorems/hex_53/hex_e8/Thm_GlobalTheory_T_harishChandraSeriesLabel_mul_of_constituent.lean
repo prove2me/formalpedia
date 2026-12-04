@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e8.Thm_GlobalTheory_T_harishChandraSeriesLabel_mul_of_constituent
 -- name    : GlobalTheory.T.harishChandraSeriesLabel_mul_of_constituent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:24:44.41527+00:00
 -- url     : https://prove2.me/theorems/53e82b64-8dcf-5fff-afe9-238a9529ceb9

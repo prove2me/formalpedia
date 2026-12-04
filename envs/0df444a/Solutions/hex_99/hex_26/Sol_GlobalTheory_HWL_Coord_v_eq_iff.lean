@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.HWL.Coord.v_eq_iff
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-03T21:18:44.11634+00:00
+-- url     : https://prove2.me/submissions/7cd7b55c-22ee-4deb-982c-34de1bca40de
+
+import Mathlib
+import Definitions.hex_ab.hex_b9.Def_Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied
+import Definitions.hex_b1.hex_ac.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsOfLayers
+import Definitions.hex_89.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne
+import Definitions.hex_5e.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation
+import Definitions.hex_cb.hex_96.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinrankCyclotomicExtAndCyclotomicCharSurjective
+import Definitions.hex_79.hex_db.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormPowSubOneOfNotDvd
+import Definitions.hex_b4.hex_55.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocPrimeVNormalised
+import Definitions.hex_f8.hex_83.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIntegralCyclotomicChar
+import Definitions.hex_34.hex_be.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGammaLayerPadicCoordinates
+import Theorems.hex_fb.hex_ff.Thm_GlobalTheory_HWL_Coord_norm_algebraMap_ext
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_19.hex_a2.Thm_GlobalTheory_HWL_NormVal_locPrime_v_normalised
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations TensorProduct GlobalTheory.HWL
+noncomputable section
+open GlobalTheory GlobalTheory.HWL GlobalTheory.HWL.Coord
+variable {l : ℕ} [hl : Fact l.Prime]
+namespace GlobalTheory.HWL.Coord
+theorem _root_.solution (P : LocPrime l) (LL : FinExt l) (x : ℚ_[l]) (j : ℤ) :
+    P.v LL (algebraMap ℚ_[l] ↥LL.1 x) = ((j : ℚ) : WithTop ℚ) ↔ ‖x‖ = (l : ℝ) ^ (-j) := by
+  rw [(NormVal.locPrime_v_normalised l P LL).1, norm_algebraMap_ext, Rat.cast_intCast,
+    ← Int.cast_neg, Real.rpow_intCast]
+end GlobalTheory.HWL.Coord

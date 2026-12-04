@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bb.Thm_Formalism_L2_SG_Pf_form_coord
 -- name    : Formalism.L2.SG.Pf.form_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:51.866583+00:00
 -- url     : https://prove2.me/theorems/fcbb2201-97fd-5a13-a2cc-3e6478337a7b

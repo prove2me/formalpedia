@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e8.Thm_GlobalTheory_GLq_ResCuspProd_res_left_zero
 -- name    : GlobalTheory.GLq.ResCuspProd.res_left_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:35.998562+00:00
 -- url     : https://prove2.me/theorems/b7e8cf98-98dd-582c-a414-dcf6905a7d58

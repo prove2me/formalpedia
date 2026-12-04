@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_10.Thm_GlobalTheory_EtaForm_Model_exists_isNullVal
 -- name    : GlobalTheory.EtaForm.Model.exists_isNullVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:15.532844+00:00
 -- url     : https://prove2.me/theorems/ff10e072-612b-579b-ad34-d719e088bdd8

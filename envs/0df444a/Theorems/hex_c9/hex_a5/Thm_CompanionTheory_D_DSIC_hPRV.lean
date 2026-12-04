@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a5.Thm_CompanionTheory_D_DSIC_hPRV
 -- name    : CompanionTheory.D.DSIC.hPRV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:12:43.958388+00:00
 -- url     : https://prove2.me/theorems/c9a51ee4-734b-5823-96bc-be7eb4baa139

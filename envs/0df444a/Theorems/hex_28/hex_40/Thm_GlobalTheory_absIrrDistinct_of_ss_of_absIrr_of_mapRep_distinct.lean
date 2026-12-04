@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_40.Thm_GlobalTheory_absIrrDistinct_of_ss_of_absIrr_of_mapRep_distinct
 -- name    : GlobalTheory.absIrrDistinct_of_ss_of_absIrr_of_mapRep_distinct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:31:58.092592+00:00
 -- url     : https://prove2.me/theorems/28407d0d-21c6-58c0-9781-e3f7c9f38514

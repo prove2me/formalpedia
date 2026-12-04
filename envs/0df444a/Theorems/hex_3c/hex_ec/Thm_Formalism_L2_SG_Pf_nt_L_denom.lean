@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ec.Thm_Formalism_L2_SG_Pf_nt_L_denom
 -- name    : Formalism.L2.SG.Pf.nt_L_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:14.615876+00:00
 -- url     : https://prove2.me/theorems/3cecad11-29a2-5e86-a55f-eef4eecbc557

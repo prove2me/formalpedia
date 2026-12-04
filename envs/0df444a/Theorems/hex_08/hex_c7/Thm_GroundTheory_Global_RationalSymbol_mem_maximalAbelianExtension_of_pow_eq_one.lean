@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c7.Thm_GroundTheory_Global_RationalSymbol_mem_maximalAbelianExtension_of_pow_eq_one
 -- name    : GroundTheory.Global.RationalSymbol.mem_maximalAbelianExtension_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:28:29.341481+00:00
 -- url     : https://prove2.me/theorems/08c768fd-8914-5872-9393-1a53a54f2f10

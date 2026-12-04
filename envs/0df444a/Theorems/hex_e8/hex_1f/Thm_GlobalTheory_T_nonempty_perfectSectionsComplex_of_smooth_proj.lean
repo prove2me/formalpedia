@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1f.Thm_GlobalTheory_T_nonempty_perfectSectionsComplex_of_smooth_proj
 -- name    : GlobalTheory.T.nonempty_perfectSectionsComplex_of_smooth_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:46:53.884001+00:00
 -- url     : https://prove2.me/theorems/e81f2500-d901-56b8-9dbc-74e4fecb944a

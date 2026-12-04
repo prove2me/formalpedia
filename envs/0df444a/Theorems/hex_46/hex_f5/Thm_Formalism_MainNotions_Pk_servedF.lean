@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f5.Thm_Formalism_MainNotions_Pk_servedF
 -- name    : Formalism.MainNotions.Pk.servedF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:37:27.104984+00:00
 -- url     : https://prove2.me/theorems/46f505fd-a650-5826-99c4-6accd4adb5db

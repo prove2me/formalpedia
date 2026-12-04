@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_35.Thm_GlobalTheory_UnfoldSemidirect_lintegral_fundamentalDomain_eq
 -- name    : GlobalTheory.UnfoldSemidirect.lintegral_fundamentalDomain_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T11:49:36.263333+00:00
 -- url     : https://prove2.me/theorems/c63564c7-7ea7-40af-93e5-51bb863a5d75

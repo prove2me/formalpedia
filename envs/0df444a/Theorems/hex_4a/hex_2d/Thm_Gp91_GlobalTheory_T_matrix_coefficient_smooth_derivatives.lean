@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2d.Thm_Gp91_GlobalTheory_T_matrix_coefficient_smooth_derivatives
 -- name    : Gp91.GlobalTheory.T.matrix_coefficient_smooth_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T03:56:09.931191+00:00
 -- url     : https://prove2.me/theorems/4a2de36c-21e6-597f-a3b5-8d109bc20b58

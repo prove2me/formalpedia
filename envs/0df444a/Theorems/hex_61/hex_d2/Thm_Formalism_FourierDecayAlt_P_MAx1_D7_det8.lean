@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d2.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_det8
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.det8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:55:02.38293+00:00
 -- url     : https://prove2.me/theorems/61d25cf7-6ca9-5644-876d-4b75eab7b4f5

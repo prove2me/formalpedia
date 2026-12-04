@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_45.Thm_GroundTheory_Automorphic_ContragredientTranspose_rank_whittaker_le_one
 -- name    : GroundTheory.Automorphic.ContragredientTranspose.rank_whittaker_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:17:18.314448+00:00
 -- url     : https://prove2.me/theorems/31458afb-8260-5ab0-84b8-be318aaa57aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0f.Thm_Formalism_L2_DIV_DefFam_GmOf_le
 -- name    : Formalism.L2.DIV.DefFam.GmOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:52.895644+00:00
 -- url     : https://prove2.me/theorems/700f6436-91f2-571a-81b2-032cce8dc608

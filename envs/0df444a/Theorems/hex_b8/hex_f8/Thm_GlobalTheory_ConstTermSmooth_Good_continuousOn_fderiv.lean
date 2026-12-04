@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f8.Thm_GlobalTheory_ConstTermSmooth_Good_continuousOn_fderiv
 -- name    : GlobalTheory.ConstTermSmooth.Good.continuousOn_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:04:31.350158+00:00
 -- url     : https://prove2.me/theorems/b8f8005e-7a52-5d0a-b2d3-9bbdd8634346

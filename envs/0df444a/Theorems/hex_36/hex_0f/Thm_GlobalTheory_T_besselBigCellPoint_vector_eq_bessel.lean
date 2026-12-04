@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0f.Thm_GlobalTheory_T_besselBigCellPoint_vector_eq_bessel
 -- name    : GlobalTheory.T.besselBigCellPoint_vector_eq_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:11:50.333134+00:00
 -- url     : https://prove2.me/theorems/360f4a81-2eac-5b9c-beaf-65b94e83f0c7

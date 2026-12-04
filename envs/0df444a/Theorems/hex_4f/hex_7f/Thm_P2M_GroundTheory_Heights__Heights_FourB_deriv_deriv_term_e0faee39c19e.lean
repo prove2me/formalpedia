@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7f.Thm_P2M_GroundTheory_Heights__Heights_FourB_deriv_deriv_term_e0faee39c19e
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_deriv_deriv_term_e0faee39c19e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:46:16.754606+00:00
 -- url     : https://prove2.me/theorems/4f7ff201-10ed-5cdd-a31c-106304f108f2

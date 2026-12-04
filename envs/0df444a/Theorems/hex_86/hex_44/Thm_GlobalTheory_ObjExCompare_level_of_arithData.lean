@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_44.Thm_GlobalTheory_ObjExCompare_level_of_arithData
 -- name    : GlobalTheory.ObjExCompare.level_of_arithData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:24:59.943657+00:00
 -- url     : https://prove2.me/theorems/8644f616-6ad5-516c-ab62-f54a2de2564c

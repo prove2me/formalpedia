@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_17.Thm_GlobalTheory_Per_AinfComplete_hausdorff_pair
 -- name    : GlobalTheory.Per.AinfComplete.hausdorff_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:16.858025+00:00
 -- url     : https://prove2.me/theorems/5117a244-24fa-5d68-850e-413a04d32e00

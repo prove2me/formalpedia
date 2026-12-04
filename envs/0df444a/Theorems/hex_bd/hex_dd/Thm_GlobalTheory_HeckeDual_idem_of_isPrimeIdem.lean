@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_dd.Thm_GlobalTheory_HeckeDual_idem_of_isPrimeIdem
 -- name    : GlobalTheory.HeckeDual.idem_of_isPrimeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:13:17.472145+00:00
 -- url     : https://prove2.me/theorems/bddd5019-a578-5604-bdad-a357ad2083cb

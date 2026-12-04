@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_85.Thm_Formalism_MainNotions_S_Inh_aut_isHCParam_lamS
 -- name    : Formalism.MainNotions.S.Inh.aut_isHCParam_lamS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:21.690174+00:00
 -- url     : https://prove2.me/theorems/9785cb36-b799-5d8d-b618-7d915305cfc7

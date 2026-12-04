@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d6.Thm_GlobalTheory_UU_exists_pow_exp_supp
 -- name    : GlobalTheory.UU.exists_pow_exp_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T08:26:38.767109+00:00
 -- url     : https://prove2.me/theorems/35d6a3c9-39cd-5761-ba5c-dee50f6116a5

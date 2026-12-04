@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b8.Thm_GlobalTheory_GLm_MirSum_eq_sum_indR_der
 -- name    : GlobalTheory.GLm.MirSum.eq_sum_indR_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:42:11.508339+00:00
 -- url     : https://prove2.me/theorems/deb8cdb5-927d-5e09-8769-0ab5bb655b2f

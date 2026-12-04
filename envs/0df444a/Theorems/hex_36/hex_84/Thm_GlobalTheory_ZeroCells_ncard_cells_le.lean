@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_84.Thm_GlobalTheory_ZeroCells_ncard_cells_le
 -- name    : GlobalTheory.ZeroCells.ncard_cells_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T12:14:16.024125+00:00
 -- url     : https://prove2.me/theorems/36847792-7e38-4dd0-a7bb-d8c3627e46cd

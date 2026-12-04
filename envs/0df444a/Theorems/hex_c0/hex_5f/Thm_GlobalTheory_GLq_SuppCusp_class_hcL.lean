@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5f.Thm_GlobalTheory_GLq_SuppCusp_class_hcL
 -- name    : GlobalTheory.GLq.SuppCusp.class_hcL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:39:28.00258+00:00
 -- url     : https://prove2.me/theorems/c05f8976-9b3e-5c4e-b966-b0d851f8ebd9

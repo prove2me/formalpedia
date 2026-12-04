@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9e.Thm_GlobalTheory_KeyKa_KaHol_exists_degree
 -- name    : GlobalTheory.KeyKa.KaHol.exists_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:35:56.930321+00:00
 -- url     : https://prove2.me/theorems/459e7adb-f57b-576b-8091-8fe8c734b217

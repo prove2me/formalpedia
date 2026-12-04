@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e6.Thm_Formalism_MainNotions_Gaps_LG_Par_cls_princ_prV
 -- name    : Formalism.MainNotions.Gaps.LG.Par.cls_princ_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:41:06.262152+00:00
 -- url     : https://prove2.me/theorems/71e65754-6753-5e8f-97e3-a5848f7517fc

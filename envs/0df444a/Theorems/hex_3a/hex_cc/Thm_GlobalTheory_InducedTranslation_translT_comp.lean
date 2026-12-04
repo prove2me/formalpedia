@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_cc.Thm_GlobalTheory_InducedTranslation_translT_comp
 -- name    : GlobalTheory.InducedTranslation.translT_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:24.799681+00:00
 -- url     : https://prove2.me/theorems/3accc20e-b81d-5fbf-82ed-332cfa537fd6

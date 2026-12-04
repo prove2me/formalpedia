@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1b.Thm_GroundTheory_Global_HeckeCharacter_finiteFourier_eq_zero_of_le
 -- name    : GroundTheory.Global.HeckeCharacter.finiteFourier_eq_zero_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:45:24.119393+00:00
 -- url     : https://prove2.me/theorems/e41beaba-5d28-51aa-addb-eb04e8bf2429

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_da.Thm_EvenCycleTuran_BipC6C8_lower_bound
 -- name    : EvenCycleTuran.BipC6C8.lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:31.097802+00:00
 -- url     : https://prove2.me/theorems/7fdaae7f-4519-424a-83c7-03b37e6fca6f

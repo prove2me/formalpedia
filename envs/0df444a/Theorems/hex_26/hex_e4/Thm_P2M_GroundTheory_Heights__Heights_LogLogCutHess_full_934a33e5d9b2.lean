@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_LogLogCutHess_full_934a33e5d9b2
 -- name    : P2M_GroundTheory_Heights__Heights_LogLogCutHess_full_934a33e5d9b2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:59.663156+00:00
 -- url     : https://prove2.me/theorems/26e4e3c7-0ed5-5325-9f7a-b6ad3df9d49d

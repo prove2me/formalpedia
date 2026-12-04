@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_8e.Thm_GlobalTheory_PosDefAmple_relAmple_linComb_of_posDef
 -- name    : GlobalTheory.PosDefAmple.relAmple_linComb_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:56:25.823159+00:00
 -- url     : https://prove2.me/theorems/278e9403-dbc8-5895-933c-cd37b2151ec9

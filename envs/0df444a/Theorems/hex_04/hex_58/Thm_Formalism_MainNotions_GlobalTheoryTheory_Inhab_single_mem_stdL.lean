@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_58.Thm_Formalism_MainNotions_GlobalTheoryTheory_Inhab_single_mem_stdL
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.Inhab.single_mem_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:16:26.885151+00:00
 -- url     : https://prove2.me/theorems/04580837-8f8a-53da-9c5f-47fb14e4776a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_81.Thm_GlobalTheory_GLp_OneLabel_fixK1_stable
 -- name    : GlobalTheory.GLp.OneLabel.fixK1_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:34.495145+00:00
 -- url     : https://prove2.me/theorems/8f81ef6b-0a55-583d-9de3-2a5dad9a7ee9

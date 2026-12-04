@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3a.Thm_GlobalTheory_NormSum_Minor_applyAt0_minorPol_mulL
 -- name    : GlobalTheory.NormSum.Minor.applyAt0_minorPol_mulL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:00:54.355918+00:00
 -- url     : https://prove2.me/theorems/5e3aa8e8-c091-5f92-8000-229963581417

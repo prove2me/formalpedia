@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ad.Thm_GlobalTheory_PowUnif_gm_box_pull
 -- name    : GlobalTheory.PowUnif.gm_box_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:50.460861+00:00
 -- url     : https://prove2.me/theorems/5eaddd99-bb28-5429-91ce-a2b08f6f5312

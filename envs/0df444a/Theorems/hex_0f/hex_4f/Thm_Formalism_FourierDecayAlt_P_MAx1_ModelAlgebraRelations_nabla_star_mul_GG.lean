@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_4f.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_nabla_star_mul_GG
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.nabla_star_mul_GG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:54:41.69497+00:00
 -- url     : https://prove2.me/theorems/0f4fe942-b3d4-5114-91a6-35aaa287b74d

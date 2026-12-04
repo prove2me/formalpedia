@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b0.Thm_Formalism_FourierDecayAlt_P_MAx1_WeylSymmetry_G_comm_ne
 -- name    : Formalism.FourierDecayAlt.P.MAx1.WeylSymmetry.G_comm_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:31.009517+00:00
 -- url     : https://prove2.me/theorems/78b0a320-7a04-5462-bcbe-916511ca3841

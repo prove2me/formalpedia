@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e9.Thm_Formalism_L2_G_Oc_rank1
 -- name    : Formalism.L2.G.Oc_rank1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:49:40.862949+00:00
 -- url     : https://prove2.me/theorems/87e9da9d-5b33-5a94-be7d-8228ebed7a0e

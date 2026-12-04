@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ec.Thm_GroundTheory_Automorphic_Parabolic_isCompl_isotypicPart_isotypicKernel
 -- name    : GroundTheory.Automorphic.Parabolic.isCompl_isotypicPart_isotypicKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T13:30:32.832205+00:00
 -- url     : https://prove2.me/theorems/16ecc806-1f5e-58ce-b25c-df78d10510fe

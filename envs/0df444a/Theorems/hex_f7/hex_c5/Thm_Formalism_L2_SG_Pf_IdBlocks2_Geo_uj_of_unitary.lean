@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c5.Thm_Formalism_L2_SG_Pf_IdBlocks2_Geo_uj_of_unitary
 -- name    : Formalism.L2.SG.Pf.IdBlocks2.Geo.uj_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:24:36.84317+00:00
 -- url     : https://prove2.me/theorems/f7c57fb2-90e5-522a-90e9-39fb859bd4dc

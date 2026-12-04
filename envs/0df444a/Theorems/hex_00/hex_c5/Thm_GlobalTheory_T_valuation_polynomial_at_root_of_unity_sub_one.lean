@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c5.Thm_GlobalTheory_T_valuation_polynomial_at_root_of_unity_sub_one
 -- name    : GlobalTheory.T.valuation_polynomial_at_root_of_unity_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:39:27.385994+00:00
 -- url     : https://prove2.me/theorems/00c51498-70dd-41c4-a723-ecc322468177

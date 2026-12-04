@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_64.Thm_GlobalTheory_ExpansionLinear_secLin_comb
 -- name    : GlobalTheory.ExpansionLinear.secLin_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:51:30.015153+00:00
 -- url     : https://prove2.me/theorems/ad64f0b3-6ed6-5f7c-b7dd-2fb2e7d2aabf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7e.Thm_GlobalTheory_ParahoricLift_base_lattice
 -- name    : GlobalTheory.ParahoricLift.base_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:51.528806+00:00
 -- url     : https://prove2.me/theorems/267ec98a-78df-50d7-9b3e-93bc31be66f6

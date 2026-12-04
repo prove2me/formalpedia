@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c8.Thm_Formalism_L2_G_Pend_wh_rename
 -- name    : Formalism.L2.G.Pend.wh_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:49:40.113961+00:00
 -- url     : https://prove2.me/theorems/42c882f1-23fd-54cc-8cfd-b86643aa970a

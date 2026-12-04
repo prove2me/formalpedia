@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2c.Thm_GlobalTheory_SW_InvKill_absorb_invariant
 -- name    : GlobalTheory.SW.InvKill.absorb_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:44:38.390164+00:00
 -- url     : https://prove2.me/theorems/082cb05b-fa54-51d5-8fa3-cbe4ec8d82dc

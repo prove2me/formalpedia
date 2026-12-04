@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e9.Thm_GroundTheory_Automorphic_Parabolic_disjoint_isotypicPart_isotypicKernel
 -- name    : GroundTheory.Automorphic.Parabolic.disjoint_isotypicPart_isotypicKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:29:55.636336+00:00
 -- url     : https://prove2.me/theorems/3fe97612-9c3c-5bc8-8631-2e369a6f86dc

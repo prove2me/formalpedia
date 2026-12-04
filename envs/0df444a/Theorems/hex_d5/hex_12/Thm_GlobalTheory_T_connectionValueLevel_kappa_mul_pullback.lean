@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_12.Thm_GlobalTheory_T_connectionValueLevel_kappa_mul_pullback
 -- name    : GlobalTheory.T.connectionValueLevel_kappa_mul_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:20:25.690136+00:00
 -- url     : https://prove2.me/theorems/d512de6a-d998-57c0-a3d0-c21887c945d1

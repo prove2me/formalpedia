@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b2.Thm_GroundTheory_Automorphic_GJMatrix_finiteFourierPi_finiteFourierPi
 -- name    : GroundTheory.Automorphic.GJMatrix.finiteFourierPi_finiteFourierPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:44:00.568483+00:00
 -- url     : https://prove2.me/theorems/b0b26987-b99c-53b4-ad48-5690d0bbce89

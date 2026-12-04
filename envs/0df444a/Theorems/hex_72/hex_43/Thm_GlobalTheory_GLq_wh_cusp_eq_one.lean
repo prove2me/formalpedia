@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_43.Thm_GlobalTheory_GLq_wh_cusp_eq_one
 -- name    : GlobalTheory.GLq.wh_cusp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:06:55.099763+00:00
 -- url     : https://prove2.me/theorems/7243449b-b118-4c6e-b87a-2a5fe2ccf976

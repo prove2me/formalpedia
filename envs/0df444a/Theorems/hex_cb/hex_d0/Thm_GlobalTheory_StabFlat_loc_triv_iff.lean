@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d0.Thm_GlobalTheory_StabFlat_loc_triv_iff
 -- name    : GlobalTheory.StabFlat.loc_triv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:12:10.074685+00:00
 -- url     : https://prove2.me/theorems/cbd00730-25b2-5ce5-8d3a-ed543fabdfa1

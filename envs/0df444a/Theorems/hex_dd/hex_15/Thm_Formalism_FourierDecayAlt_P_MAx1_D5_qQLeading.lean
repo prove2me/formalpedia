@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_15.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_qQLeading
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.qQLeading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:26.935024+00:00
 -- url     : https://prove2.me/theorems/dd151090-ceca-5774-885f-116673241433

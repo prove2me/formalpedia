@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_96.Thm_GlobalTheory_TransitionUnique_map_unique
 -- name    : GlobalTheory.TransitionUnique.map_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:18.757153+00:00
 -- url     : https://prove2.me/theorems/1e96bcf1-c166-5faf-bab3-99360b865d74

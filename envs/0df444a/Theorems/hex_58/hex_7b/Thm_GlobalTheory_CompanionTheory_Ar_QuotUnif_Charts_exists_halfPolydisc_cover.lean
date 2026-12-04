@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_QuotUnif_Charts_exists_halfPolydisc_cover
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotUnif.Charts.exists_halfPolydisc_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:03:27.005716+00:00
 -- url     : https://prove2.me/theorems/587b67a0-b01d-5ecc-9c0b-7c1504c694b3

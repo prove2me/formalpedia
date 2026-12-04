@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d7.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_uniqLat
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.uniqLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:34:58.937891+00:00
 -- url     : https://prove2.me/theorems/9fd71e71-774b-5931-b639-160a992c63ec

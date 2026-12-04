@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_04.Thm_PositivityTheory_HtPt_Htat_QuotientDualMap_char_on_tangent_linear
 -- name    : PositivityTheory.HtPt.Htat.QuotientDualMap.char_on_tangent_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:47:37.977963+00:00
 -- url     : https://prove2.me/theorems/eb046cf9-a1f0-5d9e-bcd4-2b33c60ed991

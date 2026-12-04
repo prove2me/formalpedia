@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8b.Thm_GlobalTheory_RealInd_isIrrAdm_det
 -- name    : GlobalTheory.RealInd.isIrrAdm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:57.765171+00:00
 -- url     : https://prove2.me/theorems/c88b0208-8432-5287-90d3-fe827b2148f5

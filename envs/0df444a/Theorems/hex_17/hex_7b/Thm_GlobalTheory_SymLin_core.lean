@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7b.Thm_GlobalTheory_SymLin_core
 -- name    : GlobalTheory.SymLin.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:00:43.341186+00:00
 -- url     : https://prove2.me/theorems/177b58b2-e2de-537b-8503-6675d41a2eb5

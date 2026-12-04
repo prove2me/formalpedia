@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a7.Thm_RoughSurfaceScattering_layer_ansatz_tsp
 -- name    : RoughSurfaceScattering.layer_ansatz_tsp
--- status  : Open
+-- status  : Disproved
 -- author  : @もち
 -- created : 2026-11-27T07:09:41.659074+00:00
 -- url     : https://prove2.me/theorems/5ea71655-e30e-4a65-a504-1b8a4fa76014

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c0.Thm_GroundTheory_Global_HeckeCharacter_finiteFourier_finiteTestFun
 -- name    : GroundTheory.Global.HeckeCharacter.finiteFourier_finiteTestFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:53:46.19185+00:00
 -- url     : https://prove2.me/theorems/8fc070f7-6eb6-47f6-b0d8-a6265b99e148

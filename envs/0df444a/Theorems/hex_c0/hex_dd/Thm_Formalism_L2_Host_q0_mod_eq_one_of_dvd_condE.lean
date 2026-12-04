@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_dd.Thm_Formalism_L2_Host_q0_mod_eq_one_of_dvd_condE
 -- name    : Formalism.L2.Host.q0_mod_eq_one_of_dvd_condE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:36.342585+00:00
 -- url     : https://prove2.me/theorems/c0ddc639-acae-59d5-aca0-dc53188425bc

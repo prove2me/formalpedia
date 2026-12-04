@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4f.Thm_Formalism_L2_SG_TermOp_KExpCut_hasSum_aTerm
 -- name    : Formalism.L2.SG.TermOp.KExpCut.hasSum_aTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:59:24.052281+00:00
 -- url     : https://prove2.me/theorems/f54f8558-892d-5655-b479-9a26ffdb2dc6

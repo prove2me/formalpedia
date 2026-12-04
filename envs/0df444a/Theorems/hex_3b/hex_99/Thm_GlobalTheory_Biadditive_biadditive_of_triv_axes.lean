@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_99.Thm_GlobalTheory_Biadditive_biadditive_of_triv_axes
 -- name    : GlobalTheory.Biadditive.biadditive_of_triv_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:55:12.407896+00:00
 -- url     : https://prove2.me/theorems/3b991bd9-2978-5d84-9c38-a5a66793d3cc

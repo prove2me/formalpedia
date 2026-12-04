@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_6c.Thm_GlobalTheory_AnVal_rd_vt_levPt
 -- name    : GlobalTheory.AnVal.rd_vt_levPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:28:11.509024+00:00
 -- url     : https://prove2.me/theorems/916cf1bb-03ec-5159-a279-f2ea5bfe5dee

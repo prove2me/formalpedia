@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_23.Thm_GlobalTheory_Orb_tensor_mem_ccAd
 -- name    : GlobalTheory.Orb.tensor_mem_ccAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:17:23.293023+00:00
 -- url     : https://prove2.me/theorems/4c2380d8-88c9-5849-91db-07e5fa952f4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_56.Thm_GlobalTheory_CompanionTheory_Ar_Giv_lineFibre_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.lineFibre_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T00:48:18.205365+00:00
 -- url     : https://prove2.me/theorems/5f56f564-042e-5ff0-8186-85ae7e250096

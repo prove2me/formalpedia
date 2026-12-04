@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a3.Thm_GlobalTheory_SenLines_diagQuot
 -- name    : GlobalTheory.SenLines.diagQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:10:15.900476+00:00
 -- url     : https://prove2.me/theorems/aaa313d4-efee-4f38-9748-d1537d452a3a

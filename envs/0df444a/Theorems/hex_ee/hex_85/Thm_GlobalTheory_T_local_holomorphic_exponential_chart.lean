@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_85.Thm_GlobalTheory_T_local_holomorphic_exponential_chart
 -- name    : GlobalTheory.T.local_holomorphic_exponential_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T18:25:12.216671+00:00
 -- url     : https://prove2.me/theorems/ee8597b0-4391-50b9-b832-73f3f1cac177

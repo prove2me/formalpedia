@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_15.Thm_GlobalTheory_isType_of_irreducible_stable
 -- name    : GlobalTheory.isType_of_irreducible_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:49:09.591628+00:00
 -- url     : https://prove2.me/theorems/bd158398-3fc2-5046-9d5b-7c026e62a394

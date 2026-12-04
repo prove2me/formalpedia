@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_28.Thm_GlobalTheory_Published_JacquetShalikaModel_bound_fails_absPow
 -- name    : GlobalTheory.Published.JacquetShalikaModel.bound_fails_absPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:58:20.8989+00:00
 -- url     : https://prove2.me/theorems/7c281ae3-5b89-585f-85f6-eb8970050713

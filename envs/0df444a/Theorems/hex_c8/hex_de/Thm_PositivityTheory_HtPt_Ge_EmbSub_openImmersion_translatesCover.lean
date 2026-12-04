@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_de.Thm_PositivityTheory_HtPt_Ge_EmbSub_openImmersion_translatesCover
 -- name    : PositivityTheory.HtPt.Ge.EmbSub.openImmersion_translatesCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:13:01.745381+00:00
 -- url     : https://prove2.me/theorems/c8de6a72-35e8-5755-82ff-6ffea86ddd1c

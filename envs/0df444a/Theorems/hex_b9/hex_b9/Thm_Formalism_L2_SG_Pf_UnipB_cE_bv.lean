@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b9.Thm_Formalism_L2_SG_Pf_UnipB_cE_bv
 -- name    : Formalism.L2.SG.Pf.UnipB.cE_bv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:20.53344+00:00
 -- url     : https://prove2.me/theorems/b9b95138-63b3-5f7e-99d3-0dbb5ab5c90b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ba.Thm_GlobalTheory_UnipCoefInt_integral_coef_eq_zero
 -- name    : GlobalTheory.UnipCoefInt.integral_coef_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:16:45.499138+00:00
 -- url     : https://prove2.me/theorems/91ba6401-d7f6-541d-a17a-ef2cecf326d8

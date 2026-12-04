@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_26.Thm_Formalism_L2_FormalSeriesBounds_OActLog_linN_coeff
 -- name    : Formalism.L2.FormalSeriesBounds.OActLog.linN_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:11:31.995446+00:00
 -- url     : https://prove2.me/theorems/1026bd22-c033-5f36-aebe-c97e0cd99c34

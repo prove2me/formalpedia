@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FibNonempty_anLogRes_W_nonempty
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FibNonempty.anLogRes_W_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:02:32.271761+00:00
 -- url     : https://prove2.me/theorems/04c966cc-f98d-583e-8e78-705be019b35b

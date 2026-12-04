@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_27.Thm_GlobalTheory_UU_ExpFUniq_split_iff
 -- name    : GlobalTheory.UU.ExpFUniq.split_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:15:35.43626+00:00
 -- url     : https://prove2.me/theorems/852765df-f97d-5136-ad1b-97fa487668df

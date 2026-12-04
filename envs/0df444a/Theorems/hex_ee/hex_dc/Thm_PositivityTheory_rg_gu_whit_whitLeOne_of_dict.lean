@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_dc.Thm_PositivityTheory_rg_gu_whit_whitLeOne_of_dict
 -- name    : PositivityTheory.rg.gu.whit.whitLeOne_of_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:49:41.230105+00:00
 -- url     : https://prove2.me/theorems/eedccff4-fdf4-5f21-a19f-a1e54bc2213f

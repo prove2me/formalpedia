@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b6.Thm_PegProtect_Equilibrium_proposition_3_1
 -- name    : PegProtect.Equilibrium.proposition_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:33:21.442765+00:00
 -- url     : https://prove2.me/theorems/c5b6eb79-ad11-4ee9-9e7c-022f89a3775b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bd.Thm_P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_isBasisOn_pull_of_top_41a646ee35b6
 -- name    : P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_isBasisOn_pull_of_top_41a646ee35b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T10:14:01.614322+00:00
 -- url     : https://prove2.me/theorems/7fbd4da3-bfd4-5dd3-9975-0162f5a17b51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c7.Thm_GlobalTheory_MemLoc_TiedUnif_ev_aDp
 -- name    : GlobalTheory.MemLoc.TiedUnif.ev_aDp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:44.453362+00:00
 -- url     : https://prove2.me/theorems/35c76187-cc00-5961-8bff-07f29c38ac27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_76.Thm_Formalism_L2_SG_PoincareInHH_Cut_neatKu_of_gamUnipKu
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.neatKu_of_gamUnipKu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:14:24.781063+00:00
 -- url     : https://prove2.me/theorems/137641e6-e41a-5a31-b9c7-c78be356075f

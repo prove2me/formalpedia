@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_59.Thm_GroundTheory_PAdicHodge_TeichLift_isBezout_of_rootExists
 -- name    : GroundTheory.PAdicHodge.TeichLift.isBezout_of_rootExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T06:49:24.311744+00:00
 -- url     : https://prove2.me/theorems/2a59760c-48b5-57f0-b644-8409c047aea7

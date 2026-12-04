@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4f.Thm_Formalism_FourierDecayAlt_P_JacquetIntegral_levelStartActual_of_fromModule
 -- name    : Formalism.FourierDecayAlt.P.JacquetIntegral.levelStartActual_of_fromModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:05:15.393745+00:00
 -- url     : https://prove2.me/theorems/304f3133-7c11-5df7-a619-48906cb4a0db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b7.Thm_Formalism_HermitianLattices_SiegelMassBounds_siegel_mass_ratio
 -- name    : Formalism.HermitianLattices.SiegelMassBounds.siegel_mass_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:35:16.246726+00:00
 -- url     : https://prove2.me/theorems/b4b72048-0b08-5947-be02-66e5ea786c64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_11.Thm_Formalism_L2_FormalSeriesBounds_MaximalIdealCongruence_mms_pow_frobTw
 -- name    : Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.mms_pow_frobTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T09:58:46.439717+00:00
 -- url     : https://prove2.me/theorems/dc11d6d2-7568-5e03-98f6-9976734696a6

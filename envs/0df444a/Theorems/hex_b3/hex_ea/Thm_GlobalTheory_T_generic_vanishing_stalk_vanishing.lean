@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ea.Thm_GlobalTheory_T_generic_vanishing_stalk_vanishing
 -- name    : GlobalTheory.T.generic_vanishing_stalk_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:25:50.916433+00:00
 -- url     : https://prove2.me/theorems/b3eaf3b6-44b7-4e24-9497-16328b65617f

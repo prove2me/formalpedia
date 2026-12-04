@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e5.Thm_GlobalTheory_T_weil_formula_rootExchange_parabolic_intersection
 -- name    : GlobalTheory.T.weil_formula_rootExchange_parabolic_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T21:01:15.755269+00:00
 -- url     : https://prove2.me/theorems/aee5fb26-b1f0-4fad-b530-eccc865d587c

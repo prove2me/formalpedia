@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_da.Thm_GlobalTheory_TorsionLift_exists_big
 -- name    : GlobalTheory.TorsionLift.exists_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:15:38.777502+00:00
 -- url     : https://prove2.me/theorems/12da06d7-5d2e-53f6-aa4f-7adfddfd432c

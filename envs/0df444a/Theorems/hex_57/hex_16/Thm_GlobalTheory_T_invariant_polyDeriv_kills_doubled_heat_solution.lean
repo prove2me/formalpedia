@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_16.Thm_GlobalTheory_T_invariant_polyDeriv_kills_doubled_heat_solution
 -- name    : GlobalTheory.T.invariant_polyDeriv_kills_doubled_heat_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:40:52.542518+00:00
 -- url     : https://prove2.me/theorems/5716470b-8250-51db-852a-5a6b52f6e362

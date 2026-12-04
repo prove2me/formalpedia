@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6c.Thm_GlobalTheory_EmbPull_exists_pow_kill_secM
 -- name    : GlobalTheory.EmbPull.exists_pow_kill_secM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:51:06.568363+00:00
 -- url     : https://prove2.me/theorems/d46c6092-c7a2-50ec-b178-72e2ce705bdb

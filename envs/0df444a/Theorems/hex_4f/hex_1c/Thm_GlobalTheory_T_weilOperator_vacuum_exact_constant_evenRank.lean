@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1c.Thm_GlobalTheory_T_weilOperator_vacuum_exact_constant_evenRank
 -- name    : GlobalTheory.T.weilOperator_vacuum_exact_constant_evenRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:56:14.05379+00:00
 -- url     : https://prove2.me/theorems/4f1c6ed0-e54d-55a5-a6eb-5405545dc9d5

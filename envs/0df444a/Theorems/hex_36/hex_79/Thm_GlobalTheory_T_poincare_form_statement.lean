@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_79.Thm_GlobalTheory_T_poincare_form_statement
 -- name    : GlobalTheory.T.poincare_form_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T20:08:15.210136+00:00
 -- url     : https://prove2.me/theorems/3679c36f-8a1b-579b-a8e6-19e6ed2bf10d

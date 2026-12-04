@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_84.Thm_GlobalTheory_MatchCoord_meetsOpens_of_separatesSections
 -- name    : GlobalTheory.MatchCoord.meetsOpens_of_separatesSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:15:03.4208+00:00
 -- url     : https://prove2.me/theorems/a984cf20-ea90-5abc-a79d-e02edd2e61cb

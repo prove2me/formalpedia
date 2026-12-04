@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cd.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_GS_gamma_pi0_eq_pi0_mul_unit
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.GS.gamma_pi0_eq_pi0_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T22:33:07.564677+00:00
 -- url     : https://prove2.me/theorems/fdcd4d30-276c-527b-92b0-d1ea0aa2017f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_12.Thm_GlobalTheory_HalfAdjLattice_sR_sR
 -- name    : GlobalTheory.HalfAdjLattice.sR_sR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:56:55.626411+00:00
 -- url     : https://prove2.me/theorems/9d122540-4d2d-55f9-93e8-1424c688e74b

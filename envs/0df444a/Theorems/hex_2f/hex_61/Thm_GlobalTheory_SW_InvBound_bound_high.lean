@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_61.Thm_GlobalTheory_SW_InvBound_bound_high
 -- name    : GlobalTheory.SW.InvBound.bound_high
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:11:31.617857+00:00
 -- url     : https://prove2.me/theorems/2f61b821-17c3-5646-b52a-eab62b895368

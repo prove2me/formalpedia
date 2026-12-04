@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1b.Thm_GroundTheory_Automorphic_Sobolev_weighted_derivative_bound
 -- name    : GroundTheory.Automorphic.Sobolev.weighted_derivative_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:12:32.896111+00:00
 -- url     : https://prove2.me/theorems/e51b8cee-5318-4e14-8f2d-8ef725645c4f

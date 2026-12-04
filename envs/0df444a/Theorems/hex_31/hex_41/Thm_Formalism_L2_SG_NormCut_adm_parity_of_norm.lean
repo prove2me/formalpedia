@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_41.Thm_Formalism_L2_SG_NormCut_adm_parity_of_norm
 -- name    : Formalism.L2.SG.NormCut.adm_parity_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:04.299489+00:00
 -- url     : https://prove2.me/theorems/31418f10-829e-559f-adbf-1b54860bd8bd

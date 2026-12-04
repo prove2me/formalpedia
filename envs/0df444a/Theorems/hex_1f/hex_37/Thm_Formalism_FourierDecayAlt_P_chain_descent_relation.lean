@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_37.Thm_Formalism_FourierDecayAlt_P_chain_descent_relation
 -- name    : Formalism.FourierDecayAlt.P.chain_descent_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T05:19:24.276474+00:00
 -- url     : https://prove2.me/theorems/1f373dc7-2e20-4838-9ec1-b0ebd777878b

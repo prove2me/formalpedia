@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_97.Thm_AvramDividend_Classical_avram_bridge20261122_gaussian_nested_clipping_time_sample_expected_L2
 -- name    : AvramDividend.Classical.avram_bridge20261122_gaussian_nested_clipping_time_sample_expected_L2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:58:49.247593+00:00
 -- url     : https://prove2.me/theorems/2a97fa53-21fb-4d6a-9753-c69b5e4d3b86

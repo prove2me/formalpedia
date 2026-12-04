@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_64.Thm_GlobalTheory_HalfAdjLattice_mem_latO_of_adj_int
 -- name    : GlobalTheory.HalfAdjLattice.mem_latO_of_adj_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:30:35.283659+00:00
 -- url     : https://prove2.me/theorems/9d643fd6-174e-5bb4-968e-5e0d3f6b1a47

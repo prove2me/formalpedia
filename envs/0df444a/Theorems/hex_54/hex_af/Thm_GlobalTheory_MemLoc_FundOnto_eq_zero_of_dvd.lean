@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_af.Thm_GlobalTheory_MemLoc_FundOnto_eq_zero_of_dvd
 -- name    : GlobalTheory.MemLoc.FundOnto.eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:00.935401+00:00
 -- url     : https://prove2.me/theorems/54af1353-38f8-5b02-8840-d9acc3a88465

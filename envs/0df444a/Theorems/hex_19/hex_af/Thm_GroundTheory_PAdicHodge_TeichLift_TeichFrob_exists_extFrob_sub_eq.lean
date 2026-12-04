@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_af.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_exists_extFrob_sub_eq
 -- name    : GroundTheory.PAdicHodge.TeichLift.TeichFrob.exists_extFrob_sub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:50:27.452295+00:00
 -- url     : https://prove2.me/theorems/19aff531-279f-5ab8-a752-af5e7568a2f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_51.Thm_GlobalTheory_T_leastPowerDepth_spec
 -- name    : GlobalTheory.T.leastPowerDepth_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:32:16.132841+00:00
 -- url     : https://prove2.me/theorems/5f51f6f1-aa47-46eb-857f-63de52a4c922

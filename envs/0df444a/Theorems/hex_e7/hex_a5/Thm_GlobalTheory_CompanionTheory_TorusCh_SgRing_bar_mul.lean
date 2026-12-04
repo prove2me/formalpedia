@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a5.Thm_GlobalTheory_CompanionTheory_TorusCh_SgRing_bar_mul
 -- name    : GlobalTheory.CompanionTheory.TorusCh.SgRing.bar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:01:08.218921+00:00
 -- url     : https://prove2.me/theorems/e7a5a7db-a4b2-5d4e-9e15-abd3156e6ad9

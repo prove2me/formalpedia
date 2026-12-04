@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_eb.Thm_GlobalTheory_HCXi_LeOne_base
 -- name    : GlobalTheory.HCXi.LeOne.base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T07:11:01.546209+00:00
 -- url     : https://prove2.me/theorems/b7eba468-6210-52ab-b03a-6f3491b05875

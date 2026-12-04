@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f3.Thm_Gp91_GlobalTheory_BesselConv_be_conv
 -- name    : Gp91.GlobalTheory.BesselConv.be_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T03:55:50.184693+00:00
 -- url     : https://prove2.me/theorems/f0f303ab-0389-53b9-beb9-9632390e8201

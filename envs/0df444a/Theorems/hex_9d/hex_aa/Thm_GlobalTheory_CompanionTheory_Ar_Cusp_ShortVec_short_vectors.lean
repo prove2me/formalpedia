@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_aa.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ShortVec_short_vectors
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ShortVec.short_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:08:43.275849+00:00
 -- url     : https://prove2.me/theorems/9daacd76-c9ee-5f07-91ca-2f7c57248195

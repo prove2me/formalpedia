@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_81.Thm_GlobalTheory_HodgeCoh_Hyp_pull_mem_fil
 -- name    : GlobalTheory.HodgeCoh.Hyp.pull_mem_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:31:45.161066+00:00
 -- url     : https://prove2.me/theorems/b9811ca9-59ea-51fe-ad21-a0c2b27ef960

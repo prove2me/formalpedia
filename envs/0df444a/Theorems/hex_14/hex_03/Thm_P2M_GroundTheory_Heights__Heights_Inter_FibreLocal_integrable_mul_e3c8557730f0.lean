@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_03.Thm_P2M_GroundTheory_Heights__Heights_Inter_FibreLocal_integrable_mul_e3c8557730f0
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_FibreLocal_integrable_mul_e3c8557730f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:17:13.927052+00:00
 -- url     : https://prove2.me/theorems/1403c865-5252-500c-8961-7d9c63a8b157

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5e.Thm_Formalism_MainNotions_S_Inh_aut_wt_zero
 -- name    : Formalism.MainNotions.S.Inh.aut_wt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:36.010556+00:00
 -- url     : https://prove2.me/theorems/dc5eb616-194a-5f88-a5fe-d0636a9f8072

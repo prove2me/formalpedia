@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_99.Thm_Formalism_L2_SG_PoincareInHH_Cut_latOfLattice_holds
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.latOfLattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:12:11.343476+00:00
 -- url     : https://prove2.me/theorems/4e99424e-0fda-52a3-9931-3d140424c29c

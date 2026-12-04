@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9f.Thm_PI_OddDualWeyl_odd_dual_weyl_factorization
 -- name    : PI.OddDualWeyl.odd_dual_weyl_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:16:19.982203+00:00
 -- url     : https://prove2.me/theorems/409f5b5d-9528-4d2b-8bf0-7fe5d1516df5

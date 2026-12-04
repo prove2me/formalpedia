@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f1.Thm_GlobalTheory_TorsionImage_qkToAkU_unique
 -- name    : GlobalTheory.TorsionImage.qkToAkU_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:13:07.46014+00:00
 -- url     : https://prove2.me/theorems/89f1c386-d863-594b-a068-a5f34d8bf095

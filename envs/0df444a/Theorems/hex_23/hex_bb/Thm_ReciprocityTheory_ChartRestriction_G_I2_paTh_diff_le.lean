@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bb.Thm_ReciprocityTheory_ChartRestriction_G_I2_paTh_diff_le
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.paTh_diff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:31:22.572193+00:00
 -- url     : https://prove2.me/theorems/23bbf912-839b-5391-b68e-788002521c83

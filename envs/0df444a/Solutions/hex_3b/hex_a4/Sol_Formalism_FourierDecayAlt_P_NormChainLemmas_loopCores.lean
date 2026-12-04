@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.NormChainLemmas.loopCores
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-03T16:11:34.335379+00:00
+-- url     : https://prove2.me/submissions/9948d706-f1dc-4068-a39a-deaa90411a16
+
+import Definitions.hex_4b.hex_5e.Def_Formalism_HermitianCurvature_StatementPN
+import Definitions.hex_6a.hex_91.Def_Formalism_HermitianCurvature_HeisenbergConjugationMeasurePreserving
+import Definitions.hex_55.hex_60.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SecondDerivativeHolds
+import Definitions.hex_61.hex_85.Def_Formalism_FlagUnipotentLattices_ValuationProductBound
+import Definitions.hex_58.hex_7a.Def_Formalism_FlagUnipotentLattices_AlgebraicIdentityHigherDegree
+import Definitions.hex_fa.hex_2e.Def_Formalism_FlagUnipotentLattices_CardSubgroupsOfIndexLe
+import Definitions.hex_ae.hex_06.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_NormChainLemmas
+import Theorems.hex_09.hex_78.Thm_Formalism_FourierDecayAlt_Final_pb_loopsGiveRows
+import Theorems.hex_e6.hex_1c.Thm_Formalism_FourierDecayAlt_Final_pb_loopsJoint
+import Theorems.hex_dd.hex_97.Thm_Formalism_HermitianLatticeCounting_Final_LatticeSumBounds_degSum
+import Theorems.hex_bf.hex_81.Thm_Formalism_HermitianLatticeCounting_Final_LatticeSumBounds_gainSqrt
+import Theorems.hex_24.hex_6a.Thm_Formalism_HermitianLatticeCounting_Final_LatticeSumBounds_lattice_exp_sum_upper_bound
+import Theorems.hex_cf.hex_26.Thm_Formalism_HermitianLatticeCounting_Final_LatticeSumBounds_nonDegSum
+import Theorems.hex_ae.hex_3e.Thm_Formalism_HermitianLatticeCounting_Final_LatticeSumBounds_single_row_lattice_sum_bound
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.NormChainLemmas
+open Formalism.FourierDecayAlt.PN Finset NumberField
+open scoped ComplexOrder ComplexConjugate
+open Classical
+namespace Formalism.FourierDecayAlt.P.NormChainLemmas
+theorem _root_.solution : Formalism.FourierDecayAlt.PN.LoopCores :=
+  ⟨Formalism.HermitianLatticeCounting.Final.LatticeSumBounds.nonDegSum, Formalism.HermitianLatticeCounting.Final.LatticeSumBounds.degSum, Formalism.HermitianLatticeCounting.Final.LatticeSumBounds.single_row_lattice_sum_bound,
+   Formalism.HermitianLatticeCounting.Final.LatticeSumBounds.gainSqrt, Formalism.HermitianLatticeCounting.Final.LatticeSumBounds.lattice_exp_sum_upper_bound, Formalism.FourierDecayAlt.Final.pb_loopsJoint,
+   Formalism.FourierDecayAlt.Final.pb_loopsGiveRows⟩
+end Formalism.FourierDecayAlt.P.NormChainLemmas

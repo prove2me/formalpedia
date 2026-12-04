@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ec.Thm_GlobalTheory_T_classFunction_degree_eq_sum_derivatives
 -- name    : GlobalTheory.T.classFunction_degree_eq_sum_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:22:31.918471+00:00
 -- url     : https://prove2.me/theorems/c8ec19fe-967c-510a-8b8d-4979e67af774

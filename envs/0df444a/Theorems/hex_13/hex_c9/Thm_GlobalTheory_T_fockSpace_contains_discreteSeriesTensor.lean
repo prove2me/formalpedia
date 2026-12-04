@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c9.Thm_GlobalTheory_T_fockSpace_contains_discreteSeriesTensor
 -- name    : GlobalTheory.T.fockSpace_contains_discreteSeriesTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:15:03.354338+00:00
 -- url     : https://prove2.me/theorems/13c9a823-424c-5c0f-b158-d1a95fdaff06

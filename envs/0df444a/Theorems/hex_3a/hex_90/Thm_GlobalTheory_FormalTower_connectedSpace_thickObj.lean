@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_90.Thm_GlobalTheory_FormalTower_connectedSpace_thickObj
 -- name    : GlobalTheory.FormalTower.connectedSpace_thickObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:19.515433+00:00
 -- url     : https://prove2.me/theorems/3a90c5a2-6a8e-599b-aa6b-767314981183

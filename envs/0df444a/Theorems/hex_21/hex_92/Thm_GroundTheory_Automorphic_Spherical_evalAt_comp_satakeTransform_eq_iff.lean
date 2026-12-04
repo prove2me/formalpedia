@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_92.Thm_GroundTheory_Automorphic_Spherical_evalAt_comp_satakeTransform_eq_iff
 -- name    : GroundTheory.Automorphic.Spherical.evalAt_comp_satakeTransform_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:00.15191+00:00
 -- url     : https://prove2.me/theorems/21928296-40ee-5785-b06e-c1b23f17997c

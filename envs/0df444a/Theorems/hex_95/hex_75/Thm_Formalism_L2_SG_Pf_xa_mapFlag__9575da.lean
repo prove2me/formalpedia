@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_75.Thm_Formalism_L2_SG_Pf_xa_mapFlag__9575da
 -- name    : Formalism.L2.SG.Pf.xa_mapFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:01.944332+00:00
 -- url     : https://prove2.me/theorems/9575da5a-981b-52c5-9158-d65cb6371330

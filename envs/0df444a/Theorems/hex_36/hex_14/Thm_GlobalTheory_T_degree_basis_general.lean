@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_14.Thm_GlobalTheory_T_degree_basis_general
 -- name    : GlobalTheory.T.degree_basis_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:03:46.171366+00:00
 -- url     : https://prove2.me/theorems/3614e917-72c8-5264-8512-06ed6da2f404

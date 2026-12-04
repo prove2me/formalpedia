@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_87.Thm_GlobalTheory_RootConst_value_eq_unit_of_pow_eq
 -- name    : GlobalTheory.RootConst.value_eq_unit_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:14:38.869596+00:00
 -- url     : https://prove2.me/theorems/5187e7a6-eedd-5d8d-962e-f91828346a67

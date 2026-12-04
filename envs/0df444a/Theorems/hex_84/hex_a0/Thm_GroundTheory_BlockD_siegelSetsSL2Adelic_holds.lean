@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a0.Thm_GroundTheory_BlockD_siegelSetsSL2Adelic_holds
 -- name    : GroundTheory.BlockD.siegelSetsSL2Adelic_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:45:26.926171+00:00
 -- url     : https://prove2.me/theorems/84a07a09-57b7-5852-82f3-bc58d910acd1

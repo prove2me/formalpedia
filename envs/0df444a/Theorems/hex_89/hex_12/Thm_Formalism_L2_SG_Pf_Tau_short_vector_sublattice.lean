@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_12.Thm_Formalism_L2_SG_Pf_Tau_short_vector_sublattice
 -- name    : Formalism.L2.SG.Pf.Tau.short_vector_sublattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:34:27.602467+00:00
 -- url     : https://prove2.me/theorems/89120ea4-6fd8-5989-8081-cdf375a987f8

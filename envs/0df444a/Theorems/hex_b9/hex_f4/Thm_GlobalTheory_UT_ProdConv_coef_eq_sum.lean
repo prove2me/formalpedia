@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f4.Thm_GlobalTheory_UT_ProdConv_coef_eq_sum
 -- name    : GlobalTheory.UT.ProdConv.coef_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:03:18.066243+00:00
 -- url     : https://prove2.me/theorems/b9f47209-0275-577d-8591-79658f9f736b

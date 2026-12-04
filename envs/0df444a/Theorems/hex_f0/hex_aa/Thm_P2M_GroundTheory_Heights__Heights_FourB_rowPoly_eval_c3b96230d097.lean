@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_aa.Thm_P2M_GroundTheory_Heights__Heights_FourB_rowPoly_eval_c3b96230d097
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_rowPoly_eval_c3b96230d097
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:40:05.836605+00:00
 -- url     : https://prove2.me/theorems/f0aaeea2-79d4-5dd5-b6b2-7f3b84f5d82b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9d.Thm_GlobalTheory_integralChart_formalBiext
 -- name    : GlobalTheory.integralChart_formalBiext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:55:31.495726+00:00
 -- url     : https://prove2.me/theorems/d99d4499-06a0-5f93-985c-ffb2c4ade7b1

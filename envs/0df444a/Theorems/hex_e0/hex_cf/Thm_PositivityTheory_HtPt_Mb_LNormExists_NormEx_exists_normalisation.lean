@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cf.Thm_PositivityTheory_HtPt_Mb_LNormExists_NormEx_exists_normalisation
 -- name    : PositivityTheory.HtPt.Mb.LNormExists.NormEx.exists_normalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:52:13.773847+00:00
 -- url     : https://prove2.me/theorems/e0cf028a-f5bc-4e51-b26c-c8f5aa03668b

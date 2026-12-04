@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_19.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_BuildK_joint_system
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.BuildK.joint_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:02:58.858887+00:00
 -- url     : https://prove2.me/theorems/90191f8f-5ecb-5da3-8d56-5da7fb9b0b6a

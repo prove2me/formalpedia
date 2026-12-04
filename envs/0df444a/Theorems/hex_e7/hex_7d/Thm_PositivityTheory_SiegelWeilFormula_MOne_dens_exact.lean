@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7d.Thm_PositivityTheory_SiegelWeilFormula_MOne_dens_exact
 -- name    : PositivityTheory.SiegelWeilFormula.MOne.dens_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:39:46.467615+00:00
 -- url     : https://prove2.me/theorems/e77dd22a-b105-58d0-88d3-67db77669174

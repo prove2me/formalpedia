@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_20.Thm_GlobalTheory_IsomModN_exists_isometry_mod
 -- name    : GlobalTheory.IsomModN.exists_isometry_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:12:28.515146+00:00
 -- url     : https://prove2.me/theorems/672082fd-4f78-55f1-a743-55e275332165

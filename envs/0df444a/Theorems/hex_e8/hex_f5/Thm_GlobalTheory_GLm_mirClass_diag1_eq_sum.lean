@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f5.Thm_GlobalTheory_GLm_mirClass_diag1_eq_sum
 -- name    : GlobalTheory.GLm.mirClass_diag1_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T13:23:45.323051+00:00
 -- url     : https://prove2.me/theorems/e8f500e6-700c-5b03-a601-d7049cee3f4e

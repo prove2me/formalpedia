@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_dc.Thm_Formalism_FourierDecayAlt_P5_herAnalyticCOfE
 -- name    : Formalism.FourierDecayAlt.P5.herAnalyticCOfE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:07:47.606052+00:00
 -- url     : https://prove2.me/theorems/7bdced99-6923-5328-a523-c7a6db857141

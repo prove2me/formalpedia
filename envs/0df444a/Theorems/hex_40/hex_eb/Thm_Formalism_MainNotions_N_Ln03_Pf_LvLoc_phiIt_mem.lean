@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_eb.Thm_Formalism_MainNotions_N_Ln03_Pf_LvLoc_phiIt_mem
 -- name    : Formalism.MainNotions.N.Ln03.Pf.LvLoc.phiIt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:46:31.248769+00:00
 -- url     : https://prove2.me/theorems/40ebd064-590a-548d-9a5f-e21ac53c278b

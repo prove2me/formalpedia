@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2b.Thm_GlobalTheory_NormGen_exists_limit_unit
 -- name    : GlobalTheory.NormGen.exists_limit_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:58:48.587508+00:00
 -- url     : https://prove2.me/theorems/e52b64da-9171-5c8d-8183-5fb2abe74cef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8e.Thm_GroundTheory_Global_finiteFourier_finiteFourier
 -- name    : GroundTheory.Global.finiteFourier_finiteFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T10:22:53.006063+00:00
 -- url     : https://prove2.me/theorems/8a8e8a70-6bc7-5be9-b190-81c982bbb481

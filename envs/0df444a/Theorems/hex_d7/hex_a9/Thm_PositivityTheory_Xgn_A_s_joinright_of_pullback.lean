@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a9.Thm_PositivityTheory_Xgn_A_s_joinright_of_pullback
 -- name    : PositivityTheory.Xgn.A_s_joinright.of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T03:48:41.762397+00:00
 -- url     : https://prove2.me/theorems/d7a936a5-b080-5a0b-879f-6ad3f54ea253

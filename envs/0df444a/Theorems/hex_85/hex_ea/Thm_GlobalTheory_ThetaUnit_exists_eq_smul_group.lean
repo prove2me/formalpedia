@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ea.Thm_GlobalTheory_ThetaUnit_exists_eq_smul_group
 -- name    : GlobalTheory.ThetaUnit.exists_eq_smul_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:03:07.16915+00:00
 -- url     : https://prove2.me/theorems/85ead907-0cba-56cd-b070-5f92c683d074

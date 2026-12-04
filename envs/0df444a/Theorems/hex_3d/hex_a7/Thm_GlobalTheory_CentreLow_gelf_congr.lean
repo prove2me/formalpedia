@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a7.Thm_GlobalTheory_CentreLow_gelf_congr
 -- name    : GlobalTheory.CentreLow.gelf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:48:45.099782+00:00
 -- url     : https://prove2.me/theorems/3da70598-0aec-4871-b7eb-03496cebe670

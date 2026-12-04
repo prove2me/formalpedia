@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4f.Thm_GlobalTheory_NormSum_RepInv_applyAt0_sum
 -- name    : GlobalTheory.NormSum.RepInv.applyAt0_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:02:49.18522+00:00
 -- url     : https://prove2.me/theorems/9d4f05be-01c4-55c3-b6e6-16bba7e173a5

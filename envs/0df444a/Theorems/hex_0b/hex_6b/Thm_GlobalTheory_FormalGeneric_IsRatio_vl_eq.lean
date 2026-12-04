@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6b.Thm_GlobalTheory_FormalGeneric_IsRatio_vl_eq
 -- name    : GlobalTheory.FormalGeneric.IsRatio.vl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:07:52.188158+00:00
 -- url     : https://prove2.me/theorems/0b6bff09-f262-502c-aed0-441be84bec84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_1b.Thm_Formalism_L2_G_wRec_eq
 -- name    : Formalism.L2.G.wRec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:50.143501+00:00
 -- url     : https://prove2.me/theorems/101b7fd5-c3ce-50d7-8056-32b343e17d2d

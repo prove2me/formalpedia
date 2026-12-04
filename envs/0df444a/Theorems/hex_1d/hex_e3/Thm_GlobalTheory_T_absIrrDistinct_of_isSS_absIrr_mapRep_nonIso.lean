@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e3.Thm_GlobalTheory_T_absIrrDistinct_of_isSS_absIrr_mapRep_nonIso
 -- name    : GlobalTheory.T.absIrrDistinct_of_isSS_absIrr_mapRep_nonIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:16:14.245097+00:00
 -- url     : https://prove2.me/theorems/1de34b56-b6cb-5be0-b681-0b65f4c72260

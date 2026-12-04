@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_aa.Thm_GlobalTheory_BKCup_cup_cob
 -- name    : GlobalTheory.BKCup.cup_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:05.056124+00:00
 -- url     : https://prove2.me/theorems/47aa11ea-5ed6-5cfe-acab-2a55a9af5f8e

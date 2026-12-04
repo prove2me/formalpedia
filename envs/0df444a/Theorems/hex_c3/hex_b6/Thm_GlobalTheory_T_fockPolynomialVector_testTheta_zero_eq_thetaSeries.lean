@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b6.Thm_GlobalTheory_T_fockPolynomialVector_testTheta_zero_eq_thetaSeries
 -- name    : GlobalTheory.T.fockPolynomialVector_testTheta_zero_eq_thetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:08:36.052359+00:00
 -- url     : https://prove2.me/theorems/c3b63803-ffc5-523d-9e21-9fecea75d8f4

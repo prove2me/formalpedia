@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6d.Thm_Formalism_L2_SG_Pf_MassDataX_hinfCompact_holds
 -- name    : Formalism.L2.SG.Pf.MassDataX.hinfCompact_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:22:50.917158+00:00
 -- url     : https://prove2.me/theorems/606de02d-43a3-5112-8d9f-8259199bd9d7

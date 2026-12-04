@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_52.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_NumericalSegre_full_2e77132e5dd3
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_NumericalSegre_full_2e77132e5dd3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:44:26.762986+00:00
 -- url     : https://prove2.me/theorems/6f52687c-4cae-5ad3-bf49-ebcd71d2f32f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_16.Thm_GlobalTheory_EX_WinLow_scale_sizes
 -- name    : GlobalTheory.EX.WinLow.scale_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:08:09.116667+00:00
 -- url     : https://prove2.me/theorems/c6169fb4-64b3-57b4-9be4-f1aff39748f8

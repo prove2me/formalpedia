@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0d.Thm_GroundTheory_ProfCoh_isZero_cohomology_one_galUnits
 -- name    : GroundTheory.ProfCoh.isZero_cohomology_one_galUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:03.311424+00:00
 -- url     : https://prove2.me/theorems/420dba0b-e55c-51c8-a1df-94b262c13339

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f9.Thm_ReciprocityTheory_ChartRestriction_DS_lemma7
 -- name    : ReciprocityTheory.ChartRestriction.DS.lemma7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:36:46.626961+00:00
 -- url     : https://prove2.me/theorems/b8f96b9f-7924-5010-ba59-f88d90a5cf49

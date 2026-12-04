@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1d.Thm_GlobalTheory_secondBlockDet_eq_blockDet_of_sum_partitions
 -- name    : GlobalTheory.secondBlockDet_eq_blockDet_of_sum_partitions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:27:37.894458+00:00
 -- url     : https://prove2.me/theorems/731daab2-e05c-55ad-a2c6-a3db23f9f6ab

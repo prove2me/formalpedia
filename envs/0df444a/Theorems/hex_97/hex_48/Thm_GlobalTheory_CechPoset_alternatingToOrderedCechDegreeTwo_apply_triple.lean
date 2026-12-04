@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_48.Thm_GlobalTheory_CechPoset_alternatingToOrderedCechDegreeTwo_apply_triple
 -- name    : GlobalTheory.CechPoset.alternatingToOrderedCechDegreeTwo_apply_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:12:43.627327+00:00
 -- url     : https://prove2.me/theorems/97480b54-32e2-5254-b049-829ad91ad367

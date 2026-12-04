@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cd.Thm_ReciprocityTheory_ChartRestriction_L1_hasT_uFun
 -- name    : ReciprocityTheory.ChartRestriction.L1.hasT_uFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T11:01:10.546921+00:00
 -- url     : https://prove2.me/theorems/5bcd1e5b-a52d-5a83-be31-57a42c21d8f6

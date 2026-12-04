@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_72.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_lead_coef
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.lead_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:54:59.508313+00:00
 -- url     : https://prove2.me/theorems/dc721e10-5317-5fa2-963e-59cf14880a64

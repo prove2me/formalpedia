@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRH.primitive_dirichlet_grids_outside_period_covers
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-30T04:39:39.2943+00:00
 -- url     : https://prove2.me/submissions/7e0b50b2-29c4-4df6-9900-39af435c3cfc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_45.hex_58.Thm_GRH_dirichlet_grid_of_weighted_prefix_cover
 import Theorems.hex_e2.hex_43.Thm_GRH_weighted_prefix_first_and_third_grids

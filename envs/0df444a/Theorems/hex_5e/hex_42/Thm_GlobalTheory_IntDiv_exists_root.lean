@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_42.Thm_GlobalTheory_IntDiv_exists_root
 -- name    : GlobalTheory.IntDiv.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:03:34.802171+00:00
 -- url     : https://prove2.me/theorems/5e42d899-9034-556f-bb9e-5d4467a5d570

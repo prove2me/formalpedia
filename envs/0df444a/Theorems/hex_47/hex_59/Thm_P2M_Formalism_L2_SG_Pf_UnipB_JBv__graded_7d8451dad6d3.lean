@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_59.Thm_P2M_Formalism_L2_SG_Pf_UnipB_JBv__graded_7d8451dad6d3
 -- name    : P2M_Formalism_L2_SG_Pf_UnipB_JBv__graded_7d8451dad6d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:10.708143+00:00
 -- url     : https://prove2.me/theorems/47599239-a3be-51ca-aec3-f10d5d8fe343

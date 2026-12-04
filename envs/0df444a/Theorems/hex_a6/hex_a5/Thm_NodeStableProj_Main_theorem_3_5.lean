@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a5.Thm_NodeStableProj_Main_theorem_3_5
 -- name    : NodeStableProj.Main.theorem_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:59:25.577996+00:00
 -- url     : https://prove2.me/theorems/a6a5bf02-754e-4be3-953a-96d4cf7939bb

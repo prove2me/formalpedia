@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_97.Thm_EuclidDiamStream_theorem_2
 -- name    : EuclidDiamStream.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:58:48.860918+00:00
 -- url     : https://prove2.me/theorems/369776c7-454d-4fd4-a682-c57c328d4d8e

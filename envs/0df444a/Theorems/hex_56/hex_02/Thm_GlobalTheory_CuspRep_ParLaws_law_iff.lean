@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_02.Thm_GlobalTheory_CuspRep_ParLaws_law_iff
 -- name    : GlobalTheory.CuspRep.ParLaws.law_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:13.048676+00:00
 -- url     : https://prove2.me/theorems/56020943-e566-5044-afa0-ff7da8e72a41

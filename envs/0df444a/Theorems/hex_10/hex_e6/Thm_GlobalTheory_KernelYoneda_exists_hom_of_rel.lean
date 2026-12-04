@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e6.Thm_GlobalTheory_KernelYoneda_exists_hom_of_rel
 -- name    : GlobalTheory.KernelYoneda.exists_hom_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:57:02.989724+00:00
 -- url     : https://prove2.me/theorems/10e649b8-08bb-5750-a1f5-393d04619418

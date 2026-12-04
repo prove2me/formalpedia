@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ca.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_stSymBeta
 -- name    : ReciprocityTheory.ChartRestriction.DS.Mult1.stSymBeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:10:11.215045+00:00
 -- url     : https://prove2.me/theorems/48cab4cd-6b1b-5d42-9444-591d264f5ff5

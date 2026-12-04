@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_51.Thm_Formalism_FourierDecayAlt_P5_HerB_QQ_mem_adjAlg_top
 -- name    : Formalism.FourierDecayAlt.P5.HerB.QQ_mem_adjAlg_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:34:15.114978+00:00
 -- url     : https://prove2.me/theorems/83510201-e0c3-5af4-8523-f86db3156b0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9a.Thm_CompanionTheory_D_gk_RF_hf_atV_atV
 -- name    : CompanionTheory.D.gk.RF.hf_atV_atV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:12:27.2547+00:00
 -- url     : https://prove2.me/theorems/739aeea9-1292-570f-817a-69daecceae1b

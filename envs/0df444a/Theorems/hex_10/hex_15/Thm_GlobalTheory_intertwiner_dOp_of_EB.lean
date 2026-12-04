@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_15.Thm_GlobalTheory_intertwiner_dOp_of_EB
 -- name    : GlobalTheory.intertwiner_dOp_of_EB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:34:56.35737+00:00
 -- url     : https://prove2.me/theorems/101514f7-7db2-5a87-8d91-2ca8385ea1fe

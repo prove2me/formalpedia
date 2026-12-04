@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1c.Thm_GlobalTheory_CuspRep_ParLaws_exists_irreducible_fixed
 -- name    : GlobalTheory.CuspRep.ParLaws.exists_irreducible_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:05.914246+00:00
 -- url     : https://prove2.me/theorems/401c4868-7956-5636-ab6d-56c69fd7cd4b

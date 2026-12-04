@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7b.Thm_GlobalTheory_blockIndexOf_blockIndexTwo_eq_coarseBlocks_pointwise
 -- name    : GlobalTheory.blockIndexOf_blockIndexTwo_eq_coarseBlocks_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:08:14.999497+00:00
 -- url     : https://prove2.me/theorems/037b2c2f-5c01-4182-a03c-c1f96ec95016

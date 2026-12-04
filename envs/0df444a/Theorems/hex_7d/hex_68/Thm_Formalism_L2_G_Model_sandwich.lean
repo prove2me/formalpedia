@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_68.Thm_Formalism_L2_G_Model_sandwich
 -- name    : Formalism.L2.G.Model.sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:35:08.645955+00:00
 -- url     : https://prove2.me/theorems/7d681651-c1fd-5607-b258-7d6e0f37319f

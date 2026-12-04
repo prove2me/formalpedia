@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.HW.pieriStd_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-03T19:06:55.875219+00:00
+-- url     : https://prove2.me/submissions/7d34ba0e-3610-4f14-873b-a47a98a48c54
+
+import Definitions.hex_f8.hex_7a.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_StTest
+import Definitions.hex_4a.hex_04.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_CountNotTwoOfFinrankLeOne
+import Definitions.hex_ca.hex_63.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_TensHW
+import Definitions.hex_23.hex_79.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_WeylSum
+import Definitions.hex_ed.hex_7a.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_InnerLowerSelf
+import Definitions.hex_4a.hex_fc.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_DerivExistsAllPosStatement
+import Definitions.hex_df.hex_52.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_Weight
+import Definitions.hex_08.hex_f1.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_StdExpEntryHasDerivAt
+import Theorems.hex_1e.hex_8f.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pieriStd_of_props
+import Theorems.hex_3e.hex_bb.Thm_ReciprocityTheory_ChartRestriction_DS_HW_kTypeIntDom
+import Theorems.hex_ee.hex_2d.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pieriCount_of
+import Theorems.hex_6f.hex_2e.Thm_ReciprocityTheory_ChartRestriction_DS_HW_tensHW
+import Theorems.hex_7b.hex_2a.Thm_ReciprocityTheory_ChartRestriction_DS_HW_weylSumStd
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix Finset
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.HW
+open ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.S7
+variable {n : ℕ}
+namespace ReciprocityTheory.ChartRestriction.DS.HW
+theorem _root_.solution (hc : CompRedStatement) (hr : KRepRelStatement) : PieriStdStatement :=
+  pieriStd_of_props (pieriCount_of hc hr) tensHW weylSumStd kTypeIntDom
+end ReciprocityTheory.ChartRestriction.DS.HW

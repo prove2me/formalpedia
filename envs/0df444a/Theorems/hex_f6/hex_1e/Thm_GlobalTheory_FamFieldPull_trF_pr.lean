@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1e.Thm_GlobalTheory_FamFieldPull_trF_pr
 -- name    : GlobalTheory.FamFieldPull.trF_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:12:21.809287+00:00
 -- url     : https://prove2.me/theorems/f61ec3bb-e1bc-5687-8673-cca86199b1d2

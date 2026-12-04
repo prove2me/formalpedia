@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_77.Thm_GroundTheory_PAdicHodge_TeichLift_exists_start_point
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_start_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:46:02.110372+00:00
 -- url     : https://prove2.me/theorems/1577573f-1901-50b2-adf9-a1461b613c64

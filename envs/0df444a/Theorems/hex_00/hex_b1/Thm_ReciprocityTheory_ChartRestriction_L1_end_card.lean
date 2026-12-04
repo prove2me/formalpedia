@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b1.Thm_ReciprocityTheory_ChartRestriction_L1_end_card
 -- name    : ReciprocityTheory.ChartRestriction.L1.end_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:55:26.961811+00:00
 -- url     : https://prove2.me/theorems/00b1ed67-7110-540a-97a4-f22db9e83eb1

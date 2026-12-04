@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_34.Thm_GlobalTheory_ZH_AbelianPart_ab
 -- name    : GlobalTheory.ZH.AbelianPart.ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T22:01:37.054937+00:00
 -- url     : https://prove2.me/theorems/30341723-3505-52d2-9b8a-b8141459ba1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b3.Thm_GlobalTheory_PowerPullback_backward
 -- name    : GlobalTheory.PowerPullback.backward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:57:05.710605+00:00
 -- url     : https://prove2.me/theorems/4eb3e37f-e6c9-5c74-b6f3-4753010543a6

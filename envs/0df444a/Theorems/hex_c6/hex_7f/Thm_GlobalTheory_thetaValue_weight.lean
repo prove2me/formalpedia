@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7f.Thm_GlobalTheory_thetaValue_weight
 -- name    : GlobalTheory.thetaValue_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:33.815878+00:00
 -- url     : https://prove2.me/theorems/c67fa377-5a1a-5fac-95b7-4ff204618774

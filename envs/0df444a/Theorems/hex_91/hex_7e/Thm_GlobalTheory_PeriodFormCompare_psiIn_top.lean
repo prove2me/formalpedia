@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7e.Thm_GlobalTheory_PeriodFormCompare_psiIn_top
 -- name    : GlobalTheory.PeriodFormCompare.psiIn_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:01:55.688538+00:00
 -- url     : https://prove2.me/theorems/917e42e0-529d-5979-89f2-7b72408b401b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_53.Thm_GlobalTheory_KernelYoneda_hom_ext
 -- name    : GlobalTheory.KernelYoneda.hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:58:09.604289+00:00
 -- url     : https://prove2.me/theorems/5653bcd0-8ede-5788-bd2e-2d40234c646c

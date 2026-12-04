@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ca.Thm_GlobalTheory_T_snc_model_embedded_log_resolution
 -- name    : GlobalTheory.T.snc_model_embedded_log_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T16:22:42.928252+00:00
 -- url     : https://prove2.me/theorems/bbca62a5-628a-571a-8af3-ab7b7e2825f7

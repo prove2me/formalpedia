@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9d.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_toEAf_adjO_adj
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.toEAf_adjO_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:26:11.636715+00:00
 -- url     : https://prove2.me/theorems/569d4d19-0931-5109-8166-6fa82c5b2287

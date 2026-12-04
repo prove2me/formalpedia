@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d1.Thm_CrystallineSemistableComparison_B_P_fib
 -- name    : CrystallineSemistableComparison.B.P.fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:17:04.304009+00:00
 -- url     : https://prove2.me/theorems/f2d1eac3-b37d-5b37-9382-de50ea7be954

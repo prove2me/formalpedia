@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_17.Thm_PositivityTheory_Xgp_c_unif_eq_zero_of_still
 -- name    : PositivityTheory.Xgp.c_unif.eq_zero_of_still
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T04:04:21.267438+00:00
 -- url     : https://prove2.me/theorems/3017dc1a-2117-5264-a917-31b537cd8568

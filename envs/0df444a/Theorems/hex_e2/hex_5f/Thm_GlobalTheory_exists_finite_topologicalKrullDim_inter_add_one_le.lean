@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5f.Thm_GlobalTheory_exists_finite_topologicalKrullDim_inter_add_one_le
 -- name    : GlobalTheory.exists_finite_topologicalKrullDim_inter_add_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:00.406551+00:00
 -- url     : https://prove2.me/theorems/e25fd888-2f69-59e4-a318-e7a0e4667e70

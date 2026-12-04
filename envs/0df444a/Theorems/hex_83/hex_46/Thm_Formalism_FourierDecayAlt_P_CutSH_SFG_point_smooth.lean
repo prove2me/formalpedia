@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_46.Thm_Formalism_FourierDecayAlt_P_CutSH_SFG_point_smooth
 -- name    : Formalism.FourierDecayAlt.P.CutSH.SFG.point_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:39:35.729198+00:00
 -- url     : https://prove2.me/theorems/8346ca03-9f59-5fd6-8faf-ccfa1cc954d9

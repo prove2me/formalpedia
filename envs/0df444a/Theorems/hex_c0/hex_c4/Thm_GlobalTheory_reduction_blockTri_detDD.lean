@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c4.Thm_GlobalTheory_reduction_blockTri_detDD
 -- name    : GlobalTheory.reduction_blockTri_detDD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:19:33.790896+00:00
 -- url     : https://prove2.me/theorems/c0c4bf6d-6525-517b-b2e2-217d77e946f0

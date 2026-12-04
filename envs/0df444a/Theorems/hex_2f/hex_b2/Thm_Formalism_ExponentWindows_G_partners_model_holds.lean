@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b2.Thm_Formalism_ExponentWindows_G_partners_model_holds
 -- name    : Formalism.ExponentWindows.G.partners_model_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:41:56.69574+00:00
 -- url     : https://prove2.me/theorems/2fb25902-7049-55a7-a5f9-41feb4d9878f

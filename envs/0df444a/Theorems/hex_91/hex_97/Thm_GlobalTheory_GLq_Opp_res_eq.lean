@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_97.Thm_GlobalTheory_GLq_Opp_res_eq
 -- name    : GlobalTheory.GLq.Opp.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:57:18.108989+00:00
 -- url     : https://prove2.me/theorems/919734ce-b77b-5110-aaa5-f8495ae105ed

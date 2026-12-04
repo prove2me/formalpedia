@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b9.Thm_GroundTheory_ProfCoh_inflation_galUnits_eq
 -- name    : GroundTheory.ProfCoh.inflation_galUnits_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:07.226229+00:00
 -- url     : https://prove2.me/theorems/35b95a48-5ff5-56ec-bcae-71e22e15d88b

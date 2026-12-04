@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e3.Thm_SheetDecomposition_PF_ii_cst
 -- name    : SheetDecomposition.PF.ii_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:03:31.908154+00:00
 -- url     : https://prove2.me/theorems/5fe3cd9a-761b-5c58-b188-6e0dd68b60a5

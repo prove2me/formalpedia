@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f7.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pieriCount
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.pieriCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:30:43.416645+00:00
 -- url     : https://prove2.me/theorems/91f7ff28-879c-5d22-aa27-42d5504b2e7d

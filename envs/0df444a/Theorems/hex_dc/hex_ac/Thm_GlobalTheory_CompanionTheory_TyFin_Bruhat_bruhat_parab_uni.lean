@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ac.Thm_GlobalTheory_CompanionTheory_TyFin_Bruhat_bruhat_parab_uni
 -- name    : GlobalTheory.CompanionTheory.TyFin.Bruhat.bruhat_parab_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T12:17:30.649831+00:00
 -- url     : https://prove2.me/theorems/dcac1d4e-696b-4799-a7bc-4e54d64249c8

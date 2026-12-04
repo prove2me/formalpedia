@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_01.Thm_SuccinctArgOWF_Kilian_claim_5_6_1
 -- name    : SuccinctArgOWF.Kilian.claim_5_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:12:35.903254+00:00
 -- url     : https://prove2.me/theorems/9f01229b-ec72-4489-9e45-ac4cf84104cc

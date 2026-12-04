@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_36.Thm_CompanionTheory_PlacePermOperatorBicommutantSpan_theta_int
 -- name    : CompanionTheory.PlacePermOperatorBicommutantSpan.theta_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:48:28.361175+00:00
 -- url     : https://prove2.me/theorems/9f364d30-ff94-53d6-b8c5-3269a4e63d21

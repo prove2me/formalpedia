@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d6.Thm_KellyRSN_PartialBalance_scaleInside_equilibrium_iff
 -- name    : KellyRSN.PartialBalance.scaleInside_equilibrium_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:44:15.908781+00:00
 -- url     : https://prove2.me/theorems/dfd67cc3-2ec4-4783-b370-747bf0eac72f

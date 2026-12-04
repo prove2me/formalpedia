@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9f.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombSortShift_full_47e8f0edc244
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombSortShift_full_47e8f0edc244
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:02:14.944034+00:00
 -- url     : https://prove2.me/theorems/1e9f0e39-f811-58f3-9bf2-e87b661779c4

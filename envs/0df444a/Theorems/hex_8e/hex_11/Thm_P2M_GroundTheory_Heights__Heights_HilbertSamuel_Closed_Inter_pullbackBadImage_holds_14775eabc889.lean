@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_11.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pullbackBadImage_holds_14775eabc889
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pullbackBadImage_holds_14775eabc889
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:47.563257+00:00
 -- url     : https://prove2.me/theorems/8e112bca-cb26-56f2-9606-0f822048a505

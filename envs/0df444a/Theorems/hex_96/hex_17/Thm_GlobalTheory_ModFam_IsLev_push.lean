@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_17.Thm_GlobalTheory_ModFam_IsLev_push
 -- name    : GlobalTheory.ModFam.IsLev.push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:10:36.225726+00:00
 -- url     : https://prove2.me/theorems/9617420e-9585-5cc1-9797-0e1aea6232ee

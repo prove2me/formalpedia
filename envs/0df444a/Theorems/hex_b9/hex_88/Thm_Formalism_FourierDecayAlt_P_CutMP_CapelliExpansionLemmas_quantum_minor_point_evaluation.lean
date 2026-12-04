@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_88.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_quantum_minor_point_evaluation
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.quantum_minor_point_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:38.97969+00:00
 -- url     : https://prove2.me/theorems/b988257a-7706-56c8-a8ed-6d8132404a63

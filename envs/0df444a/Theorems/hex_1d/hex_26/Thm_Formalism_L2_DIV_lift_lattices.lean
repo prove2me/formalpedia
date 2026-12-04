@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_26.Thm_Formalism_L2_DIV_lift_lattices
 -- name    : Formalism.L2.DIV.lift_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:57:13.195455+00:00
 -- url     : https://prove2.me/theorems/1d2678bd-8278-56f6-a748-3a26a121ca1d

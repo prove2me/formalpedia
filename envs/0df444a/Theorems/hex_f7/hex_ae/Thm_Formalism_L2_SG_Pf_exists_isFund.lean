@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ae.Thm_Formalism_L2_SG_Pf_exists_isFund
 -- name    : Formalism.L2.SG.Pf.exists_isFund
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:31.610305+00:00
 -- url     : https://prove2.me/theorems/f7ae8258-4c56-54bc-a2a2-e6df863fa216

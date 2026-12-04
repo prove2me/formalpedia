@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d6.Thm_GlobalTheory_finrank_fam_of_expBij
 -- name    : GlobalTheory.finrank_fam_of_expBij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:57.891976+00:00
 -- url     : https://prove2.me/theorems/53d65210-c449-57d5-8a13-7088abc073d4

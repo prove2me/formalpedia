@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e1.Thm_Formalism_HermitianLattices_Ext_L3_massConst_all
 -- name    : Formalism.HermitianLattices.Ext.L3.massConst_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:01:22.980688+00:00
 -- url     : https://prove2.me/theorems/06e10a8d-4a09-5e98-a52e-0da7e3d3be31

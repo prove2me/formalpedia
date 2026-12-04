@@ -4250,11 +4250,11 @@
 {"parent": "Coalgebra.eq_lTensor_comul_sub_tmul_one_of_cocycle", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "Coalgebra.exists_finiteDimensional_le_comul_mem_span", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "CoarseMatching.LowerBound.lemma_3_1", "child": "CoarseMatching_LowerBound_ProtocolResources", "via": ["statement"]}
-{"parent": "CoarseMatching.LowerBound.lemma_4_1", "child": "CoarseMatching_LowerBound_GraphLaws", "via": ["statement"]}
+{"parent": "CoarseMatching.LowerBound.lemma_4_1", "child": "CoarseMatching_LowerBound_GraphLaws", "via": ["solution", "statement"]}
 {"parent": "CoarseMatching.LowerBound.lemma_4_2", "child": "CoarseMatching_LowerBound_GraphLaws", "via": ["statement"]}
-{"parent": "CoarseMatching.LowerBound.lemma_4_3", "child": "CoarseMatching_LowerBound_UniqueDisjointness", "via": ["statement"]}
-{"parent": "CoarseMatching.LowerBound.lemma_4_4", "child": "CoarseMatching_LowerBound_HiddenCore", "via": ["statement"]}
-{"parent": "CoarseMatching.LowerBound.lemma_4_4", "child": "CoarseMatching_LowerBound_UniqueDisjointness", "via": ["statement"]}
+{"parent": "CoarseMatching.LowerBound.lemma_4_3", "child": "CoarseMatching_LowerBound_UniqueDisjointness", "via": ["solution", "statement"]}
+{"parent": "CoarseMatching.LowerBound.lemma_4_4", "child": "CoarseMatching_LowerBound_HiddenCore", "via": ["solution", "statement"]}
+{"parent": "CoarseMatching.LowerBound.lemma_4_4", "child": "CoarseMatching_LowerBound_UniqueDisjointness", "via": ["solution", "statement"]}
 {"parent": "CoarseMatching.LowerBound.theorem_1_1", "child": "CoarseMatching_LowerBound_Streaming", "via": ["statement"]}
 {"parent": "CoarseMatching_LowerBound_GraphLaws", "child": "CoarseMatching_LowerBound_HiddenCore", "via": ["statement"]}
 {"parent": "CoarseMatching_LowerBound_GraphLaws", "child": "CoarseMatching_LowerBound_Streaming", "via": ["statement"]}
@@ -20494,10 +20494,10 @@
 {"parent": "CompactJetFamilyPHarm", "child": "PHigherOrder_PHarmLimit", "via": ["solution", "statement"]}
 {"parent": "CompactJetFamilyPHarm", "child": "PHigherOrder_PHarmRestrict", "via": ["solution", "statement"]}
 {"parent": "CompactJetFamilyPHarm", "child": "PHigherOrder_PHarmWeakGradClassical", "via": ["solution", "statement"]}
-{"parent": "CompactRouting.Labeled.claim_22_1", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.claim_22_1", "child": "CompactRouting_Labeled_Quantile", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.claim_22_2", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.claim_22_2", "child": "CompactRouting_Labeled_Quantile", "via": ["statement"]}
+{"parent": "CompactRouting.Labeled.claim_22_1", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.claim_22_1", "child": "CompactRouting_Labeled_Quantile", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.claim_22_2", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.claim_22_2", "child": "CompactRouting_Labeled_Quantile", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.eq_1", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.eq_1", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.eq_2", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
@@ -26285,9 +26285,9 @@
 {"parent": "CompanionTheory.WaveGrid.Inhab.ex_cfg", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_CfgTie", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Inhab.ex_cfg", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_NqOfLamData", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Inhab.ex_cfg", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_PStarTie", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.WaveGrid.Inhab.ex_minus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_CfgTie", "via": ["statement"]}
-{"parent": "CompanionTheory.WaveGrid.Inhab.ex_minus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_NqOfLamData", "via": ["statement"]}
-{"parent": "CompanionTheory.WaveGrid.Inhab.ex_minus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_PStarTie", "via": ["statement"]}
+{"parent": "CompanionTheory.WaveGrid.Inhab.ex_minus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_CfgTie", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.WaveGrid.Inhab.ex_minus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_NqOfLamData", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.WaveGrid.Inhab.ex_minus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_PStarTie", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Inhab.ex_plus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_CfgTie", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Inhab.ex_plus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_NqOfLamData", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Inhab.ex_plus", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_PStarTie", "via": ["solution", "statement"]}
@@ -26619,9 +26619,9 @@
 {"parent": "CompanionTheory.Zuck.shift_shift", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_ShiftApply", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Zuck.uM_int", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_IsSimpleFam", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Zuck.uM_int", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_MultOne", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.Zuck.zuckSm_of", "child": "CompanionTheory_AutomorphicTheory_SchurLimitBounds_SchurOrthogonality_SchurH", "via": ["statement"]}
-{"parent": "CompanionTheory.Zuck.zuckSm_of", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_MultOne", "via": ["statement"]}
-{"parent": "CompanionTheory.Zuck.zuckSm_of", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_ShiftApply", "via": ["statement"]}
+{"parent": "CompanionTheory.Zuck.zuckSm_of", "child": "CompanionTheory_AutomorphicTheory_SchurLimitBounds_SchurOrthogonality_SchurH", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Zuck.zuckSm_of", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_MultOne", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Zuck.zuckSm_of", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_ShiftApply", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory_AutomorphicTheory_BesselOrbitBounds_BesselMapUniqueness_BesselMapUniqGap", "child": "CompanionTheory.D.Upq.Sm.IsSm.add", "via": ["statement"]}
 {"parent": "CompanionTheory_AutomorphicTheory_BesselOrbitBounds_BesselMapUniqueness_BesselMapUniqGap", "child": "CompanionTheory.D.Upq.Sm.IsSm.smul", "via": ["statement"]}
 {"parent": "CompanionTheory_AutomorphicTheory_BesselOrbitBounds_BesselMapUniqueness_BesselMapUniqGap", "child": "CompanionTheory.D.Upq.Sm.IsSm.zero", "via": ["statement"]}
@@ -30370,7 +30370,7 @@
 {"parent": "ComposableDijkstraAnalysis.extraction_progress", "child": "Algo_dijkstra_dijkstra_Analysis", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetLip.avgF_hard_min", "child": "CompositeLB_DetLip_Model", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetLip.lemma_2", "child": "CompositeLB_DetLip_Model", "via": ["solution", "statement"]}
-{"parent": "CompositeLB.DetLip.lemma_3", "child": "CompositeLB_DetLip_Model", "via": ["statement"]}
+{"parent": "CompositeLB.DetLip.lemma_3", "child": "CompositeLB_DetLip_Model", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetLip.query_count", "child": "CompositeLB_DetLip_Model", "via": ["statement"]}
 {"parent": "CompositeLB.DetLip.suboptimality_bound", "child": "CompositeLB_DetLip_Model", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetLip.theorem_1", "child": "CompositeLB_DetLip_Model", "via": ["statement"]}
@@ -30824,8 +30824,8 @@
 {"parent": "CondGeoVerif.Supplement.theorem_G_1", "child": "CondGeoVerif_Supplement_Mhalf", "via": ["statement"]}
 {"parent": "CondGeoVerif.Supplement.theorem_H_4", "child": "CondGeoVerif_Supplement_zAlt", "via": ["statement"]}
 {"parent": "CondGeoVerif.envelope_order_diag", "child": "CondGeoVerif_Jprog", "via": ["statement"]}
-{"parent": "CondGeoVerif.eq_2_2", "child": "CondGeoVerif_Mprog", "via": ["statement"]}
-{"parent": "CondGeoVerif.eq_2_2", "child": "CondGeoVerif_risk", "via": ["statement"]}
+{"parent": "CondGeoVerif.eq_2_2", "child": "CondGeoVerif_Mprog", "via": ["solution", "statement"]}
+{"parent": "CondGeoVerif.eq_2_2", "child": "CondGeoVerif_risk", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.eq_A_1", "child": "CondGeoVerif_liftEnvelope", "via": ["statement"]}
 {"parent": "CondGeoVerif.eq_A_1", "child": "CondGeoVerif_risk", "via": ["statement"]}
 {"parent": "CondGeoVerif.eq_A_2", "child": "CondGeoVerif_Jprog", "via": ["statement"]}
@@ -30850,7 +30850,7 @@
 {"parent": "CondGeoVerif.lemma_B_3", "child": "CondGeoVerif_hiddenErr", "via": ["statement"]}
 {"parent": "CondGeoVerif.lemma_B_4", "child": "CondGeoVerif_IsRotInvStiefelLaw", "via": ["statement"]}
 {"parent": "CondGeoVerif.norm_test", "child": "CondGeoVerif_projClass", "via": ["statement"]}
-{"parent": "CondGeoVerif.program_lipschitz", "child": "CondGeoVerif_Mprog", "via": ["statement"]}
+{"parent": "CondGeoVerif.program_lipschitz", "child": "CondGeoVerif_Mprog", "via": ["solution", "statement"]}
 {"parent": "CondGeoVerif.theorem_3_1", "child": "CondGeoVerif_GaussTotallyBounded", "via": ["statement"]}
 {"parent": "CondGeoVerif.theorem_3_1", "child": "CondGeoVerif_IVerifier", "via": ["statement"]}
 {"parent": "CondGeoVerif.theorem_3_1", "child": "CondGeoVerif_Jprog", "via": ["statement"]}
@@ -31315,7 +31315,7 @@
 {"parent": "ConfoundPromo.LongRun.theorem_1", "child": "ConfoundPromo.LongRun.signal_confounding_attains", "via": ["solution"]}
 {"parent": "ConfoundPromo.LongRun.theorem_1", "child": "ConfoundPromo.LongRun.upper_bound_display", "via": ["solution"]}
 {"parent": "ConfoundPromo.LongRun.theorem_1", "child": "ConfoundPromo_LongRun_Model", "via": ["solution", "statement"]}
-{"parent": "ConfoundPromo.LongRun.theorem_1_upper", "child": "ConfoundPromo_LongRun_Model", "via": ["statement"]}
+{"parent": "ConfoundPromo.LongRun.theorem_1_upper", "child": "ConfoundPromo_LongRun_Model", "via": ["solution", "statement"]}
 {"parent": "ConfoundPromo.LongRun.upper_bound_display", "child": "ConfoundPromo.LongRun.lemma_3", "via": ["solution"]}
 {"parent": "ConfoundPromo.LongRun.upper_bound_display", "child": "ConfoundPromo.LongRun.lemma_4", "via": ["solution"]}
 {"parent": "ConfoundPromo.LongRun.upper_bound_display", "child": "ConfoundPromo.LongRun.step_31_a", "via": ["solution"]}
@@ -35899,7 +35899,7 @@
 {"parent": "ContingentSourcing.Competition.proposition_4", "child": "ContingentSourcing_Competition_Model", "via": ["solution", "statement"]}
 {"parent": "ContinualCounting.Supplement.theorem_2_pure_dp_lower_bound", "child": "ContinualCounting_IsDP", "via": ["statement"]}
 {"parent": "ContinualCounting.Supplement.theorem_2_pure_dp_lower_bound", "child": "ContinualCounting_linfError", "via": ["statement"]}
-{"parent": "ContinualCounting.corollary_1_median_of_three", "child": "ContinualCounting_median3", "via": ["statement"]}
+{"parent": "ContinualCounting.corollary_1_median_of_three", "child": "ContinualCounting_median3", "via": ["solution", "statement"]}
 {"parent": "ContinualCounting.eq_12_subtree_restriction", "child": "ContinualCounting_InTs", "via": ["statement"]}
 {"parent": "ContinualCounting.eq_13_weighted_sum_to_max", "child": "ContinualCounting_InTs", "via": ["statement"]}
 {"parent": "ContinualCounting.eq_20_signal_lower_bound", "child": "ContinualCounting_psi", "via": ["statement"]}
@@ -38218,8 +38218,8 @@
 {"parent": "CosDensity.lemma_8_2", "child": "CosDensity_Stream", "via": ["statement"]}
 {"parent": "CosDensity.lemma_8_3", "child": "CosDensity_HardInstance", "via": ["solution", "statement"]}
 {"parent": "CosDensity.lemma_8_3", "child": "CosDensity_Stream", "via": ["solution", "statement"]}
-{"parent": "CosDensity.lemma_8_4", "child": "CosDensity_HardInstance", "via": ["statement"]}
-{"parent": "CosDensity.lemma_8_4", "child": "CosDensity_Stream", "via": ["statement"]}
+{"parent": "CosDensity.lemma_8_4", "child": "CosDensity_HardInstance", "via": ["solution", "statement"]}
+{"parent": "CosDensity.lemma_8_4", "child": "CosDensity_Stream", "via": ["solution", "statement"]}
 {"parent": "CosDensity.lemma_8_5", "child": "CosDensity_HardInstance", "via": ["statement"]}
 {"parent": "CosDensity.lemma_8_5", "child": "CosDensity_Stream", "via": ["statement"]}
 {"parent": "CosDensity.lemma_8_6", "child": "CosDensity_HardInstance", "via": ["statement"]}
@@ -78524,9 +78524,9 @@
 {"parent": "CoverModular.display_14", "child": "CoverModular_FDPInstance_Standing", "via": ["statement"]}
 {"parent": "CoverModular.display_9", "child": "CoverModular_IsOptimal", "via": ["solution", "statement"]}
 {"parent": "CoverModular.display_9", "child": "CoverModular_alphaBar", "via": ["solution", "statement"]}
-{"parent": "CoverModular.dual_feasible_alphaBar_betaBar", "child": "CoverModular_IsDualFeasible", "via": ["statement"]}
-{"parent": "CoverModular.dual_feasible_alphaBar_betaBar", "child": "CoverModular_IsOptimal", "via": ["statement"]}
-{"parent": "CoverModular.dual_feasible_alphaBar_betaBar", "child": "CoverModular_alphaBar", "via": ["statement"]}
+{"parent": "CoverModular.dual_feasible_alphaBar_betaBar", "child": "CoverModular_IsDualFeasible", "via": ["solution", "statement"]}
+{"parent": "CoverModular.dual_feasible_alphaBar_betaBar", "child": "CoverModular_IsOptimal", "via": ["solution", "statement"]}
+{"parent": "CoverModular.dual_feasible_alphaBar_betaBar", "child": "CoverModular_alphaBar", "via": ["solution", "statement"]}
 {"parent": "CoverModular.dual_objective_eq_two_f", "child": "CoverModular_IsOptimal", "via": ["solution", "statement"]}
 {"parent": "CoverModular.dual_objective_eq_two_f", "child": "CoverModular_alphaBar", "via": ["solution", "statement"]}
 {"parent": "CoverModular.lemma_1", "child": "CoverModular_IsDualFeasible", "via": ["solution", "statement"]}
@@ -78542,7 +78542,7 @@
 {"parent": "CoverModular.proposition_2_greedy_type_approximation", "child": "CoverModular_IsDualFeasible", "via": ["solution"]}
 {"parent": "CoverModular.proposition_2_greedy_type_approximation", "child": "CoverModular_IsOptimal", "via": ["solution"]}
 {"parent": "CoverModular.proposition_2_greedy_type_approximation", "child": "CoverModular_alphaBar", "via": ["solution"]}
-{"parent": "CoverModular.theorem_1", "child": "CoverModular_IsCoverModular", "via": ["statement"]}
+{"parent": "CoverModular.theorem_1", "child": "CoverModular_IsCoverModular", "via": ["solution", "statement"]}
 {"parent": "CoverModular.theorem_1", "child": "CoverModular_IsOptimal", "via": ["statement"]}
 {"parent": "CoverModular.theorem_1", "child": "CoverModular_alphaBar", "via": ["statement"]}
 {"parent": "CoverModular_FDPInstance_E", "child": "CoverModular_FDPInstance", "via": ["statement"]}
@@ -80509,8 +80509,8 @@
 {"parent": "CrowdLastMile.crowd_supply_function", "child": "CrowdLastMile_ClosedForms", "via": ["solution", "statement"]}
 {"parent": "CrowdLastMile.feasible_P_iff", "child": "CrowdLastMile_ClosedForms", "via": ["statement"]}
 {"parent": "CrowdLastMile.first_constraints_iff", "child": "CrowdLastMile_ClosedForms", "via": ["solution", "statement"]}
-{"parent": "CrowdLastMile.lemma_1", "child": "CrowdLastMile_UK", "via": ["statement"]}
-{"parent": "CrowdLastMile.lemma_1", "child": "CrowdLastMile_sumCheapest", "via": ["statement"]}
+{"parent": "CrowdLastMile.lemma_1", "child": "CrowdLastMile_UK", "via": ["solution", "statement"]}
+{"parent": "CrowdLastMile.lemma_1", "child": "CrowdLastMile_sumCheapest", "via": ["solution", "statement"]}
 {"parent": "CrowdLastMile.proposition_1", "child": "CrowdLastMile_ClosedForms", "via": ["statement"]}
 {"parent": "CrowdLastMile_ClosedForms", "child": "CrowdLastMile_Model", "via": ["statement"]}
 {"parent": "CrowdLastMile_Model", "child": "CrowdLastMile_sumCheapest", "via": ["statement"]}
@@ -83110,7 +83110,7 @@
 {"parent": "CubicRegNewton_LocalQuad_delta", "child": "CubicRegNewton_LocalQuad_lamMin", "via": ["statement"]}
 {"parent": "CubicSurface27.blowup_intersection_form", "child": "blowup_lattice_27", "via": ["solution", "statement"]}
 {"parent": "CubicSurface27.card_the27", "child": "blowup_lattice_27", "via": ["solution", "statement"]}
-{"parent": "CubicSurface27.cayley_salmon_core", "child": "cubic_surface_27_layer", "via": ["statement"]}
+{"parent": "CubicSurface27.cayley_salmon_core", "child": "cubic_surface_27_layer", "via": ["solution", "statement"]}
 {"parent": "CubicSurface27.exists_line", "child": "cubic_surface_27_layer", "via": ["solution", "statement"]}
 {"parent": "CubicSurface27.five_planes_through_line", "child": "cubic_surface_27_layer", "via": ["solution", "statement"]}
 {"parent": "CubicSurface27.linesOf_finite", "child": "cubic_surface_27_layer", "via": ["solution", "statement"]}

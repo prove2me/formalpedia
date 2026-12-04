@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0b.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_loc_hat
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.loc_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:51:49.823788+00:00
 -- url     : https://prove2.me/theorems/800b2298-0e56-45d9-abc0-a7e06b62d612

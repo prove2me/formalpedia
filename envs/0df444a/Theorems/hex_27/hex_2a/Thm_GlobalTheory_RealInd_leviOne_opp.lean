@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2a.Thm_GlobalTheory_RealInd_leviOne_opp
 -- name    : GlobalTheory.RealInd.leviOne_opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:02:19.564062+00:00
 -- url     : https://prove2.me/theorems/272a37de-dc32-5484-aaf0-fb9858296804

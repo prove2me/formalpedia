@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c8.Thm_GroundTheory_LocalField_exists_nat_artinConductor
 -- name    : GroundTheory.LocalField.exists_nat_artinConductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:09:04.372213+00:00
 -- url     : https://prove2.me/theorems/a5c8539f-ec4a-5391-bec3-4bba32d4aadf

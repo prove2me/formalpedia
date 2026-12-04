@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_52.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_besselUnipotent_mulVec_middle_vec
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.besselUnipotent_mulVec_middle_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:54:49.725553+00:00
 -- url     : https://prove2.me/theorems/2952c02a-6e10-5f52-b8df-0bcc5db26828

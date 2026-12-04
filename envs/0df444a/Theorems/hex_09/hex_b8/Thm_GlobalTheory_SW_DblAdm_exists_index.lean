@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b8.Thm_GlobalTheory_SW_DblAdm_exists_index
 -- name    : GlobalTheory.SW.DblAdm.exists_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:26:52.207855+00:00
 -- url     : https://prove2.me/theorems/09b8354d-15ae-5e5d-b3cb-eb2ea4155054

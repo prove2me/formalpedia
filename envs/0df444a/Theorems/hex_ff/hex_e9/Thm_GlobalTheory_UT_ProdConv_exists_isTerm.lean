@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e9.Thm_GlobalTheory_UT_ProdConv_exists_isTerm
 -- name    : GlobalTheory.UT.ProdConv.exists_isTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:10.759285+00:00
 -- url     : https://prove2.me/theorems/ffe9c9ee-66a2-5225-b08c-fbe570b3cc7c

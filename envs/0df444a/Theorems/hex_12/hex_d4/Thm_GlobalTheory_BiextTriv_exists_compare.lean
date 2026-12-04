@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d4.Thm_GlobalTheory_BiextTriv_exists_compare
 -- name    : GlobalTheory.BiextTriv.exists_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:42.373548+00:00
 -- url     : https://prove2.me/theorems/12d42b32-4723-543a-9200-1b67717f91a1

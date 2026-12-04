@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d0.Thm_Formalism_MainNotions_G_inequality_admissions_hold
 -- name    : Formalism.MainNotions.G.inequality_admissions_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:24:23.992226+00:00
 -- url     : https://prove2.me/theorems/e4d003a9-8f53-5cf7-99b1-1244072c0eaf

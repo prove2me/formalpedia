@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_db.Thm_GroundTheory_LocalField_localEpsilon_mul_localEpsilon_inv_eq_of_strip
 -- name    : GroundTheory.LocalField.localEpsilon_mul_localEpsilon_inv_eq_of_strip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:25:26.874727+00:00
 -- url     : https://prove2.me/theorems/04dbf4ab-3fd3-5cac-bacf-c05291f1f177

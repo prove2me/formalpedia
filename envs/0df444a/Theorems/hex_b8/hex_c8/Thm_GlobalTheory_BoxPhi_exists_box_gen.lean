@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c8.Thm_GlobalTheory_BoxPhi_exists_box_gen
 -- name    : GlobalTheory.BoxPhi.exists_box_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:58:58.871153+00:00
 -- url     : https://prove2.me/theorems/b8c82ef6-a3d6-5b49-bc07-19119aeaed20

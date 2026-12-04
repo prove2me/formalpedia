@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_d2.hex_7d.Thm_PositivityTheory_Xgf_DPer_exists_emb
+-- name    : PositivityTheory.Xgf.DPer.exists_emb
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-03T21:22:54.744387+00:00
+-- url     : https://prove2.me/theorems/d27d97f1-735a-5093-b83c-ca5a60f41573
+-- title:
+--   DPer: exists emb
+-- statement:
+--   The DPer construction uses the exists emb property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/SesquilinearFractions/CoefZeroOfPer.lean#L22-L25
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/SesquilinearFractions/CoefZeroOfPer.lean#L22-L25
+
+import Definitions.hex_93.hex_dc.Def_Development_WeilBound_CoreStatements_SesquilinearFractions_EqZeroOfCoef
+import Definitions.hex_2d.hex_95.Def_Development_WeilBound_CoreStatements_SesquilinearFractions_PureTypeLatticesOrthogonal
+import Definitions.hex_61.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsEqSmulOfFinrankOne
+import Definitions.hex_64.hex_0c.Def_Development_WeilBound_CoreStatements_SesquilinearFractions_CoefZeroOfPer
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open Matrix GlobalTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Fl
+noncomputable section
+open PositivityTheory PositivityTheory.Xgf PositivityTheory.Xgf.DPer
+open scoped Classical
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : Host E}
+
+theorem PositivityTheory.Xgf.DPer.exists_emb (b : Bool) : ∃ τ : E →+* ℂ, τ (H.rt : E) = (if b then H.rt0 else -H.rt0) := by sorry

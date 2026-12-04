@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ed.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage2_typeProj_mul_self
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage2.typeProj_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:58:02.471103+00:00
 -- url     : https://prove2.me/theorems/63edfce7-ffeb-5f18-951c-75035f2c37f4

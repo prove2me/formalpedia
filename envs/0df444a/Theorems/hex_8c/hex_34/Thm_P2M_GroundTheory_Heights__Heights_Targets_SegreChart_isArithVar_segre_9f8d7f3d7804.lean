@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_34.Thm_P2M_GroundTheory_Heights__Heights_Targets_SegreChart_isArithVar_segre_9f8d7f3d7804
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_SegreChart_isArithVar_segre_9f8d7f3d7804
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:00:40.666857+00:00
 -- url     : https://prove2.me/theorems/8c346110-fb00-5f53-a93b-6b728c08e7a4

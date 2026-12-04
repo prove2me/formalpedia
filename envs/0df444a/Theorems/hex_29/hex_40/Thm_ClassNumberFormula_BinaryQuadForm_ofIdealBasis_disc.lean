@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_40.Thm_ClassNumberFormula_BinaryQuadForm_ofIdealBasis_disc
 -- name    : ClassNumberFormula.BinaryQuadForm.ofIdealBasis_disc
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:04.991394+00:00
 -- url     : https://prove2.me/theorems/2940acd2-0e5e-523f-a6db-e5cbc3647037

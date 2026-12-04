@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fe.Thm_GlobalTheory_Ker_ZakEx_isZak_Th
 -- name    : GlobalTheory.Ker.ZakEx.isZak_Th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T11:59:39.060149+00:00
 -- url     : https://prove2.me/theorems/9efe242d-4117-5bdc-b647-e97427b086ba

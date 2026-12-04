@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3f.Thm_PositivityTheory_KReal_star_trace
 -- name    : PositivityTheory.KReal.star_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:12:08.901256+00:00
 -- url     : https://prove2.me/theorems/2a3ff68e-bdb2-5497-a0e6-4b037821fb06

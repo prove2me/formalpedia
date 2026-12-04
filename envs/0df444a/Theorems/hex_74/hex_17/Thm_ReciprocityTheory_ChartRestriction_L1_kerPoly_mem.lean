@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_17.Thm_ReciprocityTheory_ChartRestriction_L1_kerPoly_mem
 -- name    : ReciprocityTheory.ChartRestriction.L1.kerPoly_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T08:18:43.177288+00:00
 -- url     : https://prove2.me/theorems/74173dba-e543-4a5a-829c-474c3c6a0333

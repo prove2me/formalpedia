@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f4.Thm_P2M_GlobalTheory_CompanionTheory_DegPairingProof_clause__cca5b4d7eb1c
 -- name    : P2M_GlobalTheory_CompanionTheory_DegPairingProof_clause__cca5b4d7eb1c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:07:47.882074+00:00
 -- url     : https://prove2.me/theorems/36f472a1-cecf-5ffb-81ea-12dd16181089

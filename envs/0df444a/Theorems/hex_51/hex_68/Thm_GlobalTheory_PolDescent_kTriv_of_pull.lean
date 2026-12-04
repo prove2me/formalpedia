@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_68.Thm_GlobalTheory_PolDescent_kTriv_of_pull
 -- name    : GlobalTheory.PolDescent.kTriv_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:14:19.776397+00:00
 -- url     : https://prove2.me/theorems/51685be8-5c61-525c-ae26-b2ca58a2e101

@@ -1,0 +1,220 @@
+-- Prove2me | solution 1 for GroundTheory.Global.RationalSymbol.restrictNormal_eq_ideleSymbol
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-03T16:38:53.215247+00:00
+-- url     : https://prove2.me/submissions/40e9087c-590f-4565-8197-4c9081617d73
+
+import Mathlib
+import Definitions.hex_22.hex_49.Def_GroundTheory_GlobalFields_NormResidueSymbol_RationalDiagonal
+import Definitions.hex_c7.hex_e9.Def_GroundTheory_GlobalFields_NormResidueSymbol_RationalCyclotomic
+import Definitions.hex_49.hex_8f.Def_GroundTheory_GlobalFields_NormResidueSymbol_Rational
+import Theorems.hex_7d.hex_b4.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_apply_of_mem_positiveSubgroup
+import Theorems.hex_28.hex_8c.Thm_GroundTheory_Global_RationalSymbol_reciprocityMap_apply_of_mem_positiveSubgroup
+import Theorems.hex_f0.hex_d0.Thm_GroundTheory_Global_AdeleBaseChange_finiteAdeleMap_apply
+import Theorems.hex_0e.hex_83.Thm_GroundTheory_Global_AdeleBaseChange_finiteTensorHomeomorph_apply
+import Theorems.hex_5c.hex_b1.Thm_GroundTheory_Global_Cyclotomic_padicEquiv_apply
+import Theorems.hex_02.hex_39.Thm_GroundTheory_Global_Cyclotomic_padicEquiv_symm_apply
+import Theorems.hex_95.hex_a8.Thm_GroundTheory_Global_Cyclotomic_val_unitsPadicEquiv_apply
+import Theorems.hex_83.hex_f5.Thm_GroundTheory_Global_IdeleClassGroup_mk_diagonal
+import Theorems.hex_00.hex_9b.Thm_GroundTheory_Global_IdeleGroup_coe_finiteEmbedding
+import Theorems.hex_16.hex_4a.Thm_GroundTheory_Global_IdeleGroup_coe_finiteProj
+import Theorems.hex_04.hex_92.Thm_GroundTheory_Global_IdeleGroup_coe_finiteProj_diagonal
+import Theorems.hex_4e.hex_63.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteEmbedding
+import Theorems.hex_f3.hex_08.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteProj
+import Theorems.hex_cb.hex_99.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteProj_diagonal
+import Theorems.hex_c7.hex_30.Thm_GroundTheory_Global_IdeleGroup_coe_standardOpenSubgroupEquiv_symm_apply
+import Theorems.hex_a4.hex_30.Thm_GroundTheory_Global_IdeleGroup_finiteAdeleSingle_apply_self
+import Theorems.hex_01.hex_52.Thm_GroundTheory_Global_IdeleGroup_finiteProj_finiteEmbedding
+import Theorems.hex_75.hex_53.Thm_GroundTheory_Global_IdeleGroup_finiteUnitsEquiv_apply
+import Theorems.hex_c6.hex_e8.Thm_GroundTheory_Global_IdeleGroup_infiniteProj_infiniteEmbedding
+import Theorems.hex_df.hex_db.Thm_GroundTheory_Global_IdeleGroup_prodRestrictedEquiv_apply_fst
+import Theorems.hex_13.hex_87.Thm_GroundTheory_Global_IdeleGroup_prodRestrictedEquiv_apply_snd
+import Theorems.hex_f4.hex_50.Thm_GroundTheory_Global_IdeleGroup_standardOpenSubgroupEquiv_apply_fst
+import Theorems.hex_00.hex_61.Thm_GroundTheory_Global_IdeleGroup_standardOpenSubgroupEquiv_apply_snd
+import Theorems.hex_53.hex_31.Thm_GroundTheory_Global_IdeleMap_continuousIdeleMap_apply
+import Theorems.hex_cb.hex_5c.Thm_GroundTheory_Global_InfinitePlace_infiniteAdeleRingMap_apply
+import Theorems.hex_de.hex_95.Thm_GroundTheory_Global_InfinitePlace_piPlacesOverEquiv_apply
+import Theorems.hex_3f.hex_a2.Thm_GroundTheory_Global_InfinitePlace_tensorInfiniteAdeleRingHomeomorph_apply
+import Theorems.hex_da.hex_13.Thm_GroundTheory_Global_RationalIdeles_mulMap_apply
+import Theorems.hex_ce.hex_8f.Thm_GroundTheory_Global_RationalSymbol_apply_eq_of_pow_eq_one_of_forall_prime_pow
+import Theorems.hex_07.hex_3a.Thm_GroundTheory_Global_RationalSymbol_coe_primeRat
+import Theorems.hex_11.hex_2d.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_diagonal_eq_one
+import Theorems.hex_7b.hex_59.Thm_GroundTheory_Global_RationalSymbol_prime_placeOf
+import Theorems.hex_58.hex_1c.Thm_GroundTheory_Global_RestrictedProduct_continuousUnitsEquiv_apply
+import Theorems.hex_c6.hex_ff.Thm_GroundTheory_Global_SemiLocal_tensorHomeomorph_apply
+import Theorems.hex_10.hex_a7.Thm_GroundTheory_Global_cycSub_apply
+import Theorems.hex_b1.hex_46.Thm_GroundTheory_Global_decompositionMulEquiv_apply
+import Theorems.hex_22.hex_ce.Thm_GroundTheory_Global_ideleClassMap_mk
+import Theorems.hex_35.hex_84.Thm_GroundTheory_Global_ideleClassNorm_mk
+import Theorems.hex_5c.hex_1d.Thm_GroundTheory_Global_ideleSymbol_finiteEmbedding
+import Theorems.hex_1d.hex_a8.Thm_GroundTheory_Global_ideleSymbol_ideleNorm
+import Theorems.hex_b5.hex_eb.Thm_GroundTheory_Global_ideleSymbol_infiniteEmbedding
+import Theorems.hex_2b.hex_db.Thm_GroundTheory_Global_normHom_apply
+import Theorems.hex_49.hex_7e.Thm_GroundTheory_Global_piRep_apply
+import Theorems.hex_62.hex_08.Thm_GroundTheory_Global_residueFieldEquiv_mk
+import Theorems.hex_fa.hex_dc.Thm_GroundTheory_GroupCoh_restrictEnd_apply
+import Theorems.hex_8c.hex_8a.Thm_GroundTheory_LocalField_Abstract_coe_conjHom
+import Theorems.hex_e1.hex_3d.Thm_GroundTheory_LocalField_Abstract_cosetConj_mk
+import Theorems.hex_52.hex_33.Thm_GroundTheory_LocalField_Abstract_limitConj_mk
+import Theorems.hex_a7.hex_f9.Thm_GroundTheory_LocalField_FormalGroup_Hom_one_apply
+import Theorems.hex_fc.hex_08.Thm_GroundTheory_LocalField_FormalGroup_Iso_ofIsUnit_hom
+import Theorems.hex_83.hex_b3.Thm_GroundTheory_LocalField_StableFiltration_coe_smul_F
+import Theorems.hex_25.hex_45.Thm_GroundTheory_LocalField_abelianRestrict_mk
+import Theorems.hex_b2.hex_95.Thm_GroundTheory_LocalField_coe_conjUnits
+import Theorems.hex_d2.hex_83.Thm_GroundTheory_LocalField_coe_homeomorphOfIsAlgebraic
+import Theorems.hex_5d.hex_15.Thm_GroundTheory_LocalField_coe_integerEquivOfVle
+import Theorems.hex_cd.hex_13.Thm_GroundTheory_LocalField_coe_normUnits
+import Theorems.hex_09.hex_a4.Thm_GroundTheory_LocalField_coe_smul_integerUnits
+import Theorems.hex_21.hex_09.Thm_GroundTheory_LocalField_galoisEquivResidue_apply
+import Theorems.hex_d9.hex_5d.Thm_GroundTheory_LocalField_integerToCompleted_apply
+import Theorems.hex_2f.hex_0e.Thm_GroundTheory_LocalField_localClassFieldData_deg
+import Theorems.hex_45.hex_73.Thm_GroundTheory_LocalField_localClassFieldData_val
+import Theorems.hex_04.hex_b8.Thm_GroundTheory_LocalField_localClassFieldTheory_deg
+import Theorems.hex_83.hex_4a.Thm_GroundTheory_LocalField_localClassFieldTheory_val
+import Theorems.hex_fe.hex_f8.Thm_GroundTheory_LocalField_maximalUnramifiedExtensionGaloisEquiv_apply
+import Theorems.hex_70.hex_f9.Thm_GroundTheory_LocalField_ord_zero
+import Theorems.hex_32.hex_4f.Thm_GroundTheory_LocalField_residueAlgEquiv_residue
+import Theorems.hex_86.hex_6a.Thm_GroundTheory_LocalField_rootEval_C
+import Theorems.hex_82.hex_ae.Thm_GroundTheory_LocalField_rootEval_X
+import Theorems.hex_18.hex_0b.Thm_GroundTheory_LocalField_unitsEquivResidueProd_fst
+import Theorems.hex_35.hex_67.Thm_GroundTheory_LocalField_unitsEquivResidueProd_symm_apply
+import Theorems.hex_7f.hex_57.Thm_GroundTheory_ProfCoh_coe_galRootsOfUnityHom_apply
+import Theorems.hex_37.hex_e8.Thm_P2M_GroundTheory_Global_SemiLocal_tensorEquiv__tmul_7bea2d8929c7
+import Theorems.hex_f9.hex_f8.Thm_P2M_GroundTheory_ProfCoh_galAddInt___apply_e3c2bd0048b0
+import Theorems.hex_93.hex_83.Thm_P2M_GroundTheory_ProfCoh_galAddZ___apply_9150def5d083
+import Theorems.hex_fb.hex_d7.Thm_P2M_GroundTheory_ProfCoh_galAdd___apply_d57b0a2a1b9a
+import Theorems.hex_e6.hex_45.Thm_P2M_GroundTheory_ProfCoh_galRootsOfUnityZ___apply_40a7d6b8f2a7
+import Theorems.hex_83.hex_bc.Thm_P2M_GroundTheory_ProfCoh_galRootsOfUnity___apply_600492b04171
+import Theorems.hex_43.hex_90.Thm_P2M_GroundTheory_ProfCoh_galUnitsZ___apply_2d4ee74d5783
+import Theorems.hex_4a.hex_bf.Thm_P2M_GroundTheory_ProfCoh_galUnits___apply_5e27268f2c21
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option synthInstance.maxHeartbeats 400000
+-- END pinned source Lake options
+attribute [local simp] GroundTheory.Global.AdeleBaseChange.finiteAdeleMap_apply
+attribute [local simp] GroundTheory.Global.AdeleBaseChange.finiteTensorHomeomorph_apply
+attribute [local simp] GroundTheory.Global.Cyclotomic.padicEquiv_apply
+attribute [local simp] GroundTheory.Global.Cyclotomic.padicEquiv_symm_apply
+attribute [local simp] GroundTheory.Global.Cyclotomic.val_unitsPadicEquiv_apply
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteProj
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteProj_diagonal
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteProj
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteProj_diagonal
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_standardOpenSubgroupEquiv_symm_apply
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteAdeleSingle_apply_self
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteProj_finiteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteUnitsEquiv_apply
+attribute [local simp] GroundTheory.Global.IdeleGroup.infiniteProj_infiniteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.prodRestrictedEquiv_apply_fst
+attribute [local simp] GroundTheory.Global.IdeleGroup.prodRestrictedEquiv_apply_snd
+attribute [local simp] GroundTheory.Global.IdeleGroup.standardOpenSubgroupEquiv_apply_fst
+attribute [local simp] GroundTheory.Global.IdeleGroup.standardOpenSubgroupEquiv_apply_snd
+attribute [local simp] GroundTheory.Global.IdeleMap.continuousIdeleMap_apply
+attribute [local simp] GroundTheory.Global.InfinitePlace.infiniteAdeleRingMap_apply
+attribute [local simp] GroundTheory.Global.InfinitePlace.piPlacesOverEquiv_apply
+attribute [local simp] GroundTheory.Global.InfinitePlace.tensorInfiniteAdeleRingHomeomorph_apply
+attribute [local simp] GroundTheory.Global.RationalSymbol.coe_primeRat
+attribute [local simp] GroundTheory.Global.RestrictedProduct.continuousUnitsEquiv_apply
+attribute [local simp] GroundTheory.Global.SemiLocal.tensorHomeomorph_apply
+attribute [local simp] GroundTheory.Global.cycSub_apply
+attribute [local simp] GroundTheory.Global.decompositionMulEquiv_apply
+attribute [local simp] GroundTheory.Global.ideleClassMap_mk
+attribute [local simp] GroundTheory.Global.ideleClassNorm_mk
+attribute [local simp] GroundTheory.Global.ideleSymbol_finiteEmbedding
+attribute [local simp] GroundTheory.Global.ideleSymbol_ideleNorm
+attribute [local simp] GroundTheory.Global.ideleSymbol_infiniteEmbedding
+attribute [local simp] GroundTheory.Global.normHom_apply
+attribute [local simp] GroundTheory.Global.piRep_apply
+attribute [local simp] GroundTheory.Global.residueFieldEquiv_mk
+attribute [local simp] GroundTheory.GroupCoh.restrictEnd_apply
+attribute [local simp] GroundTheory.LocalField.Abstract.coe_conjHom
+attribute [local simp] GroundTheory.LocalField.Abstract.cosetConj_mk
+attribute [local simp] GroundTheory.LocalField.Abstract.limitConj_mk
+attribute [local simp] GroundTheory.LocalField.FormalGroup.Iso.ofIsUnit_hom
+attribute [local simp] GroundTheory.LocalField.StableFiltration.coe_smul_F
+attribute [local simp] GroundTheory.LocalField.abelianRestrict_mk
+attribute [local simp] GroundTheory.LocalField.coe_conjUnits
+attribute [local simp] GroundTheory.LocalField.coe_homeomorphOfIsAlgebraic
+attribute [local simp] GroundTheory.LocalField.coe_integerEquivOfVle
+attribute [local simp] GroundTheory.LocalField.coe_normUnits
+attribute [local simp] GroundTheory.LocalField.coe_smul_integerUnits
+attribute [local simp] GroundTheory.LocalField.galoisEquivResidue_apply
+attribute [local simp] GroundTheory.LocalField.integerToCompleted_apply
+attribute [local simp] GroundTheory.LocalField.localClassFieldData_deg
+attribute [local simp] GroundTheory.LocalField.localClassFieldData_val
+attribute [local simp] GroundTheory.LocalField.localClassFieldTheory_deg
+attribute [local simp] GroundTheory.LocalField.localClassFieldTheory_val
+attribute [local simp] GroundTheory.LocalField.maximalUnramifiedExtensionGaloisEquiv_apply
+attribute [local simp] GroundTheory.LocalField.ord_zero
+attribute [local simp] GroundTheory.LocalField.residueAlgEquiv_residue
+attribute [local simp] GroundTheory.LocalField.rootEval_C
+attribute [local simp] GroundTheory.LocalField.rootEval_X
+attribute [local simp] GroundTheory.LocalField.unitsEquivResidueProd_fst
+attribute [local simp] GroundTheory.LocalField.unitsEquivResidueProd_symm_apply
+attribute [local simp] GroundTheory.ProfCoh.coe_galRootsOfUnityHom_apply
+attribute [local simp] P2M_GroundTheory_Global_SemiLocal_tensorEquiv__tmul_7bea2d8929c7
+attribute [local simp] P2M_GroundTheory_ProfCoh_galAddInt___apply_e3c2bd0048b0
+attribute [local simp] P2M_GroundTheory_ProfCoh_galAddZ___apply_9150def5d083
+attribute [local simp] P2M_GroundTheory_ProfCoh_galAdd___apply_d57b0a2a1b9a
+attribute [local simp] P2M_GroundTheory_ProfCoh_galRootsOfUnityZ___apply_40a7d6b8f2a7
+attribute [local simp] P2M_GroundTheory_ProfCoh_galRootsOfUnity___apply_600492b04171
+attribute [local simp] P2M_GroundTheory_ProfCoh_galUnitsZ___apply_2d4ee74d5783
+attribute [local simp] P2M_GroundTheory_ProfCoh_galUnits___apply_5e27268f2c21
+
+
+
+set_option autoImplicit false
+open GroundTheory GroundTheory.Global
+open IsDedekindDomain NumberField IdeleGroup IntermediateField
+open scoped GroundTheory.LocalField.Abstract
+noncomputable section
+open GroundTheory.Global.RationalSymbol
+open _root_.GroundTheory.Global.Cyclotomic GroundTheory.LocalField.Abstract
+attribute [local instance] galCommGroup
+local notation "ℚ̄" => AlgebraicClosure ℚ
+namespace GroundTheory.Global.RationalSymbol
+theorem _root_.solution (m : ℕ) [NeZero m] (x : IdeleGroup ℚ) (σ : Gal(ℚ̄/ℚ))
+    (hσ : cycRestrict σ = reciprocityMap (IdeleClassGroup.mk ℚ x)) :
+    σ.restrictNormal (rootsOfUnityField m) = ideleSymbol ℚ (rootsOfUnityField m) x := by
+  obtain ⟨⟨a, y⟩, rfl⟩ := RationalIdeles.mulMap_bijective.2 x
+  simp only [RationalIdeles.mulMap_apply] at hσ ⊢
+  have e : IdeleClassGroup.mk ℚ (diagonal ℚ a * (y : IdeleGroup ℚ)) =
+      IdeleClassGroup.mk ℚ (y : IdeleGroup ℚ) := by
+    rw [map_mul, IdeleClassGroup.mk_diagonal]
+    exact one_mul (IdeleClassGroup.mk ℚ (y : IdeleGroup ℚ))
+  rw [e] at hσ
+  rw [map_mul, ideleSymbol_diagonal_eq_one _ {m} a, one_mul]
+  set L := rootsOfUnityField m
+  set σ₁ := ideleSymbol ℚ L (y : IdeleGroup ℚ)
+  set σ₂ := σ.restrictNormal L
+
+  have key : ∀ (p k : ℕ) (hp : p.Prime) (ζ : L), ζ ^ (p ^ k) = 1 → σ₂ ζ = σ₁ ζ := by
+    intro p k hp ζ hζ
+    have hp' : ζ ^ (prime (placeOf ⟨p, hp⟩) ^ k) = 1 := by rw [prime_placeOf ⟨p, hp⟩]; exact hζ
+    rw [ideleSymbol_apply_of_mem_positiveSubgroup L y _ hp']
+    apply Subtype.ext
+    have h1 : ((σ₂ ζ : L) : ℚ̄) = σ ζ := AlgEquiv.restrictNormal_commutes σ L ζ
+    have hmem : (ζ : ℚ̄) ∈ maxCyclotomic := rootsOfUnityField_le_maxCyclotomic m ζ.2
+    have hζ' : (⟨ζ, hmem⟩ : maxCyclotomic) ^ (prime (placeOf ⟨p, hp⟩) ^ k) = 1 :=
+      Subtype.ext (by simpa using congrArg Subtype.val hp')
+    have h2 := reciprocityMap_apply_of_mem_positiveSubgroup y (placeOf ⟨p, hp⟩) hζ'
+    rw [← hσ] at h2
+    have h3 := congrArg Subtype.val h2
+    rw [coe_cycRestrict_apply] at h3
+    rw [h1, h3, SubmonoidClass.coe_pow, SubmonoidClass.coe_pow]
+  refine IsCyclotomicExtension.algEquiv_eq_of_apply_eq {m} ℚ L fun n hn hn0 ↦ ?_
+  obtain ⟨r, hr⟩ := IsCyclotomicExtension.exists_isPrimitiveRoot ℚ L hn hn0
+  refine ⟨r, hr, ?_⟩
+  have := apply_eq_of_pow_eq_one_of_forall_prime_pow (σ₁⁻¹ * σ₂) (fun p k hp ζ hζ ↦ by
+    rw [AlgEquiv.mul_apply, key p k hp ζ hζ, ← AlgEquiv.mul_apply, inv_mul_cancel,
+      AlgEquiv.one_apply]) hn0 hr.pow_eq_one
+  rw [AlgEquiv.mul_apply] at this
+  calc σ₂ r = σ₁ (σ₁⁻¹ (σ₂ r)) := by rw [← AlgEquiv.mul_apply, mul_inv_cancel, AlgEquiv.one_apply]
+    _ = σ₁ r := by rw [this]
+end GroundTheory.Global.RationalSymbol

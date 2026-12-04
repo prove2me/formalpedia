@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d3.Thm_GlobalTheory_Dict_stab_trivial_mod
 -- name    : GlobalTheory.Dict.stab_trivial_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:54:07.797912+00:00
 -- url     : https://prove2.me/theorems/33d3fa20-79c4-5671-8db2-1f74827fda3d

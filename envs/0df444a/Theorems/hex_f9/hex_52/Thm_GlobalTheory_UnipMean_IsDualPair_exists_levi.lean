@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_52.Thm_GlobalTheory_UnipMean_IsDualPair_exists_levi
 -- name    : GlobalTheory.UnipMean.IsDualPair.exists_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:28:13.238146+00:00
 -- url     : https://prove2.me/theorems/f952ccd4-0e85-4270-94d1-e2555dfbdf93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_57.Thm_AvramDividend_Classical_avram_p4_f4_original_purejump_centered_stopped_payoff_bound
 -- name    : AvramDividend.Classical.avram_p4_f4_original_purejump_centered_stopped_payoff_bound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:20:33.890204+00:00
 -- url     : https://prove2.me/theorems/7c57da7e-6b6f-4738-8c9b-3471b1ee7fb9

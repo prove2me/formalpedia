@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8f.Thm_Formalism_MainNotions_BigCellDensity_rootMeas_unique
 -- name    : Formalism.MainNotions.BigCellDensity.rootMeas_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:06:54.71957+00:00
 -- url     : https://prove2.me/theorems/618fc0b0-10b2-5791-85ef-c8807916fef3

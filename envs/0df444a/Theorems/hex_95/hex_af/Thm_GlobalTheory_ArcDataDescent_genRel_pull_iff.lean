@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_af.Thm_GlobalTheory_ArcDataDescent_genRel_pull_iff
 -- name    : GlobalTheory.ArcDataDescent.genRel_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:59:55.926168+00:00
 -- url     : https://prove2.me/theorems/95af16e5-b3c7-50f8-875a-482721f83e66

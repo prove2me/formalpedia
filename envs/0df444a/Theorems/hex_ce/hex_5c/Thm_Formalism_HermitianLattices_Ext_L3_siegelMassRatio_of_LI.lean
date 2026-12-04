@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5c.Thm_Formalism_HermitianLattices_Ext_L3_siegelMassRatio_of_LI
 -- name    : Formalism.HermitianLattices.Ext.L3.siegelMassRatio_of_LI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T07:48:34.040594+00:00
 -- url     : https://prove2.me/theorems/ce5cd4f7-e39d-470f-960b-ca7bc8b082cd

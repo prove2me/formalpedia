@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_48.hex_18.Thm_GlobalTheory_SplitCells_mulVec_inv
+-- name    : GlobalTheory.SplitCells.mulVec_inv
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-03T21:51:09.162376+00:00
+-- url     : https://prove2.me/theorems/48184260-1349-578b-ab5f-d9ecf5fc54fa
+-- title:
+--   Split Cells: mul Vec inv
+-- statement:
+--   The Split Cells construction uses the mul Vec inv property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/AffineChartOfLeftInverseMatrix.lean#L28-L31
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/AffineChartOfLeftInverseMatrix.lean#L28-L31
+
+import Mathlib
+import Definitions.hex_30.hex_d3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsCompletedStrictHens
+import Definitions.hex_23.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverCompOfIsClosedImmersion
+import Definitions.hex_0a.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AffineChartOfLeftInverseMatrix
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open MvPolynomial GlobalTheory.ProjSpace
+attribute [local instance] MvPolynomial.gradedAlgebra
+noncomputable section
+open GlobalTheory GlobalTheory.SplitCells
+variable {R : Type} [CommRing R] {N r : ℕ}
+
+theorem GlobalTheory.SplitCells.mulVec_inv {A : Type} [CommRing A] (c : R →+* A) {Q : Matrix (Fin (N + 1)) (Fin (r + 1)) R}
+    {Q' : Matrix (Fin (r + 1)) (Fin (N + 1)) R} (h : Q' * Q = 1) (v : Fin (r + 1) → A) :
+    (Q'.map c).mulVec ((Q.map c).mulVec v) = v := by sorry

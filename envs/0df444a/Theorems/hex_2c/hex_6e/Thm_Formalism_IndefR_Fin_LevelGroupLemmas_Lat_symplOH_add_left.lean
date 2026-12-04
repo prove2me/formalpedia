@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_6e.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_symplOH_add_left
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.symplOH_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:26:11.165293+00:00
 -- url     : https://prove2.me/theorems/2c6e85df-304b-594c-9014-525e6c2cbfb3

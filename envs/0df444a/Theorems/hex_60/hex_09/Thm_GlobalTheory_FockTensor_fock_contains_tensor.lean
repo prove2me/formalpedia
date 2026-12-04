@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_09.Thm_GlobalTheory_FockTensor_fock_contains_tensor
 -- name    : GlobalTheory.FockTensor.fock_contains_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:05:59.103696+00:00
 -- url     : https://prove2.me/theorems/60099165-a4e9-5a36-a1e8-2ede65b9aedc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c4.Thm_GlobalTheory_MuConj_valuation_up
 -- name    : GlobalTheory.MuConj.valuation_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:16.385868+00:00
 -- url     : https://prove2.me/theorems/bac401df-733a-53be-bf29-ba023dc140b5

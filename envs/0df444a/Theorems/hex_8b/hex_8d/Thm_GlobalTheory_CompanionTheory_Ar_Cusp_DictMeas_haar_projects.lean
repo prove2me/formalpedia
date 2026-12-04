@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_DictMeas_haar_projects
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.DictMeas.haar_projects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:15:10.323995+00:00
 -- url     : https://prove2.me/theorems/8b8dc6fd-1412-5c36-a033-cd6e87d3ecc8

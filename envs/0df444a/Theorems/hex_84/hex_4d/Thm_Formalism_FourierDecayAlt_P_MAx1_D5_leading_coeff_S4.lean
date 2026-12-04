@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4d.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_leading_coeff_S4
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.leading_coeff_S4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:55:03.855478+00:00
 -- url     : https://prove2.me/theorems/844dd509-5181-5613-a411-c8ee7abaff24

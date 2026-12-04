@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3d.Thm_GlobalTheory_AbLaw_finite_cechLB_homology
 -- name    : GlobalTheory.AbLaw.finite_cechLB_homology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:22:59.791828+00:00
 -- url     : https://prove2.me/theorems/483dfe86-15b8-4c46-bce7-ec99c2716d3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_29.Thm_GlobalTheory_CM_ellPull_exists_oAct
 -- name    : GlobalTheory.CM.ellPull_exists_oAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:10:34.363661+00:00
 -- url     : https://prove2.me/theorems/9f2948b4-769b-59bb-957e-243d985bc937

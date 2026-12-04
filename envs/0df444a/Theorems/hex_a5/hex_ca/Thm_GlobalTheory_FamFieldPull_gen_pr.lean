@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ca.Thm_GlobalTheory_FamFieldPull_gen_pr
 -- name    : GlobalTheory.FamFieldPull.gen_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:58.199428+00:00
 -- url     : https://prove2.me/theorems/a5ca286b-e26e-5f92-ab0d-ba4721307c54

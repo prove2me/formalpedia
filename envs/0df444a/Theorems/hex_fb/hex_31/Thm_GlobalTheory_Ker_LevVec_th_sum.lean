@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_31.Thm_GlobalTheory_Ker_LevVec_th_sum
 -- name    : GlobalTheory.Ker.LevVec.th_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:28:13.501597+00:00
 -- url     : https://prove2.me/theorems/fb3150cf-d99c-5008-8ea7-7aae531cd61e

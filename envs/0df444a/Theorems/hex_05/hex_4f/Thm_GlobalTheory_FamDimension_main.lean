@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4f.Thm_GlobalTheory_FamDimension_main
 -- name    : GlobalTheory.FamDimension.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:45:30.95015+00:00
 -- url     : https://prove2.me/theorems/054f550e-cb24-542a-be30-cbd31d53eb9e

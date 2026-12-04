@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c5.Thm_GlobalTheory_FinWeilO_IsLatRep_cont
 -- name    : GlobalTheory.FinWeilO.IsLatRep.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:35:57.825869+00:00
 -- url     : https://prove2.me/theorems/b0c5ad0a-b0cd-50d8-b48e-9c4891d9efc9

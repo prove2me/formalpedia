@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ef.Thm_GroundTheory_Automorphic_GJGlobal_Modulus_map_vecMul_adeleMeasurePi
 -- name    : GroundTheory.Automorphic.GJGlobal.Modulus.map_vecMul_adeleMeasurePi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:32:41.367619+00:00
 -- url     : https://prove2.me/theorems/81ef9b63-173f-5fb9-8002-275e09c72971

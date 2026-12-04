@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_36.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_DegreesQ_equiv_model_ff7b7c46bbe0
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_DegreesQ_equiv_model_ff7b7c46bbe0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T13:45:47.460446+00:00
 -- url     : https://prove2.me/theorems/7c368fc8-ce09-4181-bb25-5e3835423ca2

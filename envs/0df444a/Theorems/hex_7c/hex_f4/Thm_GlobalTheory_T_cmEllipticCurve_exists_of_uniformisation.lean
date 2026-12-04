@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f4.Thm_GlobalTheory_T_cmEllipticCurve_exists_of_uniformisation
 -- name    : GlobalTheory.T.cmEllipticCurve_exists_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:19:26.639872+00:00
 -- url     : https://prove2.me/theorems/7cf41a24-af6e-54b2-ae03-3b83e0febbc5

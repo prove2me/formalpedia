@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_50.Thm_P2M_GlobalTheory_CompanionTheory_DegPairingProof_clause__e13eeb0186b3
 -- name    : P2M_GlobalTheory_CompanionTheory_DegPairingProof_clause__e13eeb0186b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:07:44.36723+00:00
 -- url     : https://prove2.me/theorems/ab50fcf2-0c67-533c-a01a-6b7caa019d01

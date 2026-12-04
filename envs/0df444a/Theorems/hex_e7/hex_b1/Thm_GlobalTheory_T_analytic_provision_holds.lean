@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b1.Thm_GlobalTheory_T_analytic_provision_holds
 -- name    : GlobalTheory.T.analytic_provision_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:21:01.386034+00:00
 -- url     : https://prove2.me/theorems/e7b17600-4517-5b0e-a7c9-faac10e09e15

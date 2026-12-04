@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_59.Thm_GlobalTheory_LevCover_levelCover_field
 -- name    : GlobalTheory.LevCover.levelCover_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:34:15.920304+00:00
 -- url     : https://prove2.me/theorems/be59167a-dd2a-43ab-a768-7da76d410ea5

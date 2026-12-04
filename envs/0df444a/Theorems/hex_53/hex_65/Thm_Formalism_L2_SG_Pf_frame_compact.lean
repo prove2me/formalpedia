@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_65.Thm_Formalism_L2_SG_Pf_frame_compact
 -- name    : Formalism.L2.SG.Pf.frame_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:59.013147+00:00
 -- url     : https://prove2.me/theorems/53651354-d163-5ef4-a30b-30d71896da6b

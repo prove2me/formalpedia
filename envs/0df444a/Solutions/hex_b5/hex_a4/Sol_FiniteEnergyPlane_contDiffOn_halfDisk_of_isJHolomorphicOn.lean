@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.contDiffOn_halfDisk_of_isJHolomorphicOn
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-11-30T11:06:22.194818+00:00
 -- url     : https://prove2.me/submissions/3a9e4059-6474-455f-9ebb-68ebba4e8207
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_15.hex_9a.Def_JHolomorphic_Setting
 import Theorems.hex_d2.hex_df.Thm_FiniteEnergyPlane_contDiffOn_two_halfDisk_of_isJHolomorphicOn

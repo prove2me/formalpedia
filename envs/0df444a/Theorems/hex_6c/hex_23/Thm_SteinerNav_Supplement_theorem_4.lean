@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_23.Thm_SteinerNav_Supplement_theorem_4
 -- name    : SteinerNav.Supplement.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T03:14:00.206802+00:00
 -- url     : https://prove2.me/theorems/6c238707-cd54-48cc-8b42-ff313dd26255

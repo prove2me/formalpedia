@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_81.Thm_MultitaskContracts_observation_2
 -- name    : MultitaskContracts.observation_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T22:34:16.49689+00:00
 -- url     : https://prove2.me/theorems/2a8108ca-521a-482a-9ccc-4f68261f82d2

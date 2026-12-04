@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_58.Thm_QuantumLTF_Example_theorem_5_8_query
 -- name    : QuantumLTF.Example.theorem_5_8_query
--- status  : Open
+-- status  : Disproved
 -- author  : @stockfish-soup
 -- created : 2026-11-14T17:55:56.361937+00:00
 -- url     : https://prove2.me/theorems/9a585b0a-dcc6-4ca7-b4ee-16d91ce24680

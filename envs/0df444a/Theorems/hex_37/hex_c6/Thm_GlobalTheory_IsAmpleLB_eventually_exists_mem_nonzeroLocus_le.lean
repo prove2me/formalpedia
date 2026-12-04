@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c6.Thm_GlobalTheory_IsAmpleLB_eventually_exists_mem_nonzeroLocus_le
 -- name    : GlobalTheory.IsAmpleLB.eventually_exists_mem_nonzeroLocus_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:59:55.693124+00:00
 -- url     : https://prove2.me/theorems/37c6a4e8-2b26-5a43-ac38-5eb96cc6c429

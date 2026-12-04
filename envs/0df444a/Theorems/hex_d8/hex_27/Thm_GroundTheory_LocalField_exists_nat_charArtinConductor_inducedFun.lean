@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_27.Thm_GroundTheory_LocalField_exists_nat_charArtinConductor_inducedFun
 -- name    : GroundTheory.LocalField.exists_nat_charArtinConductor_inducedFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:00:49.80151+00:00
 -- url     : https://prove2.me/theorems/d82744cc-73fd-50d1-8b6d-f7e27e9c9237

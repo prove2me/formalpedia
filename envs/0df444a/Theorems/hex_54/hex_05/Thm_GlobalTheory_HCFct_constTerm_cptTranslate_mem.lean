@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_05.Thm_GlobalTheory_HCFct_constTerm_cptTranslate_mem
 -- name    : GlobalTheory.HCFct.constTerm_cptTranslate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:04.926496+00:00
 -- url     : https://prove2.me/theorems/540501a9-f3a0-5e73-b70a-babde0ffb416

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e4.Thm_GlobalTheory_ProjCoh_chi_sheafO
 -- name    : GlobalTheory.ProjCoh.chi_sheafO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:12:24.299649+00:00
 -- url     : https://prove2.me/theorems/95e4e828-3cfa-5c31-bbc3-176832eccb0f

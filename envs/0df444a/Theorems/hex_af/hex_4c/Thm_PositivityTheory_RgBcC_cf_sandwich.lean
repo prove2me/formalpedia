@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4c.Thm_PositivityTheory_RgBcC_cf_sandwich
 -- name    : PositivityTheory.RgBcC.cf_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:08:09.254526+00:00
 -- url     : https://prove2.me/theorems/af4c0adf-0641-5bc7-9542-44269086e6a8

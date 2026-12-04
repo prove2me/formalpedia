@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d1.Thm_Formalism_FourierDecayAlt_P5_HerD_norm_pairAt_leI
 -- name    : Formalism.FourierDecayAlt.P5.HerD.norm_pairAt_leI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:04:07.618408+00:00
 -- url     : https://prove2.me/theorems/97d13f8d-70ef-5391-9255-f1280457c385

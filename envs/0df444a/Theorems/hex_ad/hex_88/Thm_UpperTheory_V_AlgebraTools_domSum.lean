@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_88.Thm_UpperTheory_V_AlgebraTools_domSum
 -- name    : UpperTheory.V.AlgebraTools.domSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:17:34.677164+00:00
 -- url     : https://prove2.me/theorems/ad88b499-9f74-5a9e-9f6b-cac7b63668df

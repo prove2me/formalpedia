@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a5.Thm_GlobalTheory_InterModel_plane_values
 -- name    : GlobalTheory.InterModel.plane_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:26.751151+00:00
 -- url     : https://prove2.me/theorems/dfa5a76c-a65f-58b1-b03a-fbe909f2e04c

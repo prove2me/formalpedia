@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_an_sum
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.an_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:47.165977+00:00
 -- url     : https://prove2.me/theorems/7046b719-e392-5cec-a778-3392d0099bdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bd.Thm_Formalism_L2_SG_PoincareInHH_Cut_GU_zs_mL
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.GU.zs_mL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:04.845953+00:00
 -- url     : https://prove2.me/theorems/16bd98b7-23a5-5ca1-9872-d8d02c911f15

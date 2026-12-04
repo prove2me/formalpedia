@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_69.Thm_Kyprianou_Ch07_ruinProbabilityRegularlyVarying
 -- name    : Kyprianou.Ch07.ruinProbabilityRegularlyVarying
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:23:11.65935+00:00
 -- url     : https://prove2.me/theorems/d169c719-1e1a-4f89-a269-236b3da1f113

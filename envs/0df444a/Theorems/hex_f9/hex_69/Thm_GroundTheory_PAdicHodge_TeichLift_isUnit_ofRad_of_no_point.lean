@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_69.Thm_GroundTheory_PAdicHodge_TeichLift_isUnit_ofRad_of_no_point
 -- name    : GroundTheory.PAdicHodge.TeichLift.isUnit_ofRad_of_no_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:47:25.938466+00:00
 -- url     : https://prove2.me/theorems/f9699fd5-7221-566a-91fa-e6c0a93fe8f9

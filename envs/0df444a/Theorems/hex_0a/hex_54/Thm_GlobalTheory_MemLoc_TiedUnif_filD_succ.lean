@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_54.Thm_GlobalTheory_MemLoc_TiedUnif_filD_succ
 -- name    : GlobalTheory.MemLoc.TiedUnif.filD_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:49.704163+00:00
 -- url     : https://prove2.me/theorems/0a54048a-435d-58f3-87cf-4d0194a8e74b

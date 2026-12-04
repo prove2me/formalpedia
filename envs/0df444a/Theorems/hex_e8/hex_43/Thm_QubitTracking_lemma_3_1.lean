@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_43.Thm_QubitTracking_lemma_3_1
 -- name    : QubitTracking.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-11T08:34:16.779112+00:00
 -- url     : https://prove2.me/theorems/e843185e-cbf4-48c9-8df4-fb8606822850

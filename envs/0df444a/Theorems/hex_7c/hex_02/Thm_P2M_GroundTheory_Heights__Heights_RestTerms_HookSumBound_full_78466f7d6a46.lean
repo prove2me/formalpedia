@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_02.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_HookSumBound_full_78466f7d6a46
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_HookSumBound_full_78466f7d6a46
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:12:25.710021+00:00
 -- url     : https://prove2.me/theorems/7c02c802-fa42-453b-b2d9-736ac78e24d9

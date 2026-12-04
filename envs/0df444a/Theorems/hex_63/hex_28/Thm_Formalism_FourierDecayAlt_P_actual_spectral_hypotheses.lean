@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_28.Thm_Formalism_FourierDecayAlt_P_actual_spectral_hypotheses
 -- name    : Formalism.FourierDecayAlt.P.actual_spectral_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:11:32.555907+00:00
 -- url     : https://prove2.me/theorems/63280ee4-597c-5ec3-8fac-a8cf55a39cd3

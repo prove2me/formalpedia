@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0f.Thm_CompanionTheory_RgFd_kNull_of
 -- name    : CompanionTheory.RgFd.kNull_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T16:01:58.403021+00:00
 -- url     : https://prove2.me/theorems/720f0ec8-a833-5bc8-a451-4b4011471f31

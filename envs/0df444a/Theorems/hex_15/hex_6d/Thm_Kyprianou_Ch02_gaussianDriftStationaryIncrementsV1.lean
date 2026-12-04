@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6d.Thm_Kyprianou_Ch02_gaussianDriftStationaryIncrementsV1
 -- name    : Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T22:13:53.451798+00:00
 -- url     : https://prove2.me/theorems/156d4386-a855-4507-ba52-c0ca376a2411

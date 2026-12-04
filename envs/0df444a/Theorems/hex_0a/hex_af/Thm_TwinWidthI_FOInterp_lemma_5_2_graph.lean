@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_af.Thm_TwinWidthI_FOInterp_lemma_5_2_graph
 -- name    : TwinWidthI.FOInterp.lemma_5_2_graph
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:45:15.355298+00:00
 -- url     : https://prove2.me/theorems/0aafe0f9-cdbb-4d60-8b65-e0a00429bd51

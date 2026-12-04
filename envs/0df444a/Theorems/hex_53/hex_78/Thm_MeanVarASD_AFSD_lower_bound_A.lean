@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_78.Thm_MeanVarASD_AFSD_lower_bound_A
 -- name    : MeanVarASD.AFSD.lower_bound_A
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:20:52.183094+00:00
 -- url     : https://prove2.me/theorems/5378c77d-2919-4754-ad50-d460c49ca9da

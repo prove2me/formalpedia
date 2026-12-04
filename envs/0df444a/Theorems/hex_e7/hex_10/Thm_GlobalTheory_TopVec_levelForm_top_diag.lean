@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_10.Thm_GlobalTheory_TopVec_levelForm_top_diag
 -- name    : GlobalTheory.TopVec.levelForm_top_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:23:21.793447+00:00
 -- url     : https://prove2.me/theorems/e710a233-d9cd-5302-8f1a-78e713c4e784

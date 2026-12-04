@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_89.Thm_GlobalTheory_CompanionTheory_ExpandKer_coeff_mem
 -- name    : GlobalTheory.CompanionTheory.ExpandKer.coeff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:29:38.534141+00:00
 -- url     : https://prove2.me/theorems/8689a2b0-eee2-50a3-a51a-1940ab899fbd

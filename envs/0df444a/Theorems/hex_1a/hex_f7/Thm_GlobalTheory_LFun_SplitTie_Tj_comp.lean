@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f7.Thm_GlobalTheory_LFun_SplitTie_Tj_comp
 -- name    : GlobalTheory.LFun.SplitTie.Tj_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:02:16.483045+00:00
 -- url     : https://prove2.me/theorems/1af79fa5-ec9e-59f3-919e-c440519a55eb

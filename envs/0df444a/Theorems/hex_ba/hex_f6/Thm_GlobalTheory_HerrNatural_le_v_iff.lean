@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f6.Thm_GlobalTheory_HerrNatural_le_v_iff
 -- name    : GlobalTheory.HerrNatural.le_v_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T18:51:21.909692+00:00
 -- url     : https://prove2.me/theorems/baf66d2f-0c29-5ae7-ba85-299bee987ab8

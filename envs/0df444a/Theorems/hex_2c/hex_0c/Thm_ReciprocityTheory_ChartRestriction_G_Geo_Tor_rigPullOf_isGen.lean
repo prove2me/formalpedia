@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0c.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_rigPullOf_isGen
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.rigPullOf_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:20:27.213047+00:00
 -- url     : https://prove2.me/theorems/2c0c4b52-8b4f-4800-b946-8308bfd5f4ac

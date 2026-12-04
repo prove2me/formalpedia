@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_13.Thm_GlobalTheory_existsUnique_thetaChar_of_unif
 -- name    : GlobalTheory.existsUnique_thetaChar_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:36:16.234809+00:00
 -- url     : https://prove2.me/theorems/e513caaf-5ff5-5317-b64c-b96dea9e69e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_40.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_annEval__Ann_aabbe0962dd7
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_annEval__Ann_aabbe0962dd7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:46:02.002215+00:00
 -- url     : https://prove2.me/theorems/4840b0e1-faf7-5fc6-a7c3-489cdfdbaec4

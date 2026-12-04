@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8c.Thm_Formalism_L2_Col_rlt_continuous_sig
 -- name    : Formalism.L2.Col.rlt_continuous_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:55.21233+00:00
 -- url     : https://prove2.me/theorems/918c52d3-68e6-5616-93be-b500bd40701f

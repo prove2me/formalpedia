@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e1.Thm_GroundTheory_Global_tsum_algebraMap_eq_tsum_adelicFourier
 -- name    : GroundTheory.Global.tsum_algebraMap_eq_tsum_adelicFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:47:46.412056+00:00
 -- url     : https://prove2.me/theorems/3ee1bb58-1adf-50e7-94cb-8537a6e2667c

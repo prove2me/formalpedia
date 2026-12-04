@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_55.Thm_GlobalTheory_abMulN_holds
 -- name    : GlobalTheory.abMulN_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:10:36.514072+00:00
 -- url     : https://prove2.me/theorems/95553385-a35e-5ac9-b50f-c81c7d1187b7

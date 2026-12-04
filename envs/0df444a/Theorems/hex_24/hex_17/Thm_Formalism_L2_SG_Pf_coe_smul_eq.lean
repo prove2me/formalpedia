@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_17.Thm_Formalism_L2_SG_Pf_coe_smul_eq
 -- name    : Formalism.L2.SG.Pf.coe_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:17.940357+00:00
 -- url     : https://prove2.me/theorems/2417c5c7-8de0-5954-bd3a-062ac805c1dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2e.Thm_Formalism_L2_SG_PoincareInHH_Cut_GU_xu_e
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.GU.xu_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:33.845437+00:00
 -- url     : https://prove2.me/theorems/722e1a18-443d-58fd-85df-04bab1adbeea

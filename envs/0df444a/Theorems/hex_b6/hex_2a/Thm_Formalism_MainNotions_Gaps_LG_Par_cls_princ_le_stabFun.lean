@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2a.Thm_Formalism_MainNotions_Gaps_LG_Par_cls_princ_le_stabFun
 -- name    : Formalism.MainNotions.Gaps.LG.Par.cls_princ_le_stabFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:41:06.426321+00:00
 -- url     : https://prove2.me/theorems/b62a177e-1c67-53d7-9384-8213f251c5d6

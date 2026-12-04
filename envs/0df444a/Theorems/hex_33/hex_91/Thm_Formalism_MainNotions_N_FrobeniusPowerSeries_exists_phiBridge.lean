@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_91.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_exists_phiBridge
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.exists_phiBridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:40:34.335633+00:00
 -- url     : https://prove2.me/theorems/3391101b-02ea-5c47-85ce-d26e2cbcef5a

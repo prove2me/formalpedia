@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3e.Thm_GlobalTheory_CompanionTheory_ExpandKer_inner_step
 -- name    : GlobalTheory.CompanionTheory.ExpandKer.inner_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:29:36.214069+00:00
 -- url     : https://prove2.me/theorems/e73edefd-8015-576e-bf36-50dce0cd738d

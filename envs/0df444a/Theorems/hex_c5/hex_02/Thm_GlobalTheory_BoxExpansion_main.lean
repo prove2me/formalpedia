@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_02.Thm_GlobalTheory_BoxExpansion_main
 -- name    : GlobalTheory.BoxExpansion.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:45:29.625517+00:00
 -- url     : https://prove2.me/theorems/c502bec9-98a8-514e-8711-0fe4ed2b34b1

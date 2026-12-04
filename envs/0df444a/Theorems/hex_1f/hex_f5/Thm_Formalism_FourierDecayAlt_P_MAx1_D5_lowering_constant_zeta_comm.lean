@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f5.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_lowering_constant_zeta_comm
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.lowering_constant_zeta_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:18.912514+00:00
 -- url     : https://prove2.me/theorems/1ff5e4b2-7325-5737-b92f-cdf5be66e061

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1e.Thm_GlobalTheory_MemLoc_PhiInj_phiA_injective
 -- name    : GlobalTheory.MemLoc.PhiInj.phiA_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:29:42.042168+00:00
 -- url     : https://prove2.me/theorems/471eca98-1f09-5b50-9a5d-2735739f7f81

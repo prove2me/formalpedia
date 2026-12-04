@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_82.Thm_Formalism_MainNotions_G_sizeDataLat_ev
 -- name    : Formalism.MainNotions.G.sizeDataLat_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:25:00.987924+00:00
 -- url     : https://prove2.me/theorems/d0822a4c-710e-5977-bbcb-497eb33f2e46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d4.Thm_GlobalTheory_KronAssembly_kronHolPsi_of
 -- name    : GlobalTheory.KronAssembly.kronHolPsi_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:20:36.051298+00:00
 -- url     : https://prove2.me/theorems/fed4aa18-766c-5538-bf3c-d08176da8d24

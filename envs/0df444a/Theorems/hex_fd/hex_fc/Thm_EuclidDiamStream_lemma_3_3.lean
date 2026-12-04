@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_fc.Thm_EuclidDiamStream_lemma_3_3
 -- name    : EuclidDiamStream.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:59:01.577229+00:00
 -- url     : https://prove2.me/theorems/fdfc80f9-07aa-46fa-ade9-bc5786674608

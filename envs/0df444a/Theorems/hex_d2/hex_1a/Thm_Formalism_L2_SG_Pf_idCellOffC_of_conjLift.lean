@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1a.Thm_Formalism_L2_SG_Pf_idCellOffC_of_conjLift
 -- name    : Formalism.L2.SG.Pf.idCellOffC_of_conjLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:12.104402+00:00
 -- url     : https://prove2.me/theorems/d21a3ddf-c47d-5dd9-9523-8435cc0e3b97

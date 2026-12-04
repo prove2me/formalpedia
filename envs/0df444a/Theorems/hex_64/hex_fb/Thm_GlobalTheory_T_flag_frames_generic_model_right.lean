@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fb.Thm_GlobalTheory_T_flag_frames_generic_model_right
 -- name    : GlobalTheory.T.flag_frames_generic_model_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T18:37:35.278479+00:00
 -- url     : https://prove2.me/theorems/64fb633b-d661-4bd9-8ebb-050e5d5c2f46

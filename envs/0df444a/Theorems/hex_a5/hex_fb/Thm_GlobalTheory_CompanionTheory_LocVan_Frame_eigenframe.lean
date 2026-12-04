@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fb.Thm_GlobalTheory_CompanionTheory_LocVan_Frame_eigenframe
 -- name    : GlobalTheory.CompanionTheory.LocVan.Frame.eigenframe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:02:59.274279+00:00
 -- url     : https://prove2.me/theorems/a5fb7432-51fe-55d3-96ac-d376ffa2f946

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f8.Thm_GlobalTheory_T_exists_splitTorus_kernel_genericFibre
 -- name    : GlobalTheory.T.exists_splitTorus_kernel_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:33:21.976806+00:00
 -- url     : https://prove2.me/theorems/99f81f29-c5a2-5281-b13a-03ed6cca36d4

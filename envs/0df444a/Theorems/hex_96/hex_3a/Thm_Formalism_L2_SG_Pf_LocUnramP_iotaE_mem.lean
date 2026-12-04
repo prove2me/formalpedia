@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3a.Thm_Formalism_L2_SG_Pf_LocUnramP_iotaE_mem
 -- name    : Formalism.L2.SG.Pf.LocUnramP.iotaE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:53.282429+00:00
 -- url     : https://prove2.me/theorems/963ac7c4-69a2-5959-a299-7f5d0bcbb915

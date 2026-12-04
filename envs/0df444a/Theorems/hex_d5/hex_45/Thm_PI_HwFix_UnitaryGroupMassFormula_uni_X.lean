@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_45.Thm_PI_HwFix_UnitaryGroupMassFormula_uni_X
 -- name    : PI.HwFix.UnitaryGroupMassFormula.uni_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:38:18.033297+00:00
 -- url     : https://prove2.me/theorems/d5451c2e-bd86-49bd-a58f-98b3850665a9

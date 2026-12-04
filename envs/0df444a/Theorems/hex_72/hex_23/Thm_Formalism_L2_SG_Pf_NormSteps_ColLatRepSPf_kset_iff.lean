@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_23.Thm_Formalism_L2_SG_Pf_NormSteps_ColLatRepSPf_kset_iff
 -- name    : Formalism.L2.SG.Pf.NormSteps.ColLatRepSPf.kset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:09.540737+00:00
 -- url     : https://prove2.me/theorems/7223d806-ee73-5658-929f-ce14a7e5cc31

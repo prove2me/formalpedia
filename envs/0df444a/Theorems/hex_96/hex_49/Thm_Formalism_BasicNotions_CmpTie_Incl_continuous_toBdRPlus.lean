@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_49.Thm_Formalism_BasicNotions_CmpTie_Incl_continuous_toBdRPlus
 -- name    : Formalism.BasicNotions.CmpTie.Incl.continuous_toBdRPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:55.918363+00:00
 -- url     : https://prove2.me/theorems/9649a9e3-fc39-5361-988c-f56b31e417a9

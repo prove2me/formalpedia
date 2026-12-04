@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2d.Thm_GlobalTheory_CompanionTheory_AltForm_In_zsmul
 -- name    : GlobalTheory.CompanionTheory.AltForm.In.zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:24:35.336135+00:00
 -- url     : https://prove2.me/theorems/bf2d565b-4add-5a0c-9531-a91aab8f9c4c

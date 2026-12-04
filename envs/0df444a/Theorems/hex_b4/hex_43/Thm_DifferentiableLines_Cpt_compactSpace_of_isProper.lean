@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_43.Thm_DifferentiableLines_Cpt_compactSpace_of_isProper
 -- name    : DifferentiableLines.Cpt.compactSpace_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:15:46.657254+00:00
 -- url     : https://prove2.me/theorems/b4432b02-3684-56f2-adb5-b5d0471e3922

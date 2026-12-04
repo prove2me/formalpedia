@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e8.Thm_GlobalTheory_FullSpread_fullObj_of_genericFibre
 -- name    : GlobalTheory.FullSpread.fullObj_of_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:46.181665+00:00
 -- url     : https://prove2.me/theorems/d6e80d1b-00c4-5083-8cfe-ad7889030eb4

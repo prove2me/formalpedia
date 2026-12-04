@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8e.Thm_GlobalTheory_CompanionTheory_PerfFil_mem_filtration_of_prime_pow_mul_mem
 -- name    : GlobalTheory.CompanionTheory.PerfFil.mem_filtration_of_prime_pow_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:08:24.531769+00:00
 -- url     : https://prove2.me/theorems/768e6ebd-0142-5a73-a53f-94ab49d81cba

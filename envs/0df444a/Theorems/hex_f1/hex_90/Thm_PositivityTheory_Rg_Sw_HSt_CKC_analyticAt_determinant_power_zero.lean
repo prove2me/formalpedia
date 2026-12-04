@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_90.Thm_PositivityTheory_Rg_Sw_HSt_CKC_analyticAt_determinant_power_zero
 -- name    : PositivityTheory.Rg.Sw.HSt.CKC.analyticAt_determinant_power_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:28:43.631362+00:00
 -- url     : https://prove2.me/theorems/f1901aec-add5-5437-831e-50ebc8bf9148

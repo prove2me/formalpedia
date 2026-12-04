@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_28.Thm_GlobalTheory_CoordSep_IsThetaFam_exists_unit
 -- name    : GlobalTheory.CoordSep.IsThetaFam.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:01:06.040599+00:00
 -- url     : https://prove2.me/theorems/35286c02-79fa-5c88-b6d5-6fa6359fd7cb

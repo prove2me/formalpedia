@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f6.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_support_row_weight_le
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_support_row_weight_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:44:58.639622+00:00
 -- url     : https://prove2.me/theorems/caf6ea2e-06bb-5b76-b44e-a547e2e117c6

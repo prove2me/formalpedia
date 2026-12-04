@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_93.Thm_GlobalTheory_DoublingPos_main_gen
 -- name    : GlobalTheory.DoublingPos.main_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:05:31.248132+00:00
 -- url     : https://prove2.me/theorems/45936a53-f076-5a43-aa6b-b5148652ae90

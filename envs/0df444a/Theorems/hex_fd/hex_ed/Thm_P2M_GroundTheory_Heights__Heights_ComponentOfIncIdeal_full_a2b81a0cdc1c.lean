@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ed.Thm_P2M_GroundTheory_Heights__Heights_ComponentOfIncIdeal_full_a2b81a0cdc1c
 -- name    : P2M_GroundTheory_Heights__Heights_ComponentOfIncIdeal_full_a2b81a0cdc1c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:32:51.465652+00:00
 -- url     : https://prove2.me/theorems/fded4f1f-ec7f-5ba3-8f13-adff7fd719d4

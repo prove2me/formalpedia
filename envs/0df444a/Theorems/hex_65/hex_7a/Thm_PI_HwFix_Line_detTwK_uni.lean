@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7a.Thm_PI_HwFix_Line_detTwK_uni
 -- name    : PI.HwFix.Line.detTwK_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:52:59.357542+00:00
 -- url     : https://prove2.me/theorems/657a28da-292d-4d15-963e-157b542abb43

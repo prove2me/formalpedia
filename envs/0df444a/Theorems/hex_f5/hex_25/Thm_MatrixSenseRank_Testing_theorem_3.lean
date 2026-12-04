@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_25.Thm_MatrixSenseRank_Testing_theorem_3
 -- name    : MatrixSenseRank.Testing.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T13:48:09.103197+00:00
 -- url     : https://prove2.me/theorems/f52551b5-57ae-4956-9c91-7490b1ab674d

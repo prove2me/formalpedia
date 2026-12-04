@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_d0.Thm_GlobalTheory_CompanionTheory_SW_GBall_pi_scale
 -- name    : GlobalTheory.CompanionTheory.SW.GBall.pi_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:42:45.825223+00:00
 -- url     : https://prove2.me/theorems/64d0687c-64b4-43f4-834c-3a735793a258

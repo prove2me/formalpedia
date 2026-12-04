@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c8.Thm_PositivityTheory_RgBcC_Cxa_eq_zero_of_trace
 -- name    : PositivityTheory.RgBcC.Cxa.eq_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:06:06.908833+00:00
 -- url     : https://prove2.me/theorems/14c85020-a9e2-5670-bf16-ac0da3863c57

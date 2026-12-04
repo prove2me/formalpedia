@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5f.Thm_GlobalTheory_SplitPlace_smul_mem
 -- name    : GlobalTheory.SplitPlace.smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:50:39.154191+00:00
 -- url     : https://prove2.me/theorems/d85f4352-f5e9-50fc-9983-6f1c2a71a53a

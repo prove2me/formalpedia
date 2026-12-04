@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d2.Thm_GlobalTheory_KeyGeneric_finZ_of_generic
 -- name    : GlobalTheory.KeyGeneric.finZ_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:43.461912+00:00
 -- url     : https://prove2.me/theorems/86d28782-73a3-512f-a7ad-95e4d542f9c7

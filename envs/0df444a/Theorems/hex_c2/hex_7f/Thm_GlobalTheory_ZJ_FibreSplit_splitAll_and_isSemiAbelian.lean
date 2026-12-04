@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7f.Thm_GlobalTheory_ZJ_FibreSplit_splitAll_and_isSemiAbelian
 -- name    : GlobalTheory.ZJ.FibreSplit.splitAll_and_isSemiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:59:44.702889+00:00
 -- url     : https://prove2.me/theorems/c27ffba6-f3d1-5bdb-8281-de176a101b5a

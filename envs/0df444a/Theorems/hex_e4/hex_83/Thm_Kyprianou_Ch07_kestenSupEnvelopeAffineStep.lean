@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_83.Thm_Kyprianou_Ch07_kestenSupEnvelopeAffineStep
 -- name    : Kyprianou.Ch07.kestenSupEnvelopeAffineStep
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T23:35:31.810219+00:00
 -- url     : https://prove2.me/theorems/e483bfae-6402-48af-a1b2-f8b44e12451c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gauge_kappa_line_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_kappa_line_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:12:25.147559+00:00
 -- url     : https://prove2.me/theorems/e59e0ff8-6b3f-53dd-958f-ac04ba8ec5bc

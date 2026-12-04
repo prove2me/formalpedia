@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_09.Thm_GlobalTheory_PrimScale_cont_prim_scale
 -- name    : GlobalTheory.PrimScale.cont_prim_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:16:19.926424+00:00
 -- url     : https://prove2.me/theorems/6f0948dd-8680-5012-b470-209783e5515d

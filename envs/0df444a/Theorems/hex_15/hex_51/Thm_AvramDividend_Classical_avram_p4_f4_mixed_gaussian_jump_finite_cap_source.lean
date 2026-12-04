@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_51.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_finite_cap_source
 -- name    : AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_finite_cap_source
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T00:32:51.198668+00:00
 -- url     : https://prove2.me/theorems/15515a32-bba9-40d7-9cee-11b9cdb0d5f6

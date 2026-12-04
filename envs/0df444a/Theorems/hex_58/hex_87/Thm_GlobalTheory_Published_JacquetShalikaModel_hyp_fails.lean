@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_87.Thm_GlobalTheory_Published_JacquetShalikaModel_hyp_fails
 -- name    : GlobalTheory.Published.JacquetShalikaModel.hyp_fails
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:58:21.097166+00:00
 -- url     : https://prove2.me/theorems/58873c99-19b8-5656-8bb7-6af95f0796d1

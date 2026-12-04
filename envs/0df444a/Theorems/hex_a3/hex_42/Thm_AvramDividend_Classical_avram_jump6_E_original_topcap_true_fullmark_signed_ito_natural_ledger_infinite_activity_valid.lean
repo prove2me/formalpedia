@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_42.Thm_AvramDividend_Classical_avram_jump6_E_original_topcap_true_fullmark_signed_ito_natural_ledger_infinite_activity_valid
 -- name    : AvramDividend.Classical.avram_jump6_E_original_topcap_true_fullmark_signed_ito_natural_ledger_infinite_activity_valid
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-18T22:32:12.692426+00:00
 -- url     : https://prove2.me/theorems/a3423238-69e6-4896-93e1-190173848b0e

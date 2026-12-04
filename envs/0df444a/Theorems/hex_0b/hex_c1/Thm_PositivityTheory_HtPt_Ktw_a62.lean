@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c1.Thm_PositivityTheory_HtPt_Ktw_a62
 -- name    : PositivityTheory.HtPt.Ktw.a62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:02:35.967297+00:00
 -- url     : https://prove2.me/theorems/0bc180ac-815a-5d49-950a-5646d6e53d1a

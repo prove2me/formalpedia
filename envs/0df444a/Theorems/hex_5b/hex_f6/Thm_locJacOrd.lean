@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f6.Thm_locJacOrd
 -- name    : locJacOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:46:20.325225+00:00
 -- url     : https://prove2.me/theorems/5bf6e570-b898-4624-9449-cc78a17b5dab

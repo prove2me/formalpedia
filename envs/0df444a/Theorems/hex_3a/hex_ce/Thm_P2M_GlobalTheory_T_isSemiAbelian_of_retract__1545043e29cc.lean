@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ce.Thm_P2M_GlobalTheory_T_isSemiAbelian_of_retract__1545043e29cc
 -- name    : P2M_GlobalTheory_T_isSemiAbelian_of_retract__1545043e29cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:14:55.878081+00:00
 -- url     : https://prove2.me/theorems/3ace568c-959f-5078-bf0f-4e40ebf1450a

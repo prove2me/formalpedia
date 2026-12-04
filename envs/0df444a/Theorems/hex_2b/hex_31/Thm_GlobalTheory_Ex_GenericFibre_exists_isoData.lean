@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_31.Thm_GlobalTheory_Ex_GenericFibre_exists_isoData
 -- name    : GlobalTheory.Ex.GenericFibre.exists_isoData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:08:20.815809+00:00
 -- url     : https://prove2.me/theorems/2b317041-098a-53e9-9e89-183d806c0a5c

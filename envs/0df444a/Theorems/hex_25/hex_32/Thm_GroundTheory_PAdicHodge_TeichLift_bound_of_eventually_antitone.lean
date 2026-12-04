@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_32.Thm_GroundTheory_PAdicHodge_TeichLift_bound_of_eventually_antitone
 -- name    : GroundTheory.PAdicHodge.TeichLift.bound_of_eventually_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T06:49:22.89396+00:00
 -- url     : https://prove2.me/theorems/2532dde8-ec30-59eb-8010-b9bf531b5579

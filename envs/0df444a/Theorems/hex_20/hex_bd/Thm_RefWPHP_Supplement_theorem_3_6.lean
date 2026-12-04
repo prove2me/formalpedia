@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bd.Thm_RefWPHP_Supplement_theorem_3_6
 -- name    : RefWPHP.Supplement.theorem_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-15T22:26:19.665804+00:00
 -- url     : https://prove2.me/theorems/20bd6a2f-5219-4bcd-8f72-697fc16caea7

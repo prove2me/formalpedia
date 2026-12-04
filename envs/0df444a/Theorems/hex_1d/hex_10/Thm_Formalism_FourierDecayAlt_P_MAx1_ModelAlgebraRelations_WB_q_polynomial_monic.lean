@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_10.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_WB_q_polynomial_monic
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.WB.q_polynomial_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:55:00.205779+00:00
 -- url     : https://prove2.me/theorems/1d10c2ee-29f2-537e-a12d-4fdd320b3f6f

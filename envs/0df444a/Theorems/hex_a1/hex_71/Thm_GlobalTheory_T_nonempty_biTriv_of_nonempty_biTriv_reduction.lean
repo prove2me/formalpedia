@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_71.Thm_GlobalTheory_T_nonempty_biTriv_of_nonempty_biTriv_reduction
 -- name    : GlobalTheory.T.nonempty_biTriv_of_nonempty_biTriv_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:48:52.439123+00:00
 -- url     : https://prove2.me/theorems/a171bb0e-3a0b-42c1-94c0-5aa5f821b64f

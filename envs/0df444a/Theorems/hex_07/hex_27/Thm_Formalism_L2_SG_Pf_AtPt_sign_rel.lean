@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_27.Thm_Formalism_L2_SG_Pf_AtPt_sign_rel
 -- name    : Formalism.L2.SG.Pf.AtPt.sign_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:12:54.978776+00:00
 -- url     : https://prove2.me/theorems/0727e462-4ff9-531f-adc7-58e4141ff1a8

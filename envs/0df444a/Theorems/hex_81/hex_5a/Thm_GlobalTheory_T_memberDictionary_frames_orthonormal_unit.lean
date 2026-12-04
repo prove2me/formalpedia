@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_5a.Thm_GlobalTheory_T_memberDictionary_frames_orthonormal_unit
 -- name    : GlobalTheory.T.memberDictionary_frames_orthonormal_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:24.852266+00:00
 -- url     : https://prove2.me/theorems/815ac295-a104-5be7-9818-39faef5b7aeb

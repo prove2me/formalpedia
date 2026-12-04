@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_71.Thm_Formalism_L2_SG_Pf_qForm_isSymm
 -- name    : Formalism.L2.SG.Pf.qForm_isSymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:46.797294+00:00
 -- url     : https://prove2.me/theorems/55712786-deb0-5244-a14c-e5e06d389ffc

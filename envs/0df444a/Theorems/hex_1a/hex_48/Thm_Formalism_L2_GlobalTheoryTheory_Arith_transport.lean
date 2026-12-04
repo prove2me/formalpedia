@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_48.Thm_Formalism_L2_GlobalTheoryTheory_Arith_transport
 -- name    : Formalism.L2.GlobalTheoryTheory.Arith.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:21:49.03317+00:00
 -- url     : https://prove2.me/theorems/1a4897ef-968a-57cf-9423-797b28a103da

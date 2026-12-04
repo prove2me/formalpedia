@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ce.Thm_GlobalTheory_NegDefStab_measure_SFin_negDef
 -- name    : GlobalTheory.NegDefStab.measure_SFin_negDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:57:48.409133+00:00
 -- url     : https://prove2.me/theorems/d6ce0b43-39a2-5e60-a847-03ddf7f844cc

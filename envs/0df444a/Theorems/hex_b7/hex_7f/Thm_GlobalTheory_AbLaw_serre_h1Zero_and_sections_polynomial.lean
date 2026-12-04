@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7f.Thm_GlobalTheory_AbLaw_serre_h1Zero_and_sections_polynomial
 -- name    : GlobalTheory.AbLaw.serre_h1Zero_and_sections_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T10:53:54.243037+00:00
 -- url     : https://prove2.me/theorems/b77ff82d-3d45-4b51-9980-4d6fa851f5e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f0.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchSmallBlockProduct_full_c3bc156ba57e
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchSmallBlockProduct_full_c3bc156ba57e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:17:03.514937+00:00
 -- url     : https://prove2.me/theorems/e7f091d4-e242-46ae-97bd-ff9827a49f33

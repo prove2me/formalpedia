@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_67.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_section_move_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.section_move_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:43:50.239649+00:00
 -- url     : https://prove2.me/theorems/24677aac-ec60-5275-b9c5-7e09132a7b4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_20.Thm_GlobalTheory_StepBoundOneRep_stepBound_of_eigen
 -- name    : GlobalTheory.StepBoundOneRep.stepBound_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:21:29.591783+00:00
 -- url     : https://prove2.me/theorems/c220467b-8624-530d-baed-68e996005cd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_38.Thm_GRH_primitive_dirichlet_grids_outside_both_prefix_tests
 -- name    : GRH.primitive_dirichlet_grids_outside_both_prefix_tests
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-26T16:15:57.520014+00:00
 -- url     : https://prove2.me/theorems/1b3886ba-6475-4979-b196-63418759603e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_70.Thm_GroundTheory_Automorphic_Adele2_finiteAdeleMeasure_idealFiniteAdeles_sq
 -- name    : GroundTheory.Automorphic.Adele2.finiteAdeleMeasure_idealFiniteAdeles_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:41:00.727838+00:00
 -- url     : https://prove2.me/theorems/fb702975-d045-5776-ad91-fc085f9124a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ea.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_nabla_star_commute_z
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.nabla_star_commute_z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:53:55.295449+00:00
 -- url     : https://prove2.me/theorems/3fea7098-6a38-560e-8991-e7484ca1ed5c

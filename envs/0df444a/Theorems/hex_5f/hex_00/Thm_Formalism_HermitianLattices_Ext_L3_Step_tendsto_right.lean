@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_00.Thm_Formalism_HermitianLattices_Ext_L3_Step_tendsto_right
 -- name    : Formalism.HermitianLattices.Ext.L3.Step.tendsto_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T08:14:10.13815+00:00
 -- url     : https://prove2.me/theorems/5f0074e7-773e-531b-98a5-92779bf5e946

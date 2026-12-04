@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_98.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_twist_retract_d79f336d62c9
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_twist_retract_d79f336d62c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T13:49:38.550803+00:00
 -- url     : https://prove2.me/theorems/de98ae41-9419-4888-92d1-11655faa2d82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3d.Thm_P2M_GroundTheory_Heights__Heights_SegreChartProjFinite_proof_48dcd630c989
 -- name    : P2M_GroundTheory_Heights__Heights_SegreChartProjFinite_proof_48dcd630c989
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T17:09:37.542642+00:00
 -- url     : https://prove2.me/theorems/2f3da357-2c7d-51da-abde-718aff0cb634

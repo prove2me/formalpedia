@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_11.Thm_GroundTheory_PAdicHodge_TeichLift_annHi_le_half
 -- name    : GroundTheory.PAdicHodge.TeichLift.annHi_le_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T06:49:33.106448+00:00
 -- url     : https://prove2.me/theorems/cd11be6f-fbfd-5198-abfe-5fc56ef7b0d1

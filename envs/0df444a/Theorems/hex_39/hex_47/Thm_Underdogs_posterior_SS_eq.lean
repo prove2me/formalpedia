@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_47.Thm_Underdogs_posterior_SS_eq
 -- name    : Underdogs.posterior_SS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:53:25.891367+00:00
 -- url     : https://prove2.me/theorems/3947f1bb-0b31-4c7e-ae29-5898d75e4e2b

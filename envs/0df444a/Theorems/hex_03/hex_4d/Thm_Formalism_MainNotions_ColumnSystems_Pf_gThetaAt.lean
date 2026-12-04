@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4d.Thm_Formalism_MainNotions_ColumnSystems_Pf_gThetaAt
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.gThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:06:12.857443+00:00
 -- url     : https://prove2.me/theorems/034df39f-3693-58ba-93db-6e5997f6958b

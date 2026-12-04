@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ca.Thm_GlobalTheory_CompanionTheory_Relay_lowerBound_height_on_boundary
 -- name    : GlobalTheory.CompanionTheory.Relay.lowerBound_height_on_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T16:00:28.823405+00:00
 -- url     : https://prove2.me/theorems/bbcac246-ff3d-5311-9606-caa477ec6166

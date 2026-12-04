@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c3.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_natDegree_q1_polynomial
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.natDegree_q1_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:54:22.931167+00:00
 -- url     : https://prove2.me/theorems/dac3f2c1-25cc-5274-b849-80cb92273517

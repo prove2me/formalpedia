@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e8.Thm_GlobalTheory_Orb_translate_mem_SB
 -- name    : GlobalTheory.Orb.translate_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:46.322051+00:00
 -- url     : https://prove2.me/theorems/9ee81316-82ab-54ea-a650-d94d2540f2b4

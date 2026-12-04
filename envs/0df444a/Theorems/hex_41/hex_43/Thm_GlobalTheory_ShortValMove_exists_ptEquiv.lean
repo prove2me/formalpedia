@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_43.Thm_GlobalTheory_ShortValMove_exists_ptEquiv
 -- name    : GlobalTheory.ShortValMove.exists_ptEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:37.337467+00:00
 -- url     : https://prove2.me/theorems/4143f9fd-3abf-501f-8543-5e7014de283c

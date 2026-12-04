@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_93.Thm_P2M_GroundTheory_Heights__Heights_PosPartIndep_full_472965a653e2
 -- name    : P2M_GroundTheory_Heights__Heights_PosPartIndep_full_472965a653e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:51.31416+00:00
 -- url     : https://prove2.me/theorems/b193062f-bfca-5f66-8fec-affee79575ca

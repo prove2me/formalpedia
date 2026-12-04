@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fa.Thm_GlobalTheory_Per_AinfComplete_tails_of_mod
 -- name    : GlobalTheory.Per.AinfComplete.tails_of_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:39.450149+00:00
 -- url     : https://prove2.me/theorems/2afa9a80-c576-591a-aa32-7a80e6745510

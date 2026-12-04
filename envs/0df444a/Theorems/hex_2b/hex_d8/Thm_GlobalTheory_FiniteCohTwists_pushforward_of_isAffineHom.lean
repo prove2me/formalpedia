@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d8.Thm_GlobalTheory_FiniteCohTwists_pushforward_of_isAffineHom
 -- name    : GlobalTheory.FiniteCohTwists.pushforward_of_isAffineHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:31:37.942314+00:00
 -- url     : https://prove2.me/theorems/2bd8a45b-10c8-5cf3-b867-cd889482b83e

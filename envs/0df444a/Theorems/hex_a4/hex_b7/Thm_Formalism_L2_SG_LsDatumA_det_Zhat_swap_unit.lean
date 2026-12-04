@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b7.Thm_Formalism_L2_SG_LsDatumA_det_Zhat_swap_unit
 -- name    : Formalism.L2.SG.LsDatumA.det_Zhat_swap_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:07:51.536955+00:00
 -- url     : https://prove2.me/theorems/a4b71be1-3b1d-561e-9493-504d717c54a2

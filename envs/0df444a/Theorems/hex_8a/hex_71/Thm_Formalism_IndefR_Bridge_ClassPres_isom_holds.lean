@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_71.Thm_Formalism_IndefR_Bridge_ClassPres_isom_holds
 -- name    : Formalism.IndefR.Bridge.ClassPres.isom_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:04:58.049544+00:00
 -- url     : https://prove2.me/theorems/8a71742f-c83c-52a9-a7a4-20b37182b3c5

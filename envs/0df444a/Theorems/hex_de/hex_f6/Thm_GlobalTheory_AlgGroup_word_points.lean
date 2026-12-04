@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f6.Thm_GlobalTheory_AlgGroup_word_points
 -- name    : GlobalTheory.AlgGroup.word_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:55:27.612294+00:00
 -- url     : https://prove2.me/theorems/def6605d-6f48-595f-8743-ffab967fa2bf

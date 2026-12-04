@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b1.Thm_GlobalTheory_SplitPlace_form_inv
 -- name    : GlobalTheory.SplitPlace.form_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:39.749312+00:00
 -- url     : https://prove2.me/theorems/22b191d5-5ccc-5f91-bedf-cefb11763baf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1c.Thm_HZFixp_Main_lemma_B_2
 -- name    : HZFixp.Main.lemma_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T01:53:35.855649+00:00
 -- url     : https://prove2.me/theorems/331cfc2a-e025-489f-9347-f55687afceca

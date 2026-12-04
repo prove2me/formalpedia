@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_28.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_chart_immersion
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.chart_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T03:57:48.633041+00:00
 -- url     : https://prove2.me/theorems/f728f9e7-3e2a-57d5-93de-2ab1fef445bf

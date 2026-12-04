@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d2.Thm_GlobalTheory_LatLocBasis_idem_mul_span_mem
 -- name    : GlobalTheory.LatLocBasis.idem_mul_span_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:59:33.595968+00:00
 -- url     : https://prove2.me/theorems/dad2dd31-c7f0-580c-9288-8e4c20962926

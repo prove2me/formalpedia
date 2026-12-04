@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_38.Thm_P2M_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_LinkThIndep_of_arith__e47eec9de283
 -- name    : P2M_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_LinkThIndep_of_arith__e47eec9de283
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:58:09.138461+00:00
 -- url     : https://prove2.me/theorems/8f387fc8-63df-5211-af32-9328f464b8ee

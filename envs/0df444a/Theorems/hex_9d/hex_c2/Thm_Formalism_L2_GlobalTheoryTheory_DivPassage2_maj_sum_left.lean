@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c2.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage2_maj_sum_left
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage2.maj_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:29.816276+00:00
 -- url     : https://prove2.me/theorems/9dc29730-1dd3-5e6b-83e1-d6e1695801da

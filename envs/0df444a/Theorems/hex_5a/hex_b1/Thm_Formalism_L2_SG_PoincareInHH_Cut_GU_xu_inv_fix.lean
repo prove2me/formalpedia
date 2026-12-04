@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b1.Thm_Formalism_L2_SG_PoincareInHH_Cut_GU_xu_inv_fix
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.GU.xu_inv_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:36.179151+00:00
 -- url     : https://prove2.me/theorems/5ab10966-72de-5ea5-aaf5-d730ebb05984

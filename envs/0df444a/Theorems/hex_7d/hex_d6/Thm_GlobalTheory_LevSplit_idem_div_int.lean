@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d6.Thm_GlobalTheory_LevSplit_idem_div_int
 -- name    : GlobalTheory.LevSplit.idem_div_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:32.870659+00:00
 -- url     : https://prove2.me/theorems/7dd648cb-3d14-5c67-a524-62ec2c9d4460

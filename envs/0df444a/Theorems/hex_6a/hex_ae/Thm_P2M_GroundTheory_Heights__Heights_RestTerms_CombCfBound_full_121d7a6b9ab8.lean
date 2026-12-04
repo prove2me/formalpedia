@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCfBound_full_121d7a6b9ab8
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCfBound_full_121d7a6b9ab8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:16:27.652476+00:00
 -- url     : https://prove2.me/theorems/6aae163f-2908-423a-8576-c28c8a4b6940

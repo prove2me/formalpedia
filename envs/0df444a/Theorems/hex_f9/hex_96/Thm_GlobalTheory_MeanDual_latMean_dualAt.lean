@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_96.Thm_GlobalTheory_MeanDual_latMean_dualAt
 -- name    : GlobalTheory.MeanDual.latMean_dualAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:45:09.795563+00:00
 -- url     : https://prove2.me/theorems/f99603d0-b3b3-5900-a4e1-b2afefaf3db3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fe.Thm_GlobalTheory_GLqPerm_hcL_perm
 -- name    : GlobalTheory.GLqPerm.hcL_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:41:44.339277+00:00
 -- url     : https://prove2.me/theorems/d2fee357-ce83-5101-8ff7-3f2b2e7aa621

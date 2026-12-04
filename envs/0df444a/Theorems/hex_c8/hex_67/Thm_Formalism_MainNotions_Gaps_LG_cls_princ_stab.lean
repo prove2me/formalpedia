@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_67.Thm_Formalism_MainNotions_Gaps_LG_cls_princ_stab
 -- name    : Formalism.MainNotions.Gaps.LG.cls_princ_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:41:20.462737+00:00
 -- url     : https://prove2.me/theorems/c86716ca-7d92-5941-a812-910ed699a9f0

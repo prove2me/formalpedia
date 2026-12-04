@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6c.Thm_PositivityTheory_RgBcC_Cxa_herm_sandwich
 -- name    : PositivityTheory.RgBcC.Cxa.herm_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:06:07.061167+00:00
 -- url     : https://prove2.me/theorems/3b6c7385-a05a-5e26-8daa-4d30e964354d

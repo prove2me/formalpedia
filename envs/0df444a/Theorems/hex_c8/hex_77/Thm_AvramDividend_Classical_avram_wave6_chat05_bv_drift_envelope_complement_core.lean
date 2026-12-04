@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_77.Thm_AvramDividend_Classical_avram_wave6_chat05_bv_drift_envelope_complement_core
 -- name    : AvramDividend.Classical.avram_wave6_chat05_bv_drift_envelope_complement_core
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-02T10:47:09.93659+00:00
 -- url     : https://prove2.me/theorems/c8770486-df9d-4592-b003-b5072a666878

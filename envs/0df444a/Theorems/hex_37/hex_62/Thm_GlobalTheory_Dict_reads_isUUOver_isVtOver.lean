@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_62.Thm_GlobalTheory_Dict_reads_isUUOver_isVtOver
 -- name    : GlobalTheory.Dict.reads_isUUOver_isVtOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:46:32.317458+00:00
 -- url     : https://prove2.me/theorems/37621d96-8943-5635-a2ed-992c0854dbdf

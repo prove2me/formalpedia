@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c5.Thm_GlobalTheory_SW_KernSum_exists_majorant
 -- name    : GlobalTheory.SW.KernSum.exists_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:44:40.54449+00:00
 -- url     : https://prove2.me/theorems/2cc52be9-b644-5524-8b65-14df21a4e518

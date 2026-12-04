@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ad.Thm_P2M_GroundTheory_Heights__Heights_DehomogOrd_full_6b1361e83be2
 -- name    : P2M_GroundTheory_Heights__Heights_DehomogOrd_full_6b1361e83be2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:32:49.78878+00:00
 -- url     : https://prove2.me/theorems/f7ad258f-2c1d-58bf-86fd-6650c50d608f

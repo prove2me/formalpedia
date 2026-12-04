@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_00.Thm_GlobalTheory_T_filtration_divided_power_structures
 -- name    : GlobalTheory.T.filtration_divided_power_structures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:31:05.162614+00:00
 -- url     : https://prove2.me/theorems/d4005ab6-4a30-5202-98bd-b1264ab85567

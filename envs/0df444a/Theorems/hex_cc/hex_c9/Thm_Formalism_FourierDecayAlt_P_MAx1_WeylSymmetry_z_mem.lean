@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c9.Thm_Formalism_FourierDecayAlt_P_MAx1_WeylSymmetry_z_mem
 -- name    : Formalism.FourierDecayAlt.P.MAx1.WeylSymmetry.z_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:10:53.565399+00:00
 -- url     : https://prove2.me/theorems/ccc975f5-faa6-594a-a0f9-8aee0afe76c5

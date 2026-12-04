@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f9.Thm_GlobalTheory_CompanionTheory_SatakeBound_exists_translate_ne_zero
 -- name    : GlobalTheory.CompanionTheory.SatakeBound.exists_translate_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T15:53:07.153438+00:00
 -- url     : https://prove2.me/theorems/96f9689b-d7a9-51af-a08f-7f6d0abf2951

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ee.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_layerU_Kn_norm_surjective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.layerU_Kn_norm_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:14:40.673576+00:00
 -- url     : https://prove2.me/theorems/6ceec175-2509-5278-ad7f-0a949a8b3658

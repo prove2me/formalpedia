@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3c.Thm_CatalanHashing_Dynamic_theorem_1_4
 -- name    : CatalanHashing.Dynamic.theorem_1_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:06:15.291921+00:00
 -- url     : https://prove2.me/theorems/0f3cae37-cac8-4c91-9cdd-188bc16435b2

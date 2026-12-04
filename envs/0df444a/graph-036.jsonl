@@ -2004,8 +2004,8 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P56.squashed_separable_zero", "child": "QAlgorithms_Papers_Independent_Intakenext100_P56", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P56.unitary_difference_special_cases", "child": "QAlgorithms_Papers_Independent_Intakenext100_P56", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P58.closedLoops_inclusion_crossedModule", "child": "QAlgorithms_Papers_Independent_Intakenext100_P58", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P59.positiveFaceKernel_normality", "child": "QAlgorithms_Papers_Independent_Intakenext100_P59", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P59.twisting_equivalence", "child": "QAlgorithms_Papers_Independent_Intakenext100_P59", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P59.positiveFaceKernel_normality", "child": "QAlgorithms_Papers_Independent_Intakenext100_P59", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P59.twisting_equivalence", "child": "QAlgorithms_Papers_Independent_Intakenext100_P59", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P60.antisymmetric_formation", "child": "QAlgorithms_Papers_Independent_Intakenext100_P60", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P60.covariant_cost", "child": "QAlgorithms_Papers_Independent_Intakenext100_P60", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P60.covariant_formulas", "child": "QAlgorithms_Papers_Independent_Intakenext100_P60", "via": ["statement"]}
@@ -9045,8 +9045,8 @@
 {"parent": "QCopyMono.eq_3", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "QCopyMono.eq_3", "child": "QCopyMono_Influence", "via": ["statement"]}
 {"parent": "QCopyMono.eq_3", "child": "QCopyMono_IsMonoTester", "via": ["statement"]}
-{"parent": "QCopyMono.eq_4", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "QCopyMono.eq_4", "child": "QCopyMono_Influence", "via": ["statement"]}
+{"parent": "QCopyMono.eq_4", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "QCopyMono.eq_4", "child": "QCopyMono_Influence", "via": ["solution", "statement"]}
 {"parent": "QCopyMono.eq_5_6", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "QCopyMono.eq_5_6", "child": "QCopyMono_FourierSampling", "via": ["statement"]}
 {"parent": "QCopyMono.eq_5_6", "child": "QCopyMono_Influence", "via": ["statement"]}
@@ -18848,8 +18848,8 @@
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCutResidualTheta_two_sided_scalar_compressions_for_noCloning", "child": "QEC.Bounds.BPTCommutingProjectorModel.secondCutResidualTheta_scalar_compression_of_common_first_second_block", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCutResidualTheta_two_sided_scalar_compressions_for_noCloning", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_ResidualProjection", "via": ["solution", "statement"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCutResidualTheta_two_sided_scalar_compressions_for_noCloning", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_ResidualScalar", "via": ["solution", "statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftPhysical", "via": ["statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftProbe", "via": ["statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftPhysical", "via": ["solution", "statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftProbe", "via": ["solution", "statement"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.left_factor_scalar_compression_of_tensor_block", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.secondCutCodeLift_eq_active_embedding_compression_of_absorption_QECertChecked", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_compressed_scalar_for_left_probe_QECertTyped", "via": ["solution"]}
@@ -18937,8 +18937,8 @@
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_left_probe_transport", "child": "QEC.Semantics.partialTraceRightRaw_mapDensity_toOperator", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_left_probe_transport", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_Coordinates", "via": ["solution", "statement"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_left_probe_transport", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftProbe", "via": ["solution", "statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code", "child": "QEC_Bounds_BPTDisentangling_SecondCut_LeftPhysical", "via": ["statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code", "child": "QEC_Bounds_BPTDisentangling_SecondCut_LeftProjection", "via": ["statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code", "child": "QEC_Bounds_BPTDisentangling_SecondCut_LeftPhysical", "via": ["solution", "statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code", "child": "QEC_Bounds_BPTDisentangling_SecondCut_LeftProjection", "via": ["solution", "statement"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.left_factor_ne_zero_of_nonzero_unitary_tensor_block", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.mem_regionSubsystem_selected_iff", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.regionSubsystem_selected", "via": ["solution"]}
@@ -18972,9 +18972,9 @@
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC_Bounds_BPTDisentangling_SecondCut_LeftPhysical", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC_Bounds_BPTDisentangling_SecondCut_LeftProjection", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC_Import_Typed_09ea54879bd1d767", "via": ["solution", "statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftPhysical", "via": ["statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftRankOne", "via": ["statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_RankOne", "via": ["statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftPhysical", "via": ["solution", "statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_LeftRankOne", "via": ["solution", "statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_RankOne", "via": ["solution", "statement"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.finrank_range_le_one_of_all_scalar_compression", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable_QECertTyped", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_isSymmetricProjection", "via": ["solution"]}
@@ -18986,8 +18986,8 @@
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_all_externalResidual_scalar_compression_of_externalBoundary_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_ExternalResidual", "via": ["statement"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_all_internalResidual_scalar_compression_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_InternalResidual", "via": ["statement"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_all_internalResidual_scalar_compression_of_region_recoverable", "child": "QEC_Bounds_BPTDisentangling_ScalarCompression_RankOneTransport", "via": ["statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code", "child": "QEC_Bounds_BPTDisentangling_SecondCut_RightPhysical", "via": ["statement"]}
-{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code", "child": "QEC_Bounds_BPTDisentangling_SecondCut_TensorFactor", "via": ["statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code", "child": "QEC_Bounds_BPTDisentangling_SecondCut_RightPhysical", "via": ["solution", "statement"]}
+{"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code", "child": "QEC_Bounds_BPTDisentangling_SecondCut_TensorFactor", "via": ["solution", "statement"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.mem_regionSubsystem_selected_iff", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.regionSubsystem_selected", "via": ["solution"]}
 {"parent": "QEC.Bounds.BPTCommutingProjectorModel.secondCut_Qright_idempotent_and_ne_zero_of_nonzero_code_QECertTyped", "child": "QEC.Bounds.BPTCommutingProjectorModel.right_factor_idempotent_and_ne_zero_of_projection_block", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fb.Thm_GlobalTheory_T_isClosed_of_local_ideal_point_property
 -- name    : GlobalTheory.T.isClosed_of_local_ideal_point_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:27:51.524933+00:00
 -- url     : https://prove2.me/theorems/d1fbbf3b-0013-5bba-8a19-677e14b47555

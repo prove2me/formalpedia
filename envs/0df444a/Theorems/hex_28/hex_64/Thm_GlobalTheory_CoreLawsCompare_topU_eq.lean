@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_64.Thm_GlobalTheory_CoreLawsCompare_topU_eq
 -- name    : GlobalTheory.CoreLawsCompare.topU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:23:48.504996+00:00
 -- url     : https://prove2.me/theorems/2864d3c1-eef8-5f01-903e-1e99a312580d

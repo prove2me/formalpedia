@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_Ht_FlatGen_flat_unit_of_root_lines
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.FlatGen.flat_unit_of_root_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T23:02:47.379102+00:00
 -- url     : https://prove2.me/theorems/7ef332b3-702d-5cde-b7b3-ed2a3f62c26d

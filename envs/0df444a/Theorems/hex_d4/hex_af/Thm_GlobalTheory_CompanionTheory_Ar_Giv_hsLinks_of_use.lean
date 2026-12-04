@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_af.Thm_GlobalTheory_CompanionTheory_Ar_Giv_hsLinks_of_use
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.hsLinks_of_use
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T01:31:56.596582+00:00
 -- url     : https://prove2.me/theorems/d4afda8b-ab18-5065-8f6d-e80d1b91a198

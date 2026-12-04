@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e1.Thm_GlobalTheory_T_harishChandraInductionExteriorProduct_assoc_comm
 -- name    : GlobalTheory.T.harishChandraInductionExteriorProduct_assoc_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:22:57.690152+00:00
 -- url     : https://prove2.me/theorems/a4e1485f-d8b8-4b44-8b4b-cba44d099a23

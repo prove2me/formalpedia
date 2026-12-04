@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_dc.Thm_Formalism_FourierDecayAlt_P_PBG_rdV_kr
 -- name    : Formalism.FourierDecayAlt.P.PBG.rdV_kr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:49:37.344872+00:00
 -- url     : https://prove2.me/theorems/8fdcd53d-0d55-5040-80e7-91714d6813ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d7.Thm_GlobalTheory_KernelYoneda_nonempty_equiv
 -- name    : GlobalTheory.KernelYoneda.nonempty_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:47.235071+00:00
 -- url     : https://prove2.me/theorems/e9d73e5b-7cef-547a-ac1b-4422b41b558d

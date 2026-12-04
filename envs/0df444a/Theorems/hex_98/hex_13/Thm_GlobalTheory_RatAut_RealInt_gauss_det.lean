@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_13.Thm_GlobalTheory_RatAut_RealInt_gauss_det
 -- name    : GlobalTheory.RatAut.RealInt.gauss_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:48.313142+00:00
 -- url     : https://prove2.me/theorems/9813cd91-3536-5ce9-9a29-14fb2f838317

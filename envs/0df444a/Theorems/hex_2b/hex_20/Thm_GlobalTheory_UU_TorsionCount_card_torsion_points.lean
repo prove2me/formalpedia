@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_20.Thm_GlobalTheory_UU_TorsionCount_card_torsion_points
 -- name    : GlobalTheory.UU.TorsionCount.card_torsion_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:04:52.487102+00:00
 -- url     : https://prove2.me/theorems/2b203486-8804-5cc1-8bc0-3fe71447a889

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7a.Thm_GlobalTheory_TripleTheta_exists_level
 -- name    : GlobalTheory.TripleTheta.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:02:00.851463+00:00
 -- url     : https://prove2.me/theorems/117a7869-1172-52fe-9045-0dae352f5711

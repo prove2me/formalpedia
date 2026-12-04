@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d0.Thm_GlobalTheory_SS_nonempty_torusExtension_of_surjective_points
 -- name    : GlobalTheory.SS.nonempty_torusExtension_of_surjective_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:41:46.978333+00:00
 -- url     : https://prove2.me/theorems/43d0ae14-9456-5719-bbcc-6091869a3863

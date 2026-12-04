@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a5.Thm_DynStrings_corollary_5_5_exclusive_symbols
 -- name    : DynStrings.corollary_5_5_exclusive_symbols
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:55:28.705914+00:00
 -- url     : https://prove2.me/theorems/a4a5d5ce-d8a7-4d93-bb6f-13ec8cda3bd7

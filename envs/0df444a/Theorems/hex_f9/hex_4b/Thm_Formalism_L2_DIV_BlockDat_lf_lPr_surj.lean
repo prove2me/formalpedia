@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4b.Thm_Formalism_L2_DIV_BlockDat_lf_lPr_surj
 -- name    : Formalism.L2.DIV.BlockDat.lf_lPr_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:57:30.536287+00:00
 -- url     : https://prove2.me/theorems/f94b1908-ac09-5531-9723-fbd34fd2f53d

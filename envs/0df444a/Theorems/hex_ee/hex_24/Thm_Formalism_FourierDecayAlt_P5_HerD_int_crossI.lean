@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_24.Thm_Formalism_FourierDecayAlt_P5_HerD_int_crossI
 -- name    : Formalism.FourierDecayAlt.P5.HerD.int_crossI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:04:45.460766+00:00
 -- url     : https://prove2.me/theorems/ee24f0ce-fb3a-5b78-88e2-824167456352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ac.Thm_GlobalTheory_AbLaw_CubeAssembly_sections_finite
 -- name    : GlobalTheory.AbLaw.CubeAssembly.sections_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:13.101659+00:00
 -- url     : https://prove2.me/theorems/40ac94ff-c8bb-583f-b95d-d2ce1d683633

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for EuclidDiamStream.theorem_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-01T23:52:39.904686+00:00
 -- url     : https://prove2.me/submissions/0d83000d-a6c9-4a37-8761-800bd6838297
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_ed.hex_44.Def_EuclidDiamStream_hardDist

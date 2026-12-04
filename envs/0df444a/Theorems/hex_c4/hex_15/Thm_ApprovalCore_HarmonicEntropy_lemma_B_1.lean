@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_15.Thm_ApprovalCore_HarmonicEntropy_lemma_B_1
 -- name    : ApprovalCore.HarmonicEntropy.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:31:09.989784+00:00
 -- url     : https://prove2.me/theorems/c41524cf-18c0-48c4-b6fc-86680c7a6d95

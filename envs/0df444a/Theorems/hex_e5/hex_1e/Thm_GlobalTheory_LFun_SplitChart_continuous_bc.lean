@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1e.Thm_GlobalTheory_LFun_SplitChart_continuous_bc
 -- name    : GlobalTheory.LFun.SplitChart.continuous_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:19.98259+00:00
 -- url     : https://prove2.me/theorems/e51ebcc7-5bd4-5c08-b864-5046fce4e4c2

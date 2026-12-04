@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_95.Thm_GlobalTheory_RowSatakeBound_IsUnitarySatakeAt_norm_le
 -- name    : GlobalTheory.RowSatakeBound.IsUnitarySatakeAt.norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:05:11.94131+00:00
 -- url     : https://prove2.me/theorems/c495a6fc-1698-5037-829a-173b931a4702

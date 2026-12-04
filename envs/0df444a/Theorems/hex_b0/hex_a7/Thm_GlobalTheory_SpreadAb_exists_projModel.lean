@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a7.Thm_GlobalTheory_SpreadAb_exists_projModel
 -- name    : GlobalTheory.SpreadAb.exists_projModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:44.138152+00:00
 -- url     : https://prove2.me/theorems/b0a7e2b0-b175-5d3d-bea0-51c8380ee4de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c4.Thm_GroundTheory_Automorphic_CuspidalSpectrum_isClosed_cuspidalL2
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.isClosed_cuspidalL2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:02:40.375153+00:00
 -- url     : https://prove2.me/theorems/9dc49a71-8050-5908-8d97-fd748727d61c

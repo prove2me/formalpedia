@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7f.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_FrameMeasStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.FrameMeasStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T14:12:45.896286+00:00
 -- url     : https://prove2.me/theorems/b67ff060-85de-4802-80c0-40f4b744f8dc

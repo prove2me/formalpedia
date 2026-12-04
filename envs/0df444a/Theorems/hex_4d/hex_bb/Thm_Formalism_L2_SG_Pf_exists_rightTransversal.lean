@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bb.Thm_Formalism_L2_SG_Pf_exists_rightTransversal
 -- name    : Formalism.L2.SG.Pf.exists_rightTransversal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:56.90451+00:00
 -- url     : https://prove2.me/theorems/4dbbf63c-fe40-5b4b-8f5b-4a28e20fc345

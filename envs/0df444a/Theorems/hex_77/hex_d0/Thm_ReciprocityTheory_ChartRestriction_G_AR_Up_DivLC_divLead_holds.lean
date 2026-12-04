@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d0.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivLC_divLead_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.divLead_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T14:21:32.930804+00:00
 -- url     : https://prove2.me/theorems/77d0c062-3da9-4a6a-a353-26cea3846c00

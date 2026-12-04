@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_13.Thm_CompanionTheory_D_Inhab_IsDataInh_capParam_triv
 -- name    : CompanionTheory.D.Inhab.IsDataInh.capParam_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:12:41.964307+00:00
 -- url     : https://prove2.me/theorems/28134c7e-4702-5117-8636-f817fb60312d

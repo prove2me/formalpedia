@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6f.Thm_Formalism_MainNotions_BigCellDensity_ptG_eq_GPoint
 -- name    : Formalism.MainNotions.BigCellDensity.ptG_eq_GPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:22:27.965788+00:00
 -- url     : https://prove2.me/theorems/726f8b88-959b-55c2-b076-d7fdeae0b7e2

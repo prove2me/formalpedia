@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_dd.Thm_GlobalTheory_TorsionUnram_exists_lift_finset
 -- name    : GlobalTheory.TorsionUnram.exists_lift_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:02:53.998601+00:00
 -- url     : https://prove2.me/theorems/9bdd1502-20d8-5fe3-b6d2-9c68d95dbc67

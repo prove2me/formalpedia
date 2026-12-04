@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a3.Thm_GlobalTheory_MatchCoord_MeetsOpens_hom_ext
 -- name    : GlobalTheory.MatchCoord.MeetsOpens.hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:45:57.898853+00:00
 -- url     : https://prove2.me/theorems/6da396f5-258f-5b4a-b3a1-61a860d8b45f

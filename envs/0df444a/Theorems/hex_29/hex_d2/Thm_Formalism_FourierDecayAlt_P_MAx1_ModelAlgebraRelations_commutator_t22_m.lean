@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d2.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_commutator_t22_m
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.commutator_t22_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:55:08.756761+00:00
 -- url     : https://prove2.me/theorems/29d2f197-ebe0-5a2e-9c25-121dabda93ac

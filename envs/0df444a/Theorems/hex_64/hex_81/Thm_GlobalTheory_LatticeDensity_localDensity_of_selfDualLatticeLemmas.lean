@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_81.Thm_GlobalTheory_LatticeDensity_localDensity_of_selfDualLatticeLemmas
 -- name    : GlobalTheory.LatticeDensity.localDensity_of_selfDualLatticeLemmas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:58:28.335267+00:00
 -- url     : https://prove2.me/theorems/6481b885-2716-5dbf-a52a-da92c6622757

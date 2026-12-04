@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_countable_stopped_martingale
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-22T22:16:08.03397+00:00
 -- url     : https://prove2.me/submissions/b3231447-93b8-416f-a6ab-f1902b5d9d2d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_f8.hex_01.Thm_AvramDividend_Classical_avram_bridge20261122_original_trueband_given_compensated_Lp2_and_gaussian_caplinear

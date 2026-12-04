@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e1.Thm_FiniteEnergyPlane_eLpNorm_fderiv_fderiv_halfDisk_lt_top_of_isJHolomorphicOn
 -- name    : FiniteEnergyPlane.eLpNorm_fderiv_fderiv_halfDisk_lt_top_of_isJHolomorphicOn
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T15:11:06.169765+00:00
 -- url     : https://prove2.me/theorems/f9e18f23-ea27-5a8c-a145-9f9ea12dac5a

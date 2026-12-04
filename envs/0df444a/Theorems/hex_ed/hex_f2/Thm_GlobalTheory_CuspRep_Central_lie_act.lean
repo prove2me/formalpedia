@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f2.Thm_GlobalTheory_CuspRep_Central_lie_act
 -- name    : GlobalTheory.CuspRep.Central.lie_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:50.497173+00:00
 -- url     : https://prove2.me/theorems/edf24774-cc07-52fb-99ff-fb5ef3b6b544

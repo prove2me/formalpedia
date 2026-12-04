@@ -1,10 +1,8 @@
 -- Prove2me | solution 12 for AvramDividend.Classical.admissible_cap_truncated_dividendValue_le_bounded_variation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-02T12:25:58.755441+00:00
 -- url     : https://prove2.me/submissions/a3a6d8bc-cbf7-4253-a0c8-605c14a932b0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy
 import Definitions.hex_56.hex_1c.Def_AvramDividend_Classical_DividendStrategy

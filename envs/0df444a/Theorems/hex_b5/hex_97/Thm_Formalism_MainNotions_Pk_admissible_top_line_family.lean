@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_97.Thm_Formalism_MainNotions_Pk_admissible_top_line_family
 -- name    : Formalism.MainNotions.Pk.admissible_top_line_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:06:39.061328+00:00
 -- url     : https://prove2.me/theorems/b597903d-6e54-5953-a451-ce46b8e7dc03

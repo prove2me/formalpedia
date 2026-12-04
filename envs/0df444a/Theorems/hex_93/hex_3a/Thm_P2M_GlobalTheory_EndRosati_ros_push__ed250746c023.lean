@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3a.Thm_P2M_GlobalTheory_EndRosati_ros_push__ed250746c023
 -- name    : P2M_GlobalTheory_EndRosati_ros_push__ed250746c023
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:18.335356+00:00
 -- url     : https://prove2.me/theorems/933af441-8e6b-5a82-9aba-c824b06b0040

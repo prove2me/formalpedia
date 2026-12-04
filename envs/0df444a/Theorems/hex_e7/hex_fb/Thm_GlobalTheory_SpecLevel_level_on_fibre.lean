@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_fb.Thm_GlobalTheory_SpecLevel_level_on_fibre
 -- name    : GlobalTheory.SpecLevel.level_on_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:04:51.217074+00:00
 -- url     : https://prove2.me/theorems/e7fb0bfe-25ab-5365-a77b-4bd96642417c

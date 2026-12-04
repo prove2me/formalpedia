@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9f.Thm_GlobalTheory_RigidGeneric_Pulls_mul
 -- name    : GlobalTheory.RigidGeneric.Pulls.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:50:23.792725+00:00
 -- url     : https://prove2.me/theorems/809f09df-ba2b-5619-ac2f-2095e8d33876

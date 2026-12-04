@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4e.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_integrality_from_metric_of_orthogonality_window
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.integrality_from_metric_of_orthogonality_window
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:40:49.49115+00:00
 -- url     : https://prove2.me/theorems/614e0690-7626-5e6e-831e-5987baeb28c5

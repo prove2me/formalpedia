@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5f.Thm_GlobalTheory_CompanionTheory_KHighestExists_gl_exists
 -- name    : GlobalTheory.CompanionTheory.KHighestExists.gl_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:01:26.363657+00:00
 -- url     : https://prove2.me/theorems/2c5f31a1-5dcc-5ab1-925f-5152e26286b4

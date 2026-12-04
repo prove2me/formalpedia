@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f8.Thm_GroundTheory_Global_RationalSymbol_apply_of_pow_eq_one_of_prime_pow
 -- name    : GroundTheory.Global.RationalSymbol.apply_of_pow_eq_one_of_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:52:02.006506+00:00
 -- url     : https://prove2.me/theorems/93f8c7c3-7482-5a23-a89f-5d45bf40b762

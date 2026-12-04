@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b5.Thm_GlobalTheory_PerfdLat_ConstTate_Stable_add
 -- name    : GlobalTheory.PerfdLat.ConstTate.Stable.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:10:03.065682+00:00
 -- url     : https://prove2.me/theorems/2eb5870e-a59b-5d6e-9ac5-6b653a541fb6

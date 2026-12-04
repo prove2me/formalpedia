@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_72.Thm_GroundTheory_LocalField_transport_localArtinMap_apply_of_continuous
 -- name    : GroundTheory.LocalField.transport_localArtinMap_apply_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:20:22.690512+00:00
 -- url     : https://prove2.me/theorems/c772a78d-c228-546c-a2fc-3a993ad7d52a

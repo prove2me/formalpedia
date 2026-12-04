@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6f.Thm_Formalism_L2_G_Pend_dualT
 -- name    : Formalism.L2.G.Pend.dualT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T15:48:04.782344+00:00
 -- url     : https://prove2.me/theorems/166f2e78-04b6-546d-8ad9-133771a0fbe5

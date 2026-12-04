@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_21.Thm_QuasiPolyTrace_lemma_10
 -- name    : QuasiPolyTrace.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:31:09.421535+00:00
 -- url     : https://prove2.me/theorems/3b210223-1d95-41d4-ae8f-640e50cd37c8

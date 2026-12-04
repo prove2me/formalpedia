@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_48.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_TubeCollarCompare_2ad3067fc3ab
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_TubeCollarCompare_2ad3067fc3ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:27.761698+00:00
 -- url     : https://prove2.me/theorems/9948c885-b380-57ec-8c0a-e8ce16301fb1

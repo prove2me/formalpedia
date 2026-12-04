@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f6.Thm_GlobalTheory_CuspRep_CuspSub_Iso_isUnitary
 -- name    : GlobalTheory.CuspRep.CuspSub.Iso.isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:52.775071+00:00
 -- url     : https://prove2.me/theorems/e5f663c2-ea60-5ec7-9dcf-ee848b1623ae

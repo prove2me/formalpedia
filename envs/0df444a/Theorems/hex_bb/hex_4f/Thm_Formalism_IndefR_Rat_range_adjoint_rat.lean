@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4f.Thm_Formalism_IndefR_Rat_range_adjoint_rat
 -- name    : Formalism.IndefR.Rat.range_adjoint_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:43.404777+00:00
 -- url     : https://prove2.me/theorems/bb4f3478-52a6-58f5-8933-9b5aeefd73db

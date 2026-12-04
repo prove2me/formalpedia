@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_93.Thm_GlobalTheory_PsiBound_norm_Phi_le
 -- name    : GlobalTheory.PsiBound.norm_Phi_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:36:40.726778+00:00
 -- url     : https://prove2.me/theorems/f793a283-75df-5ec2-b8c7-2ba6017c34a5

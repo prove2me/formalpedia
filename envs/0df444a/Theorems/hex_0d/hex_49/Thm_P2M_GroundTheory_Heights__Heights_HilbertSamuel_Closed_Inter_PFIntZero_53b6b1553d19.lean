@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_49.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_PFIntZero_53b6b1553d19
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_PFIntZero_53b6b1553d19
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:38.249262+00:00
 -- url     : https://prove2.me/theorems/0d496a02-4768-506f-bdf6-7075a582f845

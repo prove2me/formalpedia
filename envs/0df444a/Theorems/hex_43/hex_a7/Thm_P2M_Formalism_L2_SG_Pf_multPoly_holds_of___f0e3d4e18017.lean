@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a7.Thm_P2M_Formalism_L2_SG_Pf_multPoly_holds_of___f0e3d4e18017
 -- name    : P2M_Formalism_L2_SG_Pf_multPoly_holds_of___f0e3d4e18017
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T15:24:38.27014+00:00
 -- url     : https://prove2.me/theorems/43a7051d-ec3e-511a-be08-e85ef0f0bba9

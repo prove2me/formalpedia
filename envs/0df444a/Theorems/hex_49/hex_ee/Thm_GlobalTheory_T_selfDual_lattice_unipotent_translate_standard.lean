@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ee.Thm_GlobalTheory_T_selfDual_lattice_unipotent_translate_standard
 -- name    : GlobalTheory.T.selfDual_lattice_unipotent_translate_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:46:01.347991+00:00
 -- url     : https://prove2.me/theorems/49eec427-42d3-4dab-b45f-0aa23f935a59

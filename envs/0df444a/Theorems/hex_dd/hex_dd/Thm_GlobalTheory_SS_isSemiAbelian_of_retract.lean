@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_dd.Thm_GlobalTheory_SS_isSemiAbelian_of_retract
 -- name    : GlobalTheory.SS.isSemiAbelian_of_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:14:35.746059+00:00
 -- url     : https://prove2.me/theorems/ddddeeb4-6610-5bb9-b0a3-33fb7075f91a

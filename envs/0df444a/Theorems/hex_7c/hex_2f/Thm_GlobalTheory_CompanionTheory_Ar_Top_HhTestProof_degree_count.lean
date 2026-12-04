@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2f.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_degree_count
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.degree_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:05:12.598683+00:00
 -- url     : https://prove2.me/theorems/7c2f41f5-1673-5b5d-83e4-ee76f6521d42

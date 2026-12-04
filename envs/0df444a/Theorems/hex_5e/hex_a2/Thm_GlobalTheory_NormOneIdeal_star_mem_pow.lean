@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_5e.hex_a2.Thm_GlobalTheory_NormOneIdeal_star_mem_pow
+-- name    : GlobalTheory.NormOneIdeal.star_mem_pow
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-03T20:17:47.492386+00:00
+-- url     : https://prove2.me/theorems/5ea25ec1-9749-551f-a317-a5e1bd26ce0a
+-- title:
+--   Norm One Ideal: star mem pow
+-- statement:
+--   The Norm One Ideal construction uses the star mem pow property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExistsPowPrincipal.lean#L33-L43
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExistsPowPrincipal.lean#L33-L43
+
+import Mathlib
+import Definitions.hex_06.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MaxVSpanSingleton
+import Definitions.hex_da.hex_69.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsPowPrincipal
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.L2.Col Formalism.L2.Ker Formalism.MainNotions GlobalTheory.CharVal GlobalTheory.IndefiniteRowSideFullHecke.CharacterValuation
+open GlobalTheory GlobalTheory.NormOneIdeal
+
+theorem GlobalTheory.NormOneIdeal.star_mem_pow {E : Type} [Field E] [NumberField E] [StarRing E]
+    {A C : Submodule (𝓞 E) E} (h1 : ∀ x ∈ A, star x ∈ C) (n : ℕ) :
+    ∀ x ∈ A ^ n, star x ∈ C ^ n := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_PB_holomorphic_factor_big_cell
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.holomorphic_factor_big_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:16:03.124588+00:00
 -- url     : https://prove2.me/theorems/aaf310b0-ae9b-4b6f-b9d7-0e1146cd6ffa

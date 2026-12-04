@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ab.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage2_mat_eq_of_form
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage2.mat_eq_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:27.097421+00:00
 -- url     : https://prove2.me/theorems/10ab3bd5-7ea7-5bb7-ba3b-8997bc973df2

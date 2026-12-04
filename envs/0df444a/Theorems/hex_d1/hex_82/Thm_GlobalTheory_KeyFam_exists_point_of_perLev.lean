@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_82.Thm_GlobalTheory_KeyFam_exists_point_of_perLev
 -- name    : GlobalTheory.KeyFam.exists_point_of_perLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:48.835337+00:00
 -- url     : https://prove2.me/theorems/d1829254-d546-596b-a616-d64750d8be85

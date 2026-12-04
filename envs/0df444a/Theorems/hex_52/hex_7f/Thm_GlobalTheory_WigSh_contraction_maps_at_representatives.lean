@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7f.Thm_GlobalTheory_WigSh_contraction_maps_at_representatives
 -- name    : GlobalTheory.WigSh.contraction_maps_at_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:47:15.763126+00:00
 -- url     : https://prove2.me/theorems/527fc851-6c5c-55ab-a066-c277d5e54b32

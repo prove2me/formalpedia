@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4b.Thm_PI_UnitaryGroupMassFormula_AlgWtDualEx_algDualCore
 -- name    : PI.UnitaryGroupMassFormula.AlgWtDualEx.algDualCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:35:45.304069+00:00
 -- url     : https://prove2.me/theorems/f34b6229-7c80-49e8-9d26-d28ef750c210

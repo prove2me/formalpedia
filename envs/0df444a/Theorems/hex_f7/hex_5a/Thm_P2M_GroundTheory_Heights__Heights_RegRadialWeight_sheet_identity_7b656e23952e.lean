@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5a.Thm_P2M_GroundTheory_Heights__Heights_RegRadialWeight_sheet_identity_7b656e23952e
 -- name    : P2M_GroundTheory_Heights__Heights_RegRadialWeight_sheet_identity_7b656e23952e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T04:18:08.631144+00:00
 -- url     : https://prove2.me/theorems/f75ad905-03e9-4ef8-929f-1a3a433b46c0

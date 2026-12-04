@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b9.Thm_Formalism_FourierDecayAlt_P5_HerC_herClassesCpt_of_parts
 -- name    : Formalism.FourierDecayAlt.P5.HerC.herClassesCpt_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:03:41.903207+00:00
 -- url     : https://prove2.me/theorems/d5b9b815-ff4a-5637-bf88-8b37b60fa15a

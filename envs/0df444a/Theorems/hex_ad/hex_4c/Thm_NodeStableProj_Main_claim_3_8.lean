@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4c.Thm_NodeStableProj_Main_claim_3_8
 -- name    : NodeStableProj.Main.claim_3_8
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:59:05.029813+00:00
 -- url     : https://prove2.me/theorems/ad4cb655-ff83-4788-bbcf-2d1fca4d6680

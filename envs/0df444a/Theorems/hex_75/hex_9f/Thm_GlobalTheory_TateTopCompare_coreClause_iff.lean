@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9f.Thm_GlobalTheory_TateTopCompare_coreClause_iff
 -- name    : GlobalTheory.TateTopCompare.coreClause_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T19:19:41.419296+00:00
 -- url     : https://prove2.me/theorems/759fe3d8-d606-45df-a73d-7adf9108ba1d

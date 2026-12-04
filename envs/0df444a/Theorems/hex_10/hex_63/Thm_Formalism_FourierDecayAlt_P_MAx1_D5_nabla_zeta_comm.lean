@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_63.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_nabla_zeta_comm
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.nabla_zeta_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:33.799373+00:00
 -- url     : https://prove2.me/theorems/106309da-c42e-5998-9d4a-960256da8048

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5b.Thm_GlobalTheory_CompanionTheory_SW_ThetaIndep_thetaMeas_gram_indep
 -- name    : GlobalTheory.CompanionTheory.SW.ThetaIndep.thetaMeas_gram_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:12:02.320908+00:00
 -- url     : https://prove2.me/theorems/f65bd532-9f54-53e0-ad69-265caff57dc4

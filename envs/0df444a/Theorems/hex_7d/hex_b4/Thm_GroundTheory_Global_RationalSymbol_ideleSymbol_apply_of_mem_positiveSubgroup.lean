@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b4.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_apply_of_mem_positiveSubgroup
 -- name    : GroundTheory.Global.RationalSymbol.ideleSymbol_apply_of_mem_positiveSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:50:03.346636+00:00
 -- url     : https://prove2.me/theorems/7db40aec-a14a-5018-9716-62d19ec31586

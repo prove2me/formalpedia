@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_66.Thm_GlobalTheory_TowerAlg_triv_theta
 -- name    : GlobalTheory.TowerAlg.triv_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:02:45.791646+00:00
 -- url     : https://prove2.me/theorems/016636a9-e649-5df6-b011-ddb0dcc306a8

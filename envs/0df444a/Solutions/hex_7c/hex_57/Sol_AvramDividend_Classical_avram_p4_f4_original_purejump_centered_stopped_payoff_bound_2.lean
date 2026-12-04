@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for AvramDividend.Classical.avram_p4_f4_original_purejump_centered_stopped_payoff_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-20T08:44:11.688188+00:00
 -- url     : https://prove2.me/submissions/e3b388de-400f-4c4f-be58-777ae8fa3c7f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_e5.hex_d7.Thm_AvramDividend_Classical_avram_p4_f4_purejump_original_expected_reward_budget

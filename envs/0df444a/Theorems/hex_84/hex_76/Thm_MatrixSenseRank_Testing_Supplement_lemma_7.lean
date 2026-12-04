@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_76.Thm_MatrixSenseRank_Testing_Supplement_lemma_7
 -- name    : MatrixSenseRank.Testing.Supplement.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:09:47.687308+00:00
 -- url     : https://prove2.me/theorems/8476b54a-a49a-4ebc-a62b-5d44f2198f70

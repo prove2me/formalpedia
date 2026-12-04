@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bd.Thm_GlobalTheory_T_additionFormula_algClosure_with_expansions
 -- name    : GlobalTheory.T.additionFormula_algClosure_with_expansions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T09:30:45.226598+00:00
 -- url     : https://prove2.me/theorems/0fbd01e5-7458-568f-9ada-12a0e02d48b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_12.Thm_EvenCycleTuran_PathCount_eq_7
 -- name    : EvenCycleTuran.PathCount.eq_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:27:33.482024+00:00
 -- url     : https://prove2.me/theorems/2a12ad23-8d11-4c99-b2e1-47d2bc166a16

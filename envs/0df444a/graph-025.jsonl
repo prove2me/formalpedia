@@ -2330,14 +2330,14 @@
 {"parent": "NetworkQuality.PotentialMax.proposition_1", "child": "NetworkQuality_PotentialMax_Setting", "via": ["solution", "statement"]}
 {"parent": "NetworkStatements", "child": "ThreeSatStatement", "via": ["statement"]}
 {"parent": "NetworkSumSecure.Solvability.Supplement.lemma_7", "child": "NetworkSumSecure_Solvability_algebra", "via": ["solution", "statement"]}
-{"parent": "NetworkSumSecure.Solvability.Supplement.theorem_2", "child": "NetworkSumSecure_Solvability_algorithm", "via": ["statement"]}
-{"parent": "NetworkSumSecure.Solvability.Supplement.theorem_4", "child": "NetworkSumSecure_Solvability_Supplement_path_starts", "via": ["statement"]}
+{"parent": "NetworkSumSecure.Solvability.Supplement.theorem_2", "child": "NetworkSumSecure_Solvability_algorithm", "via": ["solution", "statement"]}
+{"parent": "NetworkSumSecure.Solvability.Supplement.theorem_4", "child": "NetworkSumSecure_Solvability_Supplement_path_starts", "via": ["solution", "statement"]}
 {"parent": "NetworkSumSecure.Solvability.Supplement.theorem_4", "child": "NetworkSumSecure_Solvability_encoding", "via": ["statement"]}
-{"parent": "NetworkSumSecure.Solvability.algorithm_1", "child": "NetworkSumSecure_Solvability_algorithm", "via": ["statement"]}
+{"parent": "NetworkSumSecure.Solvability.algorithm_1", "child": "NetworkSumSecure_Solvability_algorithm", "via": ["solution", "statement"]}
 {"parent": "NetworkSumSecure.Solvability.lemma_A_1", "child": "NetworkSumSecure_Solvability_algebra", "via": ["solution", "statement"]}
 {"parent": "NetworkSumSecure.Solvability.theorem_1", "child": "NetworkSumSecure_Solvability_encoding", "via": ["statement"]}
 {"parent": "NetworkSumSecure.Solvability.theorem_5", "child": "NetworkSumSecure_Solvability_algebra", "via": ["solution", "statement"]}
-{"parent": "NetworkSumSecure.Solvability.theorem_6", "child": "NetworkSumSecure_Solvability_transformation", "via": ["statement"]}
+{"parent": "NetworkSumSecure.Solvability.theorem_6", "child": "NetworkSumSecure_Solvability_transformation", "via": ["solution", "statement"]}
 {"parent": "NetworkSumSecure_Solvability_Supplement_path_starts", "child": "NetworkSumSecure_Solvability_network", "via": ["statement"]}
 {"parent": "NetworkSumSecure_Solvability_algebra", "child": "NetworkSumSecure_Solvability_encoding", "via": ["statement"]}
 {"parent": "NetworkSumSecure_Solvability_algorithm", "child": "NetworkSumSecure_Solvability_algebra", "via": ["statement"]}
@@ -5597,7 +5597,7 @@
 {"parent": "NisetNoGo.GECC.eq_8", "child": "NisetNoGo_GECC_Setup", "via": ["statement"]}
 {"parent": "NisetNoGo.GECC.gecc_channel", "child": "NisetNoGo_GECC_Setup", "via": ["solution", "statement"]}
 {"parent": "NisetNoGo.GECC.lemma2", "child": "NisetNoGo_GECC_Setup", "via": ["statement"]}
-{"parent": "NisetNoGo.GECC.lemma2_normal_form", "child": "NisetNoGo_GECC_Setup", "via": ["statement"]}
+{"parent": "NisetNoGo.GECC.lemma2_normal_form", "child": "NisetNoGo_GECC_Setup", "via": ["solution", "statement"]}
 {"parent": "NisetNoGo.GECC.no_go_theorem", "child": "NisetNoGo_GECC_Setup", "via": ["statement"]}
 {"parent": "NisetNoGo_GECC_Setup", "child": "QAlgorithms_Papers_Independent_Frontier30_P13", "via": ["statement"]}
 {"parent": "NishtAbel2024.checked_solver_sound", "child": "NishtAbel2024_CheckedConstraintSolver", "via": ["solution", "statement"]}
@@ -8857,22 +8857,22 @@
 {"parent": "NodeStableProj.Main.app_C_size_estimate_order", "child": "NodeStableProj_Main_SizeEstimate", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.app_C_size_estimate_order", "child": "PFRelease_Indist", "via": ["statement"]}
 {"parent": "NodeStableProj.Main.app_C_size_estimate_order_delta_le_half", "child": "NodeStableProj_Main_SizeEstimate", "via": ["solution", "statement"]}
-{"parent": "NodeStableProj.Main.claim_3_8", "child": "NodeStableProj_Main_Concurrent", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.claim_3_8", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
+{"parent": "NodeStableProj.Main.claim_3_8", "child": "NodeStableProj_Main_Concurrent", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.claim_3_8", "child": "NodeStableProj_Main_Projection", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.eq_3", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_3_3_efficiency", "child": "NodeStableProj_Main_Machine", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_3_3_efficiency", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
+{"parent": "NodeStableProj.Main.lemma_3_3_efficiency", "child": "NodeStableProj_Main_Machine", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.lemma_3_3_efficiency", "child": "NodeStableProj_Main_Projection", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.lemma_3_3_projection", "child": "NodeStableProj_Main_Projection", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.lemma_3_3_projection", "child": "NodeStableProj_Main_Stability", "via": ["solution", "statement"]}
-{"parent": "NodeStableProj.Main.lemma_3_3_simplification", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_3_3_stability", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_3_3_stability", "child": "NodeStableProj_Main_Stability", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_3_6", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_B_1", "child": "NodeStableProj_Main_FastForward", "via": ["statement"]}
+{"parent": "NodeStableProj.Main.lemma_3_3_simplification", "child": "NodeStableProj_Main_Projection", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.lemma_3_3_stability", "child": "NodeStableProj_Main_Projection", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.lemma_3_3_stability", "child": "NodeStableProj_Main_Stability", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.lemma_3_6", "child": "NodeStableProj_Main_Projection", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.lemma_B_1", "child": "NodeStableProj_Main_FastForward", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.lemma_B_1", "child": "NodeStableProj_Main_Machine", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_B_1", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.proposition_3_7", "child": "NodeStableProj_Main_Concurrent", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.svt_detector_privacy", "child": "NodeStableProj_Main_Concurrent", "via": ["statement"]}
+{"parent": "NodeStableProj.Main.lemma_B_1", "child": "NodeStableProj_Main_Projection", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.proposition_3_7", "child": "NodeStableProj_Main_Concurrent", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.svt_detector_privacy", "child": "NodeStableProj_Main_Concurrent", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.theorem_3_5", "child": "NodeStableProj_Main_Graph", "via": ["statement"]}
 {"parent": "NodeStableProj.Main.theorem_3_5", "child": "NodeStableProj_Main_Machine", "via": ["statement"]}
 {"parent": "NodeStableProj.Main.theorem_3_5", "child": "PFRelease_Indist", "via": ["statement"]}
@@ -9492,8 +9492,8 @@
 {"parent": "NonconvexDRS.DRS.theorem_4_3", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution", "statement"]}
 {"parent": "NonconvexDRS.ImageLsc.rhs_5_5", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["statement"]}
 {"parent": "NonconvexDRS.ImageLsc.theorem_5_11", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["solution", "statement"]}
-{"parent": "NonconvexDRS.ImageLsc.thm_5_11_if", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["statement"]}
-{"parent": "NonconvexDRS.ImageLsc.thm_5_11_only_if", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["statement"]}
+{"parent": "NonconvexDRS.ImageLsc.thm_5_11_if", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["solution", "statement"]}
+{"parent": "NonconvexDRS.ImageLsc.thm_5_11_only_if", "child": "NonconvexDRS_ImageLsc_Setting", "via": ["solution", "statement"]}
 {"parent": "NonconvexDRS.ImageSmooth.af_lsc_argmin", "child": "NonconvexDRS_ImageSmooth_Setting", "via": ["statement"]}
 {"parent": "NonconvexDRS.ImageSmooth.af_lsc_argmin", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
 {"parent": "NonconvexDRS.ImageSmooth.af_strictly_continuous", "child": "NonconvexDRS_ImageSmooth_Setting", "via": ["statement"]}

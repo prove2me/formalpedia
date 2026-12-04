@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_85.Thm_Formalism_L2_SG_Pf_Tau_reductionTau
 -- name    : Formalism.L2.SG.Pf.Tau.reductionTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:08:13.042131+00:00
 -- url     : https://prove2.me/theorems/f5856953-2427-5b1d-996c-f948efbbd7cf

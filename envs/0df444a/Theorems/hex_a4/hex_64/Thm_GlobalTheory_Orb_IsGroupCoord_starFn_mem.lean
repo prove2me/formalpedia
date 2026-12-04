@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_64.Thm_GlobalTheory_Orb_IsGroupCoord_starFn_mem
 -- name    : GlobalTheory.Orb.IsGroupCoord.starFn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:27.002477+00:00
 -- url     : https://prove2.me/theorems/a464a70a-4869-5b68-9aaf-616e5a6d69c6

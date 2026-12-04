@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_96.Thm_GlobalTheory_HL_CoordInnerSnd_lamStd_eq
 -- name    : GlobalTheory.HL.CoordInnerSnd.lamStd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:29:34.434152+00:00
 -- url     : https://prove2.me/theorems/4f968e7d-6683-5c8d-9b20-879e5180fa01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ce.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_SheetHessPSD_6cc197866d96
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_SheetHessPSD_6cc197866d96
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:47.931413+00:00
 -- url     : https://prove2.me/theorems/71ce2ffa-4698-5372-adc3-72fdff361920

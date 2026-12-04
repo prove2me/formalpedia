@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8e.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_tildeFrob_sub_surjective
 -- name    : GroundTheory.PAdicHodge.TeichLift.TeichFrob.tildeFrob_sub_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:20:28.217926+00:00
 -- url     : https://prove2.me/theorems/de8e8765-905b-431e-8bb7-3addd0958f31

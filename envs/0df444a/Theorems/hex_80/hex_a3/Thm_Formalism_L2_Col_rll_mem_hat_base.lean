@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a3.Thm_Formalism_L2_Col_rll_mem_hat_base
 -- name    : Formalism.L2.Col.rll_mem_hat_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:52.761441+00:00
 -- url     : https://prove2.me/theorems/80a37afc-2161-52b6-9832-ffd9bcf91ade

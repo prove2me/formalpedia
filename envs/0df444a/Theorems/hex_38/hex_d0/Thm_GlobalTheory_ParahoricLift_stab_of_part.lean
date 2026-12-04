@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d0.Thm_GlobalTheory_ParahoricLift_stab_of_part
 -- name    : GlobalTheory.ParahoricLift.stab_of_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:02.452841+00:00
 -- url     : https://prove2.me/theorems/38d0d069-0ebd-5ee3-ab05-19b2c44e731b

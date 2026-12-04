@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c7.Thm_Formalism_L2_Col_levU_eq_prod
 -- name    : Formalism.L2.Col.levU_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:21.229953+00:00
 -- url     : https://prove2.me/theorems/3dc7f518-c5f5-5a52-9bb6-bee88b2e8262

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2c.Thm_P2M_GroundTheory_Heights__Heights_Targets_Contract_of_found_bab27f175852
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_Contract_of_found_bab27f175852
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:38:07.628287+00:00
 -- url     : https://prove2.me/theorems/772c32f7-b282-5f76-9024-6ac1e6d0f53e

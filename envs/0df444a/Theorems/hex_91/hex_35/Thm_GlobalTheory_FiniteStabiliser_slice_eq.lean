@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_35.Thm_GlobalTheory_FiniteStabiliser_slice_eq
 -- name    : GlobalTheory.FiniteStabiliser.slice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:21.568151+00:00
 -- url     : https://prove2.me/theorems/9135490d-4266-5538-b424-8264db4ab2a9

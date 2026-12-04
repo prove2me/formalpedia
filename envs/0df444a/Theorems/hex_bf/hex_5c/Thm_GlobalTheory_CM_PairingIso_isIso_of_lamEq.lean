@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5c.Thm_GlobalTheory_CM_PairingIso_isIso_of_lamEq
 -- name    : GlobalTheory.CM.PairingIso.isIso_of_lamEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:35:10.512882+00:00
 -- url     : https://prove2.me/theorems/bf5c4d63-20e8-5261-b461-d6b821bd77ed

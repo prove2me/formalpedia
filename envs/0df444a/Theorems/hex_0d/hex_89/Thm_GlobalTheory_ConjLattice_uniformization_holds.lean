@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_89.Thm_GlobalTheory_ConjLattice_uniformization_holds
 -- name    : GlobalTheory.ConjLattice.uniformization_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:11:05.539051+00:00
 -- url     : https://prove2.me/theorems/0d891029-4f49-44e7-8547-4b45d276bc8a

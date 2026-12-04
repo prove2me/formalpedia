@@ -11,7 +11,7 @@
 --
 --   The cited algorithm of Brakensiek, Huang, Potechin and Zwick is not a hypothesis of this statement: it is available to a proof as a separate theorem.
 -- source:
---   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L157, Theorem 7 (Conditional Consequence); repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
+--   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L311, Theorem 17 (Conditional Consequence); repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
 
 import Mathlib
 import Definitions.hex_94.hex_29.Def_PNP_ThmMain_Defs

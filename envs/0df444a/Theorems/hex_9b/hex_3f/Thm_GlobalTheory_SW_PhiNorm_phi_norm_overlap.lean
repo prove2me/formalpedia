@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3f.Thm_GlobalTheory_SW_PhiNorm_phi_norm_overlap
 -- name    : GlobalTheory.SW.PhiNorm.phi_norm_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:43:47.314124+00:00
 -- url     : https://prove2.me/theorems/9b3ff6b9-822d-5097-8a6c-f868cd7e9bf9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4f.Thm_GroundTheory_Global_RationalSymbol_apply_of_pow_eq_one_of_coprime
 -- name    : GroundTheory.Global.RationalSymbol.apply_of_pow_eq_one_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:03:13.251322+00:00
 -- url     : https://prove2.me/theorems/f64f02a6-fc89-5902-85c0-eb57fac4fa43

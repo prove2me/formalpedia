@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_86.Thm_GlobalTheory_HL_MoveChar_chi_ne_one
 -- name    : GlobalTheory.HL.MoveChar.chi_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:32:49.690611+00:00
 -- url     : https://prove2.me/theorems/3c861920-4690-484a-b3b3-b6e32fdb758d

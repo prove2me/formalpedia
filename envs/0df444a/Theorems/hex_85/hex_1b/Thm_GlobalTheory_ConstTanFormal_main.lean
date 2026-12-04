@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1b.Thm_GlobalTheory_ConstTanFormal_main
 -- name    : GlobalTheory.ConstTanFormal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:17:04.620621+00:00
 -- url     : https://prove2.me/theorems/851bfd0c-75a9-5c41-9ac1-7148ce1480bb

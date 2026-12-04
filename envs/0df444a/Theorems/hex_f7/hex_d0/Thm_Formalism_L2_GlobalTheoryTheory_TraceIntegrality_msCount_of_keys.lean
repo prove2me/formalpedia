@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d0.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_msCount_of_keys
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_keys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:56:51.739385+00:00
 -- url     : https://prove2.me/theorems/f7d02fa7-8ab5-5059-a504-b88090b4c016

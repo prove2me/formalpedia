@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1c.Thm_GlobalTheory_RigidGeneric_Agr_mul
 -- name    : GlobalTheory.RigidGeneric.Agr.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:50:17.232293+00:00
 -- url     : https://prove2.me/theorems/ab1c6e70-8356-52dc-9021-c7b210d81f02

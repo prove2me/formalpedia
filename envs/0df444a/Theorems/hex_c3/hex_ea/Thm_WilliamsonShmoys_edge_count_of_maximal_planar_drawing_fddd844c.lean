@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ea.Thm_WilliamsonShmoys_edge_count_of_maximal_planar_drawing_fddd844c
 -- name    : WilliamsonShmoys.edge_count_of_maximal_planar_drawing_fddd844c
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T06:33:16.398984+00:00
 -- url     : https://prove2.me/theorems/c3ead240-fa43-405b-a40e-c25ede6c7235

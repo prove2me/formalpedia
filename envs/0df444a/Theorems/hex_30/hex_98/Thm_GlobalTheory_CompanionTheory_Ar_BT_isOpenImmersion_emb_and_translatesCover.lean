@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_98.Thm_GlobalTheory_CompanionTheory_Ar_BT_isOpenImmersion_emb_and_translatesCover
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.isOpenImmersion_emb_and_translatesCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:25:16.404159+00:00
 -- url     : https://prove2.me/theorems/30986bbe-1e55-553d-9009-45682e25791c

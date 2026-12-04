@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_49.Thm_FracColorLocal_KrFree_appendix_B
 -- name    : FracColorLocal.KrFree.appendix_B
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:12:13.890194+00:00
 -- url     : https://prove2.me/theorems/7549adfe-dbd3-4fb5-9f17-8e7d156999dd

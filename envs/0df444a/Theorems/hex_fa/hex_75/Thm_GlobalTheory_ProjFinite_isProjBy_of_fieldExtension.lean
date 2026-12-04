@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_75.Thm_GlobalTheory_ProjFinite_isProjBy_of_fieldExtension
 -- name    : GlobalTheory.ProjFinite.isProjBy_of_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:53.762153+00:00
 -- url     : https://prove2.me/theorems/fa756649-0998-56f0-9ec1-eb075f8e1a6e

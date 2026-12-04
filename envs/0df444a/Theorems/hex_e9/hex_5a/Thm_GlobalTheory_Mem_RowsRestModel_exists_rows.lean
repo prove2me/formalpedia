@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5a.Thm_GlobalTheory_Mem_RowsRestModel_exists_rows
 -- name    : GlobalTheory.Mem.RowsRestModel.exists_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:50:44.692078+00:00
 -- url     : https://prove2.me/theorems/e95aad35-55bb-5b2b-b78d-dc618d76daba

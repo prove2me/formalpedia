@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8f.Thm_GlobalTheory_FlagBase_Test_latAt_aut_mul
 -- name    : GlobalTheory.FlagBase.Test.latAt_aut_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:49.99634+00:00
 -- url     : https://prove2.me/theorems/d58f065b-908a-5db7-9847-c10abf6e7e86

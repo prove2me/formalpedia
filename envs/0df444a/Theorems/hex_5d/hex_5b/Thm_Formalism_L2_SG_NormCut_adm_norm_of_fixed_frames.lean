@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5b.Thm_Formalism_L2_SG_NormCut_adm_norm_of_fixed_frames
 -- name    : Formalism.L2.SG.NormCut.adm_norm_of_fixed_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:27:02.417286+00:00
 -- url     : https://prove2.me/theorems/5d5b88a3-92ca-5210-a12a-4916faf5e71b

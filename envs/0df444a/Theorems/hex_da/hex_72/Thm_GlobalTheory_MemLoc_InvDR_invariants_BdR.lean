@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_72.Thm_GlobalTheory_MemLoc_InvDR_invariants_BdR
 -- name    : GlobalTheory.MemLoc.InvDR.invariants_BdR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:31.366822+00:00
 -- url     : https://prove2.me/theorems/da7246d2-6dfb-5881-b81b-d027028da7a9

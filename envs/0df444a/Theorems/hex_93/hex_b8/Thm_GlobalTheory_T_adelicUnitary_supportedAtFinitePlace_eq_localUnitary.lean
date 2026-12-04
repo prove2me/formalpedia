@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b8.Thm_GlobalTheory_T_adelicUnitary_supportedAtFinitePlace_eq_localUnitary
 -- name    : GlobalTheory.T.adelicUnitary_supportedAtFinitePlace_eq_localUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:28:12.267992+00:00
 -- url     : https://prove2.me/theorems/93b8cfeb-bf21-5037-beb0-2547a961b3c9

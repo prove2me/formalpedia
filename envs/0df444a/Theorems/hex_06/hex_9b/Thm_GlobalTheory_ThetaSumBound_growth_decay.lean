@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9b.Thm_GlobalTheory_ThetaSumBound_growth_decay
 -- name    : GlobalTheory.ThetaSumBound.growth_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:42:28.200384+00:00
 -- url     : https://prove2.me/theorems/069b3a8e-84af-4c89-add7-81cb42d47d4a

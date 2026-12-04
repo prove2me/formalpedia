@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_58.Thm_ReciprocityTheory_ChartRestriction_DS_formal_degree_constant_eq
 -- name    : ReciprocityTheory.ChartRestriction.DS.formal_degree_constant_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:57:14.749976+00:00
 -- url     : https://prove2.me/theorems/db584b14-0886-5806-8a73-a83de9086b32

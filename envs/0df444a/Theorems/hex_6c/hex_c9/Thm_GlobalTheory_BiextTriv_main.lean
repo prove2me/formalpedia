@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c9.Thm_GlobalTheory_BiextTriv_main
 -- name    : GlobalTheory.BiextTriv.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:08:24.036706+00:00
 -- url     : https://prove2.me/theorems/6cc9830d-2420-5b2a-ab09-b8f607390b62

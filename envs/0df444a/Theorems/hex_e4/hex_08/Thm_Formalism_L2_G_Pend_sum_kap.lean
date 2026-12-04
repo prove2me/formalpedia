@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_08.Thm_Formalism_L2_G_Pend_sum_kap
 -- name    : Formalism.L2.G.Pend.sum_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:49:39.732045+00:00
 -- url     : https://prove2.me/theorems/e40875f6-8c09-5612-af81-979f4ac71c97

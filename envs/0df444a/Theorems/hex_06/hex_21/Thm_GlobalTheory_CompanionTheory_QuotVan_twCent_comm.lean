@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_21.Thm_GlobalTheory_CompanionTheory_QuotVan_twCent_comm
 -- name    : GlobalTheory.CompanionTheory.QuotVan.twCent_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T13:42:42.5732+00:00
 -- url     : https://prove2.me/theorems/06219002-8c8c-5909-9c5d-2e2c8d54dbb1

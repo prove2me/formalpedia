@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_07.Thm_GlobalTheory_LabelNorm_exists_pow
 -- name    : GlobalTheory.LabelNorm.exists_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:21:34.447224+00:00
 -- url     : https://prove2.me/theorems/8f073810-f0e4-5197-99ef-859d25e2aaf5

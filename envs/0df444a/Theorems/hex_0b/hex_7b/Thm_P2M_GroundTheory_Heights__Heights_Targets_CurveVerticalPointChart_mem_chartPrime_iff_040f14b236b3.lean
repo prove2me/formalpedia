@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7b.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveVerticalPointChart_mem_chartPrime_iff_040f14b236b3
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveVerticalPointChart_mem_chartPrime_iff_040f14b236b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:36:17.078622+00:00
 -- url     : https://prove2.me/theorems/0b7bf6be-84d6-5fd3-b06c-c33df55b181a

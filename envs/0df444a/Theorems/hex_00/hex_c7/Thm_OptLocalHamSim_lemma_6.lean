@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c7.Thm_OptLocalHamSim_lemma_6
 -- name    : OptLocalHamSim.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:36:05.257265+00:00
 -- url     : https://prove2.me/theorems/00c77e49-c5ad-4f3d-981c-b8605f685800

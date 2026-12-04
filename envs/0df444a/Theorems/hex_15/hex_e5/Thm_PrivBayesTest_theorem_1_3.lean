@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e5.Thm_PrivBayesTest_theorem_1_3
 -- name    : PrivBayesTest.theorem_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:26:06.158977+00:00
 -- url     : https://prove2.me/theorems/15e5923a-2ab7-4888-b971-29b917d36ffa

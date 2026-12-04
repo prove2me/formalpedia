@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d8.Thm_GlobalTheory_Orb_SplitAt_starFn_idem
 -- name    : GlobalTheory.Orb.SplitAt.starFn_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:44.395711+00:00
 -- url     : https://prove2.me/theorems/2fd84547-66cc-50e9-9a67-93258e282287

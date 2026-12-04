@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.excursionPointProcessWithPossibleKillingV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T08:37:07.617505+00:00
 -- url     : https://prove2.me/submissions/8d6e8dc2-4cf2-4772-a1f8-4b317cb724c4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ff.hex_7d.Thm_Kyprianou_Ch06_canonicalExcursionConfigurationAEMeasurableV2
 import Theorems.hex_68.hex_c1.Thm_Kyprianou_Ch06_canonicalIndexedExcursionDataValidV2

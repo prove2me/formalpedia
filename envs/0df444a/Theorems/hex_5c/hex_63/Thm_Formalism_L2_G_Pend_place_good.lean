@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_63.Thm_Formalism_L2_G_Pend_place_good
 -- name    : Formalism.L2.G.Pend.place_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:17:46.372194+00:00
 -- url     : https://prove2.me/theorems/5c636df6-bcf4-59ab-b35b-f5ee50448f10

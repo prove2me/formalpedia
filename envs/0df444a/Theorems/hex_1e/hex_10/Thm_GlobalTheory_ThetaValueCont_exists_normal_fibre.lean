@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_10.Thm_GlobalTheory_ThetaValueCont_exists_normal_fibre
 -- name    : GlobalTheory.ThetaValueCont.exists_normal_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:03:39.114447+00:00
 -- url     : https://prove2.me/theorems/1e10195c-52e3-5899-89c9-1e523fa4315b

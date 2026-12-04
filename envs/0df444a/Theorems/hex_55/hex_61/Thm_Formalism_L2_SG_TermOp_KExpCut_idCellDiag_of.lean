@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_61.Thm_Formalism_L2_SG_TermOp_KExpCut_idCellDiag_of
 -- name    : Formalism.L2.SG.TermOp.KExpCut.idCellDiag_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:20.102678+00:00
 -- url     : https://prove2.me/theorems/55610f8c-7df3-56a3-af27-5f9912ff2caa

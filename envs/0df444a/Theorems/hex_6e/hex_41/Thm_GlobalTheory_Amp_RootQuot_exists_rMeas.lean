@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_41.Thm_GlobalTheory_Amp_RootQuot_exists_rMeas
 -- name    : GlobalTheory.Amp.RootQuot.exists_rMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:21:23.328653+00:00
 -- url     : https://prove2.me/theorems/6e417871-6a36-58ba-9660-55f2282e7ee6

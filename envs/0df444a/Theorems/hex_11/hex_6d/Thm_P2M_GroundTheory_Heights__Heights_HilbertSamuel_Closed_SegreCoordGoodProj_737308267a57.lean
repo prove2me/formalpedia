@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_SegreCoordGoodProj_737308267a57
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_SegreCoordGoodProj_737308267a57
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:10.687669+00:00
 -- url     : https://prove2.me/theorems/116d115a-1cc5-5095-aed3-19106d5f8aff

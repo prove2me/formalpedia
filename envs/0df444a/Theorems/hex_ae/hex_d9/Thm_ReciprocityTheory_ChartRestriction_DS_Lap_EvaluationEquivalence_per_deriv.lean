@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d9.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_EvaluationEquivalence_per_deriv
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T15:27:33.278584+00:00
 -- url     : https://prove2.me/theorems/aed9488e-3edb-5118-b7e5-c12463a5d8c9

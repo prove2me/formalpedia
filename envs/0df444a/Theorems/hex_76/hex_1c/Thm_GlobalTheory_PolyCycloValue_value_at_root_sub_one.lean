@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1c.Thm_GlobalTheory_PolyCycloValue_value_at_root_sub_one
 -- name    : GlobalTheory.PolyCycloValue.value_at_root_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T21:49:56.457273+00:00
 -- url     : https://prove2.me/theorems/761c626d-3418-55dd-b7c7-d742d9e33827

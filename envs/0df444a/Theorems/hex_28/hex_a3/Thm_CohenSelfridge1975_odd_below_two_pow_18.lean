@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a3.Thm_CohenSelfridge1975_odd_below_two_pow_18
 -- name    : CohenSelfridge1975.odd_below_two_pow_18
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-01T12:42:46.913374+00:00
 -- url     : https://prove2.me/theorems/28a3942e-71bf-5ab4-85a9-dc6428658131

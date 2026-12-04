@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_47.Thm_QPSpinProfile_lemma_2_9
 -- name    : QPSpinProfile.lemma_2_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T03:27:52.434193+00:00
 -- url     : https://prove2.me/theorems/77475883-8c33-42c6-9fc2-075e0a4ab257

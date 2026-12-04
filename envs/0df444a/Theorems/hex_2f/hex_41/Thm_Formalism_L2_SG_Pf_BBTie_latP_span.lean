@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_41.Thm_Formalism_L2_SG_Pf_BBTie_latP_span
 -- name    : Formalism.L2.SG.Pf.BBTie.latP_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:21:49.586257+00:00
 -- url     : https://prove2.me/theorems/2f4110ea-a6cf-597a-8ed0-eb27e168db2f

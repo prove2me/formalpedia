@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7e.Thm_NodeStableProj_Main_lemma_3_3_efficiency
 -- name    : NodeStableProj.Main.lemma_3_3_efficiency
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:59:27.77752+00:00
 -- url     : https://prove2.me/theorems/be7e89c0-97c6-44bd-8a33-1f12ecc46add

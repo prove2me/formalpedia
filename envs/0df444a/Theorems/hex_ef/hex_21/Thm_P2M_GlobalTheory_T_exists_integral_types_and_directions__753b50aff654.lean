@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_21.Thm_P2M_GlobalTheory_T_exists_integral_types_and_directions__753b50aff654
 -- name    : P2M_GlobalTheory_T_exists_integral_types_and_directions__753b50aff654
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:02:28.978862+00:00
 -- url     : https://prove2.me/theorems/ef21114a-621d-51f6-95f3-a572ba9c727e

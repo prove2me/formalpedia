@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6a.Thm_GroundTheory_PAdicHodge_Laurent_prep_limit
 -- name    : GroundTheory.PAdicHodge.Laurent.prep_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:16.248259+00:00
 -- url     : https://prove2.me/theorems/a26ad0ee-ad21-5885-8d4d-1b258e6fdae0

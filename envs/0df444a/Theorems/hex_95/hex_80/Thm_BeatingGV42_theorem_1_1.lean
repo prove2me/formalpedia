@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_80.Thm_BeatingGV42_theorem_1_1
 -- name    : BeatingGV42.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:34:11.929943+00:00
 -- url     : https://prove2.me/theorems/9580254a-7fe0-4cc8-8f55-da02cba5b573

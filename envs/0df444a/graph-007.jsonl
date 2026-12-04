@@ -28403,7 +28403,7 @@
 {"parent": "ExpanderBIS.Potts.eq_5", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.Potts.lemma_12", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.Potts.lemma_13", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
-{"parent": "ExpanderBIS.Potts.lemma_14", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
+{"parent": "ExpanderBIS.Potts.lemma_14", "child": "ExpanderBIS_Potts_Setting", "via": ["solution", "statement"]}
 {"parent": "ExpanderBIS.Potts.theorem_3_reduction", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.Potts.weight_le", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.RandomHardCore.kp_vertex_sum", "child": "ExpanderBIS_RandomHardCore_Setting", "via": ["statement"]}
@@ -61737,11 +61737,11 @@
 {"parent": "FamilyGenTest.ec_3_iff_ec_6", "child": "FamilyGenTest_Pmax", "via": ["solution", "statement"]}
 {"parent": "FamilyGenTest.eq_12", "child": "FamilyGenTest_Rewards", "via": ["solution", "statement"]}
 {"parent": "FamilyGenTest.eq_1_6_7_transition", "child": "FamilyGenTest_risk", "via": ["solution", "statement"]}
-{"parent": "FamilyGenTest.eq_4", "child": "FamilyGenTest_Vstar", "via": ["statement"]}
+{"parent": "FamilyGenTest.eq_4", "child": "FamilyGenTest_Vstar", "via": ["solution", "statement"]}
 {"parent": "FamilyGenTest.eq_5_mendelian_prior", "child": "FamilyGenTest_Pedigree", "via": ["solution", "statement"]}
 {"parent": "FamilyGenTest.marginals_alpha", "child": "FamilyGenTest_risk", "via": ["solution", "statement"]}
 {"parent": "FamilyGenTest.rdelta_nonneg", "child": "FamilyGenTest_Rewards", "via": ["solution", "statement"]}
-{"parent": "FamilyGenTest.theorem_1", "child": "FamilyGenTest_Pmax", "via": ["statement"]}
+{"parent": "FamilyGenTest.theorem_1", "child": "FamilyGenTest_Pmax", "via": ["solution", "statement"]}
 {"parent": "FamilyGenTest.threshold_equivalence", "child": "FamilyGenTest_Pmax", "via": ["solution", "statement"]}
 {"parent": "FamilyGenTest_Pedigree", "child": "FamilyGenTest_risk", "via": ["statement"]}
 {"parent": "FamilyGenTest_Pmax", "child": "FamilyGenTest_Vstar", "via": ["statement"]}
@@ -65257,7 +65257,7 @@
 {"parent": "FiniteEnergyPlane.exists_expDecay_tubeNormal_of_drift", "child": "FiniteEnergyPlane.exists_crEquation_tubeNormal_of_drift", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_expDecay_tubeNormal_of_drift", "child": "FiniteEnergyPlane.halfCyl_exp_decay_of_drift", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_expDecay_tubeNormal_of_drift", "child": "FiniteEnergyPlane_Asymptotics", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_extension_boundary_puncture", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_extension_boundary_puncture", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_extension_of_energy_lt_top", "child": "FiniteEnergyPlane.contDiffOn_ball_of_energy_lt_top", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_extension_of_energy_lt_top", "child": "FiniteEnergyPlane.exists_norm_mul_fderiv_le_of_energy_lt_top", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_extension_of_energy_lt_top", "child": "FiniteEnergyPlane.exists_tendsto_of_energy_lt_top", "via": ["solution"]}
@@ -95981,11 +95981,11 @@
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.exponent_sum_zero_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.finite_over_padic_holds", "child": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.coefficient_over_holds", "via": ["solution"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.finite_over_padic_holds", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.finite_over_padic_holds", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
@@ -95993,11 +95993,11 @@
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.finite_over_padic_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.finite_over_padic_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.finite_over_padic_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.general_linear_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.injective_of_prime_to_units", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.injective_of_prime_to_units", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.injective_of_prime_to_units", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
@@ -96098,16 +96098,16 @@
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_coefficient_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_coefficient_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_coefficient_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_delta_tensor", "child": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.latIncl_deltaIn_of_int", "via": ["solution"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_delta_tensor", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["solution"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_delta_tensor", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
@@ -96115,57 +96115,57 @@
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_delta_tensor", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_delta_tensor", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_delta_tensor", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_forms_and_min_le", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_bound_le_two", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_localisation_exponent_bound", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.sharp_bound_exponent_one", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_injective_holds", "child": "Formalism.CohomologicalDescent.LA.exact_z_specialization", "via": ["solution"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_injective_holds", "child": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.delta_lattice_free", "via": ["solution"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_injective_holds", "child": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.latIncl_deltaIn_of_int", "via": ["solution"]}
@@ -96174,11 +96174,11 @@
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_injective_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_injective_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_injective_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_PieriBlockIdeals_LocalFaithfullyFlat", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_ExactExponentLatticeIncl", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_RealLocalDeltaNabla", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_SL2BinomialLattices", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_real_bound", "child": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.latIncl_iff_int_incl", "via": ["solution"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_real_bound", "child": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.least_exponent_over_ring", "via": ["solution"]}
 {"parent": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_real_bound", "child": "Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_delta_tensor", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e8.Thm_GlobalTheory_T_degree_mul_idempotent_range
 -- name    : GlobalTheory.T.degree_mul_idempotent_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:03:53.907297+00:00
 -- url     : https://prove2.me/theorems/74e86c61-f056-5261-a901-3a3ecadfa338

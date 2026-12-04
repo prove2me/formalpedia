@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_47.Thm_GlobalTheory_EndRosati_cls_of_rosati
 -- name    : GlobalTheory.EndRosati.cls_of_rosati
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:13:59.166489+00:00
 -- url     : https://prove2.me/theorems/0747085b-0c00-5e65-8270-f7f40f31d439

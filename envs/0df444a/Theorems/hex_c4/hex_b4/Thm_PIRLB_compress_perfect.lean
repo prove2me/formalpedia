@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b4.Thm_PIRLB_compress_perfect
 -- name    : PIRLB.compress_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:53:17.486337+00:00
 -- url     : https://prove2.me/theorems/c4b49f25-050c-5f9e-99e8-1c2ca5d026d7

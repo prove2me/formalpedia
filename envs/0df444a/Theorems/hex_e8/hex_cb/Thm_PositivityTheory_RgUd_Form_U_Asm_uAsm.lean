@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cb.Thm_PositivityTheory_RgUd_Form_U_Asm_uAsm
 -- name    : PositivityTheory.RgUd.Form.U.Asm.uAsm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T04:02:44.467535+00:00
 -- url     : https://prove2.me/theorems/e8cb47b5-835b-510d-a08b-22af6d5a1675

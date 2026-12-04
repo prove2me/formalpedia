@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a0.Thm_GlobalTheory_ClassFin_exists_isQGroup_weilRestriction
 -- name    : GlobalTheory.ClassFin.exists_isQGroup_weilRestriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T13:13:40.42184+00:00
 -- url     : https://prove2.me/theorems/69a06536-8892-4da4-b972-5c4f11d70df5

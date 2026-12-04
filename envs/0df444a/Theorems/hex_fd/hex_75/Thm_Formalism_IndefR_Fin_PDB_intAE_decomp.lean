@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_75.Thm_Formalism_IndefR_Fin_PDB_intAE_decomp
 -- name    : Formalism.IndefR.Fin.PDB.intAE_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:53:57.658504+00:00
 -- url     : https://prove2.me/theorems/fd758ab6-9d59-59ad-b335-977c5dab7298

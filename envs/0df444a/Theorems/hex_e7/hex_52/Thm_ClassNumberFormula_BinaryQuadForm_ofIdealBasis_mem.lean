@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_52.Thm_ClassNumberFormula_BinaryQuadForm_ofIdealBasis_mem
 -- name    : ClassNumberFormula.BinaryQuadForm.ofIdealBasis_mem
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:05.359358+00:00
 -- url     : https://prove2.me/theorems/e75246ea-ad54-53ab-a247-02821dbed0bf

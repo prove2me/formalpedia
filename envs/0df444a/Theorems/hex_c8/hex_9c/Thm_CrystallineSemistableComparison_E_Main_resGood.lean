@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9c.Thm_CrystallineSemistableComparison_E_Main_resGood
 -- name    : CrystallineSemistableComparison.E.Main.resGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:21.712296+00:00
 -- url     : https://prove2.me/theorems/c89c2ef6-6f89-5fa4-8546-4aff66ce5acc

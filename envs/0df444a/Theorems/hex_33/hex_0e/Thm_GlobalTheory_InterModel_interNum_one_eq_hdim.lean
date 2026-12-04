@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0e.Thm_GlobalTheory_InterModel_interNum_one_eq_hdim
 -- name    : GlobalTheory.InterModel.interNum_one_eq_hdim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:28.249668+00:00
 -- url     : https://prove2.me/theorems/330e2229-6b39-557e-9fa5-38cf9653d21b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b3.Thm_GroundTheory_Automorphic_RestrictedTensor_isIrreducible_restrictedTensorRep
 -- name    : GroundTheory.Automorphic.RestrictedTensor.isIrreducible_restrictedTensorRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T00:42:59.353421+00:00
 -- url     : https://prove2.me/theorems/2db31a24-a3a6-4832-9a24-25529599054c

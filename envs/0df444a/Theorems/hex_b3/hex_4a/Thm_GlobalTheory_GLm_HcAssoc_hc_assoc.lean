@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4a.Thm_GlobalTheory_GLm_HcAssoc_hc_assoc
 -- name    : GlobalTheory.GLm.HcAssoc.hc_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:07:31.745856+00:00
 -- url     : https://prove2.me/theorems/b34a0f81-9381-50ae-9c8b-2152dcced589

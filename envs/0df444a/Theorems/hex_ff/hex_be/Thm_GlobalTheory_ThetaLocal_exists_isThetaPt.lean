@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_be.Thm_GlobalTheory_ThetaLocal_exists_isThetaPt
 -- name    : GlobalTheory.ThetaLocal.exists_isThetaPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:02.510076+00:00
 -- url     : https://prove2.me/theorems/ffbecccb-e1f0-5130-9dd3-db41eec473ef

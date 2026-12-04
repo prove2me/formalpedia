@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_5c.Thm_GlobalTheory_DepthBound_exists_transl_smul
 -- name    : GlobalTheory.DepthBound.exists_transl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:49:05.062313+00:00
 -- url     : https://prove2.me/theorems/035c1d8d-85e2-4417-ac25-8fd8151ea0aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ab.Thm_VecBalPoly_lemma_C_1
 -- name    : VecBalPoly.lemma_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T23:17:03.210292+00:00
 -- url     : https://prove2.me/theorems/8dab0279-9f06-4538-ab4a-612062de7ed9

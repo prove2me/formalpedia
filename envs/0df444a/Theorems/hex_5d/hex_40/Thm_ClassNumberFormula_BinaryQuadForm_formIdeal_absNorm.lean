@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_40.Thm_ClassNumberFormula_BinaryQuadForm_formIdeal_absNorm
 -- name    : ClassNumberFormula.BinaryQuadForm.formIdeal_absNorm
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:45.749221+00:00
 -- url     : https://prove2.me/theorems/5d403401-11ff-5259-8a44-1fbdfa7c42a6

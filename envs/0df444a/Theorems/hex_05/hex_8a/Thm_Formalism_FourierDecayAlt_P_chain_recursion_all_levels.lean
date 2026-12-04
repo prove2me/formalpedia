@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8a.Thm_Formalism_FourierDecayAlt_P_chain_recursion_all_levels
 -- name    : Formalism.FourierDecayAlt.P.chain_recursion_all_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T05:32:12.045465+00:00
 -- url     : https://prove2.me/theorems/058ad612-93c1-4d21-87c1-0b22a8f543f2

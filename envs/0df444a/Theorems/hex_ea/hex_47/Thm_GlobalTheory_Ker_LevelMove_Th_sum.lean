@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_47.Thm_GlobalTheory_Ker_LevelMove_Th_sum
 -- name    : GlobalTheory.Ker.LevelMove.Th_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:25:30.671462+00:00
 -- url     : https://prove2.me/theorems/ea472065-9250-573b-a541-1170a83ed37f

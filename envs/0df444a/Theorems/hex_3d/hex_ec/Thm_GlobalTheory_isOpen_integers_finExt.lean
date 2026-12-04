@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ec.Thm_GlobalTheory_isOpen_integers_finExt
 -- name    : GlobalTheory.isOpen_integers_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:49:14.135983+00:00
 -- url     : https://prove2.me/theorems/3decadde-877f-4ecb-acf4-b3cd8516a1c5

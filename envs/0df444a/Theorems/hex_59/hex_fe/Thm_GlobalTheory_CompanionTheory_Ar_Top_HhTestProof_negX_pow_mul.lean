@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fe.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_negX_pow_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.negX_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:04:49.839491+00:00
 -- url     : https://prove2.me/theorems/59fe8714-0bd3-5f6d-a28c-acff37b10e5c

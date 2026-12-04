@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f9.Thm_MinDegST_AddOne_lemma_16_5
 -- name    : MinDegST.AddOne.lemma_16_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:53:56.703802+00:00
 -- url     : https://prove2.me/theorems/2df95e8c-d6c7-421c-a80a-4e86c8cb8340

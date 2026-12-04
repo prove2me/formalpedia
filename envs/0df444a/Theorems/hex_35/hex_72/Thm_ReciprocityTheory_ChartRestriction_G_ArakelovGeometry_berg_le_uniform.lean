@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_72.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_berg_le_uniform
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.berg_le_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:03:35.700984+00:00
 -- url     : https://prove2.me/theorems/357226e4-58a6-5133-82db-950b331bf02d

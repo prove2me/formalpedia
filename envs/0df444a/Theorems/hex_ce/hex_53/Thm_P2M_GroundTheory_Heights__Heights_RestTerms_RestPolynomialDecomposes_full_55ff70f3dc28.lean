@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_53.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_RestPolynomialDecomposes_full_55ff70f3dc28
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_RestPolynomialDecomposes_full_55ff70f3dc28
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:10:11.914129+00:00
 -- url     : https://prove2.me/theorems/ce532125-757c-4c55-9753-40de08241060

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3f.Thm_AvramDividend_Classical_avram_mathfin22_original_ito_source_given_trueband_and_predictable_stopped_grid
 -- name    : AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_and_predictable_stopped_grid
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T19:44:38.960022+00:00
 -- url     : https://prove2.me/theorems/193fbc06-a888-45ee-8e94-bdaaf7b923cf

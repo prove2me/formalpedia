@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7f.Thm_GlobalTheory_T_inertPrime_not_dvd_relIndex_splitPlace
 -- name    : GlobalTheory.T.inertPrime_not_dvd_relIndex_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:57:14.71304+00:00
 -- url     : https://prove2.me/theorems/f87ff718-4ff7-5fda-a19b-3b9d2b509e2b

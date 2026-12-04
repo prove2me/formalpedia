@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f3.Thm_GlobalTheory_StabTame_act_natCast
 -- name    : GlobalTheory.StabTame.act_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:10:30.475585+00:00
 -- url     : https://prove2.me/theorems/37f33508-5bb3-5536-9921-2e2757ee49cd

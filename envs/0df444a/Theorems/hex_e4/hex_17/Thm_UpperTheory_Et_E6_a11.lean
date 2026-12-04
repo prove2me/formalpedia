@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_17.Thm_UpperTheory_Et_E6_a11
 -- name    : UpperTheory.Et.E6.a11
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:53:19.209899+00:00
 -- url     : https://prove2.me/theorems/e417efe9-d57a-5b0c-a049-73de05972639

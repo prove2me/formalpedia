@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d9.Thm_NetworkSumSecure_Solvability_Supplement_theorem_4
 -- name    : NetworkSumSecure.Solvability.Supplement.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:10:08.43664+00:00
 -- url     : https://prove2.me/theorems/fad9ab9d-ff6f-41f9-8ce2-0577552d69c1

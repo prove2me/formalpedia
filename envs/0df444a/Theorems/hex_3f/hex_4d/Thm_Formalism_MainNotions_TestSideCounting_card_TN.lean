@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4d.Thm_Formalism_MainNotions_TestSideCounting_card_TN
 -- name    : Formalism.MainNotions.TestSideCounting.card_TN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:45.702976+00:00
 -- url     : https://prove2.me/theorems/3f4d24aa-d9e4-5c68-af64-a6a3ded2a50c

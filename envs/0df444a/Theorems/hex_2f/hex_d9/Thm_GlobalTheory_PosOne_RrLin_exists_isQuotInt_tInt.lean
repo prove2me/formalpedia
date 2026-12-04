@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d9.Thm_GlobalTheory_PosOne_RrLin_exists_isQuotInt_tInt
 -- name    : GlobalTheory.PosOne.RrLin.exists_isQuotInt_tInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T22:30:28.653583+00:00
 -- url     : https://prove2.me/theorems/2fd9c785-9c45-46bf-8401-14547427a8b4

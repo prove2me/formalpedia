@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_fb.Thm_GlobalTheory_HL_Gluing_encard_le
 -- name    : GlobalTheory.HL.Gluing.encard_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:34:49.221308+00:00
 -- url     : https://prove2.me/theorems/f2fb618d-794c-547a-a73f-f8f429f1dbf9

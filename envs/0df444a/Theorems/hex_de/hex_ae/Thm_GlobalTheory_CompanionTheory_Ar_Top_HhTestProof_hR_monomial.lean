@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ae.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_hR_monomial
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.hR_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T23:04:48.207662+00:00
 -- url     : https://prove2.me/theorems/deaebae3-2e52-5c95-a02c-51834efe33d7

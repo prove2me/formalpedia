@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0e.Thm_TwinWidthI_BallGraph_grid_subgraph_le
 -- name    : TwinWidthI.BallGraph.grid_subgraph_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:45:41.490058+00:00
 -- url     : https://prove2.me/theorems/ae0e6964-32ef-4092-84d6-f27aad352099

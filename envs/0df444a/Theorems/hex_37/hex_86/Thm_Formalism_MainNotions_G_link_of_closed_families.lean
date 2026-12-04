@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_86.Thm_Formalism_MainNotions_G_link_of_closed_families
 -- name    : Formalism.MainNotions.G.link_of_closed_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:24:20.573127+00:00
 -- url     : https://prove2.me/theorems/3786e594-c259-5e90-8830-24d4791c595c

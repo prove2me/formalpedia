@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_23.Thm_GlobalTheory_ObjExCompare_winOK_iff
 -- name    : GlobalTheory.ObjExCompare.winOK_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:14:01.697986+00:00
 -- url     : https://prove2.me/theorems/6b23a2f4-3849-5141-935f-76f95e8208a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e7.Thm_GlobalTheory_EmbChart_finPart_idem_mul_mem_iff
 -- name    : GlobalTheory.EmbChart.finPart_idem_mul_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:08:18.520454+00:00
 -- url     : https://prove2.me/theorems/04e7fd8b-9f3e-5cfc-b942-532a0f64433d

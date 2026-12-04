@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_37.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_ScalarQuotient_of_open_22ab1e0610a2
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_ScalarQuotient_of_open_22ab1e0610a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:35:27.169082+00:00
 -- url     : https://prove2.me/theorems/d837ffd0-457f-57b2-9c1a-dab7e85bf557

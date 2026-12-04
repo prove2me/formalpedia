@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9c.Thm_Kyprianou_Ch07_pathwiseTransienceRecurrenceCharacterisation
 -- name    : Kyprianou.Ch07.pathwiseTransienceRecurrenceCharacterisation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:44:43.38584+00:00
 -- url     : https://prove2.me/theorems/019c587e-28df-4080-8768-8f3ce1280d2f

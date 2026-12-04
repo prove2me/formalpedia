@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_39.Thm_PI_CntNotIntW_trace_dual_lattice
 -- name    : PI.CntNotIntW.trace_dual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:21:59.93715+00:00
 -- url     : https://prove2.me/theorems/3a392a6e-fc10-5df9-af7b-a873a8c9f8b0

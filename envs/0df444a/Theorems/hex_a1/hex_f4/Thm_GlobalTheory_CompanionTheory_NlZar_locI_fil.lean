@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f4.Thm_GlobalTheory_CompanionTheory_NlZar_locI_fil
 -- name    : GlobalTheory.CompanionTheory.NlZar.locI_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:26.817154+00:00
 -- url     : https://prove2.me/theorems/a1f4dfc7-aaa7-5fce-81c0-c15e6e9fecf4

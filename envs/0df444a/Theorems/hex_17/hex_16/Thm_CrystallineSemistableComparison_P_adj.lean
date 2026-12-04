@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_16.Thm_CrystallineSemistableComparison_P_adj
 -- name    : CrystallineSemistableComparison.P.adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:52:08.599147+00:00
 -- url     : https://prove2.me/theorems/171682ce-452a-57e2-a71f-bd45af6b43ce

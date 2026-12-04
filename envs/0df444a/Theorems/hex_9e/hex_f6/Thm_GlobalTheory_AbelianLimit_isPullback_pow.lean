@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f6.Thm_GlobalTheory_AbelianLimit_isPullback_pow
 -- name    : GlobalTheory.AbelianLimit.isPullback_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:26.313074+00:00
 -- url     : https://prove2.me/theorems/9ef64630-7ec3-5ae0-9afe-aeb7ec958e63

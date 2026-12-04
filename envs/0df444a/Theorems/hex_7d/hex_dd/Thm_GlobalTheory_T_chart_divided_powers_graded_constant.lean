@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_dd.Thm_GlobalTheory_T_chart_divided_powers_graded_constant
 -- name    : GlobalTheory.T.chart_divided_powers_graded_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:45.740816+00:00
 -- url     : https://prove2.me/theorems/7ddd4876-2058-5761-b15c-1349385df550

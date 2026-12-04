@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ed.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityDehomogenization_holds_91f13f490556
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityDehomogenization_holds_91f13f490556
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:14.620126+00:00
 -- url     : https://prove2.me/theorems/29ed6b7a-5798-5dc4-8ad6-9bcb213f735a

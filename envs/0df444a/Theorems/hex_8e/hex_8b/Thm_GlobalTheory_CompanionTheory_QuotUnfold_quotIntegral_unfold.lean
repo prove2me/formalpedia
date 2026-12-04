@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8b.Thm_GlobalTheory_CompanionTheory_QuotUnfold_quotIntegral_unfold
 -- name    : GlobalTheory.CompanionTheory.QuotUnfold.quotIntegral_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:30:38.346366+00:00
 -- url     : https://prove2.me/theorems/8e8b146a-ca84-5983-8712-a3455556aba4

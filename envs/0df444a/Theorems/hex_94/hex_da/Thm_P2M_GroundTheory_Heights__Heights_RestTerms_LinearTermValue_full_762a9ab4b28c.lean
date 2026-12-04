@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_da.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_LinearTermValue_full_762a9ab4b28c
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_LinearTermValue_full_762a9ab4b28c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:10:02.988516+00:00
 -- url     : https://prove2.me/theorems/94da15da-b045-47e2-a1a9-b0e522ca6339

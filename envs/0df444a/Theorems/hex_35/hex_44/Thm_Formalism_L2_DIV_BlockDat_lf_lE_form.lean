@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_44.Thm_Formalism_L2_DIV_BlockDat_lf_lE_form
 -- name    : Formalism.L2.DIV.BlockDat.lf_lE_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:21:23.456931+00:00
 -- url     : https://prove2.me/theorems/3544c006-e914-568b-bf0e-adb114f4ab2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5d.Thm_StaticCalendar_lemma_EC_5
 -- name    : StaticCalendar.lemma_EC_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:26:03.481845+00:00
 -- url     : https://prove2.me/theorems/275daccd-2410-4f21-ba46-fb3e63121da9

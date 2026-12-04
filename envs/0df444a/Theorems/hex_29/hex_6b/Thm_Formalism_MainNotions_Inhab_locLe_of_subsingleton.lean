@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6b.Thm_Formalism_MainNotions_Inhab_locLe_of_subsingleton
 -- name    : Formalism.MainNotions.Inhab.locLe_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:43.548897+00:00
 -- url     : https://prove2.me/theorems/296beeb2-dc13-5cf8-84de-82a4eeb4717a

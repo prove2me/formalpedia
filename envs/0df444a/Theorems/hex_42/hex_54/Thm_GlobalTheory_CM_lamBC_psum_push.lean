@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_54.Thm_GlobalTheory_CM_lamBC_psum_push
 -- name    : GlobalTheory.CM.lamBC_psum_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:40.573731+00:00
 -- url     : https://prove2.me/theorems/42543410-bb82-5433-992e-74ca9e40997f

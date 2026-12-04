@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fe.Thm_GlobalTheory_CompanionTheory_Ar_Ht_FlatGen_genUnit_of_gen
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.FlatGen.genUnit_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T23:02:46.518913+00:00
 -- url     : https://prove2.me/theorems/fcfec6b3-987d-5a90-8d28-c7ce65cfd05d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_05.Thm_Formalism_L2_G_embRec_int
 -- name    : Formalism.L2.G.embRec_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:29.123552+00:00
 -- url     : https://prove2.me/theorems/3505a4fc-9c15-5a7d-9258-79cc3f815a4b

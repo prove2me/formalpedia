@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_59.Thm_GlobalTheory_T_witt_extension_artinian_ring
 -- name    : GlobalTheory.T.witt_extension_artinian_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:05:51.46682+00:00
 -- url     : https://prove2.me/theorems/09591e42-ddf4-5093-91cf-99a0eaac01fa

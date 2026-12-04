@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b7.Thm_AvramDividend_Classical_avram_p4_f4_gaussian_finitecap_physical_HJB_mean
 -- name    : AvramDividend.Classical.avram_p4_f4_gaussian_finitecap_physical_HJB_mean
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T07:38:11.529502+00:00
 -- url     : https://prove2.me/theorems/7db714d2-b059-43ce-8d98-9030867316eb

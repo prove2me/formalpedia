@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_95.Thm_EvenCycleTuran_PathCount_remark_3
 -- name    : EvenCycleTuran.PathCount.remark_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:27:41.8018+00:00
 -- url     : https://prove2.me/theorems/d595dff9-ca33-4f21-896b-1d5a4cb4e328

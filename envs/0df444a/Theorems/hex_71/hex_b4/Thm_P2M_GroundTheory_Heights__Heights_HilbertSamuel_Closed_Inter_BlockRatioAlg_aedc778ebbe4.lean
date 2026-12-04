@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b4.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_BlockRatioAlg_aedc778ebbe4
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_BlockRatioAlg_aedc778ebbe4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:39.474934+00:00
 -- url     : https://prove2.me/theorems/71b4e5fb-59d4-5bd0-9869-7c23fe106230

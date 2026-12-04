@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_77.Thm_VecBalPoly_lemma_4_2
 -- name    : VecBalPoly.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T23:16:33.864696+00:00
 -- url     : https://prove2.me/theorems/9b778aae-b36a-4680-a6c9-ee4c947a4ec9

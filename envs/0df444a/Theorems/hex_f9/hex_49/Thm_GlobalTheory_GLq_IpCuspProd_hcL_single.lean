@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_49.Thm_GlobalTheory_GLq_IpCuspProd_hcL_single
 -- name    : GlobalTheory.GLq.IpCuspProd.hcL_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:59:34.129775+00:00
 -- url     : https://prove2.me/theorems/f9496c96-5f20-5cef-9f8f-37e0b3586c3c

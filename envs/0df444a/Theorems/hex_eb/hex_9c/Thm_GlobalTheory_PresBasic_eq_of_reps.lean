@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9c.Thm_GlobalTheory_PresBasic_eq_of_reps
 -- name    : GlobalTheory.PresBasic.eq_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:32.886241+00:00
 -- url     : https://prove2.me/theorems/eb9c0683-21b1-54a0-a255-12c669edbb70

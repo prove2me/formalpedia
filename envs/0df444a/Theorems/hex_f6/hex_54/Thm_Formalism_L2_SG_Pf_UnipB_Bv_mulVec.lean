@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_Formalism_L2_SG_Pf_UnipB_Bv_mulVec
 -- name    : Formalism.L2.SG.Pf.UnipB.Bv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:11.095515+00:00
 -- url     : https://prove2.me/theorems/f6545226-c0e0-518c-aef9-ffb5a6631e17

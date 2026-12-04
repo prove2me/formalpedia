@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_50.Thm_IncApproxVC_Oblivious_claim_7_3
 -- name    : IncApproxVC.Oblivious.claim_7_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:43:41.75468+00:00
 -- url     : https://prove2.me/theorems/2f500033-f7d4-496a-ac81-618b91a0f8c6

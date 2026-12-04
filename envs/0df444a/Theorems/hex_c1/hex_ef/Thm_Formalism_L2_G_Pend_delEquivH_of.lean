@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ef.Thm_Formalism_L2_G_Pend_delEquivH_of
 -- name    : Formalism.L2.G.Pend.delEquivH_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:42:37.285536+00:00
 -- url     : https://prove2.me/theorems/c1ef48a8-3efc-5831-b525-8a27487e76a1

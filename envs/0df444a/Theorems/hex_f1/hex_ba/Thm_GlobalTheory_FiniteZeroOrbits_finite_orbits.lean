@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ba.Thm_GlobalTheory_FiniteZeroOrbits_finite_orbits
 -- name    : GlobalTheory.FiniteZeroOrbits.finite_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:19:22.051635+00:00
 -- url     : https://prove2.me/theorems/f1ba8686-a217-5664-923f-7545d929106f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_15.Thm_MeanVarASD_AFSD_normalization
 -- name    : MeanVarASD.AFSD.normalization
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:20:41.228341+00:00
 -- url     : https://prove2.me/theorems/821566d4-19c9-4414-8fd3-04fb13535378

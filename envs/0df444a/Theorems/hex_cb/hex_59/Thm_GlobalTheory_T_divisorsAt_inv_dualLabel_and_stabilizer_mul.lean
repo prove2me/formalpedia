@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_59.Thm_GlobalTheory_T_divisorsAt_inv_dualLabel_and_stabilizer_mul
 -- name    : GlobalTheory.T.divisorsAt_inv_dualLabel_and_stabilizer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:26.313474+00:00
 -- url     : https://prove2.me/theorems/cb59463e-4551-5525-ba00-8982bb912fb6

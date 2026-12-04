@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_68.Thm_Formalism_FourierDecayAlt_P5_thmPActualOfNFZ
 -- name    : Formalism.FourierDecayAlt.P5.thmPActualOfNFZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T06:49:46.739678+00:00
 -- url     : https://prove2.me/theorems/2268cf3e-7679-570e-914f-6e7dd5c4d3b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_11.Thm_GlobalTheory_NormSum_applyAt0_minorPol_linear
 -- name    : GlobalTheory.NormSum.applyAt0_minorPol_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:24:41.243835+00:00
 -- url     : https://prove2.me/theorems/6611ae83-bfc1-5336-95bc-bc5185bd9f46

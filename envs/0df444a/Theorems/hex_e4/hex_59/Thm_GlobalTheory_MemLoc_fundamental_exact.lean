@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_59.Thm_GlobalTheory_MemLoc_fundamental_exact
 -- name    : GlobalTheory.MemLoc.fundamental_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:10.427292+00:00
 -- url     : https://prove2.me/theorems/e4596a4a-0b8c-5375-a005-91864f8a2c6d

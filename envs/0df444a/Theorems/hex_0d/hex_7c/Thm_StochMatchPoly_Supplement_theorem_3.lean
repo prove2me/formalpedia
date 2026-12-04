@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7c.Thm_StochMatchPoly_Supplement_theorem_3
 -- name    : StochMatchPoly.Supplement.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T00:23:51.007229+00:00
 -- url     : https://prove2.me/theorems/0d7ce063-444e-4f39-b765-0a952a922da2

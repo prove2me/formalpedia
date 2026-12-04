@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_29.Thm_Formalism_L2_SG_NormCut_colFree_steps
 -- name    : Formalism.L2.SG.NormCut.colFree_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:12:03.130998+00:00
 -- url     : https://prove2.me/theorems/6129cf2d-d7c2-5460-9468-f1332c54a55a

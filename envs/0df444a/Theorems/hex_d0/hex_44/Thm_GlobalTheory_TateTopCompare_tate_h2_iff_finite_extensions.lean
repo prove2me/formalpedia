@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_44.Thm_GlobalTheory_TateTopCompare_tate_h2_iff_finite_extensions
 -- name    : GlobalTheory.TateTopCompare.tate_h2_iff_finite_extensions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:10:10.469862+00:00
 -- url     : https://prove2.me/theorems/d04441b4-e9a2-44e4-9adb-6cc527c2b200

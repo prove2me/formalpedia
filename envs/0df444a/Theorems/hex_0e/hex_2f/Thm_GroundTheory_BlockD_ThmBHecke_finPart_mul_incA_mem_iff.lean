@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2f.Thm_GroundTheory_BlockD_ThmBHecke_finPart_mul_incA_mem_iff
 -- name    : GroundTheory.BlockD.ThmBHecke.finPart_mul_incA_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:42:08.755801+00:00
 -- url     : https://prove2.me/theorems/0e2f7850-a804-57b1-96da-e01c62087233

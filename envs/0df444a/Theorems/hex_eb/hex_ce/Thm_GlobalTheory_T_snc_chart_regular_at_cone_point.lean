@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ce.Thm_GlobalTheory_T_snc_chart_regular_at_cone_point
 -- name    : GlobalTheory.T.snc_chart_regular_at_cone_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T15:05:40.878809+00:00
 -- url     : https://prove2.me/theorems/ebced042-1f49-4681-8b04-f1a0adb86951

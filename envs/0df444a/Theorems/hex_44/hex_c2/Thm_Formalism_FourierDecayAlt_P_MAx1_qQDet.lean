@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c2.Thm_Formalism_FourierDecayAlt_P_MAx1_qQDet
 -- name    : Formalism.FourierDecayAlt.P.MAx1.qQDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:54:42.259384+00:00
 -- url     : https://prove2.me/theorems/44c228af-8dad-5998-a08a-540616eb5f39

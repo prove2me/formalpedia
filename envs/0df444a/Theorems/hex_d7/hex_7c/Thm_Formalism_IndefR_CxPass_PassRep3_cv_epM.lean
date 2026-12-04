@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_d7.hex_7c.Thm_Formalism_IndefR_CxPass_PassRep3_cv_epM
+-- name    : Formalism.IndefR.CxPass.PassRep3.cv_epM
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-03T17:50:36.971675+00:00
+-- url     : https://prove2.me/theorems/d77c917d-767a-5f37-86b5-e32ea20d4c36
+-- title:
+--   Pass Rep3: cv ep M
+-- statement:
+--   The Pass Rep3 construction uses the cv ep M property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/IndefiniteReal/RhoSpec.lean#L146-L166
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/IndefiniteReal/RhoSpec.lean#L146-L166
+
+import Mathlib
+import Definitions.hex_9f.hex_79.Def_Formalism_LocalToGlobal_IndefiniteReal_InBlock
+import Definitions.hex_6c.hex_72.Def_Formalism_LocalToGlobal_IndefiniteReal_CxPassRep
+import Definitions.hex_8d.hex_66.Def_Formalism_LocalToGlobal_IndefiniteReal_RhoSpec
+import Theorems.hex_18.hex_50.Thm_Formalism_IndefR_CxPass_PassRep_cv_epM
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Module NumberField IsDedekindDomain
+open scoped Matrix ComplexOrder InnerProductSpace
+noncomputable section
+open Formalism Formalism.IndefR Formalism.IndefR.CxPass
+open Formalism.DivisionValues Formalism.L2.Indef Formalism.L2.DIV Formalism.IndefR.Cx Formalism.L2.GlobalTheoryTheory.DivPassage
+open Formalism.IndefR.CxPass.PassRep3
+open Formalism.IndefR.CxPass.PassRep
+variable {K : Type} [Field K] [NumberField K] [StarRing K] {G : Type} [Group G] [Fintype G] {Pl0 I0 Ty T : Type} {m : ℕ}
+  (I : In3 K G Pl0 I0 Ty T m)
+
+theorem Formalism.IndefR.CxPass.PassRep3.cv_epM {s : ℕ} (H : I.Hyp s) (P : Subgroup G) (ψ : P →* Kˣ) (y : Fin I.Sg.D → K) :
+    cv (I.A.fam.R I.A3.fam3.base3.μ0) ⟨I.A.fam.X, ⊥, 1⟩ (I.X.zs.Z I.A3.fam3.base3.μ0) ((I.epM P ψ).mulVec y) =
+      ((I.A.fam.R I.A3.fam3.base3.μ0).S.gaMat (I.A.fam.R I.A3.fam3.base3.μ0).r (lvlIdem P ψ)).mulVec
+        (cv (I.A.fam.R I.A3.fam3.base3.μ0) ⟨I.A.fam.X, ⊥, 1⟩ (I.X.zs.Z I.A3.fam3.base3.μ0) y) := by sorry

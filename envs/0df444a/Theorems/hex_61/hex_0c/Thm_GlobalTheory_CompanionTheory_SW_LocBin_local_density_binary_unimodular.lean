@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_0c.Thm_GlobalTheory_CompanionTheory_SW_LocBin_local_density_binary_unimodular
 -- name    : GlobalTheory.CompanionTheory.SW.LocBin.local_density_binary_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:12:34.411819+00:00
 -- url     : https://prove2.me/theorems/610c7478-2503-50a8-9ff9-97c6a797c1ca

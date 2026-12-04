@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6f.Thm_GlobalTheory_ObjExCompare_narrow_iff_common
 -- name    : GlobalTheory.ObjExCompare.narrow_iff_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:51.566629+00:00
 -- url     : https://prove2.me/theorems/d86f10d4-0d2a-5946-a269-dbae07c442f1

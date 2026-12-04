@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_76.Thm_GlobalTheory_Orb_exists_isTestFin
 -- name    : GlobalTheory.Orb.exists_isTestFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:58.19173+00:00
 -- url     : https://prove2.me/theorems/e5764780-c1c1-5387-82bd-f500d94872bb

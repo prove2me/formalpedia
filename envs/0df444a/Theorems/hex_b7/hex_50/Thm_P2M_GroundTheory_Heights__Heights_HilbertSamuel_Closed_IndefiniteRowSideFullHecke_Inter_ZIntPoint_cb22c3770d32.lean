@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_50.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_IndefiniteRowSideFullHecke_Inter_ZIntPoint_cb22c3770d32
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_IndefiniteRowSideFullHecke_Inter_ZIntPoint_cb22c3770d32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:15:44.33883+00:00
 -- url     : https://prove2.me/theorems/b75092d7-b507-5648-a220-c0a3cb713a7e

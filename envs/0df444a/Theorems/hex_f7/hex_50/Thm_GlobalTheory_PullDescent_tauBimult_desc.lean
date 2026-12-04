@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_50.Thm_GlobalTheory_PullDescent_tauBimult_desc
 -- name    : GlobalTheory.PullDescent.tauBimult_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:44.411328+00:00
 -- url     : https://prove2.me/theorems/f750d32e-d9c8-5eec-8b40-0e26b0a60e5a

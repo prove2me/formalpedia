@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bf.Thm_GlobalTheory_UnipMean_scalar_eq_one
 -- name    : GlobalTheory.UnipMean.scalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:14:36.131017+00:00
 -- url     : https://prove2.me/theorems/2fbf7bb2-7912-53e2-b405-5250f50b4bd2

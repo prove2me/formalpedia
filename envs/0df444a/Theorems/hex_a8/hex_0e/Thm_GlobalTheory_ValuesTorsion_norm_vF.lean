@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0e.Thm_GlobalTheory_ValuesTorsion_norm_vF
 -- name    : GlobalTheory.ValuesTorsion.norm_vF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:04:22.073155+00:00
 -- url     : https://prove2.me/theorems/a80e395b-72eb-599c-9baf-cfd62aa27a24

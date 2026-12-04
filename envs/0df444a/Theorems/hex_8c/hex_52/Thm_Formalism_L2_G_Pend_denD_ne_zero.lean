@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_52.Thm_Formalism_L2_G_Pend_denD_ne_zero
 -- name    : Formalism.L2.G.Pend.denD_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:22.485367+00:00
 -- url     : https://prove2.me/theorems/8c52ba8f-385d-50cd-ac25-30df345aabeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ed.Thm_GlobalTheory_T_exists_modular_function_tower_algebraic_coefficients
 -- name    : GlobalTheory.T.exists_modular_function_tower_algebraic_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T17:22:45.570203+00:00
 -- url     : https://prove2.me/theorems/04ed1e29-c0bc-5d41-ace2-f05b5ddad324

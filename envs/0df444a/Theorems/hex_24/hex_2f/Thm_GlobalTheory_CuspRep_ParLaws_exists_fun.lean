@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2f.Thm_GlobalTheory_CuspRep_ParLaws_exists_fun
 -- name    : GlobalTheory.CuspRep.ParLaws.exists_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:56.784366+00:00
 -- url     : https://prove2.me/theorems/242ff702-6c0c-526b-a599-32249ca737f3

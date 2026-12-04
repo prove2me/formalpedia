@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4a.Thm_P2M_GroundTheory_Heights__Heights_FourB_levi_flagTerm_b4f9f88ef559
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_levi_flagTerm_b4f9f88ef559
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:51:37.879367+00:00
 -- url     : https://prove2.me/theorems/634a4d61-ad5c-415a-82e4-319c223393ed

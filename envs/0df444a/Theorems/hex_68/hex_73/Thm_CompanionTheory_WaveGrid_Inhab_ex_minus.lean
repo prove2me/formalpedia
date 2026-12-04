@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_73.Thm_CompanionTheory_WaveGrid_Inhab_ex_minus
 -- name    : CompanionTheory.WaveGrid.Inhab.ex_minus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T11:19:11.536033+00:00
 -- url     : https://prove2.me/theorems/68738555-a0a8-4d54-ac36-a126371e5745

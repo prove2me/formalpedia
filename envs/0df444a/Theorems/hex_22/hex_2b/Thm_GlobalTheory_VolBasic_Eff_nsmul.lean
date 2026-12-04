@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2b.Thm_GlobalTheory_VolBasic_Eff_nsmul
 -- name    : GlobalTheory.VolBasic.Eff.nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:01:05.75527+00:00
 -- url     : https://prove2.me/theorems/222b3c62-edee-5bb7-8446-9246c795e58b

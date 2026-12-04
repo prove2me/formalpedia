@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fb.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_integrated_add_kernel
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.integrated_add_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:41.999312+00:00
 -- url     : https://prove2.me/theorems/36fb7a33-3920-574d-b636-d73ca0457f63

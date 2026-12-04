@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c8.Thm_GlobalTheory_SplitDualLat_mem_iff
 -- name    : GlobalTheory.SplitDualLat.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:20:16.149483+00:00
 -- url     : https://prove2.me/theorems/54c82d84-e7c3-55e5-b8bd-79d9d1e80d68

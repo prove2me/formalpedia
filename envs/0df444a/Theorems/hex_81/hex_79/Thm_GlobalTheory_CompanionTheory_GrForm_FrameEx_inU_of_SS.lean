@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_79.Thm_GlobalTheory_CompanionTheory_GrForm_FrameEx_inU_of_SS
 -- name    : GlobalTheory.CompanionTheory.GrForm.FrameEx.inU_of_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:30.862147+00:00
 -- url     : https://prove2.me/theorems/8179e65d-6861-552d-a306-346eab6cdd0c

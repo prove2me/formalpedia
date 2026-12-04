@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_37.Thm_GlobalTheory_FormalGeneric_eq_one_of_values
 -- name    : GlobalTheory.FormalGeneric.eq_one_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:00.98222+00:00
 -- url     : https://prove2.me/theorems/cc37c910-0baf-5e5a-b0cf-4eff5d071567

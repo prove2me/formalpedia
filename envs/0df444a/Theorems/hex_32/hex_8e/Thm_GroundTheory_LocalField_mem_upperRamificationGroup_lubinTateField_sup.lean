@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8e.Thm_GroundTheory_LocalField_mem_upperRamificationGroup_lubinTateField_sup
 -- name    : GroundTheory.LocalField.mem_upperRamificationGroup_lubinTateField_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:14:42.041447+00:00
 -- url     : https://prove2.me/theorems/328e5a55-7765-5901-82f1-4e03b4d489dc

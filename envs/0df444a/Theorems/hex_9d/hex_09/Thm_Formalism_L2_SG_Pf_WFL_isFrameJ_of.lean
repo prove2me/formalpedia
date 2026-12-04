@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_09.Thm_Formalism_L2_SG_Pf_WFL_isFrameJ_of
 -- name    : Formalism.L2.SG.Pf.WFL.isFrameJ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:21:55.034175+00:00
 -- url     : https://prove2.me/theorems/9d09ac64-8670-54ef-bb3f-a8729d12214e

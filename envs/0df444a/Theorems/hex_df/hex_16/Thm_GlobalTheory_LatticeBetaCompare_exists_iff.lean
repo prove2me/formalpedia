@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_16.Thm_GlobalTheory_LatticeBetaCompare_exists_iff
 -- name    : GlobalTheory.LatticeBetaCompare.exists_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:31:08.764414+00:00
 -- url     : https://prove2.me/theorems/df165fa5-148a-5e5d-ba78-5c591968959a

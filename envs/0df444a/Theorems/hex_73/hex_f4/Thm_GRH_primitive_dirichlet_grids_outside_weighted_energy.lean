@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f4.Thm_GRH_primitive_dirichlet_grids_outside_weighted_energy
 -- name    : GRH.primitive_dirichlet_grids_outside_weighted_energy
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-26T18:07:25.550412+00:00
 -- url     : https://prove2.me/theorems/73f495ca-857d-4138-892b-80add7137625

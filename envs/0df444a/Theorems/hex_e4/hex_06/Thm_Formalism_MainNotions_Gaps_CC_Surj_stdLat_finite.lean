@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_06.Thm_Formalism_MainNotions_Gaps_CC_Surj_stdLat_finite
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.stdLat_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:45.905355+00:00
 -- url     : https://prove2.me/theorems/e4069a48-89bb-5c66-8897-0eac23791585

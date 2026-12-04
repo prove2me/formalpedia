@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c6.Thm_GlobalTheory_blockTriangular_blockIndexOf_iff_colBlockUT_twoBlocks
 -- name    : GlobalTheory.blockTriangular_blockIndexOf_iff_colBlockUT_twoBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:49:24.91645+00:00
 -- url     : https://prove2.me/theorems/47c63e66-5a56-53f6-b7b4-ffac128124cb

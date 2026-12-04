@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_39.Thm_LevelTowerAlt_exists_homog
 -- name    : LevelTowerAlt.exists_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T13:20:45.853479+00:00
 -- url     : https://prove2.me/theorems/2e39ac3a-19f9-4a10-9bb1-916dc2f6d03b

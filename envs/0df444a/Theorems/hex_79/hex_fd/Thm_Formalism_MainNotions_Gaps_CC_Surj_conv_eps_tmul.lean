@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_fd.Thm_Formalism_MainNotions_Gaps_CC_Surj_conv_eps_tmul
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.conv_eps_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:46.293644+00:00
 -- url     : https://prove2.me/theorems/79fdea1c-1932-50d3-8e0f-17fc861fec6d

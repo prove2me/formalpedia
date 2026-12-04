@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_15.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CharacterBound_full_be9e9a8adaf4
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CharacterBound_full_be9e9a8adaf4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:16:45.674088+00:00
 -- url     : https://prove2.me/theorems/fa15960e-5c9c-4078-9ea4-1ecaf36a8389

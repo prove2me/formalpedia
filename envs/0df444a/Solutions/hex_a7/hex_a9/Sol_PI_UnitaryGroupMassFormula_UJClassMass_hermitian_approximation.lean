@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for PI.UnitaryGroupMassFormula.UJClassMass.hermitian_approximation
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-03T15:38:31.778212+00:00
+-- url     : https://prove2.me/submissions/ed95d861-2540-4636-89f8-25cb9c3627fc
+
+import Definitions.hex_03.hex_8e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UJClassMassOfHerm
+import Definitions.hex_b3.hex_3f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermCL
+import Definitions.hex_2a.hex_7f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermXB
+import Definitions.hex_7c.hex_86.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LocalIntegralOfSubstitution
+import Definitions.hex_08.hex_9d.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_TcoordBound
+import Definitions.hex_d7.hex_9c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermC
+import Definitions.hex_0d.hex_52.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LatticesCloseLocally
+import Definitions.hex_18.hex_40.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UnitaryClassMass
+import Theorems.hex_8a.hex_32.Thm_PI_UnitaryGroupMassFormula_UJClassMass_tensor_localization
+import Theorems.hex_ab.hex_f7.Thm_PI_UnitaryGroupMassFormula_UJClassMass_bcU
+import Theorems.hex_e7.hex_4b.Thm_PI_UnitaryGroupMassFormula_UJClassMass_gramOK
+import Theorems.hex_70.hex_24.Thm_PI_UnitaryGroupMassFormula_UJClassMass_hermitian_approximation_of_parts
+import Theorems.hex_29.hex_5b.Thm_PI_UnitaryGroupMassFormula_UJClassMass_lattices_close_locally
+import Theorems.hex_06.hex_4a.Thm_PI_UnitaryGroupMassFormula_UJClassMass_local_switching_lattice
+import Theorems.hex_0a.hex_8f.Thm_PI_UnitaryGroupMassFormula_UJClassMass_wPlace
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.UnitaryGroupMassFormula PI.UnitaryGroupMassFormula.UJClassMass
+namespace PI.UnitaryGroupMassFormula.UJClassMass
+theorem _root_.solution : HermApprox :=
+  hermitian_approximation_of_parts local_switching_lattice tensor_localization lattices_close_locally wPlace bcU gramOK
+end PI.UnitaryGroupMassFormula.UJClassMass

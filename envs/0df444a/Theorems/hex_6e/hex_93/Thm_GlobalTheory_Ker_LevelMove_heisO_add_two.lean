@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_93.Thm_GlobalTheory_Ker_LevelMove_heisO_add_two
 -- name    : GlobalTheory.Ker.LevelMove.heisO_add_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:25:33.736657+00:00
 -- url     : https://prove2.me/theorems/6e935fbf-17ac-5275-a299-143c2c47b4e9

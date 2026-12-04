@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_00.Thm_GlobalTheory_T_levelTestFunction_finite_sum_equivariant
 -- name    : GlobalTheory.T.levelTestFunction_finite_sum_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:31:55.695587+00:00
 -- url     : https://prove2.me/theorems/af004903-49c5-5db7-94a9-a624b3de132b

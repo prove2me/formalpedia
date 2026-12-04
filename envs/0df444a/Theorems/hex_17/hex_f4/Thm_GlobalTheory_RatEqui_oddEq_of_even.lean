@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f4.Thm_GlobalTheory_RatEqui_oddEq_of_even
 -- name    : GlobalTheory.RatEqui.oddEq_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:30:10.006809+00:00
 -- url     : https://prove2.me/theorems/17f46448-94c2-5ef9-95b5-495cdfb4fe53

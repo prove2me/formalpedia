@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d2.Thm_GlobalTheory_Pass_ResidualSpan_main
 -- name    : GlobalTheory.Pass.ResidualSpan.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:32:19.866472+00:00
 -- url     : https://prove2.me/theorems/2ed247f3-79ca-53ca-9962-7f16954a0b53

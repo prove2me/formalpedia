@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b0.Thm_Formalism_L2_SG_Pf_BBTie_bt_fvec_X
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_fvec_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:47.944812+00:00
 -- url     : https://prove2.me/theorems/8cb0f80b-4938-5bdc-8acd-8b2e9e30f395

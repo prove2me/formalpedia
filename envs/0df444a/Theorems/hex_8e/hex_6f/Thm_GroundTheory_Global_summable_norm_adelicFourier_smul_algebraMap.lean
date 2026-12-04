@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6f.Thm_GroundTheory_Global_summable_norm_adelicFourier_smul_algebraMap
 -- name    : GroundTheory.Global.summable_norm_adelicFourier_smul_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:17:09.883338+00:00
 -- url     : https://prove2.me/theorems/8e6f1dc6-3364-50ae-a555-882ae6a36132

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_bc.Thm_Kyprianou_Ch07_pathwiseRecurrenceIffReturnsEveryPoint
 -- name    : Kyprianou.Ch07.pathwiseRecurrenceIffReturnsEveryPoint
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:20:44.871227+00:00
 -- url     : https://prove2.me/theorems/f3bc318d-4073-452a-9a52-38d15b21941c

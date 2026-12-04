@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4e.Thm_Formalism_L2_Pj_genDenseRg
 -- name    : Formalism.L2.Pj.genDenseRg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:36:28.288826+00:00
 -- url     : https://prove2.me/theorems/7b4e74a1-b611-5ef2-8ad8-d8185b4f408b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bb.Thm_GroundTheory_Global_HeckeCharacter_adelicFourier_testFunction
 -- name    : GroundTheory.Global.HeckeCharacter.adelicFourier_testFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T15:35:02.182965+00:00
 -- url     : https://prove2.me/theorems/81bb2879-ff99-5fd6-bf0c-3b5f315bac33

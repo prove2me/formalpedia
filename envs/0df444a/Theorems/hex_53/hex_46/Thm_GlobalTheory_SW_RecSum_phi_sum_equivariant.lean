@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_46.Thm_GlobalTheory_SW_RecSum_phi_sum_equivariant
 -- name    : GlobalTheory.SW.RecSum.phi_sum_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:27:19.231501+00:00
 -- url     : https://prove2.me/theorems/53468308-ccfc-5294-99dc-36b97fbfaa5a

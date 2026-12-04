@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8b.Thm_ReciprocityTheory_ChartRestriction_DS_HW_hwfin_weyl
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.hwfin_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:27:20.192188+00:00
 -- url     : https://prove2.me/theorems/5d8b6146-1cf7-5404-8325-5b5e43c20d51

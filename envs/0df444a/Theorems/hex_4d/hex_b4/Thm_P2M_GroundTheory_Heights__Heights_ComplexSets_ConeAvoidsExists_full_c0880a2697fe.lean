@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b4.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsExists_full_c0880a2697fe
 -- name    : P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsExists_full_c0880a2697fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:32:49.837166+00:00
 -- url     : https://prove2.me/theorems/4db4654a-d3a6-5cda-a5be-8a90c661bf44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5f.Thm_GlobalTheory_Dict_CoverFourier_w_eq_sum
 -- name    : GlobalTheory.Dict.CoverFourier.w_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:50:47.764162+00:00
 -- url     : https://prove2.me/theorems/215fc764-6b5e-5208-a7f8-5d6cf2c4b70b

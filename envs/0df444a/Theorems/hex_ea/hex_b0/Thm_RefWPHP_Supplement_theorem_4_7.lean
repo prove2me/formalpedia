@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b0.Thm_RefWPHP_Supplement_theorem_4_7
 -- name    : RefWPHP.Supplement.theorem_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-15T22:28:10.457798+00:00
 -- url     : https://prove2.me/theorems/eab0c98d-3efd-494a-904d-28f9a375f1bd

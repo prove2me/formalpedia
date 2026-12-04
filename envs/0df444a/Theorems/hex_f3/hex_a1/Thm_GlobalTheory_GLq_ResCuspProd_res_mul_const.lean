@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a1.Thm_GlobalTheory_GLq_ResCuspProd_res_mul_const
 -- name    : GlobalTheory.GLq.ResCuspProd.res_mul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:37.701243+00:00
 -- url     : https://prove2.me/theorems/f3a1890c-0e2f-5161-b09a-0ead7c8b8d2c

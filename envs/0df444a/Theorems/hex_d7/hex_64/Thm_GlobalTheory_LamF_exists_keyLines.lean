@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_64.Thm_GlobalTheory_LamF_exists_keyLines
 -- name    : GlobalTheory.LamF.exists_keyLines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:25:20.404191+00:00
 -- url     : https://prove2.me/theorems/d7644674-0f6b-538a-a768-49657ffc4d62

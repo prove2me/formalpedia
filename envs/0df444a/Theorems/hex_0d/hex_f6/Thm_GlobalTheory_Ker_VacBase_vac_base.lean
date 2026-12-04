@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f6.Thm_GlobalTheory_Ker_VacBase_vac_base
 -- name    : GlobalTheory.Ker.VacBase.vac_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:45:08.550117+00:00
 -- url     : https://prove2.me/theorems/0df6a0a0-46a4-5371-906a-cdff59ea9c33

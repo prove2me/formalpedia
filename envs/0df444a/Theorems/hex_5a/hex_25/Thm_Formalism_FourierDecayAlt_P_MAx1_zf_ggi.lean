@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_25.Thm_Formalism_FourierDecayAlt_P_MAx1_zf_ggi
 -- name    : Formalism.FourierDecayAlt.P.MAx1.zf_ggi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:31.355797+00:00
 -- url     : https://prove2.me/theorems/5a25a53f-3970-55d2-914b-366406d50677

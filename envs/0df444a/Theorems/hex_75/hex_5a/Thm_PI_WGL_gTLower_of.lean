@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5a.Thm_PI_WGL_gTLower_of
 -- name    : PI.WGL.gTLower_of
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T07:28:59.35314+00:00
 -- url     : https://prove2.me/theorems/755a6c1d-c847-4632-ac2a-f18c79b05d8e

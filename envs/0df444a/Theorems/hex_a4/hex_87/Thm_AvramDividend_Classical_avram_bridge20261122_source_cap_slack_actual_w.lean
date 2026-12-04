@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_87.Thm_AvramDividend_Classical_avram_bridge20261122_source_cap_slack_actual_w
 -- name    : AvramDividend.Classical.avram_bridge20261122_source_cap_slack_actual_w
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T23:07:39.318428+00:00
 -- url     : https://prove2.me/theorems/a4878d9f-d133-4542-a1d2-7ee401b5b785

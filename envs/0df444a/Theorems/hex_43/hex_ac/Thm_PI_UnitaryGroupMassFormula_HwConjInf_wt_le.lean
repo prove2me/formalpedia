@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ac.Thm_PI_UnitaryGroupMassFormula_HwConjInf_wt_le
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.wt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:58:18.84525+00:00
 -- url     : https://prove2.me/theorems/43ac1d2c-97f9-5de8-9575-1734a4d890b7

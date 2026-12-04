@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_43.Thm_PositivityTheory_HtPt_Mb_LTopCommon_exists_common_normal_model
 -- name    : PositivityTheory.HtPt.Mb.LTopCommon.exists_common_normal_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:44:03.134817+00:00
 -- url     : https://prove2.me/theorems/b043b55a-cb2b-50ef-b76a-9af6c073aea5

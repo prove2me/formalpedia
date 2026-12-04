@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_82.Thm_GlobalTheory_MeanDual_term_dual
 -- name    : GlobalTheory.MeanDual.term_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:45:07.837205+00:00
 -- url     : https://prove2.me/theorems/968200f1-342b-5de7-84ab-7ef7dec15085

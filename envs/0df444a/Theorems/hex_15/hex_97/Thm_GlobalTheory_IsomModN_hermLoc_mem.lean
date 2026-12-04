@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_97.Thm_GlobalTheory_IsomModN_hermLoc_mem
 -- name    : GlobalTheory.IsomModN.hermLoc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:12:30.688871+00:00
 -- url     : https://prove2.me/theorems/15970a6b-70ef-5504-bfa7-80db41a77771

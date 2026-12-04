@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_23.Thm_GaussianSweep_lemma_8_10
 -- name    : GaussianSweep.lemma_8_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:53:07.971371+00:00
 -- url     : https://prove2.me/theorems/b223af09-9b96-4325-b445-d682ff7be2e4

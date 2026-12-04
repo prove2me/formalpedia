@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_57.Thm_GlobalTheory_ConstTermSmooth_contDiffOn_coef
 -- name    : GlobalTheory.ConstTermSmooth.contDiffOn_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:31.668382+00:00
 -- url     : https://prove2.me/theorems/2c57305c-eb96-513f-887d-5f8f5ef4ae34

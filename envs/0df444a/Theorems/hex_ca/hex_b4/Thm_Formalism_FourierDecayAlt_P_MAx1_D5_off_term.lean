@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b4.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_off_term
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.off_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:35.135935+00:00
 -- url     : https://prove2.me/theorems/cab4fa49-2576-5eb6-a836-2513d1fba240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_64.Thm_GlobalTheory_FewZeros_exists_weight_zero
 -- name    : GlobalTheory.FewZeros.exists_weight_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:15.605168+00:00
 -- url     : https://prove2.me/theorems/67642f20-af03-579a-ae16-e431dfe47156

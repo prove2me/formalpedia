@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_77.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveVerticalPointChart_mem_of_chartMono_mul_10a664f6881e
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveVerticalPointChart_mem_of_chartMono_mul_10a664f6881e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:27:43.386153+00:00
 -- url     : https://prove2.me/theorems/0777ce7f-aa69-58a6-a2b6-7418eaf604ed

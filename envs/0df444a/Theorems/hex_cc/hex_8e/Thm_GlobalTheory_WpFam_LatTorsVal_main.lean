@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8e.Thm_GlobalTheory_WpFam_LatTorsVal_main
 -- name    : GlobalTheory.WpFam.LatTorsVal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:27:31.179491+00:00
 -- url     : https://prove2.me/theorems/cc8e64f0-25f0-50bb-958c-070c8a1fbb85

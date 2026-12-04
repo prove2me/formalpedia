@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3c.Thm_ReciprocityTheory_ChartRestriction_G_I2_paUnfold
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.paUnfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:35:27.522963+00:00
 -- url     : https://prove2.me/theorems/c33ca69a-c13f-55ea-b7a5-050fa8a538bc

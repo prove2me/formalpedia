@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fe.Thm_GlobalTheory_AbLaw_CubeAssembly_cube_gen
 -- name    : GlobalTheory.AbLaw.CubeAssembly.cube_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:55:07.289155+00:00
 -- url     : https://prove2.me/theorems/effeb2e3-54da-597b-89ec-d57e0e2a0f8c

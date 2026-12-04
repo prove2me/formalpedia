@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_cb.Thm_PPRInstOpt_UnknownN_lemma_5_1
 -- name    : PPRInstOpt.UnknownN.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:11:40.151194+00:00
 -- url     : https://prove2.me/theorems/29cb6e56-c6e4-4038-9223-9fbde604f694

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2a.Thm_GlobalTheory_PsiCompare_levelOneEq_of_expandsAt
 -- name    : GlobalTheory.PsiCompare.levelOneEq_of_expandsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:01:33.068959+00:00
 -- url     : https://prove2.me/theorems/452afc8a-8578-5550-8b7a-0c5bd75f6c4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_da.Thm_Formalism_FourierDecayAlt_P_model_frame_analytic
 -- name    : Formalism.FourierDecayAlt.P.model_frame_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:11:07.406457+00:00
 -- url     : https://prove2.me/theorems/33da9fd0-38c7-55d1-ae0e-4d86d60d7fde

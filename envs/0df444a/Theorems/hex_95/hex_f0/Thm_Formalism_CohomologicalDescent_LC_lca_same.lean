@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f0.Thm_Formalism_CohomologicalDescent_LC_lca_same
 -- name    : Formalism.CohomologicalDescent.LC.lca_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:32:13.894795+00:00
 -- url     : https://prove2.me/theorems/95f0e536-64de-4763-92f7-90cbbb053baf

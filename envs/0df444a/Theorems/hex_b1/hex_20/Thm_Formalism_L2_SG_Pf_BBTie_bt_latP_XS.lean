@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_20.Thm_Formalism_L2_SG_Pf_BBTie_bt_latP_XS
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_latP_XS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:58:20.456188+00:00
 -- url     : https://prove2.me/theorems/b120a5ea-a99e-5596-90eb-27bd12c6798b

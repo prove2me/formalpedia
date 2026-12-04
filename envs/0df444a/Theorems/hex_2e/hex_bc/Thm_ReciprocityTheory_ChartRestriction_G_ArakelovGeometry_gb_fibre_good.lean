@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bc.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_gb_fibre_good
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.gb_fibre_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:56:44.334246+00:00
 -- url     : https://prove2.me/theorems/2ebce16b-3dae-5660-a75f-c6afb355656b

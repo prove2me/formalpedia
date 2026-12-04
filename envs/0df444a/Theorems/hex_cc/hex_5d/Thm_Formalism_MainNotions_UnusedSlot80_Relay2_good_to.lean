@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5d.Thm_Formalism_MainNotions_UnusedSlot80_Relay2_good_to
 -- name    : Formalism.MainNotions.UnusedSlot80.Relay2.good_to
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:20:32.027229+00:00
 -- url     : https://prove2.me/theorems/cc5d217c-2206-51d7-8fb6-311c2f7bb2ab

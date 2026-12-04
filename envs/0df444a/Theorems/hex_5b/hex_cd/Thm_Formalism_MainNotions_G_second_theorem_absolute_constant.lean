@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cd.Thm_Formalism_MainNotions_G_second_theorem_absolute_constant
 -- name    : Formalism.MainNotions.G.second_theorem_absolute_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:24:51.988409+00:00
 -- url     : https://prove2.me/theorems/5bcd2133-cbe3-5d61-b1b8-91b3ff880490

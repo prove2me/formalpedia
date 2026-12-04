@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_84.Thm_Formalism_HermitianLattices_Ext_L3_repMass_eq_prod_psi
 -- name    : Formalism.HermitianLattices.Ext.L3.repMass_eq_prod_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:26:38.714518+00:00
 -- url     : https://prove2.me/theorems/5184cfcf-eb1c-5278-8439-b40083eecab2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0a.Thm_GlobalTheory_TwoLines_leviM_phla
 -- name    : GlobalTheory.TwoLines.leviM_phla
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:51:34.357478+00:00
 -- url     : https://prove2.me/theorems/550aec55-8b54-53de-bd57-c768379e477d

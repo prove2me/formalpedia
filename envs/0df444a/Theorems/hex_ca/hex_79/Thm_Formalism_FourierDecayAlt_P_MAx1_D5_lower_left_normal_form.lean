@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_79.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_lower_left_normal_form
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.lower_left_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:18.90782+00:00
 -- url     : https://prove2.me/theorems/ca79b186-a7df-5e54-8e81-632a3ab6f879

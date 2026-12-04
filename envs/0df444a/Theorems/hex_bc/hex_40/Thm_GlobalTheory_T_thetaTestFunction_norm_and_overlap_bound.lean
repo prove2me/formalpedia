@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_40.Thm_GlobalTheory_T_thetaTestFunction_norm_and_overlap_bound
 -- name    : GlobalTheory.T.thetaTestFunction_norm_and_overlap_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:58:40.276658+00:00
 -- url     : https://prove2.me/theorems/bc4020a0-8ea8-5ea3-9639-741e4f4d0b09

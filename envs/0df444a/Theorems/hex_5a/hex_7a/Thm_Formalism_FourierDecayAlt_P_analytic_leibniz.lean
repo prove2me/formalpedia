@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7a.Thm_Formalism_FourierDecayAlt_P_analytic_leibniz
 -- name    : Formalism.FourierDecayAlt.P.analytic_leibniz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:18.690712+00:00
 -- url     : https://prove2.me/theorems/5a7a63db-5e98-5e11-9dfe-c57bb5d0a8d9

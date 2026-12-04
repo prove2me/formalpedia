@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_83.Thm_GlobalTheory_InterModel_interNumRed_bot
 -- name    : GlobalTheory.InterModel.interNumRed_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:26.709548+00:00
 -- url     : https://prove2.me/theorems/8b83f343-7241-5f96-bbd4-e7a1ef906cba

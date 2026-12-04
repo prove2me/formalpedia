@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1d.Thm_GlobalTheory_HL_CoordTerm_mem_graphOf
 -- name    : GlobalTheory.HL.CoordTerm.mem_graphOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:30:09.016596+00:00
 -- url     : https://prove2.me/theorems/2d1df3e2-509a-584e-96c1-685f4b08b44d

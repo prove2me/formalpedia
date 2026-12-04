@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_49.Thm_GlobalTheory_AdaptedBasis_integralFamily_of_min
 -- name    : GlobalTheory.AdaptedBasis.integralFamily_of_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:36.125207+00:00
 -- url     : https://prove2.me/theorems/1449d375-769a-55af-8416-fa460f7be1e9

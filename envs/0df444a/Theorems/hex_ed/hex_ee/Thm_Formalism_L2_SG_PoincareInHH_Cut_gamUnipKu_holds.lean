@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ee.Thm_Formalism_L2_SG_PoincareInHH_Cut_gamUnipKu_holds
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.gamUnipKu_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:00.568763+00:00
 -- url     : https://prove2.me/theorems/edee1814-c02b-5158-b62a-d141d0ad8b0e

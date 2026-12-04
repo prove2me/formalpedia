@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_90.Thm_Formalism_L2_SG_Pf_termK
 -- name    : Formalism.L2.SG.Pf.termK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:57:36.936423+00:00
 -- url     : https://prove2.me/theorems/c090da4e-ed72-5643-8fb4-62d50a0f5355

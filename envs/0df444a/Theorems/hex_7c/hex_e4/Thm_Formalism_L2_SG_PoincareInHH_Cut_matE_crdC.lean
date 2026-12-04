@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e4.Thm_Formalism_L2_SG_PoincareInHH_Cut_matE_crdC
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.matE_crdC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:43.211689+00:00
 -- url     : https://prove2.me/theorems/7ce49f8a-1f68-53a9-9621-622358f7c9db

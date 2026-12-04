@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2d.Thm_CrystallineSemistableComparison_E_Main_repConc
 -- name    : CrystallineSemistableComparison.E.Main.repConc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:09.840528+00:00
 -- url     : https://prove2.me/theorems/f52d3fbd-8405-5ea6-91a5-7aa0d629539f

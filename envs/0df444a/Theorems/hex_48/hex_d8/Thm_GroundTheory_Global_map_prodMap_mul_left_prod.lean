@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d8.Thm_GroundTheory_Global_map_prodMap_mul_left_prod
 -- name    : GroundTheory.Global.map_prodMap_mul_left_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T03:14:32.33477+00:00
 -- url     : https://prove2.me/theorems/48d8c370-292d-5081-8c4c-2a8cc523b7d3

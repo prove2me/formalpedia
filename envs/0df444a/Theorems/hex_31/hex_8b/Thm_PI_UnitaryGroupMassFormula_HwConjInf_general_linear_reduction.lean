@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8b.Thm_PI_UnitaryGroupMassFormula_HwConjInf_general_linear_reduction
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.general_linear_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:58:20.076791+00:00
 -- url     : https://prove2.me/theorems/318bae99-25a7-58c1-a1f5-e9823acac7e0

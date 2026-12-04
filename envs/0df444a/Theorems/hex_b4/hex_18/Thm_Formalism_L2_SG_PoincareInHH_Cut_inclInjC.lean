@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_18.Thm_Formalism_L2_SG_PoincareInHH_Cut_inclInjC
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.inclInjC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:59:58.345519+00:00
 -- url     : https://prove2.me/theorems/b41823ca-4b7b-5648-a02b-90bd07e972ed

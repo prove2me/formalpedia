@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5d.Thm_GlobalTheory_AnPer_Charts_exists_jet_factor
 -- name    : GlobalTheory.AnPer.Charts.exists_jet_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:18:12.642986+00:00
 -- url     : https://prove2.me/theorems/b55dd745-c248-52dd-9576-1ca5a356db9d

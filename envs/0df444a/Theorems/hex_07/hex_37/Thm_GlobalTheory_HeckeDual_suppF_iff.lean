@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_37.Thm_GlobalTheory_HeckeDual_suppF_iff
 -- name    : GlobalTheory.HeckeDual.suppF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:18.160267+00:00
 -- url     : https://prove2.me/theorems/07373925-3edb-5b9f-8cf9-215b9a784ab6

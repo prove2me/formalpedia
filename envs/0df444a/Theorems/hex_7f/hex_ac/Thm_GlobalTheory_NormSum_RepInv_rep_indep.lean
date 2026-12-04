@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ac.Thm_GlobalTheory_NormSum_RepInv_rep_indep
 -- name    : GlobalTheory.NormSum.RepInv.rep_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T01:02:16.294151+00:00
 -- url     : https://prove2.me/theorems/7fac1369-10ad-51ad-90d8-c6d7d168cd77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b0.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_HookDimensionSum_full_2c56bb197724
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_HookDimensionSum_full_2c56bb197724
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:26:48.781804+00:00
 -- url     : https://prove2.me/theorems/8cb0053b-4332-4c5c-b685-9591cbc92451

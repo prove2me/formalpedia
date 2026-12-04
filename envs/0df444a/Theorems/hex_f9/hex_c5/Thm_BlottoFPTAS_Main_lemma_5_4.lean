@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c5.Thm_BlottoFPTAS_Main_lemma_5_4
 -- name    : BlottoFPTAS.Main.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:40:56.36835+00:00
 -- url     : https://prove2.me/theorems/f9c59176-3edd-4d9e-9ff0-de88c09e2f58

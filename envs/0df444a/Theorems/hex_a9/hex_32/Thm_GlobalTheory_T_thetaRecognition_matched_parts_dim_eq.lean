@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_32.Thm_GlobalTheory_T_thetaRecognition_matched_parts_dim_eq
 -- name    : GlobalTheory.T.thetaRecognition_matched_parts_dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T21:00:21.317395+00:00
 -- url     : https://prove2.me/theorems/a932b1e1-1319-4197-ad6b-915098d2b5f7

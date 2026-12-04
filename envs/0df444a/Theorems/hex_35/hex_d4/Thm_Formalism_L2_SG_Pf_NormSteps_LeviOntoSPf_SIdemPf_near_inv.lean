@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d4.Thm_Formalism_L2_SG_Pf_NormSteps_LeviOntoSPf_SIdemPf_near_inv
 -- name    : Formalism.L2.SG.Pf.NormSteps.LeviOntoSPf.SIdemPf.near_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:58:23.375404+00:00
 -- url     : https://prove2.me/theorems/35d4ebb4-51b5-529f-ab76-51c3f8b763d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5e.Thm_Arxiv2210_03613_ssvgd_noise_block_cholesky
 -- name    : Arxiv2210_03613.ssvgd_noise_block_cholesky
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T16:39:56.662981+00:00
 -- url     : https://prove2.me/theorems/fe5ec4c3-be78-59d3-a37d-05c27c786150

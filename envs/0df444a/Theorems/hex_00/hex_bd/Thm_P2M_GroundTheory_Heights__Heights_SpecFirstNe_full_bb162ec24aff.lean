@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_bd.Thm_P2M_GroundTheory_Heights__Heights_SpecFirstNe_full_bb162ec24aff
 -- name    : P2M_GroundTheory_Heights__Heights_SpecFirstNe_full_bb162ec24aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:32:53.268857+00:00
 -- url     : https://prove2.me/theorems/00bdc553-9b0c-592c-a4e8-7d99d61f43e8

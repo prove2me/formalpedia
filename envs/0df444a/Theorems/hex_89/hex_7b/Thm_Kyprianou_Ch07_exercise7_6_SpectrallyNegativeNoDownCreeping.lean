@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7b.Thm_Kyprianou_Ch07_exercise7_6_SpectrallyNegativeNoDownCreeping
 -- name    : Kyprianou.Ch07.exercise7_6_SpectrallyNegativeNoDownCreeping
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T22:07:50.469515+00:00
 -- url     : https://prove2.me/theorems/897b921f-658d-4d54-9fac-462e082b742a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c9.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_quartic_sum
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_quartic_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:28.737374+00:00
 -- url     : https://prove2.me/theorems/4fc9e3c7-cf0d-5720-a88f-beaecad10a8c

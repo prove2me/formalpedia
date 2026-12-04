@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_8f.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsEighthPowerPrincipalSiegelOfDense
+-- name    : Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsEighthPowerPrincipalSiegelOfDense
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-03T11:48:26.300636+00:00
+-- url     : https://prove2.me/theorems/8fa69b39-9ca4-5e99-9c65-1fd3cf7ecf1e
+-- title:
+--   Exists Eighth Power Principal Siegel Of Dense
+-- statement:
+--   Definitions and structural lemmas for Exists Eighth Power Principal Siegel Of Dense, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ModuliProofs/ExistsEighthPowerPrincipalSiegelOfDense.lean
+
+import Mathlib
+import Definitions.hex_bc.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_bf.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_DenseE8SharpAfterAdjoiningAllMatricesStatement
+import Definitions.hex_f8.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_E8SharpFamilyMatrixRelationsDenseStatement
+import Definitions.hex_a1.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelAdjointPrimitiveOfDenseEighthPowersStatement
+import Definitions.hex_7a.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_AbelianSchemeEighthPowerOfMatrixActionStatement
+import Definitions.hex_4c.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSymmetricBiadditiveBundleEighthPowerStatement
+import Definitions.hex_ad.hex_85.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_RelAmpleDiagonalBiadditiveOfE8FormStatement
+import Definitions.hex_35.hex_81.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_EqOneOfBiadditiveSliceTrivialEighthPowerStatement
+import Definitions.hex_69.hex_36.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelOnFactorOfEighthPowerAbelianSchemeStatement
+import Definitions.hex_a0.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_CommutatorPairingE8SharpLevelPointsStatement
+import Definitions.hex_9e.hex_23.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_WeilPairingDiagonalBundleOfEighthPowerFormStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj TensorProduct
+open GlobalTheory.ZM
+namespace GlobalTheory.SharpFamily
+end GlobalTheory.SharpFamily
+
+

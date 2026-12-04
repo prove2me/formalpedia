@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_42.Thm_GlobalTheory_T_norm_prod_sum_theta_le_exp_torus
 -- name    : GlobalTheory.T.norm_prod_sum_theta_le_exp_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:43:56.94738+00:00
 -- url     : https://prove2.me/theorems/3342c0bd-812a-5059-9128-005ec978c51c

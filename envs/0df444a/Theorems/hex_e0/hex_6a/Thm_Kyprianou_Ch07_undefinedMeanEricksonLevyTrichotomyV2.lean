@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6a.Thm_Kyprianou_Ch07_undefinedMeanEricksonLevyTrichotomyV2
 -- name    : Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:46:27.072102+00:00
 -- url     : https://prove2.me/theorems/e06a0ea7-4e77-437d-a788-520fc0272096

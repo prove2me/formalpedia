@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_02.Thm_GlobalTheory_T_local_quadratic_density_bound_nonzero
 -- name    : GlobalTheory.T.local_quadratic_density_bound_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:42:26.098226+00:00
 -- url     : https://prove2.me/theorems/f502a48e-b80c-546e-ad52-ba607460d325

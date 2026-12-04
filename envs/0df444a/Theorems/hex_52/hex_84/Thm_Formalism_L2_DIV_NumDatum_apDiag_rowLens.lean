@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_84.Thm_Formalism_L2_DIV_NumDatum_apDiag_rowLens
 -- name    : Formalism.L2.DIV.NumDatum.apDiag_rowLens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:33.055766+00:00
 -- url     : https://prove2.me/theorems/52847de6-c4d9-596c-8998-4df374da0911

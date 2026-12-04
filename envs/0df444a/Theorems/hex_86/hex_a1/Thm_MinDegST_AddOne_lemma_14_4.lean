@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a1.Thm_MinDegST_AddOne_lemma_14_4
 -- name    : MinDegST.AddOne.lemma_14_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:53:53.675204+00:00
 -- url     : https://prove2.me/theorems/86a1cd24-4ef8-4cdf-a4e5-b30315ed1b1f

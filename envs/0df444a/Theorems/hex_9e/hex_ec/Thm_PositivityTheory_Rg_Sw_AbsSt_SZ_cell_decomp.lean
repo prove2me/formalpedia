@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ec.Thm_PositivityTheory_Rg_Sw_AbsSt_SZ_cell_decomp
 -- name    : PositivityTheory.Rg.Sw.AbsSt.SZ.cell_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:11:16.968987+00:00
 -- url     : https://prove2.me/theorems/9eeca26d-070a-5767-b4c4-3c7cd3b014ea

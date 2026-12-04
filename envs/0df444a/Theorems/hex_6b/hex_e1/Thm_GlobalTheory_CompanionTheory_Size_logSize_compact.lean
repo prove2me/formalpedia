@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e1.Thm_GlobalTheory_CompanionTheory_Size_logSize_compact
 -- name    : GlobalTheory.CompanionTheory.Size.logSize_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:18:33.646599+00:00
 -- url     : https://prove2.me/theorems/6be10e38-fd0d-5d20-bb75-ab7ef13e55f9

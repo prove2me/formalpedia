@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3b.Thm_GlobalTheory_ParahoricLift_diagOne_mem
 -- name    : GlobalTheory.ParahoricLift.diagOne_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:49.595668+00:00
 -- url     : https://prove2.me/theorems/043b6a4a-ca03-5738-8157-3d18cb791497

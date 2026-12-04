@@ -75824,9 +75824,9 @@
 {"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_IsProperConvex", "via": ["solution", "statement"]}
 {"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_scaledProx", "via": ["solution", "statement"]}
 {"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_scaledSqNorm", "via": ["solution", "statement"]}
-{"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_IsProperConvex", "via": ["statement"]}
-{"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_eigenRatioSqrt", "via": ["statement"]}
-{"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_scaledProx", "via": ["statement"]}
+{"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_IsProperConvex", "via": ["solution", "statement"]}
+{"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_eigenRatioSqrt", "via": ["solution", "statement"]}
+{"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_scaledProx", "via": ["solution", "statement"]}
 {"parent": "OneStepProx.theorem_2_1", "child": "OneStepProx_IsLocallyLinearized", "via": ["statement"]}
 {"parent": "OneStepProx.theorem_2_1", "child": "OneStepProx_IsProperConvex", "via": ["statement"]}
 {"parent": "OneStepProx.theorem_2_1", "child": "OneStepProx_scaledProx", "via": ["statement"]}
@@ -75843,8 +75843,8 @@
 {"parent": "OneTrap.Core.lemma_B_11", "child": "OneTrap_Core_Index", "via": ["statement"]}
 {"parent": "OneTrap.Core.lemma_B_11", "child": "OneTrap_Core_Model", "via": ["statement"]}
 {"parent": "OneTrap.Core.lemma_B_11", "child": "OneTrap_Core_Search", "via": ["statement"]}
-{"parent": "OneTrap.Core.lemma_B_2", "child": "OneTrap_Core_Model", "via": ["statement"]}
-{"parent": "OneTrap.Core.lemma_B_2", "child": "OneTrap_Core_Search", "via": ["statement"]}
+{"parent": "OneTrap.Core.lemma_B_2", "child": "OneTrap_Core_Model", "via": ["solution", "statement"]}
+{"parent": "OneTrap.Core.lemma_B_2", "child": "OneTrap_Core_Search", "via": ["solution", "statement"]}
 {"parent": "OneTrap.Core.lemma_B_3", "child": "OneTrap_Core_Index", "via": ["statement"]}
 {"parent": "OneTrap.Core.lemma_B_3", "child": "OneTrap_Core_Model", "via": ["statement"]}
 {"parent": "OneTrap.Core.lemma_B_3", "child": "OneTrap_Core_Search", "via": ["statement"]}
@@ -79191,45 +79191,45 @@
 {"parent": "OptHedgeGames_Supplement_Cascade", "child": "OptHedgeGames_Supplement_Block", "via": ["statement"]}
 {"parent": "OptHedgeGames_Supplement_MultiRun", "child": "OptHedgeGames_OptimisticHedge", "via": ["statement"]}
 {"parent": "OptHedgeGames_TwoPlayerRun", "child": "OptHedgeGames_OptimisticHedge", "via": ["statement"]}
-{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "ConstDepthUnitary_Circuit", "via": ["statement"]}
-{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "ConstDepthUnitary_Gate", "via": ["statement"]}
-{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "OptLocalHamSim_IsLocalHam", "via": ["statement"]}
-{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "OptLocalHamSim_IsNN", "via": ["statement"]}
-{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "OptLocalHamSim_Site", "via": ["statement"]}
-{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "OptLocalHamSim_Supplement_hXXZ", "via": ["statement"]}
+{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "ConstDepthUnitary_Circuit", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "ConstDepthUnitary_Gate", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "OptLocalHamSim_IsLocalHam", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "OptLocalHamSim_IsNN", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "OptLocalHamSim_Site", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.Supplement.theorem_17", "child": "OptLocalHamSim_Supplement_hXXZ", "via": ["solution", "statement"]}
 {"parent": "OptLocalHamSim.eq_102_103", "child": "OptLocalHamSim_descProd", "via": ["solution", "statement"]}
 {"parent": "OptLocalHamSim.eq_12", "child": "OptLocalHamSim_Dph", "via": ["solution", "statement"]}
-{"parent": "OptLocalHamSim.eq_34", "child": "OptLocalHamSim_LCUData", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_10", "child": "OptLocalHamSim_LCUData", "via": ["statement"]}
+{"parent": "OptLocalHamSim.eq_34", "child": "OptLocalHamSim_LCUData", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_10", "child": "OptLocalHamSim_LCUData", "via": ["solution", "statement"]}
 {"parent": "OptLocalHamSim.lemma_11", "child": "ConstDepthUnitary_Circuit", "via": ["solution", "statement"]}
 {"parent": "OptLocalHamSim.lemma_11", "child": "ConstDepthUnitary_Gate", "via": ["solution", "statement"]}
 {"parent": "OptLocalHamSim.lemma_11", "child": "OptLocalHamSim_IsNN", "via": ["solution", "statement"]}
 {"parent": "OptLocalHamSim.lemma_15", "child": "OptLocalHamSim_oaaCircuit", "via": ["solution", "statement"]}
-{"parent": "OptLocalHamSim.lemma_27", "child": "OptLocalHamSim_IsLocalHam", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_27", "child": "OptLocalHamSim_Site", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_4", "child": "OptLocalHamSim_IsLocalHam", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_4", "child": "OptLocalHamSim_Site", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_4", "child": "OptLocalHamSim_boxOf", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_6", "child": "OptLocalHamSim_IsLocalHam", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_6", "child": "OptLocalHamSim_Site", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_6", "child": "OptLocalHamSim_Summand", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_6", "child": "OptLocalHamSim_suzuki", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_IsLocalHam", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_LCUData", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_Site", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_Summand", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_suzuki", "via": ["statement"]}
-{"parent": "OptLocalHamSim.lemma_9", "child": "OptLocalHamSim_LCUData", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_16", "child": "ConstDepthUnitary_Circuit", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_16", "child": "ConstDepthUnitary_Gate", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_16", "child": "OptLocalHamSim_IsLocalHam", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_16", "child": "OptLocalHamSim_IsNN", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_16", "child": "OptLocalHamSim_Site", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_5", "child": "ConstDepthUnitary_Circuit", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_5", "child": "ConstDepthUnitary_Gate", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_5", "child": "OptLocalHamSim_IsLocalHam", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_5", "child": "OptLocalHamSim_IsNN", "via": ["statement"]}
-{"parent": "OptLocalHamSim.theorem_5", "child": "OptLocalHamSim_Site", "via": ["statement"]}
+{"parent": "OptLocalHamSim.lemma_27", "child": "OptLocalHamSim_IsLocalHam", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_27", "child": "OptLocalHamSim_Site", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_4", "child": "OptLocalHamSim_IsLocalHam", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_4", "child": "OptLocalHamSim_Site", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_4", "child": "OptLocalHamSim_boxOf", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_6", "child": "OptLocalHamSim_IsLocalHam", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_6", "child": "OptLocalHamSim_Site", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_6", "child": "OptLocalHamSim_Summand", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_6", "child": "OptLocalHamSim_suzuki", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_IsLocalHam", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_LCUData", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_Site", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_Summand", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_7", "child": "OptLocalHamSim_suzuki", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.lemma_9", "child": "OptLocalHamSim_LCUData", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_16", "child": "ConstDepthUnitary_Circuit", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_16", "child": "ConstDepthUnitary_Gate", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_16", "child": "OptLocalHamSim_IsLocalHam", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_16", "child": "OptLocalHamSim_IsNN", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_16", "child": "OptLocalHamSim_Site", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_5", "child": "ConstDepthUnitary_Circuit", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_5", "child": "ConstDepthUnitary_Gate", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_5", "child": "OptLocalHamSim_IsLocalHam", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_5", "child": "OptLocalHamSim_IsNN", "via": ["solution", "statement"]}
+{"parent": "OptLocalHamSim.theorem_5", "child": "OptLocalHamSim_Site", "via": ["solution", "statement"]}
 {"parent": "OptLocalHamSim_IsLocalHam", "child": "OptLocalHamSim_Site", "via": ["statement"]}
 {"parent": "OptLocalHamSim_IsNN", "child": "ConstDepthUnitary_Circuit", "via": ["statement"]}
 {"parent": "OptLocalHamSim_IsNN", "child": "ConstDepthUnitary_Gate", "via": ["statement"]}
@@ -84809,7 +84809,7 @@
 {"parent": "OrderIdeal.toSubmodule_injective", "child": "VectorSublattice.toSubmodule_injective", "via": ["solution", "statement"]}
 {"parent": "OrderSelProphet.Kernel.lemma_3_2", "child": "OrderSelProphet_Kernel_Profiles", "via": ["statement"]}
 {"parent": "OrderSelProphet.Kernel.lemma_4_2", "child": "OrderSelProphet_Kernel_Profiles", "via": ["statement"]}
-{"parent": "OrderSelProphet.Kernel.lemma_5_7", "child": "OrderSelProphet_Kernel_Coordinates", "via": ["statement"]}
+{"parent": "OrderSelProphet.Kernel.lemma_5_7", "child": "OrderSelProphet_Kernel_Coordinates", "via": ["solution", "statement"]}
 {"parent": "OrderSelProphet.Kernel.lemma_A_1", "child": "OrderSelProphet_Kernel_Model", "via": ["statement"]}
 {"parent": "OrderSelProphet.Kernel.lemma_B_1", "child": "OrderSelProphet_Kernel_Profiles", "via": ["statement"]}
 {"parent": "OrderSelProphet.Kernel.lemma_B_4", "child": "OrderSelProphet_Kernel_Profiles", "via": ["statement"]}
@@ -93605,8 +93605,8 @@
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_LIOrb_OrbF_stab_actV__5aea468bc21b", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExtHomInjective", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_LIOrb_eigenvalue_eq__1dbf8a963195", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_NuGmapLocF", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_LIOrb_eigenvalue_eq__1dbf8a963195", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_RepRatioEqZero", "via": ["solution", "statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_MassProductFormula_repMass_eq_prod_psi__07d69aa016a2", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsLatticeOfFibReps", "via": ["statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_MassProductFormula_repMass_eq_prod_psi__07d69aa016a2", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SumRegroup", "via": ["statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_MassProductFormula_repMass_eq_prod_psi__07d69aa016a2", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsLatticeOfFibReps", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_MassProductFormula_repMass_eq_prod_psi__07d69aa016a2", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SumRegroup", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_PinE_block_mulVec_e__244e61ee0901", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_PinE_block_mulVec_e__244e61ee0901", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_EqBlockOfFix", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_PinE_block_mulVec_e__244e61ee0901", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensitySixth", "via": ["solution", "statement"]}

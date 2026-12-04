@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_85.Thm_QAlgorithms_Papers_Independent_Extend50_P30_commutantDimension
 -- name    : QAlgorithms.Papers.Independent.Extend50.P30.commutantDimension
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:06:35.285287+00:00
 -- url     : https://prove2.me/theorems/34857ff0-5233-46b1-aa10-f3f96d371727

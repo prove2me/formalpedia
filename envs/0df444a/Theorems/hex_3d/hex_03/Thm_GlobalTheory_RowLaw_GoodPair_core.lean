@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_03.Thm_GlobalTheory_RowLaw_GoodPair_core
 -- name    : GlobalTheory.RowLaw.GoodPair.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T06:20:45.078842+00:00
 -- url     : https://prove2.me/theorems/3d033c94-69af-4824-99c8-4b6d30a04a85

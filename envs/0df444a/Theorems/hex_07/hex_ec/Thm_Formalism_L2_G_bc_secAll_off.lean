@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ec.Thm_Formalism_L2_G_bc_secAll_off
 -- name    : Formalism.L2.G.bc_secAll_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:47.394153+00:00
 -- url     : https://prove2.me/theorems/07eca1d5-c762-5777-b49c-d73b511824f8

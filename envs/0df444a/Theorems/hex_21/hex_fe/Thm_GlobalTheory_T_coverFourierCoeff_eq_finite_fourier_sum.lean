@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fe.Thm_GlobalTheory_T_coverFourierCoeff_eq_finite_fourier_sum
 -- name    : GlobalTheory.T.coverFourierCoeff_eq_finite_fourier_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:21:20.599343+00:00
 -- url     : https://prove2.me/theorems/21fe3fc6-ba9c-5fbd-abf6-4cb821ad659f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_20.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_WB_natDegree_q1_polynomial
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.WB.natDegree_q1_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:57.975447+00:00
 -- url     : https://prove2.me/theorems/6120773e-fa71-5a0c-94d5-05cf67fc7dd2

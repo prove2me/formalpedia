@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_77.Thm_GlobalTheory_T_uniformisation_endomorphisms_to_complete_dvr
 -- name    : GlobalTheory.T.uniformisation_endomorphisms_to_complete_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:19.304149+00:00
 -- url     : https://prove2.me/theorems/de774b01-5419-5e79-9874-319203291a81

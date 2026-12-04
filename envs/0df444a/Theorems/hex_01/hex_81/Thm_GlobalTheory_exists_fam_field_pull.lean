@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_81.Thm_GlobalTheory_exists_fam_field_pull
 -- name    : GlobalTheory.exists_fam_field_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:15:57.429149+00:00
 -- url     : https://prove2.me/theorems/018178e4-c9bc-5fbf-9c36-364a4757733d

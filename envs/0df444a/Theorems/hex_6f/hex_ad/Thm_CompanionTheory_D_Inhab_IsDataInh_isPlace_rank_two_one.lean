@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ad.Thm_CompanionTheory_D_Inhab_IsDataInh_isPlace_rank_two_one
 -- name    : CompanionTheory.D.Inhab.IsDataInh.isPlace_rank_two_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:13:00.156053+00:00
 -- url     : https://prove2.me/theorems/6fad97d3-bf5e-51f1-97bc-fc702968da96

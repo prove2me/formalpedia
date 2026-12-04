@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c7.Thm_GlobalTheory_WpFam_LatTorsVal_exists_tors
 -- name    : GlobalTheory.WpFam.LatTorsVal.exists_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:23:45.340601+00:00
 -- url     : https://prove2.me/theorems/d1c745f6-2909-517e-b7f1-a48ef5300dd5

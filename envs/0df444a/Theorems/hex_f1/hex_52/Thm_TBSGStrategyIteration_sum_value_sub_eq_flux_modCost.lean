@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_52.Thm_TBSGStrategyIteration_sum_value_sub_eq_flux_modCost
 -- name    : TBSGStrategyIteration.sum_value_sub_eq_flux_modCost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-02T01:01:19.471885+00:00
 -- url     : https://prove2.me/theorems/f1526693-575a-4b95-bc89-0bf43e7f7528

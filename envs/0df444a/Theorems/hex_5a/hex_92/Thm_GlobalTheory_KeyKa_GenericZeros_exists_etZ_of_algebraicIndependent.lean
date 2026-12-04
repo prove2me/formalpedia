@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_92.Thm_GlobalTheory_KeyKa_GenericZeros_exists_etZ_of_algebraicIndependent
 -- name    : GlobalTheory.KeyKa.GenericZeros.exists_etZ_of_algebraicIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:58:52.499983+00:00
 -- url     : https://prove2.me/theorems/5a9227d0-5e40-5f16-ae81-df177b2f1a26

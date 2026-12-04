@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9f.Thm_Formalism_L2_SG_Pf_IdBlocks2_HW_kset_star_mul
 -- name    : Formalism.L2.SG.Pf.IdBlocks2.HW.kset_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:21.54968+00:00
 -- url     : https://prove2.me/theorems/039f274f-e686-5ed9-a1ed-3c7c848525d7

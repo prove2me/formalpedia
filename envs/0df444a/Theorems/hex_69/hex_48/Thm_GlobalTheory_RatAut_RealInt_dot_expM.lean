@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_48.Thm_GlobalTheory_RatAut_RealInt_dot_expM
 -- name    : GlobalTheory.RatAut.RealInt.dot_expM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:48.581478+00:00
 -- url     : https://prove2.me/theorems/69481468-a2e0-56e9-9dee-a5b5a03061a7

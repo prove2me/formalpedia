@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cb.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_map_smul_vecMulVec
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.map_smul_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:25:47.581275+00:00
 -- url     : https://prove2.me/theorems/9ecb45f6-5ae8-5366-b6c9-09d407314fbb

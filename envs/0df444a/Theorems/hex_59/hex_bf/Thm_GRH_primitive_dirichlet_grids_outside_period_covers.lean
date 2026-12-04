@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bf.Thm_GRH_primitive_dirichlet_grids_outside_period_covers
 -- name    : GRH.primitive_dirichlet_grids_outside_period_covers
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-26T15:34:27.028+00:00
 -- url     : https://prove2.me/theorems/59bf325f-868f-5552-94bb-1b5f67435396

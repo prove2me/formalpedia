@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9c.Thm_Formalism_L2_SG_Pf_UnipB_map_conjTranspose
 -- name    : Formalism.L2.SG.Pf.UnipB.map_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:29.786542+00:00
 -- url     : https://prove2.me/theorems/849c5b10-db97-5dd7-9386-4595ddd2fb75

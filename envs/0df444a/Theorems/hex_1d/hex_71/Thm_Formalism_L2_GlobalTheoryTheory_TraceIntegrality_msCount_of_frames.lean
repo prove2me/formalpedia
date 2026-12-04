@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_71.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_msCount_of_frames
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T16:03:45.709478+00:00
 -- url     : https://prove2.me/theorems/1d7177a0-9c5f-58c9-9c8e-a813750bda10

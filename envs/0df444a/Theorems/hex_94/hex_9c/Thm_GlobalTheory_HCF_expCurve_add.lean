@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9c.Thm_GlobalTheory_HCF_expCurve_add
 -- name    : GlobalTheory.HCF.expCurve_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:29.796222+00:00
 -- url     : https://prove2.me/theorems/949c3246-1153-5e51-bbf4-4d526934b975

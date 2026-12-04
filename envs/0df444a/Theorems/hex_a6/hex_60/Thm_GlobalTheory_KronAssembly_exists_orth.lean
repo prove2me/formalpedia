@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_60.Thm_GlobalTheory_KronAssembly_exists_orth
 -- name    : GlobalTheory.KronAssembly.exists_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T02:49:19.396646+00:00
 -- url     : https://prove2.me/theorems/a660652b-a6cd-44f8-8a6f-1b9124f9eb82

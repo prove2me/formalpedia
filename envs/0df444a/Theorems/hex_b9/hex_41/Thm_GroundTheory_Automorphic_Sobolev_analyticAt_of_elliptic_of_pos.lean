@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_41.Thm_GroundTheory_Automorphic_Sobolev_analyticAt_of_elliptic_of_pos
 -- name    : GroundTheory.Automorphic.Sobolev.analyticAt_of_elliptic_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T12:44:39.485448+00:00
 -- url     : https://prove2.me/theorems/b9414241-50f4-4a80-9659-abab3d3a3367

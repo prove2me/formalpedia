@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0a.Thm_GlobalTheory_TermSize_coef_sum
 -- name    : GlobalTheory.TermSize.coef_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:07.458406+00:00
 -- url     : https://prove2.me/theorems/040afa99-d53f-509f-ad4e-e5c0a7330f98

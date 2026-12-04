@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_00.Thm_GlobalTheory_HL_CoordInnerSnd_prim_iff
 -- name    : GlobalTheory.HL.CoordInnerSnd.prim_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T14:01:14.745849+00:00
 -- url     : https://prove2.me/theorems/b300039c-bc9b-40f6-a634-f249fc728d77

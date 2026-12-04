@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c0.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchSchurEvalMatrix_full_39823c23b1d4
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchSchurEvalMatrix_full_39823c23b1d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:28:59.749437+00:00
 -- url     : https://prove2.me/theorems/0fc0a083-04e9-5e0a-9d02-18c571a3963d

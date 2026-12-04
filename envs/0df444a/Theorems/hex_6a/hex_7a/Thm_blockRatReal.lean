@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7a.Thm_blockRatReal
 -- name    : blockRatReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T14:40:41.873287+00:00
 -- url     : https://prove2.me/theorems/6a7a0d54-b285-4aff-a0c3-6d7885d0af88

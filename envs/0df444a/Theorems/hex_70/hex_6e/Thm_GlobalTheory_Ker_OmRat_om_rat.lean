@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6e.Thm_GlobalTheory_Ker_OmRat_om_rat
 -- name    : GlobalTheory.Ker.OmRat.om_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:07:55.02809+00:00
 -- url     : https://prove2.me/theorems/706e52d5-52d5-5281-9a11-4e7ae2f83b14

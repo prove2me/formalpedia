@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_36.Thm_Formalism_RepresentationBoundsCohomology_SF_realization_weight_form
 -- name    : Formalism.RepresentationBoundsCohomology.SF.realization_weight_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:18:20.172755+00:00
 -- url     : https://prove2.me/theorems/fe36737c-fb02-5104-a951-9e84a832edfa

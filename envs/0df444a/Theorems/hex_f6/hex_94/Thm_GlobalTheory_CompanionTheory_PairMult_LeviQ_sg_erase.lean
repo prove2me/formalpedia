@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_f6.hex_94.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_sg_erase
+-- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.sg_erase
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-12-03T20:48:47.54896+00:00
+-- url     : https://prove2.me/theorems/f694eb9a-6655-503c-9aae-1bccd2592685
+-- title:
+--   Levi Q: sg erase
+-- statement:
+--   The Levi Q construction uses the sg erase property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/BracketLeviModuleBoundaryPart.lean#L62-L66
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/BracketLeviModuleBoundaryPart.lean#L62-L66
+
+import Mathlib
+import Definitions.hex_35.hex_11.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InjectiveWedgeHighestCoefficient
+import Definitions.hex_5d.hex_b0.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LeviActionPreservesSupportDegree
+import Definitions.hex_40.hex_de.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LeviActionCommutesWithTotalBoundary
+import Definitions.hex_6f.hex_7c.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LeviActionIsGlRepresentation
+import Definitions.hex_7b.hex_fd.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BracketWedgeFormula
+import Definitions.hex_ae.hex_23.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BracketLeviModuleBoundaryPart
+import Theorems.hex_83.hex_e7.Thm_CompanionTheory_D_LK_Car_sg_erase
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.PairMult GlobalTheory.CompanionTheory.PairMult.LeviQ
+open CompanionTheory.D.LK (Pos)
+open CompanionTheory.RgExh.U (adC)
+variable {n : ℕ}
+
+theorem GlobalTheory.CompanionTheory.PairMult.LeviQ.sg_erase (i : Lt n) {j : Lt n} {A : Finset (Lt n)} (h : j ∈ A) :
+    sgL i (A.erase j) = tw i j * sgL i A := by sorry

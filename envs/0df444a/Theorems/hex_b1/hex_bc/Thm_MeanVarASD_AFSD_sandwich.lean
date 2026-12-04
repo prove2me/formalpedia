@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bc.Thm_MeanVarASD_AFSD_sandwich
 -- name    : MeanVarASD.AFSD.sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:20:34.081501+00:00
 -- url     : https://prove2.me/theorems/b1bc0ef0-46b9-4494-93da-2cd9b260e0f9

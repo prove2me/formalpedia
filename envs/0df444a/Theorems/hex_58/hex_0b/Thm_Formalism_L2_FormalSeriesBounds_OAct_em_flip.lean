@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0b.Thm_Formalism_L2_FormalSeriesBounds_OAct_em_flip
 -- name    : Formalism.L2.FormalSeriesBounds.OAct.em_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:11:32.528295+00:00
 -- url     : https://prove2.me/theorems/580be25e-6700-573d-a188-8740165ccc13

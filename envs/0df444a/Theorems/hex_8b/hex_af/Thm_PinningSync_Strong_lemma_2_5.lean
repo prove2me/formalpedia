@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_af.Thm_PinningSync_Strong_lemma_2_5
 -- name    : PinningSync.Strong.lemma_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:24:19.526533+00:00
 -- url     : https://prove2.me/theorems/8baf5a2d-dfaa-4238-890c-897ee44ab3f5

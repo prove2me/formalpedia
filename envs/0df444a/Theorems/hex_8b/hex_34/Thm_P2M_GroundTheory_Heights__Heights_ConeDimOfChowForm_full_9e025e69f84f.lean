@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_34.Thm_P2M_GroundTheory_Heights__Heights_ConeDimOfChowForm_full_9e025e69f84f
 -- name    : P2M_GroundTheory_Heights__Heights_ConeDimOfChowForm_full_9e025e69f84f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:32:51.177299+00:00
 -- url     : https://prove2.me/theorems/8b34fa82-c245-5656-bec9-232b2bd6d8b7

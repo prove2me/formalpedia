@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_96.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_posU_of_nefOnFibres
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.posU_of_nefOnFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T02:46:59.486468+00:00
 -- url     : https://prove2.me/theorems/379680e1-551b-501d-8b1c-942dbb7ebfcc

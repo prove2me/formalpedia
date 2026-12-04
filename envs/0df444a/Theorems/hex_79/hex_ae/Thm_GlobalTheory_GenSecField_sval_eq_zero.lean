@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ae.Thm_GlobalTheory_GenSecField_sval_eq_zero
 -- name    : GlobalTheory.GenSecField.sval_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:55:46.447977+00:00
 -- url     : https://prove2.me/theorems/79ae8e79-6b8d-5ce5-abf3-49e742f1f8b1

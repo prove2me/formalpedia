@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_9b.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ProjF_pfIntZero
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.ProjF.pfIntZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:26:19.548298+00:00
 -- url     : https://prove2.me/theorems/629b2521-6991-50c7-b0b9-1cb1e0c5cc4c

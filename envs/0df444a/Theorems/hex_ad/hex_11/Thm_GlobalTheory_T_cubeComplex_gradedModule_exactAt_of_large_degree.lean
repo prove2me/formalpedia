@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_11.Thm_GlobalTheory_T_cubeComplex_gradedModule_exactAt_of_large_degree
 -- name    : GlobalTheory.T.cubeComplex_gradedModule_exactAt_of_large_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T00:35:37.422799+00:00
 -- url     : https://prove2.me/theorems/ad11b95a-ae03-43c3-84c5-f299ce321737

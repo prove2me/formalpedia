@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_de.Thm_Formalism_IndefR_Bridge_ClassPres_ext_rep
 -- name    : Formalism.IndefR.Bridge.ClassPres.ext_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:12:31.92338+00:00
 -- url     : https://prove2.me/theorems/22deff2a-a2f6-50bf-bdce-1edbadea68dc

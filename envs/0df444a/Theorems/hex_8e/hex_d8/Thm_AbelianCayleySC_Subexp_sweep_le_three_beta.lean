@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d8.Thm_AbelianCayleySC_Subexp_sweep_le_three_beta
 -- name    : AbelianCayleySC.Subexp.sweep_le_three_beta
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:46:36.146463+00:00
 -- url     : https://prove2.me/theorems/8ed8c526-6fac-4055-9400-be89e1a8228e

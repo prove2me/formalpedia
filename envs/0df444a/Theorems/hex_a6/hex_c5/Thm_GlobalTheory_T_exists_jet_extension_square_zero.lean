@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c5.Thm_GlobalTheory_T_exists_jet_extension_square_zero
 -- name    : GlobalTheory.T.exists_jet_extension_square_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:28:00.436499+00:00
 -- url     : https://prove2.me/theorems/a6c54d67-15c4-5cc2-a0c6-50570fe866b9

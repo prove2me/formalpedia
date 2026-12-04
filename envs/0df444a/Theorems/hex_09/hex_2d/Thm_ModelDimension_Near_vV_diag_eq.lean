@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2d.Thm_ModelDimension_Near_vV_diag_eq
 -- name    : ModelDimension.Near.vV_diag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:51:35.728891+00:00
 -- url     : https://prove2.me/theorems/092d41ec-b96e-55c6-961e-ae588ac380ad

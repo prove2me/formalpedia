@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_3f.Thm_GlobalTheory_T_compact_conj_twisted_centralizer
 -- name    : GlobalTheory.T.compact_conj_twisted_centralizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:20:51.971638+00:00
 -- url     : https://prove2.me/theorems/fb3fd3e9-6ce3-5c9c-981f-65f144bb1595

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c9.Thm_Formalism_L2_G_Pend_vtG_good
 -- name    : Formalism.L2.G.Pend.vtG_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:49:42.752457+00:00
 -- url     : https://prove2.me/theorems/63c9ba26-47a8-5835-a79c-2cb3261a7815

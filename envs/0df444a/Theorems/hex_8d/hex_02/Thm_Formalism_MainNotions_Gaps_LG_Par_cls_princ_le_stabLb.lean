@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_02.Thm_Formalism_MainNotions_Gaps_LG_Par_cls_princ_le_stabLb
 -- name    : Formalism.MainNotions.Gaps.LG.Par.cls_princ_le_stabLb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:41:06.122388+00:00
 -- url     : https://prove2.me/theorems/8d023b72-e6f9-509d-bdce-9e0720e95554

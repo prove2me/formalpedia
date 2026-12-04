@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1d.Thm_Formalism_L2_SG_Pf_Act_pj_of_memY
 -- name    : Formalism.L2.SG.Pf.Act.pj_of_memY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:29.908808+00:00
 -- url     : https://prove2.me/theorems/ab1dad0b-d2d0-5f8b-b1f7-27f9c1877ba3

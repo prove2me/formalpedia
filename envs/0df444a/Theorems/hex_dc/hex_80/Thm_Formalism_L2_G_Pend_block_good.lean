@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_80.Thm_Formalism_L2_G_Pend_block_good
 -- name    : Formalism.L2.G.Pend.block_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:17:01.289444+00:00
 -- url     : https://prove2.me/theorems/dc804455-5d5d-56da-832f-e663bb2cd03a

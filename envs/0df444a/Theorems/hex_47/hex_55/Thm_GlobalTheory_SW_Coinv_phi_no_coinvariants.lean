@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_55.Thm_GlobalTheory_SW_Coinv_phi_no_coinvariants
 -- name    : GlobalTheory.SW.Coinv.phi_no_coinvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:46:43.193821+00:00
 -- url     : https://prove2.me/theorems/4755acc7-0fef-59d4-8d19-2e1cb1a183c4

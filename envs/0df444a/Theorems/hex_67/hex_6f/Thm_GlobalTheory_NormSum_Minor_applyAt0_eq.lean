@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6f.Thm_GlobalTheory_NormSum_Minor_applyAt0_eq
 -- name    : GlobalTheory.NormSum.Minor.applyAt0_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:23:30.015323+00:00
 -- url     : https://prove2.me/theorems/676ffb68-5451-50cf-85fd-df3627b88616

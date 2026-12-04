@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d5.Thm_GlobalTheory_lev_proj_and_sum_sq_le
 -- name    : GlobalTheory.lev_proj_and_sum_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:24:53.374748+00:00
 -- url     : https://prove2.me/theorems/76d5d423-4246-5617-a730-fadeb92e5345

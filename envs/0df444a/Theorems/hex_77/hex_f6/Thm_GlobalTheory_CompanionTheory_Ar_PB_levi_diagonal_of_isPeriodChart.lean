@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f6.Thm_GlobalTheory_CompanionTheory_Ar_PB_levi_diagonal_of_isPeriodChart
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.levi_diagonal_of_isPeriodChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:18:11.476175+00:00
 -- url     : https://prove2.me/theorems/77f64706-0d74-4560-ba86-0cb3224eab95

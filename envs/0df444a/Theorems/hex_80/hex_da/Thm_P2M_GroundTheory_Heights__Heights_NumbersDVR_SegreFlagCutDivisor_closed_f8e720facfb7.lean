@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_da.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SegreFlagCutDivisor_closed_f8e720facfb7
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_SegreFlagCutDivisor_closed_f8e720facfb7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T02:33:48.254332+00:00
 -- url     : https://prove2.me/theorems/80da1417-9e96-57bb-8f22-f85d19b4d7a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_bb.Thm_GroundTheory_Automorphic_GJMatrix_tsum_algebraMap_eq_tsum_adelicFourierPi
 -- name    : GroundTheory.Automorphic.GJMatrix.tsum_algebraMap_eq_tsum_adelicFourierPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:50:45.887818+00:00
 -- url     : https://prove2.me/theorems/d9bb126c-e29c-5cbc-a4a6-dfb92dbb5e38

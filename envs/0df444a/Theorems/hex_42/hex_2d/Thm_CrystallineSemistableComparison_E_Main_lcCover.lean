@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2d.Thm_CrystallineSemistableComparison_E_Main_lcCover
 -- name    : CrystallineSemistableComparison.E.Main.lcCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:12:42.333709+00:00
 -- url     : https://prove2.me/theorems/422d1b03-1503-5f9e-9d1b-f305c12cfa1f

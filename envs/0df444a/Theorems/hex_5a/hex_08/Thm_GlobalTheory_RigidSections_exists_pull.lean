@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_08.Thm_GlobalTheory_RigidSections_exists_pull
 -- name    : GlobalTheory.RigidSections.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:45:39.612935+00:00
 -- url     : https://prove2.me/theorems/5a088692-61e8-5590-8320-f577a78aced9

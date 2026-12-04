@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2b.Thm_P2M_GroundTheory_Heights__Heights_CutOffGradient_full_abe4d543b52c
 -- name    : P2M_GroundTheory_Heights__Heights_CutOffGradient_full_abe4d543b52c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:59.934337+00:00
 -- url     : https://prove2.me/theorems/002bd4dd-b67c-5337-8322-484cfb93e974

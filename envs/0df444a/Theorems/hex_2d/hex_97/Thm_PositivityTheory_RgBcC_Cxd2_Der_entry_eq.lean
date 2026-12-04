@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_97.Thm_PositivityTheory_RgBcC_Cxd2_Der_entry_eq
 -- name    : PositivityTheory.RgBcC.Cxd2.Der.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:01:24.374312+00:00
 -- url     : https://prove2.me/theorems/2d9749a4-d47d-5739-8b85-961223d6df22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2f.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage2_maj_zero_right
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage2.maj_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:58:00.953536+00:00
 -- url     : https://prove2.me/theorems/e52f59c3-56d4-509f-b34c-2b00bb8caad6

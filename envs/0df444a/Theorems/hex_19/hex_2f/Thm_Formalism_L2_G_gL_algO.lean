@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2f.Thm_Formalism_L2_G_gL_algO
 -- name    : Formalism.L2.G.gL_algO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:26:51.959614+00:00
 -- url     : https://prove2.me/theorems/192fbac1-de95-5112-afdc-9a06a11610ed

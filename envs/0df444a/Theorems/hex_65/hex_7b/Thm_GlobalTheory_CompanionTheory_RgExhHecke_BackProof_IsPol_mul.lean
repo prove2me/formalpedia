@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7b.Thm_GlobalTheory_CompanionTheory_RgExhHecke_BackProof_IsPol_mul
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.BackProof.IsPol.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:33.864926+00:00
 -- url     : https://prove2.me/theorems/657b6715-ce40-5a84-bbde-7171ff41d7f3

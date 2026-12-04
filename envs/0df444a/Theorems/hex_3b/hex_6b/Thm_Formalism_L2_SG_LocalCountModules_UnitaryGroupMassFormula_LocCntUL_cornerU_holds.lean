@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6b.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUL_cornerU_holds
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUL.cornerU_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:43:43.729152+00:00
 -- url     : https://prove2.me/theorems/3b6bf128-b386-5d48-add6-9fde914846fc

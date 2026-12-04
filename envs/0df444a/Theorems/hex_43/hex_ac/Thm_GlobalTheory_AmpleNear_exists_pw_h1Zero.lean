@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ac.Thm_GlobalTheory_AmpleNear_exists_pw_h1Zero
 -- name    : GlobalTheory.AmpleNear.exists_pw_h1Zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:36.599471+00:00
 -- url     : https://prove2.me/theorems/43acb44c-a02a-5dcc-b1d0-58d10cc6e284

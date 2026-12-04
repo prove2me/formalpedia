@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_43.Thm_Formalism_L2_Col_rlt_mem_St
 -- name    : Formalism.L2.Col.rlt_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:05:51.838154+00:00
 -- url     : https://prove2.me/theorems/0143e899-7a0b-5256-826d-7336ec547902

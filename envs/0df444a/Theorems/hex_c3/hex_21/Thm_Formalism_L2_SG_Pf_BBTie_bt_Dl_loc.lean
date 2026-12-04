@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_21.Thm_Formalism_L2_SG_Pf_BBTie_bt_Dl_loc
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_Dl_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:05.367744+00:00
 -- url     : https://prove2.me/theorems/c321ccfa-314c-5376-86b2-2d7d8158fe30

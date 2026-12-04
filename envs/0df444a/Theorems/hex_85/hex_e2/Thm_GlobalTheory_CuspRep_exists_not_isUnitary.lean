@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e2.Thm_GlobalTheory_CuspRep_exists_not_isUnitary
 -- name    : GlobalTheory.CuspRep.exists_not_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:22.581163+00:00
 -- url     : https://prove2.me/theorems/85e2efc9-17d0-53da-9dec-af89e19a9239

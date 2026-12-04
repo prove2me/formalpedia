@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a6.Thm_GlobalTheory_KS_matrix_intertwines_adjoint
 -- name    : GlobalTheory.KS.matrix_intertwines_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:44:20.294996+00:00
 -- url     : https://prove2.me/theorems/b3a611c4-b796-4e3e-8274-892dc2a91185

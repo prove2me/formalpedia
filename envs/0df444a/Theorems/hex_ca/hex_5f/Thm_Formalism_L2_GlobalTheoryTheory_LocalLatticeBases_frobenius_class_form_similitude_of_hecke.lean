@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5f.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frobenius_class_form_similitude_of_hecke
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.frobenius_class_form_similitude_of_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:23:00.851891+00:00
 -- url     : https://prove2.me/theorems/ca5f8b9e-9a35-594d-92a0-dd2a6962e298

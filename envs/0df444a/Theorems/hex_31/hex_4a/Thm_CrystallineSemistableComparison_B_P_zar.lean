@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_4a.Thm_CrystallineSemistableComparison_B_P_zar
 -- name    : CrystallineSemistableComparison.B.P.zar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:22:28.41015+00:00
 -- url     : https://prove2.me/theorems/314a6cf4-414f-51ea-917d-4553693e7752

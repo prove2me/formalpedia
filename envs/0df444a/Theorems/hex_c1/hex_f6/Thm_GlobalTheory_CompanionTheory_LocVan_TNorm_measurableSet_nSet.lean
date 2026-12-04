@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f6.Thm_GlobalTheory_CompanionTheory_LocVan_TNorm_measurableSet_nSet
 -- name    : GlobalTheory.CompanionTheory.LocVan.TNorm.measurableSet_nSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:03:14.027188+00:00
 -- url     : https://prove2.me/theorems/c1f630fd-a489-5e7e-a7c1-6ec713795065

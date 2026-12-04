@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_26.Thm_Formalism_L2_G_Pend_pr_sub
 -- name    : Formalism.L2.G.Pend.pr_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:58:43.879435+00:00
 -- url     : https://prove2.me/theorems/1926570c-0886-4167-a054-441051edd659

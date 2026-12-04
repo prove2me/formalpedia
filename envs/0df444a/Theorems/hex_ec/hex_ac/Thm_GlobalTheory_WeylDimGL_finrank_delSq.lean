@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ac.Thm_GlobalTheory_WeylDimGL_finrank_delSq
 -- name    : GlobalTheory.WeylDimGL.finrank_delSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:22:50.484999+00:00
 -- url     : https://prove2.me/theorems/ecacf386-a007-5c89-8717-1a7d8a5d81d5

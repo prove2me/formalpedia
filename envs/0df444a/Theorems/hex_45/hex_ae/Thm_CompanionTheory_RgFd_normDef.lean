@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ae.Thm_CompanionTheory_RgFd_normDef
 -- name    : CompanionTheory.RgFd.normDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T15:59:36.492363+00:00
 -- url     : https://prove2.me/theorems/45ae92e7-3b3d-5d38-8969-0784d3bc802a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_53.Thm_GlobalTheory_LevSplit_swp_tmul
 -- name    : GlobalTheory.LevSplit.swp_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:42.125211+00:00
 -- url     : https://prove2.me/theorems/5a535f9e-0f28-5b57-88f1-2b5c22564c06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3f.Thm_QuadraticProbe717_Insertion_translation_invariance
 -- name    : QuadraticProbe717.Insertion.translation_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T12:21:50.057587+00:00
 -- url     : https://prove2.me/theorems/903f1380-471a-43fc-98f2-ea160d304667

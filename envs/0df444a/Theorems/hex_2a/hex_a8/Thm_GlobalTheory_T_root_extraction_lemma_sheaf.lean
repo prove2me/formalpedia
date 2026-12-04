@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a8.Thm_GlobalTheory_T_root_extraction_lemma_sheaf
 -- name    : GlobalTheory.T.root_extraction_lemma_sheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:34:05.225016+00:00
 -- url     : https://prove2.me/theorems/2aa8a967-4813-4390-936d-92d0c1b6b5aa

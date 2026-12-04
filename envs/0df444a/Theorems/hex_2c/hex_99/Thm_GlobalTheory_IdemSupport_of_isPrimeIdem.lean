@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_99.Thm_GlobalTheory_IdemSupport_of_isPrimeIdem
 -- name    : GlobalTheory.IdemSupport.of_isPrimeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:46:47.556324+00:00
 -- url     : https://prove2.me/theorems/2c99f636-acb5-5c9d-810c-6a13b3edc4d3

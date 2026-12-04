@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0e.Thm_Kyprianou_Ch07_ruinOvershootPrejumpJointLimit
 -- name    : Kyprianou.Ch07.ruinOvershootPrejumpJointLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:23:11.355034+00:00
 -- url     : https://prove2.me/theorems/b10e06ab-6838-42af-bf44-3219dffb3e55

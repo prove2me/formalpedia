@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_49.Thm_P2M_GroundTheory_ProfCoh_compactCohomology_exact__e515d0df2740
 -- name    : P2M_GroundTheory_ProfCoh_compactCohomology_exact__e515d0df2740
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:26:15.960814+00:00
 -- url     : https://prove2.me/theorems/ea496a2c-a325-53f6-9d00-d8279814697f

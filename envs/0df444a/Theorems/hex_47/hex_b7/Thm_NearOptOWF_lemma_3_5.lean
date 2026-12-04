@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b7.Thm_NearOptOWF_lemma_3_5
 -- name    : NearOptOWF.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:50:29.665338+00:00
 -- url     : https://prove2.me/theorems/47b74ab7-3815-4379-8ad0-aee185e93ac3

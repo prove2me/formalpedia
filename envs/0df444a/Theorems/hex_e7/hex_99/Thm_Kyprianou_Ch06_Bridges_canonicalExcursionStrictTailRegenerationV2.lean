@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_99.Thm_Kyprianou_Ch06_Bridges_canonicalExcursionStrictTailRegenerationV2
 -- name    : Kyprianou.Ch06.Bridges.canonicalExcursionStrictTailRegenerationV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:52:40.632384+00:00
 -- url     : https://prove2.me/theorems/e7998f18-0818-5f67-b047-547b64287644

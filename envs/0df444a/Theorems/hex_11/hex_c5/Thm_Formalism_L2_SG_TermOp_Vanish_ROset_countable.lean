@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c5.Thm_Formalism_L2_SG_TermOp_Vanish_ROset_countable
 -- name    : Formalism.L2.SG.TermOp.Vanish.ROset_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:33.303343+00:00
 -- url     : https://prove2.me/theorems/11c552a5-3992-53c9-8b13-9e733d09aeac

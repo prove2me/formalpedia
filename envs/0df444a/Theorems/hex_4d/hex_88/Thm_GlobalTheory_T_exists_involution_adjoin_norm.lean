@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_88.Thm_GlobalTheory_T_exists_involution_adjoin_norm
 -- name    : GlobalTheory.T.exists_involution_adjoin_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:06:46.735383+00:00
 -- url     : https://prove2.me/theorems/4d883fb6-2623-58af-8267-e14ec36f5824

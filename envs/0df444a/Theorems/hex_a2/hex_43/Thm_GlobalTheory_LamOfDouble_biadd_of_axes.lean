@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_43.Thm_GlobalTheory_LamOfDouble_biadd_of_axes
 -- name    : GlobalTheory.LamOfDouble.biadd_of_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:59:38.509543+00:00
 -- url     : https://prove2.me/theorems/a2435214-e799-549f-98a7-e30bdad5145f

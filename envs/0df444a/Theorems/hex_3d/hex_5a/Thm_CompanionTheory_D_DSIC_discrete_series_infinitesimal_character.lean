@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5a.Thm_CompanionTheory_D_DSIC_discrete_series_infinitesimal_character
 -- name    : CompanionTheory.D.DSIC.discrete_series_infinitesimal_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:29:58.76803+00:00
 -- url     : https://prove2.me/theorems/3d5acb38-5e17-5854-aa33-787405668d39

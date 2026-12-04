@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_39.Thm_GlobalTheory_FrameSign_im_neg_of_isPeriod
 -- name    : GlobalTheory.FrameSign.im_neg_of_isPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:56.357199+00:00
 -- url     : https://prove2.me/theorems/50395b24-6856-5c24-8cdb-c50c29d7c34e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_98.Thm_GlobalTheory_T_snc_resolution_boundary_normal_crossing
 -- name    : GlobalTheory.T.snc_resolution_boundary_normal_crossing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:49:11.605812+00:00
 -- url     : https://prove2.me/theorems/f0985f1e-d309-4654-b9ac-820fbcf6f377

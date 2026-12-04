@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6f.Thm_SSNonExt_lemma_3_3_error_identity
 -- name    : SSNonExt.lemma_3_3_error_identity
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:01:37.558198+00:00
 -- url     : https://prove2.me/theorems/8a6f96ba-780a-4a8c-9644-b43d35f30bb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bd.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_star_lowering_constant
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.star_lowering_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:16:21.080154+00:00
 -- url     : https://prove2.me/theorems/febdf8c7-1e1d-5b5d-93a2-35c79c8aa594

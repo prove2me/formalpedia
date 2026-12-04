@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f9.Thm_GlobalTheory_BoxIndep_gs_comb
 -- name    : GlobalTheory.BoxIndep.gs_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:11:33.200641+00:00
 -- url     : https://prove2.me/theorems/0df9b2d6-e112-5215-8189-4489dc85c0fa

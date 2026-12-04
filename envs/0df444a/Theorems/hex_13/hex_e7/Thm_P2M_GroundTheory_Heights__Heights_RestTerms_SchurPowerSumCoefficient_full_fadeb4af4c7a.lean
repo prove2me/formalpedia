@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e7.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchurPowerSumCoefficient_full_fadeb4af4c7a
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchurPowerSumCoefficient_full_fadeb4af4c7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:16:56.558036+00:00
 -- url     : https://prove2.me/theorems/13e7fd90-c4c8-47ac-b7fb-de1f0fa77b7a

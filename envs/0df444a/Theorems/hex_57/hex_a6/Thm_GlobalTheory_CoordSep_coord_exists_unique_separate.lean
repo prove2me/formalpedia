@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a6.Thm_GlobalTheory_CoordSep_coord_exists_unique_separate
 -- name    : GlobalTheory.CoordSep.coord_exists_unique_separate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:11:42.906515+00:00
 -- url     : https://prove2.me/theorems/57a60dce-9a45-5ff0-937b-0ee8aceb6dbb

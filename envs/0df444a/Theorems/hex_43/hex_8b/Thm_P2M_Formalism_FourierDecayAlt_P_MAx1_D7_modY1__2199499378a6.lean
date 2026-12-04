@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8b.Thm_P2M_Formalism_FourierDecayAlt_P_MAx1_D7_modY1__2199499378a6
 -- name    : P2M_Formalism_FourierDecayAlt_P_MAx1_D7_modY1__2199499378a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:55:03.344637+00:00
 -- url     : https://prove2.me/theorems/438b4466-f24f-586f-ac23-9fe5ef47a3e7

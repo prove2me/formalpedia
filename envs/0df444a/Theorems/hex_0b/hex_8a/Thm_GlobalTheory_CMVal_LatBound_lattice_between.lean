@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_8a.Thm_GlobalTheory_CMVal_LatBound_lattice_between
 -- name    : GlobalTheory.CMVal.LatBound.lattice_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:36:25.860504+00:00
 -- url     : https://prove2.me/theorems/0b8ae7e5-1b37-5681-ba9a-af3606398b75

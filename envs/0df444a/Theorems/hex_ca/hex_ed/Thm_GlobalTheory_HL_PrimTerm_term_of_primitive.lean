@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ed.Thm_GlobalTheory_HL_PrimTerm_term_of_primitive
 -- name    : GlobalTheory.HL.PrimTerm.term_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:33:23.257797+00:00
 -- url     : https://prove2.me/theorems/caedb91b-9033-4050-91b2-4e04b6f79d3b

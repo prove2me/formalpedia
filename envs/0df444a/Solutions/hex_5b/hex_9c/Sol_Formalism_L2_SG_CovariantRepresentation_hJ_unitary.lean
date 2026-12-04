@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.CovariantRepresentation.hJ_unitary
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T14:17:52.77371+00:00
+-- url     : https://prove2.me/submissions/70c071ea-f3a3-4713-a628-df162959d8d0
+
+import Mathlib
+import Definitions.hex_67.hex_3d.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CovariantRepresentation
+import Definitions.hex_ad.hex_aa.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NinfConjIff
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical ComplexConjugate
+open MeasureTheory NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.L2.SG.HidaSetting Formalism.L2.SG.TermOp Formalism.L2.SG.Full
+  Formalism.L2.SG.KappaOffDiagonal
+open Matrix
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.CovariantRepresentation
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {n r : ℕ}
+namespace Formalism.L2.SG.CovariantRepresentation
+theorem _root_.solution (ε : Fin n → Bool) (P : Matrix (Fin n) (Fin n) ℂ) (hU : Pᴴ * Formalism.REAL.Jm ε * P = Formalism.REAL.Jm ε)
+    (x y : Fin n → ℂ) : hJ ε (P *ᵥ x) (P *ᵥ y) = hJ ε x y := by
+  delta hJ
+  rw [Matrix.star_mulVec, ← Matrix.dotProduct_mulVec, Matrix.mulVec_mulVec, Matrix.mulVec_mulVec, hU]
+end Formalism.L2.SG.CovariantRepresentation

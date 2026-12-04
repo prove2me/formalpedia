@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f1.Thm_GlobalTheory_PlaceGen_exists_levelOff_le
 -- name    : GlobalTheory.PlaceGen.exists_levelOff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:24:20.694705+00:00
 -- url     : https://prove2.me/theorems/f3f1dc8e-613d-52d7-a2b0-6cb6ab74b0c4

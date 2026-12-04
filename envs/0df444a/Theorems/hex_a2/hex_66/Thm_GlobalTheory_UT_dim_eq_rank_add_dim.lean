@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_66.Thm_GlobalTheory_UT_dim_eq_rank_add_dim
 -- name    : GlobalTheory.UT.dim_eq_rank_add_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:56:48.198269+00:00
 -- url     : https://prove2.me/theorems/a2664432-d16f-5d24-84b4-9d77b82a252b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_16.Thm_GlobalTheory_PresBasic_repr_coef
 -- name    : GlobalTheory.PresBasic.repr_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:54.623147+00:00
 -- url     : https://prove2.me/theorems/3816753c-2c11-5b20-b375-b5affa46c00a

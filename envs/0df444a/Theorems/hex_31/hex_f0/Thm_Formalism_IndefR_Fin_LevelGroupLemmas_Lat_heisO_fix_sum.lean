@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f0.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_heisO_fix_sum
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.heisO_fix_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:21:17.557968+00:00
 -- url     : https://prove2.me/theorems/31f057f5-ec84-563a-a173-37cd944c5e7b

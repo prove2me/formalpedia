@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1d.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_lvFil__V_injective_7bebcfd86648
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_lvFil__V_injective_7bebcfd86648
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:04:01.419354+00:00
 -- url     : https://prove2.me/theorems/3d1d54c4-4732-5a8d-ae95-fa4d59e1bc9c

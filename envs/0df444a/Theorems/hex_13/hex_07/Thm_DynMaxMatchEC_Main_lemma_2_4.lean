@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_07.Thm_DynMaxMatchEC_Main_lemma_2_4
 -- name    : DynMaxMatchEC.Main.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:02:21.387713+00:00
 -- url     : https://prove2.me/theorems/13075d5b-dee3-4c37-9dbc-3dc879a56a94

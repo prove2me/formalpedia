@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f7.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_BallInverse_exists_inverse
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.BallInverse.exists_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T17:29:32.714759+00:00
 -- url     : https://prove2.me/theorems/2ef7e481-f767-58ff-b5bf-69d5b49b7baa

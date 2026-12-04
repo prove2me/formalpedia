@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1f.Thm_GlobalTheory_ZH_FibTorus_wt_lin
 -- name    : GlobalTheory.ZH.FibTorus.wt_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:23.377598+00:00
 -- url     : https://prove2.me/theorems/d31f0485-66b7-5d3a-bd15-d9fa8af1e71c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_51.Thm_Formalism_HermitianLattices_Ext_L3_massConst_succ
 -- name    : Formalism.HermitianLattices.Ext.L3.massConst_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:11:08.58029+00:00
 -- url     : https://prove2.me/theorems/3d51995b-4e05-50d7-8531-ba6c8c421633

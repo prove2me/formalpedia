@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ab.Thm_Formalism_L2_PairingIndexBounds_Ent_frame_change_pairing_holds
 -- name    : Formalism.L2.PairingIndexBounds.Ent.frame_change_pairing_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:37:13.780042+00:00
 -- url     : https://prove2.me/theorems/88ab42dd-56d9-53a0-ad02-02872bec481b

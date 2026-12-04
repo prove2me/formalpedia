@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_69.Thm_P2M_GroundTheory_Heights__Heights_NormFormEmbeddings_full_d42e7e814149
 -- name    : P2M_GroundTheory_Heights__Heights_NormFormEmbeddings_full_d42e7e814149
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:33:01.94034+00:00
 -- url     : https://prove2.me/theorems/a86977de-ac0e-54e7-b51d-e54eaaedf918

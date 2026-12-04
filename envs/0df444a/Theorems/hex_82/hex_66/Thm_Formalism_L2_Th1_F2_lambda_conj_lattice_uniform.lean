@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_66.Thm_Formalism_L2_Th1_F2_lambda_conj_lattice_uniform
 -- name    : Formalism.L2.Th1.F2.lambda_conj_lattice_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:50:57.634254+00:00
 -- url     : https://prove2.me/theorems/82668c26-2fc0-45da-9d0c-ac00ba0a524e

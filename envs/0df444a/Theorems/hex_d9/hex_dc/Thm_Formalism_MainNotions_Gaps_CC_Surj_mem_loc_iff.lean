@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_dc.Thm_Formalism_MainNotions_Gaps_CC_Surj_mem_loc_iff
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.mem_loc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:24.69384+00:00
 -- url     : https://prove2.me/theorems/d9dc7c42-d499-5be1-b7b7-21c3ac43dce2

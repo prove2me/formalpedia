@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b1.Thm_GlobalTheory_LieCovol_riemLie_eq_sqrt_index_smul_formLie
 -- name    : GlobalTheory.LieCovol.riemLie_eq_sqrt_index_smul_formLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:56:12.622697+00:00
 -- url     : https://prove2.me/theorems/6cb1431b-0913-5125-8abc-a16d28d8c06b

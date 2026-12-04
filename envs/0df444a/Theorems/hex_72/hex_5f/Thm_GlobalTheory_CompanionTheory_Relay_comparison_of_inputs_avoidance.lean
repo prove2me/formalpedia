@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5f.Thm_GlobalTheory_CompanionTheory_Relay_comparison_of_inputs_avoidance
 -- name    : GlobalTheory.CompanionTheory.Relay.comparison_of_inputs_avoidance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:24.072559+00:00
 -- url     : https://prove2.me/theorems/725ff88e-51b1-5d57-b890-c7f120924560

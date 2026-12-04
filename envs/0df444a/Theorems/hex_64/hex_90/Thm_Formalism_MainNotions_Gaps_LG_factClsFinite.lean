@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_90.Thm_Formalism_MainNotions_Gaps_LG_factClsFinite
 -- name    : Formalism.MainNotions.Gaps.LG.factClsFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:41:22.888026+00:00
 -- url     : https://prove2.me/theorems/6490dbff-790f-5bea-a120-d30a4f5c2b49

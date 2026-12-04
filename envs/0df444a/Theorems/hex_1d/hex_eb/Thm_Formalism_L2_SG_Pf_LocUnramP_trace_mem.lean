@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_eb.Thm_Formalism_L2_SG_Pf_LocUnramP_trace_mem
 -- name    : Formalism.L2.SG.Pf.LocUnramP.trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:58:06.812298+00:00
 -- url     : https://prove2.me/theorems/1debf66c-d340-5963-970b-8bcd3f688196

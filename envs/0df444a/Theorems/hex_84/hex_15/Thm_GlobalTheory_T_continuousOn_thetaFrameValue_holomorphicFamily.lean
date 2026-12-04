@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_15.Thm_GlobalTheory_T_continuousOn_thetaFrameValue_holomorphicFamily
 -- name    : GlobalTheory.T.continuousOn_thetaFrameValue_holomorphicFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:20:14.221987+00:00
 -- url     : https://prove2.me/theorems/84156633-1709-5578-bacd-18691d9e11ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4f.Thm_Formalism_FourierDecayAlt_P_jct_parts_loc_cpt
 -- name    : Formalism.FourierDecayAlt.P.jct_parts_loc_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:34:45.602899+00:00
 -- url     : https://prove2.me/theorems/dc4fa28f-1f45-4008-a6df-933b573032e0

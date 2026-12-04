@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_88.Thm_Formalism_MainNotions_Gaps_LevGap_lbOK_of
 -- name    : Formalism.MainNotions.Gaps.LevGap.lbOK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:40:56.92066+00:00
 -- url     : https://prove2.me/theorems/d388e7fd-bbb2-5fdf-a8c1-81c049a0c8a3

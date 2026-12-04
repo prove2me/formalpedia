@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_59.Thm_GlobalTheory_UU_ExpTotal_expF_total
 -- name    : GlobalTheory.UU.ExpTotal.expF_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T09:00:32.706152+00:00
 -- url     : https://prove2.me/theorems/885964b2-d3e4-4911-83e9-f42d855361ea

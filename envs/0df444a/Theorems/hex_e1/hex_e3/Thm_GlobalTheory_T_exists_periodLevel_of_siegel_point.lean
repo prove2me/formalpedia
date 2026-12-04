@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e3.Thm_GlobalTheory_T_exists_periodLevel_of_siegel_point
 -- name    : GlobalTheory.T.exists_periodLevel_of_siegel_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:06:58.970971+00:00
 -- url     : https://prove2.me/theorems/e1e37895-4e09-58d2-97d9-7919b26ede2b

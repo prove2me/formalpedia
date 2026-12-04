@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_bb.Thm_GlobalTheory_MatchCoord_exists_iso_of_frames
 -- name    : GlobalTheory.MatchCoord.exists_iso_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:59:16.051416+00:00
 -- url     : https://prove2.me/theorems/c7bb9e7a-439e-56e4-99a2-9e9d5024b31d

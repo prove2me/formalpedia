@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_22.Thm_PositivityTheory_RgUd_T_Desc_Final_sliceVan
 -- name    : PositivityTheory.RgUd.T.Desc.Final.sliceVan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T03:55:49.490706+00:00
 -- url     : https://prove2.me/theorems/1b22e79a-e7b4-5f06-b40e-c85de4edd5f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_17.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_ptEval__InvExt_9ce92caa5aa6
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_ptEval__InvExt_9ce92caa5aa6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:46:03.05809+00:00
 -- url     : https://prove2.me/theorems/bd172af7-f399-5389-9b52-5f8316ba65cc

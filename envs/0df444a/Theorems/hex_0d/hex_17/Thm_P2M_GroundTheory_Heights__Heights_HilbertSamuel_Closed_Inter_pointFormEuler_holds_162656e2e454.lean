@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_17.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pointFormEuler_holds_162656e2e454
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pointFormEuler_holds_162656e2e454
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:44.200831+00:00
 -- url     : https://prove2.me/theorems/0d17d705-5285-5f92-b04a-88646affdc2b

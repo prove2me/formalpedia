@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e4.Thm_Formalism_L2_G_Pend_len_other
 -- name    : Formalism.L2.G.Pend.len_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:17:49.026693+00:00
 -- url     : https://prove2.me/theorems/f6e4694b-47ae-5273-866b-dcbe60904a98

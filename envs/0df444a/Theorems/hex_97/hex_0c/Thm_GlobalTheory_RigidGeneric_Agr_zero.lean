@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0c.Thm_GlobalTheory_RigidGeneric_Agr_zero
 -- name    : GlobalTheory.RigidGeneric.Agr.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:51:21.873985+00:00
 -- url     : https://prove2.me/theorems/970ca71f-6755-5519-b66b-e09a7ed63947

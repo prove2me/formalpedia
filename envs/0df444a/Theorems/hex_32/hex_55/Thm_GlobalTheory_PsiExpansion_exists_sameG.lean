@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_55.Thm_GlobalTheory_PsiExpansion_exists_sameG
 -- name    : GlobalTheory.PsiExpansion.exists_sameG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:31.135372+00:00
 -- url     : https://prove2.me/theorems/3255b8ff-22e0-58cc-ac11-d6dfeb512d5c

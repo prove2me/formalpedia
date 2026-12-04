@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fd.Thm_GlobalTheory_KeyGeneric_exists_coords
 -- name    : GlobalTheory.KeyGeneric.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:40.104945+00:00
 -- url     : https://prove2.me/theorems/abfd9e5a-db17-5300-b241-cb55e62b3e48

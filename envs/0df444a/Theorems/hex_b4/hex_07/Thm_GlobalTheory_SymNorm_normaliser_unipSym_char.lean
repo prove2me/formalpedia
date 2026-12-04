@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_07.Thm_GlobalTheory_SymNorm_normaliser_unipSym_char
 -- name    : GlobalTheory.SymNorm.normaliser_unipSym_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:29:31.166403+00:00
 -- url     : https://prove2.me/theorems/b407fba1-e442-52be-88d8-e555adc84047

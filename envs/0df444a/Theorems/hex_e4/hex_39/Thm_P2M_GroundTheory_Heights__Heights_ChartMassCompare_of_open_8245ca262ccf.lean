@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_39.Thm_P2M_GroundTheory_Heights__Heights_ChartMassCompare_of_open_8245ca262ccf
 -- name    : P2M_GroundTheory_Heights__Heights_ChartMassCompare_of_open_8245ca262ccf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:41:54.049596+00:00
 -- url     : https://prove2.me/theorems/e439217b-c9c2-5f75-b71f-981b3ecdc830

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f1.Thm_EvenCycleTuran_BipC6C8_observation_1
 -- name    : EvenCycleTuran.BipC6C8.observation_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:21.417984+00:00
 -- url     : https://prove2.me/theorems/b1f12061-6d29-4a16-b312-fa0b2c38da20

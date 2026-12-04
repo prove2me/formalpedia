@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_14.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_MACompact_full_e449647c77ec
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_MACompact_full_e449647c77ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:17:46.245967+00:00
 -- url     : https://prove2.me/theorems/0414f6c9-a419-5567-a6a1-ee465d9c20e6

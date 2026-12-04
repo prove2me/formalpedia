@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d3.Thm_GlobalTheory_GLq_finite_natDegree_eq
 -- name    : GlobalTheory.GLq.finite_natDegree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:52.774097+00:00
 -- url     : https://prove2.me/theorems/5bd3c2dd-552d-5238-bf6a-5776ce147f04

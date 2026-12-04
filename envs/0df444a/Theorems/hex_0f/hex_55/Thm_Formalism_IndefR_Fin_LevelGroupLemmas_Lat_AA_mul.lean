@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_55.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_AA_mul
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.AA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:26:09.530156+00:00
 -- url     : https://prove2.me/theorems/0f5568fb-d6c5-588a-8554-3ec8765398ba

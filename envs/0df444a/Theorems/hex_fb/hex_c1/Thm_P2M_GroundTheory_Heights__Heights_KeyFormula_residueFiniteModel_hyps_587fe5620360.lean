@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c1.Thm_P2M_GroundTheory_Heights__Heights_KeyFormula_residueFiniteModel_hyps_587fe5620360
 -- name    : P2M_GroundTheory_Heights__Heights_KeyFormula_residueFiniteModel_hyps_587fe5620360
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:09:07.708288+00:00
 -- url     : https://prove2.me/theorems/fbc12586-77a8-58f1-8249-51e5e8a59799

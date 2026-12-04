@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1a.Thm_Kyprianou_Ch07_levyEricksonTransferFromIIDCriteria
 -- name    : Kyprianou.Ch07.levyEricksonTransferFromIIDCriteria
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T05:18:44.864545+00:00
 -- url     : https://prove2.me/theorems/5a1a1644-2d37-578a-8b83-ab677a01a040

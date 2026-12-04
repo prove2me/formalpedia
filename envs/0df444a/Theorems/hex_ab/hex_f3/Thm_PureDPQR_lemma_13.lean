@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f3.Thm_PureDPQR_lemma_13
 -- name    : PureDPQR.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:59:35.016011+00:00
 -- url     : https://prove2.me/theorems/abf326ec-c316-4cd3-a180-f2c3a362c289

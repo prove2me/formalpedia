@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_82.Thm_GlobalTheory_isUnit_det_of_isHerm
 -- name    : GlobalTheory.isUnit_det_of_isHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:38.893694+00:00
 -- url     : https://prove2.me/theorems/0782d6d2-375a-52ee-936f-9900765c7245

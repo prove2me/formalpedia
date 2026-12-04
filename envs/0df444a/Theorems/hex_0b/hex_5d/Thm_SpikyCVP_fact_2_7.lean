@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5d.Thm_SpikyCVP_fact_2_7
 -- name    : SpikyCVP.fact_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T04:43:20.303195+00:00
 -- url     : https://prove2.me/theorems/0b5df15e-a655-4b6d-9cb5-dcaf895ddf7b

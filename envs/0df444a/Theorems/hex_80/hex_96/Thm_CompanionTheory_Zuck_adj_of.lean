@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_96.Thm_CompanionTheory_Zuck_adj_of
 -- name    : CompanionTheory.Zuck.adj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:15:10.768596+00:00
 -- url     : https://prove2.me/theorems/80967aff-081f-5de6-b0b2-5fefc13fa8d5

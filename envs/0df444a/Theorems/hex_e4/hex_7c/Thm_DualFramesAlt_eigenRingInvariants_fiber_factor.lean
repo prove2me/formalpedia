@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7c.Thm_DualFramesAlt_eigenRingInvariants_fiber_factor
 -- name    : DualFramesAlt.eigenRingInvariants.fiber_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:22:57.797123+00:00
 -- url     : https://prove2.me/theorems/e47c0f56-03c8-5775-a876-84c05c6e515c

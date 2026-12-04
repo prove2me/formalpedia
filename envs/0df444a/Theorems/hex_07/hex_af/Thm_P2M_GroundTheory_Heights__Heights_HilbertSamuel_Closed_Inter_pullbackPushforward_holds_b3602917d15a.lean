@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_af.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pullbackPushforward_holds_b3602917d15a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pullbackPushforward_holds_b3602917d15a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:55.851661+00:00
 -- url     : https://prove2.me/theorems/07af0429-fa4c-5ee7-9d50-a6e79d2e88d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_be.Thm_GlobalTheory_RatTrace_serO_eq
 -- name    : GlobalTheory.RatTrace.serO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:52.640175+00:00
 -- url     : https://prove2.me/theorems/91bece09-6bb9-5e9f-993e-b1a8dfd2f35d

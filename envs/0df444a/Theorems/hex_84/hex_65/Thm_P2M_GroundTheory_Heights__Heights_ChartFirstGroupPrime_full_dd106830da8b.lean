@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_65.Thm_P2M_GroundTheory_Heights__Heights_ChartFirstGroupPrime_full_dd106830da8b
 -- name    : P2M_GroundTheory_Heights__Heights_ChartFirstGroupPrime_full_dd106830da8b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:33:01.046951+00:00
 -- url     : https://prove2.me/theorems/84653ff8-90d0-5fd6-a6a7-907ad68718cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c6.Thm_Formalism_FourierDecayAlt_P_MAx1_WeylSymmetry_lowerStart_of
 -- name    : Formalism.FourierDecayAlt.P.MAx1.WeylSymmetry.lowerStart_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:21.504832+00:00
 -- url     : https://prove2.me/theorems/b1c66c0c-19cb-5795-bf83-e6bd072867fe

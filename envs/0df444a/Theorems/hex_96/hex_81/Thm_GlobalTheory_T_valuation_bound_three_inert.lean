@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_81.Thm_GlobalTheory_T_valuation_bound_three_inert
 -- name    : GlobalTheory.T.valuation_bound_three_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:53:10.091517+00:00
 -- url     : https://prove2.me/theorems/96819af0-1fff-5b7c-ba63-24d8a448500b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8d.Thm_QPSpinProfile_lemma_2_8
 -- name    : QPSpinProfile.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T03:27:45.59035+00:00
 -- url     : https://prove2.me/theorems/528d7e62-2e7c-4373-b80e-da8a7ef3f088

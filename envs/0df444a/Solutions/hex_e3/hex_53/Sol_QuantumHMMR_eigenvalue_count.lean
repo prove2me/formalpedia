@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumHMMR.eigenvalue_count
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Jesko
 -- created : 2026-11-13T21:18:52.174214+00:00
 -- url     : https://prove2.me/submissions/cec66c1d-9fb6-429d-b763-e3a3df73abe0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.Matrix.Normed
 import Definitions.hex_0d.hex_e8.Def_QuantumHMMR_IsAcceptanceMatrix

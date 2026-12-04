@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_96.Thm_GlobalTheory_Ker_LevVec_th_finsum
 -- name    : GlobalTheory.Ker.LevVec.th_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:27:48.326231+00:00
 -- url     : https://prove2.me/theorems/e896b68f-f6ef-5d34-b4c6-dc4b24ec6c2a

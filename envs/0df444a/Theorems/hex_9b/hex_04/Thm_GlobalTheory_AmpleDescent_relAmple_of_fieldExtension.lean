@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_04.Thm_GlobalTheory_AmpleDescent_relAmple_of_fieldExtension
 -- name    : GlobalTheory.AmpleDescent.relAmple_of_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:22.821424+00:00
 -- url     : https://prove2.me/theorems/9b047fbf-5922-5645-bc74-743a4a5c63e9

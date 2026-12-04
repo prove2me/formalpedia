@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_95.Thm_P2M_GroundTheory_Heights__Heights_ChartResidueDegree_full_48ff06c830fe
 -- name    : P2M_GroundTheory_Heights__Heights_ChartResidueDegree_full_48ff06c830fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:32:59.989803+00:00
 -- url     : https://prove2.me/theorems/9a95b26c-6125-5c10-a4cc-a15de1cef5e5

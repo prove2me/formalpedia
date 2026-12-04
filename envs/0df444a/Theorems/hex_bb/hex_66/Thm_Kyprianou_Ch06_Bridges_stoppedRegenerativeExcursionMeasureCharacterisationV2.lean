@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_66.Thm_Kyprianou_Ch06_Bridges_stoppedRegenerativeExcursionMeasureCharacterisationV2
 -- name    : Kyprianou.Ch06.Bridges.stoppedRegenerativeExcursionMeasureCharacterisationV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:52:43.250506+00:00
 -- url     : https://prove2.me/theorems/bb6645a7-4533-5be4-beda-a7c29f43bffd

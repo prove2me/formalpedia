@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_27.Thm_Formalism_L2_SG_PoincareInHH_Cut_gamFinKu_of
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.gamFinKu_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:14.151505+00:00
 -- url     : https://prove2.me/theorems/ba27089e-4a6b-5073-a0f2-a0ecead763b8

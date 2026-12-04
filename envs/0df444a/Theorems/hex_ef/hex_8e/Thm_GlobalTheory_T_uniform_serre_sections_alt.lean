@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8e.Thm_GlobalTheory_T_uniform_serre_sections_alt
 -- name    : GlobalTheory.T.uniform_serre_sections_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T01:02:48.772954+00:00
 -- url     : https://prove2.me/theorems/ef8ecce8-1deb-4db9-a083-360193bc4b9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c0.Thm_GlobalTheory_T_exists_denominator_of_adelic_lattice
 -- name    : GlobalTheory.T.exists_denominator_of_adelic_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:28:29.936299+00:00
 -- url     : https://prove2.me/theorems/ebc02018-8517-5544-9d30-15400a7229a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_56.Thm_Formalism_L2_SG_Pf_BBTie_bt_det_unitri_sub
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_det_unitri_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:39.430137+00:00
 -- url     : https://prove2.me/theorems/f1563c6f-d6e4-53d6-8033-7c8b2bbea69b

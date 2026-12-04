@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d7.Thm_GlobalTheory_CMVal_LatBound_exists_nat_mul_integral
 -- name    : GlobalTheory.CMVal.LatBound.exists_nat_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:36:22.74792+00:00
 -- url     : https://prove2.me/theorems/dcd70908-67f5-56a6-aa72-83370a5464a8

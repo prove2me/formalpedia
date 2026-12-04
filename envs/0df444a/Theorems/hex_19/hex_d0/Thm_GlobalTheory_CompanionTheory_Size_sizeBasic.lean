@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d0.Thm_GlobalTheory_CompanionTheory_Size_sizeBasic
 -- name    : GlobalTheory.CompanionTheory.Size.sizeBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:18:53.721131+00:00
 -- url     : https://prove2.me/theorems/19d06b9c-4109-5798-b01e-25ff1aca1b2b

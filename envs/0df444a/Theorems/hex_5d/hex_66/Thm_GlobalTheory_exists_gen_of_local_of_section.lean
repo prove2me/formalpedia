@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_66.Thm_GlobalTheory_exists_gen_of_local_of_section
 -- name    : GlobalTheory.exists_gen_of_local_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:52:18.84915+00:00
 -- url     : https://prove2.me/theorems/5d664548-2e99-5b91-a32f-23dfee5909c8

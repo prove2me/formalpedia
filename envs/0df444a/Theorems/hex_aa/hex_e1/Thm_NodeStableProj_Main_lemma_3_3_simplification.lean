@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e1.Thm_NodeStableProj_Main_lemma_3_3_simplification
 -- name    : NodeStableProj.Main.lemma_3_3_simplification
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:58:54.408261+00:00
 -- url     : https://prove2.me/theorems/aae198cf-4afe-4c6f-bc0c-976a730d6ec5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_86.Thm_GlobalTheory_HL_CoordInnerSnd_transport
 -- name    : GlobalTheory.HL.CoordInnerSnd.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T05:26:16.872023+00:00
 -- url     : https://prove2.me/theorems/11863962-989e-4061-bfcd-f03b216940de

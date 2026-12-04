@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2f.Thm_Formalism_FourierDecayAlt_P_DiagonalScalarMatrices_tp_eigen_lev
 -- name    : Formalism.FourierDecayAlt.P.DiagonalScalarMatrices.tp_eigen_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:41:05.097142+00:00
 -- url     : https://prove2.me/theorems/ab2f790f-dea7-56c9-a921-b6141db150bf

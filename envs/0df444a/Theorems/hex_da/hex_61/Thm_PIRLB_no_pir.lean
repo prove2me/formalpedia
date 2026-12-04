@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_61.Thm_PIRLB_no_pir
 -- name    : PIRLB.no_pir
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:54:36.753902+00:00
 -- url     : https://prove2.me/theorems/da618454-2264-5768-8308-7618483c5dc8

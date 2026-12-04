@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_67.Thm_Formalism_IndefR_Bridge_ClassPres_span_eq
 -- name    : Formalism.IndefR.Bridge.ClassPres.span_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:52:15.40775+00:00
 -- url     : https://prove2.me/theorems/7f676ecd-4609-59f3-b47f-85546ca1914c

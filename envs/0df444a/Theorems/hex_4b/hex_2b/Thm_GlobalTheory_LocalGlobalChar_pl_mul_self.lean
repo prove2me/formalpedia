@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2b.Thm_GlobalTheory_LocalGlobalChar_pl_mul_self
 -- name    : GlobalTheory.LocalGlobalChar.pl_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:59:54.386198+00:00
 -- url     : https://prove2.me/theorems/4b2be818-510d-5edb-ba7a-8e2b95fa543c

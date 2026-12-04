@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1f.Thm_GlobalTheory_T_constantCoeff_invariant_operator_along_matrix
 -- name    : GlobalTheory.T.constantCoeff_invariant_operator_along_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:19:18.908116+00:00
 -- url     : https://prove2.me/theorems/ea1fa5b8-6f27-5db6-b0ee-a7af3cfd3db8

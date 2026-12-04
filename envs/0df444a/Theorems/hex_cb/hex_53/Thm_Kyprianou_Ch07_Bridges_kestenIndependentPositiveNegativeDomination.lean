@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_53.Thm_Kyprianou_Ch07_Bridges_kestenIndependentPositiveNegativeDomination
 -- name    : Kyprianou.Ch07.Bridges.kestenIndependentPositiveNegativeDomination
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:40:40.6544+00:00
 -- url     : https://prove2.me/theorems/cb53df80-6d0c-5ef2-bf73-446abc4d666d

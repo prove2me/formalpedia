@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a7.Thm_Formalism_FourierDecayAlt_P_levels_of_built_setting
 -- name    : Formalism.FourierDecayAlt.P.levels_of_built_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T07:17:01.160974+00:00
 -- url     : https://prove2.me/theorems/15a702cb-10f8-4982-add6-c0bc6c3a6f08

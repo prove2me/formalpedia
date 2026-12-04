@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ec.Thm_SymNormLoad_Supplement_theorem_4_1
 -- name    : SymNormLoad.Supplement.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T01:56:49.241238+00:00
 -- url     : https://prove2.me/theorems/0aec9d5c-6ad9-4ee7-b2c8-fe76fec5b215

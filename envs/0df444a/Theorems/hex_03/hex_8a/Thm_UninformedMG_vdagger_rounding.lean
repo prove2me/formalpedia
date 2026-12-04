@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8a.Thm_UninformedMG_vdagger_rounding
 -- name    : UninformedMG.vdagger_rounding
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:43:20.501447+00:00
 -- url     : https://prove2.me/theorems/038a7748-03ed-42dc-bd00-4f46a9dcac8e

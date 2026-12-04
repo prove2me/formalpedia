@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_aa.Thm_P2M_GlobalTheory_CompanionTheory_AltForm_In_mulc__ae8fb6f8f2a0
 -- name    : P2M_GlobalTheory_CompanionTheory_AltForm_In_mulc__ae8fb6f8f2a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:15:33.614402+00:00
 -- url     : https://prove2.me/theorems/08aa3d2d-51ad-5fbb-a280-7ef635b6eb20

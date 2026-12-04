@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ec.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_raising_lowering_commutator_alt
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.raising_lowering_commutator_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:55:04.044156+00:00
 -- url     : https://prove2.me/theorems/9eec8f1a-44d8-5c8b-a28a-dc63737228f8

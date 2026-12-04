@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3a.Thm_Formalism_L2_Col_pathCount_symm_distinct
 -- name    : Formalism.L2.Col.pathCount_symm_distinct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:31:49.984234+00:00
 -- url     : https://prove2.me/theorems/a73ae72a-5030-5e7a-b753-5ecba8da65c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4e.Thm_GlobalTheory_Orb_finite_intLocMap
 -- name    : GlobalTheory.Orb.finite_intLocMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:28:09.713631+00:00
 -- url     : https://prove2.me/theorems/c34e3993-d968-524c-973e-6765a770d08e

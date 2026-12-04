@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_fd.Thm_GlobalTheory_T_harmonic_sum_triangular_frameChange
 -- name    : GlobalTheory.T.harmonic_sum_triangular_frameChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:27:59.09455+00:00
 -- url     : https://prove2.me/theorems/d5fdfdee-4225-4afd-a4f7-f46c56e54b3b

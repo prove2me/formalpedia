@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2f.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_LineFibre_full_b95672234a2c
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_LineFibre_full_b95672234a2c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T13:42:18.722803+00:00
 -- url     : https://prove2.me/theorems/6d2f9dd9-34c1-558b-8bbc-e8cf27940fc1

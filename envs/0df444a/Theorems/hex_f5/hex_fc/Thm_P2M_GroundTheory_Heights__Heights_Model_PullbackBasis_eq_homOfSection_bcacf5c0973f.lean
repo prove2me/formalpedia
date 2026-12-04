@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fc.Thm_P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_eq_homOfSection_bcacf5c0973f
 -- name    : P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_eq_homOfSection_bcacf5c0973f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T10:13:52.081922+00:00
 -- url     : https://prove2.me/theorems/f5fc867e-8d3c-539f-89b0-10be074825cf

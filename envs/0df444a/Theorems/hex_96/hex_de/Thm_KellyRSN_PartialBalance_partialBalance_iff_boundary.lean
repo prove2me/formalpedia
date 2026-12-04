@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_de.Thm_KellyRSN_PartialBalance_partialBalance_iff_boundary
 -- name    : KellyRSN.PartialBalance.partialBalance_iff_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:42:12.225499+00:00
 -- url     : https://prove2.me/theorems/96de3c50-ad9e-45da-bda2-b060b2e9cca5

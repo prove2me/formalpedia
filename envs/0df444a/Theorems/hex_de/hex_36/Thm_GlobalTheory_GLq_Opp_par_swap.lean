@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_36.Thm_GlobalTheory_GLq_Opp_par_swap
 -- name    : GlobalTheory.GLq.Opp.par_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:21.440123+00:00
 -- url     : https://prove2.me/theorems/de361a3b-f537-59a9-9947-6c2fa4684a14

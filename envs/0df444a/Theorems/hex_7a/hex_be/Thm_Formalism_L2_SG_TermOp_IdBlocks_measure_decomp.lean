@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_be.Thm_Formalism_L2_SG_TermOp_IdBlocks_measure_decomp
 -- name    : Formalism.L2.SG.TermOp.IdBlocks.measure_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:55.980327+00:00
 -- url     : https://prove2.me/theorems/7abe8c73-febd-5622-9028-39d08412b3ce

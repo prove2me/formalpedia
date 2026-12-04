@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_97.Thm_GlobalTheory_Orb_ujMat_frameEquiv_eq_conj
 -- name    : GlobalTheory.Orb.ujMat_frameEquiv_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:29.758807+00:00
 -- url     : https://prove2.me/theorems/c397fb02-9475-58cb-8058-3577691047b4

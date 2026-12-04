@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_31.Thm_GlobalTheory_DownLift_SplitGen_exists_same_images_matrix
 -- name    : GlobalTheory.DownLift.SplitGen.exists_same_images_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:54:26.087323+00:00
 -- url     : https://prove2.me/theorems/af310cb6-673c-59da-a87e-4c7a6d8396b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_93.Thm_Formalism_L2_Col_rll_col
 -- name    : Formalism.L2.Col.rll_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:53.183763+00:00
 -- url     : https://prove2.me/theorems/5f9346fc-701a-5802-95c1-89383df40f2a

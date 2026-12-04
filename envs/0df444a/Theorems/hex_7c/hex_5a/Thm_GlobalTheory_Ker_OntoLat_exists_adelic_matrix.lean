@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5a.Thm_GlobalTheory_Ker_OntoLat_exists_adelic_matrix
 -- name    : GlobalTheory.Ker.OntoLat.exists_adelic_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:18:06.788938+00:00
 -- url     : https://prove2.me/theorems/7c5aa448-0aed-5e8f-90b9-ca9cd6d01620

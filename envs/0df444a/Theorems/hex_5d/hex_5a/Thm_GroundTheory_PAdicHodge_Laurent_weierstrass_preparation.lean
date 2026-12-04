@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5a.Thm_GroundTheory_PAdicHodge_Laurent_weierstrass_preparation
 -- name    : GroundTheory.PAdicHodge.Laurent.weierstrass_preparation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:18.62198+00:00
 -- url     : https://prove2.me/theorems/5d5a46b1-e8d2-5460-b56d-bd4cd1093990

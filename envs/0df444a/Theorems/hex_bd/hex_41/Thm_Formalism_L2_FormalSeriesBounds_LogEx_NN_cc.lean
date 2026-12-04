@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_41.Thm_Formalism_L2_FormalSeriesBounds_LogEx_NN_cc
 -- name    : Formalism.L2.FormalSeriesBounds.LogEx.NN_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:11:25.714756+00:00
 -- url     : https://prove2.me/theorems/bd410c15-9338-5b36-91dc-a0ea88a0d60f

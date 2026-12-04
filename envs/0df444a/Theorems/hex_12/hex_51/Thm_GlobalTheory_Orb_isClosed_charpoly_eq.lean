@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_51.Thm_GlobalTheory_Orb_isClosed_charpoly_eq
 -- name    : GlobalTheory.Orb.isClosed_charpoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:03.029413+00:00
 -- url     : https://prove2.me/theorems/1251a42c-0905-5ddb-b98b-d349e214e963

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c5.Thm_SmolenskyAC_remark_AND
 -- name    : SmolenskyAC.remark_AND
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:49:42.293307+00:00
 -- url     : https://prove2.me/theorems/aac5b344-c34a-4046-8c0c-97e8e1bad587

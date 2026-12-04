@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2c.Thm_GlobalTheory_Ker_LevelMove_exists_approx
 -- name    : GlobalTheory.Ker.LevelMove.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:25:33.073003+00:00
 -- url     : https://prove2.me/theorems/612cf7fd-6afa-595e-9dde-e8ffe3574cda

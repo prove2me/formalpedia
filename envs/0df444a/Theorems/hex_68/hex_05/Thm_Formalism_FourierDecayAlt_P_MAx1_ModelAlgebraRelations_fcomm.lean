@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_05.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_fcomm
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.fcomm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:33.542194+00:00
 -- url     : https://prove2.me/theorems/680538c5-b43f-5cee-943c-6712c6bf956d

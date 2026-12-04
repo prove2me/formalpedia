@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c5.Thm_Formalism_L2_G_Pend_delF_core
 -- name    : Formalism.L2.G.Pend.delF_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:16:50.985054+00:00
 -- url     : https://prove2.me/theorems/70c50e34-c5fb-58cf-a333-4a4e1d37c76d

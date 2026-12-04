@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b0.Thm_GlobalTheory_PresBasic_ext_span
 -- name    : GlobalTheory.PresBasic.ext_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:59.335154+00:00
 -- url     : https://prove2.me/theorems/84b0c4d9-f900-5883-bc74-8fd8c5efb323

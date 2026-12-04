@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_4d.Thm_GlobalTheory_T_conj_on_inter_quadraticKernels_of_trace_eq
 -- name    : GlobalTheory.T.conj_on_inter_quadraticKernels_of_trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T21:07:42.976358+00:00
 -- url     : https://prove2.me/theorems/014d6187-ce54-57f1-aa0b-f8063038514e

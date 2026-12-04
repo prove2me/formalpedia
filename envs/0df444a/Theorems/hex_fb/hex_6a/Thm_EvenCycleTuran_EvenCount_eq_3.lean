@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6a.Thm_EvenCycleTuran_EvenCount_eq_3
 -- name    : EvenCycleTuran.EvenCount.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:48.001006+00:00
 -- url     : https://prove2.me/theorems/fb6a3040-bc85-47c3-bad8-9dcb1f4c161e

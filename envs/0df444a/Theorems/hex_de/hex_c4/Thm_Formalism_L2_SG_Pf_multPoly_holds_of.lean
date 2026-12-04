@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c4.Thm_Formalism_L2_SG_Pf_multPoly_holds_of
 -- name    : Formalism.L2.SG.Pf.multPoly_holds_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:24:38.382055+00:00
 -- url     : https://prove2.me/theorems/dec48597-1e65-5858-bf7f-059b09de867f

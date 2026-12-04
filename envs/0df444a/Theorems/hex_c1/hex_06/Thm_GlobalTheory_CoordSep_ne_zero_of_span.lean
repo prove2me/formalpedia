@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_06.Thm_GlobalTheory_CoordSep_ne_zero_of_span
 -- name    : GlobalTheory.CoordSep.ne_zero_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:08:18.711143+00:00
 -- url     : https://prove2.me/theorems/c10694f2-8993-52c2-90c5-23d423052d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0b.Thm_Formalism_L2_Col_hi_count_eq
 -- name    : Formalism.L2.Col.hi_count_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:07.875148+00:00
 -- url     : https://prove2.me/theorems/170bb88e-5f18-57a5-9d43-86d13e76b266

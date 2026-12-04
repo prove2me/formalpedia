@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cf.Thm_GlobalTheory_ThetaValueCont_continuousOn_value
 -- name    : GlobalTheory.ThetaValueCont.continuousOn_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:03:43.734735+00:00
 -- url     : https://prove2.me/theorems/91cf5c59-1354-5c8d-a0ce-89c018c3c4fe

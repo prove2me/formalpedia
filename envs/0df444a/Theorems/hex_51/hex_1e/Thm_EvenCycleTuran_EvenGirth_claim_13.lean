@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1e.Thm_EvenCycleTuran_EvenGirth_claim_13
 -- name    : EvenCycleTuran.EvenGirth.claim_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:26:38.757847+00:00
 -- url     : https://prove2.me/theorems/511e6124-8c6e-4fc1-9381-8464cc3d51b5

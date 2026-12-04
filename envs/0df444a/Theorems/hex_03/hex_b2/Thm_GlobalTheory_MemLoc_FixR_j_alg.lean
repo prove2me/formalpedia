@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b2.Thm_GlobalTheory_MemLoc_FixR_j_alg
 -- name    : GlobalTheory.MemLoc.FixR.j_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:00.755171+00:00
 -- url     : https://prove2.me/theorems/03b27881-3c4b-53a4-bf1a-e5ddd3ebbf68

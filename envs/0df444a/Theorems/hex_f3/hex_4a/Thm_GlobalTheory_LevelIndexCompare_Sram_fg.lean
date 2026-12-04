@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4a.Thm_GlobalTheory_LevelIndexCompare_Sram_fg
 -- name    : GlobalTheory.LevelIndexCompare.Sram_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:29:48.529634+00:00
 -- url     : https://prove2.me/theorems/f34a7351-0fe1-5705-8e98-5ebfc5c6f6fc

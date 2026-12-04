@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c2.Thm_GroundTheory_PAdicHodge_TeichLift_exists_zero_of_goodPt
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_zero_of_goodPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:45:59.708149+00:00
 -- url     : https://prove2.me/theorems/6cc24445-4f8a-592c-b5bd-40a3ab8654b7

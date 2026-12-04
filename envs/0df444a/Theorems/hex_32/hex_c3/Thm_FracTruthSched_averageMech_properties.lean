@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c3.Thm_FracTruthSched_averageMech_properties
 -- name    : FracTruthSched.averageMech_properties
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:54:03.289259+00:00
 -- url     : https://prove2.me/theorems/32c3b23a-6e00-4886-b886-a81f5a1c4500

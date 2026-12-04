@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c4.Thm_GlobalTheory_ToricDistribution_pic_char_eq_finPart
 -- name    : GlobalTheory.ToricDistribution.pic_char_eq_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:03:04.222144+00:00
 -- url     : https://prove2.me/theorems/43c4efa0-9e52-5667-af4c-c14f89ddd3c7

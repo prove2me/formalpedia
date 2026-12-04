@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4c.Thm_GlobalTheory_CuspRep_Central_lie_scalar
 -- name    : GlobalTheory.CuspRep.Central.lie_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:50:27.566163+00:00
 -- url     : https://prove2.me/theorems/eb4c7738-1289-5d33-847a-e1d472bf0723

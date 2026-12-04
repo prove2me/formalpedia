@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_aa.Thm_GlobalTheory_EtC_RedChern_defect_eq_of_pow_eq
 -- name    : GlobalTheory.EtC.RedChern.defect_eq_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T01:26:39.262547+00:00
 -- url     : https://prove2.me/theorems/1caa9746-ffc0-5418-8547-cbc28bd628cc

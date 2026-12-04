@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_88.Thm_GlobalTheory_T_localPeriodRingsData_unramified_laws
 -- name    : GlobalTheory.T.localPeriodRingsData_unramified_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:16:41.701467+00:00
 -- url     : https://prove2.me/theorems/a2888539-d17c-5124-b00b-0f4b043e4942

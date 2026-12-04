@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5f.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_capelli_key_second_identity
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.capelli_key_second_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:44:52.907076+00:00
 -- url     : https://prove2.me/theorems/b45f67d0-6da4-4b5e-aa62-1631b1867ae2

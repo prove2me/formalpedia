@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_53.Thm_GlobalTheory_T_thetaKernel_testFunction_map_linear_injective_equivariant
 -- name    : GlobalTheory.T.thetaKernel_testFunction_map_linear_injective_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:06:08.391481+00:00
 -- url     : https://prove2.me/theorems/2053faa7-572a-5bfe-b129-e7d0ddcbd552

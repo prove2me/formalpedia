@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_30.Thm_PositivityTheory_PlacePermOperatorBicommutantSpan_theta_int
 -- name    : PositivityTheory.PlacePermOperatorBicommutantSpan.theta_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:14:06.012591+00:00
 -- url     : https://prove2.me/theorems/87303785-7a33-5f60-8821-faab37c2769e

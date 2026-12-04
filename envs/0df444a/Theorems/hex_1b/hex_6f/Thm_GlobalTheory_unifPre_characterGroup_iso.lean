@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_6f.Thm_GlobalTheory_unifPre_characterGroup_iso
 -- name    : GlobalTheory.unifPre_characterGroup_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:37.199034+00:00
 -- url     : https://prove2.me/theorems/1b6fe3d2-166d-5591-8559-711a8d8ed7db

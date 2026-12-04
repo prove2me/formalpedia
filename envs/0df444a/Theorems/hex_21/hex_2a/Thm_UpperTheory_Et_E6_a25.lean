@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2a.Thm_UpperTheory_Et_E6_a25
 -- name    : UpperTheory.Et.E6.a25
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:53:19.853226+00:00
 -- url     : https://prove2.me/theorems/212af979-6c46-5229-84da-b59af53f03ea

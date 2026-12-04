@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_58.Thm_GlobalTheory_RatTrace_actR_add_infRat
 -- name    : GlobalTheory.RatTrace.actR_add_infRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:02:29.657416+00:00
 -- url     : https://prove2.me/theorems/0758e32e-c6d1-5544-800b-5687fa8f6e8b

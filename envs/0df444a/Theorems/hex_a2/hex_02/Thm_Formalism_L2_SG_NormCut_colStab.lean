@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_02.Thm_Formalism_L2_SG_NormCut_colStab
 -- name    : Formalism.L2.SG.NormCut.colStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:06.134564+00:00
 -- url     : https://prove2.me/theorems/a202e52a-078b-5037-b363-77a07fbba37a

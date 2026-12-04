@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9c.Thm_Formalism_MainNotions_Gaps_LevGap_latT_int
 -- name    : Formalism.MainNotions.Gaps.LevGap.latT_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:42:15.63082+00:00
 -- url     : https://prove2.me/theorems/fe9c14ea-68db-4577-b6ac-9cb7f48a4d5e

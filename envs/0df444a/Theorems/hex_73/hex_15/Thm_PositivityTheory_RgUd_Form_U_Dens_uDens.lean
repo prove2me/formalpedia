@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_15.Thm_PositivityTheory_RgUd_Form_U_Dens_uDens
 -- name    : PositivityTheory.RgUd.Form.U.Dens.uDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:05.663646+00:00
 -- url     : https://prove2.me/theorems/73159ce7-f56f-5bd4-9f73-d1ff62e50d11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1d.Thm_GlobalTheory_T_haar_pushforward_eq_ball_density
 -- name    : GlobalTheory.T.haar_pushforward_eq_ball_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:19:59.904939+00:00
 -- url     : https://prove2.me/theorems/591db3a0-b304-536d-99fa-e875daf4ed30

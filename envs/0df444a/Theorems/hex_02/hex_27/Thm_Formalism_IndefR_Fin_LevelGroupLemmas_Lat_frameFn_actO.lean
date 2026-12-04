@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_27.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_frameFn_actO
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.frameFn_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:34:34.069371+00:00
 -- url     : https://prove2.me/theorems/0227ea27-d299-5c6b-b4c9-53ed7cc88972

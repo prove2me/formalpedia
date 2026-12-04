@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1f.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_Normality_of_open_565d169cab6c
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_Normality_of_open_565d169cab6c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:25:51.996613+00:00
 -- url     : https://prove2.me/theorems/501f575f-2b41-5a21-85a2-1df25821b8c0

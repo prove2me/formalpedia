@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_09.Thm_APSCounting893_Main_Supplement_integral_iff_bounded_branches
 -- name    : APSCounting893.Main.Supplement.integral_iff_bounded_branches
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:12:47.969328+00:00
 -- url     : https://prove2.me/theorems/ee09e4e5-7fd1-40a1-b8c8-54aeb448ccab

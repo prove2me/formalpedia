@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f5.Thm_GlobalTheory_ThetaSpace_theta_space_laws
 -- name    : GlobalTheory.ThetaSpace.theta_space_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:28:56.645584+00:00
 -- url     : https://prove2.me/theorems/16f5509f-0d7f-51fe-bc96-583412d346b7

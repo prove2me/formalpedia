@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_60.Thm_GlobalTheory_CompanionTheory_GrVB_capT_eq
 -- name    : GlobalTheory.CompanionTheory.GrVB.capT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:21:22.134468+00:00
 -- url     : https://prove2.me/theorems/f8604a85-0574-53e3-81d2-a0bddb9673c2

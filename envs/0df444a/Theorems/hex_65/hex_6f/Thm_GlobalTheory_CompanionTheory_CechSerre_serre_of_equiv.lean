@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6f.Thm_GlobalTheory_CompanionTheory_CechSerre_serre_of_equiv
 -- name    : GlobalTheory.CompanionTheory.CechSerre.serre_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:54.185228+00:00
 -- url     : https://prove2.me/theorems/656ff376-3735-5928-a091-e86853046df8

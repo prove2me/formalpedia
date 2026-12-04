@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_84.Thm_GlobalTheory_T_reduction_completion_blockTri_lowerBlockDet
 -- name    : GlobalTheory.T.reduction_completion_blockTri_lowerBlockDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:52:47.794075+00:00
 -- url     : https://prove2.me/theorems/e2846702-d6f8-4914-9cd2-16ebae5ae152

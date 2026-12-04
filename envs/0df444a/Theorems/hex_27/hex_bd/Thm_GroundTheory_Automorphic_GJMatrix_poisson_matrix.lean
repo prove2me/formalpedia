@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bd.Thm_GroundTheory_Automorphic_GJMatrix_poisson_matrix
 -- name    : GroundTheory.Automorphic.GJMatrix.poisson_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:19:17.850051+00:00
 -- url     : https://prove2.me/theorems/27bd12cf-d212-54a4-bf07-582a3c484cc1

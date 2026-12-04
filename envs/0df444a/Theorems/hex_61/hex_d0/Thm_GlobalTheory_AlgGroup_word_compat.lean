@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d0.Thm_GlobalTheory_AlgGroup_word_compat
 -- name    : GlobalTheory.AlgGroup.word_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:55:09.396214+00:00
 -- url     : https://prove2.me/theorems/61d071e9-8680-5dd7-b9c2-760d9cb3f771

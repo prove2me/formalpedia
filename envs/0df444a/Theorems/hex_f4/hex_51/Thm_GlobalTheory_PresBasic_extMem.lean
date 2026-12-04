@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_51.Thm_GlobalTheory_PresBasic_extMem
 -- name    : GlobalTheory.PresBasic.extMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:59.663278+00:00
 -- url     : https://prove2.me/theorems/f451e430-e716-5408-91ed-1711639a31bb

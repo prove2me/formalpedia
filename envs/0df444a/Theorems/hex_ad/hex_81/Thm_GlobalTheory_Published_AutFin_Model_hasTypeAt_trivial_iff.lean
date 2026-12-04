@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_81.Thm_GlobalTheory_Published_AutFin_Model_hasTypeAt_trivial_iff
 -- name    : GlobalTheory.Published.AutFin.Model.hasTypeAt_trivial_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:58:44.005126+00:00
 -- url     : https://prove2.me/theorems/ad81f570-e7ba-520f-a15b-06bd095d1a3b

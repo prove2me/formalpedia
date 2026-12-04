@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.driftingOscillatingLevyMeasureCriterionV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T22:47:19.196423+00:00
 -- url     : https://prove2.me/submissions/4f06ee28-bdeb-47b5-b430-782ad04433e8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_5f.hex_c5.Thm_Kyprianou_Ch07_Bridges_strictExtendedMeanDrift
 import Theorems.hex_53.hex_9b.Thm_Kyprianou_Ch07_Bridges_finiteZeroMeanLevyOscillates

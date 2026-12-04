@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_db.Thm_GlobalTheory_Square_triv_square
 -- name    : GlobalTheory.Square.triv_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:56:58.935616+00:00
 -- url     : https://prove2.me/theorems/43db128a-f886-56eb-b8f4-56d9100f3867

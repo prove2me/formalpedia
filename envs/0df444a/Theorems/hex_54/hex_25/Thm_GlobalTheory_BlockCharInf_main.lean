@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_25.Thm_GlobalTheory_BlockCharInf_main
 -- name    : GlobalTheory.BlockCharInf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:50:31.030557+00:00
 -- url     : https://prove2.me/theorems/5425d85c-3215-5da8-a636-1c42423fad7c

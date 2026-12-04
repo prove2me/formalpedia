@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d3.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchCompleteAtRootsOfUnity_full_01872a23f2e5
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchCompleteAtRootsOfUnity_full_01872a23f2e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:03:27.065726+00:00
 -- url     : https://prove2.me/theorems/23d30f93-3c76-5bdd-8266-8e3bc7bfd764

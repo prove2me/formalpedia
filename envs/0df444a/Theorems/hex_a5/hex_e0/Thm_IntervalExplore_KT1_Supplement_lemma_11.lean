@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e0.Thm_IntervalExplore_KT1_Supplement_lemma_11
 -- name    : IntervalExplore.KT1.Supplement.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T12:00:34.774603+00:00
 -- url     : https://prove2.me/theorems/a5e09398-447d-40a2-9adc-cf9e75d78b3e

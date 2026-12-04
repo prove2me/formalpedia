@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_8a.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage2_rows_gen
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage2.rows_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:59.014714+00:00
 -- url     : https://prove2.me/theorems/608ac784-159b-559c-aeae-701abd44eab6

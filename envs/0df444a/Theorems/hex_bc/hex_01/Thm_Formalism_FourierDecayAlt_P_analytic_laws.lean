@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_01.Thm_Formalism_FourierDecayAlt_P_analytic_laws
 -- name    : Formalism.FourierDecayAlt.P.analytic_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:11:11.171832+00:00
 -- url     : https://prove2.me/theorems/bc017eb9-0abf-5de3-a614-71aef1fd1176

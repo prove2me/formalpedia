@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_49.Thm_GlobalTheory_AbLaw_FibreLift_exists_pull_eq_smul
 -- name    : GlobalTheory.AbLaw.FibreLift.exists_pull_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:59:52.392833+00:00
 -- url     : https://prove2.me/theorems/d0491807-c9e3-5986-b910-94f5d382da99

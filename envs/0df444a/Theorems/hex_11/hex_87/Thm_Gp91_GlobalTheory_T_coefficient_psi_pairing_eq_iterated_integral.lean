@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_87.Thm_Gp91_GlobalTheory_T_coefficient_psi_pairing_eq_iterated_integral
 -- name    : Gp91.GlobalTheory.T.coefficient_psi_pairing_eq_iterated_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:03:52.342448+00:00
 -- url     : https://prove2.me/theorems/1187afa5-20aa-592f-8ba5-203dc6a0101c

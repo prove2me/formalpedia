@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_92.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_isPoly_QQr
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.isPoly_QQr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:25.598538+00:00
 -- url     : https://prove2.me/theorems/fe926930-39a5-5ac7-b354-06d3ed12d7a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_31.Thm_Formalism_L2_Col_mem_kOne_of_congruent_one
 -- name    : Formalism.L2.Col.mem_kOne_of_congruent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:57:08.252994+00:00
 -- url     : https://prove2.me/theorems/d23114e9-4772-5d6a-b546-02010e1726df

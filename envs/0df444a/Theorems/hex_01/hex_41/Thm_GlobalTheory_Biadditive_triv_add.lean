@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_41.Thm_GlobalTheory_Biadditive_triv_add
 -- name    : GlobalTheory.Biadditive.triv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:56:09.356167+00:00
 -- url     : https://prove2.me/theorems/0141c707-e9b7-5d67-bd41-13d53938598e

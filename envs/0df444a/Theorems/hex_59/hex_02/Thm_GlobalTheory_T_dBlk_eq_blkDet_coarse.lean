@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_02.Thm_GlobalTheory_T_dBlk_eq_blkDet_coarse
 -- name    : GlobalTheory.T.dBlk_eq_blkDet_coarse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:00:03.341468+00:00
 -- url     : https://prove2.me/theorems/590234ec-b8bc-5622-be46-6202560fc109

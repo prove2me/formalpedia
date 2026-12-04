@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4b.Thm_P2M_Formalism_L2_SG_Pf_UnipB_JBv__herm_227773abe7ae
 -- name    : P2M_Formalism_L2_SG_Pf_UnipB_JBv__herm_227773abe7ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:22.068182+00:00
 -- url     : https://prove2.me/theorems/774b072c-128f-5911-adbf-58ff211cbdc1

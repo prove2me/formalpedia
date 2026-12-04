@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_08.Thm_GlobalTheory_DivisiblePart_exists_divisiblePart
 -- name    : GlobalTheory.DivisiblePart.exists_divisiblePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:28.363757+00:00
 -- url     : https://prove2.me/theorems/c50881a8-778a-576c-928a-cf27a39b29eb

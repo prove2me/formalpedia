@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_32.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rawR_add
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.rawR_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:50:25.262186+00:00
 -- url     : https://prove2.me/theorems/83320900-3679-4245-8565-06b9d824f949

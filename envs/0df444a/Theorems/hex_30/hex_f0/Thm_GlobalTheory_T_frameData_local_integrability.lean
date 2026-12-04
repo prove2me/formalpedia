@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f0.Thm_GlobalTheory_T_frameData_local_integrability
 -- name    : GlobalTheory.T.frameData_local_integrability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T04:02:57.054801+00:00
 -- url     : https://prove2.me/theorems/30f0f5ea-1e99-57f2-99ce-41206154201b

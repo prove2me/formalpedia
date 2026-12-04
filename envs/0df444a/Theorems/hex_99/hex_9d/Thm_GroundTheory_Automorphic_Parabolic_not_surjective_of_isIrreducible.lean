@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9d.Thm_GroundTheory_Automorphic_Parabolic_not_surjective_of_isIrreducible
 -- name    : GroundTheory.Automorphic.Parabolic.not_surjective_of_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:33:30.884247+00:00
 -- url     : https://prove2.me/theorems/999d01b3-bfc1-5f12-8be8-7d556d4b95d5

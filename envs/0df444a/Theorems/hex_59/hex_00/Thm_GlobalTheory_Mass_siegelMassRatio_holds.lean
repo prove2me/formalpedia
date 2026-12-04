@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_00.Thm_GlobalTheory_Mass_siegelMassRatio_holds
 -- name    : GlobalTheory.Mass.siegelMassRatio_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:09:45.447136+00:00
 -- url     : https://prove2.me/theorems/59009071-fb90-54bb-b188-b233d3d82665

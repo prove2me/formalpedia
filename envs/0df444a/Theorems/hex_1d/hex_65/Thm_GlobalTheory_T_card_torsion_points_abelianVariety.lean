@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_65.Thm_GlobalTheory_T_card_torsion_points_abelianVariety
 -- name    : GlobalTheory.T.card_torsion_points_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:59.606612+00:00
 -- url     : https://prove2.me/theorems/1d650ca4-44a6-5e94-af3b-8506bbbf0b75

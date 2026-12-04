@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_02.Thm_Kyprianou_Ch07_kestenBoundSubexponentialConvolution
 -- name    : Kyprianou.Ch07.kestenBoundSubexponentialConvolution
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:49:26.531762+00:00
 -- url     : https://prove2.me/theorems/6402f145-487e-4df9-8af6-1ffe5610a800

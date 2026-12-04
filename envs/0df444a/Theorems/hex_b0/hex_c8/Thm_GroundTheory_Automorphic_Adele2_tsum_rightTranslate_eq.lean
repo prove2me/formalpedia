@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c8.Thm_GroundTheory_Automorphic_Adele2_tsum_rightTranslate_eq
 -- name    : GroundTheory.Automorphic.Adele2.tsum_rightTranslate_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:16:09.735665+00:00
 -- url     : https://prove2.me/theorems/b0c86c37-a274-53b8-8782-8f8bc2b12f59

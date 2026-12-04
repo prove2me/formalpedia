@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_dd.Thm_AvramDividend_Classical_avram_mathfin22_original_ito_source_given_trueband_countable_stopped_martingale
 -- name    : AvramDividend.Classical.avram_mathfin22_original_ito_source_given_trueband_countable_stopped_martingale
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T19:23:40.352283+00:00
 -- url     : https://prove2.me/theorems/f4ddfb50-52ee-4a8b-b98d-37cac978c1a0

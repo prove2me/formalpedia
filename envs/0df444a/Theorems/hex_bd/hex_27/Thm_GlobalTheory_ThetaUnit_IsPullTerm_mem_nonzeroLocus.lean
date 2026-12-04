@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_27.Thm_GlobalTheory_ThetaUnit_IsPullTerm_mem_nonzeroLocus
 -- name    : GlobalTheory.ThetaUnit.IsPullTerm.mem_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:55:24.761286+00:00
 -- url     : https://prove2.me/theorems/bd27b143-d9e1-58fe-9612-10008353b724

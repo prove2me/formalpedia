@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_bb.Thm_NearOptOWF_lemma_4_10
 -- name    : NearOptOWF.lemma_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:50:42.908261+00:00
 -- url     : https://prove2.me/theorems/8abb2c99-5ad9-4607-a9ca-65658464f0f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_db.Thm_GlobalTheory_Per_AinfComplete_witt_isUnit
 -- name    : GlobalTheory.Per.AinfComplete.witt_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:41.746157+00:00
 -- url     : https://prove2.me/theorems/9fdb9575-f7ab-5e52-bcd6-54b52c2b227f

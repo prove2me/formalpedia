@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a3.Thm_GlobalTheory_CompanionTheory_RgExhHecke_Dual_stepSub_tw
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.Dual.stepSub_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:06.55766+00:00
 -- url     : https://prove2.me/theorems/07a3c92f-a3fd-5285-8fe3-ad4038c09691

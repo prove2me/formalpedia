@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a3.Thm_GlobalTheory_ExpCoord_constantCoeff_dpolyN_eq_derivAt0
 -- name    : GlobalTheory.ExpCoord.constantCoeff_dpolyN_eq_derivAt0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:27:57.374206+00:00
 -- url     : https://prove2.me/theorems/0da37f00-f0d6-50dc-a582-375b27e245af

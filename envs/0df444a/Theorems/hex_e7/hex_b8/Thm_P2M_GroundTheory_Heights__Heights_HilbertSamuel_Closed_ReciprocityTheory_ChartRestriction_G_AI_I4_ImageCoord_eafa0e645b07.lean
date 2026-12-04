@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b8.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_ReciprocityTheory_ChartRestriction_G_AI_I4_ImageCoord_eafa0e645b07
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_ReciprocityTheory_ChartRestriction_G_AI_I4_ImageCoord_eafa0e645b07
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:15:46.781469+00:00
 -- url     : https://prove2.me/theorems/e7b8d28f-255f-5921-b1ff-fe5712a11c2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_78.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_capelli_key_second_term
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.capelli_key_second_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:31.978488+00:00
 -- url     : https://prove2.me/theorems/b3787eb8-7863-560e-aeb1-6481406ba414

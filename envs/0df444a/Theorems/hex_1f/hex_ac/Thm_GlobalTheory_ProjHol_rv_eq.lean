@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ac.Thm_GlobalTheory_ProjHol_rv_eq
 -- name    : GlobalTheory.ProjHol.rv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:26:30.588609+00:00
 -- url     : https://prove2.me/theorems/1fac3705-13ee-55f1-b2e3-4749b69deeff

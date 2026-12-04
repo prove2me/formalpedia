@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a1.Thm_PIRLB_subkey_bound
 -- name    : PIRLB.subkey_bound
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:54:03.367274+00:00
 -- url     : https://prove2.me/theorems/33a110b2-c992-5a8d-841b-b788c2574882

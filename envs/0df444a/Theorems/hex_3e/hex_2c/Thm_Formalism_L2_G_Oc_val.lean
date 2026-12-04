@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2c.Thm_Formalism_L2_G_Oc_val
 -- name    : Formalism.L2.G.Oc_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:49:41.518843+00:00
 -- url     : https://prove2.me/theorems/3e2ccd31-9139-5d88-bcc5-1aa522e17a95

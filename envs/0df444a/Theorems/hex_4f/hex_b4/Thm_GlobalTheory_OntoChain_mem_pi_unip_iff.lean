@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_4f.hex_b4.Thm_GlobalTheory_OntoChain_mem_pi_unip_iff
+-- name    : GlobalTheory.OntoChain.mem_pi_unip_iff
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-03T11:46:33.031532+00:00
+-- url     : https://prove2.me/theorems/4fb4edf8-343f-5d3d-9b66-f1048cfbe2d5
+-- title:
+--   Onto Chain: mem pi unip iff
+-- statement:
+--   The Onto Chain construction uses the mem pi unip iff property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/LiftWeightComplexPointEqTwist.lean#L284-L294
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/LiftWeightComplexPointEqTwist.lean#L284-L294
+
+import Mathlib
+import Definitions.hex_9e.hex_f2.Def_Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec
+import Definitions.hex_ce.hex_7c.Def_Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_ONLeaves
+import Definitions.hex_cc.hex_61.Def_Formalism_LocalToGlobal_Divisibility_LiftLatLemmas
+import Definitions.hex_64.hex_09.Def_Formalism_LocalRingCardinality_DataParams
+import Definitions.hex_e9.hex_1a.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LiftWeightComplexPointEqTwist
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Module
+open GlobalTheory GlobalTheory.OntoChain
+open Formalism.BasicNotions Formalism.DivisionValues Formalism.EigenvalueLevelCeiling Formalism.L2.DIV Formalism.L2.Indef Formalism.L2.Indef.Tree Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Cx
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7} {G : Type} [Group G] [Fintype G] {Pl0 T : Type} {A : FamIn D.what₂.LL G Pl0 T D.R.m}
+  {Ks : Type} [Field Ks] [NumberField Ks] [Algebra Ks D.what₂.LL] (R : RealDat D A Ks) (F : Face D A)
+
+theorem GlobalTheory.OntoChain.mem_pi_unip_iff (g : G0 R.Pg D.R.r) :
+    g ∈ Subgroup.pi Set.univ (fun v : R.Pg => unip (kP v.1) D.R.r) ↔ ∃ u ∈ uni R, mirToGL R u = g := by sorry

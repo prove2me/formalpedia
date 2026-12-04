@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_26.Thm_GlobalTheory_ArcPts_Transfer_toStkA_wv
 -- name    : GlobalTheory.ArcPts.Transfer.toStkA_wv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:24:51.978476+00:00
 -- url     : https://prove2.me/theorems/64265e56-a10c-5ff0-a8a8-d245e33990f5

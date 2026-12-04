@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a4.Thm_CrystallineSemistableComparison_E_Main_chern_class_compatible_system
 -- name    : CrystallineSemistableComparison.E.Main.chern_class_compatible_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:16.3244+00:00
 -- url     : https://prove2.me/theorems/5fa4de62-7db7-518c-ab92-2ac23750307d

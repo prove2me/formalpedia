@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_68.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_top_cap_ennreal_expected_budget
 -- name    : AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_top_cap_ennreal_expected_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T00:45:28.260513+00:00
 -- url     : https://prove2.me/theorems/de68e653-73c9-4b81-9105-f4b2d559a726

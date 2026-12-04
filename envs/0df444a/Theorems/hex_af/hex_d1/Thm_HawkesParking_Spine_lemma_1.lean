@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d1.Thm_HawkesParking_Spine_lemma_1
 -- name    : HawkesParking.Spine.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:24:55.703739+00:00
 -- url     : https://prove2.me/theorems/afd19fcc-1a5a-4e37-896b-472e39f756aa

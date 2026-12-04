@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_55.Thm_Formalism_L2_Col_rll_St_of_loc
 -- name    : Formalism.L2.Col.rll_St_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:21:37.402149+00:00
 -- url     : https://prove2.me/theorems/e655f3a8-3aee-5125-9aff-f9d13ac230e7

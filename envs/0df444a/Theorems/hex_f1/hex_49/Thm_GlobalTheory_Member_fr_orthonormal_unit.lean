@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_49.Thm_GlobalTheory_Member_fr_orthonormal_unit
 -- name    : GlobalTheory.Member.fr_orthonormal_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:23.347309+00:00
 -- url     : https://prove2.me/theorems/f1496b85-b0fb-5403-9e2d-01178d2c7606

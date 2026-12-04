@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_67.Thm_Formalism_MainNotions_G_extended_windows_theorem
 -- name    : Formalism.MainNotions.G.extended_windows_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:25:14.404312+00:00
 -- url     : https://prove2.me/theorems/1367ee65-ae62-51cb-905e-dceac8d5fbd2

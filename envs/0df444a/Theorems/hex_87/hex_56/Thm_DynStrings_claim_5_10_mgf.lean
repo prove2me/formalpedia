@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_56.Thm_DynStrings_claim_5_10_mgf
 -- name    : DynStrings.claim_5_10_mgf
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:56:16.331107+00:00
 -- url     : https://prove2.me/theorems/87568dbd-c6b2-40f1-b6e8-d6f10bfc7441

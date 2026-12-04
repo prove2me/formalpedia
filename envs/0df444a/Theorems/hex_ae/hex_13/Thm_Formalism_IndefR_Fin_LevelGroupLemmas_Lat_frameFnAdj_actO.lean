@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_13.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_frameFnAdj_actO
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.frameFnAdj_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:34:35.957245+00:00
 -- url     : https://prove2.me/theorems/ae13158f-cfbc-5114-b0df-74f2173ee44c

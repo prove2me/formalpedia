@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ea.Thm_GlobalTheory_SecBasis_exists_basis
 -- name    : GlobalTheory.SecBasis.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:51:46.049803+00:00
 -- url     : https://prove2.me/theorems/78eafec6-6ba5-5ad2-88c7-6bfce6a35e74

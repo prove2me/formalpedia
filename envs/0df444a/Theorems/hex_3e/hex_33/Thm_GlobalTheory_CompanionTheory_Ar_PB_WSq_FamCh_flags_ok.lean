@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_flags_ok
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.flags_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:46.335467+00:00
 -- url     : https://prove2.me/theorems/3e33747c-5b86-515c-9539-8901ef1a8dfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4e.Thm_GlobalTheory_exists_form_of_compatible_fractions
 -- name    : GlobalTheory.exists_form_of_compatible_fractions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T00:41:09.098149+00:00
 -- url     : https://prove2.me/theorems/b34ec8a8-8cd3-479c-93af-139576123529

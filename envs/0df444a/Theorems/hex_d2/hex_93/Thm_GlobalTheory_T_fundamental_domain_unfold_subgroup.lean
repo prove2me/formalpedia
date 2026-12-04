@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_93.Thm_GlobalTheory_T_fundamental_domain_unfold_subgroup
 -- name    : GlobalTheory.T.fundamental_domain_unfold_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:27:13.570375+00:00
 -- url     : https://prove2.me/theorems/d293f639-90a2-479a-b691-75b57f119032

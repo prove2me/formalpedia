@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fa.Thm_GlobalTheory_RootEx_exists_isQuotInt_unfolding
 -- name    : GlobalTheory.RootEx.exists_isQuotInt_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T19:30:11.08061+00:00
 -- url     : https://prove2.me/theorems/c8fae834-7283-4a05-b853-81a8e4f5a28f

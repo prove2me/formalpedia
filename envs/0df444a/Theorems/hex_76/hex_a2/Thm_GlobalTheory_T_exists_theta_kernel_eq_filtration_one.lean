@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a2.Thm_GlobalTheory_T_exists_theta_kernel_eq_filtration_one
 -- name    : GlobalTheory.T.exists_theta_kernel_eq_filtration_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T22:39:29.430973+00:00
 -- url     : https://prove2.me/theorems/76a2ba0c-b91e-475b-a1dd-bf9e3ddfa6d8

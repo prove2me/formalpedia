@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ac.Thm_QPSpinProfile_lemma_2_6
 -- name    : QPSpinProfile.lemma_2_6
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-10T03:28:07.228423+00:00
 -- url     : https://prove2.me/theorems/90ac34d0-d74c-4b85-add8-00cc5255aa63

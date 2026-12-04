@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_78.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_TwistSplit_proof_53ff8dc40e4e
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_TwistSplit_proof_53ff8dc40e4e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T09:11:46.946343+00:00
 -- url     : https://prove2.me/theorems/b47878f7-1dfa-43fc-881d-9ab3999672c0

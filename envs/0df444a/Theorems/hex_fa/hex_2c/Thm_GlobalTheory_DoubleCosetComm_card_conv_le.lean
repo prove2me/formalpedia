@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2c.Thm_GlobalTheory_DoubleCosetComm_card_conv_le
 -- name    : GlobalTheory.DoubleCosetComm.card_conv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:24.79026+00:00
 -- url     : https://prove2.me/theorems/fa2c358f-21ad-527b-a100-18fe3fc2b63d

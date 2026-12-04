@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_90.Thm_Formalism_MainNotions_BigCellDensity_isOrbQuot_rescale
 -- name    : Formalism.MainNotions.BigCellDensity.isOrbQuot_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:39.86224+00:00
 -- url     : https://prove2.me/theorems/089001b7-0250-50ea-92e4-0afdb2681e78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8a.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveVerticalPointChart_chartPrimeB_isPrime_6d1dbc3b85c8
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveVerticalPointChart_chartPrimeB_isPrime_6d1dbc3b85c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:39:23.318965+00:00
 -- url     : https://prove2.me/theorems/358a0ef1-f781-5f50-9cc2-e8952c8143ef

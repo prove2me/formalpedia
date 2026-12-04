@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f4.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_group_existence_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.lie_group_existence_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:13:16.447606+00:00
 -- url     : https://prove2.me/theorems/10f4da0d-ac06-525f-b3d9-5a1b2ed24267

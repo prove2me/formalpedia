@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_20.Thm_GlobalTheory_CM_PairingIso_eq_one_of_comp_eq_one
 -- name    : GlobalTheory.CM.PairingIso.eq_one_of_comp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:44:54.135156+00:00
 -- url     : https://prove2.me/theorems/082062c7-0a52-5359-b49e-5a18ae9a459d

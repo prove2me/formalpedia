@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_29.Thm_Formalism_L2_SG_Pf_Act_int_of_unimod
 -- name    : Formalism.L2.SG.Pf.Act.int_of_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:33.287139+00:00
 -- url     : https://prove2.me/theorems/7d29266e-bb73-5238-94a5-d76d8b9db363

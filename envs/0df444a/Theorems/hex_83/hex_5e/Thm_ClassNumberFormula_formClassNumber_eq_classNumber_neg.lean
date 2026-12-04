@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5e.Thm_ClassNumberFormula_formClassNumber_eq_classNumber_neg
 -- name    : ClassNumberFormula.formClassNumber_eq_classNumber_neg
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:23.163652+00:00
 -- url     : https://prove2.me/theorems/835e4e46-fe53-5c8a-9273-82211d2ab7b4

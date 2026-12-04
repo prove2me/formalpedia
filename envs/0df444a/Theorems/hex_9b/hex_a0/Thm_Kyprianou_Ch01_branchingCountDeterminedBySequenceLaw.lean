@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a0.Thm_Kyprianou_Ch01_branchingCountDeterminedBySequenceLaw
 -- name    : Kyprianou.Ch01.branchingCountDeterminedBySequenceLaw
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-23T19:12:01.959448+00:00
 -- url     : https://prove2.me/theorems/9ba03c32-87f6-435c-b5fe-796f60ff2d1e

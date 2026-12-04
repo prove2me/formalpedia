@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_97.Thm_GlobalTheory_Orb_SplitAt_cosetFn_mem
 -- name    : GlobalTheory.Orb.SplitAt.cosetFn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:34.596275+00:00
 -- url     : https://prove2.me/theorems/0f97dbd2-35d6-555d-b7dd-dbe2faf738e2

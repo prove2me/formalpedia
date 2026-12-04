@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_fa.Thm_GlobalTheory_SplitProjChart_splitProj_emb
 -- name    : GlobalTheory.SplitProjChart.splitProj_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:21.791024+00:00
 -- url     : https://prove2.me/theorems/c9fa0842-7e64-5422-bf66-dcde354181b3

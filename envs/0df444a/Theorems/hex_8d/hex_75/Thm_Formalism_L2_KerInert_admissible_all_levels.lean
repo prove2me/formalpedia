@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_75.Thm_Formalism_L2_KerInert_admissible_all_levels
 -- name    : Formalism.L2.KerInert.admissible_all_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:35:50.907594+00:00
 -- url     : https://prove2.me/theorems/8d75f40a-96de-5c62-b57d-0a0cb59448ab

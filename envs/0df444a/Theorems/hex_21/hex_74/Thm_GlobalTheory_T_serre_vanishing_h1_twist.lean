@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_74.Thm_GlobalTheory_T_serre_vanishing_h1_twist
 -- name    : GlobalTheory.T.serre_vanishing_h1_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:32:48.598504+00:00
 -- url     : https://prove2.me/theorems/2174f96c-55c7-4472-824b-d40a7dfb8ea8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_aa.Thm_DigraphDFSStream_Main_lemma_4_4
 -- name    : DigraphDFSStream.Main.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:21:03.944678+00:00
 -- url     : https://prove2.me/theorems/6aaa01a6-0ef3-435d-beb1-46d09fca9218

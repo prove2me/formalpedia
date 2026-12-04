@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c6.Thm_PI_UnitaryGroupMassFormula_HwConjInf_density_first_bound
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.density_first_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:04:14.782786+00:00
 -- url     : https://prove2.me/theorems/25c6e2b1-154c-4d6a-83a0-66c20d370a15

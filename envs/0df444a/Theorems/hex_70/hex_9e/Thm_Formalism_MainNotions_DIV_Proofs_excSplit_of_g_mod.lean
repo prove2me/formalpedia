@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9e.Thm_Formalism_MainNotions_DIV_Proofs_excSplit_of_g_mod
 -- name    : Formalism.MainNotions.DIV.Proofs.excSplit_of_g_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:19:19.213512+00:00
 -- url     : https://prove2.me/theorems/709e127f-e58a-587b-aaf7-31efbc4d4d41

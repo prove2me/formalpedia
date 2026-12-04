@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_51.Thm_Formalism_L2_SG_Pf_BBTie_bt_selfDual
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:58.758897+00:00
 -- url     : https://prove2.me/theorems/bd514f5c-0a30-5028-922a-911ca66bc13a

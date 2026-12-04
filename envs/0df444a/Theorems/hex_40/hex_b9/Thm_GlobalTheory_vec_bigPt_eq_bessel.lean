@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b9.Thm_GlobalTheory_vec_bigPt_eq_bessel
 -- name    : GlobalTheory.vec_bigPt_eq_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:24:58.84602+00:00
 -- url     : https://prove2.me/theorems/40b9f606-e1fb-5f38-b4b4-f5b11448717b

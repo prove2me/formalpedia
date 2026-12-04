@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_60.Thm_P2M_GroundTheory_Heights__Heights_PtsSemiPosMassFinite_sheetDensity_nonneg_55969338355e
 -- name    : P2M_GroundTheory_Heights__Heights_PtsSemiPosMassFinite_sheetDensity_nonneg_55969338355e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T17:01:59.745733+00:00
 -- url     : https://prove2.me/theorems/6d604f89-468e-50d5-bf7d-3965c50d2cc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_da.Thm_GlobalTheory_LatticeDensity_exists_frame
 -- name    : GlobalTheory.LatticeDensity.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:28:37.263132+00:00
 -- url     : https://prove2.me/theorems/49da1be1-649c-55c8-ac49-492cd836e99d

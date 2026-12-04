@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1a.Thm_SpilloverDuopoly_Switchers_undercut_deviation
 -- name    : SpilloverDuopoly.Switchers.undercut_deviation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:37:21.995707+00:00
 -- url     : https://prove2.me/theorems/361afca6-9de2-4ad4-bec6-9f3090500ab9

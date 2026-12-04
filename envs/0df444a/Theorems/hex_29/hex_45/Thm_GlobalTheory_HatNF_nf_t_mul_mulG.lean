@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_45.Thm_GlobalTheory_HatNF_nf_t_mul_mulG
 -- name    : GlobalTheory.HatNF.nf_t_mul_mulG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:59:51.593273+00:00
 -- url     : https://prove2.me/theorems/294568dc-cd1a-536d-b7cc-302f1d2dbfdf

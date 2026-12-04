@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c0.Thm_GlobalTheory_T_frameMove_character_ne_one
 -- name    : GlobalTheory.T.frameMove_character_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:45:29.295601+00:00
 -- url     : https://prove2.me/theorems/cfc0a241-cb1d-46ea-a25c-8e682555d088

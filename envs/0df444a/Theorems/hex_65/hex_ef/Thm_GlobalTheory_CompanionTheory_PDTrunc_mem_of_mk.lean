@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ef.Thm_GlobalTheory_CompanionTheory_PDTrunc_mem_of_mk
 -- name    : GlobalTheory.CompanionTheory.PDTrunc.mem_of_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:30.065502+00:00
 -- url     : https://prove2.me/theorems/65ef29e8-0b5b-5f52-a67e-b70ddd8e3fde

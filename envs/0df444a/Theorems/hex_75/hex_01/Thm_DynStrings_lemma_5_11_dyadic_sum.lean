@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_01.Thm_DynStrings_lemma_5_11_dyadic_sum
 -- name    : DynStrings.lemma_5_11_dyadic_sum
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:56:06.455332+00:00
 -- url     : https://prove2.me/theorems/7501f22d-abfd-4565-bd04-34f3438f6caa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_40.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagDividedDifferencePoly_full_405487d546a0
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagDividedDifferencePoly_full_405487d546a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:07:43.759253+00:00
 -- url     : https://prove2.me/theorems/7f40e49d-40a3-4604-ade7-9d32e1865f66

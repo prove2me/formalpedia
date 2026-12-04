@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_40.Thm_P2M_GroundTheory_Heights__Heights_ConeToProjective_of_open_81473f88e2ef
 -- name    : P2M_GroundTheory_Heights__Heights_ConeToProjective_of_open_81473f88e2ef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:40:10.418621+00:00
 -- url     : https://prove2.me/theorems/39408c2e-248b-59a8-b953-cda7b00bb9e9

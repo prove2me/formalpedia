@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ed.Thm_P2M_GroundTheory_Heights__Heights_NormFormDvd_full_59552d6606af
 -- name    : P2M_GroundTheory_Heights__Heights_NormFormDvd_full_59552d6606af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:32:57.070152+00:00
 -- url     : https://prove2.me/theorems/e6eda970-434b-5709-b998-6c8ba9086302

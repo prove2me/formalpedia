@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f5.Thm_GlobalTheory_LevSplit_swapAE_int
 -- name    : GlobalTheory.LevSplit.swapAE_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:55:49.237081+00:00
 -- url     : https://prove2.me/theorems/2df5ec96-cc78-579c-ba0c-927cd449b02c

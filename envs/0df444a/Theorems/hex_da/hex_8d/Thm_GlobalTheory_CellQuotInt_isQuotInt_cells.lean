@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8d.Thm_GlobalTheory_CellQuotInt_isQuotInt_cells
 -- name    : GlobalTheory.CellQuotInt.isQuotInt_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T22:20:11.889846+00:00
 -- url     : https://prove2.me/theorems/da8da982-de71-4efa-a980-2280acc74a63

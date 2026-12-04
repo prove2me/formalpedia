@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_e6.hex_95.Thm_Formalism_L2_SG_Pf_NcVal_volU_two_card_uidx
+-- name    : Formalism.L2.SG.Pf.NcVal.volU_two_card_uidx
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-12-03T20:08:39.194077+00:00
+-- url     : https://prove2.me/theorems/e6955fee-b695-5fc3-abd0-d09aafe3dcec
+-- title:
+--   Nc Val: vol U two card uidx
+-- statement:
+--   The Nc Val construction uses the vol U two card uidx property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ValuationLocalVolumes/VolumeDeepCongruenceOfFubini.lean#L15-L53
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ValuationLocalVolumes/VolumeDeepCongruenceOfFubini.lean#L15-L53
+
+import Mathlib
+import Definitions.hex_aa.hex_5e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_VolTSt
+import Definitions.hex_5e.hex_a5.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_VolumeDeepCongruenceOfFubini
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.NcVal
+open Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.LocalSplitGroups Formalism.L2.SG.TermDef Formalism.L2.SG.HidaSetting Formalism.L2.SG.AdBridge
+  Formalism.L2.SG.LocVol Formalism.L2.SG.MassDataConc Formalism.L2.SG.TypedSets Formalism.L2.SG.Sub Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes MeasureTheory
+  NumberField IsDedekindDomain
+open scoped ENNReal TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+
+theorem Formalism.L2.SG.Pf.NcVal.volU_two_card_uidx (r : ℕ) : 2 * Fintype.card (UIdx r) = r * (r + 1) := by sorry

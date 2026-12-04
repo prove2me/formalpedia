@@ -1,0 +1,37 @@
+-- Prove2me | Definitions.hex_d6.hex_4c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_CycAllHolds
+-- name    : Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_CycAllHolds
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-03T17:05:48.329482+00:00
+-- url     : https://prove2.me/theorems/d64cbecf-702a-53ae-bd48-dc38a38cd3a4
+-- title:
+--   Cyc All Holds
+-- statement:
+--   Definitions and structural lemmas for Cyc All Holds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BasicOpenSections/CycAllHolds.lean
+
+import Definitions.hex_f8.hex_d5.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PResClosed
+import Definitions.hex_a8.hex_2b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PHensSplit
+import Definitions.hex_3e.hex_ae.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PValLiftB
+import Definitions.hex_4e.hex_20.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PFibExt
+import Definitions.hex_7a.hex_fb.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PSecGen
+import Definitions.hex_b5.hex_91.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PClopenAt
+import Definitions.hex_71.hex_5b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PWtVal
+import Definitions.hex_a6.hex_b5.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCycRes
+import Definitions.hex_fa.hex_c1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCycExt
+import Definitions.hex_37.hex_d6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCycAll
+import Definitions.hex_bf.hex_90.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PNwtOne
+import Definitions.hex_47.hex_f8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PullHQComp
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace UpperTheory.Gal.Mod
+end UpperTheory.Gal.Mod
+
+

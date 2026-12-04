@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_60.Thm_Formalism_FourierDecayAlt_P_CutMP_transfer_commutation_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.transfer_commutation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T08:15:54.192465+00:00
 -- url     : https://prove2.me/theorems/ae608c7d-0b1b-4aa3-8196-f2149acd68e3

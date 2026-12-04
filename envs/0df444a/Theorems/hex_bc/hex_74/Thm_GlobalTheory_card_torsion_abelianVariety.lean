@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_74.Thm_GlobalTheory_card_torsion_abelianVariety
 -- name    : GlobalTheory.card_torsion_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:40.924726+00:00
 -- url     : https://prove2.me/theorems/bc747a80-cdc1-5d16-9d2d-f5567f171edb

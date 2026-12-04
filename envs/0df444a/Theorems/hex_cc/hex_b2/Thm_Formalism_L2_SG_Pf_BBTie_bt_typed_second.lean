@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b2.Thm_Formalism_L2_SG_Pf_BBTie_bt_typed_second
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_typed_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:03.919284+00:00
 -- url     : https://prove2.me/theorems/ccb28fda-2f05-5a82-9e6f-981c1360838d

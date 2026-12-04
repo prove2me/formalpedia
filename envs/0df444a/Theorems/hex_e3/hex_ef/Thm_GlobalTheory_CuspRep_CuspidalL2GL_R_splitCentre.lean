@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ef.Thm_GlobalTheory_CuspRep_CuspidalL2GL_R_splitCentre
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.R_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:30.931154+00:00
 -- url     : https://prove2.me/theorems/e3ef53bd-57ff-5e30-9d87-f74a83e9a9d9

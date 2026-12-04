@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b9.Thm_GlobalTheory_Dict_mult_eq_one_on_stab
 -- name    : GlobalTheory.Dict.mult_eq_one_on_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:13:05.23218+00:00
 -- url     : https://prove2.me/theorems/8cb935b8-c5d0-54fa-a776-6948862adab3

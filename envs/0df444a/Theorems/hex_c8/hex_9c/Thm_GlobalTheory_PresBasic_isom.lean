@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9c.Thm_GlobalTheory_PresBasic_isom
 -- name    : GlobalTheory.PresBasic.isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:52:38.892849+00:00
 -- url     : https://prove2.me/theorems/c89cf2fe-4d4d-5122-8cf6-c1c33a544c31

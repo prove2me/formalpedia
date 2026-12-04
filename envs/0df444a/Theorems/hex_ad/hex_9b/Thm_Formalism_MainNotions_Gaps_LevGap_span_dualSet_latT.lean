@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9b.Thm_Formalism_MainNotions_Gaps_LevGap_span_dualSet_latT
 -- name    : Formalism.MainNotions.Gaps.LevGap.span_dualSet_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:40:57.946025+00:00
 -- url     : https://prove2.me/theorems/ad9b8519-f80f-58e8-80ee-5cad8c81701a

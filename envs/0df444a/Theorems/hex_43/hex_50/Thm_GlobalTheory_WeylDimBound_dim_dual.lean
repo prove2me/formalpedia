@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_50.Thm_GlobalTheory_WeylDimBound_dim_dual
 -- name    : GlobalTheory.WeylDimBound.dim_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:23:09.148171+00:00
 -- url     : https://prove2.me/theorems/4350bc8d-ebc3-5f67-94a6-717823262351

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_34.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_isPoly_diagonal_entry
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.isPoly_diagonal_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:25.802867+00:00
 -- url     : https://prove2.me/theorems/4b340b7f-74ef-5778-9da1-f793339b41e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9a.Thm_GlobalTheory_CuspRep_ParLaws_exists_hasSatake
 -- name    : GlobalTheory.CuspRep.ParLaws.exists_hasSatake
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:37.824202+00:00
 -- url     : https://prove2.me/theorems/f69a0704-5acc-5c9d-8b8a-1af696774d2c

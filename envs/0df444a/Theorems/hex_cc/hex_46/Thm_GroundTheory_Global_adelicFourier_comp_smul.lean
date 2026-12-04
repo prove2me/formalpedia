@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_46.Thm_GroundTheory_Global_adelicFourier_comp_smul
 -- name    : GroundTheory.Global.adelicFourier_comp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:45:23.534303+00:00
 -- url     : https://prove2.me/theorems/cc46e3c5-04e5-50eb-919f-f3e9aa7e63ae

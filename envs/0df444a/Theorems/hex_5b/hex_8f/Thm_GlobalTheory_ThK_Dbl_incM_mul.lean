@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8f.Thm_GlobalTheory_ThK_Dbl_incM_mul
 -- name    : GlobalTheory.ThK.Dbl.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:15:03.435878+00:00
 -- url     : https://prove2.me/theorems/5b8fd94d-a077-5ae0-bc90-524ab9c132ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_b0.Thm_GroundTheory_Automorphic_harishChandra_regularity_indefiniteUnitary
 -- name    : GroundTheory.Automorphic.harishChandra_regularity_indefiniteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:49:09.563879+00:00
 -- url     : https://prove2.me/theorems/e3b05290-8b74-4560-bf9a-43549b20070b

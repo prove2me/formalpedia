@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e1.Thm_GlobalTheory_OneBasis_UnitTerm_exists_coord
 -- name    : GlobalTheory.OneBasis.UnitTerm.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:10:37.343149+00:00
 -- url     : https://prove2.me/theorems/42e12549-b503-58be-8b4a-f3e61b6a1d5a

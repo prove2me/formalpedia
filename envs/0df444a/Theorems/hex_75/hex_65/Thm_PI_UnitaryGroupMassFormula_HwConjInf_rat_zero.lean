@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_65.Thm_PI_UnitaryGroupMassFormula_HwConjInf_rat_zero
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.rat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:59:40.731538+00:00
 -- url     : https://prove2.me/theorems/7565d42c-aeba-4f73-8e11-c700187349f4

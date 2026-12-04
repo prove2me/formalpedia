@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_85.Thm_GlobalTheory_CompanionTheory_RgExhHecke_BackProof_capelliPoly_eq_mul_prod_erase
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.BackProof.capelliPoly_eq_mul_prod_erase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:35.189699+00:00
 -- url     : https://prove2.me/theorems/b8855a4d-7ae4-59f7-8c00-fc16896beb9f

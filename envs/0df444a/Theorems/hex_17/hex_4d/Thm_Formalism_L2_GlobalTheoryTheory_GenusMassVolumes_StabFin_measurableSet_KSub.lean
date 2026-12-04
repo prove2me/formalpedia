@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4d.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_measurableSet_KSub
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.measurableSet_KSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:34:52.80025+00:00
 -- url     : https://prove2.me/theorems/174d1b3b-d3b8-53cd-9672-0889ba7738c5

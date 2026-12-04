@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_84.Thm_Formalism_L2_DIV_LiftTest_example_invariant_subspace_top
 -- name    : Formalism.L2.DIV.LiftTest.example_invariant_subspace_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:05:45.67927+00:00
 -- url     : https://prove2.me/theorems/0684b45a-5268-5b57-9921-dc93dffeb72a

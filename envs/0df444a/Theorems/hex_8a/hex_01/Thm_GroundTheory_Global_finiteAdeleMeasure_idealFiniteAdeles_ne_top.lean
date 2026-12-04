@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_01.Thm_GroundTheory_Global_finiteAdeleMeasure_idealFiniteAdeles_ne_top
 -- name    : GroundTheory.Global.finiteAdeleMeasure_idealFiniteAdeles_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:17:16.581817+00:00
 -- url     : https://prove2.me/theorems/8a0190c2-b4bb-5942-9724-26eb2c9f117e

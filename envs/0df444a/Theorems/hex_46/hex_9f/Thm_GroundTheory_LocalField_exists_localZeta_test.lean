@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9f.Thm_GroundTheory_LocalField_exists_localZeta_test
 -- name    : GroundTheory.LocalField.exists_localZeta_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:17:44.676453+00:00
 -- url     : https://prove2.me/theorems/469f8fdf-742a-4524-a89a-013b1627fabc

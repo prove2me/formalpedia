@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a8.Thm_ReciprocityTheory_ChartRestriction_L1_isogenyFormula_map
 -- name    : ReciprocityTheory.ChartRestriction.L1.isogenyFormula_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:31:04.638863+00:00
 -- url     : https://prove2.me/theorems/1ba89499-b50f-5cee-9d25-7ebe742cbf97

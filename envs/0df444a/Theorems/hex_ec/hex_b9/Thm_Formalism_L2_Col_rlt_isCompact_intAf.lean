@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b9.Thm_Formalism_L2_Col_rlt_isCompact_intAf
 -- name    : Formalism.L2.Col.rlt_isCompact_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:16:09.402032+00:00
 -- url     : https://prove2.me/theorems/ecb9829d-889a-58e8-8f74-67db92ee806a

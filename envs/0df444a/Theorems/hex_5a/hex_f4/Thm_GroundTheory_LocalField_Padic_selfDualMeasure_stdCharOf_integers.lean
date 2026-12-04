@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f4.Thm_GroundTheory_LocalField_Padic_selfDualMeasure_stdCharOf_integers
 -- name    : GroundTheory.LocalField.Padic.selfDualMeasure_stdCharOf_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T09:38:58.402815+00:00
 -- url     : https://prove2.me/theorems/5af49a5e-c0ce-58ba-8a74-12dcc673ae57

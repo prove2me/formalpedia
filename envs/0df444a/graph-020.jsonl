@@ -17007,8 +17007,8 @@
 {"parent": "LinfContractionFP.eq_4", "child": "LinfContractionFP_SubSolverSpec", "via": ["statement"]}
 {"parent": "LinfContractionFP.eq_4", "child": "LinfContractionFP_slack", "via": ["statement"]}
 {"parent": "LinfContractionFP.eq_4", "child": "LinfContractionFP_thinPoint", "via": ["statement"]}
-{"parent": "LinfContractionFP.eq_6", "child": "LinfContractionFP_Lbl", "via": ["statement"]}
-{"parent": "LinfContractionFP.eq_9", "child": "LinfContractionFP_potentials", "via": ["statement"]}
+{"parent": "LinfContractionFP.eq_6", "child": "LinfContractionFP_Lbl", "via": ["solution", "statement"]}
+{"parent": "LinfContractionFP.eq_9", "child": "LinfContractionFP_potentials", "via": ["solution", "statement"]}
 {"parent": "LinfContractionFP.lemma_1", "child": "LinfContractionFP_IsContraction", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_1", "child": "LinfContractionFP_clipExt", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_2", "child": "LinfContractionFP_IsAccurateLabeling", "via": ["statement"]}
@@ -17016,8 +17016,8 @@
 {"parent": "LinfContractionFP.lemma_2", "child": "LinfContractionFP_IsContraction", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_2", "child": "LinfContractionFP_SubSolverSpec", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_2", "child": "LinfContractionFP_thinLabel", "via": ["statement"]}
-{"parent": "LinfContractionFP.lemma_3", "child": "LinfContractionFP_decode", "via": ["statement"]}
-{"parent": "LinfContractionFP.lemma_3", "child": "LinfContractionFP_potentials", "via": ["statement"]}
+{"parent": "LinfContractionFP.lemma_3", "child": "LinfContractionFP_decode", "via": ["solution", "statement"]}
+{"parent": "LinfContractionFP.lemma_3", "child": "LinfContractionFP_potentials", "via": ["solution", "statement"]}
 {"parent": "LinfContractionFP.lemma_4", "child": "LinfContractionFP_Contract1", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_4", "child": "LinfContractionFP_boostRound", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_5", "child": "LinfContractionFP_amplify", "via": ["statement"]}
@@ -25070,7 +25070,7 @@
 {"parent": "Log.logged_symm", "child": "EventStructures_Family_Log", "via": ["solution", "statement"]}
 {"parent": "Log.logged_symm", "child": "EventStructures_Prime_Configuration", "via": ["solution", "statement"]}
 {"parent": "Log.logged_symm", "child": "EventStructures_Prime_Log", "via": ["solution", "statement"]}
-{"parent": "LogBarrierIPM.Curvature.dual_components_bound", "child": "LogBarrierIPM_Curvature_TropicalCentralPathLW", "via": ["statement"]}
+{"parent": "LogBarrierIPM.Curvature.dual_components_bound", "child": "LogBarrierIPM_Curvature_TropicalCentralPathLW", "via": ["solution", "statement"]}
 {"parent": "LogBarrierIPM.Curvature.lemma_22", "child": "LogBarrierIPM_Curvature_Puiseux", "via": ["solution", "statement"]}
 {"parent": "LogBarrierIPM.Curvature.lemma_22", "child": "LogBarrierIPM_Curvature_TropicalAngle", "via": ["solution", "statement"]}
 {"parent": "LogBarrierIPM.Curvature.lemma_23", "child": "LogBarrierIPM_Curvature_Puiseux", "via": ["solution", "statement"]}
@@ -25750,7 +25750,7 @@
 {"parent": "LogStarBinPacking.claim_2_5", "child": "LogStarBinPacking_ThreeItem", "via": ["statement"]}
 {"parent": "LogStarBinPacking.claim_2_6", "child": "BinPackingGap", "via": ["statement"]}
 {"parent": "LogStarBinPacking.claim_2_6", "child": "LogStarBinPacking_FSInput", "via": ["statement"]}
-{"parent": "LogStarBinPacking.eq_4_1", "child": "PacketRouting_CongDil_Recurrences", "via": ["statement"]}
+{"parent": "LogStarBinPacking.eq_4_1", "child": "PacketRouting_CongDil_Recurrences", "via": ["solution", "statement"]}
 {"parent": "LogStarBinPacking.lemma_2_1", "child": "BinPackingGap", "via": ["statement"]}
 {"parent": "LogStarBinPacking.lemma_2_1", "child": "LogStarBinPacking_FSInput", "via": ["statement"]}
 {"parent": "LogStarBinPacking.lemma_2_1", "child": "LogStarBinPacking_StatePath", "via": ["statement"]}
@@ -26766,7 +26766,7 @@
 {"parent": "LooseHamHitting.Main.claim_8_2", "child": "LooseHamHitting_Main_Core", "via": ["statement"]}
 {"parent": "LooseHamHitting.Main.claim_8_2", "child": "LooseHamHitting_Main_Hypergraph", "via": ["statement"]}
 {"parent": "LooseHamHitting.Main.claim_8_2", "child": "LooseHamHitting_Main_Process", "via": ["statement"]}
-{"parent": "LooseHamHitting.Main.fact_3_2", "child": "LooseHamHitting_Main_Hypergraph", "via": ["statement"]}
+{"parent": "LooseHamHitting.Main.fact_3_2", "child": "LooseHamHitting_Main_Hypergraph", "via": ["solution", "statement"]}
 {"parent": "LooseHamHitting.Main.fact_3_4", "child": "LooseHamHitting_Main_Hypergraph", "via": ["statement"]}
 {"parent": "LooseHamHitting.Main.lemma_3_3", "child": "LooseHamHitting_Main_Entropy", "via": ["statement"]}
 {"parent": "LooseHamHitting.Main.lemma_3_3", "child": "LooseHamHitting_Main_Hypergraph", "via": ["statement"]}
@@ -27933,14 +27933,14 @@
 {"parent": "LowRankMisspec.RankOne.lemma_D_1", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.lemma_D_1", "child": "LowRankMisspec_RankOne_Machine", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.lemma_D_1", "child": "PrefixMixLearn_Proper_Machine", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.proposition_A_10", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.proposition_A_10", "child": "LowRankMisspec_RankOne_Rank", "via": ["statement"]}
+{"parent": "LowRankMisspec.RankOne.proposition_A_10", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
+{"parent": "LowRankMisspec.RankOne.proposition_A_10", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_4", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_4", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_7", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_7", "child": "LowRankMisspec_RankOne_Rank", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.proposition_A_9", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.proposition_A_9", "child": "LowRankMisspec_RankOne_Rank", "via": ["statement"]}
+{"parent": "LowRankMisspec.RankOne.proposition_A_9", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
+{"parent": "LowRankMisspec.RankOne.proposition_A_9", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.rounding_claim", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.rounding_claim", "child": "LowRankMisspec_RankOne_Rounding", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.theorem_5_1", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
@@ -27968,7 +27968,7 @@
 {"parent": "LowRankShifts.MatPoly.lemma_2_8", "child": "LowRankShifts_MatPoly_Machine", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.lemma_2_8", "child": "LowRankShifts_MatPoly_MatPoly", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.lemma_3_2", "child": "ZamirInversion581_Mult_Uniform", "via": ["statement"]}
-{"parent": "LowRankShifts.MatPoly.section_2_5_eq_1", "child": "LowRankShifts_MatPoly_Fourier", "via": ["statement"]}
+{"parent": "LowRankShifts.MatPoly.section_2_5_eq_1", "child": "LowRankShifts_MatPoly_Fourier", "via": ["solution", "statement"]}
 {"parent": "LowRankShifts.MatPoly.section_2_5_eq_2", "child": "LowRankShifts_MatPoly_Fourier", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.section_2_5_eq_2", "child": "ZamirInversion581_Mult_Uniform", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.theorem_2_5", "child": "LowRankShifts_MatPoly_Inputs", "via": ["statement"]}

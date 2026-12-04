@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0d.Thm_GlobalTheory_LevelTower_KA_le
 -- name    : GlobalTheory.LevelTower.KA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:17.438273+00:00
 -- url     : https://prove2.me/theorems/da0d42f8-9a8c-55b6-aa1c-dac882b83ee8

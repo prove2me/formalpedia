@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cd.Thm_GlobalTheory_UnitaryGen_uAlg_conj
 -- name    : GlobalTheory.UnitaryGen.uAlg_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:35:38.352906+00:00
 -- url     : https://prove2.me/theorems/c3cddb78-cd01-5511-aaa4-76eaded2ee9a

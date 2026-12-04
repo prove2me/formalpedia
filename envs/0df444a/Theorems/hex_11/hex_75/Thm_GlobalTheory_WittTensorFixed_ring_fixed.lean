@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_75.Thm_GlobalTheory_WittTensorFixed_ring_fixed
 -- name    : GlobalTheory.WittTensorFixed.ring_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:46:30.519978+00:00
 -- url     : https://prove2.me/theorems/1175c853-b6a7-549c-ae69-fcb3679c623d

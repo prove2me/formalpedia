@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ce.Thm_GlobalTheory_IntDiv_flat_fibre
 -- name    : GlobalTheory.IntDiv.flat_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:11:36.051141+00:00
 -- url     : https://prove2.me/theorems/c2ce4f9c-2350-5439-a836-7785c4c3feed

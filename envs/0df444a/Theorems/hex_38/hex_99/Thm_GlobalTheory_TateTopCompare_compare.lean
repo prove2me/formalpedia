@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_99.Thm_GlobalTheory_TateTopCompare_compare
 -- name    : GlobalTheory.TateTopCompare.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:47:18.378756+00:00
 -- url     : https://prove2.me/theorems/38996380-86f2-5f12-8e67-ca1b7b009d84

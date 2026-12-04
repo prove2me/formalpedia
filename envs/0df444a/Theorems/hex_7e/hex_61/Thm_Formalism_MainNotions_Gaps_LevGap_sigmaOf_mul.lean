@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_61.Thm_Formalism_MainNotions_Gaps_LevGap_sigmaOf_mul
 -- name    : Formalism.MainNotions.Gaps.LevGap.sigmaOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:16:21.97917+00:00
 -- url     : https://prove2.me/theorems/7e61034a-875f-5630-abd7-1ad1b30e3713

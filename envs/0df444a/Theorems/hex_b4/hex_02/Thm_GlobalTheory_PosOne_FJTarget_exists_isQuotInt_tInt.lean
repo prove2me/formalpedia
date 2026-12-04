@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_02.Thm_GlobalTheory_PosOne_FJTarget_exists_isQuotInt_tInt
 -- name    : GlobalTheory.PosOne.FJTarget.exists_isQuotInt_tInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T22:48:56.664307+00:00
 -- url     : https://prove2.me/theorems/b402431a-e696-4f35-948d-5cba554cc9ce

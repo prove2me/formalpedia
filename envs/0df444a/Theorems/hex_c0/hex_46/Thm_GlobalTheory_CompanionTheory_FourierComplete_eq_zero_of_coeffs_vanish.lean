@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_46.Thm_GlobalTheory_CompanionTheory_FourierComplete_eq_zero_of_coeffs_vanish
 -- name    : GlobalTheory.CompanionTheory.FourierComplete.eq_zero_of_coeffs_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:24:24.255467+00:00
 -- url     : https://prove2.me/theorems/c046e3e7-a9fd-5531-b660-27efb58d0c75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_48.Thm_Formalism_L2_SG_Pf_IdBlocks2_UkEmb_one_mat
 -- name    : Formalism.L2.SG.Pf.IdBlocks2.UkEmb.one_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:23.749935+00:00
 -- url     : https://prove2.me/theorems/75489285-7702-5ef3-b3c7-c174a7abbb71

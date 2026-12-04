@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_03.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_harishChandra_regularity_real
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.harishChandra_regularity_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T12:51:57.782944+00:00
 -- url     : https://prove2.me/theorems/8d031e35-e5b7-420b-a1a3-6d99236fa675

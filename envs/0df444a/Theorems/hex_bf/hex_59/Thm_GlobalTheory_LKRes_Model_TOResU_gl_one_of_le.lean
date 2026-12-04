@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_59.Thm_GlobalTheory_LKRes_Model_TOResU_gl_one_of_le
 -- name    : GlobalTheory.LKRes.Model.TOResU_gl_one_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:34:44.381016+00:00
 -- url     : https://prove2.me/theorems/bf5922ae-ab8c-5e06-8df1-99499d9113ef

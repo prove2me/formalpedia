@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d8.Thm_GlobalTheory_HatNF_kappa_ptAdj_ptB
 -- name    : GlobalTheory.HatNF.kappa_ptAdj_ptB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T13:48:33.530137+00:00
 -- url     : https://prove2.me/theorems/50d82c2d-eac3-4c00-9ded-3b48d7d85aa5

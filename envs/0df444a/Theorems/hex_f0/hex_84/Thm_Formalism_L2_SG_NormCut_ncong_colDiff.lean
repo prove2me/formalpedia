@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_84.Thm_Formalism_L2_SG_NormCut_ncong_colDiff
 -- name    : Formalism.L2.SG.NormCut.ncong_colDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:22:54.337698+00:00
 -- url     : https://prove2.me/theorems/f084d7da-c254-5d1b-9fdd-8e651f0fd3f0

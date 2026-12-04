@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_56.Thm_Formalism_L2_Col_rll_baseDual_eq
 -- name    : Formalism.L2.Col.rll_baseDual_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:50.093287+00:00
 -- url     : https://prove2.me/theorems/c6567576-09b4-52ee-b04d-9ed6d2d9cb9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4e.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_isPullback_baseChange
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.isPullback_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T04:28:43.860355+00:00
 -- url     : https://prove2.me/theorems/804e3905-76f7-58b7-9aa9-9938e8b366e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ea.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_VtMove_pow_eq_one
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.VtMove.pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:39:55.164137+00:00
 -- url     : https://prove2.me/theorems/83ea189d-4068-5baf-b3c4-5322b786d155

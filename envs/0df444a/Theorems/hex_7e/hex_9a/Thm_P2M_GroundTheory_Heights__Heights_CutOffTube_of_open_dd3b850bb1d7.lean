@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9a.Thm_P2M_GroundTheory_Heights__Heights_CutOffTube_of_open_dd3b850bb1d7
 -- name    : P2M_GroundTheory_Heights__Heights_CutOffTube_of_open_dd3b850bb1d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:42:05.569948+00:00
 -- url     : https://prove2.me/theorems/7e9a5c13-a615-5aef-b2cb-abff168028b7

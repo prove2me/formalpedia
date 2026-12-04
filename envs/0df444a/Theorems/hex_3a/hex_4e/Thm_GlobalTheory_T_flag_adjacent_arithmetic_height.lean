@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4e.Thm_GlobalTheory_T_flag_adjacent_arithmetic_height
 -- name    : GlobalTheory.T.flag_adjacent_arithmetic_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T03:56:57.547212+00:00
 -- url     : https://prove2.me/theorems/3a4ee340-a032-56c7-ad77-61c094bd1f52

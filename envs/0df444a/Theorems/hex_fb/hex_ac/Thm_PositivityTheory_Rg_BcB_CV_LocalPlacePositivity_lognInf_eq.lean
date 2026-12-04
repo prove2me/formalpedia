@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ac.Thm_PositivityTheory_Rg_BcB_CV_LocalPlacePositivity_lognInf_eq
 -- name    : PositivityTheory.Rg.BcB.CV.LocalPlacePositivity.lognInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:59:15.329083+00:00
 -- url     : https://prove2.me/theorems/fbac41f6-ac14-5f6b-bf76-cef64f9ae376

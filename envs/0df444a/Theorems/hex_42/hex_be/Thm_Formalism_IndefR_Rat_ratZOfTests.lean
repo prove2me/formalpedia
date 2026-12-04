@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_be.Thm_Formalism_IndefR_Rat_ratZOfTests
 -- name    : Formalism.IndefR.Rat.ratZOfTests
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:30.845141+00:00
 -- url     : https://prove2.me/theorems/42bef9ec-1d99-59d2-af7b-df731caec2ce

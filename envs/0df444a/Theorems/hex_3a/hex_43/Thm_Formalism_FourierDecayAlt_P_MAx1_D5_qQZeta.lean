@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_43.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_qQZeta
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.qQZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:35.632593+00:00
 -- url     : https://prove2.me/theorems/3a432ddf-2870-5cd3-a170-57d1c1fd7078

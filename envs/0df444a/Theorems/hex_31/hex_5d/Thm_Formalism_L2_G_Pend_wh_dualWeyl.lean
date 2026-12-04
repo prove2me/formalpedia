@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5d.Thm_Formalism_L2_G_Pend_wh_dualWeyl
 -- name    : Formalism.L2.G.Pend.wh_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:49:38.386403+00:00
 -- url     : https://prove2.me/theorems/315d21f4-d974-5000-959f-eeb1a0cc0ce2

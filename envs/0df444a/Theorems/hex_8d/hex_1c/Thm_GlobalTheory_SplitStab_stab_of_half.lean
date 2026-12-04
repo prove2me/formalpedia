@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1c.Thm_GlobalTheory_SplitStab_stab_of_half
 -- name    : GlobalTheory.SplitStab.stab_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:37.070746+00:00
 -- url     : https://prove2.me/theorems/8d1ca97a-8496-59b1-bb58-2ff4ad04e082

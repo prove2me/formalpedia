@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_20.Thm_Kyprianou_Ch07_cramerExponentialRuinAsymptotic
 -- name    : Kyprianou.Ch07.cramerExponentialRuinAsymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:59:29.448291+00:00
 -- url     : https://prove2.me/theorems/ec206d21-3083-4fd0-a1ed-658452e9e426

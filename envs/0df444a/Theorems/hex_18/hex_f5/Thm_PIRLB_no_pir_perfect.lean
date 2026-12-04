@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f5.Thm_PIRLB_no_pir_perfect
 -- name    : PIRLB.no_pir_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:55:06.727328+00:00
 -- url     : https://prove2.me/theorems/18f57b38-2f5e-5f2b-acfa-2d89a279a931

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ba.Thm_Formalism_FourierDecayAlt_P_PBM_levMt_surj
 -- name    : Formalism.FourierDecayAlt.P.PBM.levMt_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:03:59.968148+00:00
 -- url     : https://prove2.me/theorems/ecbab950-e9a8-5643-b917-47c4e1a7d094

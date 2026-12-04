@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2d.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_coefficient_function
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_coefficient_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:45:54.745925+00:00
 -- url     : https://prove2.me/theorems/7b2d56e9-83c1-5557-8316-a8a6308358b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fa.Thm_GlobalTheory_Per_AinfComplete_eq_zero_of_haus
 -- name    : GlobalTheory.Per.AinfComplete.eq_zero_of_haus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:14:59.764197+00:00
 -- url     : https://prove2.me/theorems/9bfa88e0-1cdf-50b7-ad5f-d2959c000ef6

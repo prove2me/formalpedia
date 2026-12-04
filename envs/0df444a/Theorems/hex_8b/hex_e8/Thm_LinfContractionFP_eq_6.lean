@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e8.Thm_LinfContractionFP_eq_6
 -- name    : LinfContractionFP.eq_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:14:17.411697+00:00
 -- url     : https://prove2.me/theorems/8be88800-21ed-442d-a8e2-85d6e293214d

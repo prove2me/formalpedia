@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_42.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_det_eight_at_good_point
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.det_eight_at_good_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:17.58202+00:00
 -- url     : https://prove2.me/theorems/da429aca-2d35-561b-b567-45269747dcc2

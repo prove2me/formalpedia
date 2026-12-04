@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e1.Thm_VecBalPoly_lemma_3_2
 -- name    : VecBalPoly.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T23:19:10.548488+00:00
 -- url     : https://prove2.me/theorems/5be12384-db72-4554-b4d0-ce2c92ffcd13

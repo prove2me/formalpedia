@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for GlobalTheory.EX.WinLow.mass_pos
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T09:46:34.955928+00:00
+-- url     : https://prove2.me/submissions/3cadf29d-1dfa-4391-ac26-4cf47349f64b
+
+import Mathlib
+import Definitions.hex_d9.hex_25.Def_Formalism_SharpRestriction_GlobalSchurBounds_ThickPlacesCorollaryOfAnyTranslate
+import Definitions.hex_e5.hex_56.Def_Formalism_SharpRestriction_InertJacobiLevels_AsmIface
+import Definitions.hex_9b.hex_3e.Def_Formalism_LocalToGlobal_GlobalTheory_IsResidueClassZero
+import Definitions.hex_44.hex_cd.Def_Formalism_SharpRestriction_GrowthBounds_SmallOrderPrimes
+import Definitions.hex_f1.hex_71.Def_Formalism_LocalRingCardinality_HostCls
+import Definitions.hex_52.hex_12.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_PairRowIffQdRows
+import Definitions.hex_9e.hex_c5.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_DisjointExceptional
+import Definitions.hex_ce.hex_9c.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_ThinScalesIffHostBound
+import Definitions.hex_20.hex_27.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_LogCondLeThree
+import Definitions.hex_17.hex_94.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_AuxiliaryPrimeMemAvoidedPrimes
+import Definitions.hex_d4.hex_d6.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_SetUnipotentTranslate
+import Definitions.hex_ad.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ScalePolynomialQuantitiesComparison
+import Definitions.hex_71.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExplicitRanksBasicBoundsLargeScale
+import Definitions.hex_c6.hex_57.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_HostBoundsTwoMulRpowLogSqLe
+import Definitions.hex_68.hex_46.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_GoodTopCountLeConstMulLog
+import Definitions.hex_7d.hex_48.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HostCmData
+import Definitions.hex_5f.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_DimVRowPos
+import Theorems.hex_4d.hex_cc.Thm_Formalism_HermitianLatticesTheory_massTelescope_std_pos
+import Theorems.hex_ee.hex_6c.Thm_Formalism_MainNotions_StandardLattice_standard_form_eq_telescope_form
+import Theorems.hex_aa.hex_12.Thm_Formalism_MainNotions_StandardLattice_standard_lattice_eq_telescope_lattice
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.Inhab Formalism.L2.GlobalTheoryTheory GlobalTheory.EX GlobalTheory.EX.OB GlobalTheory.Mem NumberField
+noncomputable section
+open GlobalTheory GlobalTheory.EX GlobalTheory.EX.WinLow
+open Formalism.MainNotions.StandardLattice Finset
+namespace GlobalTheory.EX.WinLow
+theorem _root_.solution (K : Type) [Field K] [NumberField K] [StarRing K] (hK : Formalism.HermitianLatticesTheory.IsCMUnram K) (M : ℕ) :
+    0 < Formalism.HermitianLatticesTheory.mass (stdForm K M) (stdLat K M) := by
+  rw [standard_form_eq_telescope_form, standard_lattice_eq_telescope_lattice]
+  exact Formalism.HermitianLatticesTheory.massTelescope_std_pos K hK M
+end GlobalTheory.EX.WinLow

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c4.Thm_CrystallineSemistableComparison_E_Main_cechPt
 -- name    : CrystallineSemistableComparison.E.Main.cechPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:10:51.217001+00:00
 -- url     : https://prove2.me/theorems/0fc48c9f-5e4a-5a5e-ac45-941d3eb289b3

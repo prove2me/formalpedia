@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f1.Thm_GlobalTheory_CompanionTheory_AltForm_cp_add_left
 -- name    : GlobalTheory.CompanionTheory.AltForm.cp_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:15:01.098608+00:00
 -- url     : https://prove2.me/theorems/66f1cfe7-997a-5033-b2a9-f206375ced29

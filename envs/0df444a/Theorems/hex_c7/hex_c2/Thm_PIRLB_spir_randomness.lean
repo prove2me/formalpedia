@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c2.Thm_PIRLB_spir_randomness
 -- name    : PIRLB.spir_randomness
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:55:38.817301+00:00
 -- url     : https://prove2.me/theorems/c7c2b258-889d-5164-ae3e-7fe876fc16fa

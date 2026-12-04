@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_08.Thm_CVStabilizer_stabilizer_code_encodes
 -- name    : CVStabilizer.stabilizer_code_encodes
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T15:21:06.524166+00:00
 -- url     : https://prove2.me/theorems/94082b84-98e1-4634-9d00-b30141f55249

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c5.Thm_GlobalTheory_CubBox_cubV_box
 -- name    : GlobalTheory.CubBox.cubV_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:19.489051+00:00
 -- url     : https://prove2.me/theorems/edc59567-9e22-53ac-8a44-977fbce65a7d

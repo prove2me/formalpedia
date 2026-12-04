@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a3.Thm_Formalism_L2_FormalSeriesBounds_MaximalIdealCongruence_mms_sum_pow
 -- name    : Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.mms_sum_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:30:26.30184+00:00
 -- url     : https://prove2.me/theorems/d4a30dbb-6f88-4a92-ac62-5ccb68ef9f11

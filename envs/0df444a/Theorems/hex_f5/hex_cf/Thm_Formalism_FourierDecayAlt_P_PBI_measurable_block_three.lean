@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_cf.Thm_Formalism_FourierDecayAlt_P_PBI_measurable_block_three
 -- name    : Formalism.FourierDecayAlt.P.PBI.measurable_block_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:13:58.422388+00:00
 -- url     : https://prove2.me/theorems/f5cf117e-440d-47df-9c48-8ef8c06bc20e

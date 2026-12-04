@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a9.Thm_GlobalTheory_SharpObj_exists_proj
 -- name    : GlobalTheory.SharpObj.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:46.281427+00:00
 -- url     : https://prove2.me/theorems/faa99b9e-eefd-5683-9de6-bf10b1f82c8d

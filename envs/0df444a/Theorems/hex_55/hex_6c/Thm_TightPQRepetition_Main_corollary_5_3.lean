@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6c.Thm_TightPQRepetition_Main_corollary_5_3
 -- name    : TightPQRepetition.Main.corollary_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T23:43:28.852627+00:00
 -- url     : https://prove2.me/theorems/556c1db7-292a-4f7a-807a-b96a4e87138c

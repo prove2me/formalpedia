@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_46.Thm_GlobalTheory_T_exists_pow_eq_of_kaehler_D_eq_zero_of_smooth_domain
 -- name    : GlobalTheory.T.exists_pow_eq_of_kaehler_D_eq_zero_of_smooth_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:41:53.807173+00:00
 -- url     : https://prove2.me/theorems/6b460594-b15d-5434-a2de-b74bcbd1fbdb

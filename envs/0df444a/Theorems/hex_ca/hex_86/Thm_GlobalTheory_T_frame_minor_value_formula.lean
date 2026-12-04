@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_86.Thm_GlobalTheory_T_frame_minor_value_formula
 -- name    : GlobalTheory.T.frame_minor_value_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T23:46:34.153183+00:00
 -- url     : https://prove2.me/theorems/ca8648d3-ea4c-5507-bb60-b78bed2252c1

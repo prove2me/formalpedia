@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9b.Thm_Formalism_FourierDecayAlt_P_MAx1_sitesOKM
 -- name    : Formalism.FourierDecayAlt.P.MAx1.sitesOKM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:34.460233+00:00
 -- url     : https://prove2.me/theorems/f49bdeaa-a2d2-508e-9adb-835bae3e34fb

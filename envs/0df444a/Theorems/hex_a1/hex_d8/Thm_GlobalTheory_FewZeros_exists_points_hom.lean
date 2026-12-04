@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d8.Thm_GlobalTheory_FewZeros_exists_points_hom
 -- name    : GlobalTheory.FewZeros.exists_points_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:05.862773+00:00
 -- url     : https://prove2.me/theorems/a1d88017-7cbf-5da7-9f7d-447df2bc2105

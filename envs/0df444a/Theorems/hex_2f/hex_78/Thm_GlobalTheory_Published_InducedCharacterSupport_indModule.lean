@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_78.Thm_GlobalTheory_Published_InducedCharacterSupport_indModule
 -- name    : GlobalTheory.Published.InducedCharacterSupport.indModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:50.067156+00:00
 -- url     : https://prove2.me/theorems/2f787aed-e64a-5295-95f8-16ac5c13ea32

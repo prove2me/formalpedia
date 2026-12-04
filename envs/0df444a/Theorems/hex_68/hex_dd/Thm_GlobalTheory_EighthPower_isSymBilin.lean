@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_dd.Thm_GlobalTheory_EighthPower_isSymBilin
 -- name    : GlobalTheory.EighthPower.isSymBilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:21:22.423184+00:00
 -- url     : https://prove2.me/theorems/68dd43bd-758b-568a-b9e3-14fac28b7a07

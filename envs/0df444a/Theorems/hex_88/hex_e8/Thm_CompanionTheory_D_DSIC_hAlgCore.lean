@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e8.Thm_CompanionTheory_D_DSIC_hAlgCore
 -- name    : CompanionTheory.D.DSIC.hAlgCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:30:00.385316+00:00
 -- url     : https://prove2.me/theorems/88e818be-24bb-5b3e-9f8c-12c49416d451

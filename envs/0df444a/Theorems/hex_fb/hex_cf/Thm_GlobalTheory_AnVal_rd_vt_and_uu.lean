@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cf.Thm_GlobalTheory_AnVal_rd_vt_and_uu
 -- name    : GlobalTheory.AnVal.rd_vt_and_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T05:47:10.122489+00:00
 -- url     : https://prove2.me/theorems/fbcf6eb5-7561-47ac-a29c-843a919c8d3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_56.Thm_AdditiveConvexity_lemma_EC_1
 -- name    : AdditiveConvexity.lemma_EC_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:50:12.53219+00:00
 -- url     : https://prove2.me/theorems/ae565932-b1a9-4fed-bd03-3033aaea7afc

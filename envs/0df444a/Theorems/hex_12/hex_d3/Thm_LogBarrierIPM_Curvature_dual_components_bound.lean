@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d3.Thm_LogBarrierIPM_Curvature_dual_components_bound
 -- name    : LogBarrierIPM.Curvature.dual_components_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T01:22:53.308615+00:00
 -- url     : https://prove2.me/theorems/12d32d56-bfdb-4c63-ae72-7a6fa434cb72

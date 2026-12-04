@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a5.Thm_GroundTheory_LocalField_upperRamificationGroup_eq_ceil
 -- name    : GroundTheory.LocalField.upperRamificationGroup_eq_ceil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:13:40.493997+00:00
 -- url     : https://prove2.me/theorems/1fa51678-fc51-5acd-9ead-14261a70506f

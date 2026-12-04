@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_16.Thm_Formalism_L2_SG_Pf_phiInt_tmul
 -- name    : Formalism.L2.SG.Pf.phiInt_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:18.850255+00:00
 -- url     : https://prove2.me/theorems/31166a1f-2b28-554e-8929-6ef5d2d63ed7

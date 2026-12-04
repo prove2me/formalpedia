@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_59.Thm_GlobalTheory_ObjExCompare_hostArith_of
 -- name    : GlobalTheory.ObjExCompare.hostArith_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:24:58.899701+00:00
 -- url     : https://prove2.me/theorems/dc590b30-0778-51dd-ba5d-c03cea6cf513

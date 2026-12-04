@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_98.Thm_Formalism_L2_G_iC_int_Cp
 -- name    : Formalism.L2.G.iC_int_Cp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:36:20.411373+00:00
 -- url     : https://prove2.me/theorems/4e98eef7-0149-5564-84dc-49083ae9802e

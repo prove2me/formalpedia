@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_15.Thm_GlobalTheory_T_flag_adjacent_chart_ninth
 -- name    : GlobalTheory.T.flag_adjacent_chart_ninth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T04:03:02.840637+00:00
 -- url     : https://prove2.me/theorems/28157966-e1a4-5e14-83a1-d296c08271ae

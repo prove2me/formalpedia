@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5c.Thm_Formalism_MainNotions_StandardLattice_theorem_three_hypotheses_of_multiplicity
 -- name    : Formalism.MainNotions.StandardLattice.theorem_three_hypotheses_of_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:50:45.511812+00:00
 -- url     : https://prove2.me/theorems/825cf303-75f2-57f9-bd13-21d81c4129d8

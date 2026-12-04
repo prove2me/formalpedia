@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_02.Thm_GlobalTheory_ExpTan_IsJet_unique
 -- name    : GlobalTheory.ExpTan.IsJet.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:27:26.9758+00:00
 -- url     : https://prove2.me/theorems/d002a5be-ae51-5880-a97f-c75a895e2528

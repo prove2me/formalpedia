@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_db.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_RegCurvBound_a7e006c8f84a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_RegCurvBound_a7e006c8f84a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:52.801919+00:00
 -- url     : https://prove2.me/theorems/37db9629-13df-5782-b523-9d444f3fb6bc

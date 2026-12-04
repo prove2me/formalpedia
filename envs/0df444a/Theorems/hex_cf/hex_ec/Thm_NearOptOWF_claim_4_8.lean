@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ec.Thm_NearOptOWF_claim_4_8
 -- name    : NearOptOWF.claim_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:12:42.049768+00:00
 -- url     : https://prove2.me/theorems/cfec0968-ff1a-454a-8f90-5a3409e5f9c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_89.Thm_GlobalTheory_SplitUnif_card_residueField
 -- name    : GlobalTheory.SplitUnif.card_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:21:35.216249+00:00
 -- url     : https://prove2.me/theorems/d789776b-3b74-55fe-b38d-a75c2f0e38aa

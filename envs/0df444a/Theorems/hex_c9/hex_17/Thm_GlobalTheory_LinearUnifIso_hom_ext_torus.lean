@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_17.Thm_GlobalTheory_LinearUnifIso_hom_ext_torus
 -- name    : GlobalTheory.LinearUnifIso.hom_ext_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:51.406282+00:00
 -- url     : https://prove2.me/theorems/c9179789-8435-54cb-aad0-a53c204b26b1

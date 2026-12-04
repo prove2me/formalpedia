@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_43.Thm_Formalism_MainNotions_S_Inh_aut_kType_triv
 -- name    : Formalism.MainNotions.S.Inh.aut_kType_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:59:37.555618+00:00
 -- url     : https://prove2.me/theorems/51436797-01c3-5ccf-a089-89855f882126

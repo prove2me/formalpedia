@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_2b.Thm_NodeStableProj_Main_svt_detector_privacy
 -- name    : NodeStableProj.Main.svt_detector_privacy
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:58:24.690734+00:00
 -- url     : https://prove2.me/theorems/162be3e2-8320-450f-947f-9f0d0d40d9b0

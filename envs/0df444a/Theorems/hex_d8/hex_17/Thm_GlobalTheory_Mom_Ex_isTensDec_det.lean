@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_17.Thm_GlobalTheory_Mom_Ex_isTensDec_det
 -- name    : GlobalTheory.Mom.Ex.isTensDec_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:56:03.06633+00:00
 -- url     : https://prove2.me/theorems/d8172bc0-72f3-52af-a2b3-f804eaab2f3d

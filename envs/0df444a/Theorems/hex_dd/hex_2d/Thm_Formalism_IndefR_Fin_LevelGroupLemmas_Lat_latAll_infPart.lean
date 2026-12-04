@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2d.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_latAll_infPart
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.latAll_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:25:36.716151+00:00
 -- url     : https://prove2.me/theorems/dd2d8391-654c-5b4b-aac8-b9d12175d2fb

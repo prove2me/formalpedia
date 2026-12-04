@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_cf.Thm_GlobalTheory_SphJet_core
 -- name    : GlobalTheory.SphJet.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:06:05.816006+00:00
 -- url     : https://prove2.me/theorems/c0cf7111-9482-5a10-a0b9-65eac8d48a8e

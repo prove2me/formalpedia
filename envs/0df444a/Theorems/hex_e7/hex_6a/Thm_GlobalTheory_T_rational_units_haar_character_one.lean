@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6a.Thm_GlobalTheory_T_rational_units_haar_character_one
 -- name    : GlobalTheory.T.rational_units_haar_character_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:08:07.283387+00:00
 -- url     : https://prove2.me/theorems/e76a3ad4-e859-576d-b738-289afcb2634d

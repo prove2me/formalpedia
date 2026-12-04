@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7b.Thm_GlobalTheory_CM_nonempty_isTen_of_isFam_top
 -- name    : GlobalTheory.CM.nonempty_isTen_of_isFam_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:54:01.799469+00:00
 -- url     : https://prove2.me/theorems/037bf9d7-6a78-5d2e-a224-240716deaedf

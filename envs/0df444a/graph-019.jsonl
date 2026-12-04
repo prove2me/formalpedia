@@ -60260,9 +60260,9 @@
 {"parent": "LaborWelfare.PoolSize.theorem_2", "child": "LaborWelfare_PoolSize_Setting", "via": ["solution", "statement"]}
 {"parent": "LaborWelfare.PoolSize.theorem_2_h_zero_closed_form", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
 {"parent": "LaborWelfare.PoolSize.theorem_2_part_i", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
-{"parent": "LaborWelfare.PoolSize.theorem_2_part_ii", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
+{"parent": "LaborWelfare.PoolSize.theorem_2_part_ii", "child": "LaborWelfare_PoolSize_Setting", "via": ["solution", "statement"]}
 {"parent": "LaborWelfare.PoolSize.theorem_2_part_iii", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
-{"parent": "LaborWelfare.PoolSize.theorem_2_part_iv", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
+{"parent": "LaborWelfare.PoolSize.theorem_2_part_iv", "child": "LaborWelfare_PoolSize_Setting", "via": ["solution", "statement"]}
 {"parent": "LaborWelfare.PoolSize.theorem_2_part_iv_wage_identity", "child": "LaborWelfare_PoolSize_Setting", "via": ["statement"]}
 {"parent": "LaconicBarrier.Supplement.theorem_5_2", "child": "LaconicBarrier_EffComputable", "via": ["statement"]}
 {"parent": "LaconicBarrier.Supplement.theorem_5_2", "child": "LaconicBarrier_InIP", "via": ["statement"]}
@@ -82943,13 +82943,13 @@
 {"parent": "LeGallBrownianMap_uniformMapExpectation", "child": "LeGallBrownianMap_ghMeasurableSpace", "via": ["statement"]}
 {"parent": "LeGallBrownianMap_uniformMapExpectation", "child": "LeGallBrownianMap_mapGH", "via": ["statement"]}
 {"parent": "LeGallBrownianMap_uniformTreeExpectation", "child": "LeGallBrownianMap_labeledPTrees", "via": ["statement"]}
-{"parent": "LeJEPA.anisotropy_amplifies_bias", "child": "LeJEPA_Basic", "via": ["statement"]}
+{"parent": "LeJEPA.anisotropy_amplifies_bias", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPA.anisotropy_amplifies_variance", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
-{"parent": "LeJEPA.ecfDistance_bias", "child": "LeJEPA_Basic", "via": ["statement"]}
+{"parent": "LeJEPA.ecfDistance_bias", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPA.ecfDistance_stability", "child": "LeJEPA_Basic", "via": ["statement"]}
 {"parent": "LeJEPA.fisherInfo_ge_trace_inv", "child": "LeJEPA_Basic", "via": ["statement"]}
 {"parent": "LeJEPA.hyperspherical_cramer_wold", "child": "LeJEPA_Basic", "via": ["statement"]}
-{"parent": "LeJEPA.insufficiency_of_K_moments", "child": "LeJEPA_Basic", "via": ["statement"]}
+{"parent": "LeJEPA.insufficiency_of_K_moments", "child": "LeJEPA_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPA.isotropic_gaussian_optimal", "child": "LeJEPA_Basic", "via": ["statement"]}
 {"parent": "LeJEPAWorldModel.approximate_identifiability", "child": "LeJEPAWorldModel_Basic", "via": ["solution", "statement"]}
 {"parent": "LeJEPAWorldModel.correlation_le_rho", "child": "LeJEPAWorldModel_Basic", "via": ["solution", "statement"]}
@@ -99032,10 +99032,10 @@
 {"parent": "LevelTowerAlt.aeval_zero_of_mem", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GfForms", "via": ["solution", "statement"]}
 {"parent": "LevelTowerAlt.aeval_zero_of_mem", "child": "Development_WeilBound_CoreStatements_PlurisubharmonicCones_AevalZeroOfMem", "via": ["solution", "statement"]}
 {"parent": "LevelTowerAlt.aeval_zero_of_mem", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCoordConeArithVar", "via": ["solution", "statement"]}
-{"parent": "LevelTowerAlt.exists_homog", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsSideRest", "via": ["statement"]}
-{"parent": "LevelTowerAlt.exists_homog", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GfForms", "via": ["statement"]}
-{"parent": "LevelTowerAlt.exists_homog", "child": "Development_WeilBound_CoreStatements_PlurisubharmonicCones_AevalZeroOfMem", "via": ["statement"]}
-{"parent": "LevelTowerAlt.exists_homog", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCoordConeArithVar", "via": ["statement"]}
+{"parent": "LevelTowerAlt.exists_homog", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsSideRest", "via": ["solution", "statement"]}
+{"parent": "LevelTowerAlt.exists_homog", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GfForms", "via": ["solution", "statement"]}
+{"parent": "LevelTowerAlt.exists_homog", "child": "Development_WeilBound_CoreStatements_PlurisubharmonicCones_AevalZeroOfMem", "via": ["solution", "statement"]}
+{"parent": "LevelTowerAlt.exists_homog", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCoordConeArithVar", "via": ["solution", "statement"]}
 {"parent": "LevelTowerAlt.exists_val", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsSideRest", "via": ["solution", "statement"]}
 {"parent": "LevelTowerAlt.exists_val", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GfForms", "via": ["solution", "statement"]}
 {"parent": "LevelTowerAlt.exists_val", "child": "Development_WeilBound_CoreStatements_PlurisubharmonicCones_AevalZeroOfMem", "via": ["solution", "statement"]}

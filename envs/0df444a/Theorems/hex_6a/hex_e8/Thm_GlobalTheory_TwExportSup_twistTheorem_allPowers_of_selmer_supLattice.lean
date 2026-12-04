@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e8.Thm_GlobalTheory_TwExportSup_twistTheorem_allPowers_of_selmer_supLattice
 -- name    : GlobalTheory.TwExportSup.twistTheorem_allPowers_of_selmer_supLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:09:58.144302+00:00
 -- url     : https://prove2.me/theorems/6ae8c2cd-8363-5d0d-9775-afb7fdb40cb0

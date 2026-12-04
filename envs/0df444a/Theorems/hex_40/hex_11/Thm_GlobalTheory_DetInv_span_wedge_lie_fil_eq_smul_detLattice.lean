@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_11.Thm_GlobalTheory_DetInv_span_wedge_lie_fil_eq_smul_detLattice
 -- name    : GlobalTheory.DetInv.span_wedge_lie_fil_eq_smul_detLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:29:13.215164+00:00
 -- url     : https://prove2.me/theorems/4011d2fb-5cf4-5891-bf69-ad5145f65f36

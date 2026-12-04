@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6b.Thm_AvramDividend_Classical_avram_bridge20261122_original_stopped_source_given_bounded_levy_exponential_clock_calculus
 -- name    : AvramDividend.Classical.avram_bridge20261122_original_stopped_source_given_bounded_levy_exponential_clock_calculus
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:28:01.566806+00:00
 -- url     : https://prove2.me/theorems/046b6f16-b7d8-4835-b9b6-e02c60f56b39

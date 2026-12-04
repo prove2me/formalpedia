@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_64.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_WB_q_polynomial_next_coeff
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.WB.q_polynomial_next_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:55:04.997643+00:00
 -- url     : https://prove2.me/theorems/be6475b4-c027-53d6-94c0-3d76eba99ca1

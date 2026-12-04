@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_82.Thm_Formalism_L2_SG_NormCut_levi_inv
 -- name    : Formalism.L2.SG.NormCut.levi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:31.864152+00:00
 -- url     : https://prove2.me/theorems/8c828e65-2754-5944-98e9-96b6c02850a0

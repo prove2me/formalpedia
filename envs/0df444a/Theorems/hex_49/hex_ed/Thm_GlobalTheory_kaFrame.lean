@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ed.Thm_GlobalTheory_kaFrame
 -- name    : GlobalTheory.kaFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:05:58.629323+00:00
 -- url     : https://prove2.me/theorems/49ed1ed1-e101-56ac-9358-45f719c7c294

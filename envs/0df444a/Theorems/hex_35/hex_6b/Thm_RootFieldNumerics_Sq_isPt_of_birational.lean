@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6b.Thm_RootFieldNumerics_Sq_isPt_of_birational
 -- name    : RootFieldNumerics.Sq.isPt_of_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:12:06.807306+00:00
 -- url     : https://prove2.me/theorems/356b35c3-7c49-56ed-ba66-df1b343bddad

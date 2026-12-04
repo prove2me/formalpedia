@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_de.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_lattice_inclusion_of_decomp_glob
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.lattice_inclusion_of_decomp_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:27:44.102245+00:00
 -- url     : https://prove2.me/theorems/ecde94d0-715a-54a0-acb2-6f47f8e868dc

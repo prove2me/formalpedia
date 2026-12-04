@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8f.Thm_GroundTheory_PAdicHodge_TeichLift_one_mem_span_of_coprime
 -- name    : GroundTheory.PAdicHodge.TeichLift.one_mem_span_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:47:28.036676+00:00
 -- url     : https://prove2.me/theorems/9a8ff0e2-1635-58d9-b3b1-a873b1726eb3

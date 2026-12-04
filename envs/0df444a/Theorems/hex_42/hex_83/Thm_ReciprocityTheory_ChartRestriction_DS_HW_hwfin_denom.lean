@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_83.Thm_ReciprocityTheory_ChartRestriction_DS_HW_hwfin_denom
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.hwfin_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:30:28.796792+00:00
 -- url     : https://prove2.me/theorems/4283f321-0ed0-56ef-9b66-4e62aa1549cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_52.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_diagonal_apply_of_pow_eq_one_of_prime_pow
 -- name    : GroundTheory.Global.RationalSymbol.ideleSymbol_diagonal_apply_of_pow_eq_one_of_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:38:27.387672+00:00
 -- url     : https://prove2.me/theorems/12526ca0-75e8-5912-a5f9-23aa4232b94c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2e.Thm_Arxiv1003_4724_kramers_kronig_with_static_conductivity
 -- name    : Arxiv1003_4724.kramers_kronig_with_static_conductivity
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-23T23:59:09.658476+00:00
 -- url     : https://prove2.me/theorems/a72ed968-5b64-48f5-8c30-fd927a97d995

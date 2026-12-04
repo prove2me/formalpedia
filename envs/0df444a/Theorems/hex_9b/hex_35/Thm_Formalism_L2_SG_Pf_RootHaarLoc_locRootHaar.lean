@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_35.Thm_Formalism_L2_SG_Pf_RootHaarLoc_locRootHaar
 -- name    : Formalism.L2.SG.Pf.RootHaarLoc.locRootHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:58:38.217152+00:00
 -- url     : https://prove2.me/theorems/9b35381e-e2e6-5b5d-ba7b-277c40322c91

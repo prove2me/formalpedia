@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ec.Thm_GlobalTheory_T_mem_blockTri_blkOf_and_blk2_iff_mem_blockUT
 -- name    : GlobalTheory.T.mem_blockTri_blkOf_and_blk2_iff_mem_blockUT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:03:38.801799+00:00
 -- url     : https://prove2.me/theorems/b7ecc135-cf06-5b48-97a5-a8491561637b

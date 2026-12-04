@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_92.Thm_GlobalTheory_norm_prod_sum_theta_le_exp_of_card
 -- name    : GlobalTheory.norm_prod_sum_theta_le_exp_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T12:40:51.366212+00:00
 -- url     : https://prove2.me/theorems/94928dac-7765-5454-a9cf-3e635b4321a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b1.Thm_GlobalTheory_MemLoc_TiedTheta_thetaExt_alg
 -- name    : GlobalTheory.MemLoc.TiedTheta.thetaExt_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:43.29676+00:00
 -- url     : https://prove2.me/theorems/34b1090f-b2b1-5a79-b6f8-246f658965af

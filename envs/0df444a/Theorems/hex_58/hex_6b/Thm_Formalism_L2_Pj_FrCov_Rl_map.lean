@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_6b.Thm_Formalism_L2_Pj_FrCov_Rl_map
 -- name    : Formalism.L2.Pj.FrCov.Rl.map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:00:42.56592+00:00
 -- url     : https://prove2.me/theorems/586b24fc-96e9-5982-98f9-d7caf09e096c

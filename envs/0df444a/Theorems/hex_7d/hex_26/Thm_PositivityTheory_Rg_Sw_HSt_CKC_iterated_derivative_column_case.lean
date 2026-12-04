@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_26.Thm_PositivityTheory_Rg_Sw_HSt_CKC_iterated_derivative_column_case
 -- name    : PositivityTheory.Rg.Sw.HSt.CKC.iterated_derivative_column_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:17:20.533918+00:00
 -- url     : https://prove2.me/theorems/7d263d14-0e01-5047-b54d-0542a9675dfe

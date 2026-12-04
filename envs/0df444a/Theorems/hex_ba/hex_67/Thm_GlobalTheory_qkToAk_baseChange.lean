@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_67.Thm_GlobalTheory_qkToAk_baseChange
 -- name    : GlobalTheory.qkToAk_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:31.641287+00:00
 -- url     : https://prove2.me/theorems/ba67295d-1d64-55f4-b85f-f1f84b7bf3a0

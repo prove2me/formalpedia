@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_11.Thm_GlobalTheory_T_innerProduct_translated_vacua_eq_gaussianKernel
 -- name    : GlobalTheory.T.innerProduct_translated_vacua_eq_gaussianKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:27:43.768693+00:00
 -- url     : https://prove2.me/theorems/e8116a89-232f-5e87-96ae-b1847c35bfa2

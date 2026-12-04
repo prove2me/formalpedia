@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_32.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_frMapAdj_latAll_int
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.frMapAdj_latAll_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T09:41:21.476349+00:00
 -- url     : https://prove2.me/theorems/ea32112e-0719-504d-ac59-9f7514cb89e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_76.Thm_CompanionTheory_PlacePermOperatorBicommutantSpan_refl_fix
 -- name    : CompanionTheory.PlacePermOperatorBicommutantSpan.refl_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:32:02.484946+00:00
 -- url     : https://prove2.me/theorems/7b767500-a726-501d-9076-b8de631147fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7a.Thm_PI_VolStabSW_DeterminantAdmissible_generateFrom_boxes
 -- name    : PI.VolStabSW.DeterminantAdmissible.generateFrom_boxes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:07:51.77059+00:00
 -- url     : https://prove2.me/theorems/f57a1ea6-bc85-5164-92ad-1ef5f037d6c8

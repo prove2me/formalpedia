@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_62.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveClosedPointChart_proof_23a52a684a6c
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveClosedPointChart_proof_23a52a684a6c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:02:34.80453+00:00
 -- url     : https://prove2.me/theorems/44622d9c-7135-5b14-a911-45c7275e939d

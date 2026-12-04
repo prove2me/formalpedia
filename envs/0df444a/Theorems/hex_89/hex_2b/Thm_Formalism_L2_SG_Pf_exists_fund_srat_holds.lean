@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2b.Thm_Formalism_L2_SG_Pf_exists_fund_srat_holds
 -- name    : Formalism.L2.SG.Pf.exists_fund_srat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:34.947147+00:00
 -- url     : https://prove2.me/theorems/892b4382-dc22-55fe-924f-a1efa5159ba3

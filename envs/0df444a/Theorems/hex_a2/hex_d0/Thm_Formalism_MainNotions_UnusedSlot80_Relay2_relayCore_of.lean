@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d0.Thm_Formalism_MainNotions_UnusedSlot80_Relay2_relayCore_of
 -- name    : Formalism.MainNotions.UnusedSlot80.Relay2.relayCore_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:10:43.723232+00:00
 -- url     : https://prove2.me/theorems/a2d01cd9-d075-54db-9394-fabc930e4050

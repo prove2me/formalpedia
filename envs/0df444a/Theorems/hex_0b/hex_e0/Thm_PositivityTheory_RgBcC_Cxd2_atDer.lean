@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e0.Thm_PositivityTheory_RgBcC_Cxd2_atDer
 -- name    : PositivityTheory.RgBcC.Cxd2.atDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:01:21.158737+00:00
 -- url     : https://prove2.me/theorems/0be045d8-13c2-572e-8ee5-afa098b4c2ec

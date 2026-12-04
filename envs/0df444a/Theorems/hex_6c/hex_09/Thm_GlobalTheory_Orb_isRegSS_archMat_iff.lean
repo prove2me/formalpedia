@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_09.Thm_GlobalTheory_Orb_isRegSS_archMat_iff
 -- name    : GlobalTheory.Orb.isRegSS_archMat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:28.494618+00:00
 -- url     : https://prove2.me/theorems/6c09f237-e9c0-5f66-a4f0-35b501f457dd

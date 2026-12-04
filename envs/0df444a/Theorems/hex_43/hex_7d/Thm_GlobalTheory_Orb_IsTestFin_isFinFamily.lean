@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7d.Thm_GlobalTheory_Orb_IsTestFin_isFinFamily
 -- name    : GlobalTheory.Orb.IsTestFin.isFinFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:17:20.207793+00:00
 -- url     : https://prove2.me/theorems/437d84dd-7ef3-580d-b7ae-2b061c473424

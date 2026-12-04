@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_89.Thm_GlobalTheory_nonempty_fockData_pair
 -- name    : GlobalTheory.nonempty_fockData_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:15:27.433936+00:00
 -- url     : https://prove2.me/theorems/d989402d-b6c7-4965-a701-77e596497355

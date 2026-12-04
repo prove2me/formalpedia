@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9e.Thm_Formalism_L2_FormalSeriesBounds_OActSelf_actCv_cv
 -- name    : Formalism.L2.FormalSeriesBounds.OActSelf.actCv_cv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:12:33.414871+00:00
 -- url     : https://prove2.me/theorems/299e9e15-45e4-598d-95e6-52b84257e6f7

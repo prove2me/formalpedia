@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_40.Thm_GlobalTheory_MemLoc_FundOnto_exists_lim
 -- name    : GlobalTheory.MemLoc.FundOnto.exists_lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:20.902061+00:00
 -- url     : https://prove2.me/theorems/bf40856c-755b-59f6-83d4-462f317469da

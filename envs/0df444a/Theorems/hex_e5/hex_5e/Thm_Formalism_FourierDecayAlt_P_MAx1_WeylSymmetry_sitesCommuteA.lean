@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5e.Thm_Formalism_FourierDecayAlt_P_MAx1_WeylSymmetry_sitesCommuteA
 -- name    : Formalism.FourierDecayAlt.P.MAx1.WeylSymmetry.sitesCommuteA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:26.151766+00:00
 -- url     : https://prove2.me/theorems/e55ebe56-f751-5f66-9056-227bc3c67aae

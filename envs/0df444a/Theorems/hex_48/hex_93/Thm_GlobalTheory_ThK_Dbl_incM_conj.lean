@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_93.Thm_GlobalTheory_ThK_Dbl_incM_conj
 -- name    : GlobalTheory.ThK.Dbl.incM_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:14.349185+00:00
 -- url     : https://prove2.me/theorems/4893d566-2aff-51c4-9fe4-9b34a6891bcb

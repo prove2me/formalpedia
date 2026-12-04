@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_Num_ZTop_isFibreComp_variety
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.ZTop.isFibreComp_variety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:06:23.240869+00:00
 -- url     : https://prove2.me/theorems/493f053d-e5fa-59fa-8b0b-d49ef2895999

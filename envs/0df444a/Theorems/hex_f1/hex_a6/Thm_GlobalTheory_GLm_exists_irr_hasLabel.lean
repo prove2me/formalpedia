@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a6.Thm_GlobalTheory_GLm_exists_irr_hasLabel
 -- name    : GlobalTheory.GLm.exists_irr_hasLabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:38:50.942124+00:00
 -- url     : https://prove2.me/theorems/f1a6bfc3-d89c-5815-9090-7c44206f8ec5

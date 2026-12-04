@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b8.Thm_Formalism_FourierDecayAlt_P5_HerB_pairAt_t_adj_cut
 -- name    : Formalism.FourierDecayAlt.P5.HerB.pairAt_t_adj_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:03:36.642254+00:00
 -- url     : https://prove2.me/theorems/9db8b0d5-aa4a-5748-8724-338a9e23961c

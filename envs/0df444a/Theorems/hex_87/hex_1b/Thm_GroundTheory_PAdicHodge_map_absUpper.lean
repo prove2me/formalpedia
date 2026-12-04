@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1b.Thm_GroundTheory_PAdicHodge_map_absUpper
 -- name    : GroundTheory.PAdicHodge.map_absUpper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:25:11.253888+00:00
 -- url     : https://prove2.me/theorems/871bc0b1-46db-5d2b-9be3-8268bde1583a

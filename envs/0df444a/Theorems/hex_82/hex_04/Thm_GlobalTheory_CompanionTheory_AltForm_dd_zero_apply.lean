@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_04.Thm_GlobalTheory_CompanionTheory_AltForm_dd_zero_apply
 -- name    : GlobalTheory.CompanionTheory.AltForm.dd_zero_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:15:06.876152+00:00
 -- url     : https://prove2.me/theorems/820437df-ed1c-5a69-9a71-31c55fc93e7b

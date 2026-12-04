@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1e.Thm_Formalism_MainNotions_GlobalTheoryTheory_Inhab_Adm_std
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.Inhab.Adm_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:15:54.849349+00:00
 -- url     : https://prove2.me/theorems/431ec22f-439f-55ae-84e6-ea9b9ea021be

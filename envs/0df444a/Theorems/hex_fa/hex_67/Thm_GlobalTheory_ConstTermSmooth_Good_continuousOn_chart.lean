@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_67.Thm_GlobalTheory_ConstTermSmooth_Good_continuousOn_chart
 -- name    : GlobalTheory.ConstTermSmooth.Good.continuousOn_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:03:15.632489+00:00
 -- url     : https://prove2.me/theorems/fa6718dd-5cdd-5082-a7a6-e8b2d22359ce

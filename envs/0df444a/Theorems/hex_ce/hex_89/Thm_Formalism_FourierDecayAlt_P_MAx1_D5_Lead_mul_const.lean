@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_89.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_Lead_mul_const
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.Lead.mul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:12:03.268286+00:00
 -- url     : https://prove2.me/theorems/ce893dae-4a72-5a66-a794-a6b4430b7f9a

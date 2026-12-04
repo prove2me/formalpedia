@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8d.Thm_GlobalTheory_ConstTermSmooth_integrable_unip
 -- name    : GlobalTheory.ConstTermSmooth.integrable_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:38.985155+00:00
 -- url     : https://prove2.me/theorems/028d53bd-4d96-5f82-be00-2087c49b6ffd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_10.Thm_CrystallineSemistableComparison_B_fib_aug
 -- name    : CrystallineSemistableComparison.B.fib_aug
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:21.149656+00:00
 -- url     : https://prove2.me/theorems/7710e4ac-a36d-551e-8346-d064e87d9edc

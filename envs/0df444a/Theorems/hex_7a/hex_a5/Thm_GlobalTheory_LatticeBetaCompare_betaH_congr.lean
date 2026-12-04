@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a5.Thm_GlobalTheory_LatticeBetaCompare_betaH_congr
 -- name    : GlobalTheory.LatticeBetaCompare.betaH_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T08:01:18.4038+00:00
 -- url     : https://prove2.me/theorems/7aa5d42d-5cec-4f2f-a86e-46251dc9a0f0

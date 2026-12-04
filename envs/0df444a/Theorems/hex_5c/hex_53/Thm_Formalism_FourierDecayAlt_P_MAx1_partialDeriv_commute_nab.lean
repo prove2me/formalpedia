@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_53.Thm_Formalism_FourierDecayAlt_P_MAx1_partialDeriv_commute_nab
 -- name    : Formalism.FourierDecayAlt.P.MAx1.partialDeriv_commute_nab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:54:50.168514+00:00
 -- url     : https://prove2.me/theorems/5c539d23-e94d-5de9-a49d-60fac302ea54

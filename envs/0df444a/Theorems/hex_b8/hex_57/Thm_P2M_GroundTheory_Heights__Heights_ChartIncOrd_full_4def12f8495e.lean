@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_57.Thm_P2M_GroundTheory_Heights__Heights_ChartIncOrd_full_4def12f8495e
 -- name    : P2M_GroundTheory_Heights__Heights_ChartIncOrd_full_4def12f8495e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:33:03.630354+00:00
 -- url     : https://prove2.me/theorems/b8575fd1-2d30-5a9d-9a03-ee28e9a836f7

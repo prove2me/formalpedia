@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_an_wVec
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.an_wVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:47.050304+00:00
 -- url     : https://prove2.me/theorems/da0909d6-ebf6-5f68-b77e-7637564005a5

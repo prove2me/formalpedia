@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_79.Thm_GlobalTheory_T_amplitudes_relevant_cell_monomial_rep
 -- name    : GlobalTheory.T.amplitudes_relevant_cell_monomial_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:32:04.910281+00:00
 -- url     : https://prove2.me/theorems/d87939e0-5be4-50b0-acd5-6ad0592f56ca

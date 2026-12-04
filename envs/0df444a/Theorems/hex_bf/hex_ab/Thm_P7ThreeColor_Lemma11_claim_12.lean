@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ab.Thm_P7ThreeColor_Lemma11_claim_12
 -- name    : P7ThreeColor.Lemma11.claim_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:45:57.886168+00:00
 -- url     : https://prove2.me/theorems/bfab66e8-8de4-4f9a-a8a7-d57de70b7020

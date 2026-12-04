@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_12.hex_b5.Thm_originalLevyGlobalIntrinsicJumpCountMeanV1
+-- name    : originalLevyGlobalIntrinsicJumpCountMeanV1
+-- status  : Proved
+-- author  : @WillR
+-- created : 2026-12-03T15:04:51.031318+00:00
+-- url     : https://prove2.me/theorems/12b5273b-4d5f-51a8-ba7b-7aab71c45589
+-- title:
+--   Unconditional first moment of the actual Lévy jump measure
+-- statement:
+--   The actual jump measure defined from the original paths has mean chronological Lebesgue measure times the original Lévy measure on every measurable set, by separated time-mark exhaustion of its positive and nonzero support. No replacement jump measure or PRM assumption is used.
+
+import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Definitions.hex_d3.hex_0d.Def_Kyprianou_Ch04_PathJumpAndItoIntegral
+import Definitions.hex_20.hex_6e.Def_Kyprianou_Ch04_PoissonCompensationSetting
+import Mathlib.Topology.Instances.NNReal.Lemmas
+import Theorems.hex_6c.hex_9d.Thm_ProbabilityTheory_integral_id_poissonMeasure
+import Theorems.hex_b5.hex_16.Thm_ProbabilityTheory_integrable_id_poissonMeasure
+import Theorems.hex_da.hex_2f.Thm_intrinsicJumpCountAEMeasurableAllPathsV1
+import Theorems.hex_07.hex_0f.Thm_originalLevyCountProfileOnBoundedWindowV1
+open MeasureTheory Set
+set_option autoImplicit false
+
+
+open MeasureTheory ProbabilityTheory Kyprianou.Ch04 LevyStochCalc.Poisson Filter Set
+open scoped ENNReal NNReal Topology
+
+theorem originalLevyGlobalIntrinsicJumpCountMeanV1
+    {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+    (X : NNReal → Ω → ℝ)
+    (b : ℝ) (sigma2 : NNReal) (ν : Measure ℝ) [SigmaFinite ν]
+    (hX : Kyprianou.Ch06.IsRealLevyProcess P X)
+    (hTrip : Kyprianou.Ch06.IsLevyKhintchineTriplet P X b sigma2 ν)
+    (hR : ∀ w t, ContinuousWithinAt (fun s => X s w) (Ici t) t)
+    (hL : ∀ w t, 0 < t → Tendsto (fun s => X s w) (𝓝[<] t)
+      (𝓝 (Function.leftLim (fun s => X s w) t)))
+    (hL0 : ∀ w, Function.leftLim (fun s => X s w) 0 = X 0 w)
+    (hmR : ∀ w, Measurable (fun t => X t w))
+    (hmL : ∀ w, Measurable (fun t => Function.leftLim (fun s => X s w) t))
+    (C : Set (ℝ × ℝ)) (hC : MeasurableSet C) :
+    (∫⁻ w, pathJumpMeasure X (fun t v => Function.leftLim (fun s => X s v) t) w C ∂P) =
+        referenceIntensity ν C  := by sorry

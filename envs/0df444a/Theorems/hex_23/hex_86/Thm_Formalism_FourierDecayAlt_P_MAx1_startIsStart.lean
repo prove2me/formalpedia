@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_86.Thm_Formalism_FourierDecayAlt_P_MAx1_startIsStart
 -- name    : Formalism.FourierDecayAlt.P.MAx1.startIsStart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:53:50.029161+00:00
 -- url     : https://prove2.me/theorems/2386c3f2-d615-5819-b06b-00ca375776c0

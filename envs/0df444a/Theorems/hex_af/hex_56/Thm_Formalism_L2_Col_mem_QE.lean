@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_56.Thm_Formalism_L2_Col_mem_QE
 -- name    : Formalism.L2.Col.mem_QE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:47:24.946681+00:00
 -- url     : https://prove2.me/theorems/af56fcf3-1c20-5e95-ae68-2708f9784c38

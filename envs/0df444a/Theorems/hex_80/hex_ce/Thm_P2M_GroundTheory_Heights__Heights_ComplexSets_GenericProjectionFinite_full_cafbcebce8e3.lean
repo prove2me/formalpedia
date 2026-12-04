@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ce.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_GenericProjectionFinite_full_cafbcebce8e3
 -- name    : P2M_GroundTheory_Heights__Heights_ComplexSets_GenericProjectionFinite_full_cafbcebce8e3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:32:52.9525+00:00
 -- url     : https://prove2.me/theorems/80ce02c0-b47e-5e72-9cb1-1c63f7f69641

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0f.Thm_GlobalTheory_FourthRootStd_betaSemi
 -- name    : GlobalTheory.FourthRootStd.betaSemi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T13:37:20.362419+00:00
 -- url     : https://prove2.me/theorems/c80fba02-f90a-5436-9b5d-7f69e4d69b0b

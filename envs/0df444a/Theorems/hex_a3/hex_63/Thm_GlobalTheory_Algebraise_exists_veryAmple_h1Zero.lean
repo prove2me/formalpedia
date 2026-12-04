@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_63.Thm_GlobalTheory_Algebraise_exists_veryAmple_h1Zero
 -- name    : GlobalTheory.Algebraise.exists_veryAmple_h1Zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:13:19.408636+00:00
 -- url     : https://prove2.me/theorems/a363cf54-6107-504d-a1ee-17875dd35b79

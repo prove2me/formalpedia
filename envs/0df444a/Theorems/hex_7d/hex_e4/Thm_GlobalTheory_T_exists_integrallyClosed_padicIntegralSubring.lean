@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e4.Thm_GlobalTheory_T_exists_integrallyClosed_padicIntegralSubring
 -- name    : GlobalTheory.T.exists_integrallyClosed_padicIntegralSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:01:17.965867+00:00
 -- url     : https://prove2.me/theorems/7de4fdcd-cd0f-54b8-bb01-3526da6b0b36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_83.Thm_GlobalTheory_MatChain_dpoly_ev
 -- name    : GlobalTheory.MatChain.dpoly_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:10:44.630955+00:00
 -- url     : https://prove2.me/theorems/a883cebc-4827-5809-b217-b33c69df8f37

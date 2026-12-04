@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ab.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_dimN_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.dimN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T23:04:49.069585+00:00
 -- url     : https://prove2.me/theorems/10abfc33-98a6-5003-83d3-03da0c1507fd

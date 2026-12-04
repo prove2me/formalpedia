@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_93.Thm_PositivityTheory_rg_gu_whit_whitLeOne
 -- name    : PositivityTheory.rg.gu.whit.whitLeOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T07:15:05.818986+00:00
 -- url     : https://prove2.me/theorems/4893cbe4-ec49-5ca8-bb46-a86423076281

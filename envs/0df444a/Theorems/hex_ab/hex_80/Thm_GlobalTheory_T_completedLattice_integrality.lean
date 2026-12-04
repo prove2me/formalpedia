@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_80.Thm_GlobalTheory_T_completedLattice_integrality
 -- name    : GlobalTheory.T.completedLattice_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:25.908904+00:00
 -- url     : https://prove2.me/theorems/ab802118-9f78-5aa1-92d1-28679e4be81f

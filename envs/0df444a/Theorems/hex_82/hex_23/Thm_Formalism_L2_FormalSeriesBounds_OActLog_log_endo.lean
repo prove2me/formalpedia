@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_23.Thm_Formalism_L2_FormalSeriesBounds_OActLog_log_endo
 -- name    : Formalism.L2.FormalSeriesBounds.OActLog.log_endo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:45:00.403964+00:00
 -- url     : https://prove2.me/theorems/8223a077-4066-577e-9389-e67db97df9c5

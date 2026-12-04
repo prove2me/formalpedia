@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_GlobalTheory_koszul_sections_exact_field
 -- name    : GlobalTheory.koszul_sections_exact_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:26:04.090237+00:00
 -- url     : https://prove2.me/theorems/e71d2b79-cf6a-44be-ac94-887f8c998533

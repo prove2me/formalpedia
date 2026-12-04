@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_60.Thm_Kyprianou_Ch07_pathwiseTransienceIffEscapesCompacts
 -- name    : Kyprianou.Ch07.pathwiseTransienceIffEscapesCompacts
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:20:48.284905+00:00
 -- url     : https://prove2.me/theorems/4960abc4-2078-461b-8535-55469c320c36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_60.Thm_GlobalTheory_Degen_FormalEmb_Rel_form
 -- name    : GlobalTheory.Degen.FormalEmb.Rel.form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:09:36.736038+00:00
 -- url     : https://prove2.me/theorems/4a60afa2-4ed3-516c-ba9c-ae35bc236d8d

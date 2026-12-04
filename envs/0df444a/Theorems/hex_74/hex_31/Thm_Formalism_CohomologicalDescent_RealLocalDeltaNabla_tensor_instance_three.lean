@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_31.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_tensor_instance_three
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.tensor_instance_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:23:37.05983+00:00
 -- url     : https://prove2.me/theorems/7431d0a2-e371-4427-a70d-e960bd94640d

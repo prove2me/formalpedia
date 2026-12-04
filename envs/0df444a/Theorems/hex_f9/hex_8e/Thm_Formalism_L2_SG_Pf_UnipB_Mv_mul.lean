@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8e.Thm_Formalism_L2_SG_Pf_UnipB_Mv_mul
 -- name    : Formalism.L2.SG.Pf.UnipB.Mv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:18.830763+00:00
 -- url     : https://prove2.me/theorems/f98e9067-0c45-5684-ba51-db881741d751

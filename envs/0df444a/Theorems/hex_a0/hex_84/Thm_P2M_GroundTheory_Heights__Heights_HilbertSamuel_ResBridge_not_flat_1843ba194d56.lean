@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_84.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResBridge_not_flat_1843ba194d56
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResBridge_not_flat_1843ba194d56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T16:27:28.352798+00:00
 -- url     : https://prove2.me/theorems/a0847a08-e4ba-5d80-a5c1-9bbab5bcd343

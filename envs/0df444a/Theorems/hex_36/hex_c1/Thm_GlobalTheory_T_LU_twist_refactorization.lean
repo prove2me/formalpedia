@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c1.Thm_GlobalTheory_T_LU_twist_refactorization
 -- name    : GlobalTheory.T.LU_twist_refactorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:54:38.115528+00:00
 -- url     : https://prove2.me/theorems/36c1bd2b-3dc7-5289-b85d-2c200f13e265

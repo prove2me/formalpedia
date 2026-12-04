@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_dc.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_lower_left_commute_of_laws
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.lower_left_commute_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:59.634033+00:00
 -- url     : https://prove2.me/theorems/92dc3456-c5bb-5cce-bc61-1d84e8e1e992

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0c.Thm_Formalism_L2_SG_Pf_NormSteps_LeviFramePf_lf_hA_sum_right
 -- name    : Formalism.L2.SG.Pf.NormSteps.LeviFramePf.lf_hA_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:08.683833+00:00
 -- url     : https://prove2.me/theorems/fb0ceb6e-c27f-5493-be43-d5c643e130ec

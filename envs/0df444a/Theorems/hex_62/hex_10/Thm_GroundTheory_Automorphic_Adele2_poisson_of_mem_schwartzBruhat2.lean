@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_10.Thm_GroundTheory_Automorphic_Adele2_poisson_of_mem_schwartzBruhat2
 -- name    : GroundTheory.Automorphic.Adele2.poisson_of_mem_schwartzBruhat2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:41:26.896124+00:00
 -- url     : https://prove2.me/theorems/62100aa4-0a59-5177-9471-80b942ee38b6

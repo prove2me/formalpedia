@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8b.Thm_VecBalPoly_eq_4_5
 -- name    : VecBalPoly.eq_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T23:12:55.951047+00:00
 -- url     : https://prove2.me/theorems/498b8f73-3487-45c3-99dd-92b6da725497

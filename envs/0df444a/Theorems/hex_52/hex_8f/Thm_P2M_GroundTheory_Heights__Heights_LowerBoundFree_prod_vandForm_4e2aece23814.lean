@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8f.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_prod_vandForm_4e2aece23814
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_prod_vandForm_4e2aece23814
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T13:53:52.781583+00:00
 -- url     : https://prove2.me/theorems/528f0e9c-2ba3-542e-8f81-8ca62ee21c36

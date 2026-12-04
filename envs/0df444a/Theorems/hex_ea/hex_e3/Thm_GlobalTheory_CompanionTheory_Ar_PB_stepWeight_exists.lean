@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e3.Thm_GlobalTheory_CompanionTheory_Ar_PB_stepWeight_exists
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.stepWeight_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:19:46.548492+00:00
 -- url     : https://prove2.me/theorems/eae3b160-240f-51f5-852f-a504eb588be5

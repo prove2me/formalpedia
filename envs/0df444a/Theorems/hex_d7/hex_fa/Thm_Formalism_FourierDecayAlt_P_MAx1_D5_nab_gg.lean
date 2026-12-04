@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fa.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_nab_gg
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.nab_gg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:31.026897+00:00
 -- url     : https://prove2.me/theorems/d7fa771a-5c90-557b-8905-a403c76014bf

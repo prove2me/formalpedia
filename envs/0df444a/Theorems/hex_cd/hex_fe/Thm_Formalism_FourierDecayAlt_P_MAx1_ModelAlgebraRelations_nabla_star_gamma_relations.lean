@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fe.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_nabla_star_gamma_relations
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.nabla_star_gamma_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:55:00.60873+00:00
 -- url     : https://prove2.me/theorems/cdfee1da-82ae-5241-8ef1-3aa32b41d6ea

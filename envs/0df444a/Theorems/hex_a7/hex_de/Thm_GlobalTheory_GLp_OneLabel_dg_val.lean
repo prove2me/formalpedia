@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_de.Thm_GlobalTheory_GLp_OneLabel_dg_val
 -- name    : GlobalTheory.GLp.OneLabel.dg_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:32.781349+00:00
 -- url     : https://prove2.me/theorems/a7de4604-942e-5780-b945-ad1c42a6de33

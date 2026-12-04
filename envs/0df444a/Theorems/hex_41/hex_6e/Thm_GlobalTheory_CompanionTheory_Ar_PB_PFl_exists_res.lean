@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6e.Thm_GlobalTheory_CompanionTheory_Ar_PB_PFl_exists_res
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.PFl.exists_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:05:13.524977+00:00
 -- url     : https://prove2.me/theorems/416ee86b-7022-5651-89de-ab8e3e4f6fa7

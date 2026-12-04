@@ -1,0 +1,55 @@
+-- Prove2me | Theorems.hex_46.hex_7f.Thm_GlobalTheory_FormalValue_gs_mul_gm_eq
+-- name    : GlobalTheory.FormalValue.gs_mul_gm_eq
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-03T09:45:33.313017+00:00
+-- url     : https://prove2.me/theorems/467fa526-b62d-5528-95e3-ef434b502ed6
+-- title:
+--   Formal Value: gs mul gm eq
+-- statement:
+--   The Formal Value construction uses the gs mul gm eq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/GermEqZeroOfThickenings.lean#L277-L314
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/GermEqZeroOfThickenings.lean#L277-L314
+
+import Mathlib
+import Definitions.hex_96.hex_31.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU
+import Definitions.hex_79.hex_e5.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HasArcDataIff
+import Definitions.hex_5d.hex_4a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ToStkAInjective
+import Definitions.hex_6e.hex_57.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal
+import Definitions.hex_c0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf
+import Definitions.hex_fe.hex_3c.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod
+import Definitions.hex_7c.hex_80.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_WeightedChartPullback_WeightIndep
+import Definitions.hex_06.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_PGAppEqZeroIff
+import Definitions.hex_aa.hex_55.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExpandsAtOfSucc
+import Definitions.hex_bf.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExpandsAtSub
+import Definitions.hex_e1.hex_79.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ValueAtUnitSection
+import Definitions.hex_96.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_ExistsUniqueFactorCompletedStalkOfMap
+import Definitions.hex_24.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_GermEqZeroOfThickenings
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory MonObj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.DVR ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.FormalValue
+variable {R : Type} [CommRing R] [IsDomain R] {I : Ideal R} {D : DegData R I}
+  {A : PolAV (Spec (CommRingCat.of (FractionRing R)))}
+  {G : Over (Spec (CommRingCat.of R))} [GrpObj G] [IsCommMonObj G] (U : UnifPre I D A G)
+  {S : Type} [CommRing S] {s : Sp S ⟶ Sp R}
+variable {U} {g : GtPt D.toPre (Over.mk s)} {x : Sp S ⟶ G.left}
+
+theorem GlobalTheory.FormalValue.gs_mul_gm_eq {α : D.toPre.X} {jM : D.toPre.P.L.ι} {jf jt : Fin 4 → D.toPre.P.L.ι}
+    (hc : CohCharts g α jM jf jt) {k : ℕ} (t : D.toPre.SecB k α) {Z : Scheme.{0}} (r : Z ⟶ Sp S) {z : Z} {J}
+    (hJ : Good D.toPre.P.L z J) (hM : J (r ≫ basePt g) = jM) :
+    gs (r ≫ basePt g) z (LB.wchart D.toPre.P.L (D.toPre.famφB α) jf) (t.f jf) *
+        (gm r z (LB.wchart D.toPre.P.L (coordφ g α) jt) ((coord g α).s jt)).val =
+      sval t (r ≫ basePt g) z J * (val (coord g α) r z J).val := by sorry

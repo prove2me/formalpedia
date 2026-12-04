@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2a.Thm_RandOrderKnapGAP_Integral_eq_B_51
 -- name    : RandOrderKnapGAP.Integral.eq_B_51
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:26:59.299208+00:00
 -- url     : https://prove2.me/theorems/572afd2e-292e-4032-84da-bb5738e2046a

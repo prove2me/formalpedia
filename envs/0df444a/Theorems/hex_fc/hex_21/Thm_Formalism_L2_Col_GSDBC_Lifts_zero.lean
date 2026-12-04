@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_21.Thm_Formalism_L2_Col_GSDBC_Lifts_zero
 -- name    : Formalism.L2.Col.GSDBC.Lifts.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:17:02.280499+00:00
 -- url     : https://prove2.me/theorems/fc215de6-03b8-52ee-990c-9243dc922bff

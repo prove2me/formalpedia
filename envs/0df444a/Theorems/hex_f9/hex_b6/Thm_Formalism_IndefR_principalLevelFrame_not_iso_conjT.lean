@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b6.Thm_Formalism_IndefR_principalLevelFrame_not_iso_conjT
 -- name    : Formalism.IndefR.principalLevelFrame.not_iso_conjT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:23:43.853398+00:00
 -- url     : https://prove2.me/theorems/f9b6875b-7496-50a3-b4f7-9a1e845eac9a

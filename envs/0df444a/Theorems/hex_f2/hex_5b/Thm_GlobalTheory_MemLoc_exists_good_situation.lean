@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5b.Thm_GlobalTheory_MemLoc_exists_good_situation
 -- name    : GlobalTheory.MemLoc.exists_good_situation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:21.908746+00:00
 -- url     : https://prove2.me/theorems/f25bbd7e-bd88-5163-93ed-92fce5a6b522

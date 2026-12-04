@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e0.Thm_GlobalTheory_MemLoc_bcris_eq_acris_localization_periodT_alt
 -- name    : GlobalTheory.MemLoc.bcris_eq_acris_localization_periodT_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:56:37.402157+00:00
 -- url     : https://prove2.me/theorems/8ce013db-b2fa-5ac0-abee-8ff0407db31b

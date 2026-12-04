@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_67.Thm_GlobalTheory_T_flat_gen_frame_complex_compat
 -- name    : GlobalTheory.T.flat_gen_frame_complex_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:54:11.626266+00:00
 -- url     : https://prove2.me/theorems/306788a7-727b-5e8c-9851-baa3776472d3

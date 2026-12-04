@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_80.Thm_TightPQRepetition_Main_lemma_3_7
 -- name    : TightPQRepetition.Main.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T23:42:58.679815+00:00
 -- url     : https://prove2.me/theorems/9480f7ba-34a7-4eb6-8284-8816c3d46888

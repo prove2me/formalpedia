@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e5.Thm_Formalism_MainNotions_S_Inh_aut_isHCParam_of_autTie
 -- name    : Formalism.MainNotions.S.Inh.aut_isHCParam_of_autTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:30.955455+00:00
 -- url     : https://prove2.me/theorems/3ce5370e-acdc-53cb-a11f-d515df9266a1

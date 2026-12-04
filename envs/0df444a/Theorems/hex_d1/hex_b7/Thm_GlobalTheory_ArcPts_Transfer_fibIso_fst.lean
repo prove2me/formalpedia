@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b7.Thm_GlobalTheory_ArcPts_Transfer_fibIso_fst
 -- name    : GlobalTheory.ArcPts.Transfer.fibIso_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:24:37.985426+00:00
 -- url     : https://prove2.me/theorems/d1b719df-2121-5e08-9b2f-60c58e98eda2

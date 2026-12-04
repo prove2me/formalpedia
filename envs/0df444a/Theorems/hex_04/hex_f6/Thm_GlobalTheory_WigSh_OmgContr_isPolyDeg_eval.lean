@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f6.Thm_GlobalTheory_WigSh_OmgContr_isPolyDeg_eval
 -- name    : GlobalTheory.WigSh.OmgContr.isPolyDeg_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T03:46:57.795955+00:00
 -- url     : https://prove2.me/theorems/04f65d93-fcaf-4402-a4e4-de61d1367819

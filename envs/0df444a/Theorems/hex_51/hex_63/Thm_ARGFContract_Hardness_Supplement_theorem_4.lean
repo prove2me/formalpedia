@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_63.Thm_ARGFContract_Hardness_Supplement_theorem_4
 -- name    : ARGFContract.Hardness.Supplement.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:04:41.318971+00:00
 -- url     : https://prove2.me/theorems/51635721-57e5-45b4-b7a3-2003a59fc7b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f0.Thm_GlobalTheory_SecDim_lineBundle_global_sections_functionField_iff
 -- name    : GlobalTheory.SecDim.lineBundle_global_sections_functionField_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:27:13.773739+00:00
 -- url     : https://prove2.me/theorems/2cf08fbe-6629-58f5-865e-e700d255efc3

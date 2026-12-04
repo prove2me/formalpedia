@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_98.Thm_GroundTheory_Automorphic_RestrictedTensor_isAdmissible_restrictedTensorRep
 -- name    : GroundTheory.Automorphic.RestrictedTensor.isAdmissible_restrictedTensorRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T00:17:54.365824+00:00
 -- url     : https://prove2.me/theorems/f4982d15-c84b-4508-88f2-04f92957f95a

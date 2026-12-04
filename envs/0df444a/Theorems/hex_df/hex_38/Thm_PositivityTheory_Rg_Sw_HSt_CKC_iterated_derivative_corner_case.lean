@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_38.Thm_PositivityTheory_Rg_Sw_HSt_CKC_iterated_derivative_corner_case
 -- name    : PositivityTheory.Rg.Sw.HSt.CKC.iterated_derivative_corner_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:17:21.36056+00:00
 -- url     : https://prove2.me/theorems/df3807c0-e57a-5ab5-a21f-f5eec3cd1670

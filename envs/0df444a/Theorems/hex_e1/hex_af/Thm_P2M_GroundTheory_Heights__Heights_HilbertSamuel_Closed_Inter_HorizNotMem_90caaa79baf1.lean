@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_af.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_HorizNotMem_90caaa79baf1
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_HorizNotMem_90caaa79baf1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:43.259311+00:00
 -- url     : https://prove2.me/theorems/e1af571c-cbb1-51c2-8d77-aca66dd52bdf

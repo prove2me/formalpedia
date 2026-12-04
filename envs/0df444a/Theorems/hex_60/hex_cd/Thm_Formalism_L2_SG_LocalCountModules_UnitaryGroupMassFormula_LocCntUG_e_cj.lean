@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cd.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUG_e_cj
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.e_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:40:53.526341+00:00
 -- url     : https://prove2.me/theorems/60cd96b7-0807-5556-8539-962255ce4806

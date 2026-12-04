@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c7.Thm_GlobalTheory_UT_MixedConv_exists_frame
 -- name    : GlobalTheory.UT.MixedConv.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:10:32.496822+00:00
 -- url     : https://prove2.me/theorems/59c78609-d3fd-5fd6-aa66-21748e1fa021

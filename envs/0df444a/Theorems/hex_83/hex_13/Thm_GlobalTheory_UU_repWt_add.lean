@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_13.Thm_GlobalTheory_UU_repWt_add
 -- name    : GlobalTheory.UU.repWt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:04.618261+00:00
 -- url     : https://prove2.me/theorems/83132d04-0871-5dc5-a4f2-020fc52f60e1

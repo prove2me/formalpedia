@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d4.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_character_unit_on_determinant
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.character_unit_on_determinant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:48:48.944081+00:00
 -- url     : https://prove2.me/theorems/cdd4124c-2692-5640-bdd8-924a3633741f

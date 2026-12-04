@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_finite_cap_source
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T00:42:16.459984+00:00
 -- url     : https://prove2.me/submissions/7dcd62db-699a-46a5-89c8-2d78f7eb1a63
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_60.hex_46.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_finite_cap_expected_budget
 import Theorems.hex_d5.hex_ea.Thm_AvramDividend_Classical_avram_p4_e_localise_original_finitecap_terminal_global_L1_auto_bound

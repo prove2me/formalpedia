@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5e.Thm_Formalism_L2_Pj_FrCov_Rl_bor
 -- name    : Formalism.L2.Pj.FrCov.Rl.bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:02.306143+00:00
 -- url     : https://prove2.me/theorems/0d5ecf4a-c74d-5eb3-84b0-451a64c56018

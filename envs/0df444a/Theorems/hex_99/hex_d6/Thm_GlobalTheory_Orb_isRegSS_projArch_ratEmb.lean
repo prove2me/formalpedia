@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d6.Thm_GlobalTheory_Orb_isRegSS_projArch_ratEmb
 -- name    : GlobalTheory.Orb.isRegSS_projArch_ratEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:28:03.982098+00:00
 -- url     : https://prove2.me/theorems/99d65ba8-c818-5535-ade6-eb0523bc88a9

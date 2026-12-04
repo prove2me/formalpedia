@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2d.Thm_GroundTheory_Automorphic_GJMatrix_poissonPi_tensor_cosetIndicator
 -- name    : GroundTheory.Automorphic.GJMatrix.poissonPi_tensor_cosetIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:47:11.675125+00:00
 -- url     : https://prove2.me/theorems/342d6d8b-ed3f-4d25-aac6-057f210f48c8

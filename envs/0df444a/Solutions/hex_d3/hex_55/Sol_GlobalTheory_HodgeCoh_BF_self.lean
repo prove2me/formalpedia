@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.HodgeCoh.BF_self
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-03T17:08:00.809995+00:00
+-- url     : https://prove2.me/submissions/863008e9-aea5-42b3-bf44-e8df96b475e8
+
+import Mathlib
+import Definitions.hex_0e.hex_75.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_PullTotMemBTot
+import Definitions.hex_80.hex_ed.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ConeClZeroBijective
+import Theorems.hex_8a.hex_ea.Thm_GlobalTheory_HodgeCoh_TotF_eq_bot
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory KaehlerDifferential
+open GlobalTheory GlobalTheory.HodgeCoh
+open GlobalTheory.CatCoh GlobalTheory.CechDR
+universe v u
+variable {R : Type} [CommRing R] {C : Type u} [Category.{v} C]
+variable (F : C ⥤ CommAlgCat.{0} R)
+namespace GlobalTheory.HodgeCoh
+theorem _root_.solution : ∀ n : ℕ, BF F n n = ⊥
+  | 0 => rfl
+  | n + 1 => by
+    change (TotF F (n + 1) n).map _ = ⊥
+    rw [TotF_eq_bot F (Nat.lt_succ_self n), Submodule.map_bot]
+end GlobalTheory.HodgeCoh

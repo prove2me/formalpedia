@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.volColC_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-03T20:33:52.994298+00:00
+-- url     : https://prove2.me/submissions/32a7fb8e-e420-44d8-ae15-e8b69a8dfdc3
+
+import Definitions.hex_eb.hex_53.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetKeyPf
+import Definitions.hex_02.hex_de.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetOnePf
+import Definitions.hex_e2.hex_e3.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetPhasePf
+import Definitions.hex_aa.hex_00.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetVolPf
+import Definitions.hex_99.hex_84.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetVolEqPf
+import Definitions.hex_91.hex_30.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetVolFundPf
+import Definitions.hex_79.hex_ad.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetVolIndexPf
+import Definitions.hex_c7.hex_fe.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetVolGcPf
+import Definitions.hex_18.hex_78.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetVolHinfPf
+import Definitions.hex_70.hex_a1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetVolColPf
+import Definitions.hex_a8.hex_f2.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NilradicalLatticeZMemSpan
+import Definitions.hex_e1.hex_89.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdMeetPf
+import Theorems.hex_42.hex_63.Thm_Formalism_L2_SG_Pf_IdMeet_conjUC_holds
+import Theorems.hex_c4.hex_d7.Thm_Formalism_L2_SG_Pf_IdMeet_fundMeasEqC_holds
+import Theorems.hex_9f.hex_8a.Thm_Formalism_L2_SG_Pf_IdMeet_gcConjC_holds
+import Theorems.hex_3d.hex_33.Thm_Formalism_L2_SG_Pf_IdMeet_gcCountC_holds
+import Theorems.hex_ce.hex_67.Thm_Formalism_L2_SG_Pf_IdMeet_gcFundC_holds
+import Theorems.hex_6d.hex_89.Thm_Formalism_L2_SG_Pf_IdMeet_hinfConjC_holds
+import Theorems.hex_69.hex_b1.Thm_Formalism_L2_SG_Pf_IdMeet_indexTransferC_holds
+import Theorems.hex_02.hex_10.Thm_Formalism_L2_SG_Pf_IdMeet_indexVolC_holds
+import Theorems.hex_e8.hex_c1.Thm_Formalism_L2_SG_Pf_IdMeet_nocolEqC_holds
+import Theorems.hex_82.hex_d0.Thm_Formalism_L2_SG_Pf_IdMeet_noinfEqC_holds
+import Theorems.hex_47.hex_6c.Thm_Formalism_L2_SG_Pf_IdMeet_volColC_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf
+open Formalism.L2.SG.Pf.IdMeet
+namespace Formalism.L2.SG.Pf
+theorem _root_.solution : VolColC :=
+  volColC_of noinfEqC_holds nocolEqC_holds gcCountC_holds fundMeasEqC_holds indexVolC_holds indexTransferC_holds
+    conjUC_holds gcFundC_holds gcConjC_holds hinfConjC_holds
+end Formalism.L2.SG.Pf

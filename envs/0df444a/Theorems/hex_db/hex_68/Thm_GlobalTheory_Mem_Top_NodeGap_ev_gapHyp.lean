@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_68.Thm_GlobalTheory_Mem_Top_NodeGap_ev_gapHyp
 -- name    : GlobalTheory.Mem.Top.NodeGap.ev_gapHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:27:45.136806+00:00
 -- url     : https://prove2.me/theorems/db68c13c-7270-5361-b0d9-6c5831de2ab6

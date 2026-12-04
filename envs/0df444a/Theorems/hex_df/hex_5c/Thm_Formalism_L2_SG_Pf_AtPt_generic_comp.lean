@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5c.Thm_Formalism_L2_SG_Pf_AtPt_generic_comp
 -- name    : Formalism.L2.SG.Pf.AtPt.generic_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:12.453464+00:00
 -- url     : https://prove2.me/theorems/df5c8412-f6e6-571d-a0c0-2a4c49be29de

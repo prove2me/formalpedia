@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_95.Thm_GlobalTheory_InterModel_interNum_cons_eq_cokernel
 -- name    : GlobalTheory.InterModel.interNum_cons_eq_cokernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:22.889844+00:00
 -- url     : https://prove2.me/theorems/aa95c2fc-cc9d-5301-922b-a7f3c828101a

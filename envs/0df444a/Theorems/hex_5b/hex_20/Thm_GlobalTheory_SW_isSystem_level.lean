@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_20.Thm_GlobalTheory_SW_isSystem_level
 -- name    : GlobalTheory.SW.isSystem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:29:11.056259+00:00
 -- url     : https://prove2.me/theorems/5b20f95c-806a-5ed6-9f5e-690973d33cc8

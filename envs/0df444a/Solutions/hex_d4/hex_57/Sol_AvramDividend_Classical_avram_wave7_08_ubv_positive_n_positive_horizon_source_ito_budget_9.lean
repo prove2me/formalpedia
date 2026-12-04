@@ -1,10 +1,8 @@
 -- Prove2me | solution 9 for AvramDividend.Classical.avram_wave7_08_ubv_positive_n_positive_horizon_source_ito_budget
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-26T06:11:03.363834+00:00
 -- url     : https://prove2.me/submissions/65066d68-41c5-48a6-8ffd-f19156345a20
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_7c.hex_45.Thm_AvramDividend_Classical_avram_original_gaussian_only_topcap_true_stopped_single_centered_source
 import Theorems.hex_89.hex_fe.Thm_AvramDividend_Classical_avram_original_gaussian_only_finitecap_true_stopped_single_centered_source

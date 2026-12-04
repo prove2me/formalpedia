@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_69.Thm_GlobalTheory_T_cubical_bundle_relAmple_of_ample_fibres
 -- name    : GlobalTheory.T.cubical_bundle_relAmple_of_ample_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:44.278436+00:00
 -- url     : https://prove2.me/theorems/1069f27c-a309-5ffa-b3f7-385e4b23cbdd

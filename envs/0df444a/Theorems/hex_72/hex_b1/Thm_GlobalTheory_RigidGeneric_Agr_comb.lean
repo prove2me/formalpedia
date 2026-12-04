@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b1.Thm_GlobalTheory_RigidGeneric_Agr_comb
 -- name    : GlobalTheory.RigidGeneric.Agr.comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:50:19.230085+00:00
 -- url     : https://prove2.me/theorems/72b161cd-7809-5022-9ab8-fd570cbc4903

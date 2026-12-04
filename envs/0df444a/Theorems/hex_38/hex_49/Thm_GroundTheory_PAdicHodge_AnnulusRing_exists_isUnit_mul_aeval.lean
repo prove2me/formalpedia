@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_49.Thm_GroundTheory_PAdicHodge_AnnulusRing_exists_isUnit_mul_aeval
 -- name    : GroundTheory.PAdicHodge.AnnulusRing.exists_isUnit_mul_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:46:19.128506+00:00
 -- url     : https://prove2.me/theorems/3849f3a1-1280-5a3a-8c45-574368b468ee

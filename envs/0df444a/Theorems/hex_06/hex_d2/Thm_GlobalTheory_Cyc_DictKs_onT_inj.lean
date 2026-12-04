@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d2.Thm_GlobalTheory_Cyc_DictKs_onT_inj
 -- name    : GlobalTheory.Cyc.DictKs.onT_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T20:21:49.362203+00:00
 -- url     : https://prove2.me/theorems/06d2f6a0-4386-511d-9dc5-18d7fa8b4c0d

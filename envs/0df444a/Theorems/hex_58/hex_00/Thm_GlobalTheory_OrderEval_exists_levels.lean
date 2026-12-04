@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_00.Thm_GlobalTheory_OrderEval_exists_levels
 -- name    : GlobalTheory.OrderEval.exists_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:29:11.98865+00:00
 -- url     : https://prove2.me/theorems/58002c95-ec1b-5102-8bae-cc0bcf4d9eb7

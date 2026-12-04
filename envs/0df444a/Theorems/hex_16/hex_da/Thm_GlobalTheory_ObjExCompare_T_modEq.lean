@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_da.Thm_GlobalTheory_ObjExCompare_T_modEq
 -- name    : GlobalTheory.ObjExCompare.T_modEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:00:46.737411+00:00
 -- url     : https://prove2.me/theorems/16da0236-e5f6-540d-86b3-2889b84018ef

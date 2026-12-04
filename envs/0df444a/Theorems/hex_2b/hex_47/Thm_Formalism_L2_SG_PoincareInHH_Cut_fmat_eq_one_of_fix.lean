@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_47.Thm_Formalism_L2_SG_PoincareInHH_Cut_fmat_eq_one_of_fix
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.fmat_eq_one_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:11.441585+00:00
 -- url     : https://prove2.me/theorems/2b47667b-2d5d-59c2-ab98-f3f8fb86558d

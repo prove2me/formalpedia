@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_41.Thm_GlobalTheory_CompanionTheory_Segre_numericalSegre_closed
 -- name    : GlobalTheory.CompanionTheory.Segre.numericalSegre_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:20:17.49277+00:00
 -- url     : https://prove2.me/theorems/8941a314-fc2c-580d-ab94-b80f5a33fdfd

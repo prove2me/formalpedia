@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PIRLB.no_pir_perfect
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T20:03:08.256607+00:00
 -- url     : https://prove2.me/submissions/e6e54ab5-61f0-487e-a969-1b23d0658d83
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_c4.hex_b4.Thm_PIRLB_compress_perfect
 import Theorems.hex_ac.hex_78.Thm_PIRLB_dual_pir_bound

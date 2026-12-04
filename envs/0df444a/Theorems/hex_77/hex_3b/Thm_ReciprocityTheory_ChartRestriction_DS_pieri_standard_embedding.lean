@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3b.Thm_ReciprocityTheory_ChartRestriction_DS_pieri_standard_embedding
 -- name    : ReciprocityTheory.ChartRestriction.DS.pieri_standard_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:05:39.382054+00:00
 -- url     : https://prove2.me/theorems/773b310b-7c31-5c2a-b163-8f55b11b2bc4

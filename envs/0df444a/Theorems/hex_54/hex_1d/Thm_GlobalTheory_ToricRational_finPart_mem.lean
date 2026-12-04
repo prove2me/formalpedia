@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1d.Thm_GlobalTheory_ToricRational_finPart_mem
 -- name    : GlobalTheory.ToricRational.finPart_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:03:10.725533+00:00
 -- url     : https://prove2.me/theorems/541d3412-5aa5-5991-bc84-68c86c87870a

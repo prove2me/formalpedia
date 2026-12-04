@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ac.Thm_PostedPriceLimits_FullRevelation_lemma_3_14
 -- name    : PostedPriceLimits.FullRevelation.lemma_3_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:39:34.422521+00:00
 -- url     : https://prove2.me/theorems/b0ac6be5-d483-4bc1-a3e4-3cb9cf8b4545

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b9.Thm_Formalism_L2_G_Cmp_valEx_of_rep
 -- name    : Formalism.L2.G.Cmp.valEx_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:02.624226+00:00
 -- url     : https://prove2.me/theorems/67b9cd2c-cc28-504b-9006-b1ae90463800

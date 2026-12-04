@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_bb.Thm_GroundTheory_Automorphic_Parabolic_not_surjective_of_forall_eq_zero
 -- name    : GroundTheory.Automorphic.Parabolic.not_surjective_of_forall_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:24:03.995585+00:00
 -- url     : https://prove2.me/theorems/f0bb4d9a-362e-5ec7-b28a-d7a55412368a

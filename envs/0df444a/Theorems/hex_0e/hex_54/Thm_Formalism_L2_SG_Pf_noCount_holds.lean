@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_54.Thm_Formalism_L2_SG_Pf_noCount_holds
 -- name    : Formalism.L2.SG.Pf.noCount_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:13.347353+00:00
 -- url     : https://prove2.me/theorems/0e547e27-8acc-5d58-a445-e88c48386275

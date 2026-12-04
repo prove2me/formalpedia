@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_51.Thm_Formalism_L2_PairingIndexBounds_Ent_PairingSeriesCoefficients_pairD_linSub
 -- name    : Formalism.L2.PairingIndexBounds.Ent.PairingSeriesCoefficients.pairD_linSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:42:04.503594+00:00
 -- url     : https://prove2.me/theorems/e2516811-41ba-5e93-ab5b-3f7213bb0906

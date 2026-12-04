@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_46.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_finite_cap_expected_budget
 -- name    : AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_finite_cap_expected_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T00:40:57.931959+00:00
 -- url     : https://prove2.me/theorems/6046d19d-1036-47ae-9a01-88e5a79ce27c

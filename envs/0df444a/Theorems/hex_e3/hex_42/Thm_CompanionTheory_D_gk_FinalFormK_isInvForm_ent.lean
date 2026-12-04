@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_42.Thm_CompanionTheory_D_gk_FinalFormK_isInvForm_ent
 -- name    : CompanionTheory.D.gk.FinalFormK.isInvForm_ent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:13:22.145993+00:00
 -- url     : https://prove2.me/theorems/e342e262-cadf-5402-a9b7-6cfe79608176

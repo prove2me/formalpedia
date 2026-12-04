@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_64.Thm_SmallSecretLWE_Classical_observations_3_2_3_3
 -- name    : SmallSecretLWE.Classical.observations_3_2_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:27:07.831092+00:00
 -- url     : https://prove2.me/theorems/216477fc-0780-4361-af54-2854e3dc6531

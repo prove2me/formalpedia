@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_97.Thm_GlobalTheory_Orb_IsTestFnG_isPureTensor
 -- name    : GlobalTheory.Orb.IsTestFnG.isPureTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:44.310941+00:00
 -- url     : https://prove2.me/theorems/d3976614-5d7f-587f-a30d-c75cfc41ba75

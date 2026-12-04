@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_20.Thm_GlobalTheory_T_exists_projectiveModel_polarisedTorus_theta
 -- name    : GlobalTheory.T.exists_projectiveModel_polarisedTorus_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T13:44:24.49157+00:00
 -- url     : https://prove2.me/theorems/f7204b9e-a5d8-57ac-8f60-1bbf8e9c3467

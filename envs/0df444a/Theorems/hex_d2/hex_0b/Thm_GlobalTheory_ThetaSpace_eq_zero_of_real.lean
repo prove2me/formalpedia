@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0b.Thm_GlobalTheory_ThetaSpace_eq_zero_of_real
 -- name    : GlobalTheory.ThetaSpace.eq_zero_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:06:30.672195+00:00
 -- url     : https://prove2.me/theorems/d20b5910-7fde-5736-9a3a-6474903638d8

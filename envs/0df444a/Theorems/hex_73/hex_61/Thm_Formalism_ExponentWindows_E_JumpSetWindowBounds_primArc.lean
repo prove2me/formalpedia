@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_61.Thm_Formalism_ExponentWindows_E_JumpSetWindowBounds_primArc
 -- name    : Formalism.ExponentWindows.E.JumpSetWindowBounds.primArc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:34:05.087373+00:00
 -- url     : https://prove2.me/theorems/7361da7d-8d0d-5cc7-a9bf-664bf5932ba0

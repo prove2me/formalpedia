@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ae.Thm_GlobalTheory_T_exists_very_ample_power
 -- name    : GlobalTheory.T.exists_very_ample_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:32:40.264881+00:00
 -- url     : https://prove2.me/theorems/96ae04f3-8366-5603-9bb6-626c0f5ee4ad

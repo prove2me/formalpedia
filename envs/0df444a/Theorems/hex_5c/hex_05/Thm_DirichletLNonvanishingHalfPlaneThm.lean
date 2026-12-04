@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_05.Thm_DirichletLNonvanishingHalfPlaneThm
 -- name    : DirichletLNonvanishingHalfPlaneThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-02T04:02:55.522981+00:00
 -- url     : https://prove2.me/theorems/5c053fc7-d50b-52bc-b997-291fef98d6b0

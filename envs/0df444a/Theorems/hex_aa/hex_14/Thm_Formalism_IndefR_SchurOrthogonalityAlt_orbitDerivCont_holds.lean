@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_14.Thm_Formalism_IndefR_SchurOrthogonalityAlt_orbitDerivCont_holds
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.orbitDerivCont_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:47.335842+00:00
 -- url     : https://prove2.me/theorems/aa148a22-25d3-5755-88b0-2ea93c304383

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_76.Thm_GlobalTheory_T_flag_chain_arith_variety
 -- name    : GlobalTheory.T.flag_chain_arith_variety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:02:41.748604+00:00
 -- url     : https://prove2.me/theorems/f476045e-c30c-5a87-9b33-b7efd88163b7

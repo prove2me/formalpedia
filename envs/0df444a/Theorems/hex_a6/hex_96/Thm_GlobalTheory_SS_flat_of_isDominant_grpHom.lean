@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_96.Thm_GlobalTheory_SS_flat_of_isDominant_grpHom
 -- name    : GlobalTheory.SS.flat_of_isDominant_grpHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:22.306424+00:00
 -- url     : https://prove2.me/theorems/a696db45-d3c8-598f-b3de-921148c279c9

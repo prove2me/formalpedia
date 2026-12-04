@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_15.Thm_P2M_GlobalTheory_PsType_emb__mem_grp_iff_19d147899ffc
 -- name    : P2M_GlobalTheory_PsType_emb__mem_grp_iff_19d147899ffc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T13:38:31.56729+00:00
 -- url     : https://prove2.me/theorems/39155693-218b-4a44-8baa-0155bd988be4

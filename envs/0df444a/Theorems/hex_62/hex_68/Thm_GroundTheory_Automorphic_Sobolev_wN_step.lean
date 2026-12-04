@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_68.Thm_GroundTheory_Automorphic_Sobolev_wN_step
 -- name    : GroundTheory.Automorphic.Sobolev.wN_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:12:55.241784+00:00
 -- url     : https://prove2.me/theorems/6268e506-daa2-42cc-81ca-ea0d06235db9

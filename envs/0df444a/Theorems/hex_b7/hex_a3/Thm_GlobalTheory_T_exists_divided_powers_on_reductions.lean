@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a3.Thm_GlobalTheory_T_exists_divided_powers_on_reductions
 -- name    : GlobalTheory.T.exists_divided_powers_on_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:57:31.061959+00:00
 -- url     : https://prove2.me/theorems/b7a379ba-f4a9-5e2d-bf45-3200c9df4c1a

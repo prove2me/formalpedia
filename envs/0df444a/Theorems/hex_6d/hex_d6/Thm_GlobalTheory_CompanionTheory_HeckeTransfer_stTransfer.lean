@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d6.Thm_GlobalTheory_CompanionTheory_HeckeTransfer_stTransfer
 -- name    : GlobalTheory.CompanionTheory.HeckeTransfer.stTransfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T11:46:41.334926+00:00
 -- url     : https://prove2.me/theorems/6dd6fa98-a5bc-4a33-b70c-f293adbc392a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_00.Thm_GlobalTheory_T_fundamental_domain_symplectic_preimage
 -- name    : GlobalTheory.T.fundamental_domain_symplectic_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:26:26.861817+00:00
 -- url     : https://prove2.me/theorems/3900793a-5da5-43e8-8a3d-5a7251e2dc3e

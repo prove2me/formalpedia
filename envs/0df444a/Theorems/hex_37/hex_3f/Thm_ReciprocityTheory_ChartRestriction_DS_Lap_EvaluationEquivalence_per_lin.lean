@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3f.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_EvaluationEquivalence_per_lin
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T15:27:26.640469+00:00
 -- url     : https://prove2.me/theorems/373f0576-2bad-5ca0-a6c4-3b1b768f55de

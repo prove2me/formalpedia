@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2c.Thm_GlobalTheory_HL_LocGenMass_frames_in_class
 -- name    : GlobalTheory.HL.LocGenMass.frames_in_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:53:50.534376+00:00
 -- url     : https://prove2.me/theorems/712c3c59-15f0-5a5e-a7fa-082dc81edc3c

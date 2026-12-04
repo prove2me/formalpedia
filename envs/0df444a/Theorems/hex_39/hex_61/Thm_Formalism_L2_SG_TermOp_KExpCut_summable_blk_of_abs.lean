@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_61.Thm_Formalism_L2_SG_TermOp_KExpCut_summable_blk_of_abs
 -- name    : Formalism.L2.SG.TermOp.KExpCut.summable_blk_of_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:37.801733+00:00
 -- url     : https://prove2.me/theorems/39610543-8369-5a28-a778-fcc3fb30e90d

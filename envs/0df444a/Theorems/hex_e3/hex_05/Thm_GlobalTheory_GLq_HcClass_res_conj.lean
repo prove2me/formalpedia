@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_05.Thm_GlobalTheory_GLq_HcClass_res_conj
 -- name    : GlobalTheory.GLq.HcClass.res_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:45.149896+00:00
 -- url     : https://prove2.me/theorems/e305663e-e6fb-5229-8507-6a813c4ee1c0

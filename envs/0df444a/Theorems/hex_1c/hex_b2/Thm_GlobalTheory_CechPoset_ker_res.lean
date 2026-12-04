@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b2.Thm_GlobalTheory_CechPoset_ker_res
 -- name    : GlobalTheory.CechPoset.ker_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:02.480549+00:00
 -- url     : https://prove2.me/theorems/1cb2a1dd-2951-5899-8ccd-26b536273151

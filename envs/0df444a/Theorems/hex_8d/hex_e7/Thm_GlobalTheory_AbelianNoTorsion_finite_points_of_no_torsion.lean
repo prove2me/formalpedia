@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e7.Thm_GlobalTheory_AbelianNoTorsion_finite_points_of_no_torsion
 -- name    : GlobalTheory.AbelianNoTorsion.finite_points_of_no_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:31.76259+00:00
 -- url     : https://prove2.me/theorems/8de70bf9-e45f-5b0d-ba7d-f4b12564e4d8

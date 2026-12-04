@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2d.Thm_Formalism_L2_FormalSeriesBounds_FirstUnitSeriesIntegrality_sum_height_telescope
 -- name    : Formalism.L2.FormalSeriesBounds.FirstUnitSeriesIntegrality.sum_height_telescope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:11:32.47969+00:00
 -- url     : https://prove2.me/theorems/0c2d6180-54de-5063-a246-75268e2fab22

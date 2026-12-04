@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_79.Thm_Formalism_L2_SG_TermOp_Vanish_gr_mul
 -- name    : Formalism.L2.SG.TermOp.Vanish.gr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:21:58.689159+00:00
 -- url     : https://prove2.me/theorems/3779a386-9db4-595d-9937-6b8b5cb020c2

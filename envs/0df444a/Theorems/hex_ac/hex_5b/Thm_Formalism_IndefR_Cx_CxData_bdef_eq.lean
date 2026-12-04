@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5b.Thm_Formalism_IndefR_Cx_CxData_bdef_eq
 -- name    : Formalism.IndefR.Cx.CxData.bdef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:04:38.718321+00:00
 -- url     : https://prove2.me/theorems/ac5bbc43-e989-5d3e-8bb2-18a4008e64a5

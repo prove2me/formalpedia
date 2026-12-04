@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_91.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_LocRingPow_8138ad570e6a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_LocRingPow_8138ad570e6a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:15:46.273189+00:00
 -- url     : https://prove2.me/theorems/c191e900-fc1b-53b1-8622-d4031b2b634c

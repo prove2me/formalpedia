@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_46.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_compC
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.compC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:54:19.703804+00:00
 -- url     : https://prove2.me/theorems/354648a3-b4ff-5e51-b69c-ba9b233ee564

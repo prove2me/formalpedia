@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ce.Thm_scalar_equiv_general
 -- name    : scalar_equiv_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:30:54.99114+00:00
 -- url     : https://prove2.me/theorems/dbcedc97-119a-47a4-87df-8b0cd257f237

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f3.Thm_GlobalTheory_T_hermFramePairNormalForm_congruence_lift_smallGroup
 -- name    : GlobalTheory.T.hermFramePairNormalForm_congruence_lift_smallGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:51:57.135869+00:00
 -- url     : https://prove2.me/theorems/11f3a299-05ad-592a-9f2d-788d9c9d29ad

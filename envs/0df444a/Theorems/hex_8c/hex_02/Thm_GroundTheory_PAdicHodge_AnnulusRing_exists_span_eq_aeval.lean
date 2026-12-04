@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_02.Thm_GroundTheory_PAdicHodge_AnnulusRing_exists_span_eq_aeval
 -- name    : GroundTheory.PAdicHodge.AnnulusRing.exists_span_eq_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:46:19.151319+00:00
 -- url     : https://prove2.me/theorems/8c02b28b-70e5-571d-a14d-5350c239d532

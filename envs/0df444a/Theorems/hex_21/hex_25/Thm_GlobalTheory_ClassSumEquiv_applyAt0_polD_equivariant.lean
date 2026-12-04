@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_25.Thm_GlobalTheory_ClassSumEquiv_applyAt0_polD_equivariant
 -- name    : GlobalTheory.ClassSumEquiv.applyAt0_polD_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:48:42.499316+00:00
 -- url     : https://prove2.me/theorems/212541ce-699b-5783-b91f-a21ed2b1c680

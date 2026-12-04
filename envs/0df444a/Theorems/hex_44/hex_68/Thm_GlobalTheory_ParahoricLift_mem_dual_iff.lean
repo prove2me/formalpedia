@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_68.Thm_GlobalTheory_ParahoricLift_mem_dual_iff
 -- name    : GlobalTheory.ParahoricLift.mem_dual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:19:17.881815+00:00
 -- url     : https://prove2.me/theorems/44684f7b-0045-4ae3-acf9-78b6deb891c1

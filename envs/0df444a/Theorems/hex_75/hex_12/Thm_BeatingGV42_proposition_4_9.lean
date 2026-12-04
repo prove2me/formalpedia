@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_12.Thm_BeatingGV42_proposition_4_9
 -- name    : BeatingGV42.proposition_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:33:41.849294+00:00
 -- url     : https://prove2.me/theorems/7512eefe-4cbe-4acc-8d61-be977f3d144e

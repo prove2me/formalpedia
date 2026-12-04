@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7b.Thm_GlobalTheory_Cyc_DictKs_lTensor_inj
 -- name    : GlobalTheory.Cyc.DictKs.lTensor_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T20:31:37.001773+00:00
 -- url     : https://prove2.me/theorems/d37b73bb-a042-412a-87c4-a8a34fed5ce8

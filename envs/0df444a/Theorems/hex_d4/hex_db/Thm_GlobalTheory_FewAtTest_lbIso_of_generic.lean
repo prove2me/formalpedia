@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_db.Thm_GlobalTheory_FewAtTest_lbIso_of_generic
 -- name    : GlobalTheory.FewAtTest.lbIso_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:02:50.837318+00:00
 -- url     : https://prove2.me/theorems/d4dbaf7c-5658-50af-8c79-a2523d7ff1cf

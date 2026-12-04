@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8c.Thm_Formalism_L2_DIV_Test_tZs_stable
 -- name    : Formalism.L2.DIV.Test.tZs_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:21.829168+00:00
 -- url     : https://prove2.me/theorems/158c337b-efb4-58ce-914c-2888e34dcec7

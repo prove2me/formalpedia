@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_8b.Thm_GlobalTheory_UnramifiedCrys_isOpen_fixer
 -- name    : GlobalTheory.UnramifiedCrys.isOpen_fixer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:04:14.169667+00:00
 -- url     : https://prove2.me/theorems/e78bef18-6771-59c9-ae48-10440cf3b628

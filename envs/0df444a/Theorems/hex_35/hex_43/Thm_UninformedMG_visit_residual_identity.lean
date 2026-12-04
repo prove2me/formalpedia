@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_43.Thm_UninformedMG_visit_residual_identity
 -- name    : UninformedMG.visit_residual_identity
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:43:23.398361+00:00
 -- url     : https://prove2.me/theorems/354315b6-2d1b-4ca5-ad68-9c3c40b2cfa1

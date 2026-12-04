@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d5.Thm_Formalism_L2_DIV_BlockDat_lf_cutZ_isLattice
 -- name    : Formalism.L2.DIV.BlockDat.lf_cutZ_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:57:14.955306+00:00
 -- url     : https://prove2.me/theorems/1ed5738f-a238-51da-8730-4e3474a8c27c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c7.Thm_AvramDividend_Classical_avram_bridge20261122_dividend_right_proved_sources_for_original
 -- name    : AvramDividend.Classical.avram_bridge20261122_dividend_right_proved_sources_for_original
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:47:06.444716+00:00
 -- url     : https://prove2.me/theorems/afc71df3-a379-4790-a91b-eabcf004382b

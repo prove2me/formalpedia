@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_df.Thm_FiniteEnergyPlane_contDiffOn_two_halfDisk_of_isJHolomorphicOn
 -- name    : FiniteEnergyPlane.contDiffOn_two_halfDisk_of_isJHolomorphicOn
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T10:55:37.966442+00:00
 -- url     : https://prove2.me/theorems/d2df0aee-d070-554d-af80-e103eadbaf1b

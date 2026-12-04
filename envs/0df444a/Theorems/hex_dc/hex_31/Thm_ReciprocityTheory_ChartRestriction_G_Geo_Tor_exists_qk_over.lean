@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_31.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_exists_qk_over
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.exists_qk_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:56:14.867311+00:00
 -- url     : https://prove2.me/theorems/dc31f560-e8fb-5f91-91c8-891e8c2e0d5a

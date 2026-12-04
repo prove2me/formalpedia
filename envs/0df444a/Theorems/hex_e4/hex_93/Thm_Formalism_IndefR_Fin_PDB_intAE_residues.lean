@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_93.Thm_Formalism_IndefR_Fin_PDB_intAE_residues
 -- name    : Formalism.IndefR.Fin.PDB.intAE_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:08:34.608054+00:00
 -- url     : https://prove2.me/theorems/e4930a4f-ef71-598c-bb05-c2642e340387

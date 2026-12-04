@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_11.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_genE_mem
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.genE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:50:39.243041+00:00
 -- url     : https://prove2.me/theorems/e611af52-c788-4c94-b787-9ade3aa841e2

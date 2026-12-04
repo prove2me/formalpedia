@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_LocRingFrac_5b32989d7a92
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_LocRingFrac_5b32989d7a92
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:15.467934+00:00
 -- url     : https://prove2.me/theorems/7e1d23c6-57fa-5b66-b237-95a31e91f163

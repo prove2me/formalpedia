@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5d.Thm_GlobalTheory_T_harishChandraProductList_isCharacter_and_perm_invariant
 -- name    : GlobalTheory.T.harishChandraProductList_isCharacter_and_perm_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T12:57:58.630298+00:00
 -- url     : https://prove2.me/theorems/635db78b-edd2-5e5a-90bc-891b309edd20

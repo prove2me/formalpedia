@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_70.Thm_P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_homOfSection_app_f43ed8ff8b01
 -- name    : P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_homOfSection_app_f43ed8ff8b01
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T10:13:49.081438+00:00
 -- url     : https://prove2.me/theorems/0c70c05e-8ae2-53aa-9594-e1b06876e11f

@@ -7,14 +7,19 @@
 -- title:
 --   The MAX-XOROR Gap-Hardness Hypothesis on $\mathcal F$
 -- statement:
---   The hypothesis stated in the paper's section on the MAX-XOROR Gap-Hardness Hypothesis. It asserts the existence of rational constants $0\le n<y\le1$ with $n<0.977\,y$ and a polynomial-time computable function `red` on bit strings such that, for every CNF formula $\varphi$, the string `red`(encoding of $\varphi$) is the encoding of an instance $\Xi(\Phi)$ of the family $\mathcal F$, where $\Phi$ has $m>0$ clauses, each on three distinct variables, and:
+--   **Hypothesis 1 of the paper** (MAX-XOROR Gap-Hardness Hypothesis on $\mathcal F$). The family $\mathcal F$ consists of the gadget images $\Xi(\Phi)$: $\Phi$ is a MAX NAE-3SAT instance with $m>0$ clauses, each on three distinct variables, and each clause of $\Phi$ is replaced by the four MAX-XOROR clauses of the gadget, with arbitrary signs of the fresh literals, so that $|\Xi(\Phi)|=4m$.
 --
---   - if $\varphi$ is satisfiable, then $\mathrm{OPT}(\Xi(\Phi))\ge y\cdot 4m$;
---   - if $\varphi$ is unsatisfiable, then $\mathrm{OPT}(\Xi(\Phi))\le n\cdot 4m$.
+--   `GapHardness` asserts that there are rational constants $y,n$ and a function `red` on bit strings such that:
 --
---   Here $|\Xi(\Phi)|=4m$ and $\mathrm{OPT}$ is the maximum number of satisfied clauses. The condition $m>0$ excludes the trivial map to the empty instance.
+--   1. $0\le n<y\le 1$ and $n<0.977\,y$;
+--   2. `red` is polynomial-time computable (Mathlib's multi-stack Turing machine model);
+--   3. for every CNF formula $\varphi$, `red` maps the encoding of $\varphi$ to the encoding of an instance $\Xi(\Phi)\in\mathcal F$, and
+--      - if $\varphi$ is satisfiable, then $\mathrm{OPT}(\Xi(\Phi))\ge y\cdot 4m$;
+--      - if $\varphi$ is unsatisfiable, then $\mathrm{OPT}(\Xi(\Phi))\le n\cdot 4m$.
+--
+--   Here $\mathrm{OPT}$ is the maximum number of clauses satisfied by one assignment. Equivalently, `red` is a polynomial-time many-one reduction from SAT to the promise problem on $\mathcal F$ of distinguishing instances with $\mathrm{OPT}\ge y|\Xi|$ from instances with $\mathrm{OPT}\le n|\Xi|$. The condition $m>0$ excludes the map to the empty instance, which would satisfy both inequalities. The mission proves `GapHardness` $\to$ P = NP; it does not prove `GapHardness`.
 -- source:
---   the MAX-XOROR Gap-Hardness Hypothesis on F — https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex; repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
+--   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L308, Hypothesis 1 (MAX-XOROR Gap-Hardness Hypothesis on F); repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
 
 import Mathlib
 import Definitions.hex_94.hex_29.Def_PNP_ThmMain_Defs

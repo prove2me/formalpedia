@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_1a.hex_9a.Thm_Formalism_L2_Col_formGSD_rho
+-- name    : Formalism.L2.Col.formGSD_rho
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-03T10:02:30.702688+00:00
+-- url     : https://prove2.me/theorems/1a9ad741-1376-58d3-b1cc-0582c7df91d3
+-- title:
+--   Col: form GSD rho
+-- statement:
+--   The Col construction uses the form GSD rho property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/Columns/ColFormsLemmas.lean#L70-L71
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/Columns/ColFormsLemmas.lean#L70-L71
+
+import Mathlib
+import Definitions.hex_a0.hex_5e.Def_Formalism_LocalToGlobal_Columns_ColForms
+import Definitions.hex_5c.hex_f4.Def_Formalism_LocalToGlobal_Columns_GSetLemmas
+import Definitions.hex_10.hex_24.Def_Formalism_LocalToGlobal_Columns_DecoFin
+import Definitions.hex_b8.hex_35.Def_Formalism_LocalToGlobal_Columns_CoefColLemmas
+import Definitions.hex_e0.hex_ea.Def_Formalism_LocalToGlobal_Columns_DecorationStabilizerTrivialUnipotent
+import Definitions.hex_4a.hex_f4.Def_Formalism_LocalToGlobal_Columns_ColFormsLemmas
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Module
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV
+variable {X : Fields} {n : ℕ} {ST SG : Finset (HeightOneSpectrum (𝓞 X.E))}
+  (C : CoefPk X n (DecoSet X.E n ST SG)) (Λ : LevFam X.E X.K n SG)
+
+theorem Formalism.L2.Col.formGSD_rho (a : (formGSD C Λ).G) (x : C.V) :
+    (formGSD C Λ).ρ a x = ((Λ.chr a.2 : X.Kˣ) : X.K) • C.rho a.1 x := by sorry

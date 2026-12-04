@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_93.Thm_GlobalTheory_T_beta_equivariant_frobenius
 -- name    : GlobalTheory.T.beta_equivariant_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:04:18.392573+00:00
 -- url     : https://prove2.me/theorems/0f937a5e-d899-406c-a1e2-5da102867a8d

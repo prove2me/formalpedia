@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_0e.Thm_GlobalTheory_AbLaw_AllLaws_laws_of_h0_eq_one
 -- name    : GlobalTheory.AbLaw.AllLaws.laws_of_h0_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:10.000762+00:00
 -- url     : https://prove2.me/theorems/e00e25da-5421-5790-ac81-02f927dba20a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_59.Thm_Formalism_L2_SG_Pf_NormSteps_ColLatRepSPf_matE_repr
 -- name    : Formalism.L2.SG.Pf.NormSteps.ColLatRepSPf.matE_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:09.586273+00:00
 -- url     : https://prove2.me/theorems/c5598a7f-ce86-518b-b456-39a839e883bb

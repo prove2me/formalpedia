@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fa.Thm_Formalism_FourierDecayAlt_P_analytic_coordinates
 -- name    : Formalism.FourierDecayAlt.P.analytic_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:10:58.831155+00:00
 -- url     : https://prove2.me/theorems/49fa35f2-b2fd-5281-9ef6-1ff5b80a884a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c6.Thm_P2M_GroundTheory_Heights__Heights_FourB_CompactSupportStokes_stokes_chart_833b94531dfd
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_CompactSupportStokes_stokes_chart_833b94531dfd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T03:18:18.756364+00:00
 -- url     : https://prove2.me/theorems/d9c673a8-0657-5976-a7d8-e11b82309440

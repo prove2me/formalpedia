@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_69.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombExtendWord_full_7450b51e7274
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombExtendWord_full_7450b51e7274
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:02:21.146009+00:00
 -- url     : https://prove2.me/theorems/9669684e-3590-5baf-bd45-b5675a91ec5b

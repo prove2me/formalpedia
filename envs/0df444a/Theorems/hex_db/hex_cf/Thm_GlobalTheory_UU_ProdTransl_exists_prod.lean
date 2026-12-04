@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cf.Thm_GlobalTheory_UU_ProdTransl_exists_prod
 -- name    : GlobalTheory.UU.ProdTransl.exists_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:20.365828+00:00
 -- url     : https://prove2.me/theorems/dbcf6973-bfd8-5f44-9c00-6da6b6ac4b39

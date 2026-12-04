@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_26.hex_c9.Thm_GlobalTheory_MomPlace_norm_le_one_of_isIntegral_int
+-- name    : GlobalTheory.MomPlace.norm_le_one_of_isIntegral_int
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-03T11:08:49.039223+00:00
+-- url     : https://prove2.me/theorems/26c93ca0-6ca0-5e22-80c2-d7dc12643870
+-- title:
+--   Mom Place: norm le one of is Integral int
+-- statement:
+--   The Mom Place construction uses the norm le one of is Integral int property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/AlgebraicNumbersPadicPlacesFacts.lean#L7-L12
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/AlgebraicNumbersPadicPlacesFacts.lean#L7-L12
+
+import Mathlib
+import Definitions.hex_c1.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TranslateMomentsAll
+import Definitions.hex_f3.hex_43.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_AlgebraicNumbersPadicPlacesFacts
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.MainNotions Formalism.L2.DIV Formalism.L2.Col Formalism.L2.Ker Formalism.L2.Th1.H GlobalTheory.IndefiniteRowSideFullHecke.JetSumTable GlobalTheory.MomT
+open GlobalTheory GlobalTheory.MomPlace
+
+theorem GlobalTheory.MomPlace.norm_le_one_of_isIntegral_int {p : ℕ} [Fact p.Prime] {x : ℂ_[p]} (hx : IsIntegral ℤ x) :
+    ‖x‖ ≤ 1 := by sorry

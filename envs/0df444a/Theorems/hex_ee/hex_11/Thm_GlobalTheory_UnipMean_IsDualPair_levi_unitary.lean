@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_11.Thm_GlobalTheory_UnipMean_IsDualPair_levi_unitary
 -- name    : GlobalTheory.UnipMean.IsDualPair.levi_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:35:23.941457+00:00
 -- url     : https://prove2.me/theorems/ee11488a-ad93-582d-93c4-f191668d54df

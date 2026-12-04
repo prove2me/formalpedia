@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_eb.Thm_GlobalTheory_AmpleStabFinite_eq_pull_of_local
 -- name    : GlobalTheory.AmpleStabFinite.eq_pull_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:38.438011+00:00
 -- url     : https://prove2.me/theorems/46ebb856-f407-5b41-a96d-54355373f1cf

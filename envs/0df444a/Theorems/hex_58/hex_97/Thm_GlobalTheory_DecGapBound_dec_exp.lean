@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_97.Thm_GlobalTheory_DecGapBound_dec_exp
 -- name    : GlobalTheory.DecGapBound.dec_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:43:53.26713+00:00
 -- url     : https://prove2.me/theorems/58973b6e-df4a-5a3d-b685-a2c8885db76d

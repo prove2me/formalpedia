@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_41.Thm_SparseHistComm_k_subset_prob_bound
 -- name    : SparseHistComm.k_subset_prob_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T12:36:48.680736+00:00
 -- url     : https://prove2.me/theorems/314104e0-7a49-45d0-80be-09339be52cb7

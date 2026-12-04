@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7f.Thm_Formalism_FourierDecayAlt_P_JacquetIntegral_levelStartActual_of_normalForm
 -- name    : Formalism.FourierDecayAlt.P.JacquetIntegral.levelStartActual_of_normalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:49:51.885989+00:00
 -- url     : https://prove2.me/theorems/597f6cb8-2f50-5a68-907f-c23eb856138b

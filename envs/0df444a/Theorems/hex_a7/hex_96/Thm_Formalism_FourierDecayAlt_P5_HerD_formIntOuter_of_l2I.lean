@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_96.Thm_Formalism_FourierDecayAlt_P5_HerD_formIntOuter_of_l2I
 -- name    : Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T16:17:43.554092+00:00
 -- url     : https://prove2.me/theorems/a7961a9a-7f76-5958-9ace-4424e56ca62d

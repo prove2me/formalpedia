@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_10.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_relD4core
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.relD4core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:55:06.405978+00:00
 -- url     : https://prove2.me/theorems/aa1035ea-4efc-597d-85b8-aae113b40a7f

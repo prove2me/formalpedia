@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_32.Thm_PI_UnitaryGroupMassFormula_UJClassMass_tensor_localization
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.tensor_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T05:50:11.320075+00:00
 -- url     : https://prove2.me/theorems/8a32fa95-8acb-5542-94fa-ae99712b8d84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f6.Thm_EvenCycleTuran_EvenGirth_lemma_27
 -- name    : EvenCycleTuran.EvenGirth.lemma_27
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:26:15.86304+00:00
 -- url     : https://prove2.me/theorems/45f60f55-413f-4c0f-b48e-92d908ed21e4

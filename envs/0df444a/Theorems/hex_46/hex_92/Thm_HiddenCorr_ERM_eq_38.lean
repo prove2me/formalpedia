@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_92.Thm_HiddenCorr_ERM_eq_38
 -- name    : HiddenCorr.ERM.eq_38
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T02:36:30.212216+00:00
 -- url     : https://prove2.me/theorems/46926a9f-9a21-4de1-a31a-80ae6d374777

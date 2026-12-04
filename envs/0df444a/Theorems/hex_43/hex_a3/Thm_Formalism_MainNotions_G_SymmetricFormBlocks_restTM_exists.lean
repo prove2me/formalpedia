@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a3.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restTM_exists
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restTM_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:12:08.422167+00:00
 -- url     : https://prove2.me/theorems/43a3b87e-2ca9-57d4-8590-d92bb5856439

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0c.Thm_Formalism_FourierDecayAlt_P_head_top_of_parts
 -- name    : Formalism.FourierDecayAlt.P.head_top_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:09:08.336604+00:00
 -- url     : https://prove2.me/theorems/e50c95b7-3cfe-51ad-8b42-9c318fda7af9

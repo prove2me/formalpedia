@@ -21517,9 +21517,9 @@
 {"parent": "CSPSubsample.lemma_4_2", "child": "CSPSubsample_Instance", "via": ["statement"]}
 {"parent": "CSPSubsample.lemma_4_2", "child": "CSPSubsample_fPoly", "via": ["statement"]}
 {"parent": "CSPSubsample.lemma_4_2", "child": "CSPSubsample_probWR", "via": ["statement"]}
-{"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_Instance", "via": ["statement"]}
-{"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_fPoly", "via": ["statement"]}
-{"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_probWR", "via": ["statement"]}
+{"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_Instance", "via": ["solution", "statement"]}
+{"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_fPoly", "via": ["solution", "statement"]}
+{"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_probWR", "via": ["solution", "statement"]}
 {"parent": "CSPSubsample.lemma_5_1", "child": "CSPSubsample_Instance", "via": ["statement"]}
 {"parent": "CSPSubsample.lemma_5_1", "child": "CSPSubsample_valbal", "via": ["statement"]}
 {"parent": "CSPSubsample.lemma_5_3", "child": "CSPSubsample_Instance", "via": ["statement"]}
@@ -22066,14 +22066,14 @@
 {"parent": "CVPricing_Regret_Process", "child": "CVPricing_Regret_CVP", "via": ["statement"]}
 {"parent": "CVPricing_Regret_Process", "child": "CVPricing_Regret_Model", "via": ["statement"]}
 {"parent": "CVPricing_Regret_Process", "child": "KeskinZeevi_SufficientConditions_LeastSquares", "via": ["statement"]}
-{"parent": "CVStabilizer.exists_logical_basis", "child": "CVStabilizer_Weyl", "via": ["statement"]}
+{"parent": "CVStabilizer.exists_logical_basis", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.finrank_orthogonal", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.finrank_quotient", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.logical_pauli_structure", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.logical_weyl_relations", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.normalizer_eq_orthogonal", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.omega_span_eq_zero", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
-{"parent": "CVStabilizer.stabilizer_code_encodes", "child": "CVStabilizer_Weyl", "via": ["statement"]}
+{"parent": "CVStabilizer.stabilizer_code_encodes", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.stabilizer_valid", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.weyl_comm", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
 {"parent": "CVStabilizer.weyl_mul", "child": "CVStabilizer_Weyl", "via": ["solution", "statement"]}
@@ -24231,7 +24231,7 @@
 {"parent": "CatalanHashing.Dynamic.lemma_3_2", "child": "CatalanHashing_Dynamic_Static", "via": ["solution", "statement"]}
 {"parent": "CatalanHashing.Dynamic.lemma_3_3", "child": "CatalanHashing_Dynamic_Static", "via": ["solution", "statement"]}
 {"parent": "CatalanHashing.Dynamic.lemma_4_2", "child": "CatalanHashing_Dynamic_Static", "via": ["statement"]}
-{"parent": "CatalanHashing.Dynamic.lemma_6_3", "child": "CatalanHashing_Dynamic_Buddy", "via": ["statement"]}
+{"parent": "CatalanHashing.Dynamic.lemma_6_3", "child": "CatalanHashing_Dynamic_Buddy", "via": ["solution", "statement"]}
 {"parent": "CatalanHashing.Dynamic.lemma_A_1", "child": "CatalanHashing_Dynamic_Static", "via": ["statement"]}
 {"parent": "CatalanHashing.Dynamic.theorem_1_3", "child": "CatalanHashing_Dynamic_Static", "via": ["statement"]}
 {"parent": "CatalanHashing.Dynamic.theorem_1_4", "child": "CatalanHashing_Dynamic_Model", "via": ["statement"]}
@@ -70678,10 +70678,10 @@
 {"parent": "ClassGroup_GaloisAction", "child": "ClassGroup_ModP", "via": ["statement"]}
 {"parent": "ClassNumberFormula.class_number_formula", "child": "ClassNumberFormula.dedekindZeta_entire_factor", "via": ["solution"]}
 {"parent": "ClassNumberFormula.dedekindZeta_entire_factor", "child": "ArtinPrimitiveRoots.exists_differentiable_eq_sub_one_mul_dedekindZeta_and_norm_le_and_tsum_indicator_eq", "via": ["solution"]}
-{"parent": "ClassNumberFormula.dirichlet_class_number_formula_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.dirichlet_class_number_formula_neg", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
-{"parent": "ClassNumberFormula.dirichlet_class_number_formula_pos", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.dirichlet_class_number_formula_pos", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.dirichlet_class_number_formula_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.dirichlet_class_number_formula_neg", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.dirichlet_class_number_formula_pos", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.dirichlet_class_number_formula_pos", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "ClassNumberFormula.kronecker_character_ne_one", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "ClassNumberFormula.kronecker_is_dirichlet_character", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "ClassNumberFormula.pellEpsilon_fundamental_unit_or_square", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}

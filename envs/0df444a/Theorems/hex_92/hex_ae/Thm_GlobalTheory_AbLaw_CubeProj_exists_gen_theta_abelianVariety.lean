@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ae.Thm_GlobalTheory_AbLaw_CubeProj_exists_gen_theta_abelianVariety
 -- name    : GlobalTheory.AbLaw.CubeProj.exists_gen_theta_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:11:45.684922+00:00
 -- url     : https://prove2.me/theorems/92ae4f31-03cc-5601-a781-972b28ad9488

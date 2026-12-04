@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_58.Thm_AvramDividend_Classical_avram_p4_f4_nonzero_jump_source_reduction
 -- name    : AvramDividend.Classical.avram_p4_f4_nonzero_jump_source_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-05T23:44:20.249922+00:00
 -- url     : https://prove2.me/theorems/a158a82c-00ba-44b7-9dab-e8d261ecd5e1

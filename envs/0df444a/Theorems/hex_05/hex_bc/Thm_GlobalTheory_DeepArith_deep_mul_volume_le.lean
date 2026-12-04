@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_bc.Thm_GlobalTheory_DeepArith_deep_mul_volume_le
 -- name    : GlobalTheory.DeepArith.deep_mul_volume_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:48:44.43023+00:00
 -- url     : https://prove2.me/theorems/05bc5070-38a4-54dd-8482-de04a0d03c0a

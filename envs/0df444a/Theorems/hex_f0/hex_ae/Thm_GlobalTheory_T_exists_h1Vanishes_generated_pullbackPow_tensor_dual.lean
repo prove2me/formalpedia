@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ae.Thm_GlobalTheory_T_exists_h1Vanishes_generated_pullbackPow_tensor_dual
 -- name    : GlobalTheory.T.exists_h1Vanishes_generated_pullbackPow_tensor_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:44:31.638808+00:00
 -- url     : https://prove2.me/theorems/f0aeaa93-82d4-49df-bfd9-8b430489e02c

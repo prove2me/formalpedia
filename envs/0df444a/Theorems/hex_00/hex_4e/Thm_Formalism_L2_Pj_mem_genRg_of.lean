@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4e.Thm_Formalism_L2_Pj_mem_genRg_of
 -- name    : Formalism.L2.Pj.mem_genRg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:28:21.192461+00:00
 -- url     : https://prove2.me/theorems/004ef8f6-0382-5231-acc7-acd36676e28e

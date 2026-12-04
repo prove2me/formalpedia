@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0f.Thm_GlobalTheory_ParahoricLift_finSw_div_int
 -- name    : GlobalTheory.ParahoricLift.finSw_div_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:49.211721+00:00
 -- url     : https://prove2.me/theorems/330f3b65-7fd2-546a-b541-38efb75d39d2

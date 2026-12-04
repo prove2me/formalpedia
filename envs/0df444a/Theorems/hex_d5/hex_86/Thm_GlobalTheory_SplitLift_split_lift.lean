@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_86.Thm_GlobalTheory_SplitLift_split_lift
 -- name    : GlobalTheory.SplitLift.split_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:57:28.111381+00:00
 -- url     : https://prove2.me/theorems/d586a9b2-ffdb-5669-b798-19a2283f51a0

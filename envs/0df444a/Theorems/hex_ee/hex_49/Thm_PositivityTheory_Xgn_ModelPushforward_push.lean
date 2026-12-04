@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_49.Thm_PositivityTheory_Xgn_ModelPushforward_push
 -- name    : PositivityTheory.Xgn.ModelPushforward.push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:36:49.843536+00:00
 -- url     : https://prove2.me/theorems/ee49bf3d-21e6-53d2-99f2-f22c6451ff90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3a.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_evaluation_bordered_minor_first
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.evaluation_bordered_minor_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:32.66914+00:00
 -- url     : https://prove2.me/theorems/973a8a48-b679-594d-a946-13a050dc28ed

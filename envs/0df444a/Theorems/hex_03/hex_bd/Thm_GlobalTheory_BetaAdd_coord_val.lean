@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bd.Thm_GlobalTheory_BetaAdd_coord_val
 -- name    : GlobalTheory.BetaAdd.coord_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:06:52.451648+00:00
 -- url     : https://prove2.me/theorems/03bd95de-9aff-55cf-96f0-60ff6a4768d8

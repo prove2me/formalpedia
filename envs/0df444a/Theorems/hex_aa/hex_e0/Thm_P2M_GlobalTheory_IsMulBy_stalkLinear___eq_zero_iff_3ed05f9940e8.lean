@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e0.Thm_P2M_GlobalTheory_IsMulBy_stalkLinear___eq_zero_iff_3ed05f9940e8
 -- name    : P2M_GlobalTheory_IsMulBy_stalkLinear___eq_zero_iff_3ed05f9940e8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:15:41.419215+00:00
 -- url     : https://prove2.me/theorems/aae03bf7-c05e-571c-a96d-32dd52218b8a

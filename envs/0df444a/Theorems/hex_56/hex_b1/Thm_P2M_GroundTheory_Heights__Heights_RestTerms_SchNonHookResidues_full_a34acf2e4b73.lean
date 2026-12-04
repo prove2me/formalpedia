@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchNonHookResidues_full_a34acf2e4b73
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchNonHookResidues_full_a34acf2e4b73
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:13:42.158576+00:00
 -- url     : https://prove2.me/theorems/56b1b675-a22c-4ac1-b412-af95e14e9859

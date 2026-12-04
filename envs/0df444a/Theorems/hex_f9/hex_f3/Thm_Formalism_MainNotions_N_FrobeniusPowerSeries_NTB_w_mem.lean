@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f3.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_NTB_w_mem
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.w_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:25:20.544631+00:00
 -- url     : https://prove2.me/theorems/f9f3d870-0b07-5eb5-91b8-04f795fd2f14

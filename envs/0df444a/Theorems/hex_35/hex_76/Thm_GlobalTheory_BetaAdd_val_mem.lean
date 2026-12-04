@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_76.Thm_GlobalTheory_BetaAdd_val_mem
 -- name    : GlobalTheory.BetaAdd.val_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:14:14.334371+00:00
 -- url     : https://prove2.me/theorems/3576f6c8-81b4-5f27-bedf-9721654a89b1

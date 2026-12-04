@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_de.Thm_BaseChangeColon_BC_NN_nzd
 -- name    : BaseChangeColon.BC.NN_nzd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:41:42.42718+00:00
 -- url     : https://prove2.me/theorems/82de0fb3-1fb6-52ba-8480-4f25384dc230

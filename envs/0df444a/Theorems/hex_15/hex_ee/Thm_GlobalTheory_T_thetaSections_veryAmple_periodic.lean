@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ee.Thm_GlobalTheory_T_thetaSections_veryAmple_periodic
 -- name    : GlobalTheory.T.thetaSections_veryAmple_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:03:16.970993+00:00
 -- url     : https://prove2.me/theorems/15ee5172-c531-572f-9530-8d3a5f178673

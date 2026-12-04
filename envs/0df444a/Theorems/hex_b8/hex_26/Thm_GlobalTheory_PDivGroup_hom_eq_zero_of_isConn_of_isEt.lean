@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_b8.hex_26.Thm_GlobalTheory_PDivGroup_hom_eq_zero_of_isConn_of_isEt
+-- name    : GlobalTheory.PDivGroup.hom_eq_zero_of_isConn_of_isEt
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-03T20:27:42.500411+00:00
+-- url     : https://prove2.me/theorems/b826403c-2802-5a9b-980d-5f6882fdeeb0
+-- title:
+--   PDiv Group: hom eq zero of is Conn of is Et
+-- statement:
+--   The PDiv Group construction uses the hom eq zero of is Conn of is Et property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HomEqZeroOfIsConnOfIsEt.lean#L74-L78
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HomEqZeroOfIsConnOfIsEt.lean#L74-L78
+
+import Mathlib
+import Definitions.hex_d8.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigExtMapRelFrobCompRigOfOmega
+import Definitions.hex_d9.hex_7a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_WittOnFalse
+import Definitions.hex_29.hex_55.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPowCharEqOfIsReducedFinite
+import Definitions.hex_62.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomEqZeroOfIsConnOfIsEt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory TensorProduct Coalgebra Bialgebra GlobalTheory GlobalTheory.PDiv GlobalTheory.PDivGroup
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory
+
+theorem GlobalTheory.PDivGroup.hom_eq_zero_of_isConn_of_isEt :
+    ∀ (p : ℕ) [Fact p.Prime] (k : Type) [Field k] [CharP k p] [PerfectRing k p]
+      (G H : PDivGroup p k), G.IsConn → H.IsEt → (∀ f : G ⟶ H, f = 0) ∧ ∀ f : H ⟶ G, f = 0 := by sorry

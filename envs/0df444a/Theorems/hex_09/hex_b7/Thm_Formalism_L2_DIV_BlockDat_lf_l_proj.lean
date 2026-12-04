@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b7.Thm_Formalism_L2_DIV_BlockDat_lf_l_proj
 -- name    : Formalism.L2.DIV.BlockDat.lf_l_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:30.995161+00:00
 -- url     : https://prove2.me/theorems/09b7fa24-6f21-59a3-aaaf-98a528556cd7

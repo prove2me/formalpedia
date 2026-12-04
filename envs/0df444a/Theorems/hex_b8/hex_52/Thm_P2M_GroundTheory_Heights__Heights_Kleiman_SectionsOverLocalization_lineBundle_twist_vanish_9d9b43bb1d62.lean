@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_52.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_lineBundle_twist_vanish_9d9b43bb1d62
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_lineBundle_twist_vanish_9d9b43bb1d62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:36:24.882715+00:00
 -- url     : https://prove2.me/theorems/b852441e-23f2-553d-9423-b56acd4a628a

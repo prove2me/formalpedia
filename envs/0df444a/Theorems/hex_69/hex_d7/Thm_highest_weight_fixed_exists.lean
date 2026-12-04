@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d7.Thm_highest_weight_fixed_exists
 -- name    : highest_weight_fixed_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:22:56.327008+00:00
 -- url     : https://prove2.me/theorems/69d78623-fbd1-589e-b215-e1a34f70c833

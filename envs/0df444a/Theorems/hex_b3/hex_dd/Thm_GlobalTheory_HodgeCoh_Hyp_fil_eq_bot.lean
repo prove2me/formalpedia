@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_dd.Thm_GlobalTheory_HodgeCoh_Hyp_fil_eq_bot
 -- name    : GlobalTheory.HodgeCoh.Hyp.fil_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:31:33.645307+00:00
 -- url     : https://prove2.me/theorems/b3ddee5b-e7c6-5bf3-b06c-1f25b4a253bf

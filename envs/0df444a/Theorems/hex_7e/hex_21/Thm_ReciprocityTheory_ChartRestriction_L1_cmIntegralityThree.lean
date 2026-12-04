@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_21.Thm_ReciprocityTheory_ChartRestriction_L1_cmIntegralityThree
 -- name    : ReciprocityTheory.ChartRestriction.L1.cmIntegralityThree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:38:37.22387+00:00
 -- url     : https://prove2.me/theorems/7e2120ce-1f6e-525f-aa57-53914baa7250

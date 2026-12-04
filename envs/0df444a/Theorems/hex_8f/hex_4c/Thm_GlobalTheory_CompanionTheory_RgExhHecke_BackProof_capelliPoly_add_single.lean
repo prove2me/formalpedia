@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4c.Thm_GlobalTheory_CompanionTheory_RgExhHecke_BackProof_capelliPoly_add_single
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.BackProof.capelliPoly_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:31.395337+00:00
 -- url     : https://prove2.me/theorems/8f4c1648-2fa5-5145-a3f1-9c783064a52c

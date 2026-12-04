@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b5.Thm_GlobalTheory_cubeComplex_grCube_exactAt_of_finite
 -- name    : GlobalTheory.cubeComplex_grCube_exactAt_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T00:25:38.224975+00:00
 -- url     : https://prove2.me/theorems/3eb5d808-ed27-49e3-8092-8ad0148ed912

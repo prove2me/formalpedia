@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_5b.Thm_MultitaskContracts_corollary_10
 -- name    : MultitaskContracts.corollary_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T22:32:46.120061+00:00
 -- url     : https://prove2.me/theorems/6c5bb6e9-8693-455d-8ee7-6034496f1848

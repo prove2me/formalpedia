@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4d.Thm_GroundTheory_Global_finiteAdeleMeasure_idealFiniteAdeles
 -- name    : GroundTheory.Global.finiteAdeleMeasure_idealFiniteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:00:02.000232+00:00
 -- url     : https://prove2.me/theorems/db4d3209-15fe-52b7-ab6f-de4dd5149560

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ba.Thm_GlobalTheory_DepthStages_exists_stage
 -- name    : GlobalTheory.DepthStages.exists_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:58:46.53813+00:00
 -- url     : https://prove2.me/theorems/2eba61bd-3f1e-5669-97ac-371de4a869f2

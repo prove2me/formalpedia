@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ba.Thm_Formalism_L2_SG_Pf_BBTie_bt_lead_tri
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_lead_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:52.909177+00:00
 -- url     : https://prove2.me/theorems/23ba12e2-9f52-564c-9a2d-934cf3b249ee

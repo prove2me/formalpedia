@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c3.Thm_GlobalTheory_CompanionTheory_Ar_PB_proportional_on_uniformised
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.proportional_on_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:02:03.75198+00:00
 -- url     : https://prove2.me/theorems/bbc3a510-a372-4ccf-9365-d4fdf5bcf3f7

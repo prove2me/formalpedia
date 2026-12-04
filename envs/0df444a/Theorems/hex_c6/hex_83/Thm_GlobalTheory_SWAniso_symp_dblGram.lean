@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_83.Thm_GlobalTheory_SWAniso_symp_dblGram
 -- name    : GlobalTheory.SWAniso.symp_dblGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:15:15.03778+00:00
 -- url     : https://prove2.me/theorems/c68393c2-20fd-5a87-a6f2-7c3743448329

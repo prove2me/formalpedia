@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_48.Thm_GlobalTheory_MemLoc_GaussCore_norm_eq_zpow
 -- name    : GlobalTheory.MemLoc.GaussCore.norm_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:29:52.145633+00:00
 -- url     : https://prove2.me/theorems/00488c16-4d35-5f97-9cb4-e9190a68f098

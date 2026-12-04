@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_96.Thm_L0BnB_Relax_VPRinf_le_VB
 -- name    : L0BnB.Relax.VPRinf_le_VB
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:51:40.771609+00:00
 -- url     : https://prove2.me/theorems/d1964f1e-b179-4ffc-b698-05c72db0707f

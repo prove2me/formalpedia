@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_94.Thm_GlobalTheory_T_gaussianKernel_integrableOn_thin_slab
 -- name    : GlobalTheory.T.gaussianKernel_integrableOn_thin_slab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:08:54.263419+00:00
 -- url     : https://prove2.me/theorems/e9944eb2-66a6-5bfa-bca6-14cd704b3622

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_39.Thm_Formalism_L2_SG_Pf_BBTie_localization_sup_of_le
 -- name    : Formalism.L2.SG.Pf.BBTie.localization_sup_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:03.941807+00:00
 -- url     : https://prove2.me/theorems/ff394b5a-80f3-5ad1-a57d-a22e57caa7b4

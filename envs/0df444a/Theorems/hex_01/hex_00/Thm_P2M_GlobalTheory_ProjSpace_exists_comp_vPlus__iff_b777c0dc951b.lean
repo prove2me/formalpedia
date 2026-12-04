@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_00.Thm_P2M_GlobalTheory_ProjSpace_exists_comp_vPlus__iff_b777c0dc951b
 -- name    : P2M_GlobalTheory_ProjSpace_exists_comp_vPlus__iff_b777c0dc951b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:18.582798+00:00
 -- url     : https://prove2.me/theorems/01006285-5f5b-5679-993f-6929d1d684d0

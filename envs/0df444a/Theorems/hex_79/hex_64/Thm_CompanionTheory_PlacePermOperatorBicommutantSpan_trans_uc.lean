@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_64.Thm_CompanionTheory_PlacePermOperatorBicommutantSpan_trans_uc
 -- name    : CompanionTheory.PlacePermOperatorBicommutantSpan.trans_uc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:31:25.30445+00:00
 -- url     : https://prove2.me/theorems/7964dddb-8024-5ce4-97a8-0ee108447b07

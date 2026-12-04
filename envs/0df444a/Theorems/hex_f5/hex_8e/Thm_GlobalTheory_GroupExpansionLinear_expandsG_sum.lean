@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8e.Thm_GlobalTheory_GroupExpansionLinear_expandsG_sum
 -- name    : GlobalTheory.GroupExpansionLinear.expandsG_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:15:14.495737+00:00
 -- url     : https://prove2.me/theorems/f58e4903-749a-50cc-aab7-8568c7b83ee2

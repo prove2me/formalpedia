@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e4.Thm_GlobalTheory_ThetaUnit_isPullTerm_iff
 -- name    : GlobalTheory.ThetaUnit.isPullTerm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:15:57.322533+00:00
 -- url     : https://prove2.me/theorems/3fe41015-9271-5228-bf29-bde7a7c18457

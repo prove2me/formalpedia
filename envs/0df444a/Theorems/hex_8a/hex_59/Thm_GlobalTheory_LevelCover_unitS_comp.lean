@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_59.Thm_GlobalTheory_LevelCover_unitS_comp
 -- name    : GlobalTheory.LevelCover.unitS_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:47.22959+00:00
 -- url     : https://prove2.me/theorems/8a591632-4e37-5a1b-996f-6e3dca7978ec

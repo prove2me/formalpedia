@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_18.Thm_Formalism_FourierDecayAlt_P_determinant_identity_all_levels
 -- name    : Formalism.FourierDecayAlt.P.determinant_identity_all_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:04:00.270921+00:00
 -- url     : https://prove2.me/theorems/a318a8d9-2249-5537-9ae3-96baed853e0f

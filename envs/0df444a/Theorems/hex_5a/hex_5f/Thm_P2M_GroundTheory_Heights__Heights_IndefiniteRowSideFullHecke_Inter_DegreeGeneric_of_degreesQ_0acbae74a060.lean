@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5f.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_DegreeGeneric_of_degreesQ_0acbae74a060
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_DegreeGeneric_of_degreesQ_0acbae74a060
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T02:22:17.376193+00:00
 -- url     : https://prove2.me/theorems/5a5fc0ce-18eb-56ca-9215-ec60edcd589e

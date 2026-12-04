@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_98.Thm_ThreshRankBIS_lemma_11
 -- name    : ThreshRankBIS.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:06:25.295813+00:00
 -- url     : https://prove2.me/theorems/0098b7c5-ecc2-4882-b60c-0138f5ac6925

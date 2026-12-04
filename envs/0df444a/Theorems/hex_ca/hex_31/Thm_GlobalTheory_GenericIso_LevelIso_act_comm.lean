@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_31.Thm_GlobalTheory_GenericIso_LevelIso_act_comm
 -- name    : GlobalTheory.GenericIso.LevelIso.act_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:13:42.171635+00:00
 -- url     : https://prove2.me/theorems/ca314eb5-e41d-57d3-8ead-40e164b4d658

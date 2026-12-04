@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b6.Thm_GlobalTheory_ConstTermSmooth_constTerm_mem_Sm
 -- name    : GlobalTheory.ConstTermSmooth.constTerm_mem_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:03:16.159146+00:00
 -- url     : https://prove2.me/theorems/a8b64922-aef5-54bd-915a-25a143ecc0fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FC_dens_w
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FC.dens_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:02:47.66566+00:00
 -- url     : https://prove2.me/theorems/26c9c498-a174-547b-b8b4-2b72b8303e38

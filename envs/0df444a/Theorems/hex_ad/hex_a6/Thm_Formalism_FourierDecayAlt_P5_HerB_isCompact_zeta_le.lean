@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a6.Thm_Formalism_FourierDecayAlt_P5_HerB_isCompact_zeta_le
 -- name    : Formalism.FourierDecayAlt.P5.HerB.isCompact_zeta_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T13:09:11.257487+00:00
 -- url     : https://prove2.me/theorems/ada6ebb3-01b2-4873-80ea-e208ca1eee7c

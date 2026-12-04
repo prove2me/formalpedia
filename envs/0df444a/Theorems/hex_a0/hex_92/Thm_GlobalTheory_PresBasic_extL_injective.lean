@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_92.Thm_GlobalTheory_PresBasic_extL_injective
 -- name    : GlobalTheory.PresBasic.extL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:26:19.888899+00:00
 -- url     : https://prove2.me/theorems/a09278cc-7087-5205-9d3f-8986ea144d0f

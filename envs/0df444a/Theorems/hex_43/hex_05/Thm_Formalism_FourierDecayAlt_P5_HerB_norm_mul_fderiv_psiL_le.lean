@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_05.Thm_Formalism_FourierDecayAlt_P5_HerB_norm_mul_fderiv_psiL_le
 -- name    : Formalism.FourierDecayAlt.P5.HerB.norm_mul_fderiv_psiL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:01:52.805671+00:00
 -- url     : https://prove2.me/theorems/43052452-4112-55ac-b667-cc258c7f6636

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_26.Thm_GlobalTheory_KerRangeCount_gaussBin_zero_right
 -- name    : GlobalTheory.KerRangeCount.gaussBin_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:24:54.58008+00:00
 -- url     : https://prove2.me/theorems/9e2616d0-f9fa-5441-9a62-9d387ae87e67

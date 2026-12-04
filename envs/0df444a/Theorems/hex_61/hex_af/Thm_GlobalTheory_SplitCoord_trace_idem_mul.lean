@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_af.Thm_GlobalTheory_SplitCoord_trace_idem_mul
 -- name    : GlobalTheory.SplitCoord.trace_idem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:58.954635+00:00
 -- url     : https://prove2.me/theorems/61af4741-d9c8-5178-89cb-7f4b10100716

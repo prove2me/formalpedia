@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5d.Thm_GlobalTheory_T_block_extension_arith_var
 -- name    : GlobalTheory.T.block_extension_arith_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:02:57.972291+00:00
 -- url     : https://prove2.me/theorems/705dceee-966b-59e4-adb5-920b6d1bddca

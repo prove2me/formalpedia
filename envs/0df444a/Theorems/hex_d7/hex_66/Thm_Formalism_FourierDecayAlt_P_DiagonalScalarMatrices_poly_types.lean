@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_66.Thm_Formalism_FourierDecayAlt_P_DiagonalScalarMatrices_poly_types
 -- name    : Formalism.FourierDecayAlt.P.DiagonalScalarMatrices.poly_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:12.982961+00:00
 -- url     : https://prove2.me/theorems/d766c1a6-3e1f-5a9b-bb65-6d37b5c19a7e

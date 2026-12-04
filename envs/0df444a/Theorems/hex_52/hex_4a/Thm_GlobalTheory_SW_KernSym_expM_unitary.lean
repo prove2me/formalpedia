@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_4a.Thm_GlobalTheory_SW_KernSym_expM_unitary
 -- name    : GlobalTheory.SW.KernSym.expM_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:45:20.437453+00:00
 -- url     : https://prove2.me/theorems/524a7a4d-0c9c-5a49-883e-9ae347fbf465

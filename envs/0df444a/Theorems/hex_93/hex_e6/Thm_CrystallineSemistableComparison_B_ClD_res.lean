@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e6.Thm_CrystallineSemistableComparison_B_ClD_res
 -- name    : CrystallineSemistableComparison.B.ClD.res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:12:06.357418+00:00
 -- url     : https://prove2.me/theorems/93e63c89-ffb9-56c8-afcd-3bf1ca5338c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9c.Thm_GlobalTheory_Ex_ThetaDescent_exists_retract
 -- name    : GlobalTheory.Ex.ThetaDescent.exists_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:15:08.274766+00:00
 -- url     : https://prove2.me/theorems/5d9c0a5a-7ecd-5b81-b30b-eca13efe0e93

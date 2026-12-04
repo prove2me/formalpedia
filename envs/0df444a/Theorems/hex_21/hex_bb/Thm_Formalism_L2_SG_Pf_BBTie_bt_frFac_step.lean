@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_bb.Thm_Formalism_L2_SG_Pf_BBTie_bt_frFac_step
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_frFac_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:15.55827+00:00
 -- url     : https://prove2.me/theorems/21bb96b8-7b9e-54be-89aa-4b9048de9d38

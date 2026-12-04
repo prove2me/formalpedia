@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bc.Thm_P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_FM_cont__0_55f500e1d2be
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_FM_cont__0_55f500e1d2be
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:14:26.188438+00:00
 -- url     : https://prove2.me/theorems/5bbca892-d5ce-4839-9f58-0ae134c6c0a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d9.Thm_CrystallineSemistableComparison_E_Main_primAlg
 -- name    : CrystallineSemistableComparison.E.Main.primAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:24.047054+00:00
 -- url     : https://prove2.me/theorems/a9d9c516-43ba-52b5-b7af-555670af20c7

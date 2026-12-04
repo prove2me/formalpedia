@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_7d.Thm_GlobalTheory_SW_KernSym_kern_swap
 -- name    : GlobalTheory.SW.KernSym.kern_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:45:19.307264+00:00
 -- url     : https://prove2.me/theorems/867d5421-3918-58d0-a3fd-1923752367d4

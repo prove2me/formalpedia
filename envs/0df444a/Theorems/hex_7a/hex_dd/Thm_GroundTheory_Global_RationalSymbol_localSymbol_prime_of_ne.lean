@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_dd.Thm_GroundTheory_Global_RationalSymbol_localSymbol_prime_of_ne
 -- name    : GroundTheory.Global.RationalSymbol.localSymbol_prime_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:38:47.162043+00:00
 -- url     : https://prove2.me/theorems/7add6676-15ad-5370-8648-61f455cdfbfa

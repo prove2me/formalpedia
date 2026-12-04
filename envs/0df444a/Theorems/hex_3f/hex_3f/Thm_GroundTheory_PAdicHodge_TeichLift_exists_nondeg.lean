@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3f.Thm_GroundTheory_PAdicHodge_TeichLift_exists_nondeg
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:21.951144+00:00
 -- url     : https://prove2.me/theorems/3f3ffff8-1bf2-51f8-9934-cf7b53e550fb

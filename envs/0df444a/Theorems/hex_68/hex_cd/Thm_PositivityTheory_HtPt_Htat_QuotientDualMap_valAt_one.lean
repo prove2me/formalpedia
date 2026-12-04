@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cd.Thm_PositivityTheory_HtPt_Htat_QuotientDualMap_valAt_one
 -- name    : PositivityTheory.HtPt.Htat.QuotientDualMap.valAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:47:41.787697+00:00
 -- url     : https://prove2.me/theorems/68cd5c2f-99f1-5c61-8686-ed91369d46c4

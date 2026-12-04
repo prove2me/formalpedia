@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_91.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_PtsSumMeasurable_11ff66aefc7f
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_PtsSumMeasurable_11ff66aefc7f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:45.851104+00:00
 -- url     : https://prove2.me/theorems/9491e78e-db4e-52a3-91c4-39e5558eb0b1

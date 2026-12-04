@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e9.Thm_GlobalTheory_T_flag_gap_holomorphic_pullback_second
 -- name    : GlobalTheory.T.flag_gap_holomorphic_pullback_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:22:15.776147+00:00
 -- url     : https://prove2.me/theorems/97e923f5-fde9-57a4-b351-86d7b7d2aa6d

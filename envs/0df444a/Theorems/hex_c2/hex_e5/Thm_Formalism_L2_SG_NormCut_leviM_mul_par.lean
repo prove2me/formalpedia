@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e5.Thm_Formalism_L2_SG_NormCut_leviM_mul_par
 -- name    : Formalism.L2.SG.NormCut.leviM_mul_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:26.651002+00:00
 -- url     : https://prove2.me/theorems/c2e54193-e431-5604-9fb2-424881140322

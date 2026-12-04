@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_95.Thm_SSNonExt_display_2
 -- name    : SSNonExt.display_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:00:40.190241+00:00
 -- url     : https://prove2.me/theorems/b995d518-6046-405a-b522-14ed82e226ea

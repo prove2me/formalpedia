@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f8.Thm_GlobalTheory_ParahoricLift_exists_isIdemAt
 -- name    : GlobalTheory.ParahoricLift.exists_isIdemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:55:17.23551+00:00
 -- url     : https://prove2.me/theorems/baf84f98-aa13-551a-a31d-ac0a2063b31f

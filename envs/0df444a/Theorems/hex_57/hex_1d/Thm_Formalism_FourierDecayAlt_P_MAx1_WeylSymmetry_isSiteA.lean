@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1d.Thm_Formalism_FourierDecayAlt_P_MAx1_WeylSymmetry_isSiteA
 -- name    : Formalism.FourierDecayAlt.P.MAx1.WeylSymmetry.isSiteA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:55:00.941983+00:00
 -- url     : https://prove2.me/theorems/571d2dc6-38f6-5566-8d12-b7624181d6a9

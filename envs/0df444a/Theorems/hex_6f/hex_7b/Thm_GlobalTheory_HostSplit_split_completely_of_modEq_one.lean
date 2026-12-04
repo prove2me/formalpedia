@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7b.Thm_GlobalTheory_HostSplit_split_completely_of_modEq_one
 -- name    : GlobalTheory.HostSplit.split_completely_of_modEq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:15:27.521153+00:00
 -- url     : https://prove2.me/theorems/6f7b2d59-4de3-591d-9547-e18fd6624845

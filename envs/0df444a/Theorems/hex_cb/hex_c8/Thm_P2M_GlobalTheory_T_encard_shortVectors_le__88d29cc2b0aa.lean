@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c8.Thm_P2M_GlobalTheory_T_encard_shortVectors_le__88d29cc2b0aa
 -- name    : P2M_GlobalTheory_T_encard_shortVectors_le__88d29cc2b0aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:55:51.115891+00:00
 -- url     : https://prove2.me/theorems/cbc84427-edc4-40a4-95cc-92a21b6d698a

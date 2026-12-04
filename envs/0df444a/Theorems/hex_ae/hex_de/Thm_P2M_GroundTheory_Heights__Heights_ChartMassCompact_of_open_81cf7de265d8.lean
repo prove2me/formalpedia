@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_de.Thm_P2M_GroundTheory_Heights__Heights_ChartMassCompact_of_open_81cf7de265d8
 -- name    : P2M_GroundTheory_Heights__Heights_ChartMassCompact_of_open_81cf7de265d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:41:53.611491+00:00
 -- url     : https://prove2.me/theorems/aedebc18-5096-500c-a266-9148c19f5605

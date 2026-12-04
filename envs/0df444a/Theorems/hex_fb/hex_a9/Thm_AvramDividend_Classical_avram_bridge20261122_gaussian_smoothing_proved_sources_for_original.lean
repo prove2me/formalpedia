@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a9.Thm_AvramDividend_Classical_avram_bridge20261122_gaussian_smoothing_proved_sources_for_original
 -- name    : AvramDividend.Classical.avram_bridge20261122_gaussian_smoothing_proved_sources_for_original
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:48:56.134802+00:00
 -- url     : https://prove2.me/theorems/fba9a934-983d-4652-bd66-94e8e0c699eb

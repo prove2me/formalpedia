@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_bc.Thm_GlobalTheory_MatchParts_match_parts
 -- name    : GlobalTheory.MatchParts.match_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T18:22:09.842447+00:00
 -- url     : https://prove2.me/theorems/46bcf442-a897-4420-9eae-7126d1703026

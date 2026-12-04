@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_af.Thm_GlobalTheory_MemLoc_FundOnto_iter
 -- name    : GlobalTheory.MemLoc.FundOnto.iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:19.584014+00:00
 -- url     : https://prove2.me/theorems/72afb72b-9750-5430-8e32-c7ad312966ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c0.Thm_GlobalTheory_LatDual_lamHat_selfDual_and_module
 -- name    : GlobalTheory.LatDual.lamHat_selfDual_and_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:47:04.953629+00:00
 -- url     : https://prove2.me/theorems/edc07fd0-22d7-52c5-8645-0c042dd35717

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_96.Thm_GlobalTheory_UCls_Model_component_hyp
 -- name    : GlobalTheory.UCls.Model.component_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:29:40.56599+00:00
 -- url     : https://prove2.me/theorems/1496d121-0f4d-485b-bb11-a5396e4da59d

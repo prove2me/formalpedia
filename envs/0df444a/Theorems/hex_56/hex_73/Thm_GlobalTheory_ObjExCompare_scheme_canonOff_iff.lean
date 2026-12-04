@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_73.Thm_GlobalTheory_ObjExCompare_scheme_canonOff_iff
 -- name    : GlobalTheory.ObjExCompare.scheme_canonOff_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:57.623643+00:00
 -- url     : https://prove2.me/theorems/5673531c-b494-5d15-afc0-d4517b16256b

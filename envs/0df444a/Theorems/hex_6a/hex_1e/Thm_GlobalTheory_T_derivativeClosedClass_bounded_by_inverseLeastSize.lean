@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1e.Thm_GlobalTheory_T_derivativeClosedClass_bounded_by_inverseLeastSize
 -- name    : GlobalTheory.T.derivativeClosedClass_bounded_by_inverseLeastSize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:05:04.783261+00:00
 -- url     : https://prove2.me/theorems/6a1e62c9-8559-53b6-83c1-6044db814592

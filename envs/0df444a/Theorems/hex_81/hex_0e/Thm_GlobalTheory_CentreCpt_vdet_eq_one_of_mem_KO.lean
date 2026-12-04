@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0e.Thm_GlobalTheory_CentreCpt_vdet_eq_one_of_mem_KO
 -- name    : GlobalTheory.CentreCpt.vdet_eq_one_of_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:45:47.904395+00:00
 -- url     : https://prove2.me/theorems/810ee096-fdf8-5627-bb93-3a9e220ddf99

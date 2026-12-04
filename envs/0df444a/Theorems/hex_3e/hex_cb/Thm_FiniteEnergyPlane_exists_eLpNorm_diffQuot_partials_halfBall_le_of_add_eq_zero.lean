@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cb.Thm_FiniteEnergyPlane_exists_eLpNorm_diffQuot_partials_halfBall_le_of_add_eq_zero
 -- name    : FiniteEnergyPlane.exists_eLpNorm_diffQuot_partials_halfBall_le_of_add_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T17:42:09.567895+00:00
 -- url     : https://prove2.me/theorems/3ecb56d9-f251-5043-b378-66662ad4ade6

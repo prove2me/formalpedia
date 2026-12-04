@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_29.Thm_GlobalTheory_CubBox_box_unique
 -- name    : GlobalTheory.CubBox.box_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:40.460317+00:00
 -- url     : https://prove2.me/theorems/f529da3f-e27c-516c-9724-aae7fd12a17d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b1.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_integralityFromMetric_of_orthBasisLat
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.integralityFromMetric_of_orthBasisLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:57:44.915765+00:00
 -- url     : https://prove2.me/theorems/75b1e148-1c14-531b-8e91-e5d106adb1cc

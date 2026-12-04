@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_b0.hex_e0.Thm_PI_SchurPlaces_hJ_add_r
+-- name    : PI.SchurPlaces.hJ_add_r
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-03T15:46:06.778865+00:00
+-- url     : https://prove2.me/theorems/b0e09242-bb98-5506-ba29-57eea7433e36
+-- title:
+--   Schur Places: h J add r
+-- statement:
+--   The Schur Places construction uses the h J add r property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/SpanAtMono.lean#L48-L50
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/SpanAtMono.lean#L48-L50
+
+import Mathlib
+import Definitions.hex_a9.hex_cb.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_SchurCoreA
+import Definitions.hex_74.hex_1b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHDef
+import Definitions.hex_17.hex_b8.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_SpanAtMono
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical InnerProductSpace
+open MeasureTheory NumberField Matrix Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.L2.SG.HidaSetting Formalism.L2.SG.PoincareInHH.PoincareSetting
+  Formalism.L2.SG.TermOp Formalism.L2.SG.Full
+open PI PI.SchurPlaces
+open Formalism.L2.SG.KappaOffDiagonal
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+
+theorem PI.SchurPlaces.hJ_add_r {n : ℕ} (ε : Fin n → Bool) (a y z : Fin n → ℂ) : hJ ε a (y + z) = hJ ε a y + hJ ε a z := by sorry

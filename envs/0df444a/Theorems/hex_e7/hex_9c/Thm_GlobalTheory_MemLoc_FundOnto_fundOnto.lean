@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9c.Thm_GlobalTheory_MemLoc_FundOnto_fundOnto
 -- name    : GlobalTheory.MemLoc.FundOnto.fundOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:27:39.962184+00:00
 -- url     : https://prove2.me/theorems/e79c72be-3d56-5fbc-bebc-0d8fa73f875d

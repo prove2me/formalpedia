@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_70.Thm_GlobalTheory_UU_biTriv_lift_of_isNilpotent
 -- name    : GlobalTheory.UU.biTriv_lift_of_isNilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:43:36.330552+00:00
 -- url     : https://prove2.me/theorems/9c705e47-b25a-5e8a-ba75-1a69efa7b3e1

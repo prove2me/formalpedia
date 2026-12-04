@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_12.Thm_GlobalTheory_ExpansionSingleValued_split_relation
 -- name    : GlobalTheory.ExpansionSingleValued.split_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:08:19.878166+00:00
 -- url     : https://prove2.me/theorems/46124dff-0a5d-58e7-8b53-eea480ac6e59

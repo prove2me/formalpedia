@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5b.Thm_GroundTheory_Global_RationalSymbol_coe_ideleSymbol_apply
 -- name    : GroundTheory.Global.RationalSymbol.coe_ideleSymbol_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:50:40.475812+00:00
 -- url     : https://prove2.me/theorems/7d5b4764-16b6-5a25-821d-bf10ed240ee7

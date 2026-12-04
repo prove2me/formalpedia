@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d2.Thm_P2M_PositivityTheory_RgUd_Form_LeviSmoothness_stab_stab__36d0313ca4d7
 -- name    : P2M_PositivityTheory_RgUd_Form_LeviSmoothness_stab_stab__36d0313ca4d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T03:57:03.499381+00:00
 -- url     : https://prove2.me/theorems/f6d24b7b-6653-51fd-b2cb-4f0b33beafd2

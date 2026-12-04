@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_15.Thm_GlobalTheory_CompanionTheory_AltForm_ca_coc
 -- name    : GlobalTheory.CompanionTheory.AltForm.ca_coc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:58.247427+00:00
 -- url     : https://prove2.me/theorems/8a1581e8-26a4-547c-9da7-28b4598c02cf

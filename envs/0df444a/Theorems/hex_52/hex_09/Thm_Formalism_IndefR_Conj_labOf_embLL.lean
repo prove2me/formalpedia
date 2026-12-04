@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_09.Thm_Formalism_IndefR_Conj_labOf_embLL
 -- name    : Formalism.IndefR.Conj.labOf_embLL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:47:24.16728+00:00
 -- url     : https://prove2.me/theorems/5209b885-5f2e-49b0-9d70-3e469ae5c603

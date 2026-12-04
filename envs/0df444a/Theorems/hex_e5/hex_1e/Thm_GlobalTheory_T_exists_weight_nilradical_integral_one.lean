@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1e.Thm_GlobalTheory_T_exists_weight_nilradical_integral_one
 -- name    : GlobalTheory.T.exists_weight_nilradical_integral_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:32:20.025818+00:00
 -- url     : https://prove2.me/theorems/e51ef3db-b6a0-513e-9f01-9e911e2a2550

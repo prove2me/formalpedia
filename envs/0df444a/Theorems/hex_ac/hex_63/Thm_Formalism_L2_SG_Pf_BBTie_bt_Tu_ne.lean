@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_63.Thm_Formalism_L2_SG_Pf_BBTie_bt_Tu_ne
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_Tu_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:20.804579+00:00
 -- url     : https://prove2.me/theorems/ac63467b-ea70-5c11-8565-d7eae51f33f8

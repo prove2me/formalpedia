@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0a.Thm_GlobalTheory_exists_regular_rep_vec_bigPt_eq_bessel
 -- name    : GlobalTheory.exists_regular_rep_vec_bigPt_eq_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:20:11.462958+00:00
 -- url     : https://prove2.me/theorems/bc0a4162-8745-5ac4-a508-993ae52d612b

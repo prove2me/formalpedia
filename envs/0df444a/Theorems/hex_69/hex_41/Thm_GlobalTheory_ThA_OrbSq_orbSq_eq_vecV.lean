@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_41.Thm_GlobalTheory_ThA_OrbSq_orbSq_eq_vecV
 -- name    : GlobalTheory.ThA.OrbSq.orbSq_eq_vecV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:57:36.519922+00:00
 -- url     : https://prove2.me/theorems/694110d2-7665-51f7-be7b-05d2f0492c18

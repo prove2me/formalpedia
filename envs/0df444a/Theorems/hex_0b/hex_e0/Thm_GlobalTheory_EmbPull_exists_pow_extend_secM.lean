@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e0.Thm_GlobalTheory_EmbPull_exists_pow_extend_secM
 -- name    : GlobalTheory.EmbPull.exists_pow_extend_secM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:51:15.852417+00:00
 -- url     : https://prove2.me/theorems/0be0b602-3839-598c-abab-5261f417a51f

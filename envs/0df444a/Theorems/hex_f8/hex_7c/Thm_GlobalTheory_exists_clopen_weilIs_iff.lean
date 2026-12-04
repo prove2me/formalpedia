@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7c.Thm_GlobalTheory_exists_clopen_weilIs_iff
 -- name    : GlobalTheory.exists_clopen_weilIs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:12:01.281593+00:00
 -- url     : https://prove2.me/theorems/f87c7533-6509-5cfb-8773-282ebff8abd2

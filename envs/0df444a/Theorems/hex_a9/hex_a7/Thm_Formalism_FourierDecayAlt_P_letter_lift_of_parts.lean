@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a7.Thm_Formalism_FourierDecayAlt_P_letter_lift_of_parts
 -- name    : Formalism.FourierDecayAlt.P.letter_lift_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:02:24.203417+00:00
 -- url     : https://prove2.me/theorems/a9a7c847-cd2a-507c-a91b-c6c858870ca7

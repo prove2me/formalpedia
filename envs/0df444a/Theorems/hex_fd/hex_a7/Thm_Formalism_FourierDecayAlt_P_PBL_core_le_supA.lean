@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a7.Thm_Formalism_FourierDecayAlt_P_PBL_core_le_supA
 -- name    : Formalism.FourierDecayAlt.P.PBL.core_le_supA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T08:53:49.989648+00:00
 -- url     : https://prove2.me/theorems/fda73ffd-74ba-529b-b425-f996f5f37314

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fc.Thm_GlobalTheory_CompanionTheory_SW_WittTuples_exists_actW_eq_of_gramR_eq
 -- name    : GlobalTheory.CompanionTheory.SW.WittTuples.exists_actW_eq_of_gramR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:12:43.295373+00:00
 -- url     : https://prove2.me/theorems/55fcf89e-0593-54f0-b396-242b9d9be0fc

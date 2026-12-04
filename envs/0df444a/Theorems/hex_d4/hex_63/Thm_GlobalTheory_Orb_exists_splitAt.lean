@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_63.Thm_GlobalTheory_Orb_exists_splitAt
 -- name    : GlobalTheory.Orb.exists_splitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:59.605149+00:00
 -- url     : https://prove2.me/theorems/d4637f30-eb7d-5fca-8f18-36acf7811716

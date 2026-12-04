@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_05.Thm_P2M_GlobalTheory_interNum_shortExact__380253b044bf
 -- name    : P2M_GlobalTheory_interNum_shortExact__380253b044bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:43.010901+00:00
 -- url     : https://prove2.me/theorems/39053b8d-e80f-5579-849b-9e382b37f878

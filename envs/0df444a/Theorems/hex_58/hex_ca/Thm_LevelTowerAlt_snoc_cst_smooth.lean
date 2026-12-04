@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ca.Thm_LevelTowerAlt_snoc_cst_smooth
 -- name    : LevelTowerAlt.snoc_cst_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:51.374472+00:00
 -- url     : https://prove2.me/theorems/58ca7df8-b031-5280-9d3e-afaefa8f56a1

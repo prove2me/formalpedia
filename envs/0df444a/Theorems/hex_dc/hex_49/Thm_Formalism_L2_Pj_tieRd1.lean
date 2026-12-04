@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_49.Thm_Formalism_L2_Pj_tieRd1
 -- name    : Formalism.L2.Pj.tieRd1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:24:46.696131+00:00
 -- url     : https://prove2.me/theorems/dc499eed-3274-5f22-849d-5f4a09978592

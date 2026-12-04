@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f4.Thm_NonconvexDRS_ImageLsc_thm_5_11_only_if
 -- name    : NonconvexDRS.ImageLsc.thm_5_11_only_if
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T17:29:23.912423+00:00
 -- url     : https://prove2.me/theorems/72f44b65-457c-466b-97f0-9daa3efd2a82

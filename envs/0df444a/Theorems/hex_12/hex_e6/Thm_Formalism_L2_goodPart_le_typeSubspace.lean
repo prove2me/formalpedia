@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e6.Thm_Formalism_L2_goodPart_le_typeSubspace
 -- name    : Formalism.L2.goodPart_le_typeSubspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:18.359481+00:00
 -- url     : https://prove2.me/theorems/12e6d2a3-86eb-5edc-b37e-66d6fd0d4996

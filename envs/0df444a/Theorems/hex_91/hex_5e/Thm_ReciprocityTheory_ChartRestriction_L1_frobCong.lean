@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_5e.Thm_ReciprocityTheory_ChartRestriction_L1_frobCong
 -- name    : ReciprocityTheory.ChartRestriction.L1.frobCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T14:18:51.862956+00:00
 -- url     : https://prove2.me/theorems/915ec925-cd1e-5aaa-a4bb-42e42b3f13a1

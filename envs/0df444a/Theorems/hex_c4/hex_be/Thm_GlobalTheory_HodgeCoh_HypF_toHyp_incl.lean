@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_be.Thm_GlobalTheory_HodgeCoh_HypF_toHyp_incl
 -- name    : GlobalTheory.HodgeCoh.HypF.toHyp_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:31:38.497163+00:00
 -- url     : https://prove2.me/theorems/c4be2eaf-928f-5c00-83d0-eb61525dcfe5

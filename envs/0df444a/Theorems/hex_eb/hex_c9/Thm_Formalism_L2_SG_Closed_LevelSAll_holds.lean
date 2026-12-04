@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c9.Thm_Formalism_L2_SG_Closed_LevelSAll_holds
 -- name    : Formalism.L2.SG.Closed.LevelSAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T13:37:48.51412+00:00
 -- url     : https://prove2.me/theorems/ebc9d36f-62d8-59ab-b902-e7335fa53e1f

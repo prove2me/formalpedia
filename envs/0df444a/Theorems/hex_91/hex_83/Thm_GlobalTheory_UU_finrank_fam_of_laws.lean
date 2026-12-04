@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_83.Thm_GlobalTheory_UU_finrank_fam_of_laws
 -- name    : GlobalTheory.UU.finrank_fam_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:04.936657+00:00
 -- url     : https://prove2.me/theorems/9183d1a5-bb59-574b-95d6-33e23945bb1f

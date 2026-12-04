@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ee.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_piece_finrank_perm
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_piece_finrank_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:45:00.602347+00:00
 -- url     : https://prove2.me/theorems/51ee2482-c16f-5a59-bf52-91ac2a984cf4

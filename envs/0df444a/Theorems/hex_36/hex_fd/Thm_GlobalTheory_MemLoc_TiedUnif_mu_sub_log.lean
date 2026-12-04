@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fd.Thm_GlobalTheory_MemLoc_TiedUnif_mu_sub_log
 -- name    : GlobalTheory.MemLoc.TiedUnif.mu_sub_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:48.686212+00:00
 -- url     : https://prove2.me/theorems/36fd014c-c999-5dd9-b8e0-8a3993075fe7

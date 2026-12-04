@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_36.Thm_GlobalTheory_SharpShape_bilin
 -- name    : GlobalTheory.SharpShape.bilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:38.458185+00:00
 -- url     : https://prove2.me/theorems/853630da-74cf-5587-9300-008f191d99bd

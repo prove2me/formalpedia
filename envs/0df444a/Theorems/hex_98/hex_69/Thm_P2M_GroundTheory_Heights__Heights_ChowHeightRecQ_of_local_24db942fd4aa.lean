@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_69.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightRecQ_of_local_24db942fd4aa
 -- name    : P2M_GroundTheory_Heights__Heights_ChowHeightRecQ_of_local_24db942fd4aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:44:40.126897+00:00
 -- url     : https://prove2.me/theorems/986939d1-6bf9-46c6-80a9-1a35f36fc5c6

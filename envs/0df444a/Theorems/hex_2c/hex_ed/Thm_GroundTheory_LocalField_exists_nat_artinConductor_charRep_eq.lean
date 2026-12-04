@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ed.Thm_GroundTheory_LocalField_exists_nat_artinConductor_charRep_eq
 -- name    : GroundTheory.LocalField.exists_nat_artinConductor_charRep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:31:39.420243+00:00
 -- url     : https://prove2.me/theorems/2ced8992-83a9-52d1-a1f4-ff699339db00

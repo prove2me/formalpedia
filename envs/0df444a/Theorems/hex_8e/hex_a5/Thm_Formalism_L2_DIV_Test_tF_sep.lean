@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a5.Thm_Formalism_L2_DIV_Test_tF_sep
 -- name    : Formalism.L2.DIV.Test.tF_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:19.587699+00:00
 -- url     : https://prove2.me/theorems/8ea54984-0b25-5b1e-bbbd-bea89577f4b7

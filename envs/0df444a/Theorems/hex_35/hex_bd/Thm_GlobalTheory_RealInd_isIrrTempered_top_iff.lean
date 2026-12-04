@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bd.Thm_GlobalTheory_RealInd_isIrrTempered_top_iff
 -- name    : GlobalTheory.RealInd.isIrrTempered_top_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:57.807713+00:00
 -- url     : https://prove2.me/theorems/35bd4af3-1c0f-5882-8086-4390475dd71b

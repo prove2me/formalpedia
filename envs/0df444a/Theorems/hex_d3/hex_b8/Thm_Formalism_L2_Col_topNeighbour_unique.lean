@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b8.Thm_Formalism_L2_Col_topNeighbour_unique
 -- name    : Formalism.L2.Col.topNeighbour_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:57:19.866191+00:00
 -- url     : https://prove2.me/theorems/d3b84819-15a6-587e-8bcf-a3db8375b3e4

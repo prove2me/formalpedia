@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_66.Thm_Formalism_L2_G_Pend_det_YtMat_ne_zero
 -- name    : Formalism.L2.G.Pend.det_YtMat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T07:21:53.787053+00:00
 -- url     : https://prove2.me/theorems/c2664265-8ef8-436f-b00a-b95531904adf

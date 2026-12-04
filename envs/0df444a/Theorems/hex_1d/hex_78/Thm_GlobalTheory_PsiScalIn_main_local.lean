@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_78.Thm_GlobalTheory_PsiScalIn_main_local
 -- name    : GlobalTheory.PsiScalIn.main_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:06.432309+00:00
 -- url     : https://prove2.me/theorems/1d783f2e-23a0-59f6-aa2a-64443e1532e9

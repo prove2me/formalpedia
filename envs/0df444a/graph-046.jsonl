@@ -26285,32 +26285,32 @@
 {"parent": "RefMNLPricing_SteadyState_Model", "child": "RefMNLPricing_GainSeeking_Model", "via": ["statement"]}
 {"parent": "RefMNLPricing_SteadyState_Model", "child": "RefMNLPricing_Gap_Model", "via": ["statement"]}
 {"parent": "RefMNLPricing_SteadyState_Model", "child": "RefMNLPricing_Myopic_Model", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_IsPKDerivation", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_LayeredRef", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_Supplement_IsPKkDerivation", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_Supplement_ontoPhpCNF", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_refCNF", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_4", "child": "RefWPHP_IsPKDerivation", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_4", "child": "RefWPHP_Supplement_Unsat", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_4", "child": "RefWPHP_Supplement_WPHPHypothesis", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_4", "child": "RefWPHP_refCNF", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_IsPKDerivation", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_Supplement_IsMaximallyHard", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_Supplement_IsNaturallyTight", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_Supplement_WPHPHypothesis", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_refCNF", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_IsPKDerivation", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_Supplement_IsPKkDerivation", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_Supplement_OntoWPHPHypothesis", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_Supplement_Unsat", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_refCNF", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_5_1", "child": "RefWPHP_Supplement_CNFSATSubexp", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_5_1", "child": "RefWPHP_Supplement_PKAutomatable", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_5_1", "child": "RefWPHP_Supplement_WPHPHypothesis", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_6_7", "child": "RefWPHP_IsPKDerivation", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_6_7", "child": "RefWPHP_Supplement_Unsat", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_6_7", "child": "RefWPHP_phpCNF", "via": ["statement"]}
-{"parent": "RefWPHP.Supplement.theorem_6_7", "child": "RefWPHP_refCNF", "via": ["statement"]}
+{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_IsPKDerivation", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_LayeredRef", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_Supplement_IsPKkDerivation", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_Supplement_ontoPhpCNF", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_3_6", "child": "RefWPHP_refCNF", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_4", "child": "RefWPHP_IsPKDerivation", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_4", "child": "RefWPHP_Supplement_Unsat", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_4", "child": "RefWPHP_Supplement_WPHPHypothesis", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_4", "child": "RefWPHP_refCNF", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_IsPKDerivation", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_Supplement_IsMaximallyHard", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_Supplement_IsNaturallyTight", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_Supplement_WPHPHypothesis", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_5", "child": "RefWPHP_refCNF", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_IsPKDerivation", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_Supplement_IsPKkDerivation", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_Supplement_OntoWPHPHypothesis", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_Supplement_Unsat", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_4_7", "child": "RefWPHP_refCNF", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_5_1", "child": "RefWPHP_Supplement_CNFSATSubexp", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_5_1", "child": "RefWPHP_Supplement_PKAutomatable", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_5_1", "child": "RefWPHP_Supplement_WPHPHypothesis", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_6_7", "child": "RefWPHP_IsPKDerivation", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_6_7", "child": "RefWPHP_Supplement_Unsat", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_6_7", "child": "RefWPHP_phpCNF", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.Supplement.theorem_6_7", "child": "RefWPHP_refCNF", "via": ["solution", "statement"]}
 {"parent": "RefWPHP.eq_3_23", "child": "RefWPHP_IsPKDerivation", "via": ["solution", "statement"]}
 {"parent": "RefWPHP.eq_3_23", "child": "RefWPHP_LayeredRef", "via": ["solution", "statement"]}
 {"parent": "RefWPHP.eq_3_23", "child": "RefWPHP_sigma", "via": ["solution", "statement"]}
@@ -26327,11 +26327,11 @@
 {"parent": "RefWPHP.eq_3_6", "child": "RefWPHP_LayeredRef", "via": ["solution", "statement"]}
 {"parent": "RefWPHP.eq_3_6", "child": "RefWPHP_phpCNF", "via": ["solution", "statement"]}
 {"parent": "RefWPHP.eq_3_6", "child": "RefWPHP_sigma", "via": ["solution", "statement"]}
-{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_IsPKDerivation", "via": ["statement"]}
-{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_LayeredRef", "via": ["statement"]}
-{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_phpCNF", "via": ["statement"]}
-{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_refCNF", "via": ["statement"]}
-{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_sigma", "via": ["statement"]}
+{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_IsPKDerivation", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_LayeredRef", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_phpCNF", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_refCNF", "via": ["solution", "statement"]}
+{"parent": "RefWPHP.lemma_3_1", "child": "RefWPHP_sigma", "via": ["solution", "statement"]}
 {"parent": "RefWPHP.theorem_3_2", "child": "RefWPHP_IsPKDerivation", "via": ["solution", "statement"]}
 {"parent": "RefWPHP.theorem_3_2", "child": "RefWPHP_LayeredRef", "via": ["solution", "statement"]}
 {"parent": "RefWPHP.theorem_3_2", "child": "RefWPHP_phpCNF", "via": ["solution", "statement"]}
@@ -40331,14 +40331,14 @@
 {"parent": "RoboAdvising.Sensitivity.proposition_5_1_ii_corrected", "child": "RoboAdvising_Interaction_Model", "via": ["solution", "statement"]}
 {"parent": "RoboAdvising.Sensitivity.proposition_5_1_ii_corrected", "child": "RoboAdvising_Sensitivity_optimizer", "via": ["solution", "statement"]}
 {"parent": "RoboAdvising_Sensitivity_optimizer", "child": "RoboAdvising_Interaction_Model", "via": ["statement"]}
-{"parent": "RobotMP.W1Hard.lemma_10_1", "child": "RobotMP_W1Hard_ReferenceCenters", "via": ["statement"]}
-{"parent": "RobotMP.W1Hard.lemma_10_1", "child": "UnitSquarePack_NPHard_Squares", "via": ["statement"]}
+{"parent": "RobotMP.W1Hard.lemma_10_1", "child": "RobotMP_W1Hard_ReferenceCenters", "via": ["solution", "statement"]}
+{"parent": "RobotMP.W1Hard.lemma_10_1", "child": "UnitSquarePack_NPHard_Squares", "via": ["solution", "statement"]}
 {"parent": "RobotMP.W1Hard.lemma_10_2", "child": "RobotMP_W1Hard_ReferenceCenters", "via": ["statement"]}
 {"parent": "RobotMP.W1Hard.lemma_10_2", "child": "UnitSquarePack_NPHard_Squares", "via": ["statement"]}
 {"parent": "RobotMP.W1Hard.lemma_9_10", "child": "RobotMP_W1Hard_Bimonotone", "via": ["solution", "statement"]}
 {"parent": "RobotMP.W1Hard.lemma_9_10", "child": "RobotMP_W1Hard_Gadgets", "via": ["solution", "statement"]}
 {"parent": "RobotMP.W1Hard.lemma_9_11", "child": "RobotMP_W1Hard_Gadgets", "via": ["statement"]}
-{"parent": "RobotMP.W1Hard.lemma_9_4", "child": "RobotMP_W1Hard_Bimonotone", "via": ["statement"]}
+{"parent": "RobotMP.W1Hard.lemma_9_4", "child": "RobotMP_W1Hard_Bimonotone", "via": ["solution", "statement"]}
 {"parent": "RobotMP.W1Hard.lemma_9_6", "child": "RobotMP_W1Hard_Gadgets", "via": ["statement"]}
 {"parent": "RobotMP.W1Hard.lemma_9_7", "child": "RobotMP_W1Hard_Gadgets", "via": ["statement"]}
 {"parent": "RobotMP.W1Hard.lemma_9_8", "child": "RobotMP_W1Hard_Gadgets", "via": ["statement"]}
@@ -40928,7 +40928,7 @@
 {"parent": "RobustInventory_SingleStation_Supplement_Policy", "child": "RobustInventory_SingleStation_Model", "via": ["statement"]}
 {"parent": "RobustInventory_SingleStation_Supplement_Thresholds", "child": "RobustInventory_SingleStation_Model", "via": ["statement"]}
 {"parent": "RobustKZClust.Main.eq_25", "child": "RobustKZClust_Main_Spline", "via": ["solution", "statement"]}
-{"parent": "RobustKZClust.Main.fact_6_2", "child": "RobustKZClust_Main_Cost", "via": ["statement"]}
+{"parent": "RobustKZClust.Main.fact_6_2", "child": "RobustKZClust_Main_Cost", "via": ["solution", "statement"]}
 {"parent": "RobustKZClust.Main.lemma_3_1", "child": "RobustKZClust_Main_Cost", "via": ["statement"]}
 {"parent": "RobustKZClust.Main.lemma_3_1", "child": "RobustKZClust_Main_Machine", "via": ["statement"]}
 {"parent": "RobustKZClust.Main.lemma_3_1", "child": "RobustKZClust_Main_Proj", "via": ["statement"]}
@@ -42956,7 +42956,7 @@
 {"parent": "RoughSurfaceScattering.dipole_data_holder", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.dipole_diff_h1_uniform", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.dipole_field_joint_continuous", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.dipole_h1_core", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.dipole_h1_core", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.dipole_helmholtz", "child": "RoughSurfaceScattering.phi_helmholtz", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.dipole_helmholtz", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.dipole_l2_blowup", "child": "RoughSurfaceScattering.cone_below_interface", "via": ["solution"]}
@@ -43079,11 +43079,11 @@
 {"parent": "RoughSurfaceScattering.inverse_problem_uniqueness", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.itp_local_estimate", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
 {"parent": "RoughSurfaceScattering.itp_small_domain_l2", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.itp_small_domain_l2_local", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.itp_small_domain_l2_local", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.laplace_h1_blowup", "child": "RoughSurfaceScattering.dipole_l2_blowup", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.laplace_h1_blowup", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.laplace_l2_bound", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.layer_ansatz_tsp", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.layer_ansatz_tsp", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.layer_kernels_symm", "child": "RoughSurfaceScattering.Gimp_symm", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.layer_kernels_symm", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.log_gauss_integral", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
@@ -43142,7 +43142,7 @@
 {"parent": "RoughSurfaceScattering.point_source_core_bound", "child": "RoughSurfaceScattering.point_source_reduction", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.point_source_core_bound", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.point_source_data_bound", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.point_source_model_bound", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.point_source_model_bound", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.point_source_reduction", "child": "RoughSurfaceScattering.phi_tsp_lower", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.point_source_reduction", "child": "RoughSurfaceScattering.point_source_data_bound", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.point_source_reduction", "child": "RoughSurfaceScattering.tsp_stability_h1", "via": ["solution"]}
@@ -43183,14 +43183,14 @@
 {"parent": "RoughSurfaceScattering.tsp_upper_trace_representation", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.tsp_well_posedness", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
 {"parent": "RoughSurfaceScattering.uprc_lemma24", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.vCorr_away_h1", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.vCorr_away_h1", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.vCorr_contDiffOn", "child": "RoughSurfaceScattering.frontier_hausdorff_finite", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.vCorr_contDiffOn", "child": "RoughSurfaceScattering.outwardNormal_continuousOn", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.vCorr_contDiffOn", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.vCorr_continuousOn", "child": "RoughSurfaceScattering.frontier_hausdorff_finite", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.vCorr_continuousOn", "child": "RoughSurfaceScattering.outwardNormal_continuousOn", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.vCorr_continuousOn", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.vCorr_l2_bound", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.vCorr_l2_bound", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.weak_deriv_removable_point", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughgardenPOA.eq_16_18_cce_sum_deviations", "child": "RoughgardenPOA_IsCCE", "via": ["solution", "statement"]}
 {"parent": "RoughgardenPOA.eq_16_18_cce_sum_deviations", "child": "RoughgardenPOA_objective", "via": ["solution", "statement"]}
@@ -43204,14 +43204,14 @@
 {"parent": "RoughgardenPOA.theorem_3_2_fixed_pair", "child": "RoughgardenPOA_objective", "via": ["solution", "statement"]}
 {"parent": "RoughgardenPOA_IsSmooth", "child": "RoughgardenPOA_objective", "via": ["statement"]}
 {"parent": "RoughgardenPOA_robustPOA", "child": "RoughgardenPOA_IsSmooth", "via": ["statement"]}
-{"parent": "RoundOptVSS.Supplement.theorem_7_1", "child": "RoundOptVSS_Model", "via": ["statement"]}
-{"parent": "RoundOptVSS.Supplement.theorem_7_1", "child": "RoundOptVSS_Supplement_Cost", "via": ["statement"]}
-{"parent": "RoundOptVSS.Supplement.theorem_7_1", "child": "RoundOptVSS_Supplement_KeyUniform", "via": ["statement"]}
-{"parent": "RoundOptVSS.Supplement.theorem_7_1", "child": "RoundOptVSS_Supplement_WSSProtocol", "via": ["statement"]}
-{"parent": "RoundOptVSS.Supplement.theorem_8_7", "child": "RoundOptVSS_Model", "via": ["statement"]}
-{"parent": "RoundOptVSS.Supplement.theorem_8_7", "child": "RoundOptVSS_Supplement_Compiler", "via": ["statement"]}
-{"parent": "RoundOptVSS.Supplement.theorem_8_7", "child": "RoundOptVSS_Supplement_Cost", "via": ["statement"]}
-{"parent": "RoundOptVSS.Supplement.theorem_8_7", "child": "RoundOptVSS_Supplement_KeyUniform", "via": ["statement"]}
+{"parent": "RoundOptVSS.Supplement.theorem_7_1", "child": "RoundOptVSS_Model", "via": ["solution", "statement"]}
+{"parent": "RoundOptVSS.Supplement.theorem_7_1", "child": "RoundOptVSS_Supplement_Cost", "via": ["solution", "statement"]}
+{"parent": "RoundOptVSS.Supplement.theorem_7_1", "child": "RoundOptVSS_Supplement_KeyUniform", "via": ["solution", "statement"]}
+{"parent": "RoundOptVSS.Supplement.theorem_7_1", "child": "RoundOptVSS_Supplement_WSSProtocol", "via": ["solution", "statement"]}
+{"parent": "RoundOptVSS.Supplement.theorem_8_7", "child": "RoundOptVSS_Model", "via": ["solution", "statement"]}
+{"parent": "RoundOptVSS.Supplement.theorem_8_7", "child": "RoundOptVSS_Supplement_Compiler", "via": ["solution", "statement"]}
+{"parent": "RoundOptVSS.Supplement.theorem_8_7", "child": "RoundOptVSS_Supplement_Cost", "via": ["solution", "statement"]}
+{"parent": "RoundOptVSS.Supplement.theorem_8_7", "child": "RoundOptVSS_Supplement_KeyUniform", "via": ["solution", "statement"]}
 {"parent": "RoundOptVSS.lemma_5_3", "child": "RoundOptVSS_PackedIC", "via": ["solution", "statement"]}
 {"parent": "RoundOptVSS.lemma_7_6", "child": "RoundOptVSS_WSSDecoder", "via": ["solution", "statement"]}
 {"parent": "RoundOptVSS.lemma_8_4", "child": "RoundOptVSS_Recovery", "via": ["solution", "statement"]}
@@ -49836,8 +49836,8 @@
 {"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_IsPrivate", "via": ["statement"]}
 {"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_Supplement_shrR", "via": ["statement"]}
 {"parent": "SSNonExt.Supplement.theorem_5_1", "child": "SSNonExt_TV", "via": ["statement"]}
-{"parent": "SSNonExt.display_2", "child": "SSNonExt_TV", "via": ["statement"]}
-{"parent": "SSNonExt.display_2", "child": "SSNonExt_sourceClass", "via": ["statement"]}
+{"parent": "SSNonExt.display_2", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.display_2", "child": "SSNonExt_sourceClass", "via": ["solution", "statement"]}
 {"parent": "SSNonExt.display_4", "child": "SSNonExt_Hsum", "via": ["statement"]}
 {"parent": "SSNonExt.lemma_3_1", "child": "SSNonExt_scheme", "via": ["statement"]}
 {"parent": "SSNonExt.lemma_3_2", "child": "SSNonExt_IsPrivate", "via": ["statement"]}
@@ -49846,9 +49846,9 @@
 {"parent": "SSNonExt.lemma_3_3", "child": "SSNonExt_sourceClass", "via": ["statement"]}
 {"parent": "SSNonExt.lemma_3_3_bitstrings", "child": "SSNonExt_TV", "via": ["statement"]}
 {"parent": "SSNonExt.lemma_3_3_bitstrings", "child": "SSNonExt_bitScheme", "via": ["statement"]}
-{"parent": "SSNonExt.lemma_3_3_error_identity", "child": "SSNonExt_Hsum", "via": ["statement"]}
-{"parent": "SSNonExt.lemma_3_3_error_identity", "child": "SSNonExt_TV", "via": ["statement"]}
-{"parent": "SSNonExt.remark_def_2_2", "child": "SSNonExt_TV", "via": ["statement"]}
+{"parent": "SSNonExt.lemma_3_3_error_identity", "child": "SSNonExt_Hsum", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.lemma_3_3_error_identity", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
+{"parent": "SSNonExt.remark_def_2_2", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
 {"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_IsPrivate", "via": ["statement"]}
 {"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_TV", "via": ["statement"]}
 {"parent": "SSNonExt.theorem_1_1", "child": "SSNonExt_bitScheme", "via": ["statement"]}

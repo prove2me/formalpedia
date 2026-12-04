@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_bb.Thm_GlobalTheory_UT_EndBaseChange_exists_u
 -- name    : GlobalTheory.UT.EndBaseChange.exists_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:16:01.059626+00:00
 -- url     : https://prove2.me/theorems/e5bba863-6495-554c-90e5-467333117cf9

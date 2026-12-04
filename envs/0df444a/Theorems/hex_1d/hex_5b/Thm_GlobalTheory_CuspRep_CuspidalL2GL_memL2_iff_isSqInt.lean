@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5b.Thm_GlobalTheory_CuspRep_CuspidalL2GL_memL2_iff_isSqInt
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.memL2_iff_isSqInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:55:47.565779+00:00
 -- url     : https://prove2.me/theorems/1d5b0dfd-3a7e-5e75-a80f-61302294c81d

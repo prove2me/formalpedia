@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_42.Thm_GlobalTheory_FormalValue_isTau_tau
 -- name    : GlobalTheory.FormalValue.isTau_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:26:56.155552+00:00
 -- url     : https://prove2.me/theorems/c842231f-9f46-4ca2-bc1c-4e41eb1953e9

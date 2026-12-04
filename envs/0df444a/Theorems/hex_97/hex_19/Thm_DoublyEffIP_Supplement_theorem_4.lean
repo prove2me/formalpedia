@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_19.Thm_DoublyEffIP_Supplement_theorem_4
 -- name    : DoublyEffIP.Supplement.theorem_4
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-16T01:44:32.118138+00:00
 -- url     : https://prove2.me/theorems/971948f3-9507-49e0-b727-48df3fb2a4d5

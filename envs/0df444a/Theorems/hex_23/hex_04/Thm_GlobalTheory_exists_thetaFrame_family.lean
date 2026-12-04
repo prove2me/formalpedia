@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_04.Thm_GlobalTheory_exists_thetaFrame_family
 -- name    : GlobalTheory.exists_thetaFrame_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:34:13.68061+00:00
 -- url     : https://prove2.me/theorems/2304a8bd-322d-537a-ac29-ed7572dc9124

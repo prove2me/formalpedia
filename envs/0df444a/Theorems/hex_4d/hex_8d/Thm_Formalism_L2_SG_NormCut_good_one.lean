@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8d.Thm_Formalism_L2_SG_NormCut_good_one
 -- name    : Formalism.L2.SG.NormCut.good_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:13.197307+00:00
 -- url     : https://prove2.me/theorems/4d8d08c2-3dfb-574c-bdb8-ca1f7a430e7d

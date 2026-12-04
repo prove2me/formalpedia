@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5b.Thm_P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_freeSec_bijective_f2d8c45104e8
 -- name    : P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_freeSec_bijective_f2d8c45104e8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T10:14:01.211809+00:00
 -- url     : https://prove2.me/theorems/085ba041-c586-552d-9a7f-34544a7e78c9

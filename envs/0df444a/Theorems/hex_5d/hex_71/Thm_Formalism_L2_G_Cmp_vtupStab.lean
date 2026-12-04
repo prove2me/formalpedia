@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_71.Thm_Formalism_L2_G_Cmp_vtupStab
 -- name    : Formalism.L2.G.Cmp.vtupStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:49:50.959502+00:00
 -- url     : https://prove2.me/theorems/5d7113e6-acfa-5c65-889e-b3cbf39cf42c

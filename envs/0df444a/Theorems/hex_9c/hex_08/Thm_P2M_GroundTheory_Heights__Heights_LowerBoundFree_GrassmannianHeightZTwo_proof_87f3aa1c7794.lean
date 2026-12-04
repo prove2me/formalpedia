@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_08.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_GrassmannianHeightZTwo_proof_87f3aa1c7794
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_GrassmannianHeightZTwo_proof_87f3aa1c7794
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:01:56.982176+00:00
 -- url     : https://prove2.me/theorems/9c08785a-ee34-5145-8493-dcf95f0b407c

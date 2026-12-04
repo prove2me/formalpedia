@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d9.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_evalP
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.evalP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T16:43:06.699856+00:00
 -- url     : https://prove2.me/theorems/e0d98f4b-b328-56e4-a5e7-3814ebf8aa4d

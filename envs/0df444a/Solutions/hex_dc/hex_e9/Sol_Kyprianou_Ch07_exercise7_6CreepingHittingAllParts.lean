@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.exercise7_6CreepingHittingAllParts
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-16T22:08:58.118691+00:00
 -- url     : https://prove2.me/submissions/a590d9df-ea64-466a-9065-f92d00dce3c8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_c6.hex_d0.Thm_Kyprianou_Ch07_exercise7_6_GaussianAndTwoSidedCreeping

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5e.Thm_GlobalTheory_FlatSec_exists_comb_of_flat
 -- name    : GlobalTheory.FlatSec.exists_comb_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:06.744769+00:00
 -- url     : https://prove2.me/theorems/3e5e9c82-18a6-520b-a5eb-9e29860e2fe1

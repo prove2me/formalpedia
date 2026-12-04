@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_92.Thm_GlobalTheory_IndexTwoPatch_main
 -- name    : GlobalTheory.IndexTwoPatch.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:57:56.375805+00:00
 -- url     : https://prove2.me/theorems/2f9288a2-5df4-5c3e-8534-c4458ed772a5

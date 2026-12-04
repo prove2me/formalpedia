@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c6.Thm_Formalism_MainNotions_N_Ln03_Pf_level_pi_constantCoeff_zero
 -- name    : Formalism.MainNotions.N.Ln03.Pf.level_pi_constantCoeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:13:28.262719+00:00
 -- url     : https://prove2.me/theorems/8ac630a7-002a-4164-b3a7-3e0a30c4fd78

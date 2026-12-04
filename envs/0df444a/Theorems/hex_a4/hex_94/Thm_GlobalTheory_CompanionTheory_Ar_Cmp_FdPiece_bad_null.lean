@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_FdPiece_bad_null
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.FdPiece.bad_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:20:04.987501+00:00
 -- url     : https://prove2.me/theorems/a4942dba-ef5d-4168-a5e4-09b7a8059934

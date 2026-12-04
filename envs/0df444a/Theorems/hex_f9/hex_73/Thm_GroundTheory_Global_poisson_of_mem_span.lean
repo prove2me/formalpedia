@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_73.Thm_GroundTheory_Global_poisson_of_mem_span
 -- name    : GroundTheory.Global.poisson_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:56:33.172321+00:00
 -- url     : https://prove2.me/theorems/f973bb96-bdc5-45b6-b1d8-c19f069072a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3b.Thm_Formalism_L2_SG_TermOp_Vanish_psiInfU_norm
 -- name    : Formalism.L2.SG.TermOp.Vanish.psiInfU_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:55:32.590484+00:00
 -- url     : https://prove2.me/theorems/1a3b5888-b0d5-5ab1-b2c7-df4d2a95860b

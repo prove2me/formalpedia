@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2c.Thm_P2M_Formalism_HermitianLattices_Ext_L3_MassProductFormula_repMass_eq_prod_psi__07d69aa016a2
 -- name    : P2M_Formalism_HermitianLattices_Ext_L3_MassProductFormula_repMass_eq_prod_psi__07d69aa016a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T08:07:34.120903+00:00
 -- url     : https://prove2.me/theorems/7b2cc57b-74b0-48f9-a99a-d9fc5c6fc078

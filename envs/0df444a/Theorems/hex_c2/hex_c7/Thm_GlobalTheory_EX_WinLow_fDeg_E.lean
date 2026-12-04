@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c7.Thm_GlobalTheory_EX_WinLow_fDeg_E
 -- name    : GlobalTheory.EX.WinLow.fDeg_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:53.395841+00:00
 -- url     : https://prove2.me/theorems/c2c7e279-2cbc-5404-a871-a0c346ef3e4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1c.Thm_GlobalTheory_homExtension_semiAbelian_dvr_unconditional
 -- name    : GlobalTheory.homExtension_semiAbelian_dvr_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:13:09.129805+00:00
 -- url     : https://prove2.me/theorems/901cb5d2-efe7-5b2a-a5b5-25f4a8b3c035

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7c.Thm_GlobalTheory_PowKernel_main
 -- name    : GlobalTheory.PowKernel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:45:37.920662+00:00
 -- url     : https://prove2.me/theorems/b77c91a5-4cd8-5dc1-ab09-4054442a4032

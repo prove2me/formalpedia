@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_19.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_ClassTie_lat_int
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.ClassTie.lat_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:49:31.728418+00:00
 -- url     : https://prove2.me/theorems/db19d09d-8643-55f7-a835-6cec867350f3

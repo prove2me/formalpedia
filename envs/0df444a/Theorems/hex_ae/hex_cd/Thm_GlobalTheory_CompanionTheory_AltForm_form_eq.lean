@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cd.Thm_GlobalTheory_CompanionTheory_AltForm_form_eq
 -- name    : GlobalTheory.CompanionTheory.AltForm.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:21.155586+00:00
 -- url     : https://prove2.me/theorems/aecda789-0a5f-52bc-92f2-3ea04ef0b9ee

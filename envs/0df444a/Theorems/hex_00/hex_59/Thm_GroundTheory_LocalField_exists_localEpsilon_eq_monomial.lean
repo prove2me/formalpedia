@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_59.Thm_GroundTheory_LocalField_exists_localEpsilon_eq_monomial
 -- name    : GroundTheory.LocalField.exists_localEpsilon_eq_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T13:01:19.402598+00:00
 -- url     : https://prove2.me/theorems/0059cbfd-bf9e-56e9-8985-fcd2a73e81b1

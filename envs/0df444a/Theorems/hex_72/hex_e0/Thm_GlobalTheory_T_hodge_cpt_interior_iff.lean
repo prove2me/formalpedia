@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e0.Thm_GlobalTheory_T_hodge_cpt_interior_iff
 -- name    : GlobalTheory.T.hodge_cpt_interior_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:47:05.234143+00:00
 -- url     : https://prove2.me/theorems/72e0ae52-0e99-58af-b461-ea2e92ffacb1

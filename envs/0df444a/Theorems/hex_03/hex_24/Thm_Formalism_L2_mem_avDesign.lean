@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_24.Thm_Formalism_L2_mem_avDesign
 -- name    : Formalism.L2.mem_avDesign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:29.060172+00:00
 -- url     : https://prove2.me/theorems/03244f1c-09c9-55bb-a944-e9870a8392bf

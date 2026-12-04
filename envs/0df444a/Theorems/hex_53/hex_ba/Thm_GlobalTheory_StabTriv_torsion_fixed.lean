@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ba.Thm_GlobalTheory_StabTriv_torsion_fixed
 -- name    : GlobalTheory.StabTriv.torsion_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:04:40.606451+00:00
 -- url     : https://prove2.me/theorems/53ba8033-f01e-5300-b0a6-15a9c6750487

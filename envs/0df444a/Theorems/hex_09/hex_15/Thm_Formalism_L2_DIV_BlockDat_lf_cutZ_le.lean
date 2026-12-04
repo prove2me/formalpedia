@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_15.Thm_Formalism_L2_DIV_BlockDat_lf_cutZ_le
 -- name    : Formalism.L2.DIV.BlockDat.lf_cutZ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:05:38.402465+00:00
 -- url     : https://prove2.me/theorems/0915d595-49cc-5aea-bb94-b0f3dea94559

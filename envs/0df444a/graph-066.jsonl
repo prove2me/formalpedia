@@ -1149,64 +1149,64 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.PullbackSections.CVA.imaginary_root_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ConnectionKillsSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.iterated_derivative_gaussian_bound", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedDerivativeGaussianBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.iterated_derivative_gaussian_bound", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedDerivativeGaussianBoundStatement", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropFiltStep", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PGeneratedAmple", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PTildeFinite", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZColumns", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PVeryAmpleZRowsX", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropFiltFinite", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PSnapperQuotDevissageX", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZChartRing", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_AssemblyBase", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PAmpleCover", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_FiniteHZeroOfExact", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PHilbertPoint", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PLineTwist", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCechHdegOfSub", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapperDevissage", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZChartSpan", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountTop", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_LineBundleTwistVanish", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropTerm", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PQuotSectionsFinite", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PPrimeFiltrationPoint", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PAmpleTwistLocal", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PAmpleAffineGen", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZFinite", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZFamily", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PInterNumTieX", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleSecs", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapperDiffPoly", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleCech", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapperHyperplaneMid", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapperHyperplane", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapper", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleHilbert", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleSnapper", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleDim", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PTildeTail", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PVeryAmpleZTwistX", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropFilt", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PRestriction", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCechDouble", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsMemSupport", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleEmbedNumbers", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropHilbW", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PIdealTwistFamily", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropFiltKernel", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PRestrictTwist", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PFiniteSections", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleEmbedSections", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZExtend", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_A36", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_Imports", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PRestrictQuotX", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleDegree", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PSnapperSectionX", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PExtension", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PInterNumPoint", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PAmpleVanish", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSubFamilyTwistPow", "via": ["statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropFiltStep", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PGeneratedAmple", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PTildeFinite", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZColumns", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PVeryAmpleZRowsX", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropFiltFinite", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PSnapperQuotDevissageX", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZChartRing", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_AssemblyBase", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PAmpleCover", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_FiniteHZeroOfExact", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PHilbertPoint", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PLineTwist", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCechHdegOfSub", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapperDevissage", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZChartSpan", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_LineBundleTwistVanish", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropTerm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PQuotSectionsFinite", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PPrimeFiltrationPoint", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PAmpleTwistLocal", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PAmpleAffineGen", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZFinite", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZFamily", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PInterNumTieX", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleSecs", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapperDiffPoly", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleCech", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapperHyperplaneMid", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapperHyperplane", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSnapper", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleHilbert", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleSnapper", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleDim", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PTildeTail", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PVeryAmpleZTwistX", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropFilt", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PRestriction", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCechDouble", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsMemSupport", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleEmbedNumbers", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropHilbW", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PIdealTwistFamily", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDropFiltKernel", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PRestrictTwist", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PFiniteSections", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleEmbedSections", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleZExtend", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_A36", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_Imports", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PRestrictQuotX", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleDegree", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PSnapperSectionX", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PExtension", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PInterNumPoint", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PAmpleVanish", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a41", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSubFamilyTwistPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Amp.RConj.inv_upper_lt", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsotropicStabilizerRadicalStructure", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Amp.RConj.inv_upper_lt", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ContinuousUpperOff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Amp.RConj.inv_upper_lt", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_IsNormalFormStabilizerMeasure", "via": ["solution", "statement"]}
@@ -2641,9 +2641,9 @@
 {"parent": "ErdosPaperI_StrongDuality", "child": "ErdosPaperI_RationalFarkas", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m4D8_c10", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m4D8_c10", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.UnusedSlot80.Relay2.good_cong", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SaturationPullbackOfRingCondition", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.UnusedSlot80.Relay2.good_cong", "child": "Formalism_SharpRestriction_LevelLetterCocycles_FrobeniusPowUniformizerFactorisation", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.UnusedSlot80.Relay2.good_cong", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RelayGeneralCaseOfAdmissible", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.UnusedSlot80.Relay2.good_cong", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SaturationPullbackOfRingCondition", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.UnusedSlot80.Relay2.good_cong", "child": "Formalism_SharpRestriction_LevelLetterCocycles_FrobeniusPowUniformizerFactorisation", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.UnusedSlot80.Relay2.good_cong", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RelayGeneralCaseOfAdmissible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.LocC.iF_translate", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsIntertwinerOfEquiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.LocC.iF_translate", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsRepsSumEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.LocC.iF_translate", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DerivativeTwistedIso", "via": ["solution", "statement"]}
@@ -2702,10 +2702,10 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_OrbitalIntegrals_TwistedOrbitalIntegrals_ExtCont", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_OrbitalIntegrals_QuotFubini", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_OrbitalIntegrals_TwistedOrbitalIntegrals_ExtCont", "child": "GroundTheory_LocalFields_Unramified", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_OrbitalIntegrals_TwistedOrbitalIntegrals_ExtCont", "child": "GroundTheory_LocalFields_UnramifiedGalois", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreLocal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_StDiagFibreFubini", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PDiagFibreMoment", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_StDiagFibreMoment", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreLocal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_StDiagFibreFubini", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PDiagFibreMoment", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_StDiagFibreMoment", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.AffineBarycentricSubdivision.internal_faces_cancel_for_index", "child": "NRR_OddSphereDegree_AlgebraicTopology_BarycentricFiniteCancellation", "via": ["solution", "statement"]}
 {"parent": "Development_EtaleCohomology_EtaleSheaves_LeafSHNbSysOf", "child": "Development_EtaleCohomology_EtaleSheaves_LeafSHNbSys", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.PullbackSections.Pin2.hf_smul_left", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_LatticeTraceImaginaryPart", "via": ["solution", "statement"]}
@@ -4831,9 +4831,9 @@
 {"parent": "GlobalTheory.TSup.mul_norm_tval_le_fibNorm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualWeylTensorEvaluationTranslateKroneckerStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TSup.mul_norm_tval_le_fibNorm", "child": "Formalism_LocalToGlobal_CMDeterminantIdeals_StatementG", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TSup.mul_norm_tval_le_fibNorm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulNormDualWeylTensorEvaluationLeFibreNorm", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.Abelian.weilPairing_homPt_homPt", "child": "GroundTheory_ArithmeticGeometry_AbelianVarieties_WeilPairingTate", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.Abelian.weilPairing_homPt_homPt", "child": "GroundTheory_ArithmeticGeometry_AbelianVarieties_DualQuadratic", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.Abelian.weilPairing_homPt_homPt", "child": "GroundTheory_ArithmeticGeometry_AbelianVarieties_TateCharpoly", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.Abelian.weilPairing_homPt_homPt", "child": "GroundTheory_ArithmeticGeometry_AbelianVarieties_WeilPairingTate", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.Abelian.weilPairing_homPt_homPt", "child": "GroundTheory_ArithmeticGeometry_AbelianVarieties_DualQuadratic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.Abelian.weilPairing_homPt_homPt", "child": "GroundTheory_ArithmeticGeometry_AbelianVarieties_TateCharpoly", "via": ["solution", "statement"]}
 {"parent": "OpenProblems.QEDE131.claim", "child": "QED_E131", "via": ["statement"]}
 {"parent": "GlobalTheory.RunIn.pPow_size", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunIn.pPow_size", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}

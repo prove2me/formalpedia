@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e9.Thm_CrystallineSemistableComparison_E_Main_fCup
 -- name    : CrystallineSemistableComparison.E.Main.fCup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:41.628507+00:00
 -- url     : https://prove2.me/theorems/62e98b25-413e-5d1c-9e78-3e614926171e

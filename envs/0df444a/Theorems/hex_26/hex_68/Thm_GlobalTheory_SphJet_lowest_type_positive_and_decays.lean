@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_68.Thm_GlobalTheory_SphJet_lowest_type_positive_and_decays
 -- name    : GlobalTheory.SphJet.lowest_type_positive_and_decays
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:54:17.969239+00:00
 -- url     : https://prove2.me/theorems/26689ed8-3296-5d4f-aa71-617f6e52f8d4

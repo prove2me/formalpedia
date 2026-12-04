@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_87.Thm_GlobalTheory_RootTrick_root_statement
 -- name    : GlobalTheory.RootTrick.root_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:50:57.593694+00:00
 -- url     : https://prove2.me/theorems/4287c026-61a8-464f-b177-fddc3e8fb2f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_16.Thm_GlobalTheory_BlockJumps_diagRep_apply
 -- name    : GlobalTheory.BlockJumps.diagRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:06.840626+00:00
 -- url     : https://prove2.me/theorems/ac16fe87-3349-59e0-8f36-525adc968ba3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e9.Thm_UninformedMG_theorem_2_1
 -- name    : UninformedMG.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:43:06.371823+00:00
 -- url     : https://prove2.me/theorems/a7e95d8d-f138-4abd-aa68-05291152e2ab

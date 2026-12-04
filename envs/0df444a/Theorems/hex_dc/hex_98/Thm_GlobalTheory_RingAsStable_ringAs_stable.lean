@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_98.Thm_GlobalTheory_RingAsStable_ringAs_stable
 -- name    : GlobalTheory.RingAsStable.ringAs_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:00:05.462473+00:00
 -- url     : https://prove2.me/theorems/dc98bc23-c9bb-5e94-9d52-b724163913dc

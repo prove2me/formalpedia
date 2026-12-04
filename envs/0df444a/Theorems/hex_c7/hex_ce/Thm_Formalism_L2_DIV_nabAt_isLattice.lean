@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ce.Thm_Formalism_L2_DIV_nabAt_isLattice
 -- name    : Formalism.L2.DIV.nabAt_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:29:52.645941+00:00
 -- url     : https://prove2.me/theorems/c7ce46c1-9e4c-5890-8cef-dc399130807b

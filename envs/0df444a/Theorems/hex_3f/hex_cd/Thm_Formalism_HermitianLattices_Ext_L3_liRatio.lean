@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cd.Thm_Formalism_HermitianLattices_Ext_L3_liRatio
 -- name    : Formalism.HermitianLattices.Ext.L3.liRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T09:06:19.725276+00:00
 -- url     : https://prove2.me/theorems/3fcdf6ca-bf8a-55df-9b7f-99e40a207a4a

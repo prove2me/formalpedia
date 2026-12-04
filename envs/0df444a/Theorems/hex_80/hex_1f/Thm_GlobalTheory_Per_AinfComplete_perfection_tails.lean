@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1f.Thm_GlobalTheory_Per_AinfComplete_perfection_tails
 -- name    : GlobalTheory.Per.AinfComplete.perfection_tails
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:34.603848+00:00
 -- url     : https://prove2.me/theorems/801f18ef-f1bc-5314-9633-39d15add64ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b6.Thm_GlobalTheory_PsiExists_exists_translate
 -- name    : GlobalTheory.PsiExists.exists_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:40.753422+00:00
 -- url     : https://prove2.me/theorems/77b61af2-8b84-5d35-98df-31b28102cc2f

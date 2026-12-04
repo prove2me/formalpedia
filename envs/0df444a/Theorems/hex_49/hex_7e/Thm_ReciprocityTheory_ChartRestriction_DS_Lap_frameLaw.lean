@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7e.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_frameLaw
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.frameLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T16:20:05.715757+00:00
 -- url     : https://prove2.me/theorems/497efdae-fcf3-5d34-bca6-afd9f1533fd8

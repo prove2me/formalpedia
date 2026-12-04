@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2c.Thm_GlobalTheory_PicAffineSpace_exists_local_generator
 -- name    : GlobalTheory.PicAffineSpace.exists_local_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:55:49.648091+00:00
 -- url     : https://prove2.me/theorems/512c3da5-4c0b-51c1-800d-b4a729d4084b

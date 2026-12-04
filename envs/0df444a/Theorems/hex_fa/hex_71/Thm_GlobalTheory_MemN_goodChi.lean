@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_71.Thm_GlobalTheory_MemN_goodChi
 -- name    : GlobalTheory.MemN.goodChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:54:39.690142+00:00
 -- url     : https://prove2.me/theorems/fa711652-263f-5c01-abb8-ffad725b8613

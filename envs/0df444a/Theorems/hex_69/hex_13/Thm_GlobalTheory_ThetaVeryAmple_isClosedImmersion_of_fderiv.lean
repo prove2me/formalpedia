@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_13.Thm_GlobalTheory_ThetaVeryAmple_isClosedImmersion_of_fderiv
 -- name    : GlobalTheory.ThetaVeryAmple.isClosedImmersion_of_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:00:24.210489+00:00
 -- url     : https://prove2.me/theorems/69136c4b-9bab-4afa-b7bc-3c7ecf5a3515

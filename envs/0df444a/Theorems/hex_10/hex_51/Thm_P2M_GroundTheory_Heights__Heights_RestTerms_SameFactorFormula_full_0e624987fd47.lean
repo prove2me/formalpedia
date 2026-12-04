@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_51.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SameFactorFormula_full_0e624987fd47
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SameFactorFormula_full_0e624987fd47
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:12:42.38349+00:00
 -- url     : https://prove2.me/theorems/1051868d-98f9-4b31-a239-3b416257fe05

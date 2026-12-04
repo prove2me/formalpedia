@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.Bridges.canonicalExcursionPriorTailCondIndepV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-02T14:22:08.587937+00:00
 -- url     : https://prove2.me/submissions/3a0ae54c-ab34-4326-b08e-4df03071f6d2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6b.hex_3b.Def_Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2
 import Definitions.hex_e1.hex_30.Def_Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals

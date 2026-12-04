@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a1.Thm_CrystallineSemistableComparison_E_Main_firstChern_unique
 -- name    : CrystallineSemistableComparison.E.Main.firstChern_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:10:56.517979+00:00
 -- url     : https://prove2.me/theorems/2ea16358-3534-57f8-ba68-0d583bfe9a4a

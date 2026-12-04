@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1d.Thm_GlobalTheory_GLp_OneLabel_asAlgebraHom_eq_sum
 -- name    : GlobalTheory.GLp.OneLabel.asAlgebraHom_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:10:46.910952+00:00
 -- url     : https://prove2.me/theorems/7a1d6b6b-6feb-5159-9170-6bcd989bfca6

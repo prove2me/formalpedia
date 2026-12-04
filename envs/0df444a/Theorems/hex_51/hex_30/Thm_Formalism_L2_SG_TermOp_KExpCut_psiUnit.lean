@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_30.Thm_Formalism_L2_SG_TermOp_KExpCut_psiUnit
 -- name    : Formalism.L2.SG.TermOp.KExpCut.psiUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:36.935388+00:00
 -- url     : https://prove2.me/theorems/5130229f-e4d0-5d96-abdf-2bc1d92bb3ea

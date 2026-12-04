@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9a.Thm_GlobalTheory_SpecialAmple_exists_sec_ne_zero
 -- name    : GlobalTheory.SpecialAmple.exists_sec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:03:01.517149+00:00
 -- url     : https://prove2.me/theorems/899a6e7c-7de7-5d05-a59f-5cb449267f50

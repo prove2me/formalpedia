@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_21.Thm_Formalism_FourierDecayAlt_P_PBH_ell_uni
 -- name    : Formalism.FourierDecayAlt.P.PBH.ell_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:01:36.716543+00:00
 -- url     : https://prove2.me/theorems/44219053-247d-54a0-a5da-39573e3b24dc

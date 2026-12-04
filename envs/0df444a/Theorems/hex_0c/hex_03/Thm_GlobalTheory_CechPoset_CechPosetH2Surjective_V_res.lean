@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_03.Thm_GlobalTheory_CechPoset_CechPosetH2Surjective_V_res
 -- name    : GlobalTheory.CechPoset.CechPosetH2Surjective.V_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:10:51.98702+00:00
 -- url     : https://prove2.me/theorems/0c033d89-a685-5655-991a-66f68ce3f400

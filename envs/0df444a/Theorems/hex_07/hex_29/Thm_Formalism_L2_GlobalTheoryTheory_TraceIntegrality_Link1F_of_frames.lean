@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_29.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_Link1F_of_frames
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.Link1F_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T16:03:20.604072+00:00
 -- url     : https://prove2.me/theorems/0729dfeb-5e0e-5e22-aeef-d2484609e32e

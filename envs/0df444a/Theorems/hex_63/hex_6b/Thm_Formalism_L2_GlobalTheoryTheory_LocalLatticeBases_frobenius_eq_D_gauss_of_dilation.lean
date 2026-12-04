@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6b.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frobenius_eq_D_gauss_of_dilation
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.frobenius_eq_D_gauss_of_dilation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T10:57:08.473181+00:00
 -- url     : https://prove2.me/theorems/636b0d1b-00ba-4c70-989f-1ab2a724ddd8

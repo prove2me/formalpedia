@@ -1,0 +1,101 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.second_theorem_closed_everywhere
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-03T11:15:25.640927+00:00
+-- url     : https://prove2.me/submissions/66e526bb-8a14-4361-af18-1df90d34cf9f
+
+import Definitions.hex_59.hex_40.Def_Formalism_SharpRestriction_GlobalTheoremInputs
+import Definitions.hex_4a.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities
+import Definitions.hex_8a.hex_4f.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths
+import Definitions.hex_b6.hex_54.Def_Formalism_SharpRestriction_GrowthBounds_MonomialOrderSegments
+import Definitions.hex_35.hex_bc.Def_Formalism_SharpRestriction_GrowthBounds_CountingStatementReduction
+import Definitions.hex_18.hex_ed.Def_Formalism_SharpRestriction_GrowthBounds_PathWeight
+import Definitions.hex_ab.hex_1a.Def_Formalism_SharpRestriction_GrowthBounds_PolBridge
+import Definitions.hex_35.hex_d3.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_CMFieldLemmas
+import Definitions.hex_b8.hex_f5.Def_Formalism_SharpRestriction_ParConsts
+import Definitions.hex_b3.hex_81.Def_Formalism_SharpRestriction_ParamsHeightRankConstant
+import Definitions.hex_44.hex_cd.Def_Formalism_SharpRestriction_GrowthBounds_SmallOrderPrimes
+import Definitions.hex_bd.hex_05.Def_Formalism_SharpRestriction_GrowthBounds_IsResidueClassZero
+import Definitions.hex_ec.hex_c5.Def_Formalism_SharpRestriction_GrowthBounds_Joints
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_e2.hex_e2.Def_Formalism_LocalRingCardinality_Lemmas
+import Definitions.hex_6a.hex_73.Def_Formalism_SharpRestriction_GrowthBounds_GLWeightTheory
+import Definitions.hex_98.hex_86.Def_Formalism_SharpRestriction_GrowthBounds_TopChoiceBounds
+import Definitions.hex_ae.hex_6b.Def_Formalism_SharpRestriction_GrowthBounds_CornerGLContinuity
+import Definitions.hex_1b.hex_09.Def_Formalism_SharpRestriction_GrowthBounds_FormalGroupSystem
+import Definitions.hex_93.hex_83.Def_Formalism_SharpRestriction_GrowthBounds_ProofLW
+import Definitions.hex_cb.hex_46.Def_Formalism_SharpRestriction_GrowthBounds_SelectionLemmas
+import Definitions.hex_3c.hex_60.Def_Formalism_SharpRestriction_GrowthBounds_LatticeSystems
+import Definitions.hex_ee.hex_dc.Def_Formalism_SharpRestriction_AdmissibleParameterJoins_GandSk
+import Definitions.hex_f1.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition
+import Definitions.hex_ef.hex_5e.Def_Formalism_SharpRestriction_GrowthBounds_ValuationLowestDegreeMapFractionField
+import Definitions.hex_f1.hex_71.Def_Formalism_LocalRingCardinality_HostCls
+import Definitions.hex_57.hex_36.Def_Development_AutomorphicArithmetic_OrbitLabellings_EvenAddOrderOfHPOfPowLe
+import Definitions.hex_ab.hex_63.Def_Development_AutomorphicArithmetic_OrbitLabellings_GalEArithFrobEqIotaHP
+import Definitions.hex_49.hex_5e.Def_Development_AutomorphicArithmetic_PrimeDiscriminants_SplitLow
+import Definitions.hex_a4.hex_eb.Def_Lemmata_GeneralBFactUpperBis_Imports
+import Definitions.hex_47.hex_cd.Def_Formalism_SharpRestriction_GrowthBounds_PlaneCountTheoremWithConstants
+import Theorems.hex_0f.hex_ea.Thm_Formalism_MainNotions_G_tool_statements_hold
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_G_plane_count_theorem_with_constants
+import Theorems.hex_76.hex_77.Thm_Formalism_MainNotions_G_derived_statements_with_constants
+import Theorems.hex_2e.hex_5e.Thm_Formalism_MainNotions_G_split_theorem_with_constants
+import Theorems.hex_52.hex_cd.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_space_statement_of_lemmas
+import Theorems.hex_27.hex_60.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_transport_statement_holds
+import Theorems.hex_48.hex_c7.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_valuation_transport_of_lemma
+import Theorems.hex_a1.hex_15.Thm_Formalism_MainNotions_G_Joints_corollary_base_gives_orbit_count
+import Theorems.hex_a4.hex_07.Thm_Formalism_MainNotions_G_Joints_corollary_denominator_gives_orbit_count
+import Theorems.hex_8b.hex_a5.Thm_Formalism_MainNotions_G_Joints_corollary_zero_gives_orbit_count
+import Theorems.hex_69.hex_3e.Thm_Formalism_MainNotions_G_Joints_degree_bound_gives_multiplicity
+import Theorems.hex_2e.hex_fb.Thm_Formalism_MainNotions_G_Joints_first_degree_bound_gives_orbit_count
+import Theorems.hex_ce.hex_a8.Thm_Formalism_MainNotions_G_Joints_first_isotypic_gives_orbit_count
+import Theorems.hex_4b.hex_c3.Thm_Formalism_MainNotions_G_Joints_integral_invariants_give_orbit_count
+import Theorems.hex_c1.hex_21.Thm_Formalism_MainNotions_G_Joints_integral_invariants_gives_counts
+import Theorems.hex_f5.hex_cd.Thm_Formalism_MainNotions_G_Joints_invariant_denominator_gives_orbit_count
+import Theorems.hex_60.hex_0e.Thm_Formalism_MainNotions_G_Joints_invariant_projection_gives_orbit_count
+import Theorems.hex_04.hex_39.Thm_Formalism_MainNotions_G_Joints_lattice_index_gives_count
+import Theorems.hex_8e.hex_ec.Thm_Formalism_MainNotions_G_Joints_rank_degree_bounds_give_orbit_count
+import Theorems.hex_2b.hex_b8.Thm_Formalism_MainNotions_G_Joints_reducibility_gives_orbit_count
+import Theorems.hex_60.hex_46.Thm_Formalism_MainNotions_G_Joints_second_decomposition_gives_orbit_count
+import Theorems.hex_6c.hex_1a.Thm_Formalism_MainNotions_G_Joints_second_isotypic_gives_orbit_count
+import Theorems.hex_d2.hex_0c.Thm_Formalism_MainNotions_G_Joints_space_statement_of_lemmas
+import Theorems.hex_66.hex_51.Thm_Formalism_MainNotions_G_Joints_support_lemma_gives_orbit_count
+import Theorems.hex_2a.hex_3f.Thm_Formalism_MainNotions_G_Joints_third_degree_bound_gives_orbit_count
+import Theorems.hex_08.hex_bb.Thm_Formalism_MainNotions_G_Joints_third_isotypic_gives_orbit_count
+import Theorems.hex_17.hex_75.Thm_Formalism_MainNotions_G_Joints_transport_statement_holds
+import Theorems.hex_dd.hex_50.Thm_Formalism_MainNotions_G_Joints_valuation_transport_of_lemma
+import Theorems.hex_a8.hex_78.Thm_Formalism_MainNotions_G_TopChoiceBounds_orbit_counts_admitted_holds
+import Theorems.hex_e7.hex_5c.Thm_Formalism_MainNotions_G_TopChoiceBounds_orbit_positions_admitted_holds
+import Theorems.hex_da.hex_cf.Thm_Formalism_MainNotions_G_TopChoiceBounds_symbol_space_orbit_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open NumberField Formalism.FrobeniusOrbits Formalism.BasicNotions
+open Formalism Formalism.MainNotions Formalism.MainNotions.G
+variable {D : D7} {L : SizeData₂ D}
+open Formalism.BasicNotions
+namespace Formalism.MainNotions.G
+theorem _root_.solution (h70 : ExtremalProjectorTools) (h : Loc6) (D : D7) : tableLineDegreeFive.ConclusionE D := by
+  obtain ⟨⟨⟨hT11, hT12, hT13, hC14, hC15⟩, hV, hE, ⟨_, hL52⟩, hL61⟩, ⟨hA1, hA3, hB1, hB2, hB3, hC0, hC1⟩, hA2⟩ :=
+    tool_statements_hold h70 D
+  obtain ⟨CLa, Ck, Crk, Cdeg, h39⟩ := plane_count_theorem_with_constants h70 h D
+  exact h.p14R D CLa Ck Crk Cdeg ⟨TopChoiceBounds.orbit_positions_admitted_holds D, TopChoiceBounds.orbit_counts_admitted_holds D, h.dualInclusionLattices, h.bePerfect,
+    h.lpOneEvery, h70.extremalProjectorAlt D,
+    Joints.invariant_projection_gives_orbit_count D hT11, Joints.invariant_denominator_gives_orbit_count D hT12, Joints.integral_invariants_give_orbit_count D hT13,
+    Joints.corollary_denominator_gives_orbit_count D hC14, Joints.integral_invariants_gives_counts D hC15, h.criterionClauseElevenB D, Joints.reducibility_gives_orbit_count D hV,
+    Joints.first_degree_bound_gives_orbit_count D hA1, Joints.degree_bound_gives_multiplicity D hA2, Joints.third_degree_bound_gives_orbit_count D hA3,
+    Joints.first_isotypic_gives_orbit_count D hB1, Joints.second_isotypic_gives_orbit_count D hB2, Joints.third_isotypic_gives_orbit_count D hB3,
+    Joints.corollary_base_gives_orbit_count D hC0, Joints.corollary_zero_gives_orbit_count D hC1, Joints.support_lemma_gives_orbit_count D hE, h.criterionClauseTwentyTwo D,
+    Joints.second_decomposition_gives_orbit_count D hL52, Joints.lattice_index_gives_count D hL61, Joints.valuation_transport_of_lemma D hV.1,
+    Joints.rank_degree_bounds_give_orbit_count D CLa Ck Crk Cdeg h39, h.wittIdent, h.flatTop, h.dualHeightBasis, h.hlSpans, h.testSide,
+    Joints.space_statement_of_lemmas D hA2 hA3 hB1 hB3, TopChoiceBounds.symbol_space_orbit_holds D, Joints.transport_statement_holds D, h.criterionClauseThirtyFive D, h.criterionClauseThirtySix D⟩
+    (derived_statements_with_constants h70 h D CLa Ck Crk Cdeg h39) (split_theorem_with_constants h70 h D)
+end Formalism.MainNotions.G

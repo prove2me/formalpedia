@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_71.Thm_GlobalTheory_T_exists_group_dictionary
 -- name    : GlobalTheory.T.exists_group_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T17:38:29.571764+00:00
 -- url     : https://prove2.me/theorems/2f71177e-f900-5de8-8a66-6641d5abdb5c

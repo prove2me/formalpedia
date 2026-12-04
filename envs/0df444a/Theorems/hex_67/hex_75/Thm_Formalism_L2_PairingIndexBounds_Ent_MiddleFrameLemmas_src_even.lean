@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_75.Thm_Formalism_L2_PairingIndexBounds_Ent_MiddleFrameLemmas_src_even
 -- name    : Formalism.L2.PairingIndexBounds.Ent.MiddleFrameLemmas.src_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:37:48.497971+00:00
 -- url     : https://prove2.me/theorems/67752dcc-f04e-571a-9f9a-4470ddc28090

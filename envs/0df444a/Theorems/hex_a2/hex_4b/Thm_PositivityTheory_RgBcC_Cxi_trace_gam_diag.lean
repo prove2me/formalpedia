@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_4b.Thm_PositivityTheory_RgBcC_Cxi_trace_gam_diag
 -- name    : PositivityTheory.RgBcC.Cxi.trace_gam_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:08:16.074893+00:00
 -- url     : https://prove2.me/theorems/a24bd83f-cbfc-59f5-87c9-c7120d55cd87

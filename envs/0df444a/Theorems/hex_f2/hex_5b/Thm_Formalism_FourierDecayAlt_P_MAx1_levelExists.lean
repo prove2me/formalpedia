@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5b.Thm_Formalism_FourierDecayAlt_P_MAx1_levelExists
 -- name    : Formalism.FourierDecayAlt.P.MAx1.levelExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:10:30.019627+00:00
 -- url     : https://prove2.me/theorems/f25bc32e-4194-5657-83f2-760d6bc91422

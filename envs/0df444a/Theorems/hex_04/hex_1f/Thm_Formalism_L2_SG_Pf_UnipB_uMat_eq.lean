@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1f.Thm_Formalism_L2_SG_Pf_UnipB_uMat_eq
 -- name    : Formalism.L2.SG.Pf.UnipB.uMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:24.453826+00:00
 -- url     : https://prove2.me/theorems/041f2c40-a507-50f0-a134-d661fba0c96b

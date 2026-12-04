@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b9.Thm_GlobalTheory_NormSum_RepInv_sq_inv
 -- name    : GlobalTheory.NormSum.RepInv.sq_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T01:23:08.810022+00:00
 -- url     : https://prove2.me/theorems/f3b97abd-4197-5b78-8305-892fae4e18cb

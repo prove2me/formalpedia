@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bf.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_lamOf_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.br_lamOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:21:33.619057+00:00
 -- url     : https://prove2.me/theorems/0dbf3c6f-17ed-5618-b2a9-78de1e07a2d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_26.Thm_GlobalTheory_FibreAmple_relAmple_of_fieldExtension
 -- name    : GlobalTheory.FibreAmple.relAmple_of_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:16.36046+00:00
 -- url     : https://prove2.me/theorems/2f268cf0-8d66-50d0-9796-96e1dee7c6ca

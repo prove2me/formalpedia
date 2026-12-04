@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_76.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveVerticalPointChart_chartPrimeB_isMaximal_cbee1e5dd470
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveVerticalPointChart_chartPrimeB_isMaximal_cbee1e5dd470
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:39:29.379155+00:00
 -- url     : https://prove2.me/theorems/b8764862-e070-5537-b5ce-c4335d394a5b

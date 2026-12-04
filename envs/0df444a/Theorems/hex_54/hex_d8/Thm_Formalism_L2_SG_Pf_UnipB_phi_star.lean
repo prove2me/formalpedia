@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d8.Thm_Formalism_L2_SG_Pf_UnipB_phi_star
 -- name    : Formalism.L2.SG.Pf.UnipB.phi_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:17.641901+00:00
 -- url     : https://prove2.me/theorems/54d81614-2f9a-5aed-b8a2-43d8045d04b8

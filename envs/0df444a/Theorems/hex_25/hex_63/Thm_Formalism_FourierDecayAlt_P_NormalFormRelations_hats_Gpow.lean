@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_63.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_hats_Gpow
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.hats_Gpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:50:09.512313+00:00
 -- url     : https://prove2.me/theorems/25639de9-d81d-5faf-b359-2decf1defaf3

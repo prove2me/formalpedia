@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7a.Thm_GlobalTheory_ObjExCompare_over_iff
 -- name    : GlobalTheory.ObjExCompare.over_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:25:03.740185+00:00
 -- url     : https://prove2.me/theorems/637a811d-b32f-5c21-8068-21917db73a47

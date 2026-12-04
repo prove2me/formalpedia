@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7b.Thm_DynStrings_lemma_4_7_creation_rounds_intrinsic
 -- name    : DynStrings.lemma_4_7_creation_rounds_intrinsic
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:54:48.323195+00:00
 -- url     : https://prove2.me/theorems/ca7b3c2e-fecc-4a59-bd5c-9b4cb9b0829e

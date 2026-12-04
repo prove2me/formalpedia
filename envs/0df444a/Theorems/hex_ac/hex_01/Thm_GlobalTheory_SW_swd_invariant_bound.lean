@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_01.Thm_GlobalTheory_SW_swd_invariant_bound
 -- name    : GlobalTheory.SW.swd_invariant_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T03:13:15.486375+00:00
 -- url     : https://prove2.me/theorems/ac01f468-cd0c-5834-93a6-ab808456d301

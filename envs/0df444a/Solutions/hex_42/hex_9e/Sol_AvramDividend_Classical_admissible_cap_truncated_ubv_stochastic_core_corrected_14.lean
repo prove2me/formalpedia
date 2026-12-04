@@ -1,10 +1,8 @@
 -- Prove2me | solution 14 for AvramDividend.Classical.admissible_cap_truncated_ubv_stochastic_core_corrected
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-26T06:48:28.039821+00:00
 -- url     : https://prove2.me/submissions/b009c10a-d294-4cd3-b402-50226896aeba
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_56.hex_1c.Def_AvramDividend_Classical_DividendStrategy

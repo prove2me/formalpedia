@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ca.Thm_AvramDividend_Classical_avram_ga_a563_ubv_positive_reserve_original_dividendValue_upper
 -- name    : AvramDividend.Classical.avram_ga_a563_ubv_positive_reserve_original_dividendValue_upper
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-15T09:44:28.739858+00:00
 -- url     : https://prove2.me/theorems/97caaf76-c13c-480a-b9aa-30cb138741eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b7.Thm_P2M_GlobalTheory_ArcQ_FrBC_spMap_comp__8e7780417328
 -- name    : P2M_GlobalTheory_ArcQ_FrBC_spMap_comp__8e7780417328
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:27:42.132537+00:00
 -- url     : https://prove2.me/theorems/9eb72ff1-a382-5bb1-b550-1da85eb4fdc1

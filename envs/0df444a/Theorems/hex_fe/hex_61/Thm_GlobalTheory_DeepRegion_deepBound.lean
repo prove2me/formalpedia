@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_61.Thm_GlobalTheory_DeepRegion_deepBound
 -- name    : GlobalTheory.DeepRegion.deepBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:48:01.824355+00:00
 -- url     : https://prove2.me/theorems/fe6153a6-c1bc-59a5-968c-d1f8ea6a43fd

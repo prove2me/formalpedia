@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_86.Thm_GlobalTheory_CompanionTheory_NlZar_map_surj
 -- name    : GlobalTheory.CompanionTheory.NlZar.map_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:30.250281+00:00
 -- url     : https://prove2.me/theorems/6e86560b-0511-5650-97f9-a5497bcb940e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c2.Thm_WilliamsonShmoys_planar_graph_edge_extension__p2m_126bf562_f451_4e0b_b87e_ef5c21746e7b_a1
 -- name    : WilliamsonShmoys.planar_graph_edge_extension__p2m_126bf562_f451_4e0b_b87e_ef5c21746e7b_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T06:47:40.782267+00:00
 -- url     : https://prove2.me/theorems/7cc2ca11-aac8-4bb6-b15d-924fb530d80c

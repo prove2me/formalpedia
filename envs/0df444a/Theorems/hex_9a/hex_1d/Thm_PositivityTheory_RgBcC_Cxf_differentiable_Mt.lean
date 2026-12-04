@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1d.Thm_PositivityTheory_RgBcC_Cxf_differentiable_Mt
 -- name    : PositivityTheory.RgBcC.Cxf.differentiable_Mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:07:52.909673+00:00
 -- url     : https://prove2.me/theorems/9a1d5e2b-21f0-5290-99c8-bde83b4d76cb

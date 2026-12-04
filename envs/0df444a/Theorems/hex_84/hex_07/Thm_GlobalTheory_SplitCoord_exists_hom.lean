@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_07.Thm_GlobalTheory_SplitCoord_exists_hom
 -- name    : GlobalTheory.SplitCoord.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:50:21.997847+00:00
 -- url     : https://prove2.me/theorems/8407ebc1-1d36-5437-b60c-9c95fa1d549f

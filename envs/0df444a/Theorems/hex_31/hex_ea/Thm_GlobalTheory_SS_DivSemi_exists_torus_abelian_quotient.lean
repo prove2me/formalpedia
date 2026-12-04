@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ea.Thm_GlobalTheory_SS_DivSemi_exists_torus_abelian_quotient
 -- name    : GlobalTheory.SS.DivSemi.exists_torus_abelian_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:14:07.055199+00:00
 -- url     : https://prove2.me/theorems/31ea915d-d7d1-55d7-a06a-86a098059b8f

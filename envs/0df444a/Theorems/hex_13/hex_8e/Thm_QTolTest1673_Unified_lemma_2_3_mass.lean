@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8e.Thm_QTolTest1673_Unified_lemma_2_3_mass
 -- name    : QTolTest1673.Unified.lemma_2_3_mass
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:20:43.645797+00:00
 -- url     : https://prove2.me/theorems/138ef269-30b3-4a80-bb03-b4c8e534bba9

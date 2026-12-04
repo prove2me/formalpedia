@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d6.Thm_GlobalTheory_Ker_FockAlg_fock_vec_laws
 -- name    : GlobalTheory.Ker.FockAlg.fock_vec_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:40:23.687607+00:00
 -- url     : https://prove2.me/theorems/78d684f6-db7d-5ae7-9aaa-40af9c28b161

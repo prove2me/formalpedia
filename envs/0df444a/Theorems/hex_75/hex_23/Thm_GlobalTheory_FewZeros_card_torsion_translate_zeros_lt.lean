@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_23.Thm_GlobalTheory_FewZeros_card_torsion_translate_zeros_lt
 -- name    : GlobalTheory.FewZeros.card_torsion_translate_zeros_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:02.82493+00:00
 -- url     : https://prove2.me/theorems/75230bca-efb7-577c-b423-78307fd68c98

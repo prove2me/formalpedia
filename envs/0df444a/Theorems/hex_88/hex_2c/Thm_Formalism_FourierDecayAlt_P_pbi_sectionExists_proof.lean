@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2c.Thm_Formalism_FourierDecayAlt_P_pbi_sectionExists_proof
 -- name    : Formalism.FourierDecayAlt.P.pbi_sectionExists_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:11:45.117921+00:00
 -- url     : https://prove2.me/theorems/882c33b0-3477-53ee-a01d-95b4deea204e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_68.Thm_GlobalTheory_ZJ_KerSubgroup_isMonHom_generic
 -- name    : GlobalTheory.ZJ.KerSubgroup.isMonHom_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:33:43.124203+00:00
 -- url     : https://prove2.me/theorems/0968615e-5d0e-5e12-9329-a6732dc7347c

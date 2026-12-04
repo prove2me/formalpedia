@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_af.Thm_GlobalTheory_UU_TorsionCount_nonempty_secEquiv
 -- name    : GlobalTheory.UU.TorsionCount.nonempty_secEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:04:58.075242+00:00
 -- url     : https://prove2.me/theorems/4fafd4d8-dbf9-5bba-b1c4-1458ab851075

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c3.Thm_GlobalTheory_HCChar_dsChar_eq
 -- name    : GlobalTheory.HCChar.dsChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:29.321337+00:00
 -- url     : https://prove2.me/theorems/01c3ed71-7a68-5a68-a53a-ca7e3eae3c35

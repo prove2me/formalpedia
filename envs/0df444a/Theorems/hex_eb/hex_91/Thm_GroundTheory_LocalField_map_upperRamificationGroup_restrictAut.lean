@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_91.Thm_GroundTheory_LocalField_map_upperRamificationGroup_restrictAut
 -- name    : GroundTheory.LocalField.map_upperRamificationGroup_restrictAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T12:18:58.120998+00:00
 -- url     : https://prove2.me/theorems/eb915fb0-59fe-5421-aa36-7d02c3a90460

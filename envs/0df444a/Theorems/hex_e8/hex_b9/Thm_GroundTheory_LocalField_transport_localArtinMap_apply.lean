@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b9.Thm_GroundTheory_LocalField_transport_localArtinMap_apply
 -- name    : GroundTheory.LocalField.transport_localArtinMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:20:45.878078+00:00
 -- url     : https://prove2.me/theorems/e8b98263-4017-597f-8fde-d0da183520fa

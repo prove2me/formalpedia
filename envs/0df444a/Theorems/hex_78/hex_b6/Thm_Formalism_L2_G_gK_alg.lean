@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b6.Thm_Formalism_L2_G_gK_alg
 -- name    : Formalism.L2.G.gK_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T06:49:51.893512+00:00
 -- url     : https://prove2.me/theorems/78b67fe6-3213-5b0f-a214-bd5255d3750b

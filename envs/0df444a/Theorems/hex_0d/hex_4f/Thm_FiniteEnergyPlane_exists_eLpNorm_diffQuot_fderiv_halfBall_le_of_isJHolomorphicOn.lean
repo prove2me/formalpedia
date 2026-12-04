@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4f.Thm_FiniteEnergyPlane_exists_eLpNorm_diffQuot_fderiv_halfBall_le_of_isJHolomorphicOn
 -- name    : FiniteEnergyPlane.exists_eLpNorm_diffQuot_fderiv_halfBall_le_of_isJHolomorphicOn
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T15:47:04.058948+00:00
 -- url     : https://prove2.me/theorems/0d4f15ae-d8db-5ac6-8b5c-64b975634674

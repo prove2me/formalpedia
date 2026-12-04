@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_32.Thm_PI_UnitaryGroupMassFormula_HwConjInf_density_induction
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.density_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T02:24:11.174974+00:00
 -- url     : https://prove2.me/theorems/6132644a-3c7b-4966-bcb7-a52274c053e3

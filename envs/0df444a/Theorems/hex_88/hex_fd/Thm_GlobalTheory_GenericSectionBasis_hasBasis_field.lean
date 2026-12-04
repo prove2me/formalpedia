@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fd.Thm_GlobalTheory_GenericSectionBasis_hasBasis_field
 -- name    : GlobalTheory.GenericSectionBasis.hasBasis_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:12.184371+00:00
 -- url     : https://prove2.me/theorems/88fd6bf9-2ac7-5cbe-94be-43842e32d110

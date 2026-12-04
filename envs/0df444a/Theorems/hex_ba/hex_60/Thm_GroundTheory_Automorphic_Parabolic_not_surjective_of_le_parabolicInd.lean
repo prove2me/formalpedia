@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_60.Thm_GroundTheory_Automorphic_Parabolic_not_surjective_of_le_parabolicInd
 -- name    : GroundTheory.Automorphic.Parabolic.not_surjective_of_le_parabolicInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:33:31.547177+00:00
 -- url     : https://prove2.me/theorems/ba6007df-d471-5579-be39-7d5184fa8e99

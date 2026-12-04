@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a0.Thm_Gp91_GlobalTheory_CoefDecay_dLR_zero
 -- name    : Gp91.GlobalTheory.CoefDecay.dLR_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:05:05.70232+00:00
 -- url     : https://prove2.me/theorems/7ba03476-262a-5461-a243-497544c847a7

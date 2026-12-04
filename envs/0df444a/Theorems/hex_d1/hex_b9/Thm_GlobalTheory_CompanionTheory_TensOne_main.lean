@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b9.Thm_GlobalTheory_CompanionTheory_TensOne_main
 -- name    : GlobalTheory.CompanionTheory.TensOne.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:58:12.507446+00:00
 -- url     : https://prove2.me/theorems/d1b97f88-6043-5519-812d-da14e35843e5

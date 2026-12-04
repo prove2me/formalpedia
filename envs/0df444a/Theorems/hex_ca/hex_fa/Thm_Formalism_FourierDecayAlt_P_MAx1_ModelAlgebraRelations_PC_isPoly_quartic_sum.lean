@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fa.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_isPoly_quartic_sum
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.isPoly_quartic_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:28.569148+00:00
 -- url     : https://prove2.me/theorems/cafa9572-aaca-56d8-8b38-81ce9fc05efb

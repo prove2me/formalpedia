@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_92.Thm_GlobalTheory_AmpleCrit_exists_cover_of_pull
 -- name    : GlobalTheory.AmpleCrit.exists_cover_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:59:46.000146+00:00
 -- url     : https://prove2.me/theorems/6d929d12-a66b-5882-9c2e-f8f6c2668977

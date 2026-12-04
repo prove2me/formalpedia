@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_59.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pullbackDensity_holds_4489b28ce04a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pullbackDensity_holds_4489b28ce04a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:46.096865+00:00
 -- url     : https://prove2.me/theorems/4d591e80-02de-53e8-8090-2b427357d065

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1e.Thm_AvramDividend_Classical_avram_bridge20261122_gaussian_two_noise_proved_sources_for_original
 -- name    : AvramDividend.Classical.avram_bridge20261122_gaussian_two_noise_proved_sources_for_original
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:54:36.639949+00:00
 -- url     : https://prove2.me/theorems/371e4497-273f-4017-ba7e-94a342fcd261

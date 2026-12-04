@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a2.Thm_QEC_Bounds_BPTCommutingProjectorModel_secondCut_Pleft_all_scalar_compression_of_region_recoverable
 -- name    : QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_all_scalar_compression_of_region_recoverable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-05T14:44:35.061568+00:00
 -- url     : https://prove2.me/theorems/cba21444-d486-4e09-b33a-877aeb969e6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_36.Thm_AvramDividend_Classical_avram_bridge20261122_UBV_five_witness_given_full_generator_ledger
 -- name    : AvramDividend.Classical.avram_bridge20261122_UBV_five_witness_given_full_generator_ledger
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T21:17:47.769043+00:00
 -- url     : https://prove2.me/theorems/133628fe-355b-4b15-a4f1-8dfb82ba5edb

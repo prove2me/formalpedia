@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_stopped_source_reduction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T00:34:14.551204+00:00
 -- url     : https://prove2.me/submissions/b02abd84-a091-4fe8-a6ca-f2526327c881
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_15.hex_51.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_finite_cap_source
 import Theorems.hex_a3.hex_7b.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_top_cap_source

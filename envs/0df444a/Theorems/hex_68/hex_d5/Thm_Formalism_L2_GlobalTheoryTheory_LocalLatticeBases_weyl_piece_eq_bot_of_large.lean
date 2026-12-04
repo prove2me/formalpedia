@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d5.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_piece_eq_bot_of_large
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_piece_eq_bot_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:44:57.945597+00:00
 -- url     : https://prove2.me/theorems/68d5bbc8-174b-563b-b37d-d87088ae79d0

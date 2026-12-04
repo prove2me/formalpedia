@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_19.Thm_AvramDividend_Classical_avram_p4_f4_purejump_uncapped_original_expected_reward_budget
 -- name    : AvramDividend.Classical.avram_p4_f4_purejump_uncapped_original_expected_reward_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T07:39:49.723451+00:00
 -- url     : https://prove2.me/theorems/6119b349-350d-4658-a314-aaeed578d95b

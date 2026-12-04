@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_Conj_pow_sy_exchange
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.pow_sy_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:50:28.090416+00:00
 -- url     : https://prove2.me/theorems/e02627f7-90db-5f6f-901d-ef4dd13cd45d

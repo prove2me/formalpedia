@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b0.Thm_GlobalTheory_LatticeDensity_hR_sum_left
 -- name    : GlobalTheory.LatticeDensity.hR_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:49:51.039155+00:00
 -- url     : https://prove2.me/theorems/07b0101a-78c4-5b36-a800-c8a24578d785

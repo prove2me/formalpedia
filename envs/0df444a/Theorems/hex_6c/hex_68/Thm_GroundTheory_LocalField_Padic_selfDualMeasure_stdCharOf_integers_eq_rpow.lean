@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_68.Thm_GroundTheory_LocalField_Padic_selfDualMeasure_stdCharOf_integers_eq_rpow
 -- name    : GroundTheory.LocalField.Padic.selfDualMeasure_stdCharOf_integers_eq_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:36:28.986416+00:00
 -- url     : https://prove2.me/theorems/6c68f943-afab-5984-a91b-e6648095297f

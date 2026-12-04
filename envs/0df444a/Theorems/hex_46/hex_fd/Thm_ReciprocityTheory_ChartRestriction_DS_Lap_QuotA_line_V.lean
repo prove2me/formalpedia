@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fd.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_QuotA_line_V
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.line_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T16:43:22.115865+00:00
 -- url     : https://prove2.me/theorems/46fd047a-e11d-5ace-b5ca-914f1099fd4d

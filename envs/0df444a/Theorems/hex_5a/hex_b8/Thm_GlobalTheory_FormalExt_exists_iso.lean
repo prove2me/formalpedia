@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b8.Thm_GlobalTheory_FormalExt_exists_iso
 -- name    : GlobalTheory.FormalExt.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:01:46.537018+00:00
 -- url     : https://prove2.me/theorems/5ab88eb5-8bb5-5a31-917b-0ea9439021b1

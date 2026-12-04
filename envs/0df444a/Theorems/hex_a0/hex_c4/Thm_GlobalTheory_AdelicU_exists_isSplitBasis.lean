@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c4.Thm_GlobalTheory_AdelicU_exists_isSplitBasis
 -- name    : GlobalTheory.AdelicU.exists_isSplitBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:33.970951+00:00
 -- url     : https://prove2.me/theorems/a0c4ad3c-6d42-513c-abe2-a8b28a6cf1a5

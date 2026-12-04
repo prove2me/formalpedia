@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ac.Thm_P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_isBasisOn_iff_isIso_5199ff52e471
 -- name    : P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_isBasisOn_iff_isIso_5199ff52e471
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T10:13:49.28428+00:00
 -- url     : https://prove2.me/theorems/b6aca1e9-712d-55ea-9f71-1790d1c265d2

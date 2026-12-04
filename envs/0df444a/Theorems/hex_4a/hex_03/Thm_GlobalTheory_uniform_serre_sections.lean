@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_03.Thm_GlobalTheory_uniform_serre_sections
 -- name    : GlobalTheory.uniform_serre_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T00:56:35.751066+00:00
 -- url     : https://prove2.me/theorems/4a0399ed-3030-40a0-8fc2-1fe45cf8abcb

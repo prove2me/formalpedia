@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_18.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_ArithmeticCovolumeFinite_full_6e1344b1976a
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_ArithmeticCovolumeFinite_full_6e1344b1976a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T17:27:54.499512+00:00
 -- url     : https://prove2.me/theorems/a018a51f-cc61-5ddb-bfb3-1e2b7548954c

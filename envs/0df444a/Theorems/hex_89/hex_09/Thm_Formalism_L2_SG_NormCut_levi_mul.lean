@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_09.Thm_Formalism_L2_SG_NormCut_levi_mul
 -- name    : Formalism.L2.SG.NormCut.levi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:12:35.035251+00:00
 -- url     : https://prove2.me/theorems/89097a99-c9d2-53e1-a41e-133e7f5ccf37

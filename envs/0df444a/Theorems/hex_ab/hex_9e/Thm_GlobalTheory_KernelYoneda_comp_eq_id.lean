@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9e.Thm_GlobalTheory_KernelYoneda_comp_eq_id
 -- name    : GlobalTheory.KernelYoneda.comp_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:40.000574+00:00
 -- url     : https://prove2.me/theorems/ab9e41cc-19e7-5bf8-a828-8a6efaf93435

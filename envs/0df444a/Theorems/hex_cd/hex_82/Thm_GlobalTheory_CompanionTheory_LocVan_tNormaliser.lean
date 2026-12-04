@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_82.Thm_GlobalTheory_CompanionTheory_LocVan_tNormaliser
 -- name    : GlobalTheory.CompanionTheory.LocVan.tNormaliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:04:06.379178+00:00
 -- url     : https://prove2.me/theorems/cd8263d3-eb03-58a6-b339-8c8f275deb0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f6.Thm_GlobalTheory_Adelic_projSys_del_eq_one
 -- name    : GlobalTheory.Adelic.projSys.del_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:59:19.021288+00:00
 -- url     : https://prove2.me/theorems/ccf6f097-bf91-5c9a-8ddd-29104e5147d8

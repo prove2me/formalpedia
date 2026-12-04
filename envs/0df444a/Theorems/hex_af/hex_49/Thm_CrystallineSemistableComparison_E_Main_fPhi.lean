@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_49.Thm_CrystallineSemistableComparison_E_Main_fPhi
 -- name    : CrystallineSemistableComparison.E.Main.fPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:46.437212+00:00
 -- url     : https://prove2.me/theorems/af490448-707a-52a6-b171-c49066b65c16

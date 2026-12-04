@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c5.Thm_ReciprocityTheory_ChartRestriction_G_FD_fundamentalDomain_of_transference
 -- name    : ReciprocityTheory.ChartRestriction.G.FD.fundamentalDomain_of_transference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T11:00:56.119261+00:00
 -- url     : https://prove2.me/theorems/d7c51102-ae56-5876-b640-627a9e32f3a4

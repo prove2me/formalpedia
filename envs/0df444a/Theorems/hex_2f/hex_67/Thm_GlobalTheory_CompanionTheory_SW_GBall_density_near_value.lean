@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_67.Thm_GlobalTheory_CompanionTheory_SW_GBall_density_near_value
 -- name    : GlobalTheory.CompanionTheory.SW.GBall.density_near_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:12:26.855914+00:00
 -- url     : https://prove2.me/theorems/2f67c653-be3c-55fb-be5c-ea403f4e0ba6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d1.Thm_Formalism_L2_SG_Pf_InHHLeaf_unfold_lint
 -- name    : Formalism.L2.SG.Pf.InHHLeaf.unfold_lint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:53.138766+00:00
 -- url     : https://prove2.me/theorems/79d1347a-bd67-52f3-a5e9-790d385affde

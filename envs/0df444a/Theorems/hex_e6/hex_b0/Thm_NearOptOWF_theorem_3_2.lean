@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b0.Thm_NearOptOWF_theorem_3_2
 -- name    : NearOptOWF.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:51:51.82837+00:00
 -- url     : https://prove2.me/theorems/e6b003df-280d-4b5a-8ec7-14c254277847

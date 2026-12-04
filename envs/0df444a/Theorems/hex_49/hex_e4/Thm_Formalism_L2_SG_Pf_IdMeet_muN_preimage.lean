@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e4.Thm_Formalism_L2_SG_Pf_IdMeet_muN_preimage
 -- name    : Formalism.L2.SG.Pf.IdMeet.muN_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:10:11.116396+00:00
 -- url     : https://prove2.me/theorems/49e4bd72-ec30-524d-9ac8-208a9e495cd7

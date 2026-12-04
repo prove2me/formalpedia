@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_26.Thm_GlobalTheory_suppDim_cut_le
 -- name    : GlobalTheory.suppDim_cut_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:47:10.750268+00:00
 -- url     : https://prove2.me/theorems/ae26965c-9b9a-57fd-b3c0-0b711e25d663

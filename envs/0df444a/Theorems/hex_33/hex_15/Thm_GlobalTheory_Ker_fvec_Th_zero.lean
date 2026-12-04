@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_15.Thm_GlobalTheory_Ker_fvec_Th_zero
 -- name    : GlobalTheory.Ker.fvec_Th_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:07:57.096719+00:00
 -- url     : https://prove2.me/theorems/331513fd-990c-5f56-b750-c03aa8c4e19e

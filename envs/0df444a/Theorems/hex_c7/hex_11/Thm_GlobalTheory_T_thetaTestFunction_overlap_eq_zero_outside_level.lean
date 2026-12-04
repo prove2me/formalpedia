@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_11.Thm_GlobalTheory_T_thetaTestFunction_overlap_eq_zero_outside_level
 -- name    : GlobalTheory.T.thetaTestFunction_overlap_eq_zero_outside_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T07:57:14.213552+00:00
 -- url     : https://prove2.me/theorems/c711b86e-4bb4-5c95-ba19-2da1ffdd8c5b

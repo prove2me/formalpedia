@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9f.Thm_GlobalTheory_CoordSep_exists_unit_frame
 -- name    : GlobalTheory.CoordSep.exists_unit_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:08:14.772749+00:00
 -- url     : https://prove2.me/theorems/3f9f5dd2-dcd2-529e-9bf6-dcf3cffae8e5

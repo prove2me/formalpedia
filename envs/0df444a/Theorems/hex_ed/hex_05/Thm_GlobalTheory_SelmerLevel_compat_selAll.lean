@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_05.Thm_GlobalTheory_SelmerLevel_compat_selAll
 -- name    : GlobalTheory.SelmerLevel.compat_selAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T21:44:38.81663+00:00
 -- url     : https://prove2.me/theorems/ed05656c-e218-5931-a1f9-8eca30478284

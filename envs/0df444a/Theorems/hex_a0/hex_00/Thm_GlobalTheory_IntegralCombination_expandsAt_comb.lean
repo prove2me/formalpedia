@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_00.Thm_GlobalTheory_IntegralCombination_expandsAt_comb
 -- name    : GlobalTheory.IntegralCombination.expandsAt_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:59:45.271295+00:00
 -- url     : https://prove2.me/theorems/a00070d4-d138-5633-8693-84d1a78f75b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_eb.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchConcatAlternant_full_1fd7a1ca9c82
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchConcatAlternant_full_1fd7a1ca9c82
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:01:43.211538+00:00
 -- url     : https://prove2.me/theorems/46eb5866-6734-5fbc-9782-42945729cffc

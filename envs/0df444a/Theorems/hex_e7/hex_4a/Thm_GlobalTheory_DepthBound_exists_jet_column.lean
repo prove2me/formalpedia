@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4a.Thm_GlobalTheory_DepthBound_exists_jet_column
 -- name    : GlobalTheory.DepthBound.exists_jet_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:58:45.677972+00:00
 -- url     : https://prove2.me/theorems/e74a4bed-818c-5ce5-9902-f60b025b3c89

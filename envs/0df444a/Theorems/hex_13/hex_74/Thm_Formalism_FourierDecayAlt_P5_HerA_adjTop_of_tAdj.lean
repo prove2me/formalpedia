@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_74.Thm_Formalism_FourierDecayAlt_P5_HerA_adjTop_of_tAdj
 -- name    : Formalism.FourierDecayAlt.P5.HerA.adjTop_of_tAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T08:03:34.765927+00:00
 -- url     : https://prove2.me/theorems/1374ca8d-8a06-4db0-8cd6-75782af62f78

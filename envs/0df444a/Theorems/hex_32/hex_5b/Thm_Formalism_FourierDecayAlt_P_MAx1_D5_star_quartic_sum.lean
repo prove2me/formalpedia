@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5b.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_star_quartic_sum
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.star_quartic_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:54:15.379722+00:00
 -- url     : https://prove2.me/theorems/325bddf6-5198-5d54-b7f7-0e6289f253a4

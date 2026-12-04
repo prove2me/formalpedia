@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_57.Thm_Formalism_L2_SG_Pf_bbTie_of
 -- name    : Formalism.L2.SG.Pf.bbTie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:08.930697+00:00
 -- url     : https://prove2.me/theorems/f8572bb1-7f7c-5a5b-a498-b57075cc63dd

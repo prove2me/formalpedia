@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_41.Thm_Formalism_L2_SG_TermOp_Vanish_setIntegral_fd_eq
 -- name    : Formalism.L2.SG.TermOp.Vanish.setIntegral_fd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:24.419776+00:00
 -- url     : https://prove2.me/theorems/f941d50a-df82-5df9-b751-2628b8e1b9bd

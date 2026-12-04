@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_39.Thm_Formalism_L2_NTwTied_mem_range_iff
 -- name    : Formalism.L2.NTwTied.mem_range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:01:51.272264+00:00
 -- url     : https://prove2.me/theorems/5039ade7-45b5-57e5-80ff-331f426080b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_07.Thm_Formalism_FourierDecayAlt_P_Topx2_topLiftVanishing_of_density_of_radialOp
 -- name    : Formalism.FourierDecayAlt.P.Topx2.topLiftVanishing_of_density_of_radialOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:26:58.342476+00:00
 -- url     : https://prove2.me/theorems/0d07e1b5-61dd-5fe3-a7b5-7c87c9c314f3

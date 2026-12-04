@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_02.Thm_GlobalTheory_SS_AmpCub_ample
 -- name    : GlobalTheory.SS.AmpCub.ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:03:01.183487+00:00
 -- url     : https://prove2.me/theorems/77026399-c4f1-5511-a03c-ec2d45020d15

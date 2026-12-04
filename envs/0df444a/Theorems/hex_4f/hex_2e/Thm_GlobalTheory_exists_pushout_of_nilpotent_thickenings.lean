@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2e.Thm_GlobalTheory_exists_pushout_of_nilpotent_thickenings
 -- name    : GlobalTheory.exists_pushout_of_nilpotent_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T13:49:37.665301+00:00
 -- url     : https://prove2.me/theorems/4f2ee2a3-2af9-5375-a092-a60d546f6141

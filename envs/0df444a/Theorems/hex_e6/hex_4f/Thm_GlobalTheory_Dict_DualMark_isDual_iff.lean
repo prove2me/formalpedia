@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_4f.Thm_GlobalTheory_Dict_DualMark_isDual_iff
 -- name    : GlobalTheory.Dict.DualMark.isDual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:52:44.252953+00:00
 -- url     : https://prove2.me/theorems/e64fe979-2c45-5b3c-ad2e-38d3cfa12fa6

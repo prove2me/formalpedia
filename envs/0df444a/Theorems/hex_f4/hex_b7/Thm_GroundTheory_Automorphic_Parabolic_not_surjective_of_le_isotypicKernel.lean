@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b7.Thm_GroundTheory_Automorphic_Parabolic_not_surjective_of_le_isotypicKernel
 -- name    : GroundTheory.Automorphic.Parabolic.not_surjective_of_le_isotypicKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:38:01.21545+00:00
 -- url     : https://prove2.me/theorems/f4b7b4f0-6e9e-4820-8143-1645c7dd6605

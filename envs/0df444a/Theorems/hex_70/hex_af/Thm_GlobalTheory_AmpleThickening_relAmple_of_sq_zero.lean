@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_af.Thm_GlobalTheory_AmpleThickening_relAmple_of_sq_zero
 -- name    : GlobalTheory.AmpleThickening.relAmple_of_sq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:59:46.004164+00:00
 -- url     : https://prove2.me/theorems/70af0eb6-ddee-5a93-9a2e-c4757e869d45

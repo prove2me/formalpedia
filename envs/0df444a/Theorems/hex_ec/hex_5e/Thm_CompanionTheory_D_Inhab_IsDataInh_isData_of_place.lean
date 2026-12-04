@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5e.Thm_CompanionTheory_D_Inhab_IsDataInh_isData_of_place
 -- name    : CompanionTheory.D.Inhab.IsDataInh.isData_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:32:48.764079+00:00
 -- url     : https://prove2.me/theorems/ec5edbe3-31ff-5360-909f-b43244088a86

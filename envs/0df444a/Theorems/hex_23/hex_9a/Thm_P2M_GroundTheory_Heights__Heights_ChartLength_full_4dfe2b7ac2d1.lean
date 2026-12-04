@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_9a.Thm_P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1
 -- name    : P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:33:01.855695+00:00
 -- url     : https://prove2.me/theorems/239a4669-8854-5a9f-ae90-c32b7a7a5edb

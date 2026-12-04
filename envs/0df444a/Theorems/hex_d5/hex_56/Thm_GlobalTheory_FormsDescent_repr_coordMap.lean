@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_56.Thm_GlobalTheory_FormsDescent_repr_coordMap
 -- name    : GlobalTheory.FormsDescent.repr_coordMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:32.025937+00:00
 -- url     : https://prove2.me/theorems/d5568a14-cdd2-529e-9044-db6413a7629c

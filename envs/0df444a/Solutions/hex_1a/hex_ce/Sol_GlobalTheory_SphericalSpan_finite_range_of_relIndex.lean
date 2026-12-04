@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for GlobalTheory.SphericalSpan.finite_range_of_relIndex
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T16:18:47.048719+00:00
+-- url     : https://prove2.me/submissions/90f0ab2f-a33e-40d6-83ea-83a8c6321d94
+
+import Definitions.hex_3a.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConstMemBddAut
+import Definitions.hex_e8.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SphericalEigenvectorGeneratesIrreducibleSubrepre
+import Theorems.hex_bc.hex_8a.Thm_Formalism_L2_Host_Frame_range
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice MeasureTheory IsDedekindDomain NumberField Matrix
+open Formalism.L2.Theta Formalism.L2.DIV Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.IndefR.Datum GlobalTheory.LFun GlobalTheory.AdelicU GlobalTheory.PRep GlobalTheory.FinZeta GlobalTheory.AdelicScalar GlobalTheory.IndefiniteRowSideFullHecke.TwistedLevelValues GlobalTheory.LiftRows
+open Formalism.IndefR.Lev (levG levChi IsBaseFrame)
+open Formalism.UG (IsUnifV qV IsUnramInv GU KU IsInertAt Hecke dosetInd IsCommensurated)
+open Formalism.MainNotions.SchurIrreducible (IsSplit)
+open GlobalTheory.LGrp (IsUnitarisable IsIrrSmooth bcParam)
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.SphericalSpan
+variable {G V : Type} [Group G]
+namespace GlobalTheory.SphericalSpan
+theorem _root_.solution {X : Type} (H K : Subgroup G) (hne : H.relIndex K ≠ 0) (f : K → X)
+    (hf : ∀ k h : K, (h : G) ∈ H → f (k * h) = f k) : (Set.range f).Finite := by
+  have : (H.subgroupOf K).FiniteIndex := ⟨hne⟩
+  refine (Set.finite_range (fun q : K ⧸ H.subgroupOf K => f (Quotient.out q))).subset ?_
+  rintro _ ⟨k, rfl⟩
+  obtain ⟨h, hh⟩ := QuotientGroup.mk_out_eq_mul (H.subgroupOf K) k
+  refine ⟨(k : K ⧸ H.subgroupOf K), ?_⟩
+  show f (Quotient.out (k : K ⧸ H.subgroupOf K)) = f k
+  rw [hh]
+  exact hf k h (Subgroup.mem_subgroupOf.1 h.2)
+end GlobalTheory.SphericalSpan

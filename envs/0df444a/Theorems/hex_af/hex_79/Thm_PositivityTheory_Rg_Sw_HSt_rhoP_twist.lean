@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_79.Thm_PositivityTheory_Rg_Sw_HSt_rhoP_twist
 -- name    : PositivityTheory.Rg.Sw.HSt.rhoP_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:20:13.606159+00:00
 -- url     : https://prove2.me/theorems/af790690-2bc7-5586-98ab-ee67af6786ca

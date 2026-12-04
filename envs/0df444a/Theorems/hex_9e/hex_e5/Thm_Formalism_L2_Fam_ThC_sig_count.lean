@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e5.Thm_Formalism_L2_Fam_ThC_sig_count
 -- name    : Formalism.L2.Fam.ThC.sig_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:57:44.908407+00:00
 -- url     : https://prove2.me/theorems/9ee59376-a52c-4a10-bb00-589d40d9af5b

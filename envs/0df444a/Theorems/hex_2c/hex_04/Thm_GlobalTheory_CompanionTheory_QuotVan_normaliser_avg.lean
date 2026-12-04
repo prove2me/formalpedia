@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_04.Thm_GlobalTheory_CompanionTheory_QuotVan_normaliser_avg
 -- name    : GlobalTheory.CompanionTheory.QuotVan.normaliser_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:06:16.526984+00:00
 -- url     : https://prove2.me/theorems/2c04bd7c-274e-5610-a6d5-4b61db3ed68c

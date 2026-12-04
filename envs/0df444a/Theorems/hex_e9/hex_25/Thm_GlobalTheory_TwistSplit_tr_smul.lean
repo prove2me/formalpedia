@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_25.Thm_GlobalTheory_TwistSplit_tr_smul
 -- name    : GlobalTheory.TwistSplit.tr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:03:04.462979+00:00
 -- url     : https://prove2.me/theorems/e925399e-9285-5735-8045-07453e3acce3

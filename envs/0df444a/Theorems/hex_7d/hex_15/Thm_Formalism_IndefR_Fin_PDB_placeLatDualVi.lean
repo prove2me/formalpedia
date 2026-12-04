@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_15.Thm_Formalism_IndefR_Fin_PDB_placeLatDualVi
 -- name    : Formalism.IndefR.Fin.PDB.placeLatDualVi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:44:53.848755+00:00
 -- url     : https://prove2.me/theorems/7d153f41-3cfe-53db-b724-8c08979a9f9a

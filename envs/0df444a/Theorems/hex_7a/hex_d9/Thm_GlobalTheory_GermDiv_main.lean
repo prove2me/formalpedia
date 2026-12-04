@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d9.Thm_GlobalTheory_GermDiv_main
 -- name    : GlobalTheory.GermDiv.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:52:07.559807+00:00
 -- url     : https://prove2.me/theorems/7ad97d7b-b75e-56cb-940c-cebdc6436ad6

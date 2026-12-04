@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0c.Thm_GlobalTheory_T_frameData_local_degree_bound
 -- name    : GlobalTheory.T.frameData_local_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:46:04.604339+00:00
 -- url     : https://prove2.me/theorems/8a0caea4-c675-592c-a8d5-9335e9a121e6

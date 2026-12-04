@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_cd.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_inner_map_expG_eq_zero
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.inner_map_expG_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:16:21.903547+00:00
 -- url     : https://prove2.me/theorems/c4cd2d23-298f-537e-aa84-80a94081c36b

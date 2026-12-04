@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0a.Thm_GlobalTheory_ParahoricLift_frame_mulVec
 -- name    : GlobalTheory.ParahoricLift.frame_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:55.5915+00:00
 -- url     : https://prove2.me/theorems/470a26bf-3bbb-5ec2-8f2e-801be708af0b

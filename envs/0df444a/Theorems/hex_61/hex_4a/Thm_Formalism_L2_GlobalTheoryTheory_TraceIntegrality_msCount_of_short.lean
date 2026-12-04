@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4a.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_msCount_of_short
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T16:01:56.508146+00:00
 -- url     : https://prove2.me/theorems/614ac268-420d-533c-b4c6-9c31b0b70f01

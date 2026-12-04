@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_89.Thm_GlobalTheory_T_inner_gaussianVectors_fockSpace
 -- name    : GlobalTheory.T.inner_gaussianVectors_fockSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:38:54.772773+00:00
 -- url     : https://prove2.me/theorems/ac89ee4b-1abe-52c3-9c8a-0f6d83afeecd

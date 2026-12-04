@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_28.Thm_GlobalTheory_T_graded_filtration_generated_by_dividedXi
 -- name    : GlobalTheory.T.graded_filtration_generated_by_dividedXi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:08:58.569136+00:00
 -- url     : https://prove2.me/theorems/6a280431-ca7a-579b-8bc0-8c505fb3f7dc

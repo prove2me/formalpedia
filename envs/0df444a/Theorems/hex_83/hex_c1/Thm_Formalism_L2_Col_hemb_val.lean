@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c1.Thm_Formalism_L2_Col_hemb_val
 -- name    : Formalism.L2.Col.hemb_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:36.686855+00:00
 -- url     : https://prove2.me/theorems/83c1607c-d033-5719-b8d4-b86206ab4ceb

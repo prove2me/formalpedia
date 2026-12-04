@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fb.Thm_GlobalTheory_CM_lamEq_baseChange
 -- name    : GlobalTheory.CM.lamEq_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:43.15425+00:00
 -- url     : https://prove2.me/theorems/07fbc63f-7dc1-5f77-84e1-2326865a9d8f

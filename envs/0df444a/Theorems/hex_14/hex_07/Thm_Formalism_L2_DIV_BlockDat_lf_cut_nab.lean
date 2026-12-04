@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_07.Thm_Formalism_L2_DIV_BlockDat_lf_cut_nab
 -- name    : Formalism.L2.DIV.BlockDat.lf_cut_nab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:57:29.397852+00:00
 -- url     : https://prove2.me/theorems/14072b93-615c-5880-b498-978da030639a

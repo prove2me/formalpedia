@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b7.Thm_P2M_GroundTheory_ProfCoh_compactCohomology_exact__19c642ea4e81
 -- name    : P2M_GroundTheory_ProfCoh_compactCohomology_exact__19c642ea4e81
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:26:15.143135+00:00
 -- url     : https://prove2.me/theorems/ccb7a340-fb50-553f-88b7-da83bd7d22e6

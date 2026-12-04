@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d1.Thm_P2M_Formalism_L2_SG_Pf_AtPt_modMat_apply__edd43e0bfb98
 -- name    : P2M_Formalism_L2_SG_Pf_AtPt_modMat_apply__edd43e0bfb98
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:47:50.229986+00:00
 -- url     : https://prove2.me/theorems/c6d15d9d-ca38-5f43-b133-fe6729eea869

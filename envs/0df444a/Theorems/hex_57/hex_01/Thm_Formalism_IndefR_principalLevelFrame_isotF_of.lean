@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_01.Thm_Formalism_IndefR_principalLevelFrame_isotF_of
 -- name    : Formalism.IndefR.principalLevelFrame.isotF_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:31:09.784409+00:00
 -- url     : https://prove2.me/theorems/57013564-9a9d-5b2a-8216-f96756f7c71d

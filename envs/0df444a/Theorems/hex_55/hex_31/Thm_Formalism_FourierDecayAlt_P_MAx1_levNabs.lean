@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_31.Thm_Formalism_FourierDecayAlt_P_MAx1_levNabs
 -- name    : Formalism.FourierDecayAlt.P.MAx1.levNabs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:09:55.031663+00:00
 -- url     : https://prove2.me/theorems/55311c33-0385-50ba-a7b9-1ed057d22d6c

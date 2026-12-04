@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e6.Thm_Kyprianou_Ch07_portStoneFourierTransienceCriterion
 -- name    : Kyprianou.Ch07.portStoneFourierTransienceCriterion
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:45:58.848211+00:00
 -- url     : https://prove2.me/theorems/53e61673-107b-42c6-8dd7-a00c7a509d60

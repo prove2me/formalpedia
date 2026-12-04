@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_13.Thm_MeanOnlyProphet_lemma_3_1
 -- name    : MeanOnlyProphet.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T03:23:07.431681+00:00
 -- url     : https://prove2.me/theorems/a813ab20-10bc-476f-b21f-b14c5ca6ada4

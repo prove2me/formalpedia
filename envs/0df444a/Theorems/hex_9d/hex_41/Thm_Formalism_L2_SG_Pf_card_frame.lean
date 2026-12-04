@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_41.Thm_Formalism_L2_SG_Pf_card_frame
 -- name    : Formalism.L2.SG.Pf.card_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:15.047367+00:00
 -- url     : https://prove2.me/theorems/9d41569e-ef1b-5aa1-a6a0-69cfedfc7cd7

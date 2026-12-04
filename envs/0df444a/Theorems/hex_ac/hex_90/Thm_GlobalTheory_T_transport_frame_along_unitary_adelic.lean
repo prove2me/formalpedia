@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_90.Thm_GlobalTheory_T_transport_frame_along_unitary_adelic
 -- name    : GlobalTheory.T.transport_frame_along_unitary_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:45:40.104514+00:00
 -- url     : https://prove2.me/theorems/ac90811a-f021-57c4-bc9e-72b8b782f897

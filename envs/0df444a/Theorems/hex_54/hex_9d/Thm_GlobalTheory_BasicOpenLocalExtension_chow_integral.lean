@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9d.Thm_GlobalTheory_BasicOpenLocalExtension_chow_integral
 -- name    : GlobalTheory.BasicOpenLocalExtension.chow_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:04.231776+00:00
 -- url     : https://prove2.me/theorems/549d4a0b-7845-5474-a8c4-42a9f4d99ee0

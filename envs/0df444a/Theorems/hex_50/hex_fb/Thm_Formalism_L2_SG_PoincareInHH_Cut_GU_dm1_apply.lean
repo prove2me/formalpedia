@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fb.Thm_Formalism_L2_SG_PoincareInHH_Cut_GU_dm1_apply
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.GU.dm1_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:02.039762+00:00
 -- url     : https://prove2.me/theorems/50fba2fb-b7fd-52ee-89a5-31485423e2e1

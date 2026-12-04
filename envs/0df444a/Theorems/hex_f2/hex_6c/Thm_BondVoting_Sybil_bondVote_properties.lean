@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6c.Thm_BondVoting_Sybil_bondVote_properties
 -- name    : BondVoting.Sybil.bondVote_properties
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:52:42.178992+00:00
 -- url     : https://prove2.me/theorems/f26c846d-072d-432c-8910-8602b35ed2ea

@@ -1,0 +1,33 @@
+-- Prove2me | solution 2 for P2M_GroundTheory_Heights__Heights_Vertical_SecPointSeparable_of_freeParAlgIndep_bfbb344e8ed1
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-03T18:35:32.286698+00:00
+-- url     : https://prove2.me/submissions/7478e090-abcd-4e57-a1b9-63d666fd9730
+
+import Mathlib
+import Definitions.hex_04.hex_35.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_OfChartPointSecPointSpecChart
+import Definitions.hex_44.hex_28.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PChartPointTrdeg
+import Definitions.hex_d8.hex_b8.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSecPointSeparable
+import Definitions.hex_fe.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecChart
+import Definitions.hex_78.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PGenericFormsKer
+import Definitions.hex_73.hex_e0.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PDerivSpanTrdeg
+import Definitions.hex_7b.hex_ec.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_OfFreeParAlgIndep
+import Theorems.hex_d5.hex_30.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecPointSeparable_proof_6e496c6bd361
+import Theorems.hex_cd.hex_f7.Thm_P2M_GroundTheory_Heights__Heights_Vertical_GenericFormsKer_full_f082507b04ee
+import Theorems.hex_53.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_Vertical_DerivSpanTrdeg_full_591c58d6b949
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.Vertical
+theorem _root_.solution (h : FreeParAlgIndep.Statement) :
+    SecPointSeparable.Statement := by
+  first
+  | exact (P2M_GroundTheory_Heights__Heights_Vertical_SecPointSeparable_proof_6e496c6bd361 P2M_GroundTheory_Heights__Heights_Vertical_GenericFormsKer_full_f082507b04ee P2M_GroundTheory_Heights__Heights_Vertical_DerivSpanTrdeg_full_591c58d6b949 h)
+  | (intros; exact (P2M_GroundTheory_Heights__Heights_Vertical_SecPointSeparable_proof_6e496c6bd361 P2M_GroundTheory_Heights__Heights_Vertical_GenericFormsKer_full_f082507b04ee P2M_GroundTheory_Heights__Heights_Vertical_DerivSpanTrdeg_full_591c58d6b949 h))
+  | (apply P2M_GroundTheory_Heights__Heights_Vertical_DerivSpanTrdeg_full_591c58d6b949 <;> first | assumption | infer_instance)

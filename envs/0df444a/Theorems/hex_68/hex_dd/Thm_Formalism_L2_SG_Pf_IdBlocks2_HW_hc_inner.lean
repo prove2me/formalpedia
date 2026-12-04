@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_dd.Thm_Formalism_L2_SG_Pf_IdBlocks2_HW_hc_inner
 -- name    : Formalism.L2.SG.Pf.IdBlocks2.HW.hc_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:23.819278+00:00
 -- url     : https://prove2.me/theorems/68dd62bf-7ab3-57ae-8441-fc024fe00b22

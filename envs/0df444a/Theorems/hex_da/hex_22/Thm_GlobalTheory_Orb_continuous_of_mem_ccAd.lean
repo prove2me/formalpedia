@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_22.Thm_GlobalTheory_Orb_continuous_of_mem_ccAd
 -- name    : GlobalTheory.Orb.continuous_of_mem_ccAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:17:23.232968+00:00
 -- url     : https://prove2.me/theorems/da22c538-f2a3-5e2e-99d0-437211c76df8

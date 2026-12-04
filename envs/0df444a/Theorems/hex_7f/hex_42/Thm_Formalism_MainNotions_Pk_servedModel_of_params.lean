@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_42.Thm_Formalism_MainNotions_Pk_servedModel_of_params
 -- name    : Formalism.MainNotions.Pk.servedModel_of_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:37:47.391542+00:00
 -- url     : https://prove2.me/theorems/7f429728-fe14-52b9-a296-42179f916a83

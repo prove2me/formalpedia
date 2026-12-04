@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0e.Thm_QAlgorithms_Papers_Independent_Extend50_P13_alternating_tensor_identity_two_by_two
 -- name    : QAlgorithms.Papers.Independent.Extend50.P13.alternating_tensor_identity_two_by_two
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:51:03.017364+00:00
 -- url     : https://prove2.me/theorems/390e5fa7-6a9a-4013-8f91-582a69b1c125

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_28.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_diagonal_neg_one
 -- name    : GroundTheory.Global.RationalSymbol.ideleSymbol_diagonal_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:38:30.054925+00:00
 -- url     : https://prove2.me/theorems/eb280f9f-7484-51f9-a130-aa1c3f8160c9

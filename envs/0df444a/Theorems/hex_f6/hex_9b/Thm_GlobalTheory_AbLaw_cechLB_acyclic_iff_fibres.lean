@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9b.Thm_GlobalTheory_AbLaw_cechLB_acyclic_iff_fibres
 -- name    : GlobalTheory.AbLaw.cechLB_acyclic_iff_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:42.454261+00:00
 -- url     : https://prove2.me/theorems/f69b8ace-2446-5046-a7ff-d262c32cbf5a

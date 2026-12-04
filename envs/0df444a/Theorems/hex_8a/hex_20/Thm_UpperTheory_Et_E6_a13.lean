@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_20.Thm_UpperTheory_Et_E6_a13
 -- name    : UpperTheory.Et.E6.a13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:53:00.29916+00:00
 -- url     : https://prove2.me/theorems/8a208479-12e6-54cc-97d0-56044bc02f5e

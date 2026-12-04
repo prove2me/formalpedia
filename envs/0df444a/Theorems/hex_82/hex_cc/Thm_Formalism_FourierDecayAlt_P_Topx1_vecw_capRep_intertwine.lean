@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cc.Thm_Formalism_FourierDecayAlt_P_Topx1_vecw_capRep_intertwine
 -- name    : Formalism.FourierDecayAlt.P.Topx1.vecw_capRep_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:02:39.019403+00:00
 -- url     : https://prove2.me/theorems/82ccdd8b-99c9-5a38-ad38-2dfbe88b8839

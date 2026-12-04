@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_95.Thm_Formalism_IndefR_Cx_CxData_finrank_Ep
 -- name    : Formalism.IndefR.Cx.CxData.finrank_Ep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:29.112665+00:00
 -- url     : https://prove2.me/theorems/7695e685-cb61-5728-8adf-df0956437a29

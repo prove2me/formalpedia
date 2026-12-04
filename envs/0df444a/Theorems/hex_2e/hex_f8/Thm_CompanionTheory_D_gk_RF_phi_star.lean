@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f8.Thm_CompanionTheory_D_gk_RF_phi_star
 -- name    : CompanionTheory.D.gk.RF.phi_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:15:01.600149+00:00
 -- url     : https://prove2.me/theorems/2ef804a8-59ef-5ff7-b7bb-189bcb7ff008

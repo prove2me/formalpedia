@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_da.Thm_Formalism_L2_DIV_FamIn_const_of
 -- name    : Formalism.L2.DIV.FamIn.const_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:21:28.750096+00:00
 -- url     : https://prove2.me/theorems/49da6e48-fc16-5d72-9988-b5de7310d61b

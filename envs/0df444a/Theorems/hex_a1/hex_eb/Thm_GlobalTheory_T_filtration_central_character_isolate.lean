@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_eb.Thm_GlobalTheory_T_filtration_central_character_isolate
 -- name    : GlobalTheory.T.filtration_central_character_isolate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:23:04.031503+00:00
 -- url     : https://prove2.me/theorems/a1eb6b12-8489-555a-a8cd-2b24fccf5ed0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_04.Thm_GlobalTheory_LKRes_Model_TOHT_torus_degree_one
 -- name    : GlobalTheory.LKRes.Model.TOHT_torus_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:34:43.310582+00:00
 -- url     : https://prove2.me/theorems/a804e227-add7-5f55-a307-fdd1af5c03c8

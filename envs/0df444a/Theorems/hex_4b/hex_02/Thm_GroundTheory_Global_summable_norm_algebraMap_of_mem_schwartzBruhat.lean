@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_02.Thm_GroundTheory_Global_summable_norm_algebraMap_of_mem_schwartzBruhat
 -- name    : GroundTheory.Global.summable_norm_algebraMap_of_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:47:28.604329+00:00
 -- url     : https://prove2.me/theorems/4b026c64-d70f-5b4c-8d8a-86b39b14f1cd

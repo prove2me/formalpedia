@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_79.Thm_Formalism_MainNotions_BigCellDensity_Tinv_mp
 -- name    : Formalism.MainNotions.BigCellDensity.Tinv_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:53.578009+00:00
 -- url     : https://prove2.me/theorems/41793d0f-6a78-557a-93a6-2b5112b2c360

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f5.Thm_GlobalTheory_AnPer_Charts_cochain_fromTriv_eq
 -- name    : GlobalTheory.AnPer.Charts.cochain_fromTriv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:33:42.621578+00:00
 -- url     : https://prove2.me/theorems/b4f5ba34-8fcf-5cd6-998a-757bff9f78f3

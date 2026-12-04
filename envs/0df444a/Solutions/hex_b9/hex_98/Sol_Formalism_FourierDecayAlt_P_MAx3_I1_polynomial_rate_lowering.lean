@@ -1,0 +1,55 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.MAx3.I1.polynomial_rate_lowering
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-03T12:40:35.502714+00:00
+-- url     : https://prove2.me/submissions/7ed13544-db1b-4f29-a869-6a9ee51c0397
+
+import Mathlib
+import Definitions.hex_57.hex_1a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RhoAntitoneOfInterlacing
+import Definitions.hex_8b.hex_13.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QuasiDeterminantFromEntries
+import Definitions.hex_a9.hex_09.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ResidueForm
+import Definitions.hex_5f.hex_07.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameOfAdmissibleWord
+import Definitions.hex_b1.hex_97.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_AdmissibleRecOfAdmissibleWord
+import Definitions.hex_82.hex_cd.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_L0ConstantPartCommute
+import Definitions.hex_43.hex_70.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FreeOf2RmatrixTranspose
+import Definitions.hex_4d.hex_ec.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_EnergyEstimateFromParts
+import Definitions.hex_2b.hex_68.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DerivedCoefficientIntegrable
+import Definitions.hex_ed.hex_c4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SquareIntegrableGammaZetabarInv
+import Definitions.hex_49.hex_c9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_InterlaceSignTwo
+import Definitions.hex_e0.hex_2e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ModelWordsAssemble
+import Definitions.hex_6c.hex_9b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RuleGD
+import Definitions.hex_2e.hex_49.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RuleInv
+import Definitions.hex_66.hex_df.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RuleSS
+import Definitions.hex_67.hex_af.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PositionInsertionDiagonalCompat
+import Definitions.hex_8d.hex_f0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ScalarCommuteTransposedRMatrixEntry
+import Definitions.hex_74.hex_c2.Def_Formalism_HermitianCurvature_StatementFr
+import Definitions.hex_89.hex_10.Def_Formalism_HermitianCurvature_StatementMA
+import Definitions.hex_c8.hex_7c.Def_Formalism_HermitianCurvature_StatementR
+import Definitions.hex_1c.hex_6e.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_PolyInMul
+import Definitions.hex_6c.hex_ca.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_IsAdmissibleSplittingCharPairMulTwist
+import Theorems.hex_e9.hex_4f.Thm_Formalism_FourierDecayAlt_P_MAx3_I1_PR_const
+import Theorems.hex_76.hex_39.Thm_Formalism_FourierDecayAlt_P_MAx3_I1_PR_mono
+import Theorems.hex_1b.hex_77.Thm_Formalism_FourierDecayAlt_P_MAx3_I1_PR_sub
+import Theorems.hex_3d.hex_8a.Thm_Formalism_FourierDecayAlt_P_MAx3_I1_PR_mul_const
+import Theorems.hex_c5.hex_4c.Thm_Formalism_FourierDecayAlt_P_MAx3_I1_PR_alg_affine
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.MAx3 Formalism.FourierDecayAlt.P.MAx3.I1
+open Finset Formalism.FourierDecayAlt Formalism.FourierDecayAlt.MA Formalism.FourierDecayAlt.Wd Matrix
+noncomputable section
+variable (P : M.Par) (D : DAlg P.r)
+namespace Formalism.FourierDecayAlt.P.MAx3.I1
+theorem _root_.solution : PR (fun s : ℝ => l0A P D (s : ℂ)) 1 := by
+  have := PR_sub (R := A P D) (PR_mono (PR_const (-nabA P D)) (Nat.zero_le 1))
+    (PR_mul_const (PR_alg_affine (R := A P D) (1 / 2)) (zbA P D * ggiA P D))
+  simpa [l0A, sub_eq_add_neg] using this
+end Formalism.FourierDecayAlt.P.MAx3.I1

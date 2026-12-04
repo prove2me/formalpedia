@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6d.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_t21
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_t21
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:29.803557+00:00
 -- url     : https://prove2.me/theorems/ca6d942c-6b09-5c7c-9c12-7af475cecbfb

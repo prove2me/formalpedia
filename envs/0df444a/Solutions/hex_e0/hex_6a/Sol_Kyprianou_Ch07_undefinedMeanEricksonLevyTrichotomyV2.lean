@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-30T05:21:57.642504+00:00
 -- url     : https://prove2.me/submissions/d9183b6e-96f6-49bd-8b4c-8ab4ba7b2578
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_e8.hex_a5.Thm_Kyprianou_Ch07_iidEricksonDivergentPositiveRatioUpper
 import Theorems.hex_84.hex_7e.Thm_Kyprianou_Ch07_iidEricksonFinitePositiveRatioDown

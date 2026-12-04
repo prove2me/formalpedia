@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1f.Thm_GroundTheory_Automorphic_AutomorphicForm_uActionCusp_finRepCusp
 -- name    : GroundTheory.Automorphic.AutomorphicForm.uActionCusp_finRepCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:14:45.533771+00:00
 -- url     : https://prove2.me/theorems/bf1f868c-0f44-5806-9da2-93a2af5e6aaa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b7.Thm_P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_unitFn_eq_smul_e84c3d782c9a
 -- name    : P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_unitFn_eq_smul_e84c3d782c9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T10:13:51.524162+00:00
 -- url     : https://prove2.me/theorems/0eb75649-38a8-5acf-a03e-872d8b8ebb30

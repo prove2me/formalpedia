@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0b.Thm_Formalism_L2_SG_Pf_BBTie_bt_span_tri
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_span_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:56.340239+00:00
 -- url     : https://prove2.me/theorems/260ba040-6a7a-561c-991b-361bb113bbf2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_60.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_quotP
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.quotP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T16:44:43.641486+00:00
 -- url     : https://prove2.me/theorems/cc60896f-042e-5a83-a53b-197bc28a7770

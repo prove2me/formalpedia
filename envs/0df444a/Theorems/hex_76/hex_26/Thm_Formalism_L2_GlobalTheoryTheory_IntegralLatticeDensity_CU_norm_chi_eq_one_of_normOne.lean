@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_26.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_CU_norm_chi_eq_one_of_normOne
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.CU.norm_chi_eq_one_of_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:35:12.002567+00:00
 -- url     : https://prove2.me/theorems/7626a6a0-ca70-5543-9bd2-81a6408dbb4f

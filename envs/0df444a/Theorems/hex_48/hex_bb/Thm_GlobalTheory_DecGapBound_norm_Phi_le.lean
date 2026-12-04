@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_bb.Thm_GlobalTheory_DecGapBound_norm_Phi_le
 -- name    : GlobalTheory.DecGapBound.norm_Phi_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:43:52.288163+00:00
 -- url     : https://prove2.me/theorems/48bb8480-3782-5789-9091-36344ede7fde

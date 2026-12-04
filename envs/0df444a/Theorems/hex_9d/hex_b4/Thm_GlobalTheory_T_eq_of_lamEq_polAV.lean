@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b4.Thm_GlobalTheory_T_eq_of_lamEq_polAV
 -- name    : GlobalTheory.T.eq_of_lamEq_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:32:12.196895+00:00
 -- url     : https://prove2.me/theorems/9db404ba-f3ac-4b00-9942-c460632d846d

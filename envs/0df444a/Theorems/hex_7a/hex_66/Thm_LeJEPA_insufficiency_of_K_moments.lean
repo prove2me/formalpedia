@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_66.Thm_LeJEPA_insufficiency_of_K_moments
 -- name    : LeJEPA.insufficiency_of_K_moments
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-23T11:11:15.21016+00:00
 -- url     : https://prove2.me/theorems/7a66d87b-719e-45aa-947d-3a28dbb70f00

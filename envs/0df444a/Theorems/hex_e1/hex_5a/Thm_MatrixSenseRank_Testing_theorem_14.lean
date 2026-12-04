@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5a.Thm_MatrixSenseRank_Testing_theorem_14
 -- name    : MatrixSenseRank.Testing.theorem_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T13:48:05.937931+00:00
 -- url     : https://prove2.me/theorems/e15a3035-57f9-4557-8b75-99c0a976f6bf

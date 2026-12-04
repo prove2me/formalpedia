@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_6b.Thm_GlobalTheory_CompanionTheory_QuotNorm_integral_nonneg_normaliser_eq
 -- name    : GlobalTheory.CompanionTheory.QuotNorm.integral_nonneg_normaliser_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:08:52.547873+00:00
 -- url     : https://prove2.me/theorems/766babab-c9e6-5f4a-905a-2dea9631f171

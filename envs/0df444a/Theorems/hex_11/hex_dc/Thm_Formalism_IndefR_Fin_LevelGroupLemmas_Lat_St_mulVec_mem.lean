@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_dc.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_St_mulVec_mem
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.St_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:26:10.944285+00:00
 -- url     : https://prove2.me/theorems/11dcb7f4-719e-5105-8818-9fc23227a2f9

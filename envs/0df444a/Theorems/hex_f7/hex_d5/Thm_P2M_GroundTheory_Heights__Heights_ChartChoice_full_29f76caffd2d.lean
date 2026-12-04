@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d5.Thm_P2M_GroundTheory_Heights__Heights_ChartChoice_full_29f76caffd2d
 -- name    : P2M_GroundTheory_Heights__Heights_ChartChoice_full_29f76caffd2d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:53.22333+00:00
 -- url     : https://prove2.me/theorems/f7d53240-53e1-5ba9-912d-7e9ec11d253f

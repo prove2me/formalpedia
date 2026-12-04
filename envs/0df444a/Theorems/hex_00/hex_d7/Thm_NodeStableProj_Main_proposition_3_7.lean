@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d7.Thm_NodeStableProj_Main_proposition_3_7
 -- name    : NodeStableProj.Main.proposition_3_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:58:15.353928+00:00
 -- url     : https://prove2.me/theorems/00d76cab-84a7-4a4f-9f3b-475fee39a284

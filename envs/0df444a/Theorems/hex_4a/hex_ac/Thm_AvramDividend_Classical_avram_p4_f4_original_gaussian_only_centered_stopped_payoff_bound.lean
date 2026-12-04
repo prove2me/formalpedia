@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ac.Thm_AvramDividend_Classical_avram_p4_f4_original_gaussian_only_centered_stopped_payoff_bound
 -- name    : AvramDividend.Classical.avram_p4_f4_original_gaussian_only_centered_stopped_payoff_bound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:19:11.736177+00:00
 -- url     : https://prove2.me/theorems/4aaca024-5727-4193-9de7-0f3656993b25

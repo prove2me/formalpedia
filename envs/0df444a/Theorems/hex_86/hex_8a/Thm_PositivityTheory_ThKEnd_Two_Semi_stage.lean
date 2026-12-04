@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8a.Thm_PositivityTheory_ThKEnd_Two_Semi_stage
 -- name    : PositivityTheory.ThKEnd.Two.Semi.stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:22:36.328128+00:00
 -- url     : https://prove2.me/theorems/868a11c5-d761-5918-a6ef-5621b68d991b

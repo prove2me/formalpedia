@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_22.Thm_GlobalTheory_T_sections_read_as_translates_at_scaled_point
 -- name    : GlobalTheory.T.sections_read_as_translates_at_scaled_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:57:28.577883+00:00
 -- url     : https://prove2.me/theorems/ee22cab9-bb61-50cc-a62e-008df925b462

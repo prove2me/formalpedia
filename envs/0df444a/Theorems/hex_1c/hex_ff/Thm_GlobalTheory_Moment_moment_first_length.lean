@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ff.Thm_GlobalTheory_Moment_moment_first_length
 -- name    : GlobalTheory.Moment.moment_first_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:06:06.001148+00:00
 -- url     : https://prove2.me/theorems/1cff1a67-3711-5f35-afad-91f94068cae3

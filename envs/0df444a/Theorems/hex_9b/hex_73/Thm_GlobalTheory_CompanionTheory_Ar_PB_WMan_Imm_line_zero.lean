@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_line_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.line_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T03:57:42.110077+00:00
 -- url     : https://prove2.me/theorems/9b73a7b2-6c97-5c11-b69a-93f5b94533eb

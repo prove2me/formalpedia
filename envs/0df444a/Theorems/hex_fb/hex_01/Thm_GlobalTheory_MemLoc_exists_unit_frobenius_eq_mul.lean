@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_01.Thm_GlobalTheory_MemLoc_exists_unit_frobenius_eq_mul
 -- name    : GlobalTheory.MemLoc.exists_unit_frobenius_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:12.825972+00:00
 -- url     : https://prove2.me/theorems/fb01d103-7551-5a3d-b3bd-3c63e2f1f6ce

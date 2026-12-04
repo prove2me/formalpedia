@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4b.Thm_GlobalTheory_Lin_PsiRel_psiAP_relative
 -- name    : GlobalTheory.Lin.PsiRel.psiAP_relative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:00:31.628692+00:00
 -- url     : https://prove2.me/theorems/b34b7347-d90f-5a83-8ca5-93a66bf6c5ac

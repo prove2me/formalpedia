@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1c.Thm_QEC_Bounds_BPTCommutingProjectorModel_secondCut_Pleft_ne_zero_of_nonzero_code
 -- name    : QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_ne_zero_of_nonzero_code
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-05T14:30:46.131002+00:00
 -- url     : https://prove2.me/theorems/a71cbb8c-b831-4595-b87c-75aab1863929

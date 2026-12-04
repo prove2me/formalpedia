@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4e.Thm_MatrixSenseRank_Testing_fact_20
 -- name    : MatrixSenseRank.Testing.fact_20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T13:46:57.442709+00:00
 -- url     : https://prove2.me/theorems/104e05ca-0c3b-471f-9e84-a6020104e232

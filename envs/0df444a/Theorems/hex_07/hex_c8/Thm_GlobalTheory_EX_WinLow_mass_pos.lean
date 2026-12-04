@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c8.Thm_GlobalTheory_EX_WinLow_mass_pos
 -- name    : GlobalTheory.EX.WinLow.mass_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:54.163103+00:00
 -- url     : https://prove2.me/theorems/07c86a39-2563-53f7-811c-22909cd5c6f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0d.Thm_GlobalTheory_sub_choose_finite
 -- name    : GlobalTheory.sub_choose_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T23:21:38.677889+00:00
 -- url     : https://prove2.me/theorems/d40d92f6-e97f-4757-bf36-933295174e1b

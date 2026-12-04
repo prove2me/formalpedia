@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a8.Thm_ProcureAssort_Hotelling_Supplement_lemma_L_3
 -- name    : ProcureAssort.Hotelling.Supplement.lemma_L_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-23T12:43:25.001607+00:00
 -- url     : https://prove2.me/theorems/11a803f5-80d5-45aa-88d9-8b2fe408d036

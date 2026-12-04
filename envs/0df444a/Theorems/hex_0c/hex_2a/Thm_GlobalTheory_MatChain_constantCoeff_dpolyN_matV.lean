@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2a.Thm_GlobalTheory_MatChain_constantCoeff_dpolyN_matV
 -- name    : GlobalTheory.MatChain.constantCoeff_dpolyN_matV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:10:46.316912+00:00
 -- url     : https://prove2.me/theorems/0c2ad867-dc1d-5305-b314-c1766bbea860

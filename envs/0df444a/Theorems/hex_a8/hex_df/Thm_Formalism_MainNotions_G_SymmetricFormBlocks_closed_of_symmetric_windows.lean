@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_df.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_symmetric_windows
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_symmetric_windows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:46:48.414799+00:00
 -- url     : https://prove2.me/theorems/a8df0651-26aa-59a5-8db6-0ee80c596794

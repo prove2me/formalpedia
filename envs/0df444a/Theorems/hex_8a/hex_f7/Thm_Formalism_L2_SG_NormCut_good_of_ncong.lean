@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f7.Thm_Formalism_L2_SG_NormCut_good_of_ncong
 -- name    : Formalism.L2.SG.NormCut.good_of_ncong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:40.537729+00:00
 -- url     : https://prove2.me/theorems/8af72031-50ab-533b-bd5f-e1215c9a7c99

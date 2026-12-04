@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_subseq_tendsto_halfDisk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-11-30T08:43:50.149122+00:00
 -- url     : https://prove2.me/submissions/b2672ca8-d77e-46e5-b3f1-2bd5020b6aa8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_14.hex_1e.Thm_FiniteEnergyPlane_exists_bounded_iteratedFDerivWithin_halfDisk

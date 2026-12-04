@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_63.Thm_MultiOmniRate_Lipschitz_lemma_2_6
 -- name    : MultiOmniRate.Lipschitz.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T03:22:35.192846+00:00
 -- url     : https://prove2.me/theorems/3e63fb58-d914-4353-8930-6d6ab367f21b

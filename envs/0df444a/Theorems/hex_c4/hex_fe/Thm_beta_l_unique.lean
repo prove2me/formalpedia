@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fe.Thm_beta_l_unique
 -- name    : beta_l_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:16:33.661099+00:00
 -- url     : https://prove2.me/theorems/c4fe6fe9-49d4-583a-8c15-0f821e86e24b

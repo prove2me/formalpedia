@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_dd.Thm_GlobalTheory_UU_unflatGen_isGen
 -- name    : GlobalTheory.UU.unflatGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:37.218537+00:00
 -- url     : https://prove2.me/theorems/4add811c-2901-5a2f-947a-c6ab720ef163

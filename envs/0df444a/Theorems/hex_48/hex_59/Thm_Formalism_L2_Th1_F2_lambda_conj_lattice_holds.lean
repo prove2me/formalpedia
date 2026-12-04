@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_59.Thm_Formalism_L2_Th1_F2_lambda_conj_lattice_holds
 -- name    : Formalism.L2.Th1.F2.lambda_conj_lattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T12:43:11.101294+00:00
 -- url     : https://prove2.me/theorems/4859b7aa-e645-57a1-81a6-2017d808a0fb

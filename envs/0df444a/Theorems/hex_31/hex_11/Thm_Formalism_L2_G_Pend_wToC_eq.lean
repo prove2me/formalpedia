@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_11.Thm_Formalism_L2_G_Pend_wToC_eq
 -- name    : Formalism.L2.G.Pend.wToC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:49:44.286424+00:00
 -- url     : https://prove2.me/theorems/31117259-acb2-5ac0-838b-3bbddd1bedca

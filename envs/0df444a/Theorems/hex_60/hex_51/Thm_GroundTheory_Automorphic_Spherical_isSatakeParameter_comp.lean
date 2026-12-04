@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_51.Thm_GroundTheory_Automorphic_Spherical_isSatakeParameter_comp
 -- name    : GroundTheory.Automorphic.Spherical.isSatakeParameter_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:34.846322+00:00
 -- url     : https://prove2.me/theorems/605168cc-fe2a-512f-9f99-a3f49f6b3050

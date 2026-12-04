@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_62.Thm_GlobalTheory_PairingLawZeroCounterexample_lifts
 -- name    : GlobalTheory.PairingLawZeroCounterexample.lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:43.108964+00:00
 -- url     : https://prove2.me/theorems/b5624844-c124-53cb-ac77-bbd892e04024

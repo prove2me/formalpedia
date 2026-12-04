@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_43.Thm_Formalism_L2_SG_Pf_foldReady_holds
 -- name    : Formalism.L2.SG.Pf.foldReady_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:56:04.489153+00:00
 -- url     : https://prove2.me/theorems/5d438bba-3937-5cae-95af-91727366825f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5a.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_jet_radial_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.jet_radial_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:40:59.981004+00:00
 -- url     : https://prove2.me/theorems/385a1496-bbef-58c7-a936-39850a1b737f

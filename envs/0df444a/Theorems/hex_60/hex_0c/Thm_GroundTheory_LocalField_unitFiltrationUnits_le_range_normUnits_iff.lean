@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0c.Thm_GroundTheory_LocalField_unitFiltrationUnits_le_range_normUnits_iff
 -- name    : GroundTheory.LocalField.unitFiltrationUnits_le_range_normUnits_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:24:01.359057+00:00
 -- url     : https://prove2.me/theorems/600c063f-cadb-5266-ad16-b29d2bc1ecb8

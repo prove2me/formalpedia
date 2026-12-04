@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e8.Thm_GlobalTheory_HkB_dcOp_eq_and_level
 -- name    : GlobalTheory.HkB.dcOp_eq_and_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:14:17.447271+00:00
 -- url     : https://prove2.me/theorems/dee8c039-b2a1-5855-b8f0-3943ac921ea2

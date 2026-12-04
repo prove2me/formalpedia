@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e8.Thm_P2M_Formalism_L2_SG_Pf_UnipB_JB__herm_a30f39edc0e6
 -- name    : P2M_Formalism_L2_SG_Pf_UnipB_JB__herm_a30f39edc0e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:26.798443+00:00
 -- url     : https://prove2.me/theorems/8fe877b8-36d6-5e5f-abfc-045c87d0f0c0

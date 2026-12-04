@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7c.Thm_APSCounting893_Main_Supplement_integral_iff_powered_nonaps
 -- name    : APSCounting893.Main.Supplement.integral_iff_powered_nonaps
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:13:15.912989+00:00
 -- url     : https://prove2.me/theorems/3f7ca69a-c39f-44d3-b926-2d948cc9e732

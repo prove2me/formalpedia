@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_14.Thm_Formalism_L2_DIV_LiftTest_reg_avg
 -- name    : Formalism.L2.DIV.LiftTest.reg_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:57:11.40515+00:00
 -- url     : https://prove2.me/theorems/c814d2e9-2e00-5c1d-9355-5a46320fde07

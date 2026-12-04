@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9d.Thm_GlobalTheory_GLp_OneLabel_exists_lift
 -- name    : GlobalTheory.GLp.OneLabel.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:24.80839+00:00
 -- url     : https://prove2.me/theorems/779dd283-be52-527a-9b17-d63426d14158

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7d.Thm_GlobalTheory_FinTF_finite_trace_formula
 -- name    : GlobalTheory.FinTF.finite_trace_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:28:59.138648+00:00
 -- url     : https://prove2.me/theorems/ea7d9d27-d8b3-5407-b00f-5c808051ac88

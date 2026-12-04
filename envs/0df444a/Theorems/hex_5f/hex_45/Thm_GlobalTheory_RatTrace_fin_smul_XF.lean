@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_45.Thm_GlobalTheory_RatTrace_fin_smul_XF
 -- name    : GlobalTheory.RatTrace.fin_smul_XF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:48.417372+00:00
 -- url     : https://prove2.me/theorems/5f456d60-329f-5795-93ad-4da513915b30

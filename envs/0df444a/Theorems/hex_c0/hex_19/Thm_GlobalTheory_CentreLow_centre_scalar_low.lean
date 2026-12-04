@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_19.Thm_GlobalTheory_CentreLow_centre_scalar_low
 -- name    : GlobalTheory.CentreLow.centre_scalar_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:45:42.561271+00:00
 -- url     : https://prove2.me/theorems/c01956e7-0ec1-5fea-892a-829860eafea2

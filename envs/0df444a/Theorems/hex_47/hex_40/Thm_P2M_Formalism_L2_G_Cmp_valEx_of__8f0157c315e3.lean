@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_40.Thm_P2M_Formalism_L2_G_Cmp_valEx_of__8f0157c315e3
 -- name    : P2M_Formalism_L2_G_Cmp_valEx_of__8f0157c315e3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:00:47.463191+00:00
 -- url     : https://prove2.me/theorems/47400bbd-183b-5a67-9606-e3dda3f9611d

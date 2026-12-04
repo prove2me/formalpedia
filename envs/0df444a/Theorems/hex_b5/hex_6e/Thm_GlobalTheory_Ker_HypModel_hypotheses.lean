@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6e.Thm_GlobalTheory_Ker_HypModel_hypotheses
 -- name    : GlobalTheory.Ker.HypModel.hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:15:16.358404+00:00
 -- url     : https://prove2.me/theorems/b56e5dae-e19d-5d18-884c-5266dd215f66

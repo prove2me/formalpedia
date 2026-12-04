@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_51.Thm_CrystallineSemistableComparison_P_prism
 -- name    : CrystallineSemistableComparison.P.prism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:52:06.149156+00:00
 -- url     : https://prove2.me/theorems/be5125ef-462f-57d6-9185-4fcde5e07e0c

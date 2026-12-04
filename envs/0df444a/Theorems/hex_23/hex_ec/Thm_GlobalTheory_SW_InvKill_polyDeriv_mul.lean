@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ec.Thm_GlobalTheory_SW_InvKill_polyDeriv_mul
 -- name    : GlobalTheory.SW.InvKill.polyDeriv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:44:34.272147+00:00
 -- url     : https://prove2.me/theorems/23eca734-1e53-5097-97bf-c3513c1dd5db

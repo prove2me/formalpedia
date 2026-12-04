@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_26.Thm_chi_n_bilinear
 -- name    : chi_n_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:39.65176+00:00
 -- url     : https://prove2.me/theorems/6226ebb7-6516-5fea-b157-9c706cadd6b8

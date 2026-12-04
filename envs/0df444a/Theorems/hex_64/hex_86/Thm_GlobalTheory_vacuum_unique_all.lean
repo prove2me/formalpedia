@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_86.Thm_GlobalTheory_vacuum_unique_all
 -- name    : GlobalTheory.vacuum_unique_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:20:52.130001+00:00
 -- url     : https://prove2.me/theorems/64865b62-a30f-54ff-bcb8-cc407b735946

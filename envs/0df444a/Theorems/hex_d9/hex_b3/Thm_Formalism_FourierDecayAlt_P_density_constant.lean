@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b3.Thm_Formalism_FourierDecayAlt_P_density_constant
 -- name    : Formalism.FourierDecayAlt.P.density_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:07:25.784016+00:00
 -- url     : https://prove2.me/theorems/d9b31010-af90-5811-8497-9756ff8d52bb

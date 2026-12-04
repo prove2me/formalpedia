@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d1.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_sumBall_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.sumBall_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:08:00.838593+00:00
 -- url     : https://prove2.me/theorems/add119a0-cd71-5788-a324-7a971111aeea

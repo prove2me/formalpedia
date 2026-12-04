@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f9.Thm_GlobalTheory_Orb_isRegSS_proj_ratEmb
 -- name    : GlobalTheory.Orb.isRegSS_proj_ratEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:34.61637+00:00
 -- url     : https://prove2.me/theorems/8bf9bef0-f546-5988-b29c-43111c5a8af9

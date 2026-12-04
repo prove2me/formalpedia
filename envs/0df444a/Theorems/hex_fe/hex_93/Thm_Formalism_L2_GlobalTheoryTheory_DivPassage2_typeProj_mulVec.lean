@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_93.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage2_typeProj_mulVec
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage2.typeProj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:27.694692+00:00
 -- url     : https://prove2.me/theorems/fe9319d8-e4e1-5417-b11e-d06e96d45fb6

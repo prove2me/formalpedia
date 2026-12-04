@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_11.Thm_Formalism_L2_SG_Pf_gf_sc
 -- name    : Formalism.L2.SG.Pf.gf_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:32.755089+00:00
 -- url     : https://prove2.me/theorems/f811c2ba-70ca-50a4-bd56-ac718bfb2551

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_69.Thm_Formalism_MainNotions_BigCellDensity_weil_L_gen
 -- name    : Formalism.MainNotions.BigCellDensity.weil_L_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:06:50.641192+00:00
 -- url     : https://prove2.me/theorems/d7696636-b28d-568b-8b4f-7cdc11617778

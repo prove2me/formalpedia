@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ce.Thm_Gp91_GlobalTheory_BesselCoefBound_coef_bound
 -- name    : Gp91.GlobalTheory.BesselCoefBound.coef_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T04:02:52.455442+00:00
 -- url     : https://prove2.me/theorems/00ceb61d-0937-5c91-ad92-4163a9dbe469

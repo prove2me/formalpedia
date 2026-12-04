@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_20.Thm_GlobalTheory_T_hermitianDualLattice_baseChange
 -- name    : GlobalTheory.T.hermitianDualLattice_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:29:26.212122+00:00
 -- url     : https://prove2.me/theorems/de201972-00c8-5e33-a7e9-30b0769e7ae1

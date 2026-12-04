@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_90.Thm_GlobalTheory_CompanionTheory_DegBasisGen_degBasisG_of
 -- name    : GlobalTheory.CompanionTheory.DegBasisGen.degBasisG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:54:45.847027+00:00
 -- url     : https://prove2.me/theorems/bf9023e6-bcd1-588a-870c-01fb348e76e8

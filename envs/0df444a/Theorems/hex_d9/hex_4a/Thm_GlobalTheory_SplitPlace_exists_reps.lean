@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4a.Thm_GlobalTheory_SplitPlace_exists_reps
 -- name    : GlobalTheory.SplitPlace.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:50:33.328152+00:00
 -- url     : https://prove2.me/theorems/d94aca6c-d122-54e5-920c-612e09d2094c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5e.Thm_P2M_Formalism_FourierDecayAlt_P_PBM_tower_haarW__0abe28bc7793
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBM_tower_haarW__0abe28bc7793
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T09:03:52.341527+00:00
 -- url     : https://prove2.me/theorems/235e0771-3d88-483b-9fd7-a365bb7addaf

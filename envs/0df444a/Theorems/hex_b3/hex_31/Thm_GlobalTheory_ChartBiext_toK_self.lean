@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_31.Thm_GlobalTheory_ChartBiext_toK_self
 -- name    : GlobalTheory.ChartBiext.toK_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:24:41.924457+00:00
 -- url     : https://prove2.me/theorems/b33170c1-5642-5396-b2e2-e6ebfded98d9

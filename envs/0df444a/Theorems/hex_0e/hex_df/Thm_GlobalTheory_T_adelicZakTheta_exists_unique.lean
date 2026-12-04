@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_df.Thm_GlobalTheory_T_adelicZakTheta_exists_unique
 -- name    : GlobalTheory.T.adelicZakTheta_exists_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:00:48.700731+00:00
 -- url     : https://prove2.me/theorems/0edf06d5-c4cd-52fd-b152-a965b9fbc47b

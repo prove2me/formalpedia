@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e2.Thm_GlobalTheory_AbelianPartLift_main
 -- name    : GlobalTheory.AbelianPartLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:45:39.056159+00:00
 -- url     : https://prove2.me/theorems/6be29021-96e2-5473-891c-c1e50976d91e

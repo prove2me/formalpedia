@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0c.Thm_ReciprocityTheory_ChartRestriction_L1_jInt
 -- name    : ReciprocityTheory.ChartRestriction.L1.jInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T22:44:04.615224+00:00
 -- url     : https://prove2.me/theorems/050cb842-e734-4e1d-8abf-5fb98ef2a871

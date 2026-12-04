@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e5.Thm_GlobalTheory_CompanionTheory_Ar_Flat_flatGen_unique
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.flatGen_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:46:05.265514+00:00
 -- url     : https://prove2.me/theorems/eee5d7ae-e887-4ac3-bf07-1698e8c2d95e

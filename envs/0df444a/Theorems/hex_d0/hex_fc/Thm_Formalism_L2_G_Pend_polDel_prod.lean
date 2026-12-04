@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fc.Thm_Formalism_L2_G_Pend_polDel_prod
 -- name    : Formalism.L2.G.Pend.polDel_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:08:41.777947+00:00
 -- url     : https://prove2.me/theorems/d0fcc3a9-89db-5896-a488-392c8d0c388a

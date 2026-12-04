@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_91.Thm_GlobalTheory_T_abelianLocus_eq_trivial_torus_locus_proper
 -- name    : GlobalTheory.T.abelianLocus_eq_trivial_torus_locus_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T22:07:14.925144+00:00
 -- url     : https://prove2.me/theorems/3191e153-7362-4e94-8f0b-f2c23e60b04a

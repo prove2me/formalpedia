@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e8.Thm_GlobalTheory_CompanionTheory_Ar_Ht_FlatGen_hasVal_of_isVal
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.FlatGen.hasVal_of_isVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T23:02:46.780101+00:00
 -- url     : https://prove2.me/theorems/d9e85b60-7c6b-514f-af64-9749d504bc2e

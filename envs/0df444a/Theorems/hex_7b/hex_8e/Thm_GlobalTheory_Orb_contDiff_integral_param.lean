@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8e.Thm_GlobalTheory_Orb_contDiff_integral_param
 -- name    : GlobalTheory.Orb.contDiff_integral_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:50.46747+00:00
 -- url     : https://prove2.me/theorems/7b8e423e-48ab-5e18-88e0-1c4901ce85df

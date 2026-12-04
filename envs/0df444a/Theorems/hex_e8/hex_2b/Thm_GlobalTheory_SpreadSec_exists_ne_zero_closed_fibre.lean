@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2b.Thm_GlobalTheory_SpreadSec_exists_ne_zero_closed_fibre
 -- name    : GlobalTheory.SpreadSec.exists_ne_zero_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:53.699162+00:00
 -- url     : https://prove2.me/theorems/e82b9387-8703-5f79-8dd1-6ab8e9ecee21

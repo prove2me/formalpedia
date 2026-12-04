@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_74.Thm_CrystallineSemistableComparison_E_Main_etSpec
 -- name    : CrystallineSemistableComparison.E.Main.etSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:34.694249+00:00
 -- url     : https://prove2.me/theorems/5a74ab7e-a907-51ef-b19c-928f300a104f

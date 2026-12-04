@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_80.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_RiemannExt_of_open_d9fb20734510
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_RiemannExt_of_open_d9fb20734510
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:34:36.937219+00:00
 -- url     : https://prove2.me/theorems/d2801c94-a778-440d-9025-1448d3313d71

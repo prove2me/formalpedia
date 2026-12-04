@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_70.Thm_GlobalTheory_PowerPullback_pair_mul
 -- name    : GlobalTheory.PowerPullback.pair_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:50.716589+00:00
 -- url     : https://prove2.me/theorems/4470a369-ca41-55ae-9b50-7fa8a03958eb

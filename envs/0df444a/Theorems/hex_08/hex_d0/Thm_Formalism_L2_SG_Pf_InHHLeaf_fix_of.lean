@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d0.Thm_Formalism_L2_SG_Pf_InHHLeaf_fix_of
 -- name    : Formalism.L2.SG.Pf.InHHLeaf.fix_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:35.253415+00:00
 -- url     : https://prove2.me/theorems/08d00b1b-251a-56fc-a110-9772ac036a5f

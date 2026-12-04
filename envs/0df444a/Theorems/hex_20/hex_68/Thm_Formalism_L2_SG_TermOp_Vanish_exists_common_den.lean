@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_68.Thm_Formalism_L2_SG_TermOp_Vanish_exists_common_den
 -- name    : Formalism.L2.SG.TermOp.Vanish.exists_common_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:45.938831+00:00
 -- url     : https://prove2.me/theorems/20682838-e341-543e-b44d-d7ecc7d457f5

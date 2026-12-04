@@ -146,10 +146,10 @@
 {"parent": "GroundTheory.PAdicHodge.TeichLift.annRes_toAnn", "child": "GroundTheory_PAdicHodge_ExtRobbaEigenGlue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.annRes_toAnn", "child": "GroundTheory_PAdicHodge_ExtRobbaIsoLift", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.annRes_toAnn", "child": "GroundTheory_PAdicHodge_WAFracAnn", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_ToL2CongrOnUnitaryBis", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_IntegrableComplexContinuousBoundedSupport", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_ImageLeClosGen", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_ToL2CongrOnUnitaryBis", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_IntegrableComplexContinuousBoundedSupport", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_ImageLeClosGen", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.per_add", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory_AutomorphicTheory_RankOneEstimates_RankOne", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_FrameBlockWMem", "via": ["statement"]}
 {"parent": "CompanionTheory_AutomorphicTheory_RankOneEstimates_RankOne", "child": "CompanionTheory_AutomorphicTheory_PieriRules_PieriDegreeBounds_BesselSubgroupParameterMeasurePreservingImports", "via": ["statement"]}
 {"parent": "CompanionTheory_AutomorphicTheory_RankOneEstimates_RankOne", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_ThmMOfXi", "via": ["statement"]}
@@ -506,9 +506,9 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.MaximalFlagCode.permSignInt_swap_trans", "child": "NRR_PrimePolyhedron_FoxNeuwirth_TopFlagTerminalCancellation", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.card_pairs", "child": "GroundTheory_AutomorphicForms_SphericalIntegral", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.card_pairs", "child": "GroundTheory_AutomorphicForms_SphericalMinuscule", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_disc", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_disc", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_disc", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_disc", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_disc", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_disc", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgExhFar.two_bound", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgExhFar.two_bound", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_TotalBound", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.psi_pairing_at_one_re_pos", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_AnyDec", "via": ["solution", "statement"]}
@@ -3376,13 +3376,13 @@
 {"parent": "GlobalTheory.T.low_degree_algebra_facts", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LowDegreeAlgebraFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.low_degree_algebra_facts", "child": "Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_EquivariantSections_EquivSection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.low_degree_algebra_facts", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LowDegreeAlgebraFactsStatement", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_ZuckermanGapSmall", "via": ["statement"]}
-{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Formalism.BasicNotions.DGamDef.one", "via": ["statement"]}
-{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.shift", "via": ["statement"]}
-{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Formalism.FourierDecayAlt.P.Mx8.Ent.one", "via": ["statement"]}
-{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Development_WeilBound_CoreStatements_BranchingTraces_CasimirDecomposition_CasApply", "via": ["statement"]}
-{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_HaarBumpFunctions_PoulsenSmoothVectorsDense", "via": ["statement"]}
-{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Formalism.GradedWeylDivisibility.CoeffHom.one", "via": ["statement"]}
+{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_ZuckermanGapSmall", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Formalism.BasicNotions.DGamDef.one", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.shift", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Formalism.FourierDecayAlt.P.Mx8.Ent.one", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Development_WeilBound_CoreStatements_BranchingTraces_CasimirDecomposition_CasApply", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_HaarBumpFunctions_PoulsenSmoothVectorsDense", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.UnitaryDecomposition.DecA.kOp_io", "child": "Formalism.GradedWeylDivisibility.CoeffHom.one", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_FdPointwise", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_PBridge", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_FdPointwise", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_RaisingLoweringNormIdentities", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_FdPointwise", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_ProdSubLtEqFactorial", "via": ["statement"]}
@@ -3471,8 +3471,8 @@
 {"parent": "PositivityTheory.RgHe3.Mom2Aux.dot_add_smul", "child": "Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_HarishChandraDescent_TraceSingleMoments_SecondMomentOfBounds", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgHe3.Mom2Aux.dot_add_smul", "child": "Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_HarishChandraDescent_Restrict", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgHe3.Mom2Aux.dot_add_smul", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["solution", "statement"]}
-{"parent": "PI.VolStabS.idxH_holds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_LocDensIdxF", "via": ["statement"]}
-{"parent": "PI.VolStabS.idxH_holds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_LocDensIdxE", "via": ["statement"]}
+{"parent": "PI.VolStabS.idxH_holds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_LocDensIdxF", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabS.idxH_holds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_LocDensIdxE", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3466", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SatakeBound.sub_mem_lat", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsPowMulMemInteger", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SatakeBound.sub_mem_lat", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["solution", "statement"]}
@@ -3763,9 +3763,9 @@
 {"parent": "GlobalTheory.IdemPrime.scalar_eq", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSplitIdempotentsOfRelTraceOneModTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdemPrime.scalar_eq", "child": "Development_AbelianVarietyTheory_Definitions_AdelicHermitianForms_IsHermForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdemPrime.scalar_eq", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_EvalVAlgebraMapMem", "via": ["solution", "statement"]}
-{"parent": "Formalism.IndefR.AutomorphicEvaluation.resInjVec", "child": "Formalism_LocalToGlobal_IndefiniteReal_EqZeroOfVec", "via": ["statement"]}
-{"parent": "Formalism.IndefR.AutomorphicEvaluation.resInjVec", "child": "Formalism_LocalToGlobal_IndefiniteReal_AutomorphicEvaluation", "via": ["statement"]}
-{"parent": "Formalism.IndefR.AutomorphicEvaluation.resInjVec", "child": "Formalism_LocalToGlobal_IndefiniteReal_SchurOrthogonality", "via": ["statement"]}
+{"parent": "Formalism.IndefR.AutomorphicEvaluation.resInjVec", "child": "Formalism_LocalToGlobal_IndefiniteReal_EqZeroOfVec", "via": ["solution", "statement"]}
+{"parent": "Formalism.IndefR.AutomorphicEvaluation.resInjVec", "child": "Formalism_LocalToGlobal_IndefiniteReal_AutomorphicEvaluation", "via": ["solution", "statement"]}
+{"parent": "Formalism.IndefR.AutomorphicEvaluation.resInjVec", "child": "Formalism_LocalToGlobal_IndefiniteReal_SchurOrthogonality", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.tensor_coef_expand", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_CoefOfEmb", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.tensor_coef_expand", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_Smooth", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.tensor_coef_expand", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_IsSmoothL2OfCasimirEigen", "via": ["solution", "statement"]}
@@ -6587,9 +6587,9 @@
 {"parent": "Matrix.lieb_inequality_hdp_of_leftRight_density_integral_representation", "child": "SLT_MatrixInfra_CourantFischer", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.advised_early_stopping_with_prefix_orbit_bounds", "child": "Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Complexity_PolyTime_List", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.advised_early_stopping_with_prefix_orbit_bounds", "child": "StudentTeacher976_Adaptivity_AdviceSelectors", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_absNorm", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_absNorm", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_absNorm", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_absNorm", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_absNorm", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_absNorm", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_EvaluationLiftDegreeZero", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists", "via": ["statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_EvaluationLiftDegreeZero", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_LowKTypeMultiplicityOneUnconditional", "via": ["statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_EvaluationLiftDegreeZero", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialCommutesWeightOperator", "via": ["statement"]}
@@ -6597,9 +6597,9 @@
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_DecompC", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_DcAevalIntertwine", "via": ["statement"]}
 {"parent": "RMT.matrixBernstein_ae_eq_zero_of_varianceProxy_eq_zero", "child": "SLT_RMT_MatBern", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixBernstein_ae_eq_zero_of_varianceProxy_eq_zero", "child": "SLT_RMT_Lieb", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_model_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_model_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_model_neg", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_model_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_model_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_model_neg", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "SYK.GaussianChaos.hermiteFiniteProjection_eq_starProjection", "child": "SYK_Probability_GaussianChaos_HermiteIBP", "via": ["solution", "statement"]}
 {"parent": "SYK.GaussianChaos.hermiteFiniteProjection_eq_starProjection", "child": "SYK_Probability_GaussianChaos_Basic", "via": ["solution", "statement"]}
 {"parent": "SYK.GaussianChaos.hermiteFiniteProjection_eq_starProjection", "child": "SYK_Probability_GaussianChaos_Orthogonality", "via": ["solution", "statement"]}
@@ -7001,9 +7001,9 @@
 {"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_lF", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_EvaluationLiftDegreeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_lF", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_LowKTypeMultiplicityOneUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_lF", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialCommutesWeightOperator", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formClass_eq_of_properlyEquivalent", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formClass_eq_of_properlyEquivalent", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formClass_eq_of_properlyEquivalent", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formClass_eq_of_properlyEquivalent", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formClass_eq_of_properlyEquivalent", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formClass_eq_of_properlyEquivalent", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.JSBound.sum_castLE", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.JSBound.sum_castLE", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColumnMirabolicHolds", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_dc_genSub_stable__53e303d1a52e", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_DecompB", "via": ["solution", "statement"]}
@@ -7024,8 +7024,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TopNV.inner_shift", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_BesselVectors_ClmInt", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TopNV.inner_shift", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SigZeroCayley", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TopNV.inner_shift", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_FamilyGapImplicationHolds", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_frames", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsShort", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_frames", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_CTEqConjTranspose", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_frames", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsShort", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_frames", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_CTEqConjTranspose", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.zonalSpherical_torusPow_comp", "child": "GroundTheory_AutomorphicForms_MacdonaldSpherical", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.zonalSpherical_torusPow_comp", "child": "GroundTheory_AutomorphicForms_MacdonaldHecke", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.adjR_linear", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_AnyDec", "via": ["solution", "statement"]}
@@ -9006,9 +9006,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.TRGap.diagE_mem_of_wK", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_HasDerivAtRealOfComplex", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_OrderedCreationCommutesPastLevi", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists", "via": ["statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_OrderedCreationCommutesPastLevi", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialBoundedSupport", "via": ["statement"]}
-{"parent": "ClassNumberFormula.exists_formsQuotEquivClassGroup_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.exists_formsQuotEquivClassGroup_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.exists_formsQuotEquivClassGroup_neg", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.exists_formsQuotEquivClassGroup_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.exists_formsQuotEquivClassGroup_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.exists_formsQuotEquivClassGroup_neg", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.restSumSpan_proved", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_RestSumSpan", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.restSumSpan_proved", "child": "Formalism_MahlerMeasure_MahlerMeasureProofs_SSDirect", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.restSumSpan_proved", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_SumFinrankLeOfIndep", "via": ["solution", "statement"]}
@@ -9751,8 +9751,8 @@
 {"parent": "RMT.matrixBernsteinVarianceMatrix_isHermitian_ae", "child": "SLT_RMT_Lieb", "via": ["solution", "statement"]}
 {"parent": "coveringNumber_mono_set", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3554", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.JacquetShalikaLocal.minuscule_eigenvalue", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["statement"]}
-{"parent": "PositivityTheory.JacquetShalikaLocal.minuscule_eigenvalue", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_MinusculeCentralEigen", "via": ["statement"]}
+{"parent": "PositivityTheory.JacquetShalikaLocal.minuscule_eigenvalue", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.JacquetShalikaLocal.minuscule_eigenvalue", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_MinusculeCentralEigen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.compact_isDS_unique", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_VNormSqLowKSubRootLt", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.compact_isDS_unique", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_Compact", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.compact_isDS_unique", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_VogDrop", "via": ["solution", "statement"]}
@@ -9825,11 +9825,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CapelliMinorRestriction.cminor_resE", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_TMapSpec", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CapelliMinorRestriction.cminor_resE", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_HasDerivAtExp", "via": ["solution", "statement"]}
 {"parent": "JHolomorphic.enorm_le_halfPlane_of_tsupport_subset_ball", "child": "JHolomorphic_Setting", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.dualKType_of_standardKType", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K1V", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.dualKType_of_standardKType", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_WeightVectorTensorEqDual", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.dualKType_of_standardKType", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_DualKTypeOfStandardKType", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.dualKType_of_standardKType", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K1V", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.dualKType_of_standardKType", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_WeightVectorTensorEqDual", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.dualKType_of_standardKType", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_DualKTypeOfStandardKType", "via": ["solution", "statement"]}
 {"parent": "OAI.ExactDerandomization.Umbra.TrustQ.stard", "child": "OAIQ527L000", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_eLpNorm_diffQuot_partials_halfBall_le_of_add_eq_zero", "child": "JHolomorphic_Setting", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_eLpNorm_diffQuot_partials_halfBall_le_of_add_eq_zero", "child": "JHolomorphic_Setting", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgStart.measurable_modA", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsotropicFlagLeviMaxCompactClosedSubgroups", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgStart.measurable_modA", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_InitialStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgStart.measurable_modA", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MeasurableFlagLocalSizesUnitary", "via": ["solution", "statement"]}
@@ -10177,22 +10177,22 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.Simplex.continuous_refinedPoint", "child": "NRR_OddSphereDegree_AlgebraicTopology_IteratedSubdivisionSmallSimplex", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SatakeBessel.modulus_unit", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsUnitOfOneAdd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SatakeBessel.modulus_unit", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ReproducingKernels_SquareIntegrableSiegelDomain", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_SIntShiftEqSmul", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_SharpIntegralGNOfStructuralFacts", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JSIntFin", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JOrbBoundB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SigZeroTop", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ReproducingKernels_IntSOfSIntFin", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_JBePosB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_PsiGelfand", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_InHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_EquivA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_HcTypeWURep", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JOrbBoundA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_NVHTop", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_Integrand", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_JHaarSF", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ReproducingKernels_SquareIntegrableSiegelDomain", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_SIntShiftEqSmul", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_SharpIntegralGNOfStructuralFacts", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JSIntFin", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JOrbBoundB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SigZeroTop", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ReproducingKernels_IntSOfSIntFin", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_JBePosB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_PsiGelfand", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_InHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_EquivA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_HcTypeWURep", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JOrbBoundA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_NVHTop", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_Integrand", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_JHaarSF", "via": ["solution", "statement"]}
 {"parent": "Hlawka310ClippedReplayCore", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s4", "via": ["statement"]}
 {"parent": "Hlawka310ClippedReplayCore", "child": "HlawkaSchatten.DiagonalCutoff4.distinct_chart_positive", "via": ["statement"]}
 {"parent": "Hlawka310ClippedReplayCore", "child": "HlawkaSchatten.DiagonalCutoff4.ordered_majorant", "via": ["statement"]}
@@ -10455,12 +10455,12 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.coefB_tensSub_kStable", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_KUnitB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.coefB_tensSub_kStable", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_BochnerG2_CasimirGapAtNoncompactWeight", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.coefB_tensSub_kStable", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K2V", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SACommSES", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_LowestKTypeLink", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_LowestKTypeVectorExists", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_RightHolPowerDetDiag", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K2V", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SACommSES", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_LowestKTypeLink", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_LowestKTypeVectorExists", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_RightHolPowerDetDiag", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k2V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RelativeGenericity.codimTwoMinor_ne_zero_of_relativeGeneric", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismSubdivisionMargin", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RelativeGenericity.codimTwoMinor_ne_zero_of_relativeGeneric", "child": "NRR_PrimePolyhedron_FoxNeuwirth_ExplicitAffineRelativeCollarGenericity", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RelativeGenericity.codimTwoMinor_ne_zero_of_relativeGeneric", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismGenericPerturbation", "via": ["solution", "statement"]}
@@ -11840,8 +11840,8 @@
 {"parent": "APSCounting893.Main.uniform_circuit_aps_in_ch", "child": "APSCounting893_Main_CircuitInputs", "via": ["statement"]}
 {"parent": "APSCounting893.Main.uniform_circuit_aps_in_ch", "child": "Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Complexity_PolyTime_BitString", "via": ["solution", "statement"]}
 {"parent": "APSCounting893.Main.uniform_circuit_aps_in_ch", "child": "APSCounting893_Main_CountingHierarchy", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_short", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsGram", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_short", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsShort", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_short", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsGram", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_short", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsShort", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.pm_pole_inj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_PoleMatchA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.pm_pole_inj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_MomentMatch", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.pm_pole_inj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_TraceFormula", "via": ["solution", "statement"]}
@@ -11975,18 +11975,18 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.finB_one_le", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_CayleyConjInvMemHermitianGroup", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.exists_ascent", "child": "GroundTheory_AutomorphicForms_SatakeTriangular", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.exists_ascent", "child": "GroundTheory_AutomorphicForms_MacdonaldRecursion", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_LayerWeight", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_PsiFor", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_RregRep", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_Smooth", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_DatumIrr", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_SchPhiOneApply", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SchmidCas", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ExistsMu", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_QuotientHighestWeightTensorStandard", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_CFCore", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_Exists", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_LayerWeight", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_PsiFor", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_RregRep", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_Smooth", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_DatumIrr", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_SchPhiOneApply", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SchmidCas", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ExistsMu", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_QuotientHighestWeightTensorStandard", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_CFCore", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_Exists", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.schmid_casimir", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["solution", "statement"]}
 {"parent": "LeastSquares.empiricalToEuclidean_image_eq", "child": "SLT_LeastSquares_LinearRegression_EuclideanReduction", "via": ["solution", "statement"]}
 {"parent": "LeastSquares.empiricalToEuclidean_image_eq", "child": "SLT_LeastSquares_LinearRegression_LocalizedBall", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgDs.K.rr_toMK_one", "child": "Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_EquivariantSections_EquivSection", "via": ["solution", "statement"]}
@@ -12377,7 +12377,7 @@
 {"parent": "Formalism.MainNotions.S.Pv.AmpDDPf.int_beInt_of", "child": "Formalism.NormUnitaryCountingLemmas.ShearCoefficients.CoeffHom.prod", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.S.Pv.AmpDDPf.int_beInt_of", "child": "Formalism.NormUnitaryCountingLemmas.Final.h2", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.S.Pv.AmpDDPf.int_beInt_of", "child": "Formalism.MainNotions.LevelRaisingOperators.LogD.prod", "via": ["solution", "statement"]}
-{"parent": "PIRLB.compress", "child": "PIRLB", "via": ["statement"]}
+{"parent": "PIRLB.compress", "child": "PIRLB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GlobalVerticalUnit.exists_const_mul_eq_gen", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
 {"parent": "GlobalTheory.GlobalVerticalUnit.exists_const_mul_eq_gen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsConstMulEqGeneratorFactorialBase", "via": ["statement"]}
 {"parent": "GlobalTheory.GlobalVerticalUnit.exists_const_mul_eq_gen", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GenericExistsUniqueOActOfIsGrpPullback", "via": ["statement"]}
@@ -13067,10 +13067,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.exp_conj_frame", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_BlockEmbeddingSkewHermitian", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgJS.SkewJacobiTrudiStaircase.det_hM_stair", "child": "Development_WeilBound_RepresentationTheoryGL_JacquetShalikaBounds_CauchyIdentity_SchurJT", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgJS.SkewJacobiTrudiStaircase.det_hM_stair", "child": "Development_WeilBound_RepresentationTheoryGL_JacquetShalikaBounds_CauchyIdentity_StaircaseDeterminants_AlternatingJacobiTrudiOfRelation", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.completedTensorLattice_strongApprox_open_compact", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompletedTensorLatticeStrongApproxOpenCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.T.completedTensorLattice_strongApprox_open_compact", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompletedTensorLatticeStrongApproxOpenCompactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.completedTensorLattice_strongApprox_open_compact", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["statement"]}
-{"parent": "GlobalTheory.T.completedTensorLattice_strongApprox_open_compact", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["statement"]}
+{"parent": "GlobalTheory.T.completedTensorLattice_strongApprox_open_compact", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompletedTensorLatticeStrongApproxOpenCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.completedTensorLattice_strongApprox_open_compact", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompletedTensorLatticeStrongApproxOpenCompactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.completedTensorLattice_strongApprox_open_compact", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.completedTensorLattice_strongApprox_open_compact", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.hasDerivAt_inner_rep_exp", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_AnyDec", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.hasDerivAt_inner_rep_exp", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_TensorProductsG2_CoefOfEmb", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.hasDerivAt_inner_rep_exp", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_IsSmoothL2OfCasimirEigen", "via": ["solution", "statement"]}
@@ -14649,9 +14649,9 @@
 {"parent": "NRR.FoxNeuwirth.signedIncidence_mul_orientedTopCoefficient", "child": "NRR_PrimePolyhedron_FoxNeuwirth_OrientedBoundary", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirth.signedIncidence_mul_orientedTopCoefficient", "child": "NRR_PrimePolyhedron_FoxNeuwirth_PrimeBoundary", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirth.signedIncidence_mul_orientedTopCoefficient", "child": "NRR_PrimePolyhedron_FoxNeuwirth_ModPOrbitCycle", "via": ["solution", "statement"]}
-{"parent": "PI.VolStabS.IdxHW.comap_eq", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "PI.VolStabS.IdxHW.comap_eq", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_LocDensIdxD", "via": ["statement"]}
-{"parent": "PI.VolStabS.IdxHW.comap_eq", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_LocDensIdxE", "via": ["statement"]}
+{"parent": "PI.VolStabS.IdxHW.comap_eq", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabS.IdxHW.comap_eq", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_LocDensIdxD", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabS.IdxHW.comap_eq", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_LocDensIdxE", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixBernstein_norm_tail_le_of_pos_variance", "child": "SLT_RMT_MatBern", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixBernstein_norm_tail_le_of_pos_variance", "child": "SLT_RMT_Lieb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LKMid.iterate_twisted_ringHom_mul_inv_eq_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobQFixedMemRange", "via": ["solution", "statement"]}
@@ -15325,8 +15325,8 @@
 {"parent": "PositivityTheory.UnitaryDecomposition.DecA.cas_apply", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_HaarBumpFunctions_PoulsenSmoothVectorsDense", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.DecA.cas_apply", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_ZuckermanGapSmall", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4008", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.RgFd.kNull_of", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_FormalDegreeFormula_ModelFunctionsMultiply", "via": ["statement"]}
-{"parent": "CompanionTheory.RgFd.kNull_of", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_FormalDegreeFormula_CKContinuous", "via": ["statement"]}
+{"parent": "CompanionTheory.RgFd.kNull_of", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_FormalDegreeFormula_ModelFunctionsMultiply", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.RgFd.kNull_of", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_FormalDegreeFormula_CKContinuous", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LvComm.LT_cT", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwLMulSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LvComm.LT_cT", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LvComm.LT_cT", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialBoundedSupport", "via": ["solution", "statement"]}
@@ -16833,14 +16833,14 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.RefinedAffineMap.StableRegularApproximation.positive_coordinate", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RegularApproximationStability", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SlabLemma.slab", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SlabStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SlabLemma.slab", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_LineFormulas_LineFacts", "via": ["solution", "statement"]}
-{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_ReductionTau", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHAlg", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_TauReduction_BlockGramReduction_FreeQuotientRank", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHCut", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_TauReduction_BlockGramReduction_ExistsMulMulConjTransposeEqOne", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_IUnfold", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_ExplicitFormulaBoundHolds", "via": ["statement"]}
+{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_ReductionTau", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHAlg", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_TauReduction_BlockGramReduction_FreeQuotientRank", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHCut", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_TauReduction_BlockGramReduction_ExistsMulMulConjTransposeEqOne", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_IUnfold", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_ExplicitFormulaBoundHolds", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HC.gen_eq_A", "child": "Formalism.GradedWeylDivisibility.CoeffHom.gen", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HC.gen_eq_A", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AnalyticIntertwiners_CasimirRealScalar", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HC.gen_eq_A", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AnalyticIntertwiners_GelfandCentralHolds", "via": ["solution", "statement"]}
@@ -16880,9 +16880,9 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.RelativeSubdivisionCylinderBoundary.faceSign_succ", "child": "NRR_PrimePolyhedron_FoxNeuwirth_FiniteSimplexDoubleBoundary", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k2772", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SharedXorDagDegreeOne.fullClaim", "child": "T69P06SharedXor", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_neg", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.formClassNumber_eq_classNumber_neg", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "separated_finite_of_totallyBounded", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}
 {"parent": "DirectedMap.Dihomotopy.left_path_image_interval_subset_of_dihomotopy_subset", "child": "Lean4_dihomotopy_cover", "via": ["solution", "statement"]}
 {"parent": "DirectedMap.Dihomotopy.left_path_image_interval_subset_of_dihomotopy_subset", "child": "Lean4_path_cover", "via": ["solution", "statement"]}
@@ -19009,17 +19009,17 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.fct_theta_zero", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_RigidityTheorems_ClosGenStable", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.fct_theta_zero", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_FunctA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.fct_theta_zero", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_KSchur", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CasimirTensVd", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_SchPhiOneApply", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SchmidCas", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_DualKTypeOfStandardKType", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ExistsCommutingProjectionImage", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CoordinateEqPartialSumDifference", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ConeNorm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CasimirValueSubSingle", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SingleSmulFin", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K2Vd", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CasimirTensVd", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_SchPhiOneApply", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SchmidCas", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_DualKTypeOfStandardKType", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ExistsCommutingProjectionImage", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CoordinateEqPartialSumDifference", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ConeNorm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CasimirValueSubSingle", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SingleSmulFin", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K2Vd", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.map_subtype_le_closGen", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_PropsLowK", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.map_subtype_le_closGen", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_RigidityTheorems_MultOneA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.map_subtype_le_closGen", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_DatumEmbeddingMemHlam", "via": ["solution", "statement"]}
@@ -19407,8 +19407,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3189", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SatakeStable.sum_eig", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SatakeStable.sum_eig", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipCMemIntegralGL", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.per_spec", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_ContinuousSecondMatrix", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.per_spec", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.per_spec", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_ContinuousSecondMatrix", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.per_spec", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["solution", "statement"]}
 {"parent": "Matrix.traceRightMulLinearMap_apply", "child": "SLT_MatrixInfra_MatCalc", "via": ["solution", "statement"]}
 {"parent": "Matrix.traceRightMulLinearMap_apply", "child": "SLT_MatrixInfra_CourantFischer", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Mult1.TopTA.irr_of_DSHpk", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_FrameBlockWMem", "via": ["solution", "statement"]}
@@ -22549,9 +22549,9 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.hT_expand", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsShort", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.hT_expand", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_CTEqConjTranspose", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.hT_expand", "child": "Formalism.BasicNotions.hT_expand", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SatakeBound.exists_translate_ne_zero", "child": "P2M_Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_lift_levelP_alt__5bbeee27cb21a42c", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SatakeBound.exists_translate_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsTranslateNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SatakeBound.exists_translate_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSplitAdelicMatrixLocalComponentStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SatakeBound.exists_translate_ne_zero", "child": "P2M_Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_lift_levelP_alt__5bbeee27cb21a42c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SatakeBound.exists_translate_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsTranslateNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SatakeBound.exists_translate_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSplitAdelicMatrixLocalComponentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CliffordCoeff.comm_prod", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CliffordCoeff.comm_prod", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialBoundedSupport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CliffordCoeff.comm_prod", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CanonicalAnticommutationRelationsConsequence", "via": ["solution", "statement"]}
@@ -24458,10 +24458,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.cns_zuck_cpt", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_ConsumerC", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.cns_zuck_cpt", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_TensorProductsG2_ConsumerA", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.cns_zuck_cpt", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_IntegrableCfLast", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ThmPActualCptOfOuter", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_MeasurableOfContinuousOnZero", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianSquareIntegrableAll", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_IntegrableCfLast", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ThmPActualCptOfOuter", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_MeasurableOfContinuousOnZero", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P5.HerD.formIntOuter_of_l2I", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianSquareIntegrableAll", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.icx_eabV_congr", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SmoothCore", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.icx_eabV_congr", "child": "Formalism_RealPlaceAnalysis_ThirdArithmeticHolds", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.icx_eabV_congr", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_Resolvent", "via": ["solution", "statement"]}
@@ -26557,9 +26557,9 @@
 {"parent": "CompanionTheory.D.gk.HC.derivedActionSpan_finiteDimensional", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AnalyticIntertwiners_Clause1", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HC.derivedActionSpan_finiteDimensional", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AdmissibleSmoothVectors_FinalAll", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HC.derivedActionSpan_finiteDimensional", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_IteratedDerivOrbit", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_smul_principal_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_smul_principal_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_smul_principal_neg", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_smul_principal_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_smul_principal_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_smul_principal_neg", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.esymmL_mul_hlR", "child": "GroundTheory_AutomorphicForms_MacdonaldRecursion", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.esymmL_mul_hlR", "child": "GroundTheory_AutomorphicForms_MacdonaldAlternant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgExhFarReg.ChainAdj.adC_conj", "child": "CompanionTheory.D.LK.Car.cre_apply", "via": ["solution", "statement"]}
@@ -27491,9 +27491,9 @@
 {"parent": "GaussianSobolev.smoothCutoff_lt_one_of_abs_gt_one", "child": "SLT_GaussianMeasure", "via": ["solution", "statement"]}
 {"parent": "GaussianSobolev.smoothCutoff_lt_one_of_abs_gt_one", "child": "SLT_GaussianSobolevDense_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3953", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.deriv_int", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.deriv_int", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_ContinuousSecondMatrix", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.deriv_int", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.deriv_int", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.deriv_int", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_ContinuousSecondMatrix", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.deriv_int", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["solution", "statement"]}
 {"parent": "Matrix.realToCStarMatrixStarAlgHom_map_log_of_posDef", "child": "SLT_MatrixInfra_MatCalc", "via": ["solution", "statement"]}
 {"parent": "Matrix.realToCStarMatrixStarAlgHom_map_log_of_posDef", "child": "SLT_MatrixInfra_CourantFischer", "via": ["solution", "statement"]}
 {"parent": "Matrix.real_relativeEntropy_integral_representation", "child": "SLT_MatrixInfra_MatCalc", "via": ["solution", "statement"]}
@@ -29513,19 +29513,19 @@
 {"parent": "GaussianPoincare.derivSqToBCF_apply", "child": "SLT_GaussianPoincare_TaylorBound", "via": ["solution", "statement"]}
 {"parent": "GaussianPoincare.derivSqToBCF_apply", "child": "SLT_GaussianLSI_Entropy", "via": ["solution", "statement"]}
 {"parent": "GaussianPoincare.derivSqToBCF_apply", "child": "SLT_GaussianPoincare_LevyContinuity", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_SumNormAdjointSqEqHsOp", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdPointwise", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_AnyDec", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdUpper", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_TensorProductsG2_Sandwich", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_StdGap", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_HasGelfandCharSigLam", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_IntegrableOfContinuousCompact", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdConst", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdLower", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdStep", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_ThmFD", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_SumNormAdjointSqEqHsOp", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdPointwise", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_AnyDec", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdUpper", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_TensorProductsG2_Sandwich", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_StdGap", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_HasGelfandCharSigLam", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_IntegrableOfContinuousCompact", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdConst", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdLower", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdStep", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.thmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_ThmFD", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.nv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ParitySignEqGapSign", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.nv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ReproducingKernels_DecDeriv", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.nv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_Imports", "via": ["statement"]}
@@ -32806,8 +32806,8 @@
 {"parent": "GlobalTheory.CompanionTheory.FarReg.BdProd.bd_prod", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FarReg.BdProd.bd_prod", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialBoundedSupport", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3377", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.thetaMbeG_of_coordT", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_CoordGU", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.thetaMbeG_of_coordT", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_AlgGUT", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.thetaMbeG_of_coordT", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_CoordGU", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.thetaMbeG_of_coordT", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_AlgGUT", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgFd.cK_continuous", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_FormalDegreeFormula_ModelFunctionsMultiply", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgFd.cK_continuous", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_FormalDegreeFormula_CKContinuous", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3453", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -36402,10 +36402,10 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.RelativeSubdivisionOneStepEndpoints.upperFacet_isUpper", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EndpointFaceRefinement", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.RelativeSubdivisionOneStepEndpoints.upperFacet_isUpper", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RelativeSubdivisionOneStepCells", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3857", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_ThetaGC", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_CoordU", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_DlUnitOfHead", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_LocCntUGOf", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_ThetaGC", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_CoordU", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_DlUnitOfHead", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_LocCntUGOf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.conj_inv_mul_conj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_PsiDatumStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.conj_inv_mul_conj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_IntegrableOfDecayVG", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.conj_inv_mul_conj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ReproducingKernels_OneLeGN", "via": ["solution", "statement"]}
@@ -37532,9 +37532,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3886", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.rightDerivative_toL2", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_RightDerivativeToL2", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.rightDerivative_toL2", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SlmPhiCont", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_basis", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_basis", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_basis", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_basis", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_basis", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_basis", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgFd.CkM.uEv_hw", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ModelTau", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgFd.CkM.uEv_hw", "child": "Development_WeilBound_RepresentationTheoryGL_FormalDegree_FormalDegreeHilbert_FormalDegreeFormula_CkModel", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgFd.CkM.uEv_hw", "child": "Development_WeilBound_RepresentationTheoryGL_FormalDegree_FormalDegreeHilbert_FormalDegreeFormula_ModelFunctionsMultiply", "via": ["solution", "statement"]}
@@ -37762,9 +37762,9 @@
 {"parent": "EfronSteinApp.coord_isRademacher", "child": "SLT_GaussianPoincare_EfronSteinApp", "via": ["solution", "statement"]}
 {"parent": "EfronSteinApp.coord_isRademacher", "child": "SLT_EfronStein", "via": ["solution", "statement"]}
 {"parent": "EfronSteinApp.coord_isRademacher", "child": "SLT_GaussianPoincare_RademacherApprox", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.discr_ofIdealBasis", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.discr_ofIdealBasis", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.discr_ofIdealBasis", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.discr_ofIdealBasis", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.discr_ofIdealBasis", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.discr_ofIdealBasis", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.wd_gen_datum", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_WeightedB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.wd_gen_datum", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_WeightedA", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.sum_gMat_torusPow", "child": "GroundTheory_AutomorphicForms_SatakeNormalized", "via": ["solution", "statement"]}
@@ -38127,10 +38127,10 @@
 {"parent": "UpperTheory.ConvolutionTheory.H.symAlg", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_SphericalHeckeOperators_SymAlg", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_continuous_umat__94dcebdcc903", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_HasDerivAtInvExpCurveEntry", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_continuous_umat__94dcebdcc903", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_ContinuousUnitaryMatrix", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SIntEquiv", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_FrameForm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_TmDSingleMulVec", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SIntEquiv", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_FrameForm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.EvaluationEquivalence.per_deriv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_TmDSingleMulVec", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.EndpointStackLastVertexCore.lastSupportIndex_ne_zero", "child": "NRR_PrimePolyhedron_FoxNeuwirth_SubdivisionZeroFreeApproximation", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.EndpointStackLastVertexCore.lastSupportIndex_ne_zero", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RelativeSubdivisionOneStepCells", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.EndpointStackLastVertexCore.lastSupportIndex_ne_zero", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EndpointStackLastVertexCore", "via": ["solution", "statement"]}
@@ -38633,10 +38633,10 @@
 {"parent": "TDudley.dudley_chain_bound_pointwise_v2", "child": "SLT_TDudley", "via": ["solution", "statement"]}
 {"parent": "TDudley.dudley_chain_bound_pointwise_v2", "child": "SLT_SubGaussian", "via": ["solution", "statement"]}
 {"parent": "TDudley.dudley_chain_bound_pointwise_v2", "child": "SLT_MetricEntropy", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.coordGU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_CoordGHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.coordGU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_DecompU", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.coordGU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_CoordU", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.coordGU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_CoordGU", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.coordGU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_CoordGHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.coordGU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_DecompU", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.coordGU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_CoordU", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.coordGU_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitShiftSplitting_CoordGU", "via": ["solution", "statement"]}
 {"parent": "RSGPaper.ColorRemovalWordPlan.numeric_color_removal", "child": "rsg_quartic_runtime_07", "via": ["solution", "statement"]}
 {"parent": "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.valuesFromPorts_frameCoordinates_canonical", "child": "OAICharVarSeams000", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.Cc.card_quot", "child": "Formalism.TwoAdicCyclotomicDecomposition.AdmissibleUnits.card_quot", "via": ["statement"]}
@@ -38823,10 +38823,10 @@
 {"parent": "GlobalTheory.CompanionTheory.RgLineFormula.ae_mul_mem", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LineFormulaOfFubiniAndParabolic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GlLowest.letter_word_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LowDegreeAlgebraFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GlLowest.letter_word_mem", "child": "Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_EquivariantSections_EquivSection", "via": ["solution", "statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320", "child": "HlawkaSchatten_DiagonalConstruction_Normalization", "via": ["statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320", "child": "HlawkaSchatten_GapComparison", "via": ["statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320", "child": "HlawkaSchatten_DiagonalConstruction_Normalization", "via": ["solution", "statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320", "child": "HlawkaSchatten_GapComparison", "via": ["solution", "statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["solution", "statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff4.real_three_310_to_320", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_MemTensorFockOfCoeffs", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_IsKUnitaryOfIsInfUnitary", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_MemTensorFockOfCoeffs", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_LayerBasic", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_MemTensorFockOfCoeffs", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_SignedActionTensor", "via": ["statement"]}
@@ -39461,13 +39461,13 @@
 {"parent": "GlobalTheory.CompanionTheory.LvComm.cT_dT", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CanonicalAnticommutationRelationsConsequence", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LvComm.cT_dT", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_InjectiveDecompositionAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LvComm.cT_dT", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviCommuteUnipotentBoundary", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_HaarMirror", "via": ["statement"]}
-{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_SignDefiniteness_NormDef", "via": ["statement"]}
-{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_HlamStable", "via": ["statement"]}
-{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ToMKMulInv", "via": ["statement"]}
-{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_KSchur", "via": ["statement"]}
-{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_IntMuCD", "via": ["statement"]}
-{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_RhoNSubNab", "via": ["statement"]}
+{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_HaarMirror", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_SignDefiniteness_NormDef", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_HlamStable", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ToMKMulInv", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_KSchur", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_IntMuCD", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.RgFd.nd_finrank", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_RhoNSubNab", "via": ["solution", "statement"]}
 {"parent": "exists_maximal_packing", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismGenericityNonzero.coordinateLabel_injective", "child": "NRR_PrimePolyhedron_FoxNeuwirth_AffineSubdivisionDeterminant", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismGenericityNonzero.coordinateLabel_injective", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismGenericityPolynomials", "via": ["solution", "statement"]}
@@ -39994,9 +39994,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.pm_pole_inj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_HasGelfandCharSigLam", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.pm_pole_inj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_MomentMatch", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.pm_pole_inj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_of_bound", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_of_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_ContinuousSecondMatrix", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_of_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_of_bound", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_of_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_ContinuousSecondMatrix", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_of_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3449", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.annRes_coe", "child": "GroundTheory_PAdicHodge_ExtRobbaEigenGlue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.annRes_coe", "child": "GroundTheory_PAdicHodge_ExtRobbaIsoLift", "via": ["solution", "statement"]}
@@ -41246,8 +41246,8 @@
 {"parent": "NRR.EMP.normalized_equalArea_weight_subsingleton", "child": "NRR_EMP_EqualAreaWeights", "via": ["solution", "statement"]}
 {"parent": "NRR.EMP.normalized_equalArea_weight_subsingleton", "child": "NRR_EMP_NormalizedWeightSelection", "via": ["solution", "statement"]}
 {"parent": "NRR.EMP.normalized_equalArea_weight_subsingleton", "child": "NRR_ConvexBody", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_CapIdx", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_EvalPB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_CapIdx", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_EvalPB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weight_vectors_span_dense", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeightVectorsSpanDense", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weight_vectors_span_dense", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeightVectorsSpanDenseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weight_vectors_span_dense", "child": "Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_StepSqInt", "via": ["solution", "statement"]}
@@ -44496,7 +44496,7 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.LowestWeightLiftLemmas.sT_sA", "child": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.KernelRelationLemmas.sT_sA", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.LowestWeightLiftLemmas.sT_sA", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_TensorActionApplyDual", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.LowestWeightLiftLemmas.sT_sA", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_LiftHighestWeightVector", "via": ["solution", "statement"]}
-{"parent": "PIRLB.compress_perfect", "child": "PIRLB", "via": ["statement"]}
+{"parent": "PIRLB.compress_perfect", "child": "PIRLB", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3436", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GaussianPoincare.sq_aPlusMinus_eq_sq_shifted_ae", "child": "SLT_GaussianPoincare_Limit", "via": ["solution", "statement"]}
 {"parent": "GaussianPoincare.sq_aPlusMinus_eq_sq_shifted_ae", "child": "SLT_GaussianPoincare_TaylorBound", "via": ["solution", "statement"]}
@@ -44950,9 +44950,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.gapNeed", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_GapNeed", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.rhoC_parEps", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_OneLeNoncompactRankParabolicSign", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.rhoC_parEps", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_RaisingLoweringNormIdentities", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.JSSmooth.g3", "child": "P2M_Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_lift_levelP_alt__5bbeee27cb21a42c", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.JSSmooth.g3", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemCongruenceSubgroupOfDiv", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.JSSmooth.g3", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.JSSmooth.g3", "child": "P2M_Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_lift_levelP_alt__5bbeee27cb21a42c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.JSSmooth.g3", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemCongruenceSubgroupOfDiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.JSSmooth.g3", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "Dipath.dipath_of_directed_map_of_to_dimap", "child": "Lean4_directed_unit_interval", "via": ["solution", "statement"]}
 {"parent": "Dipath.dipath_of_directed_map_of_to_dimap", "child": "Lean4_unit_interval_aux", "via": ["solution", "statement"]}
 {"parent": "Dipath.dipath_of_directed_map_of_to_dimap", "child": "Lean4_fraction", "via": ["solution", "statement"]}
@@ -45240,9 +45240,9 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.AffinePrismObstruction.Transgression.zeroCount_eq", "child": "NRR_PrimePolyhedron_FoxNeuwirth_ReferenceAffineOrbitCount", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.AffinePrismObstruction.Transgression.zeroCount_eq", "child": "NRR.FiniteIncidenceCycle.IndexHomotopy.zeroCount_eq", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.AffinePrismObstruction.Transgression.zeroCount_eq", "child": "NRR_PrimePolyhedron_FoxNeuwirth_AffinePrismObstruction", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalM", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_EvalPB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalM", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SumGammaNnMinus", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalM", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_EvalMF", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalM", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_EvalPB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalM", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SumGammaNnMinus", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.evalM", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_EvalMF", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgHe3.CasimirBoundOperators.bOp_apply_real", "child": "Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_HarishChandraDescent_Commutant", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgHe3.CasimirBoundOperators.bOp_apply_real", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgHe3.CasimirBoundOperators.bOp_apply_real", "child": "Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_HarishChandraDescent_RealInnerProducts_CasimirBoundOfInputs", "via": ["solution", "statement"]}
@@ -48456,7 +48456,7 @@
 {"parent": "EfronSteinApp.aPlus_aMinus_eps_pos", "child": "SLT_GaussianPoincare_RademacherApprox", "via": ["solution", "statement"]}
 {"parent": "LinearMap.IsSymmetric.hasEigenvalue_iSup_rayleigh", "child": "SLT_MatrixInfra_Basic", "via": ["solution", "statement"]}
 {"parent": "LinearMap.IsSymmetric.hasEigenvalue_iSup_rayleigh", "child": "SLT_MatrixInfra_CourantFischer", "via": ["solution", "statement"]}
-{"parent": "PIRLB.spir_randomness", "child": "PIRLB", "via": ["statement"]}
+{"parent": "PIRLB.spir_randomness", "child": "PIRLB", "via": ["solution", "statement"]}
 {"parent": "exists_finset_isENet_subset_of_totallyBounded", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3572", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.exists_irr_sub_of_khw", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_VNormSqLowKSubRootLt", "via": ["solution", "statement"]}
@@ -50107,8 +50107,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.tmA_inv_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_TmAContDiffMulLeft", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.tmA_inv_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.tmA_inv_eq", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_IntegrableComplexContinuousBoundedSupport", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_keys", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsDual", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_keys", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsKey", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_keys", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_keys", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsKey", "via": ["solution", "statement"]}
 {"parent": "GaussianPoincare.tendsto_entropy_f_sq", "child": "SLT_GaussianPoincare_Limit", "via": ["solution", "statement"]}
 {"parent": "GaussianPoincare.tendsto_entropy_f_sq", "child": "SLT_GaussianPoincare_TaylorBound", "via": ["solution", "statement"]}
 {"parent": "GaussianPoincare.tendsto_entropy_f_sq", "child": "SLT_GaussianLSI_Entropy", "via": ["solution", "statement"]}
@@ -50138,9 +50138,9 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.RouteBEndpointFacetTargets.oneStepLowerFacetTarget_succAbove", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EndpointStackIteratedAffinePullback", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.RouteBEndpointFacetTargets.oneStepLowerFacetTarget_succAbove", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RouteBEndpointFacetTargets", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.RouteBEndpointFacetTargets.oneStepLowerFacetTarget_succAbove", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RouteBFacetWitnessRealization", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_mem", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_mem", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_mem", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_mem", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_mem", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_mem", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsKey", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsDual", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_GlobalTheory_GL4_PMsKey", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
 {"parent": "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.markedCut_positiveSeams", "child": "OAIQ529CVS005", "via": ["solution", "statement"]}
@@ -51749,14 +51749,14 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3196", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.OdeRoots.Above.odeB", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_NilpotentOdeSecond", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.OdeRoots.Above.odeB", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_LineFormulas_RightRule", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_InHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_ContinuousSecondMatrix", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "Formalism_RealPlaceAnalysis_FinalF", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_PsiDatumStatement", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JSIntFin", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ReproducingKernels_IntSOfSIntFin", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_ContinuousBlkWConj", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_InHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_ContinuousSecondMatrix", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "Formalism_RealPlaceAnalysis_FinalF", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_PsiDatumStatement", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JSIntFin", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_ReproducingKernels_IntSOfSIntFin", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.CurveContinuity.int_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_ContinuousBlkWConj", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.fm_JJ", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_FmFormBAddLeft", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.fm_JJ", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_UnitarizeC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.fm_JJ", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_TraceFormula", "via": ["solution", "statement"]}
@@ -52498,9 +52498,9 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.CompatibleRefinedChartHomotopyPrism.exists_positive_norm_margin", "child": "NRR_PrimePolyhedron_FoxNeuwirth_CompatibleChartMapOneStep", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.CompatibleRefinedChartHomotopyPrism.exists_positive_norm_margin", "child": "NRR_PrimePolyhedron_FoxNeuwirth_RelativeCollarMiddlePrismEndpoints", "via": ["solution", "statement"]}
 {"parent": "BoundedProofNPCookReckhow.fixed_system_bounded_proof_np_complete", "child": "Def_BoundedProofNPCookReckhow", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SatakeBound.isStable_sphSpan", "child": "P2M_Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_lift_levelP_alt__5bbeee27cb21a42c", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SatakeBound.isStable_sphSpan", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsTranslateNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SatakeBound.isStable_sphSpan", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSplitAdelicMatrixLocalComponentStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SatakeBound.isStable_sphSpan", "child": "P2M_Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_lift_levelP_alt__5bbeee27cb21a42c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SatakeBound.isStable_sphSpan", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsTranslateNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SatakeBound.isStable_sphSpan", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSplitAdelicMatrixLocalComponentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.SJ.exists_conj_scalar", "child": "Formalism_LocalToGlobal_IndefiniteReal_EvalTieTOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.SJ.exists_conj_scalar", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InnerEqIntegralOfAe", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3920", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -54223,16 +54223,16 @@
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_ThmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdLower", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_ThmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdStep", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_ThmFD", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K2V", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_SmInfUnitary", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_ToL2CongrOnUnitaryBis", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_QuotPA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ThreeAddLeGapBound", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_QuotMA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_TMapSpec", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_GapNeed", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_QuotP", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K2V", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_SmInfUnitary", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_ToL2CongrOnUnitaryBis", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_QuotPA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ThreeAddLeGapBound", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_QuotMA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_TMapSpec", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_GapNeed", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.quotP", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_QuotP", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HC.kFiniteVectors_analytic_indefiniteUnitary", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AnalyticIntertwiners_SymmetricPowerMatrix", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HC.kFiniteVectors_analytic_indefiniteUnitary", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AnalyticIntertwiners_CasimirRealScalar", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HC.kFiniteVectors_analytic_indefiniteUnitary", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AnalyticIntertwiners_CommutatorAdjointHolds", "via": ["solution", "statement"]}
@@ -55826,9 +55826,9 @@
 {"parent": "GaussianPoincare.tendsto_error_term_2", "child": "SLT_GaussianPoincare_LevyContinuity", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgDs.K.rr_toMK_inv", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_RhoRepresentations_RhoRep", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.RgDs.K.rr_toMK_inv", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_EquivariantSections_EquivSection", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_formIdeal", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_formIdeal", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_formIdeal", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_formIdeal", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_formIdeal", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.ofIdealBasis_formIdeal", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "rsg_quartic_runtime_04", "child": "rsg_quartic_runtime_03", "via": ["statement"]}
 {"parent": "rsg_quartic_runtime_04", "child": "rsg_recognition_core", "via": ["statement"]}
 {"parent": "rsg_quartic_runtime_04", "child": "rsg_paper_structure", "via": ["statement"]}
@@ -55940,9 +55940,9 @@
 {"parent": "PositivityTheory.UnitaryDecomposition.DecB.dec_hpk", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.DecB.dec_hpk", "child": "Development_WeilBound_CoreStatements_BranchingTraces_CasimirDecomposition_UnitaryDecompositionExists", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_Convolution_SphericalHeckeOperators_GapDom", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_SphericalHeckeOperators_SymSum", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.properlyEquivalent_of_mk0_eq_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.properlyEquivalent_of_mk0_eq_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.properlyEquivalent_of_mk0_eq_neg", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.properlyEquivalent_of_mk0_eq_neg", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.properlyEquivalent_of_mk0_eq_neg", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.properlyEquivalent_of_mk0_eq_neg", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k2930", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SYK_CLT_Quadratic_GaussianFourthMoment", "child": "SYK_CLT_Quadratic_GaussianQuadraticObservable", "via": ["statement"]}
 {"parent": "SYK_CLT_Quadratic_GaussianFourthMoment", "child": "SYK_Probability_GaussianChaos_Orthogonality", "via": ["statement"]}
@@ -55963,7 +55963,7 @@
 {"parent": "RMT.HasIndependentMeanZeroSubGaussianUpperTriangle.measurable", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}
 {"parent": "RMT.HasIndependentMeanZeroSubGaussianUpperTriangle.measurable", "child": "SLT_HansonWright", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k2862", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.contDiffOn_one_halfDisk_of_eLpNorm_fderiv_fderiv_lt_top", "child": "JHolomorphic_Setting", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.contDiffOn_one_halfDisk_of_eLpNorm_fderiv_fderiv_lt_top", "child": "JHolomorphic_Setting", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3567", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.advice_decision_nonmembership_iff_superpolynomial_errors", "child": "StudentTeacher976_Adaptivity_Teacher", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.advice_decision_nonmembership_iff_superpolynomial_errors", "child": "StudentTeacher976_Adaptivity_AdviceSelectors", "via": ["solution", "statement"]}
@@ -56314,15 +56314,15 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3446", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DirectedUnitInterval.isDipath_identityPath", "child": "Lean4_directed_unit_interval", "via": ["solution", "statement"]}
 {"parent": "DirectedUnitInterval.isDipath_identityPath", "child": "Lean4_constructions", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_RhoNSubNab", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_AnyDec", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_ProdSubLtEqFactorial", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_StdGap", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_HasGelfandCharSigLam", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_TraceMulSelfEqSumEigenvaluesSq", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdConst", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_VolUFactProdMulLe", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_RhoNSubNab", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_AnyDec", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_ProdSubLtEqFactorial", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_StdGap", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_HasGelfandCharSigLam", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_TraceMulSelfEqSumEigenvaluesSq", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdConst", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_VolUFactProdMulLe", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_eq", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_LowestKTypeVectorExists", "child": "Reformulated.AutPerF.BdR.map_algebraMap_padic", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_LowestKTypeVectorExists", "child": "Reformulated.AutPerF.Bst.map_logFlat", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_LowestKTypeVectorExists", "child": "Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus", "via": ["statement"]}
@@ -56442,15 +56442,15 @@
 {"parent": "SYK.CLT.Setting.Y_integrable", "child": "SYK_CLT_Basic", "via": ["solution", "statement"]}
 {"parent": "SYK.CLT.Setting.Y_integrable", "child": "SYK_CLT_FiniteModel", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k3318", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K2V", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CasimirTensVd", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ThreeAddLeGapBound", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SchmidCas", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K1V", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ProdShiftEqAevalProd", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ConeNorm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SingleSmulFin", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K2V", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CasimirTensVd", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ThreeAddLeGapBound", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SchmidCas", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_K1V", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ProdShiftEqAevalProd", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_AnalyticVectors_Unitary", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_ConeNorm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3V", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_SingleSmulFin", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.pm_filter_pole", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_PoleMatchA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.pm_filter_pole", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_MomentMatch", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.pm_filter_pole", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_TraceFormula", "via": ["solution", "statement"]}
@@ -57122,7 +57122,7 @@
 {"parent": "GlobalTheory.CompanionTheory.LevBd.comm_ZA", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwLMulSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LevBd.comm_ZA", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_LeviCommutantWordReduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LevBd.comm_ZA", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviStabilityReal", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_eLpNorm_fderiv_fderiv_halfDisk_le", "child": "JHolomorphic_Setting", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_eLpNorm_fderiv_fderiv_halfDisk_le", "child": "JHolomorphic_Setting", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Lime.BM.atFormAdmOne", "child": "CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_DDForm", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Lime.BM.atFormAdmOne", "child": "CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_AtFormAdmOne", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Lime.BM.atFormAdmOne", "child": "CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_BesselNonvanishingL2", "via": ["solution", "statement"]}
@@ -57162,13 +57162,13 @@
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ChartMapCollarRepresentation.seamCompatible_of_boundary", "child": "NRR_PrimePolyhedron_FoxNeuwirth_ExplicitAffineRelativeCollarAssignmentReverse", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ChartMapCollarRepresentation.seamCompatible_of_boundary", "child": "NRR_PrimePolyhedron_FoxNeuwirth_CompatibleRefinedChartHomotopyPrism", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ChartMapCollarRepresentation.seamCompatible_of_boundary", "child": "NRR_PrimePolyhedron_FoxNeuwirth_ChartMapCollarRepresentation", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsCompactLatticeStabilizerBoundedReal", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompletedTensorLatticeStrongApproxOpenCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsOpenNsmulCompletedHomLatticeFiniteAdelic", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_SmulBasisMemHatIff", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_AddNsmulResidueAssoc", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["statement"]}
+{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsCompactLatticeStabilizerBoundedReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CompletedTensorLatticeStrongApproxOpenCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsOpenNsmulCompletedHomLatticeFiniteAdelic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_SmulBasisMemHatIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_AddNsmulResidueAssoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.HatLat.hatA_tens", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["solution", "statement"]}
 {"parent": "transitiveProj_mem_nets", "child": "SLT_CoveringNumber", "via": ["solution", "statement"]}
 {"parent": "transitiveProj_mem_nets", "child": "SLT_Chaining", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LineChainProof.energy", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_IntegrableOfLtTop", "via": ["solution", "statement"]}
@@ -58196,14 +58196,14 @@
 {"parent": "PositivityTheory.RgFd.inP_entry_zero", "child": "Development_WeilBound_RepresentationTheoryGL_FormalDegree_FormalDegreeHilbert_HlamStable", "via": ["solution", "statement"]}
 {"parent": "LinearMap.sin_angle_eq_norm_orthogonal_starProjection_span_singleton", "child": "SLT_MatrixInfra_Perturb", "via": ["solution", "statement"]}
 {"parent": "LinearMap.sin_angle_eq_norm_orthogonal_starProjection_span_singleton", "child": "SLT_MatrixInfra_EYM", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_ReductionTau", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHAlg", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_TauReduction_BlockGramReduction_FreeQuotientRank", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHCut", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_TauReduction_BlockGramReduction_ExistsMulMulConjTransposeEqOne", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_IUnfold", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_ExplicitFormulaBoundHolds", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_ReductionTau", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHAlg", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_TauReduction_BlockGramReduction_FreeQuotientRank", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHCut", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CasimirReductionTheory_OneParameterDerivatives_TauReduction_BlockGramReduction_ExistsMulMulConjTransposeEqOne", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_IUnfold", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.multPoly_holds_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_ExplicitFormulaBoundHolds", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.DecInf.orbitK_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_MeasurePreservingMulRight", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.DecInf.orbitK_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_InfinitesimalDecay_ContinuousDSWOrbit", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.DecInf.orbitK_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_FormulaFA", "via": ["solution", "statement"]}

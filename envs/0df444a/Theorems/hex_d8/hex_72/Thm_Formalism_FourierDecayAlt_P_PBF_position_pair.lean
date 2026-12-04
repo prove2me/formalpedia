@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_72.Thm_Formalism_FourierDecayAlt_P_PBF_position_pair
 -- name    : Formalism.FourierDecayAlt.P.PBF.position_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T08:06:55.152139+00:00
 -- url     : https://prove2.me/theorems/d87287e6-e04e-40cb-82ef-3e4e1880280b

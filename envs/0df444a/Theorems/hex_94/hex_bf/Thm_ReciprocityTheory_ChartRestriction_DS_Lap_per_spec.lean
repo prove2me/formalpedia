@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_bf.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_per_spec
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.per_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T14:35:14.096255+00:00
 -- url     : https://prove2.me/theorems/94bf58bb-2f4d-5f0e-88d9-27998a79f74e

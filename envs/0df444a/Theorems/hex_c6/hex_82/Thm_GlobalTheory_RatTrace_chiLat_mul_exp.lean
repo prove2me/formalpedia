@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_82.Thm_GlobalTheory_RatTrace_chiLat_mul_exp
 -- name    : GlobalTheory.RatTrace.chiLat_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:02:31.546163+00:00
 -- url     : https://prove2.me/theorems/c6821e49-3136-5ed8-80f0-f8dcad4735b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_20.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frobeniusNoKernelFamily_of_hecke_kerAtP
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.frobeniusNoKernelFamily_of_hecke_kerAtP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:37.987285+00:00
 -- url     : https://prove2.me/theorems/fe20a420-ecbf-5870-a9b6-37ef91cf041a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d6.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_actO_mem_latAll_iff
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.actO_mem_latAll_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T09:40:38.285944+00:00
 -- url     : https://prove2.me/theorems/e9d6f54d-1ecd-5292-9c88-26c61613f7d8

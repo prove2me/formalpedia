@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f5.Thm_GlobalTheory_T_deRhamDieudonne_spans_tensor_deRham_periods
 -- name    : GlobalTheory.T.deRhamDieudonne_spans_tensor_deRham_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:54:55.920322+00:00
 -- url     : https://prove2.me/theorems/13f5c6f4-315b-5d79-b842-a43b5d9068db

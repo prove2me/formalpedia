@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_85.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_RestPrimeBoundOfFactor_full_c23d395211e5
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_RestPrimeBoundOfFactor_full_c23d395211e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:11:50.402804+00:00
 -- url     : https://prove2.me/theorems/6f850583-b337-58c6-9909-5625a09c30fd

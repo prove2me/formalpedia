@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_81.Thm_BondVoting_Sybil_proposition_1
 -- name    : BondVoting.Sybil.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:52:44.711245+00:00
 -- url     : https://prove2.me/theorems/a181c032-d8e5-4ef2-b0d2-ef597a65d74d

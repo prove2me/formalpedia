@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_88.Thm_GlobalTheory_ThA_OrbSq_rootMeas_iff
 -- name    : GlobalTheory.ThA.OrbSq.rootMeas_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:57:21.976381+00:00
 -- url     : https://prove2.me/theorems/e288fc4b-5d3f-5076-954e-ccfee6671210

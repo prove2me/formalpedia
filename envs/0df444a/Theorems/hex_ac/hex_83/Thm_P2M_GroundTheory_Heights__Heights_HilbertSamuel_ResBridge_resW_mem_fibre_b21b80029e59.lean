@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_83.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResBridge_resW_mem_fibre_b21b80029e59
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResBridge_resW_mem_fibre_b21b80029e59
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:20:43.642025+00:00
 -- url     : https://prove2.me/theorems/ac83fa3b-aa26-407a-bb77-1c0fbab99d66

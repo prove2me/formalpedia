@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_65.Thm_GroundTheory_Automorphic_Adele2_adelicFourier2_rightTranslate
 -- name    : GroundTheory.Automorphic.Adele2.adelicFourier2_rightTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:45:25.861821+00:00
 -- url     : https://prove2.me/theorems/84652857-b743-5b08-b7a6-be02ea8d96e5

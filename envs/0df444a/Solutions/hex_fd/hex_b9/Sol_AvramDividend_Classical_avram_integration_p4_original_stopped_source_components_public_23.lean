@@ -1,10 +1,8 @@
 -- Prove2me | solution 23 for AvramDividend.Classical.avram_integration_p4_original_stopped_source_components_public
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-22T22:55:22.105406+00:00
 -- url     : https://prove2.me/submissions/8d8c3d50-de2e-4142-b62d-75e934b796a0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_37.hex_1e.Thm_AvramDividend_Classical_avram_bridge20261122_gaussian_two_noise_proved_sources_for_original

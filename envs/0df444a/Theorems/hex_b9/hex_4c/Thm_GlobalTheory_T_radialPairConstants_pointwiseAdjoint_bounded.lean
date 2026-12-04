@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4c.Thm_GlobalTheory_T_radialPairConstants_pointwiseAdjoint_bounded
 -- name    : GlobalTheory.T.radialPairConstants_pointwiseAdjoint_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:31:37.122419+00:00
 -- url     : https://prove2.me/theorems/b94ccbc6-1514-52ea-b26e-25a2c3741738

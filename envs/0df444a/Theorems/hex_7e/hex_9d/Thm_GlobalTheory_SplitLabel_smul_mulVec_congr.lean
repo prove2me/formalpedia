@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9d.Thm_GlobalTheory_SplitLabel_smul_mulVec_congr
 -- name    : GlobalTheory.SplitLabel.smul_mulVec_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:15:11.356527+00:00
 -- url     : https://prove2.me/theorems/7e9d23b8-93aa-55d0-9f19-ffd9ce885b57

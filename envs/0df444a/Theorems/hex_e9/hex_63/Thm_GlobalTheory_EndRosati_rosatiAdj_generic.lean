@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_63.Thm_GlobalTheory_EndRosati_rosatiAdj_generic
 -- name    : GlobalTheory.EndRosati.rosatiAdj_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:32.771551+00:00
 -- url     : https://prove2.me/theorems/e963d57c-4d28-551c-9d1a-db5215d6301b

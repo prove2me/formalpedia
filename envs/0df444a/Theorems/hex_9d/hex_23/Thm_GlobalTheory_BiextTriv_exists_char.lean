@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_23.Thm_GlobalTheory_BiextTriv_exists_char
 -- name    : GlobalTheory.BiextTriv.exists_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:47:06.959639+00:00
 -- url     : https://prove2.me/theorems/9d2337db-22e2-5a63-a6c0-4a86dd49b8c1

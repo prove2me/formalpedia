@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_af.Thm_Formalism_HermitianLattices_Ext_L3_Step_repMass_eq
 -- name    : Formalism.HermitianLattices.Ext.L3.Step.repMass_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:57:44.069345+00:00
 -- url     : https://prove2.me/theorems/52af1ebb-3f3d-4d65-8c53-6e732121a9fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a0.Thm_GlobalTheory_CompanionTheory_OnlyStab_onlyStable_of
 -- name    : GlobalTheory.CompanionTheory.OnlyStab.onlyStable_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:04:34.436996+00:00
 -- url     : https://prove2.me/theorems/69a0bce9-ce35-572c-b81c-d8317dbe5f59

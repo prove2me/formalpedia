@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ad.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_leading_coeff_t12
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.leading_coeff_t12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:08.823464+00:00
 -- url     : https://prove2.me/theorems/54add781-d93e-5f6d-a648-1ffc3c8ec597

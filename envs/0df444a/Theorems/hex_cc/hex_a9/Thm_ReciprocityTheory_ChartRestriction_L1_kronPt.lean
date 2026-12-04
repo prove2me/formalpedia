@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a9.Thm_ReciprocityTheory_ChartRestriction_L1_kronPt
 -- name    : ReciprocityTheory.ChartRestriction.L1.kronPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T14:07:49.866458+00:00
 -- url     : https://prove2.me/theorems/cca9f7cb-05b8-51ea-aa14-1469e4a5af02

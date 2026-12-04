@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_31.Thm_GlobalTheory_T_thetaPowers_expansion_support_subgroup
 -- name    : GlobalTheory.T.thetaPowers_expansion_support_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T08:49:28.832279+00:00
 -- url     : https://prove2.me/theorems/28317aff-4a31-5418-88bf-d4cb7ba813c6

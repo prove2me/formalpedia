@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5a.Thm_Formalism_L2_SG_Pf_finite_adeles_group_t2
 -- name    : Formalism.L2.SG.Pf.finite_adeles_group_t2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:36.408397+00:00
 -- url     : https://prove2.me/theorems/145a3d86-2695-5a0b-ae15-d0fba5f04862

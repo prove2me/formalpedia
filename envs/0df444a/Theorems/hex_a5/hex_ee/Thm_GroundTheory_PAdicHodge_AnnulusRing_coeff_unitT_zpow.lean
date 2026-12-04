@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ee.Thm_GroundTheory_PAdicHodge_AnnulusRing_coeff_unitT_zpow
 -- name    : GroundTheory.PAdicHodge.AnnulusRing.coeff_unitT_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:46:06.062683+00:00
 -- url     : https://prove2.me/theorems/a5eec808-8123-5bf7-843e-a6919cf0ac3c

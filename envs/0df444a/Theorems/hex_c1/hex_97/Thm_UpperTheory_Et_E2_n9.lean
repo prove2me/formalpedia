@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_97.Thm_UpperTheory_Et_E2_n9
 -- name    : UpperTheory.Et.E2.n9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:06:21.430824+00:00
 -- url     : https://prove2.me/theorems/c1977793-883b-54d5-88a0-d01303bf4b36

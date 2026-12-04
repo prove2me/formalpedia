@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a8.Thm_GlobalTheory_RigidSections_integral_rel
 -- name    : GlobalTheory.RigidSections.integral_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:02:29.872786+00:00
 -- url     : https://prove2.me/theorems/78a80809-cac4-5cde-820f-fd6d292bdc2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_21.Thm_GlobalTheory_Ex_FamVal_famV_inj
 -- name    : GlobalTheory.Ex.FamVal.famV_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:08:07.260257+00:00
 -- url     : https://prove2.me/theorems/7f219cc2-9b6a-5ba9-ab16-1c6f82aa52f9

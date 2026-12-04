@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1d.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_block_valuation_Zp_of_valuation_bound
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.block_valuation_Zp_of_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:47:33.258807+00:00
 -- url     : https://prove2.me/theorems/be1dcf87-54a4-54fe-a23e-17eecad59e5e

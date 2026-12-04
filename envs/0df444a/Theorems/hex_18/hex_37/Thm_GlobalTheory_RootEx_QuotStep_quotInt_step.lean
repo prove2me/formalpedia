@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_37.Thm_GlobalTheory_RootEx_QuotStep_quotInt_step
 -- name    : GlobalTheory.RootEx.QuotStep.quotInt_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T19:28:28.124415+00:00
 -- url     : https://prove2.me/theorems/18376624-e57d-454f-b4b6-d46a9945c0b7

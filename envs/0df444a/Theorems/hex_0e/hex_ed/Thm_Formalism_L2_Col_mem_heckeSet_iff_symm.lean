@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ed.Thm_Formalism_L2_Col_mem_heckeSet_iff_symm
 -- name    : Formalism.L2.Col.mem_heckeSet_iff_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:40.134153+00:00
 -- url     : https://prove2.me/theorems/0eed73de-e904-57e8-8857-979b159a05cd

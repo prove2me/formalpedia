@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7d.Thm_GlobalTheory_HostSplit_split_of_one_mod
 -- name    : GlobalTheory.HostSplit.split_of_one_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:47:05.008768+00:00
 -- url     : https://prove2.me/theorems/b77df643-2007-50f3-b93c-1791bdbf5234

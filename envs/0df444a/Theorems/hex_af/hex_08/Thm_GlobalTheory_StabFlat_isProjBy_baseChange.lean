@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_08.Thm_GlobalTheory_StabFlat_isProjBy_baseChange
 -- name    : GlobalTheory.StabFlat.isProjBy_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:23.177184+00:00
 -- url     : https://prove2.me/theorems/af085c18-c2a3-5027-9278-4765bb5409bc

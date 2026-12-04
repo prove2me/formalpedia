@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_24.Thm_GlobalTheory_PresBasic_coef_injective
 -- name    : GlobalTheory.PresBasic.coef_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:12:59.614157+00:00
 -- url     : https://prove2.me/theorems/3524944f-0c88-5e08-91b2-267a3e17f1eb

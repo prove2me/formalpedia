@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_06.Thm_GroundTheory_Automorphic_Parabolic_exists_retraction
 -- name    : GroundTheory.Automorphic.Parabolic.exists_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:32:25.368209+00:00
 -- url     : https://prove2.me/theorems/910670c0-59f7-44a5-9318-4b2deaaec544

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c0.Thm_P2M_GlobalTheory_FJDetect_exists_fj_ne_zero_at_split_point__79104ce8dd8d
 -- name    : P2M_GlobalTheory_FJDetect_exists_fj_ne_zero_at_split_point__79104ce8dd8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:12:53.155332+00:00
 -- url     : https://prove2.me/theorems/eec0d928-e9bd-5d49-8c7a-0e13d03706a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3c.Thm_AddLogReg_Multiclass_result_5
 -- name    : AddLogReg.Multiclass.result_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:05:25.996979+00:00
 -- url     : https://prove2.me/theorems/3f3c1f34-2122-4f5b-9782-81ccade747d4

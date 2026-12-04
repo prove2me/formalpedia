@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e1.Thm_GlobalTheory_ConnFibre_preconnectedSpace_of_line
 -- name    : GlobalTheory.ConnFibre.preconnectedSpace_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:24.720243+00:00
 -- url     : https://prove2.me/theorems/18e100ea-2d0f-5aca-945d-16ace867193a

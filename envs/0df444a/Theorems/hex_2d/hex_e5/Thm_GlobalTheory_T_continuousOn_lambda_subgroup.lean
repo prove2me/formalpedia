@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e5.Thm_GlobalTheory_T_continuousOn_lambda_subgroup
 -- name    : GlobalTheory.T.continuousOn_lambda_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:07:03.521435+00:00
 -- url     : https://prove2.me/theorems/2de54fce-4a1f-5140-92b8-42f8c662d25e

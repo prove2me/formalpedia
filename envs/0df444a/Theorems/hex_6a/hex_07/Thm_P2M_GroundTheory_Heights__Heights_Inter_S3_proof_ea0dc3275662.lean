@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_07.Thm_P2M_GroundTheory_Heights__Heights_Inter_S3_proof_ea0dc3275662
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_S3_proof_ea0dc3275662
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T15:53:09.87595+00:00
 -- url     : https://prove2.me/theorems/6a07f695-7c14-4192-99a5-8e4b540d481e

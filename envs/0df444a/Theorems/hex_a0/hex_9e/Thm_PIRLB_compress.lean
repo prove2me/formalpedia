@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9e.Thm_PIRLB_compress
 -- name    : PIRLB.compress
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:53:06.249396+00:00
 -- url     : https://prove2.me/theorems/a09e8076-1b30-50a0-9c77-e3675d26f0d3

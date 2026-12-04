@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombWordOfTableau_full_f5653fa5d38e
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombWordOfTableau_full_f5653fa5d38e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:02:31.769827+00:00
 -- url     : https://prove2.me/theorems/42b1c012-5b8b-574b-989d-85bf920a2f32

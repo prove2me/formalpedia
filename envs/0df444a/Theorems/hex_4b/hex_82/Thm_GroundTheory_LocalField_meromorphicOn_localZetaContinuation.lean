@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_82.Thm_GroundTheory_LocalField_meromorphicOn_localZetaContinuation
 -- name    : GroundTheory.LocalField.meromorphicOn_localZetaContinuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T13:05:49.82719+00:00
 -- url     : https://prove2.me/theorems/4b829833-00bf-595a-9ebc-639a282cc466

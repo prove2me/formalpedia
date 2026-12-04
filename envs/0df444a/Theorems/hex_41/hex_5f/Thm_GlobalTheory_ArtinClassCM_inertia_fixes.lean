@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5f.Thm_GlobalTheory_ArtinClassCM_inertia_fixes
 -- name    : GlobalTheory.ArtinClassCM.inertia_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:25:59.981852+00:00
 -- url     : https://prove2.me/theorems/415f7aea-dc6c-51b1-8fc5-e80d9fd1fb56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_dd.Thm_GlobalTheory_T_exists_torus_abelian_quotient_p_divisible_smooth_group
 -- name    : GlobalTheory.T.exists_torus_abelian_quotient_p_divisible_smooth_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:35:25.321707+00:00
 -- url     : https://prove2.me/theorems/a6dd91a1-1b1d-590e-aa1d-983367b1f62f

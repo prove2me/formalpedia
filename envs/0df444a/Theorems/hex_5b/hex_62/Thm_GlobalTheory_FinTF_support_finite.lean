@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_62.Thm_GlobalTheory_FinTF_support_finite
 -- name    : GlobalTheory.FinTF.support_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:51:05.091218+00:00
 -- url     : https://prove2.me/theorems/5b6277bf-b509-4130-a948-db4da563e01c

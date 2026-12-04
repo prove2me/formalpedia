@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d5.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_xEx
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_xEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:55:00.765259+00:00
 -- url     : https://prove2.me/theorems/d0d544cf-95fc-512b-a86f-1db5e1646ea4

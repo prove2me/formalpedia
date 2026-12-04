@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1b.Thm_GlobalTheory_Published_JacquetShalikaModel_not_isUnitary_absPow
 -- name    : GlobalTheory.Published.JacquetShalikaModel.not_isUnitary_absPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:59:02.653224+00:00
 -- url     : https://prove2.me/theorems/851b9071-3e6d-5ac5-be29-2f9ab9c53d5f

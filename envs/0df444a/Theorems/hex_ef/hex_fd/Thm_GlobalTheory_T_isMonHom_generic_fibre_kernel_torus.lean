@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fd.Thm_GlobalTheory_T_isMonHom_generic_fibre_kernel_torus
 -- name    : GlobalTheory.T.isMonHom_generic_fibre_kernel_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:38:22.30814+00:00
 -- url     : https://prove2.me/theorems/effdbc4c-5289-4f51-b949-c12f2b00674a

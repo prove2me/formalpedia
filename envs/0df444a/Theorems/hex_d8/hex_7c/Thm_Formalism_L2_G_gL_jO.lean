@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7c.Thm_Formalism_L2_G_gL_jO
 -- name    : Formalism.L2.G.gL_jO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:18:22.148045+00:00
 -- url     : https://prove2.me/theorems/d87c42e5-ce20-5a25-90f1-6634bde9621d

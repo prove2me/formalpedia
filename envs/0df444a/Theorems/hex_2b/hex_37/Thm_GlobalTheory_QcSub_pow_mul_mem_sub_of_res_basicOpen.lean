@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_37.Thm_GlobalTheory_QcSub_pow_mul_mem_sub_of_res_basicOpen
 -- name    : GlobalTheory.QcSub.pow_mul_mem_sub_of_res_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T19:03:18.387325+00:00
 -- url     : https://prove2.me/theorems/2b373c40-e479-4481-a6ed-3b2d4cb98564

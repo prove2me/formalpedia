@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6a.Thm_Formalism_L2_SG_Pf_BBTie_bt_bc_linIndep
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_bc_linIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:29.978145+00:00
 -- url     : https://prove2.me/theorems/2d6ac70a-9233-53d7-b9ac-e1c579ba35ac

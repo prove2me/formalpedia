@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5e.Thm_GlobalTheory_T_exists_basis_recombination_invertible_matrix_trait
 -- name    : GlobalTheory.T.exists_basis_recombination_invertible_matrix_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:23:12.119352+00:00
 -- url     : https://prove2.me/theorems/635efa1d-1c4e-512a-b980-18423737987b

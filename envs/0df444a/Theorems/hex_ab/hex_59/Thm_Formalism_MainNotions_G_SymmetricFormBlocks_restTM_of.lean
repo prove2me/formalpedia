@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_59.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restTM_of
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restTM_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:12:09.425929+00:00
 -- url     : https://prove2.me/theorems/ab59f94d-1b9c-5422-83c0-56bdb096749a

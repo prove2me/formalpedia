@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bf.Thm_GlobalTheory_HyperplaneExt_extension_across_coordinate_hyperplanes
 -- name    : GlobalTheory.HyperplaneExt.extension_across_coordinate_hyperplanes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T17:13:55.683251+00:00
 -- url     : https://prove2.me/theorems/67bf356b-2f3e-48d2-afd9-8e98f2cee8fc

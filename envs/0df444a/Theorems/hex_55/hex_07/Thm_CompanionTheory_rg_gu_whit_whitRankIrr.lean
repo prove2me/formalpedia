@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_07.Thm_CompanionTheory_rg_gu_whit_whitRankIrr
 -- name    : CompanionTheory.rg.gu.whit.whitRankIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:17:23.579153+00:00
 -- url     : https://prove2.me/theorems/5507f399-093a-533b-97cf-517604855ba5

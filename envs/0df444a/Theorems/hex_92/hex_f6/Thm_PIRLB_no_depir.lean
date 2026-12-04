@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f6.Thm_PIRLB_no_depir
 -- name    : PIRLB.no_depir
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:54:46.843846+00:00
 -- url     : https://prove2.me/theorems/92f6bc1a-672e-5cb0-90ab-d8d05481bd50

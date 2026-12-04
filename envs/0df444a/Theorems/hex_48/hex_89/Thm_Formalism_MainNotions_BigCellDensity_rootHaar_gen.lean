@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_89.Thm_Formalism_MainNotions_BigCellDensity_rootHaar_gen
 -- name    : Formalism.MainNotions.BigCellDensity.rootHaar_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:06:48.818715+00:00
 -- url     : https://prove2.me/theorems/4889802c-08db-5a1e-aa00-bdadc26d822b

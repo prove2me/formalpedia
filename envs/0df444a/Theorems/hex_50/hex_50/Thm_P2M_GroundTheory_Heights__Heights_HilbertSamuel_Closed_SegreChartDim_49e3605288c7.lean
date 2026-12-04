@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_50.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_SegreChartDim_49e3605288c7
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_SegreChartDim_49e3605288c7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:16.27966+00:00
 -- url     : https://prove2.me/theorems/50509f07-65b0-51c2-b8d1-5c85b09b980a

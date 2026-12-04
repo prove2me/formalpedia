@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5e.Thm_GlobalTheory_CatH_Mor_pull_cup
 -- name    : GlobalTheory.CatH.Mor.pull_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:46.795319+00:00
 -- url     : https://prove2.me/theorems/5d5e36a0-1c63-51bd-981f-615b2d86d1cc

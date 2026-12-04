@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e8.Thm_GlobalTheory_mono_cutHom_structureModule_iff
 -- name    : GlobalTheory.mono_cutHom_structureModule_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:49:56.071933+00:00
 -- url     : https://prove2.me/theorems/15e8af9f-1924-56e8-aed0-2e9270b3c5f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a0.Thm_GlobalTheory_FibrePull_le_div_iff
 -- name    : GlobalTheory.FibrePull.le_div_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:04.767613+00:00
 -- url     : https://prove2.me/theorems/6fa027a0-503c-5f72-934e-64496bf4de9f

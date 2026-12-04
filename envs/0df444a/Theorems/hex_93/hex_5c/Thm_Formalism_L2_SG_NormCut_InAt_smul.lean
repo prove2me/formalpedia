@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5c.Thm_Formalism_L2_SG_NormCut_InAt_smul
 -- name    : Formalism.L2.SG.NormCut.InAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:26:40.642291+00:00
 -- url     : https://prove2.me/theorems/935c7a78-ebc0-5cd4-ad1a-aabc0d72ce00

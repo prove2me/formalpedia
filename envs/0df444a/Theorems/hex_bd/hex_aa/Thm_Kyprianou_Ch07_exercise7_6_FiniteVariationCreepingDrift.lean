@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_aa.Thm_Kyprianou_Ch07_exercise7_6_FiniteVariationCreepingDrift
 -- name    : Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T22:07:56.953929+00:00
 -- url     : https://prove2.me/theorems/bdaa4a34-2779-4ac6-b066-e4e73cfb3a5e

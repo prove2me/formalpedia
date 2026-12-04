@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_22.Thm_GlobalTheory_Ker_OmRat_om_subst
 -- name    : GlobalTheory.Ker.OmRat.om_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:07:55.233915+00:00
 -- url     : https://prove2.me/theorems/b622a050-eb06-5d9e-bd6c-911ff0c5dc8d

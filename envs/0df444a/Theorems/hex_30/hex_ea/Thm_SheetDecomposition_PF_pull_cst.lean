@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ea.Thm_SheetDecomposition_PF_pull_cst
 -- name    : SheetDecomposition.PF.pull_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:03:31.786905+00:00
 -- url     : https://prove2.me/theorems/30ea523f-4ae3-5fcb-83f3-8a26b1033ba2

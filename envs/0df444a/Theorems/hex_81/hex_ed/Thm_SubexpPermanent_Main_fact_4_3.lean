@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ed.Thm_SubexpPermanent_Main_fact_4_3
 -- name    : SubexpPermanent.Main.fact_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:01:25.864901+00:00
 -- url     : https://prove2.me/theorems/81ed4de3-f17c-4223-9a6f-987571dcedf0

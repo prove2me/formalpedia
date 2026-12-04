@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e9.Thm_Formalism_L2_G_latTied_iff
 -- name    : Formalism.L2.G.latTied_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:50.796551+00:00
 -- url     : https://prove2.me/theorems/64e954ab-e094-5023-a86d-473bb6e66ce1

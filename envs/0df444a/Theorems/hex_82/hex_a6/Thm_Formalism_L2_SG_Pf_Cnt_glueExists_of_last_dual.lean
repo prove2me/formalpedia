@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a6.Thm_Formalism_L2_SG_Pf_Cnt_glueExists_of_last_dual
 -- name    : Formalism.L2.SG.Pf.Cnt.glueExists_of_last_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T09:26:00.702238+00:00
 -- url     : https://prove2.me/theorems/82a65ba1-f4f4-5498-9fd0-2c90dd729863

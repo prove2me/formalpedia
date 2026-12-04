@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ed.Thm_GlobalTheory_T_first_minimum_attained_with_bounds
 -- name    : GlobalTheory.T.first_minimum_attained_with_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:11:39.166242+00:00
 -- url     : https://prove2.me/theorems/80edee45-07ed-5a03-b5cc-1bd0d0fcc28f

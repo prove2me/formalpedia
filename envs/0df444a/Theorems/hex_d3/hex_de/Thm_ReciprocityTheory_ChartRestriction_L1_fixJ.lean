@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_de.Thm_ReciprocityTheory_ChartRestriction_L1_fixJ
 -- name    : ReciprocityTheory.ChartRestriction.L1.fixJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T14:32:32.820073+00:00
 -- url     : https://prove2.me/theorems/d3dee889-df9a-46d9-ad99-26fcaa3ebfac

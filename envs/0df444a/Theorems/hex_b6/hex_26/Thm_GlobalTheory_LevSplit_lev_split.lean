@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_26.Thm_GlobalTheory_LevSplit_lev_split
 -- name    : GlobalTheory.LevSplit.lev_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:50:18.351346+00:00
 -- url     : https://prove2.me/theorems/b6260688-7a88-564c-9580-7516534f885f

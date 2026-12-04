@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d2.Thm_Formalism_L2_SG_Pf_AtPt_frFac_eq
 -- name    : Formalism.L2.SG.Pf.AtPt.frFac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:47:28.291206+00:00
 -- url     : https://prove2.me/theorems/77d242e5-42a2-5df3-8635-959db1725cca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a8.Thm_GlobalTheory_T_lintegral_gaussian_hyperboloid_fiber
 -- name    : GlobalTheory.T.lintegral_gaussian_hyperboloid_fiber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T04:02:34.516458+00:00
 -- url     : https://prove2.me/theorems/76a89de7-bfad-4600-80eb-ba96bf535c25

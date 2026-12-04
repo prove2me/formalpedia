@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8e.Thm_GroundTheory_Global_exists_norm_adelicTheta_sub_le
 -- name    : GroundTheory.Global.exists_norm_adelicTheta_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:44:58.698561+00:00
 -- url     : https://prove2.me/theorems/1a8e2793-23cb-5654-9f76-8416ee331ec5

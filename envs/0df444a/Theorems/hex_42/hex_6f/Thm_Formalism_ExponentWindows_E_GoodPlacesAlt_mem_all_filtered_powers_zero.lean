@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_6f.Thm_Formalism_ExponentWindows_E_GoodPlacesAlt_mem_all_filtered_powers_zero
 -- name    : Formalism.ExponentWindows.E.GoodPlacesAlt.mem_all_filtered_powers_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:32:30.179367+00:00
 -- url     : https://prove2.me/theorems/426f3262-2562-582e-9375-9452271c21a2

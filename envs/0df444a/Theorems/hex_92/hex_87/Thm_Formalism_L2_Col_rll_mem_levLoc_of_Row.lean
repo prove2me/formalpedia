@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_87.Thm_Formalism_L2_Col_rll_mem_levLoc_of_Row
 -- name    : Formalism.L2.Col.rll_mem_levLoc_of_Row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:00.431397+00:00
 -- url     : https://prove2.me/theorems/9287e3b6-62d5-5902-938c-c09d78e14e58

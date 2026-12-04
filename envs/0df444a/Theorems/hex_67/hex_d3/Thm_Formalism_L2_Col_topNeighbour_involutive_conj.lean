@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d3.Thm_Formalism_L2_Col_topNeighbour_involutive_conj
 -- name    : Formalism.L2.Col.topNeighbour_involutive_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:31:56.827669+00:00
 -- url     : https://prove2.me/theorems/67d37bb1-f9f1-5a5a-814c-21cde0377a4b

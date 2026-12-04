@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_50.Thm_Formalism_L2_SG_NormCut_leviM_one
 -- name    : Formalism.L2.SG.NormCut.leviM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:31.992908+00:00
 -- url     : https://prove2.me/theorems/48503baf-851c-516e-8c34-eed02a33d299

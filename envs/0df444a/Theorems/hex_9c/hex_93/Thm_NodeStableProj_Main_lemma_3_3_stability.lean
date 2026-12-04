@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_93.Thm_NodeStableProj_Main_lemma_3_3_stability
 -- name    : NodeStableProj.Main.lemma_3_3_stability
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:59:15.735895+00:00
 -- url     : https://prove2.me/theorems/9c938c68-46e2-4a72-9dec-a0b594e6c32a

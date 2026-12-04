@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_de.Thm_GlobalTheory_CompanionTheory_NlZar_unit_locO
 -- name    : GlobalTheory.CompanionTheory.NlZar.unit_locO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:30.713367+00:00
 -- url     : https://prove2.me/theorems/9dde1b7f-ca8c-52a6-8b6d-b0833f9adeb1

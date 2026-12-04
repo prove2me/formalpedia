@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5a.Thm_GlobalTheory_Ker_LevCong_exists_smul_mem
 -- name    : GlobalTheory.Ker.LevCong.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:16:16.789743+00:00
 -- url     : https://prove2.me/theorems/695adecd-1432-5295-8068-d1a54ba20eab

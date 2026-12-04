@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_38.Thm_Kyprianou_Ch06_Bridges_canonicalExcursionPriorTailCondIndepV2
 -- name    : Kyprianou.Ch06.Bridges.canonicalExcursionPriorTailCondIndepV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T02:36:21.050163+00:00
 -- url     : https://prove2.me/theorems/9538bc0e-9f34-5d71-8110-c802901959af

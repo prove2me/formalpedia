@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f5.Thm_CrystallineSemistableComparison_E_Main_etNat
 -- name    : CrystallineSemistableComparison.E.Main.etNat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:10:59.040413+00:00
 -- url     : https://prove2.me/theorems/50f5a5a5-c69a-545c-b96e-0987f128c20b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cc.Thm_Formalism_L2_Fam_ThC_atTau_mul
 -- name    : Formalism.L2.Fam.ThC.atTau_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:51:44.747471+00:00
 -- url     : https://prove2.me/theorems/b9ccef6d-79cf-4eb9-9f03-f894d9cfe5a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_34.Thm_PositivityTheory_Xgp_c_unif_chart_over
 -- name    : PositivityTheory.Xgp.c_unif.chart_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:05:21.014826+00:00
 -- url     : https://prove2.me/theorems/8f343d83-474e-5aa8-98dc-8aeffe7cae30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e8.Thm_P2M_Formalism_L2_Pj_isSec_congr__63b976937f6e
 -- name    : P2M_Formalism_L2_Pj_isSec_congr__63b976937f6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:56:33.875501+00:00
 -- url     : https://prove2.me/theorems/3be80fcd-f303-56c8-830f-eb1128cd7916

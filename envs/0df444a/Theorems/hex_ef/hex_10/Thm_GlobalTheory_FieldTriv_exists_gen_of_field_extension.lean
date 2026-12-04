@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_10.Thm_GlobalTheory_FieldTriv_exists_gen_of_field_extension
 -- name    : GlobalTheory.FieldTriv.exists_gen_of_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:26.546155+00:00
 -- url     : https://prove2.me/theorems/ef10e003-0f4f-5245-ab76-5bbe23f81a3e

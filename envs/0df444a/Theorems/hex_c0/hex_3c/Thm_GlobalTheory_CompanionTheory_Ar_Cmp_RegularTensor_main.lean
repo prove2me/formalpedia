@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_RegularTensor_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.RegularTensor.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:10:12.47548+00:00
 -- url     : https://prove2.me/theorems/c03cad5b-cc08-4869-b09d-395796f9f981

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9a.Thm_PlatformLeakage_Perfect_lemma_1
 -- name    : PlatformLeakage.Perfect.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:41:27.534268+00:00
 -- url     : https://prove2.me/theorems/ad9a84f3-2c57-4bc6-949b-1d10bcbe83c9

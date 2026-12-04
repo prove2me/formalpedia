@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d4.Thm_GlobalTheory_ThetaWeight_exists_weight
 -- name    : GlobalTheory.ThetaWeight.exists_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:16:11.10516+00:00
 -- url     : https://prove2.me/theorems/4ed40a1f-dedd-58dc-ad6e-4dd5fb63e487

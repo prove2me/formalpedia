@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_be.Thm_Formalism_FourierDecayAlt_P5_HerA_adjTop_of_gens
 -- name    : Formalism.FourierDecayAlt.P5.HerA.adjTop_of_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:08:50.423356+00:00
 -- url     : https://prove2.me/theorems/8ebef408-ba9a-4372-baae-fdafbb43c88c

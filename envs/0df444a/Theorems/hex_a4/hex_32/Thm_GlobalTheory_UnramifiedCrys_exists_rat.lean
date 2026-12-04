@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_32.Thm_GlobalTheory_UnramifiedCrys_exists_rat
 -- name    : GlobalTheory.UnramifiedCrys.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:04:16.094285+00:00
 -- url     : https://prove2.me/theorems/a432ce01-d266-59d0-9bc2-52a76e620b47

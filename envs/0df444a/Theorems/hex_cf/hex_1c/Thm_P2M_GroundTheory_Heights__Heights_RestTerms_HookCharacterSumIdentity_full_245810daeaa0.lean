@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1c.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_HookCharacterSumIdentity_full_245810daeaa0
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_HookCharacterSumIdentity_full_245810daeaa0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:03:44.746852+00:00
 -- url     : https://prove2.me/theorems/cf1cc917-cfae-5d15-97e7-6668ffb0d47d

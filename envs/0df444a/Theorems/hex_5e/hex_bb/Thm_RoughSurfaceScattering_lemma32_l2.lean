@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bb.Thm_RoughSurfaceScattering_lemma32_l2
 -- name    : RoughSurfaceScattering.lemma32_l2
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T07:49:07.226578+00:00
 -- url     : https://prove2.me/theorems/5ebb0f50-9e12-56bc-927c-d1246846bb44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a7.Thm_GlobalTheory_T_stableQuadraticGaussIntegral_sq_eq_one
 -- name    : GlobalTheory.T.stableQuadraticGaussIntegral_sq_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:08:04.955079+00:00
 -- url     : https://prove2.me/theorems/ada75128-0574-5993-84e5-55a9e6b83564

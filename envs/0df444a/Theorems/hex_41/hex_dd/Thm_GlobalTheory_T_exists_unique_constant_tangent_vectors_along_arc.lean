@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_dd.Thm_GlobalTheory_T_exists_unique_constant_tangent_vectors_along_arc
 -- name    : GlobalTheory.T.exists_unique_constant_tangent_vectors_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:27:33.369125+00:00
 -- url     : https://prove2.me/theorems/41ddcef2-bd9a-5b9e-af86-e012f61aa94f

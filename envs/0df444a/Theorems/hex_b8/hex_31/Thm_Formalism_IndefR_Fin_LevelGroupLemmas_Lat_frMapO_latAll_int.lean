@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_31.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_frMapO_latAll_int
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.frMapO_latAll_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:07:53.878644+00:00
 -- url     : https://prove2.me/theorems/b831bcc3-9c31-51aa-83bb-ebdf93e21133

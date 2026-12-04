@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e3.Thm_Formalism_MainNotions_G_second_theorem_closed_everywhere
 -- name    : Formalism.MainNotions.G.second_theorem_closed_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:24:21.579347+00:00
 -- url     : https://prove2.me/theorems/1fe390f4-5dc8-5b14-b21b-486bf7d32ed9

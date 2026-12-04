@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1d.Thm_Formalism_L2_G_bc_secAll_same
 -- name    : Formalism.L2.G.bc_secAll_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:47.924234+00:00
 -- url     : https://prove2.me/theorems/c41d328b-c312-5d68-9596-326ad96ef8d8

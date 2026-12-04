@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_98.Thm_GlobalTheory_Col_exists_coleman_series
 -- name    : GlobalTheory.Col.exists_coleman_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:36:07.275934+00:00
 -- url     : https://prove2.me/theorems/8098fc6f-3020-41e5-a525-3ed9b7c332c2

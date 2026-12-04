@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3b.Thm_EuclidDiamStream_claim_A_2
 -- name    : EuclidDiamStream.claim_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:58:56.702021+00:00
 -- url     : https://prove2.me/theorems/7c3bfb1d-8121-4970-8623-6dafec6abdc6

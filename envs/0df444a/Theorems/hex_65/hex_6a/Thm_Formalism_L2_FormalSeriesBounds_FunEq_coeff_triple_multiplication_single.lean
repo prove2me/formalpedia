@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6a.Thm_Formalism_L2_FormalSeriesBounds_FunEq_coeff_triple_multiplication_single
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.coeff_triple_multiplication_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:13:58.135254+00:00
 -- url     : https://prove2.me/theorems/656af962-cf8d-5938-a482-35245d1079bd

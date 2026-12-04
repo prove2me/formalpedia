@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e4.Thm_CrystallineSemistableComparison_E_Main_stCol
 -- name    : CrystallineSemistableComparison.E.Main.stCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:50.126855+00:00
 -- url     : https://prove2.me/theorems/f5e421f3-d089-5276-b2fe-4baa29878046

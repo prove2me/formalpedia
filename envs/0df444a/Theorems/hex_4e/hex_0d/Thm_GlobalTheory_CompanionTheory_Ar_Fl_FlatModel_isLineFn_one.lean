@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0d.Thm_GlobalTheory_CompanionTheory_Ar_Fl_FlatModel_isLineFn_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.FlatModel.isLineFn_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:35:52.063703+00:00
 -- url     : https://prove2.me/theorems/4e0d5ad5-b49f-45e4-b97c-f705c1902366

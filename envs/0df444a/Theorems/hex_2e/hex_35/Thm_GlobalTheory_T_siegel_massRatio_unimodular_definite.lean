@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_35.Thm_GlobalTheory_T_siegel_massRatio_unimodular_definite
 -- name    : GlobalTheory.T.siegel_massRatio_unimodular_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:21:19.898614+00:00
 -- url     : https://prove2.me/theorems/2e358e6a-d413-5396-9163-09190e6466f7

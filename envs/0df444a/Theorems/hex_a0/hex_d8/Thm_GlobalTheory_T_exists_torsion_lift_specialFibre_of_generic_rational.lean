@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d8.Thm_GlobalTheory_T_exists_torsion_lift_specialFibre_of_generic_rational
 -- name    : GlobalTheory.T.exists_torsion_lift_specialFibre_of_generic_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:35:15.80364+00:00
 -- url     : https://prove2.me/theorems/a0d82fc3-528e-5fd2-b296-9f9e38b9b463

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_26.Thm_GroundTheory_Global_RationalSymbol_localSymbol_neg_one_self
 -- name    : GroundTheory.Global.RationalSymbol.localSymbol_neg_one_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:38:43.505978+00:00
 -- url     : https://prove2.me/theorems/4a264dd4-8f31-5893-bbbb-b7f98fa96927

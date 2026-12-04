@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_44.Thm_CompanionTheory_Zuck_zuckSm_of
 -- name    : CompanionTheory.Zuck.zuckSm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:18:51.357114+00:00
 -- url     : https://prove2.me/theorems/f8446f82-204e-5694-8508-72c3ba987165

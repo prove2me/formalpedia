@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_62.Thm_PositivityTheory_RgBcC_Cxf_differentiable_det
 -- name    : PositivityTheory.RgBcC.Cxf.differentiable_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:06:07.195394+00:00
 -- url     : https://prove2.me/theorems/4062a8ef-0ee9-5130-9ed3-332f97fc5ac5

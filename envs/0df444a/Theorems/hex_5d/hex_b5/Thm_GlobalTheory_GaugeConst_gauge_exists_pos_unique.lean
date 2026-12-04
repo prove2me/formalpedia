@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b5.Thm_GlobalTheory_GaugeConst_gauge_exists_pos_unique
 -- name    : GlobalTheory.GaugeConst.gauge_exists_pos_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:47:00.228205+00:00
 -- url     : https://prove2.me/theorems/5db50d2b-41f7-5fb5-a52c-864200cbb7bb

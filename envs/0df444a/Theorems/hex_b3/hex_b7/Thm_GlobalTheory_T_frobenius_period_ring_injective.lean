@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b7.Thm_GlobalTheory_T_frobenius_period_ring_injective
 -- name    : GlobalTheory.T.frobenius_period_ring_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:00.277165+00:00
 -- url     : https://prove2.me/theorems/b3b7e41c-df79-5af2-9a2f-8f69fbb9c0b3

@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.G.I2.J_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-03T17:06:28.791192+00:00
+-- url     : https://prove2.me/submissions/61413f3b-8286-44e3-828e-8dc9e864ff37
+
+import Definitions.hex_54.hex_56.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ExtProof
+import Definitions.hex_b9.hex_4a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ImportsAlt
+import Definitions.hex_8a.hex_45.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_Imports
+import Definitions.hex_f4.hex_07.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ColEmpty
+import Definitions.hex_13.hex_11.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_HfNormLeTwo
+import Definitions.hex_23.hex_ae.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_PerFactor
+import Definitions.hex_81.hex_e6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaN
+import Definitions.hex_0d.hex_06.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ContDiffOfDifferentiableFd
+import Definitions.hex_c0.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchy
+import Definitions.hex_ae.hex_81.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_PaThDiffLe
+import Definitions.hex_19.hex_9a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaS
+import Definitions.hex_19.hex_0e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_DimStatement
+import Definitions.hex_d2.hex_46.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchyHolds
+import Theorems.hex_4d.hex_1f.Thm_ReciprocityTheory_ChartRestriction_G_I2_gSup_holds
+import Theorems.hex_6d.hex_e9.Thm_ReciprocityTheory_ChartRestriction_G_I2_propA_holds
+import Theorems.hex_d9.hex_5c.Thm_ReciprocityTheory_ChartRestriction_G_I2_split_holds
+import Theorems.hex_8f.hex_48.Thm_ReciprocityTheory_ChartRestriction_G_I2_char_holds
+import Theorems.hex_48.hex_d8.Thm_ReciprocityTheory_ChartRestriction_G_I2_Ext_all
+import Theorems.hex_be.hex_b1.Thm_ReciprocityTheory_ChartRestriction_G_I2_colAbel
+import Theorems.hex_4b.hex_59.Thm_ReciprocityTheory_ChartRestriction_G_I2_colEmpty
+import Theorems.hex_63.hex_91.Thm_ReciprocityTheory_ChartRestriction_G_I2_colTorus
+import Theorems.hex_fa.hex_d3.Thm_ReciprocityTheory_ChartRestriction_G_I2_jOf
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.I2
+namespace ReciprocityTheory.ChartRestriction.G.I2
+theorem _root_.solution : JStatement :=
+  jOf Ext.all split_holds char_holds (colTorus Ext.all propA_holds gSup_holds)
+    (colAbel Ext.all propA_holds gSup_holds) (colEmpty Ext.all propA_holds gSup_holds)
+end ReciprocityTheory.ChartRestriction.G.I2

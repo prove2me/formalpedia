@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_38.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_real_lattice_log_bound
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.real_lattice_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:23:55.857246+00:00
 -- url     : https://prove2.me/theorems/43389657-7eef-40a5-b098-100862bac5a6

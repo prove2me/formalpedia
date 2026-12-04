@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_81.Thm_GlobalTheory_SplitLatBasis_exists_basis
 -- name    : GlobalTheory.SplitLatBasis.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:47:16.644461+00:00
 -- url     : https://prove2.me/theorems/0b817bcd-d66b-56ce-a5b6-6ba1e07cb681

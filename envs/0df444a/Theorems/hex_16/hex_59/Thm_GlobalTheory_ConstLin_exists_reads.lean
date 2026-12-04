@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_59.Thm_GlobalTheory_ConstLin_exists_reads
 -- name    : GlobalTheory.ConstLin.exists_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:09:47.683354+00:00
 -- url     : https://prove2.me/theorems/1659f3d2-6c3c-5a6d-8e9f-8a0be5371633

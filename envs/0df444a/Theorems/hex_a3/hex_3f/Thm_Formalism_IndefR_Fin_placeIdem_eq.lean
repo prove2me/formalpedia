@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3f.Thm_Formalism_IndefR_Fin_placeIdem_eq
 -- name    : Formalism.IndefR.Fin.placeIdem_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:26:03.581165+00:00
 -- url     : https://prove2.me/theorems/a33f27a5-35b3-5922-af0b-03c25746e6a1

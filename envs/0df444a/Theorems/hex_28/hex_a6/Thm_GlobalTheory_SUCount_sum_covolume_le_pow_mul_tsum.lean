@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a6.Thm_GlobalTheory_SUCount_sum_covolume_le_pow_mul_tsum
 -- name    : GlobalTheory.SUCount.sum_covolume_le_pow_mul_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:36:34.30556+00:00
 -- url     : https://prove2.me/theorems/28a66887-5c31-5123-9b03-ecb4ae80a739

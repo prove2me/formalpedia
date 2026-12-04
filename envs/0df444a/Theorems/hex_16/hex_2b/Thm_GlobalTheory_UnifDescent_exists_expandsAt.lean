@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_2b.Thm_GlobalTheory_UnifDescent_exists_expandsAt
 -- name    : GlobalTheory.UnifDescent.exists_expandsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:48.465912+00:00
 -- url     : https://prove2.me/theorems/162bfa41-da86-5b72-b7e3-fc79cf8658ae

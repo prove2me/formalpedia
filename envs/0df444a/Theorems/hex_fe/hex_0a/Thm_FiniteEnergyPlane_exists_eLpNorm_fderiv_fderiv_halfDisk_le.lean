@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0a.Thm_FiniteEnergyPlane_exists_eLpNorm_fderiv_fderiv_halfDisk_le
 -- name    : FiniteEnergyPlane.exists_eLpNorm_fderiv_fderiv_halfDisk_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T14:31:16.692368+00:00
 -- url     : https://prove2.me/theorems/fe0acc1a-f691-52c7-af89-a52f8f13c5bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d0.Thm_BeatingGV42_corollary_4_5
 -- name    : BeatingGV42.corollary_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:33:37.81982+00:00
 -- url     : https://prove2.me/theorems/e7d06677-fecb-4e8e-9242-a976e5e43132

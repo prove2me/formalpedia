@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_41.Thm_GlobalTheory_AmpleNear_preimage_nonzeroLocus_of_pull_eq
 -- name    : GlobalTheory.AmpleNear.preimage_nonzeroLocus_of_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:39.614175+00:00
 -- url     : https://prove2.me/theorems/794197b0-98a4-5e92-aaa2-a2ec42a179b5

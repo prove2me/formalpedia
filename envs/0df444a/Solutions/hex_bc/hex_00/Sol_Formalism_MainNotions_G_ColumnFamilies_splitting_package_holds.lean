@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.ColumnFamilies.splitting_package_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T10:13:34.283081+00:00
+-- url     : https://prove2.me/submissions/3b1555f3-6821-444d-aaa8-d06afb2b317f
+
+import Definitions.hex_64.hex_51.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_AdmissiblePolynomialBasisProv
+import Definitions.hex_f9.hex_68.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_AdmissibleWordBasis
+import Definitions.hex_3e.hex_6e.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_AdmFourteen
+import Definitions.hex_21.hex_ab.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_AdmissibleExternalProduct
+import Definitions.hex_8a.hex_4f.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths
+import Definitions.hex_6a.hex_73.Def_Formalism_SharpRestriction_GrowthBounds_GLWeightTheory
+import Definitions.hex_e7.hex_32.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_SplittingThirdPartHolds
+import Theorems.hex_ae.hex_38.Thm_Formalism_MainNotions_G_ColumnFamilies_splitting_third_part_holds
+import Theorems.hex_51.hex_44.Thm_Formalism_MainNotions_G_ColumnFamilies_adm_fourteen
+import Theorems.hex_13.hex_ff.Thm_Formalism_MainNotions_G_ColumnFamilies_admissible_externalProduct
+import Theorems.hex_e1.hex_66.Thm_Formalism_MainNotions_G_ColumnFamilies_admissible_standardPath_basis
+import Theorems.hex_b6.hex_9d.Thm_Formalism_MainNotions_LemmaBAlt_automorphicSideConclusion_of_pathBasis
+import Theorems.hex_4a.hex_eb.Thm_Formalism_MainNotions_LemmaBAlt_canonical_translate_jet_identity
+import Theorems.hex_0f.hex_34.Thm_Formalism_MainNotions_LemmaBAlt_coefficientDependence
+import Theorems.hex_5f.hex_b7.Thm_Formalism_MainNotions_LemmaBAlt_lemma_B2
+import Theorems.hex_df.hex_04.Thm_Formalism_MainNotions_LemmaBAlt_nested_sets_lemma_of_admitted
+import Theorems.hex_38.hex_51.Thm_Formalism_MainNotions_LemmaBAlt_prvB1_of_D7
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.ColumnFamilies
+open Formalism.MainNotions.CovariantDegrees Formalism.MainNotions.LemmaBAlt Formalism.MainNotions.G.GLWeightTheory
+namespace Formalism.MainNotions.G.ColumnFamilies
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : Conclusion2 D :=
+  ⟨automorphicSideConclusion_of_pathBasis D (admissible_standardPath_basis D), splitting_third_part_holds D, prvB1_of_D7 D, lemma_B2 D,
+    nested_sets_lemma_of_admitted D (adm_fourteen D) (admissible_externalProduct D), coefficientDependence D, canonical_translate_jet_identity D⟩
+end Formalism.MainNotions.G.ColumnFamilies

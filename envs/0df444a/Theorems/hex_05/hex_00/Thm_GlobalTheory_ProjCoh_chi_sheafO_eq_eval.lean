@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_00.Thm_GlobalTheory_ProjCoh_chi_sheafO_eq_eval
 -- name    : GlobalTheory.ProjCoh.chi_sheafO_eq_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:02:57.258597+00:00
 -- url     : https://prove2.me/theorems/0500b0bd-22bd-522a-9bc6-9f501682dc9c

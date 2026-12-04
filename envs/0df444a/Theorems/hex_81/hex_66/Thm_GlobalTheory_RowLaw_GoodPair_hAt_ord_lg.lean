@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_66.Thm_GlobalTheory_RowLaw_GoodPair_hAt_ord_lg
 -- name    : GlobalTheory.RowLaw.GoodPair.hAt_ord_lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T06:04:09.311582+00:00
 -- url     : https://prove2.me/theorems/81665e8e-0864-535b-85c6-8381d410ba32

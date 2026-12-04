@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4e.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volume_mass_of_class_rest
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volume_mass_of_class_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:30:18.827361+00:00
 -- url     : https://prove2.me/theorems/9b4e8017-93d3-5310-b3b0-a1a87d4975fc

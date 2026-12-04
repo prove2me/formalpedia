@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a3.Thm_MinDilationTree_Sublinear_Supplement_theorem_5
 -- name    : MinDilationTree.Sublinear.Supplement.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T14:57:42.329866+00:00
 -- url     : https://prove2.me/theorems/16a3127b-66ec-4a7c-b8a6-ecbc21159cc3

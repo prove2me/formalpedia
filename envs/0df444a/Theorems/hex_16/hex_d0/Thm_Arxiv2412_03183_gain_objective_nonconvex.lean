@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d0.Thm_Arxiv2412_03183_gain_objective_nonconvex
 -- name    : Arxiv2412_03183.gain_objective_nonconvex
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T13:47:48.983824+00:00
 -- url     : https://prove2.me/theorems/16d0e97b-da55-48ed-8fbe-3d4593164c89

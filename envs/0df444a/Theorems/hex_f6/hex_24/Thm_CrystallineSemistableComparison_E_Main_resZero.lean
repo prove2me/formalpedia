@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_24.Thm_CrystallineSemistableComparison_E_Main_resZero
 -- name    : CrystallineSemistableComparison.E.Main.resZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:21.447301+00:00
 -- url     : https://prove2.me/theorems/f6240338-8327-55fe-8a0a-ed680ecd5d6d

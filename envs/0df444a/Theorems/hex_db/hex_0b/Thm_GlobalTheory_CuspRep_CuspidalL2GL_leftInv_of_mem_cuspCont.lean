@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0b.Thm_GlobalTheory_CuspRep_CuspidalL2GL_leftInv_of_mem_cuspCont
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.leftInv_of_mem_cuspCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:28.266212+00:00
 -- url     : https://prove2.me/theorems/db0bad81-1ac1-56b1-a374-a6ab0ed810e7

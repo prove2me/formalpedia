@@ -1,10 +1,8 @@
 -- Prove2me | solution 10 for AvramDividend.Classical.admissible_cap_nat_horizon_bound_unbounded_variation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-22T22:13:26.218799+00:00
 -- url     : https://prove2.me/submissions/4e3f9788-60f5-4562-987e-c3dff2831f5e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_a9.hex_25.Thm_AvramDividend_Classical_avram_bridge20261122_UBV_natclock_given_true_discounted_terminal_envelopes

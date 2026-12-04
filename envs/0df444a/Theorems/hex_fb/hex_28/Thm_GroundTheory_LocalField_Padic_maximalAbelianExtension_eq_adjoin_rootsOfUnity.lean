@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_28.Thm_GroundTheory_LocalField_Padic_maximalAbelianExtension_eq_adjoin_rootsOfUnity
 -- name    : GroundTheory.LocalField.Padic.maximalAbelianExtension_eq_adjoin_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:10:03.156639+00:00
 -- url     : https://prove2.me/theorems/fb28dd84-ff2c-55da-affc-ef2f3bc6d17d

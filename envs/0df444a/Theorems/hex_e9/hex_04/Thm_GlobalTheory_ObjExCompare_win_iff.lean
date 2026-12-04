@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_04.Thm_GlobalTheory_ObjExCompare_win_iff
 -- name    : GlobalTheory.ObjExCompare.win_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:14:02.972708+00:00
 -- url     : https://prove2.me/theorems/e9048e7e-b358-5ccb-bfed-a8e0b8bb5b88

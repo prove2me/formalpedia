@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f4.Thm_GlobalTheory_T_quotient_maps_surjective_with_kernels
 -- name    : GlobalTheory.T.quotient_maps_surjective_with_kernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:56:14.4947+00:00
 -- url     : https://prove2.me/theorems/c9f4a028-9ffa-559f-be39-e208b9f5d3ed

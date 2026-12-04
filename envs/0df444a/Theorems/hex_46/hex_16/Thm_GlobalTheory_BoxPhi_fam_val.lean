@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_16.Thm_GlobalTheory_BoxPhi_fam_val
 -- name    : GlobalTheory.BoxPhi.fam_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:10.381976+00:00
 -- url     : https://prove2.me/theorems/4616dc55-8344-5fcf-9859-eac98af72bc9

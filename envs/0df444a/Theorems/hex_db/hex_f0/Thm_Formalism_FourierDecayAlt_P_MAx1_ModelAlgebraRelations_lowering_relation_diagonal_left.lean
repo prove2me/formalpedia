@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f0.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_lowering_relation_diagonal_left
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.lowering_relation_diagonal_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:54:25.302683+00:00
 -- url     : https://prove2.me/theorems/dbf0e90f-3355-5235-9169-fa89fb4e0136

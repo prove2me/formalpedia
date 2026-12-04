@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8f.Thm_GlobalTheory_BoxQk_box_val
 -- name    : GlobalTheory.BoxQk.box_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:24:33.133105+00:00
 -- url     : https://prove2.me/theorems/758f5f69-6012-5e74-ad92-11166f19d453

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7f.Thm_Formalism_L2_Col_QE_disj
 -- name    : Formalism.L2.Col.QE_disj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:06:53.409996+00:00
 -- url     : https://prove2.me/theorems/497fe770-8c42-5684-907d-335c714dd0a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_31.Thm_GlobalTheory_CompanionTheory_GrForm_stFrame
 -- name    : GlobalTheory.CompanionTheory.GrForm.stFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:44.391258+00:00
 -- url     : https://prove2.me/theorems/cd31c33d-38e5-53a5-950d-be9032b326b9

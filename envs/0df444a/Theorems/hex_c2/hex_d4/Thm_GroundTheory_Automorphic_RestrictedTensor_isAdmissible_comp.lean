@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d4.Thm_GroundTheory_Automorphic_RestrictedTensor_isAdmissible_comp
 -- name    : GroundTheory.Automorphic.RestrictedTensor.isAdmissible_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:49.526688+00:00
 -- url     : https://prove2.me/theorems/c2d40b63-f59a-598b-a059-4b3beac87ca1

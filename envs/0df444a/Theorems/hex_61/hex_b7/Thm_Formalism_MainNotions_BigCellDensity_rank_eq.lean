@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b7.Thm_Formalism_MainNotions_BigCellDensity_rank_eq
 -- name    : Formalism.MainNotions.BigCellDensity.rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:55.74305+00:00
 -- url     : https://prove2.me/theorems/61b710a9-2d03-5cd0-9374-b13595a566ff

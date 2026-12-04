@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c5.Thm_ClassNumberFormula_BinaryQuadForm_ofIdealBasis_smul_principal_neg
 -- name    : ClassNumberFormula.BinaryQuadForm.ofIdealBasis_smul_principal_neg
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:05.943898+00:00
 -- url     : https://prove2.me/theorems/78c58799-4710-538f-92eb-0e53514fa29f

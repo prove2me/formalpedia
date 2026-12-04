@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9e.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_analyticAt_of_aeval_laplacian_eq_zero
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.analyticAt_of_aeval_laplacian_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T09:54:32.824113+00:00
 -- url     : https://prove2.me/theorems/429e1f13-70a3-4d5f-8fda-9b3f714c3f62

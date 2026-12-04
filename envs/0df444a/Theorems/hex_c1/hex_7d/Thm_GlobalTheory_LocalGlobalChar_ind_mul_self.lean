@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7d.Thm_GlobalTheory_LocalGlobalChar_ind_mul_self
 -- name    : GlobalTheory.LocalGlobalChar.ind_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:12:37.2944+00:00
 -- url     : https://prove2.me/theorems/c17d3d46-bea4-5d66-b927-3cee98d89c7c

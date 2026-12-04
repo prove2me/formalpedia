@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2a.Thm_Formalism_L2_SG_Pf_trC_phi
 -- name    : Formalism.L2.SG.Pf.trC_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:57.923431+00:00
 -- url     : https://prove2.me/theorems/442a8111-f95f-5ca9-a0d2-3d773d13d13a

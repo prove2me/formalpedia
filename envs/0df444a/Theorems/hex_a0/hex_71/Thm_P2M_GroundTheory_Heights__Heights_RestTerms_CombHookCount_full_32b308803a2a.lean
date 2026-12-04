@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_71.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombHookCount_full_32b308803a2a
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombHookCount_full_32b308803a2a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:07:48.911604+00:00
 -- url     : https://prove2.me/theorems/a07167fa-ea3a-432a-801e-c060137659f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_28.Thm_Formalism_L2_Col_neighbour_conj_of_topNeighbour
 -- name    : Formalism.L2.Col.neighbour_conj_of_topNeighbour
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:31:45.139307+00:00
 -- url     : https://prove2.me/theorems/5e28e79f-9664-518e-840e-d6f0a90b0c23

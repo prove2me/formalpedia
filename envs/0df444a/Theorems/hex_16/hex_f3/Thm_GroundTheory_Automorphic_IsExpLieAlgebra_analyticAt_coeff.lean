@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f3.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_analyticAt_coeff
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.analyticAt_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:44:10.53417+00:00
 -- url     : https://prove2.me/theorems/16f3da36-6724-543c-9857-a3882d7d3ef9

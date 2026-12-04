@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_82.Thm_Formalism_L2_DIV_CyclotomicLifting_proj_eq
 -- name    : Formalism.L2.DIV.CyclotomicLifting.proj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:25.834266+00:00
 -- url     : https://prove2.me/theorems/e7827d2f-f85a-5f9b-af88-4191ec14deaa

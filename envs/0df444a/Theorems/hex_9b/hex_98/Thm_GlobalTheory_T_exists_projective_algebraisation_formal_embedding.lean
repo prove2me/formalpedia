@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_98.Thm_GlobalTheory_T_exists_projective_algebraisation_formal_embedding
 -- name    : GlobalTheory.T.exists_projective_algebraisation_formal_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:31:09.246582+00:00
 -- url     : https://prove2.me/theorems/9b98382e-b933-507a-9a1e-3a26f47978e9

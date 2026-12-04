@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c0.Thm_GlobalTheory_T_hermitianFrameCoordinates_transport_innerLattices
 -- name    : GlobalTheory.T.hermitianFrameCoordinates_transport_innerLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T06:15:08.154244+00:00
 -- url     : https://prove2.me/theorems/23c0e7ce-6505-5dd5-b311-eba356a73ce6

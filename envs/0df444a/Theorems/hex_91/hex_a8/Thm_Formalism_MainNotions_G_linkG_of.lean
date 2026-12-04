@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a8.Thm_Formalism_MainNotions_G_linkG_of
 -- name    : Formalism.MainNotions.G.linkG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:24:08.844162+00:00
 -- url     : https://prove2.me/theorems/91a89b99-2a19-53b8-a550-17f605404257

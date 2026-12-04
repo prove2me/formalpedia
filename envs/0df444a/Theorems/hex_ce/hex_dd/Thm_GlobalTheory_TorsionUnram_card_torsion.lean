@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_dd.Thm_GlobalTheory_TorsionUnram_card_torsion
 -- name    : GlobalTheory.TorsionUnram.card_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:10:36.263789+00:00
 -- url     : https://prove2.me/theorems/cedd84a9-ac5a-5f96-881a-bb24f66946b1

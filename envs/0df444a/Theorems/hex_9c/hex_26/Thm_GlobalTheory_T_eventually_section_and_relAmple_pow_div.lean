@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_26.Thm_GlobalTheory_T_eventually_section_and_relAmple_pow_div
 -- name    : GlobalTheory.T.eventually_section_and_relAmple_pow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:50.533472+00:00
 -- url     : https://prove2.me/theorems/9c26bd93-20a6-5eaf-8d38-15632f5c5c88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d0.Thm_GlobalTheory_HL_CoordTermWt_terms_correspond
 -- name    : GlobalTheory.HL.CoordTermWt.terms_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T06:29:50.049672+00:00
 -- url     : https://prove2.me/theorems/48d0a23b-5b32-52ee-b240-bfe36f14961a

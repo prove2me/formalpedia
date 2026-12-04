@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cf.Thm_PIW_NormChiNBi_hA_left_inv
 -- name    : PIW.NormChiNBi.hA_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:04:53.179149+00:00
 -- url     : https://prove2.me/theorems/46cf876d-865c-5313-952e-01bfa98a7f26

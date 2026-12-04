@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_09.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUG_zz_mem_R
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.zz_mem_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:32:48.093229+00:00
 -- url     : https://prove2.me/theorems/2409f850-0c5f-5051-b6f1-38b4bd8e9982

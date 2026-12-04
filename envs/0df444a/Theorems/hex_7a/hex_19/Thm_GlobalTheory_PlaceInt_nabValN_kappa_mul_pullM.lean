@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_19.Thm_GlobalTheory_PlaceInt_nabValN_kappa_mul_pullM
 -- name    : GlobalTheory.PlaceInt.nabValN_kappa_mul_pullM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:10:16.783929+00:00
 -- url     : https://prove2.me/theorems/7a19aae2-3ea8-5870-880f-990378235a97

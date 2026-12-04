@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ce.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_lowestKType_tensor_lift
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.lowestKType_tensor_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:41:00.804732+00:00
 -- url     : https://prove2.me/theorems/7fce04b6-2e06-5c3e-a81e-c34a693a729e

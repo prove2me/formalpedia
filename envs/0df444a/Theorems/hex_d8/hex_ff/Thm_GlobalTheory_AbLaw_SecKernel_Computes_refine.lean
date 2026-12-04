@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
 -- name    : GlobalTheory.AbLaw.SecKernel.Computes.refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:41.390982+00:00
 -- url     : https://prove2.me/theorems/d8ffdfdd-7bcb-5a70-b3b4-e0b996111e69

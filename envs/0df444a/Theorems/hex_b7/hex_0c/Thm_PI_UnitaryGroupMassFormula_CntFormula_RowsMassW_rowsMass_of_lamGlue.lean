@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0c.Thm_PI_UnitaryGroupMassFormula_CntFormula_RowsMassW_rowsMass_of_lamGlue
 -- name    : PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.rowsMass_of_lamGlue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:54:22.875344+00:00
 -- url     : https://prove2.me/theorems/b70c5a60-3be6-5886-804b-f127d7ec9c3c

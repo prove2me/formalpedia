@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_03.Thm_GlobalTheory_ObjExCompare_norm_modEq
 -- name    : GlobalTheory.ObjExCompare.norm_modEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:52.152215+00:00
 -- url     : https://prove2.me/theorems/7403c1c2-2cc9-54fe-bab0-10abf4cf5c04

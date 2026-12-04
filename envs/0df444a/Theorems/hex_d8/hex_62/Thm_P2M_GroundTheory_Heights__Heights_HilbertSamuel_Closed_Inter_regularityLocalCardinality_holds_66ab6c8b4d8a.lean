@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_62.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityLocalCardinality_holds_66ab6c8b4d8a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityLocalCardinality_holds_66ab6c8b4d8a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:32.294508+00:00
 -- url     : https://prove2.me/theorems/d8627228-c57f-5b78-a2e7-a835d7a5ecbb

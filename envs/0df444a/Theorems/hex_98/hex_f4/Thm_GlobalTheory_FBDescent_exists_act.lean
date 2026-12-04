@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f4.Thm_GlobalTheory_FBDescent_exists_act
 -- name    : GlobalTheory.FBDescent.exists_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:07:46.862222+00:00
 -- url     : https://prove2.me/theorems/98f4bb63-971f-57fa-9f18-0cc1d4b01679

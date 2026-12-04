@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8c.Thm_GlobalTheory_CompanionTheory_SW_ThetaMean_mean_thetaS_eq_integral
 -- name    : GlobalTheory.CompanionTheory.SW.ThetaMean.mean_thetaS_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:49:24.10798+00:00
 -- url     : https://prove2.me/theorems/f78c35b6-a608-591b-a032-6ce1b982fa5f

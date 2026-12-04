@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_34.Thm_GlobalTheory_CompanionTheory_GrVB_rp_class
 -- name    : GlobalTheory.CompanionTheory.GrVB.rp_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:30.164614+00:00
 -- url     : https://prove2.me/theorems/8b34ad27-4dce-5afa-8c0b-5d356797d179

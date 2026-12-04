@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_67.Thm_Formalism_MainNotions_BigCellDensity_ptMatN_mono
 -- name    : Formalism.MainNotions.BigCellDensity.ptMatN_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:55:40.084037+00:00
 -- url     : https://prove2.me/theorems/45676388-9c26-58ac-a6a5-604eb8f619e2

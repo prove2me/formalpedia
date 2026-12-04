@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5a.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_star_t21
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.star_t21
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:39.733153+00:00
 -- url     : https://prove2.me/theorems/5f5a277f-d636-5eec-92a9-5c9f66e8ee93

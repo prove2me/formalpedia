@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_97.Thm_GlobalTheory_CompanionTheory_GrVB_rp_coef
 -- name    : GlobalTheory.CompanionTheory.GrVB.rp_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:31.808684+00:00
 -- url     : https://prove2.me/theorems/e7973981-cf19-59a2-aa9d-814801bde3d7

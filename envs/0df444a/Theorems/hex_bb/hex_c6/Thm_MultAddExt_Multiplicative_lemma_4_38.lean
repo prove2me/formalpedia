@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c6.Thm_MultAddExt_Multiplicative_lemma_4_38
 -- name    : MultAddExt.Multiplicative.lemma_4_38
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T01:46:36.059783+00:00
 -- url     : https://prove2.me/theorems/bbc64fe1-45d4-49b6-811d-3d69ce1b9435

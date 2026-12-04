@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_04.Thm_GlobalTheory_BasicOpenLocalExtension_exists_index
 -- name    : GlobalTheory.BasicOpenLocalExtension.exists_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:04.156775+00:00
 -- url     : https://prove2.me/theorems/d00407a5-2eeb-5054-85c2-20e0ec66d938

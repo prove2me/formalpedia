@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f7.Thm_GroundTheory_LocalField_upperRamificationGroup_eq_bot_iff
 -- name    : GroundTheory.LocalField.upperRamificationGroup_eq_bot_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:24:14.247419+00:00
 -- url     : https://prove2.me/theorems/7ef72ff0-af98-58d6-adb1-f7a72c85dae0

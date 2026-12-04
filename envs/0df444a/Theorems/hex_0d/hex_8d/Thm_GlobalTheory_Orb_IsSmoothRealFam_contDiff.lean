@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8d.Thm_GlobalTheory_Orb_IsSmoothRealFam_contDiff
 -- name    : GlobalTheory.Orb.IsSmoothRealFam.contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:23:05.118046+00:00
 -- url     : https://prove2.me/theorems/0d8dda1a-d8cf-53b5-8731-99011109b9b0

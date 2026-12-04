@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3d.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_openE_of_open4
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.openE_of_open4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:28:45.11328+00:00
 -- url     : https://prove2.me/theorems/063dc603-b204-529f-85f5-434d1aafb75f

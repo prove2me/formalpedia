@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2d.Thm_GlobalTheory_T_infWt_nodup_and_half_integral
 -- name    : GlobalTheory.T.infWt_nodup_and_half_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:27:57.791409+00:00
 -- url     : https://prove2.me/theorems/672dea54-d390-4c9a-867a-f7cb5983b5b9

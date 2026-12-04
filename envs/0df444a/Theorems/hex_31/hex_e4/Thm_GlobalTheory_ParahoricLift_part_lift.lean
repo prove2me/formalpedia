@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e4.Thm_GlobalTheory_ParahoricLift_part_lift
 -- name    : GlobalTheory.ParahoricLift.part_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:14:02.769699+00:00
 -- url     : https://prove2.me/theorems/31e48cf6-5be3-541a-a279-e0f9bd2dddb3

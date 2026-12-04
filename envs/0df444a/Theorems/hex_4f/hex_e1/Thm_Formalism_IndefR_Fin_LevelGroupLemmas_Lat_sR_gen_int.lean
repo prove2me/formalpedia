@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e1.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_sR_gen_int
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.sR_gen_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:26:09.990849+00:00
 -- url     : https://prove2.me/theorems/4fe13d75-19d9-5c11-b5d0-294b19ec0252

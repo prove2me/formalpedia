@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c1.Thm_PositivityTheory_HtPt_Htat_QuotientDualMap_valAt_mul
 -- name    : PositivityTheory.HtPt.Htat.QuotientDualMap.valAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:47:38.681272+00:00
 -- url     : https://prove2.me/theorems/d3c14fe8-dc3b-5ef6-842f-f1007e7634a0

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch01.sequenceBranchingCountMeasurable
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-11-24T02:42:24.695828+00:00
 -- url     : https://prove2.me/submissions/06356199-935c-49db-90ef-81bb6adf9d74
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_4a.hex_16.Def_Kyprianou_Ch01_BranchingClocks

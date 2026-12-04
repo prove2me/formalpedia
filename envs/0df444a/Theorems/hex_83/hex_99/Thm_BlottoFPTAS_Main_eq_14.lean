@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_99.Thm_BlottoFPTAS_Main_eq_14
 -- name    : BlottoFPTAS.Main.eq_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:40:57.226064+00:00
 -- url     : https://prove2.me/theorems/839985a8-da63-4dbf-9e86-cdc05166d24a

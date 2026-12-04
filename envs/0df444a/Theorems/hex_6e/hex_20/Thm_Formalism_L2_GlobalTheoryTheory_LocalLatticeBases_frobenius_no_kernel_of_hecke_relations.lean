@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_20.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frobenius_no_kernel_of_hecke_relations
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.frobenius_no_kernel_of_hecke_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:25:20.48012+00:00
 -- url     : https://prove2.me/theorems/6e205741-15c6-5502-9240-50cd0792f25c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_77.Thm_GlobalTheory_EmbPull_secCoord_pullTo
 -- name    : GlobalTheory.EmbPull.secCoord_pullTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:51:34.362416+00:00
 -- url     : https://prove2.me/theorems/b677c243-4d58-5a5b-b0b4-2f4199970254

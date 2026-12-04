@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_55.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_symplOH_half_zero
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.symplOH_half_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:39:23.973587+00:00
 -- url     : https://prove2.me/theorems/c355a276-2955-5624-b58f-d05b4982a2ba

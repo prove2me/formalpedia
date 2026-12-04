@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_48.Thm_GlobalTheory_T_crystalline_filtration_saturated
 -- name    : GlobalTheory.T.crystalline_filtration_saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:05:36.066357+00:00
 -- url     : https://prove2.me/theorems/1d48aea4-2704-5812-86af-88f311634c05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_16.Thm_PositivityTheory_HtPt_Rom_r_om_of
 -- name    : PositivityTheory.HtPt.Rom.r_om_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T13:31:02.003125+00:00
 -- url     : https://prove2.me/theorems/5a164408-4ee8-523a-a9d9-88bda4257a68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e8.Thm_DynStrings_Supplement_theorem_1_2_whp_grammar_size
 -- name    : DynStrings.Supplement.theorem_1_2_whp_grammar_size
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T05:51:32.668191+00:00
 -- url     : https://prove2.me/theorems/9be8e2fa-9099-49d1-a36d-09f4d8b9070d

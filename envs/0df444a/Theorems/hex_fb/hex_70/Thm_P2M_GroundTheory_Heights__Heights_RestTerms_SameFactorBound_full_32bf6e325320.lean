@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_70.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SameFactorBound_full_32bf6e325320
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SameFactorBound_full_32bf6e325320
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:03:21.592536+00:00
 -- url     : https://prove2.me/theorems/fb704e9f-ad80-51d2-8e38-59a3c642bd74

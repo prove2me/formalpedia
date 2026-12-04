@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2d.Thm_Formalism_L2_Col_rlt_isOpen_intAf
 -- name    : Formalism.L2.Col.rlt_isOpen_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:21.593152+00:00
 -- url     : https://prove2.me/theorems/ff2de4be-b5b1-5c58-914f-2757a2d57b98

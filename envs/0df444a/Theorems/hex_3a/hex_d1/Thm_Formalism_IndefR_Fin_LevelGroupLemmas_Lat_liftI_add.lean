@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d1.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_liftI_add
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.liftI_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:25:42.01807+00:00
 -- url     : https://prove2.me/theorems/3ad17523-b3a2-5673-abc8-56568a4c3c98

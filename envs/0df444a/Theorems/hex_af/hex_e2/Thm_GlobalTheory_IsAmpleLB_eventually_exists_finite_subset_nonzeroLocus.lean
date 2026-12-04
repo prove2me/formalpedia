@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e2.Thm_GlobalTheory_IsAmpleLB_eventually_exists_finite_subset_nonzeroLocus
 -- name    : GlobalTheory.IsAmpleLB.eventually_exists_finite_subset_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:10:51.435154+00:00
 -- url     : https://prove2.me/theorems/afe25d5f-26ca-541d-a1a1-eabcbf6a06f6

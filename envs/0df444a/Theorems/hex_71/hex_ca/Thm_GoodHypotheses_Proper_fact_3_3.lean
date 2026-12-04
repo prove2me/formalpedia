@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ca.Thm_GoodHypotheses_Proper_fact_3_3
 -- name    : GoodHypotheses.Proper.fact_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:15:00.509502+00:00
 -- url     : https://prove2.me/theorems/71ca5a46-27c7-4896-bf4f-310f1ee06559

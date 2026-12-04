@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b5.Thm_GlobalTheory_T_btOrder_embedding_open_immersion
 -- name    : GlobalTheory.T.btOrder_embedding_open_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:27:45.643148+00:00
 -- url     : https://prove2.me/theorems/a7b536b7-3152-5995-8336-db6676ac9369

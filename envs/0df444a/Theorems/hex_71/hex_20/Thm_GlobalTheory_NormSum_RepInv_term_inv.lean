@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_20.Thm_GlobalTheory_NormSum_RepInv_term_inv
 -- name    : GlobalTheory.NormSum.RepInv.term_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T01:02:49.387386+00:00
 -- url     : https://prove2.me/theorems/7120e4c1-11c0-54d8-aae7-7b7dd16df13a

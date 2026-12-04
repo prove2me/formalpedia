@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_05.Thm_GlobalTheory_FormalGeneric_fn_ext_germs
 -- name    : GlobalTheory.FormalGeneric.fn_ext_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:59:52.316922+00:00
 -- url     : https://prove2.me/theorems/0605dc15-eab7-504d-a3cb-d11662f27de1

@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_74.hex_86.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_emb_wq
+-- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.emb_wq
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-03T21:44:50.035248+00:00
+-- url     : https://prove2.me/theorems/74865fc4-0d8c-59e2-9e45-125105bc0227
+-- title:
+--   Geom: emb wq
+-- statement:
+--   The Geom construction uses the emb wq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutJASSnGeomAtGq.lean#L118-L120
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutJASSnGeomAtGq.lean#L118-L120
+
+import Definitions.hex_ed.hex_87.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASSnGeomCut
+import Definitions.hex_86.hex_89.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BigCellHermitian
+import Definitions.hex_35.hex_b3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BigCellDecomposition
+import Definitions.hex_11.hex_39.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LongWeylElement
+import Definitions.hex_52.hex_55.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASSnGeomAtGq
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.FourierDecayAlt
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.JA Formalism.FourierDecayAlt.P.CutMP.JA.SSn Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom
+open Matrix Formalism.REAL Formalism.QuantumDeterminants PI.UnitaryGroupMassFormula.GsFr
+open scoped ComplexConjugate
+noncomputable section
+variable {k r : ℕ}
+variable (z z' : Fin (2 * r + k + 1) → ℂ) (c : Fin r → ℂ) (μ : Matrix (Fin (k + 1)) (Fin (k + 1)) ℂ)
+
+theorem Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.emb_wq {μ : Matrix (Fin (k + 1)) (Fin (k + 1)) ℂ} (hz : inWb k r z) (h : μᴴ * Hb k * μ = Hb k) :
+    B2.embWb k r μ *ᵥ wq k r z μ = z := by sorry

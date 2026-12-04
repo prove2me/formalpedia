@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_df.Thm_GlobalTheory_Orb_continuous_infCoord
 -- name    : GlobalTheory.Orb.continuous_infCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:55.826456+00:00
 -- url     : https://prove2.me/theorems/84dfe3e5-3cc6-50f9-be47-18a94d3fd93d

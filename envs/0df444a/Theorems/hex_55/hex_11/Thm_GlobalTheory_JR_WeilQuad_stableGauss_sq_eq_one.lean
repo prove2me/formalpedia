@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_11.Thm_GlobalTheory_JR_WeilQuad_stableGauss_sq_eq_one
 -- name    : GlobalTheory.JR.WeilQuad.stableGauss_sq_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T08:03:24.995832+00:00
 -- url     : https://prove2.me/theorems/5511963b-e54f-4fe1-b5af-7ffdbb0ff1c1

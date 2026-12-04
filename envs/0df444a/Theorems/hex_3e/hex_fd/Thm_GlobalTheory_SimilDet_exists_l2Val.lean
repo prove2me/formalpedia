@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fd.Thm_GlobalTheory_SimilDet_exists_l2Val
 -- name    : GlobalTheory.SimilDet.exists_l2Val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:13:49.564502+00:00
 -- url     : https://prove2.me/theorems/3efd5f85-22ce-5298-8bfa-6490f903511c

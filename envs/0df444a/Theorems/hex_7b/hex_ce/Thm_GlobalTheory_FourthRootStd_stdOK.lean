@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ce.Thm_GlobalTheory_FourthRootStd_stdOK
 -- name    : GlobalTheory.FourthRootStd.stdOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:58:22.019472+00:00
 -- url     : https://prove2.me/theorems/7bced311-3000-4eae-b012-51b257fcb28c

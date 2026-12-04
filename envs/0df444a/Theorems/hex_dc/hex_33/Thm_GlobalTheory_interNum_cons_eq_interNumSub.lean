@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_33.Thm_GlobalTheory_interNum_cons_eq_interNumSub
 -- name    : GlobalTheory.interNum_cons_eq_interNumSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:30.968176+00:00
 -- url     : https://prove2.me/theorems/dc33c814-f805-5e17-8c1d-7cd58331aa76

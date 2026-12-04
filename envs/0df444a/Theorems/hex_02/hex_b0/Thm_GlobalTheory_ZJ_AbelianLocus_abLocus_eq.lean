@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b0.Thm_GlobalTheory_ZJ_AbelianLocus_abLocus_eq
 -- name    : GlobalTheory.ZJ.AbelianLocus.abLocus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:59:34.580235+00:00
 -- url     : https://prove2.me/theorems/02b09e73-701a-5ca5-ba6b-fbecc7432f11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_61.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_lattice_internal_sum
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_lattice_internal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:45:02.427817+00:00
 -- url     : https://prove2.me/theorems/ad61c5a5-92bd-57aa-a720-3e4345a74cc8

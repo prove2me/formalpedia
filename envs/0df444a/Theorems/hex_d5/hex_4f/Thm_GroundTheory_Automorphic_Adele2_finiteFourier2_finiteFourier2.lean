@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4f.Thm_GroundTheory_Automorphic_Adele2_finiteFourier2_finiteFourier2
 -- name    : GroundTheory.Automorphic.Adele2.finiteFourier2_finiteFourier2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:41:03.630359+00:00
 -- url     : https://prove2.me/theorems/d54f268b-4042-510e-ae04-46716f93673f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_be.Thm_GlobalTheory_FBDescent_exists_law
 -- name    : GlobalTheory.FBDescent.exists_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:07:50.164165+00:00
 -- url     : https://prove2.me/theorems/54be97c7-637b-5654-8e25-8f70076a5e3f

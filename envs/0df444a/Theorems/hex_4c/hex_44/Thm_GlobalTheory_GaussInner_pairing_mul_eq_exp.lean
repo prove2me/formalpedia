@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_44.Thm_GlobalTheory_GaussInner_pairing_mul_eq_exp
 -- name    : GlobalTheory.GaussInner.pairing_mul_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:42:58.669787+00:00
 -- url     : https://prove2.me/theorems/4c440010-ff72-530c-bde4-5a20917bb675

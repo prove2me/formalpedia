@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1a.Thm_GlobalTheory_T_harishChandra_frobenius_reciprocity
 -- name    : GlobalTheory.T.harishChandra_frobenius_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:04:51.8821+00:00
 -- url     : https://prove2.me/theorems/231acd59-944d-5d8e-a3cd-2c939bc714e3

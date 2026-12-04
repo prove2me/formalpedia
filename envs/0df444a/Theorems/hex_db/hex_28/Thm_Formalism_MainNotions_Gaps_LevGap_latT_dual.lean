@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_28.Thm_Formalism_MainNotions_Gaps_LevGap_latT_dual
 -- name    : Formalism.MainNotions.Gaps.LevGap.latT_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:41:22.79423+00:00
 -- url     : https://prove2.me/theorems/db282934-b14b-5762-bdeb-11ece913bbea

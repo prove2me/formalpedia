@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_8d.Thm_Formalism_MainNotions_Pk_familyLevelPrimeInputs_of_sizes
 -- name    : Formalism.MainNotions.Pk.familyLevelPrimeInputs_of_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:06:45.015957+00:00
 -- url     : https://prove2.me/theorems/cb8d1a9d-33b3-50f7-a1c9-90872329ae12

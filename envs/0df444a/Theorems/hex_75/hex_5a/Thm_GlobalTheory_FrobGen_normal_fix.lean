@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5a.Thm_GlobalTheory_FrobGen_normal_fix
 -- name    : GlobalTheory.FrobGen.normal_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:00:15.937683+00:00
 -- url     : https://prove2.me/theorems/755a8356-1e13-5105-8ed8-95d9305fbe0c

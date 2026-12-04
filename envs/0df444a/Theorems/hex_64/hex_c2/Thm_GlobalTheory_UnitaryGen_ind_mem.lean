@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c2.Thm_GlobalTheory_UnitaryGen_ind_mem
 -- name    : GlobalTheory.UnitaryGen.ind_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:35:33.700103+00:00
 -- url     : https://prove2.me/theorems/64c2b748-fba7-53ca-83d2-123fd7b3d4d3

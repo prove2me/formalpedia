@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_57.Thm_ModelDimension_Near_chart_inj
 -- name    : ModelDimension.Near.chart_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:54:17.82969+00:00
 -- url     : https://prove2.me/theorems/9257e33e-9214-5842-9495-72aeac9a8ed1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f6.Thm_GlobalTheory_HermHom_isTangent_of_isLieComb
 -- name    : GlobalTheory.HermHom.isTangent_of_isLieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:06.365527+00:00
 -- url     : https://prove2.me/theorems/7ff62940-bcb2-582e-ac33-611294f1ccf2

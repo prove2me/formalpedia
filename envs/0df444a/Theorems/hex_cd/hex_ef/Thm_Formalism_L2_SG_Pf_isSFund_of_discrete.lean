@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ef.Thm_Formalism_L2_SG_Pf_isSFund_of_discrete
 -- name    : Formalism.L2.SG.Pf.isSFund_of_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:24:03.199256+00:00
 -- url     : https://prove2.me/theorems/cdefbbaf-1d68-5d0b-9229-08c3e1827cd5

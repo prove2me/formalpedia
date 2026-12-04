@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_45.Thm_GlobalTheory_AbLaw_exists_form_eq_sec_pw
 -- name    : GlobalTheory.AbLaw.exists_form_eq_sec_pw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T10:14:42.437933+00:00
 -- url     : https://prove2.me/theorems/4f4507e5-9d7b-449b-8641-e7406361774c

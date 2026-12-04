@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_81.Thm_Formalism_FourierDecayAlt_P_CutEXMT_top_truncation_construction
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.top_truncation_construction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:46:47.063908+00:00
 -- url     : https://prove2.me/theorems/108161ee-8500-5fe5-b063-aea2dfb95bf4

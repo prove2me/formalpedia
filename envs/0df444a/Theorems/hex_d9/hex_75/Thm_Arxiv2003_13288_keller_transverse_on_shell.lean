@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_75.Thm_Arxiv2003_13288_keller_transverse_on_shell
 -- name    : Arxiv2003_13288.keller_transverse_on_shell
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T09:03:51.172478+00:00
 -- url     : https://prove2.me/theorems/d975cc1c-2faf-4adb-b6de-7c54abbac3eb

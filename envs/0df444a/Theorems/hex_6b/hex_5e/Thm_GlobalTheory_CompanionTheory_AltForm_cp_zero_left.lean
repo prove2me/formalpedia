@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5e.Thm_GlobalTheory_CompanionTheory_AltForm_cp_zero_left
 -- name    : GlobalTheory.CompanionTheory.AltForm.cp_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:15:04.97815+00:00
 -- url     : https://prove2.me/theorems/6b5e8685-dcf0-5d3f-a16d-617dfcb3e7cb

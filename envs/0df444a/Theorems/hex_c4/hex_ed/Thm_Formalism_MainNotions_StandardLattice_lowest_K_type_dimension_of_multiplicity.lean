@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ed.Thm_Formalism_MainNotions_StandardLattice_lowest_K_type_dimension_of_multiplicity
 -- name    : Formalism.MainNotions.StandardLattice.lowest_K_type_dimension_of_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:09:28.312221+00:00
 -- url     : https://prove2.me/theorems/c4ed64dd-7f55-59b8-917f-c3a2e5245326

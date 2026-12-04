@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_54.Thm_GlobalTheory_KeyLine_finite_closedFibre
 -- name    : GlobalTheory.KeyLine.finite_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:19:29.165634+00:00
 -- url     : https://prove2.me/theorems/a454b49f-fdae-5d32-a77c-86f870399d50

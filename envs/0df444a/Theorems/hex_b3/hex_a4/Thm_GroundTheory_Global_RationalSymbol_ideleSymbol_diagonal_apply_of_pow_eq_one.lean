@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a4.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_diagonal_apply_of_pow_eq_one
 -- name    : GroundTheory.Global.RationalSymbol.ideleSymbol_diagonal_apply_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:38:28.46616+00:00
 -- url     : https://prove2.me/theorems/b3a44651-997c-5b40-9ca2-bbb7e0a1011a

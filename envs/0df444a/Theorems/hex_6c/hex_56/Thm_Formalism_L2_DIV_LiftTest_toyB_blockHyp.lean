@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_56.Thm_Formalism_L2_DIV_LiftTest_toyB_blockHyp
 -- name    : Formalism.L2.DIV.LiftTest.toyB_blockHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:05:51.170352+00:00
 -- url     : https://prove2.me/theorems/6c56f626-2e92-5ab6-8542-95c07cf45d2f

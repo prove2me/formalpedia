@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ce.Thm_Formalism_MainNotions_UnusedSlot80_UnivF_repVV_sub
 -- name    : Formalism.MainNotions.UnusedSlot80.UnivF.repVV_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:39:39.897937+00:00
 -- url     : https://prove2.me/theorems/e6ce22b4-a0f3-5690-8f95-f87a8fff9bbf

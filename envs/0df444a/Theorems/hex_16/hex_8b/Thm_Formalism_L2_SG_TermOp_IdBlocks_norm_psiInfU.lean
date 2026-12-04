@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8b.Thm_Formalism_L2_SG_TermOp_IdBlocks_norm_psiInfU
 -- name    : Formalism.L2.SG.TermOp.IdBlocks.norm_psiInfU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:59:55.89663+00:00
 -- url     : https://prove2.me/theorems/168b4f7f-36f0-5e8b-a0e5-0906a5539146

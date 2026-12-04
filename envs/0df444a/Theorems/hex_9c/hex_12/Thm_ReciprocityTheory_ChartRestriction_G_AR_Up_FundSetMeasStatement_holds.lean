@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_12.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_FundSetMeasStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetMeasStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:10:10.750998+00:00
 -- url     : https://prove2.me/theorems/9c129b4c-34a5-526c-b2d0-72b7ce93b6f5

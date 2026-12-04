@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_70.Thm_GlobalTheory_PresBasic_ext_dec
 -- name    : GlobalTheory.PresBasic.ext_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:02:51.150344+00:00
 -- url     : https://prove2.me/theorems/12703c05-e238-5f5c-9aa3-de82148f4d44

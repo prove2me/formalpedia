@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_25.Thm_P2M_PositivityTheory_RgBcC_Cxd2_Der_atDer__8e7fb4d737d9
 -- name    : P2M_PositivityTheory_RgBcC_Cxd2_Der_atDer__8e7fb4d737d9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:01:20.799147+00:00
 -- url     : https://prove2.me/theorems/e225622b-681b-5440-a83b-26d0109b711a

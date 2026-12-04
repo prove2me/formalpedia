@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_62.Thm_GlobalTheory_Dict_Move_exists_cong
 -- name    : GlobalTheory.Dict.Move.exists_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:53:06.162728+00:00
 -- url     : https://prove2.me/theorems/4762fa1b-6141-5f84-8667-c9a3097e8640

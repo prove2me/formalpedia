@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e8.Thm_GlobalTheory_KeyKa_KoszulEx_exists_kosVal
 -- name    : GlobalTheory.KeyKa.KoszulEx.exists_kosVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T13:56:20.594058+00:00
 -- url     : https://prove2.me/theorems/4ce8b410-d247-4129-b12b-d2966ddd8b4d

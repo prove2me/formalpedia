@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_39.Thm_GlobalTheory_HL_FrameLift_lift
 -- name    : GlobalTheory.HL.FrameLift.lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T06:17:39.697441+00:00
 -- url     : https://prove2.me/theorems/a439d1e3-74c8-44a5-9277-de201ac8603e

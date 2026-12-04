@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_37.Thm_Formalism_MainNotions_Pk_vanishing_above_threshold
 -- name    : Formalism.MainNotions.Pk.vanishing_above_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:21:16.792501+00:00
 -- url     : https://prove2.me/theorems/b737b476-562f-40df-8b86-fd2ae2ff9178

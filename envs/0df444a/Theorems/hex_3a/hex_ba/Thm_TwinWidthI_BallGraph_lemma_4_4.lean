@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ba.Thm_TwinWidthI_BallGraph_lemma_4_4
 -- name    : TwinWidthI.BallGraph.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:45:35.904271+00:00
 -- url     : https://prove2.me/theorems/3aba69f4-b13c-40e0-a257-aefedd2003f6

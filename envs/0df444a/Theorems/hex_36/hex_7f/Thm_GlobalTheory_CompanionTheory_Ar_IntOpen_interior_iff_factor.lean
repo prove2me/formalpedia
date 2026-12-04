@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7f.Thm_GlobalTheory_CompanionTheory_Ar_IntOpen_interior_iff_factor
 -- name    : GlobalTheory.CompanionTheory.Ar.IntOpen.interior_iff_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:24:09.013336+00:00
 -- url     : https://prove2.me/theorems/367f6fa1-9a86-5d21-a585-23fbab0905b2

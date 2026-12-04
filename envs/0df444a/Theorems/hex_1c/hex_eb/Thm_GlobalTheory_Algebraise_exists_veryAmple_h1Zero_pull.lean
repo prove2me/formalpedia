@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_eb.Thm_GlobalTheory_Algebraise_exists_veryAmple_h1Zero_pull
 -- name    : GlobalTheory.Algebraise.exists_veryAmple_h1Zero_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:13:20.770083+00:00
 -- url     : https://prove2.me/theorems/1cebf735-7797-50ba-a10e-089a10a480b2

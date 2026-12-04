@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_bd.Thm_GlobalTheory_LatticeContDensity_contDensity_unit
 -- name    : GlobalTheory.LatticeContDensity.contDensity_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:27:45.360142+00:00
 -- url     : https://prove2.me/theorems/24bd6857-3ee3-5910-99d3-47edb922496e

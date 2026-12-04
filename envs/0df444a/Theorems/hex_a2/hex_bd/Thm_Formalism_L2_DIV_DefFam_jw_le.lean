@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_bd.Thm_Formalism_L2_DIV_DefFam_jw_le
 -- name    : Formalism.L2.DIV.DefFam.jw_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:05:42.021359+00:00
 -- url     : https://prove2.me/theorems/a2bd376e-6ee6-5c7b-b05b-4f6aa0a9e735

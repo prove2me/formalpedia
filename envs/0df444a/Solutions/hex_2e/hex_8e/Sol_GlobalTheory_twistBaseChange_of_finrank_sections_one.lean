@@ -1,0 +1,79 @@
+-- Prove2me | solution 1 for GlobalTheory.twistBaseChange_of_finrank_sections_one
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-03T14:57:20.551469+00:00
+-- url     : https://prove2.me/submissions/af11b793-c11d-40fd-ac08-61a40bcbbfeb
+
+import Mathlib
+import Definitions.hex_3c.hex_ea.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt
+import Definitions.hex_5e.hex_7d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf
+import Definitions.hex_fb.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_SectionsPowerTwistBasisStableBaseChangeStatement
+import Definitions.hex_40.hex_99.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement
+import Definitions.hex_05.hex_00.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGeneratorStatement
+import Definitions.hex_cd.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubeTheoremAndSectionsFiniteGrowthAbelianVarietyStatement
+import Definitions.hex_fa.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyPerfectSectionsComplexOfSmoothProjStatement
+import Definitions.hex_17.hex_95.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SerreVanishingVeryAmpleStatement
+import Definitions.hex_e5.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical
+import Definitions.hex_56.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart
+import Definitions.hex_bd.hex_97.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase
+import Definitions.hex_9c.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm
+import Definitions.hex_d5.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant
+import Definitions.hex_1f.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FinrankSectionsLineBundlePowEqPow
+import Definitions.hex_b3.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate
+import Definitions.hex_b7.hex_71.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SecMInvariantEqBotOrUnivAtGeometricPoint
+import Definitions.hex_52.hex_28.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsMulEqSmulOneOfMulVecInjective
+import Definitions.hex_bf.hex_55.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_VeryAmpleByOfRelAmple
+import Definitions.hex_9a.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FirstCohomologyVanishesOfIsoOfIsGen
+import Definitions.hex_bd.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FirstCohomologyVanishesDescent
+import Definitions.hex_06.hex_23.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_TwistBaseChangeOfFinrankSectionsOne
+import Theorems.hex_e4.hex_22.Thm_GlobalTheory_AbLaw_PowVanish_first_cohomology_vanishes_powers
+import Theorems.hex_70.hex_5d.Thm_GlobalTheory_AbLaw_h1Zero_of_isIso
+import Theorems.hex_56.hex_43.Thm_GlobalTheory_AbLaw_polAV_veryAmpleBy
+import Theorems.hex_c9.hex_7c.Thm_GlobalTheory_AbSquare_square_of_cube
+import Theorems.hex_3f.hex_0d.Thm_GlobalTheory_FinrankGrowthBounds_finrank_sections_lineBundlePow_eq_pow
+import Theorems.hex_34.hex_f8.Thm_GlobalTheory_MulPull_mulPull_of_cube_of_symm
+import Theorems.hex_dd.hex_95.Thm_GlobalTheory_T_abelianSchemeLaws_of_cubeBundleGenerator
+import Theorems.hex_29.hex_e8.Thm_GlobalTheory_T_abelianScheme_laws_without_cohomology
+import Theorems.hex_e1.hex_2b.Thm_GlobalTheory_T_cube_theorem_and_sections_finite_growth_abelianVariety
+import Theorems.hex_e8.hex_1f.Thm_GlobalTheory_T_nonempty_perfectSectionsComplex_of_smooth_proj
+import Theorems.hex_57.hex_fa.Thm_GlobalTheory_T_sections_powerTwist_basis_stable_baseChange
+import Theorems.hex_88.hex_35.Thm_GlobalTheory_T_serre_vanishing_very_ample
+import Theorems.hex_a2.hex_7d.Thm_GlobalTheory_exists_gen_negLB
+import Theorems.hex_1f.hex_d0.Thm_GlobalTheory_exists_matrix_basis_ker_of_exact_at_point
+import Theorems.hex_fa.hex_9e.Thm_GlobalTheory_forall_geometricallyIntegral_of_smooth_of_geometricallyConnected
+import Theorems.hex_23.hex_a6.Thm_GlobalTheory_secM_invariant_eq_bot_or_univ_at_geometric_point
+import Theorems.hex_d0.hex_f5.Thm_GlobalTheory_torsion_invariant_descends
+import Theorems.hex_ee.hex_6f.Thm_GlobalTheory_twisted_pow_translate
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Semi
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution :
+    (∀ (K : Type) [Field K] [IsAlgClosed K] (P : PolAV (Spec (CommRingCat.of K))),
+      Module.finrank Γ((baseOver (Spec (CommRingCat.of K))).left, ⊤)
+        (SecM P.A P.L 1 (baseOver (Spec (CommRingCat.of K)))) = 1) → DVR.TwistBaseChangeStatement := by
+  intro h1
+  obtain ⟨hGF, -, hBC, -, -⟩ := GlobalTheory.T.abelianScheme_laws_without_cohomology
+  obtain ⟨hcube, -, hgrow⟩ := GlobalTheory.T.cube_theorem_and_sections_finite_growth_abelianVariety
+  obtain ⟨-, -, -, -, -, -, -, -, hmulq, hrel⟩ := GlobalTheory.T.abelianSchemeLaws_of_cubeBundleGenerator hcube
+  have hproj := GlobalTheory.AbLaw.polAV_veryAmpleBy hBC
+  have hmul := (GlobalTheory.MulPull.mulPull_of_cube_of_symm hcube (GlobalTheory.exists_gen_negLB hGF)).1
+  have hvan := GlobalTheory.AbLaw.PowVanish.first_cohomology_vanishes_powers hproj GlobalTheory.T.serre_vanishing_very_ample.1 GlobalTheory.AbLaw.h1Zero_of_isIso hmul hmulq
+    (GlobalTheory.torsion_invariant_descends hmulq)
+  have h0 := GlobalTheory.FinrankGrowthBounds.finrank_sections_lineBundlePow_eq_pow
+    GlobalTheory.forall_geometricallyIntegral_of_smooth_of_geometricallyConnected h1 hrel hgrow hmulq
+  exact GlobalTheory.T.sections_powerTwist_basis_stable_baseChange GlobalTheory.T.nonempty_perfectSectionsComplex_of_smooth_proj hproj hvan GlobalTheory.AbLaw.h1Zero_of_isIso
+    GlobalTheory.exists_matrix_basis_ker_of_exact_at_point hBC ((GlobalTheory.secM_invariant_eq_bot_or_univ_at_geometric_point hBC).1 h0)
+    (GlobalTheory.twisted_pow_translate (GlobalTheory.AbSquare.square_of_cube hcube).1 hmulq)
+end GlobalTheory

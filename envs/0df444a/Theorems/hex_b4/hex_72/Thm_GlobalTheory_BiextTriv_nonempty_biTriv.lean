@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_72.Thm_GlobalTheory_BiextTriv_nonempty_biTriv
 -- name    : GlobalTheory.BiextTriv.nonempty_biTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:11:28.424869+00:00
 -- url     : https://prove2.me/theorems/b4729ef0-caeb-5649-8774-741cd056261e

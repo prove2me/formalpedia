@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_95.Thm_GlobalTheory_T_lineLatticeClassMean_traceFormDualLattice
 -- name    : GlobalTheory.T.lineLatticeClassMean_traceFormDualLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:43:25.24699+00:00
 -- url     : https://prove2.me/theorems/2f954c6b-0139-541f-950b-061f10bbbc10

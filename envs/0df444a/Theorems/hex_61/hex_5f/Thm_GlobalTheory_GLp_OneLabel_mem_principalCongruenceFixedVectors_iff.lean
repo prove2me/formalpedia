@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5f.Thm_GlobalTheory_GLp_OneLabel_mem_principalCongruenceFixedVectors_iff
 -- name    : GlobalTheory.GLp.OneLabel.mem_principalCongruenceFixedVectors_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:24.78273+00:00
 -- url     : https://prove2.me/theorems/615ff3b7-aa60-56e0-aa45-2d6fa49b8d10

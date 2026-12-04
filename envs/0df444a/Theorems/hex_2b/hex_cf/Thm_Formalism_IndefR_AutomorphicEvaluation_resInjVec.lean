@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cf.Thm_Formalism_IndefR_AutomorphicEvaluation_resInjVec
 -- name    : Formalism.IndefR.AutomorphicEvaluation.resInjVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T15:26:46.099963+00:00
 -- url     : https://prove2.me/theorems/2bcf9645-1341-5e2c-8431-67bf7df89718

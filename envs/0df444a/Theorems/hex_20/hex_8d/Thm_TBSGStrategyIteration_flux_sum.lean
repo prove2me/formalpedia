@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8d.Thm_TBSGStrategyIteration_flux_sum
 -- name    : TBSGStrategyIteration.flux_sum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-02T00:53:55.525828+00:00
 -- url     : https://prove2.me/theorems/208d7579-ef3f-4462-8d50-3455570bf0b5

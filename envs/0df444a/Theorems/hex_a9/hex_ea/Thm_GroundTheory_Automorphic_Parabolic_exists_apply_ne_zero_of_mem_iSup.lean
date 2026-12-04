@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ea.Thm_GroundTheory_Automorphic_Parabolic_exists_apply_ne_zero_of_mem_iSup
 -- name    : GroundTheory.Automorphic.Parabolic.exists_apply_ne_zero_of_mem_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:38:09.684086+00:00
 -- url     : https://prove2.me/theorems/a9eaa6b3-7779-4644-a05e-f4e738a5b18c

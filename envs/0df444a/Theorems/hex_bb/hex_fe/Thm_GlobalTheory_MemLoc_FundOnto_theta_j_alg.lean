@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fe.Thm_GlobalTheory_MemLoc_FundOnto_theta_j_alg
 -- name    : GlobalTheory.MemLoc.FundOnto.theta_j_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:10:42.420732+00:00
 -- url     : https://prove2.me/theorems/bbfe1b42-f0e9-585a-a304-c1f681d499df

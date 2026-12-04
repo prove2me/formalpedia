@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2b.Thm_GlobalTheory_Per_AinfComplete_pair_pow_le
 -- name    : GlobalTheory.Per.AinfComplete.pair_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:39.429788+00:00
 -- url     : https://prove2.me/theorems/042bcbb4-9ded-5df9-b031-43f05d6231d6

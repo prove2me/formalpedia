@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ac.Thm_GlobalTheory_SliceTwoSmooth_blkA_mem
 -- name    : GlobalTheory.SliceTwoSmooth.blkA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:15:17.394448+00:00
 -- url     : https://prove2.me/theorems/b7ac9606-7865-59ef-bb0a-2c1aeebd8a44

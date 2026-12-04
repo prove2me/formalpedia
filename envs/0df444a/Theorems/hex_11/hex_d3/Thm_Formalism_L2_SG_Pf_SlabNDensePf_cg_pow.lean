@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d3.Thm_Formalism_L2_SG_Pf_SlabNDensePf_cg_pow
 -- name    : Formalism.L2.SG.Pf.SlabNDensePf.cg_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:01.994179+00:00
 -- url     : https://prove2.me/theorems/11d3a3fd-5242-5db9-a60c-11f946a3ca00

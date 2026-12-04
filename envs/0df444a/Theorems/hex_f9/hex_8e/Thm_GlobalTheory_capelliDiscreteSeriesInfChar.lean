@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8e.Thm_GlobalTheory_capelliDiscreteSeriesInfChar
 -- name    : GlobalTheory.capelliDiscreteSeriesInfChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:15:57.263366+00:00
 -- url     : https://prove2.me/theorems/f98ebb85-e340-506e-bb9c-81fe3e188e4e

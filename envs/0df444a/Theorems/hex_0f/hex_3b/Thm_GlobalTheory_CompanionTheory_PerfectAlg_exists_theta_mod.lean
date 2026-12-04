@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3b.Thm_GlobalTheory_CompanionTheory_PerfectAlg_exists_theta_mod
 -- name    : GlobalTheory.CompanionTheory.PerfectAlg.exists_theta_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:59:40.827296+00:00
 -- url     : https://prove2.me/theorems/0f3b24b7-faf5-514f-93be-77703aeca0fc

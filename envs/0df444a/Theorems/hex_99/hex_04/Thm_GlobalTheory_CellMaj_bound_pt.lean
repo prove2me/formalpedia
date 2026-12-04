@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_04.Thm_GlobalTheory_CellMaj_bound_pt
 -- name    : GlobalTheory.CellMaj.bound_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:13:38.492867+00:00
 -- url     : https://prove2.me/theorems/99045721-d5fe-58d8-9daf-2db82ff04d11

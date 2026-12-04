@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_07.Thm_GlobalTheory_PerfdLat_H_zero
 -- name    : GlobalTheory.PerfdLat.H_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:37.630261+00:00
 -- url     : https://prove2.me/theorems/bd076b70-4905-563e-b234-52096de3a265

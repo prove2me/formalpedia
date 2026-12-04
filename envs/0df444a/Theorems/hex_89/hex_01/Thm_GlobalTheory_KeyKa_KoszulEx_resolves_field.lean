@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_01.Thm_GlobalTheory_KeyKa_KoszulEx_resolves_field
 -- name    : GlobalTheory.KeyKa.KoszulEx.resolves_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:18:52.629617+00:00
 -- url     : https://prove2.me/theorems/890159c5-68ab-5482-87fc-85cf5269f829

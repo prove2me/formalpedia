@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_58.Thm_ReciprocityTheory_ChartRestriction_G_I2_FPw_paUnfold_w
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.FPw.paUnfold_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:27:58.933469+00:00
 -- url     : https://prove2.me/theorems/18589805-ac32-5fe8-9fae-c44a762c1c99

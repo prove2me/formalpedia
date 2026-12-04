@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivLC_lead_ind
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.lead_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:14:05.576162+00:00
 -- url     : https://prove2.me/theorems/428ad9d1-b500-520d-aa3c-710dba340a41

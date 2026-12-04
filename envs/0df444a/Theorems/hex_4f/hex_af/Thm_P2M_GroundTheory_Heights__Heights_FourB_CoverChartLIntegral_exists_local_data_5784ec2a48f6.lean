@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_af.Thm_P2M_GroundTheory_Heights__Heights_FourB_CoverChartLIntegral_exists_local_data_5784ec2a48f6
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_CoverChartLIntegral_exists_local_data_5784ec2a48f6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:41:16.954813+00:00
 -- url     : https://prove2.me/theorems/4faf2ff1-85c0-5aea-a4be-54e653b60803

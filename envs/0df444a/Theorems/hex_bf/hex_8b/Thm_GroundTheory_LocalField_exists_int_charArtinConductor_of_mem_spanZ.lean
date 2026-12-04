@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8b.Thm_GroundTheory_LocalField_exists_int_charArtinConductor_of_mem_spanZ
 -- name    : GroundTheory.LocalField.exists_int_charArtinConductor_of_mem_spanZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:09:21.352525+00:00
 -- url     : https://prove2.me/theorems/bf8b5ff5-a811-5b45-8752-1853039a2abd

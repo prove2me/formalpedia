@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_68.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Ann_core_b16287fc7520
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Ann_core_b16287fc7520
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:11:17.32161+00:00
 -- url     : https://prove2.me/theorems/6a683e0b-e3ec-5ddd-9e62-1a0c6c251740

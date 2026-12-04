@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_74.Thm_GlobalTheory_sab_extensions_iso
 -- name    : GlobalTheory.sab_extensions_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:13:19.815989+00:00
 -- url     : https://prove2.me/theorems/2e74127f-6404-5ece-8da1-8de5c37ba2d3

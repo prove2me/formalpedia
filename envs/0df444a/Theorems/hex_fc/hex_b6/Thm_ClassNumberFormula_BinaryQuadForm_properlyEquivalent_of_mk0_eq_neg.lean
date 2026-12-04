@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b6.Thm_ClassNumberFormula_BinaryQuadForm_properlyEquivalent_of_mk0_eq_neg
 -- name    : ClassNumberFormula.BinaryQuadForm.properlyEquivalent_of_mk0_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:53:34.659101+00:00
 -- url     : https://prove2.me/theorems/fcb6cbd8-6835-5676-bb11-8af0b0e12ab6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7e.Thm_GlobalTheory_LocalMorAlg_exists_section_local
 -- name    : GlobalTheory.LocalMorAlg.exists_section_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:33:57.780911+00:00
 -- url     : https://prove2.me/theorems/aa7ed571-ff9b-53f1-8d18-a9d4ab0441ee

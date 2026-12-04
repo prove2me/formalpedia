@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b5.Thm_Formalism_FourierDecayAlt_P_PBG_presGV_tL
 -- name    : Formalism.FourierDecayAlt.P.PBG.presGV_tL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:53:12.07853+00:00
 -- url     : https://prove2.me/theorems/f2b58d39-506d-540d-a73e-482a4f4318c3

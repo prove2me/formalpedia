@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7d.Thm_GlobalTheory_SW_swAt_succ
 -- name    : GlobalTheory.SW.swAt_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:47:25.999854+00:00
 -- url     : https://prove2.me/theorems/6d7d2d16-738e-4030-81b5-213caec2b63b

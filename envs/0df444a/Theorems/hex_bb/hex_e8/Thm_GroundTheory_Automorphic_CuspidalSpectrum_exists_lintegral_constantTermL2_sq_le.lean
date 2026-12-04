@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e8.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_lintegral_constantTermL2_sq_le
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_lintegral_constantTermL2_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:36.997313+00:00
 -- url     : https://prove2.me/theorems/bbe865b0-41b0-5dd2-aa31-84b082b3ac26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ce.Thm_QuantumLTF_Majority_assemble_exact_support_duals
 -- name    : QuantumLTF.Majority.assemble_exact_support_duals
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-11-17T00:53:49.451249+00:00
 -- url     : https://prove2.me/theorems/9cce03a0-fdb6-4d7d-9511-d5f744d04f2f

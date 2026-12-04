@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b5.Thm_Formalism_IndefR_Fin_Lifts_redSurj_sd
 -- name    : Formalism.IndefR.Fin.Lifts.redSurj_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:32:06.254346+00:00
 -- url     : https://prove2.me/theorems/96b5d06c-dc34-559e-ac7a-4caa627cd0a2

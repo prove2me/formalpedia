@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3c.Thm_GlobalTheory_PresBasic_ext_y
 -- name    : GlobalTheory.PresBasic.ext_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:52:38.559319+00:00
 -- url     : https://prove2.me/theorems/cc3cfafe-050f-5144-a5e9-f2928de1ebf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bf.Thm_ShallowSym_covering
 -- name    : ShallowSym.covering
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:58:34.767027+00:00
 -- url     : https://prove2.me/theorems/6fbfd7bc-2be5-4bad-90e3-c87334faa0bb

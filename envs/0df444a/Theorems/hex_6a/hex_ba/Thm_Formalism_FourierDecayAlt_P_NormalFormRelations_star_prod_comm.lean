@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ba.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_star_prod_comm
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.star_prod_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:01:59.795459+00:00
 -- url     : https://prove2.me/theorems/6ababa05-75ad-5d5a-bbc5-9e036b1e493f

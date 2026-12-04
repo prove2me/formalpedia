@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4a.Thm_ClassNumberFormula_exists_algEquiv_adjoinRoot_of_discr_eq
 -- name    : ClassNumberFormula.exists_algEquiv_adjoinRoot_of_discr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:14.534077+00:00
 -- url     : https://prove2.me/theorems/214ae839-222b-51ef-901a-2ba8c52e99a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d9.Thm_Formalism_BasicNotions_LatCmp_sizeDataLat_of_latDefs
 -- name    : Formalism.BasicNotions.LatCmp.sizeDataLat_of_latDefs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:23:45.478052+00:00
 -- url     : https://prove2.me/theorems/bed99642-f0dd-5ec7-b962-ff85e92cedce

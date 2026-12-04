@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8a.Thm_NetworkSumSecure_Solvability_theorem_1
 -- name    : NetworkSumSecure.Solvability.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T05:03:27.672127+00:00
 -- url     : https://prove2.me/theorems/e98ad300-c81d-41d3-9a3a-d53ed7690f25

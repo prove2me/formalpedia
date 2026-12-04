@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_00.Thm_GlobalTheory_T_exists_homogeneous_form_of_compatible_fractions
 -- name    : GlobalTheory.T.exists_homogeneous_form_of_compatible_fractions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T00:48:06.117739+00:00
 -- url     : https://prove2.me/theorems/dd006a39-4607-48ca-9095-86f1dbf7f235

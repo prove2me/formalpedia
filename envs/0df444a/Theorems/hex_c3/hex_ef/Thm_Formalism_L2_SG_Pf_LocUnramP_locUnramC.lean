@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ef.Thm_Formalism_L2_SG_Pf_LocUnramP_locUnramC
 -- name    : Formalism.L2.SG.Pf.LocUnramP.locUnramC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:53.067188+00:00
 -- url     : https://prove2.me/theorems/c3ef7f2e-0989-59f5-8d07-a97a743c2c9c

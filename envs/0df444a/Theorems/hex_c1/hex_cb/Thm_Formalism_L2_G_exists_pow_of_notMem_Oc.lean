@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_cb.Thm_Formalism_L2_G_exists_pow_of_notMem_Oc
 -- name    : Formalism.L2.G.exists_pow_of_notMem_Oc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:18:21.982443+00:00
 -- url     : https://prove2.me/theorems/c1cb7484-438a-5a15-b5ad-9b3e2f5aac21

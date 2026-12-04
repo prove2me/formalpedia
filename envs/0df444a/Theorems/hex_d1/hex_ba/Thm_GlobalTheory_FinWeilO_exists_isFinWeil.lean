@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ba.Thm_GlobalTheory_FinWeilO_exists_isFinWeil
 -- name    : GlobalTheory.FinWeilO.exists_isFinWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:18.319868+00:00
 -- url     : https://prove2.me/theorems/d1ba68c1-20a5-5b92-aa5e-8d22aabd7581

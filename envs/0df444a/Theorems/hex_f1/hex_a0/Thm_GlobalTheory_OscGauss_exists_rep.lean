@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a0.Thm_GlobalTheory_OscGauss_exists_rep
 -- name    : GlobalTheory.OscGauss.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:38:37.660138+00:00
 -- url     : https://prove2.me/theorems/f1a0babc-f603-445b-8091-7b0b1b06738c

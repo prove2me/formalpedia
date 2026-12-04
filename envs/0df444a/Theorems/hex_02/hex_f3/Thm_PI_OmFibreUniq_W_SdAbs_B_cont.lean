@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f3.Thm_PI_OmFibreUniq_W_SdAbs_B_cont
 -- name    : PI.OmFibreUniq.W.SdAbs.B_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:37:44.667154+00:00
 -- url     : https://prove2.me/theorems/02f35b21-1c37-4518-aa8e-7f51fa55ebb7

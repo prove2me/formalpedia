@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4a.Thm_GlobalTheory_Per_AinfComplete_precomplete_pair
 -- name    : GlobalTheory.Per.AinfComplete.precomplete_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:28.628566+00:00
 -- url     : https://prove2.me/theorems/0b4a464d-649a-5c7f-b2ec-207a400f6472

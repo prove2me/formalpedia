@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f7.Thm_Formalism_FourierDecayAlt_P5_thmPActualOfE
 -- name    : Formalism.FourierDecayAlt.P5.thmPActualOfE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T12:07:13.307866+00:00
 -- url     : https://prove2.me/theorems/97f708fd-d92c-5c29-bba8-e3fbabe18a9d

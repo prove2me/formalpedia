@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_12.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_model_hyp
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.model_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:28:58.421135+00:00
 -- url     : https://prove2.me/theorems/9612de08-727d-5dc3-9a83-caa94299c05b

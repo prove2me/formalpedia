@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e6.Thm_LaborWelfare_PoolSize_theorem_2_part_iv
 -- name    : LaborWelfare.PoolSize.theorem_2_part_iv
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:17:18.20672+00:00
 -- url     : https://prove2.me/theorems/59e651c8-b631-465a-bd7c-f1f60deaea7c

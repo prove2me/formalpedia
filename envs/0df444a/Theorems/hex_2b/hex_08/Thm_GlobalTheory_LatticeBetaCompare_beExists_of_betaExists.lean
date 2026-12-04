@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_08.Thm_GlobalTheory_LatticeBetaCompare_beExists_of_betaExists
 -- name    : GlobalTheory.LatticeBetaCompare.beExists_of_betaExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:30:36.594813+00:00
 -- url     : https://prove2.me/theorems/2b08cbd0-55ec-57dd-acef-23cabb7ef2ec

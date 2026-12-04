@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8f.Thm_GlobalTheory_T_biadditive_of_trivial_on_axes
 -- name    : GlobalTheory.T.biadditive_of_trivial_on_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:50.326563+00:00
 -- url     : https://prove2.me/theorems/ab8f02eb-4ce7-584e-afad-57a92e206af3

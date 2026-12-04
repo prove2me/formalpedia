@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_26.Thm_GlobalTheory_FamDimension_finrank_fam
 -- name    : GlobalTheory.FamDimension.finrank_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:56.973206+00:00
 -- url     : https://prove2.me/theorems/c626a630-3927-5a42-9ff3-8d185b30aecd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_11.Thm_GlobalTheory_T_degenerationRecognition_of_abelianPartsIsoLabels
 -- name    : GlobalTheory.T.degenerationRecognition_of_abelianPartsIsoLabels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:22:01.625517+00:00
 -- url     : https://prove2.me/theorems/25110dc7-afd1-58f7-9314-8b43b083615a

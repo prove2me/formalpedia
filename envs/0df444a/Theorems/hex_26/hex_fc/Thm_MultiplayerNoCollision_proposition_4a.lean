@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_fc.Thm_MultiplayerNoCollision_proposition_4a
 -- name    : MultiplayerNoCollision.proposition_4a
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:22:24.896575+00:00
 -- url     : https://prove2.me/theorems/26fc8afe-a242-4392-8a22-b6e9f4d63265

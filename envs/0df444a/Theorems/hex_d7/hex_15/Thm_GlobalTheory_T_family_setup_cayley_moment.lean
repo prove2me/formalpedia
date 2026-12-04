@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_15.Thm_GlobalTheory_T_family_setup_cayley_moment
 -- name    : GlobalTheory.T.family_setup_cayley_moment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T09:45:00.768313+00:00
 -- url     : https://prove2.me/theorems/d715ba7c-aeae-56e0-a9f9-79d8325f981a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_30.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_harishChandra_regularity_complex
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.harishChandra_regularity_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T09:45:46.544397+00:00
 -- url     : https://prove2.me/theorems/3b306024-5dec-46f1-ae91-2eb5b27355fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_cc.Thm_GlobalTheory_CentreCpt_exists_compact_center_mul
 -- name    : GlobalTheory.CentreCpt.exists_compact_center_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:42:22.204246+00:00
 -- url     : https://prove2.me/theorems/1fcca19a-d29d-571e-82e6-39237d58ce6d

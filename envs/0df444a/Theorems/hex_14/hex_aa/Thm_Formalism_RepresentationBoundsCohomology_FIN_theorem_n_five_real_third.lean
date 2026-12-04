@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_aa.Thm_Formalism_RepresentationBoundsCohomology_FIN_theorem_n_five_real_third
 -- name    : Formalism.RepresentationBoundsCohomology.FIN.theorem_n_five_real_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:14:41.932278+00:00
 -- url     : https://prove2.me/theorems/14aa014d-29b8-5a69-bc48-2aaefb51a218

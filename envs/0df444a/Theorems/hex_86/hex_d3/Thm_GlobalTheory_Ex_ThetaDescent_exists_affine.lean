@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d3.Thm_GlobalTheory_Ex_ThetaDescent_exists_affine
 -- name    : GlobalTheory.Ex.ThetaDescent.exists_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:03:30.660997+00:00
 -- url     : https://prove2.me/theorems/86d328b2-9a37-54f2-811b-84d0ea1b4557

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4f.Thm_GlobalTheory_EtC_kum_surjective
 -- name    : GlobalTheory.EtC.kum_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:21:50.408416+00:00
 -- url     : https://prove2.me/theorems/ca4f8aec-6ee1-5bcf-84c4-1f114b8b7982

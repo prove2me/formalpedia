@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3d.Thm_Formalism_FourierDecayAlt_P_MAx1_partialDerivBar_commute_nab
 -- name    : Formalism.FourierDecayAlt.P.MAx1.partialDerivBar_commute_nab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:54:33.052363+00:00
 -- url     : https://prove2.me/theorems/ad3dbba7-aeec-5fd0-bff0-923a26d72de1

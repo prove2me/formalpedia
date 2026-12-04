@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b8.Thm_GlobalTheory_LFun_SplitTie_toCompl_eq_complMap
 -- name    : GlobalTheory.LFun.SplitTie.toCompl_eq_complMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:55.008792+00:00
 -- url     : https://prove2.me/theorems/cfb8f5cc-c1bf-51a9-a239-fdf458c6456b

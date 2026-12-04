@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_27.Thm_GlobalTheory_PairingLawZeroCounterexample_laws
 -- name    : GlobalTheory.PairingLawZeroCounterexample.laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:23.882321+00:00
 -- url     : https://prove2.me/theorems/ac273b9b-a54c-5705-b175-a50f9a66b176

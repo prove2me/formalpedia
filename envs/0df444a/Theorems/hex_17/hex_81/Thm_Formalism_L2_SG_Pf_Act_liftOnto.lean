@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_81.Thm_Formalism_L2_SG_Pf_Act_liftOnto
 -- name    : Formalism.L2.SG.Pf.Act.liftOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:36.049437+00:00
 -- url     : https://prove2.me/theorems/17817601-4a06-52e7-95f8-31a3e46fb455

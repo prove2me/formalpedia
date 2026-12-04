@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_60.Thm_Formalism_L2_G_Cmp_yvRat
 -- name    : Formalism.L2.G.Cmp.yvRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:32:14.23494+00:00
 -- url     : https://prove2.me/theorems/5260ffd5-f297-4e64-8ca4-036152e97a21

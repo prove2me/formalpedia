@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_31.Thm_GlobalTheory_T_weightedProjectiveCharts_split_generic_point
 -- name    : GlobalTheory.T.weightedProjectiveCharts_split_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T21:57:22.113369+00:00
 -- url     : https://prove2.me/theorems/8f3135e0-724d-54c9-8ae2-bef75d83fffd

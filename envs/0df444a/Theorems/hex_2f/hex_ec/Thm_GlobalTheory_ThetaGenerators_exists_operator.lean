@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ec.Thm_GlobalTheory_ThetaGenerators_exists_operator
 -- name    : GlobalTheory.ThetaGenerators.exists_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:57:14.556284+00:00
 -- url     : https://prove2.me/theorems/2fec393a-d509-527b-9f18-a81589c6a8e7

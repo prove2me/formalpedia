@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f9.Thm_GlobalTheory_BoxPhi_phiRel_box
 -- name    : GlobalTheory.BoxPhi.phiRel_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:24:30.147286+00:00
 -- url     : https://prove2.me/theorems/25f933de-c4b4-5ba6-afcd-0ed9a1c423c4

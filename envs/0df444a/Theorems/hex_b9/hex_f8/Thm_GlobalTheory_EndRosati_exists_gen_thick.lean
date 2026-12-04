@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f8.Thm_GlobalTheory_EndRosati_exists_gen_thick
 -- name    : GlobalTheory.EndRosati.exists_gen_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:07:45.348566+00:00
 -- url     : https://prove2.me/theorems/b9f84c64-7ddf-5607-bf2d-9481d1790be7

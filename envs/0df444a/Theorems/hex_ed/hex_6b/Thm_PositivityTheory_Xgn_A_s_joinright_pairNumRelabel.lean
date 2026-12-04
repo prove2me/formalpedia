@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6b.Thm_PositivityTheory_Xgn_A_s_joinright_pairNumRelabel
 -- name    : PositivityTheory.Xgn.A_s_joinright.pairNumRelabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T03:48:39.574189+00:00
 -- url     : https://prove2.me/theorems/ed6bb23f-b142-546e-b016-11c0f945ce43

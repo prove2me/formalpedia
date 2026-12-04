@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d0.Thm_weylForU_closed
 -- name    : weylForU_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T12:56:08.739159+00:00
 -- url     : https://prove2.me/theorems/10d0db8d-7092-5716-a6e8-9aa2a07c2afe

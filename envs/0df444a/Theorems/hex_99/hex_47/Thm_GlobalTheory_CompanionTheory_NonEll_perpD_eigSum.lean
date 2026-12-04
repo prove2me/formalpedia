@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_47.Thm_GlobalTheory_CompanionTheory_NonEll_perpD_eigSum
 -- name    : GlobalTheory.CompanionTheory.NonEll.perpD_eigSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:04:50.075789+00:00
 -- url     : https://prove2.me/theorems/99474ded-610f-5b2f-a419-a45efde997bd

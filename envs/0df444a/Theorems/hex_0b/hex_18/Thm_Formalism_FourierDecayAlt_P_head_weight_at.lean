@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_18.Thm_Formalism_FourierDecayAlt_P_head_weight_at
 -- name    : Formalism.FourierDecayAlt.P.head_weight_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:09:48.902219+00:00
 -- url     : https://prove2.me/theorems/0b181b12-5f1b-58fc-85ed-959d5b1fa391

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4f.Thm_Formalism_L2_FormalSeriesBounds_MaximalIdealCongruence_intS_frobTw
 -- name    : Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.intS_frobTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:12:31.730286+00:00
 -- url     : https://prove2.me/theorems/414f7085-321a-5153-a8ff-9ad1ae6f0eef

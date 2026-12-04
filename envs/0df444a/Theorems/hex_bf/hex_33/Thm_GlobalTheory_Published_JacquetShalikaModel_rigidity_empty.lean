@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_33.Thm_GlobalTheory_Published_JacquetShalikaModel_rigidity_empty
 -- name    : GlobalTheory.Published.JacquetShalikaModel.rigidity_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:59:02.643138+00:00
 -- url     : https://prove2.me/theorems/bf33dd43-dd90-5607-8162-1feac5d2f387

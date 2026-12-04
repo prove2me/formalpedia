@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fe.Thm_GlobalTheory_FieldPull_exists_isPullDeg_rescale
 -- name    : GlobalTheory.FieldPull.exists_isPullDeg_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:17.681696+00:00
 -- url     : https://prove2.me/theorems/14fe8a4b-946d-5a60-bb82-f1d0c396932a

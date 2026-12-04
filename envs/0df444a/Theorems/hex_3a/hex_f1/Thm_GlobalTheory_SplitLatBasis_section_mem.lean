@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f1.Thm_GlobalTheory_SplitLatBasis_section_mem
 -- name    : GlobalTheory.SplitLatBasis.section_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:27.492276+00:00
 -- url     : https://prove2.me/theorems/3af1f02d-be5b-5dbe-bceb-26cccfc5c503

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_08.Thm_GlobalTheory_GLq_Label_map_fst_eq
 -- name    : GlobalTheory.GLq.Label.map_fst_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:06.512104+00:00
 -- url     : https://prove2.me/theorems/7408a0d4-f04f-5f3d-af52-f48ac2ab4dbf

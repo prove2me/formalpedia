@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b1.Thm_GlobalTheory_CompanionTheory_PresRho_LowMeet_eq_zero_of_mem
 -- name    : GlobalTheory.CompanionTheory.PresRho.LowMeet.eq_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T18:28:28.031659+00:00
 -- url     : https://prove2.me/theorems/aab18890-db1e-43d0-8f72-7d289280fb62

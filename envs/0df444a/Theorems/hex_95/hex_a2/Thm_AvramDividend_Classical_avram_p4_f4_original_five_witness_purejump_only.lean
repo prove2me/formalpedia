@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a2.Thm_AvramDividend_Classical_avram_p4_f4_original_five_witness_purejump_only
 -- name    : AvramDividend.Classical.avram_p4_f4_original_five_witness_purejump_only
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:52:32.06+00:00
 -- url     : https://prove2.me/theorems/95a24209-6b0e-476a-863f-1c163d55be5b

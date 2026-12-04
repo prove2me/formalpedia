@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_29.Thm_GlobalTheory_PeriodBalance_betaAt_balanced
 -- name    : GlobalTheory.PeriodBalance.betaAt_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:00:50.726227+00:00
 -- url     : https://prove2.me/theorems/94297052-00bb-5786-882a-d93a3ea71f51

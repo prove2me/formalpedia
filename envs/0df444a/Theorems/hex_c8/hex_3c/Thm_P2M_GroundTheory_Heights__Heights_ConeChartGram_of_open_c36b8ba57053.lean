@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_ConeChartGram_of_open_c36b8ba57053
 -- name    : P2M_GroundTheory_Heights__Heights_ConeChartGram_of_open_c36b8ba57053
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:42:06.784822+00:00
 -- url     : https://prove2.me/theorems/c83cf2bb-b65b-524b-aa89-d1f28aedb36b

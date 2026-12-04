@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5d.Thm_GlobalTheory_TateDualCoef_H0_coefRep_T2_comp_subtype_eq_bot_of_noInv
 -- name    : GlobalTheory.TateDualCoef.H0_coefRep_T2_comp_subtype_eq_bot_of_noInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T18:55:58.294124+00:00
 -- url     : https://prove2.me/theorems/055d899b-7d8a-49ba-8491-e05ca133cc18

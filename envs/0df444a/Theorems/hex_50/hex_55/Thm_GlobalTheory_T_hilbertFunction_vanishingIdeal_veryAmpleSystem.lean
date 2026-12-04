@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_55.Thm_GlobalTheory_T_hilbertFunction_vanishingIdeal_veryAmpleSystem
 -- name    : GlobalTheory.T.hilbertFunction_vanishingIdeal_veryAmpleSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:30:08.820441+00:00
 -- url     : https://prove2.me/theorems/5055ad6a-d8dd-41e2-8c09-9943e8506c5c

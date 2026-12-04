@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fb.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUL_mbeU_holds
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUL.mbeU_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:45:28.092853+00:00
 -- url     : https://prove2.me/theorems/23fb70d6-9151-5297-927f-3a189fb3a8c5

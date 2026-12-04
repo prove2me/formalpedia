@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6d.Thm_GlobalTheory_GLm_indR_diag1_eq_hc_gg
 -- name    : GlobalTheory.GLm.indR_diag1_eq_hc_gg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:26:37.432049+00:00
 -- url     : https://prove2.me/theorems/a86de19b-d5e5-52b7-a7a1-b0a699c15415

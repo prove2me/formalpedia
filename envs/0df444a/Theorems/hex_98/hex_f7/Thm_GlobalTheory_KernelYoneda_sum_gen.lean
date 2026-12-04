@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f7.Thm_GlobalTheory_KernelYoneda_sum_gen
 -- name    : GlobalTheory.KernelYoneda.sum_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:12.69716+00:00
 -- url     : https://prove2.me/theorems/98f74ce3-7230-57ce-acee-8a12222ed008

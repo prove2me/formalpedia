@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_55.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_DiscriminantCover_full_39a85010b9b1
 -- name    : P2M_GroundTheory_Heights__Heights_ComplexSets_DiscriminantCover_full_39a85010b9b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:32:57.166433+00:00
 -- url     : https://prove2.me/theorems/14551772-21cc-543a-a043-68f4518d850d

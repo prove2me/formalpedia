@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_91.Thm_Formalism_L2_Col_neighbour_of_topNeighbour_sub
 -- name    : Formalism.L2.Col.neighbour_of_topNeighbour_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:31:42.133158+00:00
 -- url     : https://prove2.me/theorems/45918a8b-00b1-530d-a36e-7633c1d93736

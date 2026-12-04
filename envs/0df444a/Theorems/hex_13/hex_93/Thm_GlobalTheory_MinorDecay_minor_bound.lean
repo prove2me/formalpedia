@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_93.Thm_GlobalTheory_MinorDecay_minor_bound
 -- name    : GlobalTheory.MinorDecay.minor_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:51:25.128744+00:00
 -- url     : https://prove2.me/theorems/139320a7-efe8-59f9-b9c9-acf2a8d92d67

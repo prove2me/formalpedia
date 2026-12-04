@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1d.Thm_GlobalTheory_T_homExtension_semiAbelian_discreteValuationRing
 -- name    : GlobalTheory.T.homExtension_semiAbelian_discreteValuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:22:58.299151+00:00
 -- url     : https://prove2.me/theorems/e91d767f-fb17-5e16-89d1-1faa933b526b

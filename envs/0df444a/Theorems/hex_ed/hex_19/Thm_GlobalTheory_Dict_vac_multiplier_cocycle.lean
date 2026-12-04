@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_19.Thm_GlobalTheory_Dict_vac_multiplier_cocycle
 -- name    : GlobalTheory.Dict.vac_multiplier_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T07:27:34.884486+00:00
 -- url     : https://prove2.me/theorems/ed19697d-19cc-54ae-9563-0dabcc69e4bb

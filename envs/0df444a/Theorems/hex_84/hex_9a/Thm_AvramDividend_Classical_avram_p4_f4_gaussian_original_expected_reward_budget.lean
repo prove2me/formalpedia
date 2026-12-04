@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9a.Thm_AvramDividend_Classical_avram_p4_f4_gaussian_original_expected_reward_budget
 -- name    : AvramDividend.Classical.avram_p4_f4_gaussian_original_expected_reward_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T07:27:51.532604+00:00
 -- url     : https://prove2.me/theorems/849a70f3-f8c8-4779-b281-2a718b643cae

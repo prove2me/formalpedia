@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_86.Thm_GlobalTheory_PsiRelationDescent_exists_normalised
 -- name    : GlobalTheory.PsiRelationDescent.exists_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:47:00.787357+00:00
 -- url     : https://prove2.me/theorems/5e867b1b-4e5b-5082-b166-d7ee6918f28a

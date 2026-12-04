@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.Mult1.S0.sIntFin
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T11:30:21.103156+00:00
+-- url     : https://prove2.me/submissions/0e6b0e48-dc4c-4a3f-b408-3e97042bafae
+
+import Definitions.hex_85.hex_47.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_OrbitIntegralAbsConvergent
+import Definitions.hex_f1.hex_84.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_UnitaryGroupStructuralFacts
+import Definitions.hex_11.hex_a7.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_SIntFinA
+import Definitions.hex_cb.hex_60.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_SharpIntegralGNOfStructuralFacts
+import Definitions.hex_b2.hex_89.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_JSIntFin
+import Theorems.hex_16.hex_f4.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_closedN_of_structural_facts
+import Theorems.hex_69.hex_97.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_closed_unitary_of_hypotheses
+import Theorems.hex_d9.hex_47.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_compact_unitary_of_hypotheses
+import Theorems.hex_5c.hex_c6.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_exists_haar_W_of_structural_facts
+import Theorems.hex_4b.hex_31.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_haar_exists_nilpotent_of_hypotheses
+import Theorems.hex_a7.hex_3c.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_haar_unique_of_hypotheses
+import Theorems.hex_cc.hex_f6.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_nIntAt_all
+import Theorems.hex_83.hex_30.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_nRecHaar_of_structural_facts
+import Theorems.hex_c8.hex_b2.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_nilpotent_basis_of_hypotheses
+import Theorems.hex_a7.hex_dc.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_norm_lower_bound_of_hypotheses
+import Theorems.hex_fd.hex_e2.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_sIntFin_of
+import Theorems.hex_cc.hex_bd.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_haarUniqueSF
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.Mult1 ReciprocityTheory.ChartRestriction.DS.Mult1.S0
+namespace ReciprocityTheory.ChartRestriction.DS.Mult1.S0
+theorem _root_.solution (h : UnitaryGroupStructuralFacts) : SIntFin :=
+  A.sIntFin_of (haarUniqueSF h) (A.closed_unitary_of_hypotheses h) (A.compact_unitary_of_hypotheses h) (A.exists_haar_W_of_structural_facts h) (A.closedN_of_structural_facts h)
+    (A.haar_exists_nilpotent_of_hypotheses h) (A.norm_lower_bound_of_hypotheses h)
+    (A.nIntAt_all (A.nilpotent_basis_of_hypotheses h) (A.nRecHaar_of_structural_facts h) (A.haar_unique_of_hypotheses h) (A.closedN_of_structural_facts h) (A.haar_exists_nilpotent_of_hypotheses h)
+      (A.norm_lower_bound_of_hypotheses h))
+end ReciprocityTheory.ChartRestriction.DS.Mult1.S0

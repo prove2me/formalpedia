@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cf.Thm_GroundTheory_LocalField_map_unitFiltrationUnits_lubinTateField_sup
 -- name    : GroundTheory.LocalField.map_unitFiltrationUnits_lubinTateField_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:17:21.748697+00:00
 -- url     : https://prove2.me/theorems/73cf190d-a5af-5743-83c2-779ec89eeac0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_11.Thm_SubspaceConv_log_bounds
 -- name    : SubspaceConv.log_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:17:05.74911+00:00
 -- url     : https://prove2.me/theorems/5611cb3e-5390-45ec-b144-3d6e2be8405c

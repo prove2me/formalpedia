@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4a.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_FSM_fundSetMeasStatement_of_isCMField
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.FSM.fundSetMeasStatement_of_isCMField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:00:21.687851+00:00
 -- url     : https://prove2.me/theorems/394a2e7f-08dc-5f2a-a278-a1130799a7be

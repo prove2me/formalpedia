@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_78.Thm_PIRLB_no_pir_comm
 -- name    : PIRLB.no_pir_comm
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:54:56.760748+00:00
 -- url     : https://prove2.me/theorems/087822f0-9e1f-5fb7-8312-c19122e5194d

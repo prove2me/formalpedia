@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_26.Thm_UpperTheory_G2_RowLab_Hyp_exists_half
 -- name    : UpperTheory.G2.RowLab.Hyp.exists_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:10:28.468856+00:00
 -- url     : https://prove2.me/theorems/a1261aca-9484-5f60-9cd6-93764d721734

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_64.Thm_Formalism_MainNotions_BridgeLemV_mass_two_le_pow
 -- name    : Formalism.MainNotions.BridgeLemV.mass_two_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:53:08.484721+00:00
 -- url     : https://prove2.me/theorems/12649a0e-3110-53f0-84c9-f43a6382e9c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_50.Thm_Formalism_L2_G_Cmp_npDesc_of_valRat
 -- name    : Formalism.L2.G.Cmp.npDesc_of_valRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:26:00.984699+00:00
 -- url     : https://prove2.me/theorems/81505709-f93c-5853-aedf-099575f1f6f0

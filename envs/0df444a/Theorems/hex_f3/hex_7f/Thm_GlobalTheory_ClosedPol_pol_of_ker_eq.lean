@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7f.Thm_GlobalTheory_ClosedPol_pol_of_ker_eq
 -- name    : GlobalTheory.ClosedPol.pol_of_ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:22.693697+00:00
 -- url     : https://prove2.me/theorems/f37fffa9-9a28-5d14-b7d9-3184da3ed310

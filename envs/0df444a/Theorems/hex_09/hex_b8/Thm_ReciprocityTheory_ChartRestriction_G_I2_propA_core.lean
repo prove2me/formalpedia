@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b8.Thm_ReciprocityTheory_ChartRestriction_G_I2_propA_core
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.propA_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:31:01.258055+00:00
 -- url     : https://prove2.me/theorems/09b8f3b6-a427-464e-8e25-59725cb43a8b

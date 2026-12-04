@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_58.Thm_Formalism_L2_SG_Pf_BBTie_bt_bc_sum
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_bc_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:31.915053+00:00
 -- url     : https://prove2.me/theorems/c95809ae-7452-5f9f-9855-b2660c54c1e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_56.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_rnd_linkAdmT_ofM
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.rnd_linkAdmT_ofM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:33.12231+00:00
 -- url     : https://prove2.me/theorems/b756e3b0-56fc-5781-a188-1fa200a6927a

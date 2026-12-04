@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1a.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_Link2_of_rest
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.Link2_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:19:55.89061+00:00
 -- url     : https://prove2.me/theorems/7f1a389e-87d2-5c9e-9b7f-ed2f92e5a2dd

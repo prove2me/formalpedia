@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_56.Thm_Formalism_IndefR_Cx_finrank_le_cpt
 -- name    : Formalism.IndefR.Cx.finrank_le_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:28.991083+00:00
 -- url     : https://prove2.me/theorems/655653a2-58a2-5f5d-abf9-16e24e54c2ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_57.Thm_PositivityTheory_MbAis_DenseCurves_main
 -- name    : PositivityTheory.MbAis.DenseCurves.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:14:39.000453+00:00
 -- url     : https://prove2.me/theorems/fa57c3df-0767-55fe-bc82-27baffac9757

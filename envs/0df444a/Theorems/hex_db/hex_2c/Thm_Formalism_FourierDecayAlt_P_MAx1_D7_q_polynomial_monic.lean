@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2c.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_q_polynomial_monic
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.q_polynomial_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:54:56.455507+00:00
 -- url     : https://prove2.me/theorems/db2c4b93-731c-58b4-9732-c2df5edf751c

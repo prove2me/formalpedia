@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c7.Thm_GlobalTheory_FamDimension_exists_basis_famSec
 -- name    : GlobalTheory.FamDimension.exists_basis_famSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:08:21.316687+00:00
 -- url     : https://prove2.me/theorems/afc7284c-53db-5c67-bd4f-94953beb2548

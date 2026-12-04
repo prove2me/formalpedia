@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_80.Thm_TBSGStrategyIteration_l1_dist_le_card_mul_modCost
 -- name    : TBSGStrategyIteration.l1_dist_le_card_mul_modCost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-02T01:31:47.623722+00:00
 -- url     : https://prove2.me/theorems/df807ebb-087b-4968-909b-646fdced92b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d1.Thm_P2M_GroundTheory_Heights__Heights_KeyFormula_residueFiniteModel_point_394d1fa01a52
 -- name    : P2M_GroundTheory_Heights__Heights_KeyFormula_residueFiniteModel_point_394d1fa01a52
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:09:09.355218+00:00
 -- url     : https://prove2.me/theorems/b6d1a5c7-0a72-5221-822b-6bb53fb4c247

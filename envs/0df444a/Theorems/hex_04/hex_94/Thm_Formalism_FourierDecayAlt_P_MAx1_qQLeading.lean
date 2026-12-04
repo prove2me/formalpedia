@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_94.Thm_Formalism_FourierDecayAlt_P_MAx1_qQLeading
 -- name    : Formalism.FourierDecayAlt.P.MAx1.qQLeading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:24.137364+00:00
 -- url     : https://prove2.me/theorems/04949138-56f5-5902-bfbf-5ec8217a8e0e

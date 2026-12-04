@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ab.Thm_Formalism_MainNotions_ColumnSystems_Pf_cth_SSt
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.cth_SSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:13:49.620813+00:00
 -- url     : https://prove2.me/theorems/80abaf6b-f8a5-4908-a5a0-f8b7ac363377

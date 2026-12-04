@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0a.Thm_GlobalTheory_GLq_Opp_tr_single
 -- name    : GlobalTheory.GLq.Opp.tr_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:23.584359+00:00
 -- url     : https://prove2.me/theorems/c90a6936-d4de-5623-bae6-8dbd04ee4ba6

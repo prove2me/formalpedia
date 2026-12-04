@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ff.Thm_Formalism_L2_DIV_BlockDat_part_top
 -- name    : Formalism.L2.DIV.BlockDat.part_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:46.277177+00:00
 -- url     : https://prove2.me/theorems/baff6e71-b2c8-5299-bef5-238d63bf429e

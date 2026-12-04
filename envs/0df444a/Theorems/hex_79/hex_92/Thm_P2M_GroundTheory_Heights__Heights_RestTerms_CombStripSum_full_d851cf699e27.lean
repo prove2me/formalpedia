@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_92.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombStripSum_full_d851cf699e27
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombStripSum_full_d851cf699e27
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:02:36.931014+00:00
 -- url     : https://prove2.me/theorems/7992e732-9ac3-501f-a431-020a1a9204ae

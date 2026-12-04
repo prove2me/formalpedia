@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ec.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_isPoly_kap
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.isPoly_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:12:06.598808+00:00
 -- url     : https://prove2.me/theorems/52eca30d-496e-5159-a8c7-286293a4ad2a

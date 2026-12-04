@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e1.Thm_GlobalTheory_CuspRep_Central_rs_finId
 -- name    : GlobalTheory.CuspRep.Central.rs_finId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:58.037235+00:00
 -- url     : https://prove2.me/theorems/2de19591-4b84-5b7b-bf97-d6396ca17cdc

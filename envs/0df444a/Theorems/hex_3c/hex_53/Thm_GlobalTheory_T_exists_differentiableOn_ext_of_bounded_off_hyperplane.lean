@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_53.Thm_GlobalTheory_T_exists_differentiableOn_ext_of_bounded_off_hyperplane
 -- name    : GlobalTheory.T.exists_differentiableOn_ext_of_bounded_off_hyperplane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T20:34:01.181421+00:00
 -- url     : https://prove2.me/theorems/3c53d3eb-5d54-4884-b84d-01299b026f8a

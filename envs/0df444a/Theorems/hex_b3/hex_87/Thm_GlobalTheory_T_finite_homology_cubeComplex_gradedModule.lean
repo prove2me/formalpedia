@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_87.Thm_GlobalTheory_T_finite_homology_cubeComplex_gradedModule
 -- name    : GlobalTheory.T.finite_homology_cubeComplex_gradedModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T00:34:40.948563+00:00
 -- url     : https://prove2.me/theorems/b3872f76-a9b8-460c-994d-3f5ab12f9dc4

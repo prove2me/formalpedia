@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_FourB_contDiffAt_flagPs_0c6d549abc53
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_contDiffAt_flagPs_0c6d549abc53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:39:56.381089+00:00
 -- url     : https://prove2.me/theorems/218d898a-3d3b-5389-a9fb-5854a1aad9b4

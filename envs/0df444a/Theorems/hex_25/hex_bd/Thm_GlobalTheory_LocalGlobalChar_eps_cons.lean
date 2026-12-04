@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bd.Thm_GlobalTheory_LocalGlobalChar_eps_cons
 -- name    : GlobalTheory.LocalGlobalChar.eps_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:12:39.305475+00:00
 -- url     : https://prove2.me/theorems/25bd92da-8643-5322-9eab-14504cece279

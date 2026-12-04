@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f0.Thm_Formalism_FourierDecayAlt_P_MAx1_WeylSymmetry_Ts_ent
 -- name    : Formalism.FourierDecayAlt.P.MAx1.WeylSymmetry.Ts_ent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:50.59901+00:00
 -- url     : https://prove2.me/theorems/6bf0acc8-391e-59f5-8a43-2504285d5d3f

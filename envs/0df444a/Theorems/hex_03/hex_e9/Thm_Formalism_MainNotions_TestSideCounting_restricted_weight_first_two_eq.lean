@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e9.Thm_Formalism_MainNotions_TestSideCounting_restricted_weight_first_two_eq
 -- name    : Formalism.MainNotions.TestSideCounting.restricted_weight_first_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:12:22.748946+00:00
 -- url     : https://prove2.me/theorems/03e99248-bdee-51ae-9de0-09ba46a5f7cb

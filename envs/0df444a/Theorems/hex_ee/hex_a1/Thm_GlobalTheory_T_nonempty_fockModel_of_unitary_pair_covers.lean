@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a1.Thm_GlobalTheory_T_nonempty_fockModel_of_unitary_pair_covers
 -- name    : GlobalTheory.T.nonempty_fockModel_of_unitary_pair_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:29:49.927741+00:00
 -- url     : https://prove2.me/theorems/eea18158-9797-5871-ba5b-f7af02f660f0

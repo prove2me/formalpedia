@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f8.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_sup_le_l2_norm_sections
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.sup_le_l2_norm_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T14:12:20.826365+00:00
 -- url     : https://prove2.me/theorems/31f82920-6182-5178-9790-d460e949178a

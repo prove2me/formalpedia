@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_cc.Thm_Formalism_L2_SG_Pf_BBTie_formP_bc
 -- name    : Formalism.L2.SG.Pf.BBTie.formP_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:24:07.177894+00:00
 -- url     : https://prove2.me/theorems/1fcc29ca-d2e3-5d87-8dc1-51ccdde412db

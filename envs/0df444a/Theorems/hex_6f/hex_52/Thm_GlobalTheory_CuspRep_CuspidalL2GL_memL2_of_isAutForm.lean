@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_52.Thm_GlobalTheory_CuspRep_CuspidalL2GL_memL2_of_isAutForm
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.memL2_of_isAutForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:11:38.968829+00:00
 -- url     : https://prove2.me/theorems/6f52a8bc-c878-5726-a899-e8613b95526b

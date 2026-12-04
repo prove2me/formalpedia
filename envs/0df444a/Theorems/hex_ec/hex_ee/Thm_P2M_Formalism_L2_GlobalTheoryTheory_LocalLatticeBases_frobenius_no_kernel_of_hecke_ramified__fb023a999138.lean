@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ee.Thm_P2M_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frobenius_no_kernel_of_hecke_ramified__fb023a999138
 -- name    : P2M_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frobenius_no_kernel_of_hecke_ramified__fb023a999138
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:58:11.084419+00:00
 -- url     : https://prove2.me/theorems/eceea1c2-ded4-5857-88dc-b60f943efad5

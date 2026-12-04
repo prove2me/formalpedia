@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6f.Thm_GlobalTheory_GLq_HCFrobWeight_exists_irr_hc_thetaInv
 -- name    : GlobalTheory.GLq.HCFrobWeight.exists_irr_hc_thetaInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:39:02.322242+00:00
 -- url     : https://prove2.me/theorems/9a6f33c5-11ec-5b2c-ae85-0bd536c79f52

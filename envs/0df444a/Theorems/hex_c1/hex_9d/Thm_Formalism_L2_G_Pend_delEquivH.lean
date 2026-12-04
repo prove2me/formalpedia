@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9d.Thm_Formalism_L2_G_Pend_delEquivH
 -- name    : Formalism.L2.G.Pend.delEquivH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:33:43.901299+00:00
 -- url     : https://prove2.me/theorems/c19d314a-40e0-51c4-9aa2-94338937476d

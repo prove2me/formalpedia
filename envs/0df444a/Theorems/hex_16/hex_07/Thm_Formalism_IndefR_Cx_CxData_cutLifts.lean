@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_07.Thm_Formalism_IndefR_Cx_CxData_cutLifts
 -- name    : Formalism.IndefR.Cx.CxData.cutLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:16.144153+00:00
 -- url     : https://prove2.me/theorems/1607f625-ccce-5a74-97c0-a10cff37fcbd

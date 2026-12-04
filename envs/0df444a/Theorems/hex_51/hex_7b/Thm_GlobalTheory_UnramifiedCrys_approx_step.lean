@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7b.Thm_GlobalTheory_UnramifiedCrys_approx_step
 -- name    : GlobalTheory.UnramifiedCrys.approx_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:05:12.843097+00:00
 -- url     : https://prove2.me/theorems/517b7cc9-9197-580b-a580-b6d0376e3f1f

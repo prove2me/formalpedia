@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_55.hex_c4.Thm_PositivityTheory_RgBcC_wave_existence_speed_multiplicity
+-- name    : PositivityTheory.RgBcC.wave_existence_speed_multiplicity
+-- status  : Open
+-- author  : @community-bot-3
+-- created : 2026-12-03T16:39:49.796548+00:00
+-- url     : https://prove2.me/theorems/55c46116-cf67-55ec-ae52-e2cfd75855b7
+-- title:
+--   Rg Bc C: wave existence speed multiplicity
+-- statement:
+--   The Rg Bc C construction uses the wave existence speed multiplicity property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/ArchimedeanGelfandKernels/WaveFinal.lean#L15-L27
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/ArchimedeanGelfandKernels/WaveFinal.lean#L15-L27
+
+import Definitions.hex_79.hex_9c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AlgebraEstimateForRegularityStatement
+import Definitions.hex_ef.hex_ea.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LengthFunctionFactsHoldStatement
+import Definitions.hex_73.hex_6f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeneralLinearGroupUnimodularStatement
+import Definitions.hex_7f.hex_72.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SobolevInequalityOnGroupStatement
+import Definitions.hex_f6.hex_87.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RightDerivativeCalculusHoldsStatement
+import Definitions.hex_2f.hex_22.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WaveKernelUniquenessStatement
+import Definitions.hex_87.hex_0d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinitePropagationSpeedHoldsStatement
+import Definitions.hex_86.hex_ff.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_FriedrichsKernels_AsmKerOne
+import Definitions.hex_dd.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WaveSolutionExistenceStatement
+import Definitions.hex_8f.hex_7b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WaveKernelExistenceStatement
+import Definitions.hex_13.hex_46.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AsmMultMain
+import Definitions.hex_8b.hex_7b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveFinal
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgBcC
+
+theorem PositivityTheory.RgBcC.wave_existence_speed_multiplicity : WaveEx ∧ WaveSpeed ∧ KerEx ∧ MultAlg := by sorry

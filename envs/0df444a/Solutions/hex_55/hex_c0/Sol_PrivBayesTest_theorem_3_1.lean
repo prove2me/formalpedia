@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PrivBayesTest.theorem_3_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-01T23:56:43.968721+00:00
 -- url     : https://prove2.me/submissions/4b0cf22c-cbd3-4fc6-ac37-d1b123322898
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c3.hex_c7.Def_PrivBayesTest_errExp

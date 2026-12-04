@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_66.Thm_GlobalTheory_AmpModel_exists_ample
 -- name    : GlobalTheory.AmpModel.exists_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:06:16.96061+00:00
 -- url     : https://prove2.me/theorems/df660ee3-98ed-5027-a705-78167eec3663

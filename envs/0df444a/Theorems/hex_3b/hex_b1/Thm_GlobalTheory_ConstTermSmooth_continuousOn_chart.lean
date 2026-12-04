@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b1.Thm_GlobalTheory_ConstTermSmooth_continuousOn_chart
 -- name    : GlobalTheory.ConstTermSmooth.continuousOn_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:02:50.053215+00:00
 -- url     : https://prove2.me/theorems/3bb160de-f880-5aa2-9eef-55794124306b

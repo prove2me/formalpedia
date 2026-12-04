@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_22.Thm_GlobalTheory_CompanionTheory_AltForm_Rep_of_cob
 -- name    : GlobalTheory.CompanionTheory.AltForm.Rep.of_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:14:57.710056+00:00
 -- url     : https://prove2.me/theorems/d822f48f-93cb-5441-83ec-d131094d67bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_dc.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restTMSize_proved
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restTMSize_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:22:18.935502+00:00
 -- url     : https://prove2.me/theorems/4edc50e0-ebe8-5d9d-b4a9-63ddfd0fe751

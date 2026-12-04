@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4f.Thm_GlobalTheory_T_term_over_frame_coordinates
 -- name    : GlobalTheory.T.term_over_frame_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:47:22.508903+00:00
 -- url     : https://prove2.me/theorems/bf4f29da-4477-4e0a-9185-66e0125b8441

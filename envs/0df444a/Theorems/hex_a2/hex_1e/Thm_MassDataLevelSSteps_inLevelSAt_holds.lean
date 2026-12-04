@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1e.Thm_MassDataLevelSSteps_inLevelSAt_holds
 -- name    : MassDataLevelSSteps.inLevelSAt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:12:43.469976+00:00
 -- url     : https://prove2.me/theorems/a21e8332-2bca-594a-a932-0a05d404d533

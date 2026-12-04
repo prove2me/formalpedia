@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a7.Thm_Formalism_MainNotions_G_first_theorem_tools_admitted
 -- name    : Formalism.MainNotions.G.first_theorem_tools_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:25:16.984381+00:00
 -- url     : https://prove2.me/theorems/24a78124-db3e-5d9f-a1a1-b9e1a3e25867

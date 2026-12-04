@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_23.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_lattice_finite
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_lattice_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:44:59.306917+00:00
 -- url     : https://prove2.me/theorems/a723b2db-da72-549e-99e8-75095bcb0376

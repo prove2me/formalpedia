@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_81.Thm_GlobalTheory_TateTopCompare_clause_iff
 -- name    : GlobalTheory.TateTopCompare.clause_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T18:52:03.207938+00:00
 -- url     : https://prove2.me/theorems/61819e97-f062-5d54-9ea5-65ebabef7ecd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3e.Thm_PositivityTheory_KReal_supp_col_neg
 -- name    : PositivityTheory.KReal.supp_col_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:42:25.146561+00:00
 -- url     : https://prove2.me/theorems/f83e3a10-deaf-4d00-be3c-029c529b5428

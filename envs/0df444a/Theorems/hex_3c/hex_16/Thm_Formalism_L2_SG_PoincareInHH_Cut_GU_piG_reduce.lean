@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_16.Thm_Formalism_L2_SG_PoincareInHH_Cut_GU_piG_reduce
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.GU.piG_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:31.890495+00:00
 -- url     : https://prove2.me/theorems/3c166c4f-77d0-5e08-9b6a-32b6abab72b6

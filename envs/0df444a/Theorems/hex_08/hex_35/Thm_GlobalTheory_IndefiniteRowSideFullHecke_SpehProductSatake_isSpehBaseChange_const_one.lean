@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_35.Thm_GlobalTheory_IndefiniteRowSideFullHecke_SpehProductSatake_isSpehBaseChange_const_one
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.SpehProductSatake.isSpehBaseChange_const_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:31:29.584851+00:00
 -- url     : https://prove2.me/theorems/0835894a-dd4d-5bb5-b934-c1963b522bf8

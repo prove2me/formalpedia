@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_28.Thm_P2M_GroundTheory_Heights__Heights_IncIdealDim_full_d425e65cb7d3
 -- name    : P2M_GroundTheory_Heights__Heights_IncIdealDim_full_d425e65cb7d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:32:48.668433+00:00
 -- url     : https://prove2.me/theorems/9128d7bc-9c38-5b71-a398-62f347c4fec6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_20.Thm_Formalism_L2_G_Model_lpAt_dom
 -- name    : Formalism.L2.G.Model.lpAt_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:43:25.084222+00:00
 -- url     : https://prove2.me/theorems/8a202232-5dc5-5a6c-953b-4471be82fbe5

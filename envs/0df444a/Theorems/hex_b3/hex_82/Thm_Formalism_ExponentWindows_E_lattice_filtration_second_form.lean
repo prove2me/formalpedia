@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_82.Thm_Formalism_ExponentWindows_E_lattice_filtration_second_form
 -- name    : Formalism.ExponentWindows.E.lattice_filtration_second_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T06:01:55.86943+00:00
 -- url     : https://prove2.me/theorems/b382a0c9-1eda-4b71-95d4-afb3a9ed7033

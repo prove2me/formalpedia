@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b8.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_open_directions
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_open_directions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:28:30.979241+00:00
 -- url     : https://prove2.me/theorems/40b85ae3-4944-5808-9517-edb68b6e50ac

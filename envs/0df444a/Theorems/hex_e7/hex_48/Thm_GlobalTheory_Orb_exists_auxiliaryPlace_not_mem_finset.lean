@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_48.Thm_GlobalTheory_Orb_exists_auxiliaryPlace_not_mem_finset
 -- name    : GlobalTheory.Orb.exists_auxiliaryPlace_not_mem_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:00:50.228156+00:00
 -- url     : https://prove2.me/theorems/e74813ff-54ff-5da5-8dfe-a1a84b0fb643

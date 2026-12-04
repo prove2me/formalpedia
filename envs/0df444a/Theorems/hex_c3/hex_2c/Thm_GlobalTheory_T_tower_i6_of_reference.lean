@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_2c.Thm_GlobalTheory_T_tower_i6_of_reference
 -- name    : GlobalTheory.T.tower_i6_of_reference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:46:31.163333+00:00
 -- url     : https://prove2.me/theorems/c32c9eb4-c65d-5be6-b0e7-d36620c8c849

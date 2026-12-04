@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.HW.pPlus
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T19:53:48.102155+00:00
+-- url     : https://prove2.me/submissions/8fe24eb0-2848-4b28-8d53-ac57e4154806
+
+import Definitions.hex_2f.hex_69.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_URepCompRed
+import Definitions.hex_40.hex_70.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_LowComp
+import Definitions.hex_ca.hex_63.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_TensHW
+import Definitions.hex_ed.hex_7a.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_InnerLowerSelf
+import Definitions.hex_ab.hex_9c.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_WeylPos
+import Definitions.hex_23.hex_79.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_WeylSum
+import Definitions.hex_a5.hex_80.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_TensRepB
+import Definitions.hex_4a.hex_04.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_CountNotTwoOfFinrankLeOne
+import Definitions.hex_08.hex_f1.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_StdExpEntryHasDerivAt
+import Definitions.hex_bd.hex_c9.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_ExpEntryHasDerivAt
+import Definitions.hex_b5.hex_5c.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_PrhoEntryHasDerivAt
+import Definitions.hex_b0.hex_00.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_PPlusPWtInjective
+import Definitions.hex_04.hex_fa.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_PieriRules_CartanKType
+import Theorems.hex_91.hex_f7.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pieriCount
+import Theorems.hex_3e.hex_bb.Thm_ReciprocityTheory_ChartRestriction_DS_HW_kTypeIntDom
+import Theorems.hex_42.hex_4d.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pAdM_kRel
+import Theorems.hex_eb.hex_66.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pDRho_single
+import Theorems.hex_02.hex_ac.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pPlus_of_parts
+import Theorems.hex_6b.hex_1c.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pRho_continuous
+import Theorems.hex_71.hex_08.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pRho_hasDerivAt
+import Theorems.hex_6f.hex_2e.Thm_ReciprocityTheory_ChartRestriction_DS_HW_tensHW
+import Theorems.hex_53.hex_d0.Thm_ReciprocityTheory_ChartRestriction_DS_HW_weylSumP
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.HW
+namespace ReciprocityTheory.ChartRestriction.DS.HW
+theorem _root_.solution : PPlusStatement :=
+  pPlus_of_parts pieriCount tensHW kTypeIntDom weylSumP
+    (fun _ ε β => ⟨pRho ε β, pDRho ε β, pRho_continuous ε β,
+      fun X hX γ hγ i j => pRho_hasDerivAt ε β X hX γ hγ i j, fun a b => pDRho_single ε β a b⟩)
+    (fun _ ε β => pAdM_kRel ε β)
+end ReciprocityTheory.ChartRestriction.DS.HW

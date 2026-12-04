@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_42.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_section_basis_local_uniform_bound
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.section_basis_local_uniform_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:18:41.95658+00:00
 -- url     : https://prove2.me/theorems/a7426385-deb6-5818-ae4b-8702ffa4262c

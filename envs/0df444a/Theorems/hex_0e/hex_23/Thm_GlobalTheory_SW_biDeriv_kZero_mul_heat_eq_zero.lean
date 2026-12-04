@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_23.Thm_GlobalTheory_SW_biDeriv_kZero_mul_heat_eq_zero
 -- name    : GlobalTheory.SW.biDeriv_kZero_mul_heat_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:46:54.592548+00:00
 -- url     : https://prove2.me/theorems/0e237d57-01b8-56cb-a725-9bede5d1f55f

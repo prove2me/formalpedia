@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_06.Thm_GlobalTheory_OrderEval_order_eval
 -- name    : GlobalTheory.OrderEval.order_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:58:08.369132+00:00
 -- url     : https://prove2.me/theorems/6206c5fb-404e-5234-a6af-e241a318bc06

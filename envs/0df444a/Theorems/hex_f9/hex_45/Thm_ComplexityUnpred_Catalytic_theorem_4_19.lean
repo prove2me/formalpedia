@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_45.Thm_ComplexityUnpred_Catalytic_theorem_4_19
 -- name    : ComplexityUnpred.Catalytic.theorem_4_19
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:05:39.065202+00:00
 -- url     : https://prove2.me/theorems/f945f6cc-d50d-42ed-abf1-262a0a835faa

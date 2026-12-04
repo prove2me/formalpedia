@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_dd.Thm_Formalism_L2_SG_Pf_BBTie_bbTie_core
 -- name    : Formalism.L2.SG.Pf.BBTie.bbTie_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:12:59.202418+00:00
 -- url     : https://prove2.me/theorems/53ddffa3-526c-5a7f-a36a-580ea9446075

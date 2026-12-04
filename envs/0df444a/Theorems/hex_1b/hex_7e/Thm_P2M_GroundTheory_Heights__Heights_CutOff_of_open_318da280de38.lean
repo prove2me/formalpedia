@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7e.Thm_P2M_GroundTheory_Heights__Heights_CutOff_of_open_318da280de38
 -- name    : P2M_GroundTheory_Heights__Heights_CutOff_of_open_318da280de38
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:42:05.472158+00:00
 -- url     : https://prove2.me/theorems/1b7e44c7-f254-59e6-96a9-5d9646d2959c

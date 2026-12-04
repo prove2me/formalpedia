@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_65.Thm_GlobalTheory_HatNF_MShapeNF_mshape
 -- name    : GlobalTheory.HatNF.MShapeNF.mshape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:57:48.147344+00:00
 -- url     : https://prove2.me/theorems/3e654451-cc7b-57d6-b29a-b6ef3f3ab33a

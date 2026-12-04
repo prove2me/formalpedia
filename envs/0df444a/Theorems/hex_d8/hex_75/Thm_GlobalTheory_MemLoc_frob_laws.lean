@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_75.Thm_GlobalTheory_MemLoc_frob_laws
 -- name    : GlobalTheory.MemLoc.frob_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:11:26.831145+00:00
 -- url     : https://prove2.me/theorems/d875a9a5-f3a2-542d-99b6-5cd5f23d7918

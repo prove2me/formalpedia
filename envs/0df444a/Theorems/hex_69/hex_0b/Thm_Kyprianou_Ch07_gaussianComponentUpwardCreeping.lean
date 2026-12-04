@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0b.Thm_Kyprianou_Ch07_gaussianComponentUpwardCreeping
 -- name    : Kyprianou.Ch07.gaussianComponentUpwardCreeping
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:33:03.106047+00:00
 -- url     : https://prove2.me/theorems/690b283d-89b0-46df-9fbd-ae91a3887e75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b0.Thm_GlobalTheory_FourthRootStd_stdOK_of_crv
 -- name    : GlobalTheory.FourthRootStd.stdOK_of_crv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:07:06.773674+00:00
 -- url     : https://prove2.me/theorems/aeb02fee-5960-5a85-ad59-d51d3c8c8cf3

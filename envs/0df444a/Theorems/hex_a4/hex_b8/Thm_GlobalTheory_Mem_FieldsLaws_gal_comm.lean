@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b8.Thm_GlobalTheory_Mem_FieldsLaws_gal_comm
 -- name    : GlobalTheory.Mem.FieldsLaws.gal_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:39.867563+00:00
 -- url     : https://prove2.me/theorems/a4b8d9c3-adbc-55bb-b12c-c5afaa4242d4

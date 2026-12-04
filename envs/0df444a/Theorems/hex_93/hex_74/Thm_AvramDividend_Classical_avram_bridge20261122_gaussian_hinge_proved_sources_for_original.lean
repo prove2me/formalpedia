@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_74.Thm_AvramDividend_Classical_avram_bridge20261122_gaussian_hinge_proved_sources_for_original
 -- name    : AvramDividend.Classical.avram_bridge20261122_gaussian_hinge_proved_sources_for_original
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:48:45.228036+00:00
 -- url     : https://prove2.me/theorems/93744294-f8f9-4e7f-8173-ca9d4d4897d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FC_exists_flags_of_point
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FC.exists_flags_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:55:51.106677+00:00
 -- url     : https://prove2.me/theorems/c894c218-f095-5734-8274-9f40c8b3ba5a

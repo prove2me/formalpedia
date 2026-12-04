@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ef.Thm_ReciprocityTheory_ChartRestriction_G_H1_cmLiftCondition_of_dimSplit
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.cmLiftCondition_of_dimSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T07:58:54.768435+00:00
 -- url     : https://prove2.me/theorems/03ef542e-2aca-4505-8e10-0e4228bebe4d

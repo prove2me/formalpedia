@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b2.Thm_QPSpinProfile_theorem_1_2
 -- name    : QPSpinProfile.theorem_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T03:28:09.991919+00:00
 -- url     : https://prove2.me/theorems/b8b23edc-a093-4d82-a12b-9c0d323f26ba

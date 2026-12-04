@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1c.Thm_CompanionTheory_Zuck_cMT_hom
 -- name    : CompanionTheory.Zuck.cMT_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:15:39.752225+00:00
 -- url     : https://prove2.me/theorems/771cc5b7-979d-5e88-b382-46d063bd9935

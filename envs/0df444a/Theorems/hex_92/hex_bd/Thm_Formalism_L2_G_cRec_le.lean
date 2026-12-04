@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bd.Thm_Formalism_L2_G_cRec_le
 -- name    : Formalism.L2.G.cRec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:26.891157+00:00
 -- url     : https://prove2.me/theorems/92bd093a-9261-5fbb-9939-c45e85695387

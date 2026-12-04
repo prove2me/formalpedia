@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f9.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_SncRes_isEmbedded_of_isSncModel
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.isEmbedded_of_isSncModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T16:08:13.664806+00:00
 -- url     : https://prove2.me/theorems/90f90e0d-a922-5268-995d-312c534795a3

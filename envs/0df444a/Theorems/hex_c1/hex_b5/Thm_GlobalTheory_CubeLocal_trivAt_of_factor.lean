@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b5.Thm_GlobalTheory_CubeLocal_trivAt_of_factor
 -- name    : GlobalTheory.CubeLocal.trivAt_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:22.734868+00:00
 -- url     : https://prove2.me/theorems/c1b5e64d-907e-50ed-8272-4fe65b9dfd85

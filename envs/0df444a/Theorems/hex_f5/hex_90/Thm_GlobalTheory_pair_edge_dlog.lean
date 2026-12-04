@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_90.Thm_GlobalTheory_pair_edge_dlog
 -- name    : GlobalTheory.pair_edge_dlog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:54:57.218183+00:00
 -- url     : https://prove2.me/theorems/f5908500-0525-5e53-9074-42a462dfb11f

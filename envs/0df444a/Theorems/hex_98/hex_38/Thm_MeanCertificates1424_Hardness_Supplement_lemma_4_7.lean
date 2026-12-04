@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_38.Thm_MeanCertificates1424_Hardness_Supplement_lemma_4_7
 -- name    : MeanCertificates1424.Hardness.Supplement.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:04:09.992889+00:00
 -- url     : https://prove2.me/theorems/9838bd95-ec84-4561-896f-48dabb7f5511

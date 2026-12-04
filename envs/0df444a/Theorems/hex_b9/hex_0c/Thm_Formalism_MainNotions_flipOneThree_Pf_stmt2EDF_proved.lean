@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0c.Thm_Formalism_MainNotions_flipOneThree_Pf_stmt2EDF_proved
 -- name    : Formalism.MainNotions.flipOneThree.Pf.stmt2EDF_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:11:51.155419+00:00
 -- url     : https://prove2.me/theorems/b90c5bd0-508c-5499-98ce-6b491948179d

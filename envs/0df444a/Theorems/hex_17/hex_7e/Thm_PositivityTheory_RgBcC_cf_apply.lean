@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7e.Thm_PositivityTheory_RgBcC_cf_apply
 -- name    : PositivityTheory.RgBcC.cf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:08:23.669193+00:00
 -- url     : https://prove2.me/theorems/177e4413-9a9f-5220-bd07-a1c9d5b223b0

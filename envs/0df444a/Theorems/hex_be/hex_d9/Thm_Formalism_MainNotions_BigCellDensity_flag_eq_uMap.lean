@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d9.Thm_Formalism_MainNotions_BigCellDensity_flag_eq_uMap
 -- name    : Formalism.MainNotions.BigCellDensity.flag_eq_uMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:24:38.756435+00:00
 -- url     : https://prove2.me/theorems/bed94b3b-1e72-58e8-89cf-940507c6f280

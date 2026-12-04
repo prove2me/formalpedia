@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5c.Thm_GlobalTheory_MatChain_dpoly_mul_X
 -- name    : GlobalTheory.MatChain.dpoly_mul_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:09:40.907136+00:00
 -- url     : https://prove2.me/theorems/6a5ca5f6-35d6-5b76-b680-ed2ef8f3fb40

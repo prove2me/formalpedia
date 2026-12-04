@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_7a.Thm_Formalism_FourierDecayAlt_P_capelli_vector_equivariance
 -- name    : Formalism.FourierDecayAlt.P.capelli_vector_equivariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T09:43:02.93409+00:00
 -- url     : https://prove2.me/theorems/7b7a55c2-0059-59dd-8e1f-5d6344ba4ed3

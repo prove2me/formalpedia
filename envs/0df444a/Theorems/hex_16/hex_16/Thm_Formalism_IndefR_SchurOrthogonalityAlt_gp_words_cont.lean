@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_16.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_words_cont
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_words_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:17.994209+00:00
 -- url     : https://prove2.me/theorems/161602f6-2c38-5f00-8265-a80f1bebc34f

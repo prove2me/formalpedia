@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6c.Thm_Kyprianou_Ch07_ruinIntegratedTailAsymptotic
 -- name    : Kyprianou.Ch07.ruinIntegratedTailAsymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:23:07.968553+00:00
 -- url     : https://prove2.me/theorems/446c4b68-86bb-4777-9fce-cee69dcb7158

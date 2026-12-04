@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_KeyFormula_pointChartModel_nontrivial_e68bc9894c5a
 -- name    : P2M_GroundTheory_Heights__Heights_KeyFormula_pointChartModel_nontrivial_e68bc9894c5a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:09:07.34127+00:00
 -- url     : https://prove2.me/theorems/6c8ddfe4-d55d-59d0-838a-bc63312da85d

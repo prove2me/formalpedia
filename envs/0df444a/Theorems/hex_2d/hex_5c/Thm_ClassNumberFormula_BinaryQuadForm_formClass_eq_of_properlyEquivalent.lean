@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5c.Thm_ClassNumberFormula_BinaryQuadForm_formClass_eq_of_properlyEquivalent
 -- name    : ClassNumberFormula.BinaryQuadForm.formClass_eq_of_properlyEquivalent
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:53:34.50806+00:00
 -- url     : https://prove2.me/theorems/2d5c8935-b6b5-5564-bdad-5f78ebd59724

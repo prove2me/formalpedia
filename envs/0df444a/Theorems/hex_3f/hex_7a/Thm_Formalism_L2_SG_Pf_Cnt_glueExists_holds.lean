@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7a.Thm_Formalism_L2_SG_Pf_Cnt_glueExists_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.glueExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:25:02.241802+00:00
 -- url     : https://prove2.me/theorems/3f7ae2a8-1d6d-4b3c-b18e-0899cc2011ba

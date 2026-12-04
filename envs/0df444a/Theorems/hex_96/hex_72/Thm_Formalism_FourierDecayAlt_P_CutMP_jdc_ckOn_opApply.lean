@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_72.Thm_Formalism_FourierDecayAlt_P_CutMP_jdc_ckOn_opApply
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jdc_ckOn_opApply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:47:10.565254+00:00
 -- url     : https://prove2.me/theorems/96722483-1d79-4900-9303-49771765a6f3

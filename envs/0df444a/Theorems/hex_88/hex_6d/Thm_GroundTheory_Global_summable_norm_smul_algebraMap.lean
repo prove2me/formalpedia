@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6d.Thm_GroundTheory_Global_summable_norm_smul_algebraMap
 -- name    : GroundTheory.Global.summable_norm_smul_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:17:22.87318+00:00
 -- url     : https://prove2.me/theorems/886d8e06-fd10-5637-a7f3-d665d2d9f46b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e0.Thm_Formalism_L2_DIV_BlockDat_lf_delZ_isLattice
 -- name    : Formalism.L2.DIV.BlockDat.lf_delZ_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:41.725436+00:00
 -- url     : https://prove2.me/theorems/39e0a696-2f50-58ec-bb7b-600afc2e5365

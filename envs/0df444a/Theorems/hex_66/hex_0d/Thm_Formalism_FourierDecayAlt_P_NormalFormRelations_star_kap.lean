@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0d.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_star_kap
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.star_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:02:24.418609+00:00
 -- url     : https://prove2.me/theorems/660d0982-facc-5633-b391-4b5a174e1d7d

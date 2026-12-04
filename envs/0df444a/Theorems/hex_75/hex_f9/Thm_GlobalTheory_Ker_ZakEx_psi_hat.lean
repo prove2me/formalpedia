@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f9.Thm_GlobalTheory_Ker_ZakEx_psi_hat
 -- name    : GlobalTheory.Ker.ZakEx.psi_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T11:59:45.348872+00:00
 -- url     : https://prove2.me/theorems/75f9c80e-06d7-59fb-a771-f57da89de7db

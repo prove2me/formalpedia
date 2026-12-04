@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2a.Thm_Formalism_L2_SG_Pf_flag_form_zero
 -- name    : Formalism.L2.SG.Pf.flag_form_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:50.597173+00:00
 -- url     : https://prove2.me/theorems/692ad77b-312c-5ecd-ba6d-0115932c9e61

@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for GlobalTheory.FiniteHeight.id_pow_left_proj
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-03T12:54:47.988934+00:00
+-- url     : https://prove2.me/submissions/24822e1e-89e9-4cd4-8815-3179d20519dc
+
+import Mathlib
+import Definitions.hex_ef.hex_e3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH
+import Definitions.hex_c5.hex_86.Def_Development_AbelianVarietyTheory_Definitions_TwoChartAtlas_TwoChartSt
+import Definitions.hex_4a.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_LocallyOfFiniteTypePullbackUnit
+import Definitions.hex_7d.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_PowSpanXLeAndFiniteQuotientOfLeSupPowSucc
+import Definitions.hex_a4.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FiniteTorsionSpecialFibreOfUnif
+import Definitions.hex_6e.hex_63.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_GermEvalOneStandardPointSelf
+import Definitions.hex_c1.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsToJetEq
+import Definitions.hex_c9.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_IsNilpotentOfMemKerJetTruncR
+import Definitions.hex_75.hex_af.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_IsUniversalChartOfFormalGroupChartStatement
+import Definitions.hex_77.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_IsFormalGroupLawOfChartOfJetChartStatement
+import Definitions.hex_28.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_IsSeriesOfMorphismInChartsPowMulFormalGroupLawStatement
+import Definitions.hex_74.hex_57.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FormalGroupLawChartFiniteHeightSpecialFibre
+import Theorems.hex_ae.hex_7b.Thm_GlobalTheory_ObjPull_pushEquiv_left
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+import Theorems.hex_8b.hex_1d.Thm_P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068
+import Theorems.hex_46.hex_eb.Thm_P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry IsLocalRing TensorProduct
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ ReciprocityTheory.ChartRestriction.G.Pdiv.ChartF
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.FiniteHeight
+namespace GlobalTheory.FiniteHeight
+theorem _root_.solution {S S' : Scheme.{0}} {f : S' ⟶ S} {G : Over S} {G' : Over S'} [GrpObj G] [GrpObj G']
+    {φ : G'.left ⟶ G.left} (h : IsGrpPullback G' G f φ) (N : ℕ) :
+    (𝟙 G' ^ N).left ≫ φ = φ ≫ (𝟙 G ^ N).left := by
+  have h1 : (ObjPull.pushEquiv h G' (𝟙 G')).left = φ := Category.id_comp _
+  have h2 : ObjPull.pushEquiv h G' (𝟙 G' ^ N) = ObjPull.pushEquiv h G' (𝟙 G') ≫ 𝟙 G ^ N := by
+    rw [map_pow, MonObj.comp_pow, Category.comp_id]
+  rw [← ObjPull.pushEquiv_left h, h2, Over.comp_left, h1]
+end GlobalTheory.FiniteHeight

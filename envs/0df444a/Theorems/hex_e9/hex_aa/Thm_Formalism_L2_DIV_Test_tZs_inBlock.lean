@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_aa.Thm_Formalism_L2_DIV_Test_tZs_inBlock
 -- name    : Formalism.L2.DIV.Test.tZs_inBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:20.392758+00:00
 -- url     : https://prove2.me/theorems/e9aafb4e-e86d-53ed-9003-01055393f4b7

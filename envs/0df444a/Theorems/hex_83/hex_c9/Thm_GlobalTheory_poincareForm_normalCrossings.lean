@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c9.Thm_GlobalTheory_poincareForm_normalCrossings
 -- name    : GlobalTheory.poincareForm_normalCrossings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T20:05:26.391166+00:00
 -- url     : https://prove2.me/theorems/83c90cae-84cd-5372-bcae-d24a57a70d57

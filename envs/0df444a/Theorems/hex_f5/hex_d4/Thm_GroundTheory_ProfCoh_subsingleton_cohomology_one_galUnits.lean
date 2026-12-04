@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d4.Thm_GroundTheory_ProfCoh_subsingleton_cohomology_one_galUnits
 -- name    : GroundTheory.ProfCoh.subsingleton_cohomology_one_galUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:46:41.184163+00:00
 -- url     : https://prove2.me/theorems/f5d47a35-3731-596a-9ed0-4332b27a26e1

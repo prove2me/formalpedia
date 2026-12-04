@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d7.Thm_Formalism_MainNotions_BigCellDensity_hsNormSq_eq_sum
 -- name    : Formalism.MainNotions.BigCellDensity.hsNormSq_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:06.061179+00:00
 -- url     : https://prove2.me/theorems/0bd73d3f-36f0-52d4-8857-382cd12295f8

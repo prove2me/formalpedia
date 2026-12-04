@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c3.Thm_LowRankMisspec_RankOne_proposition_A_9
 -- name    : LowRankMisspec.RankOne.proposition_A_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:18:04.916745+00:00
 -- url     : https://prove2.me/theorems/e8c3da31-ca03-4efa-a8cc-9093664df587

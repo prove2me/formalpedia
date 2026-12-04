@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a0.Thm_GlobalTheory_FormalGeneric_exists_isRatio
 -- name    : GlobalTheory.FormalGeneric.exists_isRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:15:02.092412+00:00
 -- url     : https://prove2.me/theorems/07a0f488-4dc6-523d-928d-0cbb9fc35e55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fe.Thm_GlobalTheory_WeightDvd_dvd_on_group
 -- name    : GlobalTheory.WeightDvd.dvd_on_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:49.931892+00:00
 -- url     : https://prove2.me/theorems/d8fee759-75cd-5678-a220-be10b2892d1a

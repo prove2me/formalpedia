@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ff.Thm_GlobalTheory_FieldTriv_exists_gen_of_isPullback
 -- name    : GlobalTheory.FieldTriv.exists_gen_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:59:44.179822+00:00
 -- url     : https://prove2.me/theorems/53ff92c4-409f-5637-b2d9-515d86123fbe

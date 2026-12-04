@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_27.Thm_PositivityTheory_Xgn_A_s_joinright_fibreVarieties
 -- name    : PositivityTheory.Xgn.A_s_joinright.fibreVarieties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T03:48:39.346154+00:00
 -- url     : https://prove2.me/theorems/4927d12f-8e80-5c18-b110-19b9295a4f13

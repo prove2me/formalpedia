@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_98.Thm_PositivityTheory_Xgp_c_unif_period_chart
 -- name    : PositivityTheory.Xgp.c_unif.period_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T04:04:12.381392+00:00
 -- url     : https://prove2.me/theorems/1d988bfe-83dd-5c7c-9721-420bdc54f7cf

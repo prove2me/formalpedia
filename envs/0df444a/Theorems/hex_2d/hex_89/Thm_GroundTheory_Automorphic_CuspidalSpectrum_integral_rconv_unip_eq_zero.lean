@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_89.Thm_GroundTheory_Automorphic_CuspidalSpectrum_integral_rconv_unip_eq_zero
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.integral_rconv_unip_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:40.036423+00:00
 -- url     : https://prove2.me/theorems/2d89459f-fd97-530a-8a11-95e40d429e38

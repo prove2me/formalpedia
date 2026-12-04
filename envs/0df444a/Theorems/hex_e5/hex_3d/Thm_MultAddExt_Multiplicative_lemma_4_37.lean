@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3d.Thm_MultAddExt_Multiplicative_lemma_4_37
 -- name    : MultAddExt.Multiplicative.lemma_4_37
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T01:48:57.790628+00:00
 -- url     : https://prove2.me/theorems/e53d6e70-2b63-487f-bb80-75cf5cda577b

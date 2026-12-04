@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_85.Thm_almost_nav_lemma2_greedy_failure
 -- name    : almost_nav_lemma2_greedy_failure
--- status  : Open
+-- status  : Proved
 -- author  : @avi
 -- created : 2026-12-02T19:30:33.712936+00:00
 -- url     : https://prove2.me/theorems/9a85d6d2-bc8b-5124-a872-e5d99d17bfe6

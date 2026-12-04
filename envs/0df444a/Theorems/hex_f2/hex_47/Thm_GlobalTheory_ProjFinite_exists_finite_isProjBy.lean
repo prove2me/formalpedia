@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_47.Thm_GlobalTheory_ProjFinite_exists_finite_isProjBy
 -- name    : GlobalTheory.ProjFinite.exists_finite_isProjBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:48.76479+00:00
 -- url     : https://prove2.me/theorems/f247674c-2127-50e1-8c55-56a10fd755a9

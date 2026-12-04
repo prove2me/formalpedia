@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_94.Thm_GlobalTheory_NormalisedTranslate_algEntire_translate
 -- name    : GlobalTheory.NormalisedTranslate.algEntire_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:56:25.259167+00:00
 -- url     : https://prove2.me/theorems/9094662a-06c4-5906-b92c-ca127fa9ecc0

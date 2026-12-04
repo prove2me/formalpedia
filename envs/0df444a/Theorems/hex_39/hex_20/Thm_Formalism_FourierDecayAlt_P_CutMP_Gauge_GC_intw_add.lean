@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_20.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_intw_add
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.intw_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T07:53:24.357353+00:00
 -- url     : https://prove2.me/theorems/392066bc-766d-4e14-b00a-4f2aef288d40

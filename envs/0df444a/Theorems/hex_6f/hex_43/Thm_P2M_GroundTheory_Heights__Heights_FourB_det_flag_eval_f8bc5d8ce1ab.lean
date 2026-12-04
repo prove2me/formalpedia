@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_43.Thm_P2M_GroundTheory_Heights__Heights_FourB_det_flag_eval_f8bc5d8ce1ab
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_det_flag_eval_f8bc5d8ce1ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:41:19.670398+00:00
 -- url     : https://prove2.me/theorems/6f43fa9f-3212-4534-9a5e-2c86269ec8be

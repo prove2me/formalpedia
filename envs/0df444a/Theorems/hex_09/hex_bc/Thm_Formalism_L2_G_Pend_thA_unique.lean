@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_bc.Thm_Formalism_L2_G_Pend_thA_unique
 -- name    : Formalism.L2.G.Pend.thA_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:33:34.306134+00:00
 -- url     : https://prove2.me/theorems/09bc7dcd-fa37-5aa6-a209-e2cc87072e06

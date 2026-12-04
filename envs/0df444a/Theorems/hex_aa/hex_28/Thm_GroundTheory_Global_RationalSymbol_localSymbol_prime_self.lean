@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_28.Thm_GroundTheory_Global_RationalSymbol_localSymbol_prime_self
 -- name    : GroundTheory.Global.RationalSymbol.localSymbol_prime_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:38:47.846048+00:00
 -- url     : https://prove2.me/theorems/aa28bfe5-cea6-5208-9404-684298df3b62

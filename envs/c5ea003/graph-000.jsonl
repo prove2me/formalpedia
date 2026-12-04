@@ -93378,3 +93378,7 @@
 {"parent": "MeasureTheory.eLpNorm_lt_of_integral_sq_lt", "child": "MeasureTheory.eLpNorm_two_sq_eq_integral_sq", "via": ["solution"]}
 {"parent": "Catalog.Geometry.ShallowProductCoin.productCoin_depth_amplitude_sq_le_of_not_box", "child": "Catalog.Geometry.ShallowProductCoin.productCoin_amplitude_sq_le_of_not_box", "via": ["solution"]}
 {"parent": "Talagrand.mass_mul_mass_le_exp", "child": "Talagrand.Eexp_mul_mass_le_one", "via": ["solution"]}
+{"parent": "CapacityGap_RegularizedClassicalCapacity", "child": "Nonadditivity_RegularizedHolevo", "via": ["statement"]}
+{"parent": "Nonadditivity.smRowAdmissibleSeparation_bits", "child": "CapacityGap_FrozenAdmissibilityModel", "via": ["statement"]}
+{"parent": "CapacityGap_FrozenAdmissibilityModel", "child": "CapacityGap_RegularizedClassicalCapacity", "via": ["statement"]}
+{"parent": "Nonadditivity.unassistedClassicalCapacitySeparation", "child": "CapacityGap_RegularizedClassicalCapacity", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_10.Thm_GlobalTheory_T_bcris_eq_acris_localization_periodT
 -- name    : GlobalTheory.T.bcris_eq_acris_localization_periodT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:02:22.547804+00:00
 -- url     : https://prove2.me/theorems/b1104e49-353d-55b6-9594-09c866e341c9

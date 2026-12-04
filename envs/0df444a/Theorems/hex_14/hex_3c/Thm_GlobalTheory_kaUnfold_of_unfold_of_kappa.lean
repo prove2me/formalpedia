@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3c.Thm_GlobalTheory_kaUnfold_of_unfold_of_kappa
 -- name    : GlobalTheory.kaUnfold_of_unfold_of_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:38:24.25239+00:00
 -- url     : https://prove2.me/theorems/143c8b11-1de4-46c9-ae30-0478859c4c68

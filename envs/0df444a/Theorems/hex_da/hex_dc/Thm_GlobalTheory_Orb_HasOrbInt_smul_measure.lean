@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_dc.Thm_GlobalTheory_Orb_HasOrbInt_smul_measure
 -- name    : GlobalTheory.Orb.HasOrbInt.smul_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:09:53.167028+00:00
 -- url     : https://prove2.me/theorems/dadc3d2f-3918-5747-a55a-bf2e335c01b0

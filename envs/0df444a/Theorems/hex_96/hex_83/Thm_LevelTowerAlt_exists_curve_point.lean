@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_83.Thm_LevelTowerAlt_exists_curve_point
 -- name    : LevelTowerAlt.exists_curve_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:19:05.899201+00:00
 -- url     : https://prove2.me/theorems/9683baee-792f-5f7d-b7c8-8c8b71e0d8b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_15.Thm_CrystallineSemistableComparison_E_Main_liftEx
 -- name    : CrystallineSemistableComparison.E.Main.liftEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:16.530346+00:00
 -- url     : https://prove2.me/theorems/c715729b-719e-5c94-acf6-c228b18b3364

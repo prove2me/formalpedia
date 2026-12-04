@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6c.Thm_GlobalTheory_T_thetaFunction_space_heisenberg_laws
 -- name    : GlobalTheory.T.thetaFunction_space_heisenberg_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:46:58.134146+00:00
 -- url     : https://prove2.me/theorems/8b6c5583-98b2-5481-9045-b9d35af02afe

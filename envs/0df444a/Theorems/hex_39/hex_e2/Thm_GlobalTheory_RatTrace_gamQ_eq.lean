@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e2.Thm_GlobalTheory_RatTrace_gamQ_eq
 -- name    : GlobalTheory.RatTrace.gamQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:48.029706+00:00
 -- url     : https://prove2.me/theorems/39e24f29-0eb9-531d-8807-036c811ebcc7

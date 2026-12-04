@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d0.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_uniq_alt_alt
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.uniq_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:46:03.477247+00:00
 -- url     : https://prove2.me/theorems/49d01a97-6f59-52a0-9952-8184c8604873

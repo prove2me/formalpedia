@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_47.Thm_GlobalTheory_TensIsoExt_tensIso_of_exact
 -- name    : GlobalTheory.TensIsoExt.tensIso_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T11:33:33.94803+00:00
 -- url     : https://prove2.me/theorems/6d47c08c-d209-5c3c-af6e-0723b31ae7d8

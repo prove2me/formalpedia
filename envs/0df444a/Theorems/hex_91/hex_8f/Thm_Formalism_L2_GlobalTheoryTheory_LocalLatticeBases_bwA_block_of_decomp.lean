@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8f.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_block_of_decomp
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_block_of_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:09:54.384258+00:00
 -- url     : https://prove2.me/theorems/918f7308-7211-5e8c-ba47-ebb1ad38692d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_29.Thm_GlobalTheory_BasicOpenLocalExtension_exists_projective_cover
 -- name    : GlobalTheory.BasicOpenLocalExtension.exists_projective_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:04.871846+00:00
 -- url     : https://prove2.me/theorems/c02950a0-b4bc-5c0f-b135-44ec0e7d2fc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5f.Thm_GlobalTheory_CompanionTheory_NlZar_zariski_descent
 -- name    : GlobalTheory.CompanionTheory.NlZar.zariski_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:00:54.710176+00:00
 -- url     : https://prove2.me/theorems/8b5f876a-2c8b-5faf-bc32-477fc5f44cfa

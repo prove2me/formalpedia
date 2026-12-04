@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_54.Thm_Formalism_L2_S_S7_ZsCovR_covolR_le
 -- name    : Formalism.L2.S.S7.ZsCovR.covolR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:48:43.835307+00:00
 -- url     : https://prove2.me/theorems/1f54a321-777a-4d66-9c87-8ede6b5ca249

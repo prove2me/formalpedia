@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.L2.Col.topNeighbour_conj_involutive
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T09:53:51.752318+00:00
+-- url     : https://prove2.me/submissions/79e4d8d8-bb04-42e8-8f85-73854ce4cd1f
+
+import Definitions.hex_52.hex_a7.Def_Formalism_LocalToGlobal_Columns_CardFilterNeighboursEqPaths
+import Definitions.hex_fe.hex_91.Def_Formalism_LocalToGlobal_Columns_NeighbourConjOfTopNeighbour
+import Theorems.hex_0e.hex_ed.Thm_Formalism_L2_Col_mem_heckeSet_iff_symm
+import Theorems.hex_df.hex_3e.Thm_Formalism_L2_Col_topNeighbour_mem
+import Theorems.hex_d3.hex_b8.Thm_Formalism_L2_Col_topNeighbour_unique
+import Theorems.hex_89.hex_dd.Thm_Formalism_L2_Col_conj_split_hypotheses
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open NumberField IsDedekindDomain Formalism.HermitianLatticesTheory Module
+variable {E : Type} [Field E] [NumberField E] [StarRing E] {n : ℕ} {ST SG : Finset (HeightOneSpectrum (𝓞 E))}
+variable (P : HeightOneSpectrum (𝓞 E)) (hne : conjPrime₂ P ≠ P) (hST : ∀ R : ST, R.1 ≠ P ∧ R.1 ≠ conjPrime₂ P)
+  (hSG : ∀ w : SG, w.1 ≠ P ∧ w.1 ≠ conjPrime₂ P)
+include hne hST hSG
+namespace Formalism.L2.Col
+theorem _root_.solution (g : DecoSet E n ST SG) : decoratedNeighbourAtPrime (conjPrime₂ P) (decoratedNeighbourAtPrime P g) = g := by
+  obtain ⟨h1, h2, h3⟩ := conj_split_hypotheses P hne hST hSG
+  have hz := topNeighbour_mem P hne hST hSG g
+  have hg := (mem_heckeSet_iff_symm P g (decoratedNeighbourAtPrime P g)).mp hz
+  exact (topNeighbour_unique (conjPrime₂ P) h1 h2 h3 hg).symm
+end Formalism.L2.Col

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2d.Thm_Formalism_IndefR_Tow_OrbStPf_sum_isLittleO
 -- name    : Formalism.IndefR.Tow.OrbStPf.sum_isLittleO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:02:00.571153+00:00
 -- url     : https://prove2.me/theorems/fc2de34d-e0cd-5300-a7fa-3e612de3f8fd

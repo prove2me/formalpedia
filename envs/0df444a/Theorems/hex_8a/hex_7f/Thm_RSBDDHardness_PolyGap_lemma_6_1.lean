@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7f.Thm_RSBDDHardness_PolyGap_lemma_6_1
 -- name    : RSBDDHardness.PolyGap.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:27:08.330591+00:00
 -- url     : https://prove2.me/theorems/8a7fa89c-cf66-45c7-ade3-8144f654732b

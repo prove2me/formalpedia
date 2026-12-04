@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_94.Thm_GroundTheory_Automorphic_Parabolic_exists_coeffSum_eq_smul_ne_zero
 -- name    : GroundTheory.Automorphic.Parabolic.exists_coeffSum_eq_smul_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T13:25:56.576261+00:00
 -- url     : https://prove2.me/theorems/f894c910-0313-54b8-a789-867f3347ceac

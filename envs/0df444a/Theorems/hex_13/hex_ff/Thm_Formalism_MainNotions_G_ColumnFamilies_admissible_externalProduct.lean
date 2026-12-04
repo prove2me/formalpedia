@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ff.Thm_Formalism_MainNotions_G_ColumnFamilies_admissible_externalProduct
 -- name    : Formalism.MainNotions.G.ColumnFamilies.admissible_externalProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:30:12.136202+00:00
 -- url     : https://prove2.me/theorems/13ff41a9-f082-5f38-b103-be72b902f25a

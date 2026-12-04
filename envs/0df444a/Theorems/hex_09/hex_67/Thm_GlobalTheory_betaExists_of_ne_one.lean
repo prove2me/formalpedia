@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_67.Thm_GlobalTheory_betaExists_of_ne_one
 -- name    : GlobalTheory.betaExists_of_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:02:14.378041+00:00
 -- url     : https://prove2.me/theorems/0967ba6e-8077-5626-b487-8f3a113e4d50

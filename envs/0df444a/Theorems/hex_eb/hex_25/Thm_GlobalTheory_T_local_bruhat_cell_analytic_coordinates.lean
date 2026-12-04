@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_25.Thm_GlobalTheory_T_local_bruhat_cell_analytic_coordinates
 -- name    : GlobalTheory.T.local_bruhat_cell_analytic_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:29:12.436518+00:00
 -- url     : https://prove2.me/theorems/eb25af2f-5d70-5d34-a360-d8511c325944

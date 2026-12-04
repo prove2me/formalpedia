@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_03.Thm_GlobalTheory_WachRankOne_dvd_of_comm
 -- name    : GlobalTheory.WachRankOne.dvd_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:10:52.809602+00:00
 -- url     : https://prove2.me/theorems/6f0381e3-f9d0-40ab-be9b-50e065fb3307

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_82.Thm_LooseHamHitting_Main_fact_3_2
 -- name    : LooseHamHitting.Main.fact_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T03:17:52.667136+00:00
 -- url     : https://prove2.me/theorems/5b82b48b-4257-4d41-92a8-2af036676f99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_99.Thm_Formalism_FourierDecayAlt_P5_thmPActualOfHerC
 -- name    : Formalism.FourierDecayAlt.P5.thmPActualOfHerC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:36:05.482371+00:00
 -- url     : https://prove2.me/theorems/6b996156-f40e-447f-aa9a-b5613e6fd5a7

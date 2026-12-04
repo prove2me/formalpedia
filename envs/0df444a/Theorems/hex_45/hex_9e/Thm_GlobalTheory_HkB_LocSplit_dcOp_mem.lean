@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9e.Thm_GlobalTheory_HkB_LocSplit_dcOp_mem
 -- name    : GlobalTheory.HkB.LocSplit.dcOp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:06.026723+00:00
 -- url     : https://prove2.me/theorems/459ef1ad-7091-5c2b-b020-3a050bdc4710

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_80.Thm_P2M_GroundTheory_Heights__Heights_MassFinite_full_d572aa257d97
 -- name    : P2M_GroundTheory_Heights__Heights_MassFinite_full_d572aa257d97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:33:01.050671+00:00
 -- url     : https://prove2.me/theorems/6880aa1a-cab7-570d-ac7d-1fabfa3e82d1

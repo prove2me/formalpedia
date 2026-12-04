@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a5.Thm_GlobalTheory_MomSetup_periodSetup
 -- name    : GlobalTheory.MomSetup.periodSetup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:54:59.863805+00:00
 -- url     : https://prove2.me/theorems/caa57c3f-51dc-5f3e-8a7c-b20651485637

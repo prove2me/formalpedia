@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_78.Thm_Formalism_L2_SG_NormCut_res_of_Z_delta
 -- name    : Formalism.L2.SG.NormCut.res_of_Z_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:12.319465+00:00
 -- url     : https://prove2.me/theorems/d478f262-81a1-58d6-a3e2-5fd015ac3441

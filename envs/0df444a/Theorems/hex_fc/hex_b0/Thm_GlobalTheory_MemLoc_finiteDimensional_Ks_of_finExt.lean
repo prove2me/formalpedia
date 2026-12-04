@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b0.Thm_GlobalTheory_MemLoc_finiteDimensional_Ks_of_finExt
 -- name    : GlobalTheory.MemLoc.finiteDimensional_Ks_of_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:55.84375+00:00
 -- url     : https://prove2.me/theorems/fcb0dbd3-52e5-595e-ae0d-6046af0a7027

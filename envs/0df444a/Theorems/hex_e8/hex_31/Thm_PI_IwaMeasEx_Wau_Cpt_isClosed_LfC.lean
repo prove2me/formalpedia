@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_31.Thm_PI_IwaMeasEx_Wau_Cpt_isClosed_LfC
 -- name    : PI.IwaMeasEx.Wau.Cpt.isClosed_LfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:35:53.689432+00:00
 -- url     : https://prove2.me/theorems/e8311478-7bc7-5684-b0dc-1af202450edb

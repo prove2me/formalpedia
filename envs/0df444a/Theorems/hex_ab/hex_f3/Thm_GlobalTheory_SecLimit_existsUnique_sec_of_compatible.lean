@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f3.Thm_GlobalTheory_SecLimit_existsUnique_sec_of_compatible
 -- name    : GlobalTheory.SecLimit.existsUnique_sec_of_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T06:24:47.922575+00:00
 -- url     : https://prove2.me/theorems/abf311b7-888b-4dd7-ba9a-6688b58c3e3e

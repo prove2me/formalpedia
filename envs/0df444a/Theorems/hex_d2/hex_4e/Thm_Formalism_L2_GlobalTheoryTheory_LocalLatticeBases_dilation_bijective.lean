@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4e.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_dilation_bijective
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.dilation_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:23:28.984057+00:00
 -- url     : https://prove2.me/theorems/d24eec7f-f295-5a75-bc41-96edd9ad9cc7

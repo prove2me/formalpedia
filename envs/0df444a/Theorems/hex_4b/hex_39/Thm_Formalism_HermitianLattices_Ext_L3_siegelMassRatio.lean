@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_39.Thm_Formalism_HermitianLattices_Ext_L3_siegelMassRatio
 -- name    : Formalism.HermitianLattices.Ext.L3.siegelMassRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T09:53:13.30787+00:00
 -- url     : https://prove2.me/theorems/4b393f44-66ec-5c32-893e-94bf187748c3

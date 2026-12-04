@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e2.Thm_CrystallineSemistableComparison_E_Main_edgeMap
 -- name    : CrystallineSemistableComparison.E.Main.edgeMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:37.746247+00:00
 -- url     : https://prove2.me/theorems/57e2d4e5-37ba-5325-8452-6816860e1462

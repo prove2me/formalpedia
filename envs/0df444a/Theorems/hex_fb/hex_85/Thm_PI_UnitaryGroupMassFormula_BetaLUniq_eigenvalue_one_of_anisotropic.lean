@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_85.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_eigenvalue_one_of_anisotropic
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.eigenvalue_one_of_anisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T23:44:53.397516+00:00
 -- url     : https://prove2.me/theorems/fb85eb1e-1f04-427e-a3d6-b6320fdd3e57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f8.Thm_Formalism_L2_Col_rlc_relIndex
 -- name    : Formalism.L2.Col.rlc_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:45.710587+00:00
 -- url     : https://prove2.me/theorems/7ef8cd61-98a6-5aa6-a987-594ad4162e86

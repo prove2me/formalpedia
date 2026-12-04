@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_77.Thm_PositivityTheory_RgBcC_Cxa_trace_re_of_herm
 -- name    : PositivityTheory.RgBcC.Cxa.trace_re_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:06:04.803298+00:00
 -- url     : https://prove2.me/theorems/267786f6-62bf-5f49-a4aa-b2d0ee2868ce

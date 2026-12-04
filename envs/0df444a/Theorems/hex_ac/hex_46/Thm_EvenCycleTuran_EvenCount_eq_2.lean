@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_46.Thm_EvenCycleTuran_EvenCount_eq_2
 -- name    : EvenCycleTuran.EvenCount.eq_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:26:19.204877+00:00
 -- url     : https://prove2.me/theorems/ac46e1c4-3df5-4546-b16d-76347636b7ea

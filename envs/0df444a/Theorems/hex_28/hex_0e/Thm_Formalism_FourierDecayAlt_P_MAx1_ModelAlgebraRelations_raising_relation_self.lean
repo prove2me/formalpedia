@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0e.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_raising_relation_self
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.raising_relation_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:55:03.040768+00:00
 -- url     : https://prove2.me/theorems/280e4890-b113-5c32-98fc-04714c10ad9c

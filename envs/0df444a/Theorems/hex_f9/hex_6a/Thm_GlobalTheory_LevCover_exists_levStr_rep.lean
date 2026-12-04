@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6a.Thm_GlobalTheory_LevCover_exists_levStr_rep
 -- name    : GlobalTheory.LevCover.exists_levStr_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T15:16:15.576513+00:00
 -- url     : https://prove2.me/theorems/f96a0bc9-55a4-499a-9f77-68f3b15b67c9

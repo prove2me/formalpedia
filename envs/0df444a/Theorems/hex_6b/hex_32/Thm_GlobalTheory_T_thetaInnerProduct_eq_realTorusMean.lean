@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_32.Thm_GlobalTheory_T_thetaInnerProduct_eq_realTorusMean
 -- name    : GlobalTheory.T.thetaInnerProduct_eq_realTorusMean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:51:15.86808+00:00
 -- url     : https://prove2.me/theorems/6b32be17-a1e9-51a3-aad5-d36025e9063c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_95.Thm_Formalism_FourierDecayAlt_P_CutMP_jdg_gauge_of_core
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jdg_gauge_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:34:27.522819+00:00
 -- url     : https://prove2.me/theorems/51953dc2-341b-5702-99ef-65a379f9b5a3

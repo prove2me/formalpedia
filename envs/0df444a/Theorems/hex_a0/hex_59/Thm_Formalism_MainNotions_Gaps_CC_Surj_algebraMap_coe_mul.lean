@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_59.Thm_Formalism_MainNotions_Gaps_CC_Surj_algebraMap_coe_mul
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.algebraMap_coe_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:41.375284+00:00
 -- url     : https://prove2.me/theorems/a059185a-9c01-5f9f-a6c0-c5cfd1ff5526

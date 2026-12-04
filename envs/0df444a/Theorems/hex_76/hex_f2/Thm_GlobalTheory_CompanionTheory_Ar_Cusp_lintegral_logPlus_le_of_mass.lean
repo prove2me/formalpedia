@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f2.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_lintegral_logPlus_le_of_mass
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.lintegral_logPlus_le_of_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:25:26.076775+00:00
 -- url     : https://prove2.me/theorems/76f278e1-1078-5be9-9fa5-23322d486ae9

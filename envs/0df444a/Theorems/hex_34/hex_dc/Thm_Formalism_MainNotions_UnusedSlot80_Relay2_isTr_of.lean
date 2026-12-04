@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_dc.Thm_Formalism_MainNotions_UnusedSlot80_Relay2_isTr_of
 -- name    : Formalism.MainNotions.UnusedSlot80.Relay2.isTr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:09:40.252359+00:00
 -- url     : https://prove2.me/theorems/34dc6b04-190a-5b84-8d6f-19b299414a12

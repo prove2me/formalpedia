@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_39.Thm_GlobalTheory_UnramifiedCrys_eventually_actT_eq
 -- name    : GlobalTheory.UnramifiedCrys.eventually_actT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:10:55.208423+00:00
 -- url     : https://prove2.me/theorems/1a3947d5-6ac1-5ae2-9eab-f5f3a1672206

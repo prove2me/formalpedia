@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_64.Thm_GlobalTheory_OscGauss_exists_isOsc
 -- name    : GlobalTheory.OscGauss.exists_isOsc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:43:56.980881+00:00
 -- url     : https://prove2.me/theorems/16649ff1-eb12-56f1-ad68-518c7b1ce4c0

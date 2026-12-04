@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_39.Thm_Formalism_FourierDecayAlt_P_capelli_vector_frame
 -- name    : Formalism.FourierDecayAlt.P.capelli_vector_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:39:32.811046+00:00
 -- url     : https://prove2.me/theorems/57395e9f-11b3-5a35-ac10-f6b46accbd5c

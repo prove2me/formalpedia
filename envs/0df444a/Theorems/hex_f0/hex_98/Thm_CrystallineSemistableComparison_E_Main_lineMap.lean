@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_98.Thm_CrystallineSemistableComparison_E_Main_lineMap
 -- name    : CrystallineSemistableComparison.E.Main.lineMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:01.007228+00:00
 -- url     : https://prove2.me/theorems/f098be15-f19b-5e1e-b538-60edd83d72f7

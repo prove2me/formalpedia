@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_73.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_frob_sub_eq_of_sum_eq_zero_layerU
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_frob_sub_eq_of_sum_eq_zero_layerU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:14:41.363182+00:00
 -- url     : https://prove2.me/theorems/1c7349c9-3537-54fb-aea4-39f4455575ae

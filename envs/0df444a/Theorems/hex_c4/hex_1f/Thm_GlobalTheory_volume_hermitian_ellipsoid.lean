@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1f.Thm_GlobalTheory_volume_hermitian_ellipsoid
 -- name    : GlobalTheory.volume_hermitian_ellipsoid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:03:59.21468+00:00
 -- url     : https://prove2.me/theorems/c41fd906-5cc6-4bd7-a14c-c2b260ac9e75

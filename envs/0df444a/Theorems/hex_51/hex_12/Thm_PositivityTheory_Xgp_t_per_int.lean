@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_12.Thm_PositivityTheory_Xgp_t_per_int
 -- name    : PositivityTheory.Xgp.t_per_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:59:33.969965+00:00
 -- url     : https://prove2.me/theorems/5112eff6-91e2-405e-b6e5-8144565e7c29

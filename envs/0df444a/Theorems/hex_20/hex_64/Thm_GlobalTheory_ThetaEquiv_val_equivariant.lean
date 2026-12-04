@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_64.Thm_GlobalTheory_ThetaEquiv_val_equivariant
 -- name    : GlobalTheory.ThetaEquiv.val_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:00:23.272667+00:00
 -- url     : https://prove2.me/theorems/2064e9db-becd-54de-a935-1b76330f1df4

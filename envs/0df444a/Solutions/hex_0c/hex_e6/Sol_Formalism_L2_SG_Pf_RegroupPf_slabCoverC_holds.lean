@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.RegroupPf.slabCoverC_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-03T16:23:54.167144+00:00
+-- url     : https://prove2.me/submissions/98457c6d-dfb8-41a7-bc0d-5d64c1a097e2
+
+import Definitions.hex_b4.hex_22.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RegroupPfFinal
+import Definitions.hex_f7.hex_5c.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RegroupPfOrbitAlgOut
+import Definitions.hex_af.hex_e0.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RegroupPfTermCarAll
+import Definitions.hex_0f.hex_43.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RegroupPfStabNFinal
+import Definitions.hex_39.hex_17.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RegroupPfNSA
+import Definitions.hex_9e.hex_97.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_SlabNDensePf
+import Definitions.hex_f3.hex_da.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_SlabCoverPf
+import Definitions.hex_3e.hex_8b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_ChiTrivOut
+import Definitions.hex_02.hex_a4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_HermitianETransportInvariant
+import Definitions.hex_92.hex_cd.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHFinal
+import Definitions.hex_a6.hex_23.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHFinOrd
+import Definitions.hex_60.hex_00.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHLatOfLattice
+import Definitions.hex_10.hex_11.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_InHHGamUnipKu
+import Definitions.hex_dd.hex_d3.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_RegroupPfAll
+import Theorems.hex_d5.hex_3c.Thm_Formalism_L2_SG_Pf_RegroupPf_nDense_RG
+import Theorems.hex_c8.hex_fb.Thm_Formalism_L2_SG_Pf_Level_ratLevi_holds
+import Theorems.hex_c8.hex_82.Thm_Formalism_L2_SG_Pf_SlabCoverPf_slab_covering_of_strong_approx
+import Theorems.hex_75.hex_27.Thm_Formalism_L2_SG_Pf_psiDd_holds
+import Theorems.hex_2e.hex_2b.Thm_Formalism_L2_SG_Pf_ratLevi_holds
+import Theorems.hex_88.hex_99.Thm_P2M_Formalism_L2_SG_Pf_nilradical_conj_level__bd15f1846c29
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.RegroupPf
+namespace Formalism.L2.SG.Pf.RegroupPf
+theorem _root_.solution : Formalism.L2.SG.Pf.Slab.SlabCoverC := Formalism.L2.SG.Pf.SlabCoverPf.slab_covering_of_strong_approx nDense_RG Formalism.L2.SG.Pf.nilradical_conj_level'
+  (fun _ X u => Formalism.L2.SG.Pf.Level.ratLevi_holds X u) (fun _ X => Formalism.L2.SG.Pf.psiDd_holds X)
+end Formalism.L2.SG.Pf.RegroupPf

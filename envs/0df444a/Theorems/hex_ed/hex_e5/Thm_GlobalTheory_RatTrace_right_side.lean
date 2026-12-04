@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e5.Thm_GlobalTheory_RatTrace_right_side
 -- name    : GlobalTheory.RatTrace.right_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:16:03.983545+00:00
 -- url     : https://prove2.me/theorems/ede514a8-fca1-58c6-aeb5-c68fccf34c7a

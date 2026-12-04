@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3c.Thm_PositivityTheory_UnitaryDecomposition_DecA_kOp_io
 -- name    : PositivityTheory.UnitaryDecomposition.DecA.kOp_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:28:26.859851+00:00
 -- url     : https://prove2.me/theorems/0b3cdf72-c81b-51bf-8360-0e2ff20472e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_53.Thm_PI_UnitaryGroupMassFormula_HwConjInf_swapB_prod
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.swapB_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:03:13.516801+00:00
 -- url     : https://prove2.me/theorems/3e53d69d-a275-56da-8d56-e0e0373b58bf

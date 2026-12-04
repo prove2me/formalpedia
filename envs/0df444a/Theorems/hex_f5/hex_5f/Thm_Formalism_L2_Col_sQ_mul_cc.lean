@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5f.Thm_Formalism_L2_Col_sQ_mul_cc
 -- name    : Formalism.L2.Col.sQ_mul_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:05:32.27181+00:00
 -- url     : https://prove2.me/theorems/f55f63ce-62fa-592c-abb5-040fb5d1fc2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7d.Thm_Formalism_L2_G_Cmp_natActR_VtupR
 -- name    : Formalism.L2.G.Cmp.natActR_VtupR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T09:40:02.099299+00:00
 -- url     : https://prove2.me/theorems/157deb66-6770-5560-8229-524e55beb3ed

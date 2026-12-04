@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_96.Thm_Formalism_FourierDecayAlt_P_TLC_xf_rad
 -- name    : Formalism.FourierDecayAlt.P.TLC.xf_rad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:04:44.193449+00:00
 -- url     : https://prove2.me/theorems/fe96467f-3a67-590a-acf1-353f8af15d6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8c.Thm_GlobalTheory_VacuumO_vacExists
 -- name    : GlobalTheory.VacuumO.vacExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:55:18.069147+00:00
 -- url     : https://prove2.me/theorems/8e8c79dd-66cd-5832-8411-26bec6ec7a21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_37.Thm_GroundTheory_Automorphic_EllipticTorus_ideleModule_ideleNorm
 -- name    : GroundTheory.Automorphic.EllipticTorus.ideleModule_ideleNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:39:28.261113+00:00
 -- url     : https://prove2.me/theorems/1b37719a-29ed-5811-8c44-38a96e8b3a54

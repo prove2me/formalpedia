@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c3.Thm_GlobalTheory_emb_baseChange
 -- name    : GlobalTheory.emb_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T06:51:14.917592+00:00
 -- url     : https://prove2.me/theorems/0fc3fa5b-20ae-5821-919e-fb44b733f250

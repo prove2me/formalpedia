@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_41.Thm_GlobalTheory_RowSatakeBound_rpow_neg_le_norm_of_component
 -- name    : GlobalTheory.RowSatakeBound.rpow_neg_le_norm_of_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:58:02.887159+00:00
 -- url     : https://prove2.me/theorems/8d41b27f-fc6b-58be-b878-aa986928d61d

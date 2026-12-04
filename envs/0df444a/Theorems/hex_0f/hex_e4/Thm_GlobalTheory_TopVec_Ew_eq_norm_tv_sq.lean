@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e4.Thm_GlobalTheory_TopVec_Ew_eq_norm_tv_sq
 -- name    : GlobalTheory.TopVec.Ew_eq_norm_tv_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:04:45.685196+00:00
 -- url     : https://prove2.me/theorems/0fe41778-24d0-5f97-84d4-9ee45c7b6de5

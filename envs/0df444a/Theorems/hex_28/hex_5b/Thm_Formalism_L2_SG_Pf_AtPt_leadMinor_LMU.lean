@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5b.Thm_Formalism_L2_SG_Pf_AtPt_leadMinor_LMU
 -- name    : Formalism.L2.SG.Pf.AtPt.leadMinor_LMU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:57:41.307687+00:00
 -- url     : https://prove2.me/theorems/285ba692-1d00-5d17-abf0-55595662c25d

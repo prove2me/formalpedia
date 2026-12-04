@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_0c.Thm_KellyRSN_PartialBalance_truncation_conditional_iff
 -- name    : KellyRSN.PartialBalance.truncation_conditional_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:43:27.574695+00:00
 -- url     : https://prove2.me/theorems/630c1b1f-c275-4d99-b6d1-5b42428d6315

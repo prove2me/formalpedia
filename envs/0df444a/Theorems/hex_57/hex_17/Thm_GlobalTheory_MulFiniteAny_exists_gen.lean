@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_17.Thm_GlobalTheory_MulFiniteAny_exists_gen
 -- name    : GlobalTheory.MulFiniteAny.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:22:03.224539+00:00
 -- url     : https://prove2.me/theorems/5717bd01-f15a-565d-935c-67b5ca925c74

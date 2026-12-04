@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_30.Thm_Formalism_L2_Col_pathCount_conj_symm
 -- name    : Formalism.L2.Col.pathCount_conj_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:31:44.241795+00:00
 -- url     : https://prove2.me/theorems/0930e84d-b0ec-5b74-9e48-c0341b61008e

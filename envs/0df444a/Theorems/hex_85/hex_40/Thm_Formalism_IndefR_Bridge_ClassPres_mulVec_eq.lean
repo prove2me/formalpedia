@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_40.Thm_Formalism_IndefR_Bridge_ClassPres_mulVec_eq
 -- name    : Formalism.IndefR.Bridge.ClassPres.mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:00.313593+00:00
 -- url     : https://prove2.me/theorems/85400c3c-bf5f-5b1a-9bd9-40d77636a8c6

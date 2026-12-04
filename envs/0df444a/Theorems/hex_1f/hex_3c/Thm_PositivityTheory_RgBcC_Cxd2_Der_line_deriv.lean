@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3c.Thm_PositivityTheory_RgBcC_Cxd2_Der_line_deriv
 -- name    : PositivityTheory.RgBcC.Cxd2.Der.line_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:01:47.874549+00:00
 -- url     : https://prove2.me/theorems/1f3c033a-54a5-5ce0-9f85-e16d28423b21

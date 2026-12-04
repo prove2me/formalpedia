@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_73.Thm_P2M_GroundTheory_Heights__Heights_Targets_Contract_pulledBackForms_topDensity_vanish_846f5ac6496b
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_Contract_pulledBackForms_topDensity_vanish_846f5ac6496b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:23:53.441113+00:00
 -- url     : https://prove2.me/theorems/b373d9d6-964a-487e-9693-83d815eccb1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_81.Thm_PositivityTheory_Rg_BcB_CV_pf_Vfun
 -- name    : PositivityTheory.Rg.BcB.CV.pf_Vfun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:12:03.906134+00:00
 -- url     : https://prove2.me/theorems/22819ffa-b9bb-580d-9f9e-12755c601fec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_14.Thm_GlobalTheory_LatticeBetaCompare_betaExists_iff
 -- name    : GlobalTheory.LatticeBetaCompare.betaExists_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:30:06.89295+00:00
 -- url     : https://prove2.me/theorems/4a143e72-0772-59e2-bdb1-984d80a35e40

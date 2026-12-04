@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_5a.Thm_CompanionTheory_D_Inhab_IsDataInh_isPlace_triv
 -- name    : CompanionTheory.D.Inhab.IsDataInh.isPlace_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:30:59.959695+00:00
 -- url     : https://prove2.me/theorems/fa5af354-d484-5e34-9844-402a11c69b88

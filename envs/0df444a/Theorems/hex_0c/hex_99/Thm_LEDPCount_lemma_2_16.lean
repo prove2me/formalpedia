@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_99.Thm_LEDPCount_lemma_2_16
 -- name    : LEDPCount.lemma_2_16
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T04:06:13.241191+00:00
 -- url     : https://prove2.me/theorems/0c993846-b4fc-46cf-b6c9-39569d09f2b7

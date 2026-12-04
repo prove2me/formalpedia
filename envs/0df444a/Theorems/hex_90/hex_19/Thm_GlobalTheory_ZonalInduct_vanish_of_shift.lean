@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_19.Thm_GlobalTheory_ZonalInduct_vanish_of_shift
 -- name    : GlobalTheory.ZonalInduct.vanish_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T12:13:44.54759+00:00
 -- url     : https://prove2.me/theorems/9019b782-e64d-41bd-ba26-9f14cdcf6ffa

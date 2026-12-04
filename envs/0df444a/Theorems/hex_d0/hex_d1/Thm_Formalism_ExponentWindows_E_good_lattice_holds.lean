@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d1.Thm_Formalism_ExponentWindows_E_good_lattice_holds
 -- name    : Formalism.ExponentWindows.E.good_lattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:35:50.860142+00:00
 -- url     : https://prove2.me/theorems/d0d168b6-8c4e-4280-bea5-9ccedbad0a26

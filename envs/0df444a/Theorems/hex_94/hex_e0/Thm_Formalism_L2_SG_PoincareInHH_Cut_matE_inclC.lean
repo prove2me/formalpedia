@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e0.Thm_Formalism_L2_SG_PoincareInHH_Cut_matE_inclC
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.matE_inclC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:17.74633+00:00
 -- url     : https://prove2.me/theorems/94e0e04c-0bb2-58dc-864f-fda39103a3bd

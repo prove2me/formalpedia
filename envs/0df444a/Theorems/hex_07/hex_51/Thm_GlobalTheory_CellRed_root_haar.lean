@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_51.Thm_GlobalTheory_CellRed_root_haar
 -- name    : GlobalTheory.CellRed.root_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:13:04.631233+00:00
 -- url     : https://prove2.me/theorems/07517a98-4715-5500-9a37-57c660e4a556

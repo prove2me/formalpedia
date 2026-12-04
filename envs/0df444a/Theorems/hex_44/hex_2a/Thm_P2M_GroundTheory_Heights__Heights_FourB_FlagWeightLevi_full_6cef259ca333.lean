@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2a.Thm_P2M_GroundTheory_Heights__Heights_FourB_FlagWeightLevi_full_6cef259ca333
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_FlagWeightLevi_full_6cef259ca333
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:50:28.881107+00:00
 -- url     : https://prove2.me/theorems/442aa0a1-226d-4efe-b320-750369239291

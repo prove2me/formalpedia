@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b1.Thm_GlobalTheory_LFun_SplitTie_mem_KGL_iff
 -- name    : GlobalTheory.LFun.SplitTie.mem_KGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:02:27.566166+00:00
 -- url     : https://prove2.me/theorems/ccb13d52-d7bb-5ba5-8dd6-afe55d851b08

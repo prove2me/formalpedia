@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1c.Thm_Formalism_L2_SG_PoincareInHH_Cut_matE_isomC
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.matE_isomC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:14:22.860499+00:00
 -- url     : https://prove2.me/theorems/371c4e57-9c6c-5d6b-b35c-07031d9dc511

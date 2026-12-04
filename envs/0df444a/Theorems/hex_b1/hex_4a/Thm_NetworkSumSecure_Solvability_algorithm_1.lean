@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_4a.Thm_NetworkSumSecure_Solvability_algorithm_1
 -- name    : NetworkSumSecure.Solvability.algorithm_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T05:05:28.058811+00:00
 -- url     : https://prove2.me/theorems/b14a1a6e-3349-4124-8019-13cb666aa343

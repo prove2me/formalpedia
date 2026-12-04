@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_34.Thm_GlobalTheory_CompanionTheory_SplitTwo_splitAt2
 -- name    : GlobalTheory.CompanionTheory.SplitTwo.splitAt2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:21:36.51838+00:00
 -- url     : https://prove2.me/theorems/b234a1ba-e9b0-5f87-af91-36f935cebcdc

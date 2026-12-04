@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_66.Thm_GlobalTheory_Mem_exists_modulus_bb_disjoint
 -- name    : GlobalTheory.Mem.exists_modulus_bb_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:12:55.23477+00:00
 -- url     : https://prove2.me/theorems/ac66822b-102a-546e-be85-ba38a9a9bd8a

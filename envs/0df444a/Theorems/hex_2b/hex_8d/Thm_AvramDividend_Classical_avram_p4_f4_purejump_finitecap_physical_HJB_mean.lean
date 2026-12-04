@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_8d.Thm_AvramDividend_Classical_avram_p4_f4_purejump_finitecap_physical_HJB_mean
 -- name    : AvramDividend.Classical.avram_p4_f4_purejump_finitecap_physical_HJB_mean
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T07:39:52.622245+00:00
 -- url     : https://prove2.me/theorems/2b8da70e-3108-457e-96df-61997cd000f7

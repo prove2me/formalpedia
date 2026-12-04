@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3f.Thm_GlobalTheory_T_size_basic_of_conj_places
 -- name    : GlobalTheory.T.size_basic_of_conj_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:08:48.064116+00:00
 -- url     : https://prove2.me/theorems/bf3f76ed-7acf-5439-ab33-2c5cc61d529c

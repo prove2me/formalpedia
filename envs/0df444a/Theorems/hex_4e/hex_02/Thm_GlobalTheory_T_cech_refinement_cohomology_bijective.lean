@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_02.Thm_GlobalTheory_T_cech_refinement_cohomology_bijective
 -- name    : GlobalTheory.T.cech_refinement_cohomology_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:15.515751+00:00
 -- url     : https://prove2.me/theorems/4e021644-5bde-5d00-a174-3ef21097bd31

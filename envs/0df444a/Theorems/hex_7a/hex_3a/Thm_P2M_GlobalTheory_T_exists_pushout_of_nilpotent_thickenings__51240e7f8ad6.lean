@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3a.Thm_P2M_GlobalTheory_T_exists_pushout_of_nilpotent_thickenings__51240e7f8ad6
 -- name    : P2M_GlobalTheory_T_exists_pushout_of_nilpotent_thickenings__51240e7f8ad6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:52:41.6277+00:00
 -- url     : https://prove2.me/theorems/7a3adf27-707b-4302-8f1f-cc65c78e5c25

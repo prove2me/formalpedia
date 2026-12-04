@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_16.Thm_GroundTheory_Automorphic_CuspidalSpectrum_ae_constantTermL2_sub
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.ae_constantTermL2_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:36.433009+00:00
 -- url     : https://prove2.me/theorems/9e1646c0-5d80-5413-883c-6f0467e9a1b0

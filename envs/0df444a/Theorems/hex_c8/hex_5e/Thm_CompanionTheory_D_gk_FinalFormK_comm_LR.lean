@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5e.Thm_CompanionTheory_D_gk_FinalFormK_comm_LR
 -- name    : CompanionTheory.D.gk.FinalFormK.comm_LR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:13:38.393947+00:00
 -- url     : https://prove2.me/theorems/c85e66c0-17d0-5671-ae48-accd154b322a

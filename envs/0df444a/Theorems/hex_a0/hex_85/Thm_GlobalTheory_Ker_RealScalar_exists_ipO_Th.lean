@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_85.Thm_GlobalTheory_Ker_RealScalar_exists_ipO_Th
 -- name    : GlobalTheory.Ker.RealScalar.exists_ipO_Th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:28:55.868556+00:00
 -- url     : https://prove2.me/theorems/a085dd44-bdbc-5266-91c2-8c8d0537e0bf

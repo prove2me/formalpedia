@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_01.Thm_GlobalTheory_T_period_chart_potential_levi_form
 -- name    : GlobalTheory.T.period_chart_potential_levi_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:44:39.969708+00:00
 -- url     : https://prove2.me/theorems/3f0190e9-d3b5-48f0-aa93-96df2d22be0b

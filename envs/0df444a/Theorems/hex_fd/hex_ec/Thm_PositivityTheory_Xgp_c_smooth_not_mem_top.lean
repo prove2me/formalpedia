@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ec.Thm_PositivityTheory_Xgp_c_smooth_not_mem_top
 -- name    : PositivityTheory.Xgp.c_smooth.not_mem_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T04:04:59.081188+00:00
 -- url     : https://prove2.me/theorems/fdecf277-8007-5565-86c1-c2b3c18e72fd

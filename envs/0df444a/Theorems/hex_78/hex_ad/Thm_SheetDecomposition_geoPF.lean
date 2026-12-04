@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ad.Thm_SheetDecomposition_geoPF
 -- name    : SheetDecomposition.geoPF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:03:30.929322+00:00
 -- url     : https://prove2.me/theorems/78adcb32-9dd3-5648-b707-beef61de9dff

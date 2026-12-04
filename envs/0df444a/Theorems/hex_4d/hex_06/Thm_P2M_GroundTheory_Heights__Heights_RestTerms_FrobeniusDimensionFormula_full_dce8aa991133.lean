@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_06.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FrobeniusDimensionFormula_full_dce8aa991133
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FrobeniusDimensionFormula_full_dce8aa991133
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:14:30.434022+00:00
 -- url     : https://prove2.me/theorems/4d06ac2d-4e81-5c4a-bda7-edcfb50e5f5e

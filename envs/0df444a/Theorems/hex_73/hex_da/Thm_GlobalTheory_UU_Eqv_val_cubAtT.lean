@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_da.Thm_GlobalTheory_UU_Eqv_val_cubAtT
 -- name    : GlobalTheory.UU.Eqv.val_cubAtT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:21.449218+00:00
 -- url     : https://prove2.me/theorems/73daac86-a94b-5462-87d6-94263cdb372a

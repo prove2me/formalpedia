@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d2.Thm_GroundTheory_Automorphic_Adele2_map_vecMul_adeleMeasure2
 -- name    : GroundTheory.Automorphic.Adele2.map_vecMul_adeleMeasure2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:46:07.555979+00:00
 -- url     : https://prove2.me/theorems/98d26a75-e1d5-45e8-825b-97f7889b2db3

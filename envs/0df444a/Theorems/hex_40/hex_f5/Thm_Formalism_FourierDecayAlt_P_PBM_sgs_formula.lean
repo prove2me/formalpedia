@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f5.Thm_Formalism_FourierDecayAlt_P_PBM_sgs_formula
 -- name    : Formalism.FourierDecayAlt.P.PBM.sgs_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:04:05.610238+00:00
 -- url     : https://prove2.me/theorems/40f56d51-524d-5b64-828f-6c2e2a957a8f

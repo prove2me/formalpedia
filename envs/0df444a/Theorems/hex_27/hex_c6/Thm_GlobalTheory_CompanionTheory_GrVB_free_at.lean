@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c6.Thm_GlobalTheory_CompanionTheory_GrVB_free_at
 -- name    : GlobalTheory.CompanionTheory.GrVB.free_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:24:32.317495+00:00
 -- url     : https://prove2.me/theorems/27c64bd8-b0e1-5fb5-ba3a-0fb80458c898

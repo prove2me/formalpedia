@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_LemmaB_full_71334f1ae190
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_LemmaB_full_71334f1ae190
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:02:00.99747+00:00
 -- url     : https://prove2.me/theorems/df8d45a6-db47-5fb3-b84c-f3794f756600

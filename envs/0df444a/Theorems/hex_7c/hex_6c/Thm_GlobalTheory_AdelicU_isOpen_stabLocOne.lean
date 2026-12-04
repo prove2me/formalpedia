@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6c.Thm_GlobalTheory_AdelicU_isOpen_stabLocOne
 -- name    : GlobalTheory.AdelicU.isOpen_stabLocOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:14:33.578403+00:00
 -- url     : https://prove2.me/theorems/7c6c531f-d5b0-5925-9c35-6380bd8290e1

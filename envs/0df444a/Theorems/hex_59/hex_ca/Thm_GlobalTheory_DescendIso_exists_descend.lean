@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ca.Thm_GlobalTheory_DescendIso_exists_descend
 -- name    : GlobalTheory.DescendIso.exists_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:02:04.053728+00:00
 -- url     : https://prove2.me/theorems/59cabe19-1f2d-5f62-b849-c8a7214aa98d

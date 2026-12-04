@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_76.Thm_Formalism_L2_SG_Pf_Act_gmap_lequiv
 -- name    : Formalism.L2.SG.Pf.Act.gmap_lequiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:14.671631+00:00
 -- url     : https://prove2.me/theorems/c776fcb4-2242-531f-b139-a6d2e0c9ce72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_48.Thm_GlobalTheory_InducingAut_exists_transport
 -- name    : GlobalTheory.InducingAut.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:57:41.661534+00:00
 -- url     : https://prove2.me/theorems/7948c8f8-ef13-5c99-ae5c-ae901fb30326

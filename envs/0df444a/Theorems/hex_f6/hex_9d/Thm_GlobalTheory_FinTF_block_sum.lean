@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9d.Thm_GlobalTheory_FinTF_block_sum
 -- name    : GlobalTheory.FinTF.block_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:14:44.009078+00:00
 -- url     : https://prove2.me/theorems/f69d4309-1e2e-5453-8bfe-e9a1790a3e5e

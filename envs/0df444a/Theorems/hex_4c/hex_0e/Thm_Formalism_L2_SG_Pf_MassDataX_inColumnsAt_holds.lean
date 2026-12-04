@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0e.Thm_Formalism_L2_SG_Pf_MassDataX_inColumnsAt_holds
 -- name    : Formalism.L2.SG.Pf.MassDataX.inColumnsAt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:28:07.175268+00:00
 -- url     : https://prove2.me/theorems/4c0e0664-2676-567b-b614-c347226df49d

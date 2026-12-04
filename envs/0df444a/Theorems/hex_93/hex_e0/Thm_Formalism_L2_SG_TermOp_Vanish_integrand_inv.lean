@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e0.Thm_Formalism_L2_SG_TermOp_Vanish_integrand_inv
 -- name    : Formalism.L2.SG.TermOp.Vanish.integrand_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:41.322474+00:00
 -- url     : https://prove2.me/theorems/93e0586f-a983-5990-a465-78ae3147bc3b

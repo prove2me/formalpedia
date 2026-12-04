@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_5f.Thm_EvenCycleTuran_EvenCount_c4_codegree_identity
 -- name    : EvenCycleTuran.EvenCount.c4_codegree_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:36.094043+00:00
 -- url     : https://prove2.me/theorems/d25f57e3-299f-46fe-af9d-704e96fad0fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_51.Thm_GlobalTheory_exists_gen_theta_of_isAbelianScheme
 -- name    : GlobalTheory.exists_gen_theta_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:01:48.201962+00:00
 -- url     : https://prove2.me/theorems/93519eb8-6a05-5f3f-a523-d22d23018b07

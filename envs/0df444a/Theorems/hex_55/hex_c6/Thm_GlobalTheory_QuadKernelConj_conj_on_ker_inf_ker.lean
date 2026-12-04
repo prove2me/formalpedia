@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c6.Thm_GlobalTheory_QuadKernelConj_conj_on_ker_inf_ker
 -- name    : GlobalTheory.QuadKernelConj.conj_on_ker_inf_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:50:50.838939+00:00
 -- url     : https://prove2.me/theorems/55c61782-7d68-417c-9611-dd1cb3919fd5

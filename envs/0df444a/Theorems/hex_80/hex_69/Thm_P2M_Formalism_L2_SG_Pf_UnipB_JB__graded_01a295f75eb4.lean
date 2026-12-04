@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_69.Thm_P2M_Formalism_L2_SG_Pf_UnipB_JB__graded_01a295f75eb4
 -- name    : P2M_Formalism_L2_SG_Pf_UnipB_JB__graded_01a295f75eb4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:06.592895+00:00
 -- url     : https://prove2.me/theorems/80691271-e8e6-5fb4-9bf5-600be7cb2f7a

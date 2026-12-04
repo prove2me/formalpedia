@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_46.Thm_GlobalTheory_T_intertwiner_zero_of_quadratic_twists
 -- name    : GlobalTheory.T.intertwiner_zero_of_quadratic_twists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:31:02.616693+00:00
 -- url     : https://prove2.me/theorems/02465ba5-6009-5877-9e0f-37c40199e62b

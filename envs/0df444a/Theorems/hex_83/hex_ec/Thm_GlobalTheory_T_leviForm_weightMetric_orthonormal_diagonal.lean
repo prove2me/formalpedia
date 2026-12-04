@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ec.Thm_GlobalTheory_T_leviForm_weightMetric_orthonormal_diagonal
 -- name    : GlobalTheory.T.leviForm_weightMetric_orthonormal_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:37:35.792797+00:00
 -- url     : https://prove2.me/theorems/83ecca58-4f21-4537-9957-74a8dce05a02

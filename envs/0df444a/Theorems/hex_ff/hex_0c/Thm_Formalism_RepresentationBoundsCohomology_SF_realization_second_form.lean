@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_0c.Thm_Formalism_RepresentationBoundsCohomology_SF_realization_second_form
 -- name    : Formalism.RepresentationBoundsCohomology.SF.realization_second_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:14:47.568209+00:00
 -- url     : https://prove2.me/theorems/ff0c830e-3977-5155-a543-6ff7f4b1f59e

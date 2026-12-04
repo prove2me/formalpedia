@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_07.Thm_GroundTheory_LocalField_map_unitFiltrationUnits_restrictAb_localArtinMap
 -- name    : GroundTheory.LocalField.map_unitFiltrationUnits_restrictAb_localArtinMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:13:47.700208+00:00
 -- url     : https://prove2.me/theorems/4707846d-9a9f-54e8-a6ce-5adc415d5dfa

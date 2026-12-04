@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_87.Thm_Formalism_IndefR_RationalEmbedding_iota_rat
 -- name    : Formalism.IndefR.RationalEmbedding.iota_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:15:57.14038+00:00
 -- url     : https://prove2.me/theorems/9987088e-13f0-59eb-833b-b87076761d50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7a.Thm_GlobalTheory_Ker_ZakEx_exists_isZak
 -- name    : GlobalTheory.Ker.ZakEx.exists_isZak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T11:59:25.491933+00:00
 -- url     : https://prove2.me/theorems/577ad63e-987b-58fd-914e-1ad1a25147d2

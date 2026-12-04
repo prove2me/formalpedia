@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_SegrePartition_5d6d4c14b39e
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_SegrePartition_5d6d4c14b39e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:16.734518+00:00
 -- url     : https://prove2.me/theorems/40d1bfb7-e6e2-5319-a14d-cdebe31a2c7f

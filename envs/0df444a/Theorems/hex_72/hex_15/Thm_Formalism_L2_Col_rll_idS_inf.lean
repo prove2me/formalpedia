@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_15.Thm_Formalism_L2_Col_rll_idS_inf
 -- name    : Formalism.L2.Col.rll_idS_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:57.844469+00:00
 -- url     : https://prove2.me/theorems/72151f7d-2dfe-5d17-9c83-a81eb4eb8ddd

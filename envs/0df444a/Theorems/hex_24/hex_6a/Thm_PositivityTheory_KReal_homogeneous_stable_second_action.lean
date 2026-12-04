@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6a.Thm_PositivityTheory_KReal_homogeneous_stable_second_action
 -- name    : PositivityTheory.KReal.homogeneous_stable_second_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:38:54.111681+00:00
 -- url     : https://prove2.me/theorems/246a0786-5ec8-5b36-8024-5c4da69b1c3b

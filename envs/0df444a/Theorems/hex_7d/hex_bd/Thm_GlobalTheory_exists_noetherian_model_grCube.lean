@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bd.Thm_GlobalTheory_exists_noetherian_model_grCube
 -- name    : GlobalTheory.exists_noetherian_model_grCube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T15:19:22.709065+00:00
 -- url     : https://prove2.me/theorems/7dbd2bfe-11c2-576d-ac66-872fe9ca1182

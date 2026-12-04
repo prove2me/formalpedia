@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_09.Thm_GlobalTheory_SuppLocal_supp_iff
 -- name    : GlobalTheory.SuppLocal.supp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:36.231154+00:00
 -- url     : https://prove2.me/theorems/43097bd3-cd67-5427-9b68-72ea1dfba38c

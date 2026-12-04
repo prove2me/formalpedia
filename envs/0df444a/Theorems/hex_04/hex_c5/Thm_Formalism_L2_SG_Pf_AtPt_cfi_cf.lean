@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c5.Thm_Formalism_L2_SG_Pf_AtPt_cfi_cf
 -- name    : Formalism.L2.SG.Pf.AtPt.cfi_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:47:23.458674+00:00
 -- url     : https://prove2.me/theorems/04c5cc89-bd30-5023-8f66-f37ae36856c4

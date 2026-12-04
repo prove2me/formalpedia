@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_16.Thm_Formalism_L2_SG_Pf_AtPt_zhat_loc
 -- name    : Formalism.L2.SG.Pf.AtPt.zhat_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:14.193151+00:00
 -- url     : https://prove2.me/theorems/34169dd7-bb5d-5a4f-9aba-02936dfdc228

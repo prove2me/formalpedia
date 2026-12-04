@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_57.Thm_GlobalTheory_CollapseCompare_Adapted_exists_map_volN
 -- name    : GlobalTheory.CollapseCompare.Adapted.exists_map_volN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T22:20:17.312806+00:00
 -- url     : https://prove2.me/theorems/dd5774b5-0a50-406f-be00-bf8ba9d0023e

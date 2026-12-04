@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_de.Thm_GlobalTheory_SphJet_compress_eq
 -- name    : GlobalTheory.SphJet.compress_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:06:04.912121+00:00
 -- url     : https://prove2.me/theorems/1bdecd60-0c5e-508a-8c00-e57dfdc6a152

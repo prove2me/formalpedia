@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_de.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gvPair_holds
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gvPair_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:47.533725+00:00
 -- url     : https://prove2.me/theorems/5ade2874-3c99-590f-aea6-e316e8e42f71

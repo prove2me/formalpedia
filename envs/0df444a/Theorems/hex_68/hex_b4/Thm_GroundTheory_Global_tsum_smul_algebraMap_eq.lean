@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b4.Thm_GroundTheory_Global_tsum_smul_algebraMap_eq
 -- name    : GroundTheory.Global.tsum_smul_algebraMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:47:44.177334+00:00
 -- url     : https://prove2.me/theorems/68b4f6a2-9da0-55ee-9e9a-5e2e62e4ff66

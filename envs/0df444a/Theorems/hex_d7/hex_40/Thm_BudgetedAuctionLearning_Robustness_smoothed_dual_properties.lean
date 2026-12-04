@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_40.Thm_BudgetedAuctionLearning_Robustness_smoothed_dual_properties
 -- name    : BudgetedAuctionLearning.Robustness.smoothed_dual_properties
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:09.928036+00:00
 -- url     : https://prove2.me/theorems/d740825c-b90c-4933-8b79-64e2e3ab0c08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_44.Thm_GlobalTheory_T_admissible_doubledHermitianThetaFamily
 -- name    : GlobalTheory.T.admissible_doubledHermitianThetaFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:27:57.616699+00:00
 -- url     : https://prove2.me/theorems/9f44e0e1-d07f-58f8-bf9f-73b318233527

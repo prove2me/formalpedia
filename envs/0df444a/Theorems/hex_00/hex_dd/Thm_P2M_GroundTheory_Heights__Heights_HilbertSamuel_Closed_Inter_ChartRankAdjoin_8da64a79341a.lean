@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_dd.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_ChartRankAdjoin_8da64a79341a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_ChartRankAdjoin_8da64a79341a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:34.481434+00:00
 -- url     : https://prove2.me/theorems/00ddc9d8-1f8e-5f6f-a37c-7bf256c416e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_11.Thm_GlobalTheory_CuspRep_CuspidalL2GL_mem_classes
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.mem_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:56.209021+00:00
 -- url     : https://prove2.me/theorems/88114f78-5d7f-53bc-a6c4-3839b639b9e4

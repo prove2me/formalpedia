@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_21.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_actO_mapLiftE
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.actO_mapLiftE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:42:35.402266+00:00
 -- url     : https://prove2.me/theorems/b2210360-1c71-5261-96ef-6001fa5b35a7

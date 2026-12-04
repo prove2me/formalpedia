@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f7.Thm_PositivityTheory_ThKEnd_Two_Semi_lat
 -- name    : PositivityTheory.ThKEnd.Two.Semi.lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:22:34.9745+00:00
 -- url     : https://prove2.me/theorems/aef77f73-5714-5683-a629-5b9e682f29a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_14.Thm_Formalism_FourierDecayAlt_P_PBI_chartCoefficient_hasCompactSupport
 -- name    : Formalism.FourierDecayAlt.P.PBI.chartCoefficient_hasCompactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:49:40.765279+00:00
 -- url     : https://prove2.me/theorems/3b14b167-03ae-5462-8633-e9f51a024af0

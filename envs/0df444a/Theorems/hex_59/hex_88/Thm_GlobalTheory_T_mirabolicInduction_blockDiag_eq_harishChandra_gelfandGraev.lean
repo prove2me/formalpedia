@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_88.Thm_GlobalTheory_T_mirabolicInduction_blockDiag_eq_harishChandra_gelfandGraev
 -- name    : GlobalTheory.T.mirabolicInduction_blockDiag_eq_harishChandra_gelfandGraev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:01:25.081799+00:00
 -- url     : https://prove2.me/theorems/598869c0-095d-5327-a400-dbd202240784

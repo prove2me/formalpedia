@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_61.Thm_Formalism_L2_SG_Pf_UnipB_JBv_herm
 -- name    : Formalism.L2.SG.Pf.UnipB.JBv_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:17.691066+00:00
 -- url     : https://prove2.me/theorems/02613745-813d-5689-b5da-032a95354875

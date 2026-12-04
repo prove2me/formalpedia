@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ff.Thm_Formalism_L2_PairingIndexBounds_Ent_admissible_general_lattice_tuple
 -- name    : Formalism.L2.PairingIndexBounds.Ent.admissible_general_lattice_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:37:35.620277+00:00
 -- url     : https://prove2.me/theorems/b1ffe915-ee2b-51c7-842c-973b4dce2fa8

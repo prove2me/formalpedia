@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7f.Thm_Formalism_L2_Col_adToCls_injective
 -- name    : Formalism.L2.Col.adToCls_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:00.902942+00:00
 -- url     : https://prove2.me/theorems/ab7f3f3e-2f64-5760-a743-a4eba556c0c9

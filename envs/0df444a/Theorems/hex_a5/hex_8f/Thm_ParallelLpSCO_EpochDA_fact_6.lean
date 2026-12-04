@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8f.Thm_ParallelLpSCO_EpochDA_fact_6
 -- name    : ParallelLpSCO.EpochDA.fact_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T07:05:35.967347+00:00
 -- url     : https://prove2.me/theorems/a58f2cf4-11c9-4ce6-8ce5-f91ecb4bd04d

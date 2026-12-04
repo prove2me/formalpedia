@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ce.Thm_GlobalTheory_AnVal_rd_fock_of_symLift
 -- name    : GlobalTheory.AnVal.rd_fock_of_symLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T05:25:12.392199+00:00
 -- url     : https://prove2.me/theorems/f6ceb06f-65b0-5317-b842-4d231d727697

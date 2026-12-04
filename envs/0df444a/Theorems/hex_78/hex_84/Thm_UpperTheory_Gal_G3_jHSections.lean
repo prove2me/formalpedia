@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_84.Thm_UpperTheory_Gal_G3_jHSections
 -- name    : UpperTheory.Gal.G3.jHSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:47:28.421922+00:00
 -- url     : https://prove2.me/theorems/78840356-62fa-5c52-8925-1bfd35b8f88b

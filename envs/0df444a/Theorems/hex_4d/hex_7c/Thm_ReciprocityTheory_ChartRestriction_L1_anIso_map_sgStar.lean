@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7c.Thm_ReciprocityTheory_ChartRestriction_L1_anIso_map_sgStar
 -- name    : ReciprocityTheory.ChartRestriction.L1.anIso_map_sgStar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:42:34.490047+00:00
 -- url     : https://prove2.me/theorems/4d7c81b3-597c-5ef2-8a12-ee68a4a99582

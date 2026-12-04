@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2a.Thm_GlobalTheory_CompanionTheory_SW_UnitVal_density_unit_lattice
 -- name    : GlobalTheory.CompanionTheory.SW.UnitVal.density_unit_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:36:22.399222+00:00
 -- url     : https://prove2.me/theorems/242a6355-6d73-5bb2-a2a1-cf8da36d5eea

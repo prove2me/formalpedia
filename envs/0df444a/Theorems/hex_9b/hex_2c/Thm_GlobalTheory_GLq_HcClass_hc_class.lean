@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2c.Thm_GlobalTheory_GLq_HcClass_hc_class
 -- name    : GlobalTheory.GLq.HcClass.hc_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:38.554686+00:00
 -- url     : https://prove2.me/theorems/9b2c277f-47a9-5f30-a568-9e72e8409c26

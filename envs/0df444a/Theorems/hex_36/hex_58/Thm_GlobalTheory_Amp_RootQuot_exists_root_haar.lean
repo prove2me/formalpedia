@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_58.Thm_GlobalTheory_Amp_RootQuot_exists_root_haar
 -- name    : GlobalTheory.Amp.RootQuot.exists_root_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:33:29.825733+00:00
 -- url     : https://prove2.me/theorems/36580580-2b55-42dc-b9cf-a1b9e1ed4b2b

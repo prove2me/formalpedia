@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9b.Thm_GlobalTheory_operator_on_pullback_eq_sum
 -- name    : GlobalTheory.operator_on_pullback_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:57:27.568296+00:00
 -- url     : https://prove2.me/theorems/3d9b8730-bec5-5943-9956-113aa9c91de6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_57.Thm_GlobalTheory_PowGerm_FrameN_coef_cpy
 -- name    : GlobalTheory.PowGerm.FrameN.coef_cpy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:49.002519+00:00
 -- url     : https://prove2.me/theorems/9857250e-eebf-5fe5-bcb3-87225ea53ff7

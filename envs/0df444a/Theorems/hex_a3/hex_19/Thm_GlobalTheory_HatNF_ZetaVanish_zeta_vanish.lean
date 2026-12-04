@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_19.Thm_GlobalTheory_HatNF_ZetaVanish_zeta_vanish
 -- name    : GlobalTheory.HatNF.ZetaVanish.zeta_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:59:41.921264+00:00
 -- url     : https://prove2.me/theorems/a3197412-7238-5af7-adf7-3f5803f02ee4

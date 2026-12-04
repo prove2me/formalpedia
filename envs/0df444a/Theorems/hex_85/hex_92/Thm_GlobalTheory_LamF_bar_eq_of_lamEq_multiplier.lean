@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_92.Thm_GlobalTheory_LamF_bar_eq_of_lamEq_multiplier
 -- name    : GlobalTheory.LamF.bar_eq_of_lamEq_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:25:23.790397+00:00
 -- url     : https://prove2.me/theorems/8592865a-849d-53c6-8ae2-56103814e672

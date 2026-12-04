@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_bc.Thm_CrystallineSemistableComparison_E_Main_fRes
 -- name    : CrystallineSemistableComparison.E.Main.fRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:49.161437+00:00
 -- url     : https://prove2.me/theorems/41bc8d5c-11ae-55bf-bc3e-09cdffb3829e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_60.Thm_GlobalTheory_EmbLocal_exists_symLift_near
 -- name    : GlobalTheory.EmbLocal.exists_symLift_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:08:16.676815+00:00
 -- url     : https://prove2.me/theorems/ee603dc4-2728-551e-b7f5-1262d29f491a

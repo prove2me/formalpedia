@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b3.Thm_GlobalTheory_TorsionBoundCompare_Facts_of_iso
 -- name    : GlobalTheory.TorsionBoundCompare.Facts.of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:12:38.986357+00:00
 -- url     : https://prove2.me/theorems/8eb3420c-4d1e-5160-a154-77716275daa7

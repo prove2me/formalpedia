@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_01.Thm_AvramDividend_Classical_avram_bridge20261122_original_trueband_given_compensated_Lp2_and_gaussian_caplinear
 -- name    : AvramDividend.Classical.avram_bridge20261122_original_trueband_given_compensated_Lp2_and_gaussian_caplinear
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:15:06.906901+00:00
 -- url     : https://prove2.me/theorems/f801495c-2415-4261-b6b3-7ac48c740bb2

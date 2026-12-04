@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_91.Thm_GlobalTheory_AbLaw_SecKernel_nonempty_equiv_of_model
 -- name    : GlobalTheory.AbLaw.SecKernel.nonempty_equiv_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:23.193693+00:00
 -- url     : https://prove2.me/theorems/ab91a363-cb90-53d6-b1a5-c26ce7ccc657

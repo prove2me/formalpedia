@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_31.Thm_Formalism_MainNotions_UnusedSlot80_Relay2_tau_exists
 -- name    : Formalism.MainNotions.UnusedSlot80.Relay2.tau_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:10:37.834502+00:00
 -- url     : https://prove2.me/theorems/a4313522-07b3-58e6-af15-706dd91d6758

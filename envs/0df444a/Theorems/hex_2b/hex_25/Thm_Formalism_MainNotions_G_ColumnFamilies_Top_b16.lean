@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_25.Thm_Formalism_MainNotions_G_ColumnFamilies_Top_b16
 -- name    : Formalism.MainNotions.G.ColumnFamilies.Top.b16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:15:20.309278+00:00
 -- url     : https://prove2.me/theorems/2b25f1f8-bb07-53a5-9907-267a24d36817

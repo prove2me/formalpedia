@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f3.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_nf_pointwise
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.nf_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:34:14.735153+00:00
 -- url     : https://prove2.me/theorems/2ff37e3a-ffe8-4d1e-9533-a2cf6fd88f7a

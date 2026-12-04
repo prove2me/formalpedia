@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_47.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_dilation_mul
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.dilation_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T13:09:38.420183+00:00
 -- url     : https://prove2.me/theorems/ec4781f7-2e34-55f6-be92-eb5abf7634c9

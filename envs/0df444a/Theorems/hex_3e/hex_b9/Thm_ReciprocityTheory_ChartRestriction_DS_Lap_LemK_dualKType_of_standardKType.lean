@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b9.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_dualKType_of_standardKType
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.dualKType_of_standardKType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T16:31:42.279862+00:00
 -- url     : https://prove2.me/theorems/3eb9ce8a-e6e9-5c0c-a77a-68c41fcc3510

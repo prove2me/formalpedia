@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0c.Thm_GlobalTheory_exists_datum_sum_and_all_signatures
 -- name    : GlobalTheory.exists_datum_sum_and_all_signatures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:55.99657+00:00
 -- url     : https://prove2.me/theorems/e10c6db5-bc2b-5179-9b04-91e734f1dbb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e7.Thm_GlobalTheory_KeyLine_exists_isLinePt
 -- name    : GlobalTheory.KeyLine.exists_isLinePt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:19:14.630209+00:00
 -- url     : https://prove2.me/theorems/7ae76dcb-724d-52c9-aafb-69971d9fa3da

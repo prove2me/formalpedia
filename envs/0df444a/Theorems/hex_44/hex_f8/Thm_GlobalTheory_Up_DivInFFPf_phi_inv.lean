@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f8.Thm_GlobalTheory_Up_DivInFFPf_phi_inv
 -- name    : GlobalTheory.Up.DivInFFPf.phi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T15:54:31.545919+00:00
 -- url     : https://prove2.me/theorems/44f8e3dd-75a3-40a8-8e9e-0224a4715035

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_81.Thm_GlobalTheory_subIner_rTensor_actVB
 -- name    : GlobalTheory.subIner_rTensor_actVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:26:39.53031+00:00
 -- url     : https://prove2.me/theorems/c4817c9f-c195-4eca-b8b4-c1a3c3826d99

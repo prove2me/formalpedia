@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ff.Thm_GlobalTheory_GLq_Opp_sum_mul_right
 -- name    : GlobalTheory.GLq.Opp.sum_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:24.668741+00:00
 -- url     : https://prove2.me/theorems/26ff143c-0bdc-51fa-bbb1-912ae37b1c8b

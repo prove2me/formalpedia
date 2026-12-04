@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_10.Thm_GlobalTheory_T_fockPolynomialVector_laws
 -- name    : GlobalTheory.T.fockPolynomialVector_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:50:22.168306+00:00
 -- url     : https://prove2.me/theorems/73105dc2-01ab-5a9a-8afc-cbd05c9d59dc

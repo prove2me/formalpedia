@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_55.Thm_VecBalPoly_lemma_D_1
 -- name    : VecBalPoly.lemma_D_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T23:17:30.355192+00:00
 -- url     : https://prove2.me/theorems/25557570-bee3-499e-8b10-6871ebc54a3c

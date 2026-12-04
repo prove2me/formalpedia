@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_69.Thm_GlobalTheory_LoopC_FrEx_hT_swap
 -- name    : GlobalTheory.LoopC.FrEx.hT_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:28:11.505604+00:00
 -- url     : https://prove2.me/theorems/46697965-f483-5c54-a0b8-ed2fb683239d

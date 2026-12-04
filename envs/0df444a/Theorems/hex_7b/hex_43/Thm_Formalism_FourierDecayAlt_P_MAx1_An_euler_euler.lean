@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_43.Thm_Formalism_FourierDecayAlt_P_MAx1_An_euler_euler
 -- name    : Formalism.FourierDecayAlt.P.MAx1.An.euler_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:54:35.552819+00:00
 -- url     : https://prove2.me/theorems/7b43a8b4-3ad6-589c-9fa0-91c1ad3aa35e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_dc.Thm_P2M_GroundTheory_Heights__Heights_SheetOnlyNull_full_6e58a0aceb50
 -- name    : P2M_GroundTheory_Heights__Heights_SheetOnlyNull_full_6e58a0aceb50
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:32:56.697779+00:00
 -- url     : https://prove2.me/theorems/8cdc68fc-8a54-5c44-a207-0a81894bbc0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_24.Thm_P2M_GroundTheory_Heights__Heights_Inter_sheetDensity_snoc_tensor_a4bd3751e1b3
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_sheetDensity_snoc_tensor_a4bd3751e1b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:36:11.840639+00:00
 -- url     : https://prove2.me/theorems/4024397e-5d42-4ea8-9f8b-2537183f11a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_56.Thm_GlobalTheory_T_isIso_of_surjective_principalPairing
 -- name    : GlobalTheory.T.isIso_of_surjective_principalPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:40:58.96474+00:00
 -- url     : https://prove2.me/theorems/1656acc9-d16c-593d-b5e3-cdd8724392f9

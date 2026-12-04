@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_bf.Thm_GlobalTheory_ClosedPol_pol_dvr
 -- name    : GlobalTheory.ClosedPol.pol_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:09.160399+00:00
 -- url     : https://prove2.me/theorems/dfbf4043-7444-5608-9909-a3f82a3a70f7

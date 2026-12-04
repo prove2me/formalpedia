@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ad.Thm_BudgetedAuctionLearning_Robustness_bse_strong_duality
 -- name    : BudgetedAuctionLearning.Robustness.bse_strong_duality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:00.96884+00:00
 -- url     : https://prove2.me/theorems/96ad4073-aa2d-4f38-920f-754df266a373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_1e.Thm_GlobalTheory_T_exists_squareDeterminantComparison_isAlgClosed
 -- name    : GlobalTheory.T.exists_squareDeterminantComparison_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:31:38.659023+00:00
 -- url     : https://prove2.me/theorems/e31e601d-0704-550f-a752-8f3c2c67a6a6

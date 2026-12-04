@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1f.Thm_GlobalTheory_CellMaj_haar_stab
 -- name    : GlobalTheory.CellMaj.haar_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:13:37.710235+00:00
 -- url     : https://prove2.me/theorems/b01f3fb3-14c5-5331-a279-59ef7040b20d

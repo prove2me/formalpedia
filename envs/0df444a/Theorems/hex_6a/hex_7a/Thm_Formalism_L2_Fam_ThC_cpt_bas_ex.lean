@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7a.Thm_Formalism_L2_Fam_ThC_cpt_bas_ex
 -- name    : Formalism.L2.Fam.ThC.cpt_bas_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:59:12.411536+00:00
 -- url     : https://prove2.me/theorems/6a7ad5ca-f712-5b26-b6e0-7071bca6c27e

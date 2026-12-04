@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0c.Thm_GlobalTheory_ThetaEquiv_val_eq_root
 -- name    : GlobalTheory.ThetaEquiv.val_eq_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:00:14.098765+00:00
 -- url     : https://prove2.me/theorems/660c7fd3-e866-5af3-944e-1957fb6322bb

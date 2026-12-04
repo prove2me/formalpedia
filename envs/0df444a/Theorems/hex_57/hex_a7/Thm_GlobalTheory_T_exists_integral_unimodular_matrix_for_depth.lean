@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a7.Thm_GlobalTheory_T_exists_integral_unimodular_matrix_for_depth
 -- name    : GlobalTheory.T.exists_integral_unimodular_matrix_for_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:20:47.847259+00:00
 -- url     : https://prove2.me/theorems/57a7d7d2-786c-5dd5-a9bd-edc9dab2d921

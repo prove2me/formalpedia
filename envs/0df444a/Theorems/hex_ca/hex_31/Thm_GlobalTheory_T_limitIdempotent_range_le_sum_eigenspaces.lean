@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_31.Thm_GlobalTheory_T_limitIdempotent_range_le_sum_eigenspaces
 -- name    : GlobalTheory.T.limitIdempotent_range_le_sum_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T05:57:14.773038+00:00
 -- url     : https://prove2.me/theorems/ca317a4f-441d-5989-a310-2e7c018378f9

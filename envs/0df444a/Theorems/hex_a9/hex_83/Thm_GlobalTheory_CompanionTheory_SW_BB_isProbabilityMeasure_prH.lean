@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_83.Thm_GlobalTheory_CompanionTheory_SW_BB_isProbabilityMeasure_prH
 -- name    : GlobalTheory.CompanionTheory.SW.BB.isProbabilityMeasure_prH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:48:25.147945+00:00
 -- url     : https://prove2.me/theorems/a9831474-4cd1-56f8-a74d-0afd9eba0b94

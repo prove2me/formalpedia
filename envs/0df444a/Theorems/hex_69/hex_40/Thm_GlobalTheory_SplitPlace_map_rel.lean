@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_40.Thm_GlobalTheory_SplitPlace_map_rel
 -- name    : GlobalTheory.SplitPlace.map_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:43.995154+00:00
 -- url     : https://prove2.me/theorems/694035b1-e8b2-5ea9-8b38-d0e5f5760a29

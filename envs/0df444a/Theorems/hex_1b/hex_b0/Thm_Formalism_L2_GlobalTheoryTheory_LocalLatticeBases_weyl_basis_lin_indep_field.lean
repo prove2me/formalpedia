@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b0.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_basis_lin_indep_field
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_basis_lin_indep_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:45:02.468791+00:00
 -- url     : https://prove2.me/theorems/1bb091dc-47ba-5c69-9885-b1d7e2b10b6d

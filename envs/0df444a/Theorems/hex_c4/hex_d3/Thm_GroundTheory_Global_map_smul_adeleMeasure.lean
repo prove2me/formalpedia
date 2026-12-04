@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d3.Thm_GroundTheory_Global_map_smul_adeleMeasure
 -- name    : GroundTheory.Global.map_smul_adeleMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T01:26:46.926188+00:00
 -- url     : https://prove2.me/theorems/c4d33633-ca26-4d2f-ae70-1e003b460fc9

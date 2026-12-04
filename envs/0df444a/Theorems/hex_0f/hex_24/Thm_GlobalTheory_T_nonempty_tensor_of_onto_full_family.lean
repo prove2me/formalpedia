@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_24.Thm_GlobalTheory_T_nonempty_tensor_of_onto_full_family
 -- name    : GlobalTheory.T.nonempty_tensor_of_onto_full_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:04:21.843587+00:00
 -- url     : https://prove2.me/theorems/0f249b78-3572-56fc-adc9-163008131e5b

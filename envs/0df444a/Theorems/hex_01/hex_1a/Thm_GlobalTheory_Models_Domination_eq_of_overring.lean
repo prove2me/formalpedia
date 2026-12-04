@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1a.Thm_GlobalTheory_Models_Domination_eq_of_overring
 -- name    : GlobalTheory.Models.Domination.eq_of_overring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:24:52.111153+00:00
 -- url     : https://prove2.me/theorems/011ac3fd-0474-56b1-b974-cd9580274b24

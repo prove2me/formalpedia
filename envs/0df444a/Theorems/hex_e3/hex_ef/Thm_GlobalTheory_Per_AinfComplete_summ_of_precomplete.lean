@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ef.Thm_GlobalTheory_Per_AinfComplete_summ_of_precomplete
 -- name    : GlobalTheory.Per.AinfComplete.summ_of_precomplete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:19.840307+00:00
 -- url     : https://prove2.me/theorems/e3ef3323-a5e9-5abb-8219-3d325f21c1d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bb.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_length_twist
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.length_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T12:42:39.428295+00:00
 -- url     : https://prove2.me/theorems/02bb04e3-778c-5c64-a8b7-d38cef60831b

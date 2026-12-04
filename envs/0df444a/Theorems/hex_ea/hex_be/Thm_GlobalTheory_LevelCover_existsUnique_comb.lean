@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_be.Thm_GlobalTheory_LevelCover_existsUnique_comb
 -- name    : GlobalTheory.LevelCover.existsUnique_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:28:20.214154+00:00
 -- url     : https://prove2.me/theorems/eabe941a-7b7c-4d83-aac9-172057e53b03

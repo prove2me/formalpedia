@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_75.Thm_AllPhotonicRepeater_exists_tree_zx_success_poly_size
 -- name    : AllPhotonicRepeater.exists_tree_zx_success_poly_size
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T15:22:11.413118+00:00
 -- url     : https://prove2.me/theorems/aa75db4c-e997-4c9e-aedc-ac814f7984ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_44.Thm_Formalism_FourierDecayAlt_P_fibre_integral_cells
 -- name    : Formalism.FourierDecayAlt.P.fibre_integral_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:56:51.138471+00:00
 -- url     : https://prove2.me/theorems/5744adc8-dc5e-5288-8e0b-520ba85f1051

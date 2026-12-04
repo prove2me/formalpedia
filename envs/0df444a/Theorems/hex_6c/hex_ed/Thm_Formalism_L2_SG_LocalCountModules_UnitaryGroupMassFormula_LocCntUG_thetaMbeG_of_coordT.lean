@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ed.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUG_thetaMbeG_of_coordT
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.thetaMbeG_of_coordT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T16:43:30.182425+00:00
 -- url     : https://prove2.me/theorems/6ced0adf-b515-5a0b-8761-40d685671dad

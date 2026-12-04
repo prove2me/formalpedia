@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_21.Thm_GlobalTheory_Dict_SumFree_sum_free
 -- name    : GlobalTheory.Dict.SumFree.sum_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:33:49.776758+00:00
 -- url     : https://prove2.me/theorems/5521dbaf-3935-5149-b863-db6ea0aa75f3

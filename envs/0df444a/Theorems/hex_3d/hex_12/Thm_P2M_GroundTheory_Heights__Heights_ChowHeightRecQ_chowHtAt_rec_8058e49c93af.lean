@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_12.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightRecQ_chowHtAt_rec_8058e49c93af
 -- name    : P2M_GroundTheory_Heights__Heights_ChowHeightRecQ_chowHtAt_rec_8058e49c93af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:29:11.58343+00:00
 -- url     : https://prove2.me/theorems/3d12c646-4b1c-416a-b113-0e6c1fd019d8

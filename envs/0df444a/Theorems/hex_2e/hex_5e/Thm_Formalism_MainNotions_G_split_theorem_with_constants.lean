@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5e.Thm_Formalism_MainNotions_G_split_theorem_with_constants
 -- name    : Formalism.MainNotions.G.split_theorem_with_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:24:26.853015+00:00
 -- url     : https://prove2.me/theorems/2e5e9e8b-89c4-51a6-b97b-a929309bbff3

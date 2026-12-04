@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f2.Thm_GlobalTheory_RowSatakeBound_rowEigSmall_of_component
 -- name    : GlobalTheory.RowSatakeBound.rowEigSmall_of_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:43:55.774187+00:00
 -- url     : https://prove2.me/theorems/c1f295ef-2e2d-5c4c-985a-2cf0be9f09d6

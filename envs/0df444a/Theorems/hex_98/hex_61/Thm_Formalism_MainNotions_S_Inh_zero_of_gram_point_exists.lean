@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_61.Thm_Formalism_MainNotions_S_Inh_zero_of_gram_point_exists
 -- name    : Formalism.MainNotions.S.Inh.zero_of_gram_point_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:03:45.728588+00:00
 -- url     : https://prove2.me/theorems/9861e4e2-8d48-5775-8690-898670a3f08c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_dd.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSTr_exists_tr
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSTr.exists_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:05:36.913816+00:00
 -- url     : https://prove2.me/theorems/05dd503c-08ca-512e-a497-a2db1eae7fe6

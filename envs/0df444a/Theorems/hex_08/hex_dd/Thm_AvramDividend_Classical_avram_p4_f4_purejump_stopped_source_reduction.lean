@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_dd.Thm_AvramDividend_Classical_avram_p4_f4_purejump_stopped_source_reduction
 -- name    : AvramDividend.Classical.avram_p4_f4_purejump_stopped_source_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-05T23:54:26.279819+00:00
 -- url     : https://prove2.me/theorems/08dd9b35-d508-4952-9ca3-1a7a3398a6d0

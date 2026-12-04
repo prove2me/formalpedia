@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_01.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_toEAf_lift
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.toEAf_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:26:14.070239+00:00
 -- url     : https://prove2.me/theorems/6801b52e-a544-5351-820f-11fb41d361c1

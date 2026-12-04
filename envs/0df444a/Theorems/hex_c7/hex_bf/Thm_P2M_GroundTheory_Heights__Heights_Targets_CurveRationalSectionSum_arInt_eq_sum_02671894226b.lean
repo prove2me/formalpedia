@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_bf.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveRationalSectionSum_arInt_eq_sum_02671894226b
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveRationalSectionSum_arInt_eq_sum_02671894226b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T23:02:51.026842+00:00
 -- url     : https://prove2.me/theorems/c7bf14ef-ea83-5b23-bd91-ab3d129764c6

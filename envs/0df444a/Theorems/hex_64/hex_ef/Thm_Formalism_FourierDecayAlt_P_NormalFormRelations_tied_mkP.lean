@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ef.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_tied_mkP
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.tied_mkP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:01:47.361918+00:00
 -- url     : https://prove2.me/theorems/64efbe18-0057-5159-855c-c6cddcd1f963

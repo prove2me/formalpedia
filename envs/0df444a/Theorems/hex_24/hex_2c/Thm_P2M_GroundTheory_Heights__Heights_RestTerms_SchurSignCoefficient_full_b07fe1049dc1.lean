@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2c.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchurSignCoefficient_full_b07fe1049dc1
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchurSignCoefficient_full_b07fe1049dc1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:24:03.646784+00:00
 -- url     : https://prove2.me/theorems/242cc7e2-1582-5aa0-a3a1-bfc4ba4e2af5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_7c.Thm_Kyprianou_Ch07_driftingOscillatingLevyMeasureCriterionV2
 -- name    : Kyprianou.Ch07.driftingOscillatingLevyMeasureCriterionV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:46:06.900189+00:00
 -- url     : https://prove2.me/theorems/8e7c53cf-d154-4d11-ab9a-bb6b276ac7e9

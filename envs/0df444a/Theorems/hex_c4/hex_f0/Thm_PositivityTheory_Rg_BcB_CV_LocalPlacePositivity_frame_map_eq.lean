@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f0.Thm_PositivityTheory_Rg_BcB_CV_LocalPlacePositivity_frame_map_eq
 -- name    : PositivityTheory.Rg.BcB.CV.LocalPlacePositivity.frame_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:08:03.449829+00:00
 -- url     : https://prove2.me/theorems/c4f000dd-97e3-5ab6-8f9d-1b252cf9621b

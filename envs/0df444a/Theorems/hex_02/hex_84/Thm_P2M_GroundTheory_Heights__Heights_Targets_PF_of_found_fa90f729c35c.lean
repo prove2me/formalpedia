@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_84.Thm_P2M_GroundTheory_Heights__Heights_Targets_PF_of_found_fa90f729c35c
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_PF_of_found_fa90f729c35c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:26:32.777012+00:00
 -- url     : https://prove2.me/theorems/02841a0a-320c-5b5b-88e2-c52fb0435637

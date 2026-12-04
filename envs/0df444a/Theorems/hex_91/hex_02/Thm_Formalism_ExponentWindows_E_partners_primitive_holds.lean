@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_02.Thm_Formalism_ExponentWindows_E_partners_primitive_holds
 -- name    : Formalism.ExponentWindows.E.partners_primitive_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:47:43.616056+00:00
 -- url     : https://prove2.me/theorems/91025552-4f85-4def-bd4e-9e6ecdd14642

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e8.Thm_NodeStableProj_Main_lemma_B_1
 -- name    : NodeStableProj.Main.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:59:57.137957+00:00
 -- url     : https://prove2.me/theorems/afe828b9-d16d-43a6-908e-24e7af67156b

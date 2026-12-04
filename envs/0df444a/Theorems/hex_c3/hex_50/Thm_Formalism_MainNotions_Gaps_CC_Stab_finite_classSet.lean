@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_50.Thm_Formalism_MainNotions_Gaps_CC_Stab_finite_classSet
 -- name    : Formalism.MainNotions.Gaps.CC.Stab.finite_classSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:06:53.872762+00:00
 -- url     : https://prove2.me/theorems/c3503c13-c32e-5b11-873d-5e99bad357ae

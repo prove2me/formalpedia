@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a9.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage_passage_from_levels
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage.passage_from_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:21:37.580262+00:00
 -- url     : https://prove2.me/theorems/6ba953f2-189c-578e-af58-208de40b5003

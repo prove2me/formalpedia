@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_87.Thm_Kyprianou_Ch06_canonicalExcursionStoppedPoissonLawV2
 -- name    : Kyprianou.Ch06.canonicalExcursionStoppedPoissonLawV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T00:10:38.699449+00:00
 -- url     : https://prove2.me/theorems/6687b750-610f-5810-9a80-f6c4f22d4617

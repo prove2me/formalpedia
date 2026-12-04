@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_43.Thm_GlobalTheory_AbLaw_CubeProj_exists_gen_theta_of_isProjBy
 -- name    : GlobalTheory.AbLaw.CubeProj.exists_gen_theta_of_isProjBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:14:20.971154+00:00
 -- url     : https://prove2.me/theorems/ae439fb6-ca18-5d2e-8a71-663736515e98

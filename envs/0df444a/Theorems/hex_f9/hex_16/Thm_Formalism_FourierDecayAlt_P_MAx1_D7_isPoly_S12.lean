@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_16.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_S12
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_S12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:53:53.264835+00:00
 -- url     : https://prove2.me/theorems/f916ab25-e180-5280-b47a-0fe0e8a167f1

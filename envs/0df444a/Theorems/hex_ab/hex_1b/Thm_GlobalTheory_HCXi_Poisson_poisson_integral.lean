@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1b.Thm_GlobalTheory_HCXi_Poisson_poisson_integral
 -- name    : GlobalTheory.HCXi.Poisson.poisson_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T07:03:54.314237+00:00
 -- url     : https://prove2.me/theorems/ab1b0bac-b608-58e0-9e75-cab64c5f8c78

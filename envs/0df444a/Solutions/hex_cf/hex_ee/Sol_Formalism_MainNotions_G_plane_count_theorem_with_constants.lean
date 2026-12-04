@@ -1,0 +1,78 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.plane_count_theorem_with_constants
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T11:04:49.249676+00:00
+-- url     : https://prove2.me/submissions/d5fb0778-2791-4008-930e-51d76cdcd632
+
+import Definitions.hex_59.hex_40.Def_Formalism_SharpRestriction_GlobalTheoremInputs
+import Definitions.hex_4a.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities
+import Definitions.hex_8a.hex_4f.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths
+import Definitions.hex_b6.hex_54.Def_Formalism_SharpRestriction_GrowthBounds_MonomialOrderSegments
+import Definitions.hex_35.hex_bc.Def_Formalism_SharpRestriction_GrowthBounds_CountingStatementReduction
+import Definitions.hex_18.hex_ed.Def_Formalism_SharpRestriction_GrowthBounds_PathWeight
+import Definitions.hex_ab.hex_1a.Def_Formalism_SharpRestriction_GrowthBounds_PolBridge
+import Definitions.hex_35.hex_d3.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_CMFieldLemmas
+import Definitions.hex_b8.hex_f5.Def_Formalism_SharpRestriction_ParConsts
+import Definitions.hex_b3.hex_81.Def_Formalism_SharpRestriction_ParamsHeightRankConstant
+import Definitions.hex_44.hex_cd.Def_Formalism_SharpRestriction_GrowthBounds_SmallOrderPrimes
+import Definitions.hex_bd.hex_05.Def_Formalism_SharpRestriction_GrowthBounds_IsResidueClassZero
+import Definitions.hex_ec.hex_c5.Def_Formalism_SharpRestriction_GrowthBounds_Joints
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_e2.hex_e2.Def_Formalism_LocalRingCardinality_Lemmas
+import Definitions.hex_6a.hex_73.Def_Formalism_SharpRestriction_GrowthBounds_GLWeightTheory
+import Definitions.hex_98.hex_86.Def_Formalism_SharpRestriction_GrowthBounds_TopChoiceBounds
+import Definitions.hex_ae.hex_6b.Def_Formalism_SharpRestriction_GrowthBounds_CornerGLContinuity
+import Definitions.hex_1b.hex_09.Def_Formalism_SharpRestriction_GrowthBounds_FormalGroupSystem
+import Definitions.hex_93.hex_83.Def_Formalism_SharpRestriction_GrowthBounds_ProofLW
+import Definitions.hex_cb.hex_46.Def_Formalism_SharpRestriction_GrowthBounds_SelectionLemmas
+import Definitions.hex_3c.hex_60.Def_Formalism_SharpRestriction_GrowthBounds_LatticeSystems
+import Definitions.hex_ee.hex_dc.Def_Formalism_SharpRestriction_AdmissibleParameterJoins_GandSk
+import Definitions.hex_f1.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition
+import Definitions.hex_ef.hex_5e.Def_Formalism_SharpRestriction_GrowthBounds_ValuationLowestDegreeMapFractionField
+import Definitions.hex_f1.hex_71.Def_Formalism_LocalRingCardinality_HostCls
+import Definitions.hex_57.hex_36.Def_Development_AutomorphicArithmetic_OrbitLabellings_EvenAddOrderOfHPOfPowLe
+import Definitions.hex_ab.hex_63.Def_Development_AutomorphicArithmetic_OrbitLabellings_GalEArithFrobEqIotaHP
+import Definitions.hex_49.hex_5e.Def_Development_AutomorphicArithmetic_PrimeDiscriminants_SplitLow
+import Definitions.hex_a4.hex_eb.Def_Lemmata_GeneralBFactUpperBis_Imports
+import Definitions.hex_47.hex_cd.Def_Formalism_SharpRestriction_GrowthBounds_PlaneCountTheoremWithConstants
+import Theorems.hex_0f.hex_ea.Thm_Formalism_MainNotions_G_tool_statements_hold
+import Theorems.hex_f1.hex_3a.Thm_Formalism_MainNotions_G_rational_planes_count
+import Theorems.hex_aa.hex_d8.Thm_Formalism_MainNotions_G_ColumnFamilies_Top_Conclusion2
+import Theorems.hex_52.hex_cd.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_space_statement_of_lemmas
+import Theorems.hex_27.hex_60.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_transport_statement_holds
+import Theorems.hex_48.hex_c7.Thm_Formalism_MainNotions_G_Joints_StandardMonomialSpace_valuation_transport_of_lemma
+import Theorems.hex_ae.hex_d1.Thm_Formalism_MainNotions_G_Joints_degree_bound_gives_symbol_space
+import Theorems.hex_68.hex_e5.Thm_Formalism_MainNotions_G_Joints_first_isotypic_gives_symbol_space
+import Theorems.hex_90.hex_a2.Thm_Formalism_MainNotions_G_Joints_reducibility_gives_symbol_space
+import Theorems.hex_d2.hex_0c.Thm_Formalism_MainNotions_G_Joints_space_statement_of_lemmas
+import Theorems.hex_a2.hex_b0.Thm_Formalism_MainNotions_G_Joints_third_degree_bound_gives_symbol_space
+import Theorems.hex_d1.hex_19.Thm_Formalism_MainNotions_G_Joints_third_isotypic_gives_symbol_space
+import Theorems.hex_17.hex_75.Thm_Formalism_MainNotions_G_Joints_transport_statement_holds
+import Theorems.hex_dd.hex_50.Thm_Formalism_MainNotions_G_Joints_valuation_transport_of_lemma
+import Theorems.hex_da.hex_cf.Thm_Formalism_MainNotions_G_TopChoiceBounds_symbol_space_orbit_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open NumberField Formalism.FrobeniusOrbits Formalism.BasicNotions
+open Formalism Formalism.MainNotions Formalism.MainNotions.G
+variable {D : D7} {L : SizeData₂ D}
+open Formalism.BasicNotions
+namespace Formalism.MainNotions.G
+theorem _root_.solution (h70 : ExtremalProjectorTools) (h : Loc6) (D : D7) : ∃ CLa Ck Crk Cdeg : ℝ, SelectionLemmas.Conclusion2 D CLa Ck Crk Cdeg := by
+  obtain ⟨⟨_, hV, _, _, _⟩, ⟨_, hA3, hB1, _, hB3, _, _⟩, hA2⟩ := tool_statements_hold h70 D
+  have b : SelectionLemmas.AdmB D := ⟨TopChoiceBounds.symbol_space_orbit_holds D, Joints.valuation_transport_of_lemma D hV.1, h.rationalPlanesClauseThree D, h.rationalPlanesClauseFour D, h.rationalPlanesClauseFive D,
+    rational_planes_count D, Joints.degree_bound_gives_symbol_space D hA2, Joints.reducibility_gives_symbol_space D hV, Joints.third_degree_bound_gives_symbol_space D hA3,
+    Joints.first_isotypic_gives_symbol_space D hB1, Joints.third_isotypic_gives_symbol_space D hB3, Joints.space_statement_of_lemmas D hA2 hA3 hB1 hB3, Joints.transport_statement_holds D⟩
+  obtain ⟨C₀, _, hC⟩ := h.p39B D b
+  obtain ⟨Crk, Cdeg, _, _, hp⟩ := hC C₀ C₀ le_rfl le_rfl
+  exact ⟨C₀, C₀, Crk, Cdeg, hp⟩
+end Formalism.MainNotions.G

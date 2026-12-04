@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_13.Thm_GlobalTheory_EtaInt_etVal_integral
 -- name    : GlobalTheory.EtaInt.etVal_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:59:29.489794+00:00
 -- url     : https://prove2.me/theorems/4b132eeb-2d76-5761-ae4a-f25f02c49ada

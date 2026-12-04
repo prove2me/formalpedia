@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cb.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_hhFl_test
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.hhFl_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:48.230032+00:00
 -- url     : https://prove2.me/theorems/3dcbbdb4-39a0-5294-a74d-f4f0c8cc00e6

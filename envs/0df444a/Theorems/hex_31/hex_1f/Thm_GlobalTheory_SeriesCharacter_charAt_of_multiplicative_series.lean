@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1f.Thm_GlobalTheory_SeriesCharacter_charAt_of_multiplicative_series
 -- name    : GlobalTheory.SeriesCharacter.charAt_of_multiplicative_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:01:17.949378+00:00
 -- url     : https://prove2.me/theorems/311f03cd-70a5-5e23-b26f-6b6f62304fb5

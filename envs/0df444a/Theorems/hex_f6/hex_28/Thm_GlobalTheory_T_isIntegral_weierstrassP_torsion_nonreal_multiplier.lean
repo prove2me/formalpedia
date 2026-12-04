@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_28.Thm_GlobalTheory_T_isIntegral_weierstrassP_torsion_nonreal_multiplier
 -- name    : GlobalTheory.T.isIntegral_weierstrassP_torsion_nonreal_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:07:05.645273+00:00
 -- url     : https://prove2.me/theorems/f6282d90-645e-5579-9886-5343ac0a33ac

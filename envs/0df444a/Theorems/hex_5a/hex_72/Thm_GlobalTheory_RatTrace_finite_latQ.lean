@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_72.Thm_GlobalTheory_RatTrace_finite_latQ
 -- name    : GlobalTheory.RatTrace.finite_latQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:53.528271+00:00
 -- url     : https://prove2.me/theorems/5a724106-86e1-58ea-9d27-e1dfac7c77ba

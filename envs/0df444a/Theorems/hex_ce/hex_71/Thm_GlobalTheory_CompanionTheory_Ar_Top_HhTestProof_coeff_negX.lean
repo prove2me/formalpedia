@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_71.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_coeff_negX
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.coeff_negX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:05:02.186393+00:00
 -- url     : https://prove2.me/theorems/ce714e7f-5731-5be8-a3ae-cf7022120bfa

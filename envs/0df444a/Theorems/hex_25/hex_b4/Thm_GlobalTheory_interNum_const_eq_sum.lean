@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b4.Thm_GlobalTheory_interNum_const_eq_sum
 -- name    : GlobalTheory.interNum_const_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:31:18.144881+00:00
 -- url     : https://prove2.me/theorems/25b4e1b5-ca33-5b32-b18c-627af9a1516a

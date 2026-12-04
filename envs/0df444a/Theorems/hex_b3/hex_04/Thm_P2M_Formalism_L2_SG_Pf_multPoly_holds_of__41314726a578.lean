@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_04.Thm_P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578
 -- name    : P2M_Formalism_L2_SG_Pf_multPoly_holds_of__41314726a578
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T15:24:36.40174+00:00
 -- url     : https://prove2.me/theorems/b304c1fe-2d9a-5338-88d3-004901281c16

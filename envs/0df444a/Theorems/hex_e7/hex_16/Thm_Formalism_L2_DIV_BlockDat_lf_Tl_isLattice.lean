@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_16.Thm_Formalism_L2_DIV_BlockDat_lf_Tl_isLattice
 -- name    : Formalism.L2.DIV.BlockDat.lf_Tl_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:58.861215+00:00
 -- url     : https://prove2.me/theorems/e716c6f8-0369-5dc1-a665-f1deaa5ab3b8

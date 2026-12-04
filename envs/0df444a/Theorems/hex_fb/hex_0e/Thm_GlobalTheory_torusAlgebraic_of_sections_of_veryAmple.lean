@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0e.Thm_GlobalTheory_torusAlgebraic_of_sections_of_veryAmple
 -- name    : GlobalTheory.torusAlgebraic_of_sections_of_veryAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:38:57.494265+00:00
 -- url     : https://prove2.me/theorems/fb0e5f76-943c-5196-8c4c-ef8dab09ed7a

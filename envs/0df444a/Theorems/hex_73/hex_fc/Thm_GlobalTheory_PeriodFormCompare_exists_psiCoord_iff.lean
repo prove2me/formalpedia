@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fc.Thm_GlobalTheory_PeriodFormCompare_exists_psiCoord_iff
 -- name    : GlobalTheory.PeriodFormCompare.exists_psiCoord_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:01:34.00707+00:00
 -- url     : https://prove2.me/theorems/73fcb6a6-ca04-5101-bb29-a8ac6482d2b7

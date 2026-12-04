@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4b.Thm_GlobalTheory_Published_SemiAbelianHomExtension_Edge_not_concl_bot
 -- name    : GlobalTheory.Published.SemiAbelianHomExtension.Edge.not_concl_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:23:06.371802+00:00
 -- url     : https://prove2.me/theorems/f44ba0cd-b0f8-5578-a165-b3293e1b1963

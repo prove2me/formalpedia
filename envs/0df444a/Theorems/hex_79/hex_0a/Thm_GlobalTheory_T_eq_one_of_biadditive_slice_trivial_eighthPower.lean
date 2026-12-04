@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0a.Thm_GlobalTheory_T_eq_one_of_biadditive_slice_trivial_eighthPower
 -- name    : GlobalTheory.T.eq_one_of_biadditive_slice_trivial_eighthPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:33:31.094814+00:00
 -- url     : https://prove2.me/theorems/790affd0-12c9-5e1e-bcfd-fe5999ea349e

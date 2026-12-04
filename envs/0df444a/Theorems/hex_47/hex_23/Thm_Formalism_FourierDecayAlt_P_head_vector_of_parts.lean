@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_23.Thm_Formalism_FourierDecayAlt_P_head_vector_of_parts
 -- name    : Formalism.FourierDecayAlt.P.head_vector_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:00:05.309134+00:00
 -- url     : https://prove2.me/theorems/4723035a-1259-5810-898b-41d6a14e414a

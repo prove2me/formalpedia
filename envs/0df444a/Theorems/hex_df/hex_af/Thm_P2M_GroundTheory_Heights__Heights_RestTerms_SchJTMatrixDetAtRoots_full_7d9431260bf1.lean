@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_af.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchJTMatrixDetAtRoots_full_7d9431260bf1
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchJTMatrixDetAtRoots_full_7d9431260bf1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:11:17.488795+00:00
 -- url     : https://prove2.me/theorems/dfaf1416-da12-48fd-8308-84cf1a37da67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_62.Thm_Formalism_IndefR_Cx_CxData_cutDims
 -- name    : Formalism.IndefR.Cx.CxData.cutDims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:14.692406+00:00
 -- url     : https://prove2.me/theorems/636271fd-0d5a-5ad4-a239-b5bccb40399b

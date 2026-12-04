@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d6.Thm_GlobalTheory_T_number_field_point_height
 -- name    : GlobalTheory.T.number_field_point_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:19:13.198389+00:00
 -- url     : https://prove2.me/theorems/fcd6c11e-eafb-517e-b14c-a8a65a21cc38

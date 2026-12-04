@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2d.Thm_PI_BlockRatReal_UnitaryGroupMassFormula_Odd_oddStep
 -- name    : PI.BlockRatReal.UnitaryGroupMassFormula.Odd.oddStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:25:56.695089+00:00
 -- url     : https://prove2.me/theorems/392d45a2-24ee-52c8-9dda-4a8a692a6466

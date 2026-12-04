@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b5.Thm_Formalism_L2_SG_NormCut_good_mul
 -- name    : Formalism.L2.SG.NormCut.good_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:38.470894+00:00
 -- url     : https://prove2.me/theorems/dfb53596-25bd-5942-be6e-f2732b2e7a6b

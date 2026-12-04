@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_53.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_frMapAdj_genE
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.frMapAdj_genE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T09:40:38.706696+00:00
 -- url     : https://prove2.me/theorems/4553c90e-36a9-51c0-8099-51da8436c611

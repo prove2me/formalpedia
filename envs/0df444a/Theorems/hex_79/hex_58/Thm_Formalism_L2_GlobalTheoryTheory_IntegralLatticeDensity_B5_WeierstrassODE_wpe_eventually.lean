@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_58.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_WeierstrassODE_wpe_eventually
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.WeierstrassODE.wpe_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:39:25.385166+00:00
 -- url     : https://prove2.me/theorems/79589bcb-a191-579a-b780-f4d41c1d0e72

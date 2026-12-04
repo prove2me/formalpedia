@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_21.Thm_P2M_GroundTheory_Heights__Heights_PointsBilinear_maDensity_cons_sum_0987d643b948
 -- name    : P2M_GroundTheory_Heights__Heights_PointsBilinear_maDensity_cons_sum_0987d643b948
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T04:16:38.82889+00:00
 -- url     : https://prove2.me/theorems/7f2171bc-8a42-4f8a-8a1f-8859cb934df6

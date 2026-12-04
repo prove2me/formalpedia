@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6b.Thm_PrivBayesTest_lemma_B_3
 -- name    : PrivBayesTest.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:24:38.6455+00:00
 -- url     : https://prove2.me/theorems/856bbbd2-c9ef-494c-acca-7a90f8a4cac3

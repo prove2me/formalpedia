@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b5.Thm_GroundTheory_Global_RationalSymbol_localSymbol_neg_one_of_ne
 -- name    : GroundTheory.Global.RationalSymbol.localSymbol_neg_one_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:38:35.88913+00:00
 -- url     : https://prove2.me/theorems/c8b59c00-81cb-539d-9fef-30344ece707c

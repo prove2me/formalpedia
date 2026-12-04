@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d6.Thm_CompanionTheory_D_gk_RF_real_parabolic_decomposition
 -- name    : CompanionTheory.D.gk.RF.real_parabolic_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:15:18.050049+00:00
 -- url     : https://prove2.me/theorems/06d613f0-b6a6-50d2-a7ac-8a50aa8f8253

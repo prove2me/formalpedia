@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4a.Thm_GlobalTheory_LevSplit_levFn_finOrd
 -- name    : GlobalTheory.LevSplit.levFn_finOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:30.97504+00:00
 -- url     : https://prove2.me/theorems/9f4a4d03-6425-5d23-a971-0b85a2be66e3

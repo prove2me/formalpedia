@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_02.Thm_MeanVarASD_AFSD_gammaStar_identity
 -- name    : MeanVarASD.AFSD.gammaStar_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:20:35.502178+00:00
 -- url     : https://prove2.me/theorems/fb026cf9-a4c9-45ff-9332-2b3d018def57

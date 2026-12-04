@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_16.Thm_PositivityTheory_Rg_BcB_CV_pf_QProd
 -- name    : PositivityTheory.Rg.BcB.CV.pf_QProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:11:51.539902+00:00
 -- url     : https://prove2.me/theorems/b316c30f-3b2d-572a-84be-ea0edffc71b4

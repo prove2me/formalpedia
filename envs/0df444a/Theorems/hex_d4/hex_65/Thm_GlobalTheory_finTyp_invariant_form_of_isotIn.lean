@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_65.Thm_GlobalTheory_finTyp_invariant_form_of_isotIn
 -- name    : GlobalTheory.finTyp_invariant_form_of_isotIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:40:39.362334+00:00
 -- url     : https://prove2.me/theorems/d465cebe-0023-5b1a-9200-785dcbc3263c

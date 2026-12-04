@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ba.Thm_GlobalTheory_CompanionTheory_SW_ZeroTuple_swMeas_zero
 -- name    : GlobalTheory.CompanionTheory.SW.ZeroTuple.swMeas_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:10:31.32482+00:00
 -- url     : https://prove2.me/theorems/d2ba08fd-8026-57e6-b7bf-18419354232a

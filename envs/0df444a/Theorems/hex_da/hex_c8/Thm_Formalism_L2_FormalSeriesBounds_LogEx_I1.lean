@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c8.Thm_Formalism_L2_FormalSeriesBounds_LogEx_I1
 -- name    : Formalism.L2.FormalSeriesBounds.LogEx.I1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:45:24.202672+00:00
 -- url     : https://prove2.me/theorems/dac85c62-eec8-478e-9424-b17a525b9673

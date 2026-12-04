@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5b.Thm_GlobalTheory_Unif_exists_form_correction
 -- name    : GlobalTheory.Unif.exists_form_correction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T12:03:32.996993+00:00
 -- url     : https://prove2.me/theorems/175b15d4-115e-5290-955d-84ba96871fb3

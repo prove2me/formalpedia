@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3f.Thm_Formalism_L2_G_Cmp_npDescF_of_valRatF
 -- name    : Formalism.L2.G.Cmp.npDescF_of_valRatF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:34:06.690966+00:00
 -- url     : https://prove2.me/theorems/583f963e-704e-5597-938a-9a41a6c43ef2

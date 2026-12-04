@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_57.Thm_PositivityTheory_Rg_Sw_HSt_Conv_psi_contDiffOn
 -- name    : PositivityTheory.Rg.Sw.HSt.Conv.psi_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:18:08.881551+00:00
 -- url     : https://prove2.me/theorems/f4574d02-af5e-5c33-89b8-8e597fd165e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_31.Thm_Formalism_L2_SG_TermOp_IdBlocks_nh_mem
 -- name    : Formalism.L2.SG.TermOp.IdBlocks.nh_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:50.626354+00:00
 -- url     : https://prove2.me/theorems/0c3186a5-7ecb-535d-ad7e-a69ffa23f357

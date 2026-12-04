@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b3.Thm_Kyprianou_Ch07_kestenOneBigJumpPointwise
 -- name    : Kyprianou.Ch07.kestenOneBigJumpPointwise
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T23:39:05.756806+00:00
 -- url     : https://prove2.me/theorems/c1b31213-55ec-47b3-b586-5d92fc6a2cc8

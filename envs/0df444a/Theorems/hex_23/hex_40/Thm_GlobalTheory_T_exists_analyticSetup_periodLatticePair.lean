@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_40.Thm_GlobalTheory_T_exists_analyticSetup_periodLatticePair
 -- name    : GlobalTheory.T.exists_analyticSetup_periodLatticePair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:32:47.93513+00:00
 -- url     : https://prove2.me/theorems/234070d3-2c17-5327-aab6-6e4bf5d62cda

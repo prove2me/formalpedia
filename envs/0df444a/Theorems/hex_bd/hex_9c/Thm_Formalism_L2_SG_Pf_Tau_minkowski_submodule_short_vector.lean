@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_9c.Thm_Formalism_L2_SG_Pf_Tau_minkowski_submodule_short_vector
 -- name    : Formalism.L2.SG.Pf.Tau.minkowski_submodule_short_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:39:26.540233+00:00
 -- url     : https://prove2.me/theorems/bd9cd42d-7a4e-504f-a3c9-29ff13ceea02

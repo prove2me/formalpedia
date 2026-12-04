@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e8.Thm_PrivateRelease_Distributional_theorem_7_3_fixed_n
 -- name    : PrivateRelease.Distributional.theorem_7_3_fixed_n
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T16:07:21.076372+00:00
 -- url     : https://prove2.me/theorems/0be8e488-cd9a-4b89-90ba-5613fe2da67d

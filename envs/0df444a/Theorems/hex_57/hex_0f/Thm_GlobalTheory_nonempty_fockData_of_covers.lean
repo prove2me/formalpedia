@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_0f.Thm_GlobalTheory_nonempty_fockData_of_covers
 -- name    : GlobalTheory.nonempty_fockData_of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:39:03.452135+00:00
 -- url     : https://prove2.me/theorems/570fdcf9-0409-5634-8fc0-7e4c1fb3fce1

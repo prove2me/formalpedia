@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_35.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_eigenvalue_last_line_eq_one
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.eigenvalue_last_line_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:32:16.334296+00:00
 -- url     : https://prove2.me/theorems/7435487f-7c7d-4857-84ed-e347428bb0d9

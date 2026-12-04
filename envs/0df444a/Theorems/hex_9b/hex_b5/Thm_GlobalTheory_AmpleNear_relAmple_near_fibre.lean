@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b5.Thm_GlobalTheory_AmpleNear_relAmple_near_fibre
 -- name    : GlobalTheory.AmpleNear.relAmple_near_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:01:12.230068+00:00
 -- url     : https://prove2.me/theorems/9bb56d68-ded3-5ba0-a886-9fc05049d1f4

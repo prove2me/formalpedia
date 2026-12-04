@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_55.Thm_Formalism_L2_FormalSeriesBounds_OAct_oActTySt_holds
 -- name    : Formalism.L2.FormalSeriesBounds.OAct.oActTySt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:52:23.516242+00:00
 -- url     : https://prove2.me/theorems/0755d1ba-009f-5032-bd6d-799db85edcbd

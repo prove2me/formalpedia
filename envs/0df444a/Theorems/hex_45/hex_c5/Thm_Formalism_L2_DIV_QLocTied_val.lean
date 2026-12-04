@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c5.Thm_Formalism_L2_DIV_QLocTied_val
 -- name    : Formalism.L2.DIV.QLocTied.val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:15:53.905818+00:00
 -- url     : https://prove2.me/theorems/45c5a6a8-5ae7-58d7-bcc8-3fa3de1d9ed6

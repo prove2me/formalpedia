@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_19.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_gauss_sum_preserves_ramified
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.gauss_sum_preserves_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T12:10:04.345231+00:00
 -- url     : https://prove2.me/theorems/93195e0f-109e-40e1-ad68-f9e1b06dcd54

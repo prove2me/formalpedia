@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_92.Thm_Formalism_L2_G_Pend_odd_bidet
 -- name    : Formalism.L2.G.Pend.odd_bidet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:17:44.677838+00:00
 -- url     : https://prove2.me/theorems/c992e592-463a-5127-8c5d-9132ddb8e42f

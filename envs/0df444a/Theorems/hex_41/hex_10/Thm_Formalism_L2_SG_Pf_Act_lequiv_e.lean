@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_Formalism_L2_SG_Pf_Act_lequiv_e
 -- name    : Formalism.L2.SG.Pf.Act.lequiv_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:14.896803+00:00
 -- url     : https://prove2.me/theorems/41104583-dbdb-5ef6-bc43-fd9ea2f4ece3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_19.Thm_GlobalTheory_ConstTanRed_main
 -- name    : GlobalTheory.ConstTanRed.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:17:09.305179+00:00
 -- url     : https://prove2.me/theorems/ec191773-9a64-5b1e-8052-5dcddb96b839

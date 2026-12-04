@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9e.Thm_GlobalTheory_CompanionTheory_GrForm_stCocycle
 -- name    : GlobalTheory.CompanionTheory.GrForm.stCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:27.215412+00:00
 -- url     : https://prove2.me/theorems/009e64f4-0b9f-5533-a238-8a7180a43673

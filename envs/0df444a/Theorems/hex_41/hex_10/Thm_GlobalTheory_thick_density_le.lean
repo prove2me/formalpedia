@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_GlobalTheory_thick_density_le
 -- name    : GlobalTheory.thick_density_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:18:24.837049+00:00
 -- url     : https://prove2.me/theorems/411009db-f3d2-46f0-a49f-365fbba759b8

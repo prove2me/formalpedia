@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_38.Thm_P2M_GlobalTheory_T_exists_pos_keyArchAt__dbd0dffaa467
 -- name    : P2M_GlobalTheory_T_exists_pos_keyArchAt__dbd0dffaa467
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:14:14.780773+00:00
 -- url     : https://prove2.me/theorems/99380e6e-0c98-553f-82fd-35ef4b755d77

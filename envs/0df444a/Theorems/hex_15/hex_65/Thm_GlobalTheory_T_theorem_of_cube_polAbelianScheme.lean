@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_65.Thm_GlobalTheory_T_theorem_of_cube_polAbelianScheme
 -- name    : GlobalTheory.T.theorem_of_cube_polAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:19.817618+00:00
 -- url     : https://prove2.me/theorems/1565a440-2fb5-5dae-ba7e-e5c5f17b00a2

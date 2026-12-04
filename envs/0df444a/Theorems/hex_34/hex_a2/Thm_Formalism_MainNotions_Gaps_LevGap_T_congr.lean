@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a2.Thm_Formalism_MainNotions_Gaps_LevGap_T_congr
 -- name    : Formalism.MainNotions.Gaps.LevGap.T_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:15:44.441301+00:00
 -- url     : https://prove2.me/theorems/34a2bfa8-eefd-59cf-8af7-f0d4649c7391

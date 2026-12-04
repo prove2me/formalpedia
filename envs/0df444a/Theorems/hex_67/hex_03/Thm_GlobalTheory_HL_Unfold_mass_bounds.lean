@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_03.Thm_GlobalTheory_HL_Unfold_mass_bounds
 -- name    : GlobalTheory.HL.Unfold.mass_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:55:52.809863+00:00
 -- url     : https://prove2.me/theorems/6703080a-ef75-5cc2-8bd6-57657df25ef4

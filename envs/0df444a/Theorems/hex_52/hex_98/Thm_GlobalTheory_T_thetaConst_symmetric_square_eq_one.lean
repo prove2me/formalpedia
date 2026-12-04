@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_98.Thm_GlobalTheory_T_thetaConst_symmetric_square_eq_one
 -- name    : GlobalTheory.T.thetaConst_symmetric_square_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T05:16:07.14186+00:00
 -- url     : https://prove2.me/theorems/5298094c-a10d-4ef3-8071-50e7cffc4e4f

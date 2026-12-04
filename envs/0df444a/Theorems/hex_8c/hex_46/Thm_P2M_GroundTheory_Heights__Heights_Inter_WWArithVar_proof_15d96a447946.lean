@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_46.Thm_P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_proof_15d96a447946
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_proof_15d96a447946
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T23:00:50.011551+00:00
 -- url     : https://prove2.me/theorems/8c4676b4-074e-55b0-ba1e-1df271d86648

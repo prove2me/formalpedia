@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6e.Thm_GlobalTheory_ConjOverQuad_div_or_conj_div
 -- name    : GlobalTheory.ConjOverQuad.div_or_conj_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:02:13.68232+00:00
 -- url     : https://prove2.me/theorems/c46ed8f1-1f2d-5d75-92e4-775764d4025a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f8.Thm_GlobalTheory_Cyc_DictKs_generic
 -- name    : GlobalTheory.Cyc.DictKs.generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T19:34:54.350476+00:00
 -- url     : https://prove2.me/theorems/f0f89d32-8d28-4815-8ba4-cfc8a385d9dd

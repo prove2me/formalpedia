@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8a.Thm_Formalism_ExponentWindows_E_PolynomialValuationLemmas_factV
 -- name    : Formalism.ExponentWindows.E.PolynomialValuationLemmas.factV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:29:18.754886+00:00
 -- url     : https://prove2.me/theorems/9c8abcbc-8029-510a-94ca-5f5a0b684525

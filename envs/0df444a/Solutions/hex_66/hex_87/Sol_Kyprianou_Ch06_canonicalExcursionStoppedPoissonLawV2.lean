@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.canonicalExcursionStoppedPoissonLawV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-30T07:56:44.603357+00:00
 -- url     : https://prove2.me/submissions/c4b047b8-3e15-481c-bb94-88f6e8c8c64b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_07.hex_6e.Thm_Kyprianou_Ch06_Bridges_zeroProcessCanonicalExcursionLawV2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ef.Thm_GlobalTheory_IsAmpleLB_exists_sub_of_mono_cutHom
 -- name    : GlobalTheory.IsAmpleLB.exists_sub_of_mono_cutHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:24:53.226022+00:00
 -- url     : https://prove2.me/theorems/37ef307d-a558-59ce-bc97-b39f716a8908

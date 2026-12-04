@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_40.Thm_GlobalTheory_T_nonempty_fockModel_unitary_dual_pair
 -- name    : GlobalTheory.T.nonempty_fockModel_unitary_dual_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:21:31.260994+00:00
 -- url     : https://prove2.me/theorems/f240007a-7335-582c-9b2c-68fb2bbefc71

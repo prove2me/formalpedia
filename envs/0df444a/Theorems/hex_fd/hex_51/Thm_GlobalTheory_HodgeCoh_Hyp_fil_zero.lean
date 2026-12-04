@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_51.Thm_GlobalTheory_HodgeCoh_Hyp_fil_zero
 -- name    : GlobalTheory.HodgeCoh.Hyp.fil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:31:20.297232+00:00
 -- url     : https://prove2.me/theorems/fd51c2c7-7f47-5ae1-824d-595381639b6e

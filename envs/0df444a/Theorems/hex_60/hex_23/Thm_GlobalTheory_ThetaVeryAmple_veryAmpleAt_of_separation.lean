@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_23.Thm_GlobalTheory_ThetaVeryAmple_veryAmpleAt_of_separation
 -- name    : GlobalTheory.ThetaVeryAmple.veryAmpleAt_of_separation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:57:19.370379+00:00
 -- url     : https://prove2.me/theorems/6023a481-9785-4648-bea6-622af1beb0d8

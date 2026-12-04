@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c7.Thm_KarlinDynamicProgramming_Uniqueness_bellman_two_step_expansion
 -- name    : KarlinDynamicProgramming.Uniqueness.bellman_two_step_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:55:33.561782+00:00
 -- url     : https://prove2.me/theorems/8fc7f6b4-5901-4293-bf01-ac23659bd543

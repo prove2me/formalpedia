@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_db.Thm_GlobalTheory_AbLaw_finrank_cechLB_homology_extProd
 -- name    : GlobalTheory.AbLaw.finrank_cechLB_homology_extProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:59:55.297286+00:00
 -- url     : https://prove2.me/theorems/41dbbc44-dbf7-575a-ae61-17fb798f4a04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2e.Thm_Formalism_L2_PairingIndexBounds_Rec_exists_basis
 -- name    : Formalism.L2.PairingIndexBounds.Rec.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:22:52.352702+00:00
 -- url     : https://prove2.me/theorems/8e2eb8eb-6b34-5318-b6ad-0b2f18b1cff0

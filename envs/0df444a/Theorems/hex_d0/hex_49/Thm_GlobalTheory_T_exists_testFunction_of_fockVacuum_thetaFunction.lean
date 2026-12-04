@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_49.Thm_GlobalTheory_T_exists_testFunction_of_fockVacuum_thetaFunction
 -- name    : GlobalTheory.T.exists_testFunction_of_fockVacuum_thetaFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T12:21:14.212644+00:00
 -- url     : https://prove2.me/theorems/d0493678-6568-5be0-bde3-88446210c0dc

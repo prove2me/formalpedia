@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ee.Thm_ComplexityUnpred_Catalytic_theorem_4_20
 -- name    : ComplexityUnpred.Catalytic.theorem_4_20
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:03:47.761561+00:00
 -- url     : https://prove2.me/theorems/97ee09e0-8bc9-4b73-a401-b39c766cec0d

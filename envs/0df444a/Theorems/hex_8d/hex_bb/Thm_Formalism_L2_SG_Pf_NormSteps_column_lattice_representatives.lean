@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bb.Thm_Formalism_L2_SG_Pf_NormSteps_column_lattice_representatives
 -- name    : Formalism.L2.SG.Pf.NormSteps.column_lattice_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:09.743584+00:00
 -- url     : https://prove2.me/theorems/8dbbd818-2162-5198-9ff9-3b97de30b1b3

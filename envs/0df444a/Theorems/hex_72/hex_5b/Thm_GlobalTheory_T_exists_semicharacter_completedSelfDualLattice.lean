@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5b.Thm_GlobalTheory_T_exists_semicharacter_completedSelfDualLattice
 -- name    : GlobalTheory.T.exists_semicharacter_completedSelfDualLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T19:49:24.573515+00:00
 -- url     : https://prove2.me/theorems/725b5df5-a881-5fdd-9f7b-13f88c32decb

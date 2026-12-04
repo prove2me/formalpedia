@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_55.Thm_GlobalTheory_T_signature_unitary_lattice_family
 -- name    : GlobalTheory.T.signature_unitary_lattice_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:44:27.922204+00:00
 -- url     : https://prove2.me/theorems/d45522e4-9155-56ad-b55a-9a98df8176cf

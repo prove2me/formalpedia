@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_76.Thm_GlobalTheory_Published_JacquetShalikaModel_infinite_places
 -- name    : GlobalTheory.Published.JacquetShalikaModel.infinite_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:06:40.027265+00:00
 -- url     : https://prove2.me/theorems/b976deff-79c1-414e-aa5f-e5117556508d

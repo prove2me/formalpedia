@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRH.primitive_nonprincipal_below_record_grid_certificates
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-26T15:43:49.758319+00:00
 -- url     : https://prove2.me/submissions/577a1979-802d-488e-8b9e-691e448d371f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_43.hex_20.Thm_GRH_dirichlet_grid_of_period_cover
 import Theorems.hex_19.hex_95.Thm_GRH_first_two_dirichlet_grids_at_small_levels

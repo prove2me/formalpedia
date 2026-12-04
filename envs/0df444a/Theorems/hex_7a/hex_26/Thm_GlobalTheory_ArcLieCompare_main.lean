@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_26.Thm_GlobalTheory_ArcLieCompare_main
 -- name    : GlobalTheory.ArcLieCompare.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:17:14.413859+00:00
 -- url     : https://prove2.me/theorems/7a2668f6-b218-5cbc-8735-5f16a1faba39

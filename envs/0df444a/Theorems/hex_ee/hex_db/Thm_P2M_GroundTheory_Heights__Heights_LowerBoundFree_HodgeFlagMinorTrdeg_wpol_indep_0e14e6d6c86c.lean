@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_db.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_HodgeFlagMinorTrdeg_wpol_indep_0e14e6d6c86c
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_HodgeFlagMinorTrdeg_wpol_indep_0e14e6d6c86c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:53:24.896862+00:00
 -- url     : https://prove2.me/theorems/eedb58f2-184a-4be1-a0d6-f0f5f1d8b69a

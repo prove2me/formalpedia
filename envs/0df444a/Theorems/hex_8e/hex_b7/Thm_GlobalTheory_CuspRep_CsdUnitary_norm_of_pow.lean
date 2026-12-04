@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b7.Thm_GlobalTheory_CuspRep_CsdUnitary_norm_of_pow
 -- name    : GlobalTheory.CuspRep.CsdUnitary.norm_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:08:00.284151+00:00
 -- url     : https://prove2.me/theorems/8eb7d8b3-a0d9-5795-9e2d-46f04fb30955

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_10.Thm_Formalism_L2_Col_baseLb_span
 -- name    : Formalism.L2.Col.baseLb_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:56:55.451156+00:00
 -- url     : https://prove2.me/theorems/14107625-bd18-5bb8-9449-fcd31735c619

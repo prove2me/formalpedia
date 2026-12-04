@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_cb.Thm_Formalism_FourierDecayAlt_P_PBH_SX_diag
 -- name    : Formalism.FourierDecayAlt.P.PBH.SX_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:52:17.959189+00:00
 -- url     : https://prove2.me/theorems/c0cba1b4-b4f5-54f3-b45f-b34ce9c97d5d

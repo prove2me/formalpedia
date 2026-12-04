@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c4.Thm_Gp91_GlobalTheory_BesselNorm_piInv_contOn
 -- name    : Gp91.GlobalTheory.BesselNorm.piInv_contOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T04:05:12.643097+00:00
 -- url     : https://prove2.me/theorems/f3c413ba-5471-5220-9b66-7c42658db876

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_92.Thm_GlobalTheory_QuotInt_quotInt_unique_exists
 -- name    : GlobalTheory.QuotInt.quotInt_unique_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T19:12:43.198335+00:00
 -- url     : https://prove2.me/theorems/ea92d326-cd88-4e63-937e-60cdb90d5a11

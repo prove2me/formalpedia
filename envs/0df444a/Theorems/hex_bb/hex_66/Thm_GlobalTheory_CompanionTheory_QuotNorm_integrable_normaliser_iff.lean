@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_66.Thm_GlobalTheory_CompanionTheory_QuotNorm_integrable_normaliser_iff
 -- name    : GlobalTheory.CompanionTheory.QuotNorm.integrable_normaliser_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:08:49.509144+00:00
 -- url     : https://prove2.me/theorems/bb663e0b-3472-58c9-b773-206c342880f6

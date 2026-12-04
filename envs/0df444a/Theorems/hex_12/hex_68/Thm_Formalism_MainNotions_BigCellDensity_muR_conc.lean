@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_68.Thm_Formalism_MainNotions_BigCellDensity_muR_conc
 -- name    : Formalism.MainNotions.BigCellDensity.muR_conc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:44.323793+00:00
 -- url     : https://prove2.me/theorems/1268635d-88cb-527f-8d72-7078388723fa

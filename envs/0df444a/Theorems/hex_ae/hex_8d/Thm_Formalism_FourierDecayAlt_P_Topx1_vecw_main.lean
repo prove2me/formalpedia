@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8d.Thm_Formalism_FourierDecayAlt_P_Topx1_vecw_main
 -- name    : Formalism.FourierDecayAlt.P.Topx1.vecw_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:15:41.520346+00:00
 -- url     : https://prove2.me/theorems/ae8d68fd-fe97-4ab8-b855-d8c9d04b3152

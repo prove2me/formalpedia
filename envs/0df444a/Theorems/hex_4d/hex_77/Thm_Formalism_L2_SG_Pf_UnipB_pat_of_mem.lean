@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_77.Thm_Formalism_L2_SG_Pf_UnipB_pat_of_mem
 -- name    : Formalism.L2.SG.Pf.UnipB.pat_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:23.869365+00:00
 -- url     : https://prove2.me/theorems/4d774bdf-9f8f-5dd8-8395-551807794a5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_99.Thm_RSCapacity_ListDecoding_Supplement_hyperplane_intersection
 -- name    : RSCapacity.ListDecoding.Supplement.hyperplane_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:18:43.601144+00:00
 -- url     : https://prove2.me/theorems/0e99ebec-2b79-498b-afb8-9fdaa64aeaac

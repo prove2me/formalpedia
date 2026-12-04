@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6e.Thm_Formalism_L2_SG_Pf_fundNC_holds
 -- name    : Formalism.L2.SG.Pf.fundNC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:06.014298+00:00
 -- url     : https://prove2.me/theorems/d56ed86a-2afa-589b-864b-ffd4b18acd6a

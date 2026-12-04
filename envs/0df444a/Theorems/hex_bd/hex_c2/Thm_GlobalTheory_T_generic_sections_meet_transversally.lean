@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c2.Thm_GlobalTheory_T_generic_sections_meet_transversally
 -- name    : GlobalTheory.T.generic_sections_meet_transversally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:02:51.406633+00:00
 -- url     : https://prove2.me/theorems/bdc2a787-7a7a-59d6-b51a-4d5bf3c29a9b

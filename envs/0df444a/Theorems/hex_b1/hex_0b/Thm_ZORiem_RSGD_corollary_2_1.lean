@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0b.Thm_ZORiem_RSGD_corollary_2_1
 -- name    : ZORiem.RSGD.corollary_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:01:30.70545+00:00
 -- url     : https://prove2.me/theorems/b10b79f0-c9b1-4d61-9f46-75973757b3d8

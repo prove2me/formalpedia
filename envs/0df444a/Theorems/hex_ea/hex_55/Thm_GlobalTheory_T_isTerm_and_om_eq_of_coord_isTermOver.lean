@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_55.Thm_GlobalTheory_T_isTerm_and_om_eq_of_coord_isTermOver
 -- name    : GlobalTheory.T.isTerm_and_om_eq_of_coord_isTermOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T06:58:14.177435+00:00
 -- url     : https://prove2.me/theorems/ea55ca00-7e88-43eb-9b96-baed3c4ca79b

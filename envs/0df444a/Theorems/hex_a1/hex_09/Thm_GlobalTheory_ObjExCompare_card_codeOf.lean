@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_09.Thm_GlobalTheory_ObjExCompare_card_codeOf
 -- name    : GlobalTheory.ObjExCompare.card_codeOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:37.963044+00:00
 -- url     : https://prove2.me/theorems/a1098a50-9455-56b6-83ba-4acbb6a64490

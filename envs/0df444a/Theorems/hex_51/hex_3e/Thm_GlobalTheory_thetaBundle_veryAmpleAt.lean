@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3e.Thm_GlobalTheory_thetaBundle_veryAmpleAt
 -- name    : GlobalTheory.thetaBundle_veryAmpleAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:56:59.451081+00:00
 -- url     : https://prove2.me/theorems/513e77e1-95ab-4a81-a2d8-f31c66e73906

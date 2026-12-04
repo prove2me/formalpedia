@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagRestrictDecomposition_full_81445b3f2073
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagRestrictDecomposition_full_81445b3f2073
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:12:00.846345+00:00
 -- url     : https://prove2.me/theorems/246f2ded-58b8-4dcd-acd8-db91b908e1da

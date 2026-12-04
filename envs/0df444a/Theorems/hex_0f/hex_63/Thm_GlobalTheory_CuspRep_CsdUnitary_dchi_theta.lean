@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_63.Thm_GlobalTheory_CuspRep_CsdUnitary_dchi_theta
 -- name    : GlobalTheory.CuspRep.CsdUnitary.dchi_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:08:04.2311+00:00
 -- url     : https://prove2.me/theorems/0f63837f-4b02-5cbd-a341-46ee7af69f20

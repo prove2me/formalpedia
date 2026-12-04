@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e1.Thm_QuantumHMMR_eq_18
 -- name    : QuantumHMMR.eq_18
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:40:56.088804+00:00
 -- url     : https://prove2.me/theorems/1ae17355-21bb-414b-b042-f751dbc64dc4

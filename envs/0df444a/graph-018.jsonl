@@ -18104,7 +18104,7 @@
 {"parent": "HopfieldPSpin.Shattering.lemma_4_14", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
 {"parent": "HopfieldPSpin.Shattering.lemma_4_14", "child": "HopfieldPSpin_Shattering_Shattered", "via": ["statement"]}
 {"parent": "HopfieldPSpin.Shattering.lemma_4_2", "child": "HopfieldPSpin_Shattering_Entropy", "via": ["statement"]}
-{"parent": "HopfieldPSpin.Shattering.lemma_4_3", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
+{"parent": "HopfieldPSpin.Shattering.lemma_4_3", "child": "HopfieldPSpin_Shattering_Model", "via": ["solution", "statement"]}
 {"parent": "HopfieldPSpin.Shattering.lemma_4_4", "child": "HopfieldPSpin_Shattering_MultilinearPoly", "via": ["statement"]}
 {"parent": "HopfieldPSpin.Shattering.lemma_4_6", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
 {"parent": "HopfieldPSpin.Shattering.lemma_4_7", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
@@ -21758,7 +21758,7 @@
 {"parent": "ICSCompute.def_4_8_iff", "child": "ICSCompute_connectU", "via": ["statement"]}
 {"parent": "ICSCompute.eq_6_6", "child": "ICSCompute_Tmat", "via": ["statement"]}
 {"parent": "ICSCompute.eq_6_7", "child": "ICSCompute_Tmat", "via": ["statement"]}
-{"parent": "ICSCompute.eq_6_8", "child": "ICSCompute_Tmat", "via": ["statement"]}
+{"parent": "ICSCompute.eq_6_8", "child": "ICSCompute_Tmat", "via": ["solution", "statement"]}
 {"parent": "ICSCompute.lemma_4_1", "child": "ICSCompute_IsPurePMG", "via": ["statement"]}
 {"parent": "ICSCompute.lemma_4_1", "child": "ICSCompute_IsQuantumChannel", "via": ["statement"]}
 {"parent": "ICSCompute.lemma_4_1", "child": "ICSCompute_ancChannel", "via": ["statement"]}
@@ -23634,10 +23634,10 @@
 {"parent": "ImpuritySim_Supplement_Thermal", "child": "ImpuritySim_Occupation", "via": ["statement"]}
 {"parent": "ImpuritySim_Supplement_ThermalMachine", "child": "ImpuritySim_Machine", "via": ["statement"]}
 {"parent": "ImpuritySim_Supplement_ThermalMachine", "child": "ImpuritySim_Model", "via": ["statement"]}
-{"parent": "IncApproxVC.Oblivious.claim_7_3", "child": "IncApproxVC_Oblivious_Digraph", "via": ["statement"]}
-{"parent": "IncApproxVC.Oblivious.claim_7_3", "child": "IncApproxVC_Oblivious_Online", "via": ["statement"]}
-{"parent": "IncApproxVC.Oblivious.claim_7_3", "child": "IncApproxVC_Oblivious_VertexConnectivity", "via": ["statement"]}
-{"parent": "IncApproxVC.Oblivious.claim_7_3", "child": "PNormReg_Machine", "via": ["statement"]}
+{"parent": "IncApproxVC.Oblivious.claim_7_3", "child": "IncApproxVC_Oblivious_Digraph", "via": ["solution", "statement"]}
+{"parent": "IncApproxVC.Oblivious.claim_7_3", "child": "IncApproxVC_Oblivious_Online", "via": ["solution", "statement"]}
+{"parent": "IncApproxVC.Oblivious.claim_7_3", "child": "IncApproxVC_Oblivious_VertexConnectivity", "via": ["solution", "statement"]}
+{"parent": "IncApproxVC.Oblivious.claim_7_3", "child": "PNormReg_Machine", "via": ["solution", "statement"]}
 {"parent": "IncApproxVC.Oblivious.lemma_3_11", "child": "IncApproxVC_Oblivious_Cuts", "via": ["solution", "statement"]}
 {"parent": "IncApproxVC.Oblivious.lemma_3_11", "child": "IncApproxVC_Oblivious_Digraph", "via": ["solution", "statement"]}
 {"parent": "IncApproxVC.Oblivious.lemma_3_2", "child": "IncApproxVC_Oblivious_Digraph", "via": ["solution", "statement"]}
@@ -39498,7 +39498,7 @@
 {"parent": "IntervalExchange.exists_isRightContinuous_and_finite_angles_and_infinite_discontinuities", "child": "IntervalExchange", "via": ["solution", "statement"]}
 {"parent": "IntervalExchange.exists_isSymmetric_isNondegenerate_and_stepProb_eq_zero_of_odd", "child": "IntervalExchange", "via": ["solution", "statement"]}
 {"parent": "IntervalExchange.isAmenable_IET", "child": "IntervalExchange", "via": ["statement"]}
-{"parent": "IntervalExplore.KT1.Supplement.lemma_11", "child": "IntervalExplore_KT1_Supplement_Model", "via": ["statement"]}
+{"parent": "IntervalExplore.KT1.Supplement.lemma_11", "child": "IntervalExplore_KT1_Supplement_Model", "via": ["solution", "statement"]}
 {"parent": "IntervalExplore.KT1.Supplement.lemma_9", "child": "IntervalExplore_KT1_Supplement_Model", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.Supplement.theorem_1", "child": "IntervalExplore_KT1_Rates", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.Supplement.theorem_1", "child": "IntervalExplore_KT1_Supplement_Model", "via": ["statement"]}
@@ -40130,7 +40130,7 @@
 {"parent": "InvariantEKF.error_autonomy_iff", "child": "InvariantEKF_Basic", "via": ["solution", "statement"]}
 {"parent": "InvariantEKF.error_fields_homogeneous", "child": "InvariantEKF_Basic", "via": ["solution", "statement"]}
 {"parent": "InvariantEKF.error_flow_multiplicative", "child": "InvariantEKF_Basic", "via": ["solution", "statement"]}
-{"parent": "InvariantEKF.iekf_asymptotically_stable", "child": "InvariantEKF_Basic", "via": ["statement"]}
+{"parent": "InvariantEKF.iekf_asymptotically_stable", "child": "InvariantEKF_Basic", "via": ["solution", "statement"]}
 {"parent": "InvariantEKF.log_linear_property", "child": "InvariantEKF_Basic", "via": ["solution", "statement"]}
 {"parent": "InvariantMoneySecurity.Decomposition.Supplement.pathfinding_necessity_condition_H", "child": "InvariantMoneySecurity_Decomposition_SecurityAssumptions", "via": ["statement"]}
 {"parent": "InvariantMoneySecurity.Decomposition.Supplement.pathfinding_necessity_condition_H", "child": "InvariantMoneySecurity_Decomposition_Supplement_ConditionH", "via": ["statement"]}
@@ -53669,9 +53669,9 @@
 {"parent": "KVVMatching_UpperBound_RandomValue", "child": "KVVMatching_UpperBound_OnlineAlg", "via": ["statement"]}
 {"parent": "KVVMatching_UpperBound_Triangular", "child": "KVVMatching_UpperBound_Graph", "via": ["statement"]}
 {"parent": "KWPurify.Rate.eq_10", "child": "KWPurify_Rate_Model", "via": ["statement"]}
-{"parent": "KWPurify.Rate.eq_14_multiplicities", "child": "KWPurify_Rate_Blocks", "via": ["statement"]}
+{"parent": "KWPurify.Rate.eq_14_multiplicities", "child": "KWPurify_Rate_Blocks", "via": ["solution", "statement"]}
 {"parent": "KWPurify.Rate.lemma_6_1", "child": "KWPurify_Rate_Blocks", "via": ["statement"]}
-{"parent": "KWPurify.Rate.lemma_6_2", "child": "KWPurify_Rate_Blocks", "via": ["statement"]}
+{"parent": "KWPurify.Rate.lemma_6_2", "child": "KWPurify_Rate_Blocks", "via": ["solution", "statement"]}
 {"parent": "KWPurify.Rate.natural_block_fidelity", "child": "KWPurify_Rate_Blocks", "via": ["statement"]}
 {"parent": "KWPurify.Rate.natural_block_fidelity", "child": "QAlgorithms_Defs_GradientMethods", "via": ["statement"]}
 {"parent": "KWPurify.Rate.prop_4_2_block", "child": "KWPurify_Rate_Blocks", "via": ["statement"]}
@@ -54779,7 +54779,7 @@
 {"parent": "KarlinDP.Deterministic.solution_nstep_expansion", "child": "KarlinDP_Deterministic_Model", "via": ["solution", "statement"]}
 {"parent": "KarlinDP.Deterministic.totalYield_shift", "child": "KarlinDP_Deterministic_Model", "via": ["solution", "statement"]}
 {"parent": "KarlinDynamicProgramming.Uniqueness.bellman_solution_eq_optimal_return", "child": "KarlinDynamicProgramming_Uniqueness_CandidateSolutions", "via": ["solution", "statement"]}
-{"parent": "KarlinDynamicProgramming.Uniqueness.bellman_two_step_expansion", "child": "KarlinDynamicProgramming_Uniqueness_CandidateSolutions", "via": ["statement"]}
+{"parent": "KarlinDynamicProgramming.Uniqueness.bellman_two_step_expansion", "child": "KarlinDynamicProgramming_Uniqueness_CandidateSolutions", "via": ["solution", "statement"]}
 {"parent": "KarlinDynamicProgramming_Uniqueness_CandidateSolutions", "child": "KarlinDynamicProgramming_Uniqueness_Returns", "via": ["statement"]}
 {"parent": "KarlinDynamicProgramming_Uniqueness_Returns", "child": "KarlinDynamicProgramming_Uniqueness_Model", "via": ["statement"]}
 {"parent": "KarpLiptonOM.Supplement.theorem_A_5_2", "child": "KarpLiptonOM_InFP", "via": ["statement"]}
@@ -55697,9 +55697,9 @@
 {"parent": "KellyRSN.PartialBalance.exit_entry_same_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["statement"]}
 {"parent": "KellyRSN.PartialBalance.exit_entry_same_equilibrium_iff", "child": "KellyRSN_PartialBalance_SameObservedEquilibrium", "via": ["statement"]}
 {"parent": "KellyRSN.PartialBalance.exit_entry_same_equilibrium_iff", "child": "KellyRSN_PartialBalance_fluxOut", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.partialBalance_iff_boundary", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.partialBalance_iff_boundary", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.partialBalance_iff_boundary", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["statement"]}
+{"parent": "KellyRSN.PartialBalance.partialBalance_iff_boundary", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.partialBalance_iff_boundary", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.partialBalance_iff_boundary", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["solution", "statement"]}
 {"parent": "KellyRSN.PartialBalance.partial_balance_equivalences", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["solution", "statement"]}
 {"parent": "KellyRSN.PartialBalance.partial_balance_equivalences", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["solution", "statement"]}
 {"parent": "KellyRSN.PartialBalance.partial_balance_equivalences", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["solution", "statement"]}
@@ -55714,23 +55714,23 @@
 {"parent": "KellyRSN.PartialBalance.partial_balance_equivalences", "child": "KellyRSN_PartialBalance_scaleInside", "via": ["solution", "statement"]}
 {"parent": "KellyRSN.PartialBalance.partial_balance_equivalences", "child": "KellyRSN_PartialBalance_scaleOutward", "via": ["solution", "statement"]}
 {"parent": "KellyRSN.PartialBalance.partial_balance_equivalences", "child": "KellyRSN_PartialBalance_truncRates", "via": ["solution", "statement"]}
-{"parent": "KellyRSN.PartialBalance.reversal_truncation_commute_iff", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.reversal_truncation_commute_iff", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.reversal_truncation_commute_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.reversal_truncation_commute_iff", "child": "KellyRSN_PartialBalance_ReversalTruncationCommute", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.scaleInside_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.scaleInside_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.scaleInside_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.scaleInside_equilibrium_iff", "child": "KellyRSN_PartialBalance_scaleInside", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.scaleOutward_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.scaleOutward_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.scaleOutward_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.scaleOutward_equilibrium_iff", "child": "KellyRSN_PartialBalance_scaleOutward", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_condDist", "via": ["statement"]}
-{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_truncRates", "via": ["statement"]}
+{"parent": "KellyRSN.PartialBalance.reversal_truncation_commute_iff", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.reversal_truncation_commute_iff", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.reversal_truncation_commute_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.reversal_truncation_commute_iff", "child": "KellyRSN_PartialBalance_ReversalTruncationCommute", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.scaleInside_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.scaleInside_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.scaleInside_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.scaleInside_equilibrium_iff", "child": "KellyRSN_PartialBalance_scaleInside", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.scaleOutward_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.scaleOutward_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.scaleOutward_equilibrium_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.scaleOutward_equilibrium_iff", "child": "KellyRSN_PartialBalance_scaleOutward", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_IsKellyRates", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_IsPartialBalance", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_condDist", "via": ["solution", "statement"]}
+{"parent": "KellyRSN.PartialBalance.truncation_conditional_iff", "child": "KellyRSN_PartialBalance_truncRates", "via": ["solution", "statement"]}
 {"parent": "KellyRSN_PartialBalance_IsKellyRates", "child": "KellyRSN_PartialBalance_IsNonExplosive", "via": ["statement"]}
 {"parent": "KellyRSN_PartialBalance_IsNonExplosive", "child": "KellyRSN_PartialBalance_jumpChainLaw", "via": ["statement"]}
 {"parent": "KellyRSN_PartialBalance_ReversalTruncationCommute", "child": "KellyRSN_PartialBalance_IsEquilibriumDist", "via": ["statement"]}
@@ -58075,8 +58075,8 @@
 {"parent": "KleywegtSAA.ValueCLT.vhat_eq_minOnOpt_eventually", "child": "KleywegtSAA_ValueCLT_Setting", "via": ["solution", "statement"]}
 {"parent": "KleywegtSAA_ExpRate_Setting", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["statement"]}
 {"parent": "KleywegtSAA_ValueCLT_Setting", "child": "KleywegtSAA_ExpRate_Setting", "via": ["statement"]}
-{"parent": "KnapsackFPRAS.corollary_3_4", "child": "KnapsackFPRAS_Rounding", "via": ["statement"]}
-{"parent": "KnapsackFPRAS.corollary_3_4", "child": "KnapsackFPRAS_Tilt", "via": ["statement"]}
+{"parent": "KnapsackFPRAS.corollary_3_4", "child": "KnapsackFPRAS_Rounding", "via": ["solution", "statement"]}
+{"parent": "KnapsackFPRAS.corollary_3_4", "child": "KnapsackFPRAS_Tilt", "via": ["solution", "statement"]}
 {"parent": "KnapsackFPRAS.lemma_2_4", "child": "KnapsackFPRAS_Machine", "via": ["statement"]}
 {"parent": "KnapsackFPRAS.lemma_2_4", "child": "KnapsackFPRAS_feasible", "via": ["statement"]}
 {"parent": "KnapsackFPRAS.lemma_3_1", "child": "KnapsackFPRAS_Tilt", "via": ["statement"]}
@@ -63224,7 +63224,7 @@
 {"parent": "Kyprianou.Ch01.inverseReciprocalOccupationBoundaryFromClockBounds", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.inverseReciprocalOccupationBoundaryFromClockBounds", "child": "LeanLevy_Processes_PiecewisePath", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.inverseReciprocalOccupationBracketFromCrossing", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch01.inverseReciprocalOccupationJointlyMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["statement"]}
+{"parent": "Kyprianou.Ch01.inverseReciprocalOccupationJointlyMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.inverseReciprocalOccupationPathwiseCongr", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.inverseReciprocalOccupationRationalCrossingBefore", "child": "Kyprianou.Ch01.reciprocalOccupationMonotone", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.inverseReciprocalOccupationRationalCrossingBefore", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
@@ -65488,15 +65488,15 @@
 {"parent": "Kyprianou.Ch02.gaussianDriftIndependentIncrementsV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.gaussianDriftIndependentIncrementsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.gaussianDriftIndependentIncrementsV1", "child": "LevyStochCalc.Brownian.BrownianMotion.hasIndepIncrements_readable", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou.Ch01.mathlibIndepIncrements_toLeanLevy", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
-{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "LevyStochCalc.Brownian.BrownianMotion.hasIndepIncrements_readable", "via": ["statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "KLSModular_LevyStochCalc_Brownian_Construction", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou.Ch01.mathlibIndepIncrements_toLeanLevy", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou_Ch02_CompletedPoissonFiltration", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou_Ch02_IndependentComponents", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "Kyprianou_Ch02_LargeJumpProcess", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch02.gaussianDriftStationaryIncrementsV1", "child": "LevyStochCalc.Brownian.BrownianMotion.hasIndepIncrements_readable", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.iIndepFunOfExpProductV1", "child": "Kyprianou_Ch01_LevyTripletExponent", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.iIndepFunOfExpProductV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch02.iIndepFunPairOfAELimitsV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
@@ -76568,9 +76568,9 @@
 {"parent": "Kyprianou.Ch06.zeroCountEqualsFirstArrivalSurvivalProbability", "child": "Kyprianou.Ch06.markedPoissonMarginalCountLaw", "via": ["solution"]}
 {"parent": "Kyprianou.Ch06.zeroCountEqualsFirstArrivalSurvivalProbability", "child": "Kyprianou.Ch06.poissonZeroCountAsExponential", "via": ["solution"]}
 {"parent": "Kyprianou.Ch06.zeroCountEqualsFirstArrivalSurvivalProbability", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.boundedVariationDriftUpwardCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.boundedVariationDriftUpwardCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.boundedVariationDriftUpwardCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.boundedVariationDriftUpwardCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.boundedVariationDriftUpwardCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.boundedVariationDriftUpwardCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.convolutionPowerOne", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.convolutionPowerProbability", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.convolutionPowerTailLeOne", "child": "Kyprianou.Ch07.convolutionPowerProbability", "via": ["solution", "statement"]}
@@ -76581,17 +76581,17 @@
 {"parent": "Kyprianou.Ch07.convolutionPowerTailRecursionRight", "child": "Kyprianou.Ch07.sumConvolutionComm", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.convolutionPowerTailRecursionRight", "child": "Kyprianou.Ch07.sumConvolutionTailIntegral", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.convolutionPowerTailRecursionRight", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.cramerExponentialRuinAsymptotic", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.creepingImpliesPositiveAscendingDrift", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.creepingImpliesPositiveAscendingDrift", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.creepingImpliesPositiveAscendingDrift", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.creepingImpliesPositiveAscendingDrift", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.creepingImpliesPositiveAscendingDrift", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.creepingImpliesPositiveAscendingDrift", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.creepingImpliesPositiveAscendingDrift", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.doubleDivergentSignIntegralOscillation", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.doubleDivergentSignIntegralOscillation", "child": "Kyprianou_Ch07_DriftOscillationObservables", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.driftingOscillatingIntegralTrichotomy", "child": "Kyprianou.Ch07.doubleDivergentSignIntegralOscillation", "via": ["solution"]}
@@ -76611,16 +76611,16 @@
 {"parent": "Kyprianou.Ch07.exercise7_2StrongLawAllParts", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_2StrongLawAllParts", "child": "Kyprianou_Ch07_LevyMeanAndTailTests", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_2StrongLawAllParts", "child": "Kyprianou_Ch07_UnitTimeOscillationObservables", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_3SpectrallyNegativeWienerHopfAllParts", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_3SpectrallyNegativeWienerHopfAllParts", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_3SpectrallyNegativeWienerHopfAllParts", "child": "Kyprianou_Ch07_DriftOscillationObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch07_QuintuplePrePassageObservables", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_3SpectrallyNegativeWienerHopfAllParts", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_3SpectrallyNegativeWienerHopfAllParts", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_3SpectrallyNegativeWienerHopfAllParts", "child": "Kyprianou_Ch07_DriftOscillationObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_4StablePassageAllParts", "child": "Kyprianou_Ch07_QuintuplePrePassageObservables", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_6CreepingHittingAllParts", "child": "Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.exercise7_6CreepingHittingAllParts", "child": "Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.exercise7_6CreepingHittingAllParts", "child": "Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping", "via": ["solution"]}
@@ -76630,25 +76630,25 @@
 {"parent": "Kyprianou.Ch07.exercise7_6CreepingHittingAllParts", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_6CreepingHittingAllParts", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_6CreepingHittingAllParts", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_6_FiniteVariationCreepingDrift", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_SpectrallyNegativeNoDownCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_SpectrallyNegativeNoDownCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_SpectrallyNegativeNoDownCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_SpectrallyNegativeNoDownCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_SpectrallyNegativeNoDownCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_SpectrallyNegativeNoDownCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_6_SpectrallyNegativeNoDownCreeping", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_StableNoCreepingPointHitting", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_StableNoCreepingPointHitting", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.exercise7_6_StableNoCreepingPointHitting", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_StableNoCreepingPointHitting", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_StableNoCreepingPointHitting", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.exercise7_6_StableNoCreepingPointHitting", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.exercise7_6_StableNoCreepingPointHitting", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.finiteMeanContinuousTimeLevyStrongLaw", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.finiteMeanContinuousTimeLevyStrongLaw", "child": "Kyprianou_Ch07_LevyMeanAndTailTests", "via": ["statement"]}
@@ -76661,9 +76661,9 @@
 {"parent": "Kyprianou.Ch07.finiteMeanUnitOscillationsSublinear", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.finiteMeanUnitOscillationsSublinear", "child": "Kyprianou_Ch07_LevyMeanAndTailTests", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.finiteMeanUnitOscillationsSublinear", "child": "Kyprianou_Ch07_UnitTimeOscillationObservables", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.gaussianComponentUpwardCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.gaussianComponentUpwardCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.gaussianComponentUpwardCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.gaussianComponentUpwardCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.gaussianComponentUpwardCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.gaussianComponentUpwardCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.heavyTailRuinAsymptoticAllParts", "child": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.heavyTailRuinAsymptoticAllParts", "child": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.heavyTailRuinAsymptoticAllParts", "child": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "via": ["solution"]}
@@ -76674,7 +76674,7 @@
 {"parent": "Kyprianou.Ch07.infiniteVariationPureJumpCriterionUpwardCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.infiniteVariationPureJumpCriterionUpwardCreeping", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.infiniteVariationPureJumpCriterionUpwardCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.infinitelyDivisibleRegularlyVaryingTail", "child": "Kyprianou_Ch05_RegularVariation", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.infinitelyDivisibleRegularlyVaryingTail", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.kestenBoundSubexponentialConvolution", "child": "Kyprianou.Ch07.kestenFromConvolutionRecurrence", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.kestenBoundSubexponentialConvolution", "child": "Kyprianou.Ch07.kestenSubexponentialAffineEnvelope", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.kestenBoundSubexponentialConvolution", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
@@ -76692,8 +76692,8 @@
 {"parent": "Kyprianou.Ch07.kestenMovingCutoffPowerSplit", "child": "Kyprianou.Ch07.sumConvolutionComm", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.kestenMovingCutoffPowerSplit", "child": "Kyprianou.Ch07.sumConvolutionTailSplitAtLe", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.kestenMovingCutoffPowerSplit", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.kestenOneBigJumpPointwise", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.kestenOneBigJumpPointwise", "child": "Kyprianou_Ch07_KestenSupEnvelope", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.kestenOneBigJumpPointwise", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.kestenOneBigJumpPointwise", "child": "Kyprianou_Ch07_KestenSupEnvelope", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.kestenOnefoldTailRatio", "child": "Kyprianou.Ch07.convolutionPowerOne", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.kestenOnefoldTailRatio", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.kestenSubexponentialAffineEnvelope", "child": "Kyprianou.Ch07.kestenSupEnvelopeAffineStep", "via": ["solution"]}
@@ -76720,33 +76720,33 @@
 {"parent": "Kyprianou.Ch07.largeJumpNormalisedTailPositive", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.largeJumpNormalisedTailPositive", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.negativeDriftReflectedIffPositiveDrift", "child": "Kyprianou_Ch07_DriftOscillationObservables", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.pathwiseRecurrenceIffReturnsEveryPoint", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.pathwiseRecurrenceIffReturnsEveryPoint", "child": "Kyprianou_Ch07_TransienceAndRecurrence", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.pathwiseTransienceIffEscapesCompacts", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.pathwiseTransienceIffEscapesCompacts", "child": "Kyprianou_Ch07_TransienceAndRecurrence", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.pathwiseRecurrenceIffReturnsEveryPoint", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.pathwiseRecurrenceIffReturnsEveryPoint", "child": "Kyprianou_Ch07_TransienceAndRecurrence", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.pathwiseTransienceIffEscapesCompacts", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.pathwiseTransienceIffEscapesCompacts", "child": "Kyprianou_Ch07_TransienceAndRecurrence", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.pathwiseTransienceRecurrenceCharacterisation", "child": "Kyprianou.Ch07.pathwiseRecurrenceIffReturnsEveryPoint", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.pathwiseTransienceRecurrenceCharacterisation", "child": "Kyprianou.Ch07.pathwiseTransienceIffEscapesCompacts", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.pathwiseTransienceRecurrenceCharacterisation", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.pathwiseTransienceRecurrenceCharacterisation", "child": "Kyprianou_Ch07_TransienceAndRecurrence", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.pointHittingFourierCriterion", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.pointHittingFourierCriterion", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.portStoneFourierTransienceCriterion", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.portStoneFourierTransienceCriterion", "child": "Kyprianou_Ch07_TransienceAndRecurrence", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.pointHittingFourierCriterion", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.pointHittingFourierCriterion", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.portStoneFourierTransienceCriterion", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.portStoneFourierTransienceCriterion", "child": "Kyprianou_Ch07_TransienceAndRecurrence", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.positiveAscendingDriftImpliesCreeping", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.positiveAscendingDriftImpliesCreeping", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.positiveAscendingDriftImpliesCreeping", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.positiveAscendingDriftImpliesCreeping", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.positiveAscendingDriftImpliesCreeping", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.positiveAscendingDriftImpliesCreeping", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.positiveAscendingDriftImpliesCreeping", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.positiveInfiniteMeanContinuousTimeLevyStrongLaw", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.positiveInfiniteMeanContinuousTimeLevyStrongLaw", "child": "Kyprianou_Ch07_LevyMeanAndTailTests", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.positiveInfiniteMeanContinuousTimeLevyStrongLaw", "child": "Kyprianou_Ch07_UnitTimeOscillationObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch07_QuintuplePrePassageObservables", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.quintupleFirstPassageLaw", "child": "Kyprianou_Ch07_QuintuplePrePassageObservables", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.realLevyProcessNegation", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.regularVariationConvolutionStep_v2", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.regularVariationConvolutionStep_v2", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
@@ -76756,18 +76756,18 @@
 {"parent": "Kyprianou.Ch07.regularlyVaryingConvolutionTails", "child": "Kyprianou.Ch07.regularVariationConvolutionTwofold_v2", "via": ["solution"]}
 {"parent": "Kyprianou.Ch07.regularlyVaryingConvolutionTails", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.regularlyVaryingConvolutionTails", "child": "Kyprianou_Ch07_ConvolutionLargeJumpLaw", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "child": "Kyprianou_Ch05_RegularVariation", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "child": "Kyprianou_Ch05_RegularVariation", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "child": "Kyprianou_Ch05_RegularVariation", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinIntegratedTailAsymptotic", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinOvershootPrejumpJointLimit", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.ruinProbabilityRegularlyVarying", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.signIntegralNegativeDrift", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.signIntegralNegativeDrift", "child": "Kyprianou_Ch07_DriftOscillationObservables", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch07.signIntegralPositiveDrift", "child": "Kyprianou.Ch07.realLevyProcessNegation", "via": ["solution"]}
@@ -76807,12 +76807,12 @@
 {"parent": "Kyprianou.Ch07.upwardCreepingRequiresTripletCriterion", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.upwardCreepingRequiresTripletCriterion", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
 {"parent": "Kyprianou.Ch07.upwardCreepingRequiresTripletCriterion", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_IndexedExcursion", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.vigonAscendingLadderJumpTail", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.actualHeightDiscountedCompactPathUSC", "child": "Kyprianou.Ch01.cadlag_runningSup_bddAbove", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.actualHeightDiscountedCompactPathUSC", "child": "Kyprianou.Ch08.StageB.sourceReflectedPathRegularityAE", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.actualHeightDiscountedCompactPathUSC", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
@@ -79914,8 +79914,8 @@
 {"parent": "L0BnB.Relax.VB_le_vstar", "child": "L0BnB_Relax_vstar", "via": ["solution", "statement"]}
 {"parent": "L0BnB.Relax.VPRinf_eq_min_G", "child": "L0BnB_Relax_G", "via": ["statement"]}
 {"parent": "L0BnB.Relax.VPRinf_eq_min_G", "child": "L0BnB_Relax_VPRinf", "via": ["statement"]}
-{"parent": "L0BnB.Relax.VPRinf_le_VB", "child": "L0BnB_Relax_VB", "via": ["statement"]}
-{"parent": "L0BnB.Relax.VPRinf_le_VB", "child": "L0BnB_Relax_VPRinf", "via": ["statement"]}
+{"parent": "L0BnB.Relax.VPRinf_le_VB", "child": "L0BnB_Relax_VB", "via": ["solution", "statement"]}
+{"parent": "L0BnB.Relax.VPRinf_le_VB", "child": "L0BnB_Relax_VPRinf", "via": ["solution", "statement"]}
 {"parent": "L0BnB.Relax.bigM_vs_perspective_relaxation", "child": "L0BnB_Relax_Lset", "via": ["solution", "statement"]}
 {"parent": "L0BnB.Relax.bigM_vs_perspective_relaxation", "child": "L0BnB_Relax_VB", "via": ["solution", "statement"]}
 {"parent": "L0BnB.Relax.bigM_vs_perspective_relaxation", "child": "L0BnB_Relax_VPRinf", "via": ["solution", "statement"]}
@@ -80454,12 +80454,12 @@
 {"parent": "LEDPCount.Supplement.theorem_5_3", "child": "LEDPCount_Supplement_InteractiveLocal", "via": ["statement"]}
 {"parent": "LEDPCount.Supplement.theorem_5_3", "child": "LEDPCount_Supplement_boundedDegree", "via": ["statement"]}
 {"parent": "LEDPCount.Supplement.theorem_5_3", "child": "LEDPCount_subgraphCount", "via": ["statement"]}
-{"parent": "LEDPCount.lemma_2_16", "child": "LEDPCount_IsLocalRandomizer", "via": ["statement"]}
-{"parent": "LEDPCount.lemma_2_16", "child": "LEDPCount_rr", "via": ["statement"]}
-{"parent": "LEDPCount.lemma_2_17", "child": "LEDPCount_IsLocalRandomizer", "via": ["statement"]}
-{"parent": "LEDPCount.lemma_2_17", "child": "LEDPCount_rr", "via": ["statement"]}
-{"parent": "LEDPCount.lemma_2_9", "child": "ContinualCounting_IsApproxDP", "via": ["statement"]}
-{"parent": "LEDPCount.lemma_2_9", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
+{"parent": "LEDPCount.lemma_2_16", "child": "LEDPCount_IsLocalRandomizer", "via": ["solution", "statement"]}
+{"parent": "LEDPCount.lemma_2_16", "child": "LEDPCount_rr", "via": ["solution", "statement"]}
+{"parent": "LEDPCount.lemma_2_17", "child": "LEDPCount_IsLocalRandomizer", "via": ["solution", "statement"]}
+{"parent": "LEDPCount.lemma_2_17", "child": "LEDPCount_rr", "via": ["solution", "statement"]}
+{"parent": "LEDPCount.lemma_2_9", "child": "ContinualCounting_IsApproxDP", "via": ["solution", "statement"]}
+{"parent": "LEDPCount.lemma_2_9", "child": "PrivLearn_Generic_Privacy", "via": ["solution", "statement"]}
 {"parent": "LEDPCount.lemma_3_1", "child": "LEDPCount_lnc", "via": ["statement"]}
 {"parent": "LEDPCount.lemma_3_1", "child": "LEDPCount_subgraphCount", "via": ["statement"]}
 {"parent": "LEDPCount.lemma_3_2", "child": "LEDPCount_lnc", "via": ["statement"]}

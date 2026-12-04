@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fc.Thm_PositivityTheory_RgBcC_hbExp
 -- name    : PositivityTheory.RgBcC.hbExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:07:46.756224+00:00
 -- url     : https://prove2.me/theorems/3efcde6a-1352-53dd-8c95-f6440e0b4c86

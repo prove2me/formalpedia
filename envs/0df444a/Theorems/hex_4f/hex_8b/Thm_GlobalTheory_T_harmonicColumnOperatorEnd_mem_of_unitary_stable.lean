@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8b.Thm_GlobalTheory_T_harmonicColumnOperatorEnd_mem_of_unitary_stable
 -- name    : GlobalTheory.T.harmonicColumnOperatorEnd_mem_of_unitary_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:25:41.502455+00:00
 -- url     : https://prove2.me/theorems/4f8b241e-2e72-4385-9908-21ae9abd2fc8

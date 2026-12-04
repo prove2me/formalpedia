@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_80.Thm_GlobalTheory_suppDim_cut_add_one_le
 -- name    : GlobalTheory.suppDim_cut_add_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:16:01.290271+00:00
 -- url     : https://prove2.me/theorems/0f80770f-a14e-5ba6-926e-3b105bfcdde9

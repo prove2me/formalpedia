@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d8.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_theta_norm_indep_of_det_norm_one
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_norm_indep_of_det_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:25:08.457547+00:00
 -- url     : https://prove2.me/theorems/30d8a204-7c8e-5e1d-96f9-485f64b26e01

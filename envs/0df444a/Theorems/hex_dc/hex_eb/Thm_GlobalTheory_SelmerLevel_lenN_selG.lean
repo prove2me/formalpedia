@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_eb.Thm_GlobalTheory_SelmerLevel_lenN_selG
 -- name    : GlobalTheory.SelmerLevel.lenN_selG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T21:45:55.60289+00:00
 -- url     : https://prove2.me/theorems/dceb46e0-756e-58af-9bd6-e44eae3d6b33

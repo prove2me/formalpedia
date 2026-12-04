@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5d.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_existence_of_iso_group
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.lie_existence_of_iso_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T10:38:06.369761+00:00
 -- url     : https://prove2.me/theorems/a05d7414-2671-48e8-95fa-1d2e2f158be0

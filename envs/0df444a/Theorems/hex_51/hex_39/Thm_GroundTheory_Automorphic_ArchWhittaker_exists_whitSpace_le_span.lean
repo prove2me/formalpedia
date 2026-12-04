@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_39.Thm_GroundTheory_Automorphic_ArchWhittaker_exists_whitSpace_le_span
 -- name    : GroundTheory.Automorphic.ArchWhittaker.exists_whitSpace_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:47:39.420278+00:00
 -- url     : https://prove2.me/theorems/51399bbe-21d6-4798-b35a-cd3325ffde9a

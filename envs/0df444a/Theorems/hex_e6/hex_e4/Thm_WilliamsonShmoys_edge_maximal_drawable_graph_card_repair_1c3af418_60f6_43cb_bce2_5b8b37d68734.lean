@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e4.Thm_WilliamsonShmoys_edge_maximal_drawable_graph_card_repair_1c3af418_60f6_43cb_bce2_5b8b37d68734
 -- name    : WilliamsonShmoys.edge_maximal_drawable_graph_card_repair_1c3af418_60f6_43cb_bce2_5b8b37d68734
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T07:32:01.186749+00:00
 -- url     : https://prove2.me/theorems/e6e454c7-927a-4a25-bf39-ae9ab3587fe4

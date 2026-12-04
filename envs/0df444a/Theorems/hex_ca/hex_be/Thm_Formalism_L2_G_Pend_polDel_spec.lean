@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_be.Thm_Formalism_L2_G_Pend_polDel_spec
 -- name    : Formalism.L2.G.Pend.polDel_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:33:36.178137+00:00
 -- url     : https://prove2.me/theorems/cabe59e2-9ea0-5447-8f02-893469b36301

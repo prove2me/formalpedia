@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d4.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_GTK_gauge_kappa_of_point_line
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.GTK.gauge_kappa_of_point_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:56:57.659954+00:00
 -- url     : https://prove2.me/theorems/c0d4f705-286c-559d-aa65-44c0ace229e0

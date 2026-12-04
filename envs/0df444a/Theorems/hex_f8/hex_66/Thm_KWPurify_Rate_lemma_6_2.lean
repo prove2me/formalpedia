@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_66.Thm_KWPurify_Rate_lemma_6_2
 -- name    : KWPurify.Rate.lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T17:29:53.316053+00:00
 -- url     : https://prove2.me/theorems/f8667242-2aec-4386-8887-40e75e1fbad2

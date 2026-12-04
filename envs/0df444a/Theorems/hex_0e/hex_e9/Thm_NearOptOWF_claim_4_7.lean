@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e9.Thm_NearOptOWF_claim_4_7
 -- name    : NearOptOWF.claim_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:53:21.106231+00:00
 -- url     : https://prove2.me/theorems/0ee9b203-d6c2-4566-bf8b-4695cf595e49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_24.Thm_GlobalTheory_T_isQuotInt_cells_alt
 -- name    : GlobalTheory.T.isQuotInt_cells_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T22:29:57.412743+00:00
 -- url     : https://prove2.me/theorems/db24f348-c836-413f-8611-276afc02e371

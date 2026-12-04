@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a7.Thm_AddLogReg_ExpCrit_corollary_3
 -- name    : AddLogReg.ExpCrit.corollary_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:05:26.193984+00:00
 -- url     : https://prove2.me/theorems/6ca723c4-3cb8-4c3e-af9c-467a08ab660d

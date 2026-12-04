@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4f.Thm_TwinWidthI_FOInterp_lemma_7_13
 -- name    : TwinWidthI.FOInterp.lemma_7_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:45:12.929966+00:00
 -- url     : https://prove2.me/theorems/fa4f1e36-d3c0-4148-aa7b-dad4cfa7b649

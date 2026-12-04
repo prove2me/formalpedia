@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_08.Thm_Formalism_L2_SG_Pf_reduction_theory
 -- name    : Formalism.L2.SG.Pf.reduction_theory
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:16:40.476273+00:00
 -- url     : https://prove2.me/theorems/2608ad08-0197-51f6-a337-a9c2c9c0baec

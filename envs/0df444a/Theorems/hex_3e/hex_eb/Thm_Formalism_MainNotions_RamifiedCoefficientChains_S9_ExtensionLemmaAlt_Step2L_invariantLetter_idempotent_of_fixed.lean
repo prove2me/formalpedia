@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_eb.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_ExtensionLemmaAlt_Step2L_invariantLetter_idempotent_of_fixed
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.ExtensionLemmaAlt.Step2L.invariantLetter_idempotent_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:23:37.826561+00:00
 -- url     : https://prove2.me/theorems/3eeb7687-ac46-5ec5-8c36-1f2555b3a0d9

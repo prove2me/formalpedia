@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e5.Thm_GroundTheory_Automorphic_Spherical_evalAt_comp_satakeTransform
 -- name    : GroundTheory.Automorphic.Spherical.evalAt_comp_satakeTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:55.881888+00:00
 -- url     : https://prove2.me/theorems/03e518de-d433-5a40-8fda-923f18d2a492

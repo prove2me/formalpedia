@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_94.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_heightsNonneg_shift_cd9160311f73
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_heightsNonneg_shift_cd9160311f73
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:33:55.101944+00:00
 -- url     : https://prove2.me/theorems/e994da43-665a-59a1-ab6a-7c480184a3f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c0.Thm_DenseMatching_IPM_lemma_2_6
 -- name    : DenseMatching.IPM.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:41:05.256561+00:00
 -- url     : https://prove2.me/theorems/44c03e21-631f-49d2-8985-0db542275cf0

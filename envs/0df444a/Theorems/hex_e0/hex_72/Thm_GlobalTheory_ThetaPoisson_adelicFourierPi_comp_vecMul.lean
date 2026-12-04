@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_72.Thm_GlobalTheory_ThetaPoisson_adelicFourierPi_comp_vecMul
 -- name    : GlobalTheory.ThetaPoisson.adelicFourierPi_comp_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:01:22.84151+00:00
 -- url     : https://prove2.me/theorems/e07287e2-3efb-58af-a49a-0286d4f6334b

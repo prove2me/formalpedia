@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c0.Thm_GlobalTheory_TorsionBoundCompare_sub_mem_of_gen
 -- name    : GlobalTheory.TorsionBoundCompare.sub_mem_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T23:41:19.153029+00:00
 -- url     : https://prove2.me/theorems/8cc04be9-c329-5bba-a80c-e7ad7a84743d

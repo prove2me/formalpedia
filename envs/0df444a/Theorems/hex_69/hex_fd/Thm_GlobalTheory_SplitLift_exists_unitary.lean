@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fd.Thm_GlobalTheory_SplitLift_exists_unitary
 -- name    : GlobalTheory.SplitLift.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:57:22.937823+00:00
 -- url     : https://prove2.me/theorems/69fd1b55-252b-5479-b435-4e93bccfad4b

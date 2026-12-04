@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_08.Thm_Kyprianou_Ch07_pointHittingFourierCriterion
 -- name    : Kyprianou.Ch07.pointHittingFourierCriterion
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:53:03.162091+00:00
 -- url     : https://prove2.me/theorems/24086ebb-7a98-47b5-bc44-94ce392b3c51

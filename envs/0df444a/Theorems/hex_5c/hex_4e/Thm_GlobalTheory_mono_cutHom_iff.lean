@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4e.Thm_GlobalTheory_mono_cutHom_iff
 -- name    : GlobalTheory.mono_cutHom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:47:07.114571+00:00
 -- url     : https://prove2.me/theorems/5c4eeffd-76d3-570e-8882-9cd20120e593

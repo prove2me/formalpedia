@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_32.Thm_ReciprocityTheory_ChartRestriction_DS_HW_count_weylK_pos
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.count_weylK_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:27:57.135421+00:00
 -- url     : https://prove2.me/theorems/3832617b-0f4e-57f0-af01-2b01c3075353

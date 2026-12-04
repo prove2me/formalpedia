@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_34.Thm_GlobalTheory_GLp_OneLabel_map_asAlgebraHom
 -- name    : GlobalTheory.GLp.OneLabel.map_asAlgebraHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:40.759234+00:00
 -- url     : https://prove2.me/theorems/54345ea5-af51-559a-9d8c-19927d6032e7

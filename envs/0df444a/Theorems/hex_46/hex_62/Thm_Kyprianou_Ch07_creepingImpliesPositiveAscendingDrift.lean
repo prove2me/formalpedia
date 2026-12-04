@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_62.Thm_Kyprianou_Ch07_creepingImpliesPositiveAscendingDrift
 -- name    : Kyprianou.Ch07.creepingImpliesPositiveAscendingDrift
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:57:48.177933+00:00
 -- url     : https://prove2.me/theorems/46620cdf-c4ec-45b7-9101-a02aba0645d7

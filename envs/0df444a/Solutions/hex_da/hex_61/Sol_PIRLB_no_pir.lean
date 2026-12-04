@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PIRLB.no_pir
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T20:03:06.349523+00:00
 -- url     : https://prove2.me/submissions/4048fa60-f927-463b-9c1b-5ea9bfc524ee
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a0.hex_9e.Thm_PIRLB_compress
 import Theorems.hex_ac.hex_78.Thm_PIRLB_dual_pir_bound

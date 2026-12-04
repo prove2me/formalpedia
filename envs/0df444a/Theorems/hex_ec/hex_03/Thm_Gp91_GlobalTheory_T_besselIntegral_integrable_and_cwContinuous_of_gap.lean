@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_03.Thm_Gp91_GlobalTheory_T_besselIntegral_integrable_and_cwContinuous_of_gap
 -- name    : Gp91.GlobalTheory.T.besselIntegral_integrable_and_cwContinuous_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:57:18.484986+00:00
 -- url     : https://prove2.me/theorems/ec0396ad-1575-5cf7-b934-f64c4735661c

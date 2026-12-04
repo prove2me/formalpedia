@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e3.Thm_Formalism_L2_Col_colBase_index
 -- name    : Formalism.L2.Col.colBase_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:19.258253+00:00
 -- url     : https://prove2.me/theorems/a8e305e6-8466-54fa-b88a-59d59f539f6e

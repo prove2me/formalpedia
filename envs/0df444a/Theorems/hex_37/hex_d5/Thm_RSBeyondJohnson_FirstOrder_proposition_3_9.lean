@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d5.Thm_RSBeyondJohnson_FirstOrder_proposition_3_9
 -- name    : RSBeyondJohnson.FirstOrder.proposition_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:32:31.264358+00:00
 -- url     : https://prove2.me/theorems/37d57237-adbc-4383-9e54-3e78d0c33565

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d2.Thm_GlobalTheory_exists_coboundary_of_cocycle_homogeneous
 -- name    : GlobalTheory.exists_coboundary_of_cocycle_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T00:34:39.601034+00:00
 -- url     : https://prove2.me/theorems/30d22521-4c0c-47be-9f77-6ed12db29c09

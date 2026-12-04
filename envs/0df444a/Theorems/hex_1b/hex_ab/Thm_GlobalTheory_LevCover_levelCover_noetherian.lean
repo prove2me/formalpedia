@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ab.Thm_GlobalTheory_LevCover_levelCover_noetherian
 -- name    : GlobalTheory.LevCover.levelCover_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:36:37.834861+00:00
 -- url     : https://prove2.me/theorems/1baba89a-a8fc-4c30-b23f-ffbc829da198

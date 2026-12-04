@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e0.Thm_GlobalTheory_T_flat_gen_frame_independent
 -- name    : GlobalTheory.T.flat_gen_frame_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:53:03.931469+00:00
 -- url     : https://prove2.me/theorems/ede05064-14a7-5f26-bfbc-c903749f3ed2

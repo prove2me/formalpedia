@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_81.Thm_Formalism_IndefR_RationalEmbedding_iota_symm_isBridge
 -- name    : Formalism.IndefR.RationalEmbedding.iota_symm_isBridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:16:05.0123+00:00
 -- url     : https://prove2.me/theorems/43818abf-062a-54bd-ac97-7359b0bb948c

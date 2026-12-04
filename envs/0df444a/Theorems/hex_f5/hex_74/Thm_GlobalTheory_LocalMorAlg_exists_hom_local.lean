@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_74.Thm_GlobalTheory_LocalMorAlg_exists_hom_local
 -- name    : GlobalTheory.LocalMorAlg.exists_hom_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:33:52.474566+00:00
 -- url     : https://prove2.me/theorems/f5743b85-b07d-5627-ac87-db7f9e5224c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_17.Thm_EvenCycleTuran_EvenCount_lower_bound_bipartite
 -- name    : EvenCycleTuran.EvenCount.lower_bound_bipartite
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:36.003614+00:00
 -- url     : https://prove2.me/theorems/f61798ad-bd0a-411c-b5bb-d81138372a3f

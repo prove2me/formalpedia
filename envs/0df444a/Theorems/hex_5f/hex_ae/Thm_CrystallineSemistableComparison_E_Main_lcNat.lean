@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ae.Thm_CrystallineSemistableComparison_E_Main_lcNat
 -- name    : CrystallineSemistableComparison.E.Main.lcNat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:27.680731+00:00
 -- url     : https://prove2.me/theorems/5faed315-fd20-5005-8847-df806836deee

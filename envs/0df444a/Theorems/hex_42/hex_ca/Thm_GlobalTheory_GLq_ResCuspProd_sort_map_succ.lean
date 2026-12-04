@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ca.Thm_GlobalTheory_GLq_ResCuspProd_sort_map_succ
 -- name    : GlobalTheory.GLq.ResCuspProd.sort_map_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:07:52.171012+00:00
 -- url     : https://prove2.me/theorems/42ca1ae2-0f05-5b16-9e22-3681a396f55f

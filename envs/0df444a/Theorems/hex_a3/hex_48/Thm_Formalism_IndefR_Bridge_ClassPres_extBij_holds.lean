@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_48.Thm_Formalism_IndefR_Bridge_ClassPres_extBij_holds
 -- name    : Formalism.IndefR.Bridge.ClassPres.extBij_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:17.348152+00:00
 -- url     : https://prove2.me/theorems/a348ae0e-0e44-5787-a7cf-f333b6b1cafb

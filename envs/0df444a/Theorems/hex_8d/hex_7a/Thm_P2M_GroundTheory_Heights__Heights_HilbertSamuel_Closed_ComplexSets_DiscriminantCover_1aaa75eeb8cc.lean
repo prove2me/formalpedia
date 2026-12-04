@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_ComplexSets_DiscriminantCover_1aaa75eeb8cc
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_ComplexSets_DiscriminantCover_1aaa75eeb8cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:33.107153+00:00
 -- url     : https://prove2.me/theorems/8d7af183-de84-5fe4-aaa7-72cdab3824e5

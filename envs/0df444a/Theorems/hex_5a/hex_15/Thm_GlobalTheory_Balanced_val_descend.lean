@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_15.Thm_GlobalTheory_Balanced_val_descend
 -- name    : GlobalTheory.Balanced.val_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:24:33.045094+00:00
 -- url     : https://prove2.me/theorems/5a15ef15-e1e2-5e9e-80ff-a99c28640b0d

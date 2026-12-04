@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4d.Thm_GlobalTheory_ArcQ_FrBC_dual_alg
 -- name    : GlobalTheory.ArcQ.FrBC.dual_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:23:06.161823+00:00
 -- url     : https://prove2.me/theorems/9c4d669d-5224-52d6-917c-0af7087762db

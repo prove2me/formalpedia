@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c0.Thm_GlobalTheory_KSField_exists_ksMatrix
 -- name    : GlobalTheory.KSField.exists_ksMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:14:54.7553+00:00
 -- url     : https://prove2.me/theorems/cfc0e1a9-9d2f-57d7-96d4-373cae7567fa

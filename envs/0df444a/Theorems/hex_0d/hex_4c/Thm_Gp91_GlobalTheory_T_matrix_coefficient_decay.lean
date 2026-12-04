@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4c.Thm_Gp91_GlobalTheory_T_matrix_coefficient_decay
 -- name    : Gp91.GlobalTheory.T.matrix_coefficient_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:03:53.534609+00:00
 -- url     : https://prove2.me/theorems/0d4c381d-b546-5cac-9efe-76ff3229c64d

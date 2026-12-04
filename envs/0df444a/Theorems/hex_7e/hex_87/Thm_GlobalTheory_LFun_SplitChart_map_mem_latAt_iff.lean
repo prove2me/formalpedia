@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_87.Thm_GlobalTheory_LFun_SplitChart_map_mem_latAt_iff
 -- name    : GlobalTheory.LFun.SplitChart.map_mem_latAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:25.607681+00:00
 -- url     : https://prove2.me/theorems/7e87ff57-6d90-54ea-b7c4-974526857c00

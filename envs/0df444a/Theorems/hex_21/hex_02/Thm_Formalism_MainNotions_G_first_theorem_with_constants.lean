@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_02.Thm_Formalism_MainNotions_G_first_theorem_with_constants
 -- name    : Formalism.MainNotions.G.first_theorem_with_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:43:00.189538+00:00
 -- url     : https://prove2.me/theorems/2102c633-d858-4582-8104-5e8fdcd449b1

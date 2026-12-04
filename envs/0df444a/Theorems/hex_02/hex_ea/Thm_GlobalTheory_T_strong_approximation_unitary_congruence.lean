@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ea.Thm_GlobalTheory_T_strong_approximation_unitary_congruence
 -- name    : GlobalTheory.T.strong_approximation_unitary_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:50:18.916228+00:00
 -- url     : https://prove2.me/theorems/02eacda6-722e-50cc-a080-323230c5ae02

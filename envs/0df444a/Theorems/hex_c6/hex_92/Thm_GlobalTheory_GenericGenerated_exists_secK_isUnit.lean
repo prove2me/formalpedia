@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_92.Thm_GlobalTheory_GenericGenerated_exists_secK_isUnit
 -- name    : GlobalTheory.GenericGenerated.exists_secK_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:51:10.883676+00:00
 -- url     : https://prove2.me/theorems/c6923a1e-1caa-5205-bea1-63a23acba737

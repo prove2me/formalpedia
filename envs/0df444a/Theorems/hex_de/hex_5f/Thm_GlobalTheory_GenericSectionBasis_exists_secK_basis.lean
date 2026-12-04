@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5f.Thm_GlobalTheory_GenericSectionBasis_exists_secK_basis
 -- name    : GlobalTheory.GenericSectionBasis.exists_secK_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:55:43.109158+00:00
 -- url     : https://prove2.me/theorems/de5fd4b4-82c0-5949-8012-94052e294f4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_07.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pointForm_holds_72b68cb46f25
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_pointForm_holds_72b68cb46f25
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:37.207463+00:00
 -- url     : https://prove2.me/theorems/6607ab3d-9a39-5a7b-9daf-163d5dd61656

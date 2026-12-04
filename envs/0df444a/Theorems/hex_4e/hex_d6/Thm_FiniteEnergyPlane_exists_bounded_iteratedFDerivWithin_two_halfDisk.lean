@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d6.Thm_FiniteEnergyPlane_exists_bounded_iteratedFDerivWithin_two_halfDisk
 -- name    : FiniteEnergyPlane.exists_bounded_iteratedFDerivWithin_two_halfDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T11:11:51.21188+00:00
 -- url     : https://prove2.me/theorems/4ed602e7-c050-5974-ab13-752194cbd0ce

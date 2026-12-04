@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8c.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage_LevelAmb_partLat_fg
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage.LevelAmb.partLat_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:16.927927+00:00
 -- url     : https://prove2.me/theorems/fc8c08b7-fa0a-5b25-817d-8e965798b3ad

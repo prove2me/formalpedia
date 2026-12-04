@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e8.Thm_GlobalTheory_SplitDivisors_conj_diag_mulVec
 -- name    : GlobalTheory.SplitDivisors.conj_diag_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:34.144458+00:00
 -- url     : https://prove2.me/theorems/9de89674-e95c-5f96-9f3d-d5c2ea00453e

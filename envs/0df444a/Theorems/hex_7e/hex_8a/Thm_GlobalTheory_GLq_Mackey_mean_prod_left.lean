@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8a.Thm_GlobalTheory_GLq_Mackey_mean_prod_left
 -- name    : GlobalTheory.GLq.Mackey.mean_prod_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:04.984882+00:00
 -- url     : https://prove2.me/theorems/7e8aad6d-7fc5-5aaf-8c39-d6d2a62372e2

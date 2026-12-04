@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_00.Thm_Formalism_FourierDecayAlt_P_PBG_kr_rule
 -- name    : Formalism.FourierDecayAlt.P.PBG.kr_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:56:50.921631+00:00
 -- url     : https://prove2.me/theorems/7c00e848-524a-4b6d-9acd-b537dfb80bd9

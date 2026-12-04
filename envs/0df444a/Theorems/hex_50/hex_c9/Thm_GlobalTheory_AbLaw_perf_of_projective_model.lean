@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c9.Thm_GlobalTheory_AbLaw_perf_of_projective_model
 -- name    : GlobalTheory.AbLaw.perf_of_projective_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:51:33.640886+00:00
 -- url     : https://prove2.me/theorems/50c919cd-6db1-5b61-b5d1-a5940d73fb78

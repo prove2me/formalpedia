@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d3.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_LUB_localUnfoldB_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.LUB.localUnfoldB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:07:11.592029+00:00
 -- url     : https://prove2.me/theorems/47d33f0c-66fa-51a1-9d57-3f7db6c87c78

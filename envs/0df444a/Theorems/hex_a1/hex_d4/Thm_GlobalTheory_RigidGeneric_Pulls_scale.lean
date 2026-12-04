@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d4.Thm_GlobalTheory_RigidGeneric_Pulls_scale
 -- name    : GlobalTheory.RigidGeneric.Pulls.scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:50:19.836339+00:00
 -- url     : https://prove2.me/theorems/a1d4d7ca-85aa-5b98-809f-65639ae89c4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c2.Thm_QuadraticRE_equation_1
 -- name    : QuadraticRE.equation_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T05:11:14.400407+00:00
 -- url     : https://prove2.me/theorems/37c2de9d-5c96-4c05-bb41-1a3bf962ea15

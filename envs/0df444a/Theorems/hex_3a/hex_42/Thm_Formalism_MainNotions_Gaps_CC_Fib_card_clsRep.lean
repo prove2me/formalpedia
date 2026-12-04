@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_42.Thm_Formalism_MainNotions_Gaps_CC_Fib_card_clsRep
 -- name    : Formalism.MainNotions.Gaps.CC.Fib.card_clsRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:11.462949+00:00
 -- url     : https://prove2.me/theorems/3a42906a-8cd9-59a6-93a6-b2c0d3ebf1d1

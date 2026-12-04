@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e7.Thm_GlobalTheory_HL_CoordAmp_sums_eq
 -- name    : GlobalTheory.HL.CoordAmp.sums_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:00:18.701345+00:00
 -- url     : https://prove2.me/theorems/46e78c5e-170b-4aa8-9c45-5f5f506403c3

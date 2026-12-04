@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e7.Thm_GlobalTheory_GenericPoints_le_wchart
 -- name    : GlobalTheory.GenericPoints.le_wchart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:10.123821+00:00
 -- url     : https://prove2.me/theorems/89e7f02b-2684-5218-a261-87aa01411da2

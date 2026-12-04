@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e5.Thm_GlobalTheory_HeckeDual_modular_eq_one
 -- name    : GlobalTheory.HeckeDual.modular_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:04.629804+00:00
 -- url     : https://prove2.me/theorems/80e57b2b-b4bb-5196-8e3b-4d6255c8182c

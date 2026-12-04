@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_01.Thm_PositivityTheory_RgBcC_Cxa_sq_inv_sqrt_two
 -- name    : PositivityTheory.RgBcC.Cxa.sq_inv_sqrt_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:06:06.839896+00:00
 -- url     : https://prove2.me/theorems/61019d97-d825-54e6-b52a-9a7978d2bde7

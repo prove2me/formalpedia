@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1b.Thm_GlobalTheory_PsiExists_exists_ratio
 -- name    : GlobalTheory.PsiExists.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:52:15.521658+00:00
 -- url     : https://prove2.me/theorems/a91b9616-a1f2-5899-801b-f47211598520

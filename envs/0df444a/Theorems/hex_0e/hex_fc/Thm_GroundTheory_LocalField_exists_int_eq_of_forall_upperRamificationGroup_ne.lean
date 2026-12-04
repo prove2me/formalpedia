@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fc.Thm_GroundTheory_LocalField_exists_int_eq_of_forall_upperRamificationGroup_ne
 -- name    : GroundTheory.LocalField.exists_int_eq_of_forall_upperRamificationGroup_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:23:35.247396+00:00
 -- url     : https://prove2.me/theorems/0efc59ea-6983-5e38-9f3a-967e8166ff79

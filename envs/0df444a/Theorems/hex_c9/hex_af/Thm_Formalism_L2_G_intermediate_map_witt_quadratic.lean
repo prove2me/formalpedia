@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_af.Thm_Formalism_L2_G_intermediate_map_witt_quadratic
 -- name    : Formalism.L2.G.intermediate_map_witt_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:26:53.043257+00:00
 -- url     : https://prove2.me/theorems/c9afb179-9082-5d6d-a085-62add1942ba4

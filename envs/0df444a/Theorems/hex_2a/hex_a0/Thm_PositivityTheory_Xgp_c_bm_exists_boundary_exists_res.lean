@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a0.Thm_PositivityTheory_Xgp_c_bm_exists_boundary_exists_res
 -- name    : PositivityTheory.Xgp.c_bm_exists_boundary.exists_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:50:00.964137+00:00
 -- url     : https://prove2.me/theorems/2aa00c6b-b91d-5016-8fc5-d378b5ed84bf

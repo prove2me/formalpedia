@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a2.Thm_Formalism_L2_DIV_ofRecord_FTypeG
 -- name    : Formalism.L2.DIV.ofRecord_FTypeG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:26.483409+00:00
 -- url     : https://prove2.me/theorems/48a229b0-dd80-5534-bc1f-c07b90df1f17

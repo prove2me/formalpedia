@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_67.Thm_Formalism_L2_SG_NormCut_good_colD
 -- name    : Formalism.L2.SG.NormCut.good_colD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:06:42.95315+00:00
 -- url     : https://prove2.me/theorems/dd6713eb-f8d1-54df-9f48-497285f6fc45

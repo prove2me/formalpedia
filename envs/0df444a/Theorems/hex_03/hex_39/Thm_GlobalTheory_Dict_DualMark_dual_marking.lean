@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_39.Thm_GlobalTheory_Dict_DualMark_dual_marking
 -- name    : GlobalTheory.Dict.DualMark.dual_marking
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:10.113351+00:00
 -- url     : https://prove2.me/theorems/0339b4e9-2c30-5e69-ba3e-b7c43873a979

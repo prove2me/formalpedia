@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2b.Thm_GlobalTheory_LatticeBetaCompare_typings_agree
 -- name    : GlobalTheory.LatticeBetaCompare.typings_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T17:29:44.116635+00:00
 -- url     : https://prove2.me/theorems/4a2b60c4-4b01-5d22-860f-94150d7bd279

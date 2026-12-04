@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2a.Thm_GlobalTheory_CompanionTheory_Ar_Num_FurtherIndep_polyNum_eq_sum
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FurtherIndep.polyNum_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:11:57.775896+00:00
 -- url     : https://prove2.me/theorems/122abdd6-2c8d-5c97-9476-b322a6078671

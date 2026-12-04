@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_68.Thm_PositivityTheory_HtPt_Mb_LNormExists_NormEx_normAt_of_charts
 -- name    : PositivityTheory.HtPt.Mb.LNormExists.NormEx.normAt_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T23:46:30.103667+00:00
 -- url     : https://prove2.me/theorems/07680cd0-bd67-4b7d-94a1-e9317154863c

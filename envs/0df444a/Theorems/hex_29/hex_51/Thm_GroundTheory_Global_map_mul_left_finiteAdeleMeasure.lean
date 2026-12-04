@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_51.Thm_GroundTheory_Global_map_mul_left_finiteAdeleMeasure
 -- name    : GroundTheory.Global.map_mul_left_finiteAdeleMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T03:14:27.88917+00:00
 -- url     : https://prove2.me/theorems/29516577-ae27-582a-91be-a479beca3040

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1a.Thm_Formalism_L2_FormalSeriesBounds_MaximalIdealCongruence_ge_of_pow
 -- name    : Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.ge_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:12:36.545909+00:00
 -- url     : https://prove2.me/theorems/fb1ab906-0673-5841-a136-80cd88950ec2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_77.Thm_GlobalTheory_T_serre_vanishing_cubeTotalComplex_exactAt
 -- name    : GlobalTheory.T.serre_vanishing_cubeTotalComplex_exactAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:40:26.45066+00:00
 -- url     : https://prove2.me/theorems/86779e93-1042-52a9-a1c4-12979ad4258f

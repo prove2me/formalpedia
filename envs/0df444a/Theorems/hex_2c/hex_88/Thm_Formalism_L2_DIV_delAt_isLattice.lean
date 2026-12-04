@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_88.Thm_Formalism_L2_DIV_delAt_isLattice
 -- name    : Formalism.L2.DIV.delAt_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:29:54.453432+00:00
 -- url     : https://prove2.me/theorems/2c88f2b4-15eb-5bbe-aab9-a185411610d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_bd.Thm_Formalism_FourierDecayAlt_P_PBI_types_of_grpInt
 -- name    : Formalism.FourierDecayAlt.P.PBI.types_of_grpInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:05:37.785863+00:00
 -- url     : https://prove2.me/theorems/5dbddca0-6930-552b-915b-adf565d243c9

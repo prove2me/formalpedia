@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a1.Thm_GlobalTheory_HCChar_weylDisc_ne_zero_iff
 -- name    : GlobalTheory.HCChar.weylDisc_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:27.182162+00:00
 -- url     : https://prove2.me/theorems/f9a14f1c-c8e0-50a8-88f1-23ef5742f578

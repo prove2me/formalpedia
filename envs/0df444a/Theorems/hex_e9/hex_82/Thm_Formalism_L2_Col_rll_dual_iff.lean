@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_82.Thm_Formalism_L2_Col_rll_dual_iff
 -- name    : Formalism.L2.Col.rll_dual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:54.964462+00:00
 -- url     : https://prove2.me/theorems/e98285b7-ebc5-5d6e-9cbc-7bdd482c8a84

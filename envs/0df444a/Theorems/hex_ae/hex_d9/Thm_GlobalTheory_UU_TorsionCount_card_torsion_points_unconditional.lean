@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d9.Thm_GlobalTheory_UU_TorsionCount_card_torsion_points_unconditional
 -- name    : GlobalTheory.UU.TorsionCount.card_torsion_points_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:11:01.73628+00:00
 -- url     : https://prove2.me/theorems/aed9493c-f07f-5a8d-acbb-423c23c73a76

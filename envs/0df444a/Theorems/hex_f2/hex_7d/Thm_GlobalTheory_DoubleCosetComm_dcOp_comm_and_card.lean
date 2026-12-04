@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7d.Thm_GlobalTheory_DoubleCosetComm_dcOp_comm_and_card
 -- name    : GlobalTheory.DoubleCosetComm.dcOp_comm_and_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:45.695492+00:00
 -- url     : https://prove2.me/theorems/f27d89cf-d26f-564b-8deb-79d344f3e680

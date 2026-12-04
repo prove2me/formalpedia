@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8c.Thm_locJacTyp
 -- name    : locJacTyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:48:42.361705+00:00
 -- url     : https://prove2.me/theorems/6d8cbfd8-8e92-58ba-82a8-249e1d0c27e7

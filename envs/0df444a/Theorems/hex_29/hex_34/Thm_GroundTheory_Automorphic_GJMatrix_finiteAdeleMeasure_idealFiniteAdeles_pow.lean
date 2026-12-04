@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_34.Thm_GroundTheory_Automorphic_GJMatrix_finiteAdeleMeasure_idealFiniteAdeles_pow
 -- name    : GroundTheory.Automorphic.GJMatrix.finiteAdeleMeasure_idealFiniteAdeles_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:44:01.141931+00:00
 -- url     : https://prove2.me/theorems/2934020e-a753-53e8-93de-618e78fc0d9b

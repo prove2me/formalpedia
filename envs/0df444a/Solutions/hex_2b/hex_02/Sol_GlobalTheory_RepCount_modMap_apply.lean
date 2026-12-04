@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for GlobalTheory.RepCount.modMap_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-03T21:14:26.773542+00:00
+-- url     : https://prove2.me/submissions/7710acc8-12fb-4e72-94d7-611710622a1f
+
+import Mathlib
+import Definitions.hex_9e.hex_f2.Def_Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec
+import Definitions.hex_33.hex_52.Def_Formalism_LocalToGlobal_IndefiniteReal_CutTuples2
+import Definitions.hex_cc.hex_61.Def_Formalism_LocalToGlobal_Divisibility_LiftLatLemmas
+import Definitions.hex_d5.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply
+import Definitions.hex_7a.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNeZeroOfRankEq
+import Definitions.hex_73.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankKilledEqOfEqualMultiplicities
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.CuspMult
+open GlobalTheory GlobalTheory.RepCount
+variable {H W X : Type} [Group H] [AddCommGroup W] [Module ℂ W] [AddCommGroup X] [Module ℂ X]
+namespace GlobalTheory.RepCount
+theorem _root_.solution {σ : Representation ℂ H W} {ρ : Representation ℂ H X} (f : W →ₗ[ℂ] X)
+    (hf : ∀ g s, f (σ g s) = ρ g (f s)) (x : σ.asModule) :
+    ρ.asModuleEquiv (modMap f hf x) = f (σ.asModuleEquiv x) := rfl
+end GlobalTheory.RepCount

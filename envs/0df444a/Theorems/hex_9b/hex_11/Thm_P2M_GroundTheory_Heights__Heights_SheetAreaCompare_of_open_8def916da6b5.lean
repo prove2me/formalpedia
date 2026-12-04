@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_11.Thm_P2M_GroundTheory_Heights__Heights_SheetAreaCompare_of_open_8def916da6b5
 -- name    : P2M_GroundTheory_Heights__Heights_SheetAreaCompare_of_open_8def916da6b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:40:44.183179+00:00
 -- url     : https://prove2.me/theorems/9b11c335-1218-5667-a643-4c9c13296c45

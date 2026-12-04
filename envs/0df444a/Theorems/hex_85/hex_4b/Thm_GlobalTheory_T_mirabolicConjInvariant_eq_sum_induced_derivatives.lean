@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4b.Thm_GlobalTheory_T_mirabolicConjInvariant_eq_sum_induced_derivatives
 -- name    : GlobalTheory.T.mirabolicConjInvariant_eq_sum_induced_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:44:06.373125+00:00
 -- url     : https://prove2.me/theorems/854b4de3-1e11-51d5-8c97-ecbf73f13df3

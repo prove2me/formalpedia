@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_56.Thm_GlobalTheory_RowLaw_GaugeDeriv_int_cocycle
 -- name    : GlobalTheory.RowLaw.GaugeDeriv.int_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T05:19:24.931831+00:00
 -- url     : https://prove2.me/theorems/6856c482-be78-59ad-9090-b16f5b9673c2

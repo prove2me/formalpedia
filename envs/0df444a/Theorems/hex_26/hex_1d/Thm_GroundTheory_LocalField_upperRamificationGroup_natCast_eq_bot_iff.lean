@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1d.Thm_GroundTheory_LocalField_upperRamificationGroup_natCast_eq_bot_iff
 -- name    : GroundTheory.LocalField.upperRamificationGroup_natCast_eq_bot_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:32:02.227678+00:00
 -- url     : https://prove2.me/theorems/261d3d47-eedf-5da5-a071-0cc6f52a84fd

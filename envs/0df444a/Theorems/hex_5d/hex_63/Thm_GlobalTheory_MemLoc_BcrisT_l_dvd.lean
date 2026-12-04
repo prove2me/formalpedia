@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_63.Thm_GlobalTheory_MemLoc_BcrisT_l_dvd
 -- name    : GlobalTheory.MemLoc.BcrisT.l_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:12:59.987439+00:00
 -- url     : https://prove2.me/theorems/5d630fcc-911d-5187-88ad-b1a2d525df28

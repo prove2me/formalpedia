@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_24.Thm_GlobalTheory_RatTrace_act_iota
 -- name    : GlobalTheory.RatTrace.act_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:26:30.261424+00:00
 -- url     : https://prove2.me/theorems/de242a56-7109-5098-9c8d-2eb5fb5fa02c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ee.Thm_GlobalTheory_GLq_IpCuspProd_mem_sort_map
 -- name    : GlobalTheory.GLq.IpCuspProd.mem_sort_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:54.819154+00:00
 -- url     : https://prove2.me/theorems/a0ee19aa-00a4-539d-8b43-894c398c3fb8

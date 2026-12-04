@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7e.Thm_GlobalTheory_T_lieImg_iff_isLieComb_of_gtComb
 -- name    : GlobalTheory.T.lieImg_iff_isLieComb_of_gtComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:15:42.763864+00:00
 -- url     : https://prove2.me/theorems/d77e986e-883c-5971-992d-d31238199c8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e1.Thm_TightPQRepetition_Main_lemma_4_3
 -- name    : TightPQRepetition.Main.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T23:42:30.381201+00:00
 -- url     : https://prove2.me/theorems/19e14ce2-be4c-444a-ba95-d7c552cd404f

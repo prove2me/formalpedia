@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_53.Thm_P2M_GroundTheory_Heights__Heights_FourB_RhoBound_full_19e80d942544
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_RhoBound_full_19e80d942544
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:42:33.893194+00:00
 -- url     : https://prove2.me/theorems/9953f1b9-fc62-40ef-b695-e63ccf8c8cf8

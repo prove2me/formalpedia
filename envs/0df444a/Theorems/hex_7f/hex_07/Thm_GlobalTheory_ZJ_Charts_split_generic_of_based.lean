@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_07.Thm_GlobalTheory_ZJ_Charts_split_generic_of_based
 -- name    : GlobalTheory.ZJ.Charts.split_generic_of_based
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:37:10.156977+00:00
 -- url     : https://prove2.me/theorems/7f07ad3a-af84-511c-b9c9-0777509d2afa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_05.Thm_P2M_GlobalTheory_CompanionTheory_SplitTwo_q__conjAd_761783dda56f
 -- name    : P2M_GlobalTheory_CompanionTheory_SplitTwo_q__conjAd_761783dda56f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:11:57.64807+00:00
 -- url     : https://prove2.me/theorems/0405c58f-560c-54a6-a793-53c8dcbaf74a

@@ -12100,9 +12100,9 @@
 {"parent": "HZFixp.Main.lemma_3_11", "child": "HZFixp_Main_ReciprocalVI", "via": ["statement"]}
 {"parent": "HZFixp.Main.lemma_3_7", "child": "HZFixp_Main_Gates", "via": ["statement"]}
 {"parent": "HZFixp.Main.lemma_3_7", "child": "HZFixp_Main_ReciprocalVI", "via": ["statement"]}
-{"parent": "HZFixp.Main.lemma_3_8", "child": "HZFixp_Main_Gates", "via": ["statement"]}
-{"parent": "HZFixp.Main.lemma_B_1", "child": "HZFixp_Main_Gates", "via": ["statement"]}
-{"parent": "HZFixp.Main.lemma_B_2", "child": "HZFixp_Main_Gates", "via": ["statement"]}
+{"parent": "HZFixp.Main.lemma_3_8", "child": "HZFixp_Main_Gates", "via": ["solution", "statement"]}
+{"parent": "HZFixp.Main.lemma_B_1", "child": "HZFixp_Main_Gates", "via": ["solution", "statement"]}
+{"parent": "HZFixp.Main.lemma_B_2", "child": "HZFixp_Main_Gates", "via": ["solution", "statement"]}
 {"parent": "HZFixp.Main.lemma_B_5", "child": "CardinalMatching_IsApproxHZ", "via": ["statement"]}
 {"parent": "HZFixp.Main.lemma_B_5", "child": "HZFixp_Main_Market", "via": ["statement"]}
 {"parent": "HZFixp.Main.lemma_B_5", "child": "HZFixp_Main_ReciprocalVI", "via": ["statement"]}
@@ -23817,7 +23817,7 @@
 {"parent": "Hatcher.fundamentalGroup_map_bijective_of_retraction_homotopic_id", "child": "Hatcher.fundamentalGroup_map_bijective_of_homotopyEquiv", "via": ["solution"]}
 {"parent": "HawkesParking.Spine.borel_law", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
 {"parent": "HawkesParking.Spine.dyck_region_volume", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
-{"parent": "HawkesParking.Spine.lemma_1", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
+{"parent": "HawkesParking.Spine.lemma_1", "child": "HawkesParking_Spine_Model", "via": ["solution", "statement"]}
 {"parent": "HawkesParking.Spine.lemma_2", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
 {"parent": "HawkesParking.Spine.lemma_2_change_of_variables", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
 {"parent": "HawkesParking.Spine.proposition_1", "child": "HawkesParking_Spine_Model", "via": ["solution", "statement"]}
@@ -24071,7 +24071,7 @@
 {"parent": "HealthRefPricing.PriceCompare.lemma_2a", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
 {"parent": "HealthRefPricing.PriceCompare.lemma_6", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
 {"parent": "HealthRefPricing.PriceCompare.lemma_7", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
-{"parent": "HealthRefPricing.PriceCompare.proposition_2", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
+{"parent": "HealthRefPricing.PriceCompare.proposition_2", "child": "HealthRefPricing_PriceCompare_Model", "via": ["solution", "statement"]}
 {"parent": "HealthRefPricing.PriceCompare.proposition_3", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
 {"parent": "HealthRefPricing.PriceCompare.proposition_5", "child": "HealthRefPricing_PriceCompare_Model", "via": ["solution", "statement"]}
 {"parent": "HealthRefPricing.PriceCompare.theorem_1", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
@@ -29231,10 +29231,10 @@
 {"parent": "HiddenConvexSO.theorem_3", "child": "WainwrightHDS_NucNorm_traceInner", "via": ["statement"]}
 {"parent": "HiddenConvexSO.theorem_8", "child": "HiddenConvexSO_torusMat", "via": ["statement"]}
 {"parent": "HiddenConvexSO_standardLoop", "child": "HiddenConvexSO_puncturedBase", "via": ["statement"]}
-{"parent": "HiddenCorr.ERM.eq_38", "child": "HiddenCorr_ERM_CandidateGraph", "via": ["statement"]}
-{"parent": "HiddenCorr.ERM.eq_38", "child": "HiddenCorr_ERM_Complexity", "via": ["statement"]}
-{"parent": "HiddenCorr.ERM.eq_38", "child": "HiddenCorr_ERM_PseudoLabel", "via": ["statement"]}
-{"parent": "HiddenCorr.ERM.eq_38", "child": "IncrementalER_energy", "via": ["statement"]}
+{"parent": "HiddenCorr.ERM.eq_38", "child": "HiddenCorr_ERM_CandidateGraph", "via": ["solution", "statement"]}
+{"parent": "HiddenCorr.ERM.eq_38", "child": "HiddenCorr_ERM_Complexity", "via": ["solution", "statement"]}
+{"parent": "HiddenCorr.ERM.eq_38", "child": "HiddenCorr_ERM_PseudoLabel", "via": ["solution", "statement"]}
+{"parent": "HiddenCorr.ERM.eq_38", "child": "IncrementalER_energy", "via": ["solution", "statement"]}
 {"parent": "HiddenCorr.ERM.lemma_1", "child": "HiddenCorr_ERM_CandidateGraph", "via": ["statement"]}
 {"parent": "HiddenCorr.ERM.lemma_1", "child": "IncrementalER_energy", "via": ["statement"]}
 {"parent": "HiddenCorr.ERM.lemma_11", "child": "BartlettBousquetMendelson_LocalRad_IsPointwiseMeasurableClass", "via": ["statement"]}

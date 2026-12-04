@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5d.Thm_P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_basisHom_app_freeSec_3f5d71f61750
 -- name    : P2M_GroundTheory_Heights__Heights_Model_PullbackBasis_basisHom_app_freeSec_3f5d71f61750
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T10:13:51.908947+00:00
 -- url     : https://prove2.me/theorems/db5d1026-d2a1-53c1-b1a4-3ba479fc5429

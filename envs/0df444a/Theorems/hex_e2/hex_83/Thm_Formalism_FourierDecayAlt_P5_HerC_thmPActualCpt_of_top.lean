@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_83.Thm_Formalism_FourierDecayAlt_P5_HerC_thmPActualCpt_of_top
 -- name    : Formalism.FourierDecayAlt.P5.HerC.thmPActualCpt_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:28:08.196396+00:00
 -- url     : https://prove2.me/theorems/e283baf1-24ee-52a2-87cf-c38ffb0bea78

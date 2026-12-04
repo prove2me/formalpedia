@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_64.Thm_Formalism_L2_SG_NormCut_column_fixed_holds
 -- name    : Formalism.L2.SG.NormCut.column_fixed_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:29.332375+00:00
 -- url     : https://prove2.me/theorems/0e643466-8a7a-5add-9105-031b1dc43a75

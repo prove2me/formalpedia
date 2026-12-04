@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_33.Thm_GlobalTheory_CompanionTheory_AltForm_dd_one_apply
 -- name    : GlobalTheory.CompanionTheory.AltForm.dd_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:15:03.3826+00:00
 -- url     : https://prove2.me/theorems/5b33a505-1572-5f65-bdb4-b7cb020f383a

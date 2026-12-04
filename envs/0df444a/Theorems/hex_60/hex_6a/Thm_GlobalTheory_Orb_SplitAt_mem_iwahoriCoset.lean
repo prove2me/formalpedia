@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6a.Thm_GlobalTheory_Orb_SplitAt_mem_iwahoriCoset
 -- name    : GlobalTheory.Orb.SplitAt.mem_iwahoriCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:43.416811+00:00
 -- url     : https://prove2.me/theorems/606ac63d-a0b4-5a2b-bea3-c38ba3d28b06

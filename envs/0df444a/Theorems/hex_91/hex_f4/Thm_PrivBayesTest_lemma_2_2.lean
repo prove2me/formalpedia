@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f4.Thm_PrivBayesTest_lemma_2_2
 -- name    : PrivBayesTest.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:24:51.153613+00:00
 -- url     : https://prove2.me/theorems/91f4df91-c04c-4dcc-9617-2dd89300b521

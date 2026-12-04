@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cf.Thm_GlobalTheory_CuspRep_CuspidalL2GL_L2cusp_le
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.L2cusp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:53.615762+00:00
 -- url     : https://prove2.me/theorems/18cfb696-bb3f-5bb4-bbf6-2084e61da9ba

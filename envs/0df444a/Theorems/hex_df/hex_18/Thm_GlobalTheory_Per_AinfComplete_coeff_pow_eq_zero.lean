@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_18.Thm_GlobalTheory_Per_AinfComplete_coeff_pow_eq_zero
 -- name    : GlobalTheory.Per.AinfComplete.coeff_pow_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:00.707752+00:00
 -- url     : https://prove2.me/theorems/df18cabe-2239-5331-b184-c1b9f2eb36d6

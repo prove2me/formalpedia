@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_48.Thm_Formalism_FourierDecayAlt_P_PBN_lifted_minus
 -- name    : Formalism.FourierDecayAlt.P.PBN.lifted_minus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:57:51.857112+00:00
 -- url     : https://prove2.me/theorems/cc48101d-b4fe-5717-bdc2-3852b9680be6

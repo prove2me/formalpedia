@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_51.Thm_GlobalTheory_CompanionTheory_NlZar_pdPow_locN
 -- name    : GlobalTheory.CompanionTheory.NlZar.pdPow_locN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:30.815488+00:00
 -- url     : https://prove2.me/theorems/6851ea75-b49b-5d9e-a580-09ff1ec555c1

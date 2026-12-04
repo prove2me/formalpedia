@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_44.Thm_GroundTheory_Automorphic_GJMatrix_poisson_of_mem_schwartzBruhatPi
 -- name    : GroundTheory.Automorphic.GJMatrix.poisson_of_mem_schwartzBruhatPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:23:38.488889+00:00
 -- url     : https://prove2.me/theorems/ae44099a-463a-535c-ab9f-58d7a1e8774a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_16.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_leading_term_upper_sum
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.leading_term_upper_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:26.045742+00:00
 -- url     : https://prove2.me/theorems/26164533-4fe9-5df7-882a-be963472547a

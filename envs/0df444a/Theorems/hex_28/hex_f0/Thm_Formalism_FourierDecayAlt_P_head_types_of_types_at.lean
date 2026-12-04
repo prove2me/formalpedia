@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f0.Thm_Formalism_FourierDecayAlt_P_head_types_of_types_at
 -- name    : Formalism.FourierDecayAlt.P.head_types_of_types_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:06:43.995257+00:00
 -- url     : https://prove2.me/theorems/28f04212-5d63-44a9-abb6-8f52a2747fd0

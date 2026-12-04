@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_5e.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_det_transvection_ne
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.det_transvection_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:51.812614+00:00
 -- url     : https://prove2.me/theorems/035ef46c-da5f-51b3-a4a1-265fd2aacf89

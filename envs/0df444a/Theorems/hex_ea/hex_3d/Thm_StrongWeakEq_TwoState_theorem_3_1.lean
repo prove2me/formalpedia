@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3d.Thm_StrongWeakEq_TwoState_theorem_3_1
 -- name    : StrongWeakEq.TwoState.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T23:32:16.901442+00:00
 -- url     : https://prove2.me/theorems/ea3df088-4e47-4f1b-b009-9785b456a3e5

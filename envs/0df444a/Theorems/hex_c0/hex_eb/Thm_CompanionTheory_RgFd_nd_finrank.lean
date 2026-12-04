@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_eb.Thm_CompanionTheory_RgFd_nd_finrank
 -- name    : CompanionTheory.RgFd.nd_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T15:59:36.482408+00:00
 -- url     : https://prove2.me/theorems/c0eb37db-6b84-5002-aaff-5e44b86e0f4b

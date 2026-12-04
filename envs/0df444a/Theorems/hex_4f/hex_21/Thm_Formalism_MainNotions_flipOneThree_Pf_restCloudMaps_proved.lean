@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_21.Thm_Formalism_MainNotions_flipOneThree_Pf_restCloudMaps_proved
 -- name    : Formalism.MainNotions.flipOneThree.Pf.restCloudMaps_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:11:31.973602+00:00
 -- url     : https://prove2.me/theorems/4f219f79-2d44-5bdc-a48f-6c8ec51ab740

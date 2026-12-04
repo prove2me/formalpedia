@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3e.Thm_Formalism_L2_Col_rll_int_of_loc
 -- name    : Formalism.L2.Col.rll_int_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:54.538962+00:00
 -- url     : https://prove2.me/theorems/cd3ea543-4f7e-54f4-91ff-b5aa149e4004

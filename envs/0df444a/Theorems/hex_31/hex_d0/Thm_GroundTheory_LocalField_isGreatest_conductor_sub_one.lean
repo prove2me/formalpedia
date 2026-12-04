@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d0.Thm_GroundTheory_LocalField_isGreatest_conductor_sub_one
 -- name    : GroundTheory.LocalField.isGreatest_conductor_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:23:36.337942+00:00
 -- url     : https://prove2.me/theorems/31d00791-5d9f-5fa0-9e34-dbc53774e78f

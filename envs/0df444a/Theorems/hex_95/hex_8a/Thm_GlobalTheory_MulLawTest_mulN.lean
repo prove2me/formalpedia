@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8a.Thm_GlobalTheory_MulLawTest_mulN
 -- name    : GlobalTheory.MulLawTest.mulN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:03.78452+00:00
 -- url     : https://prove2.me/theorems/958a71e8-156f-5d01-a444-d0c12d52227f

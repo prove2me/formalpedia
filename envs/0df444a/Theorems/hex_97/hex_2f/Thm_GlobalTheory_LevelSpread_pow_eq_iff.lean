@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2f.Thm_GlobalTheory_LevelSpread_pow_eq_iff
 -- name    : GlobalTheory.LevelSpread.pow_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:51.46139+00:00
 -- url     : https://prove2.me/theorems/972f4861-9c12-558d-abf0-885e91294aed

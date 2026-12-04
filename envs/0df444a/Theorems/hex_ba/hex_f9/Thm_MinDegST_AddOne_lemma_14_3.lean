@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f9.Thm_MinDegST_AddOne_lemma_14_3
 -- name    : MinDegST.AddOne.lemma_14_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:54:05.317233+00:00
 -- url     : https://prove2.me/theorems/baf9f36b-b737-4d3c-b3f9-85f8df1246b3

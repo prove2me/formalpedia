@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f9.Thm_Formalism_L2_G_Model_lift_eq
 -- name    : Formalism.L2.G.Model.lift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:00:50.248002+00:00
 -- url     : https://prove2.me/theorems/7cf90c52-c968-5266-bdf7-f2be26684ab4

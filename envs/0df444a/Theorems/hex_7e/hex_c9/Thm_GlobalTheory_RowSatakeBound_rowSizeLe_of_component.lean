@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c9.Thm_GlobalTheory_RowSatakeBound_rowSizeLe_of_component
 -- name    : GlobalTheory.RowSatakeBound.rowSizeLe_of_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:43:56.451492+00:00
 -- url     : https://prove2.me/theorems/7ec9afd5-88df-595b-bfa8-249ba9686613

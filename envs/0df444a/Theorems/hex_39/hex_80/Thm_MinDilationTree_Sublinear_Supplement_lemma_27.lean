@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_80.Thm_MinDilationTree_Sublinear_Supplement_lemma_27
 -- name    : MinDilationTree.Sublinear.Supplement.lemma_27
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T15:01:27.72578+00:00
 -- url     : https://prove2.me/theorems/39808c14-9839-42d4-bd23-d81ced075534

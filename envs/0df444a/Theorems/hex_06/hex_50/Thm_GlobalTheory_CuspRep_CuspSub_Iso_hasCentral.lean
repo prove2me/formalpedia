@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_50.Thm_GlobalTheory_CuspRep_CuspSub_Iso_hasCentral
 -- name    : GlobalTheory.CuspRep.CuspSub.Iso.hasCentral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:08:08.257615+00:00
 -- url     : https://prove2.me/theorems/06503118-6e8c-51b4-a0b1-88ebf4c62548

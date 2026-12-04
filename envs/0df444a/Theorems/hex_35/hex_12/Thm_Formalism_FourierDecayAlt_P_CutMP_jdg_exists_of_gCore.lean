@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_12.Thm_Formalism_FourierDecayAlt_P_CutMP_jdg_exists_of_gCore
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jdg_exists_of_gCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:34:36.774118+00:00
 -- url     : https://prove2.me/theorems/35122138-6196-5a79-936e-0405b4306166

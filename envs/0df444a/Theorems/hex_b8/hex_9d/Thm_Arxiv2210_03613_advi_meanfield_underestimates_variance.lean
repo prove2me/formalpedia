@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9d.Thm_Arxiv2210_03613_advi_meanfield_underestimates_variance
 -- name    : Arxiv2210_03613.advi_meanfield_underestimates_variance
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T16:45:49.797802+00:00
 -- url     : https://prove2.me/theorems/b89df4dc-37df-43ca-8204-e35351c0c8ec

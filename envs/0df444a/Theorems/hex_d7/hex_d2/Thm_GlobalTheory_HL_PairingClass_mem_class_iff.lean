@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d2.Thm_GlobalTheory_HL_PairingClass_mem_class_iff
 -- name    : GlobalTheory.HL.PairingClass.mem_class_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:33:05.378702+00:00
 -- url     : https://prove2.me/theorems/d7d22505-e038-4275-b885-62eea9a91eae

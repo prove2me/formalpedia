@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_92.Thm_GlobalTheory_CompanionTheory_PerfFil_graded_mod_pow
 -- name    : GlobalTheory.CompanionTheory.PerfFil.graded_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:08:08.895559+00:00
 -- url     : https://prove2.me/theorems/b192bfff-c9f4-5b6a-89f7-404d80bb16bb

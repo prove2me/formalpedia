@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b1.Thm_GlobalTheory_Ker_RealScalar_om_real_Th
 -- name    : GlobalTheory.Ker.RealScalar.om_real_Th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:28:55.814168+00:00
 -- url     : https://prove2.me/theorems/1ab162ff-c6dd-54de-964c-be5196a9d42a

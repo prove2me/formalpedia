@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_56.Thm_Formalism_FourierDecayAlt_P_JacquetIntegral_detCore
 -- name    : Formalism.FourierDecayAlt.P.JacquetIntegral.detCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:37:03.542295+00:00
 -- url     : https://prove2.me/theorems/0e564561-d5c8-5f37-9fa2-713a27c5221d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c8.Thm_GlobalTheory_PoinSumBound_sumBall
 -- name    : GlobalTheory.PoinSumBound.sumBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:08:58.105865+00:00
 -- url     : https://prove2.me/theorems/acc8a759-2267-5ac9-8c5c-7b9c9b13a7c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_11.Thm_PositivityTheory_HtPt_Mb_norm_exists
 -- name    : PositivityTheory.HtPt.Mb.norm_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:16:20.731823+00:00
 -- url     : https://prove2.me/theorems/56114d4d-dfad-5c3c-a8ba-60d9c8357e65

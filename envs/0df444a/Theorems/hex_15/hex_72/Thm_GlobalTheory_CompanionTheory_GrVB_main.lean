@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_72.Thm_GlobalTheory_CompanionTheory_GrVB_main
 -- name    : GlobalTheory.CompanionTheory.GrVB.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:21:44.015597+00:00
 -- url     : https://prove2.me/theorems/15722bcf-a2a5-5b6c-b90e-0a4cc8b9ba2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8d.Thm_GlobalTheory_SenLines_coords_of_lines
 -- name    : GlobalTheory.SenLines.coords_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:28:12.26424+00:00
 -- url     : https://prove2.me/theorems/568d1360-fa97-58e0-a7d7-041d1c7936a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d3.Thm_Formalism_L2_G_iC_int
 -- name    : Formalism.L2.G.iC_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:36:19.454053+00:00
 -- url     : https://prove2.me/theorems/7fd39ee4-10bf-51fd-8b21-373ce54397f2

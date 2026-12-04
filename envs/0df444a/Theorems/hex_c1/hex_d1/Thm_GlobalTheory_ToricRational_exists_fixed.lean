@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d1.Thm_GlobalTheory_ToricRational_exists_fixed
 -- name    : GlobalTheory.ToricRational.exists_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:57:35.17173+00:00
 -- url     : https://prove2.me/theorems/c1d17e2d-c0e9-5ebe-bb19-6c0212328227

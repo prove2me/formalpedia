@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_4d.Thm_Formalism_L2_SG_Pf_nt_Lf_denom
 -- name    : Formalism.L2.SG.Pf.nt_Lf_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:10.097631+00:00
 -- url     : https://prove2.me/theorems/d44d71be-ebc9-5d4e-ad02-f1c13d582ca9

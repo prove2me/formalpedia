@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d7.Thm_GlobalTheory_UT_EvalZero_exists_normW
 -- name    : GlobalTheory.UT.EvalZero.exists_normW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:50:12.749301+00:00
 -- url     : https://prove2.me/theorems/86d7da46-0610-5b72-804c-ba11e00c31d6

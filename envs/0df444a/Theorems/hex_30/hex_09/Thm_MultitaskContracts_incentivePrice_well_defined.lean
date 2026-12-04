@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_09.Thm_MultitaskContracts_incentivePrice_well_defined
 -- name    : MultitaskContracts.incentivePrice_well_defined
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T22:33:21.618336+00:00
 -- url     : https://prove2.me/theorems/300984d6-c770-4c46-81ec-b742bd338a07

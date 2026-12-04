@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_Arith_finite_over
 -- name    : Formalism.L2.GlobalTheoryTheory.Arith.finite_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:57.558416+00:00
 -- url     : https://prove2.me/theorems/805e133e-2b7e-5f05-a908-d53bb7850f46

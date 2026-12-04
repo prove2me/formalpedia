@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9e.Thm_GlobalTheory_SiegelObject_exists_perLev_of_siegel
 -- name    : GlobalTheory.SiegelObject.exists_perLev_of_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:57:20.092996+00:00
 -- url     : https://prove2.me/theorems/069e6159-62db-5518-9737-e68e0ef48c33

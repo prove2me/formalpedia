@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_29.Thm_Formalism_L2_Col_heckeOperators_commute
 -- name    : Formalism.L2.Col.heckeOperators_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:06:35.485499+00:00
 -- url     : https://prove2.me/theorems/1529cae1-a854-54b6-8596-0d67d7736000

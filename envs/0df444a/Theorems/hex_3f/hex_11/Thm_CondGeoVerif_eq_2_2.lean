@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_11.Thm_CondGeoVerif_eq_2_2
 -- name    : CondGeoVerif.eq_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T07:26:47.066483+00:00
 -- url     : https://prove2.me/theorems/3f1172c4-f89f-4cc0-aee3-91ea5616cc95

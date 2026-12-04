@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_30.Thm_GlobalTheory_UT_EndBaseChange_act_iff
 -- name    : GlobalTheory.UT.EndBaseChange.act_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:03:08.570171+00:00
 -- url     : https://prove2.me/theorems/0b30e7b2-b96f-557f-be3c-d8b6546af1c6

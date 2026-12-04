@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_96.Thm_GlobalTheory_T_sq_mul_finrank_matrixAlgebra_hom_eq_finrank_mul
 -- name    : GlobalTheory.T.sq_mul_finrank_matrixAlgebra_hom_eq_finrank_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:36:29.14662+00:00
 -- url     : https://prove2.me/theorems/57961e59-e57b-456c-9447-e334a5e53b78

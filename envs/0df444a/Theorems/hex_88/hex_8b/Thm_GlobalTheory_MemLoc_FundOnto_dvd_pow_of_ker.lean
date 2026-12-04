@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8b.Thm_GlobalTheory_MemLoc_FundOnto_dvd_pow_of_ker
 -- name    : GlobalTheory.MemLoc.FundOnto.dvd_pow_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:09.623363+00:00
 -- url     : https://prove2.me/theorems/888b0fd9-311a-5aa9-8ccf-2ec85d473a33

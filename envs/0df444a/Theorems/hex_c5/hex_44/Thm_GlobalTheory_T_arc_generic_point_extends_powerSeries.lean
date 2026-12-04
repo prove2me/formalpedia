@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_44.Thm_GlobalTheory_T_arc_generic_point_extends_powerSeries
 -- name    : GlobalTheory.T.arc_generic_point_extends_powerSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:17:25.832295+00:00
 -- url     : https://prove2.me/theorems/c544c9b8-7bf5-5f2d-a17a-71d9abea9bcb

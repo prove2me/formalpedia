@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8b.Thm_Formalism_FourierDecayAlt_P_normal_form_actual
 -- name    : Formalism.FourierDecayAlt.P.normal_form_actual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:31:23.693619+00:00
 -- url     : https://prove2.me/theorems/798b9420-9d89-5392-95f9-063a7d88b9aa

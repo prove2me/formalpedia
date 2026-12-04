@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5c.Thm_GlobalTheory_T_derivation_vanishing_constants
 -- name    : GlobalTheory.T.derivation_vanishing_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:27:10.413512+00:00
 -- url     : https://prove2.me/theorems/405c9609-3c1a-456e-9799-55e47ea8fbe3

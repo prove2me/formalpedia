@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_4c.Thm_GlobalTheory_Member_vacuum_oriented_exists
 -- name    : GlobalTheory.Member.vacuum_oriented_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:59:32.940132+00:00
 -- url     : https://prove2.me/theorems/8b4c79a2-5344-57c8-ace3-e040ec9e1ba9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_61.Thm_GlobalTheory_CompanionTheory_QuotVan_isHaar_radHomeo
 -- name    : GlobalTheory.CompanionTheory.QuotVan.isHaar_radHomeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:06:13.26264+00:00
 -- url     : https://prove2.me/theorems/47613283-9278-5be4-9504-37d776028d4d

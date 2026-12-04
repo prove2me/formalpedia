@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a3.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ProjF_pfStep
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.ProjF.pfStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:50:19.466821+00:00
 -- url     : https://prove2.me/theorems/5da38b9c-a0dc-5b1f-a007-2877897aea28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4a.Thm_Formalism_FourierDecayAlt_P_PBG_presGV_chatL
 -- name    : Formalism.FourierDecayAlt.P.PBG.presGV_chatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:53:06.857055+00:00
 -- url     : https://prove2.me/theorems/354a84bd-672c-5b7b-81b2-58d9e4263d0c

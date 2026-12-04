@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fc.Thm_Formalism_MainNotions_BridgeLemV_mass_two_eq
 -- name    : Formalism.MainNotions.BridgeLemV.mass_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:53:06.971781+00:00
 -- url     : https://prove2.me/theorems/bbfc8384-19e6-512c-8910-72b401cddf73

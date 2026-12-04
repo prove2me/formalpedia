@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b9.Thm_GlobalTheory_ModFam_IsLev_pull
 -- name    : GlobalTheory.ModFam.IsLev.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:10:33.532227+00:00
 -- url     : https://prove2.me/theorems/c7b94937-2e21-575a-970d-1bb9f9a13a33

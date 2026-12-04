@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6b.Thm_UpperTheory_Gal_G3_jHCover
 -- name    : UpperTheory.Gal.G3.jHCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T06:47:16.988828+00:00
 -- url     : https://prove2.me/theorems/926b7baf-0b44-507c-b70e-e4952f266a16

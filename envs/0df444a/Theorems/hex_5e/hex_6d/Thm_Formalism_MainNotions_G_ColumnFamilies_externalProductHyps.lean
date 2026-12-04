@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6d.Thm_Formalism_MainNotions_G_ColumnFamilies_externalProductHyps
 -- name    : Formalism.MainNotions.G.ColumnFamilies.externalProductHyps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:39:20.040127+00:00
 -- url     : https://prove2.me/theorems/5e6dc6d4-6a08-5953-8a41-85feefe002b2

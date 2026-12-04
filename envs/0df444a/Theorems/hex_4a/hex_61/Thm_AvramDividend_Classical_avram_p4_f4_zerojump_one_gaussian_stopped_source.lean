@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_61.Thm_AvramDividend_Classical_avram_p4_f4_zerojump_one_gaussian_stopped_source
 -- name    : AvramDividend.Classical.avram_p4_f4_zerojump_one_gaussian_stopped_source
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T00:04:50.387456+00:00
 -- url     : https://prove2.me/theorems/4a61c53e-e305-4e4d-9204-393a6bc72400

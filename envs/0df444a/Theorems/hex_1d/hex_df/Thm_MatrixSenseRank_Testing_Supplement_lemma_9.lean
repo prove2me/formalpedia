@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_df.Thm_MatrixSenseRank_Testing_Supplement_lemma_9
 -- name    : MatrixSenseRank.Testing.Supplement.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:11:16.223969+00:00
 -- url     : https://prove2.me/theorems/1ddf90e6-ed0a-4d98-8999-3096497ee2a7

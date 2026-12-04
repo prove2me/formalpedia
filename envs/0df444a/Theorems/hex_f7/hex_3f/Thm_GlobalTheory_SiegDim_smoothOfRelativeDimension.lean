@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3f.Thm_GlobalTheory_SiegDim_smoothOfRelativeDimension
 -- name    : GlobalTheory.SiegDim.smoothOfRelativeDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:27:26.371669+00:00
 -- url     : https://prove2.me/theorems/f73fb7eb-8fad-58b6-8b5b-79cf01d21fd2

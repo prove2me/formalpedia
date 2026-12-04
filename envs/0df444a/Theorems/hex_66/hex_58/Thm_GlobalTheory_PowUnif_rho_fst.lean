@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_58.Thm_GlobalTheory_PowUnif_rho_fst
 -- name    : GlobalTheory.PowUnif.rho_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:26:27.225777+00:00
 -- url     : https://prove2.me/theorems/6658dcb0-5ecd-5f39-9d96-99834234ec92

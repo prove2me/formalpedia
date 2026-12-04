@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_80.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_padic_lattice_bound
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_lattice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:31:35.364788+00:00
 -- url     : https://prove2.me/theorems/8f80719f-4824-54b6-b2b0-2b02c10c76dc

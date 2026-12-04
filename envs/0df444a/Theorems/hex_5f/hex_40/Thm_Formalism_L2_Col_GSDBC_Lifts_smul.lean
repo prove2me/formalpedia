@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_40.Thm_Formalism_L2_Col_GSDBC_Lifts_smul
 -- name    : Formalism.L2.Col.GSDBC.Lifts.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:17:02.263778+00:00
 -- url     : https://prove2.me/theorems/5f40b7c3-3932-5da2-8638-52057035b31b

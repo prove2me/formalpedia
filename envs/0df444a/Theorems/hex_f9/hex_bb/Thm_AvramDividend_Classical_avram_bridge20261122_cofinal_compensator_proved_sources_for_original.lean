@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bb.Thm_AvramDividend_Classical_avram_bridge20261122_cofinal_compensator_proved_sources_for_original
 -- name    : AvramDividend.Classical.avram_bridge20261122_cofinal_compensator_proved_sources_for_original
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T22:47:10.244485+00:00
 -- url     : https://prove2.me/theorems/f9bb5b25-6f8c-4702-9dd9-b0f267a7d58d

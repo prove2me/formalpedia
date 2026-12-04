@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_82.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchEvalPowerSumHom_full_c78e3131bb56
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchEvalPowerSumHom_full_c78e3131bb56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:07:20.880803+00:00
 -- url     : https://prove2.me/theorems/058227c2-0f9d-47b9-b8b6-61bbd6c3483e

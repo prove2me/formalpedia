@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_af.Thm_GroundTheory_Automorphic_Adele2_map_vecMul_adelicBorel
 -- name    : GroundTheory.Automorphic.Adele2.map_vecMul_adelicBorel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:43:41.353632+00:00
 -- url     : https://prove2.me/theorems/50af4901-08ac-5577-92a6-27d4feb40d20

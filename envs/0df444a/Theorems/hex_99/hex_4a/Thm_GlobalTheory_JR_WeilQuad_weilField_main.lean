@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4a.Thm_GlobalTheory_JR_WeilQuad_weilField_main
 -- name    : GlobalTheory.JR.WeilQuad.weilField_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:18:18.258808+00:00
 -- url     : https://prove2.me/theorems/994af994-ba10-5da5-846b-c5c90f82ec5e

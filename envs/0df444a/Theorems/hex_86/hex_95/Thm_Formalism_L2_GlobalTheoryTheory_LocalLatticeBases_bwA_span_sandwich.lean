@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_95.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_span_sandwich
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_span_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:41:24.9275+00:00
 -- url     : https://prove2.me/theorems/86952e9f-27df-5e9f-aaa6-f0f0f208309e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_34.Thm_Formalism_MainNotions_Ext_Lw_splitsF_g_all
 -- name    : Formalism.MainNotions.Ext.Lw.splitsF_g_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:24:59.120162+00:00
 -- url     : https://prove2.me/theorems/44342379-3f82-5823-95d6-5cbe22381b95

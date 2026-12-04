@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ae.Thm_GlobalTheory_KeyKa_exists_comb_sub_mem_sup_pow
 -- name    : GlobalTheory.KeyKa.exists_comb_sub_mem_sup_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:18:35.873577+00:00
 -- url     : https://prove2.me/theorems/0dae56d2-b53b-532c-ae69-440d7405ecbb

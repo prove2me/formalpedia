@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_cf.Thm_Formalism_L2_SG_Pf_BBTie_bt_nat_unit
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_nat_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:54.040316+00:00
 -- url     : https://prove2.me/theorems/03cffb81-dc48-5b16-a314-ca7ca0defde0

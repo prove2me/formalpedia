@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_dd.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_hilbFn_radical_eq_offBlocks_d1ba1c1c903a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_hilbFn_radical_eq_offBlocks_d1ba1c1c903a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T13:42:25.574522+00:00
 -- url     : https://prove2.me/theorems/3eddc68c-3666-550c-b903-ac439b53041c

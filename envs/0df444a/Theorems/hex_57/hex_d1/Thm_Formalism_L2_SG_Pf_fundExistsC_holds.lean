@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d1.Thm_Formalism_L2_SG_Pf_fundExistsC_holds
 -- name    : Formalism.L2.SG.Pf.fundExistsC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:55:17.151373+00:00
 -- url     : https://prove2.me/theorems/57d12c1b-b94b-5498-950b-db784fb2e8c7

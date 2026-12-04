@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_00.Thm_GlobalTheory_T_relAmple_formBundle_power_of_posDef
 -- name    : GlobalTheory.T.relAmple_formBundle_power_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:16:00.615712+00:00
 -- url     : https://prove2.me/theorems/f200e6d5-cfca-5f99-84f6-19c36aafb233

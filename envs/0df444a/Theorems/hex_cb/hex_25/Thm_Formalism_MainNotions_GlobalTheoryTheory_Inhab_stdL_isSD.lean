@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_25.Thm_Formalism_MainNotions_GlobalTheoryTheory_Inhab_stdL_isSD
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.Inhab.stdL_isSD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:16:05.974286+00:00
 -- url     : https://prove2.me/theorems/cb252a6b-2461-5027-b9fe-6f3a42fe6522

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c8.Thm_P2M_GroundTheory_Heights__Heights_ChowFormSection_full_457126f38340
 -- name    : P2M_GroundTheory_Heights__Heights_ChowFormSection_full_457126f38340
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:32:52.812147+00:00
 -- url     : https://prove2.me/theorems/58c88739-9e1b-5ead-83d2-bc825e16e055

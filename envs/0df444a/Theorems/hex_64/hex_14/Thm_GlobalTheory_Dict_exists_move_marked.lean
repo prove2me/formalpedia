@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_14.Thm_GlobalTheory_Dict_exists_move_marked
 -- name    : GlobalTheory.Dict.exists_move_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:53:47.168384+00:00
 -- url     : https://prove2.me/theorems/64145bea-e607-55f4-ae2d-ddc39808b999

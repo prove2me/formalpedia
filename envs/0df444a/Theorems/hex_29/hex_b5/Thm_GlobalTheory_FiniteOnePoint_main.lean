@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b5.Thm_GlobalTheory_FiniteOnePoint_main
 -- name    : GlobalTheory.FiniteOnePoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:55:11.32815+00:00
 -- url     : https://prove2.me/theorems/29b55aab-211b-5c85-8649-224e80df03e3

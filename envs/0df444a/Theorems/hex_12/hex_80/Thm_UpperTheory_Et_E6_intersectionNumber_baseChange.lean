@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_80.Thm_UpperTheory_Et_E6_intersectionNumber_baseChange
 -- name    : UpperTheory.Et.E6.intersectionNumber_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:52:41.78761+00:00
 -- url     : https://prove2.me/theorems/12801666-4ebc-5682-b614-2eb1e9fe62d4

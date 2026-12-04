@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b9.Thm_Formalism_IndefR_Cx_CxData_exists_zeta_pairing_factors_through_periods
 -- name    : Formalism.IndefR.Cx.CxData.exists_zeta_pairing_factors_through_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:57:39.048466+00:00
 -- url     : https://prove2.me/theorems/38b9243e-52cc-5a11-9efd-5a4724903cd4

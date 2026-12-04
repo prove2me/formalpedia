@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c7.Thm_GlobalTheory_T_existsUnique_expansion_section_admissible_base
 -- name    : GlobalTheory.T.existsUnique_expansion_section_admissible_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:28:03.506905+00:00
 -- url     : https://prove2.me/theorems/3ac73350-9d2a-445b-b447-2832c8d06538

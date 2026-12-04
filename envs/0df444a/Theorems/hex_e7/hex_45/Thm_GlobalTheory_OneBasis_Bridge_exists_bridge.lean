@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_45.Thm_GlobalTheory_OneBasis_Bridge_exists_bridge
 -- name    : GlobalTheory.OneBasis.Bridge.exists_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:50.330347+00:00
 -- url     : https://prove2.me/theorems/e745f5cd-61a3-5a60-a6e6-c6e555a00462

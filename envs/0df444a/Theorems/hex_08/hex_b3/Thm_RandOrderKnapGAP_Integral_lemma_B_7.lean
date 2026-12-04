@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b3.Thm_RandOrderKnapGAP_Integral_lemma_B_7
 -- name    : RandOrderKnapGAP.Integral.lemma_B_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:27:03.209509+00:00
 -- url     : https://prove2.me/theorems/08b31b0a-e2ec-4431-8922-39dd5852276f

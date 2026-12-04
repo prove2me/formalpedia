@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e2.Thm_GlobalTheory_FormFinite_isFinite_and_surjective_of_formIs
 -- name    : GlobalTheory.FormFinite.isFinite_and_surjective_of_formIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:01.993329+00:00
 -- url     : https://prove2.me/theorems/00e2ec7b-e93a-59cc-9e8b-3d4fa40649c6

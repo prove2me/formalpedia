@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_36.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_LocRingLocal_f327248b4280
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_LocRingLocal_f327248b4280
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:32.008162+00:00
 -- url     : https://prove2.me/theorems/59367b64-0e82-55ca-9e27-3eace60f09e6

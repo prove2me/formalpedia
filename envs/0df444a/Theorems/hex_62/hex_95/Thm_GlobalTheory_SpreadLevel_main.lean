@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_95.Thm_GlobalTheory_SpreadLevel_main
 -- name    : GlobalTheory.SpreadLevel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:10:12.820904+00:00
 -- url     : https://prove2.me/theorems/62955538-0881-5858-8f3d-489706e7f7b0

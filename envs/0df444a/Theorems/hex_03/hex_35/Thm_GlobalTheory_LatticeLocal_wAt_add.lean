@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_35.Thm_GlobalTheory_LatticeLocal_wAt_add
 -- name    : GlobalTheory.LatticeLocal.wAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:25:17.550065+00:00
 -- url     : https://prove2.me/theorems/0335b999-271f-569a-b51c-314a20213be9

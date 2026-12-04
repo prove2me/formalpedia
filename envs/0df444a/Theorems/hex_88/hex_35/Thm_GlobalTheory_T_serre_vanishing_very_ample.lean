@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_35.Thm_GlobalTheory_T_serre_vanishing_very_ample
 -- name    : GlobalTheory.T.serre_vanishing_very_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:03:15.285806+00:00
 -- url     : https://prove2.me/theorems/883583bb-2044-41bb-8b6a-8df8b8f663a7

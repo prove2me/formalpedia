@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_89.Thm_CompanionTheory_D_DSIC_hAlgCoreSub
 -- name    : CompanionTheory.D.DSIC.hAlgCoreSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:12:28.847831+00:00
 -- url     : https://prove2.me/theorems/8989f832-655e-54df-ae33-dc8ca5409b5a

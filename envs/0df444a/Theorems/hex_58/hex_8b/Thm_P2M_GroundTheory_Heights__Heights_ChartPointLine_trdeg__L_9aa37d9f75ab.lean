@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8b.Thm_P2M_GroundTheory_Heights__Heights_ChartPointLine_trdeg__L_9aa37d9f75ab
 -- name    : P2M_GroundTheory_Heights__Heights_ChartPointLine_trdeg__L_9aa37d9f75ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T13:10:16.705785+00:00
 -- url     : https://prove2.me/theorems/588b4a81-1582-537f-99ac-b2e80e7a6f61

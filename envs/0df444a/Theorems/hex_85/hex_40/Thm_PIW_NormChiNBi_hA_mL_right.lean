@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_40.Thm_PIW_NormChiNBi_hA_mL_right
 -- name    : PIW.NormChiNBi.hA_mL_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:04:58.092781+00:00
 -- url     : https://prove2.me/theorems/85405547-f953-54a9-932c-cfd1b6b11383

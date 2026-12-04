@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_05.Thm_GlobalTheory_ZH_LinkMatrix_exists_comb
 -- name    : GlobalTheory.ZH.LinkMatrix.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:55:24.459217+00:00
 -- url     : https://prove2.me/theorems/02050383-d159-521e-bc7a-033853c21ed1

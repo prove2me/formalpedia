@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c2.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_an_minorIJ
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.an_minorIJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:46.635018+00:00
 -- url     : https://prove2.me/theorems/f1c2b282-dd5b-591e-bc9c-2c9b410b7646

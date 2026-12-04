@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fa.Thm_GlobalTheory_CompanionTheory_DegBound_continuous_fin_part
 -- name    : GlobalTheory.CompanionTheory.DegBound.continuous_fin_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:15:12.173695+00:00
 -- url     : https://prove2.me/theorems/cafa4310-2524-5efd-8e09-1d0835db50ca

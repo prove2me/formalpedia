@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c7.Thm_Formalism_IndefR_Tow_OrbStPf_word_deriv
 -- name    : Formalism.IndefR.Tow.OrbStPf.word_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:10:55.491778+00:00
 -- url     : https://prove2.me/theorems/e2c7af49-8bab-5153-a462-a2eca00b7d1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_06.Thm_GlobalTheory_GLq_SuppCusp_hcL_append
 -- name    : GlobalTheory.GLq.SuppCusp.hcL_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:44:26.612162+00:00
 -- url     : https://prove2.me/theorems/0406a6f0-8742-4029-87e6-9ddd24745d62

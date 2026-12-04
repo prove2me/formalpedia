@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_28.Thm_GlobalTheory_CompanionTheory_IsotropicDegreeBound_onlyIsotropic_of
 -- name    : GlobalTheory.CompanionTheory.IsotropicDegreeBound.onlyIsotropic_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:00:49.056891+00:00
 -- url     : https://prove2.me/theorems/122879b4-2cff-57b4-a526-d7ffb38336de

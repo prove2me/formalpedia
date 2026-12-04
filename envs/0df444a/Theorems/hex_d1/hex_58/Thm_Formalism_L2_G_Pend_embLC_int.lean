@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_58.Thm_Formalism_L2_G_Pend_embLC_int
 -- name    : Formalism.L2.G.Pend.embLC_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T11:35:38.363567+00:00
 -- url     : https://prove2.me/theorems/d1588aec-5feb-5fe3-b894-1ebcf9dee940

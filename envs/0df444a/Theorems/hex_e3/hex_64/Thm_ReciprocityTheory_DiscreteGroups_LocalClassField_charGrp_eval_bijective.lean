@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_64.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_charGrp_eval_bijective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.charGrp_eval_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:58:58.324817+00:00
 -- url     : https://prove2.me/theorems/e36472bc-efe0-56c0-9e2a-0dad53327bc3

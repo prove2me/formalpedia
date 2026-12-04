@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for PI.OddDualWeyl.odd_dual_weyl_factorization
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T15:38:58.258352+00:00
+-- url     : https://prove2.me/submissions/3342b5dd-f048-4358-8877-2f063778f6f8
+
+import Mathlib
+import Definitions.hex_eb.hex_25.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_RevColOneTranspose
+import Definitions.hex_73.hex_15.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_TransvectionMulApply
+import Definitions.hex_bf.hex_bf.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_HighestWeightMultiplicity
+import Definitions.hex_97.hex_4d.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_JacobiMinorIdentity
+import Definitions.hex_48.hex_df.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_MnrUpdateEqZero
+import Definitions.hex_2e.hex_45.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_HighestWeightDualOf
+import Definitions.hex_0b.hex_7f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_AevalMulHomog
+import Definitions.hex_5b.hex_3e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_EvalDuality
+import Definitions.hex_ad.hex_e8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_ExistsEqMulOfColumnSpanLe
+import Definitions.hex_07.hex_3c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_DegreeBalance
+import Definitions.hex_57.hex_6d.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_HighestWeightVectorUnique
+import Definitions.hex_e1.hex_ef.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_OddDualWeylJacobian_OddDualWeylFactorization
+import Theorems.hex_da.hex_58.Thm_PI_OddDualWeyl_columnSpanDual
+import Theorems.hex_eb.hex_8e.Thm_PI_OddDualWeyl_degreeBalance
+import Theorems.hex_38.hex_51.Thm_PI_OddDualWeyl_evalDuality
+import Theorems.hex_86.hex_3b.Thm_PI_OddDualWeyl_hermitianDiagonalization
+import Theorems.hex_42.hex_9f.Thm_PI_OddDualWeyl_highestWeightDual_of
+import Theorems.hex_5c.hex_86.Thm_PI_OddDualWeyl_highest_weight_divisibility
+import Theorems.hex_76.hex_34.Thm_PI_OddDualWeyl_highest_weight_multiplicity
+import Theorems.hex_1a.hex_b6.Thm_PI_OddDualWeyl_highest_weight_vector_unique
+import Theorems.hex_62.hex_e0.Thm_PI_OddDualWeyl_jacobiMinorReverse
+import Theorems.hex_8c.hex_35.Thm_PI_OddDualWeyl_lowestWeightMem
+import Theorems.hex_bd.hex_ec.Thm_PI_OddDualWeyl_oddDualWeyl_of
+import Theorems.hex_aa.hex_cd.Thm_PI_OddDualWeyl_reverseSignUnit
+import Theorems.hex_f3.hex_b4.Thm_PI_OddDualWeyl_rowOpIntertwining
+import Theorems.hex_38.hex_70.Thm_PI_OddDualWeyl_twistedWeylStep
+import Theorems.hex_ff.hex_2e.Thm_PI_OddDualWeyl_weight_homomorphism
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PI PI.OddDualWeyl
+namespace PI.OddDualWeyl
+theorem _root_.solution {K : Type} [Field K] (O : Type) [CommRing O] [Algebra O K] (m : ℕ)
+    (lam : Fin (m + 1) → ℤ) : OddFact (K := K) O m lam :=
+  oddDualWeyl_of rowOpIntertwining highest_weight_multiplicity highest_weight_divisibility hermitianDiagonalization lowestWeightMem (highestWeightDual_of jacobiMinorReverse) weight_homomorphism degreeBalance
+    evalDuality highest_weight_vector_unique columnSpanDual reverseSignUnit twistedWeylStep O m lam
+end PI.OddDualWeyl

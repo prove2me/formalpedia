@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_db.Thm_GlobalTheory_HL_KernSym_kern_symm
 -- name    : GlobalTheory.HL.KernSym.kern_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T08:44:00.523069+00:00
 -- url     : https://prove2.me/theorems/06db5fc2-cfac-5fbe-b925-8243bb975d9a

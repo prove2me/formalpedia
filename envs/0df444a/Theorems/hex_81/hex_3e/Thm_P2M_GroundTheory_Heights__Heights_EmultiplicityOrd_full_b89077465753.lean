@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3e.Thm_P2M_GroundTheory_Heights__Heights_EmultiplicityOrd_full_b89077465753
 -- name    : P2M_GroundTheory_Heights__Heights_EmultiplicityOrd_full_b89077465753
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:32:54.455346+00:00
 -- url     : https://prove2.me/theorems/813ea1cd-582f-5f9c-87d0-edb7e8664992

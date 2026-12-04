@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c1.Thm_P2M_GroundTheory_Heights__Heights_FourB_CoverChartLIntegral_proof_44e37dd58fcb
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_CoverChartLIntegral_proof_44e37dd58fcb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:17:42.209256+00:00
 -- url     : https://prove2.me/theorems/95c1ae62-0bf1-5690-94cc-5aed5817c464

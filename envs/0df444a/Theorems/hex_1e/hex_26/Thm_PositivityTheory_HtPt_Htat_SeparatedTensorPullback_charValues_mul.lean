@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_26.Thm_PositivityTheory_HtPt_Htat_SeparatedTensorPullback_charValues_mul
 -- name    : PositivityTheory.HtPt.Htat.SeparatedTensorPullback.charValues_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:47:33.004146+00:00
 -- url     : https://prove2.me/theorems/1e260386-6a4f-5511-9535-97bd04651672

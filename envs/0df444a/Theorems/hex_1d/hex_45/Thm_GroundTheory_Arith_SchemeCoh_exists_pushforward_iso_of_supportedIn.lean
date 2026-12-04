@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_45.Thm_GroundTheory_Arith_SchemeCoh_exists_pushforward_iso_of_supportedIn
 -- name    : GroundTheory.Arith.SchemeCoh.exists_pushforward_iso_of_supportedIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:51:22.774599+00:00
 -- url     : https://prove2.me/theorems/1d4583f1-1932-4445-8e61-8e387c1035a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_dd.Thm_GlobalTheory_capelliParam_mem_int_add_half
 -- name    : GlobalTheory.capelliParam_mem_int_add_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:27:12.784944+00:00
 -- url     : https://prove2.me/theorems/a6dda6b9-3582-5f34-aaf0-6918ef54fda7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ca.Thm_GroundTheory_PAdicHodge_AnnulusRing_eq_zpow_mul_aeval
 -- name    : GroundTheory.PAdicHodge.AnnulusRing.eq_zpow_mul_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:46:19.803165+00:00
 -- url     : https://prove2.me/theorems/1fca7712-9f0e-5fcd-a59b-3820b239d781

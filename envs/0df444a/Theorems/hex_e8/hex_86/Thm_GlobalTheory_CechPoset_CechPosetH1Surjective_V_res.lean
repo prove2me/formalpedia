@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_86.Thm_GlobalTheory_CechPoset_CechPosetH1Surjective_V_res
 -- name    : GlobalTheory.CechPoset.CechPosetH1Surjective.V_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:17.499561+00:00
 -- url     : https://prove2.me/theorems/e886fb9c-388b-5e58-aa1c-067db525f89d

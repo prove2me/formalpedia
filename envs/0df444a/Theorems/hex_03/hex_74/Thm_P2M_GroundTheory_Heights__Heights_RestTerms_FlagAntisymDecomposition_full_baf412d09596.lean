@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_74.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagAntisymDecomposition_full_baf412d09596
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagAntisymDecomposition_full_baf412d09596
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:00:51.442248+00:00
 -- url     : https://prove2.me/theorems/037485dd-14c5-5304-bcc5-91568e759fb1

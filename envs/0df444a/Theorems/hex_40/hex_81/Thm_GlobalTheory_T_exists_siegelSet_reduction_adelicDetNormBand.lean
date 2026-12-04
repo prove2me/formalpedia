@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_81.Thm_GlobalTheory_T_exists_siegelSet_reduction_adelicDetNormBand
 -- name    : GlobalTheory.T.exists_siegelSet_reduction_adelicDetNormBand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:27:15.454543+00:00
 -- url     : https://prove2.me/theorems/408137b5-597b-4240-841f-62a2dd88188c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_62.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_sum_diagWordMomentPoly_9aef1d764d08
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:08:33.001293+00:00
 -- url     : https://prove2.me/theorems/ff6292dd-19b0-4ec7-b67f-e8a79a7475e8

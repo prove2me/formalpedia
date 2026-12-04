@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9d.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_actsLin_mul
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.actsLin_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:33:29.946595+00:00
 -- url     : https://prove2.me/theorems/c19d22cc-2c95-54be-88b6-0e795cd6ff45

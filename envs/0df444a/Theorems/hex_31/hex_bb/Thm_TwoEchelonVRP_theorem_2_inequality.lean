@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bb.Thm_TwoEchelonVRP_theorem_2_inequality
 -- name    : TwoEchelonVRP.theorem_2_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:33:55.26822+00:00
 -- url     : https://prove2.me/theorems/31bbea1c-f7ad-4d92-9764-53f503d39ad3

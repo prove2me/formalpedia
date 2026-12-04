@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ae.Thm_GlobalTheory_ThA_capParam_of_isHCTypeW
 -- name    : GlobalTheory.ThA.capParam_of_isHCTypeW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:29:08.158144+00:00
 -- url     : https://prove2.me/theorems/70aef548-8c2a-5d7b-aef5-8588db1fc881

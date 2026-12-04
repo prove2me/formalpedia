@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_03.Thm_GlobalTheory_RootEx_Unfolding_step_two
 -- name    : GlobalTheory.RootEx.Unfolding.step_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T21:52:14.043329+00:00
 -- url     : https://prove2.me/theorems/6b03c607-5d51-44da-8e62-dca2edd220a9

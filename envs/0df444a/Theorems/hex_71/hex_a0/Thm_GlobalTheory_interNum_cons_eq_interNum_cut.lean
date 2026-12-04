@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a0.Thm_GlobalTheory_interNum_cons_eq_interNum_cut
 -- name    : GlobalTheory.interNum_cons_eq_interNum_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:49:59.864427+00:00
 -- url     : https://prove2.me/theorems/71a011bb-5b32-5f08-bcdf-d75e5e584a29

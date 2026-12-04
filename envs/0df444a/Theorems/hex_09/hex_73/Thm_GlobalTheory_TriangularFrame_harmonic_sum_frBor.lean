@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_73.Thm_GlobalTheory_TriangularFrame_harmonic_sum_frBor
 -- name    : GlobalTheory.TriangularFrame.harmonic_sum_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T09:05:58.450332+00:00
 -- url     : https://prove2.me/theorems/0973ea0a-140c-4b75-9f15-a322851086be

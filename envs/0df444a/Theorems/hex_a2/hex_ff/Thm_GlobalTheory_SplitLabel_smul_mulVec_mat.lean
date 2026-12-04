@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ff.Thm_GlobalTheory_SplitLabel_smul_mulVec_mat
 -- name    : GlobalTheory.SplitLabel.smul_mulVec_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:40.674399+00:00
 -- url     : https://prove2.me/theorems/a2ffe79a-d110-55de-8ee2-6a4d91fa11b1

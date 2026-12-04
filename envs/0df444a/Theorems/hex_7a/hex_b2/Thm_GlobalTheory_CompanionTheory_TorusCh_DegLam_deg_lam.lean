@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b2.Thm_GlobalTheory_CompanionTheory_TorusCh_DegLam_deg_lam
 -- name    : GlobalTheory.CompanionTheory.TorusCh.DegLam.deg_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:25:47.216318+00:00
 -- url     : https://prove2.me/theorems/7ab27807-d0af-5821-a5bf-b36edcb048bc

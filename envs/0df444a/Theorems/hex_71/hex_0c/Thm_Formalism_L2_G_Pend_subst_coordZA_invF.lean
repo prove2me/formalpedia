@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0c.Thm_Formalism_L2_G_Pend_subst_coordZA_invF
 -- name    : Formalism.L2.G.Pend.subst_coordZA_invF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:01.61164+00:00
 -- url     : https://prove2.me/theorems/710c933a-b728-594a-aecb-b2f7356ecec2

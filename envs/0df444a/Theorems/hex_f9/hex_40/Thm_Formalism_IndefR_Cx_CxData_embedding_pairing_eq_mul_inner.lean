@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_40.Thm_Formalism_IndefR_Cx_CxData_embedding_pairing_eq_mul_inner
 -- name    : Formalism.IndefR.Cx.CxData.embedding_pairing_eq_mul_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:05:18.409146+00:00
 -- url     : https://prove2.me/theorems/f9405b6d-f49d-5757-ad44-d4b2100fb068

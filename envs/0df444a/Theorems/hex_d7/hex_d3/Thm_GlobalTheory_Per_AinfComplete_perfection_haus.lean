@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d3.Thm_GlobalTheory_Per_AinfComplete_perfection_haus
 -- name    : GlobalTheory.Per.AinfComplete.perfection_haus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:12:39.16261+00:00
 -- url     : https://prove2.me/theorems/d7d3e92d-847e-5061-870c-02d0bbb29b2c

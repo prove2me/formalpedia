@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_27.Thm_GroundTheory_Global_mem_unitFiltrationUnits_zero_iff_valued
 -- name    : GroundTheory.Global.mem_unitFiltrationUnits_zero_iff_valued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:26:52.315802+00:00
 -- url     : https://prove2.me/theorems/262788a2-2859-5821-80f2-198af3ca291a

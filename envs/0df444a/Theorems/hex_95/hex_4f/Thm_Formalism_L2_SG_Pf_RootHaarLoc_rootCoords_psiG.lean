@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4f.Thm_Formalism_L2_SG_Pf_RootHaarLoc_rootCoords_psiG
 -- name    : Formalism.L2.SG.Pf.RootHaarLoc.rootCoords_psiG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:58:13.567143+00:00
 -- url     : https://prove2.me/theorems/954f7c17-0764-5de9-8ae3-1619078e10e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_5c.Thm_GlobalTheory_CuspRep_Central_exists_open
 -- name    : GlobalTheory.CuspRep.Central.exists_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:14:23.27109+00:00
 -- url     : https://prove2.me/theorems/485cb76f-598c-54da-8948-b17d83595351

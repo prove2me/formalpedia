@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c6.Thm_PetzMix_proposition_3_3
 -- name    : PetzMix.proposition_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-11T04:14:56.487476+00:00
 -- url     : https://prove2.me/theorems/29c6f164-744e-4c2d-9c37-db55f2537871

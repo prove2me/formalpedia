@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_28.Thm_GlobalTheory_DivisiblePart_isIso_of_dim_le
 -- name    : GlobalTheory.DivisiblePart.isIso_of_dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:48.01169+00:00
 -- url     : https://prove2.me/theorems/2328e43b-f075-5946-b7b3-350d968aa3f5

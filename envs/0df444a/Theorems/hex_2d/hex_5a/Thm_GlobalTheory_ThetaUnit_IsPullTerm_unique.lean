@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5a.Thm_GlobalTheory_ThetaUnit_IsPullTerm_unique
 -- name    : GlobalTheory.ThetaUnit.IsPullTerm.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:54:58.518415+00:00
 -- url     : https://prove2.me/theorems/2d5a5f57-f686-5630-ac6a-ab3c949313cf

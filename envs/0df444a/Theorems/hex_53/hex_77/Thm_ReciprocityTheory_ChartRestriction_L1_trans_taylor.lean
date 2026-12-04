@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_77.Thm_ReciprocityTheory_ChartRestriction_L1_trans_taylor
 -- name    : ReciprocityTheory.ChartRestriction.L1.trans_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:39:23.319838+00:00
 -- url     : https://prove2.me/theorems/53778083-7042-5843-98d9-5884771aae72

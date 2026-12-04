@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d7.Thm_Formalism_L2_expPick_good
 -- name    : Formalism.L2.expPick_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:06:50.634172+00:00
 -- url     : https://prove2.me/theorems/2fd7b16a-cf32-52a0-b0e7-916a5a278312

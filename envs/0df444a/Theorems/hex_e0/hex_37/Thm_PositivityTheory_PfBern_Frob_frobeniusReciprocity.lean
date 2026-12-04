@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_37.Thm_PositivityTheory_PfBern_Frob_frobeniusReciprocity
 -- name    : PositivityTheory.PfBern.Frob.frobeniusReciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:40:52.666311+00:00
 -- url     : https://prove2.me/theorems/e0378758-b71b-4685-bfed-c290ef61629e

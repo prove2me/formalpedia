@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ab.Thm_Formalism_L2_SG_TermOp_KExpCut_ooIntAll_of
 -- name    : Formalism.L2.SG.TermOp.KExpCut.ooIntAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:12:10.419028+00:00
 -- url     : https://prove2.me/theorems/83ab5760-950d-564f-84be-7eb7925865a8

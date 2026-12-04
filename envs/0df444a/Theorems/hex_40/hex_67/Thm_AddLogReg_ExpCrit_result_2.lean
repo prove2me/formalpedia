@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_67.Thm_AddLogReg_ExpCrit_result_2
 -- name    : AddLogReg.ExpCrit.result_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:04:47.94183+00:00
 -- url     : https://prove2.me/theorems/40674f84-2c31-47c5-b2e4-98736a9a8390

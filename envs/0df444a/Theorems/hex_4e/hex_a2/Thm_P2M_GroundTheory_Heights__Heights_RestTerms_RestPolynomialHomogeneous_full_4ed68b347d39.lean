@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a2.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_RestPolynomialHomogeneous_full_4ed68b347d39
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_RestPolynomialHomogeneous_full_4ed68b347d39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:11:40.546477+00:00
 -- url     : https://prove2.me/theorems/4ea253ea-e3b2-4995-ae49-1f529d22ddff

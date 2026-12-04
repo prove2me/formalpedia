@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b8.Thm_Formalism_L2_DIV_nablaDeltaBaseChange_holds
 -- name    : Formalism.L2.DIV.nablaDeltaBaseChange_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:42:54.293047+00:00
 -- url     : https://prove2.me/theorems/eab843e4-0753-546c-ae3f-b0fc2f5996a5

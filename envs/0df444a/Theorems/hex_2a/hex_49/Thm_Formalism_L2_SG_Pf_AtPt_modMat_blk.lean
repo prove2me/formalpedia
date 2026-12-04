@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_49.Thm_Formalism_L2_SG_Pf_AtPt_modMat_blk
 -- name    : Formalism.L2.SG.Pf.AtPt.modMat_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:49:58.047154+00:00
 -- url     : https://prove2.me/theorems/2a49caed-1953-58f5-bac8-2faafad4d672

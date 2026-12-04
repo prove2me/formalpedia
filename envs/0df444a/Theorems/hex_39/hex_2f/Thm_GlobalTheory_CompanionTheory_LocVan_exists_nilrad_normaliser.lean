@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2f.Thm_GlobalTheory_CompanionTheory_LocVan_exists_nilrad_normaliser
 -- name    : GlobalTheory.CompanionTheory.LocVan.exists_nilrad_normaliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:04:36.833399+00:00
 -- url     : https://prove2.me/theorems/392fb13c-ce0e-5532-9bfe-2a53d40e25ed

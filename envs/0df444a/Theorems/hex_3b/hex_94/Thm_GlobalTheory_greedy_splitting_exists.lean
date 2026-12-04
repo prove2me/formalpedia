@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_94.Thm_GlobalTheory_greedy_splitting_exists
 -- name    : GlobalTheory.greedy_splitting_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T01:07:51.418676+00:00
 -- url     : https://prove2.me/theorems/3b942a66-3cff-4af1-962f-a8adfabb8220

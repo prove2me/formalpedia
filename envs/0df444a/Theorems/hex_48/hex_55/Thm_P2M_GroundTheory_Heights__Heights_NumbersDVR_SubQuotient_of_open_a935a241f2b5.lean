@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_55.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SubQuotient_of_open_a935a241f2b5
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_SubQuotient_of_open_a935a241f2b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:18:43.938776+00:00
 -- url     : https://prove2.me/theorems/48557dff-9f1d-5833-a827-5239598da5bd

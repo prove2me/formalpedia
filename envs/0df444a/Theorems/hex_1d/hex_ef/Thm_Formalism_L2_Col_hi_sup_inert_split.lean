@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ef.Thm_Formalism_L2_Col_hi_sup_inert_split
 -- name    : Formalism.L2.Col.hi_sup_inert_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:03.426833+00:00
 -- url     : https://prove2.me/theorems/1defd64d-7642-53bf-8fde-264e6dc476c2

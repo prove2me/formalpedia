@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_82.Thm_Formalism_L2_FormalSeriesBounds_LogEx_sumJx0
 -- name    : Formalism.L2.FormalSeriesBounds.LogEx.sumJx0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:11:30.264214+00:00
 -- url     : https://prove2.me/theorems/5f82eb5e-c291-59eb-ba65-f69fbacfc738

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b3.Thm_GlobalTheory_PairUnfold_pairDens_lact
 -- name    : GlobalTheory.PairUnfold.pairDens_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T03:02:25.234006+00:00
 -- url     : https://prove2.me/theorems/d9b3ce21-c4f4-475a-b75c-30204a24af5f

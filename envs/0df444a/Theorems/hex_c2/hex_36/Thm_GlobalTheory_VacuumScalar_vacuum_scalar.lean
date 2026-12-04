@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_36.Thm_GlobalTheory_VacuumScalar_vacuum_scalar
 -- name    : GlobalTheory.VacuumScalar.vacuum_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:17:48.525901+00:00
 -- url     : https://prove2.me/theorems/c236a520-259d-5c98-8138-c83366bb2397

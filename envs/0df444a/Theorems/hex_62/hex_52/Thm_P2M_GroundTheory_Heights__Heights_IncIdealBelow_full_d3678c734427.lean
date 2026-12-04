@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_52.Thm_P2M_GroundTheory_Heights__Heights_IncIdealBelow_full_d3678c734427
 -- name    : P2M_GroundTheory_Heights__Heights_IncIdealBelow_full_d3678c734427
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:32:56.529518+00:00
 -- url     : https://prove2.me/theorems/62526f1b-28af-516b-ae83-9767fd9b2d6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_10.Thm_Formalism_L2_SG_NormCut_InAt_sub
 -- name    : Formalism.L2.SG.NormCut.InAt_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:27:36.422716+00:00
 -- url     : https://prove2.me/theorems/1b107f25-f9c2-57b3-9615-dc14651362ea

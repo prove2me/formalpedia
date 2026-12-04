@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_86.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_upper_sum_mul_inverse_sum
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.upper_sum_mul_inverse_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:54:31.799189+00:00
 -- url     : https://prove2.me/theorems/ac8632ce-5673-5bda-ac8d-74e0f151b99b

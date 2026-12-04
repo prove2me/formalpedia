@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b8.Thm_ReciprocityTheory_ChartRestriction_L1_cm3
 -- name    : ReciprocityTheory.ChartRestriction.L1.cm3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:12:50.129977+00:00
 -- url     : https://prove2.me/theorems/5db84d7f-12a3-529a-a485-890313358e26

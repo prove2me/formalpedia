@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c2.Thm_GlobalTheory_T_partial_flag_bundle_metric_line
 -- name    : GlobalTheory.T.partial_flag_bundle_metric_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:23:03.184451+00:00
 -- url     : https://prove2.me/theorems/0bc2d2ab-ff15-5a0f-aeab-6432dec2adc3

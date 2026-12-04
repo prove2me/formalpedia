@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_36.Thm_GlobalTheory_Unif_exists_projective_of_formal_embedding
 -- name    : GlobalTheory.Unif.exists_projective_of_formal_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T05:35:44.868646+00:00
 -- url     : https://prove2.me/theorems/5f367562-bc7e-454a-9dcc-9cf02f90ae95

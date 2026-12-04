@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b2.Thm_GlobalTheory_KeyKa_KoszulGenExact_kosD_exact_generic
 -- name    : GlobalTheory.KeyKa.KoszulGenExact.kosD_exact_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:18:36.581853+00:00
 -- url     : https://prove2.me/theorems/3eb25b20-bdb2-5937-bce9-c594717f8a97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f3.Thm_GlobalTheory_MemLoc_TiedUnif_alg_mem_FilD_zero
 -- name    : GlobalTheory.MemLoc.TiedUnif.alg_mem_FilD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:02:01.352177+00:00
 -- url     : https://prove2.me/theorems/d4f363c9-dd07-52c7-8cb4-a596d0a5e93c

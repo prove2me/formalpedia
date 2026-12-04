@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e3.Thm_Formalism_L2_G_gL_mem
 -- name    : Formalism.L2.G.gL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T06:49:52.330676+00:00
 -- url     : https://prove2.me/theorems/f6e33fa7-27f2-51c9-ab71-aa025cfc2652

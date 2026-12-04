@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_15.Thm_Formalism_FourierDecayAlt_P_MAx1_An_wirt_mul
 -- name    : Formalism.FourierDecayAlt.P.MAx1.An.wirt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:14:06.495883+00:00
 -- url     : https://prove2.me/theorems/7715bf67-b04d-5958-9683-65f35784f1c3

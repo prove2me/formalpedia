@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ad.Thm_GlobalTheory_BundleExt_square_of_flat
 -- name    : GlobalTheory.BundleExt.square_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:10:57.351874+00:00
 -- url     : https://prove2.me/theorems/ceadc236-9374-5064-b6df-346cb1527e13

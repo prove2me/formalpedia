@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a7.Thm_GlobalTheory_TorsionImage_translT_inv
 -- name    : GlobalTheory.TorsionImage.translT_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:03:15.554149+00:00
 -- url     : https://prove2.me/theorems/eea73b93-1695-5b2f-90ae-ba4a916b7630

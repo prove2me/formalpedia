@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b2.Thm_Formalism_L2_G_Cmp_substR_rename
 -- name    : Formalism.L2.G.Cmp.substR_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:02.979165+00:00
 -- url     : https://prove2.me/theorems/24b266f8-3a8b-556c-a81a-d42349de4e14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6e.Thm_AddLogReg_Multiclass_derivation_step_1
 -- name    : AddLogReg.Multiclass.derivation_step_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:04:40.316989+00:00
 -- url     : https://prove2.me/theorems/336ef0c4-95a0-4dd9-8317-10f63d7a6660

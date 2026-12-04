@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_08.Thm_GlobalTheory_FlatSec_gs_comb
 -- name    : GlobalTheory.FlatSec.gs_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:14:59.811736+00:00
 -- url     : https://prove2.me/theorems/21083f4b-e1ea-5766-b197-29e3f7f55ce6

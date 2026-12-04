@@ -44182,33 +44182,33 @@
 {"parent": "ThreeSumSource_CH20Contracts", "child": "TrulySubcubicAPSP.sourceSpecificationTransport", "via": ["statement"]}
 {"parent": "ThreeSumSource_CH20Contracts", "child": "TrulySubcubicAPSP_SourceSpecification", "via": ["statement"]}
 {"parent": "ThreeSumSource_ReductionClaims", "child": "APSPSource_ThreeSumApsp_TimeClaims_Sec3_Definitions", "via": ["statement"]}
-{"parent": "ThreshRankBIS.corollary_12", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["statement"]}
-{"parent": "ThreshRankBIS.corollary_12", "child": "ThreshRankBIS_mWeight", "via": ["statement"]}
+{"parent": "ThreshRankBIS.corollary_12", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.corollary_12", "child": "ThreshRankBIS_mWeight", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.corollary_13", "child": "ThreshRankBIS_countInput", "via": ["statement"]}
 {"parent": "ThreshRankBIS.corollary_13", "child": "ThreshRankBIS_hardcoreZ", "via": ["statement"]}
 {"parent": "ThreshRankBIS.corollary_13", "child": "ThreshRankBIS_thresholdRank", "via": ["statement"]}
-{"parent": "ThreshRankBIS.eq_16", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["statement"]}
-{"parent": "ThreshRankBIS.eq_16", "child": "ThreshRankBIS_mWeight", "via": ["statement"]}
+{"parent": "ThreshRankBIS.eq_16", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.eq_16", "child": "ThreshRankBIS_mWeight", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.eq_7", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_10", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["solution", "statement"]}
-{"parent": "ThreshRankBIS.lemma_11", "child": "ThreshRankBIS_mWeight", "via": ["statement"]}
+{"parent": "ThreshRankBIS.lemma_11", "child": "ThreshRankBIS_mWeight", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_4", "child": "ThreshRankBIS_closure", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_4", "child": "ThreshRankBIS_hardcoreZ", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_closure", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_hardcoreZ", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_thresholdRank", "via": ["solution", "statement"]}
-{"parent": "ThreshRankBIS.lemma_6_geometry", "child": "ThreshRankBIS_thresholdRank", "via": ["statement"]}
+{"parent": "ThreshRankBIS.lemma_6_geometry", "child": "ThreshRankBIS_thresholdRank", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_7", "child": "ThreshRankBIS_countInput", "via": ["statement"]}
 {"parent": "ThreshRankBIS.lemma_7", "child": "ThreshRankBIS_hardcoreZ", "via": ["statement"]}
 {"parent": "ThreshRankBIS.lemma_8", "child": "ThreshRankBIS_mWeight", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_8", "child": "ThreshRankBIS_unionTrial", "via": ["solution", "statement"]}
-{"parent": "ThreshRankBIS.lemma_9_counting", "child": "ThreshRankBIS_unionTrial", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_9_trial", "child": "ThreshRankBIS_unionTrial", "via": ["statement"]}
+{"parent": "ThreshRankBIS.lemma_9_counting", "child": "ThreshRankBIS_unionTrial", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.lemma_9_trial", "child": "ThreshRankBIS_unionTrial", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.recovery_covers", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.recovery_covers", "child": "ThreshRankBIS_hardcoreZ", "via": ["solution", "statement"]}
-{"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_countInput", "via": ["statement"]}
-{"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_hardcoreZ", "via": ["statement"]}
-{"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_thresholdRank", "via": ["statement"]}
+{"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_countInput", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_hardcoreZ", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_thresholdRank", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS_IsRegular", "child": "HiddenPartition_bip", "via": ["statement"]}
 {"parent": "ThreshRankBIS_SatisfiesEq7", "child": "ThreshRankBIS_closure", "via": ["statement"]}
 {"parent": "ThreshRankBIS_SatisfiesEq7", "child": "ThreshRankBIS_thresholdRank", "via": ["statement"]}
@@ -44604,22 +44604,22 @@
 {"parent": "TightCoreset2027_Euclidean_generalPowers", "child": "TightCoreset2027_Euclidean_queryConstruction", "via": ["statement"]}
 {"parent": "TightCoreset2027_Euclidean_queryConstruction", "child": "TightCoreset2027_Euclidean_coresetModel", "via": ["statement"]}
 {"parent": "TightCoreset2027_Euclidean_queryConstruction", "child": "TightCoreset2027_Euclidean_projectionModel", "via": ["statement"]}
-{"parent": "TightPQRepetition.Main.claim_5_4_1", "child": "TightPQRepetition_Main_Encryption", "via": ["statement"]}
+{"parent": "TightPQRepetition.Main.claim_5_4_1", "child": "TightPQRepetition_Main_Encryption", "via": ["solution", "statement"]}
 {"parent": "TightPQRepetition.Main.corollary_3_10", "child": "TightPQRepetition_Main_Jordan", "via": ["solution", "statement"]}
-{"parent": "TightPQRepetition.Main.corollary_5_3", "child": "TightPQRepetition_Main_Preprocess", "via": ["statement"]}
-{"parent": "TightPQRepetition.Main.lemma_3_5", "child": "TightPQRepetition_Main_Preprocess", "via": ["statement"]}
-{"parent": "TightPQRepetition.Main.lemma_3_7", "child": "TightPQRepetition_Main_Preprocess", "via": ["statement"]}
+{"parent": "TightPQRepetition.Main.corollary_5_3", "child": "TightPQRepetition_Main_Preprocess", "via": ["solution", "statement"]}
+{"parent": "TightPQRepetition.Main.lemma_3_5", "child": "TightPQRepetition_Main_Preprocess", "via": ["solution", "statement"]}
+{"parent": "TightPQRepetition.Main.lemma_3_7", "child": "TightPQRepetition_Main_Preprocess", "via": ["solution", "statement"]}
 {"parent": "TightPQRepetition.Main.lemma_3_8", "child": "TightPQRepetition_Main_Jordan", "via": ["solution", "statement"]}
-{"parent": "TightPQRepetition.Main.lemma_4_1", "child": "TightPQRepetition_Main_Oracle", "via": ["statement"]}
-{"parent": "TightPQRepetition.Main.lemma_4_3", "child": "TightPQRepetition_Main_Oracle", "via": ["statement"]}
-{"parent": "TightPQRepetition.Main.lemma_5_4", "child": "TightPQRepetition_Main_Reduction", "via": ["statement"]}
+{"parent": "TightPQRepetition.Main.lemma_4_1", "child": "TightPQRepetition_Main_Oracle", "via": ["solution", "statement"]}
+{"parent": "TightPQRepetition.Main.lemma_4_3", "child": "TightPQRepetition_Main_Oracle", "via": ["solution", "statement"]}
+{"parent": "TightPQRepetition.Main.lemma_5_4", "child": "TightPQRepetition_Main_Reduction", "via": ["solution", "statement"]}
 {"parent": "TightPQRepetition.Main.lemma_5_5", "child": "TightPQRepetition_Main_Reduction", "via": ["solution", "statement"]}
-{"parent": "TightPQRepetition.Main.lemma_5_6", "child": "TightPQRepetition_Main_Reduction", "via": ["statement"]}
+{"parent": "TightPQRepetition.Main.lemma_5_6", "child": "TightPQRepetition_Main_Reduction", "via": ["solution", "statement"]}
 {"parent": "TightPQRepetition.Main.lemma_5_7", "child": "TightPQRepetition_Main_Reduction", "via": ["solution", "statement"]}
-{"parent": "TightPQRepetition.Main.lemma_5_8", "child": "TightPQRepetition_Main_Reduction", "via": ["statement"]}
+{"parent": "TightPQRepetition.Main.lemma_5_8", "child": "TightPQRepetition_Main_Reduction", "via": ["solution", "statement"]}
 {"parent": "TightPQRepetition.Main.theorem_3_9", "child": "QSVT19.Main.corollary_8", "via": ["solution"]}
 {"parent": "TightPQRepetition.Main.theorem_3_9", "child": "TightPQRepetition_Main_Jordan", "via": ["solution", "statement"]}
-{"parent": "TightPQRepetition.Main.theorem_5_1", "child": "TightPQRepetition_Main_Preprocess", "via": ["statement"]}
+{"parent": "TightPQRepetition.Main.theorem_5_1", "child": "TightPQRepetition_Main_Preprocess", "via": ["solution", "statement"]}
 {"parent": "TightPQRepetition_Main_Complexity", "child": "MIPRE_Foundations_SAT_Circuit", "via": ["statement"]}
 {"parent": "TightPQRepetition_Main_Complexity", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
 {"parent": "TightPQRepetition_Main_Complexity", "child": "WildeQIT_traceNorm", "via": ["statement"]}
@@ -69637,14 +69637,14 @@
 {"parent": "TwiceRegMDP_RobustReg_MDP", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
 {"parent": "TwiceRegMDP_RobustReg_Robust", "child": "TwiceRegMDP_RobustReg_MDP", "via": ["statement"]}
 {"parent": "TwinWidthI.BallGraph.cell_card_le", "child": "TwinWidthI_BallGraph_Setting", "via": ["solution", "statement"]}
-{"parent": "TwinWidthI.BallGraph.grid_subgraph_le", "child": "TwinWidthI_BallGraph_Setting", "via": ["statement"]}
-{"parent": "TwinWidthI.BallGraph.lemma_4_4", "child": "TwinWidthI_BallGraph_Setting", "via": ["statement"]}
+{"parent": "TwinWidthI.BallGraph.grid_subgraph_le", "child": "TwinWidthI_BallGraph_Setting", "via": ["solution", "statement"]}
+{"parent": "TwinWidthI.BallGraph.lemma_4_4", "child": "TwinWidthI_BallGraph_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.BallGraph.redPath_le_two", "child": "TwinWidthI_BallGraph_Setting", "via": ["solution", "statement"]}
-{"parent": "TwinWidthI.BallGraph.theorem_4_3", "child": "TwinWidthI_BallGraph_Setting", "via": ["statement"]}
-{"parent": "TwinWidthI.BallGraph.theorem_4_3_red", "child": "TwinWidthI_BallGraph_Setting", "via": ["statement"]}
+{"parent": "TwinWidthI.BallGraph.theorem_4_3", "child": "TwinWidthI_BallGraph_Setting", "via": ["solution", "statement"]}
+{"parent": "TwinWidthI.BallGraph.theorem_4_3_red", "child": "TwinWidthI_BallGraph_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.BallGraph.theorem_4_5", "child": "TwinWidthI_BallGraph_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.BallGraph.theorem_4_5", "child": "TwinWidthI_BoolWidth_Setting", "via": ["solution"]}
-{"parent": "TwinWidthI.BallGraph.twinWidth_induce_le", "child": "TwinWidthI_BallGraph_Setting", "via": ["statement"]}
+{"parent": "TwinWidthI.BallGraph.twinWidth_induce_le", "child": "TwinWidthI_BallGraph_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.BoolWidth.exists_same_nbhd", "child": "TwinWidthI_BoolWidth_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.BoolWidth.exists_subtree_leaves_between", "child": "TwinWidthI_BoolWidth_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.BoolWidth.first_contraction_red_degree", "child": "TwinWidthI_BoolWidth_Setting", "via": ["solution", "statement"]}
@@ -69652,12 +69652,12 @@
 {"parent": "TwinWidthI.BoolWidth.twinWidth_le_of_card_le", "child": "TwinWidthI_BoolWidth_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.FOInterp.Iind_coarsening", "child": "TwinWidthI_FOInterp_MorphismTree", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.FOInterp.Iind_coarsening", "child": "TwinWidthI_FOInterp_Setting", "via": ["solution", "statement"]}
-{"parent": "TwinWidthI.FOInterp.lemma_5_2_graph", "child": "TwinWidthI_FOInterp_Setting", "via": ["statement"]}
+{"parent": "TwinWidthI.FOInterp.lemma_5_2_graph", "child": "TwinWidthI_FOInterp_Setting", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.FOInterp.lemma_7_11", "child": "TwinWidthI_FOInterp_MorphismTree", "via": ["statement"]}
 {"parent": "TwinWidthI.FOInterp.lemma_7_11", "child": "TwinWidthI_FOInterp_Setting", "via": ["statement"]}
 {"parent": "TwinWidthI.FOInterp.lemma_7_12", "child": "TwinWidthI_FOInterp_MorphismTree", "via": ["statement"]}
 {"parent": "TwinWidthI.FOInterp.lemma_7_12", "child": "TwinWidthI_FOInterp_Setting", "via": ["statement"]}
-{"parent": "TwinWidthI.FOInterp.lemma_7_13", "child": "TwinWidthI_FOInterp_MorphismTree", "via": ["statement"]}
+{"parent": "TwinWidthI.FOInterp.lemma_7_13", "child": "TwinWidthI_FOInterp_MorphismTree", "via": ["solution", "statement"]}
 {"parent": "TwinWidthI.FOInterp.lemma_7_13", "child": "TwinWidthI_FOInterp_Setting", "via": ["statement"]}
 {"parent": "TwinWidthI.FOInterp.lemma_7_14", "child": "TwinWidthI_FOInterp_MorphismTree", "via": ["statement"]}
 {"parent": "TwinWidthI.FOInterp.lemma_7_14", "child": "TwinWidthI_FOInterp_Setting", "via": ["statement"]}
@@ -71179,17 +71179,17 @@
 {"parent": "TwoEchelonVRP.theorem_2", "child": "TwoEchelonVRP_zF", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP.theorem_2", "child": "TwoEchelonVRP_zLF", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP.theorem_2", "child": "TwoEchelonVRP_zRF", "via": ["solution", "statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_Instance", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_rfSup", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_zLF", "via": ["statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_Instance", "via": ["solution", "statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_rfSup", "via": ["solution", "statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_inequality", "child": "TwoEchelonVRP_zLF", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_Instance", "via": ["statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_MultFeasible", "via": ["statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_rfSup", "via": ["statement"]}
 {"parent": "TwoEchelonVRP.theorem_2_max_attained", "child": "TwoEchelonVRP_zRF", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_Instance", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_rfSup", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_zF", "via": ["statement"]}
-{"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_zLF", "via": ["statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_Instance", "via": ["solution", "statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_rfSup", "via": ["solution", "statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_zF", "via": ["solution", "statement"]}
+{"parent": "TwoEchelonVRP.theorem_2_strict", "child": "TwoEchelonVRP_zLF", "via": ["solution", "statement"]}
 {"parent": "TwoEchelonVRP_LinearConstraints", "child": "TwoEchelonVRP_Instance", "via": ["statement"]}
 {"parent": "TwoEchelonVRP_LinearConstraints", "child": "TwoEchelonVRP_Route1", "via": ["statement"]}
 {"parent": "TwoEchelonVRP_LinearConstraints", "child": "TwoEchelonVRP_Route2", "via": ["statement"]}

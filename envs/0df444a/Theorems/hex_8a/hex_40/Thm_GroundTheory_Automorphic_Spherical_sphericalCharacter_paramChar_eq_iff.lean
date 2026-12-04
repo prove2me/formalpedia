@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_40.Thm_GroundTheory_Automorphic_Spherical_sphericalCharacter_paramChar_eq_iff
 -- name    : GroundTheory.Automorphic.Spherical.sphericalCharacter_paramChar_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:26.891857+00:00
 -- url     : https://prove2.me/theorems/8a40613e-8191-5727-a886-5f36a3a407dd

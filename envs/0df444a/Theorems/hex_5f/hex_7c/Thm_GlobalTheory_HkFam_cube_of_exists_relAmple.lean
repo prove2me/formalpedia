@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7c.Thm_GlobalTheory_HkFam_cube_of_exists_relAmple
 -- name    : GlobalTheory.HkFam.cube_of_exists_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:18.427171+00:00
 -- url     : https://prove2.me/theorems/5f7cdc12-8f49-5eaa-9b02-b7f6ae03c15e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8a.Thm_level_s_at_instance
 -- name    : level_s_at_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:44:22.740204+00:00
 -- url     : https://prove2.me/theorems/0e8a6d25-21a2-5ace-83c0-83e51500a37b

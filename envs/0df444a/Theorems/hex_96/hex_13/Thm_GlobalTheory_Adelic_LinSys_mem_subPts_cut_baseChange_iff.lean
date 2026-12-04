@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_13.Thm_GlobalTheory_Adelic_LinSys_mem_subPts_cut_baseChange_iff
 -- name    : GlobalTheory.Adelic.LinSys.mem_subPts_cut_baseChange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:24:41.480411+00:00
 -- url     : https://prove2.me/theorems/961399c6-6570-5a4e-91a9-b38623022ea8

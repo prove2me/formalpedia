@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_55.Thm_GroundTheory_PAdicHodge_TeichLift_exists_next
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_next
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:47:40.528166+00:00
 -- url     : https://prove2.me/theorems/50553c28-6ca3-472e-b12b-829b4aad4a83

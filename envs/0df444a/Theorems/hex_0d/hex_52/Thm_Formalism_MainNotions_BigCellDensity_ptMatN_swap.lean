@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_52.Thm_Formalism_MainNotions_BigCellDensity_ptMatN_swap
 -- name    : Formalism.MainNotions.BigCellDensity.ptMatN_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:55:40.039073+00:00
 -- url     : https://prove2.me/theorems/0d52c446-d705-5f2e-aa61-8c67bf1d465e

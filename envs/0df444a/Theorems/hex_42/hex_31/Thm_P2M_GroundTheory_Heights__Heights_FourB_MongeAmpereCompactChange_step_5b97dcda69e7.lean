@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_31.Thm_P2M_GroundTheory_Heights__Heights_FourB_MongeAmpereCompactChange_step_5b97dcda69e7
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_MongeAmpereCompactChange_step_5b97dcda69e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:37:25.78183+00:00
 -- url     : https://prove2.me/theorems/4231ccab-29e5-4af4-b94c-dcdfa6707733

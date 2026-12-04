@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_46.Thm_GlobalTheory_BaseExpansionExists_main
 -- name    : GlobalTheory.BaseExpansionExists.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T08:22:51.116869+00:00
 -- url     : https://prove2.me/theorems/fe46e209-ee57-5838-995f-36644e876d67

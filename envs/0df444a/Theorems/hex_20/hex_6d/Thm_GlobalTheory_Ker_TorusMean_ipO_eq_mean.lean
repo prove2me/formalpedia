@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6d.Thm_GlobalTheory_Ker_TorusMean_ipO_eq_mean
 -- name    : GlobalTheory.Ker.TorusMean.ipO_eq_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:55:23.443531+00:00
 -- url     : https://prove2.me/theorems/206d3fa9-72c3-5c99-a217-3b48eebd0388

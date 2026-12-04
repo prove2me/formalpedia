@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f8.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_theorem_A_closed_of_eight_open_bounds
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.theorem_A_closed_of_eight_open_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:38:23.802269+00:00
 -- url     : https://prove2.me/theorems/bcf8c567-d622-5336-b259-7403bf9c3d2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_90.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_LinkThIndep_of_parts
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.LinkThIndep_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:28:09.184365+00:00
 -- url     : https://prove2.me/theorems/4890c632-d6a1-5fd7-9171-fa67e8738d35

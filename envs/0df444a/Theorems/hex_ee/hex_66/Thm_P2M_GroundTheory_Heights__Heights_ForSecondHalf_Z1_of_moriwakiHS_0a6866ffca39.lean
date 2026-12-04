@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_66.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_Z1_of_moriwakiHS_0a6866ffca39
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_Z1_of_moriwakiHS_0a6866ffca39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T01:13:02.196396+00:00
 -- url     : https://prove2.me/theorems/ee668422-0e8e-5d6c-bb23-b3a03eee6f58

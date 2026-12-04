@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b1.Thm_GroundTheory_Arith_SchemeCoh_isIso_counit_of_isClosedImmersion
 -- name    : GroundTheory.Arith.SchemeCoh.isIso_counit_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:47:17.022064+00:00
 -- url     : https://prove2.me/theorems/26b16456-1c87-56dc-9d5f-1a0a1b23c0c9

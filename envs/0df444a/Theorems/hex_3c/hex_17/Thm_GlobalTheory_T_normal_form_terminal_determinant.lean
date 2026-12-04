@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_17.Thm_GlobalTheory_T_normal_form_terminal_determinant
 -- name    : GlobalTheory.T.normal_form_terminal_determinant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:07:19.931859+00:00
 -- url     : https://prove2.me/theorems/3c17e833-43da-48b1-be37-f668023c34f4

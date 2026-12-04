@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c9.Thm_GroundTheory_LocalField_Padic_multHaarOf_selfDualMeasure_stdCharOf_units
 -- name    : GroundTheory.LocalField.Padic.multHaarOf_selfDualMeasure_stdCharOf_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T13:11:09.07655+00:00
 -- url     : https://prove2.me/theorems/23c973b1-d497-5b80-a4c3-c6e4573d3be8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5e.Thm_Formalism_L2_SG_Pf_AtPt_sgF_sgF
 -- name    : Formalism.L2.SG.Pf.AtPt.sgF_sgF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:50:06.569165+00:00
 -- url     : https://prove2.me/theorems/eb5ece14-d7fa-5029-8032-90a5efe4b26e

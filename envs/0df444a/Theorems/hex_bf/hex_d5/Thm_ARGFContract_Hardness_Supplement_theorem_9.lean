@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d5.Thm_ARGFContract_Hardness_Supplement_theorem_9
 -- name    : ARGFContract.Hardness.Supplement.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:06:36.090784+00:00
 -- url     : https://prove2.me/theorems/bfd58c52-d386-4fa5-9f7c-c0882d3f00d7

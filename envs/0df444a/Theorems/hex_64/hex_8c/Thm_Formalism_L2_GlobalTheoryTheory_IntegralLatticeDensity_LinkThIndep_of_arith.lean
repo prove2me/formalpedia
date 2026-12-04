@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8c.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_LinkThIndep_of_arith
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.LinkThIndep_of_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:17:33.577415+00:00
 -- url     : https://prove2.me/theorems/648c5d9c-963f-5af1-adb4-3a3e69cc32ec

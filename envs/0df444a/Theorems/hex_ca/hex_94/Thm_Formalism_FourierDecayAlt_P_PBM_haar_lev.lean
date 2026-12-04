@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_94.Thm_Formalism_FourierDecayAlt_P_PBM_haar_lev
 -- name    : Formalism.FourierDecayAlt.P.PBM.haar_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T09:06:03.089387+00:00
 -- url     : https://prove2.me/theorems/ca94fe6b-73ac-404e-ab90-bf76189bda8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6c.Thm_GlobalTheory_Ker_ColChange_col_change
 -- name    : GlobalTheory.Ker.ColChange.col_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:13:15.553153+00:00
 -- url     : https://prove2.me/theorems/bf6c1e91-71e7-5920-aa90-251c377a3610

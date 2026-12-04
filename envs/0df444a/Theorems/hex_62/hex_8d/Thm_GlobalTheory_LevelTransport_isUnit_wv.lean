@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8d.Thm_GlobalTheory_LevelTransport_isUnit_wv
 -- name    : GlobalTheory.LevelTransport.isUnit_wv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:24:56.155277+00:00
 -- url     : https://prove2.me/theorems/628df8f4-ee90-5019-a7f2-390af2c0b76b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b8.Thm_GlobalTheory_MemLoc_OneSubPhi_phiA_alg
 -- name    : GlobalTheory.MemLoc.OneSubPhi.phiA_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:12.307674+00:00
 -- url     : https://prove2.me/theorems/1ab834ae-e3e4-5e8c-8592-6bf198928b39

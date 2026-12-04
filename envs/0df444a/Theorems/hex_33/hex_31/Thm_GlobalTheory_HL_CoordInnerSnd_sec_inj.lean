@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_31.Thm_GlobalTheory_HL_CoordInnerSnd_sec_inj
 -- name    : GlobalTheory.HL.CoordInnerSnd.sec_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T14:00:59.512906+00:00
 -- url     : https://prove2.me/theorems/333181ce-f58d-41ec-bf73-e836ddef3637

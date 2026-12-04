@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for AvramDividend.Classical.avram_p4_f4_original_five_witness_purejump_only
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-20T08:46:36.165768+00:00
 -- url     : https://prove2.me/submissions/7bd6d94e-6ac0-4ea5-9c1e-8a3e1dab306b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_e5.hex_d7.Thm_AvramDividend_Classical_avram_p4_f4_purejump_original_expected_reward_budget

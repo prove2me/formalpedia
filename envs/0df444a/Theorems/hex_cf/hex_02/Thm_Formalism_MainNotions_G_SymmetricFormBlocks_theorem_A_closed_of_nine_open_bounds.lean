@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_02.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_theorem_A_closed_of_nine_open_bounds
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.theorem_A_closed_of_nine_open_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:39:46.949343+00:00
 -- url     : https://prove2.me/theorems/cf02d1fa-d284-5cc1-a901-28d90b459b17

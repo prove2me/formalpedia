@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_38.Thm_Formalism_L2_DIV_QLocJoint_div
 -- name    : Formalism.L2.DIV.QLocJoint.div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:15:54.239964+00:00
 -- url     : https://prove2.me/theorems/2538c569-8a8d-5db1-bcda-307c2e9d6dc2

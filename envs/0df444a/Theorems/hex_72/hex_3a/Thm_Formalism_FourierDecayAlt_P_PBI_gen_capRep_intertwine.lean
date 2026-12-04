@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3a.Thm_Formalism_FourierDecayAlt_P_PBI_gen_capRep_intertwine
 -- name    : Formalism.FourierDecayAlt.P.PBI.gen_capRep_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:38:26.57605+00:00
 -- url     : https://prove2.me/theorems/723a7207-b368-5cf2-9e4f-49315ebaa6f9

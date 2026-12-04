@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e8.Thm_GlobalTheory_CapelliOfHC_exists_eigen
 -- name    : GlobalTheory.CapelliOfHC.exists_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:27:26.382288+00:00
 -- url     : https://prove2.me/theorems/3be87982-6297-5337-9f5a-dbfc8aa88f03

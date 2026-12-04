@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e1.Thm_Formalism_L2_G_sqrtPrime_mem
 -- name    : Formalism.L2.G.sqrtPrime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:09:16.235312+00:00
 -- url     : https://prove2.me/theorems/80e1e6b4-d501-5947-8cf5-0de18f4d5305

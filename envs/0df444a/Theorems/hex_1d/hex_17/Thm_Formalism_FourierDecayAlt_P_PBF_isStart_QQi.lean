@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_17.Thm_Formalism_FourierDecayAlt_P_PBF_isStart_QQi
 -- name    : Formalism.FourierDecayAlt.P.PBF.isStart_QQi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:18:08.212273+00:00
 -- url     : https://prove2.me/theorems/1d17a601-b656-40da-bfc7-cc77789cedbd

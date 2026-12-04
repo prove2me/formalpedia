@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e2.Thm_Formalism_L2_SG_Pf_MassDataX_classFinite_holds
 -- name    : Formalism.L2.SG.Pf.MassDataX.classFinite_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:24:57.343935+00:00
 -- url     : https://prove2.me/theorems/1ae28dfc-74bc-5f96-bc29-420c46bced23

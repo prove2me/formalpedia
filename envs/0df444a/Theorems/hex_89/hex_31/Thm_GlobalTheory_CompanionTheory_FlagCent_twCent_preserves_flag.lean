@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_31.Thm_GlobalTheory_CompanionTheory_FlagCent_twCent_preserves_flag
 -- name    : GlobalTheory.CompanionTheory.FlagCent.twCent_preserves_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:55:49.568595+00:00
 -- url     : https://prove2.me/theorems/893132c2-cc88-5afa-8699-3b8864371f60

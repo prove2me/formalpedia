@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_73.Thm_GlobalTheory_WachRankOne_gam_X
 -- name    : GlobalTheory.WachRankOne.gam_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:40:00.864638+00:00
 -- url     : https://prove2.me/theorems/3873f055-2cb6-5c3c-89e1-678fe04e3951

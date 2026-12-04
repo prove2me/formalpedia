@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_20.Thm_GlobalTheory_T_torusStable_weights_genericFibre
 -- name    : GlobalTheory.T.torusStable_weights_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:35:03.521108+00:00
 -- url     : https://prove2.me/theorems/50201b34-4613-52b3-8d5d-e797228afc2c

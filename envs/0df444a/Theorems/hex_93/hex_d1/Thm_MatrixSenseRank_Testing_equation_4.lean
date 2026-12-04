@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d1.Thm_MatrixSenseRank_Testing_equation_4
 -- name    : MatrixSenseRank.Testing.equation_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T13:47:13.368234+00:00
 -- url     : https://prove2.me/theorems/93d1e3aa-163a-47cf-8ee1-619d1624859d

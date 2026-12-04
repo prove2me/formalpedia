@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_14.Thm_GlobalTheory_T_exists_level_order_exponents_small_valuation_determinants
 -- name    : GlobalTheory.T.exists_level_order_exponents_small_valuation_determinants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T00:21:21.236412+00:00
 -- url     : https://prove2.me/theorems/49142e70-53a0-5d30-8a16-a108f29fb351

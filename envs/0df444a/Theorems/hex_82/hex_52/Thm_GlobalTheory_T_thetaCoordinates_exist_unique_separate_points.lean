@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_52.Thm_GlobalTheory_T_thetaCoordinates_exist_unique_separate_points
 -- name    : GlobalTheory.T.thetaCoordinates_exist_unique_separate_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:12:11.737974+00:00
 -- url     : https://prove2.me/theorems/82520e24-89f3-5d84-b751-2c6ca6b68116

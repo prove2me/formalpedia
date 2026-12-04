@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_cd.Thm_GlobalTheory_UU_RedAdd_red_one
 -- name    : GlobalTheory.UU.RedAdd.red_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:04:43.174197+00:00
 -- url     : https://prove2.me/theorems/2ecdf2b2-28b5-5704-b7b6-d6960ef9c179

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f6.Thm_CrystallineSemistableComparison_Pb_refl
 -- name    : CrystallineSemistableComparison.Pb.refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:57:52.440309+00:00
 -- url     : https://prove2.me/theorems/f3f6ab67-905b-5181-ab78-83568d551118

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_36.Thm_GlobalTheory_T_uniformised_potential_integral_formula
 -- name    : GlobalTheory.T.uniformised_potential_integral_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:41:35.357268+00:00
 -- url     : https://prove2.me/theorems/6236f007-01e3-422b-badc-122cba736a73

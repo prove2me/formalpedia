@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_51.Thm_Formalism_FourierDecayAlt_P_PBG_matrix_good_insert
 -- name    : Formalism.FourierDecayAlt.P.PBG.matrix_good_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T06:49:42.772506+00:00
 -- url     : https://prove2.me/theorems/4a51aa27-737e-5cde-91f6-3b3790e85879

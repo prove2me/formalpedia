@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fc.Thm_GlobalTheory_SW_kern_reproducing
 -- name    : GlobalTheory.SW.kern_reproducing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:13:18.941307+00:00
 -- url     : https://prove2.me/theorems/81fc1e39-e08a-5866-babb-c40e24ca125d

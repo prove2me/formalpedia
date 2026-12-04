@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_81.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_chi_unit_of_det_norm_one
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.chi_unit_of_det_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:49:18.731085+00:00
 -- url     : https://prove2.me/theorems/b581bfb9-2a28-571b-8831-ee6318cebc05

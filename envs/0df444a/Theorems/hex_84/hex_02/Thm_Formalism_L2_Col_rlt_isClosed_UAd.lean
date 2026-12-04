@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_02.Thm_Formalism_L2_Col_rlt_isClosed_UAd
 -- name    : Formalism.L2.Col.rlt_isClosed_UAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:05:27.719157+00:00
 -- url     : https://prove2.me/theorems/8402ead7-5e4f-52a6-ab4c-b5a876310e5f

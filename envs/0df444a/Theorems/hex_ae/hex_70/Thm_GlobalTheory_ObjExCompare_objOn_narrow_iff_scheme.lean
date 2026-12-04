@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_70.Thm_GlobalTheory_ObjExCompare_objOn_narrow_iff_scheme
 -- name    : GlobalTheory.ObjExCompare.objOn_narrow_iff_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:55.134405+00:00
 -- url     : https://prove2.me/theorems/ae703e76-c43e-5753-afc6-0432f31aff86

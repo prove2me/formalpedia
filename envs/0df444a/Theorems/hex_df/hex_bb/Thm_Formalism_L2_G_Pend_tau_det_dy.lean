@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_bb.Thm_Formalism_L2_G_Pend_tau_det_dy
 -- name    : Formalism.L2.G.Pend.tau_det_dy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:12:52.318723+00:00
 -- url     : https://prove2.me/theorems/dfbb567c-1595-5e24-9707-b32075d5de91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_db.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_isPoly_l0A
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.isPoly_l0A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:27.560856+00:00
 -- url     : https://prove2.me/theorems/85db4da2-ac0a-5bd6-b5d8-ef9abe799ac4

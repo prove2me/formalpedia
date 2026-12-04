@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_da.Thm_GlobalTheory_T_whittakerDimension_cuspidal_greenDegree_eq_one
 -- name    : GlobalTheory.T.whittakerDimension_cuspidal_greenDegree_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:42:07.77218+00:00
 -- url     : https://prove2.me/theorems/aada9590-cdc5-52dd-88c8-ae6c3ac0863e

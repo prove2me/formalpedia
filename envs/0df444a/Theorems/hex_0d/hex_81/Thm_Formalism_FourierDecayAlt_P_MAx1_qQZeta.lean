@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_81.Thm_Formalism_FourierDecayAlt_P_MAx1_qQZeta
 -- name    : Formalism.FourierDecayAlt.P.MAx1.qQZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:26.908823+00:00
 -- url     : https://prove2.me/theorems/0d810092-bbb9-5545-8e4b-5956345539f5

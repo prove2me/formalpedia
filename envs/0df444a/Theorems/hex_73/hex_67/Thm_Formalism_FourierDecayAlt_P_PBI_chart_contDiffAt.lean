@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_67.Thm_Formalism_FourierDecayAlt_P_PBI_chart_contDiffAt
 -- name    : Formalism.FourierDecayAlt.P.PBI.chart_contDiffAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:57:11.93354+00:00
 -- url     : https://prove2.me/theorems/7367d596-fd6d-546e-8289-65005038b561

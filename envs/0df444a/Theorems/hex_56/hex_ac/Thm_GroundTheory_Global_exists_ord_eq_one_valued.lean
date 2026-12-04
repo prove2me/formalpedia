@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ac.Thm_GroundTheory_Global_exists_ord_eq_one_valued
 -- name    : GroundTheory.Global.exists_ord_eq_one_valued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:27:53.761084+00:00
 -- url     : https://prove2.me/theorems/56accc1c-5dac-50a3-ba88-14414d416259

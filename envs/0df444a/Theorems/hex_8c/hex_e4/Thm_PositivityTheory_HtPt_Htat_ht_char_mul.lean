@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e4.Thm_PositivityTheory_HtPt_Htat_ht_char_mul
 -- name    : PositivityTheory.HtPt.Htat.ht_char_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:16:10.814319+00:00
 -- url     : https://prove2.me/theorems/8ce4a664-a989-5c81-b0d7-5e56cc892cd8

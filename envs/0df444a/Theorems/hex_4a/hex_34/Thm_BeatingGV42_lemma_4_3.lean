@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_34.Thm_BeatingGV42_lemma_4_3
 -- name    : BeatingGV42.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:33:27.918104+00:00
 -- url     : https://prove2.me/theorems/4a345e0a-9ffc-4a6e-935f-3ef4111d5c52

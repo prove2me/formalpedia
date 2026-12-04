@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_45.Thm_QPSpinProfile_Supplement_theorem_4_16
 -- name    : QPSpinProfile.Supplement.theorem_4_16
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-15T19:33:12.991204+00:00
 -- url     : https://prove2.me/theorems/c5456128-58db-4680-9a21-1d2139c5491c

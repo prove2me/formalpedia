@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d0.Thm_Kyprianou_Ch07_exercise7_6_GaussianAndTwoSidedCreeping
 -- name    : Kyprianou.Ch07.exercise7_6_GaussianAndTwoSidedCreeping
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T22:07:57.887057+00:00
 -- url     : https://prove2.me/theorems/c6d0dfcf-7946-43b9-9ca6-fb762dbd2551

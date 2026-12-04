@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0e.Thm_GlobalTheory_CompanionTheory_Ar_Ht_pointCurve_height
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.pointCurve_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:21.097718+00:00
 -- url     : https://prove2.me/theorems/4d0ee3bb-c287-5e28-b2cc-1d6ac37e894b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_25.Thm_KellyRSN_PartialBalance_reversal_truncation_commute_iff
 -- name    : KellyRSN.PartialBalance.reversal_truncation_commute_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:45:42.896574+00:00
 -- url     : https://prove2.me/theorems/aa258998-abc3-4424-9f64-c1f252c5de72

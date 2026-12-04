@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_01.Thm_GlobalTheory_KeyKa_secCube_tw_exactAt_of_veryAmpleBy
 -- name    : GlobalTheory.KeyKa.secCube_tw_exactAt_of_veryAmpleBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T11:14:18.649893+00:00
 -- url     : https://prove2.me/theorems/e70145bb-ae09-4c1b-8fa1-d081ae42c752

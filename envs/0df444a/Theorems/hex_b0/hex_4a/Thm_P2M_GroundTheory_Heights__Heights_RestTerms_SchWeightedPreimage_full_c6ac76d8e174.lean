@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4a.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchWeightedPreimage_full_c6ac76d8e174
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchWeightedPreimage_full_c6ac76d8e174
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:09:45.399803+00:00
 -- url     : https://prove2.me/theorems/b04a4f97-13da-4958-aafb-545d4af7cccd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_55.Thm_GlobalTheory_IsMulBy_exists_cokernel_iso
 -- name    : GlobalTheory.IsMulBy.exists_cokernel_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:06.281769+00:00
 -- url     : https://prove2.me/theorems/8855af5b-5220-5e15-bfa3-681471f53e89

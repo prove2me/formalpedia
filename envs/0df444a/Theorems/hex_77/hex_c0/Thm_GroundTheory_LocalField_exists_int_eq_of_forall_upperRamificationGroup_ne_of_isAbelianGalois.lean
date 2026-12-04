@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c0.Thm_GroundTheory_LocalField_exists_int_eq_of_forall_upperRamificationGroup_ne_of_isAbelianGalois
 -- name    : GroundTheory.LocalField.exists_int_eq_of_forall_upperRamificationGroup_ne_of_isAbelianGalois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:31:28.41642+00:00
 -- url     : https://prove2.me/theorems/77c087ef-4f5b-5aef-b766-a284a6ac83d8

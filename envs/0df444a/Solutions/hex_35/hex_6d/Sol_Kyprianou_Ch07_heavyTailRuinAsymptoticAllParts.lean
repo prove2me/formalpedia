@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.heavyTailRuinAsymptoticAllParts
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-16T21:25:16.576686+00:00
 -- url     : https://prove2.me/submissions/eb59c9c6-f5dd-4046-a83d-07b312495ff5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_44.hex_6c.Thm_Kyprianou_Ch07_ruinIntegratedTailAsymptotic

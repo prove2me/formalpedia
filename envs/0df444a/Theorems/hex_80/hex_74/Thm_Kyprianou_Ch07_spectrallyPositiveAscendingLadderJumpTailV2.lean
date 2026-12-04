@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_74.Thm_Kyprianou_Ch07_spectrallyPositiveAscendingLadderJumpTailV2
 -- name    : Kyprianou.Ch07.spectrallyPositiveAscendingLadderJumpTailV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T18:22:59.952619+00:00
 -- url     : https://prove2.me/theorems/8074950c-2a63-5d83-8370-7eac7a5516f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_61.Thm_GlobalTheory_UU_BiLift_exists_lift
 -- name    : GlobalTheory.UU.BiLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T07:49:48.849751+00:00
 -- url     : https://prove2.me/theorems/7961c48c-94a5-4061-9cbb-d4d0e57c76b5

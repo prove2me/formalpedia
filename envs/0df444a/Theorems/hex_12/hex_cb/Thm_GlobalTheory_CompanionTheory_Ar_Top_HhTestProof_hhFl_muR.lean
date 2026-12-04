@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cb.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_hhFl_muR
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.hhFl_muR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:41.929326+00:00
 -- url     : https://prove2.me/theorems/12cb1992-b4f7-5c31-bc87-1a0c74c4c730

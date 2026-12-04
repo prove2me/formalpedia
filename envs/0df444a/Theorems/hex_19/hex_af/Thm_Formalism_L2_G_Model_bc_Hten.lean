@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_af.Thm_Formalism_L2_G_Model_bc_Hten
 -- name    : Formalism.L2.G.Model.bc_Hten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:35:56.998308+00:00
 -- url     : https://prove2.me/theorems/19af73ff-2fa0-5150-9b0c-7f193e3e1f07

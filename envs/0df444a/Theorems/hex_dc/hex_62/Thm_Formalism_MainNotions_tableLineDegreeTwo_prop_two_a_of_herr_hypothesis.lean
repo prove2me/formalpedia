@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_62.Thm_Formalism_MainNotions_tableLineDegreeTwo_prop_two_a_of_herr_hypothesis
 -- name    : Formalism.MainNotions.tableLineDegreeTwo.prop_two_a_of_herr_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:37:20.539899+00:00
 -- url     : https://prove2.me/theorems/dc620317-3814-4b21-a661-52f49f504010

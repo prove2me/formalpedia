@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_06.Thm_P2M_GroundTheory_Heights__Heights_Inter_arInt_snoc_tensor_66e94ac2868a
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_arInt_snoc_tensor_66e94ac2868a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:26:05.609196+00:00
 -- url     : https://prove2.me/theorems/30067bf4-97bd-487c-aed5-8721d6deaf10

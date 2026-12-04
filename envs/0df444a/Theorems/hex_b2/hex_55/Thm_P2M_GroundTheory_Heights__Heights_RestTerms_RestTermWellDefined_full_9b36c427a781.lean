@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_55.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_RestTermWellDefined_full_9b36c427a781
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_RestTermWellDefined_full_9b36c427a781
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:01:26.498936+00:00
 -- url     : https://prove2.me/theorems/b255bf3d-854a-5bd4-b2c5-ede8d4a60a76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_36.Thm_GlobalTheory_Ker_LevCong_mem_of_hat
 -- name    : GlobalTheory.Ker.LevCong.mem_of_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:16:14.983376+00:00
 -- url     : https://prove2.me/theorems/db36582e-9c79-5358-a497-0126a6cf59ff

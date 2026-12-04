@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ae.Thm_PositivityTheory_KReal_Delta_dl_omR
 -- name    : PositivityTheory.KReal.Delta.dl_omR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:25:50.20023+00:00
 -- url     : https://prove2.me/theorems/5faedda6-6c57-415a-8c4b-dce9c7fdb8c0

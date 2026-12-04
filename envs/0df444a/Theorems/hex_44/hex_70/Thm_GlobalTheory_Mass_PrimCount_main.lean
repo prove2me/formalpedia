@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_70.Thm_GlobalTheory_Mass_PrimCount_main
 -- name    : GlobalTheory.Mass.PrimCount.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:32:04.724967+00:00
 -- url     : https://prove2.me/theorems/4470e504-cda4-5fea-ba72-001e89bb0aca

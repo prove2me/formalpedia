@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ea.Thm_GlobalTheory_TorsionCover_card_torsion
 -- name    : GlobalTheory.TorsionCover.card_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:14:00.459346+00:00
 -- url     : https://prove2.me/theorems/efeafbee-5b3a-5cf0-bcf1-81dfd1f97306

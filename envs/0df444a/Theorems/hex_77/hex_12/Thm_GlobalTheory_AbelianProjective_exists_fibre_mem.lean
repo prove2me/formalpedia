@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_12.Thm_GlobalTheory_AbelianProjective_exists_fibre_mem
 -- name    : GlobalTheory.AbelianProjective.exists_fibre_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:04.685365+00:00
 -- url     : https://prove2.me/theorems/77126f4d-21d6-5404-bc20-a624d2941258

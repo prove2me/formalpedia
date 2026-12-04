@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d0.Thm_Formalism_ExponentWindows_E_one_add_unit_pow_formula
 -- name    : Formalism.ExponentWindows.E.one_add_unit_pow_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T05:40:16.47745+00:00
 -- url     : https://prove2.me/theorems/38d08eee-2302-5e1a-bd26-47750f0fb7d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_4b.Thm_Formalism_L2_Pj_etProd_bound
 -- name    : Formalism.L2.Pj.etProd_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:08:46.201283+00:00
 -- url     : https://prove2.me/theorems/b14bc9a2-5a8e-559c-8def-c6508abc3f62

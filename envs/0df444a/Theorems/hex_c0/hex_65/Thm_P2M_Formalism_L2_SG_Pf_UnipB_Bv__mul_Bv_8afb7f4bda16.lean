@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_65.Thm_P2M_Formalism_L2_SG_Pf_UnipB_Bv__mul_Bv_8afb7f4bda16
 -- name    : P2M_Formalism_L2_SG_Pf_UnipB_Bv__mul_Bv_8afb7f4bda16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:19.8488+00:00
 -- url     : https://prove2.me/theorems/c065955a-90ca-5774-bf31-13ffe3101352

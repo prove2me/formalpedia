@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1a.Thm_GlobalTheory_MemLoc_one_sub_phi_onto
 -- name    : GlobalTheory.MemLoc.one_sub_phi_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:07.321135+00:00
 -- url     : https://prove2.me/theorems/051ab079-9855-5c33-b5de-0c87990a2c4d

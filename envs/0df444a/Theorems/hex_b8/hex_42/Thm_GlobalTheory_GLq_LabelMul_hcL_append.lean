@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_42.Thm_GlobalTheory_GLq_LabelMul_hcL_append
 -- name    : GlobalTheory.GLq.LabelMul.hcL_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T13:38:45.646219+00:00
 -- url     : https://prove2.me/theorems/b8426a20-f8ec-50d3-8d17-7334dfaa336e

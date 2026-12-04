@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d8.Thm_GlobalTheory_T_flag_adjacent_twisted_resolution_sixth
 -- name    : GlobalTheory.T.flag_adjacent_twisted_resolution_sixth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:05.94268+00:00
 -- url     : https://prove2.me/theorems/ecd8b7a2-506b-5a75-962a-26d9d5e46666

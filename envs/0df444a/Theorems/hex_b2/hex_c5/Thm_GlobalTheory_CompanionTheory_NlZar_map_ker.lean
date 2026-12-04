@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c5.Thm_GlobalTheory_CompanionTheory_NlZar_map_ker
 -- name    : GlobalTheory.CompanionTheory.NlZar.map_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:27.360212+00:00
 -- url     : https://prove2.me/theorems/b2c54eef-6757-5bd3-b1db-c490de24d578

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f3.Thm_Formalism_L2_SG_Pf_IdBlocks2_Geo_uS_ne
 -- name    : Formalism.L2.SG.Pf.IdBlocks2.Geo.uS_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:15.704343+00:00
 -- url     : https://prove2.me/theorems/c4f37de8-4349-5dd2-bf61-496f2f7b0e33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7c.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_rightDeriv_integral_mul
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.rightDeriv_integral_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:37.667154+00:00
 -- url     : https://prove2.me/theorems/597cfa2d-65ed-51b0-9087-ee126e8b68f6

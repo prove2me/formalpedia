@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_81.Thm_GlobalTheory_HostSplit_absNorm_eq_of_ncard_placesOver
 -- name    : GlobalTheory.HostSplit.absNorm_eq_of_ncard_placesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:29.053755+00:00
 -- url     : https://prove2.me/theorems/fc81d205-fc9b-5c54-b843-206a85be14eb

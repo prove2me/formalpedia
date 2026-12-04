@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_6e.Thm_GlobalTheory_CapelliOfHC_exists_isType
 -- name    : GlobalTheory.CapelliOfHC.exists_isType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:27:34.833147+00:00
 -- url     : https://prove2.me/theorems/546e2b68-d3d9-5139-8d15-5aa3a0921c1c

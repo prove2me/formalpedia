@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d6.Thm_GlobalTheory_T_H0_weight_part_no_invariants
 -- name    : GlobalTheory.T.H0_weight_part_no_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:50:49.365698+00:00
 -- url     : https://prove2.me/theorems/e4d68369-49d7-475c-98a9-98c0dec2463b

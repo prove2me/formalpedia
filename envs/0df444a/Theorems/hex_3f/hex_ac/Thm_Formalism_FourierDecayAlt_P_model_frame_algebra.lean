@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ac.Thm_Formalism_FourierDecayAlt_P_model_frame_algebra
 -- name    : Formalism.FourierDecayAlt.P.model_frame_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:53:46.450248+00:00
 -- url     : https://prove2.me/theorems/3facbbcf-3e02-5607-9717-1af6f8b68adb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a2.Thm_Formalism_L2_Col_rll_dualV_eq
 -- name    : Formalism.L2.Col.rll_dualV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:26:37.250167+00:00
 -- url     : https://prove2.me/theorems/6ea2c3ed-9a73-5402-a50e-af9d54ecf67b

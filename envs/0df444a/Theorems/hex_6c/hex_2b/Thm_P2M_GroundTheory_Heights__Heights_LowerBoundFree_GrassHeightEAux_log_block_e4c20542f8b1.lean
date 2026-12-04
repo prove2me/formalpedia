@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2b.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_GrassHeightEAux_log_block_e4c20542f8b1
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_GrassHeightEAux_log_block_e4c20542f8b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:00:54.557678+00:00
 -- url     : https://prove2.me/theorems/6c2b5342-49aa-5a2c-b1cc-c6f7efa35899

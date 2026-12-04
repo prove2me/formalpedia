@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_06.Thm_SplitPMSGame_observation_2
 -- name    : SplitPMSGame.observation_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T03:14:05.212406+00:00
 -- url     : https://prove2.me/theorems/cd06440d-cfd2-4c5f-961c-f7dbac508a05

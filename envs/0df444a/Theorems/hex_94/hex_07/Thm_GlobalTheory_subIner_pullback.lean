@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_07.Thm_GlobalTheory_subIner_pullback
 -- name    : GlobalTheory.subIner_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:29:38.225788+00:00
 -- url     : https://prove2.me/theorems/94078024-2237-4f80-8f26-281282dd07a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d2.Thm_GlobalTheory_T_uniformised_degree_polynomial_antisymmetric
 -- name    : GlobalTheory.T.uniformised_degree_polynomial_antisymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:28:32.240783+00:00
 -- url     : https://prove2.me/theorems/32d2bffd-fe93-5713-9c7a-a1b5b9bbd989

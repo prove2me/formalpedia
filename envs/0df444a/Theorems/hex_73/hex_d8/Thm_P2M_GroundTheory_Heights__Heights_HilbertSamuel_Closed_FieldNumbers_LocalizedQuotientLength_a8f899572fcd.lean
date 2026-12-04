@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_FieldNumbers_LocalizedQuotientLength_a8f899572fcd
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_FieldNumbers_LocalizedQuotientLength_a8f899572fcd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:22.833001+00:00
 -- url     : https://prove2.me/theorems/73d841d2-65bf-51d9-a99f-e02f8822202d

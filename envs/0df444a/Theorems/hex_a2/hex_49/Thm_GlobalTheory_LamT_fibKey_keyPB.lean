@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_49.Thm_GlobalTheory_LamT_fibKey_keyPB
 -- name    : GlobalTheory.LamT.fibKey_keyPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:14:15.772903+00:00
 -- url     : https://prove2.me/theorems/a249dca7-cd51-58c7-8479-d3a762f89b0b

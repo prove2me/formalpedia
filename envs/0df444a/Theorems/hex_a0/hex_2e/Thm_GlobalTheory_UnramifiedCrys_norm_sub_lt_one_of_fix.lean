@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2e.Thm_GlobalTheory_UnramifiedCrys_norm_sub_lt_one_of_fix
 -- name    : GlobalTheory.UnramifiedCrys.norm_sub_lt_one_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:12.889691+00:00
 -- url     : https://prove2.me/theorems/a02ee842-ea3a-5f73-9eae-e36ebd91490a

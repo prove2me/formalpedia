@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_01.Thm_GlobalTheory_BranchBound_finrank_delSq_le
 -- name    : GlobalTheory.BranchBound.finrank_delSq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:33:45.256286+00:00
 -- url     : https://prove2.me/theorems/46011019-cd36-55ce-abc9-98b09d0d3418

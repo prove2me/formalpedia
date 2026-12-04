@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_51.Thm_Formalism_FourierDecayAlt_P_x_fibre_of_parts
 -- name    : Formalism.FourierDecayAlt.P.x_fibre_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:39:43.118807+00:00
 -- url     : https://prove2.me/theorems/6551e156-3a3c-5859-99be-418a60220612

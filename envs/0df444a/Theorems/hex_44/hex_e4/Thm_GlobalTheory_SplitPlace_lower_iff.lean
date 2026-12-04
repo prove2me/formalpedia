@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e4.Thm_GlobalTheory_SplitPlace_lower_iff
 -- name    : GlobalTheory.SplitPlace.lower_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:05.151667+00:00
 -- url     : https://prove2.me/theorems/44e453af-a3e1-5a42-bf6f-9f56323a18bc

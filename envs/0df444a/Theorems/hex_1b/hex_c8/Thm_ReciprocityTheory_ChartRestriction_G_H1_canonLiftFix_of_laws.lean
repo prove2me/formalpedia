@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c8.Thm_ReciprocityTheory_ChartRestriction_G_H1_canonLiftFix_of_laws
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.canonLiftFix_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:59:35.719463+00:00
 -- url     : https://prove2.me/theorems/1bc8e671-6346-5021-9b80-8ced25e4419b

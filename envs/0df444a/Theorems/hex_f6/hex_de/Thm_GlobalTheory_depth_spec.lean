@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_de.Thm_GlobalTheory_depth_spec
 -- name    : GlobalTheory.depth_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:13:40.923452+00:00
 -- url     : https://prove2.me/theorems/f6de5c3d-fd8e-59ae-995d-9e9c84e61baf

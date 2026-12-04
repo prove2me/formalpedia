@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f3.Thm_Formalism_L2_Th1_Top_good_model_uniform_homothety
 -- name    : Formalism.L2.Th1.Top.good_model_uniform_homothety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:52:01.247166+00:00
 -- url     : https://prove2.me/theorems/0df31328-c6a8-58a7-b7b0-de35f006e271

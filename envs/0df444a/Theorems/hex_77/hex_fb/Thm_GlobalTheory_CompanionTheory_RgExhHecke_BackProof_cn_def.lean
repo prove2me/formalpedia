@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fb.Thm_GlobalTheory_CompanionTheory_RgExhHecke_BackProof_cn_def
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.BackProof.cn_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:34.351444+00:00
 -- url     : https://prove2.me/theorems/77fbd9a7-b18a-578b-b1ae-1f186995ea6a

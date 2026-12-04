@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_76.Thm_P2M_GlobalTheory_FamFieldPull_fam__pr_1c2fe15d99d2
 -- name    : P2M_GlobalTheory_FamFieldPull_fam__pr_1c2fe15d99d2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:54:57.635148+00:00
 -- url     : https://prove2.me/theorems/e3764821-5eae-55f5-9aeb-6ba315d157cb

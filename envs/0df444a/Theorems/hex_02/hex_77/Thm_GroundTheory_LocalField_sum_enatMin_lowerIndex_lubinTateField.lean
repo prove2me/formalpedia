@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_77.Thm_GroundTheory_LocalField_sum_enatMin_lowerIndex_lubinTateField
 -- name    : GroundTheory.LocalField.sum_enatMin_lowerIndex_lubinTateField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:20:05.956635+00:00
 -- url     : https://prove2.me/theorems/027737c8-051b-57bc-8a2e-77b7fd11620b

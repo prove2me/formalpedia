@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6d.Thm_GlobalTheory_exists_cut_structureModule_iso
 -- name    : GlobalTheory.exists_cut_structureModule_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:25.630382+00:00
 -- url     : https://prove2.me/theorems/536d046d-8bde-5e34-a434-c897b85f1539

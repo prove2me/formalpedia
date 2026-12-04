@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e8.Thm_GroundTheory_Automorphic_RestrictedTensor_isSimpleUnder_heckeOps_box
 -- name    : GroundTheory.Automorphic.RestrictedTensor.isSimpleUnder_heckeOps_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T00:56:00.447426+00:00
 -- url     : https://prove2.me/theorems/74e84467-572b-4fbf-acb7-af77bd2b02ff

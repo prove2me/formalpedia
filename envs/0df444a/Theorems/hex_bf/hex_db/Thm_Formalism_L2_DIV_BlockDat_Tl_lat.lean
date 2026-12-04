@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_db.Thm_Formalism_L2_DIV_BlockDat_Tl_lat
 -- name    : Formalism.L2.DIV.BlockDat.Tl_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:57.944804+00:00
 -- url     : https://prove2.me/theorems/bfdb0a1d-3bf6-5639-8293-73cf91f15b02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_25.Thm_GroundTheory_Automorphic_HarishChandra_rename_swap_harishChandraHom
 -- name    : GroundTheory.Automorphic.HarishChandra.rename_swap_harishChandraHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:05:21.48814+00:00
 -- url     : https://prove2.me/theorems/1e255c0c-01b5-4bcc-8ebf-4bc94c6e8bf0

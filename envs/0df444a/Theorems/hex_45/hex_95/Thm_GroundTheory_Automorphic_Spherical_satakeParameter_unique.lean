@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_95.Thm_GroundTheory_Automorphic_Spherical_satakeParameter_unique
 -- name    : GroundTheory.Automorphic.Spherical.satakeParameter_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:24.49469+00:00
 -- url     : https://prove2.me/theorems/4595122e-39af-597d-b8a0-ffefe48df310

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f7.Thm_Formalism_L2_SG_Pf_crd_zero
 -- name    : Formalism.L2.SG.Pf.crd_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:19.656308+00:00
 -- url     : https://prove2.me/theorems/acf79170-c07f-5d2f-9275-0522e9786b24

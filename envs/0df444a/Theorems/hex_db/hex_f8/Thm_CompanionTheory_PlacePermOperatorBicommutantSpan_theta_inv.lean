@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f8.Thm_CompanionTheory_PlacePermOperatorBicommutantSpan_theta_inv
 -- name    : CompanionTheory.PlacePermOperatorBicommutantSpan.theta_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:48:39.309182+00:00
 -- url     : https://prove2.me/theorems/dbf8051c-e880-59d7-8b42-f5c8db69c1d7

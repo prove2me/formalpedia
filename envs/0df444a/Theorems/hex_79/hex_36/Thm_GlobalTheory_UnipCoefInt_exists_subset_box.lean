@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_36.Thm_GlobalTheory_UnipCoefInt_exists_subset_box
 -- name    : GlobalTheory.UnipCoefInt.exists_subset_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:16:45.39622+00:00
 -- url     : https://prove2.me/theorems/793696f6-603f-5ec8-90d2-9f03e6ee6c04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_51.Thm_GlobalTheory_ZV_HilbFn_hilbertFunction_idealOf
 -- name    : GlobalTheory.ZV.HilbFn.hilbertFunction_idealOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T11:17:27.222873+00:00
 -- url     : https://prove2.me/theorems/c6512996-239b-4fed-bb15-36d35eb5514e

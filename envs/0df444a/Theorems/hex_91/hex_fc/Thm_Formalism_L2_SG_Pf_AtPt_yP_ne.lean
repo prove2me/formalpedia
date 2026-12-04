@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fc.Thm_Formalism_L2_SG_Pf_AtPt_yP_ne
 -- name    : Formalism.L2.SG.Pf.AtPt.yP_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:49:53.906067+00:00
 -- url     : https://prove2.me/theorems/91fc9a5e-4b72-577a-b736-64751998899f

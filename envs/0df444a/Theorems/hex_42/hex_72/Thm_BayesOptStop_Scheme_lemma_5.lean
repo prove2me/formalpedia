@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_72.Thm_BayesOptStop_Scheme_lemma_5
 -- name    : BayesOptStop.Scheme.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:20:39.98503+00:00
 -- url     : https://prove2.me/theorems/42724d1d-7351-440a-ac39-54aa4ec756e8

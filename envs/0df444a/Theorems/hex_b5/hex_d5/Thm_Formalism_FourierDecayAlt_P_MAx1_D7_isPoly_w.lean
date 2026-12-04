@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d5.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_w
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:35.566087+00:00
 -- url     : https://prove2.me/theorems/b5d548f6-f1f4-5ec9-91f0-4cce3ee4b540

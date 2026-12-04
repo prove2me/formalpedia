@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_dc.Thm_GlobalTheory_T_completedTensorLattice_strongApprox_open_compact
 -- name    : GlobalTheory.T.completedTensorLattice_strongApprox_open_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:54:06.607927+00:00
 -- url     : https://prove2.me/theorems/90dcc4da-b001-504a-a1b1-e8e156ea821f

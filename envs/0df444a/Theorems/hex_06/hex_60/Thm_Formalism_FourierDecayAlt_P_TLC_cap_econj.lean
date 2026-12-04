@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_60.Thm_Formalism_FourierDecayAlt_P_TLC_cap_econj
 -- name    : Formalism.FourierDecayAlt.P.TLC.cap_econj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:04:06.169719+00:00
 -- url     : https://prove2.me/theorems/06608f7b-3baa-5a61-838d-d13f5e96a692

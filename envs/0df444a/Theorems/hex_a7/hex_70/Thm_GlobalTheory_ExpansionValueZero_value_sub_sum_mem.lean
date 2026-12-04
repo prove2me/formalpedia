@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_70.Thm_GlobalTheory_ExpansionValueZero_value_sub_sum_mem
 -- name    : GlobalTheory.ExpansionValueZero.value_sub_sum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:01.982714+00:00
 -- url     : https://prove2.me/theorems/a770b68c-2a18-55c6-8608-e0d9ca754798

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_44.Thm_Formalism_L2_Col_isInertNbr_par
 -- name    : Formalism.L2.Col.isInertNbr_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:57:09.151153+00:00
 -- url     : https://prove2.me/theorems/3844d1b1-4fdf-5b88-a7d7-63624e407fa1

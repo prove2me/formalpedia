@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6a.Thm_GlobalTheory_UnitValue_unit_value
 -- name    : GlobalTheory.UnitValue.unit_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:51:00.147936+00:00
 -- url     : https://prove2.me/theorems/fd6a518f-7aa8-5079-bce4-562ffb937060

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_04.Thm_GlobalTheory_FormalGeneric_fn_ext_levels
 -- name    : GlobalTheory.FormalGeneric.fn_ext_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:02.156507+00:00
 -- url     : https://prove2.me/theorems/4804c0e9-17d5-5350-b7ee-6a3a73f78ae2

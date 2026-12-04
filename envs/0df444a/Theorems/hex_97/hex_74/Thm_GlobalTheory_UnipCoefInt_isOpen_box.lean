@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_74.Thm_GlobalTheory_UnipCoefInt_isOpen_box
 -- name    : GlobalTheory.UnipCoefInt.isOpen_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:37:25.313415+00:00
 -- url     : https://prove2.me/theorems/9774dc49-db83-56d6-8e65-cf2cdff1b38c

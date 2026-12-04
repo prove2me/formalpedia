@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b8.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OntoH_vanish
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OntoH.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:02:22.584131+00:00
 -- url     : https://prove2.me/theorems/f7b839dd-4f4e-5627-8dc0-4d31ee5df2c2

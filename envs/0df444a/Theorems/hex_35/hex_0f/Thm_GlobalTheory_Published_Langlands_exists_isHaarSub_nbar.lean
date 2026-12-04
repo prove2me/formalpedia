@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_0f.Thm_GlobalTheory_Published_Langlands_exists_isHaarSub_nbar
 -- name    : GlobalTheory.Published.Langlands.exists_isHaarSub_nbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:15:16.132757+00:00
 -- url     : https://prove2.me/theorems/350ff5ed-939e-55a5-aaa7-b4d9b140c11d

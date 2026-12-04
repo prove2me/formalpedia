@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2d.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_lowering_constant
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_lowering_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:54:26.209451+00:00
 -- url     : https://prove2.me/theorems/d52d5049-2a60-593e-b18a-dd8fa718b9f5

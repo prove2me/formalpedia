@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1c.Thm_GlobalTheory_T_heisenbergDerivative_thetaFunction_laws
 -- name    : GlobalTheory.T.heisenbergDerivative_thetaFunction_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:39:48.640725+00:00
 -- url     : https://prove2.me/theorems/1c1c359f-50aa-56a6-b267-2c1d11c2f009

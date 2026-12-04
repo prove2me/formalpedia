@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c0.Thm_almost_nav_theorem4_sampling_step
 -- name    : almost_nav_theorem4_sampling_step
--- status  : Open
+-- status  : Proved
 -- author  : @avi
 -- created : 2026-12-02T19:30:33.205327+00:00
 -- url     : https://prove2.me/theorems/2cc0fed4-c030-545b-970a-72cfc72c0d85

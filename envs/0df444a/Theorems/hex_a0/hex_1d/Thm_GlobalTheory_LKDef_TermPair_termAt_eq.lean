@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1d.Thm_GlobalTheory_LKDef_TermPair_termAt_eq
 -- name    : GlobalTheory.LKDef.TermPair.termAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T19:36:05.009846+00:00
 -- url     : https://prove2.me/theorems/a01d48a3-2239-5611-b8e7-ed3e49325041

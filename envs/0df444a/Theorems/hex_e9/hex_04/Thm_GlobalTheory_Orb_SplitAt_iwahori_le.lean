@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_04.Thm_GlobalTheory_Orb_SplitAt_iwahori_le
 -- name    : GlobalTheory.Orb.SplitAt.iwahori_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:37.5089+00:00
 -- url     : https://prove2.me/theorems/e904ac25-1f60-5a17-bace-870845a780e5

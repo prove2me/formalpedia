@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_de.Thm_P2M_GroundTheory_Heights__Heights_FourB_IntegralOnModel_of_open_38f29c14240a
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_IntegralOnModel_of_open_38f29c14240a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:17:04.687401+00:00
 -- url     : https://prove2.me/theorems/41def045-a557-5e09-913c-eb2d79ac37a2

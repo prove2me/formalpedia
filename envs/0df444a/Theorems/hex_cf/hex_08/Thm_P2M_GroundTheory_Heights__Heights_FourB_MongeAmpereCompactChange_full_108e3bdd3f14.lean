@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_08.Thm_P2M_GroundTheory_Heights__Heights_FourB_MongeAmpereCompactChange_full_108e3bdd3f14
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_MongeAmpereCompactChange_full_108e3bdd3f14
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:41:26.636777+00:00
 -- url     : https://prove2.me/theorems/cf084f94-6145-439b-bb14-861eaf117a97

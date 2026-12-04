@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cc.Thm_BondVoting_Sybil_sybil_step
 -- name    : BondVoting.Sybil.sybil_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:52:48.189908+00:00
 -- url     : https://prove2.me/theorems/fbcc7c5e-4668-4385-97f1-2e145886947b

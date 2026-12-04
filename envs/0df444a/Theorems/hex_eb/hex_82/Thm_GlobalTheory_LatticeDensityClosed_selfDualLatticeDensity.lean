@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_82.Thm_GlobalTheory_LatticeDensityClosed_selfDualLatticeDensity
 -- name    : GlobalTheory.LatticeDensityClosed.selfDualLatticeDensity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:32:16.915397+00:00
 -- url     : https://prove2.me/theorems/eb82bf17-7649-5de9-a11e-fb74894ea875

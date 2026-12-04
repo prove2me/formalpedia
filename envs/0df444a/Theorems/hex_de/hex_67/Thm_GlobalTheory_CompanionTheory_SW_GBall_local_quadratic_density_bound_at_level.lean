@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_67.Thm_GlobalTheory_CompanionTheory_SW_GBall_local_quadratic_density_bound_at_level
 -- name    : GlobalTheory.CompanionTheory.SW.GBall.local_quadratic_density_bound_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:12:27.103781+00:00
 -- url     : https://prove2.me/theorems/de67fd8b-1f94-5ec5-9f95-826fcfca3d08

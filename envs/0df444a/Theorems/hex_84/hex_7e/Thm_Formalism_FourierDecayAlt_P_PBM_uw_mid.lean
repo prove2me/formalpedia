@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7e.Thm_Formalism_FourierDecayAlt_P_PBM_uw_mid
 -- name    : Formalism.FourierDecayAlt.P.PBM.uw_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T09:08:40.404606+00:00
 -- url     : https://prove2.me/theorems/847e2d8d-5063-5f9e-a1a5-219aa6ec7398

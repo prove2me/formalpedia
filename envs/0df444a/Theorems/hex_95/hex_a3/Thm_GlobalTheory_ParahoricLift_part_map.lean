@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a3.Thm_GlobalTheory_ParahoricLift_part_map
 -- name    : GlobalTheory.ParahoricLift.part_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:14:02.631379+00:00
 -- url     : https://prove2.me/theorems/95a3372d-181c-51cd-9ddc-e14a2ab266bf

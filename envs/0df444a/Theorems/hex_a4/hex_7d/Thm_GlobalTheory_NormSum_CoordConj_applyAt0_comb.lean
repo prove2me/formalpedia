@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7d.Thm_GlobalTheory_NormSum_CoordConj_applyAt0_comb
 -- name    : GlobalTheory.NormSum.CoordConj.applyAt0_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:43:09.790369+00:00
 -- url     : https://prove2.me/theorems/a47db0a4-88ee-4205-8d38-877b8267919c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_17.Thm_GlobalTheory_AmpleDescent_relAmple_of_faithfullyFlat
 -- name    : GlobalTheory.AmpleDescent.relAmple_of_faithfullyFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:52.2203+00:00
 -- url     : https://prove2.me/theorems/9817f29f-ca55-57af-88fa-ed7f5c020447

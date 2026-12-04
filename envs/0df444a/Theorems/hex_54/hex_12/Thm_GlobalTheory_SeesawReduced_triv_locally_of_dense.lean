@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_12.Thm_GlobalTheory_SeesawReduced_triv_locally_of_dense
 -- name    : GlobalTheory.SeesawReduced.triv_locally_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:06.287037+00:00
 -- url     : https://prove2.me/theorems/5412355b-8e07-59a1-b6f9-914f020b468a

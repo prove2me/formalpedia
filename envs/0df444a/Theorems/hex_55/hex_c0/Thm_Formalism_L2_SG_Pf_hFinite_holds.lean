@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c0.Thm_Formalism_L2_SG_Pf_hFinite_holds
 -- name    : Formalism.L2.SG.Pf.hFinite_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:38.319684+00:00
 -- url     : https://prove2.me/theorems/55c0de66-2aa9-5524-9d1a-c187a94bd295

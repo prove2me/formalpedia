@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_24.Thm_GlobalTheory_SecLimit_existsUnique_sec_of_isBas
 -- name    : GlobalTheory.SecLimit.existsUnique_sec_of_isBas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T06:25:15.654144+00:00
 -- url     : https://prove2.me/theorems/5f2493af-301b-4d08-ae41-c4bfcaccf065

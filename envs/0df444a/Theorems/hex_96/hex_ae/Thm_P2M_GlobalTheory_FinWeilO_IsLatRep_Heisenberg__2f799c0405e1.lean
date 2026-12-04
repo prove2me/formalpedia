@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ae.Thm_P2M_GlobalTheory_FinWeilO_IsLatRep_Heisenberg__2f799c0405e1
 -- name    : P2M_GlobalTheory_FinWeilO_IsLatRep_Heisenberg__2f799c0405e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:35:58.140821+00:00
 -- url     : https://prove2.me/theorems/96ae72bd-a59c-50af-ad61-6dc9e5f662fb

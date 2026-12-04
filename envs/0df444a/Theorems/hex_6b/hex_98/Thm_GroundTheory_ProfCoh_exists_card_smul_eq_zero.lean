@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_98.Thm_GroundTheory_ProfCoh_exists_card_smul_eq_zero
 -- name    : GroundTheory.ProfCoh.exists_card_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:34:10.882124+00:00
 -- url     : https://prove2.me/theorems/6b981d1a-604f-508d-bfd4-f75aac6c695b

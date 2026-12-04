@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_84.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_four_denominator
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_four_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:41:21.120092+00:00
 -- url     : https://prove2.me/theorems/f384cf69-10dd-51d9-86f0-36d295ebaca8

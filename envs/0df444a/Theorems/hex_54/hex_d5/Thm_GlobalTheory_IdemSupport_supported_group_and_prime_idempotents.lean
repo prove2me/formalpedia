@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d5.Thm_GlobalTheory_IdemSupport_supported_group_and_prime_idempotents
 -- name    : GlobalTheory.IdemSupport.supported_group_and_prime_idempotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:45:25.25266+00:00
 -- url     : https://prove2.me/theorems/54d5a77f-067e-5920-a085-ca12b6b182ed

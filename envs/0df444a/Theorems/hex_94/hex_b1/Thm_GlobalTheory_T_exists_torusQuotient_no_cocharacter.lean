@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b1.Thm_GlobalTheory_T_exists_torusQuotient_no_cocharacter
 -- name    : GlobalTheory.T.exists_torusQuotient_no_cocharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T11:38:12.749791+00:00
 -- url     : https://prove2.me/theorems/94b1392a-3a02-57da-85ac-c2cc0a544c56

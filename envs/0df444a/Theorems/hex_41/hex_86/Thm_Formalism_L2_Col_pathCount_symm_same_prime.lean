@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_86.Thm_Formalism_L2_Col_pathCount_symm_same_prime
 -- name    : Formalism.L2.Col.pathCount_symm_same_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:31:49.629174+00:00
 -- url     : https://prove2.me/theorems/4186a840-5e24-5cd6-8d02-9e9d2fff336b

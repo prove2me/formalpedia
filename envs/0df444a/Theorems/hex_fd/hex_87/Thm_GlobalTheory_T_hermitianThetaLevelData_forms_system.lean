@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_87.Thm_GlobalTheory_T_hermitianThetaLevelData_forms_system
 -- name    : GlobalTheory.T.hermitianThetaLevelData_forms_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:33:16.096502+00:00
 -- url     : https://prove2.me/theorems/fd875512-9028-5f10-943b-1008b1f055b0

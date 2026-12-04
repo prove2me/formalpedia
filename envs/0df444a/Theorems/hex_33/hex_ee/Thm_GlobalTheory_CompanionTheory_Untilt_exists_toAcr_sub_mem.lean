@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ee.Thm_GlobalTheory_CompanionTheory_Untilt_exists_toAcr_sub_mem
 -- name    : GlobalTheory.CompanionTheory.Untilt.exists_toAcr_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T21:32:55.785405+00:00
 -- url     : https://prove2.me/theorems/33ee3a2b-dc33-5201-b858-89361f9cd5b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5b.Thm_GlobalTheory_GenericTriv_exists_gen_of_fibre
 -- name    : GlobalTheory.GenericTriv.exists_gen_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:59:25.243608+00:00
 -- url     : https://prove2.me/theorems/475bd83a-73fe-5da0-90f4-6d60f204aa9d

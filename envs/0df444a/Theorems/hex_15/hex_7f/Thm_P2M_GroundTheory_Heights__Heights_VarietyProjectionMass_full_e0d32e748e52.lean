@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7f.Thm_P2M_GroundTheory_Heights__Heights_VarietyProjectionMass_full_e0d32e748e52
 -- name    : P2M_GroundTheory_Heights__Heights_VarietyProjectionMass_full_e0d32e748e52
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:59.136673+00:00
 -- url     : https://prove2.me/theorems/157f2469-6247-50cc-be01-a6b6b4e99526

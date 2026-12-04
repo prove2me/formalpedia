@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f4.Thm_GlobalTheory_Biadditive_triv_of_faces
 -- name    : GlobalTheory.Biadditive.triv_of_faces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:11:29.121565+00:00
 -- url     : https://prove2.me/theorems/85f40cb7-bd3a-5ea8-be71-f0c3d105e09b

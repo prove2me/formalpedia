@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5e.Thm_Formalism_MainNotions_DIV_degree_weight_family_of_constant_D
 -- name    : Formalism.MainNotions.DIV.degree_weight_family_of_constant_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:24:45.149776+00:00
 -- url     : https://prove2.me/theorems/a55e8b29-5e20-55e4-b25d-adbfb9417d93

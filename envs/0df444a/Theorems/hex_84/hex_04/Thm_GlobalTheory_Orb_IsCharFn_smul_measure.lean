@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_04.Thm_GlobalTheory_Orb_IsCharFn_smul_measure
 -- name    : GlobalTheory.Orb.IsCharFn.smul_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:10:24.658507+00:00
 -- url     : https://prove2.me/theorems/8404eb38-e88a-5a82-9448-eba1c47acf2d

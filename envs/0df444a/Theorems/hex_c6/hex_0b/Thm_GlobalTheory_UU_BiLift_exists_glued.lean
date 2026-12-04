@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0b.Thm_GlobalTheory_UU_BiLift_exists_glued
 -- name    : GlobalTheory.UU.BiLift.exists_glued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:12:46.80912+00:00
 -- url     : https://prove2.me/theorems/c60b0248-16f5-5392-9937-f7921a4fd79f

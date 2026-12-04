@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bc.Thm_Formalism_L2_SG_TermOp_Vanish_psiInfU_cont
 -- name    : Formalism.L2.SG.TermOp.Vanish.psiInfU_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:40.756616+00:00
 -- url     : https://prove2.me/theorems/cebc06af-d730-5f96-bdc0-b285e07d604b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_76.Thm_Formalism_L2_SG_TermOp_IdBlocks_piU_aesm
 -- name    : Formalism.L2.SG.TermOp.IdBlocks.piU_aesm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:20.18344+00:00
 -- url     : https://prove2.me/theorems/b4760dda-ed43-5cb3-8654-311a3ef63f07

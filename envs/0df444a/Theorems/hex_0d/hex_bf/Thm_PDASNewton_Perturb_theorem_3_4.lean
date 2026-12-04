@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bf.Thm_PDASNewton_Perturb_theorem_3_4
 -- name    : PDASNewton.Perturb.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T03:11:42.684317+00:00
 -- url     : https://prove2.me/theorems/0dbfc1a1-bad5-4310-970b-076a0d407b04

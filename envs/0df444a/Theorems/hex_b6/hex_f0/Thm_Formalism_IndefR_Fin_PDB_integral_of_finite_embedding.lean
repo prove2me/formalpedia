@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f0.Thm_Formalism_IndefR_Fin_PDB_integral_of_finite_embedding
 -- name    : Formalism.IndefR.Fin.PDB.integral_of_finite_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:08:38.843657+00:00
 -- url     : https://prove2.me/theorems/b6f01554-a96d-57b0-b55c-74697b972778

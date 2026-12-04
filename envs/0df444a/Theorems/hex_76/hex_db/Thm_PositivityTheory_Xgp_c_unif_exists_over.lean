@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_db.Thm_PositivityTheory_Xgp_c_unif_exists_over
 -- name    : PositivityTheory.Xgp.c_unif.exists_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:05:16.905443+00:00
 -- url     : https://prove2.me/theorems/76dba150-fcab-58f5-bf0a-ab6867e27c18

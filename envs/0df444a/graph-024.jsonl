@@ -70831,8 +70831,8 @@
 {"parent": "MulmuleyVV.Matching.mvv_algorithm_correct", "child": "MulmuleyVV_Matching_Algorithm", "via": ["solution", "statement"]}
 {"parent": "MulmuleyVV.Matching.mvv_algorithm_correct", "child": "MulmuleyVV_Matching_SetSystem", "via": ["solution", "statement"]}
 {"parent": "MulmuleyVV_Matching_Algorithm", "child": "MulmuleyVV_Matching_SetSystem", "via": ["statement"]}
-{"parent": "MultAddExt.Multiplicative.lemma_4_37", "child": "MultAddExt_Multiplicative_FieldCircuits", "via": ["statement"]}
-{"parent": "MultAddExt.Multiplicative.lemma_4_37", "child": "MultAddExt_Multiplicative_FinDist", "via": ["statement"]}
+{"parent": "MultAddExt.Multiplicative.lemma_4_37", "child": "MultAddExt_Multiplicative_FieldCircuits", "via": ["solution", "statement"]}
+{"parent": "MultAddExt.Multiplicative.lemma_4_37", "child": "MultAddExt_Multiplicative_FinDist", "via": ["solution", "statement"]}
 {"parent": "MultAddExt.Multiplicative.lemma_4_4", "child": "MultAddExt_Multiplicative_FinDist", "via": ["solution", "statement"]}
 {"parent": "MultAddExt.Multiplicative.lemma_4_5", "child": "MultAddExt_Multiplicative_FinDist", "via": ["solution", "statement"]}
 {"parent": "MultAddExt.Multiplicative.lemma_6_1", "child": "MultAddExt_Multiplicative_FinDist", "via": ["statement"]}
@@ -71442,7 +71442,7 @@
 {"parent": "MultiNashRepair_Regret", "child": "NashAmplification_Filtering_Model", "via": ["statement"]}
 {"parent": "MultiNashRepair_Regret", "child": "agt_games", "via": ["statement"]}
 {"parent": "MultiNashRepair_Sweeps", "child": "MultiNashRepair_Regret", "via": ["statement"]}
-{"parent": "MultiOmniRate.Lipschitz.lemma_2_6", "child": "MultiOmniRate_Lipschitz_Setting", "via": ["statement"]}
+{"parent": "MultiOmniRate.Lipschitz.lemma_2_6", "child": "MultiOmniRate_Lipschitz_Setting", "via": ["solution", "statement"]}
 {"parent": "MultiOmniRate.Lipschitz.lemma_3_10", "child": "MultiOmniRate_Lipschitz_Setting", "via": ["statement"]}
 {"parent": "MultiOmniRate.Lipschitz.lemma_3_10", "child": "MultiOmniRate_Lipschitz_Smoothing", "via": ["statement"]}
 {"parent": "MultiOmniRate.Lipschitz.lemma_3_11", "child": "MultiOmniRate_Lipschitz_Setting", "via": ["statement"]}
@@ -72702,7 +72702,7 @@
 {"parent": "MultiUnitProphet.balancing_price_exists", "child": "MultiUnitProphet_Model", "via": ["statement"]}
 {"parent": "MultiUnitProphet.claim_1", "child": "MultiUnitProphet_MinRevenue", "via": ["statement"]}
 {"parent": "MultiUnitProphet.claim_1", "child": "MultiUnitProphet_PoissonBinomial", "via": ["statement"]}
-{"parent": "MultiUnitProphet.claim_2", "child": "MultiUnitProphet_MinRevenue", "via": ["statement"]}
+{"parent": "MultiUnitProphet.claim_2", "child": "MultiUnitProphet_MinRevenue", "via": ["solution", "statement"]}
 {"parent": "MultiUnitProphet.eq_1_1_rate_well_defined", "child": "MultiUnitProphet_Poisson", "via": ["statement"]}
 {"parent": "MultiUnitProphet.eq_4_1", "child": "MultiUnitProphet_Model", "via": ["solution", "statement"]}
 {"parent": "MultiUnitProphet.eq_4_3", "child": "MultiUnitProphet_Model", "via": ["statement"]}
@@ -73161,7 +73161,7 @@
 {"parent": "MultiphaseDisj.Supplement.theorem_A_6", "child": "MultiphaseDisj_Supplement_StreamAlg", "via": ["statement"]}
 {"parent": "MultiphaseDisj.claim_3_2", "child": "MultiphaseDisj_HardDist", "via": ["statement"]}
 {"parent": "MultiphaseDisj.claim_3_6", "child": "MultiphaseDisj_HardDist", "via": ["statement"]}
-{"parent": "MultiphaseDisj.claim_4_3", "child": "MultiphaseDisj_Rectangle", "via": ["statement"]}
+{"parent": "MultiphaseDisj.claim_4_3", "child": "MultiphaseDisj_Rectangle", "via": ["solution", "statement"]}
 {"parent": "MultiphaseDisj.claim_4_4", "child": "MultiphaseDisj_Rectangle", "via": ["statement"]}
 {"parent": "MultiphaseDisj.corollary_2_14", "child": "MultiphaseDisj_Rectangle", "via": ["statement"]}
 {"parent": "MultiphaseDisj.corollary_3_11", "child": "MultiphaseDisj_Protocol", "via": ["statement"]}
@@ -73367,31 +73367,31 @@
 {"parent": "MultitaskContracts.Supplement.theorem_8", "child": "MultitaskContracts_Supplement_optMaxUtil", "via": ["statement"]}
 {"parent": "MultitaskContracts.Supplement.theorem_8", "child": "MultitaskContracts_bundle", "via": ["statement"]}
 {"parent": "MultitaskContracts.Supplement.theorem_8", "child": "MultitaskContracts_separable", "via": ["statement"]}
-{"parent": "MultitaskContracts.corollary_10", "child": "MultitaskContracts_Instance", "via": ["statement"]}
-{"parent": "MultitaskContracts.corollary_10", "child": "MultitaskContracts_bundle", "via": ["statement"]}
-{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_Instance", "via": ["statement"]}
-{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["statement"]}
-{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_Instance_incentivePrice", "via": ["statement"]}
-{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_Instance_tStar", "via": ["statement"]}
-{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_IsAoN", "via": ["statement"]}
-{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_bundle", "via": ["statement"]}
-{"parent": "MultitaskContracts.incentivePrice_well_defined", "child": "MultitaskContracts_Instance", "via": ["statement"]}
-{"parent": "MultitaskContracts.incentivePrice_well_defined", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["statement"]}
-{"parent": "MultitaskContracts.lemma_1", "child": "MultitaskContracts_Instance", "via": ["statement"]}
-{"parent": "MultitaskContracts.lemma_1", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["statement"]}
-{"parent": "MultitaskContracts.lemma_1", "child": "MultitaskContracts_IsAoN", "via": ["statement"]}
-{"parent": "MultitaskContracts.lemma_1", "child": "MultitaskContracts_bundle", "via": ["statement"]}
-{"parent": "MultitaskContracts.lemma_14", "child": "MultitaskContracts_Instance", "via": ["statement"]}
-{"parent": "MultitaskContracts.lemma_15", "child": "MultitaskContracts_Instance", "via": ["statement"]}
-{"parent": "MultitaskContracts.lemma_15", "child": "MultitaskContracts_Instance_tSep", "via": ["statement"]}
-{"parent": "MultitaskContracts.lemma_15", "child": "MultitaskContracts_separable", "via": ["statement"]}
-{"parent": "MultitaskContracts.observation_2", "child": "MultitaskContracts_Instance", "via": ["statement"]}
-{"parent": "MultitaskContracts.observation_2", "child": "MultitaskContracts_Instance_MMLRP", "via": ["statement"]}
-{"parent": "MultitaskContracts.observation_2", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["statement"]}
-{"parent": "MultitaskContracts.observation_3", "child": "MultitaskContracts_Instance", "via": ["statement"]}
-{"parent": "MultitaskContracts.observation_3", "child": "MultitaskContracts_Instance_IsIndependent", "via": ["statement"]}
-{"parent": "MultitaskContracts.observation_3", "child": "MultitaskContracts_Instance_MMLRP", "via": ["statement"]}
-{"parent": "MultitaskContracts.observation_3", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["statement"]}
+{"parent": "MultitaskContracts.corollary_10", "child": "MultitaskContracts_Instance", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.corollary_10", "child": "MultitaskContracts_bundle", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_Instance", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_Instance_incentivePrice", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_Instance_tStar", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_IsAoN", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.eq_10", "child": "MultitaskContracts_bundle", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.incentivePrice_well_defined", "child": "MultitaskContracts_Instance", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.incentivePrice_well_defined", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.lemma_1", "child": "MultitaskContracts_Instance", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.lemma_1", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.lemma_1", "child": "MultitaskContracts_IsAoN", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.lemma_1", "child": "MultitaskContracts_bundle", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.lemma_14", "child": "MultitaskContracts_Instance", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.lemma_15", "child": "MultitaskContracts_Instance", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.lemma_15", "child": "MultitaskContracts_Instance_tSep", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.lemma_15", "child": "MultitaskContracts_separable", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.observation_2", "child": "MultitaskContracts_Instance", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.observation_2", "child": "MultitaskContracts_Instance_MMLRP", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.observation_2", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.observation_3", "child": "MultitaskContracts_Instance", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.observation_3", "child": "MultitaskContracts_Instance_IsIndependent", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.observation_3", "child": "MultitaskContracts_Instance_MMLRP", "via": ["solution", "statement"]}
+{"parent": "MultitaskContracts.observation_3", "child": "MultitaskContracts_Instance_StrongestIndicator", "via": ["solution", "statement"]}
 {"parent": "MultitaskContracts.proposition_1", "child": "MultitaskContracts_Instance", "via": ["statement"]}
 {"parent": "MultitaskContracts.proposition_1", "child": "MultitaskContracts_Instance_IsIdentical", "via": ["statement"]}
 {"parent": "MultitaskContracts.proposition_1", "child": "MultitaskContracts_Instance_IsIndependent", "via": ["statement"]}
@@ -97838,8 +97838,8 @@
 {"parent": "NashStackelberg.eq_4b", "child": "NashStackelberg_NASP_F", "via": ["statement"]}
 {"parent": "NashStackelberg.eq_4b", "child": "NashStackelberg_NASP_cost", "via": ["statement"]}
 {"parent": "NashStackelberg.facile_pne_iff_kkt", "child": "NashStackelberg_IsPNE", "via": ["statement"]}
-{"parent": "NashStackelberg.feasible_region_union_polyhedra", "child": "NashStackelberg_NASP_F", "via": ["statement"]}
-{"parent": "NashStackelberg.feasible_region_union_polyhedra", "child": "NashStackelberg_NASP_rows", "via": ["statement"]}
+{"parent": "NashStackelberg.feasible_region_union_polyhedra", "child": "NashStackelberg_NASP_F", "via": ["solution", "statement"]}
+{"parent": "NashStackelberg.feasible_region_union_polyhedra", "child": "NashStackelberg_NASP_rows", "via": ["solution", "statement"]}
 {"parent": "NashStackelberg.statement_i", "child": "NashStackelberg_IsMNE", "via": ["statement"]}
 {"parent": "NashStackelberg.statement_i", "child": "NashStackelberg_IsPNE", "via": ["statement"]}
 {"parent": "NashStackelberg.statement_i", "child": "NashStackelberg_Lottery_measure", "via": ["statement"]}
@@ -98742,76 +98742,76 @@
 {"parent": "NearLogSetCover966.Main.separator_composition_correct", "child": "NearLogSetCover966_SeparatorComposition", "via": ["solution", "statement"]}
 {"parent": "NearLogSetCover966_Main_Core", "child": "SetCoverThreshold_SetCover_Instance", "via": ["statement"]}
 {"parent": "NearLogSetCover966_SeparatorComposition", "child": "NearLogSetCover966_Main_Core", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_FunFamily_IsEfficient", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_Inverter_IsPPT", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_NPNotSubsetIoCoAM", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_SubexpIOExists", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_Supplement_IsTrapdoorPerm", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_invProb", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "LaconicBarrier_InCoAMPoly", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "LaconicBarrier_PolyTimeOn", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_AgreeIO", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_InNP", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_Inverter_IsPPT", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_Supplement_IsPerfectPreimageSampler", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_Supplement_deg", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_Supplement_preimSuccProb", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_FunFamily_IsEfficient", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_Inverter_IsPPT", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_IsPolyLen", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_SubexpIOExists", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_Supplement_NPrNotSubsetIoCoAM", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_Supplement_oiProb", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_Supplement_relDensity", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "LaconicBarrier_InCoAMPoly", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "LaconicBarrier_PolyTimeOn", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_AgreeIO", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_InNP", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_Inverter_IsPPT", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_Supplement_IsPerfectCollisionSampler", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_Supplement_collSuccProb", "via": ["statement"]}
-{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_Supplement_deg", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_6", "child": "NearOptOWF_MIOScheme_IsSubexpIO", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_6", "child": "NearOptOWF_PPRF_IsSubexpPPRF", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_6", "child": "NearOptOWF_famH", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_6", "child": "NearOptOWF_famHprime", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "HybridXorLift_tvDist", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_FunEquiv", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_Inverter_IsPPT", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_IsPolyLen", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_MIOScheme_IsSubexpIO", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_PPRF_IsSubexpPPRF", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_famHprime", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_idealDist", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_invProb", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_sampA", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_8", "child": "HybridXorLift_tvDist", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_8", "child": "KarpLiptonOM_Circuit_eval", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_8", "child": "LaconicBarrier_MCircuit", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_8", "child": "LaconicBarrier_coinAvg", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_9", "child": "HybridXorLift_tvDist", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_9", "child": "KarpLiptonOM_Circuit_eval", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_9", "child": "LaconicBarrier_MCircuit", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_9", "child": "LaconicBarrier_coinAvg", "via": ["statement"]}
-{"parent": "NearOptOWF.claim_4_9", "child": "NearOptOWF_idealDist", "via": ["statement"]}
-{"parent": "NearOptOWF.lemma_3_5", "child": "NearOptOWF_MIOScheme_IsSubexpIO", "via": ["statement"]}
-{"parent": "NearOptOWF.lemma_3_5", "child": "NearOptOWF_PPRF_IsSubexpPPRF", "via": ["statement"]}
-{"parent": "NearOptOWF.lemma_3_5", "child": "NearOptOWF_obfPad", "via": ["statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_FunFamily_IsEfficient", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_Inverter_IsPPT", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_NPNotSubsetIoCoAM", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_SubexpIOExists", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_Supplement_IsTrapdoorPerm", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_11", "child": "NearOptOWF_invProb", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "LaconicBarrier_InCoAMPoly", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "LaconicBarrier_PolyTimeOn", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_AgreeIO", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_InNP", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_Inverter_IsPPT", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_Supplement_IsPerfectPreimageSampler", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_Supplement_deg", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_4_3", "child": "NearOptOWF_Supplement_preimSuccProb", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_FunFamily_IsEfficient", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_Inverter_IsPPT", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_IsPolyLen", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_SubexpIOExists", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_Supplement_NPrNotSubsetIoCoAM", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_Supplement_oiProb", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_2", "child": "NearOptOWF_Supplement_relDensity", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "LaconicBarrier_InCoAMPoly", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "LaconicBarrier_PolyTimeOn", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_AgreeIO", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_InNP", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_Inverter_IsPPT", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_Supplement_IsPerfectCollisionSampler", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_Supplement_collSuccProb", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.Supplement.theorem_5_3", "child": "NearOptOWF_Supplement_deg", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_6", "child": "NearOptOWF_MIOScheme_IsSubexpIO", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_6", "child": "NearOptOWF_PPRF_IsSubexpPPRF", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_6", "child": "NearOptOWF_famH", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_6", "child": "NearOptOWF_famHprime", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "HybridXorLift_tvDist", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_FunEquiv", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_Inverter_IsPPT", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_IsPolyLen", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_MIOScheme_IsSubexpIO", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_PPRF_IsSubexpPPRF", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_famHprime", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_idealDist", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_invProb", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_7", "child": "NearOptOWF_sampA", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_8", "child": "HybridXorLift_tvDist", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_8", "child": "KarpLiptonOM_Circuit_eval", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_8", "child": "LaconicBarrier_MCircuit", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_8", "child": "LaconicBarrier_coinAvg", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_9", "child": "HybridXorLift_tvDist", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_9", "child": "KarpLiptonOM_Circuit_eval", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_9", "child": "LaconicBarrier_MCircuit", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_9", "child": "LaconicBarrier_coinAvg", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.claim_4_9", "child": "NearOptOWF_idealDist", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.lemma_3_5", "child": "NearOptOWF_MIOScheme_IsSubexpIO", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.lemma_3_5", "child": "NearOptOWF_PPRF_IsSubexpPPRF", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.lemma_3_5", "child": "NearOptOWF_obfPad", "via": ["solution", "statement"]}
 {"parent": "NearOptOWF.lemma_3_6", "child": "NearOptOWF_CoNPNotSubsetIoNP", "via": ["statement"]}
 {"parent": "NearOptOWF.lemma_3_6", "child": "NearOptOWF_PPRF_IsSubexpPPRF", "via": ["statement"]}
 {"parent": "NearOptOWF.lemma_3_6", "child": "NearOptOWF_SubexpIOExists", "via": ["statement"]}
-{"parent": "NearOptOWF.lemma_4_10", "child": "LaconicBarrier_RunsWithin", "via": ["statement"]}
-{"parent": "NearOptOWF.lemma_4_10", "child": "NearOptOWF_KeyedFam_IsSubexpPRF", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_3_2", "child": "LaconicBarrier_InIP", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_3_2", "child": "NearOptOWF_NmCAPPInst_enc", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_3_2", "child": "NearOptOWF_nmCAPPNo", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_3_2", "child": "NearOptOWF_nmCAPPYes", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_FunFamily_IsEfficient", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_Inverter_IsPPT", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_IsPolyLen", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_NPNotSubsetIoCoAM", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_SubexpIOExists", "via": ["statement"]}
-{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_invProb", "via": ["statement"]}
+{"parent": "NearOptOWF.lemma_4_10", "child": "LaconicBarrier_RunsWithin", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.lemma_4_10", "child": "NearOptOWF_KeyedFam_IsSubexpPRF", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_3_2", "child": "LaconicBarrier_InIP", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_3_2", "child": "NearOptOWF_NmCAPPInst_enc", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_3_2", "child": "NearOptOWF_nmCAPPNo", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_3_2", "child": "NearOptOWF_nmCAPPYes", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_FunFamily_IsEfficient", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_Inverter_IsPPT", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_IsPolyLen", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_NPNotSubsetIoCoAM", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_SubexpIOExists", "via": ["solution", "statement"]}
+{"parent": "NearOptOWF.theorem_4_1", "child": "NearOptOWF_invProb", "via": ["solution", "statement"]}
 {"parent": "NearOptOWF_CoNPNotSubsetIoNP", "child": "NearOptOWF_AgreeIO", "via": ["statement"]}
 {"parent": "NearOptOWF_CoNPNotSubsetIoNP", "child": "NearOptOWF_InNP", "via": ["statement"]}
 {"parent": "NearOptOWF_FunEquiv", "child": "LaconicBarrier_MCircuit", "via": ["statement"]}

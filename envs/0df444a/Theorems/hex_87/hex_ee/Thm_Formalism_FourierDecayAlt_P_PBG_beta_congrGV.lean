@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ee.Thm_Formalism_FourierDecayAlt_P_PBG_beta_congrGV
 -- name    : Formalism.FourierDecayAlt.P.PBG.beta_congrGV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:01:30.699809+00:00
 -- url     : https://prove2.me/theorems/87ee8fa7-bd48-591f-9035-9c2461a469f0

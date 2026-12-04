@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c2.Thm_Formalism_L2_SG_Pf_colLatK
 -- name    : Formalism.L2.SG.Pf.colLatK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:57:16.133627+00:00
 -- url     : https://prove2.me/theorems/4dc24f40-8b42-57a5-b5a2-aa9f9ec87922

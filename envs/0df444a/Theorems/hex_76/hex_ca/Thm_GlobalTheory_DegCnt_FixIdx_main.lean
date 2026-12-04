@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ca.Thm_GlobalTheory_DegCnt_FixIdx_main
 -- name    : GlobalTheory.DegCnt.FixIdx.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:19:45.27976+00:00
 -- url     : https://prove2.me/theorems/76cafb40-a6ab-454e-a306-8abbbb2ea6db

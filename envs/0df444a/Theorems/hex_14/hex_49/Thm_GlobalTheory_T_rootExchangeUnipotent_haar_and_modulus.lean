@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_49.Thm_GlobalTheory_T_rootExchangeUnipotent_haar_and_modulus
 -- name    : GlobalTheory.T.rootExchangeUnipotent_haar_and_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T20:56:25.579519+00:00
 -- url     : https://prove2.me/theorems/14491a88-3c72-4d6e-92f0-fd28776e7781

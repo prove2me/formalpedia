@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_97.Thm_GlobalTheory_FrobInj_dvd_of_frob
 -- name    : GlobalTheory.FrobInj.dvd_of_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:29:53.503969+00:00
 -- url     : https://prove2.me/theorems/ba975f58-4e83-5aeb-9d7f-93ea41fb9579

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b8.Thm_Formalism_FourierDecayAlt_P_MAx1_startOK
 -- name    : Formalism.FourierDecayAlt.P.MAx1.startOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:53:55.052529+00:00
 -- url     : https://prove2.me/theorems/fcb8acdf-5d46-5d89-bd54-e9bd5539c2ef

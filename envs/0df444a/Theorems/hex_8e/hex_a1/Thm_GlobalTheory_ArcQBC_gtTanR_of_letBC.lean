@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a1.Thm_GlobalTheory_ArcQBC_gtTanR_of_letBC
 -- name    : GlobalTheory.ArcQBC.gtTanR_of_letBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:14:13.795151+00:00
 -- url     : https://prove2.me/theorems/8ea1b96e-088e-5c60-85ac-79481f742a31

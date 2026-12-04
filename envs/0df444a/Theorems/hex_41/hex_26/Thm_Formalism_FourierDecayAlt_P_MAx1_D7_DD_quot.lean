@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_DD_quot
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.DD_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:55:05.940396+00:00
 -- url     : https://prove2.me/theorems/41261f00-2a23-513e-badf-81a672b4faf4

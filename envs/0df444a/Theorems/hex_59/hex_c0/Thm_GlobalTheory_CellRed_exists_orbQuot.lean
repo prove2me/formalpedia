@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c0.Thm_GlobalTheory_CellRed_exists_orbQuot
 -- name    : GlobalTheory.CellRed.exists_orbQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:13:16.167776+00:00
 -- url     : https://prove2.me/theorems/59c0d805-e820-52be-8ff7-5972ef8c3dcb

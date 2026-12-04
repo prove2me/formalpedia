@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_72.Thm_GlobalTheory_T_exists_expansion_section_lineBundle_power
 -- name    : GlobalTheory.T.exists_expansion_section_lineBundle_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T08:44:17.318091+00:00
 -- url     : https://prove2.me/theorems/e57252e7-7aac-4f46-975c-1c086acd5bd9

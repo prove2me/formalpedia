@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_53.Thm_GlobalTheory_T_kAveragedMinorOperator_exp_pos_bound_analytic
 -- name    : GlobalTheory.T.kAveragedMinorOperator_exp_pos_bound_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:36:38.160201+00:00
 -- url     : https://prove2.me/theorems/7653e197-4db5-54db-9f44-b324ca9691bf

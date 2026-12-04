@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_69.Thm_ConfoundPromo_LongRun_theorem_1_upper
 -- name    : ConfoundPromo.LongRun.theorem_1_upper
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-10-30T08:34:35.778046+00:00
 -- url     : https://prove2.me/theorems/d56963f3-79d2-4ad3-ba93-e45c0f707f50

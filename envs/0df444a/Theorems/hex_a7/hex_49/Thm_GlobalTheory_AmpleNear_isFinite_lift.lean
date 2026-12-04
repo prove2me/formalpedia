@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_49.Thm_GlobalTheory_AmpleNear_isFinite_lift
 -- name    : GlobalTheory.AmpleNear.isFinite_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:58:59.207061+00:00
 -- url     : https://prove2.me/theorems/a749e05a-dde7-53e6-8c34-5b372b000422

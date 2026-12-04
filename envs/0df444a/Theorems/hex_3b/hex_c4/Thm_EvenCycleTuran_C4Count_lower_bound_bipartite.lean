@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c4.Thm_EvenCycleTuran_C4Count_lower_bound_bipartite
 -- name    : EvenCycleTuran.C4Count.lower_bound_bipartite
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:23:09.571123+00:00
 -- url     : https://prove2.me/theorems/3bc450d6-f6c9-4533-9881-6a49d99b516a

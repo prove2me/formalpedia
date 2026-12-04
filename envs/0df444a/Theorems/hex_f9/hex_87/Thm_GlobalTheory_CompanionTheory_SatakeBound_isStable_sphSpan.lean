@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_87.Thm_GlobalTheory_CompanionTheory_SatakeBound_isStable_sphSpan
 -- name    : GlobalTheory.CompanionTheory.SatakeBound.isStable_sphSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T15:53:12.157728+00:00
 -- url     : https://prove2.me/theorems/f98791bf-893f-5874-b504-4307ebc7fade

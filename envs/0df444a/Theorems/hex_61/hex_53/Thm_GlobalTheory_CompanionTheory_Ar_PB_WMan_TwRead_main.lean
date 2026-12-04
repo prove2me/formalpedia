@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_TwRead_main
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.TwRead.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:13.921283+00:00
 -- url     : https://prove2.me/theorems/61536509-1e09-5b5d-b64a-160b97a37c09

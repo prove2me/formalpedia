@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e1.Thm_NisetNoGo_GECC_lemma2_normal_form
 -- name    : NisetNoGo.GECC.lemma2_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:32:19.581982+00:00
 -- url     : https://prove2.me/theorems/f0e191d0-7c05-4493-8165-84142e86bd62

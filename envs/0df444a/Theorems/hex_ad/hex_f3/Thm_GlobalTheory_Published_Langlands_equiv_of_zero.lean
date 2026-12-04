@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f3.Thm_GlobalTheory_Published_Langlands_equiv_of_zero
 -- name    : GlobalTheory.Published.Langlands.equiv_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:15:17.402806+00:00
 -- url     : https://prove2.me/theorems/adf362e1-7437-583b-8715-2775f176ebba

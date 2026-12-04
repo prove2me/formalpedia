@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_55.Thm_P2M_GroundTheory_Heights__Heights_LocalGraphMass_full_9a569f28d573
 -- name    : P2M_GroundTheory_Heights__Heights_LocalGraphMass_full_9a569f28d573
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:33:01.667089+00:00
 -- url     : https://prove2.me/theorems/6955f9ef-26c3-56cd-9351-c44106cc9448

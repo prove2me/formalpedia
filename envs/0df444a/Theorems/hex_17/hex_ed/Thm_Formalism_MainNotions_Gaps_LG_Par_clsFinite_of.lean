@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ed.Thm_Formalism_MainNotions_Gaps_LG_Par_clsFinite_of
 -- name    : Formalism.MainNotions.Gaps.LG.Par.clsFinite_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:41:06.130389+00:00
 -- url     : https://prove2.me/theorems/17ed9263-a927-5ed7-bb24-46941545d8b4

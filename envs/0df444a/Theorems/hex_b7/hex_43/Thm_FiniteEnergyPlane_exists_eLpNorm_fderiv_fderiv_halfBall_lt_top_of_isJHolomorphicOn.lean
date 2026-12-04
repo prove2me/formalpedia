@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_43.Thm_FiniteEnergyPlane_exists_eLpNorm_fderiv_fderiv_halfBall_lt_top_of_isJHolomorphicOn
 -- name    : FiniteEnergyPlane.exists_eLpNorm_fderiv_fderiv_halfBall_lt_top_of_isJHolomorphicOn
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-30T15:25:36.967188+00:00
 -- url     : https://prove2.me/theorems/b743f9a6-e316-5d89-9149-74d942015370

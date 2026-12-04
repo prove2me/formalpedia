@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_6b.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_LinkThIndep_of_IopIso
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.LinkThIndep_of_IopIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:51:26.155492+00:00
 -- url     : https://prove2.me/theorems/c36bd045-d1b7-5d6c-9e36-56bd604bd54f

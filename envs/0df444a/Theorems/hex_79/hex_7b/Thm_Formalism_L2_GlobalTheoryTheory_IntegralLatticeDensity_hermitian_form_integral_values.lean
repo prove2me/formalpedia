@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7b.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_hermitian_form_integral_values
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.hermitian_form_integral_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:35:31.836141+00:00
 -- url     : https://prove2.me/theorems/797b742b-57ae-5cde-a110-76765548452a

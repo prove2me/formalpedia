@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9a.Thm_Formalism_FourierDecayAlt_P_vector_valued_types
 -- name    : Formalism.FourierDecayAlt.P.vector_valued_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T09:39:16.075297+00:00
 -- url     : https://prove2.me/theorems/529a3882-8ef2-4cf6-8687-a872e043b841

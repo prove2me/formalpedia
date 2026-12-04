@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_testDeg_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.testDeg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:05:13.349803+00:00
 -- url     : https://prove2.me/theorems/7df39bd9-a4a5-5d8e-b8f8-ca0033e53564

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4c.Thm_PositivityTheory_PlacePermOperatorBicommutantSpan_theta_inv
 -- name    : PositivityTheory.PlacePermOperatorBicommutantSpan.theta_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:09:13.906608+00:00
 -- url     : https://prove2.me/theorems/ff4c2d95-aaa8-5dcb-be1e-79502981aec7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_00.Thm_GlobalTheory_SW_InvKill_exists_invariant
 -- name    : GlobalTheory.SW.InvKill.exists_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:46:55.37425+00:00
 -- url     : https://prove2.me/theorems/6e00e67f-e42a-5a88-891a-d243e54f03da

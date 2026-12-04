@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3a.Thm_Formalism_IndefR_Conj_labOf_conj
 -- name    : Formalism.IndefR.Conj.labOf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:32:31.140625+00:00
 -- url     : https://prove2.me/theorems/9e3a5505-cab3-5bbb-ad45-739146ba33db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6c.Thm_GlobalTheory_PowGerm_FrameN_corr_genCast
 -- name    : GlobalTheory.PowGerm.FrameN.corr_genCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:26:08.78016+00:00
 -- url     : https://prove2.me/theorems/d36ce80d-889e-5cbf-9ae7-421d9c48a9e6

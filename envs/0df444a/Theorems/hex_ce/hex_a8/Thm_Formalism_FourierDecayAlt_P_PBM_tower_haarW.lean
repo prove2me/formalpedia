@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a8.Thm_Formalism_FourierDecayAlt_P_PBM_tower_haarW
 -- name    : Formalism.FourierDecayAlt.P.PBM.tower_haarW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:45:52.086942+00:00
 -- url     : https://prove2.me/theorems/cea8c023-dce1-4467-8849-26722bbc93c7

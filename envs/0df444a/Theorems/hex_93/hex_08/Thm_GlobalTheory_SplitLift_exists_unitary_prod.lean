@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_08.Thm_GlobalTheory_SplitLift_exists_unitary_prod
 -- name    : GlobalTheory.SplitLift.exists_unitary_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:21.174871+00:00
 -- url     : https://prove2.me/theorems/93080769-e745-56db-a12b-9a729c522df8

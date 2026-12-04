@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_10.Thm_SubexpPrimes_lemma_4_1
 -- name    : SubexpPrimes.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T20:56:32.862502+00:00
 -- url     : https://prove2.me/theorems/1210a842-f81f-4730-bde5-736168957361

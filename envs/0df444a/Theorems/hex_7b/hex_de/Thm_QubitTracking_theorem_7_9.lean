@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_de.Thm_QubitTracking_theorem_7_9
 -- name    : QubitTracking.theorem_7_9
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-11T08:34:13.437625+00:00
 -- url     : https://prove2.me/theorems/7bdef4df-87b9-4181-b462-37a8ed9eb6a1

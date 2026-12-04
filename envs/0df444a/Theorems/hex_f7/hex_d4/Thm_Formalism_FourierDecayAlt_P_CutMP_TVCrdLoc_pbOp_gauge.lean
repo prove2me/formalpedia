@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_f7.hex_d4.Thm_Formalism_FourierDecayAlt_P_CutMP_TVCrdLoc_pbOp_gauge
+-- name    : Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc.pbOp_gauge
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-03T21:54:53.160163+00:00
+-- url     : https://prove2.me/theorems/f7d4132a-d514-5fd2-aeeb-c06f8e4be6a0
+-- title:
+--   TVCrd Loc: pb Op gauge
+-- statement:
+--   The TVCrd Loc construction uses the pb Op gauge property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutJDHatJDACapTodaVCrdLoc.lean#L82-L123
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutJDHatJDACapTodaVCrdLoc.lean#L82-L123
+
+import Definitions.hex_db.hex_4d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDACapTodaVCut
+import Definitions.hex_79.hex_cf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QxChain
+import Definitions.hex_07.hex_8d.Def_Formalism_FormalDegreeBessel_FormalDegreeRatio_WRWeyl
+import Definitions.hex_2e.hex_81.Def_Formalism_FormalDegreeBessel_FormalDegreeRatio_WRPres
+import Definitions.hex_6d.hex_ff.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_AlgebraSmulCommClassComplex
+import Definitions.hex_ca.hex_f9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDACapTodaVCrdLoc
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt
+open scoped ContDiff Topology
+open Filter
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc
+variable {X : Type} [NormedAddCommGroup X] [NormedSpace ℂ X] {k r : ℕ}
+
+theorem Formalism.FourierDecayAlt.P.CutMP.TVCrdLoc.pbOp_gauge (i : Fin r) (f : (Fin r → ℂ) → X) (hf : f ∈ WSm r X) :
+    pbOp i (fun x => gaugeF k r x • f x) =
+      fun x => gaugeF k r x • pbOp i f x + (((Mdim k r i - 1 : ℕ) : ℂ) / 2) • (gaugeF k r x • f x) := by sorry

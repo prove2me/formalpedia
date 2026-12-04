@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_07.Thm_GlobalTheory_Degen_FormalEmb_mem_vanIdeal_of_sat
 -- name    : GlobalTheory.Degen.FormalEmb.mem_vanIdeal_of_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:19.196161+00:00
 -- url     : https://prove2.me/theorems/9f07cf88-ea40-5a3e-aece-02b5d05ab906

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9b.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_k3Vd
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.k3Vd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T16:42:01.722156+00:00
 -- url     : https://prove2.me/theorems/949bf67a-a654-583f-bb31-9ee9daf37894

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_81.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_MassFinite_64c8a385706a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_MassFinite_64c8a385706a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:15:45.888733+00:00
 -- url     : https://prove2.me/theorems/c7812a75-dec1-559b-940c-a6b0acd25cbf

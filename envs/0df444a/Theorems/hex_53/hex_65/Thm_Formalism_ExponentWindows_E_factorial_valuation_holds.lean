@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_65.Thm_Formalism_ExponentWindows_E_factorial_valuation_holds
 -- name    : Formalism.ExponentWindows.E.factorial_valuation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:29:12.916147+00:00
 -- url     : https://prove2.me/theorems/5365a633-114c-59a7-bf37-452357c27656

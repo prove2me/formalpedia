@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_bb.Thm_GlobalTheory_GLp_OneLabel_exists_conj
 -- name    : GlobalTheory.GLp.OneLabel.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:16.101526+00:00
 -- url     : https://prove2.me/theorems/c6bb7f5e-ab62-5dbc-833e-9a2e5fb2e20d

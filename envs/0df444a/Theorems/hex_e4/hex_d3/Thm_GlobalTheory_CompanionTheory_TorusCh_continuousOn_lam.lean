@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d3.Thm_GlobalTheory_CompanionTheory_TorusCh_continuousOn_lam
 -- name    : GlobalTheory.CompanionTheory.TorusCh.continuousOn_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:26:38.434392+00:00
 -- url     : https://prove2.me/theorems/e4d347cf-af61-5d4f-b7f0-58c80ad244ac

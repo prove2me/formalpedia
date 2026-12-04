@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b0.Thm_P2M_GroundTheory_Heights__Heights_ChartKernel_full_30baf834fa56
 -- name    : P2M_GroundTheory_Heights__Heights_ChartKernel_full_30baf834fa56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:33:01.999642+00:00
 -- url     : https://prove2.me/theorems/57b01b98-91bd-535b-b8e5-58b7ed888040

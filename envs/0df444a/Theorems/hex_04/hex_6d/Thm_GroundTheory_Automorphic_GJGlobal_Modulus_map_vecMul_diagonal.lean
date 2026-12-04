@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6d.Thm_GroundTheory_Automorphic_GJGlobal_Modulus_map_vecMul_diagonal
 -- name    : GroundTheory.Automorphic.GJGlobal.Modulus.map_vecMul_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:43:54.292856+00:00
 -- url     : https://prove2.me/theorems/046dbb6f-d4bf-5b41-8fc6-2a8b78bc384c

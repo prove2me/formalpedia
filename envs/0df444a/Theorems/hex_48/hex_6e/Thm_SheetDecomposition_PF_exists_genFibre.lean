@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6e.Thm_SheetDecomposition_PF_exists_genFibre
 -- name    : SheetDecomposition.PF.exists_genFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:02:39.097254+00:00
 -- url     : https://prove2.me/theorems/486ecf64-5a77-5e97-824b-a924a5a59288

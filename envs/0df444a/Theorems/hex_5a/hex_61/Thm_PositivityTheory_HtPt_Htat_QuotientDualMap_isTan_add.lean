@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_61.Thm_PositivityTheory_HtPt_Htat_QuotientDualMap_isTan_add
 -- name    : PositivityTheory.HtPt.Htat.QuotientDualMap.isTan_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:47:36.609136+00:00
 -- url     : https://prove2.me/theorems/5a61281d-85cb-591b-842f-fc7efe18c9fb

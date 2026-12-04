@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_5d.Thm_GlobalTheory_OneBasis_NormsPf_component_basis
 -- name    : GlobalTheory.OneBasis.NormsPf.component_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:14:06.551968+00:00
 -- url     : https://prove2.me/theorems/d75d097d-f1f3-5d65-8c08-15cdf9df4fdf

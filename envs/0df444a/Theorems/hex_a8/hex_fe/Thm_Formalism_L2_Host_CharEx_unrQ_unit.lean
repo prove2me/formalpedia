@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fe.Thm_Formalism_L2_Host_CharEx_unrQ_unit
 -- name    : Formalism.L2.Host.CharEx.unrQ_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:12:57.913486+00:00
 -- url     : https://prove2.me/theorems/a8fe2bf8-4a91-5332-a9b1-bbe52a82a85f

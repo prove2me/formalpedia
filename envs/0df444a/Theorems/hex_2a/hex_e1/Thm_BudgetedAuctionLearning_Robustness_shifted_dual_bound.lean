@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e1.Thm_BudgetedAuctionLearning_Robustness_shifted_dual_bound
 -- name    : BudgetedAuctionLearning.Robustness.shifted_dual_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:47.771087+00:00
 -- url     : https://prove2.me/theorems/2ae1e0db-f4f2-4b0b-90b0-fe9f37609c71

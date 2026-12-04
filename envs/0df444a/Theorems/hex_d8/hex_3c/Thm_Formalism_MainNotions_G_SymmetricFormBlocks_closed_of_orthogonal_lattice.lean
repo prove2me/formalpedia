@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3c.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_orthogonal_lattice
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_orthogonal_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:52:21.050302+00:00
 -- url     : https://prove2.me/theorems/d83ccd8c-89d2-5914-977d-75b25d05e296

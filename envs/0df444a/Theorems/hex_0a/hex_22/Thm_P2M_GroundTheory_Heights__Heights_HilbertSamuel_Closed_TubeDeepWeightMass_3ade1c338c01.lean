@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_22.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_TubeDeepWeightMass_3ade1c338c01
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_TubeDeepWeightMass_3ade1c338c01
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:30:11.444511+00:00
 -- url     : https://prove2.me/theorems/0a224530-d95f-54ab-9b7f-253ee5f3efb1

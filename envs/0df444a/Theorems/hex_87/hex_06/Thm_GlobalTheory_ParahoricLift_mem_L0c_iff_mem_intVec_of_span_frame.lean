@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_06.Thm_GlobalTheory_ParahoricLift_mem_L0c_iff_mem_intVec_of_span_frame
 -- name    : GlobalTheory.ParahoricLift.mem_L0c_iff_mem_intVec_of_span_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:56.190246+00:00
 -- url     : https://prove2.me/theorems/870650ac-1bfc-5045-a721-afd5815ff1bf

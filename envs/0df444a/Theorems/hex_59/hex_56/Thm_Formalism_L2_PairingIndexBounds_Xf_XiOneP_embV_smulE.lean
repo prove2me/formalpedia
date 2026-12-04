@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_59.hex_56.Thm_Formalism_L2_PairingIndexBounds_Xf_XiOneP_embV_smulE
+-- name    : Formalism.L2.PairingIndexBounds.Xf.XiOneP.embV_smulE
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-03T10:19:09.813152+00:00
+-- url     : https://prove2.me/theorems/59569483-6980-5e61-a630-3412c151d890
+-- title:
+--   Xi One P: emb V smul E
+-- statement:
+--   The Xi One P construction uses the emb V smul E property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/PairingIndexBounds/LatticeNormPowers/CloseUnitNorms/TestVectorMemSchwartzBruhat.lean#L400-L403
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/PairingIndexBounds/LatticeNormPowers/CloseUnitNorms/TestVectorMemSchwartzBruhat.lean#L400-L403
+
+import Definitions.hex_8a.hex_3c.Def_Formalism_LocalToGlobal_PairingIndexBounds_LatticeNormPowers_NegOneZpowEqOfParity
+import Definitions.hex_0a.hex_2f.Def_Formalism_SharpRestriction_GlobalSchurBounds_GL3Theta
+import Definitions.hex_08.hex_5b.Def_Formalism_LocalToGlobal_GlobalTheory_GL3_PIopNorm
+import Definitions.hex_4e.hex_b6.Def_Formalism_LocalRingCardinality_SpanPowerMembership_ExampleLayerExistsGenerators
+import Definitions.hex_02.hex_3f.Def_Formalism_LocalToGlobal_PairingIndexBounds_LatticeNormPowers_CloseUnitNorms_TestVectorMemSchwartzBruhat
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open Formalism Formalism.L2 Formalism.L2.PairingIndexBounds Formalism.L2.PairingIndexBounds.Xf Formalism.L2.PairingIndexBounds.Xf.XiOneP
+open NumberField Formalism.BasicNotions Formalism.MainNotions.TaylorLogMetric Formalism.MainNotions.GL3Theta
+variable {D : D7} {N N' : ℕ} {cc : Ideal (𝓞 D.host.K)} {δ : ℂ}
+
+theorem Formalism.L2.PairingIndexBounds.Xf.XiOneP.embV_smulE (x : D.host.E) (B : Matrix (Fin N') (Fin N) D.host.E) :
+    embV D (tor0 D cc δ) (x • B) = fun τ i j => embT D τ x * embV D (tor0 D cc δ) B τ i j := by sorry

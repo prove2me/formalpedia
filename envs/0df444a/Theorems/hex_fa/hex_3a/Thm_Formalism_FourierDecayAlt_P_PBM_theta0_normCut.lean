@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3a.Thm_Formalism_FourierDecayAlt_P_PBM_theta0_normCut
 -- name    : Formalism.FourierDecayAlt.P.PBM.theta0_normCut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:58:11.503594+00:00
 -- url     : https://prove2.me/theorems/fa3aacb7-74f7-59de-a31a-5731ab309b83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_1e.Thm_GlobalTheory_HatNF_WordL_word_l_shape
 -- name    : GlobalTheory.HatNF.WordL.word_l_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:05:10.206881+00:00
 -- url     : https://prove2.me/theorems/e11e67fd-5359-4051-904e-7b3edfc86548

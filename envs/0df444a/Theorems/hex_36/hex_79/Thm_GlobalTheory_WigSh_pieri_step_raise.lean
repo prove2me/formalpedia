@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_79.Thm_GlobalTheory_WigSh_pieri_step_raise
 -- name    : GlobalTheory.WigSh.pieri_step_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T08:29:03.449893+00:00
 -- url     : https://prove2.me/theorems/36797204-5efb-51ee-b1cf-0f4b0ed6c5df

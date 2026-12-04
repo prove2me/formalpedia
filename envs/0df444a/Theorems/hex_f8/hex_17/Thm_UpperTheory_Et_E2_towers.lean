@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_17.Thm_UpperTheory_Et_E2_towers
 -- name    : UpperTheory.Et.E2.towers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:06:13.37517+00:00
 -- url     : https://prove2.me/theorems/f8171b76-ad1e-5f0f-9d3f-8e52d05b3060

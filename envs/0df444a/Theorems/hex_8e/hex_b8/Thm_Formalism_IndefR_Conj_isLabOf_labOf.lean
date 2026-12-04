@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b8.Thm_Formalism_IndefR_Conj_isLabOf_labOf
 -- name    : Formalism.IndefR.Conj.isLabOf_labOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:09:07.84615+00:00
 -- url     : https://prove2.me/theorems/8eb824dc-e930-5a03-b82e-db803d5110e9

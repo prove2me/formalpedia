@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_17.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_msCount_of_isoCount
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msCount_of_isoCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T10:54:08.734295+00:00
 -- url     : https://prove2.me/theorems/ad170014-9b86-5330-9a95-9ef765ea93fe

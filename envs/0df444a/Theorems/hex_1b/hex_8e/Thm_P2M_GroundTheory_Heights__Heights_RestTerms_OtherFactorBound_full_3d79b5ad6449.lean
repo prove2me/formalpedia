@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8e.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_OtherFactorBound_full_3d79b5ad6449
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_OtherFactorBound_full_3d79b5ad6449
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:08:51.347794+00:00
 -- url     : https://prove2.me/theorems/1b8e610c-7111-4ce2-b672-c5ebdb5951b6

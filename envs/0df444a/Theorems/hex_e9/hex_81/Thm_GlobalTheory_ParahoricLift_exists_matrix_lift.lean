@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_81.Thm_GlobalTheory_ParahoricLift_exists_matrix_lift
 -- name    : GlobalTheory.ParahoricLift.exists_matrix_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:53.38435+00:00
 -- url     : https://prove2.me/theorems/e981f8fd-3c45-583d-aee0-326419608ea7

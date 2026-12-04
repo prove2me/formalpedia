@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1e.Thm_GlobalTheory_AmpleStabFinite_isFinite_of_relAmple
 -- name    : GlobalTheory.AmpleStabFinite.isFinite_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:49:49.364699+00:00
 -- url     : https://prove2.me/theorems/f01e1437-6bbc-5d4d-adfc-24708c20561d

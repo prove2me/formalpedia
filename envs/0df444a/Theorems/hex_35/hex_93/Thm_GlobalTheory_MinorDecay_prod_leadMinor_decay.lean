@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_93.Thm_GlobalTheory_MinorDecay_prod_leadMinor_decay
 -- name    : GlobalTheory.MinorDecay.prod_leadMinor_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:58:34.628795+00:00
 -- url     : https://prove2.me/theorems/35933e1d-b1b9-5df2-b08f-adf024fd495b

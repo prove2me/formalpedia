@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f1.Thm_P2M_GroundTheory_Heights__Heights_FourB_CoverMass2_of_open_f4e3fc3fe29f
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_CoverMass2_of_open_f4e3fc3fe29f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:17:01.354796+00:00
 -- url     : https://prove2.me/theorems/faf177e3-d25f-531b-ab27-17c920892239

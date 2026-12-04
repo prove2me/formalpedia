@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_92.Thm_GlobalTheory_GLq_LabelMul_hasLabel_mul
 -- name    : GlobalTheory.GLq.LabelMul.hasLabel_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:39:04.287123+00:00
 -- url     : https://prove2.me/theorems/af926a27-1fb1-596f-b4b0-1b0574e30dc7

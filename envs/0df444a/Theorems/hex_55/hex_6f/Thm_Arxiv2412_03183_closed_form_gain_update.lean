@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6f.Thm_Arxiv2412_03183_closed_form_gain_update
 -- name    : Arxiv2412_03183.closed_form_gain_update
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T14:05:58.148881+00:00
 -- url     : https://prove2.me/theorems/556f9636-0b41-4190-9115-b5ebfaafae60

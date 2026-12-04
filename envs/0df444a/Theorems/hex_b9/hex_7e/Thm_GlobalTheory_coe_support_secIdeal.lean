@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_7e.Thm_GlobalTheory_coe_support_secIdeal
 -- name    : GlobalTheory.coe_support_secIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:56:50.900385+00:00
 -- url     : https://prove2.me/theorems/b97e761a-428c-5aa3-abe2-d6d87f171ec0

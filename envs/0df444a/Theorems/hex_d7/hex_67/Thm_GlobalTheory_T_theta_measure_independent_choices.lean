@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_67.Thm_GlobalTheory_T_theta_measure_independent_choices
 -- name    : GlobalTheory.T.theta_measure_independent_choices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:16:43.00014+00:00
 -- url     : https://prove2.me/theorems/d7676324-1a17-53ec-9c04-85a7e77942f7

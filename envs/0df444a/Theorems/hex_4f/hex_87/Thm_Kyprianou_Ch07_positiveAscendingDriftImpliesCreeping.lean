@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_87.Thm_Kyprianou_Ch07_positiveAscendingDriftImpliesCreeping
 -- name    : Kyprianou.Ch07.positiveAscendingDriftImpliesCreeping
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:57:49.163197+00:00
 -- url     : https://prove2.me/theorems/4f876a22-8ca3-4154-b4fc-b59900a955f2

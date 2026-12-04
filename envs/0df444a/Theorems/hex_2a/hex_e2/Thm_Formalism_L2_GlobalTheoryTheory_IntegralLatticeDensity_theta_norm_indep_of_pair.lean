@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e2.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_theta_norm_indep_of_pair
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_norm_indep_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:34:51.711539+00:00
 -- url     : https://prove2.me/theorems/2ae29050-da01-55c1-afae-b0793b3aae26

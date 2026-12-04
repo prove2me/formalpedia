@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4d.Thm_Formalism_L2_SG_PoincareInHH_Cut_sratFund_holds
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.sratFund_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:28.144356+00:00
 -- url     : https://prove2.me/theorems/594da8fc-0b1f-5a07-b3f5-a4c04f9e1018

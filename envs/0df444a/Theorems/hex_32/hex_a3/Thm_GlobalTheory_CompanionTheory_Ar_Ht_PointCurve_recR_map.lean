@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a3.Thm_GlobalTheory_CompanionTheory_Ar_Ht_PointCurve_recR_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.PointCurve.recR_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:21.035737+00:00
 -- url     : https://prove2.me/theorems/32a3fe23-93c8-5447-8b48-981d9d7444f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_14.Thm_Formalism_MainNotions_S_Inh_aut_rowsAut_of_rank0
 -- name    : Formalism.MainNotions.S.Inh.aut_rowsAut_of_rank0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:12:00.909905+00:00
 -- url     : https://prove2.me/theorems/96140e13-5f79-5399-988b-6ed3e40bb19d

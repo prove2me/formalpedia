@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fb.Thm_GlobalTheory_GLq_HcClass_cnd_conj
 -- name    : GlobalTheory.GLq.HcClass.cnd_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:27.955298+00:00
 -- url     : https://prove2.me/theorems/e6fb0f83-7b41-591d-ac54-01591f24b6d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_61.Thm_PositivityTheory_Rg_Sw_LC_NullS_mom_mul_dPhi
 -- name    : PositivityTheory.Rg.Sw.LC.NullS.mom_mul_dPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T05:49:05.977425+00:00
 -- url     : https://prove2.me/theorems/896173df-e06d-4096-ad25-8e46a4e0964f

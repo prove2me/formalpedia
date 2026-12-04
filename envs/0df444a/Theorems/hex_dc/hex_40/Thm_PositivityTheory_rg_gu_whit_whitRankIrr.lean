@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_40.Thm_PositivityTheory_rg_gu_whit_whitRankIrr
 -- name    : PositivityTheory.rg.gu.whit.whitRankIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:14:53.36076+00:00
 -- url     : https://prove2.me/theorems/dc4017c3-5bf4-59d1-8e84-15d5372558ae

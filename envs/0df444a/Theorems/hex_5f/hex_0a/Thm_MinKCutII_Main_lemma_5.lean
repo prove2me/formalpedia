@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0a.Thm_MinKCutII_Main_lemma_5
 -- name    : MinKCutII.Main.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T03:40:03.697755+00:00
 -- url     : https://prove2.me/theorems/5f0ad830-eaab-4245-8026-8a44c027b610

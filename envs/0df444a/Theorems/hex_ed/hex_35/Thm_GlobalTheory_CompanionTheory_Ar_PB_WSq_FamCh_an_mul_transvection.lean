@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_an_mul_transvection
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.an_mul_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:46.001613+00:00
 -- url     : https://prove2.me/theorems/ed35ff07-5e99-5ff2-a13c-bcbca4108e40

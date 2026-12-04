@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_69.Thm_GlobalTheory_T_exists_exp_chart_standard_smooth
 -- name    : GlobalTheory.T.exists_exp_chart_standard_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T11:32:41.859818+00:00
 -- url     : https://prove2.me/theorems/f9693326-97f1-4d59-a233-ea8d0bbdbcec

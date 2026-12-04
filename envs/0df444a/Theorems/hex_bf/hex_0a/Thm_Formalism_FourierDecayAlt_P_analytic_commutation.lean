@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0a.Thm_Formalism_FourierDecayAlt_P_analytic_commutation
 -- name    : Formalism.FourierDecayAlt.P.analytic_commutation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:49.549192+00:00
 -- url     : https://prove2.me/theorems/bf0a2ad5-5413-574b-8ff5-364de1d03d46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d9.Thm_ReciprocityTheory_ChartRestriction_G_H1_cmLiftCondition_of_laws
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.cmLiftCondition_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T22:02:47.283286+00:00
 -- url     : https://prove2.me/theorems/66d935a0-8346-5f98-8165-449e49153d80

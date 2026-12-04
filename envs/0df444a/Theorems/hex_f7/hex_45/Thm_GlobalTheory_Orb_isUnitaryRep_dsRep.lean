@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_45.Thm_GlobalTheory_Orb_isUnitaryRep_dsRep
 -- name    : GlobalTheory.Orb.isUnitaryRep_dsRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:32.328659+00:00
 -- url     : https://prove2.me/theorems/f745fe38-2a13-5c3b-b550-fd1b249bf714

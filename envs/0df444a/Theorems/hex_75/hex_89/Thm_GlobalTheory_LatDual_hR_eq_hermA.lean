@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_89.Thm_GlobalTheory_LatDual_hR_eq_hermA
 -- name    : GlobalTheory.LatDual.hR_eq_hermA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:35.521153+00:00
 -- url     : https://prove2.me/theorems/7589156a-72c3-52b3-89ff-2d678c409beb

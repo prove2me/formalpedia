@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_41.Thm_GlobalTheory_LevSplit_supp_fin
 -- name    : GlobalTheory.LevSplit.supp_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:27.80796+00:00
 -- url     : https://prove2.me/theorems/f74188ed-1731-567e-ac94-47ce617cb3e1

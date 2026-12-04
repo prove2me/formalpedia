@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_52.Thm_BayesOptStop_Scheme_lemma_4
 -- name    : BayesOptStop.Scheme.lemma_4
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:20:23.890635+00:00
 -- url     : https://prove2.me/theorems/1b522b62-2222-4f40-9e86-9c64923a0edd

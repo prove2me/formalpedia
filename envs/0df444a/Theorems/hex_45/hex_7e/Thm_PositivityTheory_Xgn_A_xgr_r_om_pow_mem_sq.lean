@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7e.Thm_PositivityTheory_Xgn_A_xgr_r_om_pow_mem_sq
 -- name    : PositivityTheory.Xgn.A_xgr_r_om.pow_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:52:10.414324+00:00
 -- url     : https://prove2.me/theorems/457e8639-a89f-502e-a650-4d5f4b0f9ffb

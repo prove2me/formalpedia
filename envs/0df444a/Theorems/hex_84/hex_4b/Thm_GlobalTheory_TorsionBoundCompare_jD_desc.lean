@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4b.Thm_GlobalTheory_TorsionBoundCompare_jD_desc
 -- name    : GlobalTheory.TorsionBoundCompare.jD_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:22:05.86482+00:00
 -- url     : https://prove2.me/theorems/844b0df7-e3b7-41cb-9ff1-f273073eb6e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c9.Thm_Formalism_HermitianLattices_Ext_L3_liPin
 -- name    : Formalism.HermitianLattices.Ext.L3.liPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T09:23:37.171673+00:00
 -- url     : https://prove2.me/theorems/abc90a90-4284-54f4-99e4-15b06c586f99

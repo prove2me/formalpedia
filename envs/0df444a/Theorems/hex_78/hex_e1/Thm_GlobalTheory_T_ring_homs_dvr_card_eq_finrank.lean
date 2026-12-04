@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e1.Thm_GlobalTheory_T_ring_homs_dvr_card_eq_finrank
 -- name    : GlobalTheory.T.ring_homs_dvr_card_eq_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:33:54.898358+00:00
 -- url     : https://prove2.me/theorems/78e1668e-ca14-5bec-aa02-dfcf30347418

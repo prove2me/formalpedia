@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PIRLB.dual_pir_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-11-30T20:03:05.447645+00:00
 -- url     : https://prove2.me/submissions/bccd5976-d167-44b4-a659-17dc50c4516f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_3e.hex_06.Thm_PIRLB_guess_hint
 import Theorems.hex_33.hex_a1.Thm_PIRLB_subkey_bound

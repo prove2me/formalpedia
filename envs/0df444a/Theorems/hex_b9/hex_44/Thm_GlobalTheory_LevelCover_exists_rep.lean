@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_44.Thm_GlobalTheory_LevelCover_exists_rep
 -- name    : GlobalTheory.LevelCover.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:10:01.574153+00:00
 -- url     : https://prove2.me/theorems/b9443a0c-cff0-573c-bd7d-c18674b4c6f9

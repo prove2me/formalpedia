@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5d.Thm_GlobalTheory_Models_Inhab_good_zeroTriple
 -- name    : GlobalTheory.Models.Inhab.good_zeroTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:58:51.5328+00:00
 -- url     : https://prove2.me/theorems/4a5d4610-c654-5b0d-8e59-6d826cf4c292

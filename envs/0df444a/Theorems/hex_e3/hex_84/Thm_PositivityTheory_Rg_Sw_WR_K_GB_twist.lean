@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_84.Thm_PositivityTheory_Rg_Sw_WR_K_GB_twist
 -- name    : PositivityTheory.Rg.Sw.WR.K.GB.twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T05:50:09.597901+00:00
 -- url     : https://prove2.me/theorems/e3846d3e-e2df-4594-a1ec-beee3fab852d

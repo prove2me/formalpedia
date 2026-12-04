@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_49.Thm_Formalism_MainNotions_BigCellDensity_integrand_eq
 -- name    : Formalism.MainNotions.BigCellDensity.integrand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:15.508037+00:00
 -- url     : https://prove2.me/theorems/2b49ca9e-d8b8-5cec-802c-ffad045cc9c6

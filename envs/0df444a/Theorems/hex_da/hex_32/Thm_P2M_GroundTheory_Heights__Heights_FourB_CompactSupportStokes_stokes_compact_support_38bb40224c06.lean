@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_32.Thm_P2M_GroundTheory_Heights__Heights_FourB_CompactSupportStokes_stokes_compact_support_38bb40224c06
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_CompactSupportStokes_stokes_compact_support_38bb40224c06
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T03:17:41.103936+00:00
 -- url     : https://prove2.me/theorems/da32b8c0-faf1-4483-b4d0-291617f118a3

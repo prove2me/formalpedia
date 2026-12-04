@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_5a.Thm_Formalism_L2_FormalSeriesBounds_OActLog_add_zero_of
 -- name    : Formalism.L2.FormalSeriesBounds.OActLog.add_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:11:32.574651+00:00
 -- url     : https://prove2.me/theorems/6c5a1638-d75b-52c2-a1ab-ece06fb45a68

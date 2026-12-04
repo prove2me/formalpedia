@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6a.Thm_BudgetedAuctionLearning_Robustness_smoothed_potential_certificate
 -- name    : BudgetedAuctionLearning.Robustness.smoothed_potential_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:15.345354+00:00
 -- url     : https://prove2.me/theorems/0f6a9b7e-3e92-4ff4-8dd3-bab96d897746

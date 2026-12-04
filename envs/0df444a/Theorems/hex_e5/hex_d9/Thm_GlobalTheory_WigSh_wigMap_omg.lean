@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d9.Thm_GlobalTheory_WigSh_wigMap_omg
 -- name    : GlobalTheory.WigSh.wigMap_omg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:50:33.041652+00:00
 -- url     : https://prove2.me/theorems/e5d9da7e-68fc-4df7-8673-a29e918abbe4

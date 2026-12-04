@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a7.Thm_GroundTheory_Automorphic_ArchWhittaker_rank_whitSpace_le_one
 -- name    : GroundTheory.Automorphic.ArchWhittaker.rank_whitSpace_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:18:17.198296+00:00
 -- url     : https://prove2.me/theorems/64a7cef4-5c5a-5c44-9538-4de902086a1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a0.Thm_ReciprocityTheory_ChartRestriction_DS_HW_weyl_dimension_formula_product
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.weyl_dimension_formula_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:30:07.969841+00:00
 -- url     : https://prove2.me/theorems/bba0b432-60d8-59b9-a369-80663fccbd5e

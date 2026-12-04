@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_38.Thm_GlobalTheory_GenericPol_proper_ample_kTriv
 -- name    : GlobalTheory.GenericPol.proper_ample_kTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:12:34.776216+00:00
 -- url     : https://prove2.me/theorems/d738c65f-1a81-527e-a215-b0bf6ccffe2f

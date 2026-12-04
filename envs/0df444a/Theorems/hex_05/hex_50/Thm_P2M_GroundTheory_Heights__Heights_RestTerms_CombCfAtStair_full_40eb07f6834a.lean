@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_50.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCfAtStair_full_40eb07f6834a
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCfAtStair_full_40eb07f6834a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:09:17.136967+00:00
 -- url     : https://prove2.me/theorems/0550ed71-42aa-457a-a549-55818768baca

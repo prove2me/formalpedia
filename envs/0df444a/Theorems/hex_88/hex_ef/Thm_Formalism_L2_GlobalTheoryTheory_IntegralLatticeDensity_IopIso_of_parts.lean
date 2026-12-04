@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ef.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IopIso_of_parts
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IopIso_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:48:42.893909+00:00
 -- url     : https://prove2.me/theorems/88ef272c-53b2-5f88-9578-92e8aec329c5

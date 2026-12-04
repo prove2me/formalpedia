@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_85.Thm_GlobalTheory_AnPer_ClosedSq_diff1
 -- name    : GlobalTheory.AnPer.ClosedSq.diff1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:30:10.429764+00:00
 -- url     : https://prove2.me/theorems/9285d3d7-0c8e-56c5-9b03-cdd17aa85a1d

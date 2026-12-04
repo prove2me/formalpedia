@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_95.Thm_GlobalTheory_FinWeilO_IsLatRep_eventually_fix
 -- name    : GlobalTheory.FinWeilO.IsLatRep.eventually_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:49.512536+00:00
 -- url     : https://prove2.me/theorems/bf954ee4-f16c-57fd-bf29-efa5082f28a3

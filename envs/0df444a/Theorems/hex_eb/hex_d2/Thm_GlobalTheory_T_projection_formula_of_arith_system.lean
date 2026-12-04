@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d2.Thm_GlobalTheory_T_projection_formula_of_arith_system
 -- name    : GlobalTheory.T.projection_formula_of_arith_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:08:04.150603+00:00
 -- url     : https://prove2.me/theorems/ebd2d4e9-bf11-5582-8471-f0dab8a9cdce

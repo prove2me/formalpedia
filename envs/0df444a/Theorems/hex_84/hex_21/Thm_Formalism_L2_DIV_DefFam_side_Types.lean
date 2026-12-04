@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_21.Thm_Formalism_L2_DIV_DefFam_side_Types
 -- name    : Formalism.L2.DIV.DefFam.side_Types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:05:43.10417+00:00
 -- url     : https://prove2.me/theorems/84219e1a-9d55-515e-a739-626b60f37c84

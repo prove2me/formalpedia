@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ca.Thm_GlobalTheory_T_exists_koszulTorsion_transversal_split_zeros
 -- name    : GlobalTheory.T.exists_koszulTorsion_transversal_split_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:29:36.644948+00:00
 -- url     : https://prove2.me/theorems/d8ca0437-49f4-40f9-ba54-7884f3728b85

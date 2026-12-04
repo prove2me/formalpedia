@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_dd.Thm_Formalism_L2_SG_Pf_ROsub_discrete
 -- name    : Formalism.L2.SG.Pf.ROsub_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:34.474027+00:00
 -- url     : https://prove2.me/theorems/4ddd77be-bd39-575e-89a2-8fe991e00847

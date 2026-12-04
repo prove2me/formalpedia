@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d2.Thm_GlobalTheory_ConstLin_lieImg_iff_isLieComb
 -- name    : GlobalTheory.ConstLin.lieImg_iff_isLieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:09:21.906954+00:00
 -- url     : https://prove2.me/theorems/93d24487-6800-5c0d-b4b9-03ac8029ade4

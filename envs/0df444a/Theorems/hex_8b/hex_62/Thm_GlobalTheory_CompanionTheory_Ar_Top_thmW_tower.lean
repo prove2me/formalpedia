@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_Top_thmW_tower
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.thmW_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:33:21.54266+00:00
 -- url     : https://prove2.me/theorems/8b620ef8-3e94-5b75-bac4-1662e0b12dda

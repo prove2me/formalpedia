@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_02.Thm_Formalism_L2_SG_Pf_BBTie_bt_isFrame
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:48.851405+00:00
 -- url     : https://prove2.me/theorems/480242e3-c299-5fe9-85a5-5f26c87eb27a

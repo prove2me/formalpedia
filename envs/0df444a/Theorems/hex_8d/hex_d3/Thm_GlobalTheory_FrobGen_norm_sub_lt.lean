@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d3.Thm_GlobalTheory_FrobGen_norm_sub_lt
 -- name    : GlobalTheory.FrobGen.norm_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:13:10.277018+00:00
 -- url     : https://prove2.me/theorems/8dd3a27b-40d5-554f-afd2-5ff0bfccd1bd

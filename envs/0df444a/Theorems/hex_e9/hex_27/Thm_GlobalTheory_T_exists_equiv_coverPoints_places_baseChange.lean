@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_27.Thm_GlobalTheory_T_exists_equiv_coverPoints_places_baseChange
 -- name    : GlobalTheory.T.exists_equiv_coverPoints_places_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:07:00.504066+00:00
 -- url     : https://prove2.me/theorems/e927f796-4b95-5e88-86a4-38c0cc6b285b

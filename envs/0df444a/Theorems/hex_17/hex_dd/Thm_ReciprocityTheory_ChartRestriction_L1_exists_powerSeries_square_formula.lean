@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_dd.Thm_ReciprocityTheory_ChartRestriction_L1_exists_powerSeries_square_formula
 -- name    : ReciprocityTheory.ChartRestriction.L1.exists_powerSeries_square_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:34:27.518936+00:00
 -- url     : https://prove2.me/theorems/17dd8bc1-e3dd-4ff8-8758-8a46e9640935

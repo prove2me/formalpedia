@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_61.Thm_GlobalTheory_DegAsm_frEqv_invariants
 -- name    : GlobalTheory.DegAsm.frEqv_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T06:31:21.591459+00:00
 -- url     : https://prove2.me/theorems/c061a186-9343-535b-aea7-38110ffe428c

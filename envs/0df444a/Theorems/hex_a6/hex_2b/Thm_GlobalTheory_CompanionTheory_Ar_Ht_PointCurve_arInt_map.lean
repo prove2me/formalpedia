@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2b.Thm_GlobalTheory_CompanionTheory_Ar_Ht_PointCurve_arInt_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.PointCurve.arInt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:04:18.392465+00:00
 -- url     : https://prove2.me/theorems/a62bd7d0-1e1d-5f71-902e-5089c541dca7

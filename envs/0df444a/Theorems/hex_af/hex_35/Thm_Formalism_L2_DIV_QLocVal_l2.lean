@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_35.Thm_Formalism_L2_DIV_QLocVal_l2
 -- name    : Formalism.L2.DIV.QLocVal.l2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:16:04.884627+00:00
 -- url     : https://prove2.me/theorems/af35142a-c1a9-5b4e-9b46-89c5d63f0a95

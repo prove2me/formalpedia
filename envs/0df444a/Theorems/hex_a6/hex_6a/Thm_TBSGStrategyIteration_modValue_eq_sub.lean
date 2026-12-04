@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6a.Thm_TBSGStrategyIteration_modValue_eq_sub
 -- name    : TBSGStrategyIteration.modValue_eq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-02T00:45:52.958293+00:00
 -- url     : https://prove2.me/theorems/a66a41af-9eb6-42bc-996b-965c3dcaaac5

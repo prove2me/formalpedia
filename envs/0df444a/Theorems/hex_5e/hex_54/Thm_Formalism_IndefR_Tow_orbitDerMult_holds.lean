@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_54.Thm_Formalism_IndefR_Tow_orbitDerMult_holds
 -- name    : Formalism.IndefR.Tow.orbitDerMult_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:34:51.806001+00:00
 -- url     : https://prove2.me/theorems/5e54d750-4a61-58af-b95d-1525cbab9649

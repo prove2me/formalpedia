@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_33.Thm_GlobalTheory_PeriodBalance_coord_balance
 -- name    : GlobalTheory.PeriodBalance.coord_balance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:34.617989+00:00
 -- url     : https://prove2.me/theorems/83332a15-0088-5945-8279-21c28370a25c

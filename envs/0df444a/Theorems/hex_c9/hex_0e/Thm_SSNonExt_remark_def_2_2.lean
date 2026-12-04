@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0e.Thm_SSNonExt_remark_def_2_2
 -- name    : SSNonExt.remark_def_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T05:55:48.914872+00:00
 -- url     : https://prove2.me/theorems/c90eec6e-8377-46fa-b9ba-ebdebb5a870e

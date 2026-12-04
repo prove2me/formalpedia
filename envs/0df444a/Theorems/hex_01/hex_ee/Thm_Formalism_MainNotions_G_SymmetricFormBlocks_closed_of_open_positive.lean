@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ee.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_closed_of_open_positive
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.closed_of_open_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:32:54.902304+00:00
 -- url     : https://prove2.me/theorems/01ee6331-cdae-5ff2-a1fd-7b9ed4841fc5

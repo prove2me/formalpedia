@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ed.Thm_GlobalTheory_SplitPlace_hecke_iff
 -- name    : GlobalTheory.SplitPlace.hecke_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:06.146321+00:00
 -- url     : https://prove2.me/theorems/fdedd122-015d-561f-9648-b69f2e713937

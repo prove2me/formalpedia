@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3f.Thm_Formalism_L2_SG_Pf_UnipB_half_to_full
 -- name    : Formalism.L2.SG.Pf.UnipB.half_to_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:13.658402+00:00
 -- url     : https://prove2.me/theorems/003fb1e2-8224-58ab-9368-f1bcf8c1117a

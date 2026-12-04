@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bc.Thm_ReciprocityTheory_ChartRestriction_DS_HW_pieriStd_of
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.pieriStd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:30:44.43116+00:00
 -- url     : https://prove2.me/theorems/2fbc1d49-c27c-5f93-b991-f9a31a109bba

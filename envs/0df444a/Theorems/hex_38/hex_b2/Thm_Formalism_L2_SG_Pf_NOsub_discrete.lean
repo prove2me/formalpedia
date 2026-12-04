@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b2.Thm_Formalism_L2_SG_Pf_NOsub_discrete
 -- name    : Formalism.L2.SG.Pf.NOsub_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:58:12.575424+00:00
 -- url     : https://prove2.me/theorems/38b29752-5491-56d0-8312-cb0c69b71470

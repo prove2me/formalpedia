@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8b.Thm_GlobalTheory_PlaceComp_IntLocal_exists_coeff
 -- name    : GlobalTheory.PlaceComp.IntLocal.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:56.86151+00:00
 -- url     : https://prove2.me/theorems/028be981-38d4-5260-91b4-ab8ddc1d170a

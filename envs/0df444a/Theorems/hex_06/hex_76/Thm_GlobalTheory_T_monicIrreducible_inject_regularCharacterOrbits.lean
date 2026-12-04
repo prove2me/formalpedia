@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_76.Thm_GlobalTheory_T_monicIrreducible_inject_regularCharacterOrbits
 -- name    : GlobalTheory.T.monicIrreducible_inject_regularCharacterOrbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:46:22.963795+00:00
 -- url     : https://prove2.me/theorems/0676107a-a399-54b0-a6e7-269d6c5819d3

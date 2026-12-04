@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f7.Thm_AvramDividend_Classical_avram_bridge20261122_UBV_five_witness_given_original_generator_split
 -- name    : AvramDividend.Classical.avram_bridge20261122_UBV_five_witness_given_original_generator_split
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T21:09:49.732785+00:00
 -- url     : https://prove2.me/theorems/e9f7c7f9-5451-4098-9ce4-4d118284f051

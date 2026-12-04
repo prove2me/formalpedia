@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_de.Thm_Formalism_FourierDecayAlt_P_TLA_ColumnLift_letter
 -- name    : Formalism.FourierDecayAlt.P.TLA.ColumnLift.letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:03:53.716154+00:00
 -- url     : https://prove2.me/theorems/eaded44a-3ca2-5919-9dbd-cded1ad0b692

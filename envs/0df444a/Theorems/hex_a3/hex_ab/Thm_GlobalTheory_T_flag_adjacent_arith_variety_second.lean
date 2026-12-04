@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ab.Thm_GlobalTheory_T_flag_adjacent_arith_variety_second
 -- name    : GlobalTheory.T.flag_adjacent_arith_variety_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T03:57:02.016226+00:00
 -- url     : https://prove2.me/theorems/a3ab5866-a10d-5e4c-8ab6-f9dc86684cc0

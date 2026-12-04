@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d6.Thm_GlobalTheory_UT_EndBaseChange_main
 -- name    : GlobalTheory.UT.EndBaseChange.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:45:47.996652+00:00
 -- url     : https://prove2.me/theorems/4dd6a4f6-04d7-50ca-8d2e-2d716042659f

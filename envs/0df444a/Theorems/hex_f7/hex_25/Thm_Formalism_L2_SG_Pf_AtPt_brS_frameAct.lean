@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_25.Thm_Formalism_L2_SG_Pf_AtPt_brS_frameAct
 -- name    : Formalism.L2.SG.Pf.AtPt.brS_frameAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:41.977758+00:00
 -- url     : https://prove2.me/theorems/f7258671-99ad-5da4-86df-5b2ba99ca9e8

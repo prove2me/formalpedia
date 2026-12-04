@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a1.Thm_GlobalTheory_FormalValue_tau_rig
 -- name    : GlobalTheory.FormalValue.tau_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:21.241058+00:00
 -- url     : https://prove2.me/theorems/dda1067e-8ec9-5ed0-a01e-0bba45b92d2c

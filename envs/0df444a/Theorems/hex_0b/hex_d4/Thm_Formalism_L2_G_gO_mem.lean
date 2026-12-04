@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d4.Thm_Formalism_L2_G_gO_mem
 -- name    : Formalism.L2.G.gO_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T06:49:53.152304+00:00
 -- url     : https://prove2.me/theorems/0bd43b8e-fe88-5cc5-8a0b-0cd85aa3d2ab

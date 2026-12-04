@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2e.Thm_GlobalTheory_GLq_GGNorm_wh_gg
 -- name    : GlobalTheory.GLq.GGNorm.wh_gg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:38:54.384995+00:00
 -- url     : https://prove2.me/theorems/452e7f8c-8bcc-507f-9fd2-f5fde0f536e6

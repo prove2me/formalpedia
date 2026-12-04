@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_97.Thm_GlobalTheory_MemLoc_FrobLaws_gal_root
 -- name    : GlobalTheory.MemLoc.FrobLaws.gal_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:04.875427+00:00
 -- url     : https://prove2.me/theorems/fe97dc95-9789-5e8f-ad3d-5d2c55a25104

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_28.Thm_MCA_connectivity_weighted
 -- name    : MCA.connectivity_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @chenyu
 -- created : 2026-10-30T11:36:24.98411+00:00
 -- url     : https://prove2.me/theorems/e028f7f9-cf97-4fac-a8a9-428672e806c4

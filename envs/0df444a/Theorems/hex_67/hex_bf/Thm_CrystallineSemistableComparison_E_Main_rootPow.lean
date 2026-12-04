@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bf.Thm_CrystallineSemistableComparison_E_Main_rootPow
 -- name    : CrystallineSemistableComparison.E.Main.rootPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:23.010016+00:00
 -- url     : https://prove2.me/theorems/67bfbb6c-9ddd-5c41-afc7-9e57ec0a5b97

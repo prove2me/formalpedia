@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_28.Thm_GlobalTheory_GLq_SuppCusp_exists_cusp_list
 -- name    : GlobalTheory.GLq.SuppCusp.exists_cusp_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:38:51.047357+00:00
 -- url     : https://prove2.me/theorems/a92854b2-8508-5bbc-9caa-0c06aea49a3a

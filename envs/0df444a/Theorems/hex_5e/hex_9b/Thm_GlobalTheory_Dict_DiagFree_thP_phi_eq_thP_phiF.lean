@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9b.Thm_GlobalTheory_Dict_DiagFree_thP_phi_eq_thP_phiF
 -- name    : GlobalTheory.Dict.DiagFree.thP_phi_eq_thP_phiF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:34:10.820154+00:00
 -- url     : https://prove2.me/theorems/5e9b2990-2bd5-5429-9dca-28c00f278de0

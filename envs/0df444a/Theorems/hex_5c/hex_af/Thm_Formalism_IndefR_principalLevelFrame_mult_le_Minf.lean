@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_af.Thm_Formalism_IndefR_principalLevelFrame_mult_le_Minf
 -- name    : Formalism.IndefR.principalLevelFrame.mult_le_Minf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:50:36.662827+00:00
 -- url     : https://prove2.me/theorems/5cafd682-81ef-5ca8-83fe-b0db0fcc70c4

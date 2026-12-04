@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f2.Thm_GroundTheory_Automorphic_RestrictedTensor_exists_equiv_restrictedTensorRep
 -- name    : GroundTheory.Automorphic.RestrictedTensor.exists_equiv_restrictedTensorRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T01:04:05.804724+00:00
 -- url     : https://prove2.me/theorems/10f292c0-9962-4cee-bd63-33154ae7acf7

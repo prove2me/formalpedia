@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_46.Thm_Formalism_L2_SG_TermOp_IdBlocks_isClosed_Hinf
 -- name    : Formalism.L2.SG.TermOp.IdBlocks.isClosed_Hinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:50.858743+00:00
 -- url     : https://prove2.me/theorems/2c46927e-cca8-541d-a5a1-2bac903c6d32

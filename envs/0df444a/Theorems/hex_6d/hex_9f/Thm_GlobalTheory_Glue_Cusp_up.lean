@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_9f.Thm_GlobalTheory_Glue_Cusp_up
 -- name    : GlobalTheory.Glue.Cusp.up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T16:56:22.228552+00:00
 -- url     : https://prove2.me/theorems/6d9ff36c-b982-5100-9756-2cb4cbf22623

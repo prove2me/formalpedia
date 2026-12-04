@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_86.Thm_Gp91_GlobalTheory_BesselNorm_fdegHC_pos
 -- name    : Gp91.GlobalTheory.BesselNorm.fdegHC_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T04:05:17.837026+00:00
 -- url     : https://prove2.me/theorems/6f864604-62f2-5efd-8360-b6963ea82382

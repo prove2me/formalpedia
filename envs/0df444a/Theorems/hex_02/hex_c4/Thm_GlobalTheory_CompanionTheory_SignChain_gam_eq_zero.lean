@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c4.Thm_GlobalTheory_CompanionTheory_SignChain_gam_eq_zero
 -- name    : GlobalTheory.CompanionTheory.SignChain.gam_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:19:49.53516+00:00
 -- url     : https://prove2.me/theorems/02c41043-a84c-5f72-b96b-3992bdce0e6a

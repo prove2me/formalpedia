@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9e.Thm_GlobalTheory_PairingLawZeroCounterexample_mul_right
 -- name    : GlobalTheory.PairingLawZeroCounterexample.mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:53.812419+00:00
 -- url     : https://prove2.me/theorems/979ec2fa-84e8-50e3-9b91-8acd33a1ed21

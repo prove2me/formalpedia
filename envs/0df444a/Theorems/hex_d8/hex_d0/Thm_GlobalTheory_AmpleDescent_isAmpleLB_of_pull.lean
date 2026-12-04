@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d0.Thm_GlobalTheory_AmpleDescent_isAmpleLB_of_pull
 -- name    : GlobalTheory.AmpleDescent.isAmpleLB_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:56:05.245325+00:00
 -- url     : https://prove2.me/theorems/d8d0d58e-d177-5b77-b419-2ae948717e9f

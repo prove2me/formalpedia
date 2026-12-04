@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_aa.Thm_StochMatchPoly_eq_7
 -- name    : StochMatchPoly.eq_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T07:29:42.736531+00:00
 -- url     : https://prove2.me/theorems/5eaae189-9a24-4045-8399-a899904b7413

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f1.Thm_GlobalTheory_DSProj_discreteSeriesHighestVector_of_positivity
 -- name    : GlobalTheory.DSProj.discreteSeriesHighestVector_of_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:42:10.59041+00:00
 -- url     : https://prove2.me/theorems/a1f1e7d9-5d85-5abc-8cdf-c55f864f29b7

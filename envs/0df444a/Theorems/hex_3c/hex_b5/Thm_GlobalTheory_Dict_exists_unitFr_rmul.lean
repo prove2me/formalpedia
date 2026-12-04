@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b5.Thm_GlobalTheory_Dict_exists_unitFr_rmul
 -- name    : GlobalTheory.Dict.exists_unitFr_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:26.566513+00:00
 -- url     : https://prove2.me/theorems/3cb5da34-2dd0-5622-b9db-fa2d2134c7fe

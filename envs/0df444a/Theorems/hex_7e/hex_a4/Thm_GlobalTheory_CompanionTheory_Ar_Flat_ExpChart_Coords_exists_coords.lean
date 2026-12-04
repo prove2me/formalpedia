@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a4.Thm_GlobalTheory_CompanionTheory_Ar_Flat_ExpChart_Coords_exists_coords
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.Coords.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T10:09:26.329065+00:00
 -- url     : https://prove2.me/theorems/7ea43e81-4965-467a-9866-5c5dab8c11a0

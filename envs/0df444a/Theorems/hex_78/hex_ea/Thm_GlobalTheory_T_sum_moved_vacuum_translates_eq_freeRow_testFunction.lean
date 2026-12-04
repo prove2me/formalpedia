@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ea.Thm_GlobalTheory_T_sum_moved_vacuum_translates_eq_freeRow_testFunction
 -- name    : GlobalTheory.T.sum_moved_vacuum_translates_eq_freeRow_testFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:42:03.493897+00:00
 -- url     : https://prove2.me/theorems/78ea98cb-68ce-5436-8dd7-f4e86593094f

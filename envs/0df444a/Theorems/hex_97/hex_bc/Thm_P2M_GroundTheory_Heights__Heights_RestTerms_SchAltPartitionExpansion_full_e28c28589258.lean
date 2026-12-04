@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bc.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchAltPartitionExpansion_full_e28c28589258
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchAltPartitionExpansion_full_e28c28589258
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:12:20.961477+00:00
 -- url     : https://prove2.me/theorems/97bcdda4-e280-486a-aa0d-46c39c3ae3d8

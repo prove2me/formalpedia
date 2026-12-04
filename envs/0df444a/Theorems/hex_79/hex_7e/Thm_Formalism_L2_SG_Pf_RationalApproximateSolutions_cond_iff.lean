@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7e.Thm_Formalism_L2_SG_Pf_RationalApproximateSolutions_cond_iff
 -- name    : Formalism.L2.SG.Pf.RationalApproximateSolutions.cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:03:25.192312+00:00
 -- url     : https://prove2.me/theorems/797ecb27-651f-5c63-a046-a7024b9f3058

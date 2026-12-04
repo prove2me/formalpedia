@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_24.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_inter_constLine_eq_2128047f2906
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_inter_constLine_eq_2128047f2906
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:04:09.058561+00:00
 -- url     : https://prove2.me/theorems/3d24988d-d729-5089-b705-2caa12aa538a

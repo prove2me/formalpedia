@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_47.Thm_GroundTheory_LocalField_exists_int_herbrandPhi_eq_of_monoidHom
 -- name    : GroundTheory.LocalField.exists_int_herbrandPhi_eq_of_monoidHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:31:28.167055+00:00
 -- url     : https://prove2.me/theorems/3f47616b-9676-5b9c-89c9-fdf3cfdd4d05

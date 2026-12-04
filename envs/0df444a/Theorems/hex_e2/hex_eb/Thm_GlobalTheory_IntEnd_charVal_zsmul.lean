@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_eb.Thm_GlobalTheory_IntEnd_charVal_zsmul
 -- name    : GlobalTheory.IntEnd.charVal_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:29.687156+00:00
 -- url     : https://prove2.me/theorems/e2eb8358-0ed9-5b29-958d-e286b808171d

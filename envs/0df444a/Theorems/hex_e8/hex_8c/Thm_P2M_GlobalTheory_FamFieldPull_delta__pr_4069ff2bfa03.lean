@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8c.Thm_P2M_GlobalTheory_FamFieldPull_delta__pr_4069ff2bfa03
 -- name    : P2M_GlobalTheory_FamFieldPull_delta__pr_4069ff2bfa03
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:05:15.054863+00:00
 -- url     : https://prove2.me/theorems/e88c4590-dd77-5b20-91da-540913b38b0b

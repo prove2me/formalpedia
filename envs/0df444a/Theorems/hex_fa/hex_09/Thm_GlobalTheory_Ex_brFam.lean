@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_09.Thm_GlobalTheory_Ex_brFam
 -- name    : GlobalTheory.Ex.brFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:50:15.232769+00:00
 -- url     : https://prove2.me/theorems/fa09608b-4c94-5aba-8310-7ed6fd1283a0

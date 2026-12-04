@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b6.Thm_CrystallineSemistableComparison_E_Main_redRoot
 -- name    : CrystallineSemistableComparison.E.Main.redRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:02.488925+00:00
 -- url     : https://prove2.me/theorems/1ab6bbaa-b6f3-56da-be48-aa1bd514abd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_2a.Thm_GlobalTheory_CuspRep_Central_rs_diag
 -- name    : GlobalTheory.CuspRep.Central.rs_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:53.538683+00:00
 -- url     : https://prove2.me/theorems/a22a5d16-8b9f-5284-8250-711d51a929d3

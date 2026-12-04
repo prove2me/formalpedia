@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityPointsSum_holds_8d96822e94db
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_regularityPointsSum_holds_8d96822e94db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:06:40.271197+00:00
 -- url     : https://prove2.me/theorems/ffe11a7b-b2ad-5a3a-956e-47c48522682f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_78.Thm_GlobalTheory_TwistChoiceAll_admissibleIndexBoundAllPowers_of_conditions
 -- name    : GlobalTheory.TwistChoiceAll.admissibleIndexBoundAllPowers_of_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:11:31.990682+00:00
 -- url     : https://prove2.me/theorems/9478fde9-2cb7-58a1-a486-2df2b6760726

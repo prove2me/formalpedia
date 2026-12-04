@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_72.Thm_Formalism_IndefR_Bridge_adInner_ipOn
 -- name    : Formalism.IndefR.Bridge.adInner_ipOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:56:59.946158+00:00
 -- url     : https://prove2.me/theorems/4b724473-cc9f-5937-86bf-3832a445044d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_99.Thm_Formalism_L2_DIV_BlockDat_lf_blockProd_eval_zero
 -- name    : Formalism.L2.DIV.BlockDat.lf_blockProd_eval_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:05:36.737825+00:00
 -- url     : https://prove2.me/theorems/bb993cdf-f06a-5473-8816-ee5f072d7210

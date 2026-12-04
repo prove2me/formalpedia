@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_97.Thm_GlobalTheory_signature_submatrix_of_norm_sub_sign_lt_one
 -- name    : GlobalTheory.signature_submatrix_of_norm_sub_sign_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T09:18:00.537937+00:00
 -- url     : https://prove2.me/theorems/4c974b78-4e1c-4792-802a-85273c17ee4e

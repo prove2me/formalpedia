@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_10.Thm_GlobalTheory_CompanionTheory_Ar_Ht_UpperTower_tower_upper
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.UpperTower.tower_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:31:48.764198+00:00
 -- url     : https://prove2.me/theorems/37100d65-c554-54ea-af58-41b9164c76ed

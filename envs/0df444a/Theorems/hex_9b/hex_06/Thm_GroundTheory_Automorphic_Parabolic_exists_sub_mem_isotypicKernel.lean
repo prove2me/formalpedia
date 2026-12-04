@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_06.Thm_GroundTheory_Automorphic_Parabolic_exists_sub_mem_isotypicKernel
 -- name    : GroundTheory.Automorphic.Parabolic.exists_sub_mem_isotypicKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:35:51.601819+00:00
 -- url     : https://prove2.me/theorems/9b0692f0-a8db-59bf-940d-e38432ddc14f

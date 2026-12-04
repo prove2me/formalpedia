@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_18.Thm_P2M_GroundTheory_Heights__Heights_KeyFormula_rigSymFormTauI_nontrivial_73b577f6b810
 -- name    : P2M_GroundTheory_Heights__Heights_KeyFormula_rigSymFormTauI_nontrivial_73b577f6b810
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:09:08.972744+00:00
 -- url     : https://prove2.me/theorems/c918797c-dfd8-53aa-88ca-fa0eb457543b

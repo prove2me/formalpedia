@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fb.Thm_GlobalTheory_IsomModN_exists_linear_approx
 -- name    : GlobalTheory.IsomModN.exists_linear_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:12:30.189757+00:00
 -- url     : https://prove2.me/theorems/32fb4a31-d963-57d3-b983-9a3f3be27581

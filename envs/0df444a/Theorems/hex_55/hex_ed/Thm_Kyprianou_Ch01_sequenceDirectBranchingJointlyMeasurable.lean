@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ed.Thm_Kyprianou_Ch01_sequenceDirectBranchingJointlyMeasurable
 -- name    : Kyprianou.Ch01.sequenceDirectBranchingJointlyMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T05:27:27.139809+00:00
 -- url     : https://prove2.me/theorems/55ed74a1-0722-43ea-9cfc-6acda05cf7bb

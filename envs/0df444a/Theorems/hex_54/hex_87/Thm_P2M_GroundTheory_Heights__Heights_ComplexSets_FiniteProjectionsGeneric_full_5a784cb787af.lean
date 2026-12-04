@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_87.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjectionsGeneric_full_5a784cb787af
 -- name    : P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjectionsGeneric_full_5a784cb787af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:32:59.931805+00:00
 -- url     : https://prove2.me/theorems/5487dbb6-635d-597d-b90c-a8709ab2bbbf

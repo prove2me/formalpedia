@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_bridge20261122_UBV_five_witness_given_full_generator_ledger
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-22T21:44:24.958704+00:00
 -- url     : https://prove2.me/submissions/ed01b120-dbb4-45f7-aa84-434e7deb95d4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_f4.hex_dd.Thm_AvramDividend_Classical_avram_mathfin22_original_ito_source_given_trueband_countable_stopped_martingale

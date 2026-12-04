@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e0.Thm_P2M_GroundTheory_Heights__Heights_IntegralIndep_full_073c45782ebc
 -- name    : P2M_GroundTheory_Heights__Heights_IntegralIndep_full_073c45782ebc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:50.1829+00:00
 -- url     : https://prove2.me/theorems/b6e091fb-cc12-51db-8160-f6e55b926cd3

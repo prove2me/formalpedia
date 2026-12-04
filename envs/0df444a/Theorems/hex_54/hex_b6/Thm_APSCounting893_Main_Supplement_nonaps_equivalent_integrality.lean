@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b6.Thm_APSCounting893_Main_Supplement_nonaps_equivalent_integrality
 -- name    : APSCounting893.Main.Supplement.nonaps_equivalent_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:10:05.593238+00:00
 -- url     : https://prove2.me/theorems/54b6abdc-454f-44e7-a46e-7138e8556ce2

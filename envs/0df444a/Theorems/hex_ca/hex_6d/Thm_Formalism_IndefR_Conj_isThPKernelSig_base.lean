@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6d.Thm_Formalism_IndefR_Conj_isThPKernelSig_base
 -- name    : Formalism.IndefR.Conj.isThPKernelSig_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:32:31.768414+00:00
 -- url     : https://prove2.me/theorems/ca6d64d2-9633-57fb-8eb0-0e49a3fa0ac9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3e.Thm_SheetDecomposition_numPull
 -- name    : SheetDecomposition.numPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:34:10.902136+00:00
 -- url     : https://prove2.me/theorems/263e28d2-177d-5c0d-a373-4455014deecc

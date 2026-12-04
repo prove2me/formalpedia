@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_69.Thm_Kyprianou_Ch07_exercise7_6_StableNoCreepingPointHitting
 -- name    : Kyprianou.Ch07.exercise7_6_StableNoCreepingPointHitting
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T22:08:15.098072+00:00
 -- url     : https://prove2.me/theorems/e269fb01-2222-48a3-b0d1-0db169f1ea3b

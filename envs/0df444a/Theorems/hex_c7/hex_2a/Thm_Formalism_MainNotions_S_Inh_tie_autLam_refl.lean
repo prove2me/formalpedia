@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2a.Thm_Formalism_MainNotions_S_Inh_tie_autLam_refl
 -- name    : Formalism.MainNotions.S.Inh.tie_autLam_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:38.920859+00:00
 -- url     : https://prove2.me/theorems/c72ab83c-5392-5359-85f1-010f7c42454e

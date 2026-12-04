@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c8.Thm_GlobalTheory_DepthBound_exists_eigen_column
 -- name    : GlobalTheory.DepthBound.exists_eigen_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T08:58:25.973853+00:00
 -- url     : https://prove2.me/theorems/87c82ba1-a036-5baf-afc1-d577f586e660

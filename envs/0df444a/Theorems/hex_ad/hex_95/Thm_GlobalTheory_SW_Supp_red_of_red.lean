@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_95.Thm_GlobalTheory_SW_Supp_red_of_red
 -- name    : GlobalTheory.SW.Supp.red_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:41:53.031244+00:00
 -- url     : https://prove2.me/theorems/ad950b0c-8537-594a-86f9-efa03ff75920

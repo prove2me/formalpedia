@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_13.Thm_BlottoFPTAS_Main_lotto_equilibrium
 -- name    : BlottoFPTAS.Main.lotto_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:40:53.650975+00:00
 -- url     : https://prove2.me/theorems/f2137741-8f58-43b1-a459-8118a204bd0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_43.Thm_Formalism_L2_SG_Pf_BBTie_bt_typed_O
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_typed_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:57:52.459634+00:00
 -- url     : https://prove2.me/theorems/0743f16b-6002-531e-8b31-2357f3ba0545

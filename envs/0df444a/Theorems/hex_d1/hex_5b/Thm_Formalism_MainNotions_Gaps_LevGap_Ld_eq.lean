@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5b.Thm_Formalism_MainNotions_Gaps_LevGap_Ld_eq
 -- name    : Formalism.MainNotions.Gaps.LevGap.Ld_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:40:57.977296+00:00
 -- url     : https://prove2.me/theorems/d15b56f8-e3c4-5559-82dd-ffd9f677992b

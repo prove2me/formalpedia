@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_03.Thm_Formalism_L2_SG_Pf_AtPt_glob_fact
 -- name    : Formalism.L2.SG.Pf.AtPt.glob_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:40.976202+00:00
 -- url     : https://prove2.me/theorems/5c03535e-ba61-5674-95cf-66481e9b90f8

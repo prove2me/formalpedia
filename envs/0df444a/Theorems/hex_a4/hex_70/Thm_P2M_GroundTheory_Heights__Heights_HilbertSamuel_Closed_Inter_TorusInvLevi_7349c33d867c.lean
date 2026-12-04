@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_70.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_TorusInvLevi_7349c33d867c
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_TorusInvLevi_7349c33d867c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:05:40.001303+00:00
 -- url     : https://prove2.me/theorems/a4703dfd-f570-5ffd-bff4-bd0c2b94846c

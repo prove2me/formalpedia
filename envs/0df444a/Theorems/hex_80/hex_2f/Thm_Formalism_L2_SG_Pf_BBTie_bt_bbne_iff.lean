@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2f.Thm_Formalism_L2_SG_Pf_BBTie_bt_bbne_iff
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_bbne_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:13:21.901407+00:00
 -- url     : https://prove2.me/theorems/802f4a51-482c-58e3-a5ab-9f493295ea6b

@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for Kyprianou.Ch06.Bridges.stoppedRegenerativeExcursionMeasureCharacterisationV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-03T07:25:03.487313+00:00
 -- url     : https://prove2.me/submissions/5c97468b-0042-44cc-bebc-a622129ff691
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_da.hex_a2.Thm_zeroKillingPRMFromLinkedCouplingAndPointsV8
 import Definitions.hex_6b.hex_3b.Def_Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2

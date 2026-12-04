@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_00.Thm_ReciprocityTheory_ChartRestriction_G_I2_J_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.J_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:39:40.592898+00:00
 -- url     : https://prove2.me/theorems/48005183-6d75-5b7c-97e5-596e6c30926c

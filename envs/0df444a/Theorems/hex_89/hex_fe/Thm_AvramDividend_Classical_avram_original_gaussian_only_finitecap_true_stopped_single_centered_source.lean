@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fe.Thm_AvramDividend_Classical_avram_original_gaussian_only_finitecap_true_stopped_single_centered_source
 -- name    : AvramDividend.Classical.avram_original_gaussian_only_finitecap_true_stopped_single_centered_source
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T14:33:50.317791+00:00
 -- url     : https://prove2.me/theorems/89fedaca-2322-497d-b6a4-f0394af8c953

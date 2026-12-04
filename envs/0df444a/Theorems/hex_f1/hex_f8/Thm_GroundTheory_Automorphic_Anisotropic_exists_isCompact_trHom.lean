@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f8.Thm_GroundTheory_Automorphic_Anisotropic_exists_isCompact_trHom
 -- name    : GroundTheory.Automorphic.Anisotropic.exists_isCompact_trHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:42:54.482126+00:00
 -- url     : https://prove2.me/theorems/f1f8cd45-6244-5a6d-b3ce-9e5774d5a0c7

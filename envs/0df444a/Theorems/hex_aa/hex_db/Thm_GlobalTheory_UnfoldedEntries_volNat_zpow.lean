@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_db.Thm_GlobalTheory_UnfoldedEntries_volNat_zpow
 -- name    : GlobalTheory.UnfoldedEntries.volNat_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T22:41:45.282875+00:00
 -- url     : https://prove2.me/theorems/aadb915f-986d-4f4c-8729-28b9adf9865a

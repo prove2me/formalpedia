@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b2.Thm_GlobalTheory_trace_eq_of_agree_on_index_two_of_no_twisted_intertwiner
 -- name    : GlobalTheory.trace_eq_of_agree_on_index_two_of_no_twisted_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:13:57.600678+00:00
 -- url     : https://prove2.me/theorems/cab27fcf-372b-52fc-b2c7-9eaa72700e21

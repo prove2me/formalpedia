@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3d.Thm_Formalism_MainNotions_Gaps_LevGap_T_ne_g
 -- name    : Formalism.MainNotions.Gaps.LevGap.T_ne_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:16:01.155154+00:00
 -- url     : https://prove2.me/theorems/983d46e1-9db4-5b2a-89f9-6380ba9dce7b

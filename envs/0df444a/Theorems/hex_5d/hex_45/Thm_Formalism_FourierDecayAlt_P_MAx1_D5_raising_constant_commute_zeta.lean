@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_45.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_raising_constant_commute_zeta
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.raising_constant_commute_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:59.171373+00:00
 -- url     : https://prove2.me/theorems/5d45e1f9-e4ba-5ba4-86af-1f1d4ab63705

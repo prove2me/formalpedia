@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_43.Thm_Formalism_MainNotions_Gaps_LevGap_mem_dualSet_Lb
 -- name    : Formalism.MainNotions.Gaps.LevGap.mem_dualSet_Lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:41:09.47494+00:00
 -- url     : https://prove2.me/theorems/7e436868-1bb4-5854-9a84-e2b0104e79bb

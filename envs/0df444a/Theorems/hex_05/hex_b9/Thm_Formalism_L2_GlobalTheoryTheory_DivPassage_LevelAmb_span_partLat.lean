@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b9.Thm_Formalism_L2_GlobalTheoryTheory_DivPassage_LevelAmb_span_partLat
 -- name    : Formalism.L2.GlobalTheoryTheory.DivPassage.LevelAmb.span_partLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:37.511213+00:00
 -- url     : https://prove2.me/theorems/05b95157-968c-5e29-82f9-04424827c301

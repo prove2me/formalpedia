@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5f.Thm_Formalism_L2_Col_levLoc_of_princ
 -- name    : Formalism.L2.Col.levLoc_of_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:15.373405+00:00
 -- url     : https://prove2.me/theorems/d35f4f45-535f-5b66-baf1-c0ebeb1e42fe

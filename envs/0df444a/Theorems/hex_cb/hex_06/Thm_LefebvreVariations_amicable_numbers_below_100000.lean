@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_06.Thm_LefebvreVariations_amicable_numbers_below_100000
 -- name    : LefebvreVariations.amicable_numbers_below_100000
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:31:36.675255+00:00
 -- url     : https://prove2.me/theorems/cb06fca9-b066-47d7-9d14-275c2c8acd5b

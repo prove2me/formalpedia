@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c7.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_wNum_deg
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.wNum_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:54:44.007099+00:00
 -- url     : https://prove2.me/theorems/70c73dbe-d190-51e7-96a4-9e61640c9149

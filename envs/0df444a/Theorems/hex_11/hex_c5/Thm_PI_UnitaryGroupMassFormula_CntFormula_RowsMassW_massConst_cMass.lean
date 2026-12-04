@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c5.Thm_PI_UnitaryGroupMassFormula_CntFormula_RowsMassW_massConst_cMass
 -- name    : PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.massConst_cMass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:28:31.729077+00:00
 -- url     : https://prove2.me/theorems/11c58a43-62f6-58a7-bcf7-3ca6c164da5f

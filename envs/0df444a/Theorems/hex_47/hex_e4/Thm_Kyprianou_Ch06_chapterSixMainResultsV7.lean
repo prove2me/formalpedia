@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e4.Thm_Kyprianou_Ch06_chapterSixMainResultsV7
 -- name    : Kyprianou.Ch06.chapterSixMainResultsV7
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T20:45:51.347355+00:00
 -- url     : https://prove2.me/theorems/47e4523e-70bc-4bdd-8648-49676e531735

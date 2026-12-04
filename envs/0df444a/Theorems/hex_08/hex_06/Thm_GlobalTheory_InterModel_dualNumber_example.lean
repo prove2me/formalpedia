@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_06.Thm_GlobalTheory_InterModel_dualNumber_example
 -- name    : GlobalTheory.InterModel.dualNumber_example
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:22.532778+00:00
 -- url     : https://prove2.me/theorems/08066fb1-93e9-5e21-a74c-2bdc5156d0cc

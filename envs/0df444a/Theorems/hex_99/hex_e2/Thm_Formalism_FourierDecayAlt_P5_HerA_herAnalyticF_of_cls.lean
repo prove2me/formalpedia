@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e2.Thm_Formalism_FourierDecayAlt_P5_HerA_herAnalyticF_of_cls
 -- name    : Formalism.FourierDecayAlt.P5.HerA.herAnalyticF_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:27:09.254146+00:00
 -- url     : https://prove2.me/theorems/99e2fdac-d140-5de6-ae12-78af52074296

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_58.Thm_GlobalTheory_PlaceDiv_mem_range_of_mul_eq_one
 -- name    : GlobalTheory.PlaceDiv.mem_range_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:58.924677+00:00
 -- url     : https://prove2.me/theorems/e4585ed0-843e-509f-8f47-bafaac9f60b7

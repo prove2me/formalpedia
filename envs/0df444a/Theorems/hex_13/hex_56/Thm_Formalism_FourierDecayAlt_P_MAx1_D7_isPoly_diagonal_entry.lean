@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_56.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_diagonal_entry
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_diagonal_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:27.356253+00:00
 -- url     : https://prove2.me/theorems/135678c1-8f9e-5f6f-a2bc-0c077531c700

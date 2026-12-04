@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ce.Thm_RefWPHP_theorem_3_2
 -- name    : RefWPHP.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:04:30.691909+00:00
 -- url     : https://prove2.me/theorems/50cecb37-fedf-4297-905a-8f95b6248579

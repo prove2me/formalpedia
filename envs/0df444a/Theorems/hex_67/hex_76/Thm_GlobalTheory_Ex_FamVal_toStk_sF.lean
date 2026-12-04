@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_76.Thm_GlobalTheory_Ex_FamVal_toStk_sF
 -- name    : GlobalTheory.Ex.FamVal.toStk_sF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:26.474091+00:00
 -- url     : https://prove2.me/theorems/6776abbf-2206-53bd-b622-4b939ec08617

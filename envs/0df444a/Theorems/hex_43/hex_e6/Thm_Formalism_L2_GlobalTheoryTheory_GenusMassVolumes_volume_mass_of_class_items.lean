@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e6.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_volume_mass_of_class_items
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.volume_mass_of_class_items
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:19:10.973057+00:00
 -- url     : https://prove2.me/theorems/43e65f6c-43ef-506d-8132-6e7d30144cf6

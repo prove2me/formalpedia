@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SepMeasures.theorem_3_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @kmehltretter82
 -- created : 2026-11-23T04:57:05.394795+00:00
 -- url     : https://prove2.me/submissions/feafafab-c965-4d23-ab5e-d7c3d0cb9b72
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_8d.hex_f5.Def_SepMeasures_CutValue

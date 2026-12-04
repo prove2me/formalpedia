@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c3.Thm_KWPurify_Rate_eq_14_multiplicities
 -- name    : KWPurify.Rate.eq_14_multiplicities
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T17:29:45.800165+00:00
 -- url     : https://prove2.me/theorems/d1c3efbb-884f-47a5-9668-2e9ce549cd24

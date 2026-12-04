@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bf.Thm_GlobalTheory_Mem_PsiExist_loc_eq_one
 -- name    : GlobalTheory.Mem.PsiExist.loc_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:13:48.94447+00:00
 -- url     : https://prove2.me/theorems/7cbf64b3-d031-5351-a407-b3004cadbfd5

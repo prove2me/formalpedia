@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_69.Thm_GlobalTheory_SW_phi_overlap_eq_zero
 -- name    : GlobalTheory.SW.phi_overlap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:41:52.539234+00:00
 -- url     : https://prove2.me/theorems/70695a2a-94bf-529c-b43d-238b826aeb1e

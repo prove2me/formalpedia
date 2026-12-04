@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_33.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightRecQ_horizontalAt_a8c8b34a8199
 -- name    : P2M_GroundTheory_Heights__Heights_ChowHeightRecQ_horizontalAt_a8c8b34a8199
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:35:01.133401+00:00
 -- url     : https://prove2.me/theorems/f3337a3a-d86f-5f3f-b459-76c2b6809bb8

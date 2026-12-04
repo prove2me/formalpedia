@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_5b.Thm_GlobalTheory_GLq_Label_label_exists
 -- name    : GlobalTheory.GLq.Label.label_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:07:58.366397+00:00
 -- url     : https://prove2.me/theorems/9a5b6535-323c-5c13-8192-c8740e9cacb1

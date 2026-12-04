@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a9.Thm_GlobalTheory_T_gelfandInvariants_scalar_on_lowestKType_coefficients
 -- name    : GlobalTheory.T.gelfandInvariants_scalar_on_lowestKType_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:34:27.318639+00:00
 -- url     : https://prove2.me/theorems/53a95f5c-8198-5fa3-bfe2-5aec4a6c0bb3

@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_f6.hex_bb.Thm_GlobalTheory_RowTypeInv_mem_sclLat
+-- name    : GlobalTheory.RowTypeInv.mem_sclLat
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-03T10:21:20.950448+00:00
+-- url     : https://prove2.me/theorems/f6bbfddd-5ce3-5b1e-b7e8-92964f378ada
+-- title:
+--   Row Type Inv: mem scl Lat
+-- statement:
+--   The Row Type Inv construction uses the mem scl Lat property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LambdaCharMulInvEqOne.lean#L129-L133
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LambdaCharMulInvEqOne.lean#L129-L133
+
+import Mathlib
+import Definitions.hex_29.hex_90.Def_Formalism_LocalToGlobal_Columns_FiniteSumNonzeroLargeDepth
+import Definitions.hex_35.hex_23.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LambdaCharMulInvEqOne
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.L2.Col
+open GlobalTheory
+open GlobalTheory.RowTypeInv
+open Formalism.L2.Col.Loc Formalism.L2.Col.LocE
+variable {E : Type} [Field E] [NumberField E] [StarRing E] (P : HeightOneSpectrum (𝓞 E)) (q : ℕ)
+
+theorem GlobalTheory.RowTypeInv.mem_sclLat (N : ℕ) (e : ℕ → ℤ) (v : Sp E N) :
+    v ∈ sclLat P q N e ↔ ∀ l : Fin N, IntAt P (((q : E) ^ e l.1)⁻¹ * v l) := by sorry

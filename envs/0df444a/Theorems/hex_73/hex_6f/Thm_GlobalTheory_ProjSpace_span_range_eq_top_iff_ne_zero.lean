@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6f.Thm_GlobalTheory_ProjSpace_span_range_eq_top_iff_ne_zero
 -- name    : GlobalTheory.ProjSpace.span_range_eq_top_iff_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:46:40.775655+00:00
 -- url     : https://prove2.me/theorems/736fdd0c-d2e5-5b6b-a8c2-cda30ed3f5d1

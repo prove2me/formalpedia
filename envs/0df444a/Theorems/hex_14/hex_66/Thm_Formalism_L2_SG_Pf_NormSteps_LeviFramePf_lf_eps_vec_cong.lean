@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_66.Thm_Formalism_L2_SG_Pf_NormSteps_LeviFramePf_lf_eps_vec_cong
 -- name    : Formalism.L2.SG.Pf.NormSteps.LeviFramePf.lf_eps_vec_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:06:55.128693+00:00
 -- url     : https://prove2.me/theorems/1466383e-06f4-5f8c-9918-ded2dc75463d

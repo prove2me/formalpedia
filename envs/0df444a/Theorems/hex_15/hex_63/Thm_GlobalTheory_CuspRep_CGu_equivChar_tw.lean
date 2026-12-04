@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_63.Thm_GlobalTheory_CuspRep_CGu_equivChar_tw
 -- name    : GlobalTheory.CuspRep.CGu.equivChar_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:44.889731+00:00
 -- url     : https://prove2.me/theorems/1563d80b-9c01-5d0b-87b5-3f68636f29c5

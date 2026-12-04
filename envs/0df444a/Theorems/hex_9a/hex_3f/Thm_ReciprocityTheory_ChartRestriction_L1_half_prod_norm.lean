@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3f.Thm_ReciprocityTheory_ChartRestriction_L1_half_prod_norm
 -- name    : ReciprocityTheory.ChartRestriction.L1.half_prod_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:53:50.969536+00:00
 -- url     : https://prove2.me/theorems/9a3f6024-dd03-5ea6-bcc9-24462370371e

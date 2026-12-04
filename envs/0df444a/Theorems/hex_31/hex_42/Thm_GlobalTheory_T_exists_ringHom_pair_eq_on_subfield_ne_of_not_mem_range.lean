@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_42.Thm_GlobalTheory_T_exists_ringHom_pair_eq_on_subfield_ne_of_not_mem_range
 -- name    : GlobalTheory.T.exists_ringHom_pair_eq_on_subfield_ne_of_not_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:42:52.391253+00:00
 -- url     : https://prove2.me/theorems/3142aa67-1caf-45bc-bee7-31d26567a0a7

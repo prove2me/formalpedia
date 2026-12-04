@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_60.Thm_GlobalTheory_FinWeilO_IsLatRep_split
 -- name    : GlobalTheory.FinWeilO.IsLatRep.split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:21.22628+00:00
 -- url     : https://prove2.me/theorems/f2606cf4-6e19-5d98-a888-c1fea0d10912

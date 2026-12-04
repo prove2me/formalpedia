@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0d.Thm_Formalism_L2_PairingIndexBounds_Ent_rowAct_hvE
 -- name    : Formalism.L2.PairingIndexBounds.Ent.rowAct_hvE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:02:02.292411+00:00
 -- url     : https://prove2.me/theorems/310d87a4-8a16-57ba-a33c-eaf49edc2618

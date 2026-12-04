@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_67.Thm_Kyprianou_Ch07_kestenSubexponentialAffineEnvelope
 -- name    : Kyprianou.Ch07.kestenSubexponentialAffineEnvelope
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T22:37:07.787726+00:00
 -- url     : https://prove2.me/theorems/7867e96e-5c44-4c51-afbf-d5fbd62e5b43

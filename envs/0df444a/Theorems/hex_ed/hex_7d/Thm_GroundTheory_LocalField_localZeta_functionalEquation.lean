@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7d.Thm_GroundTheory_LocalField_localZeta_functionalEquation
 -- name    : GroundTheory.LocalField.localZeta_functionalEquation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:18:17.896927+00:00
 -- url     : https://prove2.me/theorems/ed7d1826-97f2-51ae-a96c-1dbf433108c0

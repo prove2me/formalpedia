@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_61.Thm_RootFieldNumerics_Sq_degNum_eq
 -- name    : RootFieldNumerics.Sq.degNum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:12:06.905965+00:00
 -- url     : https://prove2.me/theorems/85615060-8cb9-562e-bbaf-2b1f17079782

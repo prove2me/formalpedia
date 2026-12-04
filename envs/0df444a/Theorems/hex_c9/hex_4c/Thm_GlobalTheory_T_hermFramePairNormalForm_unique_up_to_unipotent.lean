@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_4c.Thm_GlobalTheory_T_hermFramePairNormalForm_unique_up_to_unipotent
 -- name    : GlobalTheory.T.hermFramePairNormalForm_unique_up_to_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:51:47.981215+00:00
 -- url     : https://prove2.me/theorems/c94c4134-32f7-565c-818d-af617b076a19

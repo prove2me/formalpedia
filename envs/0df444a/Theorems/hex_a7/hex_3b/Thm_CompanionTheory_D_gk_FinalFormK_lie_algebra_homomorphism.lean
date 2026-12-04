@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3b.Thm_CompanionTheory_D_gk_FinalFormK_lie_algebra_homomorphism
 -- name    : CompanionTheory.D.gk.FinalFormK.lie_algebra_homomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:13:29.616056+00:00
 -- url     : https://prove2.me/theorems/a73b7680-479b-5fbc-a13f-191e3f553b74

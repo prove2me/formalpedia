@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6c.Thm_Formalism_MainNotions_Gaps_CC_Surj_indA_notMem
 -- name    : Formalism.MainNotions.Gaps.CC.Surj.indA_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:11:23.636053+00:00
 -- url     : https://prove2.me/theorems/826c9f7e-b4dc-5975-8981-12b942f1772d

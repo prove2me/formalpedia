@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_dc.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_an_flagPt
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.an_flagPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:47.045395+00:00
 -- url     : https://prove2.me/theorems/cddcefc5-8dd6-5bcc-9f26-fd5fb334592e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d0.Thm_InvariantEKF_iekf_asymptotically_stable
 -- name    : InvariantEKF.iekf_asymptotically_stable
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T01:19:32.028808+00:00
 -- url     : https://prove2.me/theorems/34d09717-b888-43e8-bacc-23e204bcd1f2

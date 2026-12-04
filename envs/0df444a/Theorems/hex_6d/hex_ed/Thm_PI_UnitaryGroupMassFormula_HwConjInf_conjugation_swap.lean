@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ed.Thm_PI_UnitaryGroupMassFormula_HwConjInf_conjugation_swap
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.conjugation_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:03:34.675122+00:00
 -- url     : https://prove2.me/theorems/6dedfb44-1e1f-5b5a-804d-4776a00c2748

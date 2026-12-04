@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ce.Thm_GlobalTheory_SW_KernSym_kern_pos
 -- name    : GlobalTheory.SW.KernSym.kern_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:45:19.833327+00:00
 -- url     : https://prove2.me/theorems/6ccee714-757b-5ab3-8d9a-9cf588de2da8

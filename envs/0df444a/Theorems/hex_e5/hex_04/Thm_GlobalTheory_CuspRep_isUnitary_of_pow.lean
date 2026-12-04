@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_04.Thm_GlobalTheory_CuspRep_isUnitary_of_pow
 -- name    : GlobalTheory.CuspRep.isUnitary_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:24.445185+00:00
 -- url     : https://prove2.me/theorems/e50407c5-85bd-5be6-b11c-ad3367c896df

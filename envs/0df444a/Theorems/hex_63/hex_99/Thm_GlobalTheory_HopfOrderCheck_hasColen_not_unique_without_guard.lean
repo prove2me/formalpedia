@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_99.Thm_GlobalTheory_HopfOrderCheck_hasColen_not_unique_without_guard
 -- name    : GlobalTheory.HopfOrderCheck.hasColen_not_unique_without_guard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:25:00.178057+00:00
 -- url     : https://prove2.me/theorems/6399f64f-6a31-5ea9-968b-5dca65ec280c

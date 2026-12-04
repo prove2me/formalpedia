@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_81.Thm_GlobalTheory_T_twisted_siegelWeil_difference_bounded
 -- name    : GlobalTheory.T.twisted_siegelWeil_difference_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T04:58:57.184648+00:00
 -- url     : https://prove2.me/theorems/268117e7-b661-45f4-9cc6-194af542b093

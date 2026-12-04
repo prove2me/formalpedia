@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_80.Thm_GlobalTheory_MemLoc_TiedUnif_mem_FilD_iff
 -- name    : GlobalTheory.MemLoc.TiedUnif.mem_FilD_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:03:06.592148+00:00
 -- url     : https://prove2.me/theorems/60805757-2aa1-5201-88a8-b334b0ddd03d

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for EuclidDiamStream.lemma_3_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-01T23:52:39.227233+00:00
 -- url     : https://prove2.me/submissions/db058af8-2b6c-410a-a1b4-3197eae1a25f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_7c.hex_3b.Thm_EuclidDiamStream_claim_A_2

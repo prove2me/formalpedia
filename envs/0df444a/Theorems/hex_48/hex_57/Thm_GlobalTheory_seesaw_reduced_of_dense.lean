@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_57.Thm_GlobalTheory_seesaw_reduced_of_dense
 -- name    : GlobalTheory.seesaw_reduced_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:27:39.661269+00:00
 -- url     : https://prove2.me/theorems/4857826e-179a-5e67-a184-1a2d34bfe2b2

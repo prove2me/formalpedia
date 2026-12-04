@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_ChartMassCompact_1d5e0f1dbfb1
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_ChartMassCompact_1d5e0f1dbfb1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:13:58.208146+00:00
 -- url     : https://prove2.me/theorems/243cffff-d73a-59d5-a3aa-bb9b83316aca

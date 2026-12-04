@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cc.Thm_Formalism_MainNotions_BigCellDensity_dPt_ne
 -- name    : Formalism.MainNotions.BigCellDensity.dPt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:53.744161+00:00
 -- url     : https://prove2.me/theorems/5bcc0f4b-fd7b-548c-beff-2a79bd8eb2e1

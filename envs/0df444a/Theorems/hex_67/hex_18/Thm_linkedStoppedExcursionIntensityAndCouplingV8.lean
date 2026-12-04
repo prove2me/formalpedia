@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_18.Thm_linkedStoppedExcursionIntensityAndCouplingV8
 -- name    : linkedStoppedExcursionIntensityAndCouplingV8
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T07:23:37.918596+00:00
 -- url     : https://prove2.me/theorems/67180b88-6c00-5a7d-a68c-9423785beb0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5d.Thm_Formalism_L2_G_Cmp_valEx_of
 -- name    : Formalism.L2.G.Cmp.valEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:03.383181+00:00
 -- url     : https://prove2.me/theorems/da5de1ec-2a3c-5374-b2ef-218c1ad14ec1

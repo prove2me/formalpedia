@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6d.Thm_AvramDividend_Classical_avram_a19_zerojump_finitecap_five_witness
 -- name    : AvramDividend.Classical.avram_a19_zerojump_finitecap_five_witness
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T22:22:34.984857+00:00
 -- url     : https://prove2.me/theorems/8e6da416-0db0-44d7-bc16-df84702d02a6

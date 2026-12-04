@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fe.Thm_GlobalTheory_ArchFree_weilc_vacuum_under_adelic_pair
 -- name    : GlobalTheory.ArchFree.weilc.vacuum_under_adelic_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:40:18.587333+00:00
 -- url     : https://prove2.me/theorems/ccfeab63-d961-41de-a0fa-ea568bd577a6

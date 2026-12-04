@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_95.Thm_GlobalTheory_SphJet_of_any
 -- name    : GlobalTheory.SphJet.of_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:06:04.55951+00:00
 -- url     : https://prove2.me/theorems/e195826c-71b5-5fb3-aedb-03586d6bffb8

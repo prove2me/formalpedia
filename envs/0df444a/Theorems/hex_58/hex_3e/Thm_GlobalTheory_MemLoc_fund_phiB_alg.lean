@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3e.Thm_GlobalTheory_MemLoc_fund_phiB_alg
 -- name    : GlobalTheory.MemLoc.fund_phiB_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:08.276366+00:00
 -- url     : https://prove2.me/theorems/583e57be-6851-5de6-9742-0d76ce6575c2

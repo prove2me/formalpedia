@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7d.Thm_GlobalTheory_RigidTranslate_exists_rigid_translate
 -- name    : GlobalTheory.RigidTranslate.exists_rigid_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:15:09.683318+00:00
 -- url     : https://prove2.me/theorems/b57de034-bf63-59e5-9ea7-70b30894d4d4

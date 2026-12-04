@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a0.Thm_GlobalTheory_PeriodBalance_val_psi
 -- name    : GlobalTheory.PeriodBalance.val_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:02:22.752279+00:00
 -- url     : https://prove2.me/theorems/07a03283-01c8-5467-bcde-8d6c82f4561d

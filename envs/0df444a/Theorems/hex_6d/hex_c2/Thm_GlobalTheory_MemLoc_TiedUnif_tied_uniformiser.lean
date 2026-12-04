@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c2.Thm_GlobalTheory_MemLoc_TiedUnif_tied_uniformiser
 -- name    : GlobalTheory.MemLoc.TiedUnif.tied_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:03:07.509014+00:00
 -- url     : https://prove2.me/theorems/6dc2ba25-72b9-5ea2-85ed-4c43946ea79b

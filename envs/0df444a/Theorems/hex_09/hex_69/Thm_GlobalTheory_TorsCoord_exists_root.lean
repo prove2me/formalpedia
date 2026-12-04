@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_69.Thm_GlobalTheory_TorsCoord_exists_root
 -- name    : GlobalTheory.TorsCoord.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:46:50.655603+00:00
 -- url     : https://prove2.me/theorems/09691eaf-8b3e-53a1-a3be-f4e245ce26ee

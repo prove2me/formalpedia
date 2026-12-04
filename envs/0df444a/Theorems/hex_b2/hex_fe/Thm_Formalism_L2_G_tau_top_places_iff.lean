@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_fe.Thm_Formalism_L2_G_tau_top_places_iff
 -- name    : Formalism.L2.G.tau_top_places_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:50.729708+00:00
 -- url     : https://prove2.me/theorems/b2feccae-fccb-594e-b7e3-0e0fbdd099cc

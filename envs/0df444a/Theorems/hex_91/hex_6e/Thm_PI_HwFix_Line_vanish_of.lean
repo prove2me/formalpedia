@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_6e.Thm_PI_HwFix_Line_vanish_of
 -- name    : PI.HwFix.Line.vanish_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:56:16.201364+00:00
 -- url     : https://prove2.me/theorems/916e09a5-7a15-45d7-abdf-b6e520fe56e2

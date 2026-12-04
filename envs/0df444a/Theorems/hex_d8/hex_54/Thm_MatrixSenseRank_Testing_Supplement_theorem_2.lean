@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_54.Thm_MatrixSenseRank_Testing_Supplement_theorem_2
 -- name    : MatrixSenseRank.Testing.Supplement.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:13:22.322958+00:00
 -- url     : https://prove2.me/theorems/d8544905-6fcd-48b6-8a0f-2a9d87d3081a

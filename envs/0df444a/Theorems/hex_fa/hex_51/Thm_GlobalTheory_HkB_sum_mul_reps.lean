@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_51.Thm_GlobalTheory_HkB_sum_mul_reps
 -- name    : GlobalTheory.HkB.sum_mul_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:08:24.619148+00:00
 -- url     : https://prove2.me/theorems/fa51b34d-e00a-5cc4-9f79-21a7071c1af4

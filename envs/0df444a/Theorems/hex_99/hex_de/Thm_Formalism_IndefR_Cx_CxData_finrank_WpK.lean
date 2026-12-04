@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_de.Thm_Formalism_IndefR_Cx_CxData_finrank_WpK
 -- name    : Formalism.IndefR.Cx.CxData.finrank_WpK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:25:28.792175+00:00
 -- url     : https://prove2.me/theorems/99de9916-2f86-5faa-8792-de7cd3f2ef9e

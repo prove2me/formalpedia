@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6c.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_homogeneous_basis
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_homogeneous_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:45:02.380793+00:00
 -- url     : https://prove2.me/theorems/486cf31f-16f8-5db7-bfb7-c389ffeabd4e

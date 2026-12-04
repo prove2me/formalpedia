@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_78.Thm_Formalism_MainNotions_BigCellDensity_meas_act
 -- name    : Formalism.MainNotions.BigCellDensity.meas_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:22:24.680624+00:00
 -- url     : https://prove2.me/theorems/e5781174-079c-52df-ada8-6046ead7ae64

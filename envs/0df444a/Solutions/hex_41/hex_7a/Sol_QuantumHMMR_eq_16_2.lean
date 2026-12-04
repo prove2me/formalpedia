@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for QuantumHMMR.eq_16
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Jesko
 -- created : 2026-11-13T21:28:27.984724+00:00
 -- url     : https://prove2.me/submissions/da15542d-4ecc-4dd6-84ff-ef238e651e9a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.Matrix.Normed
 import Definitions.hex_0d.hex_e8.Def_QuantumHMMR_IsAcceptanceMatrix

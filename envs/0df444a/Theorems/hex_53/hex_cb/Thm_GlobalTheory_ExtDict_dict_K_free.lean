@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_cb.Thm_GlobalTheory_ExtDict_dict_K_free
 -- name    : GlobalTheory.ExtDict.dict_K_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:36:47.907883+00:00
 -- url     : https://prove2.me/theorems/53cbf267-62a6-52b0-8b25-1ef8e0ceb388

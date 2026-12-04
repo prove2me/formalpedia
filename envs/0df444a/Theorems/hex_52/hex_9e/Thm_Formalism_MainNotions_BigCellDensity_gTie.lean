@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9e.Thm_Formalism_MainNotions_BigCellDensity_gTie
 -- name    : Formalism.MainNotions.BigCellDensity.gTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:06.377162+00:00
 -- url     : https://prove2.me/theorems/529ea59c-1b32-5363-b54c-3f22fe44db1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_59.Thm_EvenCycleTuran_PathCount_lower_bound
 -- name    : EvenCycleTuran.PathCount.lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:27:40.169137+00:00
 -- url     : https://prove2.me/theorems/73595646-bdd1-43ed-bdd7-e94a163028ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_97.Thm_PositivityTheory_Rg_Sw_SP_line_fQ
 -- name    : PositivityTheory.Rg.Sw.SP.line_fQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T09:00:00.445094+00:00
 -- url     : https://prove2.me/theorems/9997d365-0111-4e43-ab6c-476ca178012b

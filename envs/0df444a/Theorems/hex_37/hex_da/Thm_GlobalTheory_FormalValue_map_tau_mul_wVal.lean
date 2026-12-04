@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_da.Thm_GlobalTheory_FormalValue_map_tau_mul_wVal
 -- name    : GlobalTheory.FormalValue.map_tau_mul_wVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:21.019123+00:00
 -- url     : https://prove2.me/theorems/37dad4e8-62e8-5379-b592-b608ab79c03d

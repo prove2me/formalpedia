@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_cc.Thm_GlobalTheory_AbLaw_FibreLift_exists_sec_of_ker
 -- name    : GlobalTheory.AbLaw.FibreLift.exists_sec_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:59:56.063632+00:00
 -- url     : https://prove2.me/theorems/94ccfc03-4214-5e21-a7a0-a4107d23195b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_09.Thm_Formalism_L2_GlobalTheoryTheory_Arith_Lev_DGamLcm_ok
 -- name    : Formalism.L2.GlobalTheoryTheory.Arith.Lev.DGamLcm.ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:45:52.98968+00:00
 -- url     : https://prove2.me/theorems/d0090444-f9af-50c2-9e8c-accb64d6ca71

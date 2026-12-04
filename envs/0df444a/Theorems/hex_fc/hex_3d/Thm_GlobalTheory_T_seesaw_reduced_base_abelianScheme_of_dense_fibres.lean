@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3d.Thm_GlobalTheory_T_seesaw_reduced_base_abelianScheme_of_dense_fibres
 -- name    : GlobalTheory.T.seesaw_reduced_base_abelianScheme_of_dense_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:36.250965+00:00
 -- url     : https://prove2.me/theorems/fc3d8822-e985-533c-b5d8-020a9385248e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4e.Thm_GlobalTheory_Ker_Base_exists_base
 -- name    : GlobalTheory.Ker.Base.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:59:24.929226+00:00
 -- url     : https://prove2.me/theorems/b64ed156-16de-59ac-b4f3-a800b2a7573b

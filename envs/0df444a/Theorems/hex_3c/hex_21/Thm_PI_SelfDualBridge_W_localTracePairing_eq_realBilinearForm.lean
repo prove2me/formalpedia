@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_21.Thm_PI_SelfDualBridge_W_localTracePairing_eq_realBilinearForm
 -- name    : PI.SelfDualBridge.W.localTracePairing_eq_realBilinearForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:26:24.192817+00:00
 -- url     : https://prove2.me/theorems/3c21539e-753c-559c-8956-9e4334c09f38

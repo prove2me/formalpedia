@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3f.Thm_TightPQRepetition_Main_lemma_5_8
 -- name    : TightPQRepetition.Main.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T23:44:09.374227+00:00
 -- url     : https://prove2.me/theorems/6b3fc582-7a51-4a4e-bcc4-750e997c4c37

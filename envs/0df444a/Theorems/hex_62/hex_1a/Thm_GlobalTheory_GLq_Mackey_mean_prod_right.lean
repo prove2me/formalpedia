@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1a.Thm_GlobalTheory_GLq_Mackey_mean_prod_right
 -- name    : GlobalTheory.GLq.Mackey.mean_prod_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:09.24195+00:00
 -- url     : https://prove2.me/theorems/621a1067-8d51-5d28-8047-c53cc61667ac

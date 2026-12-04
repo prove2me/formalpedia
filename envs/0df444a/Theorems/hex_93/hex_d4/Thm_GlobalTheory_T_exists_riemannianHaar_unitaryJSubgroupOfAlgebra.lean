@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d4.Thm_GlobalTheory_T_exists_riemannianHaar_unitaryJSubgroupOfAlgebra
 -- name    : GlobalTheory.T.exists_riemannianHaar_unitaryJSubgroupOfAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:56:23.391678+00:00
 -- url     : https://prove2.me/theorems/93d491d8-f5fc-5dbd-804d-36c4ca424292

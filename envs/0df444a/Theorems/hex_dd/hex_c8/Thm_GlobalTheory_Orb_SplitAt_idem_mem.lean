@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c8.Thm_GlobalTheory_Orb_SplitAt_idem_mem
 -- name    : GlobalTheory.Orb.SplitAt.idem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:17:22.586754+00:00
 -- url     : https://prove2.me/theorems/ddc85ab9-c432-5aad-9c3a-e4d7d2010697

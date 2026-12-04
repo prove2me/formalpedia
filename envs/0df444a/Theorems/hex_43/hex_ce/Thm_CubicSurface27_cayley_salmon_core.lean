@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ce.Thm_CubicSurface27_cayley_salmon_core
 -- name    : CubicSurface27.cayley_salmon_core
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-22T01:31:55.255332+00:00
 -- url     : https://prove2.me/theorems/43ce0a91-66e7-424e-ab0e-7d8bf16666bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3d.Thm_GlobalTheory_T_koszulInvariant_locally_holomorphic_periodMatrix
 -- name    : GlobalTheory.T.koszulInvariant_locally_holomorphic_periodMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:46:12.94114+00:00
 -- url     : https://prove2.me/theorems/703db783-dc4d-5fe4-9ec0-400f73fb57fe

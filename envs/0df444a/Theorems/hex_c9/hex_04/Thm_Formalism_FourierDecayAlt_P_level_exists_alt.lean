@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_04.Thm_Formalism_FourierDecayAlt_P_level_exists_alt
 -- name    : Formalism.FourierDecayAlt.P.level_exists_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:53:55.817278+00:00
 -- url     : https://prove2.me/theorems/c9046ad5-88f7-5240-b41f-2f3506eff7cb

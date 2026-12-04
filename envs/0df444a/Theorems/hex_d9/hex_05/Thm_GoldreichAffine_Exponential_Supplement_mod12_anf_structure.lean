@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_05.Thm_GoldreichAffine_Exponential_Supplement_mod12_anf_structure
 -- name    : GoldreichAffine.Exponential.Supplement.mod12_anf_structure
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:51:33.286185+00:00
 -- url     : https://prove2.me/theorems/d905d21c-e945-4056-9b38-4fb8ae5285c4

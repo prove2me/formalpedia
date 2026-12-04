@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e2.Thm_GlobalTheory_CollapseCompare_collapse_of_exact
 -- name    : GlobalTheory.CollapseCompare.collapse_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T22:20:22.336896+00:00
 -- url     : https://prove2.me/theorems/81e20d7d-9ec8-468d-9a7c-c35531c8e7c0

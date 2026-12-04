@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_69.Thm_GlobalTheory_T_pDivGroup_mulP_unit_fiber_eq_level_one
 -- name    : GlobalTheory.T.pDivGroup_mulP_unit_fiber_eq_level_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T02:54:58.713889+00:00
 -- url     : https://prove2.me/theorems/5969385c-824b-525d-bd71-e8dabca0b7f8

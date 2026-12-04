@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_17.Thm_Kyprianou_Ch01_shiftedDriverRealisesPopulation
 -- name    : Kyprianou.Ch01.shiftedDriverRealisesPopulation
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-23T19:00:37.053753+00:00
 -- url     : https://prove2.me/theorems/0017dc59-c2e0-4ac4-8e4d-41e22c854a6d

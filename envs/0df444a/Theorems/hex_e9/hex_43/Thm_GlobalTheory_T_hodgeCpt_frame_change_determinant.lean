@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_43.Thm_GlobalTheory_T_hodgeCpt_frame_change_determinant
 -- name    : GlobalTheory.T.hodgeCpt_frame_change_determinant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:32:06.956592+00:00
 -- url     : https://prove2.me/theorems/e9436152-e564-57fb-9c27-4e2c1bc7bf30

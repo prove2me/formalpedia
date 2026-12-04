@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_48.Thm_Formalism_MainNotions_G_first_theorem_admitted_closed
 -- name    : Formalism.MainNotions.G.first_theorem_admitted_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:25:16.723135+00:00
 -- url     : https://prove2.me/theorems/7e489fdc-7eec-5982-8ce5-cb8495114194

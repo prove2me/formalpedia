@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ea.Thm_GroundTheory_PAdicHodge_TeichLift_exists_bezout_ann
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_bezout_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:46:01.68795+00:00
 -- url     : https://prove2.me/theorems/f7ea7a33-c9e9-5ddb-918d-d38a6076f992

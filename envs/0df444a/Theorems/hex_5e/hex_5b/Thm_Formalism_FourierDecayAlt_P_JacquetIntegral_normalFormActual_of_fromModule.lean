@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5b.Thm_Formalism_FourierDecayAlt_P_JacquetIntegral_normalFormActual_of_fromModule
 -- name    : Formalism.FourierDecayAlt.P.JacquetIntegral.normalFormActual_of_fromModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:37:01.388929+00:00
 -- url     : https://prove2.me/theorems/5e5b30e4-8f63-5562-b77a-3afc403e0ef0

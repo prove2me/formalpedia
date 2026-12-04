@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_05.Thm_GlobalTheory_besselXiIntegrable_holds
 -- name    : GlobalTheory.besselXiIntegrable_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T15:21:42.208703+00:00
 -- url     : https://prove2.me/theorems/d70546cf-a77d-434f-a4fc-88a0f73d3041

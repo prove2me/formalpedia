@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b7.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_gm_div_pull_g
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.gm_div_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:34:22.124137+00:00
 -- url     : https://prove2.me/theorems/47b73f71-d44c-4b56-b43e-a318748dfa97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_bc.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_homogeneous_component_mem
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_homogeneous_component_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:45:00.469688+00:00
 -- url     : https://prove2.me/theorems/e5bc294a-60cc-56f0-b48e-2a3efd8f9526

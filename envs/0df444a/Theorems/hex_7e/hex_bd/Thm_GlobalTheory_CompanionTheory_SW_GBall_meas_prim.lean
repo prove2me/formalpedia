@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_bd.Thm_GlobalTheory_CompanionTheory_SW_GBall_meas_prim
 -- name    : GlobalTheory.CompanionTheory.SW.GBall.meas_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:47:54.718292+00:00
 -- url     : https://prove2.me/theorems/7ebda77b-f4c5-540d-be0e-ca9703f649d1

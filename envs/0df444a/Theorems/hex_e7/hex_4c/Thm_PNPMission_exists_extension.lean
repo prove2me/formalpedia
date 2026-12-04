@@ -9,7 +9,7 @@
 -- statement:
 --   For a MAX NAE-3SAT instance $\Phi$ with $m$ clauses, arbitrary signs of the fresh literals and every assignment $\sigma$ of the variables of $\Phi$, there is an assignment $\tau$ of $\Xi(\Phi)$ whose restriction to the variables of $\Phi$ is $\sigma$ and which satisfies exactly $3m+\mathrm{val}(\Phi,\sigma)$ clauses. (The polynomial running time of the extension is not part of this statement.)
 -- source:
---   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L102, Lemma 4 (Composition), part (2); repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
+--   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L107, Lemma 4 (Composition), part (2); repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
 
 import Mathlib
 import Definitions.hex_94.hex_29.Def_PNP_ThmMain_Defs

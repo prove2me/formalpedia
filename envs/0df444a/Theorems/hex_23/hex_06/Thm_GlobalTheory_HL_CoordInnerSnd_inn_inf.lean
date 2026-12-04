@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_06.Thm_GlobalTheory_HL_CoordInnerSnd_inn_inf
 -- name    : GlobalTheory.HL.CoordInnerSnd.inn_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T13:18:00.240599+00:00
 -- url     : https://prove2.me/theorems/2306a1d5-e17c-4346-b9fe-56e37339b0b9

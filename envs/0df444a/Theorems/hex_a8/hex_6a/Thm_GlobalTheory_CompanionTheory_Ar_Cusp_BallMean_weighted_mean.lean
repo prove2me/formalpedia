@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6a.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_BallMean_weighted_mean
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.BallMean.weighted_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T03:57:40.733148+00:00
 -- url     : https://prove2.me/theorems/a86ab4eb-6221-5408-82f6-816d26157df5

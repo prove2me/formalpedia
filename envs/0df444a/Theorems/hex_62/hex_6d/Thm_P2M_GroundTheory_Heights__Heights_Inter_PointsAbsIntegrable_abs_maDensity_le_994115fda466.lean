@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_Inter_PointsAbsIntegrable_abs_maDensity_le_994115fda466
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PointsAbsIntegrable_abs_maDensity_le_994115fda466
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T06:23:33.11533+00:00
 -- url     : https://prove2.me/theorems/626d68f3-7521-5685-b32f-05941c4c155e

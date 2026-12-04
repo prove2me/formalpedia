@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_7b.Thm_QAlgorithms_Papers_Independent_Advance50_P50_site_impurity
 -- name    : QAlgorithms.Papers.Independent.Advance50.P50.site_impurity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T11:16:00.415541+00:00
 -- url     : https://prove2.me/theorems/347b8fbc-d52d-4e18-8775-fb8cda254363

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6c.Thm_CrystallineSemistableComparison_E_Main_etRoot
 -- name    : CrystallineSemistableComparison.E.Main.etRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:21.9799+00:00
 -- url     : https://prove2.me/theorems/d26c77a6-b80d-580f-ac4f-314066b9bcf5

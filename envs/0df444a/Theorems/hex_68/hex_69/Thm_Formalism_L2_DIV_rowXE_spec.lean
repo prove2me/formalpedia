@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_69.Thm_Formalism_L2_DIV_rowXE_spec
 -- name    : Formalism.L2.DIV.rowXE_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:55:35.644443+00:00
 -- url     : https://prove2.me/theorems/68698a7b-3e1d-5191-b104-0cd82266aecc

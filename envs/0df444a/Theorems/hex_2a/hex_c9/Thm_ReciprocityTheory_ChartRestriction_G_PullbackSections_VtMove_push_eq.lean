@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c9.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_VtMove_push_eq
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.VtMove.push_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:39:48.676331+00:00
 -- url     : https://prove2.me/theorems/2ac9651c-6d3c-5f43-b14d-b644e028bf41

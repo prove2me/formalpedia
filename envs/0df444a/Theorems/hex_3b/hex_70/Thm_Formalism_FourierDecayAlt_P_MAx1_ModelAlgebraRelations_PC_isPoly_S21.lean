@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_70.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_isPoly_S21
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.isPoly_S21
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:16:30.764833+00:00
 -- url     : https://prove2.me/theorems/3b706e61-800a-5b02-8d9b-12d3a1292c36

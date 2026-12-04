@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_32.Thm_P2M_GroundTheory_Heights__Heights_KernelsCut_ofOpen_0ab3d8ec9541
 -- name    : P2M_GroundTheory_Heights__Heights_KernelsCut_ofOpen_0ab3d8ec9541
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T22:59:23.969778+00:00
 -- url     : https://prove2.me/theorems/fd324794-2785-5ee5-b5c8-e17ad4d36039

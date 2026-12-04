@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_09.Thm_DiscreteGroups_sglob_DzType_Kon_simple_of_isIrr
 -- name    : DiscreteGroups.sglob.DzType.Kon.simple_of_isIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:05:02.943488+00:00
 -- url     : https://prove2.me/theorems/f0090745-7e10-5f50-9b18-b2fd8ec8c623

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_25.Thm_GlobalTheory_CompanionTheory_AltForm_Cob_cp_right
 -- name    : GlobalTheory.CompanionTheory.AltForm.Cob.cp_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:13:40.286452+00:00
 -- url     : https://prove2.me/theorems/49254489-abce-50cd-904a-1f05008997df

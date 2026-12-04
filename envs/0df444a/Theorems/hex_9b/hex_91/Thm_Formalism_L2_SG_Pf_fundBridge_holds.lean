@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_91.Thm_Formalism_L2_SG_Pf_fundBridge_holds
 -- name    : Formalism.L2.SG.Pf.fundBridge_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:03.341417+00:00
 -- url     : https://prove2.me/theorems/9b9105d8-29be-5ffb-9ae4-efce89ce55db

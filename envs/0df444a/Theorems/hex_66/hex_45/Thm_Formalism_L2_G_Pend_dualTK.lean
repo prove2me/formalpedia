@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_45.Thm_Formalism_L2_G_Pend_dualTK
 -- name    : Formalism.L2.G.Pend.dualTK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T11:35:35.019564+00:00
 -- url     : https://prove2.me/theorems/66452f39-090f-5350-b9c1-3c38d7017002

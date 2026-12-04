@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_24.Thm_GlobalTheory_T_HeckeAlgebraTheorem
 -- name    : GlobalTheory.T.HeckeAlgebraTheorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:26:10.971667+00:00
 -- url     : https://prove2.me/theorems/fe24f070-aed4-4e9d-a18d-79e5ea339d20

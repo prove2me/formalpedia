@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_81.Thm_GlobalTheory_T_siegelWeil_difference_invariant_norm_bounded
 -- name    : GlobalTheory.T.siegelWeil_difference_invariant_norm_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:43:31.539241+00:00
 -- url     : https://prove2.me/theorems/0b81de6b-27c1-5807-a9e7-a56166e48806

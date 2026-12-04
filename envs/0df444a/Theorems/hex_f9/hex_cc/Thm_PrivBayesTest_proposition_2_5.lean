@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cc.Thm_PrivBayesTest_proposition_2_5
 -- name    : PrivBayesTest.proposition_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:25:10.82156+00:00
 -- url     : https://prove2.me/theorems/f9cc0a9c-1e7e-4fa6-a325-404dcbfc291c

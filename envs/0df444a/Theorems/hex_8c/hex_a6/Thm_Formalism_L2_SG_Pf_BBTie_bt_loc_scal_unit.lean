@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a6.Thm_Formalism_L2_SG_Pf_BBTie_bt_loc_scal_unit
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_loc_scal_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:52.060086+00:00
 -- url     : https://prove2.me/theorems/8ca60efa-7a36-51c7-b505-b57bc321a8f9

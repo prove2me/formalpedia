@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a6.Thm_GlobalTheory_GLq_ResCuspProd_br_zero_eq
 -- name    : GlobalTheory.GLq.ResCuspProd.br_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:08:30.696447+00:00
 -- url     : https://prove2.me/theorems/64a6ba0b-d4e7-502e-a829-390479010e56

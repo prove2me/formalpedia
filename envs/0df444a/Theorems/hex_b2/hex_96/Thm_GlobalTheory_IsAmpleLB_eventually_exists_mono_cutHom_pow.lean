@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_96.Thm_GlobalTheory_IsAmpleLB_eventually_exists_mono_cutHom_pow
 -- name    : GlobalTheory.IsAmpleLB.eventually_exists_mono_cutHom_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:24:50.151241+00:00
 -- url     : https://prove2.me/theorems/b296d13f-3226-5880-9e17-7cebfa4e62ed

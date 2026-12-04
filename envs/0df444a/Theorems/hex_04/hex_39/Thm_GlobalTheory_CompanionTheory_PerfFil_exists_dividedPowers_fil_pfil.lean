@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_39.Thm_GlobalTheory_CompanionTheory_PerfFil_exists_dividedPowers_fil_pfil
 -- name    : GlobalTheory.CompanionTheory.PerfFil.exists_dividedPowers_fil_pfil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:32:28.755335+00:00
 -- url     : https://prove2.me/theorems/0439220c-ca15-5b0d-a4c5-2a1ea9d14918

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_12.Thm_GlobalTheory_LatIntFacts_int_facts
 -- name    : GlobalTheory.LatIntFacts.int_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:12:51.814461+00:00
 -- url     : https://prove2.me/theorems/f512fa80-e475-5556-8263-da1ba21d648d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1a.Thm_CompanionTheory_D_DSIC_hKHWExists
 -- name    : CompanionTheory.D.DSIC.hKHWExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:21:03.035052+00:00
 -- url     : https://prove2.me/theorems/841a6b7f-440d-4734-8a96-1e8b3fa70ab4

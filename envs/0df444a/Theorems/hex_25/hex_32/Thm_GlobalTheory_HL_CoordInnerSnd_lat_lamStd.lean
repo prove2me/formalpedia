@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_32.Thm_GlobalTheory_HL_CoordInnerSnd_lat_lamStd
 -- name    : GlobalTheory.HL.CoordInnerSnd.lat_lamStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T14:00:44.343023+00:00
 -- url     : https://prove2.me/theorems/2532c126-cf42-42c7-b216-8797a378381b

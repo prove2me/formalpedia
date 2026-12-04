@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_60.Thm_Formalism_L2_SG_Pf_BBTie_bt_kappa
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:58:20.525873+00:00
 -- url     : https://prove2.me/theorems/a160b7cf-21f0-534e-85f1-15a0ccf16548

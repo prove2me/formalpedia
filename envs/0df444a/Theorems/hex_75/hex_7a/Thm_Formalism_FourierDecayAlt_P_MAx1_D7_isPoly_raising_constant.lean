@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7a.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_raising_constant
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_raising_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:54:28.405192+00:00
 -- url     : https://prove2.me/theorems/757a7a94-4582-5828-94c9-438d7dbc1ce9

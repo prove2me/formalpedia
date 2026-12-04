@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5a.Thm_GlobalTheory_CoefWfUnram_inWf_of_kur
 -- name    : GlobalTheory.CoefWfUnram.inWf_of_kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:49:05.266646+00:00
 -- url     : https://prove2.me/theorems/b85af52f-9a92-58ec-bf80-c5242ce830e1

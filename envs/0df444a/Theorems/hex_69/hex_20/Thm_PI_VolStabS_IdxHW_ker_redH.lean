@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_20.Thm_PI_VolStabS_IdxHW_ker_redH
 -- name    : PI.VolStabS.IdxHW.ker_redH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:59:03.739664+00:00
 -- url     : https://prove2.me/theorems/69205286-3667-514b-8daf-e32c29b79892

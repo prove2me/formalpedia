@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_81.Thm_GlobalTheory_BiextTriv_exists_normalised_gen
 -- name    : GlobalTheory.BiextTriv.exists_normalised_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:00:11.260702+00:00
 -- url     : https://prove2.me/theorems/b281393f-2b9f-5770-8fa2-19c04c843677

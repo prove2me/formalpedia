@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3d.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_DualRepresentationReversal_kirr_cjV
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.DualRepresentationReversal.kirr_cjV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:29:41.195526+00:00
 -- url     : https://prove2.me/theorems/c03dba22-3890-5164-9a81-e19798a0c8c6

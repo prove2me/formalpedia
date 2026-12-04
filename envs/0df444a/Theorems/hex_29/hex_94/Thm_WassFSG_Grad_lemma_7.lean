@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_94.Thm_WassFSG_Grad_lemma_7
 -- name    : WassFSG.Grad.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T11:29:13.197098+00:00
 -- url     : https://prove2.me/theorems/2994bbd3-43f5-4058-962e-a42315bb97ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_29.Thm_GlobalTheory_weight_localisation_regular_algebraic
 -- name    : GlobalTheory.weight_localisation_regular_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:12:31.98312+00:00
 -- url     : https://prove2.me/theorems/0529fb3c-75cd-4f8d-9961-f10d26c15850

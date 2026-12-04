@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8c.Thm_GlobalTheory_CellRed_amp_at_monomial
 -- name    : GlobalTheory.CellRed.amp_at_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:42:11.178484+00:00
 -- url     : https://prove2.me/theorems/5c8c980f-99e1-539b-8305-ca81dd27b27f

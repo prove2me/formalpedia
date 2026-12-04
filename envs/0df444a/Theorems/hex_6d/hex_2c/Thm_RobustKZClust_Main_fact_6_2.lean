@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2c.Thm_RobustKZClust_Main_fact_6_2
 -- name    : RobustKZClust.Main.fact_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:11:43.882921+00:00
 -- url     : https://prove2.me/theorems/6d2c5ade-3f5f-4725-b012-cb42e75ed903

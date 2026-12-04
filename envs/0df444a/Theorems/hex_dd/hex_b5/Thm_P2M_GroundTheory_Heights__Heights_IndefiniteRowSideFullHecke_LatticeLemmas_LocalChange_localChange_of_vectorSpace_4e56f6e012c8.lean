@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b5.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_LatticeLemmas_LocalChange_localChange_of_vectorSpace_4e56f6e012c8
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_LatticeLemmas_LocalChange_localChange_of_vectorSpace_4e56f6e012c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T09:45:35.23498+00:00
 -- url     : https://prove2.me/theorems/ddb57b52-6eb6-47c6-a44e-632ad5d2c61c

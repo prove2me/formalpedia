@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_db.Thm_GlobalTheory_FullSpread_weilIs_lower
 -- name    : GlobalTheory.FullSpread.weilIs_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:25:23.79027+00:00
 -- url     : https://prove2.me/theorems/34dbf8a6-f49f-5298-bd11-a98335067baa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_bc.Thm_GlobalTheory_T_exists_homogeneousForm_eq_highPowerSection
 -- name    : GlobalTheory.T.exists_homogeneousForm_eq_highPowerSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:42:44.634656+00:00
 -- url     : https://prove2.me/theorems/afbccd6a-3477-5a9e-8044-514022317cf4

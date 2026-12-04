@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5c.Thm_GlobalTheory_EX_OB_exists_sizeData_over
 -- name    : GlobalTheory.EX.OB.exists_sizeData_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T13:30:37.80986+00:00
 -- url     : https://prove2.me/theorems/af5c312f-9309-5e72-a9ba-97d6cea30be5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6f.Thm_GlobalTheory_HL_Gluing_gluing_count
 -- name    : GlobalTheory.HL.Gluing.gluing_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:42:40.629211+00:00
 -- url     : https://prove2.me/theorems/636f942f-53b3-43ec-bd49-0658704e3b1f

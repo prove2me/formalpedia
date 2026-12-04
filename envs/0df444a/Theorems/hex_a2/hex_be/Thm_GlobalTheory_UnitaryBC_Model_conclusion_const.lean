@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_be.Thm_GlobalTheory_UnitaryBC_Model_conclusion_const
 -- name    : GlobalTheory.UnitaryBC.Model.conclusion_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:10:27.804137+00:00
 -- url     : https://prove2.me/theorems/a2be3537-87ab-5660-857f-38ea7acdb523

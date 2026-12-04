@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_33.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_upper_right_normal_form
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.upper_right_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:54:55.765236+00:00
 -- url     : https://prove2.me/theorems/d6339f18-253b-51de-a838-aab48296dfbc

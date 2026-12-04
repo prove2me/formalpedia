@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.chapterSixMainResultsV7
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T20:49:45.651136+00:00
 -- url     : https://prove2.me/submissions/bbd083f4-3ed9-4d45-816d-38719832881f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_e2.hex_f1.Thm_Kyprianou_Ch06_positiveHalfLineRegularityClassification
 import Theorems.hex_63.hex_f6.Thm_Kyprianou_Ch06_onlyCompoundPoissonHasClosedNotOpenRegularity

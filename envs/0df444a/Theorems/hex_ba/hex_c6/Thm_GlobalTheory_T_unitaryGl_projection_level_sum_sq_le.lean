@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c6.Thm_GlobalTheory_T_unitaryGl_projection_level_sum_sq_le
 -- name    : GlobalTheory.T.unitaryGl_projection_level_sum_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:48:50.944845+00:00
 -- url     : https://prove2.me/theorems/bac6f156-c8ae-4dc9-8d21-7fc462b7abed

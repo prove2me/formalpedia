@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ff.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_NVHTop_intS
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.NVHTop.intS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T16:18:42.702162+00:00
 -- url     : https://prove2.me/theorems/2eff934e-cfe7-5d9f-b5d0-6ae2572c7964

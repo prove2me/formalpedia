@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_SemiPosTwist_15b434a753f3
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_SemiPosTwist_15b434a753f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:44.817308+00:00
 -- url     : https://prove2.me/theorems/6aae19a6-2707-5fcb-abc6-7293437e294d

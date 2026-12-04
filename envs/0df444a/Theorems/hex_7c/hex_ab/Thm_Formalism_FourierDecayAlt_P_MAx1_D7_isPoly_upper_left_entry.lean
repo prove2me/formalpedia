@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ab.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_isPoly_upper_left_entry
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D7.isPoly_upper_left_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:31.283152+00:00
 -- url     : https://prove2.me/theorems/7cab473a-ef8a-5abf-932e-e81b19b20b40

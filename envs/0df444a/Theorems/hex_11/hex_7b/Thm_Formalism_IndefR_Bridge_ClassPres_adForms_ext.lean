@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7b.Thm_Formalism_IndefR_Bridge_ClassPres_adForms_ext
 -- name    : Formalism.IndefR.Bridge.ClassPres.adForms_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:14:10.363064+00:00
 -- url     : https://prove2.me/theorems/117b7b89-1e9c-5f59-b24a-a01644160463

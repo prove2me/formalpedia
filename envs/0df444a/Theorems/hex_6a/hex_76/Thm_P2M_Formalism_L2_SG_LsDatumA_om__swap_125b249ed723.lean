@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_76.Thm_P2M_Formalism_L2_SG_LsDatumA_om__swap_125b249ed723
 -- name    : P2M_Formalism_L2_SG_LsDatumA_om__swap_125b249ed723
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:04:36.437202+00:00
 -- url     : https://prove2.me/theorems/6a7616d9-1fca-54dc-8835-0771ae111c1b

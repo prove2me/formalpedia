@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d0.Thm_Formalism_L2_DIV_BlockDat_mem_ixFin
 -- name    : Formalism.L2.DIV.BlockDat.mem_ixFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:56:58.106209+00:00
 -- url     : https://prove2.me/theorems/cdd09808-d724-5ac3-80a2-331a84c9b18b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_09.Thm_GlobalTheory_PlaceConjQ_main
 -- name    : GlobalTheory.PlaceConjQ.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T17:43:03.139641+00:00
 -- url     : https://prove2.me/theorems/5a090bd2-9aff-5881-b682-aa54d02164db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_39.Thm_Formalism_RepresentationBoundsCohomology_TorsionBoundCyclotomic_torsion_bound_intermediate_lemmas
 -- name    : Formalism.RepresentationBoundsCohomology.TorsionBoundCyclotomic.torsion_bound_intermediate_lemmas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:53:14.081441+00:00
 -- url     : https://prove2.me/theorems/02390cec-e9a4-5e45-a839-1c0177ddad5c

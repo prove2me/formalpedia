@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b6.Thm_GroundTheory_Global_finiteAdeleMeasure_idealFiniteAdeles_mul_traceDual
 -- name    : GroundTheory.Global.finiteAdeleMeasure_idealFiniteAdeles_mul_traceDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:44:51.052835+00:00
 -- url     : https://prove2.me/theorems/a0b6e4f9-f480-5dee-a637-d8b2bfd182b8

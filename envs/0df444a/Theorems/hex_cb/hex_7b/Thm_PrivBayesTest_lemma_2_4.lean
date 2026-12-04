@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7b.Thm_PrivBayesTest_lemma_2_4
 -- name    : PrivBayesTest.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:25:11.17463+00:00
 -- url     : https://prove2.me/theorems/cb7b6dd5-4805-4455-8fa9-54e25b206c41

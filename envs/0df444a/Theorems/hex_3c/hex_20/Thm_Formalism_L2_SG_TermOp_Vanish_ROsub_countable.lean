@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_20.Thm_Formalism_L2_SG_TermOp_Vanish_ROsub_countable
 -- name    : Formalism.L2.SG.TermOp.Vanish.ROsub_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:11:44.835137+00:00
 -- url     : https://prove2.me/theorems/3c205587-0abf-5243-a134-3c8661d2b332

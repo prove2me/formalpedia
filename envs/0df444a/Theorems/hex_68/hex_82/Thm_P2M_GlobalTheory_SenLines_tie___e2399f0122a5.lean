@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_82.Thm_P2M_GlobalTheory_SenLines_tie___e2399f0122a5
 -- name    : P2M_GlobalTheory_SenLines_tie___e2399f0122a5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:29:24.308635+00:00
 -- url     : https://prove2.me/theorems/688200d6-c03f-4905-9288-c184ae627ef1

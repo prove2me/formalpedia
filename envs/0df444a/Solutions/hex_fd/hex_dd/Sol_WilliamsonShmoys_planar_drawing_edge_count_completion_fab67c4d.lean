@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.planar_drawing_edge_count_completion_fab67c4d
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-28T06:40:20.117079+00:00
 -- url     : https://prove2.me/submissions/b3bca8b2-c163-4403-a2a3-d10306660b9a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn
 import Theorems.hex_57.hex_39.Thm_WilliamsonShmoys_exists_maximal_planar_supergraph_same_vertices_fddd844c

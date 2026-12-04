@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c0.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_branching_normalised_of_adjoint
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_normalised_of_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:36:36.458416+00:00
 -- url     : https://prove2.me/theorems/d8c0899c-1bba-52b4-82a1-bf2e9e73a77a

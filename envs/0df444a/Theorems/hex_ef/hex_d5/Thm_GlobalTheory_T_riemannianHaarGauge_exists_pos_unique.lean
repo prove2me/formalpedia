@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d5.Thm_GlobalTheory_T_riemannianHaarGauge_exists_pos_unique
 -- name    : GlobalTheory.T.riemannianHaarGauge_exists_pos_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:04:56.342471+00:00
 -- url     : https://prove2.me/theorems/efd5427c-7957-5820-be0c-3e8025beb7c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ef.Thm_GlobalTheory_T_flag_adjacent_chart_fifth
 -- name    : GlobalTheory.T.flag_adjacent_chart_fifth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:05:24.074575+00:00
 -- url     : https://prove2.me/theorems/ddefa147-4c8d-5a6f-b8b6-bfdde02eb92a

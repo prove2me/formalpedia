@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_31.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_second_shift_slice_operator
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.second_shift_slice_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:34:37.320814+00:00
 -- url     : https://prove2.me/theorems/47311366-5211-563f-b1af-05ea9295ddcf

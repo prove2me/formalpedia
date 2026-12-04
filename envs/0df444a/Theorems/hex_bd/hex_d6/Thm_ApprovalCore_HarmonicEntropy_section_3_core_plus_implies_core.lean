@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d6.Thm_ApprovalCore_HarmonicEntropy_section_3_core_plus_implies_core
 -- name    : ApprovalCore.HarmonicEntropy.section_3_core_plus_implies_core
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:31:22.633645+00:00
 -- url     : https://prove2.me/theorems/bdd645a9-9826-48fb-8bdd-32f7bddf9591

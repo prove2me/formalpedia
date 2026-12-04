@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1d.Thm_KnapsackFPRAS_corollary_3_4
 -- name    : KnapsackFPRAS.corollary_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T08:36:58.74792+00:00
 -- url     : https://prove2.me/theorems/401d80f5-3e56-4709-8e05-a22b279dc12a

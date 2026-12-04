@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_43.Thm_GlobalTheory_CompanionTheory_Relay_sphere_measure_stereographic_integral
 -- name    : GlobalTheory.CompanionTheory.Relay.sphere_measure_stereographic_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:01:45.80014+00:00
 -- url     : https://prove2.me/theorems/09430213-1793-49a5-ab4a-6386cc82f759

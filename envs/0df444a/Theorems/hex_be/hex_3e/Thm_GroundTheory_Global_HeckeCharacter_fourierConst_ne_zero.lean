@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3e.Thm_GroundTheory_Global_HeckeCharacter_fourierConst_ne_zero
 -- name    : GroundTheory.Global.HeckeCharacter.fourierConst_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:30:22.469881+00:00
 -- url     : https://prove2.me/theorems/be3e755d-bd09-5e0c-afc4-5edfc99f2f06

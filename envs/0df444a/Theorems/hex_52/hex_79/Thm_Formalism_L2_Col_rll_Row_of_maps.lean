@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_79.Thm_Formalism_L2_Col_rll_Row_of_maps
 -- name    : Formalism.L2.Col.rll_Row_of_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:52.384039+00:00
 -- url     : https://prove2.me/theorems/5279e8be-12d5-5241-8f0d-40e655a5c543

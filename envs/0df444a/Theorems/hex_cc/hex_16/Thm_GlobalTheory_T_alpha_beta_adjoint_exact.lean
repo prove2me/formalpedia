@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_16.Thm_GlobalTheory_T_alpha_beta_adjoint_exact
 -- name    : GlobalTheory.T.alpha_beta_adjoint_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:03:28.25613+00:00
 -- url     : https://prove2.me/theorems/cc16de16-f0e3-5712-8035-4f5b312bf843

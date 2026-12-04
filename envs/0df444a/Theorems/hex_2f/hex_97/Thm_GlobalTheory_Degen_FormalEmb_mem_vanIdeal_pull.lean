@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_97.Thm_GlobalTheory_Degen_FormalEmb_mem_vanIdeal_pull
 -- name    : GlobalTheory.Degen.FormalEmb.mem_vanIdeal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:51.221854+00:00
 -- url     : https://prove2.me/theorems/2f97bd6c-2141-5ad9-94ca-af3fc7e37640

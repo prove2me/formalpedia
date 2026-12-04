@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_37.Thm_GlobalTheory_LoopC_FrEx_iXY_mem_of_split
 -- name    : GlobalTheory.LoopC.FrEx.iXY_mem_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:46:07.131135+00:00
 -- url     : https://prove2.me/theorems/ad377ef5-1552-50f0-b202-8dd11a150d63

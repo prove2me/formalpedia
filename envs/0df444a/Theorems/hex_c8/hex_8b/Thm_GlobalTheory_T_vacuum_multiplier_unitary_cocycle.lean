@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8b.Thm_GlobalTheory_T_vacuum_multiplier_unitary_cocycle
 -- name    : GlobalTheory.T.vacuum_multiplier_unitary_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:36:17.835856+00:00
 -- url     : https://prove2.me/theorems/c88b816f-a2f8-5417-a802-bda1aa30604e

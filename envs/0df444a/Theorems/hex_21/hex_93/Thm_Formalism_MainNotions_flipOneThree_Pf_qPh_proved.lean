@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_93.Thm_Formalism_MainNotions_flipOneThree_Pf_qPh_proved
 -- name    : Formalism.MainNotions.flipOneThree.Pf.qPh_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:46:42.283622+00:00
 -- url     : https://prove2.me/theorems/21930745-6ea6-5775-97e5-f18191dcdf6e

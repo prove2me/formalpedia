@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2f.Thm_GroundTheory_LocalField_exists_nat_charArtinConductor_indLin
 -- name    : GroundTheory.LocalField.exists_nat_charArtinConductor_indLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:09:22.545371+00:00
 -- url     : https://prove2.me/theorems/8d2f0676-ecff-540e-8e26-61abc5f8805e

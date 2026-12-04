@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_96.Thm_GlobalTheory_CuspRep_CuspidalL2GL_leftInv_latticeGL
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.leftInv_latticeGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T07:50:47.806162+00:00
 -- url     : https://prove2.me/theorems/0b965c36-b55f-52aa-a0e7-56fb877a328a

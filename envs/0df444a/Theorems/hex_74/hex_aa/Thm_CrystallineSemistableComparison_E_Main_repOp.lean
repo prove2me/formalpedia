@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_aa.Thm_CrystallineSemistableComparison_E_Main_repOp
 -- name    : CrystallineSemistableComparison.E.Main.repOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:30.465869+00:00
 -- url     : https://prove2.me/theorems/74aa3be9-6839-56c5-ae5d-2b4534987ddc

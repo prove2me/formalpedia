@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2e.Thm_GlobalTheory_VacuumO_exists_ne_zero
 -- name    : GlobalTheory.VacuumO.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:55:09.646334+00:00
 -- url     : https://prove2.me/theorems/bb2e8dcf-2b9a-54f8-886b-18f688779d13

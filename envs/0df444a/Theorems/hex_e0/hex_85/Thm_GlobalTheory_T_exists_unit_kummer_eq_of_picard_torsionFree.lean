@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_85.Thm_GlobalTheory_T_exists_unit_kummer_eq_of_picard_torsionFree
 -- name    : GlobalTheory.T.exists_unit_kummer_eq_of_picard_torsionFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:22:13.010654+00:00
 -- url     : https://prove2.me/theorems/e0853f21-ba4e-5872-9e7f-48a9c78f4b56

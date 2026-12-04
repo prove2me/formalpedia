@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4c.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_isPoly_upper_right_entry
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.isPoly_upper_right_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:44.036715+00:00
 -- url     : https://prove2.me/theorems/984ce9a9-34f0-52d2-908b-dbd208795510

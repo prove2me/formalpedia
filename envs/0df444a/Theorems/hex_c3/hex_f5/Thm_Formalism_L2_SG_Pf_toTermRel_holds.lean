@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f5.Thm_Formalism_L2_SG_Pf_toTermRel_holds
 -- name    : Formalism.L2.SG.Pf.toTermRel_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:23:59.31041+00:00
 -- url     : https://prove2.me/theorems/c3f5dcb8-eae8-5a12-9179-e13cc4336091

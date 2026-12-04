@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_83.Thm_P2M_GroundTheory_Heights__Heights_ChartLocDomain_full_9c96fe903ae8
 -- name    : P2M_GroundTheory_Heights__Heights_ChartLocDomain_full_9c96fe903ae8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:33:02.888235+00:00
 -- url     : https://prove2.me/theorems/da83b7e1-6a2b-5109-85d9-1fd500fbb9d6

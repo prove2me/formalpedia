@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c4.Thm_GlobalTheory_SW_kern_integrableOn_slab
 -- name    : GlobalTheory.SW.kern_integrableOn_slab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:07:59.486152+00:00
 -- url     : https://prove2.me/theorems/6ec41a9e-450e-5c9d-a85c-eae7bbad380d

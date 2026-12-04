@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_92.Thm_Formalism_MainNotions_DIV_Inh_LocalProvisionModel_beO_nonneg
 -- name    : Formalism.MainNotions.DIV.Inh.LocalProvisionModel.beO_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:12.861424+00:00
 -- url     : https://prove2.me/theorems/06923bb0-d23a-59cd-9e1d-ffc89c001622

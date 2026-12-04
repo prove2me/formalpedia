@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fe.Thm_GlobalTheory_TwistPair_twist_pair
 -- name    : GlobalTheory.TwistPair.twist_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T12:02:28.474569+00:00
 -- url     : https://prove2.me/theorems/ebfe197e-7571-5759-ad49-019295b5b19c

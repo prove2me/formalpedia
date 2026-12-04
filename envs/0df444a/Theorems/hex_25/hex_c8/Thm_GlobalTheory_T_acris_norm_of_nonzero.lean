@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c8.Thm_GlobalTheory_T_acris_norm_of_nonzero
 -- name    : GlobalTheory.T.acris_norm_of_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:14.236328+00:00
 -- url     : https://prove2.me/theorems/25c865cd-900a-5988-8995-e4a21ea285fe

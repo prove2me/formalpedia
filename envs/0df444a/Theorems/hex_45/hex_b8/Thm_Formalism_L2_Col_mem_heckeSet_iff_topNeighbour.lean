@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b8.Thm_Formalism_L2_Col_mem_heckeSet_iff_topNeighbour
 -- name    : Formalism.L2.Col.mem_heckeSet_iff_topNeighbour
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:31:36.854888+00:00
 -- url     : https://prove2.me/theorems/45b821b4-fba0-52ac-8998-e0c4949351c1

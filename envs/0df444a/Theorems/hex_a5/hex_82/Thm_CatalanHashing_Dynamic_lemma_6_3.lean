@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_82.Thm_CatalanHashing_Dynamic_lemma_6_3
 -- name    : CatalanHashing.Dynamic.lemma_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:06:10.446796+00:00
 -- url     : https://prove2.me/theorems/a5820176-240a-4538-8b99-0f8c8ea81bb7

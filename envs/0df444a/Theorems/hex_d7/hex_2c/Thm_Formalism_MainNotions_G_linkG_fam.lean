@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2c.Thm_Formalism_MainNotions_G_linkG_fam
 -- name    : Formalism.MainNotions.G.linkG_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:24:34.280594+00:00
 -- url     : https://prove2.me/theorems/d72c077a-fcf2-58d9-a25f-73e884ea2069

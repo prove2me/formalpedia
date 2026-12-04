@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_be.Thm_GlobalTheory_EmbLocal_exists_mulPull
 -- name    : GlobalTheory.EmbLocal.exists_mulPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:21.370182+00:00
 -- url     : https://prove2.me/theorems/4dbe111f-6c00-5762-8ff8-7e8c5160e8b6

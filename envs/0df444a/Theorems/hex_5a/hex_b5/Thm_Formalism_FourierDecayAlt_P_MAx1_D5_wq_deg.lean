@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b5.Thm_Formalism_FourierDecayAlt_P_MAx1_D5_wq_deg
 -- name    : Formalism.FourierDecayAlt.P.MAx1.D5.wq_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:54:57.247651+00:00
 -- url     : https://prove2.me/theorems/5ab5c2f7-9c09-5447-a48b-02ec0b69ce94

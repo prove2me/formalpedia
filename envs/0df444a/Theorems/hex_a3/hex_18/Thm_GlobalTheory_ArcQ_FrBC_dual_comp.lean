@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_18.Thm_GlobalTheory_ArcQ_FrBC_dual_comp
 -- name    : GlobalTheory.ArcQ.FrBC.dual_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:23:06.452674+00:00
 -- url     : https://prove2.me/theorems/a318831b-2337-5304-bf75-6b4bec1f73b5

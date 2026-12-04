@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e9.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_degFl_eq_flR
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.degFl_eq_flR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:42.146214+00:00
 -- url     : https://prove2.me/theorems/f5e93228-d507-5a0b-90e8-4c6f997e7100

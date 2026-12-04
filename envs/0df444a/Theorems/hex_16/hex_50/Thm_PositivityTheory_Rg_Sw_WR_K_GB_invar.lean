@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_50.Thm_PositivityTheory_Rg_Sw_WR_K_GB_invar
 -- name    : PositivityTheory.Rg.Sw.WR.K.GB.invar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:49:59.333794+00:00
 -- url     : https://prove2.me/theorems/165087f7-e9a4-4880-9b91-b1835d1f0bdb

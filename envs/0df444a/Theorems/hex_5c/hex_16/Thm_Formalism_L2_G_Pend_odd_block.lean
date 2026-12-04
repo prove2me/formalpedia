@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_16.Thm_Formalism_L2_G_Pend_odd_block
 -- name    : Formalism.L2.G.Pend.odd_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:05:42.568883+00:00
 -- url     : https://prove2.me/theorems/5c163660-ec2a-5238-a339-2c52b1ac6ced

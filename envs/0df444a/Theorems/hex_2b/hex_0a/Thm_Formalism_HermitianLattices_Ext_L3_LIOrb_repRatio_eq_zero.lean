@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0a.Thm_Formalism_HermitianLattices_Ext_L3_LIOrb_repRatio_eq_zero
 -- name    : Formalism.HermitianLattices.Ext.L3.LIOrb.repRatio_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:05:01.896199+00:00
 -- url     : https://prove2.me/theorems/2b0ac765-b10f-430d-b9a4-e6fd58683b69

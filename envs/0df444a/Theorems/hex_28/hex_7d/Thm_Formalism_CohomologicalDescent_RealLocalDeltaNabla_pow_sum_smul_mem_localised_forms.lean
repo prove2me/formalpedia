@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7d.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_pow_sum_smul_mem_localised_forms
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.pow_sum_smul_mem_localised_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T23:08:51.233004+00:00
 -- url     : https://prove2.me/theorems/287d21a8-b423-4435-b5df-b1de7ef710b7

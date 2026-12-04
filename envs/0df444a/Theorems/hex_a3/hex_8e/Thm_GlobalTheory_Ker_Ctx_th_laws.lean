@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8e.Thm_GlobalTheory_Ker_Ctx_th_laws
 -- name    : GlobalTheory.Ker.Ctx.th_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T12:01:37.665096+00:00
 -- url     : https://prove2.me/theorems/a38e3cc0-7dc0-5711-9cf3-017fe04c1b03

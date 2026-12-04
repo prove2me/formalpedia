@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cd.Thm_Formalism_L2_FormalSeriesBounds_MaximalIdealCongruence_divl_le
 -- name    : Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.divl_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:11:42.287802+00:00
 -- url     : https://prove2.me/theorems/fdcdc1dc-3ecf-53d4-a2c9-56a0b8c5eee9

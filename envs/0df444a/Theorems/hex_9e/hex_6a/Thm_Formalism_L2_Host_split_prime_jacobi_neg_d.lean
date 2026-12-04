@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6a.Thm_Formalism_L2_Host_split_prime_jacobi_neg_d
 -- name    : Formalism.L2.Host.split_prime_jacobi_neg_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:06:30.220145+00:00
 -- url     : https://prove2.me/theorems/9e6aa710-8415-5f5d-912a-8315785d9cb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_46.Thm_GlobalTheory_AbLaw_CubeAssembly_cube_and_sections
 -- name    : GlobalTheory.AbLaw.CubeAssembly.cube_and_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:55:04.398152+00:00
 -- url     : https://prove2.me/theorems/3d469b5a-33bc-576a-a70d-fa478ede4c05

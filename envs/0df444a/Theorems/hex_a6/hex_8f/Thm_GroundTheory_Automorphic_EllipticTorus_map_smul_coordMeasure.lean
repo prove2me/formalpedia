@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8f.Thm_GroundTheory_Automorphic_EllipticTorus_map_smul_coordMeasure
 -- name    : GroundTheory.Automorphic.EllipticTorus.map_smul_coordMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:44:11.381525+00:00
 -- url     : https://prove2.me/theorems/a68f23d1-2baa-5ebb-b614-42a132841692

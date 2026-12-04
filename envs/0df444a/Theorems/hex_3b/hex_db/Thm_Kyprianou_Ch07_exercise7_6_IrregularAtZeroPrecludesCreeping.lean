@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_db.Thm_Kyprianou_Ch07_exercise7_6_IrregularAtZeroPrecludesCreeping
 -- name    : Kyprianou.Ch07.exercise7_6_IrregularAtZeroPrecludesCreeping
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T22:07:54.883414+00:00
 -- url     : https://prove2.me/theorems/3bdb27c7-b29d-4576-b4e5-128f39de93f1

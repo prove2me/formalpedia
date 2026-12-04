@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4d.Thm_Formalism_MainNotions_G_link_of_family_theorem
 -- name    : Formalism.MainNotions.G.link_of_family_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:24:23.597377+00:00
 -- url     : https://prove2.me/theorems/534ddb79-d4e8-5417-b8c6-44d89243d0ee

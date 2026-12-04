@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for EuclidDiamStream.rank_band_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-01T23:34:02.976422+00:00
 -- url     : https://prove2.me/submissions/c96927dd-68c3-47af-8343-b98ccede5d74
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_8e.hex_44.Thm_EuclidDiamStream_lemma_3_5

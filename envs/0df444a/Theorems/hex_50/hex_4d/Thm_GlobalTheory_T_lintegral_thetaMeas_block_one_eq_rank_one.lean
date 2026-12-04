@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4d.Thm_GlobalTheory_T_lintegral_thetaMeas_block_one_eq_rank_one
 -- name    : GlobalTheory.T.lintegral_thetaMeas_block_one_eq_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:12:15.91131+00:00
 -- url     : https://prove2.me/theorems/504d5828-e7b9-5d68-bb93-10105c8dd909

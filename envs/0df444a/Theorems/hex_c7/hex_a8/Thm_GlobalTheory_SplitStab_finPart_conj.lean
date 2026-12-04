@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a8.Thm_GlobalTheory_SplitStab_finPart_conj
 -- name    : GlobalTheory.SplitStab.finPart_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:43.289828+00:00
 -- url     : https://prove2.me/theorems/c7a85240-5064-56b8-844f-c22ba4265a1e

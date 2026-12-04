@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_39.Thm_Formalism_MainNotions_N_Ln03_Pf_lvBasis_letter_le
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvBasis_letter_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:48:06.806129+00:00
 -- url     : https://prove2.me/theorems/623939ce-205e-550c-b7f7-bd262579e61d

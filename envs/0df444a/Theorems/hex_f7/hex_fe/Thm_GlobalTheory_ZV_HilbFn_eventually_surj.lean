@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fe.Thm_GlobalTheory_ZV_HilbFn_eventually_surj
 -- name    : GlobalTheory.ZV.HilbFn.eventually_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:16:19.265648+00:00
 -- url     : https://prove2.me/theorems/f7feee00-93b2-4017-b3db-319e45dd6b84

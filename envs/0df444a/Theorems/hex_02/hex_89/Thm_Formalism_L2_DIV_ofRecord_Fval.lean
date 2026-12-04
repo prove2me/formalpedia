@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_89.Thm_Formalism_L2_DIV_ofRecord_Fval
 -- name    : Formalism.L2.DIV.ofRecord_Fval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:25.142824+00:00
 -- url     : https://prove2.me/theorems/02897d32-77d5-53c0-928e-4ead57a33c58

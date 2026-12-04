@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1f.Thm_GlobalTheory_T_exists_fourierJacobi_expansion_over_field
 -- name    : GlobalTheory.T.exists_fourierJacobi_expansion_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T09:50:49.277918+00:00
 -- url     : https://prove2.me/theorems/7c1f6e87-1d80-47d0-a3a9-fcc35cdb53f6

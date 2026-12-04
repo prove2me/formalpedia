@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5d.Thm_ClassNumberFormula_formClassNumber_eq_classNumber_model_neg
 -- name    : ClassNumberFormula.formClassNumber_eq_classNumber_model_neg
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:23.116404+00:00
 -- url     : https://prove2.me/theorems/5d5d0e2b-e982-5477-adab-35448de874fc

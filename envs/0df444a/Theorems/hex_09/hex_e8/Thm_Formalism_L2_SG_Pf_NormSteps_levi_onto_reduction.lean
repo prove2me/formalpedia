@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e8.Thm_Formalism_L2_SG_Pf_NormSteps_levi_onto_reduction
 -- name    : Formalism.L2.SG.Pf.NormSteps.levi_onto_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:03:46.07006+00:00
 -- url     : https://prove2.me/theorems/09e8216f-8f3a-5443-b0a0-77b34a9a35ef

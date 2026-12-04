@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_45.Thm_GlobalTheory_FiniteCohTwists_pushforward_of_isClosedImmersion
 -- name    : GlobalTheory.FiniteCohTwists.pushforward_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:31:37.701378+00:00
 -- url     : https://prove2.me/theorems/9145688b-0fab-5fe2-a268-65c9fd9c8173

@@ -96570,7 +96570,7 @@
 {"parent": "FptBridge.poly_foldl", "child": "QuantumMaxCutFiniteNumericRuntime", "via": ["solution", "statement"]}
 {"parent": "FptBridge.poly_foldl_grow", "child": "HMBinPacking_OutputsWithin", "via": ["solution"]}
 {"parent": "FptBridge.poly_foldl_grow", "child": "QuantumMaxCutFiniteNumericRuntime", "via": ["solution", "statement"]}
-{"parent": "FracColorLocal.KrFree.appendix_B", "child": "FracColorLocal_KrFree_Entropy", "via": ["statement"]}
+{"parent": "FracColorLocal.KrFree.appendix_B", "child": "FracColorLocal_KrFree_Entropy", "via": ["solution", "statement"]}
 {"parent": "FracColorLocal.KrFree.corollary_1_8", "child": "FracColorLocal_KrFree_PhiColoring", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.corollary_1_8", "child": "FracColorLocal_KrFree_Potential", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.corollary_1_8", "child": "FracColorLocal_KrFree_Shearer", "via": ["statement"]}
@@ -96943,10 +96943,10 @@
 {"parent": "FracTruthSched.Supplement.theorem_4", "child": "FracTruthSched_Supplement_expWeightLaw", "via": ["statement"]}
 {"parent": "FracTruthSched.Supplement.theorem_4", "child": "FracTruthSched_opt", "via": ["statement"]}
 {"parent": "FracTruthSched.Supplement.theorem_4", "child": "FracTruthSched_schedMakespan", "via": ["statement"]}
-{"parent": "FracTruthSched.averageMech_properties", "child": "FracTruthSched_IsFeasibleOn", "via": ["statement"]}
-{"parent": "FracTruthSched.averageMech_properties", "child": "FracTruthSched_IsTruthfulOn", "via": ["statement"]}
+{"parent": "FracTruthSched.averageMech_properties", "child": "FracTruthSched_IsFeasibleOn", "via": ["solution", "statement"]}
+{"parent": "FracTruthSched.averageMech_properties", "child": "FracTruthSched_IsTruthfulOn", "via": ["solution", "statement"]}
 {"parent": "FracTruthSched.averageMech_properties", "child": "FracTruthSched_Nonneg", "via": ["statement"]}
-{"parent": "FracTruthSched.averageMech_properties", "child": "FracTruthSched_PaddedConstruction", "via": ["statement"]}
+{"parent": "FracTruthSched.averageMech_properties", "child": "FracTruthSched_PaddedConstruction", "via": ["solution", "statement"]}
 {"parent": "FracTruthSched.claim_1", "child": "FracTruthSched_IsFeasibleOn", "via": ["solution", "statement"]}
 {"parent": "FracTruthSched.claim_1", "child": "FracTruthSched_IsTruthfulOn", "via": ["solution", "statement"]}
 {"parent": "FracTruthSched.claim_1", "child": "FracTruthSched_Nonneg", "via": ["solution", "statement"]}

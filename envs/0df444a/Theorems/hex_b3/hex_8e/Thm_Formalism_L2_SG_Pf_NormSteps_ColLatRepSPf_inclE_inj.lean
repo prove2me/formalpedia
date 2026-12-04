@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8e.Thm_Formalism_L2_SG_Pf_NormSteps_ColLatRepSPf_inclE_inj
 -- name    : Formalism.L2.SG.Pf.NormSteps.ColLatRepSPf.inclE_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:24:30.088569+00:00
 -- url     : https://prove2.me/theorems/b38e8a6a-2552-5f05-846d-06007712d98c

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch01.sequenceDirectBranchingZMeasurable
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-11-24T05:28:30.199804+00:00
 -- url     : https://prove2.me/submissions/1671472e-b54a-4f1d-911e-9a94a60f437a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_4a.hex_16.Def_Kyprianou_Ch01_BranchingClocks

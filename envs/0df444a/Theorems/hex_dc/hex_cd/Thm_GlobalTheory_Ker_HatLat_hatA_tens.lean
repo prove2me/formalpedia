@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cd.Thm_GlobalTheory_Ker_HatLat_hatA_tens
 -- name    : GlobalTheory.Ker.HatLat.hatA_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T15:53:18.805014+00:00
 -- url     : https://prove2.me/theorems/dccda911-489c-5aab-afdc-eff6354d9926

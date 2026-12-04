@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_88.Thm_P2M_GroundTheory_Heights__Heights_FourB_MongeAmpereComparison_full_1f21fc85fd85
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_MongeAmpereComparison_full_1f21fc85fd85
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T06:47:54.345056+00:00
 -- url     : https://prove2.me/theorems/b588dab3-9130-505f-bcf0-64cbfd2bd681

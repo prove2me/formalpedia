@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0d.Thm_GlobalTheory_T_discreteSeries_integrableCoefficient_projector
 -- name    : GlobalTheory.T.discreteSeries_integrableCoefficient_projector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:29:21.309772+00:00
 -- url     : https://prove2.me/theorems/770d9121-940b-5255-a434-ca046556e98d

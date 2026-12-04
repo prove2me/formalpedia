@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_56.Thm_GlobalTheory_T_witt_extension_diagonal_gram_tuples
 -- name    : GlobalTheory.T.witt_extension_diagonal_gram_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:56:59.827944+00:00
 -- url     : https://prove2.me/theorems/9f56b22b-3304-567c-b5dd-a08a9d467593

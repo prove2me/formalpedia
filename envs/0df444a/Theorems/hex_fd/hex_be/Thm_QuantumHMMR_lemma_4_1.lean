@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_be.Thm_QuantumHMMR_lemma_4_1
 -- name    : QuantumHMMR.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:39:57.131192+00:00
 -- url     : https://prove2.me/theorems/fdbef554-05c2-4b9e-a20d-46f4b15f384a

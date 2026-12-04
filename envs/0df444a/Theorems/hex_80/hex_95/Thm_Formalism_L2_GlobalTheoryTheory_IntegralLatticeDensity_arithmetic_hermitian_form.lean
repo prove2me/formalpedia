@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_95.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_arithmetic_hermitian_form
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.arithmetic_hermitian_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:48:49.626308+00:00
 -- url     : https://prove2.me/theorems/8095778e-79ac-5bf7-acce-5166ed02a788

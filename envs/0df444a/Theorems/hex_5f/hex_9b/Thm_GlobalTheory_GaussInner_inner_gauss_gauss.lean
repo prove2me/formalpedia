@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9b.Thm_GlobalTheory_GaussInner_inner_gauss_gauss
 -- name    : GlobalTheory.GaussInner.inner_gauss_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:42:52.472126+00:00
 -- url     : https://prove2.me/theorems/5f9b0c91-a241-5701-b00d-3835547606cd

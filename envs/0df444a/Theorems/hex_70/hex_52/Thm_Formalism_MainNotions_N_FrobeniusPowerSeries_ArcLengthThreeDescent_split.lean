@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_52.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthThreeDescent_split
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.ArcLengthThreeDescent.split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:28:26.296081+00:00
 -- url     : https://prove2.me/theorems/70525d1a-d765-5a94-9f30-90759ab37182

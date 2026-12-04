@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_76.Thm_GroundTheory_Global_exists_norm_thetaIntegral_sub_le
 -- name    : GroundTheory.Global.exists_norm_thetaIntegral_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:44:59.723218+00:00
 -- url     : https://prove2.me/theorems/5c76bdc6-9dd5-5792-bab5-1f552d4b7e60

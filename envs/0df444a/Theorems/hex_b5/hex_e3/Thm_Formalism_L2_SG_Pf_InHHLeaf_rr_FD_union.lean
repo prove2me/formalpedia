@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e3.Thm_Formalism_L2_SG_Pf_InHHLeaf_rr_FD_union
 -- name    : Formalism.L2.SG.Pf.InHHLeaf.rr_FD_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:28.513258+00:00
 -- url     : https://prove2.me/theorems/b5e3c1fa-5162-53e0-9504-198cef1e1773

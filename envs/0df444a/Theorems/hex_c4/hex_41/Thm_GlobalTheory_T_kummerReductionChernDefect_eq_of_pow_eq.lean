@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_41.Thm_GlobalTheory_T_kummerReductionChernDefect_eq_of_pow_eq
 -- name    : GlobalTheory.T.kummerReductionChernDefect_eq_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T01:31:25.220821+00:00
 -- url     : https://prove2.me/theorems/c44108c9-c54f-50ba-b13e-9aa3b70d10df

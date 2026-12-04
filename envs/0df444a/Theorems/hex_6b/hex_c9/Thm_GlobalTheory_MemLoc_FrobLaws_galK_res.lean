@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c9.Thm_GlobalTheory_MemLoc_FrobLaws_galK_res
 -- name    : GlobalTheory.MemLoc.FrobLaws.galK_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:13:11.467401+00:00
 -- url     : https://prove2.me/theorems/6bc9a573-6a7f-591a-8b94-8a829ec9cdfa

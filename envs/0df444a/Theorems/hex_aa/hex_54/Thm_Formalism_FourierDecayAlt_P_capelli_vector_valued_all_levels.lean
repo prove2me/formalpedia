@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_54.Thm_Formalism_FourierDecayAlt_P_capelli_vector_valued_all_levels
 -- name    : Formalism.FourierDecayAlt.P.capelli_vector_valued_all_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:39:09.806279+00:00
 -- url     : https://prove2.me/theorems/aa544b49-6372-5940-b374-ce1dc37d555e

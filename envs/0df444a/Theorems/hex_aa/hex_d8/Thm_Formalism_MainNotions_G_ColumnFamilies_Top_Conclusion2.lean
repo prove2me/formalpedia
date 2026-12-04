@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d8.Thm_Formalism_MainNotions_G_ColumnFamilies_Top_Conclusion2
 -- name    : Formalism.MainNotions.G.ColumnFamilies.Top.Conclusion2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:15:20.574572+00:00
 -- url     : https://prove2.me/theorems/aad87ead-7097-559e-ab8e-5c204d0fe800

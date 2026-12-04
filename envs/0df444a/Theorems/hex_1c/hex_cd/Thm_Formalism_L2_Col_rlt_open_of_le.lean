@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_cd.Thm_Formalism_L2_Col_rlt_open_of_le
 -- name    : Formalism.L2.Col.rlt_open_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:05:30.554895+00:00
 -- url     : https://prove2.me/theorems/1ccdb2a4-bc25-556c-84c7-c793ba8c714b

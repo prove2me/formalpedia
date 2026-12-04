@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_74.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_length_diagonal_uniformiser
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_length_diagonal_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:44:58.622935+00:00
 -- url     : https://prove2.me/theorems/1474937d-de0f-575b-be90-684a382db6fc

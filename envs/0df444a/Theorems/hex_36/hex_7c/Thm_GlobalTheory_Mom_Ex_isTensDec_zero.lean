@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7c.Thm_GlobalTheory_Mom_Ex_isTensDec_zero
 -- name    : GlobalTheory.Mom.Ex.isTensDec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:46:32.128265+00:00
 -- url     : https://prove2.me/theorems/367c9bd3-4582-4351-88bd-d1e23f8f0963

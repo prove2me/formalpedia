@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c1.Thm_Formalism_FourierDecayAlt_P_phi_zero_hermitian_curvature
 -- name    : Formalism.FourierDecayAlt.P.phi_zero_hermitian_curvature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:22:08.223374+00:00
 -- url     : https://prove2.me/theorems/04c1631f-9bdf-4179-9ac9-db52edeb9784

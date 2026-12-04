@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5f.Thm_GlobalTheory_IntEnd_exists_nsmul_and_neg
 -- name    : GlobalTheory.IntEnd.exists_nsmul_and_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T07:47:16.108035+00:00
 -- url     : https://prove2.me/theorems/265f5b55-c200-5c54-a61e-8919321507ee

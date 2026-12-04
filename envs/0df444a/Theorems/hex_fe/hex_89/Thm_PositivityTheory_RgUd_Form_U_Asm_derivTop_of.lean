@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_89.Thm_PositivityTheory_RgUd_Form_U_Asm_derivTop_of
 -- name    : PositivityTheory.RgUd.Form.U.Asm.derivTop_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:02:44.077626+00:00
 -- url     : https://prove2.me/theorems/fe89eeea-ad4b-554a-8a45-b14b9f961112

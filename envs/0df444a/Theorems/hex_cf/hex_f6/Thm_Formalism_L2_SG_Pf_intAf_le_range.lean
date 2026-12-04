@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f6.Thm_Formalism_L2_SG_Pf_intAf_le_range
 -- name    : Formalism.L2.SG.Pf.intAf_le_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:06.021998+00:00
 -- url     : https://prove2.me/theorems/cff6639b-76c9-5f86-9e02-1504dbfc56c4

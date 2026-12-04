@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_08.Thm_GlobalTheory_KosResidueExact_main
 -- name    : GlobalTheory.KosResidueExact.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T13:02:47.64146+00:00
 -- url     : https://prove2.me/theorems/8a08bdfc-0a00-5ca1-8052-b691295598bc

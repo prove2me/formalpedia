@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b0.Thm_Formalism_L2_SG_Pf_modGAt
 -- name    : Formalism.L2.SG.Pf.modGAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:57:36.57037+00:00
 -- url     : https://prove2.me/theorems/f6b05eee-d7df-5350-8678-4d5d014d69e4

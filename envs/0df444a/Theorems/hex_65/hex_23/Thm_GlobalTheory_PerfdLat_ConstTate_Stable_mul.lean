@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_23.Thm_GlobalTheory_PerfdLat_ConstTate_Stable_mul
 -- name    : GlobalTheory.PerfdLat.ConstTate.Stable.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:10:01.195477+00:00
 -- url     : https://prove2.me/theorems/652318f0-f633-5dca-b936-dc8956d3de97

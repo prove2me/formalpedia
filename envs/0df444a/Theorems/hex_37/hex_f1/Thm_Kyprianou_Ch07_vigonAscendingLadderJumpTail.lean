@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f1.Thm_Kyprianou_Ch07_vigonAscendingLadderJumpTail
 -- name    : Kyprianou.Ch07.vigonAscendingLadderJumpTail
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:55:40.028907+00:00
 -- url     : https://prove2.me/theorems/37f14818-1e25-471a-93e0-f7c2547014f7

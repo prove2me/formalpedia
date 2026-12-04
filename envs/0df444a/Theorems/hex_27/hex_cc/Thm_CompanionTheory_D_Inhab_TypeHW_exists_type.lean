@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_cc.Thm_CompanionTheory_D_Inhab_TypeHW_exists_type
 -- name    : CompanionTheory.D.Inhab.TypeHW.exists_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:30:04.913315+00:00
 -- url     : https://prove2.me/theorems/27cc1251-c970-4fe4-9f88-73b8226834c6

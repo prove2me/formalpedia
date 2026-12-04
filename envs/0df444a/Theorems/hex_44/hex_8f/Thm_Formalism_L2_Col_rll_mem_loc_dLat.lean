@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8f.Thm_Formalism_L2_Col_rll_mem_loc_dLat
 -- name    : Formalism.L2.Col.rll_mem_loc_dLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:23:10.056105+00:00
 -- url     : https://prove2.me/theorems/448f57a6-d310-5ec9-b5a4-612537617bf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_79.Thm_GlobalTheory_T_low_span_inf_ideal_le_square_span
 -- name    : GlobalTheory.T.low_span_inf_ideal_le_square_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T18:26:18.977139+00:00
 -- url     : https://prove2.me/theorems/2679ee72-b94d-57c6-90cd-144d916653f8

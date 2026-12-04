@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_08.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_defClassDecomp_of_rest
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.defClassDecomp_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:17:57.787488+00:00
 -- url     : https://prove2.me/theorems/d5085ef2-5d12-5b59-bcc5-6388312c990f

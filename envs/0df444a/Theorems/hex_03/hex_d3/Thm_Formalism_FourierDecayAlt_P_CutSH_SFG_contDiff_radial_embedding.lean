@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d3.Thm_Formalism_FourierDecayAlt_P_CutSH_SFG_contDiff_radial_embedding
 -- name    : Formalism.FourierDecayAlt.P.CutSH.SFG.contDiff_radial_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:14:12.943545+00:00
 -- url     : https://prove2.me/theorems/03d390ad-9239-5c3f-b389-c7256768000b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3a.Thm_Formalism_L2_SG_Pf_Act_frame_witt
 -- name    : Formalism.L2.SG.Pf.Act.frame_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:06:37.999633+00:00
 -- url     : https://prove2.me/theorems/d13a5b5f-c4b0-54ac-a8b4-39f1d885b83a

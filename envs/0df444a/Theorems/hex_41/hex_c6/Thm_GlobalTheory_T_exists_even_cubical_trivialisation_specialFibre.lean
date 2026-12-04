@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c6.Thm_GlobalTheory_T_exists_even_cubical_trivialisation_specialFibre
 -- name    : GlobalTheory.T.exists_even_cubical_trivialisation_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:28.524596+00:00
 -- url     : https://prove2.me/theorems/41c69ae5-69c9-5080-a73c-d1b011461eda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e5.Thm_Formalism_L2_G_Pend_Qi_mul_Qf
 -- name    : Formalism.L2.G.Pend.Qi_mul_Qf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:01.269458+00:00
 -- url     : https://prove2.me/theorems/63e5c452-c020-523c-aa3f-0ad713a96200

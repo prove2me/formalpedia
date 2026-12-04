@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3c.Thm_GlobalTheory_T_fixed_vector_of_mem_isotypic_component
 -- name    : GlobalTheory.T.fixed_vector_of_mem_isotypic_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T17:34:43.701818+00:00
 -- url     : https://prove2.me/theorems/1d3c2486-42a0-49b0-bb82-c63214ba07c7

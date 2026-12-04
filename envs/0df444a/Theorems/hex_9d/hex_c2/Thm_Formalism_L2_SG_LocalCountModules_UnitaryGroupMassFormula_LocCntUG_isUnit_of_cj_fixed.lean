@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c2.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUG_isUnit_of_cj_fixed
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUG.isUnit_of_cj_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T16:31:51.2966+00:00
 -- url     : https://prove2.me/theorems/9dc205a9-886d-582c-a19f-fd732e4dbc9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c9.Thm_GlobalTheory_T_siegel_mean_value_integrable
 -- name    : GlobalTheory.T.siegel_mean_value_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:06:47.595926+00:00
 -- url     : https://prove2.me/theorems/b1c9063d-994c-5d44-8d09-dc6e28da75ec

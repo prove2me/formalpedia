@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f8.Thm_Formalism_MainNotions_BridgeLemV_MassTwoBound_holds
 -- name    : Formalism.MainNotions.BridgeLemV.MassTwoBound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:53:05.074674+00:00
 -- url     : https://prove2.me/theorems/cff8ac8b-4c29-5e11-a1f2-45ee95d0dfb7

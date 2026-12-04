@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b6.Thm_SepMeasures_lemma_2_3
 -- name    : SepMeasures.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T09:12:05.249022+00:00
 -- url     : https://prove2.me/theorems/eeb64bfb-6012-407c-9cc8-1b4507c919ac

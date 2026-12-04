@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6a.Thm_Formalism_L2_DIV_dualPoly_inj
 -- name    : Formalism.L2.DIV.dualPoly_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:19.767152+00:00
 -- url     : https://prove2.me/theorems/ef6ae734-7f72-519c-92fd-69a7238d1594

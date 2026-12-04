@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_33.Thm_Formalism_L2_SG_Pf_MassDataX_kCompactOpen_holds
 -- name    : Formalism.L2.SG.Pf.MassDataX.kCompactOpen_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:22:06.482154+00:00
 -- url     : https://prove2.me/theorems/ef33fbeb-d08f-5152-9982-0dbed35334fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d0.Thm_GroundTheory_Arith_Abelian_weilPairing_homPt_homPt
 -- name    : GroundTheory.Arith.Abelian.weilPairing_homPt_homPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:04:38.294135+00:00
 -- url     : https://prove2.me/theorems/ffd0b671-be77-5be6-bd01-63f8c5095c56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d4.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_block_valuation_over_Zp_holds
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.block_valuation_over_Zp_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:23:53.952283+00:00
 -- url     : https://prove2.me/theorems/e9d413f4-f211-4634-b089-2feab4e103a0

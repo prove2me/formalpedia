@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_95.Thm_GlobalTheory_exists_topologicalClosure_zpowers_sup_inertia
 -- name    : GlobalTheory.exists_topologicalClosure_zpowers_sup_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:24.854425+00:00
 -- url     : https://prove2.me/theorems/8c959ae7-bf01-5b71-b861-35f7aeac7332

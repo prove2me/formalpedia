@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_31.Thm_Formalism_CohomologicalDescent_LC_path_eq_of_content_sequence
 -- name    : Formalism.CohomologicalDescent.LC.path_eq_of_content_sequence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:30:48.142451+00:00
 -- url     : https://prove2.me/theorems/b931b349-b59d-5d88-a41d-0b36312a084e

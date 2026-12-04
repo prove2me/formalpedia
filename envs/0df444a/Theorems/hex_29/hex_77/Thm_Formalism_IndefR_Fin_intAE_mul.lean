@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_77.Thm_Formalism_IndefR_Fin_intAE_mul
 -- name    : Formalism.IndefR.Fin.intAE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:26:01.963635+00:00
 -- url     : https://prove2.me/theorems/297710aa-506e-5475-b5fc-527c9d15704f

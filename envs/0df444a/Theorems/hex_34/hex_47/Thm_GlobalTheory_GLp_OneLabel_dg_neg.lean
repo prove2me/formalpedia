@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_47.Thm_GlobalTheory_GLp_OneLabel_dg_neg
 -- name    : GlobalTheory.GLp.OneLabel.dg_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:24.181876+00:00
 -- url     : https://prove2.me/theorems/3447cc0c-7dd7-5acd-954c-5060806ddd46

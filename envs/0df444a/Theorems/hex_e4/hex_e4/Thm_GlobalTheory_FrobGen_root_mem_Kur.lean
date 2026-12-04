@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e4.Thm_GlobalTheory_FrobGen_root_mem_Kur
 -- name    : GlobalTheory.FrobGen.root_mem_Kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:08:48.133143+00:00
 -- url     : https://prove2.me/theorems/e4e433ec-53a7-598d-8468-1e1ed9433c48

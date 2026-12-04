@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_2a.Thm_Formalism_L2_SG_PoincareInHH_Cut_GU_conj_fix
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.GU.conj_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:36.098159+00:00
 -- url     : https://prove2.me/theorems/252a2eb7-5953-53da-99ea-74b885dbacdd

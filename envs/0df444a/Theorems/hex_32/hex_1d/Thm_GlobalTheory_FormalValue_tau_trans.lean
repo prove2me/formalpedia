@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_1d.Thm_GlobalTheory_FormalValue_tau_trans
 -- name    : GlobalTheory.FormalValue.tau_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:59:56.422509+00:00
 -- url     : https://prove2.me/theorems/321df0fc-6bfa-5d4e-9efa-16557e84b25f

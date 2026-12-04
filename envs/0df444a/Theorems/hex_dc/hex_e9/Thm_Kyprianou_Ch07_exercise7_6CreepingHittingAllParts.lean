@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e9.Thm_Kyprianou_Ch07_exercise7_6CreepingHittingAllParts
 -- name    : Kyprianou.Ch07.exercise7_6CreepingHittingAllParts
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:54:35.145444+00:00
 -- url     : https://prove2.me/theorems/dce92d6f-c48f-4d45-b69f-5454cf4804ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d9.Thm_GroundTheory_PAdicHodge_TeichLift_exists_point_dvd
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_point_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T06:46:15.982808+00:00
 -- url     : https://prove2.me/theorems/eed9f4d3-7e93-5dc1-bab8-03e34c31401a

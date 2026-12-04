@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_74.Thm_GlobalTheory_HL_KernSym_refA_map_flip
 -- name    : GlobalTheory.HL.KernSym.refA_map_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T08:43:53.198807+00:00
 -- url     : https://prove2.me/theorems/a2743575-f118-5a2a-8213-0b1c89e13ea2

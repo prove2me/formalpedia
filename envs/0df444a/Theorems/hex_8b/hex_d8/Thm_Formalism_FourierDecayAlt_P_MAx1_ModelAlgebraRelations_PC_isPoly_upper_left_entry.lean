@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d8.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_PC_isPoly_upper_left_entry
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.isPoly_upper_left_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:54:32.04961+00:00
 -- url     : https://prove2.me/theorems/8bd89362-3023-5e0b-bc89-8902d9caba50

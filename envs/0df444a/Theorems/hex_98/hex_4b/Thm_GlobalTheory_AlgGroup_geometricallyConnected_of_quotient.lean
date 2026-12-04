@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4b.Thm_GlobalTheory_AlgGroup_geometricallyConnected_of_quotient
 -- name    : GlobalTheory.AlgGroup.geometricallyConnected_of_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:07:18.121727+00:00
 -- url     : https://prove2.me/theorems/984b818f-9cb9-50ae-8b0a-82e94aae4a08

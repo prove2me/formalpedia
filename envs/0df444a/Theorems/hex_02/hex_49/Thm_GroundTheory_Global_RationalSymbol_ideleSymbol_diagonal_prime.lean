@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_49.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_diagonal_prime
 -- name    : GroundTheory.Global.RationalSymbol.ideleSymbol_diagonal_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:38:36.876241+00:00
 -- url     : https://prove2.me/theorems/02494f4c-365b-5205-80f8-07445f6d1a98

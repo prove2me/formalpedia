@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_22.Thm_Formalism_L2_DIV_Test_tF_ok
 -- name    : Formalism.L2.DIV.Test.tF_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:15:56.618026+00:00
 -- url     : https://prove2.me/theorems/7322c9ad-1feb-54f2-b1ec-baa5a767b8ee

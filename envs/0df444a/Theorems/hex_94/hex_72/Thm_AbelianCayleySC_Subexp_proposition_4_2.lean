@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_72.Thm_AbelianCayleySC_Subexp_proposition_4_2
 -- name    : AbelianCayleySC.Subexp.proposition_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:46:11.393469+00:00
 -- url     : https://prove2.me/theorems/947283d5-8f14-4476-ba7e-014b81778b60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_50.Thm_Formalism_L2_Col_rll_locL_base
 -- name    : Formalism.L2.Col.rll_locL_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:21:10.009147+00:00
 -- url     : https://prove2.me/theorems/4e5052bf-43b2-5e35-9f51-8377454e9547

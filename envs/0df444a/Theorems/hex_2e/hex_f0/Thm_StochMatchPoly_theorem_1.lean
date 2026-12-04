@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f0.Thm_StochMatchPoly_theorem_1
 -- name    : StochMatchPoly.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T07:26:06.175607+00:00
 -- url     : https://prove2.me/theorems/2ef0ea7e-86a2-4be1-a5aa-c06d5ac6708e

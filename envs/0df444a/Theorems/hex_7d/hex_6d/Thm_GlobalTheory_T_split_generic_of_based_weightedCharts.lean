@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6d.Thm_GlobalTheory_T_split_generic_of_based_weightedCharts
 -- name    : GlobalTheory.T.split_generic_of_based_weightedCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:38:15.413131+00:00
 -- url     : https://prove2.me/theorems/7d6dfbbc-56c8-5f59-b513-d14948d80a8c

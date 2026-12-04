@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2f.Thm_Formalism_L2_SG_Pf_IdBlocks2_Geo_matW_sAt_self
 -- name    : Formalism.L2.SG.Pf.IdBlocks2.Geo.matW_sAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:58:06.699411+00:00
 -- url     : https://prove2.me/theorems/132fb699-3f88-514c-b98e-629b2000585a

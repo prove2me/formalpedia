@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch01.branchingCountDeterminedBySequenceLaw
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-11-24T01:56:13.03626+00:00
 -- url     : https://prove2.me/submissions/0cf6ec24-59ae-4dab-ad78-225e4ad82aa2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_4a.hex_16.Def_Kyprianou_Ch01_BranchingClocks

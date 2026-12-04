@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_21.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CoinvAboveTop_full_bbf36404d2ce
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CoinvAboveTop_full_bbf36404d2ce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:03:18.35041+00:00
 -- url     : https://prove2.me/theorems/ad213215-9285-5409-a70a-0211df079fec

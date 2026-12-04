@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c7.Thm_Formalism_L2_Col_lamK_coefMap
 -- name    : Formalism.L2.Col.lamK_coefMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:15:57.911039+00:00
 -- url     : https://prove2.me/theorems/98c71d5d-a8d8-50e9-9fa4-368ea982d8d9

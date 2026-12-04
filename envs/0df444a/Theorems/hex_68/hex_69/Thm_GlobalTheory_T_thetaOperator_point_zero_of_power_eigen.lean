@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_69.Thm_GlobalTheory_T_thetaOperator_point_zero_of_power_eigen
 -- name    : GlobalTheory.T.thetaOperator_point_zero_of_power_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:56:55.931578+00:00
 -- url     : https://prove2.me/theorems/686948fd-bc80-4326-97f6-f8ce505f518b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e6.Thm_GlobalTheory_SpecialAmple_exists_sec_pull
 -- name    : GlobalTheory.SpecialAmple.exists_sec_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:03:15.893745+00:00
 -- url     : https://prove2.me/theorems/7ee6a948-0d80-50ae-a0f8-da796702f55f

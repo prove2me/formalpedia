@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_57.Thm_Formalism_IndefR_Fin_below_of_idemAt
 -- name    : Formalism.IndefR.Fin.below_of_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:26:21.243341+00:00
 -- url     : https://prove2.me/theorems/60571a3c-8572-530a-89f7-acc92337a5fb

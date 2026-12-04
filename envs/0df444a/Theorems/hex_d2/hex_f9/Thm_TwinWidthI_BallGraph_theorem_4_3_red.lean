@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f9.Thm_TwinWidthI_BallGraph_theorem_4_3_red
 -- name    : TwinWidthI.BallGraph.theorem_4_3_red
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:44:01.38582+00:00
 -- url     : https://prove2.me/theorems/d2f9e816-fe12-4ae6-b83d-be985ddde335

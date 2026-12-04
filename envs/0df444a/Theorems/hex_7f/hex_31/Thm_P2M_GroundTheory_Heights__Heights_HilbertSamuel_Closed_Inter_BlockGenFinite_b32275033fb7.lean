@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_31.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_BlockGenFinite_b32275033fb7
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_Inter_BlockGenFinite_b32275033fb7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:06:40.250868+00:00
 -- url     : https://prove2.me/theorems/7f31162d-bfe6-50c9-8343-fa67deb4e66a

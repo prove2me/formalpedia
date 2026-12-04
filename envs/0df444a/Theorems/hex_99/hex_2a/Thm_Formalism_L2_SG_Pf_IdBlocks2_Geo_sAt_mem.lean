@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2a.Thm_Formalism_L2_SG_Pf_IdBlocks2_Geo_sAt_mem
 -- name    : Formalism.L2.SG.Pf.IdBlocks2.Geo.sAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:58:12.835038+00:00
 -- url     : https://prove2.me/theorems/992a08c7-4724-54ba-b9cb-a93fbc53fa50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fa.Thm_CrystallineSemistableComparison_cr_square
 -- name    : CrystallineSemistableComparison.cr_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:01:24.587258+00:00
 -- url     : https://prove2.me/theorems/55fa5726-c46a-592b-b9db-3a372a3a2fca

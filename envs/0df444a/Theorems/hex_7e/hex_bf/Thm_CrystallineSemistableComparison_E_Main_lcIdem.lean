@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_bf.Thm_CrystallineSemistableComparison_E_Main_lcIdem
 -- name    : CrystallineSemistableComparison.E.Main.lcIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:10:59.487004+00:00
 -- url     : https://prove2.me/theorems/7ebfc3b3-c95a-5cd5-9a49-fc26f323fdba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3b.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_FFop_mem_MramI_of_le_m
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.FFop_mem_MramI_of_le_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:40:46.33753+00:00
 -- url     : https://prove2.me/theorems/643b1fbc-0717-5621-9259-867ff9fe9302

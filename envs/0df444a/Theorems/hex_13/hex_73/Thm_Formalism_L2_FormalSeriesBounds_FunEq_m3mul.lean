@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_73.Thm_Formalism_L2_FormalSeriesBounds_FunEq_m3mul
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.m3mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:35:45.97922+00:00
 -- url     : https://prove2.me/theorems/13736d98-59c9-5721-a33d-cb20b590ad22

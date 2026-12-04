@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_44.Thm_GlobalTheory_Ker_Inhab_inhabitants
 -- name    : GlobalTheory.Ker.Inhab.inhabitants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T12:13:42.277557+00:00
 -- url     : https://prove2.me/theorems/67443310-1869-53aa-8115-815c28095724

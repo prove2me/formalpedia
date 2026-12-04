@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_51.Thm_Kyprianou_Ch07_upwardCreepingLadderDrift
 -- name    : Kyprianou.Ch07.upwardCreepingLadderDrift
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:51:51.951508+00:00
 -- url     : https://prove2.me/theorems/c7514e68-6416-4bcc-890a-9ee6f7764de9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d8.Thm_DynMomentum_ShortHorizon_eq_A14_omegaHat_pos
 -- name    : DynMomentum.ShortHorizon.eq_A14_omegaHat_pos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:33.578982+00:00
 -- url     : https://prove2.me/theorems/35d819ea-de2e-46e3-b35a-3e2ab3d72dae

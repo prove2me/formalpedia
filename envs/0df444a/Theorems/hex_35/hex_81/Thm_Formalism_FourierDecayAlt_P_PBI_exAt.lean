@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_81.Thm_Formalism_FourierDecayAlt_P_PBI_exAt
 -- name    : Formalism.FourierDecayAlt.P.PBI.exAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T12:14:27.686352+00:00
 -- url     : https://prove2.me/theorems/35813a0c-2901-5083-b2b5-353d4f99d667

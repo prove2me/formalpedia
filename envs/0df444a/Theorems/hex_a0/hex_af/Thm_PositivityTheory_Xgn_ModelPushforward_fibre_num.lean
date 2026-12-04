@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_af.Thm_PositivityTheory_Xgn_ModelPushforward_fibre_num
 -- name    : PositivityTheory.Xgn.ModelPushforward.fibre_num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:36:48.647766+00:00
 -- url     : https://prove2.me/theorems/a0af054d-cd95-525c-8319-09a413bec4d4

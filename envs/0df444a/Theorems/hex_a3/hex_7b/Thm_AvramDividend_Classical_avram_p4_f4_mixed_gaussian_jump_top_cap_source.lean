@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_7b.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_top_cap_source
 -- name    : AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_top_cap_source
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T00:32:59.187553+00:00
 -- url     : https://prove2.me/theorems/a37bb7c8-fc2f-40cb-a332-6649fe131aa2

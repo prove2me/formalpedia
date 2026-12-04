@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_77.Thm_Formalism_MainNotions_N_K_gam_pi
 -- name    : Formalism.MainNotions.N.K.gam_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:36:12.436537+00:00
 -- url     : https://prove2.me/theorems/b877f12f-de38-5e71-8ca5-4df8168e36a8

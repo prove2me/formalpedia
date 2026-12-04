@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_23.Thm_GlobalTheory_Ker_GaussKer_ipO_rho_Th
 -- name    : GlobalTheory.Ker.GaussKer.ipO_rho_Th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:26:22.230158+00:00
 -- url     : https://prove2.me/theorems/dd23c7b2-fd10-5dd7-b8e8-d1b0638d0161

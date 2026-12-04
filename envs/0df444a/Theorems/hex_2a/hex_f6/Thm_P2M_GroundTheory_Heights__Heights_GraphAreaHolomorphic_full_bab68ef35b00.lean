@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f6.Thm_P2M_GroundTheory_Heights__Heights_GraphAreaHolomorphic_full_bab68ef35b00
 -- name    : P2M_GroundTheory_Heights__Heights_GraphAreaHolomorphic_full_bab68ef35b00
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:32:54.93621+00:00
 -- url     : https://prove2.me/theorems/2af6c310-c40e-5774-89f5-106c9c49c2ec

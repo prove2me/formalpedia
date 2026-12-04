@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8a.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_GS_qA_mem
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.GS.qA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:00:15.892527+00:00
 -- url     : https://prove2.me/theorems/1f8a31cf-d709-5dbe-9a51-38fa94a1760d

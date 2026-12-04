@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_70.Thm_GroundTheory_Automorphic_ArchWhittaker_exists_weight_data
 -- name    : GroundTheory.Automorphic.ArchWhittaker.exists_weight_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:46:21.736654+00:00
 -- url     : https://prove2.me/theorems/9d707b40-97b3-51a1-95d5-00e5a72c8b44

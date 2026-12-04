@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d2.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_sx_cr
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.sx_cr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:25:20.149014+00:00
 -- url     : https://prove2.me/theorems/a2d22b1b-c507-537d-99ba-1d6a2421074f

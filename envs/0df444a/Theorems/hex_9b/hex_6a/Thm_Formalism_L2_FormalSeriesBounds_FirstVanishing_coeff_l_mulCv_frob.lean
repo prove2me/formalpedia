@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6a.Thm_Formalism_L2_FormalSeriesBounds_FirstVanishing_coeff_l_mulCv_frob
 -- name    : Formalism.L2.FormalSeriesBounds.FirstVanishing.coeff_l_mulCv_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:44:48.797811+00:00
 -- url     : https://prove2.me/theorems/9b6a4287-a524-5d02-9ea8-49314a4d5a6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_56.Thm_GroundTheory_Automorphic_Spherical_exists_perm_of_evalAt_eq
 -- name    : GroundTheory.Automorphic.Spherical.exists_perm_of_evalAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:00.425455+00:00
 -- url     : https://prove2.me/theorems/b5569d44-980a-573a-be80-30b23782f439

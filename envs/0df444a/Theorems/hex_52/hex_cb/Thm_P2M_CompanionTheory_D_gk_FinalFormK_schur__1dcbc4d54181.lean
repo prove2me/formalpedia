@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_cb.Thm_P2M_CompanionTheory_D_gk_FinalFormK_schur__1dcbc4d54181
 -- name    : P2M_CompanionTheory_D_gk_FinalFormK_schur__1dcbc4d54181
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:55:02.076224+00:00
 -- url     : https://prove2.me/theorems/52cba1d9-86c4-5d17-ab19-9da750046440

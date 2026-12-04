@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_75.Thm_GroundTheory_Arith_SchemeCoh_isQuasicoherent_biproduct
 -- name    : GroundTheory.Arith.SchemeCoh.isQuasicoherent_biproduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:44:04.412275+00:00
 -- url     : https://prove2.me/theorems/16751de0-47aa-57e1-b07b-3ae1606bdf2b

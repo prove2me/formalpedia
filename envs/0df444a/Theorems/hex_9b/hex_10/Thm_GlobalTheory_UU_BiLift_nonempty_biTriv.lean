@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_10.Thm_GlobalTheory_UU_BiLift_nonempty_biTriv
 -- name    : GlobalTheory.UU.BiLift.nonempty_biTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T07:49:58.223083+00:00
 -- url     : https://prove2.me/theorems/9b107416-396f-46b3-9587-60ac6cf3e931

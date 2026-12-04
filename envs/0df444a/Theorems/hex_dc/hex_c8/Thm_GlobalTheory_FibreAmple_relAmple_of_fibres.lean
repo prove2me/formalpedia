@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c8.Thm_GlobalTheory_FibreAmple_relAmple_of_fibres
 -- name    : GlobalTheory.FibreAmple.relAmple_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:23.953002+00:00
 -- url     : https://prove2.me/theorems/dcc8d401-1721-547f-976d-294f95f1a82e

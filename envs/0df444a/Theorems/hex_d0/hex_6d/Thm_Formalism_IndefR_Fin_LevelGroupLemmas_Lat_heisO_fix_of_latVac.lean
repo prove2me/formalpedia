@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6d.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_heisO_fix_of_latVac
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.heisO_fix_of_latVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:58:44.15923+00:00
 -- url     : https://prove2.me/theorems/d06d7c4a-f677-51a4-8230-91c3973221fc

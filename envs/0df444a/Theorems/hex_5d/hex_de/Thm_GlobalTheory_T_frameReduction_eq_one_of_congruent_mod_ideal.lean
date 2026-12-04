@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_de.Thm_GlobalTheory_T_frameReduction_eq_one_of_congruent_mod_ideal
 -- name    : GlobalTheory.T.frameReduction_eq_one_of_congruent_mod_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:53:56.77096+00:00
 -- url     : https://prove2.me/theorems/5dde24ee-8fc3-478d-94db-cb2466b7b0a1

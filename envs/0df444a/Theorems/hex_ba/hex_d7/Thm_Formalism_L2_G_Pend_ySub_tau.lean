@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d7.Thm_Formalism_L2_G_Pend_ySub_tau
 -- name    : Formalism.L2.G.Pend.ySub_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:49:41.449703+00:00
 -- url     : https://prove2.me/theorems/bad76433-1c5d-5c07-b8d6-849e1d50d73b

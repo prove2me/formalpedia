@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_65.Thm_GlobalTheory_T_exists_finite_projective_cechComplex_lineBundle
 -- name    : GlobalTheory.T.exists_finite_projective_cechComplex_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:37:35.081372+00:00
 -- url     : https://prove2.me/theorems/7665656e-55f6-5f35-8ff7-f27031e95750

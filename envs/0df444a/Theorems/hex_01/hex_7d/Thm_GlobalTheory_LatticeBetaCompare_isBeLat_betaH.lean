@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7d.Thm_GlobalTheory_LatticeBetaCompare_isBeLat_betaH
 -- name    : GlobalTheory.LatticeBetaCompare.isBeLat_betaH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:49:50.242803+00:00
 -- url     : https://prove2.me/theorems/017daca4-7a0f-402a-9500-86628bda72ae

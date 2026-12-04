@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e7.Thm_GlobalTheory_CompanionTheory_PresRho_LowMeet_mem_sqSpan_of_mem_lowSpan_of_mem_Jp
 -- name    : GlobalTheory.CompanionTheory.PresRho.LowMeet.mem_sqSpan_of_mem_lowSpan_of_mem_Jp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T18:13:58.143455+00:00
 -- url     : https://prove2.me/theorems/86e78d3e-7ccb-59a6-adc4-0ca52891327b

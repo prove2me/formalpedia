@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_57.Thm_GlobalTheory_SymNorm_pattern
 -- name    : GlobalTheory.SymNorm.pattern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:46:31.099011+00:00
 -- url     : https://prove2.me/theorems/69577eac-3070-5577-ae8b-5dfef496e858

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_2b.Thm_GlobalTheory_T_cube_theorem_and_sections_finite_growth_abelianVariety
 -- name    : GlobalTheory.T.cube_theorem_and_sections_finite_growth_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:27:52.631571+00:00
 -- url     : https://prove2.me/theorems/e12b6ce4-7bbf-5f35-960e-fd349ebb6e7e

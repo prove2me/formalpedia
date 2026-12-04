@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_5d.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_actO_genE
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.actO_genE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T09:41:12.556154+00:00
 -- url     : https://prove2.me/theorems/2b5d3923-b207-52af-b67a-3f6d32d8e2ce

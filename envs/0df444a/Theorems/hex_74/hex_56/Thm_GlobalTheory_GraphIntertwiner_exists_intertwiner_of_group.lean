@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_56.Thm_GlobalTheory_GraphIntertwiner_exists_intertwiner_of_group
 -- name    : GlobalTheory.GraphIntertwiner.exists_intertwiner_of_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:54:46.494043+00:00
 -- url     : https://prove2.me/theorems/745633c3-1c5b-4a62-9219-2d26c1f9eb08

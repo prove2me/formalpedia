@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_cf.Thm_GroundTheory_LocalField_localArtinMap_apply_of_mem
 -- name    : GroundTheory.LocalField.localArtinMap_apply_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:34:33.523487+00:00
 -- url     : https://prove2.me/theorems/10cf4736-5389-5519-b5b0-5f81f0ca8c16

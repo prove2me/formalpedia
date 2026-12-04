@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d6.Thm_Formalism_FourierDecayAlt_P_MAx1_qQRTT
 -- name    : Formalism.FourierDecayAlt.P.MAx1.qQRTT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:53:46.585726+00:00
 -- url     : https://prove2.me/theorems/b0d63967-2de9-5a6d-8067-ed38abc48f76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_4b.Thm_GlobalTheory_T_quantum_determinant_polynomial_coefficients
 -- name    : GlobalTheory.T.quantum_determinant_polynomial_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:08:08.800122+00:00
 -- url     : https://prove2.me/theorems/424bef74-4093-5e76-bae8-57c7507d1dd5

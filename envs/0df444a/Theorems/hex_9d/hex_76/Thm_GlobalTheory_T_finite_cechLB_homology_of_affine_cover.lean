@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_76.Thm_GlobalTheory_T_finite_cechLB_homology_of_affine_cover
 -- name    : GlobalTheory.T.finite_cechLB_homology_of_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T11:30:42.19905+00:00
 -- url     : https://prove2.me/theorems/9d763404-d133-4696-a6e5-8c9182eb3709

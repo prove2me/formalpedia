@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_41.Thm_GlobalTheory_CuspRep_Central_finId_mem_of_pow
 -- name    : GlobalTheory.CuspRep.Central.finId_mem_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:47.851677+00:00
 -- url     : https://prove2.me/theorems/8441e541-a84a-5dfc-867e-a9acc50231b9

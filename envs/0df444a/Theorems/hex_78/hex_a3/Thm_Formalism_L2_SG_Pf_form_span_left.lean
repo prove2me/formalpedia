@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a3.Thm_Formalism_L2_SG_Pf_form_span_left
 -- name    : Formalism.L2.SG.Pf.form_span_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:08:54.422017+00:00
 -- url     : https://prove2.me/theorems/78a32da5-6e67-500b-9294-b716847914e7

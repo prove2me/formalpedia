@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d8.Thm_GlobalTheory_BoxFamily_exists_isBoxFam
 -- name    : GlobalTheory.BoxFamily.exists_isBoxFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:50:49.698699+00:00
 -- url     : https://prove2.me/theorems/34d87b6f-471d-53e6-832f-49f89fd4cd1b

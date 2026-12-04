@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_be.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_Good_exists_good_model
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.Good.exists_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:01:34.788708+00:00
 -- url     : https://prove2.me/theorems/a6be4798-a01b-50f2-8c2d-ffe9589d5658

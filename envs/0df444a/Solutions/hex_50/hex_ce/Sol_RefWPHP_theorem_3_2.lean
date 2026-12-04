@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RefWPHP.theorem_3_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-02T00:25:19.193204+00:00
 -- url     : https://prove2.me/submissions/b59524ec-b936-4f70-ba06-011b1678c941
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_dc.hex_23.Def_RefWPHP_IsPKDerivation

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ee.Thm_Formalism_L2_SG_PoincareInHH_Cut_GU_decomp
 -- name    : Formalism.L2.SG.PoincareInHH.Cut.GU.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:03:01.67149+00:00
 -- url     : https://prove2.me/theorems/cbee3f50-21f3-5281-b423-937ca9323240

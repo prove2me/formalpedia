@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_kappa_line_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-03T18:43:09.929703+00:00
+-- url     : https://prove2.me/submissions/9dfb0036-b3ee-4c35-adf8-76939ac4557c
+
+import Definitions.hex_d1.hex_b8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreKLEig
+import Definitions.hex_77.hex_af.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreKLAtMost
+import Definitions.hex_7c.hex_a3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreKLIsoAlg
+import Definitions.hex_f1.hex_d4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreKLLieGrp
+import Definitions.hex_e1.hex_a8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreKLExistsOf
+import Definitions.hex_49.hex_b7.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGenTransferKPt
+import Definitions.hex_98.hex_0e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGenTransferKAsm
+import Definitions.hex_a2.hex_a4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTKLine
+import Theorems.hex_10.hex_f4.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_group_existence_holds
+import Theorems.hex_0c.hex_eb.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gTKLine_of_cut
+import Theorems.hex_be.hex_7e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_eigenvalue_holds
+import Theorems.hex_cf.hex_c1.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_weight_at_most_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.Gauge Formalism.FourierDecayAlt.P.CutMP.Gauge.GC
+namespace Formalism.FourierDecayAlt.P.CutMP.Gauge.GC
+theorem _root_.solution : GTKLine := gTKLine_of_cut lie_eigenvalue_holds lie_weight_at_most_holds lie_group_existence_holds
+end Formalism.FourierDecayAlt.P.CutMP.Gauge.GC

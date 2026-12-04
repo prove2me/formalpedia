@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7a.Thm_Formalism_MainNotions_Gaps_CC_Stab_kFinite
 -- name    : Formalism.MainNotions.Gaps.CC.Stab.kFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:41.228815+00:00
 -- url     : https://prove2.me/theorems/9a7a0114-4039-5f79-bf5b-448e9faf2456

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ba.Thm_ReciprocityTheory_ChartRestriction_G_I2_propA
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.propA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T14:19:12.549598+00:00
 -- url     : https://prove2.me/theorems/eeba8b5b-7ed2-4c11-b895-51b678774c0e

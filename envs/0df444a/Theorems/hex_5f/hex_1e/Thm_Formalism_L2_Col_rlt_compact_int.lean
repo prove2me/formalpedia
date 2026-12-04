@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1e.Thm_Formalism_L2_Col_rlt_compact_int
 -- name    : Formalism.L2.Col.rlt_compact_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:57:36.544922+00:00
 -- url     : https://prove2.me/theorems/5f1ec1df-2f0e-5768-adb1-2881f8abd4ed

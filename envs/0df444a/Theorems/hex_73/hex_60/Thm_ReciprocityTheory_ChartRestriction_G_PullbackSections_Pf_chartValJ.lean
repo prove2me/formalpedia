@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_60.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_Pf_chartValJ
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.Pf.chartValJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:24:05.219131+00:00
 -- url     : https://prove2.me/theorems/7360a05c-8416-595f-b172-d4a570f5e91a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fb.Thm_P2M_Formalism_MainNotions_UnusedSlot80_UnivF_repVV___ec0b8dfd78ec
 -- name    : P2M_Formalism_MainNotions_UnusedSlot80_UnivF_repVV___ec0b8dfd78ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:39:25.207726+00:00
 -- url     : https://prove2.me/theorems/52fbf5a5-f7e1-5c3b-84b0-f8f6a5fbe610

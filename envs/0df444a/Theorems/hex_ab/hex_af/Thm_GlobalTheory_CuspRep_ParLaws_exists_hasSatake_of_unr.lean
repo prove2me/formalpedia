@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_af.Thm_GlobalTheory_CuspRep_ParLaws_exists_hasSatake_of_unr
 -- name    : GlobalTheory.CuspRep.ParLaws.exists_hasSatake_of_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:11:03.451019+00:00
 -- url     : https://prove2.me/theorems/abaf2e29-bd1d-57b3-b4a8-e1b8342fab0a

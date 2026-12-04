@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_c9.hex_42.Thm_GlobalTheory_Proof_IntegralPowerExpansion_le_exp_neg_one_of_lt_one
+-- name    : GlobalTheory.Proof.IntegralPowerExpansion.le_exp_neg_one_of_lt_one
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-03T10:30:38.509057+00:00
+-- url     : https://prove2.me/theorems/c942a60b-fa75-53b7-89e1-a9360b037286
+-- title:
+--   Integral Power Expansion: le exp neg one of lt one
+-- statement:
+--   The Integral Power Expansion construction uses the le exp neg one of lt one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/IntegralPowerExpansion.lean#L28-L34
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/IntegralPowerExpansion.lean#L28-L34
+
+import Mathlib
+import Definitions.hex_29.hex_90.Def_Formalism_LocalToGlobal_Columns_FiniteSumNonzeroLargeDepth
+import Definitions.hex_28.hex_26.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_SourceLatticeInvariance
+import Definitions.hex_f0.hex_06.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_UnfoldingOperatorConditions
+import Definitions.hex_9d.hex_de.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IntegralPowerExpansion
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.L2.Col
+open GlobalTheory GlobalTheory.Proof GlobalTheory.Proof.IntegralPowerExpansion
+open GlobalTheory.IndefiniteRowSideFullHecke.SourceLatticeInvariance (DegOneUnram depthSub)
+variable {E : Type} [Field E] [NumberField E]
+
+theorem GlobalTheory.Proof.IntegralPowerExpansion.le_exp_neg_one_of_lt_one {x : WithZero (Multiplicative ℤ)} (h : x < 1) : x ≤ WithZero.exp (-1) := by sorry

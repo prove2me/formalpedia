@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5a.Thm_GlobalTheory_FourthRootStd_selfDual_La
 -- name    : GlobalTheory.FourthRootStd.selfDual_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:32:40.305133+00:00
 -- url     : https://prove2.me/theorems/125a2eca-0080-57fa-a02e-dd1b61133b21

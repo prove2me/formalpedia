@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1b.Thm_ReciprocityTheory_ChartRestriction_DS_HW_kType_finrank
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.kType_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:30:35.026235+00:00
 -- url     : https://prove2.me/theorems/9c1baea6-fa59-5ecb-b389-25a2ff257695

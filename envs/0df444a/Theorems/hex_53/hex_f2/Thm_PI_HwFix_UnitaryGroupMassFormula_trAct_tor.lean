@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f2.Thm_PI_HwFix_UnitaryGroupMassFormula_trAct_tor
 -- name    : PI.HwFix.UnitaryGroupMassFormula.trAct_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:46:50.52749+00:00
 -- url     : https://prove2.me/theorems/53f2abd9-2fc6-5064-bdde-0474b1053086

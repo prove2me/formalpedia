@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d0.Thm_GlobalTheory_Dict_GPhi_gphi_eq_smul_phiF
 -- name    : GlobalTheory.Dict.GPhi.gphi_eq_smul_phiF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:12:47.557799+00:00
 -- url     : https://prove2.me/theorems/1dd0eeb3-00b8-43cf-9d45-93cb62357e11

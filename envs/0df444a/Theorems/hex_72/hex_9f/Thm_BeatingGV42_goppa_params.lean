@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9f.Thm_BeatingGV42_goppa_params
 -- name    : BeatingGV42.goppa_params
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:32:38.902354+00:00
 -- url     : https://prove2.me/theorems/729fd334-86cf-44fc-b7b1-87aa91353701

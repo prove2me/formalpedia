@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f4.Thm_Formalism_L2_DIV_PsiPPTie_spec
 -- name    : Formalism.L2.DIV.PsiPPTie.spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:03:28.900331+00:00
 -- url     : https://prove2.me/theorems/6af42d07-64a6-5bcf-a4db-7ce22b0f6daa

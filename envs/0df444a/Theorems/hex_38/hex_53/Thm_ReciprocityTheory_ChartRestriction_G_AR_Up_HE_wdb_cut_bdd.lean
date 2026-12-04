@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_53.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_HE_wdb_cut_bdd
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.HE.wdb_cut_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:09:33.506889+00:00
 -- url     : https://prove2.me/theorems/38530cf5-cf5a-444c-badd-3330f724bbfa

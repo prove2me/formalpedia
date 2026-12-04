@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0c.Thm_GlobalTheory_TiltFaithful_fixed_of_near
 -- name    : GlobalTheory.TiltFaithful.fixed_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:56:39.632142+00:00
 -- url     : https://prove2.me/theorems/210c2a85-5ae8-47a8-82e6-183ada4c386a

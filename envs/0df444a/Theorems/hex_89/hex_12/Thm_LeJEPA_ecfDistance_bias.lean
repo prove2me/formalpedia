@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_12.Thm_LeJEPA_ecfDistance_bias
 -- name    : LeJEPA.ecfDistance_bias
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-23T11:40:55.055218+00:00
 -- url     : https://prove2.me/theorems/8912ba91-53f7-45a7-a8ba-34517b982689

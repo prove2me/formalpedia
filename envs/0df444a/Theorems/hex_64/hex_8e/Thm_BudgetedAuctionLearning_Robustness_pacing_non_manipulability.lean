@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8e.Thm_BudgetedAuctionLearning_Robustness_pacing_non_manipulability
 -- name    : BudgetedAuctionLearning.Robustness.pacing_non_manipulability
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:28:15.360484+00:00
 -- url     : https://prove2.me/theorems/648ef9b2-3491-4ecb-8def-7ccc8bf038cd

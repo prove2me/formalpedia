@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_66.Thm_GlobalTheory_T_isHermIsometryGraphModScalar_flagPairIota
 -- name    : GlobalTheory.T.isHermIsometryGraphModScalar_flagPairIota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:52:27.473661+00:00
 -- url     : https://prove2.me/theorems/5866345d-3303-5fa3-bc08-32d605e76564

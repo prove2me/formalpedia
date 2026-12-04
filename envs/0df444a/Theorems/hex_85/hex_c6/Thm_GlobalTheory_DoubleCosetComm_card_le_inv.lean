@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c6.Thm_GlobalTheory_DoubleCosetComm_card_le_inv
 -- name    : GlobalTheory.DoubleCosetComm.card_le_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:07:42.07392+00:00
 -- url     : https://prove2.me/theorems/85c6517a-d116-5d78-89af-35fba8180246

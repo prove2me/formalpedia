@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6c.Thm_GlobalTheory_CubBox_ratio_trans
 -- name    : GlobalTheory.CubBox.ratio_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:00:16.621184+00:00
 -- url     : https://prove2.me/theorems/706c7e12-54f9-565e-815f-4f2ffcc09c38

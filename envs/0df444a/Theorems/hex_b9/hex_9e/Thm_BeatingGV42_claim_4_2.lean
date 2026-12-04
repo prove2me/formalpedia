@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9e.Thm_BeatingGV42_claim_4_2
 -- name    : BeatingGV42.claim_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:32:48.265406+00:00
 -- url     : https://prove2.me/theorems/b99e79bb-ff13-401e-80d1-d3969101c37b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4a.Thm_SepMeasures_Supplement_theorem_1_4
 -- name    : SepMeasures.Supplement.theorem_1_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T03:17:06.008999+00:00
 -- url     : https://prove2.me/theorems/344a64fe-85ce-41ad-941f-54f1fecf9151

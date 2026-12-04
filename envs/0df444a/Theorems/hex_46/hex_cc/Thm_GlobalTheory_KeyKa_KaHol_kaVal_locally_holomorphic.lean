@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cc.Thm_GlobalTheory_KeyKa_KaHol_kaVal_locally_holomorphic
 -- name    : GlobalTheory.KeyKa.KaHol.kaVal_locally_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:18:59.401083+00:00
 -- url     : https://prove2.me/theorems/46cc5345-05ac-56d8-892a-ea7ccebb45c3

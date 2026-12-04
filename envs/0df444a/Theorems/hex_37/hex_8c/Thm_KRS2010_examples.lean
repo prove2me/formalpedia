@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8c.Thm_KRS2010_examples
 -- name    : KRS2010.examples
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:33:02.862133+00:00
 -- url     : https://prove2.me/theorems/378cb4a9-7061-5423-8a71-bbf16d372563

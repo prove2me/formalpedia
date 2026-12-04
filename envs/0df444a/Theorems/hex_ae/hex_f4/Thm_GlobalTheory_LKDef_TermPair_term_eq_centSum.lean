@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f4.Thm_GlobalTheory_LKDef_TermPair_term_eq_centSum
 -- name    : GlobalTheory.LKDef.TermPair.term_eq_centSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T19:36:11.790877+00:00
 -- url     : https://prove2.me/theorems/aef48199-91f9-5ab7-8ab0-d9c7e317d5fc

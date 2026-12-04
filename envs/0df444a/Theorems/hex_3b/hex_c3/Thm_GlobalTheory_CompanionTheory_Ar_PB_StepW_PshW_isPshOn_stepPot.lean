@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c3.Thm_GlobalTheory_CompanionTheory_Ar_PB_StepW_PshW_isPshOn_stepPot
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.StepW.PshW.isPshOn_stepPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:25:45.874141+00:00
 -- url     : https://prove2.me/theorems/3bc3d847-6307-57ef-9ae5-5c21b401608d

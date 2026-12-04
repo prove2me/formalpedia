@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5d.Thm_GlobalTheory_Cyc_dict_ext_Ks
 -- name    : GlobalTheory.Cyc.dict_ext_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T20:38:44.58419+00:00
 -- url     : https://prove2.me/theorems/c05d9d1b-8e93-44fd-a6ac-fe02983bc3b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8f.Thm_GlobalTheory_AbLaw_nonempty_perf_of_noetherian
 -- name    : GlobalTheory.AbLaw.nonempty_perf_of_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:14:29.332667+00:00
 -- url     : https://prove2.me/theorems/628f4bdf-a7a1-5553-94db-2898e292d5f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8c.Thm_GlobalTheory_DoublingPos_doubling_pos
 -- name    : GlobalTheory.DoublingPos.doubling_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:06:01.913721+00:00
 -- url     : https://prove2.me/theorems/fc8c41c2-28c0-59c1-893e-40a5466ad360

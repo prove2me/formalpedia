@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_45.Thm_Formalism_FourierDecayAlt_P_MAx1_ModelAlgebraRelations_Lam_cz
 -- name    : Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.Lam_cz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:54:32.431161+00:00
 -- url     : https://prove2.me/theorems/d24537ff-35bf-594a-b0d8-b8333dd73d4a

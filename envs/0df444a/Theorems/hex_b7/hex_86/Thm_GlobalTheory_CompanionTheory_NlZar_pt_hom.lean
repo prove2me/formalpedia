@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_86.Thm_GlobalTheory_CompanionTheory_NlZar_pt_hom
 -- name    : GlobalTheory.CompanionTheory.NlZar.pt_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:30.189167+00:00
 -- url     : https://prove2.me/theorems/b786df30-919f-5435-a08c-30ac692f8796

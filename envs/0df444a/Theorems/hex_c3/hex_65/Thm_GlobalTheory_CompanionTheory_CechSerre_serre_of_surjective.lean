@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_65.Thm_GlobalTheory_CompanionTheory_CechSerre_serre_of_surjective
 -- name    : GlobalTheory.CompanionTheory.CechSerre.serre_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:20.190162+00:00
 -- url     : https://prove2.me/theorems/c3652074-a99b-5c9c-ac33-5b81a49dbae8

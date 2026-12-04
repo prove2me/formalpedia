@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_95.Thm_GlobalTheory_CompanionTheory_SW_GBall_isOpen_unit_sphere
 -- name    : GlobalTheory.CompanionTheory.SW.GBall.isOpen_unit_sphere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:12:25.363234+00:00
 -- url     : https://prove2.me/theorems/4b956e67-637b-53ac-bbe2-292a661125cb

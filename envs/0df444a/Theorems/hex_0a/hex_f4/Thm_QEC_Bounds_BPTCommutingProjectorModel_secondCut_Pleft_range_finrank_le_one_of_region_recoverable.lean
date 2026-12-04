@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f4.Thm_QEC_Bounds_BPTCommutingProjectorModel_secondCut_Pleft_range_finrank_le_one_of_region_recoverable
 -- name    : QEC.Bounds.BPTCommutingProjectorModel.secondCut_Pleft_range_finrank_le_one_of_region_recoverable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-05T14:49:41.134127+00:00
 -- url     : https://prove2.me/theorems/0af47589-261d-4d01-9ebf-4d99757ebe80

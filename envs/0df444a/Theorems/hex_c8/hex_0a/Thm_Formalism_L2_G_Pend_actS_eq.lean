@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0a.Thm_Formalism_L2_G_Pend_actS_eq
 -- name    : Formalism.L2.G.Pend.actS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:50:01.616496+00:00
 -- url     : https://prove2.me/theorems/c80aacc4-4e53-53a3-9eb4-f9d61ec7f98b

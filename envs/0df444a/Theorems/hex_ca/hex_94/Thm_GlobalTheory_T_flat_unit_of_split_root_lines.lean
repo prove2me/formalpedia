@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_94.Thm_GlobalTheory_T_flat_unit_of_split_root_lines
 -- name    : GlobalTheory.T.flat_unit_of_split_root_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:04:19.313353+00:00
 -- url     : https://prove2.me/theorems/ca94d490-110f-530f-b563-b8605c367905

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_41.Thm_GlobalTheory_UU_SecCyclic_cyclic_ideal
 -- name    : GlobalTheory.UU.SecCyclic.cyclic_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:15:57.657332+00:00
 -- url     : https://prove2.me/theorems/e141814f-3c2c-550f-8125-86a872306728

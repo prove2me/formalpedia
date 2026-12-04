@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_37.Thm_GroundTheory_Automorphic_Parabolic_exists_extend_of_isSupercuspidal
 -- name    : GroundTheory.Automorphic.Parabolic.exists_extend_of_isSupercuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T13:26:09.736706+00:00
 -- url     : https://prove2.me/theorems/c137d788-ef77-522c-b4eb-79ea1a0b480d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2d.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_diagonal_eq_one
 -- name    : GroundTheory.Global.RationalSymbol.ideleSymbol_diagonal_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:47:56.760591+00:00
 -- url     : https://prove2.me/theorems/112ddfe4-352e-44a4-a1f2-099e7f719040

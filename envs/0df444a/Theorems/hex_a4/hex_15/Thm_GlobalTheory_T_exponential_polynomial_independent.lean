@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_15.Thm_GlobalTheory_T_exponential_polynomial_independent
 -- name    : GlobalTheory.T.exponential_polynomial_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:20:37.528363+00:00
 -- url     : https://prove2.me/theorems/a415439d-c681-40f0-88db-0816d5d7a450

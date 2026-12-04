@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_17.Thm_GlobalTheory_HL_CoordTerm_isTermW_iff
 -- name    : GlobalTheory.HL.CoordTerm.isTermW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T06:24:24.688909+00:00
 -- url     : https://prove2.me/theorems/12176354-5f0f-531d-b6c2-a2b3cebf0523

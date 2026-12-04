@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bc.Thm_GlobalTheory_CompanionTheory_PDTrunc_pull_incl_bijective
 -- name    : GlobalTheory.CompanionTheory.PDTrunc.pull_incl_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:08:32.711823+00:00
 -- url     : https://prove2.me/theorems/d3bcc7ac-0c91-5dc0-b909-caa4c06ecf2b

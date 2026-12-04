@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_be.Thm_GlobalTheory_AmpleNear_exists_affine_loci_near
 -- name    : GlobalTheory.AmpleNear.exists_affine_loci_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:34.591315+00:00
 -- url     : https://prove2.me/theorems/a3bec583-e577-5ed6-9b8d-a44b185fa58b

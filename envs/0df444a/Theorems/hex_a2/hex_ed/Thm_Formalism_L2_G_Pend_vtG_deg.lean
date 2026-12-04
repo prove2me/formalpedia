@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ed.Thm_Formalism_L2_G_Pend_vtG_deg
 -- name    : Formalism.L2.G.Pend.vtG_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:49:41.479854+00:00
 -- url     : https://prove2.me/theorems/a2ed0a56-1011-573d-a43e-189022c32106

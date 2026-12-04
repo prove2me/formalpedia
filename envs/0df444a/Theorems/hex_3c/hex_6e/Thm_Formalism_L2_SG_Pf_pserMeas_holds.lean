@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6e.Thm_Formalism_L2_SG_Pf_pserMeas_holds
 -- name    : Formalism.L2.SG.Pf.pserMeas_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:24.614148+00:00
 -- url     : https://prove2.me/theorems/3c6ece4f-d995-52a6-91ee-38ffacb85b94

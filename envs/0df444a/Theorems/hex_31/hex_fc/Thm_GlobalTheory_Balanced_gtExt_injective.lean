@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fc.Thm_GlobalTheory_Balanced_gtExt_injective
 -- name    : GlobalTheory.Balanced.gtExt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:56:15.825702+00:00
 -- url     : https://prove2.me/theorems/31fce019-b092-5841-ae84-d8dc6e9c9efa

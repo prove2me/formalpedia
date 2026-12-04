@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_cb.Thm_GlobalTheory_T_frame_near_generic_point
 -- name    : GlobalTheory.T.frame_near_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T03:53:32.280652+00:00
 -- url     : https://prove2.me/theorems/3ccb7702-1dee-4084-a9e9-378e38185579

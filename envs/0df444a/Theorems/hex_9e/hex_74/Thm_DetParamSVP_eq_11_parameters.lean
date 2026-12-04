@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_74.Thm_DetParamSVP_eq_11_parameters
 -- name    : DetParamSVP.eq_11_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T10:51:44.838792+00:00
 -- url     : https://prove2.me/theorems/9e74c285-b080-4e97-8afd-6b9429104311

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c0.Thm_GlobalTheory_GLm_Recip_reciprocity
 -- name    : GlobalTheory.GLm.Recip.reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T20:23:55.968289+00:00
 -- url     : https://prove2.me/theorems/45c0b229-3d32-55ac-97d0-8170435edf77

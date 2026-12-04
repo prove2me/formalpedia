@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9e.Thm_GlobalTheory_EndRosati_ros_push
 -- name    : GlobalTheory.EndRosati.ros_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:08:00.667235+00:00
 -- url     : https://prove2.me/theorems/5a9e1b6f-9ea2-52dc-bfa2-53fc58b397f8

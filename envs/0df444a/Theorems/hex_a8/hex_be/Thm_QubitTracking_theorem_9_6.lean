@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_be.Thm_QubitTracking_theorem_9_6
 -- name    : QubitTracking.theorem_9_6
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-11T08:36:49.826919+00:00
 -- url     : https://prove2.me/theorems/a8be0e98-86af-4e12-8f34-ddea1eb57430

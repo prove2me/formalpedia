@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_df.Thm_GlobalTheory_RatTrace_fin_smul_iota
 -- name    : GlobalTheory.RatTrace.fin_smul_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:14:48.089526+00:00
 -- url     : https://prove2.me/theorems/acdf2f87-c015-5f2e-940d-82a37e591af3

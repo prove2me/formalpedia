@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_be.Thm_GroundTheory_Automorphic_HarishChandra_eval_eq_eval_reflect
 -- name    : GroundTheory.Automorphic.HarishChandra.eval_eq_eval_reflect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T04:03:57.59077+00:00
 -- url     : https://prove2.me/theorems/f4bee5a3-ab8f-41bb-9d4f-93ecff74173d

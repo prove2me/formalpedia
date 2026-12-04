@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_96.Thm_GlobalTheory_WeylDimBound_dim_eq_weylDim
 -- name    : GlobalTheory.WeylDimBound.dim_eq_weylDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:31:23.639116+00:00
 -- url     : https://prove2.me/theorems/4496922f-7f2e-5781-8990-3625ccb1d67e

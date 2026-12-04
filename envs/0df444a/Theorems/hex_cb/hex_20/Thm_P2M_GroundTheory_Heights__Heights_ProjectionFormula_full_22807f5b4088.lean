@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_20.Thm_P2M_GroundTheory_Heights__Heights_ProjectionFormula_full_22807f5b4088
 -- name    : P2M_GroundTheory_Heights__Heights_ProjectionFormula_full_22807f5b4088
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:33:03.610467+00:00
 -- url     : https://prove2.me/theorems/cb200987-806b-5580-9738-4f91c907142f

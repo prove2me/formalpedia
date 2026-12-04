@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d2.Thm_GlobalTheory_IsMulBy_mono_iff
 -- name    : GlobalTheory.IsMulBy.mono_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:59:25.407357+00:00
 -- url     : https://prove2.me/theorems/62d2b1f1-e940-5d4e-b66b-be44937084fa

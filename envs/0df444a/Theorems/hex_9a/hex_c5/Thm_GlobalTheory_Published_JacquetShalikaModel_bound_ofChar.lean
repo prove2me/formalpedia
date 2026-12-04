@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c5.Thm_GlobalTheory_Published_JacquetShalikaModel_bound_ofChar
 -- name    : GlobalTheory.Published.JacquetShalikaModel.bound_ofChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:58:14.637397+00:00
 -- url     : https://prove2.me/theorems/9ac5d207-201a-5e5a-8694-654fdc640ca0

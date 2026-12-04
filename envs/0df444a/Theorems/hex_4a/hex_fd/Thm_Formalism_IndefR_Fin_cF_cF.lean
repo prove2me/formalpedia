@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fd.Thm_Formalism_IndefR_Fin_cF_cF
 -- name    : Formalism.IndefR.Fin.cF_cF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:25:41.299103+00:00
 -- url     : https://prove2.me/theorems/4afd1b6e-fa68-53f7-a969-8eba97d818cf

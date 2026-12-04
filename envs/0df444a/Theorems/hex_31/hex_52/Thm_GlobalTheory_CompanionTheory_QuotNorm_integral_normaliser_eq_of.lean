@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_52.Thm_GlobalTheory_CompanionTheory_QuotNorm_integral_normaliser_eq_of
 -- name    : GlobalTheory.CompanionTheory.QuotNorm.integral_normaliser_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:35:21.816976+00:00
 -- url     : https://prove2.me/theorems/3152d856-83cc-4bfa-ba95-88d42713dbc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4f.Thm_GlobalTheory_ArcQBC_through_iff
 -- name    : GlobalTheory.ArcQBC.through_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:14:18.809929+00:00
 -- url     : https://prove2.me/theorems/ac4f2c78-b08a-54dd-a8e6-c074394cfa2a

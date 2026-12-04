@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_34.Thm_GlobalTheory_LFun_SplitChart_bc_mem_KGL_iff
 -- name    : GlobalTheory.LFun.SplitChart.bc_mem_KGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:13:09.522051+00:00
 -- url     : https://prove2.me/theorems/4434e81b-1580-51b0-a58e-a8ca392497f5

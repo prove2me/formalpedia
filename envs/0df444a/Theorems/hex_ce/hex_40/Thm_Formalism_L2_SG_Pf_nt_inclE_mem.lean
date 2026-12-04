@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_40.Thm_Formalism_L2_SG_Pf_nt_inclE_mem
 -- name    : Formalism.L2.SG.Pf.nt_inclE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:24:10.173007+00:00
 -- url     : https://prove2.me/theorems/ce403bea-7489-56c1-b20a-6ce450178d09

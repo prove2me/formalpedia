@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ff.Thm_GlobalTheory_CosetVolProd_volR_Cgrp
 -- name    : GlobalTheory.CosetVolProd.volR_Cgrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T22:10:39.165037+00:00
 -- url     : https://prove2.me/theorems/38ff4d6e-3ec5-4334-8f70-63483c2613f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_86.Thm_Formalism_L2_Col_rlc_mk_eq
 -- name    : Formalism.L2.Col.rlc_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:45.798573+00:00
 -- url     : https://prove2.me/theorems/de86a2a1-a243-5e22-8f34-be86cd27706e

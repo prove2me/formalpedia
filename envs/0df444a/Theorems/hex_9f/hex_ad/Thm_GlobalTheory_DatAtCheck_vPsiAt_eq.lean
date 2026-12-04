@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ad.Thm_GlobalTheory_DatAtCheck_vPsiAt_eq
 -- name    : GlobalTheory.DatAtCheck.vPsiAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:59:21.414637+00:00
 -- url     : https://prove2.me/theorems/9fad2ba9-7321-544e-818f-d2da31b466b0

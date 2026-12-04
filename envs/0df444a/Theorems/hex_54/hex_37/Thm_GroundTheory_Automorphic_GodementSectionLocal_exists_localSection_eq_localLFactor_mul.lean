@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_37.Thm_GroundTheory_Automorphic_GodementSectionLocal_exists_localSection_eq_localLFactor_mul
 -- name    : GroundTheory.Automorphic.GodementSectionLocal.exists_localSection_eq_localLFactor_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T13:05:06.614034+00:00
 -- url     : https://prove2.me/theorems/543749c4-5966-5721-9c00-d3d493da2a85

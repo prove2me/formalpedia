@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fb.Thm_GlobalTheory_Per_AinfComplete_perfection_isUnit
 -- name    : GlobalTheory.Per.AinfComplete.perfection_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:12:46.773328+00:00
 -- url     : https://prove2.me/theorems/d1fbffce-43b9-5cc6-9189-c674b8be9216

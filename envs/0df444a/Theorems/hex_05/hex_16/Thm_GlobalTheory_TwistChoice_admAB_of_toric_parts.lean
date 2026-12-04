@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_GlobalTheory_TwistChoice_admAB_of_toric_parts
 -- name    : GlobalTheory.TwistChoice.admAB_of_toric_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:58:05.268056+00:00
 -- url     : https://prove2.me/theorems/05166f8a-634f-4a77-8e5b-7705d2cfa3bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_54.Thm_GlobalTheory_EmbPull_isGenSec_pullS
 -- name    : GlobalTheory.EmbPull.isGenSec_pullS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T06:49:57.665273+00:00
 -- url     : https://prove2.me/theorems/435485ed-7c28-5a91-9813-7257504e0cdb

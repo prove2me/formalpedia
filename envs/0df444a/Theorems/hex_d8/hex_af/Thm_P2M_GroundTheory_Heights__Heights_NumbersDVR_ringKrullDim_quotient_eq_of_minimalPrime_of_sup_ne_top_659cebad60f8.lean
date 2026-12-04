@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_af.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_ringKrullDim_quotient_eq_of_minimalPrime_of_sup_ne_top_659cebad60f8
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_ringKrullDim_quotient_eq_of_minimalPrime_of_sup_ne_top_659cebad60f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:54:52.143107+00:00
 -- url     : https://prove2.me/theorems/d8af6f87-ca0d-5d4d-bc20-6f0f13d0bef3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_65.Thm_CompanionTheory_D_Inhab_IsDataInh_isType_triv
 -- name    : CompanionTheory.D.Inhab.IsDataInh.isType_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:12:59.655309+00:00
 -- url     : https://prove2.me/theorems/3b65a606-fdf3-5f76-82de-78a6455a240f

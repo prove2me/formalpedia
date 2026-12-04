@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_27.Thm_GlobalTheory_CuspRep_CGu_tw_tw
 -- name    : GlobalTheory.CuspRep.CGu.tw_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T07:50:04.70139+00:00
 -- url     : https://prove2.me/theorems/db27cebf-795b-5eec-b440-8063aadd8aa5

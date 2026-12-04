@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e9.Thm_GlobalTheory_AbLaw_cechLB_exactAt_of_dim_lt
 -- name    : GlobalTheory.AbLaw.cechLB_exactAt_of_dim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:26.738848+00:00
 -- url     : https://prove2.me/theorems/1fe9447f-da0b-5a44-bbdb-f521a234999c

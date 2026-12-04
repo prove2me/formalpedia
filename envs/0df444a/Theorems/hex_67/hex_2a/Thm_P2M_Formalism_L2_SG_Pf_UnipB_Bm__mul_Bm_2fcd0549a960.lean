@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2a.Thm_P2M_Formalism_L2_SG_Pf_UnipB_Bm__mul_Bm_2fcd0549a960
 -- name    : P2M_Formalism_L2_SG_Pf_UnipB_Bm__mul_Bm_2fcd0549a960
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:11:12.527294+00:00
 -- url     : https://prove2.me/theorems/672a280b-eb25-524f-9cea-a29d229ee060

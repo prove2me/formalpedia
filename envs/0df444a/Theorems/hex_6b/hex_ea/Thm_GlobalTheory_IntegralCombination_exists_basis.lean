@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ea.Thm_GlobalTheory_IntegralCombination_exists_basis
 -- name    : GlobalTheory.IntegralCombination.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:56:42.53746+00:00
 -- url     : https://prove2.me/theorems/6bea10cc-c934-531f-8b60-49bdf2720e69

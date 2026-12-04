@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d4.Thm_GlobalTheory_Ker_exists_test_of_fock
 -- name    : GlobalTheory.Ker.exists_test_of_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:19:27.977084+00:00
 -- url     : https://prove2.me/theorems/51d4a2ce-6ec4-5ce1-80db-634ebd298617

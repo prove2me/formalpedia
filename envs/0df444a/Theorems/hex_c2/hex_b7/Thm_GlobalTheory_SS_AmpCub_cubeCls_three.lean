@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b7.Thm_GlobalTheory_SS_AmpCub_cubeCls_three
 -- name    : GlobalTheory.SS.AmpCub.cubeCls_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:02:56.52518+00:00
 -- url     : https://prove2.me/theorems/c2b74045-a0e2-52f9-beff-c791c420fdab

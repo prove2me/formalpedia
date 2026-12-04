@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b9.Thm_Formalism_CohomologicalDescent_LC_same_column
 -- name    : Formalism.CohomologicalDescent.LC.same_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:30:50.341724+00:00
 -- url     : https://prove2.me/theorems/05b99d97-598c-5dc7-8766-ba6335019792

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_40.Thm_Formalism_MainNotions_ColumnSystems_Pf_restForm_of_oplus
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.restForm_of_oplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:55:30.508121+00:00
 -- url     : https://prove2.me/theorems/76401ad0-810e-51ea-948b-44d64e5d420e

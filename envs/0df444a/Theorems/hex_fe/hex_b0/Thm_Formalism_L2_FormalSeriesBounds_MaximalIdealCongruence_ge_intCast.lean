@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b0.Thm_Formalism_L2_FormalSeriesBounds_MaximalIdealCongruence_ge_intCast
 -- name    : Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.ge_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:12:33.131021+00:00
 -- url     : https://prove2.me/theorems/feb038c7-6e16-548f-9089-8e59a299a4b6

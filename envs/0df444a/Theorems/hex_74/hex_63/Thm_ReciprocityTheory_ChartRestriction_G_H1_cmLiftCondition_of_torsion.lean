@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_63.Thm_ReciprocityTheory_ChartRestriction_G_H1_cmLiftCondition_of_torsion
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.cmLiftCondition_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:19:55.742168+00:00
 -- url     : https://prove2.me/theorems/7463efe4-8d81-45fd-bd47-9e0f46c8c1d2

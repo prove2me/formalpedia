@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5c.Thm_CompactRouting_Labeled_claim_22_1
 -- name    : CompactRouting.Labeled.claim_22_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:07:50.822861+00:00
 -- url     : https://prove2.me/theorems/475c2032-32fb-4382-b46f-4225714f536a

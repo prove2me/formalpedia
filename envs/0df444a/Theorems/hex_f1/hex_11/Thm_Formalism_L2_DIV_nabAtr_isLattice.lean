@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_11.Thm_Formalism_L2_DIV_nabAtr_isLattice
 -- name    : Formalism.L2.DIV.nabAtr_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:48:38.452186+00:00
 -- url     : https://prove2.me/theorems/f1112041-0ac5-4ba9-8aad-b8252b84d518

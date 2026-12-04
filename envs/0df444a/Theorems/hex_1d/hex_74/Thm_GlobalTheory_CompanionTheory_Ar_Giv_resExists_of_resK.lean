@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_74.Thm_GlobalTheory_CompanionTheory_Ar_Giv_resExists_of_resK
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.resExists_of_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:00:43.672389+00:00
 -- url     : https://prove2.me/theorems/1d743a94-701c-59f1-9ac4-a66d3655ad43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d8.Thm_Formalism_L2_SG_Pf_BBTie_bt_g_mem_iff
 -- name    : Formalism.L2.SG.Pf.BBTie.bt_g_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:21:08.779703+00:00
 -- url     : https://prove2.me/theorems/09d8c602-f49f-58df-bdf1-27c13a6e4cde

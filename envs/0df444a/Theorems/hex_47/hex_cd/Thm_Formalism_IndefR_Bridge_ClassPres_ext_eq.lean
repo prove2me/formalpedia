@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cd.Thm_Formalism_IndefR_Bridge_ClassPres_ext_eq
 -- name    : Formalism.IndefR.Bridge.ClassPres.ext_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:15:39.716087+00:00
 -- url     : https://prove2.me/theorems/47cd13a9-3e3f-5579-a459-aa85729755f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_eigenvalue_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.lie_eigenvalue_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:11:55.193392+00:00
 -- url     : https://prove2.me/theorems/be7e5d2c-b00e-5e28-b808-d519ce4eb419

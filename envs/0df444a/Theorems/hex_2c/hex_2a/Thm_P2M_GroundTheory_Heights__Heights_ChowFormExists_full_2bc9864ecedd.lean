@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2a.Thm_P2M_GroundTheory_Heights__Heights_ChowFormExists_full_2bc9864ecedd
 -- name    : P2M_GroundTheory_Heights__Heights_ChowFormExists_full_2bc9864ecedd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:32:49.776621+00:00
 -- url     : https://prove2.me/theorems/2c2a10e8-d942-5b79-8e83-fbf902e8a85b

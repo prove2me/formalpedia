@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_GlobalTheory_MatchCoord_hom_ext_of_separatesSections
 -- name    : GlobalTheory.MatchCoord.hom_ext_of_separatesSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:59:20.387153+00:00
 -- url     : https://prove2.me/theorems/e2c44bf6-79c4-564f-b7c2-c5478d6837db

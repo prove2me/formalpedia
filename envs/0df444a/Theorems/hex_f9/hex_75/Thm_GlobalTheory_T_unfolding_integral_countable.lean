@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_75.Thm_GlobalTheory_T_unfolding_integral_countable
 -- name    : GlobalTheory.T.unfolding_integral_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:39:37.865192+00:00
 -- url     : https://prove2.me/theorems/f975a667-34ae-4de2-98ed-77705194652f

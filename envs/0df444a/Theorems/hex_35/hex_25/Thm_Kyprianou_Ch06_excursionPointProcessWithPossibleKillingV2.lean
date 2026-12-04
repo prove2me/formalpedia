@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_25.Thm_Kyprianou_Ch06_excursionPointProcessWithPossibleKillingV2
 -- name    : Kyprianou.Ch06.excursionPointProcessWithPossibleKillingV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T20:50:16.940013+00:00
 -- url     : https://prove2.me/theorems/352502dc-f551-5973-9e37-c908b6587e98

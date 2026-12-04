@@ -654,10 +654,10 @@
 {"parent": "Underdogs.eq12_resource_criterion", "child": "Underdogs_ofResource", "via": ["solution", "statement"]}
 {"parent": "Underdogs.posterior_FS_eq", "child": "Underdogs_Params_Standing", "via": ["solution", "statement"]}
 {"parent": "Underdogs.posterior_FS_eq", "child": "Underdogs_Params_posteriorHigh", "via": ["solution", "statement"]}
-{"parent": "Underdogs.posterior_FS_gt_SS_iff", "child": "Underdogs_Params_Standing", "via": ["statement"]}
-{"parent": "Underdogs.posterior_FS_gt_SS_iff", "child": "Underdogs_Params_posteriorHigh", "via": ["statement"]}
-{"parent": "Underdogs.posterior_SS_eq", "child": "Underdogs_Params_Standing", "via": ["statement"]}
-{"parent": "Underdogs.posterior_SS_eq", "child": "Underdogs_Params_posteriorHigh", "via": ["statement"]}
+{"parent": "Underdogs.posterior_FS_gt_SS_iff", "child": "Underdogs_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "Underdogs.posterior_FS_gt_SS_iff", "child": "Underdogs_Params_posteriorHigh", "via": ["solution", "statement"]}
+{"parent": "Underdogs.posterior_SS_eq", "child": "Underdogs_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "Underdogs.posterior_SS_eq", "child": "Underdogs_Params_posteriorHigh", "via": ["solution", "statement"]}
 {"parent": "Underdogs_Params_Standing", "child": "Underdogs_Params", "via": ["statement"]}
 {"parent": "Underdogs_Params_jointLaw", "child": "Underdogs_Params_mass", "via": ["statement"]}
 {"parent": "Underdogs_Params_mass", "child": "Underdogs_Params", "via": ["statement"]}
@@ -3766,35 +3766,35 @@
 {"parent": "Uniformization.jankov_von_neumann", "child": "jankov_von_neumann", "via": ["solution", "statement"]}
 {"parent": "UninformedMG.divergence_uniform_start", "child": "UninformedMG_divRes", "via": ["solution", "statement"]}
 {"parent": "UninformedMG.divergence_uniform_start", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
-{"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_Run", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_potQ", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_2", "child": "UninformedMG_Run", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_2", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_2", "child": "UninformedMG_potQ", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_3", "child": "UninformedMG_Run", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_3", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_3", "child": "UninformedMG_potQ", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_4", "child": "UninformedMG_Run", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_4", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_4", "child": "UninformedMG_potQ", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_5", "child": "UninformedMG_Phi", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_6", "child": "UninformedMG_Phi", "via": ["statement"]}
-{"parent": "UninformedMG.lemma_B_6", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.pathwise_regret_bound", "child": "UninformedMG_Run", "via": ["statement"]}
-{"parent": "UninformedMG.pathwise_regret_bound", "child": "UninformedMG_cDelta", "via": ["statement"]}
-{"parent": "UninformedMG.pathwise_regret_bound", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.pathwise_regret_bound", "child": "UninformedMG_potQ", "via": ["statement"]}
-{"parent": "UninformedMG.theorem_2_1", "child": "UninformedMG_Run", "via": ["statement"]}
-{"parent": "UninformedMG.theorem_2_1", "child": "UninformedMG_cDelta", "via": ["statement"]}
-{"parent": "UninformedMG.theorem_2_1", "child": "UninformedMG_enr", "via": ["statement"]}
-{"parent": "UninformedMG.theorem_2_1", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.vdagger_rounding", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.vdagger_rounding", "child": "UninformedMG_potQ", "via": ["statement"]}
-{"parent": "UninformedMG.vdagger_rounding", "child": "UninformedMG_vdagger", "via": ["statement"]}
-{"parent": "UninformedMG.visit_residual_identity", "child": "UninformedMG_Run", "via": ["statement"]}
-{"parent": "UninformedMG.visit_residual_identity", "child": "UninformedMG_grid", "via": ["statement"]}
-{"parent": "UninformedMG.visit_residual_identity", "child": "UninformedMG_potQ", "via": ["statement"]}
+{"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_Run", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_potQ", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_2", "child": "UninformedMG_Run", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_2", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_2", "child": "UninformedMG_potQ", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_3", "child": "UninformedMG_Run", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_3", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_3", "child": "UninformedMG_potQ", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_4", "child": "UninformedMG_Run", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_4", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_4", "child": "UninformedMG_potQ", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_5", "child": "UninformedMG_Phi", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_6", "child": "UninformedMG_Phi", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.lemma_B_6", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.pathwise_regret_bound", "child": "UninformedMG_Run", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.pathwise_regret_bound", "child": "UninformedMG_cDelta", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.pathwise_regret_bound", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.pathwise_regret_bound", "child": "UninformedMG_potQ", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.theorem_2_1", "child": "UninformedMG_Run", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.theorem_2_1", "child": "UninformedMG_cDelta", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.theorem_2_1", "child": "UninformedMG_enr", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.theorem_2_1", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.vdagger_rounding", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.vdagger_rounding", "child": "UninformedMG_potQ", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.vdagger_rounding", "child": "UninformedMG_vdagger", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.visit_residual_identity", "child": "UninformedMG_Run", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.visit_residual_identity", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.visit_residual_identity", "child": "UninformedMG_potQ", "via": ["solution", "statement"]}
 {"parent": "UninformedMG_CandClass", "child": "UninformedMG_Game", "via": ["statement"]}
 {"parent": "UninformedMG_Interaction", "child": "UninformedMG_Game", "via": ["statement"]}
 {"parent": "UninformedMG_IsJoint", "child": "UninformedMG_CandClass", "via": ["statement"]}
@@ -36835,41 +36835,41 @@
 {"parent": "VdNSim.Sparse.theorem_3", "child": "VdNSim.Sparse.eqs_6_8", "via": ["solution"]}
 {"parent": "VdNSim.Sparse.theorem_3", "child": "VdNSim_Sparse_Model", "via": ["solution", "statement"]}
 {"parent": "VdNSim_Sparse_Model", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "VecBalPoly.eq_4_5", "child": "VecBalPoly_IsClean", "via": ["statement"]}
-{"parent": "VecBalPoly.eq_4_5", "child": "VecBalPoly_u", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_2_1", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_Admissible", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_GoodDir", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_IsClean", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_realOps", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_stateLayout", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_3_1", "child": "VecBalPoly_IsPrefixRun", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_3_2", "child": "VecBalPoly_IsPrefixRun", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_3_2", "child": "VecBalPoly_Phi", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_4_1", "child": "VecBalPoly_IsClean", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_4_1", "child": "VecBalPoly_L", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_4_2", "child": "VecBalPoly_IsClean", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_4_2", "child": "VecBalPoly_L", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_4_3", "child": "VecBalPoly_L", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_C_1", "child": "VecBalPoly_IsClean", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_C_1", "child": "VecBalPoly_Phi", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_1", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_Admissible", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_IsClean", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_Phi", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_realOps", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_stateLayout", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_2", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_2", "child": "VecBalPoly_Admissible", "via": ["statement"]}
-{"parent": "VecBalPoly.lemma_D_2", "child": "VecBalPoly_realOps", "via": ["statement"]}
+{"parent": "VecBalPoly.eq_4_5", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.eq_4_5", "child": "VecBalPoly_u", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_2_1", "child": "MatMulTimeLP_RealRAM", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_Admissible", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_GoodDir", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_realOps", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_2_1", "child": "VecBalPoly_stateLayout", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_3_1", "child": "VecBalPoly_IsPrefixRun", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_3_2", "child": "VecBalPoly_IsPrefixRun", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_3_2", "child": "VecBalPoly_Phi", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_4_1", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_4_1", "child": "VecBalPoly_L", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_4_2", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_4_2", "child": "VecBalPoly_L", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_4_3", "child": "VecBalPoly_L", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_C_1", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_C_1", "child": "VecBalPoly_Phi", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_1", "child": "MatMulTimeLP_RealRAM", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_Admissible", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_Phi", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_realOps", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_1", "child": "VecBalPoly_stateLayout", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_2", "child": "MatMulTimeLP_RealRAM", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_2", "child": "VecBalPoly_Admissible", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.lemma_D_2", "child": "VecBalPoly_realOps", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.proposition_2_3", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
 {"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_Admissible", "via": ["statement"]}
 {"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_Alg22Output", "via": ["statement"]}
 {"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_layout", "via": ["statement"]}
 {"parent": "VecBalPoly.proposition_2_3", "child": "VecBalPoly_realOps", "via": ["statement"]}
-{"parent": "VecBalPoly.proposition_4_5", "child": "VecBalPoly_IsClean", "via": ["statement"]}
-{"parent": "VecBalPoly.proposition_4_5", "child": "VecBalPoly_Phi", "via": ["statement"]}
-{"parent": "VecBalPoly.proposition_5_1", "child": "VecBalPoly_IsPrefixRun", "via": ["statement"]}
+{"parent": "VecBalPoly.proposition_4_5", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.proposition_4_5", "child": "VecBalPoly_Phi", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.proposition_5_1", "child": "VecBalPoly_IsPrefixRun", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.theorem_1_1", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
 {"parent": "VecBalPoly.theorem_1_1", "child": "VecBalPoly_Admissible", "via": ["statement"]}
 {"parent": "VecBalPoly.theorem_1_1", "child": "VecBalPoly_layout", "via": ["statement"]}
@@ -39089,7 +39089,7 @@
 {"parent": "VerticalOwnership.CheapTalk.eq_2", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}
 {"parent": "VerticalOwnership.CheapTalk.eq_3", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}
 {"parent": "VerticalOwnership.CheapTalk.eq_E_1", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}
-{"parent": "VerticalOwnership.CheapTalk.eq_E_2", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}
+{"parent": "VerticalOwnership.CheapTalk.eq_E_2", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["solution", "statement"]}
 {"parent": "VerticalOwnership.CheapTalk.theorem_2", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["solution", "statement"]}
 {"parent": "VerticalOwnership.CompleteInfo.G_closed_form", "child": "VerticalOwnership_CompleteInfo_Setting", "via": ["statement"]}
 {"parent": "VerticalOwnership.CompleteInfo.eq_2", "child": "VerticalOwnership_CompleteInfo_Setting", "via": ["statement"]}
@@ -40562,10 +40562,10 @@
 {"parent": "WassFSG.Grad.lemma_2", "child": "RWPI_SqrtLasso_transportCost", "via": ["statement"]}
 {"parent": "WassFSG.Grad.lemma_2", "child": "WassFSG_Grad_Rademacher", "via": ["statement"]}
 {"parent": "WassFSG.Grad.lemma_2", "child": "WassFSG_Grad_Setting", "via": ["statement"]}
-{"parent": "WassFSG.Grad.lemma_7", "child": "ModelRiskOT_Duality_extIntegral", "via": ["statement"]}
-{"parent": "WassFSG.Grad.lemma_7", "child": "RWPI_SqrtLasso_transportCost", "via": ["statement"]}
-{"parent": "WassFSG.Grad.lemma_7", "child": "WassFSG_Grad_Rademacher", "via": ["statement"]}
-{"parent": "WassFSG.Grad.lemma_7", "child": "WassFSG_Grad_Setting", "via": ["statement"]}
+{"parent": "WassFSG.Grad.lemma_7", "child": "ModelRiskOT_Duality_extIntegral", "via": ["solution", "statement"]}
+{"parent": "WassFSG.Grad.lemma_7", "child": "RWPI_SqrtLasso_transportCost", "via": ["solution", "statement"]}
+{"parent": "WassFSG.Grad.lemma_7", "child": "WassFSG_Grad_Rademacher", "via": ["solution", "statement"]}
+{"parent": "WassFSG.Grad.lemma_7", "child": "WassFSG_Grad_Setting", "via": ["solution", "statement"]}
 {"parent": "WassFSG.Grad.lemma_9", "child": "ModelRiskOT_Duality_extIntegral", "via": ["statement"]}
 {"parent": "WassFSG.Grad.lemma_9", "child": "RWPI_SqrtLasso_transportCost", "via": ["statement"]}
 {"parent": "WassFSG.Grad.lemma_9", "child": "WassFSG_Grad_Rademacher", "via": ["statement"]}

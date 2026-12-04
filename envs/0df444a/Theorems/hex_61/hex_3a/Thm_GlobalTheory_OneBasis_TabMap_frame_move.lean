@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3a.Thm_GlobalTheory_OneBasis_TabMap_frame_move
 -- name    : GlobalTheory.OneBasis.TabMap.frame_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:31.864415+00:00
 -- url     : https://prove2.me/theorems/613ac075-5332-5a17-b402-ee4863eb135f

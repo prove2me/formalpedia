@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9c.Thm_LogStarBinPacking_eq_4_1
 -- name    : LogStarBinPacking.eq_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:29:36.455226+00:00
 -- url     : https://prove2.me/theorems/989ccaf2-f892-48ff-9d45-38a8198ae41b

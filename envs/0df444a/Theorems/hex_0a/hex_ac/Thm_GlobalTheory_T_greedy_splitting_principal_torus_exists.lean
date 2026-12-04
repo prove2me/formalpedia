@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ac.Thm_GlobalTheory_T_greedy_splitting_principal_torus_exists
 -- name    : GlobalTheory.T.greedy_splitting_principal_torus_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:33:42.955695+00:00
 -- url     : https://prove2.me/theorems/0aacfe0e-9afd-4275-945a-214fc4b202fb

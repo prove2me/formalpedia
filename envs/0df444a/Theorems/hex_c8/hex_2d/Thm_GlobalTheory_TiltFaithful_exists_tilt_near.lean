@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2d.Thm_GlobalTheory_TiltFaithful_exists_tilt_near
 -- name    : GlobalTheory.TiltFaithful.exists_tilt_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:49:56.308674+00:00
 -- url     : https://prove2.me/theorems/c82d5b9f-ea7a-510d-9286-f907feb72a77

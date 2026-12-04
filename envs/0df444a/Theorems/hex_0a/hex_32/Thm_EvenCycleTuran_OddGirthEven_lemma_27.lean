@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_32.Thm_EvenCycleTuran_OddGirthEven_lemma_27
 -- name    : EvenCycleTuran.OddGirthEven.lemma_27
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:26:06.237255+00:00
 -- url     : https://prove2.me/theorems/0a322a8e-6845-44fa-a668-0c972e2d77a6

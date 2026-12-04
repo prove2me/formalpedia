@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5a.Thm_Formalism_L2_SG_Pf_nt_int_eq_zero
 -- name    : Formalism.L2.SG.Pf.nt_int_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:59:12.856585+00:00
 -- url     : https://prove2.me/theorems/3e5a6aa6-1c3a-54c4-b438-739883bcc3d7

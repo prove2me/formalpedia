@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d0.Thm_Formalism_FourierDecayAlt_P_head_weight_at_of_exists
 -- name    : Formalism.FourierDecayAlt.P.head_weight_at_of_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:02:22.790055+00:00
 -- url     : https://prove2.me/theorems/d7d0fa5c-de7f-5d56-abb3-4478fe12733c

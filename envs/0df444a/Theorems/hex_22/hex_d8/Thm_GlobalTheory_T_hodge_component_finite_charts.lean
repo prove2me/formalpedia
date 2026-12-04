@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d8.Thm_GlobalTheory_T_hodge_component_finite_charts
 -- name    : GlobalTheory.T.hodge_component_finite_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:54.448983+00:00
 -- url     : https://prove2.me/theorems/22d81515-200a-58bc-9a3d-66207b122376

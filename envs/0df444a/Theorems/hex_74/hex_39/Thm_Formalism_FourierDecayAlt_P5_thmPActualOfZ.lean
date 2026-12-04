@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_39.Thm_Formalism_FourierDecayAlt_P5_thmPActualOfZ
 -- name    : Formalism.FourierDecayAlt.P5.thmPActualOfZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:42:14.455138+00:00
 -- url     : https://prove2.me/theorems/7439f9cb-5241-56ce-8804-f9f7124f24b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_10.Thm_PositivityTheory_RgUd_Form_LeviSmoothness_Final_stepForm
 -- name    : PositivityTheory.RgUd.Form.LeviSmoothness.Final.stepForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T04:02:47.877658+00:00
 -- url     : https://prove2.me/theorems/d9109b79-038f-53ac-8626-6cc244b695de

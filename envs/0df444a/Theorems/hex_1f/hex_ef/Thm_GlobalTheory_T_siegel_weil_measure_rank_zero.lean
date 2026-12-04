@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ef.Thm_GlobalTheory_T_siegel_weil_measure_rank_zero
 -- name    : GlobalTheory.T.siegel_weil_measure_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:12:40.020294+00:00
 -- url     : https://prove2.me/theorems/1fef686b-a75e-5781-92b0-10871e976296

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_de.Thm_GlobalTheory_cmCurve_of_uniformisation
 -- name    : GlobalTheory.cmCurve_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:49:27.442168+00:00
 -- url     : https://prove2.me/theorems/27de75dc-1e6a-59a8-80fc-26a2f916e63e

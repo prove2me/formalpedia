@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a2.Thm_Formalism_CohomologicalDescent_RealLocalDeltaNabla_padic_localisation_bound
 -- name    : Formalism.CohomologicalDescent.RealLocalDeltaNabla.padic_localisation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:26:10.316714+00:00
 -- url     : https://prove2.me/theorems/25a2d9bc-27c4-494e-81cc-824d4a1f0e6d

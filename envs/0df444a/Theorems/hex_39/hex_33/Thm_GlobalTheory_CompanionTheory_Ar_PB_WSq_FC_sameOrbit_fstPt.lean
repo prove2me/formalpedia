@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FC_sameOrbit_fstPt
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FC.sameOrbit_fstPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:05:04.642+00:00
 -- url     : https://prove2.me/theorems/3933978c-b783-56de-9836-4dfe65bd7c15

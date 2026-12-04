@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_57.Thm_GroundTheory_LocalField_localArtinMap_conj_apply
 -- name    : GroundTheory.LocalField.localArtinMap_conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:42:19.67614+00:00
 -- url     : https://prove2.me/theorems/a557fd73-632a-5ea7-a453-6c00db6ad10e

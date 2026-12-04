@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_64.Thm_GlobalTheory_SW_DblAdm_adm_dbl_phi_of_isVac
 -- name    : GlobalTheory.SW.DblAdm.adm_dbl_phi_of_isVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:26:50.560683+00:00
 -- url     : https://prove2.me/theorems/53640f96-f77e-5055-bbe5-b8d3b5dcef3e

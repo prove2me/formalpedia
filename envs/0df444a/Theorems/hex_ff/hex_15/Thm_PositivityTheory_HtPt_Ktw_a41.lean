@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_15.Thm_PositivityTheory_HtPt_Ktw_a41
 -- name    : PositivityTheory.HtPt.Ktw.a41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:55:45.821633+00:00
 -- url     : https://prove2.me/theorems/ff15789e-2c01-5868-9036-5cf50b18e4d8

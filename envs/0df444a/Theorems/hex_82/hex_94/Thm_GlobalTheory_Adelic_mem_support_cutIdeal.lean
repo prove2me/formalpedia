@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_94.Thm_GlobalTheory_Adelic_mem_support_cutIdeal
 -- name    : GlobalTheory.Adelic.mem_support_cutIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:10:12.238638+00:00
 -- url     : https://prove2.me/theorems/8294072b-1c62-50ce-9f1a-b85b317d7c8e

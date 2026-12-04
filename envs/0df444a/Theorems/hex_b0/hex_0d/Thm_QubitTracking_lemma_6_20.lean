@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0d.Thm_QubitTracking_lemma_6_20
 -- name    : QubitTracking.lemma_6_20
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-11T08:33:20.968914+00:00
 -- url     : https://prove2.me/theorems/b00dcb04-80bf-4fdd-9d38-9d88b8e9fc59

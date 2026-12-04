@@ -9,7 +9,7 @@
 -- statement:
 --   The language of satisfiable CNF formulas is in $\mathrm{NP}$, and every language in $\mathrm{NP}$ many-one reduces to it by a polynomial-time computable function. This is the standard Cook–Levin theorem, which the deduction of $\mathrm{P}=\mathrm{NP}$ from a polynomial-time decision procedure for satisfiability uses.
 -- source:
---   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L157, Theorem 7 (Conditional Consequence), the step from deciding satisfiability to P = NP; repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
+--   https://github.com/frankvegadelgado/pnp/blob/p-versus-np/doc/paper.tex#L311, Theorem 17 (Conditional Consequence), the step from deciding satisfiability to P = NP; repository https://github.com/frankvegadelgado/pnp, branch p-versus-np
 
 import Mathlib
 import Definitions.hex_94.hex_29.Def_PNP_ThmMain_Defs

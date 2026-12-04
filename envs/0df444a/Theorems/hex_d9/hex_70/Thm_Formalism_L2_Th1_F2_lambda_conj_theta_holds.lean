@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_70.Thm_Formalism_L2_Th1_F2_lambda_conj_theta_holds
 -- name    : Formalism.L2.Th1.F2.lambda_conj_theta_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:44:32.174272+00:00
 -- url     : https://prove2.me/theorems/d9701c5f-b022-5a06-b58a-87d8090f3050

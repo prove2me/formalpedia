@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_98.Thm_PositivityTheory_Xgp_c_unif_mem_open_iff
 -- name    : PositivityTheory.Xgp.c_unif.mem_open_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:05:15.533772+00:00
 -- url     : https://prove2.me/theorems/4d980d0d-3bc7-5e90-86a9-51fe5a5792d2

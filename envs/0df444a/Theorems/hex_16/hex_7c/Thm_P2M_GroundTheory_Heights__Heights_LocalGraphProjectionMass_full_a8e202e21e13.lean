@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7c.Thm_P2M_GroundTheory_Heights__Heights_LocalGraphProjectionMass_full_a8e202e21e13
 -- name    : P2M_GroundTheory_Heights__Heights_LocalGraphProjectionMass_full_a8e202e21e13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:56.667144+00:00
 -- url     : https://prove2.me/theorems/167c06e3-47cd-585b-a7f6-5c15ee8fad71

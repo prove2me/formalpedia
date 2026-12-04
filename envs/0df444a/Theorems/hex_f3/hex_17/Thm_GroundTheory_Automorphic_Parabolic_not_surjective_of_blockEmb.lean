@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_17.Thm_GroundTheory_Automorphic_Parabolic_not_surjective_of_blockEmb
 -- name    : GroundTheory.Automorphic.Parabolic.not_surjective_of_blockEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:24:09.547352+00:00
 -- url     : https://prove2.me/theorems/f3172c9a-900c-5a1a-a590-72763d24b0b7

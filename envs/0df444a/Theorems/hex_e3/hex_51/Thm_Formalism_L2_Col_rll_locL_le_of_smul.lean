@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_51.Thm_Formalism_L2_Col_rll_locL_le_of_smul
 -- name    : Formalism.L2.Col.rll_locL_le_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:57.524139+00:00
 -- url     : https://prove2.me/theorems/e3514f7a-ad89-51a4-a34c-3f5b8b2d7a34

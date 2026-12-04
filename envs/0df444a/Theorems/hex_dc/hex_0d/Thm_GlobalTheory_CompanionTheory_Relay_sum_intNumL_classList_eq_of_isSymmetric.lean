@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0d.Thm_GlobalTheory_CompanionTheory_Relay_sum_intNumL_classList_eq_of_isSymmetric
 -- name    : GlobalTheory.CompanionTheory.Relay.sum_intNumL_classList_eq_of_isSymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:30:44.161325+00:00
 -- url     : https://prove2.me/theorems/dc0d07e2-ce55-5f11-b7dc-e4e5fb653e58

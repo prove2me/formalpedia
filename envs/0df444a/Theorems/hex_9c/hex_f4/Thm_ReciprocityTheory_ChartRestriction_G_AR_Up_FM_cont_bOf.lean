@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f4.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_FM_cont_bOf
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_bOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:07:56.994457+00:00
 -- url     : https://prove2.me/theorems/9cf40a7a-7ddd-58c5-a3b4-96fa555374a3

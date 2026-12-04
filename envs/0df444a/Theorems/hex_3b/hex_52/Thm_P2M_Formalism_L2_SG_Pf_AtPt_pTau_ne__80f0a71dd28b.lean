@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_52.Thm_P2M_Formalism_L2_SG_Pf_AtPt_pTau_ne__80f0a71dd28b
 -- name    : P2M_Formalism_L2_SG_Pf_AtPt_pTau_ne__80f0a71dd28b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:21:14.868602+00:00
 -- url     : https://prove2.me/theorems/3b529407-3b73-5468-9a10-f6ef625b74d6

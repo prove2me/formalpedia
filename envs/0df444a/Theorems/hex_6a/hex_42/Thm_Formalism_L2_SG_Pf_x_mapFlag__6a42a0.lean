@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_42.Thm_Formalism_L2_SG_Pf_x_mapFlag__6a42a0
 -- name    : Formalism.L2.SG.Pf.x_mapFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:09:02.372982+00:00
 -- url     : https://prove2.me/theorems/6a42a0c4-1e7d-5061-be8e-21d9cc871ad5

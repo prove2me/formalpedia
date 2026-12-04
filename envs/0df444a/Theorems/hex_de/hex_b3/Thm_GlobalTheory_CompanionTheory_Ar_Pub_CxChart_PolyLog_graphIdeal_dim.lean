@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b3.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_PolyLog_graphIdeal_dim
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.graphIdeal_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:31:56.8119+00:00
 -- url     : https://prove2.me/theorems/deb3f5ab-aaf0-5c77-9d04-2cc9740b684d

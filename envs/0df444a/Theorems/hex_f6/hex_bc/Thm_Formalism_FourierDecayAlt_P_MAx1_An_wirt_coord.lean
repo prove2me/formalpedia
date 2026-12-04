@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bc.Thm_Formalism_FourierDecayAlt_P_MAx1_An_wirt_coord
 -- name    : Formalism.FourierDecayAlt.P.MAx1.An.wirt_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:54:51.646326+00:00
 -- url     : https://prove2.me/theorems/f6bc2c0b-e16e-55ba-bc4a-9fd507b0ede0

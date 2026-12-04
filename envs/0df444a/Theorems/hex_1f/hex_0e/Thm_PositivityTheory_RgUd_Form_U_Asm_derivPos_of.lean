@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0e.Thm_PositivityTheory_RgUd_Form_U_Asm_derivPos_of
 -- name    : PositivityTheory.RgUd.Form.U.Asm.derivPos_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:02:49.53553+00:00
 -- url     : https://prove2.me/theorems/1f0e1994-3ffe-580a-ba4b-0f7029d539f4

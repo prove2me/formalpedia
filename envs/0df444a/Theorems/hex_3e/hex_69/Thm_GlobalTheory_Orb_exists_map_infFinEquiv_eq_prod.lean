@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_69.Thm_GlobalTheory_Orb_exists_map_infFinEquiv_eq_prod
 -- name    : GlobalTheory.Orb.exists_map_infFinEquiv_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:13:57.747354+00:00
 -- url     : https://prove2.me/theorems/3e69f0e5-e54e-525d-8738-9a11c46ff8e7

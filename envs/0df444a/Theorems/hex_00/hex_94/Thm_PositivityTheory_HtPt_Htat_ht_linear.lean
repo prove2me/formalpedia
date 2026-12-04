@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_94.Thm_PositivityTheory_HtPt_Htat_ht_linear
 -- name    : PositivityTheory.HtPt.Htat.ht_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:48:47.837713+00:00
 -- url     : https://prove2.me/theorems/0094de45-d41d-5bfb-99f0-3de77df6ad13

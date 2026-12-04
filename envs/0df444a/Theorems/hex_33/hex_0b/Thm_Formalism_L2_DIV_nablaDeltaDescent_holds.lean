@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0b.Thm_Formalism_L2_DIV_nablaDeltaDescent_holds
 -- name    : Formalism.L2.DIV.nablaDeltaDescent_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:42:55.951516+00:00
 -- url     : https://prove2.me/theorems/330b48d9-d88b-53fc-86f6-1fd6178397bd

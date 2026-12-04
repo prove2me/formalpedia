@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a8.Thm_Formalism_MainNotions_G_linkG_top
 -- name    : Formalism.MainNotions.G.linkG_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:24:35.449884+00:00
 -- url     : https://prove2.me/theorems/fea8b157-bdb4-5fe5-8e94-1b1179b77cb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a0.Thm_Formalism_L2_SG_Pf_dcrel_of
 -- name    : Formalism.L2.SG.Pf.dcrel_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:09:27.126837+00:00
 -- url     : https://prove2.me/theorems/efa0fe1b-ceda-5486-b07e-c3ffc3caab01

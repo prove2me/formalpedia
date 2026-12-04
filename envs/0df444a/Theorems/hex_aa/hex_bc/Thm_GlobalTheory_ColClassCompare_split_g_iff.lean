@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bc.Thm_GlobalTheory_ColClassCompare_split_g_iff
 -- name    : GlobalTheory.ColClassCompare.split_g_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:14:52.617156+00:00
 -- url     : https://prove2.me/theorems/aabc8b3d-8f29-51f1-920f-564e83374397

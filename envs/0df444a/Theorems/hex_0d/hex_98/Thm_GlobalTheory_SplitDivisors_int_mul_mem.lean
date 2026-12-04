@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_98.Thm_GlobalTheory_SplitDivisors_int_mul_mem
 -- name    : GlobalTheory.SplitDivisors.int_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:14:35.928726+00:00
 -- url     : https://prove2.me/theorems/0d987df9-cc03-5245-90c0-1a3e71dc69cc

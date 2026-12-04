@@ -1,0 +1,85 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.linkGLOBAL7_items
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T12:11:32.693742+00:00
+-- url     : https://prove2.me/submissions/3ed8929b-0d95-4c78-bfeb-ab11305b2d1c
+
+import Definitions.hex_cd.hex_4d.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalLinkOfPartStatementsWithDelta
+import Definitions.hex_e8.hex_ba.Def_Formalism_SharpRestriction_GlobalSchurBounds_FiniteModelOfAdmissibleTransports
+import Definitions.hex_d3.hex_3e.Def_Formalism_SharpRestriction_GlobalSchurBounds_TotallyPositiveTraceGeOfNormDiscr
+import Definitions.hex_d6.hex_1d.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_UpperSlopeOfMaximalConstant
+import Definitions.hex_0a.hex_8d.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_IntegralityOfCommutation
+import Definitions.hex_03.hex_e2.Def_Formalism_LocalToGlobal_GlobalTheory_GL6_CongruenceNoKernelOfHeckeRamified
+import Definitions.hex_5e.hex_a9.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_FamilyPartFiveExplicitHolds
+import Definitions.hex_09.hex_67.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_FamilyPartFiveOfExplicitConstants
+import Definitions.hex_31.hex_0b.Def_Formalism_LocalToGlobal_GlobalTheory_PlacesMin
+import Definitions.hex_f8.hex_7d.Def_Formalism_SharpRestriction_GlobalSchurBounds_LinkMin
+import Theorems.hex_42.hex_d4.Thm_Formalism_MainNotions_J_lemma_five_one_of_theorem_two
+import Theorems.hex_04.hex_73.Thm_Formalism_MainNotions_lvlF_of
+import Theorems.hex_1f.hex_4d.Thm_Formalism_MainNotions_nuCommensF_min
+import Theorems.hex_8c.hex_c0.Thm_Formalism_MainNotions_ramRankF_min
+import Theorems.hex_a5.hex_d2.Thm_Formalism_MainNotions_muRank_min
+import Theorems.hex_51.hex_7a.Thm_Formalism_MainNotions_G_EpDef_le
+import Theorems.hex_c3.hex_34.Thm_Formalism_MainNotions_G_KapIDef_le
+import Theorems.hex_0b.hex_cd.Thm_Formalism_MainNotions_GlobalTheoryTheory_ThLink_le
+import Theorems.hex_2c.hex_1e.Thm_Formalism_MainNotions_GlobalTheoryTheory_countF_fam
+import Theorems.hex_77.hex_77.Thm_Formalism_MainNotions_Lnk_charF
+import Theorems.hex_07.hex_5f.Thm_Formalism_MainNotions_Lnk_dl_of_chosen
+import Theorems.hex_28.hex_b4.Thm_Formalism_MainNotions_Lnk_frameF_of
+import Theorems.hex_da.hex_ce.Thm_Formalism_MainNotions_Lnk_latF
+import Theorems.hex_38.hex_d5.Thm_Formalism_MainNotions_Lnk_linkCore
+import Theorems.hex_48.hex_2c.Thm_Formalism_MainNotions_Lnk_lossF_of_7
+import Theorems.hex_69.hex_ec.Thm_Formalism_MainNotions_Lnk_matKF_of
+import Theorems.hex_ae.hex_ab.Thm_Formalism_MainNotions_Lnk_nodesF
+import Theorems.hex_84.hex_11.Thm_Formalism_MainNotions_Lnk_nuFullF_of
+import Theorems.hex_c0.hex_45.Thm_Formalism_MainNotions_Lnk_rrRankF_of
+import Theorems.hex_6f.hex_c6.Thm_Formalism_MainNotions_Lnk_size_windows_of_thick_density
+import Theorems.hex_7e.hex_31.Thm_Formalism_MainNotions_Lnk_slopesNF_of
+import Theorems.hex_a7.hex_61.Thm_Formalism_MainNotions_flipTwoThree_slopesMF_of_count_fam
+import Theorems.hex_f8.hex_b5.Thm_P2M_Formalism_L2_GlobalTheoryTheory_Places_placesF_min__07c72f1a1dd3
+import Theorems.hex_83.hex_c3.Thm_P2M_Formalism_MainNotions_Lnk_frameRealF_of___b4d0c72e22dc
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions
+open Formalism.BasicNotions Formalism.MainNotions.Lnk Formalism.MainNotions.GlobalTheoryTheory Formalism.L2.GlobalTheoryTheory
+variable {eps : ℝ}
+namespace Formalism.MainNotions
+theorem _root_.solution (Fm : FamP eps) (Cabs CH C0 : ℝ) (hCabs : 0 ≤ Cabs) (hCH : 0 < CH) (hC0 : 3 ≤ C0)
+
+    (h5 : StandardLattice.PartFiveFamilyBounds Fm)
+
+    (hZ2 : flipTwoThree.ConclusionF5 Fm) (hZ3 : flipTwoThree.ConclusionF6 Fm)
+    (tCV : ∃ x0 : ℝ, ∀ x ≥ x0, ∀ (i : Fm.Ix x) u, Nonempty (flipTwoThree.ColVal (Fm.D x i) u))
+
+    (hT2 : FamU Fm product_first_zeroth_parts.family_property_and) (hT5 : FamU Fm LocalLatticeBases.CongruenceLatticeLengthBound) :
+    TuSize Fm → LinkGLOBAL7 Fm Cabs CH C0 Cabs 0 := by
+  intro hTu hCh hIn
+  obtain ⟨C5', c6, hC5, hc6, cT2, cTT, cBad, cW, cQD, cTh, cPr, cCo⟩ := hCh
+  obtain ⟨lG, lS, lI, lD, lMu⟩ := hIn
+  have tSet : SettingEventually Fm := Formalism.L2.GlobalTheoryTheory.Places.settingF_of Fm hTu
+  have hE : J.LvlF Fm := lvlF_of Fm tSet hT2 hT5
+  have hNC : NuCommensF Fm := nuCommensF_min Fm hE
+  have hNF : NuFullF Fm := nuFullF_of Fm hNC
+  have hRank : J.MuRank Fm := muRank_min Fm (by linarith) cPr hNF hE tSet
+  have hRR : RRRankF Fm := rrRankF_of Fm Cabs CH C0 (by linarith) lS cPr lI lD
+  have hCount : CountF Fm := countF_fam Fm h5
+  have hDl := dl_of_chosen Fm C5' cQD
+  have hSM : SlopesMF Fm := flipTwoThree.slopesMF_of_count_fam Fm hZ2 hZ3 hCount hDl tCV
+  have hSN : SlopesNF Fm :=
+    slopesNF_of Fm (Formalism.L2.GlobalTheoryTheory.Places.placesF_min' Fm (J.lemma_five_one_of_theorem_two Fm hTu hE) hNC hTu hRank lG lMu)
+  have hLat : LatF Fm := latF Fm lD hNF hRank hRR
+  have hFr : FrameF Fm CH := frameF_of Fm CH C0 hCH (by linarith)
+    (frameRealF_of'' Fm Cabs CH C0 hCH.le lD lI lS cPr hNF hRank hTu (ramRankF_min Fm hE)
+      (matKF_of Fm Cabs CH C0 (by linarith) lS cPr lD)) hLat cPr cCo hNF
+  exact linkCore Fm Cabs CH 0 C5' c6 hCabs hCH.le le_rfl hc6 hCount hSM hSN hLat (nodesF Fm) hFr
+    (lossF_of_7 Fm (Formalism.L2.GlobalTheoryTheory.Loss7.stLoss7 eps Fm cTT cBad lG) cW) (charF Fm) (size_windows_of_thick_density Fm cT2) cTT cQD cTh lI lD
+end Formalism.MainNotions

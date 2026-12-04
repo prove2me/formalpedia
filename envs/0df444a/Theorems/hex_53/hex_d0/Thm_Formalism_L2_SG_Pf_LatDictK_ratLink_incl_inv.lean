@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d0.Thm_Formalism_L2_SG_Pf_LatDictK_ratLink_incl_inv
 -- name    : Formalism.L2.SG.Pf.LatDictK.ratLink_incl_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:57:26.614967+00:00
 -- url     : https://prove2.me/theorems/53d04728-3578-535c-a710-a8479aa43c17

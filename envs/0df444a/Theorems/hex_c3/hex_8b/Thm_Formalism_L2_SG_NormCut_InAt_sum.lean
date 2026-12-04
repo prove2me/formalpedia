@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8b.Thm_Formalism_L2_SG_NormCut_InAt_sum
 -- name    : Formalism.L2.SG.NormCut.InAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:27:03.233387+00:00
 -- url     : https://prove2.me/theorems/c38be132-4d7f-5aef-a0be-e95674918dfb
